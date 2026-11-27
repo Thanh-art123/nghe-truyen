@@ -1,0 +1,115 @@
+Chương 5022: thẻ BUG
+
+Cơ Giới tộc bản thân, đương nhiên không cần gì chữa bệnh kỹ thuật, bọn hắn chỉ cần bảo hành kỹ thuật.
+
+Bất quá, về sau theo cùng Diệp thị thương hội hợp tác triển khai.
+
+Diệp thị thương hội bên này, thường xuyên sẽ mượn nhờ bọn hắn Cơ Giới tộc mũi nhọn kỹ thuật, đến phát triển nghiên cứu một số chỉ dựa vào chính bọn hắn nghiên cứu không ra đồ vật.
+
+Trong đó đương nhiên cũng bao quát chữa bệnh thiết bị.
+
+Lần này ra tới cứu viện, La Tập không hề nghi ngờ cũng mang theo.
+
+Diệp Thanh Tuyền rất nhanh liền bị đưa vào chữa bệnh trong khoang thuyền tiến hành cứu chữa.
+
+Đồng thời ở nơi này, La Tập ý thức thể, cũng là trực tiếp theo nguồn năng lượng khô kiệt cái kia một bộ X cấp trong thân thể, chuyển dời đến một cái khác có dùng trong thân thể, cái này khiến hắn trong khoảng thời gian ngắn, khôi phục năng lực hành động.
+
+Sau đó La Tập ngay đầu tiên, chạy tới chữa bệnh khoang bên cạnh, xác nhận Diệp Thanh Tuyền tình huống.
+
+"Không, không có khả năng! Ta đưa nàng trở về thời điểm là toàn bộ hành trình tiến hành xác nhận, Thanh Tuyền nàng vẫn luôn có sinh mệnh kiểm tra triệu chứng bệnh tật, làm sao có thể c·hết rồi? !"
+
+Chữa bệnh bên ngoài khoang thuyền, hiển nhiên là hoàn toàn không cách nào tiếp nhận cái kết quả này La Tập, một thanh xốc lên trước mắt cái kia chữa bệnh nhân viên cổ áo.
+
+Bởi vì Diệp thị thương hội cùng bọn hắn Cơ Giới tộc lâu dài đều có hạng mục hợp tác nguyên nhân, cho nên bọn hắn Cơ Giới tộc bên này, thường thường cũng có thật nhiều Diệp thị thương hội nghiên cứu nhân viên ở chỗ này tiến hành công tác.
+
+Mà để bảo đảm những này công tác nhân viên thân thể khỏe mạnh, Diệp thị thương hội cũng chuyên môn phân phối cho bọn hắn bị tương ứng nhân viên y tế.
+
+Tại cái này tiền đề dưới, Lý Khắc bọn hắn tại trước khi lên đường, chuyên môn đi điều động một tên nhân viên y tế, đi theo đám bọn hắn đi ra đến, vì chính là lúc này!
+
+Nhưng giờ này khắc này, cái này nhân viên y tế tồn tại, hiển nhiên cũng không có khiến kết quả này, biến đến để La Tập cảm thấy hài lòng.
+
+Đối với La Tập hành động này, tên kia bị nâng lên nhân viên y tế tuy nhiên khẩn trương, nhưng lại không chút kinh hoảng.
+
+Chỉ nghe hắn ráng chống đỡ lấy biểu thị. . .
+
+"Biết, hội trưởng hắn tình huống hiện tại vô cùng đặc thù, đơn giản mà nói, cũng là đầu óc của nàng phán định mình đ·ã c·hết rồi, cho nên nàng c·hết rồi."
+
+Nhân viên y tế cái này lí do thoái thác, không thể nghi ngờ là để thân là Cơ Giới tộc La Tập hoàn toàn không cách nào lý giải.
+
+Đối với cái này, nhân viên y tế cũng chỉ có thể tận khả năng nếm thử đem chuyện này cho nói rõ.
+
+Dù sao loại này án lệ, thật sự là quá ít quá ít, hắn theo nghề thuốc gần bốn mươi năm, tại gặp phải Diệp Thanh Tuyền trước đó, loại này án lệ cũng liền gặp được một lần.
+
+Mà cũng chính bởi vì kinh nghiệm của lần này, này mới khiến hắn đối Diệp Thanh Tuyền lúc này tình huống đặc biệt, tiến hành phán đoán.
+
+"Nhân loại đại não, thì tương đương với là một máy tính máy chủ, tại đè xuống nút tắt máy về sau, máy chủ liền sẽ tắt máy, nhưng là tại triệt để tắt máy trong nháy mắt đó, có thể là chuyện gì xảy ra, dẫn đến chủ này máy tuy nhiên đã tắt máy, nhưng bên trong một số thiết bị, nhưng như cũ duy trì lấy một chút vận chuyển, tiến vào một loại tắt máy, nhưng lại không hoàn toàn tắt máy trạng thái, thì tương đương với là nàng đập vào một cái BUG bên trong, nói như vậy ngươi hiểu chưa?"
+
+Đang nói rõ phía trên, vì La Tập có thể đối tình huống này tiến hành lý giải, nhân viên y tế không thể nghi ngờ là tận lực.
+
+Mà đang tiêu hóa đối phương lần này nói rõ về sau, La Tập cũng đích thật là ở một mức độ nào đó, đối Diệp Thanh Tuyền tình huống, có chút hiểu biết.
+
+Tựa như nhân viên y tế ngay từ đầu nói như vậy, Diệp Thanh Tuyền ngay lúc đó tình huống, khả năng vốn là đã sắp phải c·hết, đại não cũng đã làm ra chính mình t·ử v·ong phán đoán.
+
+Tại cái này tiền đề dưới, La Tập cho nàng sử dụng " Nano chữa trị phân tử " cũng là cái kia cái ngoài ý muốn.
+
+Nano chữa trị phân tử rót vào, ở một mức độ rất lớn, tu bổ Diệp Thanh Tuyền v·ết t·hương, đồng thời còn mang có trình độ nhất định điện sinh học, có thể đối chữa trị bộ phận, mạch máu cấu thành kích thích, khiến cho hoạt tính hóa.
+
+Cái này khiến Diệp Thanh Tuyền đại não tại phán định chính mình t·ử v·ong đồng thời, thân thể lại ngoài ý muốn tại Nano phân tử chữa trị cùng kích thích phía dưới, khôi phục nhất định công năng.
+
+Cực kỳ hiếm thấy kẹp lại cái này BUG, tiến vào một loại không c·hết không phải sống trạng thái đặc thù bên trong.
+
+Có thể hiện tại vấn đề tới, Diệp Thanh Tuyền đại não, đã xác định chính mình t·ử v·ong.
+
+Tại cái này tiền đề dưới, bọn hắn muốn như thế nào mới có thể để đều đã " c·hết " Diệp Thanh Tuyền, ý thức được mình còn sống đâu?
+
+Dù sao tại đại não t·ử v·ong tình huống dưới, tất cả cảm giác đều là cắt ra đó a.
+
+Đối phương không có cách nào cảm giác được tình huống ngoại giới, vậy ngươi thì không có cách nào đối với hắn cấu thành hữu hiệu kích thích.
+
+Mà không có cách nào đối với hắn cấu thành hữu hiệu kích thích, thì không có cách nào làm cho đối phương ý thức được mình còn sống. . .
+
+Cái này hoàn toàn cũng là cái vòng lặp vô hạn!
+
+"Cái kia có khả năng hay không trực tiếp đối đầu óc của nàng tiến hành kích thích?"
+
+"Đồng dạng bệnh nhân, ta trước đó gặp được một cái, mà biện pháp này, ta lúc đó cũng có nghĩ tới, cũng khi lấy được thân nhân bệnh nhân đồng ý về sau, tiến hành áp dụng."
+
+Nói đến đây, nhân viên y tế thở dài. . .
+
+"Nhưng tiếc nuối là, cái này cũng không có đưa đến trong dự đoán hiệu quả."
+
+"Người bệnh nhân kia đâu? Đối phương về sau thế nào?"
+
+"C·hết rồi."
+
+Nhân viên y tế coi như bình tĩnh phun ra hai chữ này.
+
+"Tại tiến hành lần kia nếm thử về sau ngày thứ hai, c·hết rồi, đối phương tử, cùng ngay lúc đó một lần kia nếm thử, đến tột cùng có không liên quan, ta đến bây giờ cũng không rõ ràng."
+
+Nói xong, nhìn lấy lâm vào trầm mặc La Tập, nhân viên y tế không nói nữa.
+
+Trên thực tế, hắn còn có một số phỏng đoán không nói.
+
+Đơn cử khả năng không quá thích hợp ví dụ, tựa như vừa mới g·iết, vô cùng tươi mới thịt bò, chính ở chỗ này nhảy lên, là bởi vì bắp thịt bốn phía đầu dây thần kinh còn chưa hoàn toàn t·ử v·ong một dạng.
+
+Ai có thể bảo đảm bọn hắn hội trưởng hiện tại, không phải tình huống tương tự?
+
+Hội trưởng của bọn hắn trên thực tế đ·ã c·hết, chỉ bất quá bộ phận nhận được Nano phân tử bên trong điện sinh học kích thích về sau, sinh ra tương tự phản xạ mà thôi.
+
+Thậm chí loại phản ứng này, cái gì thời điểm lại đột nhiên gãy mất, đều không nhất định.
+
+Đương nhiên, hắn hiện tại có thể không có ý định nói cái gì.
+
+Cái này dù sao chỉ là hắn một phương diện suy đoán mà thôi, bản thân không có bất kỳ cái gì căn cứ đến đối với cái này tiến hành chứng minh.
+
+Đồng thời, La Tập tâm tình không ổn định, là mắt trần có thể thấy, lúc này thời điểm nói cái này, nghĩ như thế nào cũng không quá phù hợp.
+
+Tại cái này về sau, ngược lại cũng không cần hắn lắm miệng, La Tập chính mình liền có thể nghĩ đến, nếu như muốn duy trì Diệp Thanh Tuyền loại trạng thái này, thì khẳng định phải để Diệp Thanh Tuyền những thứ này bộ phận tiếp tục bảo trì hoạt tính, thẳng đến bọn hắn tìm tới có thể tỉnh lại biện pháp của nàng đến.
+
+Chỉ cần bỏ được đầu nhập, y theo hiện tại chữa bệnh mức độ, muốn để Diệp Thanh Tuyền bộ phận tiếp tục bảo trì hoạt tính loại chuyện này, không thể nghi ngờ còn có thể làm được.
+
+Tại cái này tiền đề dưới, cân nhắc đến Diệp Thanh Tuyền thân phận đặc thù tính, tại trở về Cơ Giới tộc lãnh thổ về sau, Cơ Giới tộc bên này, cũng là ngay đầu tiên, cùng Diệp thị thương hội bên kia lấy được liên lạc.
+
+Đối với trước đó mới bởi vì Diệp Thanh Tuyền trở về, mà dần dần có chỗ khởi sắc Diệp thị thương hội tới nói, tin tức này, không thể nghi ngờ là một cái đủ để khiến cả một cái thương hội lâm vào rung chuyển kinh thiên tin dữ.
+
+Hai vị lão thái gia kịp thời đứng ra, ngay đầu tiên phong tỏa tin tức, đồng thời ở bên trong bắt đầu thương lượng ứng đối chi pháp.
