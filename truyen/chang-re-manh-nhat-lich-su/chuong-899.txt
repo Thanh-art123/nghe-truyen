@@ -1,0 +1,217 @@
+Chương 899: Bảo rương
+
+Vài giờ sau.
+
+Một con thuyền lớn xuất hiện ở ngoài khơi, cách thành Nộ Triều năm mươi dặm về phía tây. Thẩm Lãng và Liêm thân vương đang lẳng lặng chờ đợi sứ giả mang chiếc rương kia đến.
+
+Nửa canh giờ sau, một con tuyết điêu từ trên trời lao xuống, đậu trên boong tàu, một võ giả mặc giáp thượng cổ bước xuống, tay cầm một chiếc rương.
+
+Đây chính là chiếc rương bảo bối đó sao?
+
+Trông nó rất bình thường, chỉ là có kích thước khá lớn, khoảng một thước vuông.
+
+Không hề hào nhoáng hay bí ẩn như trong tưởng tượng, chỉ là một chiếc rương bằng đá bình thường.
+
+Nhưng ngay cả Viêm kinh cũng không dám mở nó ra, lại sẵn sàng trả một cái giá lớn như vậy để giao dịch với Thẩm Lãng, vậy bên trong nó chứa bảo vật gì?
+
+"Thẩm Lãng mời!" Liêm thân vương nói: "Chiếc rương này có vỏ ngoài rất đặc biệt, đao thương không thể xuyên thủng, chúng tôi đã thử dùng Plasma, nhưng vẫn không thể mở được. Tất nhiên, chúng tôi có thể phá hủy nó, nhưng như vậy sẽ kích hoạt chế độ tự hủy của nó. Chúng tôi đã thử vô số lần, huy động hàng trăm đại học sĩ, nhưng vẫn không thể mở được, bây giờ mọi hy vọng đều dành cho ngươi."
+
+Thẩm Lãng nói: "Vậy nếu ta không mở được thì sao? Sức người có hạn mà, đúng không?"
+
+Liêm thân vương nói: "Nếu ngươi không mở được, đồng nghĩa với việc, chúng tôi đã phóng ra hai cây Long Chi Hối theo yêu cầu của ngươi, nhưng lại không nhận được bất kỳ lợi ích nào, vì vậy chúng tôi sẽ phải trả thù."
+
+Liêm thân vương không nói rõ sẽ trả thù như thế nào.
+
+Nhưng rất có thể bọn họ sẽ cho một cây Long Chi Hối rơi xuống kinh thành của một trong ba nước Ngô, Sở, Việt, rồi tuyên bố rằng đó là hành động trả thù của Doanh Nghiễm, không liên quan gì đến Đại Viêm.
+
+Tuy nhiên, có những lời đe dọa nói ra chỉ khiến mọi chuyện thêm xấu đi mà thôi.
+
+Liêm thân vương nói: "Vì vậy, ta tin rằng ngươi nhất định sẽ mở được nó."
+
+Thẩm Lãng bước đến trước chiếc rương, dùng tia X quang quét qua, nhưng không thấy gì cả, vỏ ngoài của chiếc rương này rất đặc biệt, tia X quang không thể xuyên qua.
+
+Sau đó, hắn cẩn thận quan sát bề mặt của chiếc rương, nó được mở bằng cách nào? Cần phải dùng huyết thống đặc biệt của hắn sao, hay là dùng chiếc nhẫn của hắn, hay là dùng trí tuệ của hắn?
+
+Chỉ cần liếc mắt, Thẩm Lãng đã loại trừ hai khả năng đầu tiên.
+
+Trên thế giới này, Khương gia và Cơ gia là hai dòng họ có huyết thống cao quý nhất. Thẩm Lãng có thể sử dụng Long Chi Hối, Đại Viêm cũng có thể sử dụng, điều này chứng tỏ Đại Viêm cũng có quyền hạn huyết thống rất cao.
+
+Mà chiếc rương này cũng không có bất kỳ dấu hiệu nào để dùng chiếc nhẫn.
+
+Đây là một chiếc rương có mật mã thượng cổ, nhưng không ai biết mật mã bao nhiêu số.
+
+Cụ thể là như thế này, dòng đầu tiên có một dãy số trống, góc phải bên trên có số 3.
+
+Dòng thứ hai cũng tương tự như vậy, dòng thứ ba cũng vậy.
+
+Dòng cuối cùng không có dãy số nào, chỉ có một con số: 33.
+
+Đây là một bài toán siêu khó.
+
+x^3 + y^3 + z^3 = 33.
+
+Làm thế nào để biểu diễn số 33 bằng tổng lập phương của ba số?
+
+Chẳng trách mà hàng trăm đại học sĩ của Viêm kinh đã mất hơn mười năm mà vẫn không giải được, bài toán này trông có vẻ đơn giản, nhưng thực tế lại cần phải tính toán hàng triệu tỷ lần.
+
+Các nhà toán học hiện đại đã phải mất hàng chục năm, với sự trợ giúp của máy tính mới giải được bài toán này.
+
+Ở thế giới này, bài toán này gần như là bất khả thi, hoàn toàn không thể dựa vào may rủi, theo cách tính toán thông thường, dù có một trăm đại học sĩ dùng một trăm năm cũng không thể giải được.
+
+Vì vậy, chiếc rương này có một mật mã siêu khó, tổng cộng có 48 số.
+
+Nếu như thử từng số một, dù mỗi giây thử một lần, thì một vạn năm cũng không thể giải được.
+
+Dù dùng siêu máy tính của Thẩm Lãng, cũng phải mất một khoảng thời gian dài.
+
+Nhưng trùng hợp thay, Thẩm Lãng lại biết đáp án.
+
+Cũng không thể nói là trùng hợp, bởi vì bài toán này rất nổi tiếng ở Trái Đất hiện đại, Thẩm Lãng đã từng thấy nhiều lần, nó còn được lưu trữ trong siêu máy tính của hắn.
+
+Sau khi suy nghĩ một lát, Thẩm Lãng nói: "Cho ta bút."
+
+Tên võ giả bí ẩn kia lập tức đưa cho hắn một cây bút đặc biệt.
+
+Thẩm Lãng viết ba dãy số lên ô trống: 8,866,128,975,287,528.
+
+– 8,778,405,442,862,239.
+
+– 2,736,111,468,807,040.
+
+Sau khi viết xong, Thẩm Lãng cảm giác như tên võ giả kia đang nín thở, vẻ mặt căng thẳng.
+
+Người này có thân phận gì mà lại căng thẳng như vậy, chiếc rương này quan trọng với Viêm kinh đến thế sao?
+
+Hắn càng thêm tò mò, bên trong nó rốt cuộc là thứ gì?
+
+Mọi người đều lặng lẽ chờ đợi, không biết mật mã của Thẩm Lãng có đúng hay không.
+
+Hàng trăm vị đại học sĩ, mất hơn mười năm cũng không mở được, mà Thẩm Lãng vừa mới dùng bao lâu? Chỉ có vài giây mà thôi?
+
+Nếu như mở được, đây thực sự là một phép màu kinh người.
+
+Thậm chí khiến cho người ta muốn mổ đầu Thẩm Lãng ra, xem bên trong nó có cấu tạo như thế nào.
+
+"Cạch..." Chỉ một giây sau.
+
+Chiếc rương kia bỗng phát ra một âm thanh, vốn dĩ nó không có bất kỳ khe hở nào, thậm chí không biết nắp ở đâu.
+
+Nhưng lúc này, nó bỗng xuất hiện một khe hở, đồng nghĩa với việc có thể mở ra được.
+
+Cùng lúc đó, cơ thể của Thẩm Lãng hơi rung lên, nói chính xác là trang bị Long Hạch Tâm của hắn rung lên.
+
+Thẩm Lãng nói: "Liêm Thân Vương, ông có thể thoả mãn sự tò mò của ta được không? Cho ta nhìn thứ bên trong đó một cái thôi, chỉ nhìn một cái."
+
+Liêm thân vương cười nói: "Ngươi không định cướp sao?"
+
+Thẩm Lãng nói: "Ông đùa sao?"
+
+Liêm thân vương nói: "Rất tiếc, ta cũng muốn thoả mãn sự tò mò của ngươi, thực ra ta còn tò mò hơn cả ngươi, nhưng ta không có quyền hạn đó, ngay cả ta còn không được xem, chứ đừng nói là cho người khác xem."
+
+Sau đó tên võ giả kia lập tức ôm chiếc rương rời đi.
+
+Liêm thân vương nói: "Thẩm Lãng, nếu ngươi không định cướp, thì chúng tôi xin phép đi trước."
+
+Thẩm Lãng liếc nhìn xung quanh, Cừu Yêu Nhi đang ở đó, cùng hơn mười cường giả cấp Tông sư khác, còn đối phương chỉ có tên võ giả bí ẩn kia và Liêm thân vương.
+
+Nếu như cướp, bọn họ gần như chắc chắn sẽ thành công.
+
+Nhưng Thẩm Lãng chỉ suy nghĩ trong một giây, rồi bỏ qua ý nghĩ này.
+
+"Tạm biệt, Liêm thân vương." Thẩm Lãng nói: "Tạm biệt, vị tiểu thư này."
+
+Tên võ giả bí ẩn của Đại Viêm không phản ứng gì, trực tiếp ôm chiếc rương, cưỡi tuyết điêu bay lên trời.
+
+Cùng lúc đó, trên cao vài vạn mét phía trên thành Nộ Triều, có một vật thể đang lượn lờ, nó bay rất cao, ẩn mình trong những đám mây, không thể nhìn thấy.
+
+Nhưng chỉ cần dưới mặt đất có bất kỳ biến cố nào, sẽ có một cây Long Chi Hối từ trên trời rơi xuống. Thậm chí không chỉ có Long Chi Hối, mà còn có vô số cường giả sử dụng trang bị thượng cổ sẽ từ trên trời giáng xuống.
+
+Liêm thân vương cưỡi một con tuyết điêu khác, nhưng không bay đi ngay.
+
+"Thẩm Lãng, hợp tác vui vẻ."
+
+Thẩm Lãng hỏi: "Liêm thân vương, ông còn chuyện gì muốn bàn bạc với ta sao?"
+
+Liêm thân vương cười nói: "Không cần phải nói gì thêm nữa, Thẩm Lãng! Ngươi là người thông minh, không cần phải nói ra lời nào."
+
+Thẩm Lãng nói: "Vậy tạm biệt."
+
+"Tạm biệt!" Liêm thân vương nói, sau đó cưỡi tuyết điêu bay về phía bắc.
+
+Cùng lúc đó, vật thể trên cao vài vạn mét kia cũng bay đi. ... ...
+
+Thẩm Lãng vẫn ngước nhìn lên bầu trời, không nói lời nào.
+
+Hắn bỗng thốt lên một câu: "Gánh nặng đường xa."
+
+Lần này Đại Viêm đã cho hắn thấy một phần nhỏ sức mạnh, nhưng nó cũng đủ khiến người ta phải kinh hãi.
+
+Hela hỏi: "Rốt cuộc bên trong có thứ gì? Mà khiến Đại Viêm phải trả một cái giá lớn như vậy để mở ra?"
+
+Thẩm Lãng lắc đầu, khi chiếc rương được mở ra, hắn đã dùng tia X quang quét qua, nhưng vẫn không thấy gì cả.
+
+Thẩm Lãng nói: "Về thôi, cuộc chiến giữa chúng ta và Doanh Nghiễm, Phù Đồ sơn vẫn chưa kết thúc, cao trào thực sự sắp bắt đầu rồi."... ...
+
+Hai ngày sau!
+
+Liêm thân vương và tên võ giả bí ẩn kia từ trên trời giáng xuống, đậu trên một ngọn tháp cao trong hoàng cung Viêm kinh, cả hai cung kính bước vào đại điện.
+
+"Điện hạ, mọi việc đều thuận lợi." Liêm thân vương cung kính quỳ xuống báo cáo.
+
+Còn tên võ giả bí mật kia quỳ một gối xuống, tay ôm chiếc rương, im lặng không nói gì.
+
+Thái tử Đại Viêm gật đầu, nói: "Liêm thân vương vất vả rồi, ông hãy nghỉ ngơi đi."
+
+Liêm thân vương dập đầu tạ ơn, rồi lui xuống.
+
+Thái tử Đại Viêm nhìn chiếc rương, hỏi: "Mở ra chưa?"
+
+Tên võ giả bí mật đáp: "Vâng, đã mở ra."
+
+"Thẩm Lãng mất bao lâu để mở chiếc rương này?"
+
+"Chỉ khoảng vài giây thôi, thời gian tính toán chỉ có vài giây."
+
+Thái tử Đại Viêm nói: "Người này quả thực là thiên tài. Bài toán khó như vậy, mà hắn chỉ mất vài giây để giải. Được rồi, ngươi cũng vất vả rồi."
+
+Tên võ giả bí mật đặt chiếc rương xuống, nói: "Thần xin phép lui xuống."
+
+Sau đó lập tức rời đi.
+
+Thái tử Đại Viêm nhìn chiếc rương, lúc này, gã có thể dễ dàng mở nó ra để xem bên trong có gì.
+
+Tuy nhiên, gã không làm như vậy, bởi vì gã không có quyền hạn đó.
+
+Gã ôm chiếc rương, bước về phía cấm tháp của hoàng cung. ... ...
+
+"Phụ hoàng, chiếc rương đã được mở, Thẩm Lãng quả nhiên không mất quá nhiều công sức để mở nó." Thái tử Đại Viêm nói: "Nhi thần đặt nó ở ngoài cửa cấm tháp được không?"
+
+"Hắn quả thực có khả năng làm nên phép màu, thật đáng khâm phục." Hoàng đế Đại Viêm nói: "Thái tử, con có muốn xem bên trong nó có gì không?"
+
+Thái tử Đại Viêm đáp: "Nhi thần không dám."
+
+Hoàng đế nói: "Không dám, nhưng trong lòng lại muốn, đúng không?"
+
+Thái tử Đại Viêm nói: "Nhi thần hổ thẹn."
+
+Hoàng đế nói: "Không cần phải thẹn, tương lai con sẽ cai trị thiên hạ, mọi bảo vật trên đời này đều thuộc về con, con phải có lòng tham, nếu không làm sao mà trở thành nhân hoàng được? Con đã biết nguồn gốc của chiếc rương này chưa?"
+
+Thái tử Đại Viêm đáp: "Nhi thần không biết."
+
+Hoàng đế nói: "Chiếc rương này lấy từ tay Khương Ly, là vật quan trọng nhất của hắn, nên có thể nói, nó là vật của Thẩm Lãng."
+
+Sau đó, hoàng đế nói tiếp: "Nếu con muốn biết bên trong nó có gì, thì hãy mở nó ra đi."
+
+Thái tử Đại Viêm im lặng một lát, sau đó dập đầu nói: "Nhi thần tuân lệnh."
+
+Sau đó, gã nín thở, với tâm trạng thành kính, mở chiếc rương bảo bối kia ra.
+
+Bên trong có gì?
+
+Bảo kiếm, bí kíp, ngọc bội, hay là một thứ gì đó thần kỳ hơn?
+
+Nhưng sau khi mở ra, thái tử Đại Viêm sững sờ.
+
+Bởi vì bên trong chiếc rương trống rỗng, không có gì cả?
+
+Chuyện này là sao?
