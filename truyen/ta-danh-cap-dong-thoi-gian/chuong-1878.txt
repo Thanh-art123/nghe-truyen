@@ -1,0 +1,77 @@
+Chương 1878. Đối Mặt Tiểu Hắc
+
+Đó chính là hắn có thể đọc được thông tin ký ức trong não của mình.
+
+Nếu là Quay Ngược Thời Gian thì không thể tồn tại hai hắn, càng không thể đọc được ký ức của một hắn khác.
+
+Nhìn nhận vấn đề dòng thời gian từ góc độ này, dường như lại chứng minh thời gian không bị quay ngược, mà mở ra một dòng thời gian hoàn toàn mới, hoặc có thể gọi là dòng thời gian song song.
+
+Điều này giải thích được tại sao hắn có thể nhìn thấy bộ não của chính mình trên dòng thời gian hy sinh.
+
+Nhưng câu trả lời này cũng tồn tại lỗi logic.
+
+Nếu mở ra một dòng thời gian khác, tại sao Vật Phẩm Kỳ Tích lại có tính duy nhất? Tại sao Sinh Vật Trận Địa bị giết chết lại biến mất?
+
+Đã là mở ra một dòng thời gian hoàn toàn mới thì mọi thứ đều phải được sao chép hoàn hảo, không nên tồn tại tính duy nhất mới phù hợp với logic thời gian.
+
+Nếu tồn tại tính duy nhất thì hai dòng thời gian cũng không thể tồn tại sự phát triển lịch sử giống nhau.
+
+Nhưng vấn đề nằm ở đây.
+
+Dòng thời gian vừa có tính duy nhất, chứng minh cho Quay Ngược Thời Gian, lại vừa tồn tại hai hắn, chứng minh cho thuyết thời gian mở ra.
+
+Hai khả năng, đều tồn tại những vấn đề logic chết người và không thể tránh khỏi.
+
+Dường như cả hai câu trả lời đều có khả năng.
+
+Sự thật cuối cùng là gì, hiện tại hắn hoàn toàn không thể tiếp cận.Nhưng nếu câu trả lời là mở ra một dòng thời gian khác thì dòng thời gian này vẫn sẽ tiếp tục, cái chết của hắn sẽ không thay đổi sự tiếp diễn của thời gian.
+
+Đây cũng là lý do hắn không muốn Tiểu U tử chiến với Tiểu Hắc.
+
+Tiểu U còn có một tương lai rộng mở hơn, đó là tương lai hắn không thể nhìn thấy, thậm chí còn có thể tận mắt chứng kiến Đại Thế Giáng Lâm.
+
+Chọn kết thúc ở đây, đổi lại chỉ là thời gian hắn dừng lại trong giấc mơ tương lai được kéo dài thêm một chút.
+
+Còn về việc Tiểu U có thể chiến đấu với Tiểu Hắc hay không, thậm chí giết chết Tiểu Hắc, hắn cảm thấy hoàn toàn không thể.
+
+Hắn có thể đại khái đưa ra kết luận về sức mạnh của Tiểu U thông qua so sánh.
+
+Ma đao trong tương lai đã từng giao chiến với Lão Mê, kết quả là Lão Mê thắng nhẹ.
+
+Hắn không rõ người cầm đao lúc đó và Tiểu U ai mạnh hơn ai yếu hơn, có lẽ mạnh hơn, có lẽ yếu hơn nhưng khoảng cách sức mạnh cũng chỉ ở mức này.
+
+Lão Mê đỉnh cao đối mặt với Tiểu Hắc cũng sẽ sợ, khả năng Tiểu U chiến thắng quá thấp, gần như không có.
+
+Hắc đại gia đã dùng thực lực chứng minh, nó gặp mạnh thì mạnh, chiến lực thể hiện dựa trên áp lực mà đối thủ mang lại.
+
+Miễn ma cộng với miễn vật lý khiến Tiểu Hắc có thể bất bại trước bất kỳ đối thủ nào.
+
+Tiểu U chỉ dựa vào Ma đao để chống lại Tiểu Hắc, cơ hội chiến thắng rất ít.
+
+Đối mặt với sự từ chối dứt khoát của Phong Kỳ, trên mặt Tiểu U nở nụ cười rạng rỡ:
+
+"Đại ca, em đã sớm nghĩ rằng anh sẽ từ chối nhưng em đảm bảo với anh, nếu em không đánh bại được Tiểu Hắc, em chắc chắn sẽ chọn rời đi."
+
+"Mạo hiểm quá, không được đi." Phong Kỳ nghiêm giọng từ chối lần nữa.
+
+Phát hiện Phong Kỳ có chút tức giận, người thủ lĩnh trong mắt thành viên Đao Ma Đoàn này lại nghịch ngợm thè lưỡi, sau đó chu môi:
+
+"Đại ca, em biết Tiểu Hắc rất đáng sợ nhưng mục tiêu của nó vẫn luôn là anh, em sẽ lợi dụng nhảy không gian rời đi trước một bước khi sức mạnh của Tiểu Hắc đạt đến mức em không thể chống đỡ được, lúc đó mất dấu em, mục tiêu của Tiểu Hắc vẫn sẽ chuyển hướng sang anh, điều này đã được chứng minh ở dòng thời gian trước, cho nên em sẽ kiểm soát tốt, anh cứ yên tâm."
+
+Thấy vẻ mặt nghiêm trọng của Phong Kỳ sắp mở miệng, Tiểu U cười khúc khích tiếp tục nói:
+
+"Đại ca, bây giờ em cũng là thủ lĩnh rồi, cho nên em hiểu được trách nhiệm mà một thủ lĩnh phải gánh vác, trong Đao Ma Đoàn còn rất nhiều anh em trẻ tuổi, em không thể bỏ mặc họ mà quyết tử, mất anh đau khổ thế nào, em hiểu được khi trụ cột trong lòng sụp đổ, trong lòng sẽ đau đớn đến mức nào."
+
+Nói xong, trong mắt Tiểu U lấp lánh lệ:
+
+"Em biết cuối cùng anh vẫn sẽ ra đi, em cũng không còn là Tiểu U thích ăn, thích náo nhiệt, thích ngủ nướng như trước nữa, em từng trưởng thành dưới sự che chở của đại ca, muốn cố gắng hết sức trước khi đại ca rời đi... Lần này đổi em che chở cho anh!"
+
+Gió nhẹ thổi qua, thổi bay mái tóc dài của Tiểu U, mang theo một chút lấp lánh.
+
+Nghe xong lời này của Tiểu U, Phong Kỳ đưa tay xoa đầu Tiểu U, an lòng nói:
+
+"Tiểu U, con thực sự đã trưởng thành rồi."
+
+"Hê, không còn sự che chở của đại ca, Tiểu U nên học cách trưởng thành, tiếp tục phát huy và mở rộng Đao Ma Đoàn mà đại ca truyền lại cho em, tương lai chúng ta còn một chặng đường rất dài phải đi.""Đúng rồi, mục tiêu tiếp theo của chúng ta là Huyết Hồn Tộc, báo thù cho Lôi Đình, chỉ là thực lực tổng hợp của Huyết Hồn Tộc mạnh hơn chúng ta rất nhiều, từng có giao thủ trong thời gian ngắn, chúng ta thảm bại, còn bị truy sát một thời gian."
+
+Hết chương 1878.

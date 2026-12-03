@@ -1,0 +1,89 @@
+Chương 343. Lên kế hoạch triển khai nhóm chiến đấu
+
+Nhưng cũng có ngoại lệ, chẳng hạn như học viên đặc biệt như Mộc Tinh.
+
+Học phủ đều nhắm một mắt mở một mắt cho qua, dù sao thì học viên đặc biệt vào học phủ hoàn toàn là người tự do, thậm chí có thể không đến lớp.
+
+Đằng sau họ đều có bối cảnh thế lực hùng mạnh.
+
+Ví dụ như Mộc Tinh, cô ta là nhờ mối quan hệ của Viện Nghiên Cứu Tinh Hồng mới vào được Tinh Thành Học Phủ, chỉ cần không phạm lỗi quá lớn, không làm gì cũng có thể tốt nghiệp ổn định.
+
+Còn học phủ định ra kiểm tra sức khỏe lớn nhỏ, mục đích chính là để kiểm tra tiến độ tu luyện của học viên.
+
+Đặc biệt là học viên lớp chiến đấu, nếu kết quả kiểm tra sức khỏe không đạt chuẩn sẽ nhận được "Cảnh cáo", trong một học kỳ nhận bốn lần cảnh cáo, cấp cao của học phủ sẽ tiến hành đánh giá thái độ học tập của học viên đó, khả năng cao sẽ cho thôi học.
+
+Đây cũng là bất đắc dĩ mà làm.
+
+Dù sao thì mục đích của học phủ là đào tạo ra một nhóm học viên có thể đóng góp một phần sức lực cho sự phát triển của nền văn minh nhân loại, chứ không phải nuôi dưỡng phế vật.
+
+Học phủ mỗi năm đều chi một khoản tiền lớn cho học viên, nếu học viên không nỗ lực học tập thì chẳng khác nào lãng phí tài nguyên.
+
+Càng lãng phí tiền thuế mà người dân tầng lớp dưới của Tinh Thành đóng góp.
+
+Nhiều học viên sau khi trúng tuyển vào Tinh Thành Học Phủ, trong điều kiện sống sung sướng, rất dễ nảy sinh tính lười biếng.
+
+Vì vậy, kiểm tra sức khỏe là một hình thức giám sát học viên của học phủ.
+
+Ngoài ra, kiểm tra sức khỏe cũng là để kiểm tra an toàn cá nhân cho học viên.
+
+Nhiều học viên trong quá trình tu luyện đã xảy ra sai sót, có thể bản thân chưa nhận ra, từ đó chôn giấu mối họa ngầm.
+
+Nếu không xử lý kịp thời, sẽ có nguy cơ bị liệt, yếu sinh lý, thậm chí là tử vong đột ngột.
+
+Kiểm tra sức khỏe cũng có thể kiểm tra xem học viên có tu luyện bừa bãi các công pháp không được chứng nhận hay không, một khi phát hiện, sẽ trực tiếp đuổi học.
+
+Vì vậy, kiểm tra sức khỏe giống như một kỳ thi trước thảm họa.
+
+Có ý nghĩa rất lớn đối với học viên.
+
+Lúc này trong nhà thi đấu, năm thiết bị cao hơn bốn mét đèn sáng đan xen, học viên lần lượt vào bên trong theo số thứ tự xếp hàng, để kiểm tra tình trạng cơ thể.
+
+Sau khi kiểm tra xong, trên màn hình trước thiết bị sẽ hiển thị các số liệu về cơ thể của học sinh đó, công pháp tu luyện, v.
+
+v.
+
+Bên cạnh dữ liệu cơ thể còn hiển thị các số liệu của lần kiểm tra sức khỏe trước, dùng để so sánh, sau đó là một số liệu phần trăm so sánh tham khảo.
+
+Ví dụ, lần kiểm tra trước cân nặng là 60KG, kết quả kiểm tra lần này là 70KG.
+
+Ngoài việc tham khảo so sánh, sau dữ liệu lần này còn có một số liệu phần trăm tham khảo là (+11,666%).
+
+Dữ liệu kiểm tra sức khỏe có thể nói là rất chi tiết.
+
+Các giáo viên của mỗi lớp cũng đều mang theo máy tính bảng, ghi chép tình hình kiểm tra sức khỏe của học viên theo thời gian thực, để phục vụ cho việc huấn luyện có mục tiêu sau này.
+
+Đồng thời, kết quả kiểm tra sức khỏe cũng sẽ được nhập vào cơ sở dữ liệu của Tinh Thành theo thời gian thực.
+
+Trong quá trình kiểm tra sức khỏe, mỗi khi có học viên nào có năng khiếu bẩm sinh đạt được số liệu kiểm tra sức khỏe cực kỳ xuất sắc, sẽ khiến mọi người ồ lên kinh ngạc.
+
+Trong lúc chờ đợi, Phong Kỳ và Lâm Nhiễm cùng những học sinh khác bắt đầu trò chuyện về vấn đề phối hợp đội chiến đấu.
+
+Đối với cuộc thi đấu đội chiến đấu dành cho học viên mới sắp diễn ra, họ đều rất coi trọng.
+
+Lúc này, cậu mập Tu Hồng Vân đột nhiên cảm thán một câu:
+
+"Giá mà Nhạc Bình An ở đây thì tốt rồi, lớp chúng ta vốn đã ít người, bây giờ thiếu Nhạc Bình An lại càng ít hơn."
+
+Nghe vậy, mọi người đều im lặng.
+
+Sự mất tích của Nhạc Bình An cho đến tận bây giờ vẫn là một bí ẩn, ngoài Phong Kỳ ra không ai biết sự thật.
+
+Mặc dù không thân thiết với Nhạc Bình An lắm nhưng dù sao cũng là bạn cùng lớp, đã từng ở bên nhau một thời gian.
+
+Khi bầu không khí có chút nặng nề thì từ xa vang lên tiếng gọi số:
+
+"Lớp chiến đấu 23, tới cửa kiểm tra sức khỏe số năm bắt đầu chờ kiểm tra sức khỏe."
+
+Phong Kỳ thấy vậy liền đứng dậy, nhìn mọi người nói:
+
+"Đi, đi kiểm tra sức khỏe trước, để ta xem thực lực cụ thể của các ngươi."
+
+Mọi người nghe vậy, đều đứng dậy, theo Phong Kỳ đến lối vào máy kiểm tra sức khỏe số năm, bắt đầu xếp hàng chờ đợi.
+
+Số lượng học sinh phía trước dần dần giảm đi.
+
+Trong lúc chờ đợi, rất nhanh đã đến lượt lớp của Phong Kỳ.
+
+Hắn rất tò mò về trình độ thực lực cụ thể của các bạn cùng lớp, điều này có lợi cho hắn sắp xếp kế hoạch lập đội chiến đấu tiếp theo.
+
+Hết chương 343.

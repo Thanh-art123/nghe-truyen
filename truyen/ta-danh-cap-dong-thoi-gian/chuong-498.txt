@@ -1,0 +1,127 @@
+Chương 498. Không Gian Cá Nhân
+
+Hoàn thành việc đặt tên, màn hình lại chuyển sang đen chờ đợi.
+
+Một hàng đèn chỉ thị trên khoang trò chơi ảo không ngừng nhấp nháy, máy phát ra tiếng vo vo của tốc độ cao.
+
+Phong Kỳ đã hoàn thành việc kết nối thần kinh não bộ nên không nghe thấy động tĩnh bên ngoài.
+
+Khoảng hai phút sau, trước mặt hắn xuất hiện một bảng tùy chọn ảo.
+
+[Chế độ đối kháng nhiều người (phân loại theo thứ hạng)]
+
+[Chế độ đối kháng nhiều người (phòng tùy chỉnh)]
+
+[Chế độ phụ bản lĩnh vực - Chế độ cá nhân - Chế độ tổ đội (chưa mở)]
+
+[Chế độ phụ bản tự tạo - Tải xuống bản đồ phụ bản trả phí: 0 (chưa mở)]
+
+[Trình chỉnh sửa bản đồ phụ bản tự tạo (có 23215 loại bản đồ, chưa mở)]
+
+[Phòng huấn luyện mô phỏng (huấn luyện giải phóng kỹ năng, huấn luyện kết hợp kỹ năng)]
+
+[Không gian cá nhân (thêm bạn bè, tra cứu thành tích, bảng danh dự cá nhân, phát lại trận đấu, liên hệ bạn bè, thay đổi quần áo trang sức...)]
+
+[Cảnh nội bộ 1 (chưa mở)]
+
+[Cảnh nội bộ 2 (chưa mở)]
+
+...
+
+《 Bình Minh 》 vẫn đang trong giai đoạn thử nghiệm, nội dung cung cấp rất hạn chế.
+
+Đồng thời, Phong Kỳ cũng phát hiện ra.
+
+Do vấn đề cấu hình của khoang trò chơi ảo, tình trạng giật lag khi tải trò chơi rất rõ ràng, mỗi lần chuyển đổi nội dung đều phải chờ đợi, màn hình đen một lúc.
+
+Rõ ràng đây là những vấn đề cần giải quyết sau này.
+
+Không do dự, hắn lập tức nhấp vào tùy chọn "Không gian cá nhân."
+
+Sau hơn mười giây màn hình đen chờ đợi, hắn phát hiện mình đang mặc một chiếc áo vải gai màu xám, xuất hiện trong một căn phòng.
+
+Căn phòng rộng khoảng hai trăm mét vuông, bên trong ngoài một "Giá danh dự." thì không có bất kỳ tiện nghi nào khác.
+
+Đi đến trước bức tường có dòng chữ "Thêm bạn bè", hắn đưa tay nhấn vào dấu + trên tường, sau đó nhấp vào tìm kiếm người chơi gần đó.
+
+Rất nhanh, ảnh đại diện và tên gốc của Lâm Nhiễm và những người khác xuất hiện trên radar tìm kiếm.
+
+Lâm Nhiễm (tên trong trò chơi: Thần cấp công pháp)
+
+Mộc Tinh (tên trong trò chơi: Hít hà)
+
+Lữ Việt (tên trong trò chơi: Kiếm)
+
+Hạ Long (tên trong trò chơi: Aww rồng)
+
+Hạ Hổ (tên trong trò chơi: Aww hổ)
+
+Hạ Báo (tên trong trò chơi: Meo meo báo)
+
+Nghiêm Nhạc (Lực bạt sơn hề)
+
+Giả Dịch: (Thắng thiên bán tử)
+
+Dương Tiểu Tâm (Quân thần cẩn thận)
+
+Thái Quả (Cứu tử phù thương lão quân y)
+
+Tu Hồng Vân (Nghèo hèn khiến ta mạnh mẽ)
+
+Tuệ Hư (Giết ta chết mẹ)
+
+...
+
+Thông tin cá nhân của mỗi người chơi đều được kết nối với cơ sở dữ liệu Tinh Hồng, phải xác thực tên thật mới có thể đăng nhập.
+
+Vì vậy, tên thật của mỗi người đều hiển thị trên radar.
+
+Nhưng người chơi cũng có thể ẩn tên thật của mình trong phần cài đặt, chọn chế độ bạn bè có thể xem hoặc ẩn hoàn toàn.
+
+Ngoài ra, người chơi có thể chặn tìm kiếm, khiến người chơi gần đó không thể tìm kiếm mình.
+
+Thêm Lâm Nhiễm và những người khác từng người một, sau khi thông qua yêu cầu.
+
+Hắn lại mở danh sách bạn bè, chọn từng người một để mời đến không gian cá nhân.
+
+Một lát sau, bóng dáng của Lữ Việt và những người khác xuất hiện trong phòng hắn.
+
+Nhìn đám đông đang kinh ngạc, Phong Kỳ cười toe toét:
+
+"Cảm giác thế nào?"
+
+"Anh Kỳ, trò chơi này cuối cùng là thế nào vậy?" Lâm Nhiễm ngạc nhiên hỏi.
+
+"Gần đây ta mang Phương Tri Hữu đến Tinh Thành Học Phủ, chính là để nghiên cứu trò chơi này, hiện tại với sự giúp đỡ của Viện Nghiên Cứu Tinh Hồng, trò chơi này đã hoàn thành bước đầu."
+
+"Nhanh quá vậy, ta tưởng ngươi nghiên cứu trò chơi ảo chỉ là chơi đùa, không ngờ ngươi lại thật sự làm ra được, thật không thể tin nổi." Lâm Nhiễm không nhịn được mà than thở.
+
+"Đều nhờ Viện Nghiên Cứu Tinh Hồng giúp đỡ, nếu không thì dù ta có tài giỏi đến mấy cũng không thể làm ra được trò chơi như vậy." Hắn lập tức đẩy nguyên nhân có thể chế tạo thành công trò chơi cho Viện Nghiên Cứu Tinh Hồng.
+
+"Anh Kỳ, trò chơi này cuối cùng chơi như thế nào? Nói nhanh đi." Lúc này Tu Hồng Vân kích động nói.
+
+"Cách chơi của trò chơi thực ra rất đơn giản, người chơi cần kết hợp kỹ năng để đấu với nhau, chúng ta đến phòng huấn luyện mô phỏng để thử nghiệm trước."
+
+"Các ngươi ở đây đợi một lát."
+
+Nói xong Phong Kỳ thoát khỏi không gian cá nhân, đến danh sách tùy chọn.
+
+Sau đó hắn nhấp vào không gian huấn luyện mô phỏng, lập tức trước mặt hắn hiện ra hai tùy chọn.
+
+[Phòng huấn luyện chiến kỹ]
+
+[Phòng huấn luyện kỹ năng (pháp thuật)]
+
+Nhấp vào tùy chọn phòng huấn luyện kỹ năng, sau đó là mười mấy giây chờ đợi.
+
+Một lát sau, hắn xuất hiện trong một môi trường giống như đấu trường La Mã, phía trước là cọc gỗ thử sức mạnh kỹ năng, bên trái là bãi mìn thử phạm vi bao phủ của kỹ năng, bên phải là bia mười vòng thử độ chính xác khi ném kỹ năng.
+
+Lúc này hắn gọi ra danh sách bạn bè, sau đó từng người một nhấp vào "Mời."
+
+Chờ một lát, bóng dáng của Lâm Nhiễm và những người khác xuất hiện trong bối cảnh thử nghiệm.
+
+"Đây lại là nơi nào?" hòa thượng tò mò hỏi.
+
+"Chú ý góc trên bên phải của các ngươi, có một biểu tượng ảnh đại diện của các ngươi, chỉ cần tập trung một chút là có thể gọi nó ra, thử xem."
+
+Hết chương 498.

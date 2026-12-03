@@ -1,0 +1,119 @@
+Chương 512. Đối Đầu Cuối Cùng
+
+Vòng một sẽ bốc thăm chia 12 lớp thành sáu bảng A, B, C, D, E, F.
+
+Mỗi bảng có hai lớp tranh giành suất đi tiếp duy nhất.
+
+Vòng hai có sáu lớp, chia thành bảng A-B, bảng C-D, bảng E-F, tranh giành suất đi tiếp.
+
+Vòng ba bốc thăm chọn ra một lớp được miễn đấu, hai lớp còn lại sẽ thi đấu đối kháng.
+
+Vòng bốn là trận chung kết.
+
+Trong quá trình thi đấu, các lớp không giành được suất đi tiếp cũng cần phải thi đấu đối kháng, cho đến khi tất cả các thứ hạng đều rõ ràng.
+
+Kết quả bốc thăm vòng một, Phong Kỳ bốc được bảng B, cũng bốc được bảng B là lớp chiến đấu một của Học phủ Tương Lai.
+
+Kết quả bốc thăm sau đó được công bố trên màn hình lớn.
+
+Trở về chỗ ngồi, lúc này Lâm Nhiễm quay đầu nhìn hắn:
+
+"Anh Kỳ, trận đầu không có gì thách thức, với thực lực của chúng ta, chẳng phải là dễ như trở bàn tay sao."
+
+"Khiêm tốn chút." Phong Kỳ cười toe toét.
+
+"Nhưng trận thứ hai phải đấu với lớp chiến đấu bốn của Học phủ Lãnh Đông của ta, chắc sẽ rất thú vị."
+
+Trong lúc trò chuyện, Hiệu trưởng Quý của Học phủ Thành Thắng đã trở lại bục chủ tọa, bắt đầu sắp xếp thời gian thi đấu ngày mai.
+
+Kết quả cuối cùng một lần nữa được công bố trên màn hình lớn.
+
+Đợi đến khi trở về ký túc xá, đã là mười giờ tối.
+
+Sau khi tạm biệt Lâm Nhiễm và những người khác trước ký túc xá, Phong Kỳ trở về phòng của mình.
+
+Phòng học viên của Học phủ Thành Thắng so với Học phủ Tinh Thành thì diện tích lớn hơn, cơ sở vật chất cũng đầy đủ như vậy.
+
+Đi đến ban công, mở cửa kính, gió đêm mát mẻ tràn vào phòng.
+
+Dựa vào ban công, hắn tò mò ngắm nhìn cảnh đêm của Học phủ Thành Thắng.
+
+Đứng ở tầng 17, hắn có thể thu vào tầm mắt hầu hết cảnh đẹp của Học phủ Thành Thắng.
+
+Ngay lúc này, hắn chú ý thấy trên ban công của một căn phòng khác bên trái cũng có một bóng người đang đứng.
+
+Hắn quay đầu nhìn lại, phát hiện trang phục của người này vô cùng kỳ lạ.
+
+Một bộ đạo bào màu đỏ, tay phải nâng một cái bát quái, lúc này đang ngẩng đầu nhìn lên bầu trời đầy sao.
+
+Trang phục của hắn khiến Phong Kỳ rất quen mắt, cảm thấy như đã từng gặp ở đâu đó.
+
+Trong lúc hồi tưởng, hắn đột nhiên nhớ ra đã từng gặp ở đâu.
+
+Hắn từng tìm kiếm thông tin về Quân Bình Minh trong cơ sở dữ liệu của Tinh Thành, trong đó có tài liệu giới thiệu sơ lược về các thành viên của Quân Bình Minh.
+
+Tài liệu còn gọi tầng lớp cao nhất của Quân Bình Minh là Nhất Ma Tam Sát Bát Thiên Vương.
+
+Hình ảnh của người đàn ông trước mắt rất giống với Tần Không Thời trong "Tam Sát.
+
+" của Quân Bình Minh.
+
+"Lời Tự Thuật, ta không nhìn nhầm chứ?"
+
+[Không sai, hắn chính là Tần Không Thời trong bức ảnh khi ngươi xem tài liệu lúc trước.]
+
+Nghe Lời Tự Thuật trả lời, hắn gật đầu trong lòng.
+
+Về việc tại sao Tần Không Thời lại xuất hiện ở đây, hắn hoàn toàn có thể hiểu được.
+
+Cuộc thi tranh bá tân sinh không chỉ được các học viên của các học phủ và cư dân mạng quan tâm, mà còn có nhiều chiến đoàn lĩnh vực.
+
+Hàng năm, cuộc thi tranh bá tân sinh đều có đoàn trưởng của các chiến đoàn lĩnh vực đích thân đến để lựa chọn trước những mầm non đáng chú ý.
+
+Vì vậy, việc Tần Không Thời đến đây là điều bình thường.
+
+Có vẻ như nhận ra ánh mắt của hắn, Tần Không Thời lúc này quay đầu nhìn hắn, sau đó trên mặt nở một nụ cười:
+
+"Đến tham gia thi đấu sao?"
+
+"Không, ta dẫn lớp đến tham gia thi đấu."
+
+Nhận ra người trước mặt chính là người đồng hành ở dòng thời gian tiếp theo, Phong Kỳ lập tức cười đáp.
+
+"Dẫn lớp đến tham gia thi đấu? Ngươi còn trẻ như vậy mà đã làm lão... Ngươi là Phong Kỳ?"
+
+"Ngươi đã nghe nói về ta?"
+
+"Danh tiếng thiên tài của ngươi, gần đây vang dội khắp nơi."
+
+Nói xong, hắn ngẩng đầu nhìn lên bầu trời đầy sao, sau đó lại quay đầu nhìn Phong Kỳ nói:
+
+"Có hứng thú để ta bói một quẻ không?"
+
+Phong Kỳ nghe vậy, không khỏi sửng sốt:
+
+"Bói quẻ?"
+
+"Sao vậy, ngươi thấy ta giống một kẻ lừa đảo không đáng tin cậy sao?" Tần Không Thời cười đáp.
+
+Bản chất không tin vào huyền học, Phong Kỳ suy nghĩ một chút rồi gật đầu nói:
+
+"Vậy thì bói cho ta một quẻ."
+
+"Nói cho ta biết ngày tháng năm sinh, cung hoàng đạo... của ngươi."
+
+"Còn phải cung hoàng đạo sao?" Phong Kỳ sửng sốt.
+
+"Kết hợp Đông Tây để bói toán, do ta tự sáng tạo." Tần Không Thời cười toe toét.
+
+[Ha ha ha, tên này hơi thú vị, cách bói toán tự sáng tạo này quá không đáng tin cậy, thử xem hắn có thể bói ra được thứ gì không.]
+
+Nhìn Tần Không Thời, hắn bất lực lẩm bẩm trong lòng.
+
+Nhưng nghĩ đến việc ở dòng thời gian tiếp theo họ sẽ là người đồng hành, hắn trầm ngâm một lát, vẫn nói cho Tần Không Thời biết cung hoàng đạo và ngày tháng năm sinh của mình.
+
+Biết được những thông tin này, Tần Không Thời ngẩng đầu nhìn bầu trời đầy sao, tay trái khẽ búng, tay phải nâng bát quái, tiến vào trạng thái bói toán kỳ lạ.
+
+Sau một hồi thao tác khó hiểu, Tần Không Thời đột nhiên quay đầu nhìn hắn, vẻ mặt kinh ngạc nói:
+
+Hết chương 512.

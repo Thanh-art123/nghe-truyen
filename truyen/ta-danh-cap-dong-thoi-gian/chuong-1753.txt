@@ -1,0 +1,87 @@
+Chương 1753. Đấu Trí Tranh Đồ
+
+Hắn hiện tại rất tò mò về Thành chủ Mệnh Vận Thành.
+
+Cuối cùng thì lão già này đã dùng Vật phẩm kỳ tích gì để đổi được "Cấm kỳ tích" có giá trị như vậy.
+
+Nhưng lão già này hiện tại còn sống hay không, không ai trong Mệnh Vận Thành biết.
+
+Thành chủ Mệnh Vận Thành giống như truyền thuyết của Mệnh Vận Thành, tuy đã mất tích nhưng những quy tắc do hắn đặt ra vẫn chống đỡ cho Mệnh Vận Thành vận hành bình thường.
+
+Biết đâu hiện tại hắn vẫn đang âm thầm quan sát những ván cược hấp dẫn.
+
+Trong lúc đi dạo, Phong Kỳ hỏi sứ giả Ly Miêu về thông tin về các ván cược trong Mệnh Vận Thành.
+
+Hắn rất tò mò, cuối cùng là những ván cược nào có thể thu hút nhiều thế lực chủng tộc tham gia như vậy.
+
+Sứ giả Ly Miêu cũng không chê Phong Kỳ luôn hỏi, mỉm cười giới thiệu các loại cược trong Mệnh Vận Thành.
+
+Qua lời kể của sứ giả Ly Miêu, Phong Kỳ dần hiểu được về các ván cược trong Mệnh Vận Thành.
+
+Các ván cược của Mệnh Vận Thành chủ yếu được chia thành tám loại.
+
+Loại thứ nhất là các ván cược cơ bản ở tầng trên, loại cược này không có hàm lượng kỹ thuật, hoàn toàn dựa vào sự đoán mò hoặc so sánh lớn nhỏ.
+
+Hoàn toàn là trò chơi may rủi.
+
+Loại thứ hai là các ván cược nâng cao do ba tầng trên cung cấp, loại cược này có phần giống với bài poker, mạt chược của thế giới loài người, có hai hoặc nhiều người chơi tham gia, thông qua sự kết hợp giữa kỹ thuật và may mắn để đấu trí với đối thủ.
+
+Loại cược này trong Mệnh Vận Thành khá kén người chơi.
+
+Cơ bản chỉ có một số thế lực chủng tộc thiên về tinh thần chơi, bởi vì chỉ cần có hàm lượng kỹ thuật, chắc chắn sẽ có ưu thế về chủng tộc.
+
+Mà các thế lực chủng tộc thiên về tinh thần, ở các ván cược nâng cao có ưu thế về trực giác và cảm nhận rõ ràng.
+
+Loại thứ ba là các trận chiến đấu do tầng 4-8 cung cấp.
+
+Loại cược này được chia thành ba loại hình chơi, trước tiên người chơi có thể quan sát cách đấu của đấu sĩ ở đấu trường tầng 4-8 để phán đoán đặt cược, lợi nhuận sẽ được tính theo tỷ lệ cược của hai bên.
+
+Ví dụ như tổng số tiền cược của đấu sĩ A là mười vạn, có mười người đặt cược, tổng số tiền cược của B là năm vạn, có năm người đặt cược.
+
+Nếu đấu sĩ B cuối cùng giành chiến thắng thì những người chơi đặt cược cho B có thể chia đều số tiền còn lại là mười vạn sau khi trả phí cho đấu sĩ.
+
+Ngược lại, nếu A thắng, mười người đặt cược cho A sau khi đưa lợi ích cho đấu sĩ, sẽ chia đều số tiền còn lại là năm vạn.
+
+Cách thứ hai, người chơi cũng có thể tham gia, thông qua việc thẩm định đánh giá cấp bậc thực lực của bản thân, sau đó tham gia vào các ván cược chiến đấu ở giai đoạn thực lực tương đương, sau khi giành chiến thắng có thể rút ra tỷ lệ tiền thưởng tổng cược của người chơi đặt cược nhưng thất bại thường đi kèm với cái chết.
+
+Cách thứ ba là các ván cược chi tiết.
+
+Có thể đặt cược các chi tiết chiến đấu trước khi bắt đầu đấu tay đôi.
+
+Ví dụ như thời điểm kết thúc trận chiến, bộ phận cơ thể nào của đấu sĩ sẽ bị nghiền nát trong trận chiến, v.v.
+
+Loại cược này thường cần có đối thủ thì mới có thể tiến hành.
+
+Ví dụ như người chơi thông qua đài treo thưởng tầng 4-8 của Mệnh Vận Thành công bố một ván cược nào đó, đấu sĩ A sẽ tử vong trong vòng 3 phút, nếu có người nhận đơn này thì đối thủ đã xuất hiện.
+
+Kết quả hai bên đấu trí, bên thắng sẽ ăn trọn.
+
+Theo lời mô tả của sứ giả Ly Miêu, loại cược này cũng có khả năng xảy ra gian lận.
+
+Ví dụ như đấu sĩ của một ván cược nào đó vì sự trỗi dậy của chủng tộc mà sẵn sàng hy sinh mạng sống, để tộc nhân cược toàn bộ giá trị của chủng tộc vào việc đối thủ thắng.
+
+Nếu tình huống này xảy ra, ý nghĩa của việc đặt cược cũng không còn nữa, hoàn toàn là gian lận.
+
+Về phương diện này, Thành chủ Mệnh Vận Thành đã sớm thiết lập cách giải quyết.
+
+Tất cả những người tham gia đều sẽ được kiểm tra nhiều mặt trong giai đoạn thẩm định, trong đó bao gồm cả đánh giá tâm lý.
+
+Thẩm định có vẻ đơn giản nhưng thực tế rất phức tạp, đồng thời có thiết bị thăm dò tâm linh kỳ tích dùng để giám sát.
+
+Đảm bảo các ván cược không có bất kỳ hành vi gian lận nào.
+
+Tất cả những người tham gia đấu tay đôi đều vì lợi ích mà bước vào ván cược.
+
+Loại cược thứ ba của Mệnh Vận Thành là "Cuộc thi lắp ráp", địa điểm nằm ở tầng 9-14 của Điện Mệnh Vận.
+
+Loại cược này có hàm lượng kỹ thuật rất cao.
+
+Được chia thành hai loại hình chơi là người chơi trong sân và người chơi cược ngoài sân.
+
+Loại cược này phù hợp với những thế lực chủng tộc có nền tảng kỹ thuật công trình.
+
+Quy tắc là thông qua các loại vật liệu, đạo cụ được đưa ra một cách hỗn loạn để lắp ráp một loại máy bay kỹ thuật cụ thể, tiến hành cuộc đua tốc độ bay.
+
+Quy tắc yêu cầu tất cả các vật liệu được đưa ra ngẫu nhiên đều phải sử dụng đủ định mức, không được giảm bớt.
+
+Hết chương 1753.

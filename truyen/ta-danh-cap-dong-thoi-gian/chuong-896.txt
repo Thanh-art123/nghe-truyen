@@ -1,0 +1,115 @@
+Chương 896. Cạm Bẫy
+
+Thời gian trôi đến 11 giờ đêm.
+
+Phong Kỳ cùng Lâm Nhiễm và những người khác rời khỏi quán cà phê, đi về phía đích đến.
+
+Đêm gần Tết, nhiệt độ lạnh giá, trên đường không có nhiều người đi lại.
+
+Chỉ có robot dọn dẹp hoạt động 24 giờ di chuyển chậm rãi theo lộ trình đã định, ánh đèn trên người chúng đan xen, mang lại một chút sức sống cho con phố lạnh lẽo.
+
+Nửa giờ sau, Phong Kỳ dẫn ba người rẽ vào một con hẻm không có đèn đường.
+
+Tiếp tục đi một đoạn, rẽ qua một khúc cua, họ dừng lại trước một quán bar.
+
+Trước quán bar có dựng một tấm biển đèn neon, trên đó viết bốn chữ lớn "Quán bar tận thế."
+
+Bên dưới còn mô tả chi tiết các đặc điểm của quán bar này, cuối cùng là một dòng chữ nhắc nhở nổi bật.
+
+[Quán bar này là quán bar dành cho hội viên, người không phải hội viên không được vào, muốn trở thành hội viên phải có hội viên cũ giới thiệu!]
+
+Phong Kỳ khá quen thuộc với nơi này.
+
+Hành động câu cá ở mốc thời gian trước đã diễn ra ở đây, cuối cùng quả nhiên đã câu được con cá lớn là tộc Dạ Ảnh.
+
+Đến trước quán bar, Phong Kỳ tháo ba lô, lấy ra bốn chiếc mặt nạ, chia cho Lữ Việt, Lâm Nhiễm, Mộc Tinh.
+
+Sau khi đeo mặt nạ, Phong Kỳ quay đầu nhìn Lữ Việt đang đeo mặt nạ Đường Tăng:
+
+"Lữ Việt, ngươi phụ trách quan sát ở cửa."
+
+"Được!"
+
+Lữ Việt không nói nhiều lời vô nghĩa, lập tức gật đầu đáp lại, sau đó đứng sang một bên.
+
+Sau đó, Phong Kỳ dẫn Lâm Nhiễm và Mộc Tinh đi vào quán bar.
+
+Đi dọc theo hành lang tối tăm đến cánh cửa sắt ở cuối, hắn đưa tay vỗ cánh cửa sắt.
+
+Chờ vài giây, cửa sổ sắt trên cánh cửa sắt được mở ra, một đôi mắt xuất hiện từ bên trong bắt đầu quan sát tình hình bên ngoài.
+
+"Có chuyện gì?" Giọng nói khàn khàn sau đó vang lên.
+
+"Nói nhảm, không có chuyện thì ai đến chỗ này!" Lâm Nhiễm lập tức lên tiếng.
+
+"Số hội viên!" Giọng nói lại hỏi.
+
+"112834!" Phong Kỳ đáp lại.
+
+Mã số này đến từ tộc Dạ Ảnh, giờ dùng rất hợp.
+
+"Chờ chút." Cửa sổ trên cánh cửa sắt đóng lại.
+
+Chờ một lát, tiếng bánh răng chuyển động vang lên, cánh cửa sắt từ từ mở ra.
+
+Chỉ thấy bên trong cửa đứng một người đàn ông cao lớn hơn hai mét, vai phải vác một sợi xích sắt thô, vẻ mặt dữ tợn.
+
+Lúc này, hắn nghiêng người nhường đường.
+
+Phong Kỳ lập tức dẫn Lâm Nhiễm và Mộc Tinh bước vào quán bar.
+
+Tiếng ồn ào lập tức tràn ngập bên tai, hoàn toàn khác với sự lạnh lẽo bên ngoài, rất nhiều chiến binh lĩnh vực giống người tụ tập ở đây.
+
+Trong tiếng nhạc sôi động, những kẻ liều lĩnh này có kẻ đánh bạc, có kẻ trao đổi tin tức, còn có kẻ uống rượu một mình.
+
+Trong số đó không thiếu những chiến binh lĩnh vực đeo mặt nạ.
+
+Trang phục của họ không gây chú ý.
+
+Những kẻ có thể đến đây đều là những chiến binh liều lĩnh cược mạng sống vì tương lai của bộ tộc, vì lợi ích có thể liều mạng, đôi khi cũng cướp bóc tài nguyên của các chủng tộc khác.
+
+Trong môi trường như vậy, rất dễ kết thù.
+
+Bảo vệ sự riêng tư của bản thân cũng là một cách bảo vệ sự an toàn của bản thân, càng là bảo vệ cho bộ tộc đằng sau.
+
+Phong Kỳ dẫn Lâm Nhiễm và Mộc Tinh đến ngồi trước quầy bar.
+
+Đêm nay, hắn định hành động đàn áp đẫm máu cứ điểm của chủng tộc yếu ớt trong lĩnh vực này.
+
+Nhưng trước đó, hắn quyết định xem trước tình hình nhiệm vụ của chủng tộc yếu ớt gần đây, biết đâu lại có phát hiện bất ngờ.
+
+"Uống gì?"
+
+Trong quầy bar, một người đàn ông cường tráng đội mũ đen, để trần nửa thân trên, cơ thể xăm đầy những ký hiệu kỳ lạ nhìn hắn hỏi.
+
+So với trong trí nhớ, người pha chế đã đổi người nhưng điều này không ảnh hưởng đến hành động tiếp theo.
+
+"Danh sách nhiệm vụ!"
+
+Người pha chế nghe vậy liền gật đầu, sau đó bắt đầu một loạt thao tác hoa mỹ, cuối cùng nhỏ vào cốc rượu một loại chất lỏng tỏa ra hơi màu tím.
+
+Pha chế xong, người đàn ông cường tráng đẩy ba cốc rượu đến trước mặt họ.
+
+Cầm cốc rượu lên, Phong Kỳ uống cạn.
+
+Lâm Nhiễm và Mộc Tinh thấy vậy cũng lập tức uống hết chất lỏng màu tím trong cốc rượu.
+
+Lúc này, Phong Kỳ nhắm mắt lại, ý thức tiến vào tinh thần thức hải.
+
+Chỉ thấy trên bầu trời biển vàng, không ngừng có năng lượng màu tím thấm vào, cuối cùng năng lượng màu tím tụ lại trên bầu trời thức hải, từ từ mở ra như một bức tranh.
+
+Hiện ra trước mắt là một bảng danh sách nhiệm vụ.
+
+Trên đó liệt kê chi tiết các nhiệm vụ do các thế lực lĩnh vực khác nhau ban hành, cũng như phần thưởng bồi thường sau khi hoàn thành nhiệm vụ.
+
+Nội dung danh sách trên bức tranh có thể dùng ý thức điều khiển để lật trang.
+
+So với mốc thời gian trước, hắn đến quán bar này sớm hơn Mê Vụ Chi Chủ năm năm, nhiệm vụ có thể thấy rõ ràng là hoàn toàn khác so với những gì Mê Vụ Chi Chủ nhìn thấy.
+
+Nhưng các nhiệm vụ trên danh sách chỉ là điều tra, thuê mướn, ám sát, vận chuyển, những nội dung như vậy.
+
+Trong số đó, hắn quan tâm nhất vẫn là nhiệm vụ ám sát.
+
+Danh sách ám sát chỉ có hai loại mục tiêu, loại thứ nhất là thế lực lĩnh vực của phe địch, loại thứ hai là thiên tài loài người.
+
+Hết chương 896.

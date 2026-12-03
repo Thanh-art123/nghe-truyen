@@ -1,0 +1,103 @@
+Chương 1764. Cược Đấu Trí
+
+Không còn cách nào khác, Phong Kỳ chỉ có thể chọn chờ đợi.
+
+Khoảng nửa giờ sau, hai người chơi cờ bạc kết thúc ván đấu đứng dậy rời đi, Phong Kỳ và Lôi Đình lập tức ngồi vào vị trí trống.
+
+Thấy Lôi Đình đã cầm thẻ Huyết Thạch, Phong Kỳ cũng theo đó rút thẻ Huyết Thạch ra, cắm vào khe cắm thẻ của nền tảng rút thẻ.
+
+Tút!
+
+Bàn cờ chiến tranh được kích hoạt.
+
+Trước mắt Phong Kỳ hiện ra bảng điều khiển giả lập, trên đó hiển thị nút "Bắt đầu."
+
+Sau khi cùng Lôi Đình nhấn nút bắt đầu, hình ảnh trên giao diện giả lập trở nên mờ đi, khi rõ ràng trở lại thì những lá bài chiến binh danh mục màu vàng xuất hiện trên giao diện.
+
+Có hai giờ để chọn bộ bài, Phong Kỳ lập tức bắt đầu xem giới thiệu về các lá bài danh mục.
+
+Đầu tiên là lá bài đầu tiên, trên lá bài vẽ một sinh vật đặc biệt được tạo thành từ những tảng đá, trông giống như một ngọn núi nhỏ.
+
+Nhìn chằm chằm vào lá bài, thông tin chi tiết hiện ra.
+
+Tượng đá tận thế (Tiêu hao: Sáu sao)
+
+Độ bền của sinh lực: 1500.Tấn công: 320 điểm, Phòng thủ: 520 điểm, Tốc độ di chuyển: Cấp 3.
+
+Khả năng thiên phú chủng tộc:
+
+Khiên đất (Chủ động): Điều khiển sức mạnh của đất tụ lại thành một Khiên đất, chống lại sát thương trong phạm vi 82 ô theo chiều ngang, thời gian duy trì cho đến khi Khiên đất bị phá vỡ, trong thời gian đó tốc độ di chuyển -1000% (Độ bền của Khiên đất: 3000 điểm)
+
+Thời gian hồi thiên phú: 897 giây.
+
+Ném đất (Chủ động): Điều khiển sức mạnh của đất để ném tấn công tầm xa vào kẻ địch trong phạm vi 200 ô, gây 400 điểm sát thương diện rộng, gây 500 điểm sát thương ở Khu Trung Tâm.
+
+Thời gian hồi thiên phú: 1500 giây.
+
+Thân đá (Bị động): Chịu sát thương vật lý, nhận hiệu ứng miễn trừ sát thương 20%.
+
+Tăng cường thuộc tính khi nâng cấp: Mỗi cấp tăng 20% tăng cường thuộc tính, tối đa 10 cấp.
+
+Đây là một lá bài danh mục phòng thủ rất mạnh, Phong Kỳ lập tức kéo lá bài này vào danh sách bộ bài được thiết lập sẵn.
+
+Trong quá trình xem tiếp, hắn nhanh chóng lại tìm thấy một lá bài mạnh.
+
+Bóng ma lừa đảo (Tiêu hao: Sáu sao)
+
+Độ bền của sinh lực: 700.Tấn công: 100 điểm, Phòng thủ: 100 điểm, Tốc độ di chuyển: Cấp 8.
+
+Khả năng thiên phú chủng tộc:
+
+Bóng ma lừa đảo: Tạo ra mười phân thân lừa đảo có cùng thuộc tính, sau khi phân thân giết chết mục tiêu sẽ hút thuộc tính của mục tiêu để tăng cường cho Bóng ma lừa đảo, khiến sức chiến đấu của Bóng ma lừa đảo tăng lên đáng kể.
+
+Thời gian hồi thiên phú: (Thiên phú này chỉ được sử dụng một lần)
+
+Tăng cường thuộc tính khi nâng cấp: Mỗi cấp tăng 20% tăng cường thuộc tính, tối đa 10 cấp.
+
+...
+
+Có thể thấy đây là một lá bài dạng phát triển.
+
+Cũng là sáu sao, sức chiến đấu kém xa Tượng đá tận thế cùng là sáu sao nhưng chỉ cần vận hành tốt, lá bài này thậm chí còn có thể mạnh hơn cả bài tám sao.
+
+Không do dự, Phong Kỳ thêm lá bài này vào bộ bài được thiết lập sẵn.
+
+Trong quá trình xem tiếp, Phong Kỳ cũng bắt đầu chọn những lá bài danh mục có tiêu hao thấp.
+
+Thuộc tính của những lá bài danh mục có tiêu hao thấp kém xa những lá bài danh mục có tiêu hao cao nhưng trong số đó cũng có những chiến binh xuất sắc với khả năng thiên phú nổi bật.
+
+Ví dụ như Ếch hang động tiêu hao ba sao.
+
+Khả năng thiên phú là đào đường hầm dưới lòng đất nhanh chóng, còn có thể đặt bẫy.
+
+Sức chiến đấu rất yếu nhưng tính năng thì vượt trội hơn nhiều lá bài danh mục bốn sao.
+
+Đây cũng là một trong những thú vui của trò chơi trí tuệ Chiến tranh danh mục, thông qua việc kết hợp các lá bài danh mục để tạo ra sự kết hợp mạnh mẽ để giành chiến thắng.
+
+Vì đặc điểm khắc chế thuộc tính, khắc chế khả năng chủng tộc nên trong trò chơi trí tuệ Chiến tranh danh mục không có bộ bài hoàn hảo tuyệt đối, chỉ có bộ bài phù hợp với chiến lược chiến đấu của chính mình.
+
+Xem danh sách, Phong Kỳ đột nhiên nhìn thấy một lá bài danh mục quen thuộc.
+
+Một mái tóc dài màu bạc bồng bềnh, mặc một chiếc áo choàng thêu đầy ký hiệu, giữa hai lông mày có một chút buồn nhạt, không phân biệt được nam nữ, trong tay là một cây cung dài màu trắng bạc, bên chân có một con thú công trình màu đen khổng lồ đang nằm.
+
+Chiến binh rắn bạc (Tiêu hao: Năm sao)Tấn công: 400, Phòng thủ: 100, Tốc độ di chuyển: Cấp 6.
+
+Độ bền sinh lực: 500 điểm.
+
+Khả năng thiên phú chủng tộc:
+
+Thú công trình cơ khí (Bị động): Sau khi triệu hồi Chiến binh rắn bạc sẽ tự động tạo ra một Thú công trình cơ khí di chuyển theo Chiến binh rắn bạc (Thú công trình cơ khí có thể thay đổi hình dạng để cung cấp phòng thủ, tấn công và các hỗ trợ khác).
+
+Phục hồi công trình: Khi Thú công trình cơ khí ở bên cạnh Chiến binh rắn bạc, mỗi giây sẽ hồi 1% lượng máu.
+
+Bắn chính xác (Chủ động): Bắn điểm mục tiêu trong phạm vi 300 ô, gây 380 điểm sát thương.
+
+Thời gian hồi thiên phú: 200 giây.
+
+...
+
+Nhìn thấy lá bài danh mục chủng tộc quen thuộc này, Phong Kỳ thốt lên: "Tuyệt vời."
+
+Sứ giả Ly Miêu nói rằng trong bộ bài danh mục có rất nhiều thế lực chủng tộc đã tuyệt chủng, hắn thực sự đã thấy trong lá bài.
+
+Hết chương 1764.

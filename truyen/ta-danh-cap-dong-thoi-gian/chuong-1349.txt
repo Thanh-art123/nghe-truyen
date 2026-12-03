@@ -1,0 +1,79 @@
+Chương 1349. Bút Nguyên Tố
+
+Lúc này, Úy Vi đứng dậy đi đến trước tủ lạnh, lấy ra chất lỏng trích xuất ký ức đã được pha chế đặc biệt, sau đó đi đến bàn dụng cụ, cầm lấy hộp dụng cụ cấp S.
+
+Hiện tại, các loại vũ khí thông thường không thể phá vỡ lớp phòng ngự trên da của Phong Kỳ, chỉ có những công cụ quý hiếm được chế tạo bằng vật liệu đặc biệt trong trường lĩnh vực trong hộp dụng cụ cấp S mới có thể làm được điều này.
+
+Loại vật liệu đặc biệt này rất ít, trong Viện Nghiên cứu Tinh Hồng, chỉ có Úy Vi được trang bị một bộ hoàn chỉnh.
+
+Chỉ thấy Úy Vi đi đến trước bàn thí nghiệm, lấy ra một ống tiêm từ hộp dụng cụ, sau đó rút một ống chất lỏng từ lọ thủy tinh màu xanh.
+
+Loại chất lỏng này có một cái tên trong kho dữ liệu lĩnh vực, gọi là "Ngủ say", có tác dụng gây mê cực mạnh, có thể tác động lên hệ thần kinh trung ương hoặc hệ thần kinh ngoại biên của não, tạo ra tác dụng ức chế cực mạnh.
+
+Chỉ cần 1 ml là có thể gây mê một con voi đến chết.
+
+Loại chất lỏng gây mê này cực kỳ quý giá, được sản xuất từ Sinh Vật Trận Địa có hình dạng giống sứa ở biển Đông, mỗi năm Viện Nghiên cứu Tinh Hồng nhận được hạn ngạch không nhiều.
+
+Đây cũng là một trong những lý do khiến Úy Vi phải cập nhật dữ liệu cơ thể hắn trước mỗi ca phẫu thuật.
+
+Có dữ liệu thì mới tính toán chính xác được liều lượng gây mê.
+
+Khi mũi kim lạnh lẽo đâm thủng da, chất lỏng màu xanh chảy vào mạch máu, ý thức của Phong Kỳ dần tan biến.
+
+Đợi đến khi hắn mở mắt ra thì ca phẫu thuật đã hoàn thành.
+
+Chỉ thấy Úy Vi đang bận rộn trước một thiết bị, ở giữa thiết bị đặt một ống chất lỏng, màn hình phía trên không ngừng nhấp nháy các thông số.
+
+"Chị Úy, thế nào rồi?"
+
+"Đã trích xuất được ký ức, đang phân tích các thông số để sao chép, không cần ngươi giúp, ngươi đi ăn tối ở nhà ăn đi, tiện thể mua hộ ta một phần." Úy Vi không ngoảnh đầu lại đáp.
+
+Úy Vi khi làm việc rất nghiêm túc, trên người toát lên khí chất thông minh, tháo vát, hoàn toàn khác với vẻ ngoài bình thường vô tư vô lo.
+
+Phong Kỳ nghe vậy, gật đầu, quay người rời khỏi phòng thí nghiệm riêng của Úy Vi.
+
+Tiếp theo, Phong Kỳ ở lại Viện Nghiên cứu Tinh Hồng ba ngày.
+
+Cuối cùng, đến ngày thứ ba, Úy Vi đã hoàn thành việc giải mã và sao chép ký ức của Lâm Nhiễm.
+
+Thông qua những đoạn ký ức của Lâm Nhiễm, Phong Kỳ cuối cùng cũng biết được diễn biến tiếp theo của Lâm Nhiễm trên tuyến hy sinh này.
+
+Sau khi lấy được thông tin tình báo do Ngân Linh cung cấp, Lâm Nhiễm đã trở về Tinh Thành Học Phủ.
+
+Nhưng chỉ một tháng sau, Lâm Nhiễm đã rời khỏi Tinh Thành Học Phủ và gia nhập Viện Nghiên cứu Tinh Hồng.
+
+Viện Nghiên cứu Tinh Hồng rõ ràng biết được tiềm năng phát triển của Lâm Nhiễm, mặc dù không biết Lâm Nhiễm muốn nghiên cứu dự án gì trong lần này nhưng vẫn quyết định hỗ trợ hết mình, cấp cho Lâm Nhiễm một phòng thí nghiệm riêng, viện trưởng Tinh Hồng còn nói rằng có bất kỳ nhu cầu gì đều có thể đưa ra, sẽ cố gắng đồng ý.
+
+Nhưng ban đầu Lâm Nhiễm không làm gì cả, cả ngày chỉ cúi đầu suy nghĩ.
+
+Lâm Nhiễm trong thời gian này trông rất chán nản, không chải chuốt, hoàn toàn đắm chìm trong thế giới của riêng mình.
+
+Những ngày như vậy kéo dài đến tận hai năm.
+
+Một ngày nọ, hai năm sau, Lâm Nhiễm cuối cùng cũng bắt đầu hành động.
+
+Nhưng hắn không nghiên cứu công pháp, càng không triển khai dự án nghiên cứu mới trong lĩnh vực pháp thuật mà hắn quen thuộc nhất.
+
+Hắn bắt đầu thiết kế một trật tự hoàn thiện.
+
+Chỉ trong vài ngày, phòng thí nghiệm riêng của Lâm Nhiễm đã chất đầy bản vẽ phác thảo.
+
+Hắn muốn xây dựng một thế giới hòa bình nơi tất cả các thế lực chủng tộc đều có thể chung sống hòa bình, cùng với một trật tự phối hợp để thế giới hòa bình vận hành.
+
+Ý tưởng này chắc chắn rất điên rồ, cũng phải đối mặt với rất nhiều thách thức.
+
+Lâm Nhiễm trước tiên nghĩ đến việc biến nhân tộc thành chủng tộc trật tự của thế giới mới, chịu trách nhiệm kiểm soát và duy trì trật tự vận hành.
+
+Nhưng để đạt được điều này, ngoài việc nhân tộc cần có thực lực vượt trội hơn các cường tộc khác, còn phải đảm bảo rằng nội bộ nhân tộc không xảy ra vấn đề.
+
+Lâm Nhiễm mượn trí tuệ nhân tạo của Viện Nghiên cứu Tinh Hồng để mô phỏng nhiều lần, phát hiện ra rằng ý tưởng này hoàn toàn không khả thi.
+
+Lòng tham, đố kỵ, dục vọng, v.v... những cảm xúc này đều có thể khiến nội bộ nhân tộc nảy sinh những suy nghĩ khác nhau, những suy nghĩ va chạm sẽ tạo ra bất đồng, bất đồng sẽ dẫn đến chia rẽ.
+
+Ngay cả nội bộ nhân tộc là chủng tộc trật tự cũng không thể đảm bảo sự ổn định thì làm sao có thể duy trì trật tự của thế giới mới.
+
+Nếu không giải quyết được vấn đề này thì dù nhân tộc có mạnh đến đâu cũng chỉ là một cường tộc đỉnh cao, cuối cùng vẫn sẽ theo dòng chảy lịch sử mà chia rẽ, thậm chí diệt vong.
+
+Để giải quyết vấn đề này, Lâm Nhiễm bắt đầu tra cứu rất nhiều tài liệu.
+
+Hết chương 1349.

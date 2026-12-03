@@ -1,0 +1,83 @@
+Chương 1211. Thăng Hoa
+
+Buổi sáng, sau khi ăn sáng xong, Phong Kỳ đã sớm đến phòng học.
+
+Mười phút trước khi bắt đầu kỳ thi, hắn ngồi vào bàn, đánh thức màn hình và mở phần mềm thi.
+
+Ngay lập tức, đồng hồ đếm ngược thời gian thi xuất hiện ở giữa màn hình máy tính, góc dưới bên phải có một biểu tượng màu đỏ chờ kích hoạt giám sát video.
+
+Sau khi nhấn chức năng mở video, biểu tượng màu đỏ lập tức chuyển sang màu xanh lá cây.
+
+Các thông tin liên quan của hắn đã được nhập trước khi thi, vì vậy Phong Kỳ không cần phải nộp lại.
+
+Đợi khi hết thời gian đếm ngược, một bài kiểm tra mở ra từ giữa màn hình sang hai bên.
+
+Các câu hỏi trắc nghiệm liên quan đến kỳ thi xuất hiện trên màn hình.
+
+Kỳ thi cơ sở về lĩnh vực học (Vòng thi đầu tiên):
+
+Câu hỏi trắc nghiệm một (nhiều lựa chọn), mỗi học viên tốt nghiệp Học phủ Cựu Nhật đều sẽ được học phủ trao tặng một thanh bảo kiếm, thanh kiếm này có ý nghĩa gì?
+
+A: Ý nghĩa của thanh kiếm này là, sau này ai dám có quan điểm khác với ta, ta sẽ dùng thanh kiếm này chém nát hắn!
+
+B, Nắm giữ tri thức, cũng giống như nắm giữ thanh kiếm chân lý.
+
+C, Học phủ dùng cách này để chúc mỗi học viên tốt nghiệp có thể trở thành thanh kiếm lợi hại của nhân loại, vì tương lai của nhân loại mà mở đường, tiến bước.
+
+D, Thanh kiếm tòng quân, tặng cho những chiến sĩ tương lai sắp ra tiền tuyến.
+
+Câu hỏi trắc nghiệm hai (nhiều lựa chọn), tại sao con người không chọn cách giao tiếp để tránh chiến tranh với Sinh Vật Trận Địa:
+
+A, Ngôn ngữ, chữ viết, phong tục, v.v., các yếu tố khác nhau khiến con người không thể giao tiếp bình thường với Sinh Vật Trận Địa, vì vậy không thể thiết lập được cách giao tiếp trôi chảy, đương nhiên không thể giải quyết vấn đề thông qua giao tiếp.
+
+B, Con người đang cố gắng sử dụng cách giao tiếp để thiết lập môi trường giao tiếp với thế lực lĩnh vực, tránh xảy ra chiến tranh.
+
+C, Giữa các chủng tộc không thể nói lý lẽ, chỉ có sức mạnh mới là vũ khí ngoại giao duy nhất, nâng cao sức mạnh toàn diện của toàn nhân loại còn lớn hơn nhiều so với việc xây dựng cầu nối giao tiếp.
+
+D, Con người đã từng cố gắng thiết lập giao tiếp nhưng lịch sử chứng minh giao tiếp không thể giải quyết được những khó khăn mà con người phải đối mặt, chỉ có việc nâng cao sức mạnh của bản thân mới là con đường duy nhất của con người.
+
+Câu hỏi trắc nghiệm ba (nhiều lựa chọn), nguồn gốc của lĩnh vực học?
+
+A, Vào giai đoạn đầu của thảm họa, vũ khí công nghệ không thể gây sát thương cho trường lĩnh vực vì những quy tắc hạn chế khác nhau trong trường lĩnh vực, vì vậy con người bắt đầu bắt chước Sinh Vật Trận Địa cách hấp thụ linh khí trời đất, từ đó bắt đầu khám phá và xây dựng khuôn khổ sơ bộ của lĩnh vực học.
+
+B, Con người nghiên cứu Sinh Vật Trận Địa, muốn dùng tinh thể năng lượng trong cơ thể Sinh Vật Trận Địa để tạo ra chiến sĩ phù văn.
+
+C, Tinh Thành, Thành Chiến Thắng
+
+D, Thành Cựu Nhật, Thành Lãnh Đông, Thành Phố Tương Lai
+
+...
+
+Trước kỳ thi, Phong Kỳ đã ôn tập các đề thi cơ sở của Học phủ Cựu Nhật những năm trước.
+
+So với hai phần thi sau, nội dung thi đầu không khó, đều là những câu hỏi cơ bản về lĩnh vực học.
+
+Ví dụ như sự ra đời của lĩnh vực học, cha đẻ của lĩnh vực học, v.v.
+
+Kỳ thi cơ sở thiên về lịch sử hơn, yêu cầu thí sinh hiểu biết về sự ra đời, phát triển và hiện tại của lĩnh vực học.
+
+Những vấn đề này Phong Kỳ đã tìm hiểu kỹ trước khi thi, quá trình làm bài rất trôi chảy, không hề bị vấp.
+
+Đợi khi hết phần trắc nghiệm, độ khó của đề thi đã tăng lên.
+
+Câu hỏi đầu tiên là câu hỏi kết hợp giữa lịch sử và kiến thức lĩnh vực học.
+
+Đề bài: Con người giải mã được chữ viết lĩnh vực đầu tiên từ chủng tộc nào? Hãy trình bày chi tiết đặc điểm của chủng tộc này: Tổng số chữ viết, phân tích đặc điểm năng lực chủng tộc, thế lực lĩnh vực có cùng chữ viết (ghi ít nhất 1).
+
+Sau khi suy nghĩ một chút, Phong Kỳ bắt đầu nhập câu trả lời.
+
+Trong một năm qua, Viện Nghiên cứu Tinh Hồng đã lập cho hắn một kế hoạch học tập chi tiết và dựa trên nội dung thi của những năm trước để tổng hợp nhiều điểm kiến thức quan trọng.
+
+Các câu hỏi trong bài kiểm tra cơ sở đối với Phong Kỳ không khó, đều nằm trong phạm vi kiến thức đã nắm được.
+
+Bài thi kéo dài 2 tiếng, Phong Kỳ chỉ mất chưa đầy 1 tiếng đã hoàn thành.
+
+Trước khi nộp bài, hắn đã kiểm tra kỹ nội dung bài làm.
+
+Sau khi xác định không có lỗi, hắn nhấn nút "Nộp bài", lập tức bài thi trên màn hình thu lại.
+
+Sau vài giây chờ đợi, một dòng chữ hiện ra trên màn hình:
+
+[Đã vượt qua vòng thi cơ sở đầu tiên, vòng thi tiếp theo sẽ được tổ chức trực tiếp, khi đó sẽ có các đội giám sát tạm thời của từng thành phố chịu trách nhiệm giám sát, thời gian và địa điểm thi cụ thể sẽ được thông báo sau khi kỳ thi này kết thúc ba ngày, thí sinh tham gia vui lòng chuẩn bị trước.]
+
+Hết chương 1211.

@@ -1,0 +1,87 @@
+Chương 1759. Thương Nhân Ký Gửi
+
+Tầm mắt nhìn lên trên đỉnh đầu, con số đếm ngược năng lượng lơ lửng đang nhảy.
+
+Trong thời gian chờ đợi, lại có thêm một số người chơi cá cược vào phòng.
+
+Khi thời gian đếm ngược kết thúc, căn phòng đột nhiên bắt đầu biến dạng, tiếp đó là kéo dài thay đổi.
+
+Chớp mắt, căn phòng trống trải đã biến thành một hòn đảo nhỏ.
+
+Một giọng nói trầm ấm vang lên bên tai hắn:
+
+"Đã chọn một nửa người đánh giá, hiện đang ở trạng thái che giấu ý thức, đếm ngược: 69 giây, người giả dạng bắt đầu giả dạng!"
+
+Giọng nói vừa dứt, trước mắt Phong Kỳ xuất hiện một bảng điều khiển mờ.
+
+Trên đó có tổng cộng mười lựa chọn ngụy trang ngẫu nhiên.
+
+Nhận ra rằng cần phải hoàn thành ngụy trang trong thời gian có hạn, ánh mắt của Phong Kỳ xuyên qua bảng điều khiển trong suốt để quét cảnh đảo, sau khi do dự trong chốc lát, hắn đã chọn một cái cây.
+
+Sau khi chọn xong, Phong Kỳ phát hiện mình bị bao phủ bởi một lớp năng lượng, nhìn từ bên ngoài thì hắn đã biến thành một cái cây có thể di chuyển.
+
+Tiếp theo, hắn cần tìm một nơi an toàn trên đảo nhỏ để ngụy trang, đánh lừa sự trinh sát của người đánh giá.
+
+Loại trò chơi này, mỗi người trinh sát đều có mười hai cơ hội tấn công, vượt quá mười hai lần tấn công sẽ vô hiệu hóa.
+
+Trong thời gian chơi trò chơi, nếu người giả dạng bị tấn công bất kỳ, sẽ lộ nguyên hình, sau đó bị phán đoán là thua cuộc.
+
+Điều này ngăn cản người đánh giá có thể tùy ý phá hủy, khả năng tìm kiếm theo kiểu rải thảm.
+
+Đến bãi cát hướng ra biển, Phong Kỳ chọn định vị mình ở đây, chờ trò chơi bắt đầu.Lúc này, một sinh vật nhỏ màu trắng trông giống như thỏ chậm rãi tiến đến trước mặt hắn.
+
+Rõ ràng đây không phải là sinh vật bối cảnh giả lập trên đảo, bởi vì trên đầu nó có biểu tượng giả dạng rất dễ thấy, chỉ thấy con thỏ lắc đầu với hắn, dường như đang nói với hắn rằng nơi này không an toàn.
+
+Sau đó, con thỏ nhếch miệng chỉ về phía trước, tầm mắt nhìn về phía một cái cây lớn um tùm.
+
+Nhận ra rằng con thỏ là đồng đội đang chỉ cho mình cách ngụy trang tốt hơn, Phong Kỳ lập tức gật đầu, sau đó đi theo con thỏ đến trước cây lớn, dựa vào cây lớn mà đứng im.
+
+Lúc này, con thỏ gật đầu tỏ vẻ hài lòng, sau đó biến mất khỏi tầm mắt của hắn trong nháy mắt.
+
+Phong Kỳ: …
+
+Đây là tình yêu của người chơi lâu năm sao?
+
+Khi thời gian đếm ngược kết thúc, trò chơi giả dạng chính thức bắt đầu.
+
+Những người đánh giá không thay đổi hình dạng sinh mệnh xuất hiện, chúng nhanh chóng đi lại trên đảo nhỏ, trong lúc đó sẽ đột nhiên quay người lại, phát ra tiếng gầm rú, dường như muốn dùng cách đe dọa để khiến những người giả dạng trong bối cảnh lộ ra sơ hở.
+
+Rất nhanh, vòng tấn công đầu tiên bắt đầu, những người đánh giá bắt đầu phá hủy những thứ có vẻ không hài hòa trong bối cảnh.
+
+Bảng điều khiển hiển thị 32 người giả dạng, trong thời gian ngắn đã có 3 người bị loại.
+
+Trò chơi vẫn tiếp tục, Phong Kỳ dựa vào cây cổ thụ không nhúc nhích, theo gió đung đưa cành lá.
+
+Lúc này, hắn lại nhìn thấy con vật nhỏ màu trắng đó, đang chậm rãi nhảy về phía trước, trong lúc đó thỉnh thoảng dùng chân trước gầy gò đào bới trên mặt đất, giống như đang tìm kiếm thức ăn.
+
+Có một người đánh giá cứ thế đi ngang qua nó, thậm chí còn không thèm nhìn con thỏ một cái.
+
+Nhìn thấy cảnh này, Phong Kỳ chỉ biết thốt lên: Tuyệt vời.
+
+Khái niệm nguy hiểm nhất chính là an toàn nhất đã được thể hiện rõ ràng trên người người tham gia này.
+
+Theo thời gian đếm ngược lơ lửng trên không nhảy, quá trình phá hủy của những người đánh giá bắt đầu tăng tốc, thậm chí có những người đánh giá bắt đầu phá hủy ngẫu nhiên những thứ trong bối cảnh, nếu không may sẽ bị loại.
+
+Trò chơi kéo dài khoảng nửa giờ, bước vào năm phút cuối cùng trở nên điên cuồng.
+
+Những người đánh giá bắt đầu phá hủy ồ ạt, trong đó một người đánh giá đi ngang qua Phong Kỳ, giáng một cú đấm mạnh vào cái cây trước mặt hắn, khiến Phong Kỳ sợ đến mức suýt nghĩ rằng mình sắp bị loại.
+
+May mắn thay, sau khi đánh mạnh vào cái cây, người đánh giá này đã không đấm hắn, hắn may mắn sống sót.
+
+Khi vào phút đếm ngược cuối cùng, số người đánh giá chưa bị loại trong khu vực chỉ còn chưa đến mười người.
+
+Phong Kỳ may mắn vẫn còn sống.
+
+Mười giây cuối cùng đếm ngược, những người đánh giá đã dùng hết số lần phá hủy của mình.
+
+Khi thời gian đếm ngược kết thúc, cơ thể của Phong Kỳ phục hồi, trước mặt hắn xuất hiện một bảng thống kê mờ.
+
+Đầu tiên là tính điểm đối đầu.
+
+Người đánh giá lấy số lượng đánh bại để tính điểm, người giả dạng lấy thời gian không bị phát hiện để tính điểm.
+
+Sau khi so sánh điểm của hai bên, người đánh giá giành chiến thắng, rút ​​một phần năm tổng giải thưởng Huyết Thạch, sau đó phân phối theo điểm đánh bại, những người đánh giá không có điểm đánh bại thì không được thưởng Huyết Thạch.
+
+Tiếp theo là thống kê dữ liệu thắng thua của phe.Vì vẫn còn 6 người giả dạng sống sót nên phe của Phong Kỳ đã giành chiến thắng, là một trong những người giả dạng trụ lại đến cuối cùng, hắn được chia bảy vạn Huyết Thạch.
+
+Hết chương 1759.

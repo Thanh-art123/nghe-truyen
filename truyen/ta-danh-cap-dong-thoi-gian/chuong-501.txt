@@ -1,0 +1,99 @@
+Chương 501. Mô Phỏng Lĩnh Vực
+
+Đối mặt với câu hỏi, hắn không giấu giếm, tóm tắt sơ lược về hướng xây dựng phụ bản sau này.
+
+Nghe xong ý tưởng của Phong Kỳ, Lâm Nhiễm há hốc mồm:
+
+"Điên quá... Nếu ý tưởng của anh thành công, sau này khi liên minh lĩnh vực muốn công phá lĩnh vực trường trong thực tế, chỉ cần tiến hành huấn luyện mô phỏng trong trò chơi là có thể biết được liên minh chiến đoàn của mình có được không."
+
+Nghe vậy, Phong Kỳ quả quyết lắc đầu nói:
+
+"Đừng kỳ vọng quá nhiều, thực tế và trò chơi vẫn có sự khác biệt, phụ bản mô phỏng lĩnh vực trường chỉ có thể giúp liên minh chiến đoàn biết được khả năng công phá lĩnh vực trường mục tiêu của mình, cũng như tình hình thương vong có thể xảy ra... Kết quả mô phỏng không hoàn toàn đại diện cho kết quả thực tế."
+
+"Nếu thực sự dựa vào kết quả mô phỏng để công phá lĩnh vực trường trong thực tế thì phải trả giá, điểm này khi chức năng lĩnh vực phụ bản ra mắt sau này cũng sẽ được tuyên truyền trọng điểm."
+
+"Như vậy đã rất tốt rồi, ít nhất cũng có thể giảm thiểu hiệu quả tổn thất thương vong không đáng có."
+
+Sau một hồi trò chuyện với Lâm Nhiễm về sự phát triển tương lai của "Bình minh", hắn nhìn về phía những người vẫn đang miệt mài chuyển đổi pháp thuật để luyện tập.
+
+Tiếp theo hắn định dẫn một đám học sinh đi thi đấu đối kháng thực chiến.
+
+Còn năm ngày nữa là đến đại hội tranh bá tân sinh, đã đến lúc tiến hành huấn luyện nước rút cuối cùng rồi.
+
+...
+
+Sau khi kết thúc bài kiểm tra kỹ năng, Phong Kỳ kéo cả đám học sinh vào phòng tùy chỉnh.
+
+Khi tất cả mọi người đều vào phòng tùy chỉnh, hắn mở thanh chức năng thiết lập, lập tức các menu liên quan hiện ra.
+
+Đầu tiên hắn thiết lập số lượng đối đầu là 6V6, sau đó kéo ảnh đại diện của mình vào khu vực xem thi đấu, tham gia dưới hình thức xem thi đấu.
+
+Tiếp theo là thiết lập chế độ đối đầu.
+
+Hắn điều chỉnh các chỉ số cơ thể của mọi người thành các chỉ số ban đầu giống nhau, đảm bảo sẽ không có tình trạng chênh lệch thực lực.
+
+Khi điều chỉnh các chỉ số cơ thể của Mộc Tinh, hắn phát hiện ra rằng các chỉ số cơ thể của Mộc Tinh lại không thể đọc được trạng thái, đằng sau là một dấu hỏi.
+
+Còn các chỉ số cơ thể của hòa thượng cũng là một dấu hỏi đằng sau.
+
+Nếu nói rằng các chỉ số cơ thể của Mộc Tinh là thiết bị kiểm tra trong khoang trò chơi không thể đọc được thì rõ ràng các chỉ số cơ thể của hòa thượng đã được ẩn bằng một thủ đoạn đặc biệt nào đó.
+
+Nhưng điều này không ảnh hưởng đến việc hắn điều chỉnh các chỉ số.
+
+Sau khi điều chỉnh các chỉ số cơ thể của tất cả mọi người thành cùng một mức, hắn mở tùy chọn bản đồ đối đầu.
+
+Lập tức các bản đồ liên quan hiện ra.
+
+[Dãy núi Vân Đỉnh (Địa hình phức tạp)]
+
+[Rừng méo mó (Địa hình phức tạp)]
+
+[Đồng bằng rồng khổng lồ (Địa hình đơn giản)]
+
+[Dung nham lửa (Cân bằng)]
+
+...
+
+Danh sách tùy chọn có tới hơn mười bản đồ.
+
+Đây cũng chỉ là một phần bản đồ được mở tạm thời.
+
+Hắn đã tìm hiểu kỹ về trò chơi siêu thực tế trong cơ sở dữ liệu tương lai.
+
+Các nhóm phát triển trò chơi đã thay đổi qua nhiều thế hệ, để người tu luyện có hiệu quả luyện tập tốt hơn, họ đã phát triển gần một nghìn bản đồ đối đầu đơn giản, phức tạp.
+
+Cuối cùng thì bản chất của trò chơi này sau khi được phát triển ra đã không chỉ đơn thuần là trò chơi.
+
+Đối với các trò chơi MOBA truyền thống, bản đồ đơn lẻ giúp người chơi làm quen với môi trường.
+
+Nhưng định nghĩa tiếp theo của trò chơi này có thể được mô tả bằng "Nhà máy vũ khí", chuyên dùng để đào tạo chiến binh thì địa hình phức tạp tự nhiên quan trọng hơn.
+
+Cuối cùng thì chiến trường không phải là trò chơi, làm gì có môi trường nào giống hệt nhau để thích ứng.
+
+Sự đa dạng của bản đồ mới có thể rèn luyện được khả năng ứng biến ngẫu nhiên khi đối mặt với bất kỳ môi trường nào
+
+Ánh mắt hắn lướt qua các cảnh bản đồ trong danh sách tùy chọn, cuối cùng chọn chế độ "Bản đồ ngẫu nhiên."
+
+Cuối cùng là sắp xếp nhân sự.
+
+Hắn kéo Mộc Tinh, Thái Quả, ba anh em nhà họ Hạ, Tu Hồng Vân vào phe lam.
+
+Lữ Việt, Lâm Nhiễm, Nghiêm Nhạc, Dương Tiểu Tâm, hòa thượng, Giả Dịch kéo vào phe đỏ.
+
+Sau khi phân chia xong, hắn nhấn vào nút "Vào thi đấu."
+
+Lập tức tiếng tù và hào hùng vang lên bên tai.
+
+Màn hình sau khi tối đen trong chốc lát đã chuyển sang cảnh lựa chọn kỹ năng.
+
+Bên trái là sáu người của Mộc Tinh, bên phải là sáu người của Lâm Nhiễm, giữa họ là một màn hình lớn đặt trên mặt đất, trên đó liệt kê các biểu tượng kỹ năng.
+
+Giọng nói tổng hợp điện tử lúc này vang lên:
+
+"Giai đoạn cấm kỹ năng, mỗi người chơi có thể cấm trước ba kỹ năng xuất hiện trong trận đấu này."
+
+Nghe thấy lời nhắc nhở của trò chơi, mọi người bắt đầu hành động.
+
+Họ cũng lười dùng thanh tìm kiếm kỹ năng, dứt khoát tiện tay lấy trên màn hình, sau đó ném kỹ năng đã chọn vào "Hộp cấm kỹ năng." ở một bên.
+
+Hết chương 501.

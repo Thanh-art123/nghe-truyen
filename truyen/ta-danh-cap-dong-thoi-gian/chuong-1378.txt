@@ -1,0 +1,89 @@
+Chương 1378. Thư Viện Nội Bộ
+
+Mỗi phòng ban đều do Phòng chỉ huy thống nhất quản lý.
+
+Để đối phó với tình hình khủng hoảng có thể xảy ra trong Tinh Thành, Bộ tư lệnh đã thiết lập các căn cứ ở mỗi khu vực của Tinh Thành, được trang bị vũ khí và thiết bị tiên tiến.
+
+So với Hổ Phách và Viện Nghiên cứu Tinh Hồng, lối vào căn cứ của Bộ tư lệnh không có tường rào cao, chỉ dùng hàng rào thép gai để tạo thành rào chắn.
+
+Qua hàng rào thép gai, Phong Kỳ có thể nhìn rõ một lượng lớn vũ khí và thiết bị được bày trên quảng trường của căn cứ.
+
+Đến cổng Nam của Bộ tư lệnh, sau khi được binh lính hỏi thăm và xác minh danh tính, Phong Kỳ đã vào được căn cứ của Bộ tư lệnh và được một người lính trực ở cổng lái xe đưa đến tòa nhà Tổng chỉ huy.
+
+Bước xuống xe, Phong Kỳ được người lính này dẫn đến tầng sáu.
+
+Sau khi người lính trực đi khỏi, hắn tiến lên một bước, giơ tay gõ cửa.
+
+Lúc này, một giọng nói quen thuộc vang lên:
+
+"Vào đi."
+
+Đẩy cửa ra, trước mắt là một chiếc bàn làm việc rộng lớn, trên bàn bày đầy đủ các loại tài liệu, bên trái màn hình còn đặt một lá cờ nhỏ của Bộ tư lệnh Tinh Thành.
+
+Phía sau bàn làm việc, có hai lá cờ dựng chéo, bên trái là cờ Tinh Thành, bên phải là cờ Bộ tư lệnh Tinh Thành.
+
+Bên trái căn phòng, đặt một mô hình thành phố Tinh Thành.
+
+Trên đó còn cắm nhiều lá cờ của Bộ tư lệnh, mỗi lá cờ đều đại diện cho một căn cứ của Bộ tư lệnh trong Tinh Thành.
+
+Ngoài ra, trên mô hình còn có thể thấy nhiều chi tiết bố trí của Bộ tư lệnh trong Tinh Thành.
+
+Rõ ràng không phải ai cũng có thể tùy tiện vào căn phòng này.
+
+Dù sao thì cách bố trí trên mô hình đều là nội dung tuyệt mật.
+
+Ngay cả Sinh vật trận địa muốn xâm nhập cũng rất khó, cho dù xâm nhập thành công cũng không thể kiểm soát được hoạt động của Bộ tư lệnh.
+
+Bởi vì điều lệ của Bộ tư lệnh rất rõ ràng, đó là bảo vệ Tinh Thành, bảo vệ nền văn minh nhân loại.
+
+Các thế lực lãnh địa muốn điều khiển sức mạnh của Bộ tư lệnh Tinh Thành để phục vụ cho mình sẽ gặp phải rất nhiều trở ngại, ngay cả khi có được quyền lực của Tổng chỉ huy cũng không được.
+
+Ví dụ như để các chiến sĩ của Bộ tư lệnh Tinh Thành đi tàn sát người dân Tinh Thành.
+
+Mệnh lệnh này ngay cả khi do Tổng chỉ huy ban hành nhưng lại vi phạm chuẩn mực hành động của Bộ tư lệnh, khi ban hành sẽ bị các chỉ huy khác bác bỏ.
+
+Chỉ có hai khả năng để điều động lực lượng của Bộ tư lệnh.
+
+Một là, xác định rằng sự việc này có thể gây nguy hại đến sự phát triển của nền văn minh nhân loại hoặc đe dọa đến sự an toàn của cư dân Tinh Thành.
+
+Hai là, được thông qua tại hội nghị cấp cao nhất của Bộ tư lệnh và được sự đồng ý của những người phụ trách bảy phòng ban.
+
+Ngoài ra, mọi hành động của Bộ tư lệnh đều sẽ chịu sự giám sát của Hội đồng tối cao Tinh Thành.
+
+Vì vậy, các thế lực lãnh địa muốn xâm nhập vào Bộ tư lệnh Tinh Thành rất khó, bất kỳ nhiệm vụ nào bất lợi cho nền văn minh nhân loại đều không thể được thực hiện hiệu quả.
+
+Ngay cả khi ban hành mệnh lệnh về mặt này, khi truyền đạt xuống dưới cũng sẽ bị bác bỏ từng lớp.
+
+Lúc này, trong phòng có một cụ già tóc bạc trắng, vẻ mặt uy nghiêm, mặc quân phục chỉnh tề, đang ngồi ngay ngắn trước bàn làm việc, xem các tài liệu do các khu vực khác của Bộ tư lệnh gửi đến.
+
+"Thưa ngài Tổng chỉ huy." Phong Kỳ lập tức lên tiếng.
+
+"Đến rồi à, ngồi đi." Nói rồi, cụ già đứng dậy, mỉm cười đi đến chỗ ghế sofa ngồi xuống trước.
+
+Đợi Phong Kỳ ngồi xuống, cụ già mới lên tiếng trước:
+
+"Lão Lý đã kể tình hình cho ta nghe rồi, ngươi hẳn không còn xa lạ với ta nữa, dù sao thì chúng ta cũng đã là đồng hành ở nhiều dòng thời gian rồi."
+
+Người mà chỉ huy gọi là lão Lý, chính là viện trưởng đương nhiệm của Viện Nghiên cứu Hổ Phách.
+
+Phong Kỳ lúc này gật đầu, đi thẳng vào vấn đề:
+
+"Thưa ngài chỉ huy, lần này đến đây, tôi muốn ngài cho mượn một số binh lính, để bố trí cho kế hoạch tiếp theo."
+
+"Ngươi muốn bao nhiêu người?"
+
+"Kế hoạch giết chóc tiếp theo cần 1800 chiến sĩ có thiên phú xuất chúng để làm nút của trận pháp luyện huyết, điều khiển trận pháp vận hành nhưng tôi muốn ngài cho mượn 3000 người, đến lúc đó sẽ để Mê Vụ Chi Chủ chọn người phù hợp, sau đó loại bỏ một số người, chọn ra những người ưu tú nhất."
+
+"Mê Vụ Chi Chủ chính là Sinh vật trận địa mà lão Lý nói hợp tác với chúng ta?"
+
+Phong Kỳ gật đầu:
+
+"Hắn đã cùng ta trải qua nhiều dòng thời gian, dòng thời gian hy sinh này sẽ cùng chúng ta đồng hành, tương lai tộc Mê Vụ cũng sẽ là đồng minh kiên định trên con đường trưởng thành của nhân tộc ta."
+
+Nghe xong những lời này, chỉ huy Lý Hoa Niên chìm vào im lặng.
+
+Một lúc lâu sau, hắn gật đầu nói:
+
+"Nói thật, ta thấy chuyện ngươi có thể xuyên qua các dòng thời gian thật khó tin nhưng sự thật đã bày ra trước mắt, lão Lý đã hoàn toàn thuyết phục ta rồi, quá trình xây dựng và phát triển Tinh Thành tiếp theo ta sẽ phối hợp hết mình với ngươi, việc cho mượn 3000 người đương nhiên không thành vấn đề."
+
+Hết chương 1378.

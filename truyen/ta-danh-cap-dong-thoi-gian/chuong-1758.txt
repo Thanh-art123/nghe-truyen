@@ -1,0 +1,83 @@
+Chương 1758. Cuộc Thi Lắp Ráp
+
+Người tham gia muốn tham gia phải nộp phí trước, tất cả các khoản phí mà các đội nộp vào sẽ là tiền thưởng của cuộc thi lắp ráp, đội chiến thắng sẽ rút tiền từ tiền thưởng.
+
+Còn những người chơi cá cược bên ngoài thì chơi trò chơi bên ngoài, khác với tiền thưởng của người tham gia.
+
+Đứng trên khán đài, Phong Kỳ phát hiện ra rằng hầu hết những người tham gia cuộc thi lắp ráp đều đăng ký tham gia theo hình thức nhóm.
+
+Hắn có thể nghĩ ra lý do.
+
+Cuối cùng, luật chơi của cuộc thi lắp ráp là sử dụng vật liệu được cung cấp ngẫu nhiên để lắp ráp máy bay, trong đó bao gồm rèn, lắp ráp, phù phép, v.v.
+
+Chỉ dựa vào khả năng cá nhân, tự mình hoàn thành các quá trình như nấu chảy vật liệu, chế tạo, lắp ráp trong thời gian có hạn thì rõ ràng là rất khó.
+
+Sau khi hỏi sứ giả Ly Miêu, Phong Kỳ biết rằng một cuộc thi như vậy cần 39 giờ.
+
+Phong Kỳ vốn định xem thử cuộc thi lắp ráp máy bay nhưng đột nhiên mất hứng.
+
+Thời gian quá dài, hắn không muốn ở đây gần hai ngày chỉ để xem một cuộc thi bay.
+
+Hắn tiếp tục đi theo sứ giả Ly Miêu lên cầu thang để khám phá.
+
+Tầng 9-14 đều là địa điểm chơi trò chơi lắp ráp, cho đến khi rời khỏi tầng 14, Phong Kỳ vẫn không thấy cuộc thi lắp ráp máy bay nào đang diễn ra, mà chỉ thấy những bóng dáng bận rộn của các đội lắp ráp.
+
+Hắn nghĩ rằng nếu Mạc Phi đến đây, chắc chắn sẽ xem rất thích thú.
+
+Nhưng hắn không hứng thú với những thứ này, đương nhiên không muốn nán lại lâu.Rời khỏi tầng 14, họ đến tầng 15.
+
+Tiếp theo, từ tầng 15 đến tầng 32 đều là địa điểm chơi trò chơi lừa đảo.
+
+Những người chơi cá cược ở đây dựng các gian hàng để dựng bối cảnh giả lập, mời những người tham gia sẵn sàng thử thách, thông qua việc mô phỏng bối cảnh để thiết lập trò lừa đảo, người đánh giá cần tìm ra sơ hở trong trò lừa đảo.
+
+Trò chơi lừa đảo là trò chơi chỉ đứng sau trò chơi chiến tranh đồ họa trong Thành Mệnh Vận.
+
+Phong Kỳ vốn định xem thử quá trình của loại trò chơi cá cược này sẽ hấp dẫn như thế nào nhưng bối cảnh giả lập do kẻ lừa đảo dựng lên đều bị rào chắn năng lượng che khuất, không cho phép tham quan tùy ý, dù sao đây cũng là công cụ kiếm cơm, muốn tham quan thì chỉ có thể trở thành người thách đấu.
+
+Nghĩ đến chuyện phải tiêu tiền, Phong Kỳ lập tức mất hứng.
+
+Rõ ràng là phải đóng một số học phí trước khi muốn thành thạo loại trò chơi cá cược này, hắn không muốn ném tiền ở đây.
+
+Hơn 50 triệu Huyết Thạch trong mắt hắn đều là tài sản quý giá, chắc chắn phải mang một phần về Tinh Thành.
+
+Biết đâu có thể mang lại sự hỗ trợ to lớn cho sự phát triển của Tinh Thành, thay đổi cục diện bất lợi vào một thời điểm quan trọng nào đó.
+
+Hắn cảm thấy loại trò chơi lừa đảo này có lẽ sẽ rất phù hợp với Lão Mê xảo quyệt, lão ta vốn rất giỏi chơi trò bẩn.
+
+Phong Kỳ chỉ quan tâm đến trò chơi chiến tranh đồ họa.
+
+Bên cạnh hắn có Lôi Đình, một thiên tài về chiến tranh.
+
+Bố trí chiến tranh, kết hợp binh chủng, mưu lược chiến tranh... đều là những nội dung mà Lôi Đình giỏi, biết đâu để Lôi Đình ra trận có thể kiếm được cho hắn một khoản lợi nhuận không nhỏ.
+
+Nhưng hắn cũng không định chơi lớn ở đây, định đến lúc đó sẽ đưa cho Lôi Đình một khoản tiền để hắn thử vận may.
+
+Thắng thì xe đạp hóa xe máy, thua thì chỉ thua số tiền đã định sẵn trong lòng, tuyệt đối không đầu tư vượt quá số tiền đã định trước.Đến tầng 33, xuyên qua rào chắn năng lượng màu trắng, Phong Kỳ đến khu trò chơi giả dạng.
+
+Khu vực này được chia thành những khu vực có kích thước bằng nhau, được ngăn cách bởi rào chắn năng lượng, trên mỗi phòng rào chắn đều ghi rõ phí tham gia.
+
+Nhưng mức phí thấp nhất cũng phải từ mười vạn Huyết Thạch trở lên.
+
+Có thể thấy nhiều bóng người di chuyển trong bối cảnh rào chắn phòng, trên cùng của mỗi phòng đều có một con số đếm ngược đang nhảy.
+
+"Đại ca, có vẻ rất vui, thử đi nào."
+
+Nhìn vào những bóng người thay đổi hình dạng trong phòng, Tiểu U bay bên cạnh reo lên rất thích thú.
+
+"Không đi, mức thấp nhất cũng phải mười vạn Huyết Thạch, tôi xót lắm."
+
+Nghe vậy, sứ giả Ly Miêu dẫn đường mỉm cười lắc đầu:
+
+"Khách nhân, bối cảnh trò chơi giả dạng sẽ che giấu nhận thức, trò chơi là sự linh cảm mơ hồ, còn có cả may mắn, loại trò chơi này không có bất kỳ ngưỡng nào, bối cảnh khi bắt đầu trò chơi hoàn toàn ngẫu nhiên, anh hoàn toàn có thể dùng mười vạn Huyết Thạch để trải nghiệm thử xem."
+
+Nghe sứ giả Ly Miêu nói vậy, Phong Kỳ liếc nhìn Tiểu U đang ra sức xúi giục, sau đó gật đầu nói:
+
+"Vậy thì thử một lần."
+
+Dưới sự chứng kiến của Tiểu U và những người khác, Phong Kỳ đến phòng tiêu dùng cấp thấp nhất, lấy thẻ Huyết Thạch ra quẹt vào viên pha lê trên cửa phòng, lập tức Huyết Thạch lóe sáng, những con số mã hóa trên đó thay đổi, mười vạn Huyết Thạch đã bị trừ đi.
+
+Phong Kỳ bước qua rào chắn năng lượng và đi vào phòng.
+
+Trong phòng có bốn mươi ba người tham gia, có Sinh Vật Trận Địa dạng tinh thần, cũng có Sinh Vật Trận Địa bằng xương bằng thịt, tầm mắt của chúng không ngừng đảo quanh tình hình trong phòng, dường như muốn thông qua cách này để phán đoán sơ hở của những người tham gia khác.
+
+Hết chương 1758.

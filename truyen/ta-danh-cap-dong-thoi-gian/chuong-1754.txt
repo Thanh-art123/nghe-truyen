@@ -1,0 +1,81 @@
+Chương 1754. Cược Gian Lận
+
+Người chơi trong sân đưa ra lợi ích định mức để tham gia, người đứng nhất, nhì, ba lần lượt chia nhau giải thưởng trong tổng giải thưởng.
+
+Tiếp theo là người đặt cược ngoài sân lấy ít ăn nhiều.
+
+Ví dụ như thế lực tham gia thi đấu yêu cầu tối thiểu ba mươi người khởi đầu.
+
+Người đặt cược ngoài sân có thể chọn một trong những thế lực tham gia thi đấu để đặt cược, nếu thắng sẽ ăn trọn lợi ích đặt cược của những người chơi cược cho các thế lực khác.
+
+Người chơi cược ngoài sân cũng có thể chọn đặt cược nhiều mặt.
+
+Ví dụ như cùng lúc đặt cược cho nhiều đội, thậm chí có thể cùng lúc đặt cược cho tất cả các đội.
+
+Nhưng cách làm này chỉ khiến mất tiền, rất khó để sinh lời.Dù sao thì 30 đội cùng đặt cược thì phần lợi nhuận thua lỗ sẽ được chia đều rồi mới đến tay.
+
+Loại cược này có yếu tố may rủi, nhận được vật liệu quen thuộc sẽ ảnh hưởng đến kết quả cược nhưng kỹ thuật mới là yếu tố quyết định.
+
+Loại cược thứ tư của Mệnh Vận Thành gọi là "Cược gian lận", nằm ở tầng 15-32 của Điện Mệnh Vận.
+
+Đây là một trong những trò chơi cược phổ biến nhất trong Mệnh Vận Thành.
+
+Không có bất kỳ quy tắc nào, cũng có thể nói gian lận chính là quy tắc.
+
+Người tham gia chính là người đặt ra quy tắc của ván cược.
+
+Người tham gia đóng hai vai trò trong trò cược gian lận, kẻ gian lận và người thẩm định.
+
+Loại cược gian lận này có thể tùy tiện gian lận, bất kỳ thủ đoạn nào cũng có thể thực hiện ở đây, miễn là người thẩm định không phát hiện ra.
+
+Quá trình cược nằm ở chỗ một bên gian lận, một bên tìm lỗ hổng.
+
+Nếu người thẩm định không tìm ra sơ hở trong trò chơi thì số tiền đầu tư trước đó của người thẩm định sẽ không được hoàn lại.
+
+Nếu người thẩm định tìm ra sơ hở trong trò chơi thì số tiền đầu tư trong trò chơi sẽ được hoàn lại gấp ba lần.
+
+Loại trò chơi này đòi hỏi tố chất tâm lý cực kỳ mạnh mẽ.
+
+Về bản chất cũng là trò chơi ở cấp độ tố chất tâm lý.
+
+Ví dụ như người thẩm định tìm ra sơ hở trong trò cược gian lận nhưng không nói ra, giả vờ chưa phát hiện ra, tiếp tục theo trò chơi, liên tục đầu tư số tiền lớn, kết quả cuối cùng là kẻ gian lận phải trả giá đắt, phải bồi thường gấp ba lần.
+
+Ngược lại, nếu kẻ gian lận phát hiện ra người thẩm định đã phát hiện ra sơ hở nhưng đang che giấu, có thể tuyên bố nhận thua trước, kết thúc trò chơi, giảm thiểu tổn thất xuống mức thấp nhất.
+
+Loại trò chơi này thường cũng sẽ xuất hiện hiện tượng người thẩm định phản gian lận "Kẻ gian lận."
+
+Ví dụ như rõ ràng là không phát hiện ra sơ hở nhưng người thẩm định theo tiến trình trò chơi cố tình liên tục tăng tiền cược, tạo cho kẻ gian lận ảo giác là đã phát hiện ra sơ hở, nếu kẻ gian lận muốn giảm thiểu tổn thất mà tuyên bố nhận thua trước thì người thẩm định đã phản gian lận thành công kẻ gian lận.
+
+Vì vậy, loại trò chơi này bao gồm các yếu tố may rủi, đấu trí tâm lý, kỹ thuật, v.v., là một trong những cách chơi cược phổ biến nhất của Mệnh Vận Thành.Ngoài ra còn có trò chơi Cược ngụy trang ở tầng 33-39.
+
+Quy tắc là tìm ra kẻ ngụy trang có thể biến đổi thành bất kỳ hình dạng nào trong một bối cảnh lớn được ghép ngẫu nhiên.
+
+Trò chơi Cược chiến tranh đồ họa ở tầng 40-88.
+
+Trò chơi Cược truy đuổi thợ săn ở tầng 89-102.
+
+Trò chơi Cược khúc ca máu ở tầng 103-128, tiếp theo là khu Cược hỗn loạn, có hàng chục nghìn trò chơi cược nhỏ.
+
+Nghe lời kể của sứ giả Ly Miêu, Phong Kỳ mới hiểu được trò chơi ở đây điên cuồng đến mức nào, mọi trò chơi có thể cược đều có thể tìm thấy ở đây.
+
+Tất cả những người đánh cược đến đây đều có thể tìm thấy trò cược mà mình có lợi thế để tham gia.
+
+Trong số đó, trò chơi Cược chiến tranh đồ họa mà sứ giả Ly Miêu giới thiệu khiến Phong Kỳ tò mò nhất.
+
+Đây là trò chơi cược phổ biến nhất trong Mệnh Vận Thành, cũng là phát minh mà Thành chủ Mệnh Vận tự hào nhất.
+
+Quy tắc cược là thông qua cách kết hợp thẻ đồ họa để đấu trí, may rủi, v.v. với đối thủ.
+
+Trong đó, thẻ đồ họa được sử dụng trong trò chơi được chế tạo dựa trên nguyên mẫu của các chủng tộc trong thế giới Lĩnh Vực.
+
+Trò chơi cần được thực hiện trên một bàn cờ cụ thể.
+
+Khi trò chơi bắt đầu, bối cảnh mô hình thu nhỏ trong bàn cờ sẽ ngẫu nhiên tạo ra núi, sông, v.v. đồng thời bộ thẻ đồ họa sẽ bị xáo trộn và sắp xếp lại.
+
+Mỗi lần người tham gia đánh ra thẻ đồ họa chủng tộc, một hình dạng thu nhỏ sẽ xuất hiện trong bối cảnh bàn cờ.
+
+Ví dụ như đánh ra một chiến binh Ngân Nguyệt Tộc thì trong bối cảnh bàn cờ sẽ xuất hiện một năng lượng thể thu nhỏ của chiến binh Ngân Nguyệt Tộc và năng lượng thể này sở hữu năng lực và đặc tính mô phỏng của Ngân Nguyệt Tộc.
+
+Để chế tạo bộ thẻ đồ họa này, Thành chủ Mệnh Vận đã từng đi khắp các tầng thế giới Lĩnh Vực khác nhau, ghi chép lại năng lực thiên phú, đặc điểm sinh mệnh, v.v. của nhiều chủng tộc.
+
+Hết chương 1754.

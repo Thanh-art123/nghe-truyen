@@ -1,0 +1,85 @@
+Chương 502. Cấm Kỹ Năng
+
+Sau khi giai đoạn cấm kỹ năng kết thúc, đến giai đoạn lựa chọn kỹ năng.
+
+Mỗi người chơi có thể trang bị tám kỹ năng, thời gian lựa chọn là mười phút, tất cả mọi người lựa chọn xong có thể vào trò chơi trước thời hạn.
+
+Những người đã biết cách trang bị kỹ năng bắt đầu hành động.
+
+Phong Kỳ mở danh sách xem thi đấu, lập tức thấy tình hình lựa chọn của người chơi hai bên.
+
+Có đặc sắc nhất là Mộc Tinh và Thái Quả, Mộc Tinh lựa chọn toàn bộ các kỹ năng tăng cường bản thân, hoàn toàn muốn đi theo hướng xe tăng, chiến binh.
+
+Thái Quả lựa chọn toàn bộ các kỹ năng tăng cường cho đồng đội, đúng như tên trong trò chơi của hắn là "Lão quân y cứu tử phù thương."
+
+Khi tất cả mọi người lựa chọn xong kỹ năng, màn hình chuyển sang giao diện lựa chọn vũ khí.
+
+Có thể tìm thấy đủ loại vũ khí lạnh ở đây.
+
+Ngoài Lâm Nhiễm và Dương Tiểu Tâm không lựa chọn vũ khí, những người còn lại đều chọn một vũ khí vừa tay.
+
+Sau khi kết thúc giai đoạn lựa chọn vũ khí, trước mắt tất cả mọi người hiện ra thời gian đếm ngược vào trận.
+
+Sau đó màn hình lại chuyển sang giai đoạn chờ đợi màn hình đen dài dằng dặc.
+
+Mười phút sau, tầm nhìn đột nhiên trở nên rõ ràng.
+
+Phong Kỳ phát hiện mình đang ở trên không trung, hai bên là Mộc Tinh, Lâm Nhiễm và những người khác, họ cũng lơ lửng trên những đám mây trên cao.
+
+Cùng với cảm giác mất trọng lực mạnh mẽ ập đến, tầm nhìn lúc này xuyên qua những đám mây dày đặc, trước mắt hiện ra một khu rừng xanh tươi.
+
+Bốn chữ "Rừng méo mó." hiện ra trước mắt, rồi nhanh chóng biến mất.
+
+Khi cơ thể sắp tiếp xúc với mặt đất, màn hình lại chuyển cảnh.
+
+Hai cột sáng từ hai đầu rừng mọc lên, người chơi phe đỏ và phe lam vào căn cứ phe mình.
+
+Phong Kỳ đang xem thi đấu phát hiện mình đang lơ lửng trên không trung, trước mắt hiện ra một bản đồ bán trong suốt thu nhỏ.
+
+Sau khi thử nhấp vào, hắn phát hiện mình có thể nhảy đến bất kỳ vị trí nào trên bản đồ bất cứ lúc nào.
+
+Vì đang ở trạng thái xem thi đấu, bây giờ chỉ có mình hắn có thể nhìn thấy và có thể gọi bảng thành tích của toàn bộ người chơi bất cứ lúc nào để xem.
+
+Cách đối đầu của người chơi hai bên cũng rất đơn giản.
+
+Có ba cách để phân định thắng thua.
+
+Ở trung tâm bản đồ Rừng méo mó có một ngọn núi linh thạch, có thể khai thác được linh thạch ở đó, mỗi lần khai thác người chơi có thể mang về căn cứ hai viên linh thạch.
+
+Bên nào khai thác được số lượng linh thạch bằng Tổng số người tham gia X10 trước thì được coi là thắng.
+
+Trong thời gian đó, nếu người chơi mang theo linh thạch bị giết, linh thạch khai thác được sẽ bị rơi ra.
+
+Ngoài ra, khoáng thạch trong căn cứ cũng sẽ bị đánh cắp, lượng khoáng thạch đánh cắp được tăng thêm một viên, thành ba viên.
+
+Cách giành chiến thắng này đòi hỏi sự ăn ý cao của cả đội.
+
+Phòng thủ, tấn công, khai thác, phối hợp hợp lý mới có thể giành được chiến thắng cuối cùng.
+
+Lần này là phòng tùy chỉnh, số lượng người chơi chỉ có 12 người, nếu là trận đấu đối kháng nhiều người thì càng cần phải kiểm tra mức độ ăn ý của cả hai đội.
+
+Cách thứ hai thì tương đối đơn giản và thô bạo.
+
+Tính theo số lượng tiêu diệt, bên nào tiêu diệt được số lượng người chơi vượt quá Tổng số người tham gia X5 trước thì được coi là thắng.
+
+Trong thời gian đó, để đảm bảo tính công bằng, sau khi người chơi bị tiêu diệt, thời gian hồi sinh sẽ bị kéo dài, giới hạn hồi sinh là mười lần.
+
+Cách giành chiến thắng cuối cùng là cách thường được gọi là "Đánh úp nhà chính." trong các trò chơi MOBA truyền thống.
+
+Trong căn cứ của mỗi phe có một lá cờ, lượng máu của lá cờ này bằng Tổng số người chơi tham gia X1000, chỉ cần phá hủy thành công lá cờ căn cứ của phe đối phương thì được coi là thắng.
+
+Ba cách này đều được thiết lập để huấn luyện chiến binh lĩnh vực.
+
+Cách thứ nhất tương đối truyền thống, tương tự như việc đoàn chiến binh lĩnh vực vừa thám hiểm chiến trường lĩnh vực, vừa khai thác các loại tài nguyên từ bên trong.
+
+Vì vậy, đã thiết lập điều kiện giành chiến thắng là lượng tài nguyên, trong thời gian đó còn có sự đối đầu về mưu lược, bố trí.
+
+Cách thứ hai là tiêu diệt thì là huấn luyện năng lực chiến đấu của chiến binh, là hình thức đối đầu mà người chơi thường lựa chọn trong cách chơi đối kháng, chỉ cần chú trọng phối hợp tác chiến của đội mình là có thể giành chiến thắng.
+
+Còn cách đối đầu thứ ba là đánh úp nhà chính, thoạt nhìn thì có vẻ là cách giành chiến thắng gian xảo nhưng thực tế lại là chế độ quan trọng nhất trong ba chế độ đối đầu.
+
+Không chỉ Phong Kỳ nghĩ vậy, mà cả những người cấp cao của Viện Nghiên cứu Tinh Hồng cũng nghĩ như vậy.
+
+Trong thực tế, để giải tán chiến trường lĩnh vực, mấu chốt không phải là tiêu diệt tất cả Sinh vật trận địa trong chiến trường lĩnh vực, mà là phá vỡ hạt nhân không gian trong chiến trường lĩnh vực.
+
+Hết chương 502.

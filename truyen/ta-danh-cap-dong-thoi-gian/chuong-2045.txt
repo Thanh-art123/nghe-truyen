@@ -1,0 +1,99 @@
+Chương 2045. Hợp Nhất
+
+Chủ đề hợp nhất hai thành phố đã được thảo luận sơ bộ trong cuộc họp lần này.
+
+Kế hoạch sơ bộ hiện đã được thông qua.
+
+Đợi đến khi thành phố Bình Minh xây dựng xong, cư dân của Lẫm Đông Thành sẽ di chuyển đến khu vực phía bắc của thành phố, sau này khu vực phía bắc cũng sẽ được đổi tên thành khu Lãnh Đông.
+
+Nhưng đây cũng chỉ là kế hoạch sơ bộ được thông qua, việc phân bổ quy hoạch thành phố cụ thể vẫn còn phải thảo luận sau.
+
+Mà người khởi xướng kế hoạch lần này, chính là Kỷ Hà.
+
+Hoàn cảnh xung quanh nhân tộc vẫn tiếp tục xấu đi, tốc độ khai phá Lĩnh Vực ở tiền tuyến chậm lại, thường xuyên gặp phải kẻ địch mạnh khó nhằn.
+
+Kỷ Hà cho rằng việc hợp nhất Lẫm Đông Thành và Tinh Thành sẽ làm tăng đáng kể sức mạnh chiến đấu tổng hợp của nhân tộc.
+
+Kết thúc cuộc họp, Kỷ Hà trở về văn phòng.
+
+Sau khi đánh thức màn hình, hắn bắt đầu xem lại các tài liệu liên quan đến Lẫm Đông Thành.
+
+Là một thành viên của những người ra quyết định cao nhất của Tinh Thành, trách nhiệm của hắn là chỉ dẫn hướng đi cho Tinh Thành, một sự kiện trọng đại như hợp nhất thành phố, hắn vô cùng coi trọng.
+
+Hắn muốn tìm ra càng nhiều càng tốt những mâu thuẫn và rủi ro tiềm ẩn có thể xảy ra khi hợp nhất.
+
+Thời gian đã điểm 3 giờ sáng.
+
+Kỷ Hà tự pha cho mình một tách trà, xoa thái dương nghỉ ngơi một lát.
+
+Năm nay, kế hoạch tập trung quyền lực vẫn chưa có tiến triển gì, mặc dù quân đội đã đứng về phía hắn nhưng chỉ dựa vào quân đội thì không đủ để hắn đứng trên đỉnh cao nhất của Tinh Thành, thực sự tập trung quyền lực.
+
+Trương Đạo Văn tuy đã ẩn lui nhưng ảnh hưởng của hắn đối với Tinh Thành vẫn luôn tồn tại.
+
+Lựa chọn dùng vũ lực để đoạt quyền càng không khả thi.
+
+Đây là một ngọn núi cao mà hắn hiện tại không thể vượt qua, cũng là trở ngại lớn nhất ngăn cản hắn thúc đẩy cải cách.
+
+Thực ra trong lòng Kỷ Hà vẫn luôn có kế hoạch thứ hai.
+
+Kế hoạch này chỉ cần thêm sự cường điệu của dư luận, chắc chắn có thể khiến Trương Đạo Văn chủ động rút khỏi tầng lớp nắm quyền.
+
+Kể từ khi được thăng chức lên thành viên của tầng lớp ra quyết định, Kỷ Hà đã biết được rất nhiều bí mật mà trước đây hắn không hề hay biết, trong đó có cả thân phận và lai lịch của Trương Đạo Văn.
+
+Lấy đây làm điểm đột phá, hắn có thể giăng một tấm lưới dư luận lớn, khiến Trương Đạo Văn chủ động chán nản mà rút lui.
+
+Nhưng hắn biết rằng ngay cả khi kế hoạch này thành công thì cũng là thất bại.
+
+Trương Đạo Văn quá quan trọng đối với Tinh Thành, hắn vừa là chiến lực mạnh nhất của Tinh Thành, vừa là một tượng đài anh hùng sống.
+
+Sự tích của hắn đã khích lệ nhiều thế hệ tiến lên phía trước.
+
+Vì vậy, Kỷ Hà chưa bao giờ nghĩ đến việc thực sự thực hiện kế hoạch này.
+
+Còn về kế hoạch thứ ba, Kỷ Hà trong lòng đã có chút phác thảo.
+
+Trực tiếp tìm Trương Đạo Văn để trình bày suy nghĩ của mình là lựa chọn cuối cùng trong mắt hắn.
+
+Nếu thành thật thừa nhận thất bại, có nghĩa là hắn sẽ phải rời khỏi hội đồng tối cao của Tinh Thành, mọi nỗ lực trước đây đều đổ sông đổ bể.
+
+Thời gian đã sang sáng sớm.
+
+Kỷ Hà bận rộn cả đêm, đẩy cửa văn phòng, chuẩn bị về phòng ngủ.
+
+Ngay lúc này, thiết bị liên lạc mà hắn mang theo người phát ra tiếng [tít tít].
+
+Kỷ Hà nghi ngờ cầm lấy thiết bị liên lạc, sau khi nhấn nút nhận, chỉ nghe thấy giọng nói gấp gáp của Lâm Chính Uyên vang lên:
+
+[Lão Kỷ, Tinh Thành có kẻ địch mạnh tấn công từ hướng bắc, Trương lão đã cảm ứng được hơi thở của chúng và ra tay trước rồi, lần này kẻ địch tấn công dựa trên phản hồi của radar khí huyết thì rất mạnh, là sinh vật mạnh nhất mà chúng ta từng gặp.]
+
+[Kẻ địch là ai?] Kỷ Hà lập tức hỏi.
+
+[Chúng tôi đã điều tra danh tính của kẻ địch tấn công, đã chia sẻ thông tin tình báo cho Mê Vụ Tộc và Ngân Nguyệt Tộc, hiện tại Ngân Nguyệt Tộc đã phản hồi cho chúng tôi, theo Ngân Nguyệt Tộc thì kẻ địch tấn công tỏa ra một sức mạnh cảm xúc tiêu cực vô cùng khủng khiếp, rất có thể là chiến binh cực ác trốn thoát khỏi địa ngục vô gián.]
+
+[Địa ngục vô gián? Chiến binh cực ác?]
+
+Cầm thiết bị liên lạc, Kỷ Hà
+
+nhíu mày.
+
+Đây là thế lực Lĩnh Vực mà hắn chưa từng nghe đến, hơn nữa rõ ràng không phải là thế lực Lĩnh Vực ẩn náu xung quanh Tinh Thành.
+
+.
+
+…
+
+Hội đồng tối cao Tinh Thành.
+
+Ngồi trên ghế, Kỷ Hà nghe đại diện quân đội báo cáo, có chút ngẩn người.
+
+Nguy cơ đột ngột ập đến, hắn thực sự có chút trở tay không kịp.
+
+Theo báo cáo điều tra của quân đội, hắn biết được danh tính của kẻ địch đã cơ bản được xác định, là một chiến binh cực ác đến từ thế lực bí ẩn [Địa ngục vô gián].
+
+Trận chiến này hiện đã kết thúc, Trương Đạo Văn đã giành được chiến thắng cuối cùng.
+
+Nhưng Trương Đạo Văn cũng bị thương trong trận chiến này, đã chọn bế quan.
+
+Là chiến lực mạnh nhất của Tinh Thành, Trương Đạo Văn rõ ràng cần phải luôn duy trì sức chiến đấu của mình, để đối phó với nguy cơ đột ngột xảy ra một lần nữa.
+
+Hết chương 2045.

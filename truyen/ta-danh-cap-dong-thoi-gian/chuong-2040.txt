@@ -1,0 +1,85 @@
+Chương 2040. Hệ Thống Giao Dịch
+
+Kế hoạch trong đầu Kỷ Hà dần trở nên rõ ràng từ mơ hồ.
+
+Nhưng hắn không trình bày ý tưởng của mình với hội đồng tối cao của Tinh Thành, mà với tư cách là người dự bị, hắn đã tìm đến các bộ phận liên quan, bắt đầu thiết kế và xây dựng một hệ thống giao dịch hoàn toàn mới.
+
+Lại nửa tháng nữa trôi qua.
+
+Hôm nay, Kỷ Hà đang xem lại các tài liệu liên quan đến Ngân Nguyệt Tộc trong văn phòng.
+
+Có tiếng gõ cửa văn phòng.
+
+[Vào đi.]
+
+Người đẩy cửa bước vào là một thanh niên đeo kính, trông rất nho nhã, anh ta đi đến trước mặt Kỷ Hà, cung kính đưa chiếc máy tính bảng trong tay cho Kỷ Hà:
+
+[Đây là hệ thống giao dịch được thiết kế theo yêu cầu của ngài, xin ngài xem qua.]
+
+Kỷ Hà gật đầu, đưa tay nhận lấy máy tính bảng.
+
+Ánh mắt lướt qua một vài APP trên màn hình, hắn mở APP có tên [Giao dịch liên tộc].
+
+Một bảng giao dịch hoàn toàn mới hiện ra trước mắt Kỷ Hà.
+
+Hệ thống giao dịch này phân loại lại tích điểm, thanh mục lục ghi rõ Nhân tộc, Ngân Nguyệt Tộc, Mê Vụ Tộc, ba loại phân loại chủng tộc.
+
+Sau khi nhấp vào Nhân tộc, danh sách cửa hàng hiện ra, trên đó liệt kê chi tiết các mặt hàng mà Nhân tộc có thể cung cấp, mỗi mặt hàng đều có bảng mô tả 3D giả lập, sau khi nhấp vào còn có phần giới thiệu chi tiết về thuộc tính vật liệu và giá tích điểm cần thiết để mua.
+
+Sau khi xem xét kỹ lưỡng, Kỷ Hà không khỏi gật đầu.
+
+Sau khi thoát khỏi cửa hàng Nhân tộc, hắn nhấp vào Ngân Nguyệt Tộc trong thanh mục lục.
+
+Một bảng cửa hàng hoàn toàn mới lại hiện ra, đây là một bảng cửa hàng hoàn toàn khác với cửa hàng Nhân tộc, biểu tượng tích điểm giao dịch hiển thị ở góc trên bên phải cũng đã được thay đổi.
+
+Chỉ là hiện tại vẫn chưa có bất kỳ mặt hàng nào được bày bán trong cửa hàng.
+
+Đây chính là hệ thống giao dịch hoàn toàn mới trong tưởng tượng của Kỷ Hà.
+
+Về sau, chế độ giao dịch tích điểm sẽ độc lập với nhau, Tinh Thành cung cấp các dịch vụ liên quan cho Ngân Nguyệt Tộc để đổi lấy tích điểm của Ngân Nguyệt Tộc, có thể dùng để mua các nguồn tài nguyên do Ngân Nguyệt Tộc cung cấp, còn tích điểm mà Ngân Nguyệt Tộc kiếm được từ Nhân tộc có thể dùng để mua các nguồn tài nguyên của Nhân tộc.
+
+Ban đầu, Kỷ Hà đã nghĩ đến việc hợp nhất tích điểm.
+
+Hai tộc sẽ sử dụng chung một loại tích điểm.
+
+Nhưng sau khi phân tích kỹ lưỡng những ưu và nhược điểm, hắn phát hiện ra rằng làm như vậy sẽ rất bất lợi cho Nhân tộc.
+
+Trong giao dịch giữa hai tộc, Ngân Nguyệt Tộc kiếm được tích điểm nhiều hơn Nhân tộc rất nhiều, nếu áp dụng chế độ tích điểm không phân chia, Nhân tộc sẽ luôn ở trong tình trạng thâm hụt thương mại, tích điểm có thể bị tích điểm của Ngân Nguyệt Tộc bù trừ.
+
+Sau khi nghĩ kỹ về những ưu và nhược điểm, Kỷ Hà cho rằng việc phân chia tích điểm là lựa chọn tốt nhất.
+
+Như vậy, Nhân tộc cũng có thể dùng tích điểm để đổi lấy các nguồn tài nguyên trong tay Ngân Nguyệt Tộc, làm phong phú thêm nguồn dự trữ tài nguyên.
+
+Vì còn có một đồng minh xa xôi là Mê Vụ Tộc, hắn dứt khoát đưa cả Mê Vụ Tộc vào hệ thống giao dịch hoàn toàn mới.
+
+Một mô hình giao dịch tốt có thể thúc đẩy mối quan hệ giữa các đồng minh.
+
+So sánh thì mô hình giao dịch giữa Mê Vụ Tộc và Nhân tộc quá mơ hồ, xét về góc độ lâu dài, hai tộc đều sẽ phân tích những ưu và nhược điểm khi trao đổi tài nguyên, điều này không có lợi cho sự vững chắc của liên minh.
+
+Kỷ Hà thậm chí còn nghĩ rằng sau khi bộ hệ thống giao dịch này được hội đồng tối cao của Tinh Thành thông qua, hắn sẽ đích thân đi đối ứng với Ngân Nguyệt Tộc, phân chia quyền hạn của hệ thống giao dịch cho những người liên quan của Ngân Nguyệt Tộc, để họ đưa danh sách hàng hóa lên kệ.
+
+Về sau, giao dịch giữa các đồng minh sẽ thuận tiện hơn.
+
+Bất kỳ mặt hàng nào được đưa lên kệ hay gỡ xuống kệ đều có thể giải quyết bằng một chiếc máy tính bảng, đến lúc đó, bộ phận điều phối tài nguyên của Tinh Thành sẽ nhận được danh sách giao dịch hàng tháng, sau đó lấy tài nguyên mà các đồng minh cần trong kho, trừ tích điểm rồi giao hàng trực tiếp.
+
+Trong khi cảm thấy hài lòng với hệ thống giao dịch hoàn toàn mới, Kỷ Hà lại cẩn thận xem xét từng chức năng của hệ thống giao dịch.
+
+Cuối cùng, hắn lại đưa ra một vài hướng cải tiến.
+
+Ví dụ như thiết kế giao diện, giao diện cửa hàng của Ngân Nguyệt Tộc tốt nhất nên sử dụng màu bạc mà Ngân Nguyệt Tộc thích nhất.
+
+Thiết kế tưởng chừng như không liên quan này lại có thể khiến Ngân Nguyệt Tộc cảm nhận được sự coi trọng của Nhân tộc đối với họ.
+
+Ngoài ra còn có cách sắp xếp các mặt hàng trong cửa hàng, v.v.
+
+Mục đích ban đầu của những thiết kế này đều là Kỷ Hà cân nhắc từ góc độ thói quen của chủng tộc.
+
+Những tài liệu về Ngân Nguyệt Tộc mà hắn xem trong những ngày này đã phát huy tác dụng vào lúc này.
+
+...
+
+Mười ngày sau.
+
+Kỷ Hà đã đệ trình hệ thống giao dịch đã được cải tiến lên hội đồng tối cao của Tinh Thành.
+
+Hết chương 2040.

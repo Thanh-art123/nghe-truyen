@@ -1,0 +1,87 @@
+Chương 387. Khóa Chặt Ký Ức
+
+Thời gian trôi qua, rất nhanh Phong Kỳ đã nhập tâm vào trạng thái học tập.
+
+Lúc này hai tai không nghe chuyện bên ngoài, một lòng chỉ đọc sách thánh hiền.
+
+Cho đến khi tiếng chuông nửa đêm vang lên trong học viện, Phong Kỳ và Lâm Nhiễm đứng dậy rời khỏi thư viện.
+
+Sau khi tạm biệt nhau ở bên hồ trước ký túc xá, hắn trở về ký túc xá.
+
+Đêm đã khuya, hắn không buồn ngủ.
+
+Ngồi vào bàn học, hắn mở máy tính, bắt đầu tìm kiếm kiến thức về lập trình, tiếp tục học tập.
+
+Trong thời gian này, hắn đã gửi cho Phương Tri Hữu một vài tin nhắn.
+
+Hỏi hắn có diễn đàn trò chơi nổi tiếng nào để giới thiệu không.
+
+Đã là nửa đêm nhưng Phương Tri Hữu vẫn chưa ngủ, rất nhanh đã trả lời tin nhắn.
+
+Giới thiệu cho hắn một nơi tụ tập của những người yêu thích trò chơi là "Diễn đàn Hắc Hộp."
+
+Ngoài việc thảo luận về nội dung trò chơi, trên diễn đàn còn có rất nhiều cư dân mạng nhiệt tình đăng tải hướng dẫn làm trò chơi và hướng dẫn tự học.
+
+Mang theo sự tò mò, hắn đăng nhập vào Diễn đàn Hắc Hộp thông qua liên kết mà Phương Tri Hữu gửi đến.
+
+Đã là nửa đêm nhưng trên diễn đàn vẫn có rất nhiều bóng người hoạt động, họ đăng bài thảo luận về nội dung liên quan đến trò chơi.
+
+Tạo ra một bản sao ảo tương tự như Trận địa sinh vật, hắn cũng không biết ý tưởng này có khả thi hay không.
+
+Hắn quyết định đăng bài hỏi thử cư dân mạng trên Diễn đàn Hắc Hộp, xem phản ứng của họ thế nào.
+
+Một lát sau, Phong Kỳ đã đăng ký tài khoản, đăng bài viết đầu tiên trên Diễn đàn Hắc Hộp.
+
+[Có một ý tưởng, mọi người giúp ta xem có khả thi không, nếu muốn thực hiện thì phải vượt qua những khó khăn nào?]
+
+Người đăng: Zombie mạnh nhất
+
+Nội dung:
+
+Gần đây ta nảy ra một ý tưởng thú vị, tạo ra một trò chơi siêu thực tế, mô phỏng cảnh thực và hiệu ứng vật lý theo tỷ lệ 1:1, sử dụng chế độ người chơi đối đầu với nhau như trò chơi MOBA...
+
+...
+
+Mang theo sự nghi ngờ, hắn đăng bài viết, đồng thời mô tả chi tiết ý tưởng của mình trong bài viết.
+
+Ví dụ như thu thập quỹ đạo pháp thuật, dữ liệu, tạo ra bản sao Trận địa sinh vật ảo.
+
+Bài viết hắn đăng rất nhanh đã gây ra tranh luận sôi nổi trên Diễn đàn Hắc Hộp.
+
+Cư dân mạng lần lượt đưa ra phản hồi.
+
+"Anh bạn, ý tưởng của anh sao lại giống với vị đại thần của diễn đàn vậy, kế hoạch của anh ta đã bắt đầu rồi nhưng cũng chỉ là tạo ra một công cụ ảo có thể thể hiện hiệu ứng vật lý thực tế, anh còn quá đáng hơn, trực tiếp tạo ra một trò chơi thực tế ảo.
+
+"
+
+"Tạo ra công cụ ảo thì ta còn có thể hiểu được, anh tạo ra trò chơi thực tế ảo thì thật là vô lý, còn phải thu thập hàng vạn pháp thuật, phải thu thập dữ liệu Trận địa sinh vật để tạo ra các bản sao Trận địa sinh vật khác nhau, ta muốn hỏi anh một câu, tuổi thọ của anh có đủ để anh chơi bời như vậy không (hình mặt cười.jpg)"
+
+"Có thể thực hiện được là chắc chắn nhưng chỉ riêng ngưỡng cửa thu thập thông tin pháp thuật không biết phải mất bao nhiêu năm, trong thời gian đó còn phải tiến hành đủ loại thử nghiệm, độ khó quá cao, cộng thêm anh còn phải lấy mẫu dữ liệu Trận địa sinh vật, anh biết Trận địa sinh vật có bao nhiêu loại không? Hàng chục vạn? Hàng triệu?"
+
+"Dù sao đi nữa, ý tưởng của chủ bài viết rất đáng khen, ta cũng hy vọng anh có thể thành công, để ta có thể chơi trò chơi này khi còn sống, ta khuyên anh nên liên hệ với vị đại thần của diễn đàn, có lẽ có thể hợp tác phát triển với anh ta nhưng ta đoán là anh ta sẽ không để ý đến anh đâu."
+
+...
+
+Bình luận của cư dân mạng trên diễn đàn rất giống nhau.
+
+Đều nghi ngờ quan điểm của hắn, căn bản không khán hảo hắn có thể nghiên cứu ra một trò chơi như vậy.
+
+Nhưng cũng có cư dân mạng nhiệt tình đưa ra nhiều lời khuyên hữu ích.
+
+Ví dụ như việc tạo ra bản sao Trận địa sinh vật ảo, có thể tìm đến bộ phận lấy mẫu dữ liệu nghiên cứu mẫu vật Trận địa sinh vật của Viện nghiên cứu Tinh Hồng để xin giúp đỡ.
+
+Còn về khoang trò chơi thực tế ảo, Viện nghiên cứu Tương lai đã phát triển xong, có thể hợp tác với họ.
+
+Cùng với độ hot của bài viết không ngừng tăng cao, cuối cùng bài viết này đã được quản trị viên diễn đàn ghim lên đầu trang.
+
+Càng ngày càng nhiều cư dân mạng đưa ra những ý tưởng kỳ diệu của mình, mang đến cho Phong Kỳ rất nhiều cảm hứng.
+
+Mặc dù cư dân mạng cho rằng việc tạo ra một trò chơi siêu thực tế như vậy là hoàn toàn không thực tế nhưng họ vẫn sẵn sàng đóng góp ý kiến, đưa ra mưu kế.
+
+Lật mở sổ tay, hắn bắt đầu ghi lại những bình luận tinh thải đích cư dân mạng, chuẩn bị cho việc phát triển trò chơi sau này.
+
+Những ý tưởng tuyệt vời này đều có thể là hạt giống mà hắn gieo xuống cho tương lai.
+
+Người tương lai sẽ dần hoàn thiện ý tưởng của hắn thành hiện thực, hạt giống cuối cùng sẽ đơm hoa kết trái.
+
+Hết chương 387.

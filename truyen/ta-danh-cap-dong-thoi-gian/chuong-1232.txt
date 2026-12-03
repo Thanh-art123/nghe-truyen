@@ -1,0 +1,99 @@
+Chương 1232. Chiến Thắng
+
+Tiếp theo là một sự chờ đợi dài đằng đẵng.
+
+Thời gian trôi đến phút thứ 49 của giờ thứ hai.
+
+Phạm Đóa Đóa kết thúc thuật lại, ánh mắt kinh ngạc nhìn về phía Mê Vụ Chi Chủ vẫn đang đọc thuộc lòng, có vẻ như không thể tin được.
+
+Nhưng lúc này, cô vẫn tràn đầy tự tin vào trí nhớ của mình.
+
+Chỉ thấy tốc độ thuật lại của học viên mới chuyển đến này rất chậm nên thời gian thuật lại mới lâu hơn mình.
+
+Nhưng khi thời gian trôi đến phút thứ 20 của giờ thứ ba, nhìn Mê Vụ Chi Chủ vẫn đang thao thao bất tuyệt kể lại, Phạm Đóa Đóa bắt đầu không tự tin vào phán đoán của mình.
+
+Thời gian trôi đến giờ thứ ba, Mê Vụ Chi Chủ cuối cùng cũng dừng thuật lại.
+
+Tiếp theo là thời gian công bố kết quả, vị lão sư phụ trách hoạt động sau khi trao đổi với hai vị lão sư còn lại thì nhập điểm của ba học viên tham gia thi đấu vào máy tính bảng trong tay.
+
+Rất nhanh, kết quả được công bố trên màn hình lớn.
+
+Nhất, Vương Đông Phong (100%)
+
+Nhì, Phạm Đóa Đóa (%)
+
+Ba, Hác Chí Tân (%)
+
+...
+
+Nhìn thấy kết quả, mọi người có mặt đều kinh ngạc.
+
+Phong Kỳ bên dưới lúc này lại nở nụ cười như lẽ đương nhiên.
+
+Mê Vụ Chi Chủ vẫn luôn rất khiêm tốn, thành tích trước đó chỉ cần đạt yêu cầu là được.
+
+Cho nên không gây được nhiều sự chú ý.
+
+Nhưng trận chung kết đại diện cho việc tiền thưởng sắp được phát, hắn hiển nhiên sẽ không khiêm tốn nữa, càng không khách sáo với Phạm Đóa Đóa.
+
+Nhìn thấy kết quả, Mê Vụ Chi Chủ quay đầu nhìn về phía Phạm Đóa Đóa đang không thể tin nổi, trên mặt nở nụ cười.
+
+Lúc này, Mê Vụ Chi Chủ chỉ thiếu nói thẳng rằng, không có việc gì thì đừng có giả vờ, nếu không sẽ rất đau.
+
+Vòng thi chung kết đầu tiên kết thúc, sau khi nghỉ ngơi một lát, vòng thi thứ hai bắt đầu.
+
+Nội dung vòng thi thứ hai là máy tính sẽ ngẫu nhiên lấy 50.000 chữ, xem ai có thể ghi nhớ trong thời gian ngắn nhất.
+
+Vòng thi này thoạt nhìn thì số lượng chữ ít hơn nhưng thực tế độ khó lại tăng lên đáng kể.
+
+Ghi nhớ bài văn, công thức toán học hay những thứ tương tự có logic để tham khảo, còn ghi nhớ những thứ hỗn độn thì hoàn toàn dựa vào trí nhớ, không thể ghép thành một đường dây logic quán tính.
+
+Trận thi đấu này, Phạm Đóa Đóa tỏ ra vô cùng nghiêm túc.
+
+Khi lão sư tuyên bố bắt đầu thi đấu, cô liền hướng mắt về phía màn hình lớn, bắt đầu ghi nhớ với tốc độ nhanh như chớp.
+
+Nhưng vừa đợi cô xem xong một lượt nội dung thì thấy Mê Vụ Chi Chủ ở không xa mỉm cười giơ tay.
+
+Không có gì bất ngờ, trong ánh mắt không thể tin nổi của Phạm Đóa Đóa, Mê Vụ Chi Chủ một lần nữa giành chiến thắng.
+
+Vài vòng thi tiếp theo đều có kết quả tương tự.
+
+Trí nhớ mà Phạm Đóa Đóa tự hào không chịu nổi một đòn trước Mê Vụ Chi Chủ.
+
+Ngay cả Phong Kỳ cũng vô cùng kinh ngạc trước trí nhớ của Mê Vụ Chi Chủ.
+
+Nhưng hắn biết rõ, chỉ dựa vào trí nhớ như vậy vẫn không thể đạt được hiệu quả ghi nhớ vô hạn.
+
+Cách ghi nhớ của Mê Vụ Chi Chủ là "Phương pháp ghi nhớ theo dấu vết", cũng có thể gọi là "Cung điện trí nhớ."
+
+Chính là thông qua việc ghi nhớ các biển báo trên tuyến đường đã đi qua (phải theo thứ tự xuất hiện của biển báo), sau đó liên kết tất cả những thứ cần ghi nhớ với các biển báo, từ đó khi nhớ lại các biển báo có thể giúp nhớ lại những thứ cần ghi nhớ.
+
+Ngoài ra, cũng liên quan đến trí não mạnh mẽ của Mê Vụ Chi Chủ.
+
+Nhưng việc dựa vào trí nhớ để ghi nhớ sự vật, theo thời gian trôi qua, cuối cùng cũng sẽ xuất hiện một số sai lệch.
+
+Nhưng "Trí nhớ vô hạn" mà Lời Tự Thuật miêu tả lại khác.
+
+Nguyên lý của trí nhớ vô hạn giống như ghi lại sự vật thành các tệp tin, hình ảnh, video trong ổ cứng, khi cần có thể lấy ra xem bất cứ lúc nào.
+
+So với trí nhớ sinh học, cách ghi nhớ này dù trải qua bao nhiêu năm tháng cũng không quên.
+
+Còn về việc ghi nhớ nội dung thì càng đơn giản và tiện lợi hơn.
+
+Ví dụ như năm mươi nghìn chữ nhỏ trên màn hình lớn trong vòng thi thứ hai vừa rồi, hắn chỉ cần nhìn một lần là có thể ghi nhớ hoàn toàn.
+
+Nguyên lý giống như chụp ảnh, ghi lại những thứ mắt nhìn thấy thành hình ảnh, rồi lưu giữ mãi mãi.
+
+Còn về việc chức năng trí nhớ vô hạn có thể tìm thấy ở đâu, đến nay Phong Kỳ vẫn chưa có manh mối.
+
+Có lẽ là một sinh vật đặc biệt sở hữu trí nhớ vô hạn, hoặc là một Vật Phẩm Kỳ Tích có trí nhớ vô hạn.
+
+Lúc này, Phong Kỳ đột nhiên nghĩ đến một Vật Phẩm Kỳ Tích.
+
+Vật Phẩm Kỳ Tích này dường như hoàn toàn phù hợp với một phần chức năng của trí nhớ vô hạn, thậm chí ở một số phương diện còn hoàn hảo hơn cả khả năng trí nhớ vô hạn.
+
+Đó chính là Kho Ý Thức Thánh Linh của tộc Linh Năng.
+
+Vật Phẩm Kỳ Tích này thậm chí có thể tải lên và lưu giữ cả trí nhớ cùng kiến thức của tổ tiên tộc Linh Năng, sau đó truyền lại cho hậu thế.
+
+Hết chương 1232.

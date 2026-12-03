@@ -1,0 +1,71 @@
+Chương 1738. Sự Thay Đổi
+
+Khi trời tối, ngân hà treo trên bầu trời, họ đã đến đích của chuyến đi này.
+
+Ám Mộc Thành - Bắc Chiến Tuyến.
+
+Nơi đây không có những con phố sầm uất và những tòa nhà cao tầng, chỉ có những công trình thực vật nhỏ liên tiếp.
+
+Loại công trình này có phần giống với lều trại của Khu Đông Bộ, thuộc loại cơ sở cư trú đơn giản.
+
+Còn về lý do tại sao không cung cấp cho tiền tuyến những cơ sở vật chất tốt hơn thì điều này liên quan đến tốc độ mở rộng của tiền tuyến khá nhanh.Càng đến gần phía bắc, càng có thể nhìn thấy nhiều cơ sở vật chất vẫn đang trong quá trình xây dựng, các cơ sở phối sáo hoàn toàn không theo kịp tốc độ mở rộng của Ám Mộc Thành, vì vậy mới có tình trạng dựng những công trình đơn giản để chiến sĩ tiền tuyến sử dụng.
+
+Mô hình mở rộng theo hình thức quân đoàn, quyết định rằng hành động của Ám Mộc Thành khó có thể linh hoạt như mô hình Chiến Đoàn của Khu Đông Bộ.
+
+Khu Đông Bộ có thể xây dựng khu tiếp tế tiền tuyến, sau đó Chiến Đoàn có thể lấy khu tiếp tế làm trung tâm để thám hiểm bên ngoài, đánh chiếm chiến trường Lĩnh Vực.
+
+Nhưng mô hình quân đoàn của Ám Mộc Thành lại nhấn mạnh hơn đến sự thống nhất.
+
+Rõ ràng là về mặt chiến lực, mô hình quân đoàn của Ám Mộc Thành mạnh hơn nhưng cũng quyết định rằng tính linh hoạt kém hơn nhiều so với mô hình Chiến Đoàn của Khu Đông Bộ.
+
+Nhìn xuống phía dưới, có thể thấy cấu trúc phòng tuyến của Ám Mộc Thành.
+
+Những chiến sĩ tuần tra mặc trang bị đằng giáp thống nhất nhưng những người mang theo vũ khí bên mình lại rất ít.
+
+Điều này liên quan đến hệ thống phát triển của con người ở Khu Trung Bộ.
+
+Những con người được cấy ghép Linh chủng, ngoài Linh chủng tăng cường thể chất, cách chiến đấu phổ biến chủ yếu là tác chiến bằng thuật pháp.
+
+Ví dụ như Linh Năng của tinh linh hệ Lôi cho phép chiến sĩ điều khiển Lôi Đình, khi tác chiến có thể hỗ trợ rút ra nguyên tố Lôi tự do giữa trời đất để tác chiến, nếu trong môi trường khắc nghiệt không rút được sức mạnh nguyên tố thì bên trong Linh chủng hệ Lôi cũng có năng lượng nguyên tố Lôi được lưu trữ.
+
+Linh chủng giúp con người ở Khu Trung Bộ bớt đi nhiều con đường phải đi trong quá trình phát triển.
+
+Con người ở Khu Đông Bộ muốn thi triển thuật pháp, không hề đơn giản như vậy.
+
+Đầu tiên là cần phải học được pháp môn cơ bản là Linh khí nhập thể, mở rộng một con đường lưu thông trôi chảy trong kinh mạch trong cơ thể, tiếp theo là tìm hiểu cấu tạo của các nguyên tố trời đất, sau đó là khóa học cảm nhận nguyên tố và phác họa thi pháp.
+
+Chỉ khi thành thạo mọi mặt, mới có thể tùy tay phác họa thuật pháp để đối địch.
+
+Con người ở Khu Trung Bộ sở hữu Linh chủng tương đương với việc mở một phần mềm thi pháp đơn giản.
+
+Họ không cần trải qua quá trình học tập phức tạp, có thể điều khiển Linh chủng được cấy ghép trong cơ thể để cảm ứng nguyên tố và thi pháp.
+
+Việc bồi dưỡng chiến sĩ của Khu Đông Bộ cần thời gian dài nhưng hệ thống phát triển Linh chủng về cơ bản chỉ cần đến mười tuổi, cơ thể có thể chịu được Linh chủng thì đã có sức chiến đấu không nhỏ, chỉ thiếu độ thành thạo mà thôi.
+
+Nhưng loại hệ thống phát triển này cũng có nhược điểm rất rõ ràng.
+
+Tuổi thọ chỉ là một mặt, giới hạn phát triển cũng là một điểm yếu trong số đó.
+
+Quan trọng nhất là không thể đạt được sự đa dạng của thuật pháp.
+
+Ví dụ như, một người là chiến sĩ tu linh của Khu Đông Bộ, một người là chiến sĩ Linh chủng của Khu Trung Bộ.
+
+Chiến sĩ tu linh của Khu Đông Bộ mặc dù phát triển chậm, cần từng bước trải qua quá trình học tập nhưng một khi đã nắm được bí quyết của thuật pháp, thuật pháp của hắn sẽ không còn giới hạn ở một nguyên tố nữa.
+
+Có thể là thuật pháp hệ Hỏa, cũng có thể là thuật pháp hệ Thủy, cũng có thể là thuật pháp hệ Lôi.
+
+Còn chiến sĩ Linh chủng của Khu Trung Bộ, ngay từ năm mười tuổi đã quyết định cách đối địch trong tương lai của mình, lúc đó cấy ghép vào cơ thể Linh chủng của nguyên tố nào thì tương lai cũng chỉ có một lựa chọn này.
+
+Đối mặt với môi trường biến đổi của chiến trường Lĩnh Vực, khả năng điều khiển nguyên tố đa dạng rõ ràng có thể có nhiều không gian phát huy hơn.Có lẽ đây cũng là một trong những lý do khiến Khu Trung Bộ áp dụng mô hình tác chiến quân đoàn.
+
+Chiến Đoàn dưới hình thức nhóm nhỏ rất dễ bị các nguyên tố trong môi trường khắc nghiệt kìm hãm, khiến năng lực không thể phát huy bình thường, ngay cả khi lựa chọn bổ sung đội hình đa dạng cho nhóm, vẫn sẽ có một số chiến sĩ mất đi sức chiến đấu trong môi trường cụ thể.
+
+Nếu là mô hình tác chiến quân đoàn, sẽ không còn lo lắng về khía cạnh này.
+
+Cuối cùng, trong quân đoàn, một nguyên tố bị khắc chế, vẫn có thể có nhiều chiến sĩ nguyên tố khác bổ sung.
+
+Có thể nói là ưu điểm và nhược điểm song hành.
+
+Hai hệ thống mạnh yếu thế nào, xét từ góc độ hiện tại thì chắc chắn Khu Trung Bộ có nhiều ưu điểm hơn, xét cho cùng thì hoàn cảnh của con người rất nguy cấp, thời gian bồi dưỡng chiến sĩ rất quý báu.
+
+Hết chương 1738.

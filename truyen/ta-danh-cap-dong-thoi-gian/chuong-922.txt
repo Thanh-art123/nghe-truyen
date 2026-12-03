@@ -1,0 +1,111 @@
+Chương 922. Mưu Kế
+
+Mỗi bộ phận đều do Bộ phận chỉ huy thống nhất quản lý.
+
+Để ứng phó với tình huống khủng hoảng có thể xảy ra trong Tinh Thành, quân đội đã thiết lập căn cứ tại mỗi khu vực của Tinh Thành, được trang bị vũ khí và thiết bị tiên tiến.
+
+Về nguồn binh lính của quân đội Tinh Thành, đến từ các học phủ.
+
+Trong đó, học phủ hàng đầu chịu trách nhiệm đào tạo nhân tài cấp cao cho quân đội các thành phố lớn.
+
+Ví dụ như Học phủ Thắng Lợi, là nơi cung cấp nguồn binh lính chủ yếu cho các thành phố lớn và lực lượng chỉ huy tiền tuyến.
+
+Ngoài ra, quân đội còn thiết lập một hệ thống thăng tiến quân công hoàn thiện, đảm bảo không có tình trạng nhân tài bị chôn vùi.
+
+Đi một đoạn đường dọc theo hàng rào thép gai, Phong Kỳ và Mộc Tinh đến cổng quân đội Tinh Thành.
+
+Phía trước hai bên có tám chốt gác, mỗi chốt đều có lính gác toàn trang canh giữ.
+
+Đến cổng ra vào, lập tức có lính gác lên tiếng nhắc nhở:
+
+"Đây là trọng địa quân sự, không được tùy tiện vào trong, các người cần giúp đỡ gì không?"
+
+"Viện trưởng Hổ Phách đã liên lạc với tổng chỉ huy của các người rồi, chúng tôi có việc phải vào."
+
+Nghe xong lời này, người lính gác không do dự, lập tức cầm máy liên lạc đeo trước ngực, bắt đầu hỏi thăm tình hình.
+
+Một lát sau, người lính gác buông máy bộ đàm, vẫy tay về phía sau.
+
+Ngay lập tức, cột chắn ở cổng chính hạ xuống, thanh chắn ở cửa thứ hai cũng được nâng lên.
+
+Lúc này, người lính gác đang làm nhiệm vụ đi ra khỏi chốt gác, nhìn về phía Phong Kỳ nói:
+
+"Tôi sẽ dẫn các người vào."
+
+"Cảm ơn."
+
+"Các người đợi một chút, tôi đi lấy xe." Nói xong, người lính gác chạy về phía chiếc xe quân sự đỗ ở phía sau.
+
+Một lát sau, Phong Kỳ và Mộc Tinh lên xe, lái vào căn cứ tổng hành dinh.
+
+Đây là lần đầu tiên Phong Kỳ đến quân đội Tinh Thành, hắn rất tò mò về cơ sở vật chất bên trong.
+
+Cơ sở vật chất của tổng hành dinh rất hoàn thiện, bên ngoài mỗi tòa nhà đều có tên chức năng tương ứng.
+
+Ngoài ra, còn có bãi tập chuyên dụng, kho vũ khí ngoài trời và các địa điểm chức năng ngoài trời khác.
+
+Nửa giờ sau, xe quân sự dừng lại trước một tòa nhà cao tầng có hình dạng giống như nắm đấm.
+
+Xuống xe, họ đi theo người lính gác làm nhiệm vụ, qua xác minh rồi vào tòa nhà.
+
+Đi thang máy lên tầng sáu, họ đến trước "Phòng tổng chỉ huy."
+
+"Tổng chỉ huy đã biết các người đến rồi vào thẳng đi."
+
+"Cảm ơn."
+
+Người lính gác lập tức gật đầu, sau đó quay người rời đi.
+
+Lúc này, Phong Kỳ tiến lên một bước, giơ tay gõ cửa.
+
+"Vào đi."
+
+Đẩy cửa ra, trước mắt là một chiếc bàn làm việc rộng lớn, trên bàn bày đầy các loại tài liệu, bên trái màn hình còn đặt một lá cờ nhỏ của quân đội Tinh Thành.
+
+Phía sau bàn làm việc, treo chéo hai lá cờ, bên trái là cờ Tinh Thành, bên phải là cờ quân đội Tinh Thành.
+
+Bên trái căn phòng là mô hình thu nhỏ thành phố Tinh Thành.
+
+Trên đó còn cắm nhiều cờ quân đội, mỗi lá cờ đều đại diện cho một đồn trú của quân đội trong Tinh Thành.
+
+Trên mô hình còn có thể thấy nhiều chi tiết khác.
+
+Lúc này, một ông lão tóc bạc trắng, dáng vẻ uy nghiêm đang ngồi trước mô hình thành phố.
+
+"Thưa ngài tổng chỉ huy." Phong Kỳ lập tức cung kính nói.
+
+"Đừng câu nệ, ngồi trước đã." Nói xong, ông lão đứng dậy, mỉm cười đi đến chỗ ghế sofa ngồi xuống trước.
+
+Phong Kỳ thấy vậy, dẫn Mộc Tinh ngồi xuống ghế sofa đối diện với ông lão.
+
+"Nghe lão Lê nói các ngươi có chuyện quan trọng muốn bàn với ta, giờ ta rất tò mò không biết là chuyện gì, lão Lê lại không nói rõ được qua điện thoại."
+
+Lão Lê mà lão già nhắc đến chính là viện trưởng đương nhiệm của Viện Nghiên cứu Hổ Phách.
+
+Đối mặt với câu hỏi của lão già, Phong Kỳ lập tức gật đầu nói:
+
+"Thưa ngài tổng chỉ huy, chuyện này rất quan trọng, nói qua điện thoại không rõ ràng, ta thấy vẫn nên đích thân đến nói với ngài thì hơn, tiếp theo ta sẽ nói những lời mà ngài có thể không tin nhưng những gì ta nói đều là sự thật..."
+
+Không nói nhiều lời mở đầu, hắn chọn đi thẳng vào vấn đề chính.
+
+Trước khi đến quân đội Tinh Thành, Phong Kỳ đã cân nhắc một vấn đề.
+
+Liệu quân đội Tinh Thành có khả năng bị thế lực lĩnh vực chiếm giữ hay không?
+
+Câu trả lời cho câu hỏi này là gì, hắn không thể biết được, tuyến chiến đấu này cũng không có nhiều thời gian để thâm nhập, điều tra.
+
+Là tuyến hy sinh, vốn dĩ là để thử nghiệm.
+
+Trước khi đến, hắn cũng đã trao đổi tình hình với Viện Nghiên cứu Tinh Hồng, ngay cả khi hắn chết trong quân đội Tinh Thành, đầu hắn không thể mang về Viện Nghiên cứu Tinh Hồng.
+
+Tin hắn chết trong quân đội Tinh Thành cũng sẽ được một hắn khác từ tương lai biết được.
+
+Nhưng Phong Kỳ cảm thấy lo lắng này có lẽ là thừa.
+
+tôn chỉ của quân đội Tinh Thành là "Bảo vệ."
+
+Giống như mỗi tổ chức đều có điều lệ chuẩn mực của riêng mình.
+
+Viện Nghiên cứu Hổ Phách có thể bị xâm nhập là vì điều lệ chuẩn mực của Viện Nghiên cứu Hổ Phách là khám phá con đường tu luyện mới.
+
+Hết chương 922.

@@ -1,0 +1,97 @@
+Chương 897. Tìm Kiếm
+
+Những thiên tài loài người trên danh sách này theo hắn thấy, chắc chắn là nhân tài dự bị của tổ chức Bình Minh.
+
+Ví dụ, trong danh sách nhiệm vụ ám sát có một người đàn ông tên là "Loan Thiệu Nguyên", hắn đang nghiên cứu một dự án liên quan đến cách hấp thụ sức mạnh huyết mạch của Sinh Vật Trận Địa.
+
+Dù dự án nghiên cứu của hắn có khả thi hay không nhưng chắc chắn đã khiến một số thế lực lĩnh vực lo lắng.
+
+Khiến hắn bị đưa vào danh sách truy sát.
+
+Còn nhiều trường hợp tương tự khác, chỉ cần dự án nghiên cứu của một số nhân tài khiến một số thế lực lĩnh vực cảm thấy nguy cơ, họ sẽ ban hành nhiệm vụ để tiêu diệt trước.
+
+Phong Kỳ không thấy lạ với điều này.
+
+Lấy ví dụ, ở mốc thời gian trước, nếu có người nói rằng mình đang nghiên cứu cách phá giải Hiến Tế Huyết Nhục, bất kể hắn có thành công hay không, chắc chắn sẽ bị Mê Vụ Chi Chủ tiêu diệt trước, để ngăn chặn tình huống không thể kiểm soát xảy ra.
+
+Xem danh sách nhiệm vụ một lúc, ánh mắt hắn bị một nhiệm vụ trong danh sách thu hút.
+
+Hắn lập tức tập trung vào nhiệm vụ này, thông tin chi tiết về nhiệm vụ hiện ra.
+
+[Điều tra nguồn gốc của sinh vật da xanh!]
+
+Hình ảnh: (Sinh vật da xanh)
+
+Yêu cầu nhiệm vụ: Điều tra nguồn gốc của sinh vật da xanh hoặc cung cấp thông tin liên quan đến sinh vật da xanh.
+
+Thời hạn nhiệm vụ: Không có
+
+Phần thưởng nhiệm vụ: Tùy thuộc vào giá trị của thông tin cung cấp, tối thiểu ba viên Huyết Thạch kỳ diệu, không giới hạn trên.
+
+Mô tả chi tiết nhiệm vụ：...
+
+...
+
+Hình ảnh trong thông tin chi tiết nhiệm vụ, Phong Kỳ rất quen thuộc.
+
+Thân hình gầy gò, toàn thân da xanh, chính là sát thủ da xanh.
+
+Danh sách nhiệm vụ lại có nhiệm vụ điều tra sát thủ da xanh, điều này hắn không ngờ tới.
+
+Trong số các thông tin tình báo hiện có, chỉ có tộc Linh Năng là thế lực lĩnh vực duy nhất tiến hành nghiên cứu về sát thủ da xanh.
+
+Ở mốc thời gian trước, hắn biết được qua lời kể của Mê Vụ Chi Chủ rằng trong cống ngầm của thành phố Mộ Lâm có một căn cứ bí mật của tộc Linh Năng, bên trong có dự án thí nghiệm nghiên cứu sát thủ da xanh.
+
+Điều này khiến hắn không khỏi nghi ngờ rằng nhiệm vụ này có thể do tộc Linh Năng ban hành.
+
+Có thể nhiệm vụ tương tự không chỉ có ở Tinh Thành, mà liên minh chủng tộc yếu ớt trong bốn thành phố khác cũng nhận được.
+
+Còn lý do tại sao tộc Linh Năng lại điều tra sát thủ da xanh, hắn chưa có thông tin tình báo liên quan, tạm thời không biết được.
+
+Có vẻ như để điều tra nhiệm vụ tốt hơn, ngoài việc đăng hình ảnh sát thủ da xanh, thông tin chi tiết nhiệm vụ còn có nhiều mô tả chi tiết.
+
+Trong đó có nhiều sự kiện, dấu vết phát hiện ra sát thủ da xanh.
+
+Xem nội dung mô tả thông tin tình báo, hắn thấy được nhiều thông tin tình báo mà hắn chưa từng biết.
+
+Trong số đó có một thông tin tình báo khiến Phong Kỳ vô cùng nghi ngờ.
+
+Số 1223: Ví dụ: Phát hiện sinh vật da xanh ở hướng thành phố Mộ Lâm, sinh vật này chung sống hòa thuận với một cậu bé loài người tên là "Viên Thái", điều tra phát hiện giữa chúng đã kết thành tình bạn sâu sắc, sinh vật da xanh còn dùng một loại thủ đoạn bí ẩn để kéo dài mạng sống cho Viên Thái, cứu hắn khỏi cái chết vì bệnh tật.
+
+...
+
+Thật nực cười!
+
+Hắn biết sát thủ da xanh có cảm xúc, không phải là cỗ máy thuần túy.
+
+Nhiều lần tiếp xúc, hắn đã thấy vẻ mặt giãy giụa của sát thủ da xanh trước khi chết,
+
+Nhưng ấn tượng nhiều hơn là, những sát thủ da xanh này liều chết để cướp đoạt vật phẩm kỳ diệu.
+
+Bây giờ biết được sát thủ da xanh lại kết bạn với loài người, còn từng cứu chữa người bệnh nặng, điều này hoàn toàn khác với hình ảnh hắn từng biết.
+
+Điều này khiến hắn càng tò mò hơn về nguồn gốc của sát thủ da xanh.
+
+Nhưng nếu nói sát thủ da xanh đứng về phía loài người, hắn tuyệt đối không tin.
+
+Hắn đã tận mắt chứng kiến sự tàn nhẫn của sát thủ da xanh, khi xuất hiện trước mặt hắn, chúng luôn ra tay trực tiếp, không có chỗ thương lượng.
+
+Nghĩ đến đây, trong đầu hắn đột nhiên nảy ra một suy đoán.
+
+Nếu nói sát thủ da xanh thực sự là siêu vũ khí do loài người chế tạo thì sao?
+
+Giết hắn chỉ vì trên người hắn còn sót lại hơi thở của Sinh Vật Trận Địa nhưng sẽ không ra tay với người bình thường.
+
+Nhưng giải thích này khi suy nghĩ kỹ lại không hợp lý.
+
+Lúc trước khi hắn điều tra tài liệu về quyền hạn của Viện Nghiên cứu Hổ phách, hắn đã tra được ví dụ về việc sát thủ da xanh tấn công người bình thường.
+
+Ngoài ra, sát thủ da xanh còn ám sát cả Tần Không Thời.
+
+Lúc trước, khối Huyết Thạch kỳ diệu mà khu tiếp tế Đông Cựu Nhật có được cũng là do chiến sĩ tiền tuyến giao chiến với sát thủ da xanh rồi đoạt lại.
+
+Từ những ví dụ này có thể xác định rằng, sát thủ da xanh tuyệt đối không phải là thế lực ẩn núp đứng về phía loài người.
+
+Còn về lý do tại sao sát thủ da xanh lại kết bạn với loài người, hắn phân tích không ra nguyên nhân.
+
+Hết chương 897.
