@@ -259289,6 +259289,3441 @@
    ],
    "id": "tien-vo-de-ton-dich",
    "title": "Tiên Võ Đế Tôn (Dịch)"
+  },
+  {
+   "author": "Giang Hồ Phong Trần Khách",
+   "chapters": [
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-0.txt",
+     "title": "Giới thiệu"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-2.txt",
+     "title": "Chương 1: Xuyên Qua Đại Huyền Vương Triều"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-3.txt",
+     "title": "Chương 2: Ăn miếng trả miếng"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-4.txt",
+     "title": "Chương 3: Giá trị danh vọng"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-5.txt",
+     "title": "Chương 4: Tay không nhổ cây Liễu!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-6.txt",
+     "title": "Chương 5: Vào Thành!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-7.txt",
+     "title": "Chương 6: Dựng lôi đài"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-8.txt",
+     "title": "Chương 7: Thổ phỉ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-9.txt",
+     "title": "Chương 8: Đột phá vòng vây!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-10.txt",
+     "title": "Chương 9: Xích Diễm quân"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-11.txt",
+     "title": "Chương 10: Nhiệm vụ đến!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-12.txt",
+     "title": "Chương 11: Phan Phượng tướng quân!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-13.txt",
+     "title": "Chương 12: Quân địch đột kích!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-14.txt",
+     "title": "Chương 13: Giang Thạch dương uy!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-15.txt",
+     "title": "Chương 14: Đánh lui tặc quân! Nâng cao danh tiếng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-16.txt",
+     "title": "Chương 15: 1 thương quét bay!!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-17.txt",
+     "title": "Chương 16: được ban thưởng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-18.txt",
+     "title": "Chương 17: rốt cục Nhập Kình!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-19.txt",
+     "title": "Chương 18: Kỳ binh! Tinh Thần Vẫn Thiết!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-20.txt",
+     "title": "Chương 19: Giang Thạch ra tay!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-21.txt",
+     "title": "Chương 20: Đánh bại Dương Liên!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-22.txt",
+     "title": "Chương 21: Đại hoạch toàn thắng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-23.txt",
+     "title": "Chương 22: Dương Hồng Thiên bức bách!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-24.txt",
+     "title": "Chương 23: Kim Đao Trại!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-25.txt",
+     "title": "Chương 24: Trương Sơn!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-26.txt",
+     "title": "Chương 25: Xích Dương rèn thể quyết"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-27.txt",
+     "title": "Chương 26: Tàn sát!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-28.txt",
+     "title": "Chương 27: Nhập Kình quan thứ ba!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-29.txt",
+     "title": "Chương 28: Là lưu hay giết?"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-30.txt",
+     "title": "Chương 29: Dự định của Giang Thạch!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-31.txt",
+     "title": "Chương 30: Đập chết Hạ Long Hải!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-32.txt",
+     "title": "Chương 31: Đập chết Trương Sơn"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-33.txt",
+     "title": "Chương 32: Song sát!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-34.txt",
+     "title": "Chương 33: Báo tin cho Chân Võ quan!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-35.txt",
+     "title": "Chương 34: Quần phỉ hội tụ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-36.txt",
+     "title": "Chương 35: Hắc Châm Chưởng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-37.txt",
+     "title": "Chương 36: Đánh lui quần phỉ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-38.txt",
+     "title": "Chương 37: Rời Xa!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-39.txt",
+     "title": "Chương 38: Đánh giết!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-40.txt",
+     "title": "Chương 39: Bồi thường!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-41.txt",
+     "title": "Chương 40: Thật là mãnh sĩ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-42.txt",
+     "title": "Chương 41: Thái Tham Trấn!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-43.txt",
+     "title": "Chương 42: Tu luyện!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-44.txt",
+     "title": "Chương 43: Tung tích Yêu thú!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-45.txt",
+     "title": "Chương 44: Ngươi dám giết ngựa của lão tử!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-46.txt",
+     "title": "Chương 45: Ô ô ô!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-47.txt",
+     "title": "Chương 46: Triệu thanh!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-48.txt",
+     "title": "Chương 47: túi máu Yêu thú"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-49.txt",
+     "title": "Chương 48: Người tặng biệt danh 【 Hận Thiên Vô Bả 】"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-50.txt",
+     "title": "Chương 49: giao dịch!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-51.txt",
+     "title": "Chương 50: Các ngươi là cùng tiến lên?"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-52.txt",
+     "title": "Chương 51: Cùng lên đi!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-53.txt",
+     "title": "Chương 52: Môn phiệt Trương thị!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-54.txt",
+     "title": "Chương 53: Đá hiển uy!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-55.txt",
+     "title": "Chương 54: cướp đoạt tài phú!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-56.txt",
+     "title": "Chương 55: Tình báo Thế gia!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-57.txt",
+     "title": "Chương 56: Thực lực bạo tăng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-58.txt",
+     "title": "Chương 57: 1 gậy đập chết!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-59.txt",
+     "title": "Chương 58: Quét ngang đại quân!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-60.txt",
+     "title": "Chương 59: Man Tượng Thần Công!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-61.txt",
+     "title": "Chương 60: Như Vào Chỗ Không Người!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-62.txt",
+     "title": "Chương 61: Ta chính là Giang Thạch, Hoang Châu"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-63.txt",
+     "title": "Chương 62: Giết ra"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-64.txt",
+     "title": "Chương 63: Quan chiến!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-65.txt",
+     "title": "Chương 64: Gặp Lục Trọng Sơn!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-66.txt",
+     "title": "Chương 65: Thánh giáo!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-67.txt",
+     "title": "Chương 66: Chống lại Võ Thánh!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-68.txt",
+     "title": "Chương 67: bí tịch tới tay!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-69.txt",
+     "title": "Chương 68: Thực lực tăng nhiều!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-70.txt",
+     "title": "Chương 69: Trương thị tìm tới!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-71.txt",
+     "title": "Chương 70: Thánh sứ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-72.txt",
+     "title": "Chương 71: 1 tát tát chết!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-73.txt",
+     "title": "Chương 72: Kim Long Bảo Đao!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-74.txt",
+     "title": "Chương 73: Siêu Phẩm Võ Học Hổ Sát Công"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-75.txt",
+     "title": "Chương 74: Thiên phú thứ hai: Ngộ đạo!!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-76.txt",
+     "title": "Chương 75: Lực lượng tăng phúc 60%"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-77.txt",
+     "title": "Chương 76: lên đường đến võ thị!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-78.txt",
+     "title": "Chương 77: Vô Lượng Đạo Quán!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-79.txt",
+     "title": "Chương 78: Võ lâm đại hội?"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-80.txt",
+     "title": "Chương 79: Giang Thạch ở đây!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-81.txt",
+     "title": "Chương 80: Giang Thạch động thủ!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-82.txt",
+     "title": "Chương 81: Vô Hối Thiền Sư chạy trốn!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-83.txt",
+     "title": "Chương 82: đánh giết Long công tử, cướp đoạt Vô Lượng Đạo Quán!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-84.txt",
+     "title": "Chương 83: Man Tượng Thần Công Viên Mãn! Lực Lượng Bạo Tăng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-85.txt",
+     "title": "Chương 84: Lão tử chính là Hận Thiên Vô Bả!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-86.txt",
+     "title": "Chương 85: Trực Tiếp Bóp Chết!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-87.txt",
+     "title": "Chương 86: Chuy bạo Thiết Tu La!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-88.txt",
+     "title": "Chương 87: Giết lão giả Long thị!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-89.txt",
+     "title": "Chương 88: Đánh giết Viên Khai Thái!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-90.txt",
+     "title": "Chương 89: Dung hợp công pháp! Thực lực lại tăng!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-91.txt",
+     "title": "Chương 90: Ta tuyên bố, các ngươi bị cướp!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-92.txt",
+     "title": "Chương 91: chiếm cứ sơn trại, trở thành Đại đương gia!!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-93.txt",
+     "title": "Chương 92: lực lượng của Hoán Huyết Cảnh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-94.txt",
+     "title": "Chương 93: lực lượng của Hoán Huyết Cảnh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-95.txt",
+     "title": "Chương 94: lần đầu gặp Mông Phóng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-96.txt",
+     "title": "Chương 95: lần đầu gặp Mông Phóng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-97.txt",
+     "title": "Chương 96: hỗn loạn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-98.txt",
+     "title": "Chương 97: hỗn loạn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-99.txt",
+     "title": "Chương 98: Cmn ngươi dám cưỡi ngựa của ta? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-100.txt",
+     "title": "Chương 99: Cmn ngươi dám cưỡi ngựa của ta? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-101.txt",
+     "title": "Chương 100: Thực Lực Tăng Lên! Gió Nổi Mây Phun! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-102.txt",
+     "title": "Chương 101: Thực Lực Tăng Lên! Gió Nổi Mây Phun! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-103.txt",
+     "title": "Chương 102: Giang Thạch động thủ ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-104.txt",
+     "title": "Chương 103: Giang Thạch Động Thủ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-105.txt",
+     "title": "Chương 104: gặp lại Triệu Hậu Tài! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-106.txt",
+     "title": "Chương 105: gặp lại Triệu Hậu Tài! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-107.txt",
+     "title": "Chương 106: Tề Thiên Đại Thánh Giang Thạch! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-108.txt",
+     "title": "Chương 107: Tề Thiên Đại Thánh Giang Thạch! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-109.txt",
+     "title": "Chương 108: hàng phục mọi người! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-110.txt",
+     "title": "Chương 109: hàng phục mọi người! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-111.txt",
+     "title": "Chương 110: cự nhân lông đen tới cửa!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-112.txt",
+     "title": "Chương 111: cự nhân lông đen tới cửa!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-113.txt",
+     "title": "Chương 112: Hành hạ cự nhân lông đen ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-114.txt",
+     "title": "Chương 113: Hành hạ cự nhân lông đen ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-115.txt",
+     "title": "Chương 114: Hoán Huyết lão quái xuất hiện! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-116.txt",
+     "title": "Chương 115: Hoán Huyết lão quái xuất hiện! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-117.txt",
+     "title": "Chương 116: Đối chiến Hoán Huyết lão quái!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-118.txt",
+     "title": "Chương 117: Đối chiến Hoán Huyết lão quái!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-119.txt",
+     "title": "Chương 118: Chấn kinh thiên hạ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-120.txt",
+     "title": "Chương 119: Chấn kinh thiên hạ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-121.txt",
+     "title": "Chương 120: Cửu Sơn chân nhân!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-122.txt",
+     "title": "Chương 121: Cửu Sơn chân nhân!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-123.txt",
+     "title": "Chương 122: Mở khóa thiên phú thứ 3, Giang Thạch đại khai sát giới!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-124.txt",
+     "title": "Chương 123: Mở khóa thiên phú thứ ba! Giang Thạch đại khai sát giới! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-125.txt",
+     "title": "Chương 124: Mở khóa thiên phú thứ ba! Giang Thạch đại khai sát giới! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-126.txt",
+     "title": "Chương 125: liên giết lão quái Hoán Huyết Cảnh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-127.txt",
+     "title": "Chương 126: liên giết lão quái Hoán Huyết Cảnh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-128.txt",
+     "title": "Chương 127: Vương thị lão tổ! xem pháp bảo!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-129.txt",
+     "title": "Chương 128: Vương thị lão tổ! xem pháp bảo!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-130.txt",
+     "title": "Chương 129: tiện nhân đi chết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-131.txt",
+     "title": "Chương 130: tiện nhân đi chết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-132.txt",
+     "title": "Chương 131: phân đà Thanh Y Lâu! Diệt!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-133.txt",
+     "title": "Chương 132: phân đà Thanh Y Lâu! Diệt!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-134.txt",
+     "title": "Chương 133: Yêu thú 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-135.txt",
+     "title": "Chương 134: Yêu thú 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-136.txt",
+     "title": "Chương 135: Tuấn Mã Thăng Cấp! Đại Yêu Mã! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-137.txt",
+     "title": "Chương 136: Tuấn Mã Thăng Cấp! Đại Yêu Mã! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-138.txt",
+     "title": "Chương 137: Ngươi Cũng Là Người Của Thế Gia? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-139.txt",
+     "title": "Chương 138: Ngươi Cũng Là Người Của Thế Gia? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-140.txt",
+     "title": "Chương 139: Yêu Mã Có Thể Ăn Thịt Bò! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-141.txt",
+     "title": "Chương 140: Yêu Mã Có Thể Ăn Thịt Bò! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-142.txt",
+     "title": "Chương 141: Thiên Hạ Chân Tướng! Ngũ Đại Liên Minh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-143.txt",
+     "title": "Chương 142: Thiên Hạ Chân Tướng! Ngũ Đại Liên Minh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-144.txt",
+     "title": "Chương 143: Thực Lực Bạo Tăng! Lực Lượng Tăng Phúc 95%. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-145.txt",
+     "title": "Chương 144: Thực Lực Bạo Tăng! Lực Lượng Tăng Phúc 95%. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-146.txt",
+     "title": "Chương 145: Thánh Tượng Trấn Thể Công! Đuổi Giết Đã Đến! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-147.txt",
+     "title": "Chương 146: Thánh Tượng Trấn Thể Công! Đuổi Giết Đã Đến! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-148.txt",
+     "title": "Chương 147: Đánh Giết Nhị Trưởng Lão Trương Thị! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-149.txt",
+     "title": "Chương 148: Đánh Giết Nhị Trưởng Lão Trương Thị! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-150.txt",
+     "title": "Chương 149: Gặp Lại Dương Hồng Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-151.txt",
+     "title": "Chương 150: Gặp Lại Dương Hồng Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-152.txt",
+     "title": "Chương 151: Thủ Đoạn Lôi Đình!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-153.txt",
+     "title": "Chương 152: Thủ Đoạn Lôi Đình!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-154.txt",
+     "title": "Chương 153: Mở Khóa Thiên Phú Thứ Tư! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-155.txt",
+     "title": "Chương 154: Mở Khóa Thiên Phú Thứ Tư! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-156.txt",
+     "title": "Chương 155: Chuẩn Bị Thay Máu. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-157.txt",
+     "title": "Chương 156: Chuẩn Bị Thay Máu. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-158.txt",
+     "title": "Chương 157: Sự Nhỏ Yếu Của Các Ngươi Khiến Ta Cảm Thấy Buồn Cười! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-159.txt",
+     "title": "Chương 158: Sự Nhỏ Yếu Của Các Ngươi Khiến Ta Cảm Thấy Buồn Cười! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-160.txt",
+     "title": "Chương 159: Diệt Sát Quái Vật Khổng Thị!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-161.txt",
+     "title": "Chương 160: Diệt Sát Quái Vật Khổng Thị!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-162.txt",
+     "title": "Chương 161: Thu Được Cự Thần Kinh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-163.txt",
+     "title": "Chương 162: Thu Được Cự Thần Kinh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-164.txt",
+     "title": "Chương 163: Tiến Vào Tiểu Phúc Địa 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-165.txt",
+     "title": "Chương 164: Tiến Vào Tiểu Phúc Địa 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-166.txt",
+     "title": "Chương 165: Thay Máu Thành Công! Hoán Huyết Cảnh!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-167.txt",
+     "title": "Chương 166: Thay Máu Thành Công! Hoán Huyết Cảnh!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-168.txt",
+     "title": "Chương 167: Phát Tiết Lực Lượng, Oanh Sát Toàn Bộ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-169.txt",
+     "title": "Chương 168: Phát Tiết Lực Lượng, Oanh Sát Toàn Bộ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-170.txt",
+     "title": "Chương 169: Tái kiến Mông Phóng!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-171.txt",
+     "title": "Chương 170: Tái kiến Mông Phóng!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-172.txt",
+     "title": "Chương 171: Cuồng Nhân Đến! Bảo Vật Hiện Thế! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-173.txt",
+     "title": "Chương 172: Cuồng Nhân Đến! Bảo Vật Hiện Thế! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-174.txt",
+     "title": "Chương 173: Cung Thần Tới Tay! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-175.txt",
+     "title": "Chương 174: Cung Thần Tới Tay! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-176.txt",
+     "title": "Chương 175: Chiến Dấu Kịch Liệt!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-177.txt",
+     "title": "Chương 176: Chiến Dấu Kịch Liệt!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-178.txt",
+     "title": "Chương 177: Đám Người Chấn Kinh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-179.txt",
+     "title": "Chương 178: Đám Người Chấn Kinh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-180.txt",
+     "title": "Chương 179: Đoạt Bảo Rời Đi! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-181.txt",
+     "title": "Chương 180: Đoạt Bảo Rời Đi! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-182.txt",
+     "title": "Chương 181: Dư Ba! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-183.txt",
+     "title": "Chương 182: Dư Ba! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-184.txt",
+     "title": "Chương 183: Hấp Thu Tinh Hoa Long Cốt! Khí Huyết Long Tượng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-185.txt",
+     "title": "Chương 184: Hấp Thu Tinh Hoa Long Cốt! Khí Huyết Long Tượng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-186.txt",
+     "title": "Chương 185: Lão Tổ Hoàng Thị! Ta Tới! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-187.txt",
+     "title": "Chương 186: Lão Tổ Hoàng Thị! Ta Tới! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-188.txt",
+     "title": "Chương 187: Một Vỗ Một Người! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-189.txt",
+     "title": "Chương 188: Một Vỗ Một Người! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-190.txt",
+     "title": "Chương 189: Long Khí Hiển Uy! Giết Lão Tổ Hoàng Thị!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-191.txt",
+     "title": "Chương 190: Long Khí Hiển Uy! Giết Lão Tổ Hoàng Thị!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-192.txt",
+     "title": "Chương 191: Chiến Lợi Phẩm! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-193.txt",
+     "title": "Chương 192: Chiến Lợi Phẩm! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-194.txt",
+     "title": "Chương 193: Long Tượng Thập Thần Kinh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-195.txt",
+     "title": "Chương 194: Long Tượng Thập Thần Kinh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-196.txt",
+     "title": "Chương 195: Long Tượng Thập Thần Kinh! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-197.txt",
+     "title": "Chương 196: Long Tượng Thập Thần Kinh! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-198.txt",
+     "title": "Chương 197: Cửu Dương Liệt Hỏa Đan! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-199.txt",
+     "title": "Chương 198: Cửu Dương Liệt Hỏa Đan! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-200.txt",
+     "title": "Chương 199: Không Biết Sống Chết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-201.txt",
+     "title": "Chương 200: Không Biết Sống Chết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-202.txt",
+     "title": "Chương 201: Chạy Được Không? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-203.txt",
+     "title": "Chương 202: Chạy Được Không? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-204.txt",
+     "title": "Chương 203: Truy Kích 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-205.txt",
+     "title": "Chương 204: Truy Kích 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-206.txt",
+     "title": "Chương 205: Mở Khóa Thiên Phú Thứ 5!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-207.txt",
+     "title": "Chương 206: Mở Khóa Thiên Phú Thứ 5!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-208.txt",
+     "title": "Chương 207: Chuẩn Bị Thay Máu Lần Nữa!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-209.txt",
+     "title": "Chương 208: Chuẩn Bị Hoán Huyết Lần Nữa!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-210.txt",
+     "title": "Chương 209: Viện Trợ Bên Ngoài? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-211.txt",
+     "title": "Chương 210: Viện Trợ Bên Ngoài? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-212.txt",
+     "title": "Chương 211: Viện Trợ Bên Ngoài? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-213.txt",
+     "title": "Chương 212: Huyền Âm Độc Thể!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-214.txt",
+     "title": "Chương 213: Huyền Âm Độc Thể!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-215.txt",
+     "title": "Chương 214: Hoán Huyết Tam Trọng Thiên ! Thực lực tăng vọt!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-216.txt",
+     "title": "Chương 215: Hoán Huyết Tam Trọng Thiên ! Thực lực tăng vọt!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-217.txt",
+     "title": "Chương 216: Thời Khắc Săn Giết. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-218.txt",
+     "title": "Chương 217: Thời Khắc Săn Giết. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-219.txt",
+     "title": "Chương 218: Sóng gió nổi lên! Đối phó Mông Phóng!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-220.txt",
+     "title": "Chương 219: Sóng gió nổi lên! Đối phó Mông Phóng!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-221.txt",
+     "title": "Chương 220: Hội quân Đông Tuyệt Lĩnh!!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-222.txt",
+     "title": "Chương 221: Hội quân Đông Tuyệt Lĩnh!!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-223.txt",
+     "title": "Chương 222: Hội quân Đông Tuyệt Lĩnh!!  3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-224.txt",
+     "title": "Chương 223: Hội quân Đông Tuyệt Lĩnh!!  4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-225.txt",
+     "title": "Chương 224: Đại Khai Sát Giới! Oanh Sát Khổng Đạo Vinh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-226.txt",
+     "title": "Chương 225: Đại Khai Sát Giới! Oanh Sát Khổng Đạo Vinh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-227.txt",
+     "title": "Chương 226: Đại Khai Sát Giới! Oanh Sát Khổng Đạo Vinh! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-228.txt",
+     "title": "Chương 227: Đại Khai Sát Giới! Oanh Sát Khổng Đạo Vinh! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-229.txt",
+     "title": "Chương 228: Minh Chủ, Giáo Chủ Trở Về! Đại Khai Sát Giới! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-230.txt",
+     "title": "Chương 229: Minh Chủ, Giáo Chủ Trở Về! Đại Khai Sát Giới! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-231.txt",
+     "title": "Chương 230: Minh Chủ, Giáo Chủ Trở Về! Đại Khai Sát Giới! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-232.txt",
+     "title": "Chương 231: Minh Chủ, Giáo Chủ Trở Về! Đại Khai Sát Giới! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-233.txt",
+     "title": "Chương 232: Tái Chiến Mông Phóng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-234.txt",
+     "title": "Chương 233: Tái Chiến Mông Phóng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-235.txt",
+     "title": "Chương 234: Tái Chiến Mông Phóng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-236.txt",
+     "title": "Chương 235: Tái Chiến Mông Phóng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-237.txt",
+     "title": "Chương 236: Lưỡng Bại Câu Thương! Mở Khóa Thiên Phú! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-238.txt",
+     "title": "Chương 237: Lưỡng Bại Câu Thương! Mở Khóa Thiên Phú! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-239.txt",
+     "title": "Chương 238: Lưỡng Bại Câu Thương! Mở Khóa Thiên Phú! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-240.txt",
+     "title": "Chương 239: Lưỡng Bại Câu Thương! Mở Khóa Thiên Phú! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-241.txt",
+     "title": "Chương 240: Thực Lực Tăng Cường! Vũ Khí Đến Tay! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-242.txt",
+     "title": "Chương 241: Thực Lực Tăng Cường! Vũ Khí Đến Tay! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-243.txt",
+     "title": "Chương 242: Yêu thú công kích! Giang Thạch tới! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-244.txt",
+     "title": "Chương 243: Yêu thú công kích! Giang Thạch tới! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-245.txt",
+     "title": "Chương 244: Giang Thạch Xuất Thủ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-246.txt",
+     "title": "Chương 245: Giang Thạch Xuất Thủ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-247.txt",
+     "title": "Chương 246: Mông Phóng Đáng Sợ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-248.txt",
+     "title": "Chương 247: Mông Phóng Đáng Sợ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-249.txt",
+     "title": "Chương 248: Câu Thông Thiên Ma! Hoán Huyết Lục Trọng Thiên 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-250.txt",
+     "title": "Chương 249: Câu Thông Thiên Ma! Hoán Huyết Lục Trọng Thiên 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-251.txt",
+     "title": "Chương 250: Đồ Sát! Vô Địch! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-252.txt",
+     "title": "Chương 251: Đồ Sát! Vô Địch! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-253.txt",
+     "title": "Chương 252: Giao Chiến Thánh Linh! Giết!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-254.txt",
+     "title": "Chương 253: Giao Chiến Thánh Linh! Giết!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-255.txt",
+     "title": "Chương 254: Thập Long Thập Tượng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-256.txt",
+     "title": "Chương 255: Thập Long Thập Tượng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-257.txt",
+     "title": "Chương 256: Chấn Động Thiên Hạ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-258.txt",
+     "title": "Chương 257: Chấn Động Thiên Hạ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-259.txt",
+     "title": "Chương 258: Gặp Lại Triệu Hậu Tài! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-260.txt",
+     "title": "Chương 259: Gặp Lại Triệu Hậu Tài! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-261.txt",
+     "title": "Chương 260: Khổng Phục Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-262.txt",
+     "title": "Chương 261: Khổng Phục Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-263.txt",
+     "title": "Chương 262: Khổng Thị Diệt Môn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-264.txt",
+     "title": "Chương 263: Khổng Thị Diệt Môn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-265.txt",
+     "title": "Chương 264: Thiên Phú Phục Chế! Hấp Thụ Biển Lôi!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-266.txt",
+     "title": "Chương 265: Thiên Phú Phục Chế! Hấp Thụ Biển Lôi!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-267.txt",
+     "title": "Chương 266: Thiên Phú Phục Chế! Hấp Thụ Biển Lôi!  3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-268.txt",
+     "title": "Chương 267: Thiên Phú Phục Chế! Hấp Thụ Biển Lôi!  4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-269.txt",
+     "title": "Chương 268: Hoán Huyết Bát Trọng Thiên! Đại Sát Chiêu!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-270.txt",
+     "title": "Chương 269: Hoán Huyết Bát Trọng Thiên! Đại Sát Chiêu!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-271.txt",
+     "title": "Chương 270: Hoán Huyết Bát Trọng Thiên! Đại Sát Chiêu!  3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-272.txt",
+     "title": "Chương 271: Hoán Huyết Bát Trọng Thiên! Đại Sát Chiêu!  4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-273.txt",
+     "title": "Chương 272: Phục Chế Võ Học! Bí Mật Của Thánh Linh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-274.txt",
+     "title": "Chương 273: Phục Chế Võ Học! Bí Mật Của Thánh Linh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-275.txt",
+     "title": "Chương 274: Phục Chế Võ Học! Bí Mật Của Thánh Linh! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-276.txt",
+     "title": "Chương 275: Phục Chế Võ Học! Bí Mật Của Thánh Linh! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-277.txt",
+     "title": "Chương 276: Huyền Cấp Võ Học! Chuẩn Bị Thay Máu. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-278.txt",
+     "title": "Chương 277: Huyền Cấp Võ Học! Chuẩn Bị Thay Máu. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-279.txt",
+     "title": "Chương 278: Huyền Cấp Võ Học! Chuẩn Bị Thay Máu. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-280.txt",
+     "title": "Chương 279: Huyền Cấp Võ Học! Chuẩn Bị Thay Máu. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-281.txt",
+     "title": "Chương 280: Hoán Huyết Viên Mãn! Miểu Sát Khổng Thị Huynh Muội!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-282.txt",
+     "title": "Chương 281: Hoán Huyết Viên Mãn! Miểu Sát Khổng Thị Huynh Muội! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-283.txt",
+     "title": "Chương 282: Hoán Huyết Viên Mãn! Miểu Sát Khổng Thị Huynh Muội! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-284.txt",
+     "title": "Chương 283: Hoán Huyết Viên Mãn! Miểu Sát Khổng Thị Huynh Muội! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-285.txt",
+     "title": "Chương 284: Trời Cũng Giúp Ta! Chấn Động Thiên Hạ!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-286.txt",
+     "title": "Chương 285: Trời Cũng Giúp Ta! Chấn Động Thiên Hạ!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-287.txt",
+     "title": "Chương 286: Trời Cũng Giúp Ta! Chấn Động Thiên Hạ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-288.txt",
+     "title": "Chương 287: Thiên phú: Kim Cương!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-289.txt",
+     "title": "Chương 288: Thiên phú: Kim Cương!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-290.txt",
+     "title": "Chương 289: Thiên phú: Kim Cương!! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-291.txt",
+     "title": "Chương 290: Thiên phú: Kim Cương!! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-292.txt",
+     "title": "Chương 291: Bách Lượng Long Tượng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-293.txt",
+     "title": "Chương 292: Bách Lượng Long Tượng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-294.txt",
+     "title": "Chương 293: Bách Lượng Long Tượng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-295.txt",
+     "title": "Chương 294: Bách Lượng Long Tượng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-296.txt",
+     "title": "Chương 295: Ra Biển!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-297.txt",
+     "title": "Chương 296: Ra Biển!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-298.txt",
+     "title": "Chương 297: Ra Biển!! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-299.txt",
+     "title": "Chương 298: Định Cư Và Quân Dịch! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-300.txt",
+     "title": "Chương 299: Định Cư Và Quân Dịch! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-301.txt",
+     "title": "Chương 300: Định Cư Và Quân Dịch! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-302.txt",
+     "title": "Chương 301: Bát Thủ Ma Hầu Viên Phúc Hải! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-303.txt",
+     "title": "Chương 302: Bát Thủ Ma Hầu Viên Phúc Hải! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-304.txt",
+     "title": "Chương 303: Bát Thủ Ma Hầu Viên Phúc Hải! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-305.txt",
+     "title": "Chương 304: Bát Thủ Ma Hầu Viên Phúc Hải! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-306.txt",
+     "title": "Chương 305: Xin Lỗi? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-307.txt",
+     "title": "Chương 306: Xin Lỗi? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-308.txt",
+     "title": "Chương 307: Xin Lỗi? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-309.txt",
+     "title": "Chương 308: Xin Lỗi? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-310.txt",
+     "title": "Chương 309: Diệt Môn? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-311.txt",
+     "title": "Chương 310: Diệt Môn? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-312.txt",
+     "title": "Chương 311: Diệt Môn? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-313.txt",
+     "title": "Chương 312: Diệt Môn? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-314.txt",
+     "title": "Chương 313: Giang Thạch Động Thủ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-315.txt",
+     "title": "Chương 314: Giang Thạch Động Thủ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-316.txt",
+     "title": "Chương 315: Giang Thạch Động Thủ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-317.txt",
+     "title": "Chương 316: Giang Thạch Động Thủ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-318.txt",
+     "title": "Chương 317: Nhận Được Cửu Long Phách Ma Thể! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-319.txt",
+     "title": "Chương 318: Nhận Được Cửu Long Phách Ma Thể! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-320.txt",
+     "title": "Chương 319: Nhận Được Cửu Long Phách Ma Thể! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-321.txt",
+     "title": "Chương 320: Nhận Được Cửu Long Phách Ma Thể! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-322.txt",
+     "title": "Chương 321: Cực Hạn Của Nhục Thân! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-323.txt",
+     "title": "Chương 322: Cực Hạn Của Nhục Thân! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-324.txt",
+     "title": "Chương 323: Cực Hạn Của Nhục Thân! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-325.txt",
+     "title": "Chương 324: Cực Hạn Của Nhục Thân! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-326.txt",
+     "title": "Chương 325: Công Pháp Phương Diện Tinh Thần! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-327.txt",
+     "title": "Chương 326: Công Pháp Phương Diện Tinh Thần! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-328.txt",
+     "title": "Chương 327: Công Pháp Phương Diện Tinh Thần! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-329.txt",
+     "title": "Chương 328: Công Pháp Phương Diện Tinh Thần! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-330.txt",
+     "title": "Chương 329: Giết Người Ta Mà Còn Muốn Trốn? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-331.txt",
+     "title": "Chương 330: Giết Người Ta Mà Còn Muốn Trốn? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-332.txt",
+     "title": "Chương 331: Giết Người Ta Mà Còn Muốn Trốn? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-333.txt",
+     "title": "Chương 332: Giết Người Ta Mà Còn Muốn Trốn? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-334.txt",
+     "title": "Chương 333: Đột Phá Thánh Linh! Bão tố sắp đến!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-335.txt",
+     "title": "Chương 334: Đột Phá Thánh Linh! Bão tố sắp đến!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-336.txt",
+     "title": "Chương 335: Đột Phá Thánh Linh! Bão tố sắp đến!! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-337.txt",
+     "title": "Chương 336: Đổi Lão Quỷ Lên Cũng Không Được! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-338.txt",
+     "title": "Chương 337: Đổi Lão Quỷ Lên Cũng Không Được! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-339.txt",
+     "title": "Chương 338: Đổi Lão Quỷ Lên Cũng Không Được! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-340.txt",
+     "title": "Chương 339: Đổi Lão Quỷ Lên Cũng Không Được! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-341.txt",
+     "title": "Chương 340: Giải Quyết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-342.txt",
+     "title": "Chương 341: Giải Quyết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-343.txt",
+     "title": "Chương 342: Giải Quyết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-344.txt",
+     "title": "Chương 343: Giải Quyết! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-345.txt",
+     "title": "Chương 344: Được Ban Thưởng Thánh Linh Đan! Đột Phá Thánh Linh Nhị Trọng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-346.txt",
+     "title": "Chương 345: Được Ban Thưởng Thánh Linh Đan! Đột Phá Thánh Linh Nhị Trọng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-347.txt",
+     "title": "Chương 346: Được Ban Thưởng Thánh Linh Đan! Đột Phá Thánh Linh Nhị Trọng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-348.txt",
+     "title": "Chương 347: Được Ban Thưởng Thánh Linh Đan! Đột Phá Thánh Linh Nhị Trọng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-349.txt",
+     "title": "Chương 348: Lai Lịch Của Linh Hồn Thể Trong Suốt! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-350.txt",
+     "title": "Chương 349: Lai Lịch Của Linh Hồn Thể Trong Suốt! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-351.txt",
+     "title": "Chương 350: Lai Lịch Của Linh Hồn Thể Trong Suốt! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-352.txt",
+     "title": "Chương 351: Lai Lịch Của Linh Hồn Thể Trong Suốt! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-353.txt",
+     "title": "Chương 352: Thần Phục Hoặc Chết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-354.txt",
+     "title": "Chương 353: Thần Phục Hoặc Chết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-355.txt",
+     "title": "Chương 354: Thần Phục Hoặc Chết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-356.txt",
+     "title": "Chương 355: Thần Phục Hoặc Chết! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-357.txt",
+     "title": "Chương 356: Giết Vào Tiền Gia!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-358.txt",
+     "title": "Chương 357: Giết Vào Tiền Gia!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-359.txt",
+     "title": "Chương 358: Giết Vào Tiền Gia!! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-360.txt",
+     "title": "Chương 359: Giết Vào Tiền Gia!! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-361.txt",
+     "title": "Chương 360: Viên Phúc Hải Bá Đạo! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-362.txt",
+     "title": "Chương 361: Viên Phúc Hải Bá Đạo! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-363.txt",
+     "title": "Chương 362: Viên Phúc Hải Bá Đạo! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-364.txt",
+     "title": "Chương 363: Viên Phúc Hải Bá Đạo! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-365.txt",
+     "title": "Chương 364: Uy Danh! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-366.txt",
+     "title": "Chương 365: Uy Danh! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-367.txt",
+     "title": "Chương 366: Uy danh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-368.txt",
+     "title": "Chương 367: Uy danh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-369.txt",
+     "title": "Chương 368: Nguy Cơ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-370.txt",
+     "title": "Chương 369: Nguy Cơ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-371.txt",
+     "title": "Chương 370: Nguy Cơ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-372.txt",
+     "title": "Chương 371: Nguy Cơ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-373.txt",
+     "title": "Chương 372: Thánh Linh Tứ Trọng Phản Tổ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-374.txt",
+     "title": "Chương 373: Thánh Linh Tứ Trọng Phản Tổ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-375.txt",
+     "title": "Chương 374: Thánh Linh Tứ Trọng Phản Tổ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-376.txt",
+     "title": "Chương 375: Thánh Linh Tứ Trọng Phản Tổ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-377.txt",
+     "title": "Chương 376: Tung Tích Của Viên Phúc Hải 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-378.txt",
+     "title": "Chương 377: Tung Tích Của Viên Phúc Hải 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-379.txt",
+     "title": "Chương 378: Khí Tượng Giông Bão! Giết Bạch Thông Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-380.txt",
+     "title": "Chương 379: Khí Tượng Giông Bão! Giết Bạch Thông Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-381.txt",
+     "title": "Chương 380: Dương Thiên Đạo Đuổi Tới! Rời Khỏi Bạch Long Thành! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-382.txt",
+     "title": "Chương 381: Dương Thiên Đạo Đuổi Tới! Rời Khỏi Bạch Long Thành! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-383.txt",
+     "title": "Chương 382: Dương Thiên Đạo Đuổi Tới! Rời Khỏi Bạch Long Thành! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-384.txt",
+     "title": "Chương 383: Dương Thiên Đạo Đuổi Tới! Rời Khỏi Bạch Long Thành! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-385.txt",
+     "title": "Chương 384: Gặp Lại Triệu Hậu Tài, Mở Khóa Tân Thiên Phú! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-386.txt",
+     "title": "Chương 385: Gặp Lại Triệu Hậu Tài, Mở Khóa Tân Thiên Phú! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-387.txt",
+     "title": "Chương 386: Gặp Lại Triệu Hậu Tài, Mở Khóa Tân Thiên Phú! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-388.txt",
+     "title": "Chương 387: Gặp Lại Triệu Hậu Tài, Mở Khóa Tân Thiên Phú! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-389.txt",
+     "title": "Chương 388: Bán Dạ Quỷ Lâu 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-390.txt",
+     "title": "Chương 389: Bán Dạ Quỷ Lâu 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-391.txt",
+     "title": "Chương 390: Bán Dạ Quỷ Lâu! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-392.txt",
+     "title": "Chương 391: Lại Là Mô Bản Nhân Vật Chính? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-393.txt",
+     "title": "Chương 392: Lại Là Mô Bản Nhân Vật Chính? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-394.txt",
+     "title": "Chương 393: Lại Là Mô Bản Nhân Vật Chính? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-395.txt",
+     "title": "Chương 394: Lại Là Mô Bản Nhân Vật Chính? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-396.txt",
+     "title": "Chương 395: Loạn Thất Bát Tao! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-397.txt",
+     "title": "Chương 396: Loạn Thất Bát Tao! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-398.txt",
+     "title": "Chương 397: Diệt! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-399.txt",
+     "title": "Chương 398: Diệt! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-400.txt",
+     "title": "Chương 399: Diệt! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-401.txt",
+     "title": "Chương 400: Một Chưởng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-402.txt",
+     "title": "Chương 401: Một Chưởng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-403.txt",
+     "title": "Chương 402: Một Chưởng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-404.txt",
+     "title": "Chương 403: Người Của Hoàng Thất! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-405.txt",
+     "title": "Chương 404: Người Của Hoàng Thất! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-406.txt",
+     "title": "Chương 405: Người Của Hoàng Thất! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-407.txt",
+     "title": "Chương 406: Thiên Độc Tôn Giả! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-408.txt",
+     "title": "Chương 407: Thiên Độc Tôn Giả! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-409.txt",
+     "title": "Chương 408: Vượt Qua! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-410.txt",
+     "title": "Chương 409: Vượt Qua! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-411.txt",
+     "title": "Chương 410: Vượt Qua! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-412.txt",
+     "title": "Chương 411: Hỗn Loạn Tăng Lên! Lại Đột Phá! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-413.txt",
+     "title": "Chương 412: Hỗn Loạn Tăng Lên! Lại Đột Phá! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-414.txt",
+     "title": "Chương 413: Hỗn Loạn Tăng Lên! Lại Đột Phá! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-415.txt",
+     "title": "Chương 414: Thánh Linh Thất Trọng Đỉnh Phong! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-416.txt",
+     "title": "Chương 415: Thánh Linh Thất Trọng Đỉnh Phong! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-417.txt",
+     "title": "Chương 416: Thánh Linh Thất Trọng Đỉnh Phong! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-418.txt",
+     "title": "Chương 417: Kết Tinh Thánh Nhân! Bảo Tàng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-419.txt",
+     "title": "Chương 418: Kết Tinh Thánh Nhân! Bảo Tàng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-420.txt",
+     "title": "Chương 419: Kết Tinh Thánh Nhân! Bảo Tàng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-421.txt",
+     "title": "Chương 420: Mở Động Phủ! Thực Lực Tăng Lên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-422.txt",
+     "title": "Chương 421: Mở Động Phủ! Thực Lực Tăng Lên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-423.txt",
+     "title": "Chương 422: Mở Động Phủ! Thực Lực Tăng Lên! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-424.txt",
+     "title": "Chương 423: Thánh Linh Đại Viên Mãn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-425.txt",
+     "title": "Chương 424: Thánh Linh Đại Viên Mãn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-426.txt",
+     "title": "Chương 425: Thánh Linh Đại Viên Mãn! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-427.txt",
+     "title": "Chương 426: Triệu Phi Yến Muốn Sinh? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-428.txt",
+     "title": "Chương 427: Triệu Phi Yến Muốn Sinh? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-429.txt",
+     "title": "Chương 428: Triệu Phi Yến Muốn Sinh? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-430.txt",
+     "title": "Chương 429: Quyết Định! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-431.txt",
+     "title": "Chương 430: Quyết Định! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-432.txt",
+     "title": "Chương 431: Quyết Định! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-433.txt",
+     "title": "Chương 432: Triệu Hậu Tài! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-434.txt",
+     "title": "Chương 433: Triệu Hậu Tài! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-435.txt",
+     "title": "Chương 434: Triệu Hậu Tài! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-436.txt",
+     "title": "Chương 435: Huyền Đạo Tử! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-437.txt",
+     "title": "Chương 436: Huyền Đạo Tử! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-438.txt",
+     "title": "Chương 437: Huyền Đạo Tử! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-439.txt",
+     "title": "Chương 438: Đoạt Xá Cùng Hỗn Loạn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-440.txt",
+     "title": "Chương 439: Đoạt Xá Cùng Hỗn Loạn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-441.txt",
+     "title": "Chương 440: Đoạt Xá Cùng Hỗn Loạn! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-442.txt",
+     "title": "Chương 441: Đoạt Xá Cùng Hỗn Loạn! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-443.txt",
+     "title": "Chương 442: Cao Thủ Tụ Tập! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-444.txt",
+     "title": "Chương 443: Cao Thủ Tụ Tập! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-445.txt",
+     "title": "Chương 444: Cao Thủ Tụ Tập! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-446.txt",
+     "title": "Chương 445: Đồ Sát! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-447.txt",
+     "title": "Chương 446: Đồ Sát! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-448.txt",
+     "title": "Chương 447: Đồ Sát! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-449.txt",
+     "title": "Chương 448: Huyết Thần Đan Thành! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-450.txt",
+     "title": "Chương 449: Huyết Thần Đan Thành! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-451.txt",
+     "title": "Chương 450: Huyết Thần Đan Thành! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-452.txt",
+     "title": "Chương 451: Huyết Thần Đan Thành! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-453.txt",
+     "title": "Chương 452: Đột Phá Huyết Đan!! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-454.txt",
+     "title": "Chương 453: Đột Phá Huyết Đan!! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-455.txt",
+     "title": "Chương 454: Đột Phá Huyết Đan!! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-456.txt",
+     "title": "Chương 455: Đột Phá Huyết Đan!! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-457.txt",
+     "title": "Chương 456: Phá Trận! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-458.txt",
+     "title": "Chương 457: Phá Trận! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-459.txt",
+     "title": "Chương 458: Phá Trận! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-460.txt",
+     "title": "Chương 459: Thoát Khốn! Dị Tộc? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-461.txt",
+     "title": "Chương 460: Thoát Khốn! Dị Tộc? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-462.txt",
+     "title": "Chương 461: Thoát Khốn! Dị Tộc? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-463.txt",
+     "title": "Chương 462: Thoát Khốn! Dị Tộc? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-464.txt",
+     "title": "Chương 463: Thức Tỉnh Thiên Phú: Phệ Hồn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-465.txt",
+     "title": "Chương 464: Thức Tỉnh Thiên Phú: Phệ Hồn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-466.txt",
+     "title": "Chương 465: Thức Tỉnh Thiên Phú: Phệ Hồn! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-467.txt",
+     "title": "Chương 466: Thiên Ngoại Hóa Thân! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-468.txt",
+     "title": "Chương 467: Thiên Ngoại Hóa Thân! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-469.txt",
+     "title": "Chương 468: Thiên Ngoại Hóa Thân! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-470.txt",
+     "title": "Chương 469: Thiên Ngoại Hóa Thân! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-471.txt",
+     "title": "Chương 470: Huyết Đan Nhị Trọng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-472.txt",
+     "title": "Chương 471: Huyết Đan Nhị Trọng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-473.txt",
+     "title": "Chương 472: Huyết Đan Nhị Trọng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-474.txt",
+     "title": "Chương 473: Huyết Đan Nhị Trọng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-475.txt",
+     "title": "Chương 474: Dương Diệu Thiên!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-476.txt",
+     "title": "Chương 475: Dương Diệu Thiên!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-477.txt",
+     "title": "Chương 476: Dương Diệu Thiên!  3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-478.txt",
+     "title": "Chương 477: Dương Diệu Thiên!  4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-479.txt",
+     "title": "Chương 478: Thôn Phệ Dương Diệu Thiên!  1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-480.txt",
+     "title": "Chương 479: Thôn Phệ Dương Diệu Thiên!  2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-481.txt",
+     "title": "Chương 480: Thôn Phệ Dương Diệu Thiên 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-482.txt",
+     "title": "Chương 481: Quét Sạch Cứ Điểm Của Trung Nghĩa Lâu! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-483.txt",
+     "title": "Chương 482: Quét Sạch Cứ Điểm Của Trung Nghĩa Lâu! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-484.txt",
+     "title": "Chương 483: Quét Sạch Cứ Điểm Của Trung Nghĩa Lâu! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-485.txt",
+     "title": "Chương 484: Quét Sạch Cứ Điểm Của Trung Nghĩa Lâu! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-486.txt",
+     "title": "Chương 485: Trở Về Nam Vực! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-487.txt",
+     "title": "Chương 486: Trở Về Nam Vực! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-488.txt",
+     "title": "Chương 487: Trở Về Nam Vực! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-489.txt",
+     "title": "Chương 488: Tình Hình Nam Vực! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-490.txt",
+     "title": "Chương 489: Tình Hình Nam Vực! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-491.txt",
+     "title": "Chương 490: Tình Hình Nam Vực! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-492.txt",
+     "title": "Chương 491: Tình Hình Nam Vực! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-493.txt",
+     "title": "Chương 492: Dương Thiên Đạo, Ăn Ta Một Chưởng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-494.txt",
+     "title": "Chương 493: Dương Thiên Đạo, Ăn Ta Một Chưởng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-495.txt",
+     "title": "Chương 494: Dương Thiên Đạo, Ăn Ta Một Chưởng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-496.txt",
+     "title": "Chương 495: Dương Thiên Đạo, Ăn Ta Một Chưởng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-497.txt",
+     "title": "Chương 496: Thiên Ma Chân Huyết! Một Cái Tát Bay! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-498.txt",
+     "title": "Chương 497: Thiên Ma Chân Huyết! Một Cái Tát Bay! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-499.txt",
+     "title": "Chương 498: Thiên Ma Chân Huyết! Một Cái Tát Bay! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-500.txt",
+     "title": "Chương 499: Thiên Ma Chân Huyết! Một Cái Tát Bay! 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-501.txt",
+     "title": "Chương 500: Thiên Ma Tông Chủ Ứng Thiên Hùng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-502.txt",
+     "title": "Chương 501: Thiên Ma Tông Chủ Ứng Thiên Hùng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-503.txt",
+     "title": "Chương 502: Thiên Ma Tông Chủ Ứng Thiên Hùng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-504.txt",
+     "title": "Chương 503: Thiên Ma Tông Chủ Ứng Thiên Hùng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-505.txt",
+     "title": "Chương 504: Ngươi Dùng Mấy Phần Lực Đạo? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-506.txt",
+     "title": "Chương 505: Ngươi Dùng Mấy Phần Lực Đạo? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-507.txt",
+     "title": "Chương 506: Ngươi Dùng Mấy Phần Lực Đạo? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-508.txt",
+     "title": "Chương 507: Sắc Phong Hắc Liên Thánh Tử! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-509.txt",
+     "title": "Chương 508: Sắc Phong Hắc Liên Thánh Tử! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-510.txt",
+     "title": "Chương 509: Sắc Phong Hắc Liên Thánh Tử! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-511.txt",
+     "title": "Chương 510: Sắc Phong Hắc Liên Thánh Tử! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-512.txt",
+     "title": "Chương 511: Bồng Lai Tam Thành. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-513.txt",
+     "title": "Chương 512: Bồng Lai Tam Thành. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-514.txt",
+     "title": "Chương 513: Bồng Lai Tam Thành. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-515.txt",
+     "title": "Chương 514: Bồng Lai Tam Thành. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-516.txt",
+     "title": "Chương 515: Huyền Vũ Tôn Giả. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-517.txt",
+     "title": "Chương 516: Huyền Vũ Tôn Giả. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-518.txt",
+     "title": "Chương 517: Huyền Vũ Tôn Giả. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-519.txt",
+     "title": "Chương 518: Huyền Vũ Tôn Giả. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-520.txt",
+     "title": "Chương 519: Thủ Đoạn Lôi Đình! Giang Thạch Ta Tay. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-521.txt",
+     "title": "Chương 520: Thủ Đoạn Lôi Đình! Giang Thạch Ta Tay. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-522.txt",
+     "title": "Chương 521: Thủ Đoạn Lôi Đình! Giang Thạch Ta Tay. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-523.txt",
+     "title": "Chương 522: Thủ Đoạn Lôi Đình! Giang Thạch Ta Tay. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-524.txt",
+     "title": "Chương 523: Thánh Nữ Người Đáy Biển! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-525.txt",
+     "title": "Chương 524: Thánh Nữ Người Đáy Biển! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-526.txt",
+     "title": "Chương 525: Thánh Nữ Người Đáy Biển! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-527.txt",
+     "title": "Chương 526: Thánh Nữ Người Đáy Biển! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-528.txt",
+     "title": "Chương 527: Còn Trang Ở Trước Mặt Ta? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-529.txt",
+     "title": "Chương 528: Còn Trang Ở Trước Mặt Ta? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-530.txt",
+     "title": "Chương 529: Còn Trang Ở Trước Mặt Ta? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-531.txt",
+     "title": "Chương 530: Còn Trang Ở Trước Mặt Ta? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-532.txt",
+     "title": "Chương 531: Kim Cương Trản! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-533.txt",
+     "title": "Chương 532: Kim Cương Trản! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-534.txt",
+     "title": "Chương 533: Kim Cương Trản! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-535.txt",
+     "title": "Chương 534: Kim Cương Trản! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-536.txt",
+     "title": "Chương 535: Trời Cũng Giúp Ta! Tiện Nhân, Đi Chết. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-537.txt",
+     "title": "Chương 536: Trời Cũng Giúp Ta! Tiện Nhân, Đi Chết. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-538.txt",
+     "title": "Chương 537: Huyết Đan Cảnh Thất Trọng. Xuất Phát Đến Vọng Tâm Lư! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-539.txt",
+     "title": "Chương 538: Huyết Đan Cảnh Thất Trọng. Xuất Phát Đến Vọng Tâm Lư! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-540.txt",
+     "title": "Chương 539: Huyết Đan Cảnh Thất Trọng. Xuất Phát Đến Vọng Tâm Lư! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-541.txt",
+     "title": "Chương 540: Huyết Đan Cảnh Thất Trọng. Xuất Phát Đến Vọng Tâm Lư! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-542.txt",
+     "title": "Chương 541: Sâm La Điện! Khí Huyết Chí Dương! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-543.txt",
+     "title": "Chương 542: Sâm La Điện! Khí Huyết Chí Dương! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-544.txt",
+     "title": "Chương 543: Sâm La Điện! Khí Huyết Chí Dương! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-545.txt",
+     "title": "Chương 544: Đồ Trác Gia! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-546.txt",
+     "title": "Chương 545: Đồ Trác Gia! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-547.txt",
+     "title": "Chương 546: Đồ Trác Gia! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-548.txt",
+     "title": "Chương 547: Thảm Thiết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-549.txt",
+     "title": "Chương 548: Thảm Thiết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-550.txt",
+     "title": "Chương 549: Thảm Thiết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-551.txt",
+     "title": "Chương 550: Lời Thề Hồng Hoang! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-552.txt",
+     "title": "Chương 551: Lời Thề Hồng Hoang! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-553.txt",
+     "title": "Chương 552: Lời Thề Hồng Hoang! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-554.txt",
+     "title": "Chương 553: Lôi Kéo! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-555.txt",
+     "title": "Chương 554: Lôi Kéo! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-556.txt",
+     "title": "Chương 555: Lôi Kéo! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-557.txt",
+     "title": "Chương 556: Tập Sát Dương Diệu Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-558.txt",
+     "title": "Chương 557: Tập Sát Dương Diệu Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-559.txt",
+     "title": "Chương 558: Tập Sát Dương Diệu Thiên! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-560.txt",
+     "title": "Chương 559: Tập Sát Dương Diệu Thiên! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-561.txt",
+     "title": "Chương 560: Thiên Sát Thất Chú! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-562.txt",
+     "title": "Chương 561: Thiên Sát Thất Chú! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-563.txt",
+     "title": "Chương 562: Thiên Sát Thất Chú! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-564.txt",
+     "title": "Chương 563: Thần Mộ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-565.txt",
+     "title": "Chương 564: Thần Mộ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-566.txt",
+     "title": "Chương 565: Thần Mộ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-567.txt",
+     "title": "Chương 566: Thần Mộ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-568.txt",
+     "title": "Chương 567: Tính Sổ Trung Nghĩa Lâu Chủ. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-569.txt",
+     "title": "Chương 568: Tính Sổ Trung Nghĩa Lâu Chủ. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-570.txt",
+     "title": "Chương 569: Tính Sổ Trung Nghĩa Lâu Chủ. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-571.txt",
+     "title": "Chương 570: Tính Sổ Trung Nghĩa Lâu Chủ. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-572.txt",
+     "title": "Chương 571: Xuất Phát Đến Thần Mộ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-573.txt",
+     "title": "Chương 572: Xuất Phát Đến Thần Mộ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-574.txt",
+     "title": "Chương 573: Xuất Phát Đến Thần Mộ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-575.txt",
+     "title": "Chương 574: Xuất Phát Đến Thần Mộ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-576.txt",
+     "title": "Chương 575: Dương Diệu Thiên Chết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-577.txt",
+     "title": "Chương 576: Dương Diệu Thiên Chết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-578.txt",
+     "title": "Chương 577: Dương Diệu Thiên Chết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-579.txt",
+     "title": "Chương 578: Vong Hồn Chân Kinh Cường Đại! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-580.txt",
+     "title": "Chương 579: Vong Hồn Chân Kinh Cường Đại! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-581.txt",
+     "title": "Chương 580: Vong Hồn Chân Kinh Cường Đại! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-582.txt",
+     "title": "Chương 581: Thần linh di thể! Huyết Minh thổ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-583.txt",
+     "title": "Chương 582: Thần linh di thể! Huyết Minh thổ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-584.txt",
+     "title": "Chương 583: Thần linh di thể! Huyết Minh thổ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-585.txt",
+     "title": "Chương 584: Thần linh di thể! Huyết Minh thổ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-586.txt",
+     "title": "Chương 585: Giang Thạch Ra Tay! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-587.txt",
+     "title": "Chương 586: Giang Thạch Ra Tay! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-588.txt",
+     "title": "Chương 587: Giang Thạch Ra Tay! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-589.txt",
+     "title": "Chương 588: Giang Thạch Ra Tay! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-590.txt",
+     "title": "Chương 589: Đánh Bại Huyết Mạch Thần Linh Giả! Huyết Minh Thổ Tới Tay. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-591.txt",
+     "title": "Chương 590: Đánh Bại Huyết Mạch Thần Linh Giả! Huyết Minh Thổ Tới Tay. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-592.txt",
+     "title": "Chương 591: Đánh Bại Huyết Mạch Thần Linh Giả! Huyết Minh Thổ Tới Tay. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-593.txt",
+     "title": "Chương 592: Đánh Bại Huyết Mạch Thần Linh Giả! Huyết Minh Thổ Tới Tay. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-594.txt",
+     "title": "Chương 593: Tà Đạo Tông – Tà Thiên Nguyên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-595.txt",
+     "title": "Chương 594: Tà Đạo Tông – Tà Thiên Nguyên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-596.txt",
+     "title": "Chương 595: Tà Đạo Tông – Tà Thiên Nguyên! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-597.txt",
+     "title": "Chương 596: Tà Đạo Tông – Tà Thiên Nguyên! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-598.txt",
+     "title": "Chương 597: Phục! Chúng Ta Đều Phục Rồi! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-599.txt",
+     "title": "Chương 598: Phục! Chúng Ta Đều Phục Rồi! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-600.txt",
+     "title": "Chương 599: Phục! Chúng Ta Đều Phục Rồi! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-601.txt",
+     "title": "Chương 600: Phục! Chúng Ta Đều Phục Rồi! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-602.txt",
+     "title": "Chương 601: Trở Về, Gặp Lại Sâm La Điện! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-603.txt",
+     "title": "Chương 602: Trở Về, Gặp Lại Sâm La Điện! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-604.txt",
+     "title": "Chương 603: Trở Về, Gặp Lại Sâm La Điện! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-605.txt",
+     "title": "Chương 604: Trở Về, Gặp Lại Sâm La Điện! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-606.txt",
+     "title": "Chương 605: Giang Thạch Trở Về! Thiên Ma Giáo Động Loạn! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-607.txt",
+     "title": "Chương 606: Giang Thạch Trở Về! Thiên Ma Giáo Động Loạn! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-608.txt",
+     "title": "Chương 607: Giang Thạch Trở Về! Thiên Ma Giáo Động Loạn! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-609.txt",
+     "title": "Chương 608: Giang Thạch Trở Về! Thiên Ma Giáo Động Loạn! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-610.txt",
+     "title": "Chương 609: Giang Thạch Bá Khí. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-611.txt",
+     "title": "Chương 610: Giang Thạch Bá Khí. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-612.txt",
+     "title": "Chương 611: Giang Thạch Bá Khí. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-613.txt",
+     "title": "Chương 612: Giang Thạch Bá Khí. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-614.txt",
+     "title": "Chương 613: Vô Vọng Hỏa Diễm, Thành! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-615.txt",
+     "title": "Chương 614: Vô Vọng Hỏa Diễm, Thành! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-616.txt",
+     "title": "Chương 615: Vô Vọng Hỏa Diễm, Thành! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-617.txt",
+     "title": "Chương 616: Không Biết Sống Chết! Trực Tiếp Bóp Chết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-618.txt",
+     "title": "Chương 617: Không Biết Sống Chết! Trực Tiếp Bóp Chết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-619.txt",
+     "title": "Chương 618: Không Biết Sống Chết! Trực Tiếp Bóp Chết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-620.txt",
+     "title": "Chương 619: Hạ Chiến Thư!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-621.txt",
+     "title": "Chương 620: Mông Phóng Đã Đến!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-622.txt",
+     "title": "Chương 621: Đánh Bại Mông Phóng! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-623.txt",
+     "title": "Chương 622: Đánh Bại Mông Phóng! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-624.txt",
+     "title": "Chương 623: Đánh Bại Mông Phóng! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-625.txt",
+     "title": "Chương 624: Đánh Bại Mông Phóng! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-626.txt",
+     "title": "Chương 625: Đánh Bại Mông Phóng! 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-627.txt",
+     "title": "Chương 626: Thiên Hạ Đại Thế? Chê Cười!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-628.txt",
+     "title": "Chương 627: Đánh Bại Toàn Bộ, Chết Đi! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-629.txt",
+     "title": "Chương 628: Đánh Bại Toàn Bộ, Chết Đi! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-630.txt",
+     "title": "Chương 629: Đánh Bại Toàn Bộ, Chết Đi! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-631.txt",
+     "title": "Chương 630: Đánh Bại Toàn Bộ, Chết Đi! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-632.txt",
+     "title": "Chương 631: Bí Mật Động Trời! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-633.txt",
+     "title": "Chương 632: Bí Mật Động Trời! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-634.txt",
+     "title": "Chương 633: Bí Mật Động Trời! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-635.txt",
+     "title": "Chương 634: Thiên Phú Mới!"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-636.txt",
+     "title": "Chương 635: Câu Thông Thiên Ma, Niết Bàn Thất Trọng Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-637.txt",
+     "title": "Chương 636: Câu Thông Thiên Ma, Niết Bàn Thất Trọng Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-638.txt",
+     "title": "Chương 637: Câu Thông Thiên Ma, Niết Bàn Thất Trọng Thiên! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-639.txt",
+     "title": "Chương 638: Câu Thông Thiên Ma, Niết Bàn Thất Trọng Thiên! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-640.txt",
+     "title": "Chương 639: Một Chiêu Giải Quyết! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-641.txt",
+     "title": "Chương 640: Một Chiêu Giải Quyết! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-642.txt",
+     "title": "Chương 641: Một Chiêu Giải Quyết! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-643.txt",
+     "title": "Chương 642: Một Chiêu Giải Quyết! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-644.txt",
+     "title": "Chương 643: Chí Dương Hỏa Chủng Xuất Hiện! Luyện Hóa! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-645.txt",
+     "title": "Chương 644: Chí Dương Hỏa Chủng Xuất Hiện! Luyện Hóa! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-646.txt",
+     "title": "Chương 645: Chí Dương Hỏa Chủng Xuất Hiện! Luyện Hóa! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-647.txt",
+     "title": "Chương 646: Chí Dương Hỏa Chủng Xuất Hiện! Luyện Hóa! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-648.txt",
+     "title": "Chương 647: Tung Tích Chân Thân Của Thiên Ma Lão Tổ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-649.txt",
+     "title": "Chương 648: Tung Tích Chân Thân Của Thiên Ma Lão Tổ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-650.txt",
+     "title": "Chương 649: Tung Tích Chân Thân Của Thiên Ma Lão Tổ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-651.txt",
+     "title": "Chương 650: Trở Về Thiên Ma Giáo, Dực Ma Nhất Tộc! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-652.txt",
+     "title": "Chương 651: Trở Về Thiên Ma Giáo, Dực Ma Nhất Tộc! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-653.txt",
+     "title": "Chương 652: Trở Về Thiên Ma Giáo, Dực Ma Nhất Tộc! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-654.txt",
+     "title": "Chương 653: Tránh Né Mũi Nhọn, Gặp Lại Trần Huyền Thiên. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-655.txt",
+     "title": "Chương 654: Tránh Né Mũi Nhọn, Gặp Lại Trần Huyền Thiên. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-656.txt",
+     "title": "Chương 655: Tránh Né Mũi Nhọn, Gặp Lại Trần Huyền Thiên. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-657.txt",
+     "title": "Chương 656: Tránh Né Mũi Nhọn, Gặp Lại Trần Huyền Thiên. 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-658.txt",
+     "title": "Chương 657: Lôi Thần Giáo, Thiên Ma Tả Thủ! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-659.txt",
+     "title": "Chương 658: Lôi Thần Giáo, Thiên Ma Tả Thủ! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-660.txt",
+     "title": "Chương 659: Lôi Thần Giáo, Thiên Ma Tả Thủ! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-661.txt",
+     "title": "Chương 660: Lôi Thần Giáo, Thiên Ma Tả Thủ! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-662.txt",
+     "title": "Chương 661: Lôi Nguyên Thảo! Gặp Lại Viên Phúc Hải. 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-663.txt",
+     "title": "Chương 662: Lôi Nguyên Thảo! Gặp Lại Viên Phúc Hải. 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-664.txt",
+     "title": "Chương 663: Lôi Nguyên Thảo! Gặp Lại Viên Phúc Hải. 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-665.txt",
+     "title": "Chương 664: Trở Về Đại Hoành, Đệ Nhất Cao Thủ? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-666.txt",
+     "title": "Chương 665: Trở Về Đại Hoành, Đệ Nhất Cao Thủ? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-667.txt",
+     "title": "Chương 666: Trở Về Đại Hoành, Đệ Nhất Cao Thủ? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-668.txt",
+     "title": "Chương 667: Trở Về Đại Hoành, Đệ Nhất Cao Thủ? 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-669.txt",
+     "title": "Chương 668: Tình Thế Hỗn Loạn"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-670.txt",
+     "title": "Chương 669: Tình Thế Hỗn Loạn 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-671.txt",
+     "title": "Chương 670: Bá Khí Tuyệt Luân 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-672.txt",
+     "title": "Chương 671: Bá Khí Tuyệt Luân 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-673.txt",
+     "title": "Chương 672: Bá Khí Tuyệt Luân 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-674.txt",
+     "title": "Chương 673: Bá Khí Tuyệt Luân 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-675.txt",
+     "title": "Chương 674: Bá Khí Tuyệt Luân 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-676.txt",
+     "title": "Chương 675: Huyết Nhục Tu La 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-677.txt",
+     "title": "Chương 676: Huyết Nhục Tu La 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-678.txt",
+     "title": "Chương 677: Huyết Nhục Tu La 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-679.txt",
+     "title": "Chương 678: Thiên Phú: Thần Hành! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-680.txt",
+     "title": "Chương 679: Thiên Phú: Thần Hành! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-681.txt",
+     "title": "Chương 680: Thiên Phú: Thần Hành! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-682.txt",
+     "title": "Chương 681: Phạt Ngươi Làm Nô Lệ 100 Năm! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-683.txt",
+     "title": "Chương 682: Phạt Ngươi Làm Nô Lệ 100 Năm! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-684.txt",
+     "title": "Chương 683: Phạt Ngươi Làm Nô Lệ 100 Năm! 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-685.txt",
+     "title": "Chương 684: Phạt Ngươi Làm Nô Lệ 100 Năm! 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-686.txt",
+     "title": "Chương 685: Chấn Động Thiên Hạ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-687.txt",
+     "title": "Chương 686: Chấn Động Thiên Hạ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-688.txt",
+     "title": "Chương 687: Chấn Động Thiên Hạ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-689.txt",
+     "title": "Chương 688: Chấn Động Thiên Hạ 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-690.txt",
+     "title": "Chương 689: Chấn Động Thiên Hạ 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-691.txt",
+     "title": "Chương 690: Trấn Áp Giao Nguyên 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-692.txt",
+     "title": "Chương 691: Trấn Áp Giao Nguyên 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-693.txt",
+     "title": "Chương 692: Trấn Áp Giao Nguyên 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-694.txt",
+     "title": "Chương 693: Đến Bắc Cực Băng Nguyên 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-695.txt",
+     "title": "Chương 694: Đến Bắc Cực Băng Nguyên 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-696.txt",
+     "title": "Chương 695: Đến Bắc Cực Băng Nguyên 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-697.txt",
+     "title": "Chương 696: Tà Quân Vấn Thiên 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-698.txt",
+     "title": "Chương 697: Tà Quân Vấn Thiên 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-699.txt",
+     "title": "Chương 698: Tà Quân Vấn Thiên 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-700.txt",
+     "title": "Chương 699: Săn Huyền Vũ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-701.txt",
+     "title": "Chương 700: Săn Huyền Vũ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-702.txt",
+     "title": "Chương 701: Săn Huyền Vũ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-703.txt",
+     "title": "Chương 702: Cướp Đoạt Tinh Phách Huyền Vũ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-704.txt",
+     "title": "Chương 703: Cướp Đoạt Tinh Phách Huyền Vũ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-705.txt",
+     "title": "Chương 704: Cướp Đoạt Tinh Phách Huyền Vũ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-706.txt",
+     "title": "Chương 705: Cướp Đoạt Tinh Phách Huyền Vũ 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-707.txt",
+     "title": "Chương 706: Diệt Bán Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-708.txt",
+     "title": "Chương 707: Diệt Bán Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-709.txt",
+     "title": "Chương 708: Diệt Bán Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-710.txt",
+     "title": "Chương 709: Diệt Bán Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-711.txt",
+     "title": "Chương 710: Ước Chiến Hoàng Đế Đại Hoành 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-712.txt",
+     "title": "Chương 711: Ước Chiến Hoàng Đế Đại Hoành 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-713.txt",
+     "title": "Chương 712: Ước Chiến Hoàng Đế Đại Hoành 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-714.txt",
+     "title": "Chương 713: Ước Chiến Hoàng Đế Đại Hoành 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-715.txt",
+     "title": "Chương 714: Gió Nổi Mây Vần 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-716.txt",
+     "title": "Chương 715: Gió Nổi Mây Vần 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-717.txt",
+     "title": "Chương 716: Gió Nổi Mây Vần 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-718.txt",
+     "title": "Chương 717: Gió Nổi Mây Vần 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-719.txt",
+     "title": "Chương 718: Đế Vẫn Chi Môn Mở 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-720.txt",
+     "title": "Chương 719: Đế Vẫn Chi Môn Mở 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-721.txt",
+     "title": "Chương 720: Đế Vẫn Chi Môn Mở 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-722.txt",
+     "title": "Chương 721: Đế Vẫn Chi Môn Mở 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-723.txt",
+     "title": "Chương 722: Đế Vẫn Chi Môn Mở 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-724.txt",
+     "title": "Chương 723: Đến Nam Cương 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-725.txt",
+     "title": "Chương 724: Đến Nam Cương 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-726.txt",
+     "title": "Chương 725: Đến Nam Cương 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-727.txt",
+     "title": "Chương 726: Đến Nam Cương 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-728.txt",
+     "title": "Chương 727: Đến Nam Cương 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-729.txt",
+     "title": "Chương 728: Nghiền Ép! Đột Phá Bán Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-730.txt",
+     "title": "Chương 729: Nghiền Ép! Đột Phá Bán Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-731.txt",
+     "title": "Chương 730: Nghiền Ép! Đột Phá Bán Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-732.txt",
+     "title": "Chương 731: Nghiền Ép! Đột Phá Bán Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-733.txt",
+     "title": "Chương 732: Miểu Sát Tà Quân Vấn Thiên! 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-734.txt",
+     "title": "Chương 733: Miểu Sát Tà Quân Vấn Thiên! 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-735.txt",
+     "title": "Chương 734: Cổ Thánh Xuất Thủ! Nhân Họa Đắc Phúc 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-736.txt",
+     "title": "Chương 735: Cổ Thánh Xuất Thủ! Nhân Họa Đắc Phúc 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-737.txt",
+     "title": "Chương 736: Cổ Thánh Xuất Thủ! Nhân Họa Đắc Phúc 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-738.txt",
+     "title": "Chương 737: Cổ Thánh Xuất Thủ! Nhân Họa Đắc Phúc 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-739.txt",
+     "title": "Chương 738: Đế Vẫn Chi Môn Mở 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-740.txt",
+     "title": "Chương 739: Đế Vẫn Chi Môn Mở 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-741.txt",
+     "title": "Chương 740: Đế Vẫn Chi Môn Mở 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-742.txt",
+     "title": "Chương 741: Đế Vẫn Chi Môn Mở 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-743.txt",
+     "title": "Chương 742: Tứ Chi Thiên Ma Lại Xuất Hiện 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-744.txt",
+     "title": "Chương 743: Tứ Chi Thiên Ma Lại Xuất Hiện 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-745.txt",
+     "title": "Chương 744: Tứ Chi Thiên Ma Lại Xuất Hiện 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-746.txt",
+     "title": "Chương 745: Tứ Chi Thiên Ma Lại Xuất Hiện 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-747.txt",
+     "title": "Chương 746: Truyền Thừa Đế Đạo 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-748.txt",
+     "title": "Chương 747: Truyền Thừa Đế Đạo 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-749.txt",
+     "title": "Chương 748: Đột Phá Cổ Thánh, Liên Phá Tam Trọng Thiên 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-750.txt",
+     "title": "Chương 749: Đột Phá Cổ Thánh, Liên Phá Tam Trọng Thiên 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-751.txt",
+     "title": "Chương 750: Đột Phá Cổ Thánh, Liên Phá Tam Trọng Thiên 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-752.txt",
+     "title": "Chương 751: Đồ Sát Dị Tộc 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-753.txt",
+     "title": "Chương 752: Đồ Sát Dị Tộc 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-754.txt",
+     "title": "Chương 753: Diệt Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-755.txt",
+     "title": "Chương 754: Diệt Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-756.txt",
+     "title": "Chương 755: Diệt Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-757.txt",
+     "title": "Chương 756: Diệt Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-758.txt",
+     "title": "Chương 757: Cảnh Cáo Dương Huyền Không"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-759.txt",
+     "title": "Chương 758: Bát Đại Thần Toàn 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-760.txt",
+     "title": "Chương 759: Bát Đại Thần Toàn 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-761.txt",
+     "title": "Chương 760: Bát Đại Thần Toàn 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-762.txt",
+     "title": "Chương 761: Bát Đại Thần Toàn 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-763.txt",
+     "title": "Chương 762: Giết 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-764.txt",
+     "title": "Chương 763: Giết 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-765.txt",
+     "title": "Chương 764: Giết 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-766.txt",
+     "title": "Chương 765: Giết 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-767.txt",
+     "title": "Chương 766: Gặp Lại Thiên Ma Giáo Chủ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-768.txt",
+     "title": "Chương 767: Gặp Lại Thiên Ma Giáo Chủ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-769.txt",
+     "title": "Chương 768: Gặp Lại Thiên Ma Giáo Chủ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-770.txt",
+     "title": "Chương 769: Gặp Lại Thiên Ma Giáo Chủ 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-771.txt",
+     "title": "Chương 770: Diệt Dương Huyền Không"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-772.txt",
+     "title": "Chương 771: Huyển Hoàng Cổ Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-773.txt",
+     "title": "Chương 772: Huyển Hoàng Cổ Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-774.txt",
+     "title": "Chương 773: Huyển Hoàng Cổ Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-775.txt",
+     "title": "Chương 774: Huyển Hoàng Cổ Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-776.txt",
+     "title": "Chương 775: Sao Phải Chạy?"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-777.txt",
+     "title": "Chương 776: Bán Thần Nhập Đại Hoành 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-778.txt",
+     "title": "Chương 777: Bán Thần Nhập Đại Hoành 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-779.txt",
+     "title": "Chương 778: Bán Thần Nhập Đại Hoành 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-780.txt",
+     "title": "Chương 779: Bán Thần Nhập Đại Hoành 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-781.txt",
+     "title": "Chương 780: Tập Kích, Thôn Phệ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-782.txt",
+     "title": "Chương 781: Tập Kích, Thôn Phệ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-783.txt",
+     "title": "Chương 782: Tập Kích, Thôn Phệ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-784.txt",
+     "title": "Chương 783: Tập Kích, Thôn Phệ 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-785.txt",
+     "title": "Chương 784: Tập Kích, Thôn Phệ 5"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-786.txt",
+     "title": "Chương 785: Chân Long Truyền Thừa 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-787.txt",
+     "title": "Chương 786: Chân Long Truyền Thừa 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-788.txt",
+     "title": "Chương 787: Chân Long Truyền Thừa 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-789.txt",
+     "title": "Chương 788: Chân Long Truyền Thừa 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-790.txt",
+     "title": "Chương 789: Phía Trước Có Phải Là Triệu Tiền Bối? 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-791.txt",
+     "title": "Chương 790: Phía Trước Có Phải Là Triệu Tiền Bối? 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-792.txt",
+     "title": "Chương 791: Phía Trước Có Phải Là Triệu Tiền Bối? 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-793.txt",
+     "title": "Chương 792: Chiến Bán Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-794.txt",
+     "title": "Chương 793: Chiến Bán Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-795.txt",
+     "title": "Chương 794: Chiến Bán Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-796.txt",
+     "title": "Chương 795: Chiến Bán Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-797.txt",
+     "title": "Chương 796: Triệu Hậu Tài, Diêm Ma Tộc Nhân 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-798.txt",
+     "title": "Chương 797: Triệu Hậu Tài, Diêm Ma Tộc Nhân 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-799.txt",
+     "title": "Chương 798: Triệu Hậu Tài, Diêm Ma Tộc Nhân 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-800.txt",
+     "title": "Chương 799: Triệu Hậu Tài, Diêm Ma Tộc Nhân 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-801.txt",
+     "title": "Chương 800: Thần Linh Hội Nghị 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-802.txt",
+     "title": "Chương 801: Thần Linh Hội Nghị 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-803.txt",
+     "title": "Chương 802: Thần Linh Hội Nghị 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-804.txt",
+     "title": "Chương 803: Thần Linh Hội Nghị 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-805.txt",
+     "title": "Chương 804: Chuẩn Bị Rời Khỏi Đại Hoành 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-806.txt",
+     "title": "Chương 805: Chuẩn Bị Rời Khỏi Đại Hoành 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-807.txt",
+     "title": "Chương 806: Chuẩn Bị Rời Khỏi Đại Hoành 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-808.txt",
+     "title": "Chương 807: Chuẩn Bị Rời Khỏi Đại Hoành 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-809.txt",
+     "title": "Chương 808: Cửu Nha Lão Nhân 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-810.txt",
+     "title": "Chương 809: Cửu Nha Lão Nhân 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-811.txt",
+     "title": "Chương 810: Cửu Nha Lão Nhân 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-812.txt",
+     "title": "Chương 811: Cửu Nha Lão Nhân 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-813.txt",
+     "title": "Chương 812: Truy Sát Thần Linh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-814.txt",
+     "title": "Chương 813: Truy Sát Thần Linh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-815.txt",
+     "title": "Chương 814: Truy Sát Thần Linh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-816.txt",
+     "title": "Chương 815: Truy Sát Thần Linh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-817.txt",
+     "title": "Chương 816: Hư Đà Kiếm Thánh 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-818.txt",
+     "title": "Chương 817: Hư Đà Kiếm Thánh 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-819.txt",
+     "title": "Chương 818: Hư Đà Kiếm Thánh 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-820.txt",
+     "title": "Chương 819: Hư Đà Kiếm Thánh 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-821.txt",
+     "title": "Chương 820: Chưởng Lộ Sử 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-822.txt",
+     "title": "Chương 821: Chưởng Lộ Sử 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-823.txt",
+     "title": "Chương 822: Chưởng Lộ Sử 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-824.txt",
+     "title": "Chương 823: Chưởng Lộ Sử 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-825.txt",
+     "title": "Chương 824: Triệu Hậu Đức 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-826.txt",
+     "title": "Chương 825: Triệu Hậu Đức 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-827.txt",
+     "title": "Chương 826: Triệu Hậu Đức 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-828.txt",
+     "title": "Chương 827: Triệu Hậu Đức 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-829.txt",
+     "title": "Chương 828: Diêm Ma Truyền Thừa 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-830.txt",
+     "title": "Chương 829: Diêm Ma Truyền Thừa 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-831.txt",
+     "title": "Chương 830: Diêm Ma Truyền Thừa 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-832.txt",
+     "title": "Chương 831: Diêm Ma Truyền Thừa 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-833.txt",
+     "title": "Chương 832: Diêm Ma Pháp Thân 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-834.txt",
+     "title": "Chương 833: Diêm Ma Pháp Thân 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-835.txt",
+     "title": "Chương 834: Diêm Ma Pháp Thân 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-836.txt",
+     "title": "Chương 835: Diêm Ma Pháp Thân 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-837.txt",
+     "title": "Chương 836: Thần Linh Đệ Nhị Bộ 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-838.txt",
+     "title": "Chương 837: Thần Linh Đệ Nhị Bộ 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-839.txt",
+     "title": "Chương 838: Thần Linh Đệ Nhị Bộ 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-840.txt",
+     "title": "Chương 839: Thần Linh Đệ Nhị Bộ 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-841.txt",
+     "title": "Chương 840: Thiên Kiếp Môn 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-842.txt",
+     "title": "Chương 841: Thiên Kiếp Môn 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-843.txt",
+     "title": "Chương 842: Thiên Kiếp Môn 3 &quot;Được rồi, ngươi hãy cẩn thận.&quot; &quot;Ừm.&quot;"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-844.txt",
+     "title": "Chương 843: Thiên Kiếp Môn 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-845.txt",
+     "title": "Chương 844: Chiến 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-846.txt",
+     "title": "Chương 845: Chiến 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-847.txt",
+     "title": "Chương 846: Chiến 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-848.txt",
+     "title": "Chương 847: Chiến 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-849.txt",
+     "title": "Chương 848: Thiên Ma Động Phá Phong 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-850.txt",
+     "title": "Chương 849: Thiên Ma Động Phá Phong 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-851.txt",
+     "title": "Chương 850: Thiên Ma Động Phá Phong 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-852.txt",
+     "title": "Chương 851: Thiên Ma Động Phá Phong 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-853.txt",
+     "title": "Chương 852 - Đại Kết Cục 1"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-854.txt",
+     "title": "Chương 853 - Đại Kết Cục 2"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-855.txt",
+     "title": "Chương 854 - Đại Kết Cục 3"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-856.txt",
+     "title": "Chương 855 - Đại Kết Cục 4"
+    },
+    {
+     "file": "truyen/moi-ngay-khi-luc-cua-ta-tang-truong-100-can/chuong-857.txt",
+     "title": "Chương 856 - Giới Thiệu Truyện Mới"
+    }
+   ],
+   "id": "moi-ngay-khi-luc-cua-ta-tang-truong-100-can",
+   "title": "Mỗi Ngày Khí Lực Của Ta Tăng Trưởng 100 Cân (Dịch)"
   }
  ]
 }
