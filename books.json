@@ -345861,6 +345861,65 @@
    ],
    "id": "kiem-phap-vuong-gia",
    "title": "Kiếm Pháp Vương Giả"
+  },
+  {
+   "author": "Vô Danh",
+   "chapters": [
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-1.txt",
+     "title": "Quyển 1 - Chương 1"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-2.txt",
+     "title": "Quyển 1 - Chương 2"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-3.txt",
+     "title": "Quyển 1 - Chương 3"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-4.txt",
+     "title": "Quyển 1 - Chương 4"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-5.txt",
+     "title": "Quyển 1 - Chương 5"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-6.txt",
+     "title": "Quyển 2 - Chương 5"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-7.txt",
+     "title": "Quyển 2 - Chương 7"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-8.txt",
+     "title": "Quyển 2 - Chương 8"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-9.txt",
+     "title": "Quyển 2 - Chương 9"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-10.txt",
+     "title": "Quyển 2 - Chương 10"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-11.txt",
+     "title": "Quyển 2 - Chương 11"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-12.txt",
+     "title": "Quyển 4 - Chương 1"
+    },
+    {
+     "file": "truyen/tu-dai-danh-bo-chan-quan-dong/chuong-13.txt",
+     "title": "Quyển 4 - Chương 11"
+    }
+   ],
+   "id": "tu-dai-danh-bo-chan-quan-dong",
+   "title": "Tứ Đại Danh Bộ Chấn Quan Đông"
   }
  ]
 }
