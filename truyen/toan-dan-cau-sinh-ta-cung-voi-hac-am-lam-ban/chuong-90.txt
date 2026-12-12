@@ -1,0 +1,63 @@
+Chương 90. Nhân vật chính mặt ngoài
+
+Nhân vật chính bảng đổi mới cùng lỗ hổng chữa trị.
+(không phải muốn thủy, một chương này số lượng từ không đủ không phát ra được)
+(đổi mới đẳng cấp số liệu cùng với mới lấy được hai cái kỹ năng, có thể nhảy qua)
+—— —— —— ——
+Họ tên; Độc Hành Giả Yến Tước
+Trạng thái; Sương mù thích ứng vĩnh cửu (công +40, nhanh +20)
+Chủng tộc; Thâm Lam Nhân Tộc (nhị)
+Chủng tộc tăng thêm; Thâm Lam huyết dịch
+Thiên phú; Huyễn tưởng vân trang trí (ngươi cần tốn tốn thời gian trước giờ ghi vào dị năng, f giai có được kỹ năng vị 3/3, lấy được năng lực hạn chế là e giai)
+Đẳng cấp; 19
+Điểm kinh nghiệm EXP; 3145/10000
+Thuộc tính; Sức mạnh 90 (+6) thể chất 68 (+10) nhanh nhẹn 45 (+3) trí lực (Intelligence) 20 (+1) tinh thần 19, may mắn 2 (+1)
+Tự do điểm thuộc tính; 0
+HP; 10300/10300
+Thể lực; 762/762
+Lực công kích; 1386~1675 (+775)
+Phá giáp; 20
+Phòng ngự; 138 (+70) phương pháp kháng; 40 hỏa kháng; 40
+Tốc độ; 490 (+40)
+Nguyên lực; 418/418
+Cấp bậc; f (thể chất +5, sức mạnh +3, trí lực (Intelligence) +1, nhanh nhẹn +1)
+Chủ chức nghiệp; Võ Giả (một) học đồ (sử dụng vũ khí lạnh lúc thu hoạch được tổn thương tăng thêm, mỗi có được 5 điểm Nguyên lực công kích +1)
+Phó chức nghiệp; Liệp Ma Giả thú cấp (thể chất +5 sức mạnh +3 nhanh nhẹn +2)
+Kỹ năng (bị động); Sơ cấp kỹ xảo cách đấu (cơ sở nhất năng lực chiến đấu, cung cấp nhất định lực công kích sửa đổi)
+Sơ cấp binh giới kỹ nghệ (sử dụng binh giới lúc càng thêm thuần thục, ngoài định mức cung cấp điểm sửa đổi)
+Sơ cấp thần bí học tri thức (nắm giữ nhất định thần bí học thường thức, là đọc thần bí học thư tịch, tiến hành bước kế tiếp học tập cánh cửa)
+Hiểu ý (giao phó Nguyên lực bộc phát năng lực, đang sử dụng Nguyên lực đánh ra lúc công kích có xác suất tạo thành 1.5 lần công kích)
+Chống đỡ (sử dụng binh giới gia tăng đón đỡ công kích xác xuất thành công, phán định thuộc tính; Sức mạnh)
+Ô nhiễm thích ứng (miễn dịch cường độ thấp sương mù ô nhiễm, với bên trong độ ô nhiễm có nhất định kháng tính)
+Săn Ma Giáo Quan (có được so với thú cấp Liệp Ma Giả càng toàn diện năng lực, làm phó chức nghiệp "Liệp Ma Giả" cung cấp thuộc tính tăng phúc gia tăng 30%)
+Liệp Ma Chi Liêm (đối với không phải người hình sinh vật lực công kích đề cao 20%)
+Kỹ năng (chủ động); Nguyên Ba Trảm (tiêu hao Nguyên lực ngưng tụ nguyên đợt, đánh ra tính dễ nổ tổn thương, 1 Nguyên lực =3 công kích)
+new! Nát hạm (tiêu hao Nguyên lực tiến hành ngắn ngủi tụ lực, tụ lực thời gian là 3 giây [căn cứ tốc độ] tụ lực thời gian càng lâu, tạo thành tổn thương càng cao, tối cao tổn thương là 3*1675+3000, thời gian cooldown 5 phút đồng hồ)
+Kỹ năng (tạm thời); Lục Trượng Quang Lao hoàn toàn
+Lời thật lòng đại mạo hiểm hoàn toàn
+Tử Đạn Thì Gian hoàn toàn
+Trang bị; Sồ Long Giới, Vụ Thú Trang
+【 chú thích; Vụ Thú Trang là Thẩm Hộc tại giao dịch kênh một lần nữa mua sắm 】
+Thác Mễ kính bảo hộ, thực tập săn ma trang phục
+Khóa lại; Phục sinh tệ
+Sủng vật; Miệng rộng (bảo rương quái lam)
+new! Chiêu tài tiến bảo bảo rương quái chuyên môn kỹ năng
+(hướng bảo rương quái thể nội đầu nhập hỏa tệ nhưng góp nhặt may mắn giá trị, làm may mắn giá trị đạt tới 100% lúc, lần tiếp theo thiên phú tìm bảo lấy được đạo cụ phẩm chất chí ít có một kiện tăng lên đến màu lam)
+Nên kỹ năng biết nương theo bảo rương quái phẩm chất tăng lên mà tăng lên.
+【 hoàn thành một lần chủng tộc tấn thăng bộ tộc có trí tuệ, so với chiến năm cặn bã mạnh một điểm, chiến lực 5. 0 】
+Chú thích; Chúc mừng ngươi hoàn thành chủng tộc lần thứ nhất tấn thăng, ngươi bây giờ chỉ từ chủng tộc đi lên kể đã vượt qua Goblin!
+—— —— —— ——
+(trở xuống là tập hợp số lượng từ quá xét duyệt khâu, có thể nhảy qua)
+Yến Tước đi tới thành phố và thị trấn trung tâm quảng trường, người ở đây âm thanh huyên náo, náo nhiệt phi phàm. Trên quảng trường chật ních muôn hình muôn vẻ player, bọn hắn hoặc ngừng chân nói chuyện với nhau, hoặc qua lại mỗi cái quầy hàng ở giữa, tìm kiếm mình ngưỡng mộ trong lòng vật phẩm hoặc là nhiệm vụ. Yến Tước một bên cẩn thận từng li từng tí tránh đi đám người, một bên ánh mắt nhạy bén địa quét mắt bốn phía, hy vọng có thể tìm tới một số đối với mình vật hữu dụng.
+Yến Tước dạo bước trên quảng trường, dần dần xem lấy rực rỡ muôn màu quầy hàng. Đột nhiên, ánh mắt của hắn bị một cái nơi hẻo lánh bên trong kỳ lạ cảnh tượng hấp dẫn. Nơi đó ngồi một cái khuôn mặt cổ quái lão nhân, trước người hắn trưng bày lấy một bản cũ nát không chịu nổi thư tịch, mà quyển sách kia đang tản ra yếu ớt nhưng làm người khác chú ý quang mang. Yến Tước cảm thấy một trận hiếu kỳ, không tự chủ được hướng phía cái kia nơi hẻo lánh đi đến.
+Làm Yến Tước tới gần lão nhân lúc, lão nhân chậm rãi ngẩng đầu, nhìn thẳng hắn một chút. Lão nhân trong mắt tựa hồ ẩn chứa sâu sắc trí tuệ, hắn nhẹ giọng nói ra; "Người trẻ tuổi, ta từ trong ánh mắt của ngươi thấy được một tia mê mang. Có lẽ quyển sách này có thể vì ngươi chỉ dẫn tiến lên phương hướng."Dứt lời, lão nhân đem trong tay sách vở hướng về phía trước đưa đưa.
+Yến Tước cẩn thận từng li từng tí tiếp nhận sách vở, nhẹ nhàng lật ra trang sách. Đập vào mi mắt là một số liên quan tới di tích cổ xưa thần bí truyền thuyết. Theo ghi chép, tại một mảnh hoang vu trong hoang dã, ẩn giấu đi một tòa thần bí khó lường tòa thành. Tòa pháo đài này nghe nói ẩn chứa bảo tàng vô tận cùng cường đại ma Pháp Lực lượng, là tất cả Mạo Hiểm Giả tha thiết ước mơ mục tiêu.
+Yến Tước nhịp tim không khỏi tăng nhanh mấy phần, ý hắn biết đến khả năng này là một lần tăng lên thực lực bản thân tuyệt hảo cơ hội. Nếu như có thể tìm tới toà kia thần bí tòa thành cũng cởi ra bí mật trong đó, có lẽ liền có thể thu hoạch được trước nay chưa có sức mạnh cùng tài phú. Đi qua một phen suy nghĩ, Yến Tước quyết định tiếp nhận lão nhân nhiệm vụ, bước lên tìm kiếm thần bí tòa thành gian nan hành trình.
+Yến Tước hướng lão nhân nói tạ về sau, dứt khoát quay người rời đi trung tâm quảng trường. Hắn giấu trong lòng quyển kia tràn ngập bí ẩn thư tịch, nện bước kiên định bộ pháp, bắt đầu đoạn này tràn ngập không biết cùng khiêu chiến mạo hiểm hành trình. Con đường phía trước gồ ghề nhấp nhô, nhưng Yến Tước không sợ hãi chút nào, hắn tin tưởng chỉ cần kiên trì không ngừng, liền nhất định có thể tìm tới toà kia trong truyền thuyết thần bí tòa thành, thực hiện giấc mộng của mình.
+Trên đường đi, hắn xuyên qua rậm rạp mà u ám rừng cây, vượt qua cao vút trong mây hiểm trở núi cao, tao ngộ rất nhiều làm cho người rùng mình nguy hiểm quái vật cùng với che kín bụi gai trí mạng cạm bẫy.
+Nhưng mà, nương tựa theo bản thân cường đại vô cùng thực lực cùng vượt qua thường nhân cơ trí, Yến Tước trải qua trăm cay nghìn đắng, bài trừ muôn vàn khó khăn, rốt cục thành công địa tìm được toà kia chỉ tồn tại ở trong truyền thuyết cổ lão tòa thành.
+Tòa pháo đài này tựa như trong ngủ mê cự thú, lẳng lặng địa đứng sừng sững ở một mảnh hoang vu nơi, tản ra thần bí khó lường khí tức, để người không rét mà run.
+Yến Tước đứng tại tòa thành trước, tâm tình khác thường khẩn trương, nhưng hắn thật sâu biết, nếu như muốn hoàn thành sứ mạng của mình, nhất định phải dũng cảm mà đối diện hết thảy trước mắt.
+Thế là, hắn hít sâu một hơi, ổn định lại tâm thần, sau đó dứt khoát quyết nhiên đưa tay đẩy ra cái kia phiến đóng chặt to lớn cửa thành.
+Theo "Két" một tiếng, nặng nề cửa lớn từ từ mở ra, Yến Tước không chút do dự bước vào tòa thành nội bộ..
+Giờ này khắc này, chờ đợi hắn đến tột cùng sẽ là gì chứ? Là bảo tàng vô tận vẫn là giấu ở sâu trong bóng tối kinh khủng nguy cơ? Không người biết được đáp án, chỉ có thời gian mới có thể công bố bí ẩn này ngọn nguồn.

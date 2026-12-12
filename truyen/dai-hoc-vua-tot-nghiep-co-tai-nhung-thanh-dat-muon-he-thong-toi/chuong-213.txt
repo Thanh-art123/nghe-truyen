@@ -1,0 +1,149 @@
+Chương 212: Chân chính đồng bạn
+
+Chương 212; Chân chính đồng bạn
+
+Đức cơ kỳ hai cao ốc, vĩnh cửu ảnh văn hóa.
+
+Trong văn phòng tổng giám đốc, Tô Hằng chính giữa chuyên chú điều chỉnh thử lấy Linh Ngữ AI hạch tâm phép tính.
+
+Đột nhiên, quen thuộc tiếng hệ thống nhắc nhở tại trong đầu vang lên
+
+"Đinh —— "
+
+"Kiểm tra đo lường đến Đỗ Thừa Trạch một nhà đã toàn viên sa lưới, Thuấn Hi khoa kỹ sắp phá sản thanh toán, nhiệm vụ [ trời lạnh vương phá ] sớm hoàn thành."
+
+"Nhiệm vụ ban thưởng; GPU cơ cấu hạch tâm kỹ thuật."
+
+"Xét thấy nhiệm vụ hoàn thành năng suất vượt qua mong chờ, ban thưởng kỹ thuật tướng lĩnh trước hiện thế cao nhất trình độ một đời, cũng ngoài định mức tặng kèm hoàn chỉnh phương án giải quyết; 512 trương H100 tính toán thẻ tạo thành AI huấn luyện tụ quần (chứa đồng bộ cơ sở phương tiện)."
+
+(chú thích; Tụ quần hạch tâm bộ phận đem tại trong vòng 7 ngày từng nhóm đưa đến, mời kí chủ bảo đảm sân bãi, cơ sở điện lực cùng mạng lưới tiếp lời chuẩn bị sẵn sàng, cũng bảo trì điện thoại thông suốt. )
+
+Theo lấy tiếng nhắc nhở kết thúc, một cỗ to lớn tin tức lưu tràn vào Tô Hằng não hải.
+
+Trải qua mấy lần trước thích ứng, lần này hắn chỉ là hơi hơi nhíu mày, rất nhanh liền khôi phục thái độ bình thường.
+
+Ngắn ngủi mấy giây sau, Tô Hằng liền bắt đầu sắp xếp trong đầu hiện lên tài liệu.
+
+Nhưng càng là đi sâu xem xét, thì càng chấn kinh.
+
+Cái này cơ cấu lực tính toán dĩ nhiên là NVIDIA mới nhất B200 chip gấp ba có thừa, công hao lại hạ thấp 50%!
+
+Càng làm cho người ta khiếp sợ là, trong tư liệu không chỉ bao hàm chip thiết kế, còn có nguyên bộ phong trang công nghệ, khu động cơ cấu, thậm chí cặn kẽ đến dây chuyền sản xuất kiến thiết phương án.
+
+"Đây quả thực có thể trực tiếp sản xuất hàng loạt. . ."
+
+Tô Hằng âm thầm sợ hãi thán phục, lập tức lại cười khổ lắc đầu.
+
+Hiện thực là tàn khốc, không nói đến mấu chốt 3 nm chế trình trước mắt chỉ có đài tích điện năng đủ làm thay, riêng là tùy tiện lấy ra loại này có tính đột phá kỹ thuật, cũng đủ để cho hắn lâm vào mạng nhỏ khó đảm bảo tình huống.
+
+Vẫn là đến giấu tài, ít nhất phải đẳng Linh Ngữ khoa kỹ phát triển đến ChatGPT dạng kia quy mô, mới có thể suy nghĩ đẩy ra loại kỹ thuật này.
+
+Trước mắt vẫn là trước dùng NVIDIA chip tương đối ổn thỏa. Cũng may hệ thống đầy đủ tri kỷ, trực tiếp cho phối trí một bộ 512 thẻ H100 tụ quần!
+
+Tô Hằng trong lúc đang suy tư, điện thoại đột nhiên chấn động.
+
+Điện báo biểu hiện là một cái số xa lạ.
+
+"Uy?"
+
+"Ngài khỏe chứ, Tô tiên sinh." Bên đầu điện thoại kia truyền đến một cái ôn hòa giọng nữ, "Nơi này là NVIDIA toàn cầu chiến lược hợp tác bộ. Phi thường vinh hạnh thông tri ngài, ngài đặt hàng 'NVIDIA DGX SuperPOD with 512 x H100 GPUs 'Hoàn chỉnh phương án giải quyết đã tiến vào giao phó quá trình."
+
+Tô Hằng nao nao; "Nhanh như vậy?"
+
+"Đúng vậy, Tô tiên sinh. Ngài đơn đặt hàng đã bị tiêu ký là cao nhất ưu tiên cấp. Hạch tâm bộ phận đem thông qua đặc thù hậu cần thông đạo ở dưới thứ hai số 22 đến Trung Quốc hải quan, đám đầu tiên thiết bị đem tại cùng ngày buổi sáng đưa đến đắt ty. Tồn trữ hệ thống cùng dịch lạnh bài mục đẳng đến tiếp sau lượt đem tại 48 giờ bên trong hoàn thành giao phó."
+
+Đối phương dừng một chút, tiếp tục nói, "Mặt khác, căn cứ phục vụ thoả thuận, tổng bộ đem phái chuyên ngành bố trí đoàn đội tại số 22 hai giờ chiều đến, toàn trình phụ trách tụ quần bố trí làm việc."
+
+"Chuyên ngành bố trí đoàn đội?" Tô Hằng có chút bất ngờ.
+
+"Đây là theo đơn đặt hàng tặng kèm phục vụ." Đối phương lễ phép giải thích, "Đoàn đội đem phụ trách toàn bộ tụ quần bố trí, cùng bước đầu tiêu chuẩn cơ bản khảo thí cùng tính năng điều ưu. Dự tính toàn bộ bố trí cùng điều ưu chu kỳ cần 710 cái thời gian làm việc."
+
+Tô Hằng cảm thấy hiểu rõ, cái này tất nhiên là hệ thống vận hành kết quả, bằng không NVIDIA sẽ không coi trọng như vậy.
+
+"Minh bạch, phi thường cảm tạ. Chúng ta sẽ dốc toàn lực phối hợp."
+
+"Không khách khí, Tô tiên sinh. Có thể vì Linh Ngữ khoa kỹ dạng này mới trỗi dậy lực lượng cung cấp ủng hộ, là vinh hạnh của chúng ta. Cầu chúc ngài AI hạng mục đạt được tính đột phá tiến triển. Có bất luận cái gì nhu cầu, mời theo lúc liên hệ chi này chuyên môn đoàn đội. Gặp lại."
+
+Cúp điện thoại, Tô Hằng tựa lưng vào ghế ngồi, thở thật dài nhẹ nhõm một cái.
+
+Tuy là hạch tâm kỹ thuật vẫn không thể thấy hết, nhưng cái này đỉnh phối "Tại ngũ" lực tính toán bình đài, đủ để cho Linh Ngữ tốc độ tiến hóa tăng lên mấy cái lượng cấp.
+
+Kìm nén không được hưng phấn, Tô Hằng đứng dậy hướng đi phòng hội nghị.
+
+Xuyên thấu qua cửa thủy tinh, nhìn thấy Mạnh Linh Ngọc đang cùng Tiếu nụ ngay tại phỏng vấn tài vụ cương vị ứng viên.
+
+Mạnh Linh Ngọc chính xác là cái xứng chức đối tác, Linh Ngữ khoa kỹ mới thành lập, trước mắt cần cùng vĩnh cửu ảnh văn hóa dùng chung nhân sự đoàn đội, Tiếu nụ lượng công việc đột nhiên tăng, mà Mạnh Linh Ngọc không nói hai lời liền chủ động chia sẻ thông báo tuyển dụng sự vụ.
+
+Có nàng tại, đẳng Linh Ngữ AI khai phá hoàn thành, chính mình nói không chắc thật có thể làm cái vung tay Chưởng Quỹ.
+
+Đẳng phỏng vấn kết thúc, Tô Hằng lập tức hướng Mạnh Linh Ngọc vẫy tay ra hiệu.
+
+Đem nàng đưa đến văn phòng sau, Mạnh Linh Ngọc nghi ngờ hỏi; "Thế nào? Chuyện gì vội vã như vậy?"
+
+"Có cái tin tức vô cùng tốt!" Tô Hằng khó nén hưng phấn, "Thứ hai, một bộ 512 thẻ H100 tụ quần liền muốn đưa đến công ty, còn có chuyên ngành bố trí đoàn đội tùy hành."
+
+Mạnh Linh Ngọc đầu tiên là sững sờ, lập tức khiếp sợ hạ giọng; "512 thẻ H100? Đây không phải đã bị cấm bán đại lục ư? Đơn thẻ xuất xưởng giá liền muốn 3.5 vạn đô la Mỹ lên, chợ đen càng là xào đến giá trên trời, ngươi đến tột cùng là thế nào. . ."
+
+"Cái này. . . Con đường quả thật có chút đặc thù, nhưng thủ tục tuyệt đối chính quy hợp pháp."
+
+Tô Hằng hàm hồ giải thích một chút, hệ thống loại vật này khẳng định không thể nói, chỉ có thể cường điệu tính hợp pháp.
+
+"Hiện tại việc cấp bách là sân bãi cùng điện lực vấn đề. NVIDIA đoàn đội thứ hai liền đến, buổi sáng đưa thiết bị, hai giờ chiều bắt đầu bố trí."
+
+Mạnh Linh Ngọc hít sâu một hơi, cưỡng chế nội tâm chấn kinh.
+
+Nàng biết Tô Hằng tại hải ngoại có tài nguyên, nhưng có thể làm được loại trình độ này quả thực làm nàng bất ngờ.
+
+Bất quá trước mắt chính xác gặp phải nan đề, Mạnh Linh Ngọc ánh mắt run lên, nhanh chóng tiến vào suy nghĩ trạng thái.
+
+"Ta nhớ tầng 21 còn trống không, việc này giao cho ta. Ta liền liên hệ vật nghiệp, công trình đội bên kia cũng có người quen, khẩn cấp thi công có lẽ kịp, cuối cùng không tính hôm nay còn có sáu ngày thời gian."
+
+"Vậy là tốt rồi."
+
+Tô Hằng nhẹ nhàng thở ra.
+
+Quả nhiên kéo Mạnh Linh Ngọc nhập bọn là cái sáng suốt quyết định, nhân mạch của nàng mạng lưới chính xác rộng lớn, các ngành các nghề đều có phương pháp.
+
+Ngay tại Mạnh Linh Ngọc lúc chuẩn bị rời đi, nàng đột nhiên quay người nói; "Chờ một chút, cái này tụ quần thiết bị giá trị gần 3 ức, phía trước chúng ta cổ quyền phân phối phương án cần lần nữa điều chỉnh."
+
+"Cái này. . ."
+
+"Trước hết nghe ta nói xong, " Mạnh Linh Ngọc ánh mắt sáng rực xem lấy Tô Hằng, "Ta không thích chiếm người tiện nghi. Ban đầu phương án là ngươi kỹ thuật chiếm cỗ 60% ta đầu nhập 2 ức tài chính cùng nhân mạch chiếm 30% còn lại 10% xem như nhân viên thời điểm quyền hồ. Nhưng bây giờ tình huống khác biệt."
+
+Nàng mạch lạc rõ ràng phân tích nói; "Cái này 512 thẻ H100 tụ quần, theo thấp nhất xuất xưởng giá tính toán đều giá trị 3 ức, đã vượt qua ta cam kết 2 ức đầu tư. Ban đầu cổ quyền cơ cấu là dựa vào kỹ thuật + tiền mặt hình thức, hiện tại ngươi ngoài định mức đầu nhập vào càng có giá trị mũi nhọn phần cứng tài sản."
+
+Tô Hằng không nghĩ tới Mạnh Linh Ngọc phản ứng nhanh như vậy, tính toán như vậy tinh chuẩn, nhất thời có chút nghẹn lời; "Linh Ngọc, kỳ thực. . ."
+
+"Tô Hằng, đừng đánh đoạn ta." Mạnh Linh Ngọc đưa tay ngăn lại, thần tình nghiêm túc mà thẳng thắn, "Ta làm việc coi trọng công bằng cùng lâu dài. Tại hạch tâm lực tính toán trên tài nguyên chiếm lớn như vậy tiện nghi, đã làm trái nguyên tắc của ta, cũng bất lợi cho đến tiếp sau hợp tác."
+
+Nàng bước nhanh đi đến trước bàn làm việc, nâng bút trên giấy viết xuống mấy hàng rõ ràng điều khoản
+
+[ tài sản định giá ]; H100 tụ quần hoàn chỉnh phương án giải quyết (chứa bố trí phục vụ) giá trị 2.8 ức NDT
+
+(chú thích; Bảo thủ tính toán, vẻn vẹn chứa phần cứng thành phẩm tới hợp lý phục vụ hơn giá, không đưa vào cấm vận mang tới khan hiếm tính giá trị)
+
+[ kỹ thuật định giá ]; Linh Ngữ mô hình hạch tâm cơ sở kỹ thuật duy trì nguyên định giá (quy ra 60% cổ phần)
+
+[ tiền mặt đầu nhập ]; Mạnh Linh Ngọc cam kết 2 ức NDT đầu tư duy trì không thay đổi
+
+"Dựa theo cái phương án này, " Mạnh Linh Ngọc đem giấy chuyển hướng Tô Hằng, "Ngươi tương đương với ngoài định mức đầu nhập vào giá trị 2.8 ức tư liệu sản xuất. Mà ta 2 ức tiền mặt chưa trọn vẹn đúng chỗ, nó giá trị đối với cái này mấu chốt lực tính toán bình đài đã lớn bức ngâm nước."
+
+Nàng dừng một chút, tiếp tục nói; "Bởi vậy điều chỉnh sau cổ quyền kết cấu hẳn là; Ngươi cầm cỗ 80%; ta cầm cỗ 18%; nhân viên thời điểm quyền hồ 2%. Cuối cùng giá trị thực tế đã viễn siêu ban đầu 10%."
+
+"Linh Ngọc, ngươi. . ."
+
+Tô Hằng bị nàng thẳng thắn cùng cách cục thật sâu xúc động.
+
+Tại lợi ích trước mặt, có rất ít người có thể chủ động buông tha tới tay cổ phần.
+
+Phần này thanh tỉnh cùng cách cục, để hắn không kềm nổi đối trước mắt nữ tử này sinh ra mấy phần khâm phục.
+
+"Đừng nghĩ nhiều, Tô Hằng." Mạnh Linh Ngọc khoát khoát tay, "Đây là cơ bản nhất thương nghiệp suy luận, cũng là hợp tác cơ sở. Hiện tại quan trọng nhất chính là, để cái này giá trị 3 ức bảo bối tại hạ thứ hai thuận lợi an cư lạc nghiệp!"
+
+Nàng nhìn một chút đồng hồ, lôi lệ phong hành nói; "Cổ quyền thoả thuận bản dự thảo ta sẽ để pháp vụ ngày mai trước khi tan việc nghĩ hảo, chúng ta mau chóng ký. Hiện tại ta phải đến giải quyết sân bãi vấn đề, ngươi liền chuyên chú viết dấu hiệu a."
+
+Lời còn chưa dứt, nàng đã quay người rời đi.
+
+Tô Hằng nhìn bóng lưng nàng rời đi, trong lòng đã tràn ngập lòng tin, lại dâng lên một cỗ ấm áp.
+
+Có dạng này một cái hợp tác đồng bạn, Linh Ngữ chân chính ra mắt một ngày nhất định có thể thay đổi thế giới.
