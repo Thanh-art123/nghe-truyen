@@ -1,0 +1,63 @@
+Chương 205. Vấn đề trăm vàng trăm nông
+
+Chương 205; Vấn đề trăm vàng trăm nông
+Vũ Thi thấp thỏm bất an, sợ rằng không có cơm ăn, Lăng Vũ cười nói; “Ngươi nhớ cho kỹ, ruộng đất một trăm bốn mươi bốn phương, chỗ ở ba mươi sáu phương, chắc chắn không sai. Ngày mai đi nói với sư phụ, nàng chắc chắn sẽ khen ngươi.”
+Vũ Thi ghi nhớ đáp án, dự định ngày mai sẽ đi tìm sư phụ nộp bài tập.
+Ngày hôm sau, sau khi Vũ Thi đưa bữa tối đến, vui vẻ ôm lấy Lăng Vũ; “Đúng rồi đúng rồi! Đáp án ngươi cho là thật sự đúng! Sư phụ khen ta cuối cùng cũng khai thông rồi!”
+Lăng Vũ cười đẩy nàng ra; “Nàng không hỏi ngươi cách giải sao?”
+Vũ Thi lắc đầu; “Không có. Sư phụ hình như rất bận, không để ý đến ta lắm.”
+Tiếp theo, Vũ Thi thường xuyên lấy bài toán ra hỏi hắn, đề bài đều rất đơn giản, tương đương với bài toán có lời văn cấp tiểu học, thỉnh thoảng có bài khó cũng chỉ là trình độ trung học, Lăng Vũ rất nhanh đã giải xong.
+Vũ Thi vừa kinh ngạc vừa buồn bực; “Này, hắn hình như một chút cũng không ngốc nha….”
+Buồn bực một hồi, nàng lại nảy sinh sự sùng bái, theo Lăng Vũ học cách giải đề.
+Nhưng cách giải của Lăng Vũ là cách giải phương trình thường dùng đời sau, đối với người bây giờ mà nói, tư duy vô cùng kỳ quái, Vũ Thi khó mà hiểu được loại tư duy này, học thế nào cũng không học được.
+Thời gian này, phó các chủ Lâm Tử cũng thường xuyên đến gây khó dễ cho Lăng Vũ, bớt xén đồ dùng của hắn, có lúc còn hất đổ cơm, không cho Lăng Vũ ăn.
+Lúc Lăng Vũ ra ngoài hoạt động, Lâm Tử cũng thường xuyên tìm cớ, làm Lăng Vũ bị bỏng.
+May mà có Vũ Thi làm bảo mẫu, Lăng Vũ cũng không có gì đáng ngại, cuộc sống hằng ngày chính là rớt máu, thêm máu, rớt máu thêm máu…
+Vài ngày sau, Vũ Thi đưa cơm nói; “Sư phụ lại bố trí một đề, bảo ta trong vòng ba ngày giải cho nàng.”
+Nói xong từ dưới khay cơm lấy ra một cuộn trúc giản, trên viết; Trăm vàng thuê trăm nông. Tuấn nông năm vàng một người, thục nông ba vàng một người, lại nông một vàng ba người. Tiền chỉ có thể tiêu hết, không thể còn thừa. Ba nông đều cần, tổng cộng trăm người, không thể nhiều cũng không thể ít. Hỏi, tuấn nông, thục nông, lại nông mỗi người thuê mấy người?
+Đề bài có chút phức tạp, lại nửa cổ không bạch, đọc lên vô cùng khó khăn, Lăng Vũ đọc hai ba lần mới hiểu rõ ý đề.
+Thì ra đề bài này nói là, muốn dùng 100 đồng vàng thuê 100 nông dân, nông dân chia làm ba loại, tuấn nông thục nông lại nông, giá tiền đều không giống nhau, đề bài yêu cầu ba loại nông dân đều phải thuê, số người cộng lại phải vừa đúng 100 người, 100 đồng vàng cũng phải vừa vặn tiêu hết.
+“Nông dân thì nông dân, còn tuấn nông, tướng mạo đẹp có thể tăng sản lượng sao? Lại nông thuê làm gì, giữ lại đánh địa chủ sao.” Lăng Vũ không nhịn được mà phàn nàn.
+Hắn suy nghĩ một hồi, xin giấy bút, ở trên viết viết vẽ vẽ.
+Lăng Vũ viết ra một hệ phương trình; X+y+z=100, 5x+3y+1/3z=100.
+Ba ẩn số, hai phương trình, đây là một hệ phương trình vô định.
+Vận dụng phép khử, có thể trước tiên khử Z, lại được phương trình thứ ba.
+Ngoài ra lại đặt một tham số nguyên k, dùng để phụ trợ tính toán, có thể được; x=4k, y=257k, z=75+3k.
+Hắn rất nhanh giải ra tuấn nông 4 người, thục nông 18 người, lại nông 78 người, cộng lại vừa đúng một trăm nông dân, hơn nữa vừa vặn tiêu hết một trăm vàng, một phân không nhiều, một phân không ít.
+Vũ Thi thấy hắn xoẹt xoẹt xoẹt đã giải ra đề, trên mặt lộ ra vẻ kính phục; “Lăng ca ca, thì ra ngươi thông minh như vậy nha!”
+Lăng Vũ cười xoa đầu nàng; “Khả Đạt Áp, xem ngươi còn nói ta ngốc không.”
+Vũ Thi chu môi, thỉnh giáo cách giải.
+Nhưng Lăng Vũ dạy nửa ngày, nàng vẫn là không học được, chỉ có thể học thuộc lòng, đem đáp án và đại khái tư duy học thuộc lòng.
+Buổi tối ngày hôm sau, Lăng Vũ lại bị lôi đi trang điểm, cho Tần Tư Cầm thưởng thức, Tần Tư Cầm nhìn chằm chằm hắn một hồi, đột nhiên hỏi; “Đề đó là ngươi giải đúng không?”
+“Cái gì?” Lăng Vũ giả ngu.
+“Đừng giả vờ nữa, Vũ Thi cái con bé ngốc đó, làm sao có thể giải ra vấn đề trăm vàng trăm nông.” Tần Tư Cầm lười biếng vuốt mái tóc.
+Tóc nàng rất dài, rũ xuống trên bàn, trên ghế, trên chân, tựa như thác nước rũ xuống.
+Tần Tư Cầm mắt phượng như tơ, nói; “Vài ngày trước nàng giải ra bài toán ruộng đất, ta đã nảy sinh nghi ngờ, đặc biệt lấy vấn đề trăm vàng trăm nông ra khảo nàng. Nơi này không có mấy người biết giải trăm vàng trăm nông, hắc hắc, con bé ngốc này có thể giải ra mới có quỷ.”
+Lăng Vũ ừ một tiếng, nói; “Vì sao nhất định là ta? Cũng có thể là sư tỷ của nàng dạy nàng.”
+“Không thể nào, nơi này trừ ta ra, không có người khác biết giải vấn đề trăm vàng trăm nông. Để phòng ngừa các nàng lười biếng, Tiên Nữ Các từ trước đến nay không cho phép nói cho nhau đáp án và cách giải, cho nên người dạy nàng, chỉ có thể là ngươi.”
+Lăng Vũ thầm nghĩ, loại đề này ở quê hương của lão tử, học sinh tiểu học đều có thể giải… Bất quá ngươi có thể đoán ra chân tướng, cũng không ngốc.
+Lăng Vũ không trả lời thẳng, thăm dò nói; “Là thì thế nào, không phải thì thế nào?”
+“Là thì, ngươi còn có chút dùng. Không phải thì, ngày mai ngươi có thể chết rồi.” Tần Tư Cầm cười lạnh; “Ta đã xem đủ rồi.”
+Lăng Vũ sắc mặt trầm xuống, lập tức cười nói; “Không sai, là ta dạy nàng.”
+Tần Tư Cầm gật đầu; “Quả nhiên… Vậy ngươi nói lại cách giải cho ta nghe, Vũ Thi cái con bé ngốc đó nói không rõ ràng.”
+Thì ra Tần Tư Cầm nghe được cách giải của Vũ Thi, cảm thấy vô cùng kinh ngạc, tư duy thật sự là chưa từng nghe qua. Lại hỏi kỹ, Vũ Thi liền ấp úng không trả lời được.
+Nàng ngứa ngáy khó nhịn, dứt khoát trực tiếp hỏi Lăng Vũ.
+Lăng Vũ lúc đó liền đem tư duy giải đề nói cho nàng, Tần Tư Cầm đầu óc so với Vũ Thi linh hoạt, Lăng Vũ giải thích ba lần đã hiểu, nàng không khỏi than thở; “Còn có cách giải này…”
+Lăng Vũ hỏi; “Vậy ngươi lúc trước là giải thế nào?”
+Tần Tư Cầm mặt đỏ lên; “Từng cái thử.”
+Lăng Vũ há to miệng, vãi, phương pháp liệt kê? Cái này phải thử đến khi nào? Khó trách Vũ Thi ngốc như vậy, trình độ sư phụ ngươi cũng không ra làm sao mà.
+Mẹ kiếp, vừa nãy còn tự hào nói chỉ có một mình ngươi có thể giải, mẹ nó ngươi chỉ là biết đáp án mà thôi chứ?
+Tần Tư Cầm không biết Lăng Vũ đang điên cuồng phàn nàn, nàng nghĩ nghĩ, xoay người đi vào trong phòng, đóng cửa phòng lại, bên trong truyền ra âm thanh xì xào.
+Qua rất lâu, cửa phòng mở ra, nàng cầm một cái hộp màu đen đi ra, ném cho Lăng Vũ, giả bộ như giọng điệu không để ý nói; “Ngươi xem cái hộp này, có thể mở ra hay không.”
+Lăng Vũ nhìn cái hộp trong tay, chỉ thấy nó toàn thân đen nhánh, là một khối lập phương, gần như hai lòng bàn tay lớn như vậy, trên hộp có rất nhiều ký hiệu kỳ quái.
+“Đây là?”
+“Đừng hỏi nhiều như vậy. Mở nó ra, ngươi liền có thể sống, mở không ra, chết đi.”
+“……” Lăng Vũ trầm mặc.
+Hắn mân mê hộp đen, phát hiện hộp có thể xoay chuyển, giống như ma phương. Xoay một cái, ký hiệu ở trên cũng theo đó mà xoay chuyển.
+Lăng Vũ kỳ quái nói; “Những ký hiệu này là có ý gì?”
+Tần Tư Cầm lắc đầu; “Không biết, ta đoán là…”
+Lời còn chưa dứt, cửa lớn ầm một tiếng bị đụng ra, một bóng dáng tóc ngắn xuất hiện ở cửa.
+Lâm Tử đứng ở cửa, nàng ta nhìn thấy hộp đen trong tay Lăng Vũ, ánh mắt ngưng tụ, bước nhanh đi tới.
+Tần Tư Cầm nhíu mày, chắn ở trước mặt nàng; “Sư muội, ta đã nói, đừng tùy tiện xông vào phòng của ta.”
+“Ngươi còn có mặt mũi gọi ta là sư muội? Ha ha…” Lâm Tử cười khanh khách, nói; “Suốt ngày như một con rùa rụt cổ, ở đây chơi nam nhân. Ta thấy nha, ngươi các chủ cũng không cần làm nữa đi.”
+Tần Tư Cầm sắc mặt hơi trầm xuống; “Lâm Tử, chú ý thân phận của ngươi.”

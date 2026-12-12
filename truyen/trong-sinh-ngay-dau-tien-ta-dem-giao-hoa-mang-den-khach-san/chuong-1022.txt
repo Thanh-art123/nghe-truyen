@@ -1,0 +1,49 @@
+Chương 1022: Tránh cho lặp lại tạo bánh xe
+
+Chương 1022; Tránh cho lặp lại tạo bánh xe
+
+Lưu Vũ Điệp dẫn đầu cùng Tiêu Sở Sinh giảng dưới vừa rồi trong hội nghị đại khái nội dung, kỳ thật vẫn là liên quan tới hệ thống điện thoại di động trước mắt tiến độ.
+
+Kỹ thuật bên trên đồ vật Tiêu Sở Sinh hiểu một điểm, nhưng không nhiều, cho nên chỉ có thể nghe hiểu cái đại khái.
+
+"Nói đúng là, vận hành tầng các ngươi đã làm xong?" Tiêu Sở Sinh rất là kinh ngạc, bởi vì vận hành tầng một khi giải quyết, liền mang ý nghĩa cái hệ thống này khoảng cách có thể chân chính chạy không kém bao nhiêu.
+
+Khu động tầng cái này một khối tại lúc đầu thời điểm cơ hồ là không làm, bởi vì khảo nghiệm thời điểm đều là định chế khai phát tấm.
+
+Đầu tiên đến cam đoan hệ thống cơ sở công năng có thể vận hành, sau đó mới là các loại ưu hóa cùng tìm lỗi.
+
+"Đúng, trước mắt vận hành tầng kỳ thật đã sơ bộ khảo thí có thể chạy, tính ổn định còn tại trong khảo nghiệm, liên quan tới UI khối này, chúng ta dự định cùng phần mềm ứng dụng tầng đồng bộ cùng một chỗ làm, vừa làm vừa khảo thí, dạng này có thể tránh khỏi lặp lại tạo bánh xe."
+
+Tiêu Sở Sinh khẽ dạ, liền truy cầu hiệu suất đi lên nói, đấy là đúng.
+
+Dù sao lưu cho Tiêu Sở Sinh thời gian không nhiều lắm, hệ thống có thể đằng sau hơi chậm một chút đi hoàn thiện, nhưng có thể lấy ra biểu hiện ra sản phẩm nhất định phải nhanh làm ra tới.
+
+Chí ít nhìn không ra vấn đề gì bản khảo thí bản phải tại trong vòng bảy, tám tháng làm thành, bởi vì đằng sau còn cần một chút thời gian đi rèn luyện chi tiết.
+
+Tiêu Sở Sinh suy nghĩ một chút, kỹ thuật khối này hắn cũng không hiểu quá nhiều, vẫn là không cần người ngoài nghề can thiệp người trong nghề, hắn liền gật đầu; "Vậy các ngươi ủng hộ."
+
+"Ân, ứng dụng vận hành tầng có thể muốn phiền toái một chút, bởi vì công năng khối này yêu cầu của ngươi thực sự nhiều lắm, rất nhiều công năng đều phải từ tầng dưới chót bắt đầu thiết kế, nhưng may mắn tại chút nội hạch thời điểm liền đem một vài công năng dự lưu tiếp lời, đến lúc đó thực hiện lên không cần phải đi cải biến, dạng này cũng tránh khỏi xuất hiện các loại Bug, đến lúc đó vẫn phải các loại tu."
+
+Tiêu Sở Sinh là chạy đem Android cùng trái cây tiên thiên khuyết điểm đều cho xử lý mà đến, mà không phải đi một bước nhìn một bước, đợi đến phát hiện vấn đề lúc còn muốn cải biến vậy liền đã chậm.
+
+Cho nên trong này lượng công việc phi thường lớn, thậm chí so viết nội hạch bộ phận còn lớn hơn, bởi vì tầng công năng cùng ứng dụng tầng trải nghiệm giảng cứu một cái tinh tế tỉ mỉ.
+
+Với lại đằng sau còn có UI tầng, đừng tưởng rằng cái đồ chơi này như là hệ thống những bộ phận khác độc lập đi ra, kỳ thật căn bản không phải.
+
+Giao diện cùng quá độ hoạt hình đều là trong đó một vòng, có đôi khi vì trải nghiệm, UI còn cần tiến hành nhất định thỏa hiệp.
+
+Ví dụ như trái cây rất am hiểu một chuyện làm chính là để ngươi coi là nó cực kỳ trôi chảy, mà một bộ này đấu pháp tại tính năng không đủ dùng lúc đầu là thật khó giải tồn tại.
+
+Ví dụ như gặp thêm điểm chậm rãi cảnh tượng, Tiêu Sở Sinh bên này ý nghĩ là điều động một đoạn chờ đợi hoạt hình, mặt ngoài nhìn chính là cái xoay vòng vòng thêm điểm chờ đợi giao diện, thực tế nội bộ khả năng đã kẹt chết, hệ thống tầng dưới chót tại giám sát đến vấn đề lúc lại tiến hành khởi động lại thao tác.
+
+Mà trong thời gian này, thêm điểm hoạt hình cũng sẽ không kết thúc.
+
+Cái đồ chơi này xem như trái cây lúc đầu tiến giai bản bản, loại này cơ chế bị Tiêu Sở Sinh yêu cầu ghi vào hệ thống tầng dưới chót, đến lúc đó khai phát ứng dụng nhất định phải có cái này một khối vừa phối, bằng không đến lúc đó khai thác ứng dụng không cách nào thông qua đóng gói vận hành thành công.
+
+Mà Android năm đó cũng là ăn quá thành thật thua thiệt, thẻ của hắn chết, đó là thật cho ngươi kẹt chết tại cái kia, một chút cũng thao tác không được loại kia... Chí ít giác quan bên trên là thật buồn nôn.
+
+Đương nhiên, Android bản thân lúc đầu tính ổn định liền rất dở, điểm ấy cũng là không cách nào phủ nhận.
+
+Cho nên chỉ những thứ này chi tiết trải nghiệm liền đã quyết định Tiêu Sở Sinh hệ thống từ xuất sinh một khắc này bắt đầu, nó đã bỏ lại xa xa cùng thời kỳ mặt khác mấy nhà.
+
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

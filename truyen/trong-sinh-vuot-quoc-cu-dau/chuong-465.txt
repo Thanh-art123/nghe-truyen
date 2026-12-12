@@ -1,0 +1,155 @@
+Chương 465: Liền thấp cái ngàn vạn được rồi!
+
+100% cướp phiếu tỷ lệ thành công, ở đây chuyên gia cùng các đại biểu đều cảm giác thấy hơi khó mà tin nổi, nếu như đúng là nếu như vậy, vậy khẳng định sẽ có không ít người đi dùng cướp phiếu phần mềm?
+
+ 
+
+ Là 12306 trang web hệ thống tồn tại lỗ thủng? Vẫn là hối chúng kỹ thuật thật sự như thế trâu bò, hoa thời gian nửa ngày viết ra cướp phiếu phần mềm đều có thể có 100% cướp phiếu tỷ lệ thành công, đây thực sự là đùng đùng đùng đánh bộ đường sắt mặt!
+
+ 
+
+ Ở mọi người một mảnh kinh ngạc bên trong, Lý Văn bân làm ra giải thích
+
+ 
+
+ "Căn cứ kỹ thuật đoàn đội nghiên cứu, 12306 hiện tại cướp phiếu cơ chế, chính là dựa theo đệ trình đơn đặt hàng thứ tự trước sau ra phiếu, tuần hoàn chính là tới trước tới sau nguyên tắc.
+
+ 
+
+ Nhưng trên thực tế, mặc kệ phổ thông người sử dụng tốc độ tay có cỡ nào nhanh, cũng không thể nhanh quá Computer, có thể ngươi bên này mới vừa lựa chọn đưa vào xuất phát địa cùng chỗ cần đến, bên kia cướp phiếu phần mềm đơn đặt hàng đã đệ trình đi tới .
+
+ 
+
+ Như vậy sản sinh hậu quả chính là, hết thảy vé xe, đều sẽ ưu tiên bị cướp phiếu phần mềm cướp đi, còn lại phiếu mới có thể ở 12306 trên trang web mua được, điều này cũng làm cho tạo thành một loại hậu quả, không có tác dụng hộ mở ra 12306 quan võng cỡ nào sớm, cỡ nào đúng giờ, ở một ít đứng đầu số tàu hoặc là quốc khánh xuân vận như vậy cướp phiếu nhân số nhiều vô cùng thời điểm, hắn cũng không thể mua được phiếu."
+
+ 
+
+ Lý Văn bân giải thích, để ở đây các chuyên gia liên tiếp gật đầu, có điều cũng có chuyên gia, đưa ra cái nhìn bất đồng
+
+ 
+
+ "12306 trang web mục đích, chính là vì để đại gia có thể thuận tiện ở internet mua vé xe lửa, nếu như nói cướp phiếu phần mềm có thể cần người sử dụng mua được vé xe, này kỳ thực cũng đã đạt đến thuận tiện người sử dụng mục đích, nhìn từ góc độ này, cướp phiếu phần mềm xuất hiện cũng không phải một vấn đề nghiêm trọng, trái lại có thể bởi vậy kích phát một ít cướp phiếu phần mềm công ty khởi đầu, tăng cao vào nghề!"
+
+ 
+
+ Nghe xong lời này, Lý Văn bân ánh mắt quái dị nhìn vị này chuyên gia một chút, nói vậy hắn nhất định không phải làm kỹ thuật chuyên gia đi, không đợi Lý Văn bân giải thích, ngồi ở đây vị chuyên gia đối diện một vị khác chuyên gia thì có chút không nhìn nổi nói rằng
+
+ 
+
+ "Này không phải liền không vào nghề vấn đề, mà là phục vụ khí gánh chịu vấn đề, vừa nãy vị này lý đại biểu đã nhắc tới, Computer tốc độ muốn vượt xa người bình thường, chuyện này ý nghĩa là, nguyên bản khả năng cần 3 phút đi xong mua phiếu quy trình, muốn ở nửa phút thậm chí trong vài giây đi xong, như vậy tới nay, toàn bộ phục vụ khí hệ thống đều sẽ gánh chịu áp lực cực lớn.
+
+ 
+
+ Hơn nữa, lý đại biểu, ta không đoán sai, các ngươi cái này cướp phiếu phần mềm hệ thống bên trong, nhất định sử dụng phi thường nhiều lần bỏ phiếu thỉnh cầu cơ chế chứ?"
+
+ 
+
+ Lý Văn bân cười hướng về vị này chuyên gia gật gật đầu, nói rằng; "Dùng , dựa theo thời gian đệ quy, càng tiếp cận mở thụ thời gian khoảng cách thời gian càng ngắn, nói thí dụ như ở 8 điểm, 10 điểm, 12 điểm chờ xe thứ mở thụ thì, phục vụ khí bỏ phiếu thỉnh cầu khoảng cách là 50ms, cũng chính là 0. 05 giây một lần!"
+
+ 
+
+ "Hí!"
+
+ 
+
+ Toàn trường các chuyên gia đều hít vào một ngụm khí lạnh, 0. 05 giây một lần, cũng là nói một mình đơn đặt hàng 1 giây bên trong liền muốn thỉnh cầu 12306 phục vụ khí 20 thứ, nếu như có 100 ngàn người sử dụng này khoản cướp phiếu phần mềm, vậy thì là 1 giây 2 triệu thứ thỉnh cầu, như vậy thỉnh cầu tần suất, quốc nội cũng chỉ có BATH mấy nhà loại cỡ lớn Internet công ty có thể sẽ ngộ được.
+
+ 
+
+ Huống chi, tới gần quốc khánh tết xuân chờ đặc thù kỳ nghỉ, 12306 mỗi ngày thụ ra số phiếu đều ở mấy triệu thậm chí hơn mười triệu Trương trở lên, mà phần lớn người, đều sẽ chọn ở vé xe mới vừa đem bán thời điểm cướp phiếu, điều này cũng làm cho tạo thành 12306 trang web phong trị lưu lượng cực sự khủng bố!
+
+ 
+
+ Lý Văn bân tiếp tục nói; "Ta tin tưởng, lấy hiện tại 12306 tới trước tới sau nguyên tắc, tất nhiên sẽ hưng khởi rất nhiều cướp phiếu phần mềm, mà nếu như những này phần mềm cướp phiếu tỷ lệ thành công rất cao, tất nhiên sẽ hấp dẫn càng nhiều phổ thông người sử dụng đi sử dụng cướp phiếu phần mềm, điều này cũng làm cho tạo thành một tuần hoàn ác tính.
+
+ 
+
+ Cướp phiếu phần mềm có thể thông qua hướng về người sử dụng thu lấy phục vụ phí chờ sản sinh lợi nhuận, thậm chí khả năng làm đầu cơ cùng hai đạo con buôn, đem một vài đứng đầu số tàu phiếu trước tiên cướp được chính mình trang web, sau đó cao đến đâu giá bán cho người sử dụng, mà 12306 phục vụ khí, vừa muốn gánh chịu càng ngày càng khủng bố lưu lượng phong trị, lại muốn gánh chịu những kia chân chính đi 12306 trang web mua phiếu, nhưng không giành được phiếu người sử dụng chỉ trích!"
+
+ 
+
+ "Ta cảm thấy có thể từ kỹ thuật trên trực tiếp phong giết những này cướp phiếu phần mềm thỉnh cầu!" Một vị chuyên gia nói ra ở đây đại đa số chuyên gia giờ khắc này tiếng lòng.
+
+ 
+
+ "Không được!" Vị này chuyên gia mới vừa nói xong, một quả đoán phản đối thanh liền vang vọng toàn trường.
+
+ 
+
+ Mọi người Mục Quang theo tiếng nói mà nhìn, lên tiếng, dĩ nhiên là bộ đường sắt một vị lãnh đạo, chỉ thấy vị lãnh đạo này mang theo vẻ mặt nghiêm túc nói rằng; "12306 cùng quốc nội rất nhiều gia du lịch trang web đều có trực tiếp quan hệ hợp tác, không thể bởi vì chuyện này liền phong giết chết những này trang web thỉnh cầu."
+
+ 
+
+ Vị lãnh đạo này nói xong, Lý Văn bân cũng nói bổ sung; "Trên thực tế, liền hiện nay nghiên cứu đến xem, có khả năng nhất đẩy ra những này cướp phiếu phục vụ, chính là những này du lịch trang web, còn có chính là một ít Internet công ty.
+
+ 
+
+ Đương nhiên, cá nhân ta cũng cho rằng, nên từ hành chính thủ đoạn trên, đi minh lệnh cấm chỉ những công ty này chế tác cướp phiếu phần mềm hoặc là đẩy ra cướp phiếu phục vụ, chỉ bảo lưu ở hợp lý trong phạm vi đính phiếu nhu cầu, thế nhưng, cướp phiếu phần mềm kỹ thuật độ khó cũng không phức tạp, cho dù phong giết hiện hữu cướp phiếu phần mềm, cũng sẽ có tân cướp phiếu phần mềm xuất hiện, những này cũng không thể giải quyết căn bản vấn đề.
+
+ 
+
+ Vừa nãy Vương chủ nhiệm cũng nhắc tới, di động bản 12306 cũng kế hoạch qua sang năm login, đến thời điểm toàn bộ trang web thỉnh cầu lượng sẽ tăng lên theo cấp số nhân, cũng là nói, càng về sau đi, 12306 phong trị lưu lượng sẽ càng cao, thế nhưng, lúc bình thường, 12306 lượng cùng phong trị khả năng cách biệt mấy trăm lần thậm chí mấy ngàn lần, vậy thì tạo thành rất lớn địa phục vụ khí tài nguyên lãng phí, vì lẽ đó từ vận doanh thành phẩm cân nhắc, ta cùng Vương Kiên bác sĩ như thế, tán đồng 12306 nên chọn dùng Vân phục vụ khí, nhằm vào thời kỳ khác nhau mở rộng hoặc là hạ thấp phục vụ khí tài nguyên bố trí.
+
+ 
+
+ Tiếp đó, ta muốn hướng về đại gia giới thiệu, là hối chúng Vân chuyên môn vì là 12306 loại này đặc tính đẩy ra Vân phục vụ khí phương án giải quyết, chọn dùng bộ này phương án, 12306 hoàn toàn không cần lo lắng bất kỳ phục vụ khí tài nguyên không đủ hoặc là lãng phí, hết thảy thăng phối hoặc là hàng phối đều ở đám mây tự động hoàn thành, ở rất lớn địa hàng nhẹ vốn đồng thời, cũng hoàn toàn sẽ không ảnh hưởng bình thường nghiệp vụ.
+
+ 
+
+ Bao quát năm ngoái hối chúng dưới cờ vi tin, ở tết xuân trong lúc phái đỏ lên bao hoạt động, sau lưng cũng dùng bộ này phương án giải quyết làm kỹ thuật chống đỡ!"
+
+ 
+
+ Lý Văn bân còn ở hình chiếu bình trước kiên trì giải thích bộ này phương án thì, ở đây đại đa số chuyên gia cùng bộ đường sắt những người lãnh đạo, đã hoàn toàn tán đồng rồi bộ này phương án giải quyết, phải biết, năm ngoái tết xuân vẻn vẹn giao thừa buổi tối hôm đó, liền có mấy ngàn vạn thậm chí hơn trăm triệu người cũng trong lúc đó ở vi trong thư cướp tiền lì xì, so sánh với đó, 12306 điểm ấy phong trị, cũng không tính là cái gì !
+
+ 
+
+ Hơn hai giờ sau, toàn bộ bên trong phòng họp chuyên gia cùng bộ đường sắt những người lãnh đạo, trên căn bản đã có bước đầu lựa chọn, đại đa số chuyên gia cùng lãnh đạo, đều cho rằng 12306 cuối cùng chọn dùng phương án, nên từ Alibaba cùng hối chúng hai nhà công ty phương án bên trong hai tuyển một.
+
+ 
+
+ Luận công ty, luận kỹ thuật thực lực, hai nhà này công ty mỗi người mỗi vẻ, ở đây chuyên gia cùng bộ đường sắt những người lãnh đạo cũng là khá khó đạt thành thống nhất ý kiến.
+
+ 
+
+ Chủ trì hội nghị bộ đường sắt người phụ trách cùng mấy vị lãnh đạo cùng đi đầu chuyên gia thì thầm vài câu sau khi, ngẩng đầu nói rằng; "Tin tưởng đây, ở kỹ thuật về mặt thực lực, Alibaba cùng hối chúng hai nhà công ty đều là cực kỳ xuất sắc cùng ưu tú, cũng đủ để đảm nhiệm được cải tiến 12306 công tác.
+
+ 
+
+ Thế nhưng, 12306 trang web kiến thiết tuy là dân sinh hạng mục, cũng là hoa quốc gia cùng người đóng thuế tiền, bởi vậy, quyết định ưu tiên cân nhắc cùng lựa chọn, hai nhà các ngươi bên trong thành phẩm cùng báo giá càng thấp hơn một công ty!"
+
+ 
+
+ "Đến rồi!" Vương Kiên trong lòng bàn tay đã xuất mồ hôi, mà trái lại Lý Văn bân, nhưng đầy mặt ung dung!
+
+ 
+
+ Ngồi ở Vương Kiên bên người trợ thủ, cẩn thận từng li từng tí một đứng lên đến đem đã sớm chuẩn bị kỹ càng báo giá đan đưa cho người phụ trách, Lý Văn bân bên này cũng cũng giống như thế.
+
+ 
+
+ Toàn trường Mục Quang, đều hội tụ ở vị kia cầm trên tay hai phân báo giá đan bộ đường sắt người phụ trách trên người, tuy rằng song phương đều không có như phổ thông gọi thầu sẽ như vậy ở ở bề ngoài đưa ra báo giá, thế nhưng ở đây cũng không ai dám ngôn ngữ cái gì, chẳng lẽ còn dám hoài nghi có tin tức giao dịch?
+
+ 
+
+ Huống chi, theo quy định, sẽ sau bộ đường sắt nhất định sẽ công bố ra bên ngoài lần này gọi thầu kết quả, mặc kệ là Alibaba vẫn là hối chúng báo giá, đến thời điểm đều có thể biết rõ rõ ràng ràng!
+
+ 
+
+ Mọi người chỉ nhìn thấy, ở vị này người phụ trách mở ra phần thứ hai đại biểu hối chúng báo giá đan thì, khẽ cau mày, lập tức hắn ngẩng đầu nhìn Lý Văn bân một chút, liền đem hai phân báo giá đan đưa cho bên cạnh cái khác bộ đường sắt lãnh đạo kiểm tra.
+
+ 
+
+ Ngay ở trên sân bộ phận xí nghiệp đại biểu đăm chiêu thời điểm, vị này người phụ trách mở miệng nói rằng; "Lần này gọi thầu sẽ thắng lợi chính là, hối chúng công ty!"
+
+ 
+
+ Toàn trường Mục Quang đều hội tụ ở Lý Văn bân trên người, một ít lại còn tiêu thất bại xí nghiệp đại biểu cũng đầu lưỡi hướng về hắn cùng hối chúng biểu đạt chúc mừng, mà lúc này, Alibaba đại biểu Vương Kiên sắc mặt đã một mảnh trắng bệch, hắn không hiểu, bọn họ đoàn đội ở tỉ mỉ điều tra cùng nghiên cứu hối chúng chờ mấy nhà ẩn tại đối thủ cạnh tranh đại thể thành phẩm sau, lấy hao tổn hơn mười triệu đánh đổi định ra báo giá, tại sao còn có thể thua?
+
+ 
+
+ Đang tiếp thụ mọi người chúc mừng Lý Văn bân khóe mắt trong lúc vô tình đảo qua Vương Kiên, trong lòng chỉ có thể nói một tiếng tiếc hận, hắn biết, bất luận Ali Vân đưa ra thế nào báo giá, hối chúng cuối cùng đều sẽ thắng, bởi vì, ở hối chúng báo giá đan trên, chỉ viết một câu nói; "So với những người khác báo giá thấp ngàn vạn!"
+
+ 
+
+ Lý Văn bân vẫn cứ nhớ tới ngày đó mới ông chủ lớn cho lời của mình đã nói; "Một trong những mục đích là không cho đối thủ cạnh tranh bất kỳ trở mình cơ hội, tuy rằng thấp 1 triệu cũng có thể thắng, nhưng chung quy phải biểu hiện ra thành ý mà, liền thấp cái 10 triệu được rồi!"

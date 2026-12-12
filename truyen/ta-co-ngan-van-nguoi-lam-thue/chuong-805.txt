@@ -1,0 +1,72 @@
+Chương 805. Trước trận bình xịt
+
+Chương 805; Trước trận bình xịt
+Nói cách khác, Flynn ở hiện trường binh lực tổng số, ở 1 triệu khoảng chừng ; trái phải.
+Bên trong có 85 vạn khoảng chừng ; trái phải đều là player, mà thổ dân quân đội chỉ có 15 vạn.
+Con số này, hiển nhiên thấp hơn trước dự đoán.
+Phải biết, ở vừa bắt đầu kế hoạch tác chiến bên trong, Flynn cho mình phỏng chừng, có thể chi phối quân đội tổng số, nhưng là tiếp cận 2 triệu a!
+Nhưng chuyện này cũng không hề là đại diện cho, có rất nhiều quân đội không nghe Flynn chỉ huy.
+Mà là Flynn, cố ý sàng lọc sau kết quả.
+Flynn chính mình, có khả năng chỉ huy quân đội, thực có đến mấy chục vạn.
+Nhưng bên trong Flynn chính mình tự mình thành lập, tự mình phụ trách sắp xếp người đi huấn luyện hiện đại kiểu mới quân đội, chỉ có năm, sáu vạn khoảng chừng ; trái phải.
+Này năm, sáu vạn hiện đại quân đội, Flynn toàn bộ đều mang đến, bọn họ là ở trên chiến trường đáng tin cậy sức mạnh.
+Bên trong mạnh nhất tự nhiên chính là đệ nhị "Lợi Tiễn" quân đoàn, nhưng hắn mấy cái kiểu mới quân đoàn cũng đều có tương đương sức chiến đấu.
+Không thổi không hắc, chí ít có thể cùng đế quốc chủ lực dã chiến quân cứng đối cứng làm một làn sóng.
+Mà không đến nỗi xem những người không chính hiệu địa phương chư hầu quân đội như thế, đối mặt đế quốc quân chính quy trực tiếp dễ dàng sụp đổ.
+Vẫn là câu nói kia, có thể mời chào càng nhiều binh mã, nhưng không có cần thiết.
+Đồng dạng, tại đây cái chỉ đạo tư tưởng chỉ đạo dưới, trong nước hắn các lãnh chúa, bọn họ phái tới trợ giúp Flynn quân đội cũng đều trải qua một phen sàng lọc.
+Thực, lấy Flynn cao yêu cầu đến xem, trong nước chư hầu quân đội môn, phần lớn đều không phù hợp Flynn chính mình tiêu chuẩn.
+Không nói 100% đi, phỏng chừng bên trong 90% trở lên, cũng phải bị lui về.
+Đặc biệt những người bên trong loại nhỏ lãnh chúa, bọn họ tập hợp cái xấp xỉ một nghìn người, cũng đã phi thường vất vả.
+Góp đủ số đều rất miễn cưỡng tình huống, chỉ nhìn bọn họ điều động tinh nhuệ quân đội?
+Cái kia càng là không hiện thực.
+Chỉ là vì chăm sóc một chút tâm tình của mọi người, cho hạ cấp các đường các lãnh chúa một điểm mặt mũi, vì lẽ đó Flynn bất luận to nhỏ lãnh chúa, bất luận bọn họ quân đội chất lượng nhiều kém cỏi, đều để bọn họ quân đội chí ít để lại một phần đến.
+Nhưng, chỉ là một phần nhỏ.
+Nói thí dụ như Barguf công tước như vậy đại lãnh chúa, hắn vốn là một cái khá mạnh lực lãnh chúa.
+Sau đó ở Flynn trở thành hộ quốc công sau khi, hắn càng là bốc thẳng lên, thế lực phát triển rất nhanh.
+Lần này hắn vốn là, tên gọi có thể điều động 10 vạn tinh binh!
+Nhưng trải qua một phen sàng lọc sau khi, Flynn chỉ để lại bên trong 2 vạn, hắn, cũng làm cho Barguf phái đến đệ nhị tuyến đi phụ trách hậu cần.
+Đã là đối lập khá mạnh lực giàu có Barguf công tước, đều như vậy.
+Chớ nói chi là hắn bên trong tiểu lãnh chúa, rất nhiều tiểu lãnh chúa mang cái bách số 10 người lại đây, Flynn chỉ để lại bên trong mấy cái kỵ sĩ cùng bọn họ tùy tùng, dùng để thành tựu chính diện quân đội.
+Hắn toàn bộ đều phái đến hạng hai đi phụ trách hậu cần, cùng hắn chiến tuyến thủ vệ.
+Bởi vì Flynn tiêu chuẩn cao cao yêu cầu, vì lẽ đó Flynn một đường binh lực số lượng chỉ có 1 triệu.
+Này hoàn toàn là, Flynn chính mình tối ưu hóa kết quả.
+Mà không phải nói, Flynn thật sự chỉ có 1 triệu quân lực.
+Ở Flynn xem ra, 1 triệu binh mã, đã hoàn toàn có thể thỏa mãn lần này hội chiến nhu cầu.
+Dù sao các dũng giả một cái mạng, tương đương với N cái mạng.
+Nếu như không lấy nhân số kế, mà thôi chiến đấu đợt người kế lời nói.
+Phía bên mình, phỏng chừng còn muốn vượt xa đế quốc đây!
+Ở chiến dịch bắt đầu cùng ngày buổi sáng, phe đế quốc đầu tiên phái sứ giả —— trả lễ lại mà!
+Đế quốc sứ giả, đứng ở hai quân trước trận, quay về Flynn bên này điên cuồng mở phun.
+Sứ giả nói rồi rất rất nhiều "chi, hồ, giả, dã" vừa thúi vừa dài cổ hủ lời nói.
+Nói chung chính là khiển trách Flynn hành vi, thập làm sao làm sao tàn nhẫn vô đạo, làm sao vi phạm pháp luật, làm sao đi ngược lại.
+Đế quốc, muốn đại biểu yêu cùng chính nghĩa, đem Flynn đem ra công lý, muốn khôi phục có từ lâu trật tự vân vân.
+Đối với đối phương trước trận chửi bậy hành vi, Flynn là hai tai không nghe thấy, căn bản nghe đều không có nghe, cũng không thèm quan tâm.
+Flynn bên này bộ đội, là không thể bởi vì chỉ là chửi bậy, liền sản sinh sĩ khí dao động.
+Thế nhưng ở tiền tuyến các người chơi, thì có chút không kiềm chế nổi.
+"Đế quốc! Ta đệt ngươi tổ tiên!"
+Không ít player thậm chí đều không nhịn được tâm tình hưng phấn, chủ động lao ra bên mình hàng phòng thủ, hướng về phe đế quốc xung phong —— cho dù Flynn trước sắp xếp an bài, yêu cầu sở hữu player đều đàng hoàng mà ở lại hàng phòng thủ, trước tiên yếu thế lấy địch.
+Kết quả, cũng là không ra Flynn dự liệu.
+Những này tiểu cỗ xung phong player, mới vừa vừa đi ra khỏi Maginot hàng phòng thủ, liền sẽ tao ngộ đến dày đặc viễn trình hỏa lực đả kích, trực tiếp bị đánh thành cái sàng, chịu chết uổng.
+Đối mặt đế quốc trăm vạn đại quân viễn trình hỏa lực, tiểu cỗ bộ đội tập kích, căn bản không có bất kỳ còn sống độ khả thi.
+Người ta trực tiếp bằng số lượng, đều không cần nhắm vào, là có thể diệt đi bất kỳ tiểu cỗ bộ đội.
+Cái này cũng là tại sao, Flynn trước không phái player ra hàng phòng thủ một trong những nguyên nhân.
+Ở hàng phòng thủ bên ngoài trống trải trên vùng bình nguyên, chính thích hợp đế quốc đại binh đoàn thẳng thắn thoải mái, Flynn có thể không dự định đi tặng không.
+Không nhẫn nại được các người chơi, nhìn thấy đế quốc bình xịt ở trước trận chửi bậy, hay bởi vì lao ra gặp cho không, vì lẽ đó tức giận trị dần dần tăng lên.
+Không xông ra được, nhưng cũng không thể không trả kích!
+Bên trong, Tốc Bát Người Saiya, hắn có đặc biệt chế tạo siêu cấp trùng cung, phối hợp hắn to con cùng sức mạnh khổng lồ, một mũi tên bắn ra có thể bắn rất xa.
+Hắn đang tiến hành một phen nhắm vào sau khi, nói rằng; "Các huynh đệ, xem ta đem cái kia đế quốc chó chết đầu cho bắn nổ!"
+Chu vi hắn huynh đệ, nhìn thấy Tốc Bát Người Saiya đang tiến hành nhắm vào, cũng đều là dồn dập vì hắn cố lên nổi giận.
+"Oa! Người Saiya lão ca! Ngươi cái này cung tạo hình có chút thô bạo a! Ta làm sao cảm giác cái này cung, ít nhất đến có 88 cân đây?"
+"Đây chính là trong truyền thuyết Thanh Long Yển Nguyệt cung sao? Không biết uy lực làm sao?"
+"Ha, các ngươi chưa từng thấy, trước Tốc Bát Người Saiya hắn bắn tên?"
+"Hắn cái này Thanh Long Yển Nguyệt cung nặng đến 81 cân! Nắm giữ hoa lê khai sơn lực lượng!"
+"Chờ một lát nhìn hắn bắn tên, các ngươi liền biết rồi, người Saiya lão ca một mũi tên bắn ra, cái kia không phải bình thường mũi tên, đó là một phát tên lửa hành trình nha!"
+"Nha? Mấy ngày trước không phải là Katyusha sao? Vậy thì thăng cấp trở thành chiến phủ, cái kia qua mấy ngày chẳng phải là biến thành gió đông?"
+"Đừng con mẹ nó BB, xem! Hắn bắn! Người Saiya hắn bắn!"
+Ở ánh mắt của mọi người tiêu điểm nơi, có thể nhìn thấy, một nhánh rõ ràng so với hắn cung tên, phải lớn hơn ba cái dãy số, gia tăng hào đặc biệt mũi tên, tên gọi tên lửa hành trình hạng nặng phá giáp bạo phá tiễn, cắt phá trời cao!
+Cường lực mũi tên, trên không trung phát sinh quỷ dị lại chấn động âm hưởng hiệu quả, mang theo cực cường xoay tròn cùng với vô cùng lực sát thương, lao thẳng tới đế quốc sứ giả môn mà đi!
+Đối phương đế quốc bình xịt sứ giả, dám đến trước trận chửi bậy, không phải tặng không.
+Hắn cũng là, có nhất định bản lĩnh.
+Sứ giả bên người hai tên hộ vệ, thấy một nhánh "Tên lửa hành trình" kéo tới, dồn dập tiến lên một bước đi bảo vệ sứ giả.
+Đồng thời người sứ giả này, về phía sau lùi lại, trốn ở hai tên hộ vệ phía sau.
