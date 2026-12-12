@@ -1,0 +1,155 @@
+Chương 136: Kalman quốc vương
+
+Chương 136; Kalman quốc vương
+
+"Nhi tạp, ta nói ngươi cái này tết nhất thu nhập không ít a, riêng này chút lễ vật cũng không ít tiền a?"
+
+Lão Lâm cảm khái, lão Lâm sợ hãi thán phục, lão Lâm tự thẹn không bằng.
+
+Lâm mụ thì cười tủm tỉm nhìn xem nhà mình đại nhi tử, mặt mũi tràn đầy kiêu ngạo!
+
+"Lần sau không được chúng ta chớ đi, cho từng cái lưu lại hỗ trợ được rồi!"
+
+"Hại, vậy ngươi không phải mù làm nha, để hài tử mình làm là được, chúng ta ở chỗ này, bạch thêm phiền phức cái gì."
+
+"Vậy cũng được, nghe ngươi!"
+
+Đây cũng là cái đại sự, Lâm mụ xem ở ăn tết phần bên trên, cứ như vậy vui sướng quyết định.
+
+"Tốt tốt tốt, các ngươi muốn làm cái gì liền làm gì, lưu lại cũng không có chuyện."
+
+Lâm mỗ người không có bất cứ ý kiến gì, nhà mình cha mẹ muốn làm cái gì làm gì, yêu làm gì làm gì!
+
+"Nhi tử, cái này qua hết năm, ngươi có phải hay không phải đi Thành Đô nhìn xem chuyện của công ty rồi?" Lâm mụ nhìn về phía nhà mình thật lớn mà có chút không bỏ.
+
+Lâm mỗ người vuốt cằm, ách bên kia có thể có chuyện gì?
+
+"Thật đúng là không có chuyện gì chờ đưa Uyển Uyển khai giảng nha, đến lúc đó ta tại Thành Đô lưu mấy ngày chính là, thật đúng là không có tác dụng gì đạt được sự tình của ta."
+
+"Năm nay lớn nhất đại sự, hẳn là kết hôn a?"
+
+"Tốt tốt tốt, không hổ là nhi tử ta, cái này giác ngộ tiêu chuẩn!"
+
+"Nghỉ hè hai chúng ta đại gia tử người lại đi đùa giỡn một chút, trở về kết hôn!"
+
+Lâm cha Lâm mụ đã sắp xếp xong xuôi đại khái hoạt động, chỉ là siêu thị, cũng sẽ không ngăn cản bọn hắn đi ra ngoài du lịch.
+
+Siêu thị nha, hiện tại cũng không phải không thể rời đi người mà ~~~
+
+Về phần Lâm Nhất một năm mới có cái gì an bài?
+
+Trừ bỏ kết hôn chính là lái xe lạc ~~~
+
+Lái xe kiếm tiền nha, đây là đại sự, Lâm mỗ người biểu thị mình cũng sẽ không quên, hết thảy hết thảy, đều tích lũy từ tiền tài.
+
+——
+
+Chín giờ tối, Gia Gia Nhạc siêu thị, Lâm Nhất phòng ngủ.
+
+【 túc chủ; Lâm Nhất 】 【 tuổi tác; 25 tuổi 】 【 danh nghĩa khóa lại cỗ xe; RollsRoyce Cullinan ——BB bản 】 【 chạy chặng đường; 56800 cây số. 】 【 túc chủ tiền tiết kiệm; 11 ức 9238 vạn. 】 【 có thể rút thưởng số lần; 0. 】 【 hộp may mắn; 5. 】 【 kỹ năng; Thành thạo điều khiển / xào rau cao thủ / chụp ảnh tay thiện nghệ / Thông Bối Quyền hai mươi bốn tán thủ / du thuyền điều khiển / sửa xe đạt nhân 】 【 thể chất; Long tinh hổ mãnh / Thần Long Mã Tráng 】 【 huân chương; Khai phát huân chương / sinh sôi huân chương / ban thưởng gia trì huân chương 】
+
+A, ngươi nhìn một cái, cái này ăn tết nha, hoặc nhiều hoặc ít đối với Lâm mỗ người kiếm tiền đại kế vẫn còn có chút chậm trễ.
+
+Cũng liền mở ba trăm cây số khoảng chừng, trong khoảng thời gian này tiền kiếm được đích thật là ít một chút, cũng liền hơn hai ngàn vạn.
+
+Lâm Nhất qua hết năm về sau còn phải tiếp tục cố gắng lái xe kiếm tiền!
+
+Ngô, đương nhiên, Lâm Nhất còn có cái xe mới mục tiêu.
+
+Kalman quốc vương.
+
+Căn cứ vào Ford F550 cái bệ chế tạo "Lục địa bọc thép thành lũy" toàn cầu hạn lượng.
+
+Chiếc này lục địa bọc thép thành lũy, cũng không phải là đến từ truyền thống Hoa Hạ xa hoa nhãn hiệu, mà là Hoa Hạ Alte công ty thiết kế, căn cứ vào Ford địa bàn tiến hành chế tạo một cái xa hoa hạn lượng xe hình.
+
+Cái này hạch tâm lý niệm là; Vì truy cầu tuyệt đối tư mật, đặc biệt vẻ ngoài cùng nội bộ cực hạn thoải mái dễ chịu đỉnh cấp hộ khách, chế tạo một đài không nhận bất luận cái gì hiện hữu xe hình dàn khung trói buộc "Di động hành cung" .
+
+Nói thật, trên cơ bản, SUV đến trình độ này, cũng chính là chấm dứt. Dù sao sản xuất hàng loạt xe trên cơ bản chính là đến nơi này, cho dù là chiếc xe này, cũng không phải sản xuất hàng loạt xe hình.
+
+Ngày sau hắn Lâm Nhất nếu là còn muốn tiếp tục tiến bộ, vậy thì phải đi định chế con đường, có đường đi là được, về phần dùng tiền? Lâm mỗ người cũng không thèm để ý nhiều như vậy.
+
+Đây là Lâm mỗ người mục tiêu kế tiếp, đương nhiên, tiền, hắn cũng chuẩn bị xong, thậm chí đã cùng Alte bên kia hạ tiền đặt cọc.
+
+Chiếc này lục địa bọc thép thành lũy rơi xuống đất giá cả, trọn vẹn ba ngàn vạn, ba ngàn vạn Hoa Hạ tệ.
+
+Cho nên a, Lâm Đổng vẫn là phải tiếp tục mở xe sang trọng, kiếm càng nhiều tiểu Tiền tiền tích ~~~
+
+"Hộp may mắn trước không mở, tích lũy tích lũy, gom góp mười liên rút lại nói."
+
+Nhìn lấy mình hộp may mắn số lượng, Lâm mỗ người trong lúc nhất thời cảm thấy mình ép buộc chứng có chút phạm vào, vẫn là nhịn thêm.
+
+Câu nói kia nói như thế nào tới?
+
+Tốt cơm không sợ muộn mà!
+
+——
+
+Thời gian tại ăn tết vui mừng bầu không khí bên trong bước nhanh chân đi lên phía trước, trong lúc lơ đãng, thời gian một tuần liền đi qua.
+
+Một ngày này, là Đại Niên mùng mười.
+
+Lâm mỗ người mở ra mình RollsRoyce tọa giá, chở Tống cô nương thẳng đến sân bay.
+
+Có sao nói vậy, đáng giá hắn Lâm mỗ người đi tiếp, không nhiều.
+
+Nhưng, quan hệ đến mình kết hôn đại sự này mà, Lâm Nhất vẫn là quyết định lôi kéo Tống cô nương đi một chuyến.
+
+Hắn tôn trọng mỗi một cái thợ thủ công bất kỳ cái gì một môn tay nghề bất kỳ cái gì một vị thợ thủ công, đều đáng giá tôn kính.
+
+Không quan tâm ngươi là làm quần áo, vẫn là quét rác, Lâm Nhất bình đẳng tôn trọng tất cả mọi người.
+
+Ngươi xem một chút ngày xưa cử động của hắn liền biết, vô luận là bảo an đại gia, vẫn là ai, Lâm mỗ người luôn luôn thừa hành tôn trọng giao lưu.
+
+Sân bay bãi đỗ xe.
+
+Lâm Nhất bọc lấy áo khoác từ trên xe bước xuống, ngáp một cái, nhìn nhìn trên đồng hồ thời gian.
+
+"Tống lão sư, đám kia các lão sư máy bay còn có mười phút đồng hồ mới có thể rơi xuống đất chờ ra, xem chừng cũng phải có đoạn thời gian, ngươi trước đừng xuống tới, đừng cho ngươi đông lạnh, ta đi đằng trước rút điếu thuốc đi, tiếp vào người gọi ngươi a ~~~ "
+
+Tay lái phụ cửa sổ xe hạ xuống, lộ ra Tống cô nương gương mặt xinh đẹp, cười không ngớt.
+
+Bất cứ lúc nào, Lâm Nhất tổng hội đem nàng để ở trong lòng, hoàn toàn như trước đây.
+
+"Tốt, ta chờ ngươi, đêm nay đi biệt thự cho ngươi Phao Phao tắm khu lạnh, ta cho ngươi thêm nấu chút gừng nước chè."
+
+Tống cô nương cái kia ấm Ôn Nhu nhu thanh âm vang lên, tại rét lạnh mùa đông mang cho người ta một tia ấm áp.
+
+"Không có vấn đề!"
+
+Lâm mỗ người vui mừng!
+
+Về phần gừng nước chè? Nói thật, hắn hiện tại cái này thể chất vẫn là rất biết đánh nhau.
+
+Trên cơ bản không cần, nhưng hắn không cự tuyệt nhà mình Tống lão sư yêu thương.
+
+Hắc hắc hắc ~~~
+
+Về phần cái gì đi biệt thự?
+
+Hại, vậy cũng là tiện đường, tiện đường, hiểu được a?
+
+Lâm mỗ người bọc lấy áo khoác thẳng đến nhận điện thoại miệng, hút thuốc, tiện đường đám người.
+
+Không, chính xác tới nói, nhưng thật ra là cái đoàn đội tới.
+
+Dĩ nhiên không phải các nàng thành đoàn tới ăn nhờ ở đậu, cái này không cần thiết, thuần túy là, Lâm mỗ người dùng người, có như thế ném một cái rớt nhiều.
+
+Mà lại, chuyến này cũng không phải đơn thuần chỉ có hắn mở ra Cooley nam tới.
+
+Ngưu Chí, Tào Mạnh Xuân đều tới, hai anh em này cũng một người mở một chiếc xe, Ngô Trợ lý cũng giống như thế, một nhóm bốn chiếc xe, vấn đề cơ bản không lớn.
+
+Mười người tiểu Đoàn đội, vẫn có thể một hơi mà lôi đi.
+
+"Lão nương ta bên kia thế nhưng là mong đợi rất lâu, ha ha! Mỗi ngày làm cho nhà chúng ta lão hán mà quang mắt trợn trắng, cũng thế, ta lão hán mà cái kia đầu óc có thể cho mẹ ta đưa ra cái gì tính kiến thiết ý kiến?" Ngưu Chí run rẩy run run người xương, miệng bên trong ngậm lấy điếu thuốc cũng chưa quên nhả rãnh.
+
+"Một dạng! Nhà chúng ta cũng giống như vậy, đều do lão Lâm!"
+
+"Ừm, ảnh hưởng nhà chúng ta đình hòa thuận."
+
+Ngươi ngó ngó bọn này súc sinh, nãi nãi, lúc này cũng không phải mấy người bọn hắn gọi nghĩa phụ thời điểm, mỗ mỗ, thật là đáng chết a!
+
+Lâm Nhất cho hai người này một người một cước, hùng hùng hổ hổ liền muốn đuổi lấy bọn hắn tiếp tục đuổi giết.
+
+Ngô Trợ lý yên lặng giơ lên nhỏ bài bài, trên đó viết đối phương đoàn đội danh tự.
+
+Tốt a, kỳ thật, hắn mới là đường đường chính chính tới đón cơ, không phải sao?

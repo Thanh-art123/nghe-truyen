@@ -1,0 +1,125 @@
+Chương 299: Câu Cá
+
+Sau khi chủ đề được công bố, rất nhanh liền đã nhận được một ít reply, bất quá mọi người vẫn chú ý đến Linux mà thôi.
+
+ Trên thực tế, trước mắt người dùng vẫn dùng đa số là DOS, APPLE DOS, Microsoft DOS, và CCDOS cho người Trung Quốc vì CCDOS tích hợp tiếng Trung rất tốt, CFIDO phát triển về sau, làm CCDOS phổ cập.
+
+ Microsoft Windows ở trong nước vẫn chưa lưu hành, nguyên nhân chủ yếu là chiếm tài nguyên quá lớn. Tuy so với những phiên bản cũ tốt hơn nhưng ngoài cái giao diện đồ hình ra, hạch tâm của nó vẫn là DOS, đối với người hiểu kỹ thuật mà nói, cái này hoàn toàn không có ý nghĩa gì.
+
+ Mà windows95 ra đời không bao lâu, rất nhiều người trong tay căn bản không có cái phiên bản này, những người có cơ hội tiếp xúc với phiên bản này thì cài xong lại phát hiện máy mình chạy không nổi.
+
+ Đúng lúc này, LINUX xuất hiện cũng có một thời gian ngắn rồi, ở trong nước cũng có không ít người biết rõ sự hiện hữu của nó, nhưng là dù sao cũng là cái mới xuất hiện hệ thống, hơn nữa thiên hướng về tính kỹ thuật, đối với người sử dụng kỹ thuật yêu cầu tương đối cao, trong nước người đối với cái hệ thống này quen thuộc vẫn rất ít đấy.
+
+ Mà lúc này đây, đột nhiên có một người tại trên diễn đàn gửi chủ đề nói mình đối với LINUX phi thường quen thuộc, hơn nữa muốn biên soạn phần mềm dial up cùng phần mềm duyệt diễn đàn trên nền tảng LiNUX, cái này không khỏi đưa tới mọi người chú ý.
+
+ "LINUX dùng tốt không? Ta lần trước cài qua một lần, không có thành công ah."
+
+ "Thiệt hay giả, ngươi nói quen thuộc là cái gì trình độ?"
+
+ "Cụ thể giao thức có thể hỏi chủ diễn đàn, có lẽ hắn sẽ biết."
+
+ "LINUX ta trước kia tựu tiếp xúc qua, cảm giác không có dùng tốt như DOS."
+
+ "Mới đăng kí hội viên? Mọi người chú ý, đừng để hắn lừa "
+
+ "Ta tại Bánh Kem diễn đàn cũng đã gặp đồng dạng chủ đề, lâu chủ, ngươi đến cùng gửi mấy cái a?"
+
+ Mọi người reply thiên kì bách quái, có hỏi thăm đấy, có nghi vấn đấy, cũng có xoi mói vô cùng nghiêm trọng đấy, nhưng về phần chi tiết về giao thức thì không có.
+
+ Đối mặt loại tình huống này, Lâm Hồng tiến hành giải thích từng câu hỏi của bọn hắn, hơn nữa trả lời được phi thường cẩn thận, cũng phi thường có kỹ càng.
+
+ Vừa mới đầu, mọi người nghi vấn nhiều, Nhưng là theo câu trả lời của hắn, thời gian dần qua liền không có người hoài nghi, bởi vì Lâm Hồng trả lời đều rất chuyên nghiệp, giải thích được cũng phi thường tinh tường, đem tất cả nghi vấn của mọi người về Linux đều giải đáp.
+
+ Mọi người dần dần bắt đầu tin tưởng HellC đích thực là một người kỹ thuật cao thủ, một ít người hiểu kỹ thuật cũng bắt đầu tham gia chủ đề.
+
+ Mà đây chính là điều mà Lâm Hồng kỳ vọng.
+
+ Trước mắt, trong nước kỹ thuật cao thủ đều tập trung ở CFIDO, Lâm Hồng muốn dung nhập vào đám này, nhất định phải từ nơi này xâm nhập, hơn nữa, nhóm người này có xu hướng về kỹ thuật, có thể nói là trong nước giới Hacker, muốn đạt được bọn hắn nhận đồng, nhất định phải có kỹ thuật so với bọn hắn tốt, như vậy bọn hắn mới phục ngươi.
+
+ Trên thực tế, Lâm Hồng không lạc quan lắm về tương lại CFIDO, bởi vì chỉ là một sản phậm quá độ lên internet thôi, internet vô luận là tốc độ hay công năng đều có thể miểu sát nó. Trước mắt mạng internet ở trong nước mới vừa vặn mới bắt đầu, không có phổ cập nên mới có không gian sinh rồn cho CFIDO.
+
+ Lâm Hồng cái này chủ đề, giống như là một lưỡi câu, hắn muốn câu hết tất cả cao thủ kỹ thuật trong nước, và cũng để hiểu đám người đó rút cuộc ở trình độ nào.
+
+ Cho nên, Lâm Hồng đối với từng reply trả lời đều rất chăm chú, hơn nữa tại câu trả lời của hắn thỉnh thoảng lộ ra một ít kiến thức chuyên nghiệp, người hiểu kỹ thuật chỉ cần xem xét là biết rõ, hắn kỹ thuật trình độ không thấp.
+
+ Vừa trả lời hắn vừa xem xét các phương án lắp ráp máy tính, rất nhanh, bọn hắn định ra ba phương án, giá chưa đến 7000 và cấu hình có thể chạy được windows 95, cấu hình so với máy tính nhãn hiệu hiện tại cao hơn một chút.
+
+ Trải qua nhiều lần kiểm tra, xác nhận không có vấn đề về sau, cái này ba cái phương án liền bị định xuống.
+
+ Hiện tại vấn đề là, như thế nào định giá.
+
+ Hạ Thiên nói ra; "Nếu mà máy nhãn hiệu có cấu hình tương tự thì khoảng 12000."
+
+ "Chúng ta khẳng định phải so với máy nhãn hiệu rẻ hơn, nếu không căn bản không có ưu thế. Thành phẩm mất 7000, định giá khoảng 10000?" Phan Phán cho ra ý kiến của mình.
+
+ Nếu như định giá 10000, thì máy tính của bọn hắn rẻ hơn máy nhãn hiệu, cấu hình cao hơn, rất là hấp dẫn đấy.
+
+ Hơn nữa, cái giá tiền này, thì bán một cái lời 3000, trừ đi tiền thuê công nhân, các loại tiền khác thì lời khoảng 2000, món lợi kết sù đấy.
+
+ Lâm Hồng đối với giá này lắc đầu; "Chưa đủ rẻ. Chúng ta trước mắt ưu thế ở chỗ công ty nhỏ, lợi nhuận ít vẫn sinh tồn được. Mà hoàn cảnh xấu cũng là công ty quá nhỏ, không có nổi tiếng. Cho nên, chúng ta phải tạo ưu thế khác, giá phải rẻ hơn."
+
+ "Đúng, ta đồng ý với ý kiến Hồng ca, giá cả nên hạ tiếp." Hạ Thiên cũng cho rằng lời 3000 là quá khoa trương.
+
+ Cuối cùng bọn hắn thương lượng một chút, đem giá cả định tại tám ngàn, nói cách khác, mỗi máy bán ra thì bọn hắn lời khoảng vài trăm, nếu có những tình huống khác, thì không có lợi nhuận.
+
+ Nhưng Lâm Hồng tịnh không để ý cái này, chỉ cần không lỗ là được, hắn trước mắt cần đem trọn cái công ty đỡ lấy, để công ty nhanh chóng khuếch trương.
+
+ Trước mắt hắn quy mô nhỏ, cho nên nhập hàng thời điểm không có chiếm cái gì tiện nghi, nhưng là chỉ cần quy mô lớn hơn, máy tính thành phẩm có thể hạ giá tiếp.
+
+ "nếu như đã muốn kéo xuống dưới 10000, vậy thì kéo đến 8000 luôn!" Lâm Hồng đã quyết tâm làm kể quấy rối, đem món lợi của nghành tiêu thụ máy tính kéo xuống, tạo nên một cơn bão giá.
+
+ Tiếp theo bọn hắn tiếp tục thương lượng về kế hoạch sau này.
+
+ Bán ra sản phẩm thì cũng phải lo vấn đề chăm sóc khách hàng, vì giải quyết người dùng nỗi lo, Tam Sắc Hỏa Khoa Kỹ công ty chịu trách nhiệm bảo hành sau khi bán, sửa chữa, đổi nếu có lỗi của sản phẩm, trừ lần đó ra, nếu như người dùng cần, có thể cài phần mềm hoặc hệ điều hành.
+
+ Tam Sắc Hỏa Khoa Kỹ muốn triệt để hành động rồi.
+
+ Vừa rạng sáng ngày thứ hai, Tam Sắc Hỏa Khoa Kỹ công ty trước cổng chính đã tựu xuất hiện không ít người xin việc, bọn họ đều là bị hôm nay 《 Trường Sa nhật báo 》 thông báo tuyển dụng quảng cáo mà hấp dẫn tới.
+
+ Bởi vì Phan Phán đã viết một thông bảo tuyển dụng rất hấp dẫn, hơn nữa mua vị trí vàng trên báo, tiền lương cao hơn so với tiền lương trung bình của nghành sản xuất, thông báo tuyển dụng chức vị cũng tương đối nhiều. Cho nên người đến cũng nhiều đến 7080.
+
+ Rất nhiều người cho rằng Tam Sắc Hỏa Khoa Kỹ là một công ty lớn, Nhưng là đến nơi này mới phát hiện, nguyên lai nhỏ như vậy, hơn nữa công ty văn phòng cũng còn không có lắp đặt thiết bị, ở bên trong đặt rất nhiều máy tính, nhìn bề ngoài giống rất lộn xộn.
+
+ Khi thấy cả công ty chỉ có 3 người trẻ tuổi thời điểm, không ít người đã bắt đầu bỏ cuộc rồi. Bất quá dù sao cũng đi thật xa, vào thử xem.
+
+ Phỏng vấn địa điểm là Lâm Hồng văn phòng, đây là một văn phòng nhỏ, đặt một cái bàn.
+
+ Phỏng vấn cũng chỉ có một người, cái kia chính là Lâm Hồng, Hạ Thiên cùng Phan Phán hai người căn bản không có phương diện này kinh nghiệm, cho dù lại để cho bọn hắn đến hỏi, cũng không biết hỏi được gì.
+
+ Lần này thông báo tuyển dụng có tạp vụ, có nhân viên kỹ thuật, có nhân viên chăm sóc khách hàng, cũng có nhân viên văn phòng.
+
+ Vì đẩy nhanh hiệu suất, Phan Phán đã sớm cho bọn hắn một người phát một bản mẫu để điền thông tin sau đó theo thứ tự mà vào. Đương nhiên, nếu như người phỏng vấn có lý lịch cho mình, vậy thì rất tốt.
+
+ Phỏng vấn tiến độ thật nhanh, rất nhiều người tiến vào Lâm Hồng văn phòng còn không có qua hai phút tựu đi ra, đều là vẻ mặt kinh ngạc cùng không thể tưởng tượng nổi, người chưa vào hỏi bọn hắn thời điểm, bọn hắn không nói gì liền rời đi.
+
+ Nửa giờ đi qua, cũng đã phỏng vấn hai mươi người tốc độ như vậy không khỏi lại để cho rất nhiều người cảm thấy phi thường kinh ngạc, trong nội tâm nhao nhao các loại suy đoán.
+
+ Người thứ 21 vào văn phòng của Lâm Hồng, là một người hai mươi tuổi thanh niên, tên là Cao Tinh.
+
+ Vốn là hắn chứng kiến Lâm Hồng niên kỷ tựa hồ so với chính mình còn nhỏ, trong nội tâm còn có chút khinh thị, Nhưng là bị Lâm Hồng nhìn lướt qua về sau, lập tức trung thực hơn nhiều.
+
+ "Cao Tinh? Trước đó làm việc cho Hồng Kỳ chi nhánh Trường Sa?"
+
+ (có lẽ Hồng Kỳ là tên công ty nào đó)
+
+ "Đúng vậy, ta tại Hồng Kỳ đã làm hai năm." Cao Tinh thân mặc bộ đồng phục làm việc, nhìn bề ngoài rất là thành thục ổn trọng.
+
+ "Vì cái gì ly khai Hồng Kỳ?"
+
+ "Tuy Hồng Kỳ hiện đang phát triển không tệ, nhưng là ta cảm thấy được trong bọn họ có rất nhiều vấn đề, hơn nữa chế độ cứng ngắc, quan liêu tác phong nghiêm trọng, cũng thích hợp với ta." Cao Tinh trả lời rất quy củ.
+
+ Lâm Hồng lúc này dĩ nhiên đã không có muốn tiếp tục phỏng vấn, mà là trực tiếp đưa lý lịch của hắn bỏ một bên, đối với hắn nói ra; "Rất cảm tạ ngươi rút thời gian đến phỏng vấn, bất quá thật xin lỗi nói cho ngươi biết, phỏng vấn đã chấm dứt, ngươi không phù hợp điều kiện của chúng ta."
+
+ Cao Tinh vốn với chính mình cảm giác hài lòng, Nhưng là nghe Lâm Hồng nói về sau không khỏi ngạc nhiên, ngay sau đó trên mặt lộ ra vẻ phẫn nộ; "Vì cái gì? Ngươi tựa hồ cũng không có tìm hiểu rõ ta, liền làm ra quyết định như vậy, quá qua loa đi nha?"
+
+ "Ngươi ly khai Hồng Kỳ không phải tự nguyện a? Thật sự cần ta nói rõ ra sao?"
+
+ Cao Tinh nghe vậy không khỏi biến sắc, kinh nghi nhìn Lâm Hồng hai mắt, sau đó xám xịt đi ra.
+
+ "Cái này đều người nào ah!" Lâm Hồng có chút bất đắc dĩ mà lắc đầu.
+
+ Cái này cao Tinh, nhìn bề ngoài tựa hồ phi thường đáng tin cậy, Nhưng là nhân phẩm thì lại không được, tuy Lâm Hồng không thể kỹ càng cảm giác được nguyên nhân hắn thôi việc, nhưng lại biết rõ hắn tới nơi này nhận cũng không có cái gì hảo tâm. Tùy tiện lừa dối, đối phương liền lộ nguyên hình.
+
+ "Kế tiếp!" Lâm Hồng đối với bên ngoài hô lên.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

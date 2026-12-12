@@ -1,0 +1,111 @@
+Chương 186: Máy Chủ Trung Chuyển Và Nén Dữ Liệu
+
+MAX; mọi người nói xem, có nào phương án gì nâng cấp?
+
+ Matthew đang nói trong kênh chat, hắn tại trên internet ID là MAX.
+
+ MAX; nhất định phải có công năng đặc biệt hấp dẫn, lại để cho những người kia nguyện ý một lần nữa download bản nâng cấp.
+
+ LEFTHAND; tất cả mọi người nói bên trong bộ nhớ quá ít, chúng ta hay là hướng phương diện lưu trữ dữ liệu cân nhác một chút?
+
+ LEFTHAND đúng là cái kia mới gia nhập MIT học viện đệ tử, hắn tại phần cứng phương diện rất có nghiên cứu, series máy tính của hang HP, đem phần mềm crack tuyên bố đến SAM hiệp hội trên Forum về sau, được thu làm hội viên.
+
+ Cái này phần mềm crack sau khi ra đời được đại danh đỉnh đỉnh Wozniak biểu thị tán thưởng, bởi vì hắn năm đó làm kỹ thuật viên của HP, vẫn muốn đem những công năng này mở ra, nhưng lại không được công ty cho phép, cho tới hôm nay rốt cuộc bị người unlock ra được.
+
+ Đồng thời hắn đối với HELLC, người thứ nhất thành công crack đánh giá rất cao, cho rằng HELLC đã khai sáng một trào lưu nghiên cứu kỹ thuật, máy tính so với máy vi tính đều muốn xuất hiện sớn hơn, phát triển cho tới hôm nay, tại công năng đã càng ngày càng tiếp cận máy vi tính, hắn rất coi trọng lĩnh vực này.
+
+ Wozniak còn đặc biệt đề cao giao thức truyền dẫn dữ liệu bằng tia hồng ngoại tích hộp trong phần mềm crack, hơn nữa còn nói nếu năm đó công ty CL9 chuyên sản xuất đều khiển từ xa vạn năng của hắn mà có giao thức mạnh như vậy, hắn cũng sẽ không công ty bán đi.
+
+ Bởi vì là người sáng lập Apple nền Wozniak tại giới kỹ thuật địa vị rất cao, hắn vậy mà xuất hiện tại SAM hiệp hội forum ở bên trong, cái này không thể nghi ngờ cho SAM hiệp hội đã mang đến không tưởng được tuyên truyền hiệu quả.
+
+ Cũng chính là nguyên nhân này, những thiết bị mới sử dụng giao thức mới này bắt dầu được mọi người chú ý.
+
+ KITTY_HAWK; máy tính flash memory là cố định đấy, tăng lớn tồn trữ không gian, trừ phi là thay đổi flash memory. Chỉ vào người thì được chứ nếu mà muốn thay đổi hàng loạt thì khó, đó căn bản là không thực tế, trừ phi công ty chủ động nâng cấp nó, vẫn đề này chúng ta đã thảo luận qua.
+
+ Arthur vẫn dùng ID quen thuộc của mình, KITTY_HAWK.
+
+ Bộ nhớ đúng là hạn chế sự phát triển của máy tính rất lớn, có một ít chương trình lớn vì thế mà không thể vận hành, hắn và Lâm Hồng hai người đang cố gắng cải tạo máy tính của mình, những không có khả năng cải tạo hết cho tất cả mọi người, khối lượng công việc quá lớn.
+
+ FIRE; ta có một chủ ý, có lẽ chúng ta có thể cân nhắc sử dụng truyền dẫn dữ liệu qua tia hồng ngoại để thay thế cho bộ nhớ không đủ, chỉ cần khiến cho chương trình dễ cài đặt hơn, muốn sử dụng thời điểm thì cài, không sử dụng thời điểm liền đem hắn xóa bỏ.
+
+ FIRE là một thành viên rất giỏi phần cứng mới gia nhập, hắn cũng không phải học sinh, theo như hắn nói, đã đi làm rồi, trước mắt làm một công việc nhỏ ở một công ty điện tín, công việc của hắn không liên quan đến kỹ thuật, đây chỉ là thú vui của hắn.
+
+ MAX; như thế nào thay thế? Nói tiếp.
+
+ FIRE; tỷ như, chúng ta có thể cải tạo một bộ phận máy tính, cải tạo bộ nhớ cho nó, rồi sử dụng nó làm máy chủ trung chuyển, một khi bọn hắn muốn lắp đặt chương trình, thì kết nối với máy chủ lấy dữ liệu là được, không cần thời điểm, có thể đem đã chương trình xóa bỏ.
+
+ MAX; không tệ chủ ý!
+
+ Nguyên Tử; trên lý luận có thể thực hiện, bởi như vậy, chúng ta còn có thể phát triển những phần mềm tốt hơn.
+
+ Nguyên Tử, mới gia nhập một thành viên, am hiểu viết phần mềm, ở bang Alaska, là một học sinh cấp 3.
+
+ KITTY_HAWK; máy chủ trung chuyển chẳng những có thể dùng làm máy tính, cũng có thể là máy vi tính, hơn nữa là một cái máy vi tính có kết nối mạng, vậy thì quá hay rồi.
+
+ FIRE đề nghị đã nhận được mọi người nhất trí đồng ý.
+
+ Đây thật là một cái phi thường có sáng ý cách nghĩ , chỉ cần cải tạo một bộ phận máy tính là có thể hiệu quả.
+
+ Nghe được trung chuyển Server, Lâm Hồng nhớ tới chính mình "CQCQ" , có lẽ chính mình còn có thể đem cái này phần mềm copy đến máy tính bên trong?
+
+ Bất quá, cuối cùng hắn còn không có đem ý nghĩ này nói ra, Lại nói đến a, nếu quả thật có thực hiện khả năng, cũng là một cái không tệ đồ vật, bất quá trong đó còn liên quan đến đến rất nhiều kỹ thuật nan đề cần giải quyết, Lâm Hồng muốn hoàn thiện CQCQ rồi nghĩ tiếp xem có nên copy vài hay không.
+
+ Bất quá, ngoại trừ ý nghĩ này, Lâm Hồng còn có một suy nghĩ khác.
+
+ HELLC; Ta cũng có một cái ý nghĩ, tuy chúng ta khó có thể tăng cao dung lượng lưu trữ nhưng mà có thể làm ra một tools để nén giữ liệu lại nha.
+
+ MAX; ta đã biết! Nói không sai, chúng ta có thể đối với số liệu tiến hành nén lại, như vậy có thể tiết kiệm lưu trữ không gian!
+
+ KITTY_HAWK; đúng vậy, phương pháp này càng có khả thi.
+
+ Mấy vị khác thành viên đối với Lâm Hồng ý nghĩ này đều biểu thị đồng ý, bọn hắn đều nói quả nhiên không hổ là "HELLC", muốn nghĩ sự tình quả nhiên so với bọn hắn muốn càng thêm cẩn thận.
+
+ Tại SAM tổ ba người, Lâm Hồng là người được mọi người kính phục nhất, dù sao hắn là người crack máy tính, hơn nữa còn viết ra bộ giao thức truyền dẫn dữ liệu hiệu suất cực cao.
+
+ Điểm thứ nhất là SAM hiệp hội thành lập nguyên nhân căn bản, mà điểm thứ hai thì là thì sẽ là nhân tố khiến cho phần mềm của bọn hắn trở nên hấp dẫn hơn người khác.
+
+ Mà trước đó, bọn hắn phần mềm hay dữ liệu đều lưu trữ ở trong bộ nhớ, không có trải qua bất luận cái gì gia công, nguyên bản lớn bao nhiêu thì vào máy tính lớn bấy nhiêu.
+
+ Tiếp theo bọn hắn bắt đầu thảo luận nên như thế nào thực hiện nén dữ liệu.
+
+ Bởi vì lúc đầu máy vi tính tồn trữ không gian chưa đủ, nên nhu cầu phải nén dữ liệu trong máy vi tính đã xuất hiện, từ những năm 40, nước Mỹ nổi tiếng nhà số học, người sáng lập lý thuyết thông tin, Claude Elwood tựu đã phát hiện ra lĩnh vực này cũng như đã công bố một số lý luận trụ cột.
+
+ Trước đây, toàn nước Mỹ thương sử dụng chương tình nén dữ liệu ARC của công ty SEA, nhưng đó là sản phảm thu phí.
+
+ Về sau, có một cái tên là Philip Katz, hắn cũng là người rất yêu thích dùng forum, rất cần một phần mềm như vậy nhưng là vì trong ví tiền rỗng tuếch, vì vậy liền động thủ tự làm một cái phần mềm nén dữ liệu, cho người khác dùng miễn phí.
+
+ Tên của nó là PKARC, hai chữ trước là viết tắt nên của hắn đằng sau ARC phần mềm ARC của công ty kia, căn cứ vào một số đoạn code của phần mềm ARC, chương tình của hắn có thể hỗ trợ cho những file nén bởi chương trình ARC thu phí.
+
+ Bởi như vậy, tất cả mọi người lập tức sử dụng PKARC rộng rãi, công ty SEA nhìn thấy loại tình huống này, lập tức đem Philip kiện ra toà án, vì vậy tòa phán quyết Philip cấm tiếp tục phát triển và phổ biến PKARC.
+
+ Nhưng là tòa sán cũng không có phai mờ đi Philip ý chí chiến đấu, hắn cùng tuyệt đại đa số đám Hacker đồng dạng, tôn sùng tự do cùng miễn phí, vì vậy tại quan tòa chấm dứt vài tuần về sau, hắn làm ra một chương trình mới tên là "PKZIP" .
+
+ "ZIP" tại Anh ngữ bên trong có nghĩa là "Rất nhanh", bình thường hình dung viên đạn "ZIP" qua, Philip lấy cái tên này, ý tứ nói phần mềm của bọn hắn nhanh hơn và mạnh hơn ARC.
+
+ Rất hiển nhiên, hắn thành công rồi. Ngắn ngủn trong vài tuần, phần mềm này của hắn khi nén ra hậu tố của file là .zip, vô luận về tốc độ hay hiệu suất nén đều bượt qua ARC. Càng quan trọng hơn làphần mềm này không có tham khảo ARCmà sử dụng phương thức hoàn toàn mới, hơn nữa không còn hỗ trợ ARC nữa.
+
+ Cứ như vậy, Philip đem PKZIP trở thành phần mềm miễn phí về sau tựu lập tức lấy sự hoan nghênh của mọi người, giống như ngọn lửa lớn, quét qua toàn bộ người dùng mạng khắp nước Mỹ, mọi người thi nhau mà chuyển từ ARC sang PKZIP.
+
+ Công ty SEA rất nhanh mà biến mất, ZIP đã trở thành phần mềm nén dữ liệu tiêu chuẩn trên internet.
+
+ SAM hiệp hội muốn đem dữ liệu tiến hành nén, ZIP là lý tưởng nhất lựa chọn, tuy nhiên trên thị trường vẫn tồn tại nhiều cách thức khác, tỷ như ARJ, LHA, CAB..nhưng là những cái này đều là sản phẩm độc quyền, muốn dùng phải trả tiền, hoặc là không có công bố tỉ mỉ kỹ thuật chỉ có tác giả của ZIP Philip, tại hai năm trước thời điểm, công bố tất cả dữ liệu.
+
+ Cho nên, SAM hiệp hội cuối cùng nhất lựa chọn ZIP làm phương thức nén của mình.
+
+ Nhưng là vẫn tồn tại một vấn đề, dữ liệu bị nén rồi đưa vào máy tính thì sao máy tính đọc được?
+
+ Rất hiển nhiên không thể sử dụng PKZIP trực tiếp đọc , máy tính căn bản không cách nào dùng PKZIP, chỉ có thể phải sử dụng phần mềm giải mã khác.
+
+ Muốn biên soạn giải mã chương trình, nhất định phải hiểu rõ ZIP cách thức nén, tức là phép tính RZL, đây là một cách thức nén dữ liệu không làm tổn hao dữ liệu. Nói cách khác trước khi nén như thế nào giải nén ra chính là như vậy, không thiếu một xu nào hết.
+
+ Nguyên lý của nó rất đơn giản, bởi vì dữ liệu máy tính đều được biểu thị bằng 0 và 1, có đôi khi một chữ được biểu thị là mười số 1, như vậy thì có thể trực tiếp viết vào đó “ở đây có 10 số 1” hoặc đại loại thế, mà không cần thật sự dùng mười số 1.
+
+ Thông qua phương thức như vậy, có thể thực hiện nén.
+
+ Đương nhiên, nói thì đơn giản, nhưng làm bắt đầu làm mới khó.
+
+ SAM hiệp hội thành viên trong đó, tất cả mọi người chưa có tiếp xúc qua lĩnh vực này, tất cả mọi người phải bắt đầu lại từ đầu học tập.
+
+ Vì vậy, mọi người bắt đầu phân công hợp tác, Lâm Hồng phụ trách làm phần mềm crack mới, chẳng những muốn đem quảng đưa vào bên trong, lưu lại vị trí cho chương trình giải mã, Arthur thì làm chương trình giải mã. Mặt khác, Lâm Hồng cùng FIRE và LEFTHAND cùng làm công việc thiết kế phần mềm crack mới.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,77 @@
+Chương 163: Lắp Đặt Máy Chủ Cho Forum
+
+Matthew đối với ý tưởng của Lâm Hồng rất đồng ý, trên thực tế hắn có cùng cách nghĩ; "STONE nói rất đúng, nhất định phải mượn nhờ mạng lưới internet lực lượng. Từ khi phần mềm crack máy tính của chúng ta được công bố trên các forum, không ít người đã upload lên những phần mềm và trò chơi dùng ở máy tính, mà có năm trong số tám trò chơi có thể hoạt động là bắt nguồn từ trên mạng!"
+
+ "Ý của các ngươi là. Chúng ta thành viên không chỉ giới hạn tại Latin trường học sao?" Arthur nói.
+
+ "Uhm." Lâm Hồng gật đầu, "Chúng ta muốn muốn rất nhanh trở thành Latin trường học thậm chí toàn bộ bang, cả nước Mỹ có sức ảnh hưởng xã đoàn, nhất định phải vứt bỏ những mặt bảo thù của đa xã đoàn là đã hình thành thì không thay đổi truyền thống, tại cả nước phạm vi, thậm chí là thế giới trong phạm vi tuyển thành viên đều được, tựu như là những cái kia nổi tiếng tổ chức Hacker đồng dạng, như vậy có thể đem những người ưu tú nhất thế giới tập trung lại, trong nước chúng ta có câu ngạn ngữ; “Ba tên thợ giày, còn tốt hơn cả Gia Cát Lượng”, cái này có nghĩa là coi trọng trí tuệ quần chúng.
+
+ Lâm Hồng sở dĩ có ý nghĩ như vậy, hoàn toàn là từ lần trước Matthew đã từng lập chủ đề để nhờ mọi người tìm kiếm Bug. Lúc ấy trong một thời gian ngắn sau khi Matthew phát ra chủ đề đã lấy được đại lượng những reply có giá trị, nếu như không phải mượn nhờ những người kia cung cấp tư liệu, crack máy tính căn bản sẽ không thuận lợi như vậy.
+
+ Muốn mượn lấy lực lương internet thì tốt nhất là có một trụ sở của riêng mình, vì vậy kế tiếp, bọn hắn liền quyết định muốn làm một forum cho riêng mình, tụ tập đám người yêu vi tính của cả nước, thậm chí của thế giới lại để nghiên cứu, chia sẻ.
+
+ SAM hiệp hội cùng những cái kia đội banh, đội cờ vua, câu lạc bộ âm nhạc khác nhau, đây là một cái kỹ thuật xã đoàn, cho nên phải theo sát bước phát triển của xã hội . Mượn nhờ internet để truyên truyền và tập trung lại trí tuệ tập thể.
+
+ Quá trình làm forum bọn hắn lần trước tại "Đôi Mắt Ưng" chỗ ấy đã học được không ít, cơ bản không có trở ngại gì, nếu như có vấn đề gì, cũng có thể hướng "Đôi Mắt Ưng" thỉnh giáo, trải qua lần trước tiếp xúc, bọn hắn phát hiện "Đôi Mắt Ưng" thật ra là một người rất nhiệt tình, có thể kiên nhẫn trao đổi cùng bọn hắn.
+
+ Bất quá vấn đề cần phải giải quyết là vấn đề phần cứng.
+
+ Cần phải có một máy chủ (server) để làm forum, nhất định phải có một cái máy vi tính mạnh, mặt khác còn phải bắt một đường dẫn internet cho nó và đóng phí mỗi tháng. Hai thứ này đều cần một số tiền lớn, mà xã đoàn của bọn hắn thì là hoạt động theo tinh thần miễn phí, không hề có bất cứ thu nhập gì.
+
+ Cuối cùng thảo luận một phen, quyết định áp dụng hai loại phương thức, một mặt là quyên tiền, hướng mọi người nói rõ tình huống, ở trường học dán ápphích, tại trên Forum tuyên bố chủ đề, công khai hướng mọi người quyên tiền, mọi người nếu như đối với bọn họ ủng hộ, tựu tự nguyện quyên tặng một ít tài chính, không hạn bao nhiêu.
+
+ Một cái khác phương thức tựu là đi các công ty tiến hành du thuyết, lại để cho bọn hắn cung cấp tài trợ tài chính, bọn hắn có thể cân nhắc đặt quảng cáo ở các phần mềm và trò chơi
+
+ Vừa lúc mới bắt đầu bọn hắn lấy tiền riêng ra góp lại mua máy chủ, coi như là cho hiệp hội vay. Về sau mọi người quyên tặng , lại từ đó rút ra tương ứng số tiền trả lại. Nếu như tài chính có nhiều lời mà nói, thì dùng phục vụ sự phát triển của hiệp hội như là chi phí để tổ chức các loại hoạt động, phần thưởng cho những sản phẩm có chất lượng,…
+
+ "SAM hiệp hội" lần này hội nghị có ý nghĩa rất lớn, nhất là thành lập chính mình forum , không hề giới hạn tại Latin trường học, mà là hướng toàn bộ thế giới thu nhận hội viên quyết định, đối với hiệp hội từ nay về sau nhanh chóng lớn mạnh phát triển sinh ra trọng yếu phi thường tác dụng, đương nhiên, đây là nói sau.
+
+ Matthew làm cái tính toán , một cái tính năng không tệ máy vi tính hơn nữa tiền để lắp một đường truyền internet, đại khái khoảng 4000 đôla, căn cứ bốn người kinh tế tình huống, Matthew cùng Pisen hai người có 1500 đôla, Lâm Hồng cùng Arthur chỉ góp được 500 đôla. Arthur sở dĩ không có tiền, chủ yếu là vừa mới mua một cái siêu cấp xa hoa máy vi tính, hắn lần này xuất tiền, đành phải lại hướng cha mẹ mượn tiền.
+
+ Matthew tiền vốn là muốn tiết kiệm mua ô tô, lúc xe hắn lái là của bố hắn, bất quá đã SAM hiệp hội cần, tựu tạm thời dùng đi.
+
+ Pisen tuy nhiên tuy nhìn chả có gì đặc biệt nhưng trong nhà lại là phi thường có tiền, vốn là hắn nói thẳng để cho hắn bỏ ra 4000 đôla, bất quá bị phủ quyết rồi, tất cả mọi người cho rằng đây là hiệp hội sự tình, giải quyết chung thì tốt hơn.
+
+ Sau khi có tiền, mọi người liền cùng đi Boston nội thành, mua máy chủ cùng một ít linh kiện.
+
+ Vì để có thể sử dụng ít tiền nhất đạt được tính năng tốt nhất nên bọn hắn quyết định mua sắm máy vi tính các loại linh kiện sau đó chính mình tiến hành lắp ráp, dù sao bọn hắn đều đối với máy vi tính phi thường quen thuộc, máy tính có nhãn hiệu thì trong đó đều có một khoản tiền dành cho nhãn hiệu, đối với bọn họ điều kiện kinh tế hiện tại mà nói rất không có lợi.
+
+ Nhưng về sau lại phát hiện việc lắp ráp một máy vi tính làm máy chủ là không thể, cuối cùng bọn hắn không thể không lựa chọn APPLE công ty APPLEIIe, trước mắt máy tính cá nhân có thể làm máy chủ thích hợp nhất là nó, Lam Ưng Hacker tổ chức sử dụng máy chủ là loại máy này
+
+ Tiêu chuẩn cấu hình của APPLEIIe đương nhiên không thỏa mãn được nhu cầu, còn phải tiến hành nâng cấp, dù sao cái máy vi tính này bản thân chính là vì Hacker mà thiết kế đấy, trên đó có rất nhiều rãnh mở rộng (những rãnh để cắm các loại thẻ chức năng mới lên main tùy theo nhu cầu người sử dụng). Bọn hắn tại điện tử cửa hàng dựa theo lần trước "Đôi Mắt Ưng" cho bọn hắn một cái danh sách linh kiện mua hết. Mặt khác còn tốn không ít tiền mua sắm phần mềm. Những phần mềm vận hành trên máy chủ đều thu phí, phải tốn tiền cho chúng.
+
+ Bởi vậy tài chính có chút dư ra, vì vậy liền thuận tiện mua mấy cái cái máy tính để dùng khi cần test, sau đó lại lần mua một ít linh kiện để nâng cấp, tỷ như flash memory bộ nhớ cao, cùng với một ít thiết bị thu phát tia hồng ngoại tính năng tốt hơn, có thể khiến việc truyền dẫn giới hạn khoảng cách xa hơn.
+
+ Điện tử thị trường đồ vật rất nhiều, đều là một ít mới nhất điện tử sản phẩm, quả thực đem Lâm Hồng con mắt đều muốn rớt ra, Nhưng tiếc bọn hắn còn phải đi công ty bưu điện để đăng ký một đường truyền internet.
+
+ Muốn lắp đặt một máy chủ, sau đó nối mạng internet để cho mọi người có thể truy cập thì máy vi tính là trụ cột phần cứng, ngoài ra còn cần một cái router để sử dụng mạng dial up, đương nhiên không thể thiếu được một số phần mềm đi kèm. Ngoại trừ những cái này, còn phải đi đến công ty điện thoại điện báo AT&T, xin một cái IP tĩnh, như vậy thì sau khi máy chủ được lắp đặt xong, người sử dụng có thể thông qua giao thức TELNET mà truy cập vào forum.
+
+ Cái thời kỳ này forum cũng không có giao diện hình ảnh, trình duyệt cũng căn bản chưa phát minh ra, chính là đang sử dụng giao thức mạng TELNET, chỉ có thể truy cập đến một trang thuần là ký tự (text).
+
+ Đương nhiên, nếu như muốn cho người sử dụng dễ nhớ địa chỉ thì có thể đi đăng ký mua một tên miền (domain) sau đó đem tên miền này tiến hành khóa với địa chỉ IP của máy chủ, như vậy thì khi người sử dụng truy cập bằng tên miền máy tính của người sử dụng sẽ được kết nối đến IP của máy chủ.
+
+ Vốn là Arthur và Lâm Hồng cho rằng việc mua tên miền là không quan trọng, có thể tiết kiệm được bao nhiêu tiền thì tiết kiệm, dù sao rất nhiều forum đều là sử dụng địa chỉ IP để tiến hành truy cập, mọi người cũng đồng dạng có thể nhớ kỹ. Nhưng là Matthew lại không cho là như vậy, hắn nói địa chỉ IP phi thường bất lợi với trí nhớ, SAM hiệp hội thật sự muốn đi hướng cả nước và thế giới mà nói, thì nhất định phải đăng kí một cái đơn giản dễ nhớ tên miền, như vậy sẽ hình thành hiệu ứng nhãn hiệu , trợ giúp sự phát triển sau này.
+
+ Cuối cùng, mọi người bị hắn thuyết phục, đồng ý đi đăng kí một cái tên miền, dựa theo "SAM kỹ thuật hiệp hội" chữ cái viết tắt, đăng kí bọn hắn đăng ký tên miền samtf.org. Sở dĩ không có đăng ký tên miền (.)com chủ yếu là vì tên miền (.)com chủ yếu là dùng cho lĩnh vực buôn bán, mà forum của bọn hắn không vì buôn bán cho nên lấy tên miền có hậu tố (.)org.
+
+ Mấy người bề bộn nửa ngày thời gian, chạy nhiều cái địa phương, cuối cùng mới đem toàn bộ công việc hoàn thành gần xong, bọn hắn thuận lợi tại phòng tổng bộ lắp đặt tốt máy tính, cài đặt xong các phần mềm cần thiết, tựu đợi đến ngày mai AT&T công ty nhân viên công tác tới lắp đặt đường truyền rồi.
+
+ Về đến nhà, Lâm Hồng sự tình cũng không ít, hôm nay mua cái này mấy cái máy tính tựu là vì hắn chuẩn bị đấy, hắn phải nhanh chóng viết ra những phần mềm crack hết tất cả loại máy tính này, đều là cùng một hệ thống đấy, độ khó cũng không phải lớn, chỉ là có chút rườm rà, cần chút thời giờ.
+
+ Đi vào nước Mỹ cũng đã hai tuần, Lâm Hồng cũng bắt đầu dần dần thích ứng tại đây sinh hoạt, ở trường học kết giao không ít bằng hữu, đương nhiên, tốt nhất tự nhiên là Arthur cùng Matthew hai người này. Những ngày này mỗi ngày trôi qua rất phong phú , tuy nhiên đi học hiệu suất rất chậm, nhưng là Lâm Hồng nhưng không cách nào tại trên lớp học chính mình làm chuyện của mình, bởi vì nơi này dạy học phương thức phi thường bất đồng, hắn thường xuyên tham dự thảo luận, may mắn mỗi lần cúng có thể biết được một số kiến thức không có trong sách vở.
+
+ Mấy ngày qua, Lâm Hồng cũng bắt đầu đọc những cuốn sách LINUS liệt kê cho hắn, nhất là cái kia 《 hệ điều hành; thiết kế cùng chấp hành 》, hắn cũng đã xem qua hai ba lần, hoàn toàn có thể trực tiếp đọc thuộc lòng. Thông qua quyển sách này, hắn đối với Unix cũng có hiểu một chút, đồng thời đối với hệ điều hành này những phần mềm cơ bản có chút nhận thức.
+
+ Tại trong lúc này, Lâm Hồng cùng LINUS đã liên hệ qua mấy lần, biết rõ tiến độ làm ra một phần mềm mô phỏng máy đầu cuối của Linus đã tiến triển rất thuận lợi, hắn đã hoàn toàn nghĩ thông suốt như thế nào thực hiện, hiện tại đang tại trong quá trình coding và nó xem ra sẽ rất nhanh chóng ra đời.
+
+ Bởi vì Lâm Hồng cũng đối với Unix sinh ra hứng thú, hơn nữa hắn tiến bộ tốc độ thật nhanh, LINUS cảm thấy Lâm Hồng hoàn toàn có năng lực tham dự vào kế hoạch của hắn, vì vậy chủ động gửi qua bưu điện một bản MINIX mà hắn đã sửa chữa, như vậy hai người bọn họ có thể thông qua mạng lưới internet tùy thời tiến hành trao đổi rồi.
+
+ Hệ thống bưu chính từ Phần Lan đến Mỹ rất thuận lợi nên bưu chính từ đó đến Mỹ đi đường hàng không chỉ mất ba ngày, nên Lâm Hồng đối với bưu kiện rất là chờ mong.
+
+ Sau bữa cơm chiều, Lâm Hồng trở lại gian phòng của mình, vừa định đem máy cái máy tính vừa mua xem một chút, điện thoại trên bàn đột nhiên vang lên, điện thoại của hắn từ lúc lắp đặt đến giờ cơ hồ chưa từng reo lên, số điện thoại của hắn tự hồ chỉ có người trong nhà biết rõ, cho nên hắn phản ứng đầu tiên là cho rằng đó là từ Trung Quốc gọi tới. (Vì internet thời đó còn là dial up cho nên kèm một điện thoại để quay số)
+
+ Bất quá tiếp nghe về sau mới phát hiện, nguyên lai là Cook gọi tới.
+
+ "STONE, ta là Cook, ta đầu tuần không phải đã nói ngươi điện thoại cho ta sao!”
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

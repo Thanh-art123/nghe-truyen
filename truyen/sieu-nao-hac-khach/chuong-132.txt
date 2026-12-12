@@ -1,0 +1,117 @@
+Chương 132: Ba Quyển Sách Nhập Môn
+
+Matthew đang cùng Lâm Hồng giới thiệu Hacker thời điểm, tiếng nói là đè thấp lấy đấy. Trước khi hắn đang nói Arthur là một gã Hacker thời điểm, cũng lộ ra rất là thần bí bộ dạng, cái này lại để cho Lâm Hồng cảm thấy có chút kì quái.
+
+ Bất quá, hắn cũng không có đem cái này vấn đề hỏi ra miệng, thẳng càng về sau đã xảy ra một việc, hắn mới có hơi giật mình.
+
+ Lâm Hồng giờ phút này đối với mạng lưới internet hoàn toàn không biết gì cả, Matthew liền bắt đầu lại từ đầu dạy hắn.
+
+ Lâm Hồng thế mới biết, đem những cái này máy vi tính liên tiếp ; kết nối lên dây cáp gọi là mang lưới, rồi thông qua một chỗ gọi là tổng đài kết nối cùng một chỗ, hợp thành một mạng lưới trường học.
+
+ Như vậy, những cái này máy vi tính tựu đã thành lập nên một loại số liệu trao đổi thông đạo, thông qua đặc biệt câu lệnh cùng Software, từ đó thông qua dây mạng lưới đối với một đài máy vi tính khác tiến hành số liệu trao đổi. Tỷ như cho đối phương gửi đi tin tức cùng mệnh lệnh, Arthur trước khi khống chế Lâm Hồng máy vi tính, tựu là lợi dụng PnoDos một cái lỗ hổng hệ thống, do đó đã lấy được quyền khống chế. Thông qua chỗ sơ hở kia, hắn có thể thành lập một cái thông đạo riêng biệt, đăng nhập đến máy vi tính mục tiêu, hơn nữa gửi đi câu lệnh cùng tin tức, thật giống như thao tác chính mình máy vi tính đồng dạng.
+
+ Mặt khác, Lâm Hồng cũng tiếp xúc đến "Địa chỉ IP" khái niệm, mỗi một máy vi tính trong mạng lưới đều được phân phối một cái địa chỉ IP, cái này địa chỉ IP, tựu tương đương với là máy vi tính biển số nhà đồng dạng, thông qua cái này có thể tìm đến máy vi tính đối phương, sau đó đối với hắn gửi đi số liệu.
+
+ Arthur tại chỗ cho Lâm Hồng biểu diễn lần nữa việc tìm kiếm một máy vi tính đang mở trong mạng LAN (Local Area Network) rồi gửi thông tin đến đó.
+
+ Lâm Hồng chứng kiến về sau, lập tức trong đầu mô phỏng lấy những cái này số liệu như thế nào tiến hành di động trong phần cứng toàn bộ quá trình.
+
+ Hắn đem chính mình suy nghĩ vấn đề, từng cái hướng Arthur tiến hành thỉnh giáo, đến cuối cùng quả thực làm cho đối phương đều có điểm chống đỡ không được rồi, bởi vì hắn hỏi vấn đề thật sự là đều ở tầng dưới máy tính, mà Arthur chính mình lại còn không có tiếp xúc đến cái mặt kia.
+
+ Cuối cùng nhất, Arthur không thể không đối với Lâm Hồng nói, những vật này vô cùng rườm rà, một ít chi tiết, tỉ mĩ hắn căn bản không rảnh bận tâm, các loại sau khi trở về, đi phụ thân hắn thư phòng, mang đến cho hắn một cuốn sách về internet.
+
+ Arthur có phụ thân là MIT ( Massachusetts Institute of Technology ) học viện hệ khoa học máy vi tính giáo sư, thư phòng của hắn bên trong trên giá sách, đều là cùng máy vi tính có quan hệ sách vở, Arthur tại lúc còn rất nhỏ, mà bắt đầu cầm những sách kia làm món đồ chơi rồi.
+
+ Cái này đối với Lâm Hồng mà nói, không thể nghi ngờ là một cái thiên đại tin tức tốt.
+
+ Lúc trước hắn chỉ biết là Orlando là một cái đại học lão sư, lại không nghĩ rằng đúng là giáo sư hệ khoa học máy vi tính, khó trách Arthur máy vi tính kỹ thuật lợi hại như vậy, nguyên lai là có gia truyền nguyên nhân.
+
+ Cuối cùng, Lâm Hồng lại hỏi có quan hệ EMAIL phương diện vấn đề.
+
+ "Như vậy, ta nên như thế nào gửi đi EMAIL? Nhưng dùng trực tiếp sử dụng cái này đài máy vi tính sao?"
+
+ Arthur lắc đầu; "Nơi này là Local Area Network, ngoại trừ dùng nghiên cứu, rất ít tại Local Area Network bên trong gửi đi EMAIL. Nếu như ngươi muốn EMAIL gửi đi đến Washington hoặc là nước ngoài, ngươi nhất định phải quay số kết nối Dialup Network, rồi sử dụng EMAIL Software tiến hành gửi đi."
+
+ Tại Lâm Hồng truy vấn phía dưới, Arthur lại nói cho hắn khái niệm mạng diện rộng ( Wide Area Network ) tức internet khái niệm. Đúng lúc này, lý luận tri thức uyên bác Matthew cũng tham dự đã đến trong đó, hắn cho Lâm Hồng kỹ càng giảng giải một lần toàn bộ mạng lưới internet phát triển lịch sử.
+
+ Internet bắt đầu vào năm 1969, nước Mỹ quân đội dựa trên cơ sở mạng Arpanet, đem cả nước phần đông đại học máy vi tính đều kết nối , do đó thực hiện tin tức cộng hưởng cùng cung cấp thông tin công năng. Về sau, nước Mỹ tất cả đại bộ phận cũng dần dần bắt đầu gia nhập cái này mạng lưới internet, đến 1983 năm, nước Mỹ Bộ quốc phòng đem Arpanet chia làm hai phần; Milnet mạng dành cho quân dụng và Arpanet dành cho dân dụng, về sau có ngày càng nhiều công ty gia nhập, cái này mạng lưới internet dần dần mở rộng, cuối cùng Châu Âu chính phủ các nước cũng bắt đầu ký hiệp nghị, nhao nhao gia nhập cái này mạng lưới internet, cuối cùng nhất tạo thành hôm nay internet.
+
+ Đồng thời, Arthur cũng nói cho Lâm Hồng, trong nhà đã bắt internet rồi, về nhà sẽ cho hắn xem.
+
+ Lâm Hồng xế chiều hôm nay thu hoạch không nhỏ hắn hiện tại, rốt cục đối với máy vi tính mạng lưới internet đã có một cái so sánh rõ ràng nhận thức, tuy nhiên tại rất nhiều chi tiết hắn còn không nghĩ thông, nhưng lại không giống như trước mới nhìn hai mắt luống cuống rồi.
+
+ Cơ bản mà nói, mạng lưới internet cũng là một loại số liệu tín hiệu gửi đi cùng tiếp thu, Lâm Hồng so dánh với vô tuyến điện tín hiệu, cảm thấy hai cái này không sai biệt lắm. Chỉ có điều, so sánh với vô tuyến điện tín hiệu ra, máy vi tính mạng lưới internet số liệu truyền thâu muốn lộ ra càng thêm phức tạp, đồng thời cũng càng thêm dễ khống chế.
+
+ Toàn bộ thế giới điện đài vô tuyến tại toàn cầu các nơi, cũng có thể nói tạo thành một cái khổng lồ mạng lưới internet, nhưng là cái này mạng lưới internet là cực kỳ rời rạc đấy, không thể khống chế. Tín hiệu truyền thâu hiệu suất phi thường thấp, hơn nữa chỉ có tại song phương đồng thời online thời điểm, mới có thể thành lập liên lạc, thuộc về một loại tức thời tính liên hệ.
+
+ Mà máy vi tính mạng lưới internet thì bất đồng, chỉ cần khởi động máy, người không ở bên cạnh cũng có thể tiếp thu đến tin tức, các loại tin tức sau lại tiến hành xử lý. Quan trọng nhất là, trong máy vi tính có thể vận hành Software, đây mới là nhất làm cho người mê muội địa phương.
+
+ Software tựu như cùng là máy vi tính linh hồn, không có Software máy vi tính tựu như là máy ghi âm không băng, tựu là một đống sắt vụn. Chính là do ở Software tồn tại, mới khiến cho máy vi tính lộ ra vô cùng mị lực, lại để cho trí tuệ của nhân loại có thể hướng một thế giới khác diễn sinh, mở rộng.
+
+ Bất quá, nếu như chỉ là một đài độc lập máy vi tính, hắn công năng có hạn, đối với xã hội sinh ra ảnh hưởng cũng có hạn. Nhưng là nếu như có thể nhiều máy vi tính kết nối.., hình thành một cái mạng lưới internet, thì tương đối với việc đem rất nhiều người "Trí tuệ" kết nối cùng một chỗ, do đó có thể sinh ra khó có thể đánh giá lực lượng.
+
+ Đây là nguyên nhân nước Mỹ chính phủ lúc ban đầu muốn đem cả nước các nơi đại học cùng nghiên cứu cơ cấu máy vi tính kết nối lên trọng yếu nguyên nhân a.
+
+ Trong mơ hồ, Lâm Hồng cảm thấy máy vi tính mạng lưới internet về sau sẽ trở thành một cổ cường đại lực lượng thôi động xã hội phát triển.
+
+ Bọn hắn một mực tại phòng máy ngồi đến bốn giờ chiều, sau đó mới từ bên trong đi ra.
+
+ Matthew một mực tại chơi trò chơi, một bên chơi, còn vừa hướng trò chơi tiến hành đánh giá, nói tại đây không tốt, chỗ đó không khoa học, muốn là chính bản thân hắn đến thiết kế, nên như thế nào như thế nào.
+
+ Lâm Hồng nhìn ra được, hắn là cái tro cốt cấp người chơi trò chơi, bởi vì hắn vô cùng nhiều đề nghị, Lâm Hồng đều cảm thấy có đạo lý.
+
+ Từ đầu đến cuối, Arthur đều tận tâm tận lực, đối với Lâm Hồng đưa ra vấn đề hết thảy tiến hành giải đáp, nếu liên quan đến lịch sử sâu xa phương diện đấy, thì thỉnh Matthew xuất mã, phương diện này là Matthew rất giỏi. Mà đổi thành bên ngoài một ít hắn không cách nào trả lời đấy, thì hứa hẹn sau khi trở về hỗ trợ tìm kiếm tương quan tư liệu cùng sách vở.
+
+ Gia đình cách Latin trường học cũng không xa, Lâm Hồng cùng Arthur hai người đi đường về nhà.
+
+ Tại nước Mỹ, đến trường theo nguyên tắc cự ly đến trường, ở nơi nào thì nhất định phải ngay tại chỗ trường học đến trường, vượt qua địa vực đến trường là không được. Nếu như cảm thấy địa phương trường học không tốt, nghĩ đến Latin trường học ra, như vậy xin mời dời nhà, đến khu Latin trường học mà ở, nếu không trường học là không sẽ đồng ý ngươi chuyển trường đấy.
+
+ Vừa đến cửa nhà, trong nhà cái kia nhức đầu cẩu Bingo liền nhiệt tình mà ra đón, Arthur lập tức ngồi xổm người xuống, cùng nó thân mật. Vốn là Arthur còn muốn Lâm Hồng giới thiệu cho Bingo, nhưng lại phát hiện Bingo tựa hồ rất sợ hãi Lâm Hồng, tuy không hề như lần thứ nhất nhìn thấy cái dạng kia, nhưng lại chết sống không muốn cùng hắn tiếp cận.
+
+ Đối với loại tình huống này, Lâm Hồng cũng cảm thấy bất đắc dĩ. Hắn hiện tại tựa hồ trở thành sủng vật khắc tinh, trên đường gặp được là bất luận cái cái gì sủng vật, chứng kiến hắn thật giống như gặp được sài lang hổ báo đồng dạng, đều nhao nhao bỏ chạy, có mấy cái bị chủ nhân dắt dạo phó, thậm chí thiếu chút nữa đem chủ nhân vấp ngã xuống đất.
+
+ "Cũng may a hoàng vẫn cái dạng kia, đối với ta cũng không phải sợ." Lâm Hồng nghĩ thầm.
+
+ Lần này sau khi trở về, hắn và a hoàng gặp lại, nhìn ra được nó cao hứng phi thường, Nhưng tiếc hắn về chơi thời gian quá ngắn, lại không thể đem hắn mang đi. Về sau Lâm Hồng đem a hoàng gởi nuôi tại nhà sư phụ rồi, tránh khỏi bình thường luôn không có đồ ăn đói bụng.
+
+ Trong sân, có mấy người mặc màu xanh lá đồng phục nhân viên sửa lại bãi cỏ, một lần nữa trồng cỏ xanh. Mà Venus thì ở bên cạnh nhìn xem, thỉnh thoảng mà cho điểm cải tiến đề nghị.
+
+ "Bọn nhỏ, các ngươi rốt cục cũng chịu về nhà." Venus xa xa mà chứng kiến bọn hắn liền hô lên.
+
+ "Chúng ta sau khi tan học đi trường học phòng máy ngồi mấy giờ." Lâm Hồng dừng lại giải thích nói.
+
+ Mà Arthur tắc thì trực tiếp đeo bọc sách đi vào gian phòng của mình.
+
+ Venus vừa cười vừa nói; "Ngươi không cần hướng ta báo cáo hành tung của các ngươi, cái kia là tự do của các ngươi."
+
+ Đúng lúc này, nhân viên công tác đã hoàn thành, hắn một người trong người cầm một tấm giấy đi tới cho Venus tiến hành nghiệm thu. Venus tại bên trên ký vào tên của mình, hơn nữa cảm tạ một phen.
+
+ Lâm Hồng chứng kiến, trước cửa mặt cỏ đã hoàn toàn khôi phục, một chút cũng nhìn không ra đã từng bị người hủy bộ dáng.
+
+ Lâm Hồng sau khi trở lại phòng của mình không lâu, Arthur liền gõ vang cửa phòng của hắn.
+
+ Cửa cũng không có khóa, nhưng là Arthur lại không có trực tiếp tiến đến, đạt được Lâm Hồng cho phép về sau, lúc này mới cầm một vài cuốn sách tiến đến.
+
+ "Cái này ba quyển sách có tất cả đáp án những vấn đề ngươi hôm nay hỏi, ta đã đem trọng yếu địa phương đánh dấu, chính ngươi nhìn một chút, nếu như có chỗ nào không rõ, Nhưng dùng tùy thời hỏi ta."
+
+ Lâm Hồng tiếp nhận trong tay hắn ba quyển sách, đầu tiên —— đại khái nhìn một chút bìa mặt.
+
+ Cuốn thứ nhất quyển sách bìa mặt bối cảnh là màu đen đấy, tại màu đen bìa mặt lên, có một ít màu xanh lá văn tự làm đẹp trong đó, đều là một ít tên người.
+
+ Tại bìa mặt bộ phân, một cái cự đại màu trắng từ đơn khắc sâu vào tầm mắt của hắn một —《 Hacker 》
+
+ Tại phía dưới, có một dòng chữ nhỏ; Những anh hung thay đổi số phận máy vi tính.
+
+ Lâm Hồng nhịn không được lập tức lật ra một tờ, nhanh chóng xem một chút trang đầu cùng mục lục bộ phận, một cổ rung động cảm giác theo đáy lòng của hắn bay lên.
+
+ Cái này dĩ nhiên là một bản chuyên môn miêu tả Hacker sách vở! Từ năm 55 đến năm 58 mà bắt đầu, ngược dòng lịch sử mà miêu tả về hacker truyền thống, lịch sử và rất nhiều hacker nổi tiếng, những câu chuyện về cuộc sống của họ
+
+ Không hề nghi ngờ, cái này bản 《 Hacker; những anh hung thay đổi số phận máy vi tính 》 đúng là sách hắn muốn đọc!
+
+ Cuốn thứ hai cùng cuốn thứ ba đều là có quan hệ kỹ thuật phương diện sổ tay, theo thứ tự là 《 Giao thức TCP/IP nhập môn 》 cùng 《 máy vi tính kết cấu; nguyên lý cùng ví dụ thực tế 》, toàn bộ là sách Anh văn.
+
+ "Cảm ơn ngươi!" Lâm Hồng trịnh trọng mà gửi tới lời cảm ơn, hoàn toàn phát ra từ nội tâm.
+
+ "Đừng quên chúng ta giao dịch." Bỏ xuống một câu như vậy lời nói, Arthur đi ra ngoài.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

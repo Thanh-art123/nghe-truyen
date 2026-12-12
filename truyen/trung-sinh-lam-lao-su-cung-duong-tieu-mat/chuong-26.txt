@@ -1,0 +1,71 @@
+Chương 25: : Về Trùng Khánh
+
+Chương 25; ; Về Trùng Khánh
+
+Viết đến nơi này, Lâm Thâm dừng lại một chút, hơi hơi nhíu mày, "Tại x=0 hai bên trái phải, dẫn mấy đều là phụ, đều là giảm dần, cái kia x=0 một điểm này.."
+
+"Hỏi rất hay!" Dương Tiểu Kinh tán thưởng gật đầu, "x=0, dẫn mấy là số không, nhưng tả hữu đơn điệu tính nhất trí, đều là giảm dần, cho nên x=0 không phải cực trị điểm, chúng ta xưng là 'Trú điểm' . Mà x=3, bên trái giảm dần, bên phải tăng lên, cho nên x=3 là cực nhỏ giá trị điểm. Thay vào nguyên hàm số, f(3) = 81 108 + 10 = 17."
+
+Lâm Thâm minh bạch, tiếp tục thứ hai hỏi; "Cầu gồ ghề tính cần nhị giai dẫn mấy. f ' '(x) = 12x² 24x = 12x(x 2). Khiến f ' '(x)=0, đến x=0 hoặc x=2."
+
+Hắn lần nữa họa mấy trục phán đoán phù hiệu; "Làm x0 lúc, lấy x=1, f ' '(1)=12*(1)*(3)=360, cho nên hình vẽ là lõm (cũng xưng phía dưới lồi); làm 0x2 lúc, lấy x=1, f ' '(1)=12*1*(1)= 120, hình vẽ là lồi (bên trên lồi); làm x2 lúc, lấy x=3, f ' '(3)=12*3*1=360, hình vẽ là lõm. Cho nên, gồ ghề khoảng là; (∞ 0) lõm, (0, 2) lồi, (2, +∞) lõm. Lừa chút là gồ ghề tính thay đổi điểm, cho nên là (0, f(0)) = (0, 10) cùng (2, f(2)) = (2, 16 32 + 10 = 6)."
+
+"Trọn vẹn chính xác!" Dương Tiểu Kinh nhìn xem Lâm Thâm mạch lạc rõ ràng, tính toán chính xác giải đáp, trong lòng bộc phát vừa ý. Hài tử này không chỉ hấp thu nhanh, tư duy cũng tương đối nghiêm cẩn.
+
+Đón lấy, Dương Tiểu Kinh lại từ nhị giai dẫn mấy cùng gồ ghề tính quan hệ, nghĩa rộng đến Taylor công thức sơ bộ tư tưởng, dùng đa thức tới tới gần phức tạp hàm số, mặc dù chỉ là nông cạn nhất giới thiệu, nhưng chỉ tại rộng rãi Lâm Thâm toán học tầm nhìn.
+
+Lâm Thâm nghe tới say sưa, mặc dù có chút khái niệm vẫn còn tương đối mơ hồ, thế nhưng loại nhìn thấy toán học cấp độ càng sâu huyền bí cảm giác, để hắn tâm trí hướng về.
+
+Khoái hoạt thời gian đều là ngắn ngủi.
+
+Bất tri bất giác, Lâm gia tại Bắc Kinh lộ trình sắp đến hồi kết thúc. Về Trùng Khánh thời gian đến.
+
+Tại thư viện làm một lần cuối cùng phụ đạo sau, Dương Tiểu Kinh trịnh trọng đem một trương viết chính mình số điện thoại riêng tờ giấy giao cho Lâm Thâm.
+
+"Tiểu Lâm, sau khi trở về, trên học tập gặp được bất luận cái gì không giải quyết được nan đề, hoặc là có ý nghĩ gì, đều có thể gọi cú điện thoại này hỏi ta. Đừng sợ làm phiền, ta rất tình nguyện cùng ngươi giao lưu." Hắn biết, dị địa hướng dẫn hiệu quả sẽ suy giảm, nhưng giữ liên lạc dù sao cũng hơn chặt đứt tuyến tốt.
+
+Lâm Thâm hai tay tiếp nhận tờ giấy, như là tiếp nhận một phần trĩu nặng kỳ vọng. Hắn nhìn xem Dương Tiểu Kinh, ánh mắt tràn ngập cảm kích cùng kiên định; "Dương lão sư, cảm ơn ngài! Ta nhất định sẽ cố gắng, sẽ không để ngài thất vọng!"
+
+Dương Tiểu Kinh chụp chụp bờ vai của hắn, hết thảy đều không nói bên trong.
+
+Cáo biệt Dương Tiểu Kinh, một nhà ba người mang theo tràn đầy thu hoạch cùng một phần liên quan tới tương lai nặng nề mà ngọt ngào ước định, bước lên trở về Trùng Khánh xe lửa.
+
+Giường nằm trong xe, Lâm Thâm gần cửa sổ ngồi, nhìn ngoài cửa sổ không ngừng hướng về sau lao vùn vụt Hoa Bắc bình nguyên, trong tay chăm chú nắm chặt trương kia viết số điện thoại tờ giấy. Bắc Kinh chuyến đi, không chỉ để hắn đền bù kiến thức nhược điểm, mở rộng tầm mắt, quan trọng hơn chính là, làm hắn chỉ rõ một đầu rõ ràng mà tràn ngập khiêu chiến con đường.
+
+—— —— ——
+
+Xe lửa loảng xoảng loảng xoảng lái vào Sơn thành Trùng Khánh, quen thuộc ẩm ướt không khí cùng mang theo chua cay Giang Phong phả vào mặt, mang theo một loại làm người An Tâm lòng trung thành.
+
+Xa cách hơn một tháng, nhìn xem ngoài cửa sổ xe dựa lưng vào núi, tầng tầng lớp lớp nhà lầu, qua lại dốc dốc khảm khảm xe cáp (tuy là lúc này xe cáp đã đến gần ngừng vận khâu cuối cùng) cùng mãi mãi xa bao phủ tầng một sương mù bầu trời, Lâm Thâm trong lòng lại cũng sinh ra một chút khó mà nhận ra thân thiết.
+
+Cuối cùng, nơi này là hắn chân chính trưởng thành địa phương, gánh chịu lấy Tiền Thế kiếp này quá nhiều phức tạp ký ức.
+
+Về đến nhà, mở cửa phòng, một cỗ nhàn nhạt, bởi vì thời gian dài phong kín mà sinh ra nặng nề khí tức tuôn ra.
+
+Người một nhà buông xuống hành lý, cũng không đoái hoài tới nghỉ ngơi, lập tức bắt đầu tổng vệ sinh.
+
+Lâm Thâm chủ động gánh chịu lau cửa sổ cùng lê đất nhiệm vụ, hắn động tác nhanh nhẹn, chuyên chú mà hiệu suất cao, rất mau đem gian phòng của mình cùng phòng khách dọn dẹp đến sáng sủa sạch sẽ. Lâm Kiến Dân cùng Trần Hiểu Cầm nhìn xem nhi tử bận rộn thân ảnh, nhìn nhau cười một tiếng, trong lòng đều tràn ngập vui mừng.
+
+Nhi tử chính xác không giống với lúc trước, không chỉ là trên học tập, liền làm việc nhà đều lộ ra một cỗ trầm ổn đáng tin nhiệt tình.
+
+Ngay tại dọn dẹp chuẩn bị kết thúc lúc, phòng khách bộ kia kiểu cũ máy điện thoại vang lên. Lâm Thâm đi qua tiếp đến.
+
+"Uy? Ta dựa vào! Lão Lâm! Nhĩ Quy Nhi cuối cùng trở về! Đánh mấy lần điện thoại đều không đến người tiếp. Bắc Kinh có được hay không chơi? Thiên An Môn hùng không hùng tráng? Trường thành bò lên có mệt hay không?"
+
+Bên đầu điện thoại kia lập tức truyền đến Trần Giang mang tính tiêu chí hô to hét nhỏ, trong thanh âm tràn ngập xa cách từ lâu trùng phùng hưng phấn.
+
+Nghe được hảo hữu thanh âm quen thuộc, Lâm Thâm trên mặt cũng không tự giác lộ ra mỉm cười; "Vẫn được, đều đi. Vừa tới nhà, ngay tại dọn dẹp vệ sinh."
+
+"Dọn dẹp thứ gì vệ sinh đi! Nhanh lên một chút đi ra chơi! Trời nóng nực đến phát bạo, chúng ta đi cung thể thao bơi lội!" Trần Giang không thể chờ đợi phát ra mời.
+
+Lâm Thâm do dự một chút, hắn nguyên bản kế hoạch buổi chiều liền bắt đầu sắp xếp lần này Bắc Kinh hành trình học tập bút ký, nhất là Dương giáo sư giảng giải những cái kia chỗ khó. Hắn che microphone, quay đầu nhìn về phía ngay tại ban công phơi quần áo cha mẹ; "Cha, mẹ, Trần Giang gọi ta đi cung thể thao bơi lội."
+
+Lâm Kiến Dân nghe vậy, buông xuống trong tay giá áo, đi tới, nhìn xem nhi tử, ngữ khí nghiêm túc nói; "Đi đi! Thích học tập là chuyện tốt, cha cùng mẹ ngươi đều ủng hộ. Nhưng mà sâu oa nhi, ngươi không thể một ngày đến đen cũng chỉ biết vùi đầu học.
+
+Thân thể là tiền vốn làm cách mạng, muốn nhiều vận động. Hơn nữa, người trẻ tuổi, cũng phải có chút đang lúc, nhiệt tâm yêu thích, tỉ như cùng Đồng Học ra ngoài bơi bơi lội, đánh một chút bóng, thậm chí nhìn một chút điện ảnh, chỉ cần không ảnh hưởng học tập, không học cái xấu, chúng ta đều ủng hộ.
+
+Ta nhưng không muốn nhi tử ta cuối cùng học đọc thành cái tứ chi không chuyên cần, ngũ cốc không phân con mọt sách, vậy liền thật được không bù mất. Khổ nhàn kết hợp, căng chặt có độ, mới có thể đi đến lâu dài."
+
+Trần Hiểu Cầm cũng tại một bên gật đầu phụ họa; "Cha ngươi nói đúng, cái kia học tập thời điểm học tập, cái kia buông lỏng thời điểm cũng muốn buông lỏng. Đi a, chú ý an toàn liền thôi." Nói lấy, từ trong ví tiền lấy ra năm mươi đồng tiền kín đáo đưa cho Lâm Thâm, "Cầm lấy, bơi lội phiếu cùng mua nước uống."
+
+ps; Cái này mấy chương là đem ta đầu tóc đều buồn mất, cầm lấy hài tử của ta làm việc giúp tới làm, kết quả vẫn là không lý tưởng, phía trước kiến thức toàn bộ trả lại lão sư. Cuối cùng vẫn là để ta một cái tại dạy cao trung toán học Đồng Học cho ta giải quyết. Tại nói vài câu nhàn thoại, quyển sách này tương đối chậm nhiệt, Lâm Thâm cùng Dương Mật ta phỏng chừng tại Chương 50; Tả hữu mới sẽ gặp gỡ, đây là tại ta tăng nhanh thời gian điều kiện tiên quyết. Quyển sách này viết đến hiện tại, phỏng chừng mọi người đều có thể nhìn ra, ta muốn nhân vật chính là chậm rãi trưởng thành, kim thủ chỉ tồn tại cảm giác rất thấp, tất cả mọi thứ đều là Lâm Thâm chính mình cố gắng có được, hắn cũng không phải vừa ra tới liền miểu thiên miểu địa miểu không khí Long Ngạo Thiên, thậm chí lấy được kim thủ chỉ, đồng dạng là cần hắn tiếp tục cố gắng mới có thể thành công.

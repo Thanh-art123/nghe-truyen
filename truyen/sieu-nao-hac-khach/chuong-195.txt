@@ -1,0 +1,167 @@
+Chương 192: Cải Biến Thế Giới
+
+Ngày hôm sau, Lâm Hồng vừa mới ăn xong bữa sáng, Phyllis phái tới ô tô tựu đã tới cửa nhà.
+
+ Đương nhiên, trước đó, lái xe đã cùng Lâm Hồng đã liên hệ qua, cũng may hiện tại điện thoại càng ngày càng lưu hành, lái xe cũng tùy thân mang theo điện thoại.
+
+ Lâm Hồng cũng cảm nhận được trong đó tiện lợi, suy nghĩ chờ độc quyền bán về sau, mình cũng phải chăng mua một cái điện thoại di động sử dụng?
+
+ Lần trước gặp Kevin biểu thị điện thoại công năng, vật này tựa hồ cùng điện đài vô tuyến phi thường tương tự, chỉ là khả năng tiếp thu tính hiệu bị các công ty sản xuất hạn chế nhiều.
+
+ Lâm Hồng cùng Venus chào một tiếng, liền ngồi trên chuyến đặc biệt chạy tới New York.
+
+ Lần thứ nhất hưởng thụ có người đến phục vụ, hắn cảm giác có chút mới lạ. Xe này nhãn hiệu là MercesdesBenz, Matthew đã từng nói qua cái này nhãn hiệu là nước Đức đấy, công ty của một dòng họ lâu đời, có hơn 100 năm lịch sử, giá cả rất mắc. Bất quá Lâm Hồng trước đó đối với loại này phương tiện giao thông căn bản không có đi quan tâm, cũng không phải biết bao nhiêu.
+
+ Ngắn ngủi mới cảm giác qua đi, Lâm Hồng liền lấy ra một cái máy tính, bắt đầu chơi game giết thời gian.
+
+ Tuy ngày hôm qua hắn một đêm không ngủ, nhưng là tinh thần của hắn vẫn tốt như vậy, sáng sớm đứng Tam Thể Thức hoàn toàn tiêu trừ hết mệt nhọc tinh thần.
+
+ Đêm qua, Lâm Hồng cùng LINUS nói chuyện về hệ điều hành LINUX cả đêm.
+
+ Bây giờ là đối với hệ thống đã có tiến hành sửa chữa hoàn thiện, giống như là được đứng trên vai người khổng lồ vậy, xuất phát điểm rất cao nhưng là tự mình một lần nữa thiết kê ra một cái hệ điều hành cơ cấu hoàn toàn khác cũng rất phức tạp.
+
+ Phải đối với máy vi tính phần cứng cùng phần mềm thao tác phần cứng mỗi một bước đều phải hiểu rõ tinh tường, không chỉ như thế, còn phải theo vĩ mô mà cân nhắc, chính mình thiết kế cơ cấu phải chăng hợp lý, phải chăng có thể mở rộng .
+
+ Có quá nhiều đồ vật cần đi lo.
+
+ Hai người bọn họ vừa lúc mới bắt đầu đối với hệ thống công năng triển vọng phi thường lạc quan, đem chính mình có khả năng nghĩ đến sở hữu tất cả công năng đều nói ra, bất quá đầu nóng nhanh qua đi, phát hiện chuyện đó là chuyện sau này, còn trước mắt là phải làm sao cho máy khởi động lên được đã.
+
+ Khởi động lên ý tứ tức là cho máy qua được quá trình kiểm tra, sau đó tại màn hình có thể đơn giản biểu hiện ký tự. Cho dù là đơn giản theo bàn phím nhập được chữ ra màn hình.
+
+ Đừng tưởng chức năng này đơn giản, nhưng kỹ thuật sau đó là vô cùng phức tạp, dùng Lâm Hồng cùng LINUS hai người kỹ thuật, nhất thời không thể làm được.
+
+ Hai người ước định, lại đi tra tìm tương quan tư liệu tu luyện một thời gian rồi nói sau.
+
+ Đương nhiên, trong lúc này, bọn hắn còn phải rút thời gian đem phần mềm tròn MINIX làm cho phong phú thêm.., ít nhất phải hoán đổi tất cả phần mềm cần thiết ở hệ điều hành đang sử dụng qua MINIX.
+
+ Bọn hắn muốn dùng MINIX hệ điều hành với tư cách khai phát hoàn cảnh, cuối cùng biên dịch hệ điều hành mới .
+
+ Trước mắt có những nhu cầu rất cấp bách như FTP phần mềm, phần mềm duyệt forum, phần mềm email.
+
+ Đã có cái này ba cái phần mềm, có thể tạm thời thỏa mãn cơ bản nhu cầu, không cần phải làm gì khác.
+
+ LINUS quyết định trước nghiên cứu danh sách GNU xem có phần mềm nào phù hợp với hoàn cảnh không, nếu có thì mang đến, nếu không thì phải tự làm.
+
+ Mà Lâm Hồng thì tại những ngày này đem mã nguồn MINIX kỹ càng nghiên cứu một chút, đem nhưng tri thức đó năm giữ.
+
+ Mấy giờ sau, lái xe trực tiếp đem xe dừng ở Phố Wall phía trước tòa nhà Morgan.
+
+ "Lâm tiên sinh, chúng ta đã đến." Lái xe quay đầu đối với đã nhàm chán đến mức nhắm mắt dưỡng thần Lâm Hồng nói ra.
+
+ Lâm Hồng ngồi dậy, hướng ra phía ngoài nhìn một chút, hỏi; "Phyllis bây giờ đang ở đây sao?"
+
+ "Tiểu thư hẳn là tại tổng giám đốc văn phòng, nàng đã phân phó, sau khi đến, tựu để cho ta mang ngươi trực tiếp đi qua."
+
+ Lái xe đem xe ngừng ở bên cạnh một cái chỗ đậu xe , sau đó xuống xe giúp Lâm Hồng mở cửa xe, hầu hạ thập phần chu đáo.
+
+ "Cảm ơn!" Lâm Hồng lễ phép nói lời cảm tạ, nhìn hắn một cái, cảm thấy nhất cử nhất động có thể thấy cái này người tựa hồ cũng không phải bình thường lái xe.
+
+ "Bên này thỉnh."
+
+ Lái xe giơ tay lên, lại để cho Lâm Hồng đi trước.
+
+ Toàn nhà Morgan, lối vào có một con đường chữ T, cả tòa nhà hiện lên hình tam giác hình dáng, giữa hai đường đi là cửa vào toàn nhà.
+
+ Lâm Hồng đứng tại trước toàn nhà nhìn lên, phảng phất như thấy một con tàu lớn như đang vượt sóng mà đến.
+
+ Theo ý nào đó mà nói, đây thật là một con tàu tài chính lớn, ở thế giới tài chính trong hải dương ngao du, nó từng dẫn dắt lấy nước Mỹ kinh tế khởi tử hồi sinh, chạy ra khỏi vũng bùn khủng hoảng.
+
+ Theo lái xe chỉ đường, Lâm Hồng bước vào Morgan tập đoàn tổng bộ đại môn, nó cao chừng mấy người cao lớn.
+
+ "Các ngươi tổng giám đốc Morgan hôm nay có ở đấy văn phòng không ?" Lên cầu thang thời điểm, Lâm Hồng đột nhiên nhớ tới vấn đề này.
+
+ "Chắc là có a, bình thường đều ở trong đó."
+
+ "Ách.. Cái kia ta như vậy mạo muội đi vào, không có vấn đề sao?"
+
+ Lâm Hồng đột nhiên cảm thấy không được tự nhiên lên.
+
+ Hắn nhận thức Phyllis đích thực là không tệ, nhưng là hắn chưa bao giờ tiếp xúc qua tổng giám đốc Morgan, không biết đối phương là một cái dạng người gì. Hơn nữa, dùng Phyllis bằng hữu góc độ mà xem, tựa hồ trực tiếp như vậy mạo muội bái phỏng, hai tay trống trơn, cũng không thích hợp.
+
+ "Cái này.. Có lẽ vậy." Lái xe cũng bị vấn đề này làm khó rồi.
+
+ Hắn cũng không rõ ràng lắm Lâm Hồng đến cùng cùng tiểu thư cái gì quan hệ, nhiệm vụ của hắn tựu là tiếp người, sau đó đem hắn đưa đến văn phòng.
+
+ Tới đây, Lâm Hồng coi như là cảm thấy không ổn cũng không còn kịp rồi.
+
+ Bất quá hắn nghĩ lại, chính mình quá mức để ý những cái này việc nhỏ không đáng kể cũng không có ý nghĩa, coi như là Morgan tổng giám đốc thì thế nào? Ta không hề cầu hắn làm gì, cũng không có làm qua cái gì việc trái với lương tâm, tựa như bình thường như vậy là được rồi, hắn nói trắng ra là tựu là Phyllis phụ thân.
+
+ Lâm Hồng rất nhanh điều chỉnh tâm tình của mình, tâm tình tiến vào không sợ hãi trạng thái.
+
+ Sau khi lên lầu, đi tới cuối hành lang cuối cùng một cái phòng, lái xe gõ vang cửa phòng.
+
+ "Mời đến!" Một giọng rất to vang lên.
+
+ "Lâm tiên sinh, thỉnh!"
+
+ Lâm Hồng cất bước đi vào.
+
+ Đây là một gian thật lớn văn phòng, rất trống trải, đầu tiên đập vào mắt là cái gỗ màu cổ đồng nhìn có vẻ cổ xưa, phía sau bàn làm việc có một vị trung niên khoảng 40 tuổi đang ngồi.
+
+ Hắn tựu là Morgan tập đoàn trước mắt tổng giám đốc Collin Morgan!
+
+ Lái xe tại Lâm Hồng tiến vào văn phòng về sau, nhanh chóng đánh giá một chút, trên mặt có chút lộ ra vẻ kinh ngạc, sau đó nhẹ nhàng mà đem cửa phòng đóng lại.
+
+ "Ngươi là?" Collin Morgan ngẩng đầu lên, không khỏi hơi sững sờ.
+
+ "Xin chào, Morgan tiên sinh, ta là Phyllis bằng hữu, tên tiếng Anh của ta chữ gọi STONE LIN." Lâm Hồng lên tiếng mà nhìn thẳng đối phương con mắt mỉm cười nói; "Phyllis để cho ta tới tại đây đợi nàng. Nàng bây giờ không có ở đây sao?"
+
+ Collin cũng không trả lời Lâm Hồng lời mà nói.., mà là dùng thâm thúy mà sắc bén ánh mắt từ trên xuống dưới đem Lâm Hồng đánh giá nhiều lần.
+
+ Lâm Hồng có thể rõ ràng mà cảm giác được không khí tại trong chốc lát tựa hồ ngưng trệ, một cổ áp lực cường đại cứ như thực chất trước mặt mà đến.
+
+ Lâm Hồng sắc mặt biến hóa, loại cảm giác này, hắn lúc trước chỉ từ vị kia trên danh nghĩa ông ngoại trên người cảm nhận được qua.
+
+ Thượng vị giả khí thế?
+
+ Nhiều lần như vậy kinh nghiệm, hơn nữa dựa vào năng lực của hắn, lại để cho Lâm Hồng ý thức được, tinh thần tựa hồ thật sự tồn tại một loại kỳ diệu năng lượng, có thể đối với những người khác sinh ra ảnh hưởng.
+
+ Một người vốn là có thể là một người bình thường, nhưng là khi hắn đã trở thành chưởng quản thiên quân vạn mã tướng quân, hoặc là đã trở thành tổng giám đốc một tập đoàn qui mô lớn, như vậy cả người hắn khí thế sẽ dần dần cải biến.
+
+ Lâm Hồng từng nghe sư phụ đã từng nói qua, Thái Cực quyền bên trong, có một loại cao cấp đấu pháp, gọi là "Chính mắt trông thấy", đơn thuần dùng ánh mắt chấn nhiếp người khác. Có chút cùng loại trong tiểu thuyết "Mê hồn đại pháp", người bình thường bị đạt tới loại cảnh giới này cao thủ vừa trừng mắt, thậm chí có thể sẽ tâm thần bị đoạt, mặc cho xử trí.
+
+ Nghe nói năm đó trên giang hồ đã từng xuất hiện xem qua cảnh giới này cao thủ, sử dụng loại phương thức này dâm nhục phụ nữ vô số.
+
+ Đang lúc Lâm Hồng lâm vào miên man suy nghĩ, Morgan tổng giám đốc rốt cục nói chuyện.
+
+ "Nguyên lai ngươi chính là STONE, Phyllis hôm nay sáng sớm tựu ở chỗ này chờ rồi." Collin trên mặt lộ ra dáng tươi cười, "Nàng vừa mới đi ra ngoài có chút việc, rất nhanh sẽ trở về."
+
+ Nói xong, Collin từ trên ghế đứng lên, sau đó gọi Lâm Hồng ngồi xuống ghế.
+
+ "Muốn uống đồ uống sao?"
+
+ Lâm Hồng lắc đầu; "Không cần, cám ơn!"
+
+ "Ha ha, ngươi không muốn quá câu thúc rồi, coi như tại đây là trong nhà của mình đồng dạng." Collin cầm lấy trong tay xì gà hút một hơi, sau đó nhẹ nhàng nhổ ra một hồi khói nhẹ.
+
+ "Trước đó chưa từng có nghe Phyllis nói qua chuyện của ngươi, ngược lại là sáng sớm hôm nay đột nhiên nói lên AT&T công ty muốn mua ngươi độc quyền sự tình. Chàng trai không tệ, tuổi còn trẻ, tựu thông qua năng lực của mình đã trở thành triệu phú! Năm đó ta tại tuổi như ngươi, vẫn còn là lãng phí cha mẹ tiền tài.."
+
+ Lâm Hồng ngồi ở bên cạnh lẳng lặng nghe.
+
+ "Ngươi cùng Phyllis lúc nào nhận thức vậy? Lần trước ngân hàng đại kiếp nạn án sao?" Collin ý thức được chính mình đang dần lạc đề, vì vậy đem chủ đề vòng vo trở về.
+
+ "Ta cùng nàng nhận thức đã nhiều năm rồi."
+
+ "Đã nhiều năm?" Collin trong ánh mắt lộ ra vẻ kinh ngạc.
+
+ "Là như thế này .."
+
+ Lâm Hồng liền đem chính mình cùng Phyllis nhận thức quá trình đơn giản nói một lần, lại để cho Collin không khỏi cảm thán gặp gỡ thần kỳ.
+
+ Hai người bọn họ ngồi ở chỗ nầy, giống như là ngang hàng bằng hữu như vậy trò chuyện.
+
+ Lâm Hồng kỳ thật cũng biết cái này lão hồ ly một mực tại chậm rãi dò xét chính mình , bất quá hắn đối với cái này căn bản không có muốn giấu diếm cái gì, trên cơ bản có cái gì thì nói cái đó, những chuyện công khai như thế này, hắn muốn tra mà nói thì rất dễ dàng tra được.
+
+ "STONE, ngươi về sau có cái gì lâu dài ý định sao? Nói về cuộc sống tương lai đi."
+
+ "Cái này.. Ta ưa máy vi tính kỹ thuật, con đường về sau sẽ cùng cái này có quan hệ. Về phần nhân sinh quy hoạch, tạm thời còn không có muốn xa như vậy."
+
+ "Ah? Đây cũng không phải là một cái thói quen tốt. Thân là nam nhân, phải có hùng tâm tráng chí, đến cái thế giới này một chuyến, dù sao cũng phải ở cái thế giới này lưu lại chút gì đó, chứng minh ngươi đã từng tồn tại qua. Ngươi nói đúng không?"
+
+ Lâm Hồng nghiêm túc suy tư một chút, nói; "Có lẽ ta sẽ dùng chính mình kỹ thuật để cải biến cái thế giới này."
+
+ Collin nghe vậy chỉ là cười cười, đối với điều này từ chối cho ý kiến, bất quá Lâm Hồng lại biết, đối phương không xem trọng lời nói của hắn.
+
+ Hắn hỏi tiếp; "Ta rất ngạc nhiên, sau khi ngươi bán xong bản quyền thì sẽ dùng tiền làm cái gì nhỉ?"
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

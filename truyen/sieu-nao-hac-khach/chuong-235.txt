@@ -1,0 +1,131 @@
+Chương 232: Nhà Của BITMessager
+
+Từ khi đem BITMessager công bố về sau, Lâm Hồng một mực chú ý sự tiến triển của nó.
+
+ Đương nhiên, hắn cũng không tự đại đến mức một lần nữa đến xem ở những forum đã công bố, mà là đang ở trên Lam Ưng Forum quan sát tương quan phản hồi.
+
+ Trên thực tế, trên thực tế loại tin tức này rất nhanh lan truyền trên các forum, bởi vì có ít người rất có thể có nhiều thân phận, hoặc là bằng hữu của hắn là thành viên của những tổ chức kia, nhờ vậy mà tin tức được phát tán ra.
+
+ Mà khi BITMessager tuyên bố về sau, mọi người truyền bá tin tức tốc độ lập tức tăng lên nhiều cái đẳng cấp, vì để cho chính mình tài khoản dữ liệu càng thêm ổn định, mọi người nhao nhao hướng bằng hữu của mình đề cử cái này phần mềm, sau đó giúp nhau thêm làm hảo hữu.
+
+ Mà có quan hệ BITMessager tin tức cũng là gần đây sốt dẻo nhất chủ đề, tất cả Forum nhao nhao bắt đầu xuất hiện đủ loại kiểm tra cùng nghiên cứu báo cáo.
+
+ Mặt khác cũng có vài thông tin không chính thức về việc bẻ khóa được nó, như là "BITMessager không có như vậy thần, người bẻ khóa thành công đầu tiên đã xuất hiện" các loại chủ đề tầng tầng lớp lớp.
+
+ Nhưng mà những cái này chủ đề xuất hiện về sau, đón lấy vô số nghi ngờ, cuối cùng trải qua tranh luận, lại chứng minh đối phương bẻ khóa được chỉ là tại đặc thù điều kiện mới có thể, căn bản không mang tính phổ biến .
+
+ Hơn nữa, có quan hệ BITMessager tài khoản bị trộm án lệ cũng đã xuất hiện, đây là bởi vì có người máy vi tính cá nhân của họ bị người khác xâm nhập rồi, sau đó khóa bị mật bị cướp mất nên sau đó bẻ khóa được.
+
+ Nhưng là, loại tình huống này là vô luận như thế nào cũng tránh không được.
+
+ Cho tới bây giờ sẽ không có tuyệt đối an toàn phần mềm.
+
+ Phần mềm làm ra , thủy chung là cho người dùng đấy, nếu như mật mã hoặc chìa khóa mật mã, bị người đánh cắp, nhất định sẽ bị trộm.
+
+ Đăng kí BITMessager về sau, sẽ căn cứ máy vi tính phần cứng tin tức cùng đặc biệt thuật toán tạo ra một cái duy nhất chìa kháo công khai cùng duy nhất chìa khóa bí mật.
+
+ Chìa khóa công khai chính là BITMessager ID, có thể công bố ra ngoài, để cho người khác tăng thêm chính mình làm hảo hữu. Mà chìa khóa bí mật, thì phải tự mình cất giữ.
+
+ Trong đó mấu chốt nhất chính là cái chìa khóa bí mật này, vật này là bằng chứng duy nhất chứng minh sự sở hữu của một người với cái tài khoản đó. Tại BITMessager phần mềm cài đặt xong, sẽ xuất hiện một tập tin BitKey, nó chính là tập tin lưu chìa khóa bí mật, một khi cái này tập tin mất đi hoặc là bị trộm, cũng chỉ có thể từ bằng hữu tìm lại cái chìa khóa này
+
+ Tại chìa khóa bí mật cũng có một tầng mã hóa, tầng này được mở chính là nhờ sự đăng nhập, nếu kiểm tra đúng tài khoản và mật mã thì có thể sử dụng cái chìa khóa bí mật này để giải mã tin người khác gửi đến.
+
+ Nhưng là nếu như tập tin giữ chìa khóa bí mật bị bẻ khóa hoặc sử dụng Social Enginering phương pháp lấy mất tài khoản và mật mã mã hóa tập tin đó thì xem cái tài khoản đó đã hoàn toàn mất trộm.
+
+ Cũng không phải nói, chỉ cần sử dụng BITMessager, tựu hoàn toàn có thể ngăn chặn bị trộm nick khả năng.
+
+ BITMessager tài khoản là hoàn toàn miễn phí, không tồn tại tài khoản VIP, hay tài khoản giá rẻ vấn đề. Cho nên, trừ phi có ý định gì khác, nếu không việc lấy trộm ID này là một việc không logic về mặt kinh tế.
+
+ BITMessager mị lực ở chỗ nặc danh liên lạc, lại để cho kẻ thứ ba không cách nào thông qua giữ lại thông tin của đối phương mà đọc lén.
+
+ Lam Ưng diễn đàn tin tức về BITMessager cũng ngày càng nhiều, cuối cùng, có một cái đề tài làm Lâm Hồng chú ý.
+
+ 《 đăng lại; có một người có phương pháp lấy trộm chìa kháo bí mật, hi vọng BITMessager tác giả chú ý 》 "
+
+ Vừa lúc mới đầu, Lâm Hồng chứng kiến tiêu đề, cho rằng nó cũng giống như những chủ đề kia, chỉ là người ta thiết lập một cái cực đoan hoàn cảnh mới sẽ xuất hiện tình huống.
+
+ Nhưng khi hắn click tiến vào xem xét nội dung về sau, sắc mặt dần dần trở nên chăm chú lên.
+
+ Dựa theo Lâm Hồng thiết kế, giả thiết chìa khóa bí mật mất đi hoặc là bị trộm, mà không muốn một lần nữa đăng ký lại nick khác thì có thể hướng bằng hữu của mình xin lại chìa khóa đó.
+
+ Mà cái này quá trình, là cần thông qua quá trình liên hẹ với các hảo hữu, lại để cho bọn hắn thu được tin tức về sau, gửi chữ ký điện tử làm chứng.
+
+ Mà khi có sáu vị đã ngoài bằng hữu đều gửi đi chữ ký điện tử về sau, người đó sẽ nhận được một file Bitkey mới.
+
+ Nhưng là dựa vào cái phương pháp này cùng với sự thiếu ý thức an toàn, tin tưởng bạn bè nên đối phương có thể ngụy trang thành người trong cuộc cùng bằng hữu của mình tiến hành liên hệ, lại để cho bọn hắn gửi chữ ký điện tử cho mình, như vậy thành công trộm lấy chìa khóa bí mật.
+
+ Bởi vì mọi người cũng không biết là người dùng đó không còn là người cũ, cho nên rất có thể sẽ bị tiếp tục lừa gạt, lấy được một số tin tức.
+
+ Tại cái chủ đề này, người post nói hắn đã tự thực hiện, và đã thành công trộm lấy 2 ID.
+
+ Trên thực tế, Lâm Hồng tại thiết kế tài khoản khiếu nại thời điểm, đích thật là cân nhắc qua loại tình huống này, bất quá hắn không có rất tốt phương án giải quyết, cho nên tạm thời tựu đem vấn đề này buông xuống, dù sao xuất hiện loại tình huống này xác suất tương đối nhỏ.
+
+ Bất quá, tác giả của chủ đề này cho Lâm Hồng một giải pháp rất hay.
+
+ Lâm Hồng quay đầu nhìn một chút chủ đề tác giả.
+
+ "Julian Assange?"
+
+ Hắn hơi sững sờ, nhớ tới chính mình đã từng xem qua một cái chủ đề cùng tác giả, chỉ là không biết có phải hay không là cùng là một người.
+
+ Julian Assange đưa ra phương án tựu là, triệt để vứt bỏ cái phương thức này.
+
+ Dù sao thì việc đăng ký lại một ID rất đơn giản, đã tài khoản bị trộm, như vậy tựa như chi phiếu vậy, trực tiếp đem hắn gạch bỏ luôn.
+
+ Như vậy, cho dù người khác trộm lấy được chìa khóa bí mật của mình, hơn nữa đã bẻ khóa được mật mã đăng nhập, như vậy thì nên bỏ luôn là được rồi, một lần nữa làm lại cái mới cho an toàn.
+
+ Julian Assange cái quá trình xin lại chìa khóa này chuyển đổi thành quá trình xin xóa bỏ ID, một khi phát hiện ID của mình mất đi hoặc là bị trộm, người sử dụng có thể cùng bằng hữu của mình liên hệ, thu thập chữ ký điện tử, nếu đủ một tỉ lệ nào đó thì sau một thời gian xóa bỏ.
+
+ Cái này chủ đề rất rõ ràng là bị người mang từ forum khác đến.
+
+ Nhưng là cái này đề nghị, đã nhận được rất nhiều người đồng ý, mọi người nhất trí nhận thức vì cái này đề nghị phi thường tốt, rất có tính kiến thiết, giải quyết tốt tài khoản bị trộm vấn đề.
+
+ Tại trong số các reply cũng có một số ý kiến hữu ích, đó là những vấn đề họ bắt gặp trong quá trình dùng.
+
+ Lâm Hồng đem một ít những ý kiến này ghi lại chờ sau này cải tiến.
+
+ Hai ngày sau đó, một cái forum tên là "Home of BitMessager【 Nhà của BITMessager 】" sáng lập tại học viện MIT của Mỹ, cái này forum do một sinh viên của học viện MIT sáng lập, hắn cũng không có công bố chính mình kỹ càng tin tức, chỉ nói là mình là BITMessager người ủng hộ, nghe nói, forum của hắn đã nhận được miễn phí ngân quỹ tài trợ.
+
+ Cái này forum thành lập về sau, những người đối với BITMessager cảm thấy hứng thú, hơn nữa còn có đề nghị, ý kiến đều tuôn về đây, mọi người ở chỗ này thảo luận BITMessager kỹ thuật chi tiết, tỉ mĩ, đề ra cải tiến đề nghị, hi vọng cái kia thần bí tác giả có thể đọc được, hơn nữa đối với bản BITMessager tiến hành nâng cấp.
+
+ "Nhà của BITMessager" thành lập là giúp cho Lâm Hồng rất nhiều trong việc thu thập phản hồi.
+
+ Trước đó, vì để tránh bạo lộ thân phận, hắn chỉ dám truy cập đến một ít forum công khai, nhưng tin tức ở những forum này không nhiều, đa số là đề nghị của newbie, ngay cả cơ bản nguyên lý đều không có hiểu, tựu tùy tùy tiện tiện đem ý tưởng chính mình cho là "Thiên tài sáng ý" tuyên bố ra, còn lưu loát viết tới mấy chục ngàn chữ.
+
+ "Nhà của BITMessager" thành lập về sau, những đóng góp có tính xây dựng như của Julian dần dần hướng về forum này gửi đến.
+
+ Trong đó một cái vấn đề là Lâm hồng nghĩ phải cải tiến hệ thống danh sách bạn bè.
+
+ Khi tài khoản mất đi hoặc là gạch bỏ về sau, như thế nào mới có thể kiếm lại danh sách bàn bè trước đó? Tăng lại từng người từng người thì mệt vô cùng.
+
+ Bởi vì BITMessager lưu hành về sau, một người hảo hữu có khả năng có tới 100 người. Lúc này nếu như không có biện pháp hữu hiệu để di chuyển danh sách bạn bè, thì sẽ rất nhiều người không muốn bỏ ID cũng để tạo lại.
+
+ "Nhà của BITMessager" xuất hiện, lại để cho Lâm Hồng có một nơi để thu hoạch thông tin, mà BITMessager V0.2 cũng đã trong quá trình biên soạn với tương đối nhiều cải tiến.
+
+ Trong phòng, Lâm Hồng đang tại biên soạn code của phiên bản mới nhất V0.2 .
+
+ "Tích —— "
+
+ Loa phát ra một âm thanh, biểu thị BITMessager phần mềm nhận được tin nhắn mới.
+
+ BITMessager lưu hành một khoảng thời gian, Lâm Hồng liền bắt đầu hướng những người quen giới thiệu phần mềm này, Phyllis tại hắn mãnh liệt đề nghị, đã ngừng sử dụng một phần mềm dẽ sử dụng như CQCQ, đổi lại dùng BITMessager.
+
+ Mà Arthur cùng Matthew bọn hắn, thì đã sớm theo trên Forum đã nhận được BITMessager tin tức, Arthur sử dụng, phát hiện không tệ về sau, lập tức mãnh liệt hướng Lâm Hồng cùng với SAM tiểu tổ thành viên khác đề cử cái này phần mềm.
+
+ Bọn hắn căn bản không thể tưởng được, cái này tại 'giới hacker' làm mưa làm gió, đúng là Lâm Hồng kiệt tác.
+
+ Ngược lại là Phyllis đối với cái này phần mềm đưa ra một ít nghi vấn, vì phần mềm giao diện cùng CQCQ có chút giống giống, một ít chi tiết là dựa theo ý kiến của Phyllis mà chỉnh sửa.
+
+ Lâm Hồng tại nàng truy vấn phía dưới, lập tức cả kinh một thân mồ hôi lạnh, thiết kế BITMessager thời điểm, hắn không để ý đến thiết kế phong cách code biên soạn thói quen vấn đề. May mắn Phyllis cũng không hiểu kỹ thuật phương diện , Lâm Hồng tùy tiện tìm cái lý do lừa gạt .
+
+ Hơn nữa Lâm Hồng may mắn CQCQ cũng không có công bố rộng, Lâm Hồng đem CQCQ trên FTP xóa đi, ngay cả máy chủ vận hành cũng bị hắn xâm nhập, vụng trộm thay đổi, thay thế một cái khác phiên bản, hơn nữa bắt đầu trở nên rất không ổn định.
+
+ Những người sử dụng CQCQ gặp tình huống này, hơn nữa lại có BITMessager xuất hiện, liền triệt để buông tha CQCQ, ngược lại hướng BITMessager trận doanh.
+
+ Cứ như vậy CQCQ ngắn ngủi tánh mạng chu kỳ triệt để kết thúc, tại Lâm Hồng tận lực thao tác, triệt để theo trên internet biến mất.
+
+ Lâm Hồng hoán đổi đến BITMessager phần mềm, phát hiện tin tức là Phyllis gửi cho hắn đấy.
+
+ 【 Phyllis; hồng ngoại vô tuyến truyền dẫn giao thức độc quyền cơ bản đã định rồi. 】
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

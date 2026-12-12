@@ -1,0 +1,111 @@
+Chương 187: SSAS
+
+Lúc này đây SAM bảy người hội nghị cho SAM hiệp hội định ra bước tiếp theo phát triển trọng yếu kế hoạch, về sau mọi người công nhậnlần hội nghị này tại SAM hiệp hội lịch sử phát triển có trọng yếu phi thường lịch sử ý nghĩa.
+
+ Bọn hắn phân làm phần mềm tổ cùng phần cứng tổ, phân biệt hành động.
+
+ Coca Cola cùng APPLE công ty LOGO đều đơn giản,trải qua công cụ xử lí đều nhẹ vô cùng, thể tích đã phi thường nhỏ, cho nên ngược lại là sẽ không chiếm theo bao nhiêu lưu trữ không gian.
+
+ Nhưng là muốn những cái này hình ảnh tin tức cấy vào trong chương trình, lại không thể giống như trước như vậy trực tiếp thông qua RAM sửa đổi, phải từ ROM DUMP ra, sau đó lại đặt ở "Máy ảo" hoặc là nói" máy mô phỏng" tiến hành sửa chữa.
+
+ Bởi vì LEFTHAND ngay tại MIT học viện, trường học phòng thí nghiệm có đủ loại có sẵn thiết bị, hắn rất nhanh sẽ đem TI82 nguyên bản ROM DUMP ra. Nhưng máy tính mô phỏng thì không có.
+
+ Không có biện pháp, Lâm Hồng, LEFTHAND cùng với FIRE ba người liền bắt đầu bắt tay vào làm biên soạn một máy tính mô phỏng.
+
+ Máy mô phỏng tư tưởng là dùng phần mềm đi mô phỏng phần cứng, sở hữu tất cả phần cứng thiết bị đặc tính đều muốn mô phỏng ra.
+
+ Nói cách khác, chương trình vận hành tại máy mô phỏng, cùng vận hành tại chân thật phần cứng thượng căn bản là không có gì khác nhau đấy.
+
+ Nói trắng ra là, tựu là ti lừa gạt chương trình, khiến nó cho là mình là vận hành tại chân thật phần cứng. Rất nhiều trò chơi máy mô phỏng chính là như vậy đạo lý, những trò chơi kia bản thân chỉ có thể vận hành tại chỉ định thiết bị, như máy chơi game bằng xu, TV máy chơi game các loại thiết bị, nhưng là tại trong máy vi tính, nhưng tại trong máy vi tính có thể sử dụng nhứng phần mềm mô phỏng như vậy để chơi.
+
+ Biên soạn máy mô phỏng là một cái phi thường giàu có tính khiêu chiến công việc, phải có đủ hợp ngữ cùng với phần cứng trụ cột tri thức.
+
+ Hai điểm này đối với Lâm Hồng, LEFTHAND cùng với FIRE mà nói, cũng không thành vấn đề.
+
+ Cho nên bọn hắn đơn giản mà phân công một chút, liền bắt đầu bắt tay vào biên soạn máy mô phỏng.
+
+ Cũng may đại bộ phận sản phẩm của Đức Châu CPU đều là Zilog Z80, mà cái này Chip hữu ích, thiết thực lại phi thường phổ biến, máy mô phỏng cho nó có sẳn trên internet, có người đem mã nguồn có nó share lên internet, cho nên ba người tiết kiệm được khá nhiều thời gian.
+
+ Tại ba người tề tâm hợp lực , trong vòng 3 ngày liền đem một cái có thể vận hành TI82 hệ thống máy mô phỏng cho biên soạn ra.
+
+ Bởi vì lúc quan hệ giữa, thực rất nhiều mã đều không có tiến hành sửa sang lại, cái này máy mô phỏng tạm thời chỉ có thể vận hành TI82 hệ thống, về sau có thời gian tiến hành mở rộng hoàn thiện, mặt khác máy tính bên trong đích ROM cũng là có thể vận hành đấy.
+
+ Đã có máy mô phỏng trợ giúp, Lâm Hồng ROM máy tính crack càng thêm triệt để.
+
+ Máy tính khởi động thời điểm, bản thân sẽ biểu hiện Đức Châu LOGO, Lâm Hồng thông qua công cụ nhìn một chút, phát hiện ô nhớ để chứa nó cũng đủ để bỏ vào LOGO Apple và CocaCola.
+
+ Vốn là còn muốn giữ lại Đức Châu LOGO, nhưng là về sau Matthew nói như vậy hiệu quả không tốt, dứt khoát đề nghị đem Đức Châu LOGO trừ đi.
+
+ Bởi như vậy, crack về sau đầu tiên biểu hiện sẽ là APPLE LOGO, sau đó lại là Coca Cola LOGO, tại màn hình phải góc dưới, sẽ rõ xác thực ghi rõ đây là nhà tài trợ quảng cáo.
+
+ Nâng cấp chương trình bộ phận công tác Lâm Hồng rất nhanh tựu đã làm xong, sẽ chờ Arthur cùng Nguyên Tử làm xong chương trình giải nén up lên là được rồi.
+
+ Kế tiếp, Lâm Hồng liền bắt đầu nghiên cứu như thế nào đối với máy tính tiến hành nâng cấp cải tạo.
+
+ Đầu tiên là bộ nhớ, trong đó chủ yếu chia làm flash memory cùng RAM.
+
+ Flash memory tương đương với là máy vi tính ổ cứng HDD, Nhưng dùng lưu trữ số liệu, mà RAM thì là bộ nhớ, đối với chương trình vận hành tính toán tốc độ có rất lớn liên quan.
+
+ TI82 máy tính tiêu chuẩn cấu hình là 512KB flash memory, 32KB bộ nhớ RAM, vận hành hệ thống chỉ được như thế.
+
+ Bất quá, hiện tại trên thị trường có thể tìm đến có thể tới nguyên bộ flash memory cùng bộ nhớ RAM, phân biệt là 2MB cùng 128KB, trải qua một phen khảo thí cùng cải tiến, Lâm Hồng thành công mà đem mới nhất flash memory cùng bộ nhớ RAM ghép vào bên trong máy tính của mình.
+
+ Hiện tại vận hành 《 Xếp Gạch 》 hoặc là 《 Super Mario 》 phi thường trôi chảy, có một cảm giác đổi súng bắn chim thành pháo.
+
+ Mặt khác, bọn hắn theo trên thị trường tìm tới một loại máy phát tia hồng ngoại công nghiệp, phạm vi lên tới 100 mét vuông, hơn nữa tương thích với máy tính Ti82.
+
+ Một phen cải tiến , chiếc máy tính trong tay Lâm Hồng đã rất mạnh rồi.
+
+ Nếu không phải bởi vì máy tính bản thân hệ thống hạn chế, thì chỉ với kích thước nhỏ bé cùng tiện ích truyền dẫn dữ liệu mạnh nó so với trên thị trường Laptop đều cường đại hơn.
+
+ Phần cứng tổ tiến triển phi thường thuận lợi, nhưng là phần mềm tổ lại gặp khó khăn.
+
+ Bởi vì Arthur cùng Nguyên Tử hai người trước đó đều chưa có tiếp xúc qua nén cùng giải nén phương diện tri thức, mà lĩnh vực này liên quan đến những phép tính vô cùng phức tạp, hai người bọn họ tại phép tính nguyên lý lý giải cùng thực hiện , đều cảm giác khó khăn.
+
+ Càng mấu chốt chính là, Lâm Hồng trước đó đã cho bọn hắn hạ chỉ tiêu, quy định bọn hắn cái này giải mã chương trình không thể vượt qua bao nhiêu bộ nhớ đó, nếu không tổng thể đối với thăng cấp chương trình tựu không có ý nghĩa.
+
+ Bởi vì vậy, mấy ngày thời gian trôi qua, bọn hắn mới vừa vặn thực hiện chương trình giải nén, nhưng thể tích phi thường lớn, vượt qua Lâm Hồng đưa cho ra chỉ tiêu gấp bội, trải qua nhiều lần tinh giản cũng chịu.
+
+ Phần cứng tiến triển thuận lợi, kế tiếp bọn hắn bắt đầu động thủ làm một cái thiết bị kết nối vô tuyến với máy tính, Matthew tại trưng cầu FIRE cùng LEFTHAND hai người ý kiến về sau, tựu lại để cho Lâm Hồng chuyển tới phần mềm tổ, hỗ trợ làm chương trình giải nén, lại để cho Arthur cùng Nguyên Tử giảm bớt.
+
+ Trong lúc bất tri bất giác, Lâm Hồng đã trở thành mọi người trong nội tâm công nhận cứng mềm cao thủ, việc qua tay hắn, chắc có gì mà không làm được.
+
+ Làm cho Arthur cùng Nguyên Tử cảm thấy cực kỳ hâm mộ cùng khiếp sợ chính là, Lâm Hồng đối với phép tính tựa hồ có một loại trời sinh cảm giác, lý giải bắt đầu hoàn toàn không có bất kỳ trở ngại, lúc coding còn có thể suy một ra ba, hiểu nguyên lý và tiến hành sửa đổi, nên rất nhanh phần mềm giải nén ra lò, Lâm Hồng đem nó cùng đưa vào phần mềm crack, vậy là bản nâng cấp đã hoàn thành.
+
+ Lâm Hồng lúc này đây nghiên cứu nén cùng giải nén thu hoạch phi thường to lớn, lúc trước hắn cũng không có tiếp xúc qua phương diện này nội dung, đối với trong đó nguyên lý cũng chỉ là tại trong lòng có một mơ hồ khái niệm, khi hắn chính thức nghiên cứu về sau, mới phát hiện ở trong đó ẩn chứa mị lực phi thường to lớn.
+
+ Nén dữ liệu đích thật là một kiện phi thường kỳ diệu sự tình, mỗi khi hắn nghĩ đến, một chuỗi tùy ý dữ liệu có thể dựa vào một qui tắc mà chuyển đổi thành một đoạn dữ liệu chỉ bằng 1/5 hoặc 1/2, hơn nữa có thể dựa theo tương ứng quy tắc trở lại bộ dáng lúc trước, có cảm giác thật không tưởng tượng nổi.
+
+ Máy vi tính bản chất tựu phi thường ưu mỹ, vô cùng đơn giản, mà thiết kế của nén dữ liệu so với hắn càng đơn giản, càng có ưu thế mỹ.
+
+ Đơn giản ở đây, cũng không phải chỉ độ khó phương diện, mà là chỉ tại biểu hiện phương diện.
+
+ Lâm Hồng tại nghiên cứu nén dữ liệu thời điểm, trong nội tâm cũng dần dần tạo thành một loại mơ hồ khái niệm —— sự vật càng đơn giản lại càng ưu mỹ.
+
+ Từ những tri thức có được, Lâm Hồng đối với phần mềm crack của hắn đã tiến hành lại một lần nữa ưu hóa, chương trình sau khi ưu hóa, nhẹ còn có một nửa, đó là cực hạn của nó.
+
+ Những thành viên khi tải phần mềm crack từ FPT thời điểm, quả thực hoài nghi phải chăng mình download lộn thứ rồi.
+
+ Phần mềm tuy đã xong, nhưng là SAM hiệp hội cũng không có lập tức đem hắn công bố ra ngoài, mà là lần nữa trải qua nhiều lần thảo luận, theo công năng tiến tới đi ưu hóa.
+
+ Bởi vì cân nhắc đến nhà tài trợ có thể sẽ thường xuyên thay đổi, vì vậy Lâm Hồng đem bộ phận quảng cáo cải biến, sửa thành có thể sử dụng câu lệnh đặc biệt để thay đổi nó, như vậy, một khi nhà tài trợ thay đổi, bọn hắn cũng có thể tùy thời đem bên trong quảng cáo cho đổi hoặc huỷ bỏ. Đương nhiên, điều kiện tiên quyết là người sử phải kết nối máy tính của mình với máy chủ.
+
+ Bởi như vậy, đơn giản nhà tài trợ quảng cáo nâng cấp thành một cái quảng cáo hệ thống, Matthew đem hắn mệnh danh là "SSAS", ý tứ tựu là "SAM nhà tài trợ quảng cáo hệ thống" .
+
+ Hơn nữa, Matthew còn đề nghị ở bên trong để thêm đoạn code để thống kê.
+
+ Cái đoạn code này công năng đơn giải, chính là cho một máy tính crack một mã hóa, cái này mã hóa là duy nhất , mỗi máy tính đều bất đồng. Một khi người sử dụng cho đã crack máy tính tiến hành kết nối tới máy chỉ trung chuyển, rồi máy chủ trung chuyển lại hướng máy chủ tổng kết nối, thì nó sẽ upload lên máy chủ tổng một mã số.
+
+ Thông qua cái này phương thức, có thể biết rõ đến cùng có bao nhiêu cái máy vi tính sử dụng chương trình crack này.
+
+ Sở dĩ muốn tiến hành công tác thống kê, hoàn toàn là để cho tiện Matthew đi kiếm tài trợ, một con số chính xác sẽ khiến cho các công ty coi trọng "SSAS" quảng cáo hệ thống.
+
+ Matthew đối với cái này quảng cáo hệ thống kỳ vọng cao, cho rằng nó có thể phá vỡ quảng cáo truyền thống, tin tưởng vững chắc cái này sẽ là SAM hiệp hội về sau trọng yếu thu nhập. Theo lý luận của hắn, toàn bộ nước Mỹ có bao nhiêu người dùng máy tính thì sẽ có bấy nhiêu người là khách hàng tiềm năng của SSAS, hiện tại nó so với quảng cáo internet còn nhiều hơn. Phải biết rằng, hiện tại đã có rất nhiều người mỗi ngày tại nói khoác internet quảng cáo đem sẽ như thế nào như thế nào phá vỡ truyền thống truyền thông quảng cáo.
+
+ SAM thành viên khác đối với cái này thì không có cảm giác gì, bọn hắn quan tâm chỉ là kỹ thuật, về phần phương diện buôn bán sự tình, tựu lại để cho Matthew quan tâm đi thôi.
+
+ LEFTHAND cùng FIRE hai người đối với thiết bị đồng bộ giữa máy tính và máy vi tính qua tia hồng ngoại cũng đang có tiến triển, rất nhanh tựu làm xong, sau đó bắt đầu đối với hắn tiến hành cải tiến ưu hóa, rồi biên soạn toàn bộ chương trình.
+
+ Lúc này đây SAM hiệp hội động tác phi thường lớn, tất cả mọi người đối với cái này tràn ngập tin tưởng. Hơn nữa nhất trí quyết định, tại ngày ¼ sẽ cho nó ra mắt.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,101 @@
+Chương 184: Phần Mềm Chat Trực Tuyến
+
+Website online về sau, Matthew, Arthur cùng Pisen ba người đem tin tức này nói cho chính mình thường xuyên liên hệ bằng hữu, bởi vì bọn họ trước kia bình thường ở trường học cũng không phải rất được hoan nghênh, bằng hữu của bọn hắn cũng phần lớn đều là quen biết trên các forum.
+
+ Nhưng mà, Matthew bọn hắn vẫn là đánh giá thấp mọi người đối với SAM hiệp hội chính thức forum chờ mong .
+
+ Đến buổi tối 1230 thời điểm, Lâm Hồng đột nhiên phát hiện TELNET nhắc nhờ không thể kết nối đến máy chủ.
+
+ "Chẳng lẽ bị hack rồi hả?" Đây là Lâm Hồng ý nghĩ đầu tiên.
+
+ Bên trên nhắc nhở tin tức, bên trên vẫn báo không thể kết nối đến máy chủ.
+
+ Hắn thử mấy lần, phát hiện vẫn như thế.
+
+ Đúng lúc này, Arthur gõ vang cửa phòng của hắn, kết quả được cho biết, bên cạnh cũng đồng dạng.
+
+ Xuất hiện loại tình huống này có hai loại khả năng, một loại tựu là bị người hack, làm cho máy chủ cự tuyệt phục vụ, loại khác thì máy chủ từ chối phục vụ vì quá nhiều người truy cập, Server quá tải, không cách nào gánh chịu nhiều người như vậy truy cập.
+
+ Arthur vội vàng cho Matthew gọi điện thoại, hỏi thăm hắn tình huống bên kia, kết quả hắn nói có thể truy cập, bất quá tốc độ phi thường chậm chạp.
+
+ Lâm Hồng lần nữa thử mấy lần về sau, rốt cục một lần vào được, nội dung đổi mới tốc độ hoàn toàn chính xác phi thường chậm.
+
+ Sau đó, Arthur đăng nhập vào trang quản lí forum, nhìn một chút thống kê nhân số, kết quả biểu hiện hơn một ngàn người online.
+
+ Kết quả rất rõ, trang web xuất hiện trục trặc, là vì trong lúc nhất thời truy cập nhân số quá nhiều, mà máy chủ chỉ có có 1 line mạng dial up, trong lúc nhất thời không cách nào gánh chịu nhiều người như vậy đồng thời truy cập, nên mới xuất hiện báo lỗi.
+
+ Bọn hắn căn vốn không nghĩ tới, chỉ là bởi vì lúc trước bọn hắn cùng bằng hữu của mình tuyên truyền một chút chính mình trang web, kết quả một truyền mười, mười truyền một trăm, mọi người như ong vỡ tổ mà tràn vào.
+
+ Loại tình huống này lại để cho SAM tiểu tổ thành viên vừa mừng vừa sợ, Matthew đang suy nghĩ có nên tăng thêm nhiều line mạng không.
+
+ Cũng may hiện tượng này tới cũng nhanh cũng đi được nhanh, rất nhanh forum tựu khôi phục bình thường truy cập, mà lúc này đây, trong diễn đàn đã xuất hiện rất nhiều reply cùng các chủ đề mới.
+
+ Nhất là Lâm Hồng cái kia giáo trình, nhận lấy rất nhiều người tán thưởng, không ít mọi người bày tỏ, hưởng ứng Lâm Hồng hiệu triệu, bắt đầu bắt tay vào làm crack những loại máy tính khác ngoại trừ Đức Châu.
+
+ Tại kế tiếp trong vòng vài ngày, SAM tiểu tổ đã bắt đầu chậm chạp khuếch trương .
+
+ Rất nhiều người đều tại trong diễn đàn đưa ra tác phẩm của mình, hơn nữa hi vọng gia nhập SAM hiệp hội, trở thành tiểu tổ chính giữa một thành viên.
+
+ Bất quá, Matthew đối với hội viên khống chế thật vô cùng nghiêm khắc đấy, tại đạt tới tiêu chuẩn mấy chục người trong đó, chỉ chọn lựa năm người, sau đó lại tổ chức hiệp hội hội nghị, mọi người đối với năm người này tiến hành thảo luận, lại đào thải hai người , SAM hiệp hội liền có 7 tên thành viên.
+
+ Cân nhắc đến hiểu phần cứng phương diện người tương đối ít, mới gia tăng ba vị trong đó, có hai vị là đối với phần cứng tinh thông . Hơn nữa ba người này cũng không phải Latin trường học thành viên, trong đó một người là sinh viên MIT.
+
+ Bởi vì đã có những người khác gia nhập, Lâm Hồng công tác giảm bớt, hắn mấy ngày nay đều tại nghiên cứu về lĩnh vực phần mềm chat trực tuyến.
+
+ Lần trước hắn cũng đã chú ý tới, bởi vì hệ thống bất đồng, hắn và những thành viên khác liên lạc rất khó khăn, bởi vì hắn máy vi tính hệ điều hành là Microsoft DOS, ba người kia dùng hệ điều hành Applengoài ra phần mềm cũng không tương thích.
+
+ Hiện tại lại có thành viên gia nhập, hơn nữa còn không phải cùng một trường học đấy, bình thường bọn hắn tiến hành trao đổi thời điểm, tựu xuất hiện khó khăn. Nhu cầu cấp bách một cái phần mềm chat trực tuyến đa nền tảng, hơn nữa tốt nhất là có thể cho phép nhiều người đồng thời nói chuyện phiếm đấy.
+
+ Lâm Hồng những ngày này tìm kiếm tư liệu về lĩnh vực này, ở thư viện và ở internet.
+
+ Hắn hiểu rõ , phần mềm chat trực tuyến xuất hiện từ những năm 60, vừa lúc mới bắt đầu là xuất hiện ở nhiều người dùng hệ điều hành , tỷ như CTSS hệ thống cùng Multics (Unix đời trước ) hệ điều hành.
+
+ Lúc ban đầu thời điểm, công năng này chỉ được hệ thống phục vụ sử dụng, tỷ như "Bưu kiện" tiến trình, bình thường người sử dụng cùng hệ thống nhân viên quản sẽ dùng tin nhắn để trao đổi.
+
+ Về sau, bắt đầu dùng cho cho tất cả các máy tính trong mạng LAN có thể liên lạc với nhau. Tỷ như, Lâm Hồng lần thứ nhất ở trường học phòng máy, Arthur hack máy vi tính của hắn , sử dụng là phần mềm liên lạc trong mạng LAN kèm theo trong hệ điều hành.
+
+ Internet phát triển về sau, những giao thức càng ngày càng được nghiên cứu kỹ, dần dần tại tất cả hệ điều hành đều xuất hiện một phần mềm chat trực tuyến như vậy. Những cái này sử dụng giao thức cơ bản được chia làm hai loại, một loại là căn cứ vào nguyên lí điểmđốiđiểm, tức là người dùng liên lạc trực tiếp đến người dùng, một loại khác thì cần thông qua máy chủ dịch vụ.
+
+ Điểmđốiđiểm thì đơn giản, cùng với gọi điện thoại đồng dạng, phải hai người đồng thời online mới có thể liên lạc, nếu có một người mạng quá lởm, hoặc là offline thì hiển nhiên không thể tiến hành. Ngoài ra điểmđốiđiểm chỉ có thể chat cùng với một người.
+
+ Mà cơ cấu thông qua máy chủ dịch vụ thì như forum vậy, có một cái máy chủ làm nhiệm vụ “điều phối xử lý trung ương”, tất cả mọi người liên hệ với nó, tỷ như nói cho nó biết, ta muốn tin này cho bạn của ta, phiền toái giúp ta một chút. Như vậy, cho dù đối phương lúc ấy offline, thì khi đối phương online thời điểm, máy chủ sẽ gửi cho hắn.
+
+ Hơn nữa, loại thứ hai cơ cấu còn có một ưu điểm, cái kia chính là có thể tiến hành chat nhiều người, một người đối với nhiều người gửi đi tin tức, lại để cho thành lập chat room đã có khả năng.
+
+ Arthur cùng Matthew trước đó tiến hành liên hệ là sử dụng một loại phần mềm gọi là Xaric, tựu là ra đời từ cơ cấu này.
+
+ Lâm Hồng nghiên cứu cái phần mềm này, phát hiện nó sử dụng giao thức IRC.
+
+ Cái giao thức này được phát minh vào năm 1988 do một người Phần Lan Jarkko Oikarinen khai sáng, là một giao thức hỗ trợ truyền dẫn văn bản qua mạng internet, là chuyên môn vì forum hoặc đoàn thể thành viên liên lạc mà thiết kế, cho phép điểmđốiđiểm, cũng cho phép mộtđốinhiều, thậm chí có thể truyền được cả tài liệu văn bản.
+
+ Lâm Hồng hiểu được một chút, giao thức này được chia sẻ công khai, giống như những giao thức thông thường TCP/IP,UDP, FTP vậy, được tùy ý sử dụng, vô luận là vì mục đích cá nhân hay buôn bán.
+
+ Lâm Hồng đối với hắn sinh lòng bội phục, tại khoa học kỹ thuật lịch sử phát triển , không biết có bao nhiêu người như vậy cống hiến, theo bắt đầu điện tử kỹ thuật, vô tuyến điện kỹ thuật, đến hiện đại điện thoại kỹ thuật, máy vi tính kỹ thuật, được phát triển đến như ngày nay chính là nhờ sự chia sẻ vô tư của những bậc tiền bối này.
+
+ Lâm Hồng trong nội tâm suy nghĩ, cái phần mềm này mình làm ra xong sẽ chia sẻ miễn phí cho mọi người, xem như góp một phần sức lực.
+
+ Lâm Hồng trước đó đi trường học thư viện tìm một chút, cũng không có tìm rat ư liệu về giao thức IRC, về sau hắn lại hỏi một chút Arthur cùng Matthew, hai người bọn họ cũng không biết ở đâu có thể tìm được phương diện này tư liệu.
+
+ Về sau hắn không thể không đi một ít kỹ thuật Forum tiến hành hỏi thăm, cuối cùng nhất rốt cục có một người nói cho hắn biết địa chỉ của một forum có thảo luận về nó, Lâm Hồng truy cập đến đó, cuối cùng đã tìm được địa chỉ email của tác giả, vì vậy hắn hướng tác giả Jarkko gửi một cái email, Lâm Hồng tại email nói cho hắn biết, mình muốn biên soạn một cái phần mềm trên cơ sở IRC, nên muốn tìm tư liệu tỉ mỉ về IRC.
+
+ Vốn là còn phải đợi một thời gian ngắn, lại không nghĩ rằng không đến nửa giờ tựu nhận được tác giả hồi âm.
+
+ Jarkko đối với người gia nhập vào công việc lập trình phần mềm trên cơ sở IRC rất cao hứng, đối với mỗi người, hắn đều cố gắng lớn nhất đi trợ giúp.
+
+ Tại trong email, hắn gửi cho Lâm Hồng những tư liệu rất chi tiết, kể cả bản nâng cấp mới nhất, kể cả những kênh mã hóa, những tài liệu khác nữa.
+
+ Vốn là, Lâm Hồng muỗn biên soạn một phần mềm dùng riêng trong hội, như vậy, chỉ cần có một cái máy chủ là được rồi, người dùng cứ việc kết nối vào máy chủ mà sử dụng.
+
+ Nhưng là đọc hết cái bản mới nhất mà Jarkko gửi đến về sau, hắn quyết định mở rộng một chút công năng, không giới hạn ở một máy chủ mà mở rộng ra tại trong phần mềm còn tích hợp thêm tiện ích lập máy chủ. Nói cách khác, từng người sử dụng đều có thể trở thành máy chủ, phục vụ cho mọi người. Hơn nữa, mỗi máy chủ đó đều có thể tiến hành liên lạc.
+
+ Trên thực tế, cơ cấu này rất giống như vô tuyến điện đài. Tại vô tuyến điện liên lạc ở bên trong, có một loại đặc thù radio xưng là "Vô tuyến trung kế đài", có thể thực hiện tín hiệu phóng đại, do đó kéo dài vô tuyến điện mạng lưới bao trùm phạm vi.
+
+ Tại lúc vô tuyến điện mới phát minh , mọi người còn không có có phát hiện đặc tính truyền xa của sóng ngắn, nên sử dụng sóng dài và bị mặt đất hấp thụ rất nhiều, khoảng cách có hạn. Lúc đầu HAM tựu thông qua phương pháp trung chuyển như vậy để mở rộng khoảng cách. Nguyên lý cùng tiếp sức đồng dạng, thông qua những người giúp đỡ, HAM có thể sóng dài đi cả nửa vòng trái đất.
+
+ Lâm Hồng quyết định sửa chữa cơ cấu, để cho mỗi máy người dùng trở thành một máy chủ trung chuyển như vậy, do đó có gia tăng cực đại tính ổn định của phần mềm chat trực tuyến. Bởi vì nếu như chỉ có một cái máy chủ thì một khi cái máy chủ này do tại nguyên nhân nào đó xảy ra vấn đề, như vậy những người khác liên lạc sẽ căn bản không cách nào tiến hành.
+
+ Mà cơ cấu sau khi thiết kế lại sẽ không như vậy thế, nếu như hắn một người trong mạng bị trục trặc, tin tức vẫn là có thể thông qua một điểm khác trong mạng lưới mà truyền đi. Theo lý luận thì con đường truyền dẫn dữ liệu đi là vô số, chỉ cần một thuận toán để nó tìm đường ngắn nhất đi đến bên kia là xong.
+
+ Về phần ngôn ngữ biên soạn phần mềm này, Lâm Hồng cuối cùng lựa chọn ngôn ngữ C, vì hắn cân nhắc đến tính đa nền tảng, trước mắt trong những thứ ngôn ngữ cao cấp mà hắn tiếp xúc thì chỉ có C là thỏa mãn yêu cầu.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

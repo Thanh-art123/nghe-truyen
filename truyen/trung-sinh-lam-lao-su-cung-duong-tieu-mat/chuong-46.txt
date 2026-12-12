@@ -1,0 +1,79 @@
+Chương 41: : Gian nan bắt đầu
+
+Chương 41; ; Gian nan bắt đầu
+
+Từ ngày đó lên, Lâm Thâm cơ hồ mỗi lúc trời tối phía dưới tự học buổi tối sau, đều sẽ bền lòng vững dạ tại tiệm internet nghỉ ngơi nửa giờ đến một giờ.
+
+Hắn không còn thoả mãn với một cái trạng thái tĩnh giao diện, bắt đầu thử nghiệm tăng thêm tranh ảnh (img src= "Tranh ảnh địa chỉ " tuy là ngay từ đầu đều là tìm không thấy tranh ảnh con đường mà biểu hiện gạch đỏ) thay đổi chữ màu sắc (font color= "red ") tăng thêm siêu kết nối (a href= "Kết nối địa chỉ " ấn vào đây)..
+
+Quá trình vẫn như cũ khó khăn, nhiều khi một cái đơn giản hiệu quả cần lặp đi lặp lại điều chỉnh thử thật lâu, tra duyệt bản kia bị hắn lật đến quyển bên cạnh « HTML cùng website chế tạo ».
+
+Hắn còn đăng ký một cái lúc ấy có phần bị hoan nghênh lập trình diễn đàn tài khoản, ID liền gọi "Thâm hải" . Hắn dùng sứt sẹo ngôn ngữ tại phía trên vấn đề
+
+"Các đại lão, vì sao ta tranh ảnh biểu hiện không ra? Con đường khẳng định đúng a?"
+
+"table nhãn hiệu dùng như thế nào mới có thể để cho bản kê khung không biểu hiện?"
+
+"Dùng như thế nào CSS thay đổi kết nối con chuột để lên màu sắc?"
+
+Nghênh đón hắn, nơi nơi là không lưu tình chút nào khiêu khích
+
+"Lại một cái Tiểu Bạch, liền đối lập con đường cùng tuyệt đối con đường đều không biết rõ?"
+
+"Loại vấn đề này cũng tới hỏi? Sẽ không chính mình lật sách ư?"
+
+"CSS? HTML đều không chơi minh bạch liền muốn học CSS?"
+
+Bị khiêu khích là chuyện thường ngày, nhưng hắn cũng không nhụt chí. Hắn tỉ mỉ xem những cái kia khiêu khích phía dưới thiệp thỉnh thoảng xuất hiện, chân chính có dùng phục hồi, dù cho chỉ có đôi câu vài lời.
+
+Hắn cũng gặp phải mấy cái người hảo tâm, sẽ dùng hơi kiên nhẫn một điểm ngữ khí cho hắn chỉ điểm phương hướng, nói cho hắn biết có thể đi nhìn một chút "W3School" online giáo trình, hoặc là đề cử hắn một bản kỹ lưỡng hơn sách tham khảo. Hắn cứ như vậy đang cười nhạo cùng lác đác trợ giúp trong khe hẹp, một chút tìm tòi tiến lên.
+
+Thời gian lặng yên tiến vào tháng mười một. Đầu tháng rút thưởng, hắn thu được "Tư duy logic MAX(sơ cấp)" . Ban thưởng này như là giúp đỡ kịp thời, đối với hắn khoa học tự nhiên học tập cùng lập trình sinh ra hiệu quả nhanh chóng hiệu quả.
+
+Suy nghĩ toán học, vật lý nan đề lúc, mạch suy nghĩ càng rõ ràng, trình tự càng nghiêm cẩn; mà tại lập trình lúc, phân tích vấn đề, thiết kế phép tính, bài tra sai lầm (Debug) năng lực cũng rõ rệt tăng lên. Hắn có thể càng nhanh lý giải dấu hiệu suy luận dây xích, tìm tới những cái kia để hắn nhức đầu Bug căn nguyên.
+
+Cá nhân hắn trang web hình thức ban đầu dần dần rõ ràng. Tuy là vẫn như cũ đơn sơ, chỉ có mấy cái giao diện
+
+Trang chủ, người giới thiệu vắn tắt (viết chút đơn giản tự giới thiệu cùng học tập tâm đắc) học tập tài nguyên (thả một chút hắn sửa sang lại kiến thức điểm kết nối, mặc dù đại bộ phận kết nối nội dung cực kỳ sơ cấp) còn có một cái đơn sơ biển nhắn lại (dùng cơ bản nhất HTML danh sách thực hiện, vô pháp chân chính tồn trữ số liệu).
+
+Nhưng nhìn xem cái này từ chính mình từng hàng dấu hiệu lập nên, nắm giữ cơ bản kết cấu cùng công năng (cứ việc rất nhiều là giả công năng) "Tiểu thế giới" loại thành tựu kia cảm giác là không thể thay thế.
+
+Nhưng mà, một cái hiện thực vấn đề bày ở trước mặt hắn
+
+Tiệm internet máy tính là công cộng, không có máy chủ, không có server. Hắn mỗi lần dập máy, hắn vất vả biên soạn dấu hiệu cùng cái kia đơn giản hình thức ban đầu trang web liền theo biến mất, tiếp một lần tới cần lần nữa biên soạn, hoặc là nhiều nhất từ hắn mang theo người mềm bàn hoặc trên sổ ghi chép lần nữa truyền vào.
+
+Hắn trang web, chỉ là một cái tồn tại ở tạm thời bản địa văn kiện "Đảo hoang" không có bất kỳ lưu lượng, ngoại trừ chính hắn, ai cũng nhìn không tới.
+
+Hắn không biết là, hắn một tháng qua cơ hồ mỗi ngày về muộn gần một giờ, tuy là cha mẹ ngoài miệng không nói gì, nhưng tỉ mỉ Lâm Kiến Dân sớm đã phát giác. Mấy ngày gần đây nhất, tại Lâm Thâm phía dưới tự học buổi tối sau, Lâm Kiến Dân đều sẽ xa xa theo phía sau hắn. Vị này cảnh sát thâm niên bản năng cảm thấy, nhi tử đột nhiên về muộn, khả năng có tình huống như thế nào.
+
+Lần đầu tiên đi theo Lâm Thâm, nhìn thấy hắn rõ ràng quẹo vào "Màu lam điểm sôi" tiệm internet lúc, Lâm Kiến Dân tâm đột nhiên trầm xuống. Sinh khí ư? Nói thật, cũng còn tốt.
+
+Càng nhiều hơn chính là phức tạp tâm tình khó tả. Hắn từ thê tử Trần Hiểu Cầm nơi đó, nghe nói nhi tử ở trường học loại kia gần như tự ngược học tập trạng thái, chỉ là nghe miêu tả, hắn đều cảm thấy đau lòng.
+
+Giờ phút này phát hiện nhi tử vào tiệm internet, hắn ngoài ý liệu, trong lòng ngược lại nhẹ nhàng thở ra —— chí ít, hài tử này còn biết tìm một chỗ thư giãn một tí, dù cho là dùng chơi game loại phương thức này. Một mực căng thẳng dây cung, người sẽ đổ.
+
+Hắn bất động thanh sắc đi vào theo, mượn mờ tối tia sáng cùng đám người yểm hộ, lặng lẽ tới gần Lâm Thâm chỗ tồn tại xó xỉnh. Hắn không có lập tức lên trước, mà là đứng ở một cái nghiêng hậu phương, quan sát đến nhi tử.
+
+Hắn nhìn thấy, không phải trong tưởng tượng quyết liệt trò chơi hình ảnh, cũng không phải lưu hành QQ giao diện trò chuyện.
+
+Trên màn hình, là lít nha lít nhít, hắn trọn vẹn xem không hiểu từ đơn tiếng Anh cùng phù hiệu, nhi tử chính giữa hết sức chăm chú mà nhìn chằm chằm vào màn hình, ngón tay tại trên bàn phím nhanh chóng gõ, lúc thì nhíu mày, lúc thì lộ ra vẻ suy tư, lúc thì lại bởi vì một cái nào đó hiệu quả thực hiện mà trong mắt lóe lên vui sướng hào quang.
+
+Thần tình kia, Lâm Kiến Dân quá quen thuộc, cùng chính hắn nghiên cứu một cái phức tạp vụ án tài liệu lúc trạng thái, không có sai biệt. Đây không phải tại chơi, đây là tại.. Làm việc? Hoặc là nói, là tại tiến hành một loại hắn không thể nào hiểu được, nhưng hiển nhiên là nghiêm chỉnh, cần độ cao chuyên chú "Học tập" hoặc "Sáng tạo" .
+
+Một khắc này, trong lòng Lâm Kiến Dân ngũ vị tạp trần. Đã đau lòng nhi tử muộn như vậy còn ở bên ngoài bôn ba mệt nhọc, lại làm nhi tử cho thấy loại hắn này chưa bao giờ biết rõ, chuyên chú vào chính sự sức mạnh cảm thấy kiêu ngạo cùng một chút.. Xấu hổ. Phía trước mình còn hoài nghi hắn đi tiệm internet lêu lổng.
+
+Về đến nhà, Lâm Kiến Dân đem chính mình nhìn thấy tình huống, một năm một mười nói cho Trần Hiểu Cầm.
+
+"Ngươi không nhìn lầm? Hắn thật là tại.. Làm máy tính? Không phải chơi game?" Trần Hiểu Cầm cũng có chút khó có thể tin.
+
+"Ta tận mắt thấy, cái kia trên màn hình tất cả đều là chữ số Arập, hắn gõ đến nghiêm túc cực kì, cùng làm nghiên cứu đồng dạng." Lâm Kiến Dân khẳng định nói, "Ta nhìn bộ dáng kia của hắn, không giống như là tại chơi."
+
+Trần Hiểu Cầm trầm mặc nửa ngày, tiếp đó ngẩng đầu, nhìn xem trượng phu, ánh mắt kiên định; "Kiến Dân, đã hài tử như vậy ưa thích, như vậy đầu nhập, chúng ta.. Chúng ta cho hắn mua một đài máy tính a. Đặt ở trong nhà, cũng tránh hắn mỗi ngày chạy tiệm internet, không an toàn, cũng ảnh hưởng nghỉ ngơi."
+
+Lâm Kiến Dân sửng sốt một chút, mua máy tính tại năm 2001 cũng không phải một bút tiểu khai tiêu thụ. Nhưng hắn nhớ tới nhi tử tại trước màn hình cái kia chuyên chú phát sáng ánh mắt, nhớ tới hắn khoảng thời gian này tiến bộ kinh người cùng hiểu chuyện, cơ hồ không do dự, trùng điệp gật đầu; "Đi! Mua! Chỉ cần hắn là dùng tại trên chính đạo, tiền này xài đáng giá!"
+
+Trung tuần tháng mười một, Trần Hiểu Cầm nâng một vị hiểu máy vi tính bằng hữu, tỉ mỉ chọn lựa, cho Lâm Thâm phối trí một đài tại lúc ấy tính toán đã trên trung đẳng máy tính
+
+Lao nhanh III máy xử lý, 128 MB bộ nhớ, 40GB ổ cứng, 17 tấc thuần bình màn hình, vẫn xứng điều chế giải điều khí (Modem) có thể mạng dialup.
+
+Làm đài này mới tinh máy tính bị chuyển vào Lâm Thâm gian phòng, tiếp nối hảo tất cả tuyến đường lúc, Lâm Thâm quả thực cao hứng phá! Hắn sờ lấy lạnh buốt màn hình vỏ ngoài cùng bàn phím, xúc động đến cơ hồ nói không ra lời.

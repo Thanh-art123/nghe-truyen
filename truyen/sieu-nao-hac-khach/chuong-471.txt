@@ -1,0 +1,91 @@
+Chương 467: Bộ định tuyến mật mã
+
+Lâm Hồng nghe được đối thủ có Thủy Mộc đại học cao thủ, chẳng những không lo lắng, ngược lại cao hứng phi thường.
+
+ Điều này nói rõ, lần này diễn tập sẽ trở nên có ý tứ đứng lên.
+
+ Nếu là đối phương không có một chút trình độ, tùy tùy tiện tiện liền cho trọn gục xuống, đó mới tối không có ý nghĩa.
+
+ Thủy Mộc đại học thành tựu quốc nội trước mắt tại máy vi tính lĩnh vực nghiên cứu trình độ ở vào hàng đầu trường cao đẳng, bên trong lão sư tự nhiên cũng là có chút ít trình độ, thậm chí, có một chút sinh viên chưa tốt nghiệp cùng tại học tập ngiên cứu nghiên cứu sinh kỹ thuật cũng vô cùng không tệ, hơn nữa cùng một ít thay đổi giữa chừng dã lộ số so với, càng chuyên nghiệp, bản lĩnh cũng càng vững chắc.
+
+ Tại mọi người chiếu cố bận rộn trong đó, diễn tập đã muốn bất tri bất giác bắt đầu.
+
+ Không có làm người nhiệt huyết sôi trào tràng diện, cũng không có cái gì phấn chấn lòng người khẩu hiệu, một trận không có khói thuốc súng chiến tranh liền như vậy tại vô thanh vô tức kéo ra mở màn.
+
+ Bởi vì Lâm Hồng sử dụng chính là mình máy tính, Tiền đội trưởng còn đặc biệt tới đây thăm một lần, sau lại thấy bên trong hệ thống hắn thấy đều chưa thấy qua, trừ bỏ có chút ngạc nhiên, cũng không nói gì.
+
+ Lần này diễn tập, chỉ là quy định rồi Server hệ thống phạm vi , nhưng chưa nói cá nhân sử dụng hệ điều hành cũng muốn thuộc về cái này ba loại trong đó.
+
+ Tại những người khác đều đang bận bận rộn thời điểm, điều tra nhìn một chút phòng máy bên trong sử dụng Bộ định tuyến, là Cisco Systems Company, đó là cái quốc tế nhãn hiệu, sớm tại 80 niên đại cũng đã bắt đầu sản xuất Bộ định tuyến rồi.
+
+ Bộ định tuyến bên trong hệ thống, là một cái cố kiện hệ thống, chức năng đơn giản chuyên nhất, trên căn bản không có gì lỗ hổng, chỉ cần thích hợp thiết trí một chút liền có thể.
+
+ Bất quá, đối với cao thủ mà nói, chỉ cần có đầy đủ kỹ thuật cùng công cụ, Bộ định tuyến bên trong hệ thống cũng là có thể làm văn.
+
+ Bộ định tuyến bên trong hệ thống, trên thực tế chính là một cái insert mode hệ điều hành, hoàn thành riêng phần cứng riêng chức năng, bởi vì biên soạn LINUX nguyên nhân, Lâm Hồng ở nơi này một khối hiểu rõ tương đương khắc sâu.
+
+ Cisco Systems Company Bộ định tuyến phía trên hệ thống, là Cisco Systems Company IOS , tức Internetwork Operating System, dựa theo mặt chữ ý tứ. Trực tiếp chính là "Internet hệ điều hành" . Hắn cái này internet hệ điều hành, xem như danh phù kỳ thực, bởi vì kỳ chủ tranh công có thể chính là vi thiết bị tiến vào internet mà phục vụ.
+
+ Cái này hệ thống, là do Cisco Systems Company công ty người sáng lập một trong Kirk? Lougheed biên soạn. Sớm tại 1986 năm liền cũng đã ra đời, đến trước mắt đã muốn đẩy ra rồi rất nhiều cái thăng cấp phiên bản, những tin tức này cũng có thể trực tiếp tại Bộ định tuyến WEB thiết trí Giới diện nhìn đến, đồng thời cũng có thể thông qua TELNET đăng ký IOS hệ thống, sử dụng biểu hiện mệnh lệnh tra xét.
+
+ Là hệ thống liền có lỗ hổng, hệ thống càng phức tạp , khả năng bị Hacker nhóm lợi dụng lỗ hổng cũng là càng nhiều.
+
+ Cisco Systems Company công ty thường xuyên đối IOS tiến hành duy trì thăng cấp nguyên nhân. Trừ bỏ gia tăng tân chức năng ở ngoài, còn có một trọng yếu nguyên nhân cũng là bởi vì tân lỗ hổng không ngừng bị phát hiện, không thể không đối hắn tiến hành thăng cấp cùng duy trì.
+
+ Lâm Hồng đem chính mình máy tính tiến vào Local Area Network ở bên trong, sau đó điều tra nhìn một chút chính mình Gateway IP, trực tiếp hướng trình duyệt bên trong đưa vào cái này IP địa chỉ, quay lại, Computer bên trong liền xuất hiện một cái đăng ký Giới diện, gợi ý đưa vào người sử dụng danh cùng mật mã.
+
+ Trên căn bản. Mỗi một đài Bộ định tuyến hệ thống bên trong, đều mở rồi HTTP WEB phục vụ, ở bên trong tổng thể rồi một cái tương tự với trang web thiết trí Giới diện. Có thể trực tiếp thông qua trình duyệt trực tiếp thích hợp từ khí tiến hành thiết trí.
+
+ Cái này trình tự là tổng thể tại cố kiện bên trong, mật mã cùng người sử dụng danh trên căn bản cũng là thống nhất, nếu như không vào hành sửa chữa lời nói, căn bản đều là tương tự với CISCO hoặc là ADMIN như vậy thông dụng mật mã cùng người sử dụng danh.
+
+ Lâm Hồng trực tiếp đem cái này hai cái mặc định mật khẩu thua một lần, phát hiện đã bị sửa chữa qua , tương phản là không có phạm liền Bộ định tuyến mặc định mật khẩu cũng không có sửa chữa cấp thấp sai lầm.
+
+ Thấy tiền đội trưởng đúng lúc đi ngang qua bên cạnh hắn, Lâm Hồng thuận miệng hỏi; "Tiền đội trưởng, cái này đài Bộ định tuyến mật mã là cái gì? Ta đi vào thiết trí một chút."
+
+ Tiền đội trưởng liền vội hỏi một chút mặt khác một người lính, đối phương cũng không phải là rất xác định, nói vài cái mật mã. Lâm Hồng rối rít thử một lần, kết quả cũng không chính xác.
+
+ "Cái này mật mã, rốt cuộc là ai thiết trí?" Tiền đội trưởng có chút căm tức.
+
+ Cái kia binh nói; "Đội trưởng, cái này Bộ định tuyến, đã rất lâu rồi. Trước kia đổi mấy cái nhân viên quản lý, cũng không biết là ai cải biến."
+
+ Tiền đội trưởng vừa nghe. Không khỏi có chút bất đắc dĩ.
+
+ Không nghĩ tới, diễn tập vừa bắt đầu liền gặp phải loại chuyện này. Bọn họ phía trước mua sắm thiết bị thời điểm, duy chỉ có đem điều này cho đã bỏ sót, chủ yếu là vật này tầm thường, hơn nữa phía trước còn có thể dùng, cũng là không có ai nghĩ đến điểm này.
+
+ Cái này Bộ định tuyến tiếp lời tương đối nhiều, trong căn cứ nhất thời bán hội tìm không được đồng dạng quy cách, mà nơi đây lại là căn cứ quân sự, muốn đi mua sắm tân, còn phải chạy đến vài chục km ở ngoài khu vực thành thị mua sắm.
+
+ Bộ định tuyến là cái rất trọng yếu thiết bị, Tiền đội trưởng đối điểm này cũng là biết đến, nếu như không hảo hảo tiến hành an toàn thiết trí, rất có thể hảo bị đối phương cho lợi dụng.
+
+ "Ta lập tức khiến người đi mua sắm tân." Tiền đội trưởng nói.
+
+ Lâm Hồng tại Bộ định tuyến bên trên nhìn một chút, ngay sau đó lắc đầu nói; "Không cần, ta tới cài lại một chút mật mã."
+
+ Tiền đội trưởng hơi sững sờ; "Cài lại mật mã?"
+
+ Hắn căn bản không biết còn có thể tại quên mất mật mã dưới tình huống, đối mật mã tiến hành cài lại.
+
+ Lâm Hồng giải thích; "Bộ định tuyến một loại đều có mật mã cài lại chức năng, vì chính là ứng đối quên mất mật mã tình huống. Cisco Systems Company Bộ định tuyến, cài lại quá trình tương đối phức tạp, người bình thường cũng không biết."
+
+ Lâm Hồng sẽ đối Bộ định tuyến tiến hành mật mã cài lại. . . Tại cái đó binh tuyên truyền dưới, rất nhiều người đều thả ra trong tay chuyện tình, chạy đến bên cạnh vây xem.
+
+ Trong lúc đó Lâm Hồng đem chính mình máy vi tính xách tay cùng Bộ định tuyến liên tiếp hảo lúc sau, liền điều tra hệ thống bên trong mô phỏng đầu cuối Giới diện. Rất nhanh liền cùng Bộ định tuyến bên trong hệ thống phục vụ thành lập rồi liên tiếp.
+
+ Hắn thủ ở bên trong đưa vào rồi một cái thực tai phiên bản verion mệnh lệnh, sau đó đem hiện thực ra tới Processor register bên trong giá trị ghi chép lại.
+
+ Làm xong một bước này lúc sau, liền chặc đứt nguồn điện thích hợp từ khí tiến hành Restart.
+
+ Tại Bộ định tuyến một lần nữa khởi động trong nháy mắt đó, hắn nhanh chóng ấn xuống trên bàn phím BREAK phím, chỉ thấy đầu cuối Giới diện bên trên lại xuất hiện mệnh lệnh khung nhắc nhở.
+
+ Tại mệnh lệnh này khung nhắc nhở dưới, Lâm Hồng rất thuần thục đưa vào rồi nhiều mệnh lệnh, cùng bên trong hệ thống trở lại tin tức tiến hành lẫn nhau động thiết trí, đem những thứ này phức tạp thiết trí sau khi làm xong, hắn theo như CTRL+Z tiến hành bảo tồn rời khỏi, cuối cùng lần nữa thích hợp từ khí tiến hành Restart.
+
+ Cuối cùng, Lâm Hồng lần nữa thông qua trình duyệt tiến hành truy cập, đưa vào Cisco Systems Company mặc định mật khẩu, rất thuận lợi liền đăng ký rồi đi vào.
+
+ Mọi người đối với hắn cái này một sêri động tác nhìn được trợn mắt hốc mồm, chỉ cảm thấy hắn vô cùng lợi hại.
+
+ Lâm Hồng đối với cái này thật không có cảm thấy cái gì, hướng mọi người giải thích, đây chỉ là Cisco Systems Company công ty cài lại mật mã riêng trình tự mà thôi, nhớ kỹ là được, không có gì kỹ thuật hàm lượng.
+
+ Tuy nói như thế, nhưng biết điểm này người cũng là rất ít, trên căn bản không phải là chuyên nghiệp nhân sĩ, căn bản tiếp xúc không tới phương diện này nội dung. Ở điểm này, bọn họ lần nữa bị Lâm Hồng cho so không bằng.
+
+ Lão Vương cũng đối Lâm Hồng đọc lướt qua rộng hiện, cảm thấy có chút kinh ngạc. Loại kiến thức này chi tiết, hắn cũng là cho tới bây giờ chưa có tiếp xúc qua, hắn không khỏi đối Lâm Hồng thân phận cảm thấy tò mò.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

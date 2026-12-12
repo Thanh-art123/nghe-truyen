@@ -1,0 +1,131 @@
+Chương 373: Oicq
+
+Lâm Hồng đã sớm biết Ponyma tại khai phá một cái tức thì truyền tin phần mềm.
+
+ Lúc này, đối phương cũng đã xuống biển gây dựng sự nghiệp, xây dựng rồi một cái mười mấy người công ty nhỏ, chủ yếu là lợi dụng quan hệ làm tiếp một ít bổn địa điện tín, liên thông cùng một ít tìm hô đài nghiệp vụ.
+
+ Gần đây một thời gian ngắn, Điện Tín xí nghiệp nội bộ cần như vậy một cái tiến hành kịp thời khai thông phần mềm, cho nên bọn họ công ty muốn đem điều này hạng mục lấy xuống, cho nên Ponyma liền bắt đầu biên soạn một cái như vậy tức thì truyền tin phần mềm.
+
+ Lúc trước hắn liền đối với cái này cảm thấy hứng thú, lục tục khai phá qua một ít nguyên hình, tích lũy không ít kinh nghiệm. Sau lại, biết Lâm Hồng khai phá qua đồng loại phần mềm, thông qua không ngừng cùng hắn tiến hành khai thông thỉnh giáo, một ít vấn đề khó khăn cũng dần dần giải quyết, gần đây mới đưa Test bản khai phá ra ngoài, sau đó cho vay cho mình một ít bạn tốt hỗ trợ đối hắn tiến hành khảo nghiệm.
+
+ Khảo nghiệm hào là từ 10001 hào bắt đầu, cái này thứ một cái mã số tự nhiên không phải là hắn Mạc Chúc, cái khác phía trước vài cái dãy số, đều trực tiếp phát cho rồi hắn vài cái bằng hữu, tỷ như Thần Tinh Trạm trưởng trạm Lý Tông Hoa, mã số của hắn là 10101.
+
+ Ponyma cho Lâm Hồng mã số là 10108, mật mã cùng dãy số giống nhau. Tại thư gửi cuối cùng, hắn để lại chính mình Web Ftp địa chỉ, phía trên có cái kia nói chuyện phiếm phần mềm test beta bản download.
+
+ Tuy nhiên Lâm Hồng cùng Mã Hóa Đằng hai người chưa từng thấy qua mặt, nhưng là thư gửi lui tới cũng đã có một thời gian ngắn, hai người thảo luận qua không ít kỹ thuật vấn đề, lẫn nhau trong lúc đó cũng coi như là tương đối quen thuộc rồi, đối phương như là đã làm ra đồ đạc của mình, cũng mời chính mình khảo nghiệm, vô luận từ đâu phương diện mà nói, hắn đều hẳn là duy trì một chút.
+
+ Đăng ký đến đối phương Web, Lâm Hồng đem phần mềm bao cho download xuống, kết quả vừa nhìn, chủ trình tự là exe bản bổn, tên là Oicq.
+
+ "Oicq?" Nhìn đến cái danh xưng này, Lâm Hồng trên mặt không khỏi lộ ra vẻ tươi cười.
+
+ Nhìn đến cái danh xưng này, Lâm Hồng đang nhớ lại phía trước không lâu Israel cái kia công ty đẩy ra cái kia tên là Icq phần mềm.
+
+ Thông qua cái danh xưng này, Lâm Hồng cũng có thể nhìn ra, Israel mấy người kia, khẳng định cũng là nghiệp dư vô tuyến điện kẻ yêu thích, cq bản thân chính là chào hỏi chuyên nghiệp thuật ngữ.
+
+ Israel cái kia phần mềm Lâm Hồng nhìn xuống, cũng vẫn là Test bản, cũng vô cùng nguyên thủy, rất nhiều chức năng cũng còn rất đơn sơ, tính an toàn có thể cực thấp, hắn thuận tay thử mấy cái, phát hiện chỗ sơ hở siêu nhiều, hắn nếu muốn thông qua cái kia phần mềm xâm nhập đối phương kho số liệu hoặc là Server, đều là mấy phút đồng hồ chuyện tình.
+
+ Biên soạn qua Bỉ Đặc Tín Sử Lâm Hồng tự nhiên đối hắn là nhìn không thuận mắt, sắp xếp mấy phút đồng hồ không tới liền tháo dỡ rơi.
+
+ Lâm Hồng hiện tại sử dụng hệ thống là mình độ sâu định chế qua Linux, ở chỗ này căn bản không có cách nào thi hành, cho nên không thể làm gì khác hơn là đem trình tự bao gửi đi đến mặt khác một bàn trên máy vi tính.
+
+ Lâm Hồng bên trong phòng làm việc bên trên trừ hắn ra máy vi tính xách tay, còn có hai bệ Pc máy, trong đó một bàn cũng là Linux, bất quá là Server bản bổn, mà mặt khác một bàn cài thì còn lại là windows, chủ yếu là dùng cho khai phá khảo nghiệm.
+
+ Biên soạn số hiệu thời điểm, nếu như muốn tại bất đồng bình thai tiến hành khảo nghiệm, luôn tiến hành hệ thống chuyển tiếp quá phí thời gian rồi, cho nên có điều kiện lời nói, lập trình viên công tác bàn bên trên, bình thường cũng sẽ có vài máy tính cùng mấy cái Computer.
+
+ Đó cũng không phải vì trang bức, mà là công tác thực tế cần, đề cao hiệu suất, bất đồng máy tính làm bất đồng chuyện.
+
+ Lâm Hồng vận hành Oicq phần mềm lúc sau, nhất thời liền xuất hiện một cái cùng Icq cùng tương tự Giới diện, hiện lên dài mảnh hình dáng, biểu hiện tại trên mặt bàn, Lâm Hồng phát hiện phía trên chức năng cũng vô cùng tương tự, liền bố cục đều giống nhau , tương phản là một ít chi tiết tiến hành cải tiến, đề cao dễ dùng tính.
+
+ Tức thì truyền tin phần mềm chức năng đều không sai biệt lắm, đối với Ponyma tham khảo, Lâm Hồng cũng không có ý kiến gì, ở nơi này thời kỳ, những thứ này phần mềm cũng không có cái gì ui độc quyền có thể nói.
+
+ Tại Lâm Hồng trong mắt, cái này phần mềm cũng không bất kỳ điểm sáng có thể nói, nói trắng ra là chính là Icq một cái hán hóa bản, tại chức năng cùng tính an toàn phương diện, liền hắn ban đầu biên soạn cq cq đều so ra kém.
+
+ Bất quá, Lâm Hồng vẫn là thật tình đối hắn tiến hành một phen khảo nghiệm.
+
+ Quốc nội tại phần mềm cái này một khối khai phá vẫn tương đối ít, đối với quốc nội lập trình viên, Lâm Hồng tự nhiên hẳn là ra sức duy trì, huống chi, Ponyma cũng coi như là bằng hữu của hắn.
+
+ Từ thói quen, Lâm Hồng sở chú ý đồ, vẫn là tính an toàn.
+
+ Giới diện thiết kế gì gì đó, hắn không thèm để ý, dễ dùng tính còn có chức năng có hay không cường đại, hắn cũng không quan tâm.
+
+ Hắn nhìn một cái phần mềm, đầu tiên sẽ nhớ, cái này là hay không đầy đủ an toàn? Thông qua phương thức gì có thể đột phá phòng ngự của nó?
+
+ Phần mềm test beta là phần mềm khai phá lúc sau một cái trọng yếu công tác, tại tương đối hoàn thiện phần mềm trong công ty, có đặc biệt phần mềm test beta nhân viên, bọn họ bình thường cũng sẽ đối phần mềm làm các loại kỳ quái và làm người ta không tưởng tượng nổi sử dụng, thường thấy nhất hữu hiệu nhất phương pháp khảo sát chính là tiến hành cực hạn khảo nghiệm.
+
+ Tỷ như, đăng kí thời điểm, đưa vào mật mã hàng số, xem một chút lớn nhất có thể đưa vào bao nhiêu vị, cùng người khác tiến hành nói chuyện phiếm thời điểm, nội dung nhiều nhất có thể đưa vào bao nhiêu. . vân vân. Nếu như lập trình viên trong biên chế viết thời điểm, không có đối với mấy cái này tiến hành nghiệm chứng, rất có thể liền có thể sinh ra thiên kỳ bách quái vấn đề, mà những vấn đề này, thì có rất có thể là Hacker đột phá phòng ngự tốt nhất cửa vào.
+
+ Lâm Hồng tiện tay đem chính mình phía trước gặp được thông thường chỗ sơ hở khảo nghiệm xuống, phát hiện bọn họ cũng đồng dạng phạm vào sai lầm như vậy.
+
+ Vẻn vẹn chỉ tốn chừng mười phút đồng hồ thời gian, Lâm Hồng ngay tại bản văn bên trong gõ vào rồi tổng cộng hai mươi tương đối điển hình an toàn chỗ sơ hở, những thứ này chỗ sơ hở, có chút là hắn phía trước lập trình thời điểm gặp được qua, có một chút còn lại là vừa mới khảo nghiệm sử dụng thời điểm phát hiện mới.
+
+ Trừ lần đó ra, Lâm Hồng trả lại cho ra rồi vài cái cải tiến ý kiến.
+
+ Ở hắn xem ra, Oicq cái này phần mềm muốn đi đường còn rất dài, cần từ từ hoàn thiện.
+
+ Về phần Oicq phần mềm buôn bán giá trị, hắn cũng không có cái gì tốt ý nghĩ. Ban đầu hắn khai phá cq cq hoàn toàn chỉ là vì thỏa mãn nhu cầu của mình mà thôi. Mà Bỉ Đặc Tín Sử hiện tại dùng là người mặc dù nhiều, bất quá cũng không có cho hắn sáng tạo nửa xu lợi nhuận, cho dù không có Khai Nguyên, hắn nghĩ không ra có cái gì tốt lợi nhuận phương thức.
+
+ Lâm Hồng đem phần này bản văn sửa sang lại một chút, liền sử dụng email đem cho Ponyma phát đi qua, sau đó liền bắt đầu làm chuyện của mình.
+
+ ~~~~~~~~~~~~~
+
+ Thâm Z.
+
+ Ponyma vừa mới đem quyết định đem chính mình biên soạn tức thì truyền tin phần mềm Oicq phạm vi nhỏ đối ngoại khảo nghiệm.
+
+ Trước đó, hắn cùng mình đoàn đội thành viên, đã muốn đối với cái này phần mềm làm vô cùng tỉ mỉ nội bộ khảo nghiệm công tác, chữa trị rất nhiều chỗ sơ hở cùng bug, hơn nữa vì tiết kiệm được thời gian, bọn họ tại Giới diện thiết kế bên trên, trọng độ tham khảo rồi Israel vừa mới xuất hiện cái kia tên là Icq phần mềm, thậm chí liền tên đều trực tiếp tham khảo rồi, chỉ ở phía trước tăng thêm một cái chữ cái o.
+
+ Sở dĩ liền tên đều tham khảo tới đây, là bởi vì đối phương cái danh xưng này đúng là không tệ, một mặt cq là nghiệp dư vô tuyến điện kẻ yêu thích lẫn nhau trong lúc đó tiến hành gọi chuyên nghiệp số hiệu, mà quốc nội tại Internet bên trên sinh động đám người kia, đại bộ phận đều là từ HAM chuyển lại đây. Ở một phương diện khác, Icq đúng lúc có thể đối với ứng với tiếng Anh "Iseekyou", Trung văn ý tứ vi "Tôi đang tìm kiếm bạn", đúng lúc phù hợp tức thì truyền tin phần mềm căn bản nhu cầu, một câu hai ý nghĩa, nhất cử lưỡng tiện.
+
+ Ponyma thân là Thâm Z Huệ Đa Website trưởng trạm một trong, bản thân thì có nhất định nổi tiếng, giao hữu cũng vô cùng rộng lớn, cho nên hắn sáng tác rồi một phong tương đối có thành ý email, mời chính mình những người bạn này nhóm đối với mình phần mềm tiến hành khảo nghiệm, hoan nghênh mọi người đưa ra cải tiến ý kiến.
+
+ Ở một phương diện khác, điều này cũng có một loại khoe khoang cùng tuyên truyền ý tứ .
+
+ Có thể biên soạn ra như vậy một cái phần mềm, ở quốc nội cũng là một kiện vô cùng không chuyện dễ dàng, chuyện này có thể cho hắn tại các bằng hữu trước mặt thêm điểm. Hơn nữa phần mềm làm ra tới, khẳng định là cần người đến sử dụng, mà nhóm đầu tiên người sử dụng, thường thường đều là bằng hữu của mình.
+
+ Ponyma đem thư gửi phát sau khi ra ngoài, vẫn tại quản chế Ftp bên trên đăng ký người sử dụng.
+
+ Cái này Ftp là vừa mới đặc biệt mắc lên, cũng không có đối ngoại mở ra, dưới tình huống bình thường, chỉ có nhận được hắn mời thư gửi, mới có thể biết cái này Ftp địa chỉ.
+
+ Hắn quản chế Ftp bên trên đăng ký cùng download tình huống, là có thể biết, có bao nhiêu người tại ngắn nhất thời gian liền thấy được hắn thư gửi, hơn nữa download rồi phần mềm bao.
+
+ Kể từ khi thư gửi phát sau khi ra ngoài, lục tục lại bắt đầu có người đăng ký Ftp download phần mềm, sau đó tương ứng tài khoản liền xuất hiện ở tuyến bên trên.
+
+ Ponyma liền từng bước từng bước thêm bọn họ cho thỏa đáng hữu, cùng bọn họ hàn huyên hơn mấy câu, để cho bọn họ cảm thụ một chút tức thì nói chuyện phiếm phần mềm tiện lợi tính, so email muốn càng thêm thuận tiện dùng cho khai thông.
+
+ Hắn lục tục nhận được rất nhiều bằng hữu khen ngợi, tất cả mọi người đối với cái này phần mềm đại thêm tán thưởng, hơn nữa biểu thị sau đó đem trở thành Oicq trung thực người sử dụng, khiến hắn tiếp tục cố gắng lên khai phá.
+
+ Những người bạn này, cũng cho hắn cung cấp rất nhiều quý giá đề nghị, bất quá, những thứ này đề nghị, bình thường đều tập trung ở Giới diện, sử dụng thói quen, cùng với chức năng phương diện.
+
+ Ponyma vô cùng coi trọng những thứ này trở lại đề nghị, hắn đem những thứ này đề nghị toàn bộ tập hợp, sau đó đem hắn cho là có cần thiết in ra, dán tại bắt mắt nơi, đem liệt vào bước kế tiếp khai phá kế hoạch.
+
+ Hôm nay, Ponyma vừa mới đi ra ngoài thấy một vị bằng hữu, trở lại được có chút chậm.
+
+ Hắn sau khi trở về, chuyện thứ nhất, chính là đăng ký Server, tra xét online nhân số.
+
+ Hôm nay đồng thời online nhân số đã đạt tới rồi 48 người, tối cao online nhân số 75 người, lại lại một lần nữa chế rồi tân cao.
+
+ Nhìn đến thành tích như vậy, trong lòng hắn tự nhiên là vô cùng hoan hỉ.
+
+ Mặc dù chỉ là vừa mới bắt đầu phạm vi nhỏ đối ngoại khảo nghiệm, nhưng là bọn họ cũng không có ngăn cản người đăng kí cùng đăng ký sử dụng.
+
+ Trừ bọn họ ra phát thư gửi mời người, cái khác người một loại đều là thông qua những thứ kia các bằng hữu mới biết được cái này phần mềm, bởi vì cảm thấy phần mềm không tệ, lẫn nhau trong lúc đó liên hệ tới vô cùng thuận tiện, cho nên không ít người liền đem hắn đề cử cho bằng hữu của mình. Như vậy, lẫn nhau đề cử xuống tới, đăng kí nhân số liền càng ngày càng nhiều. Trước mắt, cũng đăng kí nhân số, đã đạt đến hơn hai trăm người.
+
+ Ponyma say mê trong chốc lát, liền bắt đầu xử lý hôm nay email.
+
+ Mấy ngày qua, hắn mỗi ngày cũng sẽ thu đến một ít trở lại ý kiến, hiện tại vừa lên lưới hắn chuyện thứ nhất chính là tra xét online nhân số, sau đó lại kiểm tra và nhận thư gửi.
+
+ Mở ra thư gửi client, download thư gửi lúc sau, bên trong đã muốn nhiều mười mấy phong thư thư gửi.
+
+ Dựa theo thói quen, hắn đầu tiên sơ lược xem một chút tiêu đề, quyết định những thư gửi ưu tiên xử lý.
+
+ Nhìn đến trong đó một phong thư gửi tiêu đề, Ponyma ánh mắt nhất thời sáng ngời.
+
+ "Hellc hồi âm rồi?"
+
+ Của mọi người nhiều trong bằng hữu, có mấy vị bằng hữu ý kiến Ponyma coi trọng nhất, Hellc chính là một người trong đó.
+
+ wqe
+
+ oOo 
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

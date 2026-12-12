@@ -1,0 +1,133 @@
+Chương 389: Lại nghĩ cái biện pháp
+
+Tại bọn họ dàn giáo hệ thống tầng dưới chót, phát hiện ẩn tàng trình tự, hơn nữa cái này trình tự còn có kỳ quái hành động, tiếp quản rồi trọng yếu hệ thống hàm số, đây là một việc cực kỳ nghiêm trọng chuyện tình, coi như là cái này hạng mục đã đến cuối cùng kỳ hạn, đang hỏi đề không có làm rõ ràng phía trước, cũng không có khả năng đem điều này hệ thống thả ra đi rồi.
+
+ Từ Trực Trung cũng không còn lại khiến Lâm Hồng tiếp tục giảng giải trong đó chi tiết, mà là đem hắn cùng với Tào Hưng Bình hai người thét lên rồi văn phòng, thương lượng lên sự kiện lần này đối sách đến.
+
+ Khi Tào Hưng Bình biết được, bọn họ cái này hệ thống điều khiển tất cả tham số, cũng có thể bị Mỹ quốc FBI bên kia hoàn toàn nắm giữ thời điểm, không khỏi thất kinh.
+
+ "Nói như vậy, cái kia ẩn tàng trình tự, là một cái gián điệp trình tự?"
+
+ Nếu nó có thể tiếp quản hệ thống điều phối sử dụng trọng yếu hàm số, tự nhiên cũng có thể từ hệ thống bên trong thần không biết quỷ không hay sưu tập tin tức.
+
+ "Nhưng là, chúng ta hệ thống cũng không có network, bọn họ là thông qua phương thức gì mà thu hoạch được đây này?" Tào Hưng Bình nghĩ một lát, trong lòng vẫn có chút nghi hoặc, "Cho dù cái này trình tự đem tin tức sưu tập, cũng phải nghĩ biện pháp đem gửi đi đi ra ngoài.. Chẳng lẽ nói, chúng ta nội bộ có người có vấn đề?"
+
+ Từ Trực Trung đem ánh mắt nhìn về phía Lâm Hồng, hắn cũng nghĩ không thông cái vấn đề này. Bất tri bất giác, hắn đã muốn đối Lâm Hồng ý kiến vô cùng coi trọng. Người này nếu là Lâm Hồng sở biểu hiện ra năng lực, rất là ngoài ngoài dự liêu của hắn. Hiện tại Lâm Hồng, không bao giờ .. nữa là cái kia đi theo phía sau hắn ham học hỏi như khát cái kia thiếu niên rồi.
+
+ "Tạm thời không thể loại bỏ khả năng này." Lâm Hồng suy nghĩ xuống nói, "Bất quá tin tức truyền lại đi ra ngoài, cũng có không ít đường lối. Cũng không nhất định cần trực tiếp tiến hành network, cũng có thể gián tiếp network."
+
+ "Gián tiếp network?"
+
+ "Đúng vậy." Lâm Hồng gật đầu, "Một cái điển hình ví dụ, chính là công tác nhân viên tại sử dụng lưu trữ thiết bị đang cùng mục tiêu máy móc tiến hành số liệu trao đổi thời điểm, rất có thể liền có thể đem những tin tức này cũng cùng nhau trao đổi đi qua, cuối cùng, đem điều này lưu trữ thiết bị lại cùng đã muốn network máy móc liên tiếp, như vậy, số liệu cũng là có thể thần không biết quỷ không hay truyền lại đi ra ngoài."
+
+ Nghe hắn như vậy một giải thích, Từ Trực Trung cùng Tào Hưng Bình hai người đều trong nháy mắt hiểu .
+
+ Lâm Hồng trong miệng lưu trữ thiết bị, rất là điển hình đúng là đĩa mềm rồi.
+
+ Nếu là cái kia ẩn tàng trình tự cùng worm giống nhau, đang tiến hành số liệu phim âm bản thời điểm, âm thầm lây nhiễm đĩa mềm, sau đó lại tùy thời lây nhiễm cái khác đã muốn vào internet lạc máy móc, như vậy liền có thể thông qua đĩa mềm làm cầu nối, đem tin tức truyền lại đi ra ngoài.
+
+ Từ Trực Trung nghe được Lâm Hồng nói lúc sau, trong lòng rõ ràng khẽ thở phào nhẹ nhõm, chỉ cần không phải người nhân tố, mọi chuyện đều tốt nói.
+
+ Dĩ nhiên, đây cũng chỉ là một loại khả năng.
+
+ Vì tiến thêm một bước xác nhận tiết lộ cuối cùng nguyên nhân, kế tiếp chính là đối cái kia ẩn tàng trình tự tiến hành phân tích, xem một chút hắn có hay không thật sự có tương tự worm lây nhiễm chức năng.
+
+ Cuối cùng điều tra kết quả cùng Lâm Hồng đoán dự đoán được căn bản nhất trí, cái này ẩn tàng trình tự, đích xác là một cái tương tự với hắn Siêu Cấp worm trình tự, vận hành vào hệ thống tầng dưới chót, trong tình hình chung , căn bản không phát hiện được. Cùng hắn Siêu Cấp worm giống nhau, cũng cụ bị cách tuyến tin tức sưu tập chức năng. Tự động lây nhiễm toàn bộ cùng bị lây nhiễm máy móc lẫn nhau liên kết tiếp lưu trữ thiết bị, sau đó lấy lưu trữ thiết bị vi ván cầu, lây nhiễm cái khác máy móc, một khi kiểm tra đã có network chức năng, liền có thể bất động thanh sắc đem sưu tập đến tin tức gửi đi đến chỉ định địa chỉ.
+
+ Xác định đích xác là cái nguyên nhân này lúc sau, Từ Trực Trung triệt để yên tâm.
+
+ Chuyện này, hắn cũng không có lựa chọn công bố ra ngoài, để tránh cho mọi người mang đến không tất yếu khốn nhiễu.
+
+ Cái này ẩn tàng trình tự xuất hiện, để cho bọn họ triệt để ý thức được, bọn họ hiện tại sử dụng cái này windows dàn giáo, là cực kỳ không an toàn.
+
+ Bọn họ căn bản không cách nào xác định, những thứ này ẩn tàng trình tự rốt cuộc là ai cắm vào, cũng căn bản không biết hắn vận hành cơ chế, thậm chí, bọn họ căn bản không cách nào xác định, tại tầng dưới chót, có hay không còn có cái khác không biết tên ẩn tàng trình tự tại vận hành.
+
+ Chuyện này, trực tiếp khiến Từ Trực Trung cùng Tào Hưng Bình đem cho tới nay vẫn lấy làm ngạo nghiên cứu thành quả trực tiếp phán quyết tử hình, như vậy một cái đồ, có thể tiết lộ tài liệu, không chuẩn cũng có thể bị người khống chế, nó giống như là một cái bom hẹn giờ, nói không chừng lúc nào liền có thể nổ tung, bọn họ là vô luận như thế nào cũng không dám lại tiếp tục sử dụng cái này hệ thống.
+
+ Hiện tại, trên căn bản chỉ còn lại có hai cái lựa chọn phương án.
+
+ Một cái chính là sử dụng Linux tiến hành định chế khai phá, bởi vì Linux là Khai Nguyên, bên trong mỗi một hành số hiệu đều rõ ràng, căn bản sẽ không xuất hiện tình huống như thế.
+
+ Nhưng là, hiểu rõ Linux lập trình viên vô cùng thiếu hụt, có thể đối tầng dưới chót số hiệu tiến hành sửa chữa người lại càng thưa thớt, Trần Văn Lượng bọn họ cái này tiểu tổ, đã muốn xây dựng rồi một đoạn thời gian rất dài rồi, đến nay vẫn không có đạt được cái gì tiến triển. Dĩ nhiên, trong chuyện này, cũng có rất lớn một bộ phận nguyên nhân là bởi vì sở bên trong căn bản không có đầu nhập đầy đủ tài nguyên, bọn họ ở trong lòng, vẫn tương đối có khuynh hướng cái này đã muốn tương đối thành thục windows phương án giải quyết, tất cả mọi người không muốn buông tha cho trước kia năng lực, mà chuyển hướng tân bình thai.
+
+ Cái này phương án nhưng là có thể, nhưng là cần nhân viên developer, hơn nữa Linux hệ thống trước mắt cũng mới vừa mới khởi bước, nhằm vào thực thời thao tác cái này một khối ưu hoá cũng không khá lắm, bọn họ phải tự mình mặt khác lấy cái kia nội hạch làm trụ cột tiến hành khai phá.
+
+ Điểm này không thể nghi ngờ là vô cùng khó khăn, bọn họ căn bản không có lòng tin có thể khai phá ra ngoài.
+
+ Mặt khác một cái phương án chính là lựa chọn cùng Tam Sắc Hỏa khoa học kỹ thuật hợp tác, sử dụng bọn họ Linx hệ thống. Từ phía trước bọn họ biểu thị tình huống đến xem, cái này Linx hệ thống tiềm lực đúng là phi thường to lớn.
+
+ Khó được là, cái này hệ thống vẫn là người trong nước chính mình biên soạn, này cá nhân vẫn là Từ Trực Trung học sinh, tuyệt đối có thể tin.
+
+ Cuối cùng cân nhắc dưới, bọn họ càng thêm có khuynh hướng sau một loại phương án.
+
+ Bất quá, thật muốn tiến hành hợp tác, bọn họ Nghiên cứu sở đánh nhịp cũng không có dùng, còn phải hướng về phía trước mặt đánh báo cáo tiến hành xin phép, quân sự lĩnh vực cùng dân doanh xí nghiệp tiến hành hợp tác, trước đây cũng không có tiền lệ, hơn nữa quốc gia cũng có chính sách minh xác quy định, phương diện này tạm thời là không đối ngoại mở ra.
+
+ Từ cá nhân góc độ mà nói, Từ Trực Trung rất là nghĩ trực tiếp cùng Lâm Hồng công ty ký kết hợp tác hiệp nghị, nhưng là chuyện này thật đúng là vội không đến.
+
+ Cho nên, hắn khiến Lâm Hồng đi về trước loại tin tức, sau đó hắn tự mình theo dõi chuyện này, trên sự thúc giục mau chóng cho trả lời chắc chắn.
+
+ Trên đường trở về, Phan Phán hỏi bọn họ lần trước đi Mỹ quốc thời điểm, rốt cuộc chuyện gì đã xảy ra.
+
+ "Các ngươi cũng quá không đủ ý tứ, sau khi trở về, hai người đều không nói tiếng nào, đối bên kia chuyện đã xảy ra nửa chữ không đề cập tới!"
+
+ "Ha hả, thật ra thì cũng không còn đại sự gì." Lâm Hồng đánh ha ha nói.
+
+ "Không có đại sự gì? Làm sao ta vừa mới nghe nói, các ngươi thật giống như xâm nhập rồi FBI kho số liệu?"
+
+ "Cái này.. Cụ thể chuyện, ngươi hỏi Hạ Thiên đi."
+
+ Lâm Hồng thật sự là không biết làm sao cùng hắn giải thích, không thể làm gì khác hơn là đem bóng cao su đá cho Hạ Thiên.
+
+ "Hạ Thiên, ngươi nói!" Phan Phán ôm lấy Hạ Thiên, trực tiếp đặt ở rồi trên người của hắn, "Hồng ca cũng đã hạ đạt lệnh đặc xá rồi, ngươi không cần có bất kỳ trong lòng gánh nặng."
+
+ Hạ Thiên nói; "Nói rất dài dòng rồi.. Sự tình là như vậy, Hồng ca tới đây lúc sau, gặp được rồi một cái tuyệt thế cao thủ.."
+
+ Tại Hạ Thiên nhanh trí dưới, một cái tuyệt thế Hacker cao thủ chuyện xưa tiên tiên ra lò, nhúc nhích đầu ngón tay, liền trực tiếp đem Mỹ quốc Bộ quốc phòng, FBI, cùng với quốc gia An Ninh Cục các ban ngành tất cả an toàn phòng tuyến đều công hãm rồi, nghe được Phan Phán là ăn no thỏa mãn.
+
+ Lâm Hồng có chút ngoài ý muốn nhìn Hạ Thiên liếc mắt, không nghĩ tới hắn còn có bực này tài ăn nói cùng soạn chuyện xưa năng lực. Tuy nhiên hắn này đây chính mình vi nguyên hình mà soạn, nhưng là trong đó vô cùng đa tình tiết đều tiến hành phát huy, nghe cũng sát có chuyện lạ.
+
+ Bất quá, tới rồi phía sau, Hạ Thiên càng nói càng thái quá.
+
+ ".. Cái kia tuyệt thế cao thủ, thấy ta xương cốt thanh kỳ, cho nên nhất định phải thu ta làm đồ đệ, nói muốn đem cả đời tu vi truyền thụ cho ta.."
+
+ "Đợi một chút!" Phan Phán cũng kịp phản ứng, "Ngươi đây rốt cuộc là nói Hacker chuyện xưa vẫn là võ hiệp chuyện xưa đâu?"
+
+ "Cái này không cùng một dạng sao? Hacker giống như là Internet bên trong hiệp khách, tới vô ảnh đi vô tung, gặp chuyện bất bình rút dao tương trợ.. Nhìn đến hảo mầm, tự nhiên cũng thấy cái mình thích là thèm, nhất định phải thu hắn làm đồ đệ."
+
+ "Stop đê.!" Phan Phán bĩu môi, "Liền ngươi? Xong rồi đi!"
+
+ Hắn lúc này cũng biết, phía trước là Hạ Thiên thổi phồng rồi. Bất quá, trong đó một ít nội dung ngã không muốn là nói bừa, xem ra bên trong thật thật giả giả, luôn là bao hàm một ít chân thực nội dung. Hắn cũng không còn lại quấn quýt vào chuyện này, đem lực chú ý chuyển dời đến bọn họ hôm nay cái này hạng mục đi lên.
+
+ "Hồng ca, ngươi nói lần này hợp tác có thể thành sao? Từ Sở trưởng cho chúng ta trở về loại tin tức, không phải là lừa dối chúng ta a?"
+
+ Hạ Thiên nói; "Ta cảm giác chuyện này có chút treo."
+
+ "Nhìn tình huống đi , khả năng còn có chút phiền toái." Lâm Hồng nhớ tới phòng bệnh trong kia chỉ Lão hồ ly nói đến nói.
+
+ Tại ngày thứ hai, Lâm Hồng liền nhận được Từ Trực Trung gọi điện thoại tới, khiến hắn đi qua một chuyến.
+
+ Bởi vì hiện tại sắp đến gần cửa ải cuối năm, Lâm Hồng bọn họ lại vội vàng trở về, Từ Trực Trung đối với chuyện này vô cùng để ý, đánh mấy cái điện thoại hỏi thăm chuyện này tiến độ, cuối cùng chiếm được minh xác trả lời chắc chắn.
+
+ Phùng Viễn Chinh hiển nhiên là cái Lão hồ ly, lời của hắn, từng cái chiếm được nghiệm chứng.
+
+ "Phía trên ý là, tốt nhất chúng ta có thể thành lập hùn vốn công ty, từ quốc hữu cổ phần khống chế, công ty của các ngươi chiếm một bộ phận cổ phần, cộng đồng khai phá cái này hệ thống." Từ Trực Trung chuyển đạt phía trên ý tứ nói.
+
+ "Quốc hữu cổ phần khống chế? Chúng ta có thể đứng bao nhiêu cổ phần?"
+
+ Từ Trực Trung nói; "30%, đây là lớn nhất tỷ lệ."
+
+ Lâm Hồng có chút bất đắc dĩ nói; "Từ gia gia, ngươi cảm thấy chuyện này chúng ta có thể tiếp nhận sao?"
+
+ Từ Trực Trung nghe vậy cũng thở dài; "Ta cũng vậy biết điều kiện như vậy vô cùng hà khắc, nhưng là cũng không có cách nào, đây là chính sách sở quy định."
+
+ "Ân, ta trở về cùng bọn họ thương lượng một chút, quay đầu lại cho thêm trả lời chắc chắn."
+
+ Lâm Hồng không có tại chỗ đáp ứng, cũng không có trực tiếp cự tuyệt, bất quá Từ Trực Trung lại từ trong mắt của hắn thấy được thất vọng.
+
+ Tại Lâm Hồng lúc rời đi, hắn bổ sung; "Ta lại nghĩ đến nghĩ biện pháp đi."
+
+ wqe
+
+ oOo 
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

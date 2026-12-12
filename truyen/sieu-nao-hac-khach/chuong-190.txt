@@ -1,0 +1,115 @@
+Chương 189: Đồng Bộ
+
+Tại trước khi đi luyện công buổi sáng, Lâm Hồng cho Phyllis tại CQCQ nhắn lại, làm cho nàng đi FTP download phần mềm. Cái phiên bản này, đều tăng thêm những tính năng như nàng yêu cầu.
+
+ Cân nhắc đến khả năng muốn lưu trữ nhiều người sử dụng dữ liệu, Lâm Hồng cuối cùng hay vẫn là đem phần dữ liệu tổng thế cùng phần chứa dữ liệu người dùng tỏng máy chủ tách ra.
+
+ Máy chủ cũng không cần quá nhiều công năng, nó chủ yếu công năng tập trung ở lưu trữ cùng với chuyển tiếp thông tin, Lâm Hồng vừa lúc mới bắt đầu thậm chí căn bản không có cho máy chủ biên soạn giao diện, tại máy chủ đơn thuần chỉ là một cái máy chủ tiến trình, nó chỉ đơn giản là thao tác với internet.
+
+ Mà ở phía người dùng giao diện cũng đã tiến hành tinh giản.
+
+ Nguyên lai chính là cái kia chiếm hết toàn bộ màn hình giao diện tinh giản đến giao diện to bằng cái điện thoại, dài mảnh hình dáng, ở phía trên có thể dùng đến bảo tồn dãy số CQCQ của bạn bè. Thông qua click chuột, có thể cùng đối phương tiến hành đối thoại.
+
+ CQCQ dãy số thứ tự quy tắc, Lâm Hồng cũng không có dựa theo số điện thoại như vậy, không có mã vùng mã nước gì cả, ở trong mắt hắn, internet không cần phải tiến hành phân chia địa lý. Internet đối với toàn bộ thế giới mà nói, tựu là một khối bằng phẳng đại lục, tất cả mọi người có thể tùy thời tùy chỗ tiến hành truy cập, lập tức xuất hiện tại trên khối đại lục này bất kỳ địa phương nào.
+
+ Cho nên, số thứ tự quy tắc Lâm Hồng chỉ là đơn thuần mà sử dụng phép cộng. Vốn là muốn trực tiếp theo số 1 mà bắt đầu, nhưng là về sau vẫn là quyết định theo số 10000 bắt đầu, đây là vì cân nhắc đến rằng về sau có thể sẽ sử dụng đến những số trước 10000, cho nên liền đem phía trước 10000 số giữ lại. Sở hữu tất cả người sử dụng mới đăng kí, đều phải theo 10000 về sau bắt đầu. Đương nhiên, Lâm Hồng chính mình là 10000 số, mà Phyllis thì là 10001.
+
+ Lâm Hồng đem cái này dãy số gọi tắt là số CQ.
+
+ Đương nhiên, tính năng chat room hắn không bỏ đi, mà là đem nó trở thành một tính năng mà người sử dụng có thể dùng theo nhu cầu. Từng người sử dụng cũng có thể chính mình sáng tạo một cái kênh hoặc là chat room, sau đó mời bạn bè đi vào nói chuyện phiếm. Kênh cũng có mật mã của mình.
+
+ Bất quá vì để phân biệt với số CQ, hắn tại số gian phòng phía trước bỏ thêm một chữ R, đằng sau lại số, cũng là theo 10000 bắt đầu, khi người sử dụng sáng lập phòng của mình về sau, có thể đem gian phòng này dãy số nói cho những người khác, những người khác thông qua phần mềm tiến vào chat room tiến hành nói chuyện phiếm cùng nhóm rồi.
+
+ Hơn nữa, Lâm Hồng còn đem phần mềm tự động nâng cấp chức năng tăng thêm, ở bên trong tổng thể là một cái tính năng sử dụng FTP, người dùng khi thấy có thông báo có phiên bản mới, sẽ khởi động chức năng tự cập nhật, theo máy chủ download phiên bản mới nhất. Chức năng này thực hiện cũng không khó, chỉ cần thực hiện một vài thao tác đơn giản, không cần câu lệnh.
+
+ Trừ lần đó ra, văn bản tài liệu chia sẻ truyền dẫn công năng cũng cho tăng thêm, cũng không khó, vốn là IRC cho phép, Lâm Hồng đem chức năng này làm thành cùng email đồng dạng công năng, click gửi thì sẽ bắn ra một giao diện như gửi email, copy văn bản vào đó rồi ấn gửi là được.
+
+ Luyện công buổi sáng qua đi, Lâm Hồng, Arthur cùng Matthew liền lập tức chạy tới trường học phòng hoạt động .
+
+ Bọn hắn hôm nay muốn đem "Máy vi tính đồng bộ trang bị ( tên gọi tắt CDAD)" lắp đặt.
+
+ Cái này trang bị chính là một cái tia hồng ngoại thu phát trang bị, khi gắn vào máy tính thì máy tính có thể kết nối với máy vi tính, từ đó gián tiếp kết nói internet.
+
+ Cái này CDAD trang bị phần cứng chủ yếu là FIRE cùng LEFTHAND mua được ở ngoài thị trường rồi mang đến.
+
+ Lâm Hồng đã xem toàn bộ sơ đồ nguyên lí.
+
+ Ở phương diện này, FIRE cùng LEFTHAND chỉ có thể thán phục, bọn hắn kế hoạch vốn là phải mất vài tuần mới xong, Lâm Hồng chỉ tốn hai ngày thời gian liền đem hắn làm ra, hơn nữa còn chú ý đến những đặc tính của từng linh kiện, nên không có lỗi gì xảy ra.
+
+ Mọi người cùng Lâm Hồng ở chung quen thuộc về sau, cũng dần dần phát hiện, Lâm Hồng đại não tựa hồ cực kỳ biến thái, nhất là tại phép tính hoặc là những loại công việc liên quan đến tính toán phức tạp. Tại người khác trong mắt loại này cần dùng thời gian để suy nghĩ, Lâm Hồng lại có thể phi thường nhanh chóng hoàn thành, chẳng gặp trở ngại gì.
+
+ Cho nên mọi người dần dần dưỡng thành một cái thói quen, vô luận tại phần mềm hoặc là phần cứng , một khi gặp được vấn đề gì, nếu như mình thật sự không cách nào giải quyết, bình thường đều hướng Lâm Hồng xin giúp đỡ, mà thường thường rất nhanh có thể đạt được không tệ phương án giải quyết.
+
+ Lâm Hồng dùng năng lực của mình đã trở thành SAM hiệp hội trọng yếu nhất thành viên, trên danh nghĩa là Matthew là hội trưởng, nhưng hắn tại trong hiệp hội Địa Vị cùng uy vọng, là tuyệt đối cản không qua Lâm Hồng đấy. Matthew phụ trách chủ yếu là hiệp hội đối ngoại một ít công việc, kỹ thuật phương diện hắn cũng thường.
+
+ Đi vào phòng hoạt động thời điểm, Pisen đã đến.
+
+ Cái này có SAM hiệp hội thứ tư thành viên bình thường tuy vô thanh vô tức đấy, rất ít nói chuyện, nhưng là làm việc thì lại cực kỳ chăm chú, thuộc về cái loại người nói ít làm nhiều.
+
+ Hắn trước mắt tinh lực chủ yếu đặt ở thiết kế phần mềm cho máy tính, mặt khác trên còn quản lí trên forum, mỗi ngày có không ít người upload lên đủ loại phần mềm họ tự thiết kế, hy vọng có thể đạt được chính thức tán thành, sau đó đặt ở FTP cho mọi người download. Ở trong đó xét duyệt công tác, cơ bản đều là Pisen tại phụ trách.
+
+ Tiến vào phòng hoạt động , trung ương bàn hội nghị đã chất đầy đủ loại điện tử linh kiện.
+
+ Trong đó, khiến người chú mục nhất đấy, chính là một vật hình trụ, to bằng cái ống đựng bút, chiều dài đại khái 40 cm dựng thẳng lấy để tại trên mặt bàn.
+
+ Đây chính là thiết bị CDAD cầu thông giữa máy tính và máy vi tính, những ngày này phần cứng tổ chủ yếu đều là làm nó.
+
+ CDAD trang bị tổng cộng sử dụng mười lăm cái công nghiệp cấp hồng ngoại tín hiệu máy phát xạ cùng máy nhận tín hiệu, thành hình ống phân bố bốn phía, ngay cả hướng lên thẳng đứng cũng có để đặt.
+
+ Như vậy thiết kế, là trải qua chính xác tính toán về sau mới sửa bản thảo đấy.
+
+ Theo trên lý luận mà nói, chỉ cần mang nó lắp ở 1 phòng 200 mét vuông thì chỗ nào cũng có thể kết nối.
+
+ Tia hồng ngoại truyền dẫn dễ dàng bị quấy nhiễu, xuyên thấu năng lực phi thường yếu kém, chính giữa nếu như chặn bằng một đồ vật, truyền dẫ tín hiệu sẽ bị cực đại suy yếu. Phòng bên cạnh là vô luận như thế nào đều tiếp thu không đến tia hồng ngoại tín hiệu đấy.
+
+ Đương nhiên, theo giữ bí mật tính góc độ mà nói, coi như là ưu điểm, đây chính là nguyên nhân nó được sử dụng ở đại bộ phận điều khiển từ xa. Cũng chính là tia hồng ngoại xuyên thấu lực cũng không được, truyền dẫn khoảng cách cũng có hạn, cái này mới không có bị quốc gia xếp vào quản chế vô tuyến điện phạm vi.
+
+ Mặt khác, tia hồng ngoại phương hướng tính cũng tương đối mạnh, phỉa nhắm thẳng vào mục tiêu thì hiệu quả mới tốt.
+
+ Vì giải quyết hai vấn đề kể trên, chỉ có thông qua gia tăng tia hồng ngoại máy phát xạ để đạt tới hiệu quả.
+
+ Trải qua tỉ mỉ thiết kế CDAD, để đặt trong phòng, theo trên lý luận mà nói, cơ bản có thể ngăn chặn góc chết truyền dẫn, cũng không cần cố ý đi nhắm thẳng. Đây là bởi vì lợi dụng tia hồng ngoại tung toé nguyên lý.
+
+ Điểm ấy cùng ánh sáng tung toé là đồng dạng đạo lý, tia hồng ngoại gặp được trở ngại vật thời điểm, cũng sẽ tiến hành phản xạ, tín hiệu sẽ tiếp tục về phía trước truyền dẫn.
+
+ Như vậy, thông qua công nghiệp cấp tia hồng ngoại máy phát xạ cùng máy nhận tín hiệu, lại dùng 360 độ hơn nữa thẳng đứng phương hướng bố cục, có thể hữu hiệu mà giải quyết vấn đề này, thực hiện lý tưởng truyền dẫn hiệu quả.
+
+ Cũng may tia hồng ngoại máy phát xạ cũng không đắt, một cái chỉ cần năm đôla, bọn hắn cái này CDAD trang bị, tổng cộng tốn hao tại 120 đôla. Cùng một cái máy tính giá cả hơi cao, vẫn là có thể tiếp nhận.
+
+ Cái này vẫn chỉ là vừa mới làm được nguyên hình, tại thành phẩm thời điểm, sẽ dùng lộ ra bên ngoài thân tia hồng ngoại, thiết kế một cái đẹp mắt xác ngoài, như vậy có thể đem hắn lắp đặt trong phòng rồi, tỷ như như bóng đèn đồng dạng lắp đặt tại gian phòng chính giữa .
+
+ "Hôm nay thật có thể đủ điều chỉnh hoàn tất sao?" Matthew hỏi.
+
+ "Không sai biệt lắm, nếu như nguyên linh kiện không có có vấn đề." Lâm Hồng đem máy biến thế nguồn điện nhận được CDAD bên trên, sau đó dùng dây cắm nối với máy vi tính.
+
+ Số này theo tiếp là dẫn đến thẻ mở rộng đấy.
+
+ "Matthew, chúng ta làm xong muốn đem cái này sản phẩm để ở đâu?" Arthur nhìn trước mắt vật này, trong nội tâm cũng không khỏi tán thưởng không thôi. Trước đó, hắn căn bản không tin tưởng phần cứng tổ thật sự có thực lực này, lại không nghĩ rằng ngắn ngủn trong vòng vài ngày cũng đã làm đi.
+
+ "Lại để cho ta suy nghĩ.." Matthew bước nhanh tại hoạt động trong phòng đi tới đi lui.
+
+ Pisen; "Lắp đặt tại trong phòng này?"
+
+ "Không thích hợp, chúng ta hoạt động thất cũng không phải lúc nào cũng mở, tia hồng ngoại không có xuyên thấu tính, mọi người muốn muốn tiến hành kết nối, nhất định phải đi vào phòng mới được." Matthew lập tức bác bỏ ý nghĩ này.
+
+ "Có địa phương nào tất cả mọi người phải đi hay sao?" Matthew hỏi.
+
+ "Home Room." (lớp sinh hoạt)
+
+ Matthew vẫn là lắc đầu; "Muốn tất cả mọi người đi địa phương, Home Rome chỉ có một lớp, cũng không được."
+
+ "Thư viện?"
+
+ "Sân vận động?"
+
+ Cuối cùng, nghĩ tới nghĩ lui, bọn hắn nhất trí cảm thấy trường học căn tin lối vào không tệ, chỗ đó có một cái hành lang chừng 50 mét vuông, trên vách tường dùng để dán các dạng ápphích hoặc là gợi ý các loại. Trường học tất cả mọi người đi căn tin đều muốn từ nơi ấy đi qua, chỉ cần đem CDAD lắp đặt tại đó, vậy sẽ rất thuận lợi.
+
+ Nhưng là lắp đặt tại đó thì lại nhất định phải muốn mua sắm một đài máy vi tính.
+
+ Đang lúc Matthew mấy người bọn hắn tại đau đầu thời điểm, Lâm Hồng đã đem CDAD sở hữu tất cả nối mạch điện đều kết nối tốt.
+
+ Hắn ngồi ở máy vi tính, bắt đầu khởi động phần mềm liên kết đồng bộ, hơn nữa nói ra; "CDAD đã mắc tốt, đi kiểm tra một chút tín hiệu hiệu quả a."
+
+ Vì vậy, Matthew, Arthur cùng Pisen ba người phân biệt theo trên bàn cầm một cái máy tính, phân biệt chạy đến những nơi xa của gian phòng kiểm tra.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

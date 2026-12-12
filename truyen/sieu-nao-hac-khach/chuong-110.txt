@@ -1,0 +1,115 @@
+Chương 110: Cái Gì Gọi Là Chuyên Nghiệp
+
+Năm 1983, công ty trò chơi Nintendo Nhật Bản phát hành một máy tên là "fnyptn"! Tên gọi tắt f, bởi vì bề ngoài xem nhan sắc chỉ có hồng sắc cùng bạch sắc, trong nước gọi hắn là "máy đỏ trắng. Ở Âu Mỹ phát hành máy màu xám nên gọi là máy xám.
+
+ Máy đỏ trắng ra đời, cải biến Châu Á trò chơi phát triển, khai sáng thị trường đời thứ ba gia dụng máy chơi game, đối với toàn bộ thế giới đều sinh ra cực kỳ lớn ảnh hưởng. Về sau bởi vì phỏng chế cơ lưu hành, Đài Loan cùng đại lục thành hương các nơi, cũng có thể chứng kiến máy đỏ trắng.
+
+ A Vĩ Studio crack đại bộ phận trò chơi, đều là trắng hộp băng trò chơi của máy đỏ, đương nhiên hắn cũng thường xuyên đem băng của máy trò chơi ở các quầy vui chơi về cho máy đỏ trắng này.
+
+ Tôn Vũ nghe được Cố Vĩ nói muốn biểu diễn trò chơi crack, lập tức cao hứng vô cùng.
+
+ Hắn nói ra; "Hôm nay vận khí không tệ, có may mắn được thấy rồi! Bình thường rất khó có thể đụng phải cảnh tượng như vậy."
+
+ Lâm Hồng giờ phút này đang ở gian làm việc của Cố Vĩ
+
+ Trên bàn làm việc có đủ các loại dụng cụ và linh kiện.
+
+ Đèn bàn, hàn điện, tất cả kim loại dây dẫn, còn có một chút module Chip các loại. Nhất nhưng Lâm Hồng cảm thấy kỳ quái chính là trên đó còn có mấy bình thủy tinh đựng những chất long có màu, khoảng năm sáu màu khác nhau.
+
+ Hắn tiến sát vào nhìn bình nhãn hiệu; thuốc làm sạch rảnh, thuốc làm tan mối hàn. . . Từ chút ít nhãn hiệu thượng danh tự, Lâm Hồng cũng đại khái suy đoán đến chúng tác dụng.
+
+ Chứng kiến những cái thuốc này, Lâm Hồng cảm giác đối phương thật đúng là chuyên nghiệp, lúc trước trên bàn làm việc của hắn, cũng không có những vật này, hắn cũng không biết, nguyên lai vẫn tồn tại loại “thuốc làm tan niken”.
+
+ Ngoài ra trên bàn làm việc cũng có một thứ mà Lâm Hồng quen thuộc – máy tính APPLE II.
+
+ Cố Vĩ hôm nay cầm tới một cái băng trò chơi khá to, Lâm hồng biết đây là băng của máy chơi game như ở trong nhà tiểu béo ở Đông Lăng đã từng thấy qua
+
+ "Cái này to nhưng mà đồ tốt đấy.”
+
+ Cố Vĩ đem bàn làm việc đồ vật đẩy qua một bên, sau đó đặt tấm băng đó lên
+
+ "Vĩ ca, ngươi đây là ý định như thế nào crack?" Tôn Vũ hỏi..
+
+ "Đầu tiên mang cái bản mạch này ghép vào hộp băng để cho trò chơi này có thể chơi ở máy đỏ trắng và các loại máy khác. Sau đó mới tiến hành crack.
+
+ Cố Vĩ chỉ vào máy chơi game bo mạch chủ mấy con Chip nói ra; "Chứng kiến cái này mấy cái Chip không vậy? Đây chính là nơi tồn trữ số liệu của trò chơi, loại thiết bị lưu trữ p2764”.
+
+ Theo hướng hắn chỉ, Lâm Hồng theo mấy cái Chip hoàn toàn chính xác thấy được "2764" mấy cái con số, còn có nhãn hiệu tên "pnt" hắn cái này minh bạch, nguyên lai cái số kia là chỉ loại chip, hơn nữa là tồn trữ số liệu địa phương. Hắn đếm thoáng một chút, có chừng 10 con chip p như vậy.
+
+ Cố Vĩ đem bên trong một khối 2764 dùng hàn điện lấy xuống rồi dán lên đó một số thứ tự, hắn dùng kẹp nâng cái con chip này lên giải thích; "2764 là thiết bị lưu trữ được 8k*8 Bytes, thiết bị lưu trữ chỉ đọc (ROM) sử dụng tia tử ngoại (UV) để xóa và ghi dữ liệu ở đó, nguồn điện để duy trì là 35 mili ampe và nguồn điện để làm việc là 75 mili ampe, tổng cộng có 28 chân, sắp xếp song song mà cắm vào,…
+
+ Cố Vĩ đối với mấy cái này phi thường hiểu rõ, cái Chip này hắn tiếp xúc rất nhiều, cho nên những số liệu này há miệng là ra.
+
+ Sau khi nói xong, hắn hỏi; "Các ngươi có thể nghe hiểu sao?"
+
+ "Nghe không hiểu." Tôn Vũ rất dứt khoát mà lắc đầu.
+
+ Lâm Hồng tắc thì gật gật đầu; "Không sai biệt lắm nghe hiểu rồi, nó nguyên lý kỳ thật cùng máy vi tính bộ nhớ không sai biệt lắm, so với CPU muốn đơn giản nhiều hơn."
+
+ Cố Vĩ con mắt sáng ngời; "Ngươi hiểu máy vi tính?"
+
+ "Trong nhà của ta có một cái máy vi tính, những ngày này một mực tại nghiên cứu cái kia bản máy vi tính sổ tay." Lâm Hồng chi tiết nói ra.
+
+ "Ngươi đã có phương diện này trụ cột, vậy thì càng tốt hơn. Vũ, ngươi nếu cảm thấy nhàm chán tựu chính mình tìm đồ chơi đi, ta giảng đồ vật, không có kỹ thuật là nghe không hiểu đấy."
+
+ "Được rồi!"
+
+ Tôn Vũ nghe vậy, lập tức không tại ở chỗ này, chạy tới đại sảnh, bên kia có TV, có máy chơi game, càng có đủ loại băng trò chơi, hắn sớm đã có điểm không thể chờ đợi được rồi.
+
+ Tiếp đó Cố Vĩ hỏi mấy cái tương đối sâu nhập kỹ thuật vấn đề, Lâm Hồng rất mau hồi đáp, hơn nữa đáp án nếu so với hắn trong dự liệu càng thêm chuyên nghiệp, hắn cái này có chút minh bạch Tôn Vũ vì cái gì nói Lâm Hồng đối với điện kỹ thuật rất "Tinh thông" rồi.
+
+ Sau đó, Cố Vĩ đem mấy con chip 2764 còn lại lấy xuống, hắn hướng Lâm Hồng giới thiệu, trong những con chip này, phân biệt tồn trữ trò chơi các loại số liệu, tỷ như hình vẽ, thanh âm cùng với ký tự các loại.., thông qua một điều kiện định trước. Đem những số liệu này tiến hành vận hành, chính những số liệu này tạo ra trò chơi.
+
+ "Bước tiếp theo, cần đem những dữ liệu trong mấy thiết bị lấy ra, quá trình này gọi là dup, tức là chắc loạc, dẫn xuất.”
+
+ "Bởi vì phố cơ máy chơi game cơ bản đều là sử dụng CPU 80, cho nên phải giả lập hoàn cảnh giống vậy để nó chạy, nên phải dụng máy vi tính APPLE này, ngươi cũng có chắc cũng biết làm sao để sử dụng sạng 80 chứ hả?"
+
+ Lâm Hồng lắc đầu; "Máy của ta dùng CPU 6502, chưa bao giờ thử qua 80…”
+
+ Cố Vĩ đối với cái này cũng không cảm thấy kỳ quái, nếu như không cần hoàn cảnh CPU 80 thì như thế nào tìm hiểu đến cái kiến thức này.
+
+ Hắn giải thích nói; "Trên máy APPLE có tám rảnh để lắp thêm các thể công cụ.”
+
+ Vì để cho Lâm Hồng có thể nhìn càng thêm trực quan một điểm, Cố Vĩ mang máy tính mở ra, sau đó bo mạch chủ kéo hướng ra.
+
+ Lâm Hồng chứng kiến trên bo mạch chủ của hắn có 8 rảnh thì đã cắm 7 rảnh chỉ còn có 1 cái chưa làm gì.
+
+ "Những cái thẻ này có lợi gì?"
+
+ "Đây là thẻ mô phỏng CPU 80, đây là thẻ nhớ, còn cái này là thẻ tăng tốc độ cho máy APPLE II, có thể tăng lên 3.6 Mhz, tốc độ lên nhanh lắm.
+
+ Lâm Hồng nghe được hắn giới thiệu, nước miếng quả thực đều muốn chảy ra rồi, Cía này thật là thật khí a, cắm vào khiến máy mạnh lên không biết bao nhiêu lần.
+
+ Cái gì gọi là chuyên nghiệp? Là thế này đây!
+
+ Tiếp theo Cỗ Vĩ đóng nắp máy lại, tiến vào hình thức CPU 80. Bây giờ máy tính không còn sử dụng hệ điều hành apple dos nữa mà dùng một loại hệ điều hành ra đời năm 1974, chỉ có một số loại máy của PNT mới dùng.
+
+ Ở thời đại 8 bits cái này rất là nổi tiếng là tốt nhưng sau khi qua thời đại 16 bits không thể cạnh tranh với MS dos nên dần bị quên lãng.
+
+ Cố Vĩ một bên cho Lâm Hồng giới thiệu, một bên theo thùng dụng cụ lấy ra một cái hộp lớn tầm cái giày.
+
+ "Đây là máy sao chép chip, tên chính thức là máy lập trình p1103 muốn lấy dữ liệu từ trong chip 2764 ra thì phải dùng cái này.”
+
+ Cố Vĩ giảng giải những điều này thời điểm Lâm Hồng chỉ là không ngừng gật đầu, cũng không có mở miệng hỏi vấn đề gì, vừa mới bắt đầu, Cố Vĩ còn tưởng rằng Lâm Hồng thẹn thùng, không có ý tứ hỏi, thỉnh thoảng mà dừng lại hỏi thăm hắn có cái gì không hiểu đại phương, bất quá lấy được trả lời là đã hiểu rồi.
+
+ Những kiến thức này đối với người trong nghề thì không khó nhưng mà đối với người chưa biết gì về lĩnh vực này thì như thiên thư vậy, Cố Vĩ hỏi mấy lần, Lâm Hồng bảo đã hiểu nên thôi.
+
+ Cố Vĩ về sau dứt khoát không hỏi nữa rồi, chỉ giảng thôi dù sao lúc trước hắn đã đáp ứng là sẽ nói thật kỹ một lần, còn hiểu được bao nhiêu là vấn đề của Lâm Hồng.
+
+ Lâm Hồng giờ phút này nhưng trong lòng thì cực kỳ cao hứng, Cố Vĩ theo như lời đồ vật, với hắn mà nói hoàn toàn là lạ lẫm lĩnh vực, hắn tựu ưa thích những vật này, càng lạ lẫm càng thích, hắn điên cuồng mà hấp thu lấy Cố Vĩ theo như lời từng tri thức.
+
+ Tỷ như cái này máy sao chép chip, lại là một cái hắn không có tiếp xúc qua đồ vật, hắn chứng kiến, hắn nhìn vào bên trong máy có rất nhiều rảnh, hắn liền hiểu những cái rảnh này là rảnh dành cho chip cắm vào
+
+ "Cái máy này là đồ tốt đấy, muốn đọc bất cứ chip gì, dùng nó là được. Đương nhiên, nó cũng có thể dùng để đọc những loại chip chỉ đọc (ROM)."
+
+ Cố Vĩ đem một khối 2764 Chip cắm vào các rảnh, sau đó lại nối máy với thẻ công cụ mở rộng, mang thẻ công cụ mở rộng cắm vào bo mạch chủ của máy tính APPLE.
+
+ (Ví dụ như muốn có mạng phải có router, nối router vào cáo lỗ ở cards mạng, rồi cắm cards mạng vào bo mạch chủ mới đc.)
+
+ Chuẩn bị cho tốt những..này về sau, hắn rốt cục khởi động máy vi tính.
+
+ Trong máy sớm đã chuẩn bị chương trình riêng, Cố Vĩ rất nhanh sẽ đem khối 2764 Chip bên trong đích số liệu dup đi ra, tạo thành một file rồi tiếp tục dup con chip khác.
+
+ Kế tiếp quá trình là một cái lặp lại động tác, muốn đem dữ liệu từ những con chip khác đều dup đi ra, Cố Vĩ cũng không có gì có thể giảng, vì vậy Lâm Hồng liền cầm lấy sổ tay sử dụng máy sao chép chip đọc, phía trên này chẳng những có nói rõ, còn có nguyên lý đồ, tại chỗ trống còn ghi Cố Vĩ một ít nghiên cứu tâm đắc.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

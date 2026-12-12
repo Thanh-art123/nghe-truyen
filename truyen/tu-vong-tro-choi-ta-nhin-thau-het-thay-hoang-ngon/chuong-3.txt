@@ -1,0 +1,215 @@
+Chương 3: Giao nhau sàng lọc
+
+Chương 3; Giao nhau sàng lọc
+
+Rất nhanh——
+
+【 trò chơi sắp bắt đầu】
+
+Chỉ thấy Lâm Sóc đứng ở trên bàn gỗ 12 bình dược tề phía trước, chuẩn bị bắt đầu thao tác. 
+
+Người chơi khác đứng ở xung quanh nhìn xem, thần sắc bán tín bán nghi. 
+
+【 trò chơi bắt đầu】
+
+Hắn không vội không chậm mà 4 trương giấy thử tách ra, cũng đem bọn nó theo thứ tự bày ra tại chính mình trước mặt. 
+
+4 trương giấy thử phân biệt nhớ vì ABCD. 
+
+Sau đó, chính thức bắt đầu thao tác
+
+Đem tiêu hào vì（1, 3, 5, 7, 9, 11） 6 cái bình bên trong dược tề hỗn hợp, cũng nhỏ tại A giấy thử bên trên. 
+
+Đem tiêu hào vì（2, 3, 6, 7, 10, 11） 6 cái bình bên trong dược tề hỗn hợp, cũng nhỏ tại B giấy thử bên trên. 
+
+Đem tiêu hào vì（4, 5, 6, 7, 12） 5 cái bình bên trong dược tề hỗn hợp, cũng nhỏ tại C giấy thử bên trên. 
+
+Đem tiêu hào vì（8, 9, 10, 11, 12） 5 cái bình bên trong dược tề hỗn hợp, cũng nhỏ tại D giấy thử bên trên. 
+
+"Đi. " 
+
+Làm xong những cái này, hắn đem ống nhỏ giọt đặt lên bàn, phủi tay. 
+
+"Kế tiếp cái gì đều không cần làm, chỉ cần chậm đợi 15 phút, liền có thể biết rõ kết quả. " 
+
+"A? " 
+
+Trâu Nhất Chính vẫn là cảm giác mộng, mặt mang hồ nghi chi sắc; "Này liền có thể biết kết quả? Ngươi mẹ nó cũng đừng làm loạn a! " 
+
+Kỳ thật, Lâm Sóc lúc trước đã đơn giản đem nguyên lý cho mọi người giải thích một lần, nhưng vẫn là có người nghe không hiểu. 
+
+"Yên tâm a. " 
+
+Lâm Sóc nói; "Sẽ không xảy ra vấn đề. " 
+
+Cái này giải pháp, dính đến một cái đơn giản máy tính tri thức; Số nhị phân. 
+
+Dược tề chung 12 bình, phân biệt đối ứng 1~12, cái này 12 cái con số. 
+
+Căn cứ số nhị phân đối với chúng tiến hành mã hóa, có thể phân biệt đạt được; 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, 1001, 1010, 1011, 1100 cái này 12 cái mã hóa（ thí dụ như 0111 cái số này đại biểu 7, ý vì 2 2 lần phương +2 1 lần phương +2 0 lần phương, tức 4+2+1=7）. 
+
+Mặc dù mã hóa bất đồng, nhưng bọn nó đều chỉ có 4 con số. 
+
+Căn cứ vào này, đem cái này 4 con số phân biệt phân phối cho 4 trương giấy thử. 
+
+A giấy thử đại biểu nhất phải vị trí cuối（ cái vị） B giấy thử đại biểu vị thứ ba（ mười vị） C giấy thử đại biểu vị thứ hai（ trăm vị) D giấy thử đại biểu nhất trái vị trí đầu ( ngàn vị）. 
+
+Làm đối ứng con số vì "1" Thời điểm, liền đem đối ứng bình dược tề bên trong dược tề nhỏ tại trương này giấy thử bên trên. 
+
+Ví dụ như, 0001（1） 0011（3） 0101（5） 0111（7） 1001（9） 1011（11） cái này 6 cái mã hóa vị trí cuối đều vì 1, cho nên đem cái này 6 bình dược tề bình bên trong dược tề hỗn hợp sau nhỏ tại phụ trách cuối cùng con số A giấy thử bên trên. 
+
+Đồng dạng đạo lý, đối còn lại ba trương giấy thử cũng làm như thế thao tác. 
+
+Cuối cùng, có thể căn cứ 4 trương giấy thử biến sắc tình huống đến làm ra đáp án phán đoán
+
+Không biến sắc coi là 0, biến sắc coi là 1, liền có thể đạt được một tổ mới 4 vị mã hóa. 
+
+Vì vậy, tại chậm đợi 15 phút sau, ABCD bốn tờ giấy thử tình huống phân biệt là; Không biến sắc, biến hồng, biến hồng, không biến sắc, cũng chính là 0110. 
+
+Tại số nhị phân bên trong, 0110=2 2 lần phương +2 1 lần phương =4+2=6. 
+
+Cho nên, 6 số bình dược tề bên trong chính là độc dược. 
+
+"Nói trắng ra là, cái này kỳ thật chính là một loại giao nhau thức sàng lọc tuyển chọn pháp. Ví dụ như, A, B, C cái này 3 bình dược tề có một bình là độc dược, uống xong AB tử vong, BC tử vong, AC còn sống, như vậy B chính là độc dược, cái này là giống nhau đạo lý. " 
+
+"Chỉ bất quá, vốn trong trò chơi dược tề tổng cộng có 12 bình, không cách nào thông qua đơn giản tính nhẩm nhanh chóng làm rõ trong đó phân tổ logic, bởi vậy liền dùng số nhị phân mã hóa phương thức đến làm cưỡng chế sàng lọc tuyển chọn, cuối cùng đạt được đáp án. " 
+
+Nhìn xem trên bàn cái này 4 trương giấy thử phân biệt sinh ra biến hóa, mọi người một hồi không nói gì. 
+
+Một lát sau. 
+
+"Tốt.. Thật là lợi hại. " 
+
+Thái Ngọc nhịn không được cảm khái. 
+
+"Giống như là tại làm ảo thuật! " 
+
+"Kỳ thật, vẫn là có biện pháp khác cũng có thể trắc ra độc dược vị trí. Chỉ bất quá, phương pháp này là nhất nhanh chóng giải, cũng là tối ưu giải. " 
+
+Lâm Sóc bổ sung nói ra. 
+
+Trò chơi tổng cộng cung cấp 35 phút, nếu như tay chân đủ nhanh, tiến hành hai đợt thí nghiệm là khả năng. 
+
+Nhưng mà, nước thuốc bản thân có một chút sền sệt, hấp thụ cùng hỗn hợp đều cần có thời gian. 
+
+Ngoài ra, trò chơi quá trình bên trong không có đồng hồ có thể cung cấp thời gian tham khảo. 
+
+Tại giấy thử bên trên nhỏ nước thuốc sau một thời gian ngắn, như giấy thử nhưng không biến sắc, đến tột cùng là bởi vì thời gian còn không có đầy 15 phút, hay là bởi vì nhỏ lên đi không phải độc dược? 
+
+15 phút thời gian khoảng cách không tính ngắn, dù là tại không có bất luận cái gì quấy nhiễu tình huống phía dưới, dựa vào trong lòng mặc niệm phương thức, nghĩ đoán chừng chuẩn xác cũng tương đối khó khăn, huống chi người đang khẩn trương trạng thái phía dưới đối thời gian nắm chắc càng khả năng xảy ra vấn đề. 
+
+Nếu như phán đoán sai lầm, nhẹ thì lãng phí thời gian, nặng thì toàn bộ tan vỡ! 
+
+Từ góc độ này nhìn, cái trò chơi này bên trong đưa ra 「35 phút」 Ngược lại là đạn khói, là nói dối, mục đích của nó chính là vì để cho người chơi vô ý thức mà cho rằng nhất định phải phải nghĩ biện pháp phân hai đợt tiến hành trò chơi, do đó lâm vào vào trước là chủ tư duy chỗ nhầm lẫn. 
+
+"Dù sao, ta khẳng định nghĩ không ra biện pháp này! " 
+
+Thái Ngọc hướng Lâm Sóc dựng lên cái ngón tay cái. Trái lại, Lương Học Thành, Triệu Tư đám người lúc này tức thì khó tránh khỏi lúng túng. 
+
+Mặc dù mọi người đáy lòng đều biết rõ lần này may mắn mà có Lâm Sóc đúng dịp điểm quan trọng, nhưng ở đây quá nhiều người, bọn hắn phần lớn không hảo ý tứ tiến lên phía trước nói xin lỗi. 
+
+"Chuyện vừa rồi, có lỗi với. " 
+
+Chu Na vẫn còn tính toán thẳng thắn. 
+
+"Ân. " 
+
+Lâm Sóc lườm nàng một mắt, không có nói thêm cái gì. 
+
+Đối với đối phương vừa rồi cách làm, hắn có thể lý giải, nhưng muốn nói trong lòng không có chút nào gợn sóng, không khả năng. 
+
+Chỉ bất quá, mọi người bây giờ là trên một sợi thừng châu chấu. Dù sao sự tình đã cùng bình giải quyết, loại này tình huống phía dưới tốt nhất vẫn là phải tránh cho nội đấu, nếu không đối chính mình cũng không có chỗ tốt. 
+
+Tóm lại, cái này vòng xem như hữu kinh vô hiểm mà qua quan. 
+
+【 chúc mừng, toàn bộ thành viên trả lời chính xác】
+
+"Uy, Bạch Quỷ! " 
+
+Qua hơn mười giây, thấy vẫn đang không có cái khác động tĩnh truyền ra, Cao Tiểu Cường thanh âm khàn khàn hô; "Chúng ta đã quá quan ! Làm sao còn không thả chúng ta ly khai? Ngươi lúc trước hứa hẹn đâu!" 
+
+Tư rồi! 
+
+Đúng lúc này, trên đỉnh đèn chân không lại lần nữa lập loè. 
+
+Dập tắt, đưa tay không thấy được năm ngón. 
+
+Trong hắc ám, có đồ vật gì xung đột rung động—— một hồi làm cho lòng người đáy mềm mại rung động lắc lư, có đồ vật gì tại kéo duỗi, thúc đẩy, chỗ tối bánh răng ken két vận chuyển. 
+
+Mọi người vô ý thức đứng được càng dựa sát vào. 
+
+Một lát sau, ánh đèn trở về, nhưng thấy phía trước nguyên bản thành thực vách tường lại xuất hiện một cái một người nhiều cao, hai người nhiều rộng thạch động. 
+
+"Chúc mừng các vị, thông qua thí luyện chi lộ cửa thứ nhất..." 
+
+Bạch Quỷ lười biếng thanh âm giống như là từ bốn phương tám hướng truyền đến; "Hiện tại, bày ở các ngươi trước mặt là cửa thứ hai. " 
+
+"Thỉnh~" 
+
+"Còn có? ! " 
+
+Không nghĩ tới vừa kết thúc một lớp lại đến một lớp, Cù Lệ Lệ thanh âm bén nhọn, trừng lớn mắt; "Tổng cộng đến cùng có mấy quan? ! " 
+
+Bạch Quỷ không nói thêm gì nữa. 
+
+"Không có biện pháp, chúng ta chỉ có thể nghe hắn. " 
+
+Lương Tư Thành thở dài, ánh mắt ngưng mắt nhìn cái kia đưa tay không thấy được năm ngón đen sì thạch động, tính toán thừa cơ bày ra một chút chính mình dũng khí cùng giá trị. 
+
+Vì vậy, hắn chủ động mở miệng; "Ta đi ở phía trước nhất mở đường, các ngươi cùng tại đằng sau ta a. " 
+
+Nói xong, hắn trực tiếp thẳng hướng trong động đi đến. 
+
+Không có biện pháp, mọi người đành phải lần lượt đuổi kịp. 
+
+"Ngươi không đi sao? " 
+
+Bên cạnh, An Kỳ giật giật Lâm Sóc góc áo. 
+
+"Ân? " 
+
+Lâm Sóc kinh ngạc nhìn tiểu cô nương một mắt; "Ngươi biết ta còn không có đi? " 
+
+"Có thể nghe được a. " 
+
+An Kỳ mỉm cười; "Mỗi người tiếng bước chân đều không một dạng a. Bọn hắn đều đi a? " 
+
+"Đối. Ngươi đâu? Tại sao còn chưa đi? " 
+
+Lâm Sóc cảm thấy tiểu cô nương này có chút ý tứ. 
+
+"Tại chờ ngươi a, ngươi đi trước a, ta lót đằng sau lạc, đem ngươi bảo hộ tại trung gian. " 
+
+An Kỳ cười lộ ra ngại ngùng. 
+
+"Cái kia tốt, đi a. " 
+
+Lâm Sóc cũng cười nói; "Ta liền đi tại ngươi phía trước rất gần địa phương, có bất bình địa phương sẽ nhắc nhở ngươi. " 
+
+"Cảm tạ rồi. " 
+
+May mà, trung gian đoạn đường cũng không tính dài, cũng không gập ghềnh. 
+
+Đại khái một phút sau, một đoàn người liền trước sau từ cửa động một chỗ khác đi ra. 
+
+Đây là một cái tứ tứ phương phương gian phòng, tương đối sáng sủa, không gian không nhỏ, không hiện chật chội. 
+
+Bất quá, Lâm Sóc nhạy cảm mà chú ý tới, mặt đất một ít vị trí tồn tại một chút xung đột dẫn đến rất nhỏ vết trầy. 
+
+Hẳn là cùng lúc trước tiếng vang có quan hệ? 
+
+Gian phòng phía trước nhất có ba tôn cao cỡ nửa người tượng đá, ba tôn tượng đá phân biệt điêu khắc ba tôn mãnh thú; Lão hổ, gấu cùng sư tử, lại mỗi tôn tượng đá trên trán đều khảm nạm lấy một mai trong suốt bảo thạch. 
+
+Quy tắc trò chơi công bố
+
+【 trò chơi; Thật giả khó phân biệt】
+
+【 quy tắc trò chơi; 1. Ba tôn tượng đá bên trong, một pho tượng đá chỉ sẽ nói lời nói thật, một pho tượng đá chỉ sẽ nói lời nói dối, còn có một pho tượng đá đã khả năng nói lời nói thật, cũng khả năng nói lời nói dối】
+
+【2. Làm ngươi hỏi thăm vấn đề thời điểm, đối ứng tượng đá trên trán bảo thạch sẽ phát ra hồng quang hoặc lục quang. Nhưng ngươi tối đa chỉ có thể hỏi thăm ba cái vấn đề】
+
+【3. Hồng quang cùng lục quang bên trong một cái đại biểu cho "Là" tức khẳng định； cái khác đại biểu cho "Hay không" tức phủ định】
+
+【 nhiệm vụ mục tiêu; Phân chia ra ba tôn tượng đá riêng phần mình thân phận, khiêu chiến thành công】
+
+【 trò chơi bắt đầu】

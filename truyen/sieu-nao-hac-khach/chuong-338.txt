@@ -1,0 +1,105 @@
+Chương 335: Đầu tư
+
+Tại lúc đầu, Search Engine thường thấy nhất cách làm tựu là trực tiếp đối với trang web tiến hành toàn bộ trảo lấy, hơn nữa Vừa mới đầu giống như bình thường chỉ (cái) trảo lấy websites tiêu đề, cái này giống như là đem trong tiệm sách tất cả sách vở danh tự đều đăng ký tại chính mình bản địa kho dữ liệu ở bên trong, người khác muốn muốn tra tìm tương quan nội dung, sử dụng keyword tại nơi này kho dữ liệu trung tiến hành xứng đôi, nếu như phát hiện tiêu đề trung đựng cái này keyword, như vậy có thể cho rằng cái này bản "Sách" tựu là người sử dụng cần thiết tìm nội dung, liền đem cái này bản "Sách" chỗ "Giá sách" nói cho người sử dụng, lại để cho hắn đi truy cập.
+
+ Sách tức trang web, sách chỗ giá sách tắc thì tựu là trang web địa chỉ kết nối.
+
+ Về sau, Search Engine quy mô hóa, công ty hóa về sau, tài đại khí thô công ty có được một lượng lớn tài chính, Nhưng dùng mua một lượng lớn máy chủ cùng ổ cứng HDD, vì vậy liền bắt đầu đem trên website tất cả websites đều cho trảo lấy xuống, nói cách khác, người sử dụng chẳng những có thể dùng tiến hành tiêu đề tìm tòi, còn có thể tiến hành toàn văn tìm tòi. Đây không thể nghi ngờ là một loại tiến bộ, bởi vì tiêu đề dưới tình huống bình thường chỗ bao hàm tin tức chỉ có nhiều như vậy, không có khả năng bao dung tất cả nội dung.
+
+ Nhưng là, đây là một cái tin tức nổ lớn thời đại, internet chính là một cái tri thức hải dương, trang web ngàn vạn, một cái từ khóa tìm tòi ra đến kết quả thường thường cũng có ngàn vạn, nếu như tại những kết quả này trung tìm được chính mình cần có tin tức, lại đã trở thành một nan đề.
+
+ Đây là tất cả Search Engine đều tại nghiên cứu vấn đề, cuối cùng, tựu là đem websites tiến hành sắp xếp, càng tốt websites nên càng sắp xếp hàng đầu, như vậy người sử dụng tựu không cần tốn hao bao nhiêu thời gian có thể tìm được chính mình cần có tin tức.
+
+ Lại nói tiếp dễ dàng làm bắt đầu nhưng lại tương đương khó khăn, từng cái Search Engine công ty đều có chính mình sắp xếp thuật toán, những điều này đều là buôn bán cơ mật, không đối ngoại công khai. Mà người sử dụng đều là phi thường sự thật đấy, nếu như ngươi sản phẩm tốt, hoàn toàn chính xác có thể mang đến tiện lợi, như vậy hắn tựu biết sử dụng, hơn nữa còn có thể đề cử người khác sử dụng.
+
+ Lâm Hồng phát ra hiện cái này bckrup tựu là chứng kiến người khác đề cử mới phát hiện đấy, hơn nữa dùng một lát phía dưới, phát hiện nó thuật toán hoàn toàn chính xác rất cường, dưới tình huống bình thường đều có thể rất nhanh tìm được chính mình sở muốn tìm tin tức.
+
+ Hắn trải qua nghiên cứu phát hiện, cái này Search Engine sử dụng một loại tên là pagerank thuật toán.
+
+ Trên thực tế, Lâm Hồng cũng không biết đến cùng phải hay không gọi cái danh xưng này, hắn sở dĩ xưng là pagerank, là vì vậy danh từ nhiều lần xuất hiện tại nguyên code trung.
+
+ Từng cái trang web đều đối ứng lấy một ngườicái pagerank giá trị, máy chủ thượng chuyên môn có một vài dữ liệu, dùng để bảo tồn từng cái trang web pagerank giá trị.
+
+ Lâm Hồng đem trọn cái nguyên code đọc một lượt một lần, hắn phát hiện pagerank chia làm mười một cấp bậc, theo 0 cấp đến 10 cấp, cấp bậc càng cao tựu đại biểu cho chất lượng càng tốt, như vậy nên trang web bài danh cũng lại càng cao.
+
+ Về phần như thế nào tính toán trang web pr giá trị cũng phi thường xảo diệu, thì là căn cứ kết nối số lượng mà vào đi tính toán đấy.
+
+ Nói đơn giản đến tựu là công tác thống kê tất cả Tri Chu phát ra hiện cái kia chút ít trên website kết nối, những cái này trang web trung bình thường đều đựng chỉ hướng mặt khác trang web kết nối, đem hắn xem thành là một loại bỏ phiếu, ai có một cái kết nối, phải một phần, ai kết nối tối đa, ai điểm lại càng cao, lại đem cái này điểm tiến hành chuyển đổi, liền có pr giá trị, .
+
+ Cái này thuật toán hạch tâm tư tưởng là, nếu như ngươi trang web chất lượng tốt, như vậy người khác tựu sẽ thích làm cho ngươi kết nối, hướng người khác đề cử.
+
+ Lâm Hồng suy đoán, loại này thuật toán tư tưởng, rất có thể là đến từ giới khoa học văn hiến trích dẫn tính toán nguyên tắc.
+
+ Nhà khoa học ghi văn hiến hòa luận văn thời điểm, bình thường cần tìm đọc một lượng lớn tư liệu, hơn nữa giống như bình thường cũng sẽ ở chính mình luận văn cuối cùng đem tìm đọc đến tư liệu tiến hành trích dẫn. Giống như bình thường cho rằng, trích dẫn càng nhiều văn hiến, chất lượng liền càng cao.
+
+ Cái này backrub trang web đúng là sử dụng loại phương thức này đến đối với websites tiến hành bình xét cấp bậc, do đó lại để cho người sử dụng đã lấy được tốt thể nghiệm.
+
+ Lâm Hồng tại đây đài máy chủ ở bên trong, thấy được một phần kế hoạch buôn bán sách, cái này trang web chủ nhiệm larrypage tựa hồ ý định đem cái này trang web tiến hành thương nghiệp hóa, đang định tìm kiếm thiên sứ người đầu tư.
+
+ Nhìn đến đây, Lâm Hồng có chút động tâm roài.
+
+ Hắn đối với cái này hạng mục phi thường coi được, tuy trước mắt gần kề chỉ là một cái hình thức ban đầu, còn có rất nhiều chưa đủ, bất quá cái này cũng không có vấn đề gì, còn có thể tiếp tục tiến hành xong thiện.
+
+ Cái này hạng mục rất phù hợp hắn cho tới nay đều muốn một vấn đề, cái kia chính là tại tin tức đại bùng nổ thời đại, như thế nào đối với những tin tức này tiến hành gia công xử lý, hơn nữa từ đó phát hiện buôn bán giá trị.
+
+ Mà rất hiển nhiên, cái này backrub vừa vặn phi thường phù hợp.
+
+ Lâm Hồng suy nghĩ thật lâu, cuối cùng quyết định đầu tư cái này hạng mục.
+
+ Lâm Hồng điều tra BITMessager, cho Phyllis phát vài đoạn tin tức, làm cho nàng chú ý một chút Stanford cái này hạng mục, nếu như bọn hắn tìm kiếm đầu tư, tắc thì dùng danh nghĩa của hắn tiến hành tiếp xúc.
+
+ Phát xong những tin tức này về sau, hắn liền cho Phyllis phát một đầu tin nhắn, làm cho nàng có thời gian mà nói tựu online kiểm tra và nhận một chút.
+
+ Không nghĩ tới vừa tin nhắn vừa phát xong, đối phương tựu lập tức trở về tin, nói nàng lập tức online, lại để cho hắn không phải ly khai.
+
+ Rất nhanh, BITMessager lên, Phyllis liền phát tới tin tức.
+
+ Kỳ thật Lâm Hồng cũng có thể sử dụng email cùng nàng tiến hành liên lạc, bất quá hắn đã thành thói quen sử dụng BITMessager, email nếu như cần muốn tiến hành mã hóa lời mà nói.., còn cần sử dụng như là pgp như vậy mã hóa phần mềm, mà Phyllis lại đối với mấy cái này phần mềm không có gì sử dụng thiên phú, hơn nữa cũng không muốn đi học tập.
+
+ Vì vậy, liên quan đến đến cơ mật tin tức, bọn hắn vẫn có khuynh hướng sử dụng BITMessager.
+
+ Phyllis dựa theo Lâm Hồng chỗ cho ra trang web, đi thể nghiệm một chút.
+
+ Phyllis có ý tứ là, bọn hắn đầu tư hạng mục, trên cơ bản liên quan đến tài chính đều khá lớn, mà đây cũng là nguyên một đám người trang web, đầu tư quy mô nói như vậy đại không đi nơi nào, cho dù có hồi báo cũng cơ bản đại không đi nơi nào.
+
+ Lâm Hồng có một điểm chưa nói, cái kia chính là nếu như đầu tư về sau, hắn đem cân nhắc tham dự đến trong đó đi, trợ bọn hắn giúp một tay. Sở dĩ muốn đầu tư cái này hạng mục, một mặt là coi được cái này hạng mục tiềm lực, một mặt khác thì là muốn thông qua cái này cách (đường đi) tiến vào Tây Phương it nghiệp giới, thuận tiện tìm kiếm một ít người thích hợp mới.
+
+ Tại cái khu vực này, nước ngoài phát triển đi tại trong nước hàng đầu, vô luận là giáo dục vẫn trụ cột phương tiện kiến thiết, Trung Quốc đều lạc hậu ít nhất mười năm trở lên. Trong nước phương diện này nhân tài, trên cơ bản còn phải cần một khoảng thời gian bồi dưỡng, mà có sẵn cấp Thế Giới nhân tài vẫn phải là từ phương tây thế giới đi tìm, Lâm Hồng ý định đem cái này hạng mục với tư cách điểm vào, dần dần mở rộng it lĩnh vực đầu tư, hấp dẫn cấp Thế Giới nhân tài vì chính mình sở dụng.
+
+ Lâm Hồng cũng không muốn bao biện làm thay, nguyên nhân chủ yếu là hắn không có thời gian.
+
+ Đối phương pagerank thuật toán cho hắn rất lớn dẫn dắt, chỉ cần hắn nguyện ý, hắn có thể làm ra so với đối phương càng thêm ưu tú sản phẩm, Nhưng là hắn dù sao chỉ có một người, việc cần phải làm nhiều lắm, không có khả năng chỗ có chuyện đều thân lực thân vi.
+
+ Phương pháp giải quyết một trong tựu là tìm ưu tú nhân tài hợp tác, chính mình cung cấp tài chính hoặc là kỹ thuật, sau đó lại để cho bọn hắn một mình đi phát triển.
+
+ Hai người bọn họ lại câu thông trong chốc lát, Phyllis liền rất nhanh logout rồi. Trung Quốc giờ phút này là ban ngày, mà nàng bên kia nhưng lại nửa đêm, nàng còn phải tiếp tục bổ sung giấc ngủ.
+
+ Nàng đối với Lâm Hồng cái này đầu tư đề nghị trên thực tế cũng không thế nào coi được, tại nàng xem ra, cùng hắn đầu tư những cái này thực nghiệp, không bằng trực tiếp đầu tư tài chính sản phẩm, lợi nhuận đại, hồi báo chu kỳ đoản.
+
+ Bất quá, lúc này đây đầu tư về sau thu hoạch được hồi báo, càng về sau nhưng lại làm cho nàng chấn động, cuối cùng đã trở thành nàng tất cả đầu tư hạng mục trung thành công nhất một lần đầu tư.
+
+ Bởi vì thời tiết nóng bức, Ngô đông cùng trương đạt đều đang ngủ ngủ trưa, mà Lý Kỳ nhưng lại không có ý đi ngủ, không chịu ngồi yên chạy đến mặt khác phòng ngủ ghép nhà đi.
+
+ Trong chốc lát về sau, Lý Kỳ trở về, nhìn thấy Lâm Hồng đang tại sử dụng máy tính, liền đi tới bên cạnh hắn, đối với hắn nói ra; "Lão đại, vừa mới ta nghe được một tin tức, nói trường học của chúng ta có một cái diễn đàn, gọi là Thủy Mộc diễn đàn."
+
+ "Ah?" Tin tức này lại để cho Lâm Hồng có một chút kinh ngạc, bất quá rất nhanh hắn cũng liền bình thường trở lại, Thủy Mộc đại học dù sao cũng là trong nước nhất lưu đại học, tại đây một khối đi tại cái khác đại học phía trước cũng là có thể lý giải đấy. Hơn nữa, Thủy Mộc đại học sân trường mạng nội bộ tại những năm tám mươi cũng đã tổ kiến mà bắt đầu.., diễn đàn xuất hiện nhất định là tất nhiên đấy.
+
+ "Ngươi biết Thủy Mộc diễn đàn truy cập địa chỉ Internet sao?"
+
+ "Cái này.. Ta đi tái đi hỏi một chút."
+
+ Nói xong, Lý Kỳ liền chạy về, rất nhanh lại trở về rồi, hắn trong tay cầm một tờ giấy, bên trên chộp lấy một cái địa chỉ IP 166. 111. 1. 11.
+
+ "Lão đại, tựu là cái này." Lý Kỳ đem tờ giấy đưa cho Lâm Hồng.
+
+ Do vì bên trong mạng lưới internet, thuộc về Local Area Network trang web, không cần liên thông internet có thể trực tiếp đăng nhập.
+
+ Lâm Hồng khởi động telnet người dùng đầu, trực tiếp kết nối đi lên.
+
+ Một cái hắc đáy ngọn nguồn chữ viết nhầm giao diện rất nhanh tựu xuất hiện, ngay sau đó người dùng đầu trung bắt đầu xoát ra hoan nghênh tin tức.
+
+ "Kết nối lên rồi!" Lý Kỳ có chút hưng phấn hô một tiếng.
+
+ Thanh âm của hắn có chút đại, lập tức đem đang tại ngủ trưa Ngô đông cùng trương đạt đều cho đánh thức.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

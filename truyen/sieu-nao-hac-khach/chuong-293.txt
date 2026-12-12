@@ -1,0 +1,115 @@
+Chương 290: Đột Phá Hạn Chế Vật Lý
+
+Lâm Hồng trong phòng thí nghiệm, có hai máy tính, hai cái radio, hợp thành hai bộ thiết bị.
+
+ Một bộ dùng để vặn vẹo, điều chế cùng gửi đi tín hiệu, một bộ khác thì dùng cho tiếp thu và giải mã tín hiệu.
+
+ Bước đầu tiên Lâm Hồng đã thành công, hắn đem hai cái chậm tốc độ vô tuyến dữ liệu lưu vặn vẹo đã trở thành một nhúm, sau đó tại tiếp thu trang bị thượng tiếp nhận được tín hiệu.
+
+ (Mình sửa rồi nhé, hai sóng chậm, do text thôi _ _ sóng chậm tiếng anh là Slow fading, có lẽ là cái này rồi, là sóng bị suy yếu do nhiều nguyên nhân, làm cho biên độ biến thiên bất quy tắc theo thời gian.)
+
+ Nhưng là, những cái này tín hiệu biểu hiện ra nhìn bên ngoài là không có chút ý nghĩa nào, hơn nữa thể tích cũng không đối xứng.
+
+ Nếu mà dữ liệu trước khi vặn vẹo là 100M thì khi hắn thu được chỉ còn 100K, vô luận Lâm Hồng dùng phương pháp gì tiếp thu tín hiệu tiến hành giải mã, cũng không chiếm được đủ dữ liệu ban đầu.
+
+ Đây là bởi vì dữ liệu vặn vẹo về sau, thì kết cấu của chuỗi dữ liệu sẽ khác hoàn toàn với kết cấu của chuỗi dữ liệu được điều chế ra từ phương pháp truyền dẫn cũ, mà hắn vẫn sử dụng phương pháp thu tín hiệu dành cho phương pháp truyền dẫn cũ, cho nên hắn chỉ thu được một mặt cắt.
+
+ Đây là bởi vì vặn vẹo về sau dữ liệu đã biến thành kết cấu 3D, mà dựa theo truyền thống phương thức đối với mấy cái này dữ liệu tiến hành tiếp thu, chỉ tiếp thu được kết cấu 2D, tự nhiên không cách nào lấy được hết tất cả dữ liệu.
+
+ (Tỉ như là trước đây người ta sẽ mang dữ liệu chế thành một cái đĩa (2D) rồi phóng đi, bên kia chụp dc cái đĩa rồi lấy dữ liệu của cái đĩa theo kiểu quét một mặt phẳng (2D) hết theo cái đĩa lấy hết dữ liệu, bây giờ người ta mang chế thành một quả bóng (3D), nhưng vẫn dùng cách lấy cũ (2D), nên chỉ lấy được một mặt cắt hình cái đĩa tròn(2D) của quả bóng đó thôi, mất phần lớn dữ liệu.)
+
+ Duy nhất giải mã phương pháp, chỉ có thể theo phần cứng phương diện tiến hành, tức tại tín hiệu tiếp thu về sau, nhất định phải đối với cả vòng xoáy giải mã fractal (phân dạng), lại đem bộ phận các dữ liệu giải mã được lưu trữ vào phần cứng.
+
+ (fractal là chỉ các hình mà khi phóng đại nó ra thì thu được nhiều mảnh hình nhỏ, mỗi mảnh nhỏ giống với hình ban đầu, nó được tạo ra bằng việc lặp đi lặp lại các mẫu toán học, ý ở đoạn này theo mình nghĩ thì là phân tích hình 3D ra các mảnh nhỏ 2D và giải mã rồi lưu từng đoạn giải mã lên bộ nhớ sau đó là nối lại theo thứ tự đã phân dạng.)
+
+ Lâm Hồng tại kỳ thi Đại Học chấm dứt, một có thời gian tựu đứng ở trong phòng thí nghiệm không có đi ra, ngay cả trước đó cùng Phan Phán ước hẹn kỳ thi Đại Học sau khi chấm dứt, buông lỏng mấy ngày thời gian tựu đi tỉnh thành đăng kí công ty đều chậm trễ.
+
+ Tại trong lúc này, Lâm Hồng nhiều lần lại để cho Hạ Thiên đi mua sắm một ít điện tử linh kiện cùng thiết bị, chủ yếu là dùng để cái tạo radio thành thiết bị giải mã tín hiệu điều chế theo phương pháp mới.
+
+ Ngày 23 tháng 7, hôm nay thành tích thi tốt nghiệp trung học sẽ được công bố, mà Lâm Hồng giải mã thiết bị nghiên cứu chế tạo cũng đã đến cuối cùng một bước, Lâm Hồng từ ngày hôm qua đến giờ một mực đứng ở trong phòng thí nghiệm không có đi ra.
+
+ (Đến bực ông tác giả _ _ văn chương gì mà lộn xộn, các bạn chú ý là kì thi tốt nghiệp và đại học ở Trung Quốc thời đó là gộp 1 nhé _ _)
+
+ Hạ Tuyết sử dụng điện thoại ca ca hắn mà lấy kết quả thi, cuối cùng tại 9h sáng thời điểm, rốt cục tra được điểm của nàng ——583 điểm, mốc điểm trung bình là 518 điểm, vượt qua mốc đó 65 điểm.
+
+ (Mình nghĩ là cái mốc điểm trung bình đó là mốc điểm để tốt nghiệp đấy, nguyên bản là Ngũ trọng điểm tuyến, mốc điểm 50%, hoặc là mốc điểm trung bình Vì kì thi này là 2in1 nên điểm đó dùng để xét tốt nghiệp và để đăng ký các nguyện vọng vào các trường đại học, nghe bảo Việt Nam sắp chơi cái kiểu này ) ở mấy nước khác người ta bỏ cái chế độ này vì quá nó quá ngu si đi, ví dụ như là để vào các trường tự nhiên mà cần các điểm xã hội trong điểm đó làm cái gì? =)) Tuy nhiên nếu mà dùng các điểm tự nhiên trong đó để xét vào trường khối tự nhiên thì cũng hợp lý.)
+
+ Cái thành tích này làm cho nàng vui đến phát khóc, so với nàng trước đó tự đánh giá còn muốn cao hơn hơn 20 điểm, cái này không thể không nói là một cái thật lớn kinh hỉ. Nàng toán học thành tích chỉ 89 điểm, ngay cả đạt tiêu chuẩn cũng không đủ, nếu không phải điểm này kéo lại, nàng tuyệt đối có thể trên 600 điểm.
+
+ Hạ Tuyết đem cái này tin tức tốt nói cho cha mẹ, bọn hắn đều vì nàng cảm thấy cao hứng, tại nàng toán học thành tích ngay cả đạt tiêu chuẩn đều không có đạt tới mà có thể có điểm cao như vậy, thật không dễ.
+
+ Trên thực tế Hạ Tuyết muốn cảm tạ nhất lại là Lâm Hồng, nếu không phải hắn tại toán học cuộc thi về sau đem nàng từ thất lạc thậm chí tuyệt vọng trạng thái khuyên bảo thì nàng khẳng định khảo thí không có được nhiều điểm như vậy.
+
+ Đúng rồi, hắn khảo thí bao nhiêu điểm?
+
+ Hạ Tuyết nhìn thấy Lâm Hồng Vĩnh Viễn là tràn đầy tự tin bộ dạng, dựa theo hắn bình thường thi thử, khẳng định so với nàng cao hơn.
+
+ Mang lòng hiếu kỳ mãnh liệt, Hạ Tuyết một lần nữa gọi điện thoại tra điểm, nhập vào số báo danh của Lâm Hồng.
+
+ Khi hệ thống điện thoại tự động báo điểm Lâm Hồng về Hạ Tuyết lập tức ngây dại.
+
+ Nàng còn cho là mình nghe lầm, vội vàng một lần nữa tra xét.
+
+ Đúng vậy, đích thật là 738 điểm!
+
+ "Ông trời..ơ..i!" Hạ Tuyết nhịn không được hét lên, "Điều này sao có thể? !" (…)
+
+ "Làm sao vậy?" Vừa mới từ bên ngoài luyện công trở về Hạ Thiên không khỏi kinh ngạc mà hỏi thăm.
+
+ "Ca, ngươi biết Lâm Giang lần này kỳ thi Đại Học khảo thí bao nhiêu điểm sao?"
+
+ "Ta chỉ quan tâm ngươi khảo thí bao nhiêu điểm." Hạ Thiên sớm đã biết, đối với Lâm Hồng mà nói, kỳ thi Đại Học hoàn toàn đã mất đi vốn có ý nghĩa "Ngươi lần trước không phải nói toán học khảo thí rất nát sao? Điểm thế nào đạt điểm trung bình không đó?"
+
+ "Đương nhiên, năm nay Lĩnh Nam tỉnh khoa học tự nhiên điểm trung bình là 518 điểm, mà ta khảo thí 583 điểm!"
+
+ Hạ Thiên nghe vậy cũng không khỏi có chút kinh ngạc; "Ngươi được đấy, vậy mà cao hơn đến 65 điểm, vậy thì trúng tuyển vào đại học nào đó cũng không thành vấn đề rồi."
+
+ "Ca, ta cái này điểm không đáng kể chút nào, ngươi biết Lâm Giang bao nhiêu điểm sao? Tổng điểm là 750(max ấy), hắn khảo thí 738 điểm! Tổng cộng mới chỉ bị khấu trừ 12 điểm! Ông trời..ơ..i hắn rốt cuộc là như thế nào khảo thí vậy?" (yy thế này thì nhạt và đọc thấy nổi da gà quá ~~ ta nhịn!)
+
+ "Thật sao? Cái này điểm hoàn toàn chính xác khủng bố. Xem ra hắn rất có thể là năm nay Lĩnh Nam tỉnh thủ khoa khối tự nhiên rồi." Hạ Thiên đối với cái này lại cũng không cảm thấy kinh ngạc, càng kỳ quái hơn sự tình hắn cũng đã xem qua huống chi cái này. Hơn nữa, nếu quả thật muốn đi ỳ thi Đại Học mà nói.., hắn tin tưởng dùng chính mình trước mắt trình độ, cũng có thể đạt điểm kha khá nha.
+
+ Những ngày này, hắn một mực đều tại Lâm Hồng chuyên môn chế tạo phòng luyện công đứng Tam Thể Thức, trải qua sơ kỳ không thích ứng về sau, hắn bắt đầu dần dần tìm được cảm giác, ngẫu nhiên có thể tiến vào một loại phi thường huyền diệu trạng thái, tại loại trạng thái này, ý thức của hắn là thanh tỉnh đấy, nhưng lại cảm thấy mơ hồ, thời gian một ngày có đôi khi trong tích tắc đã trôi qua rồi.
+
+ Mà tiến vào mấy lần như vậy trạng thái về sau, hắn phát hiện mình trên người xuất hiện một ít biến hóa. Dùng Lâm Hồng cách nói, tựu là tinh thần lực đã nhận được tăng trưởng, do đó đầu dần thông minh lên. Hắn hiện tại học tập Lâm Hồng bố trí văn hóa khoa học tri thức, đã không giống như trước kia như vậy cảm thấy phi thường khó khăn. (thông minh dễ vậy sao…)
+
+ Mặc dù có điểm lại để cho người khó có thể tin, nhưng Hạ Thiên vẫn là có thể phi thường khẳng định, ở trong đó phòng luyện công tạo nên phi thường lớn tác dụng. Nói cách khác, Lâm Hồng nói từ trưởng kích phát nhân thể phát triển là sự thật.
+
+ Bởi vì Lâm Hồng trước đó tại kỳ thi thử thời điểm, căn bản không có tận lực che dấu thực lực của mình, lúc trước tựu nhận lấy trường học lão sư thật lớn chú ý, cho nên lúc này đây, cũng không chỉ có Hạ Tuyết tra điểm Lâm Hồng, chủ nhiệm lớp hắn, giáo viên bộ môn, hiệu trưởng,. đều tra điểm của hắn. Khi biết điểm hắn về sau, bọn hắn trong nội tâm tự nhiên cuồng hỉ, điểm cao như vậy, rất có khả năng thủ khoa nha.
+
+ Phải biết rằng, Trường trung học Nhất Trung thành phố Đông Lăng tại trong số các trường cấp 3 trọng điểm toàn tỉnh Lĩnh Nam mà nói, bài danh vị trí cũng ở nửa sau, trước giờ ít có được vinh dự như thế này. Bất quá, lần này tựa hồ đã có cải biến, theo độ khó của đề thi và số điểm mà Lâm Hồng đạt được, thủ khoa lần này không chạy đi đâu được a. Hiệu trưởng trường Nhất Trung đã bắt đầu phân phó những người khác chuẩn bị tuyên truyền tài liệu, mặc dù người học sinh này mới chuyển tới, nhưng cái này cũng không ảnh hưởng bọn hắn đem hắn làm hình tượng tuyên truyền, dù sao, người ngoài cũng không biết chuyện này, bọn hắn chỉ cần biết rằng, người học sinh này là xuất từ Trường Nhất Trung thành phố Đông Lăng, cái này cũng đã đủ.
+
+ Đã đến chiều, tin tức này đã hoàn toàn bị chứng minh là đúng, rất nhanh toàn bộ trường học cao thấp đều biết rồi, lần này thủ khoa khối tự nhiên toàn tỉnh là học ở Nhất Trung, hơn là tên biến thái lần trước trong kì thi thử nhẹ nhõm dành được vị trí thứ nhất.
+
+ Phùng Uyển cũng nhận được hiệu trưởng cùng những đồng nghiệp khác chúc mừng. Đối mặt loại tình huống này, nàng tự nhiên là cao hứng vạn phần, thiên hạ cha mẹ không có người nào không hy vọng con của mình có tiền đồ đấy. Bất quá khi nàng muốn tìm nhi tử chia sẻ một chút cái này thiên đại tin tốt thời điểm, lại tìm không thấy nhi tử bóng dáng.
+
+ Gọi điện thoại di động cho hắn, cũng đã tắt điện thoại.
+
+ Phùng Uyển vì lo lắng nên gọi cho Phan Phán, gần đây một thời gian ngắn, hai người bọn họ rất thân, điểm ấy nàng đã biết, nhất là tốt nghiệp về sau, bọn hắn cơ hồ mỗi ngày cùng một chỗ, Phan Phán cũng nhiều lần tới nhà nàng làm khách, cho nên nàng đối với Phan Phán cũng phi thường quen thuộc.
+
+ Phan Phán tự nhiên biết rõ Lâm Hồng giờ phút này ở đâu, hắn vội vàng ổn định mẹ Lâm Hồng, nói có thể là điện thoại hết pin rồi. Phan Phán tỏ vẻ lập tức đi tìm Lâm Hồng, lại để cho hắn cho trong nhà gọi điện thoại.
+
+ Khi Phan Phán đi vào Lâm Hồng phòng thí nghiệm thời điểm, Lâm Hồng chính vẻ mặt mừng rỡ đang thao tác thiết bị giải mã.
+
+ "Hồng tử, ngươi cũng không thể luôn sống ở chỗ này không đi ra ngoài, mẹ của ngươi đang tìm ngươi kìa, điện thoại cũng gọi không được."
+
+ Lâm Hồng chứng kiến Phan Phán về sau lập tức nói ra; "Ta thành công rồi!"
+
+ "Cái gì thành công rồi hả?"
+
+ "Phương pháp truyền dẫn vô tuyến mới!"
+
+ "Ah, vậy chúc mừng ngươi." Phan Phán đối với kỹ thuật quả thực dốt đặc cán mai, hắn căn bản không biết Lâm Hồng hiện nay đang làm cái này kỹ thuật đại biểu cho ý nghĩa gì, hắn tiếp tục nói, "Ngươi tranh thủ thời gian gọi điện thoại về nhà đi nha, tránh để a di lo lắng. Đúng rồi, nói cho ngươi biết một cái tin tức tốt, ngươi đã trở thành lần này Lĩnh Nam tỉnh thủ khoa khối tự nhiên, thành tích thi tốt nghiệp trung học là 738 điểm."
+
+ Lâm Hồng cũng không để ý hắn có thể hay không nghe hiểu, tiếp tục có chút hưng phấn mà nói ra; "Sử dụng phương pháp này, mạng wireless truyền dẫn dữ liệu ít nhất là đề cao 200 lần, đạt đến 800mbps! Hơn nữa ta hiện tại chỉ là đem hai luồng thông tin vặn vẹo lại thôi, theo trên lý luận mà nói, số lượng bó tin không giới hạn, nói cách khác, cái này tốc độ còn có thể tăng thêm mấy lần!"
+
+ Cái này cũng khó trách Lâm Hồng kích động như thế, vì tốc độ đó đã hoàn toàn đột phá hạn chế vật lý, ngay cả tốc độ đọc của HDD cũng theo không kịp, trước mắt ổ cứng HDD lớn nhất đọc ghi tốc độ cũngchỉ khoảng 10Mbps đến 100Mbps mà thôi. Mà trước mắt giao thức truyền dẫn wifi 80211 đang trong giai đoạn chế tạo cao nhất tốc độ cũng chỉ có 2Mbps.
+
+ Trước đó hắn tại làm truyền dẫn thí nghiệm thời điểm, ổ cứng HDD đọc ghi tốc độ căn bản theo không kịp tiếp thu dữ liệu tốc độ, thế cho nên nhiều lần phạm sai lầm, lúc đầu hắn còn tưởng phương pháp có vấn đề, sau nhiều lần kiểm tra, nghiệm chứng, mãi không phát hiện mấu chốt của vấn đề khiến hắn suýt chút phát khùng.
+
+ Về sau, Lâm Hồng mới ý thức tới dữ liệu phạm sai lầm căn nguyên ở chỗ dữ liệu tiếp thu tốc độ cực đại vượt qua ổ cứng HDD ghi nhập dữ liệu tốc độ, cho nên mới làm cho dữ liệu mất đi, trải qua chỉnh sửa hạ tốc độ xuống, hắn rốt cục thuận lợi mà thu được dữ liệu ghi lại trên HDD.
+
+ Cho đến giờ phút này, hắn mới hiểu rõ hoàn toàn lý luận trụ cột cùng cơ chế vật lý của phương pháp truyền dẫn vô tuyến mới theo kiểu vặn vẹo các bó dữ liệu này, kế tiếp muốn gia tăng số bó dữ liệu.., tựu dễ dàng hơn nhiều.
+
+ (tốc độ của net bây h mà nhanh hơn cả tốc độ đọc ghi của HDD thì sướng nhỉ _ _)
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

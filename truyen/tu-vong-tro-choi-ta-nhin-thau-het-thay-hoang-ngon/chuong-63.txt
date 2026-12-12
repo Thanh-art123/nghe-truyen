@@ -1,0 +1,149 @@
+Chương 51: Một đợt không yên tĩnh, một đợt lại nổi lên
+
+Chương 51; Một đợt không yên tĩnh, một đợt lại nổi lên
+
+Chết nhìn quy tắc, Phượng Ngạo Thiên phát hiện chính mình rất khó tìm đến phù hợp điểm vào. Cho nên mặc dù thời gian khẩn trương, nhưng nàng vẫn là không thể không tại trong đầu đánh bản nháp, đem vấn đề đơn giản hoá xử lý, nếm thử có thể hay không tìm được quy luật.
+
+Mặc dù không biết cái gọi là 「Ấp trứng ra kinh khủng ác quỷ」 Đem sẽ dẫn đến như thế nào hậu quả, nhưng nghe đứng lên hiển nhiên không phải chuyện gì tốt.
+
+5 giây, 10 giây, 15 giây, 20 giây.
+
+Emmmm...
+
+Nàng phát hiện một chút đặc biệt địa phương.
+
+Căn cứ yêu cầu, tùy ý thụ quản bên trong mới bắt đầu ít nhất phải để vào 30 mai 「Nguyên thủy chi noãn」 nói cách khác, dung hợp vừa mới bắt đầu thời điểm, tất cả đường ống bên trong 「Nguyên thủy chi noãn」 Đều là tùy cơ 6 cái một tổ tham dự dung hợp.
+
+Cái này sẽ xuất hiện một cái thú vị hiện tượng ——
+
+Trong đó 6 cái đường ống bên trong 「Nguyên thủy chi noãn」 Số lượng đem 1, còn lại cái kia đường ống bên trong 「Nguyên thủy chi noãn」 Số lượng đem sẽ +1, cũng chính là tập thể cải biến một lần chẵn lẻ tính.
+
+Số lẻ +1 & 1= số chẵn, số chẵn +1 & 1= số lẻ.
+
+Vô luận như thế nào dung hợp, cái này quy luật cũng sẽ không bị đánh phá.
+
+Đơn giản hoá một chút, thí dụ như hiện tại chỉ có ba cây đường ống ABC, trong đó phân biệt có 5, 4, 6 mai 「Nguyên thủy chi noãn」.
+
+Mới bắt đầu trạng thái phía dưới, A đường ống bên trong 「Nguyên thủy chi noãn」 Số lượng vì số lẻ, BC đường ống bên trong 「Nguyên thủy chi noãn」 Số lượng vì số chẵn.
+
+Hiện tại, dung hợp bắt đầu
+
+Nếu như BC dung hợp, cái này tổ hợp liền biến thành 6, 3, 5, A đường ống bên trong 「Nguyên thủy chi noãn」 Biến thành số chẵn, mà BC biến thành số lẻ, hai người vẫn đang phân chia ra.
+
+Nếu như AC dung hợp, cái này tổ hợp liền biến thành 4, 5, 5, giống như trên.
+
+Nếu như AB dung hợp, cái này tổ hợp liền biến thành 4, 3, 7, giống như trên.
+
+Giả thiết lại biến hóa một lần, như vậy A đường ống bên trong 「Nguyên thủy chi noãn」 Đem một lần nữa biến thành số lẻ, BC đường ống bên trong 「Nguyên thủy chi noãn」Đem một lần nữa biến thành số chẵn.
+
+Cái này ý vị lấy như thế nào đâu?
+
+Tại ba cây đường ống tình huống phía dưới, cái này có nghĩa là 「Cùng kỳ hoặc cùng ngẫu đường ống bên trong nguyên thủy chi noãn đem tại một số hiệp sau hoàn toàn triệt tiêu」.
+
+Như vậy, có thể đương nhiên mà đạt được suy luận
+
+Người chơi nhất định phải cam đoan chính mình lựa chọn thụ quản bên trong 「Nguyên thủy chi noãn」 Số lượng chẵn lẻ tính cùng với khác thụ quản chẵn lẻ tính bảo trì đối lập.
+
+Muốn nghĩ chứng minh điểm này, cũng chỉ muốn làm một cái đơn giản tư duy thí nghiệm.
+
+Tại cái này trò chơi bên trong, vô luận có bao nhiêu trái trứng, chơi đến cuối cùng đều sẽ chỉ còn lại một cái đường ống bên trong có trứng.
+
+Lại đến xem chúng ta vừa mới tổng kết ra đến quy luật; BC hai cây đường ống vĩnh viễn bảo trì cùng kỳ cùng ngẫu lại cùng A đường ống chẵn lẻ tính trái lại.
+
+Phản chứng; Nếu muốn ở trò chơi kết thúc phía trước sử A đường ống bên trong liên tục hai hồi hợp không có 「Nguyên thủy chi noãn」 Tiền đề, là BC trong đó một cây đường ống không có 「Nguyên thủy chi noãn」. Bởi vì chỉ cần BC đều có 「Nguyên thủy chi noãn」 lần tới hợp dung hợp tiếp tục, A 「Nguyên thủy chi noãn」 Số lượng liền sẽ do 0 biến 1.
+
+Nhưng nếu như trừ A bên ngoài, một căn khác đường ống bên trong 「Nguyên thủy chi noãn」 Cũng vì 0, liền vi phạm với "A cùng BC chẵn lẻ tính trái lại" Cùng "BC chẵn lẻ tính thủy chung bảo trì đồng bộ" Quy luật.
+
+Bởi vậy, chúng ta có thể đạt được kết luận; Từ trò chơi bắt đầu thẳng đến kết thúc, muốn nghĩ thủy chung bảo đảm "A cùng BC chẵn lẻ tính trái lại" Cùng "BC chẵn lẻ tính thủy chung bảo trì đồng bộ" Hai cái này điều kiện, duy nhất khả năng chính là dung hợp tiến hành đến cuối cùng lúc, BC hai cây đường ống 「Nguyên thủy chi noãn」 Số lượng về linh.
+
+Cái này không phải tính đặc thù quy luật, mà là phổ biến tính quy luật.
+
+Nhưng mà, đến tận đây mới thôi, cái này trò chơi chỉ là bị giải khai một bộ phận!
+
+Bởi vì, tại cái này trò chơi bên trong, dung hợp khí cùng 7 cây thụ quản tương liên, số lượng thật sự quá nhiều, mà dung hợp lại là tùy cơ, cái này dẫn đến tại dung hợp quá trình bên trong, rất đại khái tỷ lệ sẽ xuất hiện dung hợp quá trình bên trong có vượt qua hai cây thụ quản mất đi tất cả 「Nguyên thủy chi noãn」 Khả năng.
+
+Đưa ra so sánh, hiện tại có ABCD bốn cây đường ống, bên trong phân biệt trang bị 4, 3, 5, 7 cái 「Nguyên thủy chi noãn」.
+
+Vòng thứ nhất dung hợp; ABC —＞D, số lượng biến thành 3, 2, 4, 8.
+
+Vòng thứ hai dung hợp, ABC —＞D, số lượng biến thành 2, 1, 3, 9.
+
+Vòng thứ ba dung hợp, ABC —＞D, số lượng biến thành 1, 0, 2, 10.
+
+Vòng thứ tư dung hợp, bởi vì B đường ống bên trong không có đồ vật, cho nên chỉ có thể là ACD —＞B, số lượng biến thành 0, 1, 1, 9.
+
+Đến vòng thứ năm dung hợp, xảy ra vấn đề.
+
+Vòng thứ năm tất nhiên là BCD —＞A, dung hợp sau số lượng liền biến thành 1, 0, 0, 8, hai cái đường ống bên trong đều không có 「Nguyên thủy chi noãn」 cũng liền không cách nào tiếp tục như trước kia như vậy ba cái tan một cái, mà đem biến thành hai cái tan một cái.
+
+Cái này là phi thường trí mạng biến hóa, nó sẽ dẫn đến vấn đề biến đến cực độ phức tạp.
+
+Huống chi, quy tắc bên trong yêu cầu tổng cộng muốn thả nhập 360 mai 「Nguyên thủy chi noãn」 hơn nữa có 7 cây thụ quản.
+
+Những điều kiện này đặt ở cái này trò chơi bên trong, quả thực giống như là thiên văn sổ tự.
+
+Phượng Ngạo Thiên người muốn choáng.
+
+Vì giải quyết vấn đề này, quy tắc bên trong chuyên môn nhằm vào loại này tình huống làm nói rõ; 【 dung hợp quá trình bên trong xuất hiện lớn hơn tương đương 2 chi thụ quản bị trống rỗng tình huống lúc, dung hợp vẫn đang tiếp tục tiến hành, mới dung hợp ra 「Nguyên thủy chi noãn」 Đem bị ưu tiên bỏ thêm vào tại 「Tương lai」 Thụ quản bên trong】.
+
+Cái gọi là【 tương lai】 thụ quản lại là có ý tứ gì?
+
+Hoàn toàn không hiểu được a!
+
+Nàng gãi lấy đầu, cảm giác thật ngứa.
+
+Hư mất, không phải là muốn dài đầu óc a!
+
+"Đặc miêu..."
+
+Không chống nổi, thật sự không chống nổi, thời gian thật sự quá ít, cái nào dừng bút nghĩ ra cái đồ vật này đến buồn nôn người a? !
+
+Trốn tránh đáng xấu hổ, nhưng hữu dụng!
+
+Vì vậy, nàng lựa chọn dùng xong bên ngoài tràng viện trợ cơ hội!
+
+Cùng lúc đó, bên kia.
+
+Lâm Sóc, Lam Tuyết, La Ưng ba người mở ra đại môn, đi vào một mảnh tinh khiết màn sáng bên trong.
+
+Làm bọn hắn đi vào màn sáng sau lập tức, chung quanh hết thảy cảnh sắc tựa như băng tuyết tan rã, lẫn nhau thân ảnh đều biến mất tại đối phương trong tầm mắt.
+
+Vài giây sau, Lâm Sóc phát hiện chính mình ở vào một gian hoa quý màu vàng nhạt gian phòng bên trong.
+
+Mái vòm đàn mộc làm lương, mặt tường ngọc bích vì y, màn cửa trân châu vì màn.
+
+Chung quanh hết thảy đều bầy đặt mà ngay ngắn trật tự, ngăn nắp nhẹ nhàng khoan khoái, trang nhã ung dung.
+
+Ngay phía trước, là một phiến kim sắc đại môn, trang nghiêm túc mục, môn bên trên tuyên khắc lấy một chiếc cán cân nghiêng.
+
+Nghèo công cực thái chi hình, lũ nguyệt tài vân chi ý.
+
+Đối với trước đó không lâu tại cao ốc bên trong cùng quỷ quái chém giết, cùng quy tắc trò chơi đấu trí so dũng khí các loại thử Lâm Sóc mà nói, nơi này cùng hỗn loạn cao ốc tạo thành tươi sáng tương phản.
+
+Bởi vậy, nếu để cho hắn dùng một cái từ để hình dung như vậy tình cảnh, đáy lòng của hắn phản ứng đầu tiên chính là 「Trật tự」.
+
+Gian phòng là phong bế, chẳng lẽ là muốn cho chính mình mật thất đào thoát không thành?
+
+Liền tại hắn tính toán xem xét chung quanh vật kiện tình huống lúc, bỗng nhiên, một cổ tin tức truyền vào đại não —— bọn nó là lúc trước Phượng Ngạo Thiên chỗ kinh lịch hết thảy, đại lượng ký ức tại mấy giây thời gian bên trong nhồi cho vịt ăn giống như cưỡng ép rót vào, để cho hắn nhất thời có chút hoảng hốt.
+
+"Ác quỷ xoay trứng cơ... ? "
+
+Cuối cùng, hắn cũng đọc được tương quan quy tắc.
+
+【 kế tiếp 300s bên trong, ngài có được cùng ngài đồng đội giới hạn một lần đơn hướng giao lưu cơ hội. Như nên trò chơi khiêu chiến thành công, ngài đem cùng đối phương chia đều thông quan ban thưởng. Như khiêu chiến thất bại, tức thì đem cùng đối phương cùng nhau tiếp nhận trò chơi thất bại sau trừng phạt】
+
+A cái này...
+
+Lâm Sóc khẽ nhíu mày, nếu muốn ở 300s bên trong phá giải cái này trò chơi, mặc dù đối hắn mà nói cũng có độ khó.
+
+Nhưng.. Ngược lại cũng không phải không có khả năng.
+
+Hít sâu một hơi, hắn tính toán bình ổn tinh thần suy nghĩ.
+
+Nhưng vào lúc này, càng làm cho hắn không tưởng được sự phát sinh ra ——
+
+Phía trước, kim sắc đại môn từ từ mở ra, ánh vào trước mắt là một cái trang nghiêm túc mục đại đường, vàng son lộng lẫy!
+
+【 trò chơi 「Dư thừa tồn tại」 Sắp bắt đầu】
+
+【 thỉnh các vị người chơi nhập trận】

@@ -1,0 +1,119 @@
+Chương 250: Biến Chủng
+
+Chương trình diệt worm tuy đã biên soạn ra nhưng là Edward lại phát hiện phải một cái phi thường nghiêm trọng vấn đề—— không có một cách nào hữu hiệu để công bố nó ra ngoài, bởi vì thiếu một bản đồ phân bố các tiết điểm trong mạng SPAN.
+
+ Mạng SPAN có cơ cấu là gồm nhiều các tiết điểm phân tán, không có trung tâm.
+
+ Edward nhớ tới trước kia một việc, hắn nhớ rõ trước đó trong Bộ quốc có một người tên là Claire, đã từng hùng tâm bừng bừng mà muốn triệt để đem những tiết điểm topol trong mạng SPAN hệ thống lại thành một bản đồ mạng, Nhưng là hắn trong lúc làm việc kích hoạt rất nhiều hệ thống cảnh báo, và bị phản đối, nên đành phải ngưng công việc.
+
+ Thế cho nên, hiện tại không có ai biết toàn bộ cơ cấu của mạng SPAN là cái dạng gì nữa.
+
+ Edward vội vàng dựa theo trong trí nhớ gọi điện qua cho bên Bộ Quốc Phòng, kết quả được cho biết đối phương sớm rời đi rồi, về phần đi nơi nào, bọn hắn cũng không rõ ràng lắm.
+
+ Hắn muốn hỏi một chút lúc ấy đối phương có được thành quả gì không, nhưng cũng không có thông tin gì.
+
+ Không có bất kỳ một nhân viên quản lý nào có được phương thức liên lạc của các máy trong một tiết điểm khác, bình thường ở đâu trục trặc thì liêc lạc cho tầng trên.
+
+ Có đôi khi, có những tiết điểm cho đến bây giờ vẫn chưa gọi vào trục trặc gì hết, nếu có mấy mới kết nối vào bọn hắn cũng chẳng thông báo, cứ trực tiếp kết nối vào tiết điểm, bọn hắn thậm chí không có một cái nào minh xác danh tự.
+
+ Có thể là theo các nhân viên quản lí thì "Không có ai biết sẽ an toàn hơn", chính mình không có tên trên bất kỳ bản đồ nào của SPAN, Hacker tự nhiên cũng không thể nào biết rõ sự hiện hữu của mình.
+
+ Nhưng mà mọi người không biết rằng, đây chỉ là nằm mơ.
+
+ Edward đánh thiệt nhiều điện thoại, nhưng là đều không có đạt tới chính mình mục đích.
+
+ Hắn chỉ có thể đã viết một phần kỹ càng phân tích báo cáo, dùng email gửi cho những nhân viên quản lí hệ thống mà hắn biết, trong đó đính kèm chương trình diệt worm của mình.
+
+ Nhưng là hắn đối với cái này cũng không ôm cái gì hi vọng, bởi vì trước mắt số máy có thể hoạt động bình thường không nhiều, ngay cả người trong tổ bảo mật cũng có vài người dính đòn, chỉ có thể liên hệ qua điện thoại.
+
+ Chương trình ADW diệt worm của hắn sẽ tự động kiểm tra các máy tính trên mạng, tiến vào máy vi tính về sau, đầu tiên xác nhận máy này đã nhiễm chưa, nếu đã nhiễm thì diệt rồi vá lỗ hổng lại, nếu chưa thì vá lỗ hổng.
+
+ Tại trong báo cáo, Edward chủ yếu phân tích Worm đến cùng sẽ đối với trong máy vi tính địa phương nào tiến hành sửa chữa, cùng với nó có khả năng tạo thành nguy hạ như nàoi, và bản đồ các khu đã bị worm chiếm lĩnh.
+
+ Edward vội vàng tiếp thụ lấy những người khác phản hồi, chờ tin tức rằng phần mềm của mình đã hạ gục con worm khó chịu này.
+
+ Nhưng mà, lại để cho hắn cảm thấy phiền muộn chính là, phản hồi hoàn toàn chính xác rất nhanh tựu gửi tới, Nhưng lại không phải cái gì tin tức tốt, mà là lại xuất hiện tình huống khác —— phát hiện phiên bản mới của worm!
+
+ Người tìm được biến chủng mới của loại worm này là một nhân viên quản lí hệ thống đến từ Bộ Năng Lượng, Rostock Frank.
+
+ Cùng Edward đồng dạng, Rostock cũng không phải chính thức an toàn nhân viên công tác, hắn chỉ là đối với vấn đề bảo mật hứng thú mà thôi. Chỉ có điều, mọi người công nhận hắn đối với vms hệ thống phi thường tinh thông, công việc chính của hắn là nhân viên quản lí của một phòng thí nghiệm về mạng quốc gia ở Bộ Năng Lượng.
+
+ Trải qua phân tích, Edward phát hiện, phiên bản mà Rostock đưa tới là một biến chủng của loại worm cũ, trong đó có vài cải tiến, tựa hồ là vừa được đưa ra để cải tiến những nhược điểm trước đó.
+
+ Từ đó phần mềm ADW của Edward hoàn toàn mất tác dụng, thì phần mềm đó sử dụng một lỗ hổng trên worm, nhưng lỗ hổng đó đã bị đối phương sửa lại, cho nên chương trình của hắn cũng đã mất đi ý nghĩa.
+
+ Edward không cách nào xác định, đến cùng trên mạng còn có bản biến chủng nào không, bất quá, theo trước mắt có thể thấy, điểm ấy tựa hồ rất có thể.
+
+ Sự tình lần nữa khiến mọi việc trở về đúng điểm xuất phát, cái này lại để cho Edward phi thường uể oải, hắn bấm Tod điện thoại, muốn từ đối phương trong miệng nghe được cái gì tin tức tốt. trong tổ bảo mật số người có thể có tác dụng gì đó rất ít, những người tuy ở lĩnh vực biên dịch phần mềm hoặc phần cứng rất giỏi nhưng họ chẳng biết gì về worm, tại lĩnh vực bảo mật vms bọn hắn kém xa Edward, may mắn về sau lại gia nhập Rostock.
+
+ "Xin chào, ta là Edward, trước khi cùng ngươi bưu kiện liên hệ qua."
+
+ "Ngươi tốt. Ta đã đọc qua phân tích của ngươi, rất tốt."
+
+ Edward phân tích báo cáo mặc dù không có chính thức tuyên bố ra ngoài, nhưng lại chia sẻ cho vài người trong tổ, hiện tại mặc dù không có tác dụng, nhưng ít ra có thể cho người khác biết rõ, chính mình làm những công việc này.
+
+ "Cảm ơn." Có thể được đồng nghiệp tán thành, Edward trong lòng uể oải hơi chút dễ chịu một chút, "Bất quá đã không có bất cứ ý nghĩa gì, vừa mới ta một lần nữa phân tích một chút phiên bản mới, giống như đã là một loại Worm hoàn toàn mới, hơn nữa so bản cũ bản công năng càng cường đại hơn, khuyết điểm càng ít."
+
+ "Ngươi nói đúng. Ngay tại vừa rồi, ta tại đây lần nữa phát hiện một cái biến chủng mới, trước mắt là loại thứ ba rồi."
+
+ "Vậy sao?" Edward sững sờ nói, "Như thế nào nhanh như vậy? Chúng ta tốc độ diệt worm còn không nhành bằng tốc độ thả worm của người ta. Chẳng lẻ phải cắt kết nối toàn bộ SPAN sao?"
+
+ Edward nghĩ tới loại tình huống này, thì có điểm không rét mà run.
+
+ SPAN gặp phải nguy cơ lớn nhất từ trước đến nay.
+
+ Nếu như ngắt kết nối toàn bộ, thì hậy quả sẽ không tưởng tượng được, toàn bộ nước Mỹ vì vậy mà đình trệ, vô luận là nghiên cứu khoa học, quân sự hay kinh tế đều lọt vào tổn thất thật lớn.
+
+ Thế nhưng mà không nếu cứ mở như vậy, thì người thả worm kia cứ tiếp tục đánh cấp thông tin mật của nước Mỹ, tổn thất cũng không nhỏ.
+
+ Tuy nhiên tổ bảo mật thành viên ngày càng nhiều, nhưng chẳng làm được gì.
+
+ Loại worm mới này vượt qua nhận thức của mọi người, phảng phất đã vượt qua kỹ thuật máy tính thời đại này. Loại tình huống này, tựu giống như là kho bọn hắn đang ăn lông ở lỗ đốt rừng làm rẫy thì có một bọn cướp cầm súng đến cướp.
+
+ Tuy nhiên Edward tin tưởng sớm muộn có thể đem Worm thanh trừ sạch sẽ, nhưng là cần thời gian, bọn hắn nhất định phải biết tất cả bí mật của worm mới có thể diệt được.
+
+ Thế nhưng mà nếu chờ đến lúc đó, có lẽ Worm tree đã hoàn thành sứ mạng của nó.
+
+ "Tiểu nhị, có lẽ tình huống còn không có bết bát như vậy." Rostock nghe được Edward trong giọng nói uể oải, lập tức an ủi.
+
+ "Thật có lỗi, ta có chút thất thố rồi."
+
+ "Ta có thể hiểu được." Tod tiếp tục nói, "Ý của ta là, tình huống cũng không có trong tưởng tượng nghiêm trọng như vậy. Ta nhìn phân tích của ngươi, trong báo cáo, ngươi nói toàn bộ phía nam liên bang, trừ đi một vài tiết điểm chủ động ngắt mạng, thì đều đã bị worm chiếm lĩnh, bất quá theo ta được biết, sự tình cũng không phải như vậy."
+
+ "Vậy sao?" Edward lập tức ngây ngẩn cả người, "Dữ liệu trong báo cáo của ta, hoàn toàn là căn cứ phản hồi mà viết ra. Tại sao có thể có sai?"
+
+ "Ngươi tại trong báo cáo nói có vài nơi ngắt kết nối, hiện tại vẫn đang kết nói, mà họ cũng khoo0ng biết có chuyện lớn xảy ra ở SPAN nữa kìa, tỷ như bang California rađa phòng thí nghiệm, Fermilab, trung tâm nghiên cứu phía đông Lawrence Liwo, cùng với.."
+
+ Rostock nói nhiều cái phòng thí nghiệm rất trọng yếu, trước mắt mạng lưới vận hành đều phi thường tốt, Rostock có bằng hữu ở bên kia làm việc, thông qua email hoặc là điện thoại liên hệ qua, bọn hắn thậm chí căn bản không biết có chuyện như vậy phát sinh.
+
+ Nhưng mà, tại trong báo cáo của Edward, mấy cái tiết điểm này , hoặc là chủ động ngắt kết nối, hoặc là trên lý luận đã bị chiếm lĩnh.
+
+ "Điều đó không có khả năng!" Edward sau khi nghe xong lập tức phản bác nói, "Địa phương khác ta là căn cứ các tiết điểm xung quanh để suy đoán, nhưng là Fermilab ta có thể khẳng định đã hoàn toàn bị lây nhiễm, bởi vì lúc trước nhân viên quản lí hệ thống của bọn hắn là Anthony đã từng gọi điện thoại báo trục trặc."
+
+ Tuy nhiên Edward trước đó cho tới bây giờ cũng không biết Anthony tồn tại, nhưng là hắn đối với cái kia miệng đầy thô tục gia hỏa ấn tượng phi thường khắc sâu. Lúc ấy hắn nhận được đối phương điện thoại về sau, lập tức bị đối phương chửi ầm lên, mắng máu chó xối đầu.
+
+ "Vậy sao? Vậy thì kì quái." Rostock cũng nghi ngờ, "Ta có một vị đồng sự trước đây bây giờ làm việc ở đó, ta hơn 10' trước vẫn gọi điện cho hắn, đối phương nói mạng lưới hết thảy bình thường. Hắn cũng không có khả năng lừa gạt ta, ngươi nói cũng hẳn là lời nói thật, như vậy, chỉ còn lại có một loại khả năng, đó chính là bọn họ trước đó khả năng lây nhiễm Worm, sau đó rất nhanh tựu khôi phục."
+
+ Rostock nói lại để cho Edward trong nội tâm khẽ động.
+
+ Chẳng lẽ Fermilab có cao nhân tồn tại, đã tìm phương pháp giết được worm?
+
+ Edward cùng Rostock chấm dứt trò chuyện về sau, Edward lập tức bấm số điện thoại của Anthony, trong lòng của thầm nghĩ may mắn vì có ghi lại số điện thoại đối phương.
+
+ Điện thoại lần thứ nhất thời điểm cũng không có người tiếp, cái này lại để cho Edward trong nội tâm không khỏi có chút lo lắng.
+
+ Hắn một lần nữa quay số điện thoại, tại lúc này đây, sau khi đợi ba lượt chuông thì có người bắt máy.
+
+ "Này, ta là nhân viên của trung tâm bảo mật Edward, muốn tìm một nhân viên quản lý Anthony."
+
+ "Ta là Anthony. Edward, nguyên lai là ngươi ah, như thế nào hiện tại gọi điện thoại cho ta, ta vừa vặn muốn tan tầm rồi." Ống nghe phát ra giọng vừa to vừa thô của Anthony.
+
+ Tan tầm? Edward hơi sững sờ, hắn nhìn một chút đồng hồ, hoàn toàn chính xác, hiện tại đã vượt qua giờ tan sở 10 phút, nếu ngày thường thì đã về rồi.
+
+ Thế nhưng mà, bây giờ không phải là thời kì không bình thường sao?
+
+ Sau khi nghi hoặc, Edward hỏi; "Xin chào, ta muốn hỏi một chút, các ngươi phòng thí nghiệm mạng lưới SPAN tình huống hiện tại thế nào rồi?"
+
+ "Mạng lưới SPAN? Ah —— ngươi gọi điện thoại tựu là hỏi chuyện này sao? Chúng ta mạng lưới SPAN đã khôi phục thông suốt rồi, Không biết từ bao giờ mà hiệu suất của các ngươi cao như vậy, ha ha, xem ra một trận chửi mắng có ta có tác dụng! Giờ không có vấn đề gì, nhưng mà vài máy chủ quan trọng không truy cập được, chắc dính virus rồi. Ta nghĩ bọn hắn nên tìm các ngươi xem một chút rồi.."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

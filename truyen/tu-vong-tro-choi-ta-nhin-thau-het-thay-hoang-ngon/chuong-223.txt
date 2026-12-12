@@ -1,0 +1,157 @@
+Chương 99: Trong đèn huyền cơ
+
+Chương 99; Trong đèn huyền cơ
+
+Đến tiếp sau mấy vòng, trò chơi tiếp tục tiến hành. 
+
+Toàn bộ quá trình là tùy cơ rút ra người chơi ra ngoài hành động, mỗi vị người chơi bị rút lấy xác suất mới đầu đều là 1/18. Nhưng bởi vì hiện tại chết một cái La Cừu, cho nên mọi người bị rút trúng xác suất đều biến thành 1/17. 
+
+Gian phòng bên trong, Lâm Sóc yên lặng tính toán trước mắt tình huống. 
+
+Trước mắt đến xem, nhà mình có thể xác định đi ra ngoài người chơi tổng cộng có hai vị, cũng chính là chính mình, cùng với một vị khác người chơi A. 
+
+Nhưng trên thực tế, trừ phi xác suất nghịch thiên, nếu không như vậy hơn mười vòng đi qua, lại làm sao nói tối thiểu cũng có thể có ba cái chính mình người ra khỏi cửa, thậm chí bốn cái năm cái xác suất cũng không coi là nhỏ. 
+
+Cực đoan đến nói, sáu người tất cả đều đi ra một chuyến xác suất cũng là tồn tại, nhưng cái này xác suất có thể không cao, tốt nhất không muốn mạnh cược. 
+
+Chính là bởi vì như thế, hắn mới có thể hướng Hoàng Nguyệt đưa ra như vậy một cái quá phận yêu cầu, đề cao chính mình tại màu vàng phương người chơi bên trong bị rút lấy đến xác suất. 
+
+Tình huống bình thường phía dưới, hiện tại màu vàng phương chỉnh thể bị rút trúng xác suất là 6/17, trong đó trong đội mỗi người bị rút trúng xác suất là 1/6. Mà ở Lâm Sóc xách yêu cầu sau, cái sau xác suất biến cao, mà không phải là người phía trước. 
+
+Đây là bởi vì, hắn cần thông qua Kim Bảng trạng thái biến hóa đến xác nhận đến tột cùng có bao nhiêu người tại Kim Bảng bên trên viết xuống qua chính mình danh tự. 
+
+Tại cái này trò chơi bên trong, Kim Bảng có hai cái trạng thái; Sáng cùng không sáng. 
+
+Mới đầu, Kim Bảng ở vào không sáng trạng thái. 
+
+Dựa theo Lâm Sóc kế hoạch, làm người đầu tiên tại Kim Bảng bên trên viết xuống chính mình danh tự sau, liền thắp sáng Kim Bảng. 
+
+Đến tiếp sau, trừ Lâm Sóc bên ngoài bất luận cái gì hoàng phương người chơi tại đi tới gian phòng sau, cũng có thể tại thắp sáng Kim Bảng bên trên viết xuống danh tự, nhưng tuyệt không cho phép dập tắt Kim Bảng quang, cũng chính là không cho phép cải biến Kim Bảng trạng thái. 
+
+Chỉ có khi hắn đi ra ngoài sau, nếu như phát hiện Kim Bảng chỉ là sáng, liền đem hắn dập tắt； nếu như là dập tắt, liền không đi phản ứng. 
+
+Đến tiếp sau, trong khi hắn hoàng phương người chơi nhìn đến Kim Bảng, nếu Kim Bảng hiện lên dập tắt trạng thái, nếu như nên người chơi trước đây chưa tại Kim Bảng đề danh, liền đề danh đồng thời đem Kim Bảng thắp sáng. 
+
+Kể từ đó, một cái xảo diệu mật hiệu liền tạo thành ——
+
+Bởi vì Lâm Sóc là duy nhất một cái có quyền dập tắt Kim Bảng quang mang người chơi, tổng cộng sáu người, trừ ra hắn chính mình, khi hắn dập tắt năm lần Kim Bảng sau, liền có thể trăm phần trăm xác định nhà mình còn lại năm người cũng đã tại Kim Bảng bên trên đề rơi xuống chính mình danh tự. 
+
+Cái này chính là đèn bên trong huyền cơ. 
+
+Đương nhiên, dập tắt năm lần Kim Bảng là vì trăm phần trăm xác định tất cả mọi người đều đi qua Kim Bảng, nhưng cái này là cực đoan tình huống, làm lại vẻn vẹn làm đã đề danh người chơi bị liên tục rút trúng lúc, nên tình huống mới được lập, mà cái này xác suất nói là đến gần vô hạn bằng không cũng không đủ. 
+
+Bởi vậy, tại thực thao bên trong, dập tắt bốn lần Kim Bảng cơ bản liền có thể phán định tất cả mọi người đều đã ở trên bảng đề cập qua danh tự, tiến tới có thể đập xuống cái nút kết thúc trò chơi. 
+
+Cho nên, Lâm Sóc mới có thể yêu cầu gia tăng chính mình tại trong đội bị rút trúng xác suất. Bởi như vậy, liền tương đương với tăng nhanh chính mình 「Kiểm tra Kim Bảng nhan sắc trạng thái」 Tần suất, do đó trợ giúp tại ngắn hơn thời gian bên trong phán đoán thế cục tình huống. 
+
+3 vòng sau, đi ra ngoài, phát hiện Kim Bảng lại phát sáng lên, vì vậy đem hắn ấn diệt. 
+
+Năm vòng sau, đi ra ngoài, phát hiện Kim Bảng như cũ ở vào dập tắt trạng thái, vì vậy trực tiếp trở về phòng không mài dấu vết. 
+
+Liền như vậy, vòng thứ sáu sau ——
+
+Đông đông đông. 
+
+Thang Tam cửa phòng bị gõ. 
+
+Ân? 
+
+Hắn nghi ngờ nhìn về phía đại môn, chính mình phía trước một vòng vừa mới đi ra ngoài, chẳng lẽ cái này một vòng lại bị rút trúng ? 
+
+Răng rắc. 
+
+Cửa phòng mở ra, ngoài cửa đứng đúng là Lam Tâm. 
+
+Nhưng mà, liền tại Thang Tam đang định đứng dậy đi ra ngoài lúc, lại thấy Lam Tâm cư nhiên trực tiếp cất bước đi đến, hơn nữa ba một tiếng đem cửa phòng đóng cửa! 
+
+Ngọa tào, cô nàng này muốn làm gì? Chẳng lẽ lại là vừa ý chính mình ? ! 
+
+Thang Tam bị sợ nhảy dựng, mắt thấy Lam Tâm ánh mắt sáng rực mà nhìn chằm chằm chính mình, hắn vô ý thức lui về sau hai bước. 
+
+Hắn đối với nữ nhân không có hứng thú, càng chuẩn xác điểm tới nói, hắn đối bất luận cái gì nhân loại đều không có tính xúc động, ngược lại là đối động vật.. Khục khục. 
+
+"Ngài tốt. " 
+
+Lam Tâm mỉm cười; "Chúc mừng ngài, rút trúng chúng ta 「Hạnh vận chi tử」 Danh ngạch. Hiện tại, ngài có thể lựa chọn phải chăng ôm cái này cơ hội. " 
+
+Nga đối, còn có cái đồ vật này. 
+
+Một mực không có xách, Thang Tam hơi kém đều quên cái này gốc. 
+
+" 「Hạnh vận chi tử」 Đến cùng là cái gì? Ta ôm cái này cơ hội lời nói, lại sẽ phát sinh cái gì? " 
+
+"Nếu như lựa chọn ôm, như vậy ngài đem đạt được ngoài định mức 【 thanh trừ】 cơ hội, đồng thời có thể đạt được trên tình báo ưu thế. Hơn nữa, nếu như ngài cuối cùng thu hoạch xuất sắc, đem đạt được càng nhiều ban thưởng. " 
+
+".. Khuyết điểm đâu? " 
+
+"Khuyết điểm chính là, nếu như ngài tại trở thành hạnh vận chi tử sau không có có thể thu hoạch xuất sắc, đều muốn chịu đến cự số lượng trừng phạt, nghiêm trọng nhất có thể chí tử vong. " 
+
+Lam Tâm mỉm cười trả lời. 
+
+Càng nhiều ban thưởng, tử vong trừng phạt...
+
+Thang Tam trầm mặc một hồi. 
+
+Lấy La Cừu thực lực, hẳn là có thể giết chết ít nhất một vị người chơi, nhiều lời nói hẳn là có hai người. 
+
+Như thế nhìn đến, đối phương trước mắt không nói ưu thế, ít nhất hẳn là còn không tính toán hoàn cảnh xấu. 
+
+Loại này tình huống phía dưới, nếu như chính mình có thể trở thành hạnh vận chi tử lời nói, liền tương đương với tại cái này cơ sở bên trên tiếp tục tăng giá cả, tiến thêm một bước đề cao đội lam chiến thắng xác suất. 
+
+Dù là trên tình báo ưu thế chưa hẳn hữu dụng, có thể【 thanh trừ】 năng lực là thật. 
+
+Chính mình nhất định phải thắng. 
+
+Nghĩ được như vậy, hắn cũng liền không do dự nữa, gật đầu; "Tốt, ta nguyện ý trở thành hạnh vận chi tử. " 
+
+"Thu được. " 
+
+Lam Tâm gật đầu; "Như vậy, ngài hiện tại sắp có được một lần thanh trừ 4 cái danh tự cơ hội. Nên cơ hội giới hạn lập tức duy nhất một lần sử dụng, ngươi có thể lựa chọn thanh trừ tùy ý Kim Bảng bên trên danh tự. " 
+
+"Cần chú ý là, khi ngài thành công thanh trừ danh tự sau, đối ứng bị thanh trừ người chơi sẽ thu được tương quan thông tri, nhưng hắn sẽ không biết là ngài thanh trừ tên của hắn. Nếu như không cách nào thanh trừ, ngài bên này cũng sẽ không đạt được bất luận cái gì nhắc nhở, hơn nữa sẽ tiêu hao hết cơ hội. " 
+
+Thanh trừ 4 cái danh tự? 
+
+Thang Tam trong lòng khẽ động, cái này thế nhưng là ưu thế thật lớn! 
+
+"Đội đỏ Kim Bảng 2 cái, hoàng đội Kim Bảng 2 cái! " 
+
+Hắn mang hơi tâm tình kích động nói ra! 
+
+"Tốt, yêu cầu của ngài đã thực hiện. " 
+
+Lam Tâm gật đầu; "Kế tiếp, ngài có thể tại ta nói ba cái tin tức bên trong tuyển chọn một cái tiến hành hiểu rõ. " 
+
+"Đệ nhất; Mặt khác hai đội trước mắt Kim Bảng bên trên phân biệt có mấy cái danh tự? " 
+
+"Thứ hai; Mặt khác hai đội trong tay trước mắt còn có hay không thanh trừ cơ hội? " 
+
+"Thứ ba; Trước mắt bên ta đội ngũ Kim Bảng bên trên tổng cộng có mấy cái danh tự? " 
+
+Cái này ba cái vấn đề...
+
+Nói thật, đều rất mê người. 
+
+Vấn đề thứ nhất, biết kia； vấn đề thứ ba, tri kỷ. 
+
+Nhưng tương đối mà nói, vấn đề thứ nhất không có như vậy tất yếu. Bởi vì chính mình vừa rồi đã thanh trừ hai cái danh tự, bọn hắn hai nhà Kim Bảng bên trên hiện tại đính thiên cũng liền bốn cái danh tự, minh bài chơi đều còn muốn một đoạn thời gian mới có thể gom đủ, dù sao không có khả năng liên tục hai lần đều vừa vặn rút trúng còn không có viết danh tự người. 
+
+Đến nỗi vấn đề thứ ba, liền tính toán biết rõ Kim Bảng bên trên có mấy cái danh tự lại có thể thế nào? Trừ phi vừa lúc là sáu cái danh tự, nếu không cho dù là năm cái, cũng không biết còn lại còn có ai không có điền qua danh tự, đối chính mình đến nói ý nghĩa không lớn. 
+
+Cân nhắc chốc lát, hắn cảm giác vấn đề thứ hai mấu chốt nhất. 
+
+Chỉ cần xác nhận một điểm này, ít nhất có thể giải mặt khác hai nhà trước mắt còn có hay không thanh trừ nhà mình danh tự năng lực. 
+
+Bởi như vậy, trong lòng càng có đáy. 
+
+Vì vậy, hắn trả lời; "Ta lựa chọn vấn đề hai. " 
+
+"Tốt. " 
+
+"Đối với nên hỏi đề, câu trả lời của ta là; Đỏ vàng hai đội trước mắt trên tay bên trong đã mất thanh trừ cơ hội. " 
+
+"Tốt, hạnh vận chi tử khâu đến đây là kết thúc. " 
+
+Lam Tâm hướng hắn hạ thấp người hành lễ, đón lấy rời khỏi gian phòng. 
+
+"Chúc ngài hảo vận. "

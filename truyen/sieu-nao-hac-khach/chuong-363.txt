@@ -1,0 +1,123 @@
+Chương 359: Hai cái tình báo
+
+Ngày thứ hai, Đái phụ đạo viên đi tới 604 phòng ngủ hiểu rõ tình huống, bởi vì hắn thật sự không yên lòng người học sinh này, đối phương tựa hồ một bộ không phải là rời đi không thể bộ dạng.
+
+ Vừa hỏi dưới, thế mới biết, nguyên lai Lâm Hồng đúng là đã muốn rời đi.
+
+ Điều này làm cho hắn có chút nộ không thể mấy, Phụ đạo viên quyền uy lần nữa bị khiêu chiến, hắn cảm giác mình phải cần làm chút gì.
+
+ "Các ngươi nghĩ biện pháp thông báo hắn, nếu như hắn không trở lại tham gia cuối kỳ cuộc thi, ta sẽ dốc lòng cầu học trường học xin phép khai trừ hắn!" Đái phụ đạo viên bỏ xuống những lời này lúc sau, liền nổi giận đùng đùng rời đi.
+
+ "Xong, lần này Đái Tiểu Bàn tựa hồ là đến thật sự rồi." Ngô Đông có chút bận tâm nói.
+
+ Trương Đạt bĩu môi; "Hắn đến thật sự cũng vô dụng, lão Đại lần này cũng là đến thật sự, hiện tại chúng ta căn bản liên lạc không được hắn, làm sao thông báo?"
+
+ "Chúng ta lo lắng cũng vô dụng, lão Đại trước khi rời đi liền đã có cái này chuẩn bị tâm lý. Thật ra thì dựa theo hắn kỹ thuật, lại tiếp tục ở đây bên trong đi học cũng không còn ý tứ, hắn hiện tại đi học cùng không hơn học, căn bản không có gì khác biệt, bình thời cũng không phải không hơn khóa sao?" Lý Kỳ cũng đem so với so sánh thông thấu.
+
+ "Ngươi nói không sai, nên để làm chi đi, lão Đại tự có phân tấc." Trương Đạt nói xong, bắt đầu thay quần áo, "Ta đi Hình Ý Đạo hiệp hội hoạt động phòng, các ngươi có đi hay không?"
+
+ 604 phòng ngủ vài cái người, đều là Hình Ý Đạo hiệp hội hội viên, đây là bởi vì hiệp hội xin phép nhất định phải hai mươi người danh sách, ban đầu nóng lòng tạo dựng hiệp hội, cho nên bọn họ phòng ngủ người đều góp đủ số.
+
+ Ngô Đông nói; "Ta không đi, ta muốn đi Nhà thư viện điều tra tài liệu."
+
+ Ngô Đông hiểu rõ xong máy tính linh kiện kiến thức lúc sau, liền tại Lâm Hồng theo đề nghị bắt đầu học tập c ngôn ngữ , chờ hắn đem c ngôn ngữ căn bản ngữ pháp cùng chức năng học tập được không sai biệt lắm, hắn bắt đầu có cái nghi vấn, học tập môn này ngôn ngữ rốt cuộc có thể làm cái gì?
+
+ Học tập những thứ này hàm số cùng phép tính mục đích là cái gì?
+
+ Hắn nghĩ chính mình làm ít đồ, nhưng bởi vì hắn đối với phương diện này không có gì kinh nghiệm, luôn là muốn làm nhưng có không biết nên làm cái gì hảo, cảm giác mỗi ngày làm một ít.
+
+ Lúc này, Lâm Hồng hỏi hắn một cái vấn đề; "Ngươi sau đó là muốn làm ứng dụng phần mềm vẫn là làm tầng dưới chót hệ thống khai phá?"
+
+ Ứng dụng phần mềm, chính là bình thời tại trong máy vi tính vận hành những thứ kia thường dùng phần mềm, vận hành vào thao tác hệ thống thượng tầng ứng dụng tầng, nhiều nhất chỉ đề cập một ít hệ thống điều phối sử dụng lập trình, hoàn toàn không cần suy nghĩ tầng dưới chót chi tiết.
+
+ Mà tầng dưới chót hệ thống khai phá, thì cần xâm nhập hiểu rõ thao tác hệ thống tầng dưới chót vận hành nguyên lý, cần biết phần cứng cụ thể kết cấu, dùng phần mềm phương thức đi thao tác phần cứng.
+
+ Ngô Đông phí thời gian một ngày tại Nhà thư viện tìm kiếm đáp án, cuối cùng cho ra trả lời là người sau.
+
+ Cho nên, Lâm Hồng liền cho hắn một cái hạng mục làm, khiến hắn dùng phần mềm thực hiện một cái đơn giản máy ảo, mô phỏng 8086 cái này một 16 vị CPU chức năng.
+
+ Cái này máy ảo phần mềm, vận hành vào thao tác hệ thống ứng dụng tầng, nhưng là nó lại mô phỏng một cái căn cứ vào x86 tiêu chuẩn p c hoàn cảnh. Cái này hoàn cảnh cùng bình thường máy vi tính giống nhau, đều có Chip tổ, CPU, Ram, card màn hình, card âm thanh, network card, phần cứng, quang khu, usb máy kiểm soát, s csi máy kiểm soát.. vv thiết bị, cung cấp cái này ứng dụng trình tự "Cửa sổ" chính là máy ảo Computer.
+
+ Ở nơi này máy ảo bên trong , có thể tiến hành hệ thống lắp đặt, tỷ như trực tiếp đem windows hoặc là Linux hệ thống lắp đặt đến bên trong, thao tác hệ thống giống nhau bình thường vận hành, bọn họ sẽ cho là mình vận hành tại chân thực phần cứng phía trên.
+
+ Dĩ nhiên, đây là một cái vô cùng phức tạp đồ, nếu muốn đem những công năng này toàn bộ thực hiện ra ngoài, bằng Ngô Đông lực lượng một người, căn bản không thể nào hoàn thành.
+
+ Lâm Hồng chỉ là khiến hắn thực hiện đối 8086 CPU mô phỏng, cùng với đơn giản vài cái chỉ lệnh tập mà thôi.
+
+ Tỷ như, đem CPU mô phỏng đi ra lúc sau, thực hiện đơn giản add chỉ lệnh, ở bên trong thực hiện số nguyên gia tăng.
+
+ Nếu muốn thực hiện cái này máy ảo, nhất định phải sẽ đối máy vi tính tạo thành cùng nguyên lý vô cùng hiểu rõ, nhất là CPU cụ thể kết cấu, tỷ như CPU từ những Processor register tạo thành, những thứ này Processor register phân biệt hành động tác dụng gì, số liệu là như thế nào ở nơi này chút ít Processor register giữa dòng động. . vv.. vv.
+
+ Quá trình này người bình thường còn thật không biết như thế nào đi làm.
+
+ Bất quá không quan hệ, Lâm Hồng đã đem muốn học tập kiến thức, cùng với như thế nào biên soạn cái này máy ảo trình tự toàn bộ viết thành rồi một cái danh sách, Ngô Đông chỉ cần dựa theo cái này danh sách đi học tập là được.
+
+ Ngô Đông chịu tốn tâm tư nghiên cứu, học tập đồ đến thật nhanh, nhưng là chân chính nếu muốn đem danh sách phía trên chỉ là toàn bộ nắm giữ lại cũng không rất là chuyện dễ dàng, trong khoảng thời gian này, hắn nhất định cần thường xuyên ngâm mình ở trong tiệm sách rồi.
+
+ Hắn đã muốn quyết định, phóng nghỉ đông lúc sau cũng không trở về, trực tiếp lưu trường học. Một mặt tiết kiệm lộ phí chi tiêu, ở một phương diện khác chuyên tâm học tập tương quan kiến thức, đem điều này máy ảo cho làm ra đến.
+
+ Khi nghe được Trương Đạt nói lúc sau, Lý Kỳ cũng lắc đầu; "Ta cũng vậy không đi, nghĩ tại phòng ngủ ngủ một giấc."
+
+ Trương Đạt vừa nghe không khỏi nói; "Lão Tứ, ngươi không muốn đi cũng phải đi, lão Đại lúc rời đi đã thông báo rồi, ngươi lúc sau giảm cân kế hoạch từ ta hỗ trợ giám đốc thi hành, hắn nói nếu như ở hắn trở lại phía trước, ngươi nếu như không giảm đi mười cân, bắt ta thử hỏi."
+
+ "A? Không thể nào?"
+
+ Lý Kỳ vừa nghe có chút trợn tròn mắt, hắn vốn cho là lão Đại rời đi, hắn có thể triệt để giải phóng, lại không nghĩ rằng còn đặc biệt đem giúp hắn giảm cân chuyện này giao cho lão Nhị.
+
+ Cái này sấp sỉ một cái học kỳ xuống tới, Lý Kỳ quả thực đều không biết mình là như thế nào tới đây.
+
+ Hắn hiện tại cực độ hối hận ban đầu "Ủy thác" lão Đại giúp hắn giảm cân, 1 khối tiền a, tại sao ban đầu sẽ quỷ thần xui khiến cho lão Đại 1 khối tiền?
+
+ Lý Kỳ hiện tại thể trọng đã muốn giảm bớt ít nhất 50 cân, đây đều là cái này học kỳ tới nay bị Lâm Hồng đốc thúc cùng giám đốc thành quả Lâm Hồng yêu cầu hắn mỗi ngày sáng sớm cùng buổi tối đều muốn tôi luyện thân thể, trừ bỏ bình thường ăn cơm, không cho phép ăn cơm đồ ngọt cùng nhiệt lượng cao rác rưởi thực phẩm.
+
+ Hơn nữa, những chuyện này Lâm Hồng còn không tự mình thi hành, toàn dựa vào Lý Kỳ cảm thấy.
+
+ Mỗi cách mấy ngày, Lâm Hồng liền trở lại kiểm tra một lần, một khi phát hiện Lý Kỳ không có dựa theo những thứ này quy tắc đi làm, liền gấp bội trừng phạt, tự mình mang theo Lý Kỳ ra thao trường trên sân đi thao luyện, cái kia cường độ, quả thực so quân huấn còn muốn biến thái.
+
+ Lý Kỳ cũng không biết chuyện gì xảy ra, lão đại hảo giống như mỗi ngày tại chỗ nào đó len lén nhìn mình chằm chằm giống nhau, chỉ cần hắn nói láo, không có tôi luyện liền nói mình tôi luyện rồi, đối phương nhất định sẽ biết.
+
+ Như thế hai lần lúc sau, hắn cũng không dám nữa nếm thử lần thứ ba, bởi vì Lâm Hồng đã nói, nếu như lần nữa nói láo, hắn liền mang theo Lý Kỳ đi dã ngoại sinh tồn nửa tháng, một lần đem thể trọng cho giảm xuống tới.
+
+ Lý Kỳ triệt để đàng hoàng rồi, hắn căn bản không dám khiêu chiến Lâm Hồng quyền uy, bởi vì lão Đại đối trong phòng ngủ tất cả những người khác đều tốt, chính là đối với hắn không có sắc mặt tốt, nếu là chọc cho hắn tức giận, hắn có vô số loại phương pháp làm cho mình sống không bằng chết. Hắn lần trước liền thử qua một lần, đến nay ký ức hãy còn mới mẻ.
+
+ Lý Kỳ tinh thần nhất thời uể oải, đàng hoàng đi theo lão Nhị phía sau, đi rồi Hình Ý Đạo hiệp hội hoạt động phòng.
+
+ Mà đang lúc Trương Đạt bọn họ đi ra phòng ngủ thời điểm, Lâm Hồng đã muốn ngồi lên rồi đi bay đi Mỹ quốc chuyến bay.
+
+ Hôm nay rạng sáng thời điểm, Lâm Hồng thiết trí tình báo nhắc nhở cơ chế trong lúc bất chợt bị gây ra rồi, một cấp báo động.
+
+ Cái này ý nghĩa, Siêu Cấp worm đã muốn sưu tập tới rồi có liên quan Khắc Lai Nhĩ tin tức.
+
+ Đang tại hoàn thiện Siêu não CPU Lâm Hồng, lập tức tinh thần rung lên, đăng ký internet tra xét đứng lên.
+
+ Tin tức này là từ Mỹ quốc quốc gia An Ninh Cục tình báo kho số liệu bên trong sưu tập đến, Lâm Hồng đem phần này dưới hồ sơ năm đến bổn địa, cẩn thận đọc lúc sau, phát hiện Mỹ quốc quốc gia An Ninh Cục nhân viên tình báo đã tại trọng điểm điều tra An Cách Lạp Tư công ty tình huống cụ thể.
+
+ Đây là một phần tương đương cặn kẽ điều tra báo cáo, bao gồm rồi An Cách Lạp Tư công ty từ thành lập đến bây giờ tất cả đối ngoại lui tới nghiệp vụ, trong đó còn có một chút cơ mật tài liệu, tỷ như những năm gần đây, công ty này đang bí mật nghiên cứu tên là "Tín ngưỡng" "Thần bí điện tử thiết bị" .
+
+ Có thể nhìn ra được, Mỹ quốc quốc gia An Ninh Cục người nhìn lên An Cách Lạp Tư công ty đã không phải là một ngày hay hai ngày thời gian, bọn họ có thể nắm giữ những tin tình báo này, trong đó có rất lớn bộ phận là bởi vì phái rồi nằm vùng nguyên nhân.
+
+ Trong tình báo biểu hiện, An Cách Lạp Tư công ty thay vì nói là một cái công ty, còn không bằng nói là một cái tông giáo, hắn lãnh tụ là bị thành viên thân thiết xưng là "Giáo chủ" nhân vật thần bí.
+
+ Trước đó, An Cách Lạp Tư nội bộ bền chắc như thép, tuy nhiên Mỹ quốc quốc gia An Ninh Cục người đã kinh thành công nằm vùng đi vào hảo hơn ba năm, nhưng là nhưng vẫn không có thể đạt được hữu hiệu tình báo, bất quá gần đây trong bọn họ bộ xảy ra một ít chuyện, thành viên nòng cốt có điều lưu thất, nên nằm vùng rốt cục đạt được đề thăng, lúc này mới có thể tiếp xúc hữu dụng tình báo.
+
+ Nên danh nằm vùng trở lại, An Cách Lạp Tư là một cái vô cùng khủng bố tổ chức, hơn nữa tại kế hoạch một cái khiếp sợ thế giới hoạt động khủng bố, thành viên tổ chức thành phần vô cùng phức tạp, đã muốn thẩm thấu đến thế giới các cái ngành trong đó.
+
+ ".. Giáo chủ là một vị có thần bí lực lượng đáng sợ mà người vĩ đại vật, lời của hắn có cực mạnh đầu độc lực, ta chỉ nghe qua hắn một lần giảng đạo, nhưng chỉ vẻn vẹn là như vậy một lần bình thường giảng đạo, liền để ta thiếu chút nữa bỏ qua nội tâm lập trường, triệt để trở thành An Cách Lạp Tư một thành viên. Ta không cách nào xác định, nhiều nghe mấy lần giáo chủ giảng đạo lúc sau, có hay không còn có thể nhớ được sứ mạng của mình.."
+
+ Trong tình báo còn biểu hiện, gần đây An Cách Lạp Tư nội bộ xuất hiện một vài vấn đề, nếu như quốc gia An Ninh Cục thật sự sẽ đối hắn tiến hành thủ tiêu lời nói, gần đây một thời gian ngắn chính là tốt nhất thời kỳ.
+
+ Về phần An Cách Lạp Tư nội bộ rốt cuộc xảy ra vấn đề gì, người này nằm vùng cũng không hiểu biết, trước mắt hắn cấp bậc còn không cách nào tiếp xúc đến cái này một tầng thứ nội dung.
+
+ Lâm Hồng nhìn đến Phần này tình báo lúc sau, nguyên bản cũng chỉ là muốn cho Hắc Sư công ty trọng điểm quản chế một chút, bất quá kế tiếp lại truyện tới một tình báo, khiến hắn triệt để ngồi không yên.
+
+ FBI tình báo kho số liệu bên trong cũng xuất hiện một phần tình báo, Phần này tình báo Mỹ quốc quốc gia An Ninh Cục cái kia phần tình báo hiển nhiên là hoàn toàn độc lập.
+
+ Phần này tình báo biểu hiện, An Cách Lạp Tư "Giáo chủ" đại nhân đem tham gia tại Mỹ quốc New Jersey Princeton cử hành thứ bảy giới Thế Giới tông giáo Hòa Bình hội nghị.
+
+ Lâm Hồng mặc dù không có tại FBI kho số liệu bên trong sưu tập đã có dùng tin tức, nhưng là từ Phần này tình báo liền có thể thấy được, FBI rất hiển nhiên cũng đối An Cách Lạp Tư cái này tổ chức chú ý đã lâu rồi, bằng không cũng sẽ không có như vậy một cái tình báo truyền đến.
+
+ Biết được cái này tình báo lúc sau, Lâm Hồng rốt cuộc ngốc không được rồi, hắn phải cần tự mình đi một chuyến Mỹ quốc.
+
+ oOo 
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

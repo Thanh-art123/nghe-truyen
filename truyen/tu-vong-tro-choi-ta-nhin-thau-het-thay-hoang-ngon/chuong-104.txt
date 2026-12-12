@@ -1,0 +1,107 @@
+Chương 29: Tối ưu giải cùng chính xác giải
+
+Chương 29; Tối ưu giải cùng chính xác giải
+
+Tại cái này trò chơi bên trong, đại bộ phận quy tắc đều tại văn tự miêu tả bên trong nâng lên, hơn nữa cấp ra cụ thể trị số. Nhưng mà, có một hạng trị số lại bị đã ẩn tàng đứng lên.
+
+Đây cũng không phải là là cố ý ẩn tàng, mà là cái này trị số không cách nào chuẩn xác định lượng, bởi vì nó đối với bất đồng người đến nói là bất đồng ——
+
+Cũng tức chạy trốn tốc độ.
+
+Bình quân đến nói, bình thường trưởng thành nam tính trăm mét chạy tốn thời gian ước 14s, trưởng thành nữ tính tốn thời gian ước 17s. Nhưng mà, cân nhắc đến tại truy đuổi Diệu Oa quá trình bên trong Diệu Oa cũng sẽ hướng phía trước di động, thực tế truy đuổi lộ trình tất nhiên lớn hơn 100m, lại tại trong rừng tốc độ chạy trốn tất nhiên so ra kém tại nhựa plastic đường chạy bên trên toàn lực chạy trốn tốc độ, bởi vậy đại khái có thể kế nam tử tốc độ vì 6m/s, nữ tính tốc độ vì 5m/s.
+
+Đương nhiên, căn cứ cá thể bất đồng, cái này số liệu cũng sẽ có một chút khác biệt, nơi này chỉ là làm một cái điểm chính nói rõ.
+
+Hiện tại, hồi tưởng trò chơi nội dung
+
+Trò chơi bắt đầu lập tức, độc tố liền bắt đầu có hiệu lực. Nếu như người chơi có thể tại trong thời gian ngắn làm ra quyết định một đao chém đứt chính mình cổ tay, cũng liền không có đến tiếp sau chuyện.
+
+Nói cách khác, trả giá thụ thương đại giới đổi lấy mạng sống cơ hội, mặc dù đến tiếp sau cũng có thể có thể đụng với vấn đề khác, nhưng ít ra sẽ không bị rắn độc giết chết. Cái này không phải 「Tối ưu giải」 nhưng là vạn năng 「Chính xác giải」.
+
+Nhưng mà, cái này 「Chính xác giải」 Là có có tác dụng trong thời gian hạn định hạn chế, bởi vì nhất định phải tại 10s bên trong chém đứt cổ tay, mà chém đứt quá trình lại sẽ tốn thời gian ước 1s. Nói cách khác, người chơi nếu như quyết định lựa chọn cái này tuyển hạng, nhất định phải muốn tại 9s bên trong làm ra lựa chọn, nếu không đáp án này liền sẽ từ 「Chính xác giải」 Biến thành 「Sai lầm giải」 trò chơi thất bại.
+
+Lại đến phân tích cái thứ ba tuyển hạng, mỗi lần cầu nguyện đều có 25% xác suất đạt được một cái Diệu Oa, nhưng mỗi lần cầu nguyện cần hao phí 15s. Nói cách khác, người chơi tối đa chỉ có thể làm 3 lần cầu nguyện, bởi vì nếu như cầu nguyện 4 lần, luôn tốn thời gian 60s, dù là tại trò chơi vừa mới bắt đầu liền làm ra lựa chọn lại lần thứ tư vừa vặn chiếm đến một cái Diệu Oa, ngươi cũng tới không kịp liếm láp chất nhầy giải độc, đem trực tiếp độc dậy thì vong.
+
+Đồng dạng, nếu như người chơi tại trò chơi bắt đầu 13s sau mới làm ra quyết định, như vậy cầu nguyện số lần đem sẽ từ 3 lần biến thành 2 lần, bởi vì quá trình giải độc còn cần 2 giây. Mà Thất Hi là tại trò chơi bắt đầu 10s sau lựa chọn cái này tuyển hạng, như vậy, nàng được cứu xác suất chính là; 75%*75%*75% = 42% 142% = 58% cái này giá trị là cố định.
+
+Lại đến nhìn đệ nhất cùng cái thứ hai tuyển hạng, dứt bỏ lộ trình không nói chuyện, chợt nhìn, hướng phía trước hoặc hướng phía sau chạy đạt được giống cái Diệu Oa xác suất đều là 50% cho nên vô luận chọn cái nào đều không có khác nhau ——
+
+Thật là như vậy sao?
+
+Đương nhiên không.
+
+Chạy về phía trước, đạt được giống cái Diệu Oa xác suất đúng là 50% không sai, nhưng mà hướng phía sau chạy trốn đến giống cái Diệu Oa xác suất nhưng là 66.6%.
+
+Đạo lý này kỳ thật rất đơn giản.
+
+Ném ra ngoài một mai tiền xu, bài trừ dựng đứng tình huống, chính phản hai mặt xác suất theo thứ tự là 50%.
+
+Ném ra ngoài hai mai tiền xu, tức thì chia làm ba loại tình huống.
+
+Hai cái tiền xu đều là chính diện, cái này xác suất vì 25%； hai cái tiền xu đều là phản diện, cái này xác suất vì 25%. Bởi vậy, vừa đúng nhất chính nhất phản xác suất liền vì 50% bởi vì cái này trong đó bao hàm 「Chính phản」 Cùng 「Phản chính」 Hai loại khả năng.
+
+Tại cái này vấn đề bên trong cũng tương tự, phía sau hai cái Diệu Oa, đã biết trong đó một cái vì giống đực, như vậy liền loại bỏ xếp đặt tổ hợp bên trong 「Thư thư」 còn lại chính là 「Hùng thư」 「Thư hùng」 Cùng 「Hùng hùng」.
+
+Rất hiển nhiên, một hùng một thư xác suất chiếm được 2/3, cũng chính là 66.7%.
+
+Như vậy, có phải hay không nói vô não tuyển cái này chính là chính giải?
+
+Đương nhiên không phải.
+
+Bởi vì, mặc dù hai cái Diệu Oa một hùng một thư xác suất vì 66.7% nhưng bởi vì nhân loại không cách nào phân biệt Diệu Oa giới tính, cho nên cần từng bước từng bước thử.
+
+Nói cách khác, dù cho người chơi chiếm đến một hùng một thư hai cái Diệu Oa, lần thứ nhất liếm láp đến giống cái Diệu Oa xác suất cũng chỉ có 50%.
+
+Tại cái này cơ sở bên trên, thời gian liền sẽ trở thành ước thúc
+
+Lấy nam tính 6m/s nêu ví dụ, giả thiết người chơi cần x giây đuổi theo Diệu Oa, có thể phải phương trình; 6x = 2x+100 giải phải x = 25.
+
+Nói cách khác, giả thiết một tên nam tính người chơi rất xoắn xuýt, thẳng đến đệ 20s mới làm ra quyết định, các loại đuổi theo Diệu Oa thời điểm, thời gian liền chỉ còn 15s, hắn chỉ còn lại liếm láp một cái Diệu Oa thời gian.
+
+Cho nên, lúc này, hắn còn sống xác suất cũng chỉ có 66.6%x0.5 = 33.3% cũng chính là 1/3, thậm chí còn không bằng tuyển tuyển hạng 1.
+
+Đây cũng chính là Lâm Sóc nói hắn cùng Thất Hi đều làm ra 「Tối ưu giải」 Nguyên nhân.
+
+Lâm Sóc đại khái chỉ tốn 7s cấp ra trả lời, bởi vậy hắn lựa chọn tuyển hạng 2, cái này với hắn mà nói là tối ưu giải, hắn đem có 66.6% xác suất còn sống.
+
+Thất Hi bỏ ra10s cho ra trả lời, giả thiết nàng tốc độ chạy trốn là nữ tính bình quân tốc độ, như vậy có thể phải phương trình; 5x = 2x+100, x = 33.3, tăng thêm nàng suy nghĩ hao phí thời gian, chính là 43s tả hữu, còn sót lại 17s không đủ để để cho nàng liếm láp hai cái Diệu Oa, cho nên nếu như nàng đi theo Lâm Sóc lựa chọn tuyển hạng 2, như vậy nàng còn sống xác suất phải chém nửa, chỉ có 33.3%.
+
+Bởi vì nữ tính tốc độ chạy trốn phổ biến chậm tại nam tính, nếu như nàng muốn nghĩ lựa chọn tuyển hạng 2, liền có nghĩa là nàng suy nghĩ tốc độ nhất định phải so Lâm Sóc càng nhanh, cũng chính là tại 6.6s bên trong cho ra đáp án.
+
+Có thể cái này độ khó quá cao. Dù là phản ứng lại nhanh, tính toán cũng cần thời gian nhất định.
+
+Bởi vậy, đối với nàng mà nói 「Tối ưu giải」 Không hề nghi ngờ là tuyển hạng 3, nàng đem người này đạt được 58％ tỉ lệ sống sót.
+
+Diệp Hội An biểu hiện kém một chút, nếu như nàng phản ứng càng mau một chút lời nói, cũng có thể như Thất Hi như vậy lựa chọn tuyển hạng 3.
+
+Đáng tiếc, nàng hao phí 16s tả hữu suy nghĩ thời gian, bởi vậy đối với nàng mà nói, tuyển hạng 2, 3, 4 lộ cũng đã bị phá hỏng, lưu cho nàng chỉ có tuyển hạng 1, cũng chính là 50% còn sống xác suất.
+
+"Cái này trò chơi thú vị địa phương liền ở chỗ, căn cứ người chơi bản thân thân thể tố chất bất đồng, suy nghĩ thời gian bất đồng, cuối cùng chính giải cũng đều không giống nhau, bọn nó sẽ theo trò chơi tiến trình biến hóa mà biến hóa. "
+
+Thất Hi nhẹ giọng nói ra.
+
+Cũng liền tại bọn hắn nói chuyện ở giữa, trò chơi kết thúc.
+
+Tại Ishihara Yui cùng Diệp Hội An sau đó, Tào Nhạc, Bách Tuế San cùng Phương Hâm cùng cũng trước sau cấp ra bọn hắn đáp án —— không hẹn mà cùng lựa chọn tuyển hạng 1.
+
+Đối bọn hắn đến nói, cái này là hiện tại duy nhất có thể lấy lựa chọn tuyển hạng.
+
+Tại Lâm Sóc nhìn đến, so sánh với, cái này trò chơi muốn so Bạch Quỷ phía trước cái kia cái gọi là dự kiến tương lai càng có ý tứ.
+
+"Rất lợi hại. "
+
+Thanh Tiên ba ba ba mà khua lên chưởng, trong mắt tràn đầy tán thưởng thưởng thức chi ý.
+
+"Không hổ là đều là đều bị 「Truyền thuyết」 Cấp khế linh vừa ý người chơi. "
+
+Nga?
+
+Nghe vậy, Lâm Sóc cùng Thất Hi vô ý thức nhìn lẫn nhau một mắt.
+
+"Đến nỗi các ngươi vừa rồi nâng lên ban thưởng, hì hì, kỳ thật a, ta vốn là không chuẩn chuẩn bị cái gì ban thưởng. Nhưng là đâu, ta hiện tại phát hiện ta thật thích các ngươi. Cho nên, ta sẽ xin chỉ thị chủ nhân, chủ nhân tựa hồ cũng đối với các ngươi rất cảm thấy hứng thú đấy. "
+
+"Các loại tất cả trò chơi kết thúc sau, chủ nhân có lẽ sẽ đến đơn độc tìm các ngươi nga. Đến lúc đó có cái gì yêu cầu lại đi cùng hắn xách a, hắn thủ bút cần phải so với ta lớn đâu. "
+
+Nói xong, nàng đứng người lên, hướng hai người cung kính thi lễ một cái.
+
+"Tốt, vui sướng nói chuyện phiếm thời gian kết thúc, kế tiếp thỉnh nhị vị tiếp tục hướng phía trước, tiến vào trận thứ hai trò chơi. "

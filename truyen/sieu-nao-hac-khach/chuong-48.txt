@@ -1,0 +1,57 @@
+Chương 48: LOGGER32 Software Phụ Trợ Radio
+
+Tại thuần túy vô tuyến điện thời đại, nghiệp dư vô tuyến điện giới các tiền bối có rất ít phụ trợ công cụ, cá nhân máy vi tính trên thực tế là so vô tuyến điện bản thân càng thêm kỳ lạ quý hiếm, càng thêm thần bí đồ vật, cho nên các loại như radio nhật kí thường viết một số tư liệu, đều là nhờ bọn hắn trao đổi nhau QSL cards cũng như không biết mệt mỏi tìm hiểu mà có, công việc tuy phức tạp và mệt mỏi nhưng bọn hắn làm không biết mệt mỏi như một niềm vui thú.
+
+ Theo cá nhân máy vi tính leo lên lịch sử sân khấu và từ đó mãnh liệt phát triển, Máy vi tính dần dần cũng tiến nhập HAM đám bọn họ tầm mắt. HAM bản thân tựu là một đám IQ cao, là quần thể vui với tiếp nhận cái mới cùng khiêu chiến, đem làm bọn hắn phát hiện Máy vi tính thậm chí có lấy so vô tuyến điện càng lớn niềm vui thú, càng nhiều nữa câu đố đợi bọn hắn đi thăm dò cùng phát hiện thời điểm, rất nhiều HAM nhao nhao chuyển hướng về phía máy vi tính thế giới. Bọn hắn phát hiện, cái thế giới này là một cái càng thêm rộng lớn bao la bát ngát có đợi bọn hắn khai khẩn toàn bộ đại lục mới, so vô tuyến điện thế giới càng thêm thần bí, càng thêm tự do.
+
+ Đương nhiên, tuyệt đại đa số HAM cũng chưa xong toàn bộ vứt bỏ chính mình HAM thân phận, mà là thường xuyên tìm kiếm một cách nào đó không phải vứt bỏ thứ nào cả.
+
+ Dần dà, vì vậy liền có HAM bắt đầu nghĩ đến như thế nào lại để cho máy vi tính vì chính mình vô tuyến điện kiếp sống đến phục vụ rồi.
+
+ Cá nhân máy vi tính cường đại công năng một trong là công tác thống kê cùng tính toán, mà vô tuyến điện đang tiến hành liên lạc thời điểm, đối với liên lạc số liệu tiến hành công tác thống kê lượng công việc đều dị thường khổng lồ, bình thường cần hao phí của HAM đại lượng thời gian, hơn nữa có đôi khi bởi vì chỉ là bởi vì một cái thật nhỏ số liệu công tác thống kê sai lầm, mà hỏng hết.
+
+ Vì vậy, đủ loại chuyên môn vì phụ trợ HAM tiến hành nghiệp dư vô tuyến liên lạc Software liền dần dần xuất hiện, hơn nữa bởi vì HAM tự nhiên cự ly xa thông tin tiện lợi tính, mọi người tại chính mình trong vòng luẩn quẩn từng người truyền bá lấy những Software này, chia sẻ Software sử dụng tâm đắc cùng với không ngừng cho Software tác giả phản hồi sử dụng tình huống, đề nghị cải tiến cùng với các loại BUG.
+
+ Một ít tác giả chế tác Software dần dần trổ hết tài năng, những Software này chẳng những công năng cường đại, chuyên môn vi HAM sở dụng, hơi trọng yếu hơn một điểm, những Software này đều là miễn phí đấy. Mọi người phi thường cam tâm tình nguyện đem tác phẩm của mình chia sẻ cho từng người đích hảo hữu, lại để cho bọn hắn có thể hưởng thụ đến chính mình cho bọn hắn mang đến tiện lợi.
+
+ Câu đầu tiên của sổ tay của HAM thường được viết
+
+ "Hữu ái —— có kiên nhẫn chờ đợi trả cũng như kiên nhẫn gửi đi, đối với sơ học giả hữu hảo mà chỉ đạo cùng thảo luận, vì người khác lợi ích cung cấp thiện ý trợ giúp, hợp tác cùng cân nhắc."
+
+ Rất hiển nhiên, những Software tác giả đúng là từ các tiền bối lưu truyền tới nay tốt đẹp truyền thống, không có những cái này cơ bản chuẩn tắc, nghiệp dư vô tuyến điện thế giới khả năng sẽ lâm vào hỗn loạn, mà không giống như bây giờ tràn đầy sung sướng cùng ấm áp.
+
+ Nghiệp dư vô tuyến điện thế giới, là một cái tràn ngập ôn nhu thế giới, tuy nhiên sóng vô tuyến điện vô hình vô sắc, bầu trời đêm lãnh tịch vô cùng, nhưng sóng điện lại là có thêm độ ấm đấy, đầy những lời mọi người chúc phúc cùng ân cần thăm hỏi, bay qua núi cao, vượt qua biển cả, đem bất đồng dân tộc, bất đồng quốc gia người yêu thích liên hệ cùng một chỗ. Tuy khả năng mọi người ngôn ngữ không đồng nhất, mọi người trước đây hoàn toàn lạ lẫm, nhưng chỉ cần trên báo chính mình ID, bất kể là cao thủ hay là newbie, đều cũng tìm được nhiệt tình chiêu đãi cùng chỉ dẫn.
+
+ Đoạn Phi lấy được Software, là một Software rất được HAM hoan nghênh LOGGER32, cái này Software tác giả là Bob Furzer, ID; K4CY.
+
+ Software giao diện là toàn Anh văn đấy, Đoạn Phi Anh văn trình độ cũng không tệ, hơn nữa đối với cái này Software cũng phi thường quen thuộc, thao tác bắt đầu thuận buồm xuôi gió. Mà Hứa Văn Tĩnh thì không có đạt tới cái kia trình độ, hơn nữa đối với Software chưa quen thuộc, khoảng chừng bên cạnh quan sát đều có chút cố hết sức.
+
+ Bất quá nàng cũng đã nhìn ra, LOGGER32 công năng phi thường cường đại, cực đại đơn giản hoá nhật ký ghi chép cùng công tác thống kê quá trình, chỉ cần đưa vào mấu chốt tham số, có thể tự động tiến hành tính toán công tác thống kê, hơn nữa, thông qua một ít chuyên dụng tiếp lời, còn có thể đem cái này Software trực tiếp nhận được radio tương quan tiếp lời tiến tới đi số liệu kiểm tra đo lường cùng giám sát và điều khiển.
+
+ Tại Software phía bên phải, thậm chí còn có một cửa sổ biểu hiện ra một tấm thế giới địa đồ, nàng có thể tại trên địa đồ biểu hiện liên thông trong quá trình xuất hiện radio thực tế vị trí, còn có trên bầu trời nghiệp dư vệ tinh quỹ tích cùng bao trùm phạm vi.
+
+ Chức năng này đối với nghiệp dư vô tuyến điện kẻ yêu thích đặc biệt hữu dụng, bởi vì thượng diện biểu hiện chính là dùng vị trí của mình làm trung tâm mà chứng kiến thế giới trên bản đồ khoảng cách cùng thực tế khoảng cách thành có quan hệ trực tiếp đấy.
+
+ Thao tác người có thể rất thuận tiện mà thông qua thượng diện biểu hiện tham số đến xác định liên lạc radio chỗ phương hướng, do đó điều chỉnh anten chỉ hướng cùng tần suất, cũng có thể trực quan phản ánh liên lạc đường nhỏ cùng khoảng cách.
+
+ "Phi ca, xem ra các ngươi chuẩn bị thật sự rất đầy đủ nha." Hứa Văn Tĩnh thiệt tình nói ra.
+
+ "Đây là đương nhiên." Hắn ca ca Hứa Văn Nhạc lúc này ôm một đài mang tới, "Chúng ta đều quyết định, nếu như vậy vẫn không có thể đoạt được Á Châu quán quân, chúng ta từ nay về sau tựu gạch bỏ giấy phép, Vĩnh Viễn không chơi vô tuyến điện rồi!"
+
+ Hứa Văn Tĩnh nghe vậy không khỏi cả kinh le lưỡi, nàng thế nhưng mà biết rõ hắn ca ca đám này tử người đối với vô tuyến điện yêu thích trình độ, chơi đùa từ nhỏ đến lớn đồ vật, há có thể nói buông liền buông hạ? Nhưng thấy bọn họ lần này đối lập thi đấu kết quả có nhiều chấp nhất rồi.
+
+ "Phi ca, ta muốn ghi một quyển sách thông tin bản thảo quăng cho tòa soạn báo, ngươi cảm thấy thích hợp sao?" Hứa Văn Tĩnh xuất ra máy ảnh, cho radio chụp một tấm hình về sau hỏi.
+
+ "Đương nhiên có thể." Đoạn Phi vừa cười vừa nói, "Bất quá phần anten bên ngoài đừng viết nha.”
+
+ Đoạn Phi không có tiếp tục nói tiếp. Những cái này anten, nguyên vốn là dựa theo quân dụng tiêu chuẩn mà mắc đấy, nếu như đem cái này cũng cho đưa tin đi ra ngoài, cái kia sẽ tạo thành phi thường xấu ảnh hưởng.
+
+ "Ân! Ta hiểu đấy." Hứa Văn Tĩnh từ nhỏ đối với những chuyện này mưa dầm thấm đất, tự nhiên biết rõ nên làm cái gì bây giờ.
+
+ Vì vậy, Hứa Văn Tĩnh đem chuyện này đã viết một mảnh thông tin bản thảo, cuối cùng nhất dùng trường học của bọn họ thông tấn xã danh nghĩa quăng cho trung ương nhân dân đài phát thanh. Có lẽ là đài phát thanh tính chất nguyên nhân, bọn hắn đối với cái này sự tình phi thường cảm thấy hứng thú, vậy mà rất nhanh sẽ đem quyển sách bản thảo tại cùng ngày trong tin tức truyền ra rồi, tiêu đề là 《 nghiệp dư vô tuyến điện quốc tế giải thi đấu sắp tới, Bắc Kinh HAM tề tụ một đường tích cực chuẩn bị thi đấu 》. Không chỉ như thế, đài phát thanh thực tập phóng viên Chung Vân cùng ngày tựu có liên lạc Hứa Văn Tĩnh, nói sẽ đối việc này tiến hành theo dõi đưa tin.
+
+ "CQWW DX contest, là do nước Mỹ CQ vô tuyến điện tạp chí tổ chức một cái nghiệp dư vô tuyến điện giới long trọng thi đấu sự tình, thế giới thời gian tiêu chuẩn hàng năm tháng 11 ngày cuối cùng, là hai ngày sau đó, sẽ cử hành CW hình thức, là các loại bức điện báo thông tin hình thức trận đấu, toàn bộ thế giới HAM đều tại trong khoảng thời gian này tích cực chuẩn bị thi đấu.. Tại thủ đô của chúng ta Bắc Kinh, cũng có như vậy một đám HAM vì thế thi đấu tích cực chuẩn bị lấy, bọn hắn.."
+
+ Radio trung truyền ra trung ương nhân dân đài phát thanh MC rõ ràng mà êm tai thanh âm, chính đang làm việc trên đài bận rộn lấy Lâm Hồng lúc này quay đầu lại nhìn radio liếc, thầm nói; "Trong nước tham gia lần này trận đấu người còn nhiều hé."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

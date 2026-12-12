@@ -1,0 +1,113 @@
+Chương 475: Chơi ra một đóa hoa đến
+
+Lam Quân tin tức đối kháng trung tâm.
+
+ Đinh Hoa Huy cùng Lý Ngọc Sơn đều đối với mình chỗ đã thấy cái kia IP gói tin cảm thấy vô cùng kinh ngạc.
+
+ Bọn họ không nghĩ tới, một cái như thế đơn giản gói tin, thế nhưng có thể làm cho OPENBSD trực tiếp chết máy, do đó không thể không một lần nữa khởi động, hơn nữa một ngắm một cái chuẩn.
+
+ Biết nó căn bản nguyên lý, Đinh Hoa Huy rất nhanh liền nghĩ đến sách lược ứng đối.
+
+ Hắn trực tiếp cài đặt một cái loại bỏ quy tắc, đem đến từ server chính mình IP gói dữ liệu đã cho lọc đi, vô cùng dễ dàng liền trực tiếp chữa trị cái này BUG.
+
+ Sau đó, hắn liền khiến server một lần nữa online rồi. Dù sao, server không thể tách ra mạng lưới quá lâu, nếu không thì sẽ bị khấu trừ phân.
+
+ "Xem ra, cái này công kích phương thức, là đối phương phát hiện mới." Lý Ngọc Sơn nhìn cái này gói dữ liệu một lúc lâu lúc sau mới lên tiếng.
+
+ Đinh Hoa Huy gật đầu; "Đúng vậy a, phía trước đến không có nghe đã nói chỗ sơ hở này."
+
+ Tại TCPIP trong hiệp nghị, ba lần nắm tay cái này nguyên tắc nhìn qua vô cùng nhân tính hóa, phù hợp mọi người thông tin nguyên tắc. Nhưng trên thực tế, cái này nguyên tắc, tại nhằm vào TCPIP hiệp nghị trong công kích, là bị lợi dụng được nhiều nhất một cái lỗ hổng.
+
+ Thường thấy nhất đúng là cự tuyệt phục vụ công kích DOS tùy tiện cấu tạo một cái phi pháp liên tiếp, tiêu hao server tài nguyên. DOS thăng cấp phiên bản chính là DDOS , tức phân bố thức cự tuyệt phục vụ công kích, lợi dụng nhiều máy tính đối mục tiêu server tiến hành công kích.
+
+ Trừ lần đó ra, còn có một loại "Liều chết công kích" tiếp xúc PING_OF_DEATH. Căn cứ TCPIP quy tắc, một cái gói chiều dài lớn nhất vi 65536 byte. Cứ việc một cái gói chiều dài không thể vượt qua 65536 byte, nhưng là một cái gói chia làm nhiều đoạn ngắn điệp gia lại có thể làm được. Làm một cái máy chủ nhận được chiều dài lớn hơn 65536 byte bao lúc, chính là nhận lấy PI NG_OF D EATH công kích, nên công kích cũng có thể tạo thành máy chủ đơ máy.
+
+ Lâm Hồng cái này công kích, cũng là xây dựng không hợp pháp gói dữ liệu, do đó khiến máy chủ thành công chết máy.
+
+ Tất cả mọi người ở cái địa phương này động đầu óc, các loại thiên kỳ bách quái lỗ hổng cũng bị đào móc rồi đi ra.
+
+ Mà nhóm lập trình viên trong biên chế chế trình tự thời điểm, nhưng không có đầy đủ suy nghĩ đến những thứ này kỳ quái tình hình, cho nên liền xuất hiện đủ loại thiên kỳ bách quái lỗ hổng.
+
+ Lâm Hồng phát hiện chỗ sơ hở này tuy nhiên từ nguyên lý nhìn lại vô cùng đơn giản, nhưng là phía trước chẳng bao giờ công khai lỗ hổng, từ phương diện này mà nói, thuộc về hắn thứ nhất sáng chế. Hơn nữa, từ nơi này lần hành động đến xem, chỗ sơ hở này sở tạo thành hậu quả vô cùng nghiêm trọng , có thể trực tiếp đưa đến có chút loại UNIX hệ thống chết máy Restart.
+
+ "Xem ra đối phương quả nhiên là cái cao thủ!" Lý Ngọc Sơn nói " loại này công kích đều xuất hiện, chúng ta lên 12 phân tinh thần, đối phương khẳng định còn sẽ có đến tiếp sau thủ đoạn công kích!"
+
+ "Hắn gửi đi như vậy một cái gói dữ liệu mục đích là cái gì? Chẳng lẽ chỉ là cho chúng ta server tiến hành Restart sao?" Đinh Hoa Huy đưa ra trong lòng mình nghi hoặc.
+
+ Hắn vừa dứt lời, ngay sau đó đột nhiên phát hiện trước mặt OPENBSD thật giống như lại không tốt dùng rồi.
+
+ Hệ thống trở nên cực kỳ chậm chạp, gõ vào một cái ký tự, quả thực muốn kéo dài một giây đến hai giây mới có thể phản ứng.
+
+ Đinh Hoa Huy mặt liền biến sắc nói; "Lại tới nữa !"
+
+ "Ngươi không phải mới vừa loại bỏ rồi bản cơ IP sao?" Lý Ngọc Sơn có chút kỳ quái.
+
+ Đinh Hoa Huy hơi sững sờ; "Đúng vậy a, ta loại bỏ rồi!"
+
+ Nói xong câu đó, hai người bọn họ cũng biết có ý gì rồi —— hiện tại công kích, khẳng định là mặt khác một loại phương thức!
+
+ Hệ thống tuy nhiên trở nên chậm chạp, nhưng dù sao còn có thể thao tác.
+
+ Đinh Hoa Huy lập tức gõ vào rồi một nhóm mệnh lệnh, lại một lần nữa hạn chế rồi bản cơ đối ngoại mạng lưới liên tiếp.
+
+ Lúc này, hệ thống lúc này mới bình thường vận chuyển lưu loát đứng lên.
+
+ Đinh Hoa Huy lập tức kiểm tra hệ thống nhật ký, tra xét vừa mới mạng lưới liên tiếp ghi chép.
+
+ Hắn nhìn đến ghi chép lúc sau không khỏi rất là nghi hoặc; "Kỳ quái, công kích IP đều là đến từ chúng ta cấp dưới đơn vị máy móc."
+
+ Nghe được lời của hắn, Lý Ngọc Sơn cũng không khỏi cẩn thận điều tra nhìn một chút ghi chép.
+
+ Đúng là, liên tiếp nhật ký bên trong chi chít liên tiếp ghi chép, toàn bộ là C loại IP địa chỉ, vừa nhìn cũng biết chính là đến từ bọn họ cấp dưới đơn vị IP đoạn.
+
+ "Chẳng lẽ bọn họ đã muốn công phá cấp dưới đơn vị hộ khách cơ?" Đinh Hoa Huy nghi ngờ nói.
+
+ "Không thể nào, nhiều như vậy máy móc, làm sao có thể tại ngắn như vậy thời gian bên trong toàn bộ bị công phá? Phía trước đều một điểm dấu hiệu cũng không có." Lý Ngọc Sơn đầu tiên hủy bỏ rồi cái này thuyết pháp.
+
+ Hắn lập tức khiến người gọi điện thoại hỏi từng cái chúc đơn vị mạng lưới nhân viên quản lý.
+
+ Rất nhanh, kết quả bị trở lại đi lên, bọn họ cũng không có phát hiện tình huống dị thường.
+
+ "Chẳng lẽ những thứ này gói dữ liệu là bọn hắn ngụy trang?"
+
+ Căn cứ vào cái ý nghĩ này, Lý Ngọc Sơn khiến cấp dưới đơn vị trông quán nét gửi đi rồi một phần nhật ký tới đây, sau đó tự mình tiến hành phân tích.
+
+ Cuối cùng phát hiện, bọn họ tại vừa mới đoạn thời gian kia bên trong, tiếp thu tới rồi đại lượng đến từ server xin phép liên tiếp.
+
+ Lý Ngọc Sơn trên mặt lộ ra cười khổ; "Nguyên lai là như vậy!"
+
+ Đinh Hoa Huy vừa nhìn cái này nhật ký cũng lập tức hiểu .
+
+ Bọn họ server khẳng định là không có giống như những thứ kia hộ khách cơ gửi đi liên tiếp xin phép, rất rõ ràng, những thứ này gói dữ liệu là từ Hồng Quân bên kia gửi đi tới đây. Chỉ bất quá, bọn họ gửi đi thời điểm, đem nguyên địa chỉ ngụy trang thành rồi server IP địa chỉ, như vậy, những thứ kia hộ khách cơ tại trở lại thời điểm, liền trực tiếp đem xác nhận tín hiệu trở lại đến server rồi.
+
+ Nói cách khác, những thứ này hộ khách máy bị người lấy làm công cụ sử dụng rồi! Hơn nữa đồng thời bị trở thành máy khuếch đại, phóng đại rồi công kích của bọn hắn.
+
+ "Lại là một loại tân công kích phương thức!" Đinh Hoa Huy lẩm bẩm nói.
+
+ Lúc trước hắn cũng chưa từng có đụng phải qua phương thức này.
+
+ Tuy nhiên không nhất định là đối phương chính mình chế tạo nên, nhưng là ít nhất đối với bọn họ mà nói, là toàn tân.
+
+ Hơn nữa, lần này công kích, lại là lợi dụng ba lần nắm tay nguyên tắc lỗ hổng.
+
+ Lý Ngọc Sơn cùng Đinh Hoa Huy hai cái cũng biết ba lần nắm tay cái này nguyên tắc không phải là rất có thể tin, rất dễ dàng bị người tiến hành số liệu gió lốc công kích, nhưng là, bọn họ chưa từng có nghĩ đến, chỉ là như vậy một cái điểm, lại bị đối phương chơi ra rồi nhiều như vậy hoa dạng.
+
+ Thậm chí, bọn họ căn bản không biết, đối phương có hay không còn có những thủ tục khác thủ đoạn không có sử đi ra.
+
+ Hai người bọn họ liếc mắt nhìn nhau, ánh mắt bên trong đều lộ ra thần sắc bất đắc dĩ.
+
+ Cùng lúc đó, Lâm Hồng đang ngồi ở Lưu Huy máy móc trước, một bên sử dụng Lưu Huy nguyên lai cái kia phần mềm đối ngoại gửi đi trải qua hắn sửa chữa sau khi gói dữ liệu, một bên thì cho mọi người giảng giải hắn hiện tại sử dụng công kích nguyên lý.
+
+ Mọi người nghe được lời của hắn lúc sau, không khỏi trợn mắt hốc mồm.
+
+ Bọn họ chưa từng có nghĩ đến, vẻn vẹn thông qua phương thức này, là có thể đạt được tương tự với DDOS công kích hiệu quả. Nói cách khác, Lâm Hồng căn bản không có xâm nhập đối phương máy móc, lại thành công đưa bọn họ làm thành thịt gà giống nhau công kích công cụ.
+
+ "Cái này ý tưởng thật sự là quá thần!" Lưu Huy không tự chủ được tán dương "Ta phía trước làm sao lại không nghĩ tới đâu!"
+
+ Nói về, trong đó nguyên lý cũng không phức tạp , nhưng là bọn họ phía trước lại chưa từng có bất luận kẻ nào nghĩ đến qua.
+
+ Rất nhiều thứ đều là như vậy, phương pháp cùng phương pháp trong lúc đó , khả năng cũng chỉ có chỉ trong gang tấc, nhưng là sinh ra hiệu quả lại khác nhau rất lớn, nếu như không có người khác nói phá, chính mình lại vĩnh viễn không nghĩ tới, vẫn đắm chìm tại suy nghĩ xu hướng tâm lý bình thường bên trong.
+
+ Giờ phút này, Lâm Hồng đã hoàn toàn thắng được mọi người khâm phục cùng kính phục.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

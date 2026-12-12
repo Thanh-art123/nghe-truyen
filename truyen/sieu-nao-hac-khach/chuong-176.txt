@@ -1,0 +1,151 @@
+Chương 175: Crack
+
+Hệ thống này kỳ thật là một loại khóa điện tử đơn vùng. Cùng với khóa truyền thống bất đồng, loại này hệ thống kết với mới nhất điện tử kỹ thuật, sử dụng chuyên dụng mạch điện đối với cửa chống trộm tiến hành chốt mở khống chế, chỉ là quá trình bị làm phức tạp hóa lên thôi, hệ thống thông này không đơn thuần là đóng điện là cửa sẽ mở hoặc đóng như hàng truyền thống nữa, mà cần một loại tín hiệu đặt biệt được tạo ra từ một mạch điện đặc biệt, loại mật mã tín hiệu này như vân tay vậy, chỉ có phát ra tín hiệu ăn khớp, nó mới có thể thuận lợi khởi động.
+
+ Hệ thống sử dụng phương án mã hóa theo hệ 16 bit, nói cách khác, mật mã vân tay của nó có tổng cộng 216 tức là 65536 phương án mã hóa, cho nên có thể nói là mỗi lần truyên ra đều không giống nhau.
+
+ Giả thiết mỗi ngày đối với cửa chống trộm mở ra mười lần, tổng cộng cần mười tám năm về sau, mới gặp được lặp lại mã hóa tình huống.
+
+ Trên lý luận, đối với loại này vân tay mật mã crack là không thể thực hiện được đấy, nhưng là Lâm Hồng phát hiện, loại này mật mã có một lỗ hổng bảo mật, chỉ cần nhập vào nó mật mã sao, hộp đen sẽ dùng tia hồng ngoại gửi đi ra một tổ hợp mã hóa, thời gian chỉ mất 15 ms.(1s=1000ms)
+
+ Nói cách khác, nếu như tiếp tục đối với hắn tiến hành nhập mã, chỉ cần 65536X15 ms, thì ra là khoảng 16 phút đồng hồ thì có thể làm cho mã hóa lặp lại một lần, như vậy liền khiến cho hệ thống có thể bị crack.
+
+ Lâm Hồng trong tay cái này bản sổ tay, tại người khác trong mắt, có thể là nhìn không ra cái gì, rậm rạp chằng chịt sơ đồ mạch điện đối với những người khác mà nói, quả thực tựu là bài trí, chỉ có tại có đôi khi xuất hiện trục trặc thời điểm, mới lấy ra nhìn chút.
+
+ Nhưng mà, như vậy sơ đồ mạch điện đối với Lâm Hồng mà nói, lại căn bản không phải vấn đề, hắn xem trong chốc lát về sau, tựu hoàn toàn lý giải trong đó nguyên lý, thậm chí còn mô phỏng nó trong đầu.
+
+ Hắn rất nhanh trong đầu thiết kế một cái phương án để crack, vì vậy liền bắt đầu động thủ.
+
+ "Thạch Đầu đại thúc, ngươi đây là đang làm cái gì?"
+
+ Phyllis gặp Thạch Đầu đại thúc bắt đầu động thủ đem thùng máy vi tính mở ra, sau đó dùng một dây cáp kết nói máy vi tính với cái máy tính trong tay hắn.
+
+ "Ta muốn biên soạn một cái chương trình, ghi lại tất cả những mã hóa mà hộp đen gửi ra, sau đó dùng nó lưu lại tạo thành một từ điển mật mã, cuối cùng là bạo lực mà crack nó."
+
+ Vốn là, dựa theo mạch điện khi sản xuất ra thì thiết bị gửi tín hiệu đi cùng thiết bị nhận tín hiệu sẽ có một cái quá trình chứng thực , chỉ có cái này chứng thực thông qua được, thì tính hiệu mới được phản mã hóa tạo thành chìa khóa, hộp đen sau khi nhận tính hiệu và chế tạo chìa khóa thì mang nó cắm vào ổ khóa, nếu như nó vừa vặn thì cửa chống trộm cũng sẽ bị mở ra.
+
+ Nhưng là, Lâm Hồng cũng không biết là dựa theo loại nào phép tính tiến hành mã hóa đấy, cho nên chỉ có thể áp dụng ngốc nhất phương pháp, đem sở hữu tất cả mật mã đều liệt kê đi ra, sau đó đi thử một lượt, cái này là bạo lực crack.
+
+ "Ngươi nói là ngươi có biện pháp đem cửa chống trộm mở ra?" Phyllis nghe vậy lập tức đại hỉ, đối với cái gì là bạo lực crack cũng không quan tâm, chỉ cần có thể mở ra thì tốt rồi.
+
+ "Ha ha, không có vấn đề!" Lâm Hồng cười nói.
+
+ "Thạch Đầu đại thúc, ngươi thật lợi hại! Ta biết ngay chẳng có gì có thể làm khó ngươi!"
+
+ Phyllis dưới sự hưng phấn, ôm cổ Lâm Hồng, hướng trên mặt hắn hung hăng mà hôn một cái.
+
+ XXXXXXXX
+
+ Bên ngoài ngân hàng, chuyên gia đàm phán Brian cùng đặc vụ FBI Edward đang tại trong xe truyền tin cùng bọn cướp đối thoại.
+
+ Bọn cướp đưa ra yêu cầu kia, căn bản không có khả năng hoàn thành, bọn hắn tận khả năng cố gắng cùng bọn cướp bắt liên lạc, hi vọng đối phương đưa ra yêu cầu khác.
+
+ Thế nhưng mà đối phương vẫn không nhượng bộ phóng, nói vài câu rồi tắt máy.
+
+ Edward tỉ mỉ chú ý tới, lúc này đây, ống nghe truyền tới thanh âm tựa hồ có chút kỳ quái.
+
+ "Brian, một lần nữa phát lại đoạn ghi âm cuộc gọi lần này." Edward nghĩ một lát nói ra.
+
+ "Tốt."
+
+ Bọn hắn mỗi một lần đối thoại, trong xe truyền tin thiết bị đều sẽ tự động ghi lại, để về sau có thể tham khảo, hoặc là từ đó có thể tìm ra cái gì dấu vết để lại.
+
+ Đương nhiên, đối phương tiếng nói rất rõ ràng là trải qua xử lý đấy, khàn giọng trầm thấp còn có chút mơ hồ không rõ. Bất quá, lại nghe xong một lần , Edward từ đó nghe ra một chút mánh khóe.
+
+ "Brian, ngươi có hay không chú ý tới, lúc này đây, thanh âm của hắn có chút biến hóa."
+
+ "Đúng vậy, tựa hồ có tiếng vang, đối phương giống như chuyển dời đến một cái phòng nhỏ ở bên trong đi." Trải qua hắn nhắc nhở như vậy, Brian cũng chú ý tới.
+
+ Tiếp theo Edward lại để cho nhân viên kỹ thuật đem ghi âm bối cảnh tạp âm chia ra rồi phóng đại.
+
+ Kết quả bọn hắn đã nghe được rõ ràng bối cảnh tạp âm, có tiếng nước, cũng có đồ vật gì đó tại mặt đất nhấp nhô tiếng ma sát.
+
+ Edward cau mày nghĩ nửa ngày, sau đó nói
+
+ "Tiếp tục cùng hắn liên hệ, tựu nói đã xin đặc lệnh, bên trên đồng ý đối phương yêu cầu."
+
+ Nhưng mà, lúc này đây, vô luận Brian như thế nào quay số điện thoại, đối phương cũng không có lại nghe.
+
+ "Bọn hắn khẳng định tại đùa nghịch hoa chiêu gì, hiện tại tựa hồ cũng không phải chúng ta tại kéo dài thời gian, mà là bọn hắn!" Edward đang đi tới đi lui, mạch suy nghĩ bắt đầu dần dần trở nên rõ ràng, "Bọn hắn đưa ra yêu cầu, căn bản tựu không khả năng hoàn thành. Đối phương không phải đồ đần, trái lại, chỉ số thông minh còn phi thường cao, nói cách khác, hắn cố ý đưa ra một cái không cách nào hoàn thành yêu cầu."
+
+ Brian nghe vậy, chợt nói
+
+ "Ngươi nói không sai! Vừa lúc mới đầu, bọn hắn đưa ra yêu cầu cung cấp máy bay, nhưng bọn hắn căn bản không nghĩ tới, chúng ta có Morgan tiên sinh phối hợp, đồng ý yêu cầu này, vì vậy đối phương lại đưa ra, sẽ đối sân bay tiến hành quản chế.." .
+
+ "Bọn hắn đến cùng muốn cái gì?"
+
+ Brian tại chính mình đầu trọc hung hăng mà xoa nắn một phen.
+
+ Nhưng mà, đúng lúc này, bọn hắn bên tai lại truyền đến các đồng nghiệp tiếng kinh hô.
+
+ Henry người chịu trách nhiệm chỉ huy bên ngoài chạy đến nói ; "Cửa đã được mở ra!"
+
+ Edward cùng Brian hai người liếc nhau, lập tức hướng ra phía ngoài chạy tới.
+
+ Khi Brian đến bên ngoài, chứng kiến chiếc cửa sắt chống trộm ở cửa chính đang từ từ nâng cao.
+
+ "attention! ( mọi người chú ý! ) "
+
+ Brian lớn tiếng chỉ huy phần đông cảnh sát đem trọn tòa nhà ngân hàng đều bao vây lại, bọn hắn đến nay không biết bọn cướp đến cùng muốn làm gì.
+
+ Từ khi cướp bóc bắt đầu về sau, những cái này cửa chống trộm tựu không hề có động tĩnh gì, hiện tại rốt cục mở ra, cái này đối với bọn hắn mà nói, là một cái phi thường tốt tin tức.
+
+ Mãnh liệt đèn pha chiếu về hướng cửa, đem ngân hàng cửa lớn chiếu lên giống như ban ngày.
+
+ Theo cửa chống trộm nâng lên, bên trong bắt đầu lao tới một đám mặc màu xanh da trời quần áo lao động đám người.
+
+ "Chuẩn bị!" Tổ trưởng tổ xử lí các công vụ khẩn cấp ESU la lớn.
+
+ Theo hắn tiếng la , phần đông đặc vụ ESU nâng cao vũ khí, nhắm vào đám người!
+
+ Brian lúc này đồng tử co rụt lại, hắn tại giữa đám người thấy được một cái lão đầu, mà lão đầu này hắn đã thấy trong bức ảnh các con tin.
+
+ "Hold off! Hold off!" Brian vội vàng vừa chạy vừa hô, "Bên trong có con tin!"
+
+ Nếu không cẩn thận đem con tin trở thành bọn cướp bắn chết, vậy thì công việc của hắn cũng khỏi cần làm tiếp nữa.
+
+ Theo trong ngân hàng lao tới những người kia, trên người đều ăn mặc giống như bọn cướp, lại để cho bọn hắn không cách nào phân biệt ai là con tin ai là bọn cướp, hơn nữa, bọn hắn trong khoảng thời gian ngắn cũng làm không rõ ràng lắm đối phương đến cùng chơi trò gì. Vì cái gì bỗng nhiên ngay lúc đó liền đem con tin đột nhiên phóng ra?
+
+ "Tất cả mọi người hai tay ôm đầu, không nhúc nhích!"
+
+ "Đừng nhúc nhích!"
+
+ Đám cảnh sát rất bạo lực, không gnhe lời người mà chỉ đẩy ngã mọi người xuống đất, sau đó dùng súng chỉ vào đầu của bọn hắn, rồi bẻ hai tay ra sau lưng, khóa lại bằng còng số 8
+
+ "Ta không phải là bọn cướp, ta là ngân hàng viên chức!"
+
+ "Các ngươi làm cái gì vậy, mau buông ta ra!"
+
+ "Oh My God! Các ngươi cho rằng ta già như vậy , cũng có thể làm cướp sao?"
+
+ "Chết tiệt, lấy súng của người ra!"
+
+ Rất nhiều người đều kịch liệt phản đối, mắng, nhưng lại không có bất kỳ hiệu quả, bọn hắn bị cảnh sát cưỡng đẩy ngã xuống đất, sau đó bị còng lại.
+
+ Lâm Hồng bọn hắn cũng không có gấp gáp như vậy lao ra, đương nhiên, cùng hắn cùng một chỗ , còn có Phyllis, cùng lão đầu “con tin chi vương” kia.
+
+ "Hài tử, ngươi như thế nào không đi ra ngoài?" "con tin chi Vương" cười dịu dàng mà đối với hắn hỏi.
+
+ Vừa rồi, tất cả mọi người đều chen chúc hướng ra phía ngoài chạy tới, giống như phía sau có bọn cướp cầm súng đang đuổi tới.
+
+ Cái này cũng không trách bọn hắn, bị đóng cửa nhốt trong ngân hàng, cho mọi người cảm giác giống như đi tù, trong lòng bọn họ để lại cực lớn tâm lý ám ảnh, đoán chừng bọn hắn từ nay về sau tại một đoạn thời gian rất dài cũng sẽ không bước vào cái này ngân hàng nửa bước.
+
+ Vừa rồi, Matthew cùng Mộ Tư Đồng bọn hắn cũng muốn cùng mọi người cùng nhau lao ra, bất quá lại bị Lâm Hồng ngăn trở, trên thực tế, vừa rồi thời điểm, Lâm Hồng rất muốn cho mọi người từng bước từng bước chậm rãi đi ra ngoài, tốt nhất là cùng cảnh sát nói chuyện rồi lại đi ra, Nhưng là mọi người ở thời điểm này, căn bản không có tâm tư nghe hắn nói cái gì, lập tức ly khai cái địa phương này.
+
+ "Chúng ta như vậy lao ra, rất dễ dàng tạo thành hiểu lầm." Lâm Hồng cũng không có nhiều lời, lão đầu này kinh nghiệm như vậy sẽ hiểu.
+
+ "Không tệ. Thông minh, tỉnh táo và không mất dũng cảm." Lão đầu không ngừng gật đầu nhìn xem Lâm Hồng, "Hài tử, ngươi tên là gì?"
+
+ "STONE. LIN.."
+
+ "STONE? Không tệ danh tự. Hi vọng ngươi đừng lãng phí thiên phú cùng tài hoa của ngươi , có cơ hội lời mà nói, tạo cho mình một sự nghiệp, đóng góp cho xã hội. Chúng ta dù sao cùng một chỗ trải qua một trường kiếp nạn, dùng phương đông Phật giáo thuyết pháp, gọi là 'Hữu duyên " đây là danh thiếp của ta, có cơ hội mà nói, hoan nghênh gọi điện thoại cho ta."
+
+ Lão nhân này nói xong, liền nện những bước chân già nua đi ra khỏi ngân hàng.
+
+ Lâm Hồng nhìn xem trong tay cái này trương danh thiếp, phong cách phi thường ngắn gọn, giấy màu trắng, chỉ có một danh tự.
+
+ "Walter Schloss!” (Sai thật =)) 2 ông đi cùng nhau nhiều quá, ảnh cứ thấy cả 2, mình thì tưởng ông nổi tiếng =)))
+
+ Đúng lúc này, Phyllis tới nhìn một chút, chứng kiến cái tên này về sau, lập tức kìm lòng không được mà kinh hô lên.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

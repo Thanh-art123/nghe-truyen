@@ -1,0 +1,121 @@
+Chương 468: Đến điểm thú vị
+
+Đợi mọi người tản đi, Lâm Hồng tiếp tục phối trí Bộ định tuyến.
+
+ Thông qua đầu cuối Giới diện, hắn điều tra nhìn một chút cái này Bộ định tuyến IOS phiên bản, phát hiện là C2500 sêri, phiên bản đã muốn rất tân, nhưng không phải là mới nhất.
+
+ Hắn trong đầu suy tư một chút, phát hiện cái này có thể lợi dụng lỗ hổng thật đúng là không ít, dĩ nhiên, công khai ra tới cũng không nhiều, đều là hắn đang nghiên cứu cái này hệ thống thời điểm phát hiện lỗ hổng.
+
+ Bởi vì Cisco Systems Company công ty tại toàn cầu nghiệp vụ đều vô cùng rộng khắp, cái công ty này mỗi một cái sản phẩm sinh ra lỗ hổng, cũng sẽ khiến cho cực kỳ nghiêm trọng hậu quả, chẳng những là bình thường người sử dụng tại sử dụng bọn họ sản phẩm, một ít điện tín cấp những công ty khác, đồng dạng cũng tại sử dụng bọn họ cao đoan sản phẩm.
+
+ Cho nên, IOS mỗi một cái lỗ hổng đều vô cùng quý giá, hoặc là, Hacker nhóm dùng những thứ này lỗ hổng đi Cisco Systems Company công ty bán lấy tiền, hoặc là, thì chính mình giữ lại, len lén sử dụng, cho đến chỗ sơ hở này bị Cisco Systems Company công ty chính mình cho chắn, lấp, bịt mới thôi.
+
+ Phía trước Lâm Hồng vì để cho Siêu Cấp worm thuận lợi lây lan đi ra ngoài, đào móc rồi mấy cái cấp quan trọng lỗ hổng, len lén sử dụng, cho tới bây giờ, Cisco Systems Company công ty vẫn không có đem cái này vài cái lỗ hổng cho bổ sung. Loại thiết bị này hệ thống thăng cấp , nhưng không có cái khác hệ điều hành đơn giản như vậy nhanh và tiện.
+
+ Bộ định tuyến hệ thống thăng cấp, được gọi là xoát hệ thống, là đúng cố kiện tiến hành đổi mới, thao tác có một chút kỹ thuật hàm lượng, không cẩn thận, cũng sẽ bị tẩy thành gạch.
+
+ Cái gì gọi là gạch? Chính là chỉ có thể cầm lấy nó làm gạch dùng, không có cái khác bất cứ tác dụng gì rồi.
+
+ Lâm Hồng đầu tiên đem đổ bộ mật mã cho từ bỏ rồi, sử dụng một cái tương đối cường tráng mật mã, bao gồm chữ cái, phân chia chữ hoa hay thường, cũng bao gồm con số, còn tại trong đó hỗn loạn rồi hai cái đặc thù ký tự, trên căn bản ngăn cản sạch trong đoạn thời gian suy đoán mật mã cùng bạo lực phá giải (Crack) mật mã khả năng.
+
+ Lâm Hồng đem phối trí văn kiện ưu hoá một chút, đi trừ bỏ một ít không tất yếu phục vụ cùng tiến trình, sau đó lại khơi động bên trong TFTP phục vụ, cùng mình máy vi tính xách tay thành lập rồi liên tiếp.
+
+ TFTP là đơn giản văn bản truyền tải hiệp nghị. Cisco Systems Company IOS bên trong bên trong đưa rồi như vậy phục vụ , có thể thông qua cái hiệp nghị này, vào bên trong truyền tải văn kiện, tiến hành một ít ví dụ như sửa chữa phối trí văn kiện, dành trước cùng với thăng cấp công tác.
+
+ Lâm Hồng hiện tại việc cần phải làm. Là muốn ở bên trong lắp đặt một cái phần mềm máy tính nhỏ, quản chế tất cả lưu lượng ra vào.
+
+ Tuy nhiên Cisco Systems Company hệ thống bên trong cũng có như vậy chức năng, nhưng là ghi chép đồ vô cùng đơn giản, chỉ là dùng cho đại khái thống kê, Lâm Hồng cần đem an toàn độ đề thăng, nghiêm mật quản chế tất cả ra vào cái này Bộ định tuyến cặn kẽ lưu lượng số liệu, hơn nữa còn có thể thiết trí quy tắc. Một khi phát hiện tình huống dị thường, thì gợi ý cảnh báo tin tức, khiến mọi người khiến cho chú ý.
+
+ Dưới tình huống bình thường, xâm nhập kiểm tra đều là tại FireWall lúc sau hai đạo phá cửa, nhưng là Lâm Hồng cũng không hy vọng loại đối phương đột phá FireWall cùng với khác phòng ngự thiết bị lúc sau, cuối cùng mới phát hiện đối phương xâm nhập, tới rồi khi đó, tựa hồ có chút chậm. Đối phương đã hoàn toàn tiến vào bên trong, thậm chí rất có thể đã muốn đắc thủ.
+
+ Hắn hy vọng chọn lựa tương đối chủ động một điểm thi thố, tại đối phương ý đồ bắt đầu xâm nhập thời điểm. Cũng đã đem hắn sàng chọn đi ra, trọng điểm quản chế, sau đó lại có định hướng làm ra ứng đối.
+
+ Quản chế trình tự là có sẵn, Lâm Hồng trước kia liền biên soạn qua, hắn lấy ra hơi chút sửa lại, liền trực tiếp có thể tại Cisco Systems Company IO S trung vận hành , với tư cách một cái thường trú tiến trình.
+
+ Bộ định tuyến là không có biểu hiện thiết bị, phải cần cùng máy tính hoặc là đầu cuối thiết bị lẫn nhau liên kết, mới có thể nhìn đến nó đưa cho ra tin tức.
+
+ Lâm Hồng máy vi tính xách tay tự nhiên không tốt vẫn hành động cái này thiết bị, tốt nhất thiết bị là Server. Trực tiếp ở bên trong lắp đặt một cái phần mềm, đem Bộ định tuyến bên trong quản chế tin tức tùy thời biểu hiện đang phục vụ khí trên màn hình.
+
+ Giờ phút này, lão Vương hệ thống cũng lắp đặt được không sai biệt lắm, hắn đang tại phối trí FREEBDS an toàn sách lược, đem một ít không tất yếu phục vụ cùng port đều cho tắt, không để cho đối phương lưu lại bất cứ cơ hội nào.
+
+ Lâm Hồng đi tới bên cạnh hắn nhìn trong chốc lát. Phát hiện hắn làm việc đúng là đúng như tính cách của hắn giống nhau, trầm ổn vững chắc tỉ mỉ, bản lĩnh cũng vô cùng vững chắc.
+
+ Hắn nói hắn là nghiên cứu Virus, cũng không đủ tính nhẫn nại khẳng định không làm được công việc này.
+
+ Lâm Hồng nói; "Lão Vương, ta muốn ở phía trên lắp đặt một cái xâm nhập kiểm tra quản chế phần mềm, trực tiếp tiếp thu Bộ định tuyến gửi đi tới đây lưu lượng tin tức. . ."
+
+ Lâm Hồng đem ý nghĩ của mình cùng hắn nói một chút, lão Vương gật đầu lia lịa, lập tức khiến Lâm Hồng trực tiếp đem phần mềm cùng hưởng một chút, hắn cho lắp đặt đến bên trong đi.
+
+ Do vì tại cùng một cái Local Area Network, Lâm Hồng trực tiếp tại máy vi tính xách tay bên trong mới xây rồi một sấp văn kiện, đem điều này phần mềm cùng hưởng, sau đó lão Vương là có thể đang phục vụ khí bên trong trực tiếp truy cập.
+
+ Phần mềm rất nhỏ, tinh khiết màu xanh biếc, cũng không cần lắp đặt, trực tiếp vận hành cũng đủ.
+
+ Cái này phần mềm, cũng không phải là đồ hình hóa, chỉ có một cái đầu cuối Giới diện biểu hiện tin tức, thiết trí mấy cái tham số lúc sau, liền bắt đầu tiếp thu đến Bộ định tuyến bên trong gửi đi tới đây số liệu rồi.
+
+ "Rất không tệ phần mềm!" Lão Vương trông chừng đầu cuối nhìn trong chốc lát tán dương, "Có rồi cái này một đạo kiểm tra, chúng ta liền có thể tùy thời sớm biết được bọn họ xâm nhập tình huống rồi!"
+
+ Tuy nhiên phía trên số liệu xoát động thật sự nhanh, cũng chi chít, nhưng là đối với Lâm Hồng cùng lão Vương những thứ này nhân viên kỹ thuật mà nói, cái này phảng phất chính là tại truyền phát Videos văn kiện giống nhau, tại giảng thuật cái này toàn bộ mạng lưới bên trong sở chuyện đã xảy ra.
+
+ Từ đầu cuối bên trên số liệu có thể thấy được, bọn họ đã bắt đầu hướng bên này dò xét rà quét rồi, có vài cái IP thường xuyên xuất hiện ở phía trên, càng không ngừng gửi đi các loại bất đồng số liệu, mong đợi thu hoạch riêng đáp lại, để được biết tin tức.
+
+ Phương thức này, dùng chuyên nghiệp thuật ngữ mà nói, chính là tại điều tra cùng rà quét ( cá c pro thường dung tiếng anh Enumeration and s caning để tiếng việt khó vãi ).
+
+ Một bước này mục đích, là vì xác định mạng lưới lên tới đáy có những máy vi tính là còn sống, những thứ này máy vi tính IP là bao nhiêu, mở rồi cái gì port, cùng với lắp đặt là cái gì loại hệ điều hành.
+
+ Những tin tức này, đều cần chính mình chủ động gửi đi tin tức đi qua, sau đó máy vi tính mới có thể cho một cái trả lời, dò xét giả là có thể từ nơi này chút ít trả lời bên trong thu hoạch mình muốn tin tức.
+
+ Internet trên thực tế là tại vô tuyến điện truyền thanh trụ cột phía trên phát triển mà đến, trong đó rất nhiều thiết kế tư tưởng cũng kế thừa tới đây.
+
+ Tỷ như, vô tuyến điện ở bên trong, có truyền thanh khái niệm, internet bên trong cũng có. Chỉ bất quá, tại internet ở bên trong, truyền thanh tín hiệu là thông qua dây mạng lưới truyền bá.
+
+ Vô tuyến điện ở bên trong, thành lập liên lạc, là cần nhất phương trước truyền thanh, sau đó cần liên lạc nhất phương, tiếp thu đến đối phương truyền thanh tín hiệu, lại dựa theo trong đó tin tức, đáp lại đi qua, song phương "Thương lượng" hảo sách lược lúc sau, là có thể tiến hành liên lạc rồi.
+
+ Vô tuyến điện quá trình này, là nhân tạo tiến hành, mọi người dùng ID hoặc là chuyên dụng thuật ngữ đến "Thương lượng sách lược" .
+
+ Tỷ như HAM A hướng HAM B nói; "CQ, CQ, ta là tiểu A, đang tại gọi tiểu B, muốn cùng ngươi thành lập liên lạc. Ta đồng bộ tần số là XX. . ."
+
+ HAM tiểu B đáp lại; "Ta là tiểu B, ta là tiểu B, đang tại tuyến bên trên, đồng ý tiến hành liên lạc. Tín hiệu của ta tần số là đồng bộ YY. . ."
+
+ HAM tiểu A lần nữa xác nhận; "Thật tốt quá, ngươi đang a! Vậy chúng ta liền dùng tần số ZZ tiến hành liên lạc đi!"
+
+ HAM nhóm cần thông qua phương thức này đến thương lượng liên lạc đối sách. Mà ở internet ở bên trong, quá trình này, toàn bộ bị đơn giản hoá rồi, hoàn toàn do trải qua tỉ mỉ thiết kế thông tin hiệp nghị lại tự động hoàn thành.
+
+ Cái này hiệp thương quá trình, bị hình tượng trở thành "Ba lần nắm tay" .
+
+ Một lần nắm tay tiếp xúc client hướng Server side xin phép liên tiếp, thuận tiện gửi đi chính mình đồng bộ bao; hai lần nắm tay, còn lại là Serverside đồng ý nó liên tiếp, cũng sẽ cung cấp chính mình đồng bộ bao; ba lần còn lại là client thật sự xác nhận liên lạc, hoàn thành ba lần nắm tay, cuối cùng tiến vào liên tiếp trạng thái.
+
+ Ba lần nắm tay là phổ biến nhất một cái hiệp nghị, dĩ nhiên còn có cái khác hiệp nghị.
+
+ Trên căn bản, mỗi một lần hướng đối phương gửi đi một vài thuê bao, nếu như đối phương là phục vụ phương lời nói, cái kia tất nhiên sẽ tiến hành trả lời, hơn nữa những thứ này trả lời số liệu bên trong bọc, sẽ bao hàm một ít hệ thống chân thực tin tức.
+
+ Đây cũng là rà quét cùng thăm dò địa hình sở lợi dụng nguyên lý.
+
+ Lâm Hồng hỏi; "Lão Vương, mở rồi cái gì phục vụ?"
+
+ "Vì mê hoặc đối phương, ta mở rồi 21 port cùng 80 port đều mở rồi, bất quá đều thiết trí làm đầu thấp quyền hạn, trên căn bản mở rồi cùng không có mở giống nhau." Lão Vương trên mặt lộ ra vẻ tươi cười.
+
+ Lâm Hồng vừa nghe cũng có chút vui vẻ. Cái này lão Vương, nhìn qua trung thực, không nghĩ tới còn rất giảo hoạt.
+
+ Hắn ngồi vào bàn phím trước, nhanh chóng cho xâm nhập kiểm tra trình tự phối trí một cái an toàn sách lược, đem tại trong một thời gian ngắn vượt qua nhất định số lần IP cho ghi chép lại, sau đó tự động hắn kéo vào sổ đen ở bên trong, trực tiếp không để cho đối phương tương ứng số liệu, trì hoãn đối phương dò xét hành động. Sở dĩ muốn phối trí sách lược, là vì phòng ngừa đem bình thường truy cập cho ngộ sát rồi.
+
+ Sau đó, Lâm Hồng một lần nữa cho Bộ định tuyến phối trí một chút sách lược, hạn chế ICMP cùng UDP phân tổ đến riêng hệ thống, lớn nhất hạn độ rớt xuống bại lộ tin tức khả năng.
+
+ Cuối cùng, hắn suy nghĩ một chút, một lần nữa tại chính mình trên máy vi tính cùng hưởng rồi một cái phần mềm.
+
+ Sau đó, hắn một lần nữa trở lại Server bên cạnh, cười nói; "Cho thêm bọn họ đến điểm thú vị."
+
+ Lão Vương nhìn đến hắn thi hành rồi một cái tên là "ROTOROUTER" phần mềm, sau đó nhanh chóng ở bên trong thiết trí một ít tham số.
+
+ "Cái này phần mềm tác dụng là?" Lão Vương chưa từng thấy cái này phần mềm.
+
+ "Ha hả, một cái ngụy trang tiểu công cụ." Lâm Hồng một bên thiết trí, một bên giải thích, "Cái này phần mềm , có thể tiếp quản hệ thống một ít trả lời phục vụ, sau đó sử dụng ta thực hiện thiết trí tốt giả dối tin tức tiến hành trả lời, để cho bọn họ sinh ra phán đoán sai lầm."
+
+ Xâm nhập kiểm tra ghi chép lại IP list, đúng lúc sử dụng ở nơi này tiểu công cụ bên trên, một khi phát hiện là IP list bên trên IP tiến hành hỏi thăm, thì cái này phần mềm liền sử dụng giả dối trả lời thay thế chân thực trả lời, mê hoặc tầm mắt của bọn họ.
+
+ "Không sai, thật là đúng vậy! Trên tay ngươi thật tốt đồ thật đúng là không ít!" Lão Vương thở dài nói, "Lâm Hồng, ta còn thật có chút tò mò ngươi nghề nghiệp."
+
+ Lão Vương đối quốc nội tin tức an toàn cái này một khối cũng là tương đối hiểu rõ , nhưng là lại chưa từng có nghe nói qua có Lâm Hồng như vậy nhân vật số một tồn tại, từ nơi này vài cái chi tiết liền có thể thấy được, Lâm Hồng ở phương diện này trình độ, tuyệt đối là cấp đại sư, so với hắn cũng còn cao hơn ra mấy cái cấp bậc. Chính mình ở trước mặt hắn, hoàn toàn chính là cái gì cũng đều không hiểu trẻ mới sinh một loại.
+
+ Người như vậy, tựa như mặt trời giống nhau, ở nơi đâu đều có thể sáng lên nóng lên, không thể nào yên lặng vô danh, nghe cũng không có nghe nói qua.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

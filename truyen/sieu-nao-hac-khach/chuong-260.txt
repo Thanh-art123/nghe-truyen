@@ -1,0 +1,149 @@
+Chương 257: Tổ Chức Cứu Vớt Trái Đất
+
+Lâm Hồng xâm nhập bị đối phương phát hiện rồi, nhưng là đối phương nhưng không cách nào xác nhận hắn là thông qua phương thức gì xâm nhập vào.
+
+ Lâm Hồng cũng không biết đối phương rốt cuộc là thông qua phương pháp gì phát hiện được mình xâm nhập.
+
+ Vì vậy, dưới loại tình huống này, đối phương tên process để đối thoại với Lâm Hồng, hơn nữa cấp một cái IP máy chủ, rất hiển nhiên, là để cho Lâm Hồng đến máy chủ đó.
+
+ Lâm Hồng suy nghĩ một chút, cuối cùng còn là thông qua proxy tiến nhập cái máy chủ kia.
+
+ Cái máy chủ này là một máy chủ chứa dữ liệu của Bộ năng lượng Mỹ, để lưu trữ dữ liệu và cung cấp dịch vụ email cho các nhân viên của Bộ.
+
+ Lâm Hồng xâm nhập thành công về sau, liền lập tức kiểm tra một chút dữ liệu trong đó, phát hiện trong máy chủ này nội dung đều thuộc về lĩnh vực năng lượng hạt nhân. Nói cách khác, người sử dụng máy chủ này, là Bộ năng lượng Mỹ sở nghiên cứu năng lượng hạt nhân nhân viên công tác.
+
+ Lâm Hồng đồng thời cũng tra nhìn một chút người dùng đang đăng nhập vào máy chủi, một cái quen thuộc nick name khắc sâu vào tầm mắt của hắn, ZERO.
+
+ Quả nhiên là hắn sao?
+
+ Kỳ thật Lâm Hồng trong nội tâm sớm có chuẩn bị, có thể phát hiện mình xâm nhập đấy, ngoại trừ tên boss thì cũng chỉ có thể là thủ lĩnh bí mật của bọn chúng.
+
+ Lâm Hồng lập tức truy tung hắn, kết quả phát hiện liên kết này đến từ một proxy của BITMessager.
+
+ Đối phương sử dụng chính là BITMessager proxy, coi như là Lâm Hồng cũng không có biện pháp truy tung đến đối phương nơi phát ra.
+
+ Có thể tưởng tượng, đối phương giờ đang làm cùng một động tác với hắn, và cũng không thành công truy tung Lâm Hồng.
+
+ Ai cũng tìm không thấy ai, hai người đã có thể thoải mái đối thoại.
+
+ Đương nhiên, Lâm Hồng càng thêm có ưu thế một điểm, bởi vì hắn đã biết đối phương tổng bộ địa chỉ IP rất dễ dàng có thể tra được đến cùng ở nơi nào.
+
+ Mà đối phương khẳng định cũng không phải người ngu, đoán chừng hiện tại đang chuẩn bị dời khỏi nơi đó.
+
+ Lâm Hồng suy nghĩ một chút, cũng sử dụng một tên người dùng là 0101 đăng nhập máy chủ.
+
+ Từ khi hắn chính thức bắt đầu hacker kiếp sống về sau, hắn tựu không còn có sử dụng qua cùng một cái nick name.
+
+ Có đôi khi, căn bản không cần nick name, hắn trực tiếp thông qua lỗ hổng đăng nhập, những lúc như vậy máy tính căn bản không thấy hắn.
+
+ Thân làm một cái Hacker che dấu thân phận của mình là trọng yếu nhất.
+
+ Trừ phi ngươi muốn tại 'giới hacker' bồi dưỡng tên của mình, hoặc là căn bản không quan tâm chính mình phải chăng bạo lộ, nếu không có rất ít người sẽ thường xuyên sử dụng cùng một cái nick name bởi vì như vậy là cho người khác cơ hội tìm ra mình.
+
+ Lâm Hồng biết rõ che dấu thân phận của mình tầm quan trọng, ở phương diện này một mực đều biểu hiện cẩn thận từng li từng tí.
+
+ Một cái IRC phần mềm rất nhanh ở này đài máy chủ lắp đặt hoàn tất, một cái tên là ZERO người sử dụng đăng nhập đã vào kênh, tiếp theo 0101 cũng online .
+
+ 【ZERO; lại có thể đụng phải tác giả của siêu worm, ta cảm giác sâu sắc vinh hạnh. 】
+
+ Đối phương sử dụng chính là Anh văn.
+
+ 【0101; không biết ngươi dẫn ta đến nơi đây, có chuyện gì? 】
+
+ Lâm Hồng cũng không có thừa nhận mình chính là tác giả của siêu worm mà là đi thẳng vào vấn đề tựu hỏi mục đích của đối phương, hắn không muốn đem thời gian lãng phí ở trò chuyện ngớ ngẩn.
+
+ 【ZERO; ngươi rất ngay thẳng, ta rất thưởng thức như vậy tính cách. Máy chủ này ở bang New Mexico phòng thí nghiệm quốc gia Los Alamos. Tại phòng thí nghiệm này, sinh ra đời nhân loại trong lịch sử viên thứ nhất bom nguyên tử. Năm đó thả xuống Nhật Bản "Little Boy" cùng "Fatman" đều là xuất từ tại đây, hơn nữa ở cái địa phương này vẫn tồn tại số lượng xa xỉ bom nguyên tử. 】
+
+ Lâm Hồng chứng kiến đối phương phát tới tin tức, lông mày không khỏi nhíu lại. Hắn không nói thẳng mục đích của mình, ngược lại nói đến cái này thật sự là có chút nghi hoặc.
+
+ Hắn không có trả lời, mà là chờ đối phương kế tiếp nội dung.
+
+ 【ZERO; Quả boom nguyên tử thả xuống Hiroshima làm cho hơn 70.000 người chết, đồng thời lại để cho Hiroshima tại mười năm trở thành đất cằn sỏi đá. Nước Mỹ tiến hành trên khắp Trái Đất hơn 1000 vụ thử hạt nhân, Soviet thì gần 7000 lần, mà quốc gia khác cũng lục tục chế tạo bom nguyên tử, ngay cả vừa mới thành lập không lâu Quốc đã ở trong thời gian ngắn nắm giữ lực lượng có thể hủy diệt tinh cầu này. Ngươi đối với cái này có ý kiến gì không? 】
+
+ 【0101; mọi sự luôn luôn lợi và hại. Ngươi là người Nhật Bản? 】
+
+ Lâm Hồng thấy hắn tựa hồ vì nước Mỹ quăng xuống Nhật bản hai quả bom nguyên tử cảm thấy phi thường bài xích, vì vậy đã có cái này suy đoán.
+
+ 【ZERO; ta là người nước nào cũng không trọng yếu. Thiên nhiên đưa cho chúng ta vô số tài nguyên, nhưng mà nhân loại lại không hiểu được quý trọng, một mực tại tận lực cố gắng hủy diệt nó, ô nhiễm công nghiệp, phá rừng, săn bắn phi pháp, nhân loại tham lam sớm muộn sẽ làm cho cả trên địa cầu sinh vật hủy diệt hầu như không còn. Mà bom nguyên tử các loại năng lượng hạt nhân vũ khí sẽ trở thành đầu sỏ của sự hủy diệt đó. 】
+
+ 【ZERO; ngươi đã nghe nói qua tai nạn Chernobyl a? Được xưng là trên thế giới an toàn nhất nhà máy năng lượng nguyên tử, lại bởi vì trục trặc mà nổ tung, cuối cùng sinh ra lượng phóng xạ gấp 500 lần Mỹ thả xuống Nhật Bản, khu vực quanh đó, đến bây giờ vẫn là tử địa. Sự kiện đó tạo thành ảnh hưởng, đến nay còn không có hoàn toàn tiêu trừ, vẫn tiếp tục ảnh hưởng. 】
+
+ 【0101; đây thật là một đại tai nạn. Ngươi dẫn ta tới nơi này, chính là vì nói cho ta biết những cái này? 】
+
+ Đối phương tựa hồ là một người hoạt động phản đối năng lượng hạt nhân, vừa đến đã cho Lâm Hồng nói những chuyện này, nhưng là Lâm Hồng đối với cái này cũng không có gì nghiên cứu. Hắn chú ý nội dung, cùng những chuyện này hoàn toàn không liên quan.
+
+ Hắn chính thức muốn biết đấy, là đối phương đến cùng có lời gì nói với hắn.
+
+ 【ZERO; ngươi thật là một người nôn nóng. Ta phi thường thưởng thức ngươi kỹ thuật, hi vọng ngươi có thể gia nhập chúng ta. Chúng ta vì vi nhân loại sau này mà cố gắng, vì địa cầu tương lai mà cố gắng. Phản đối năng lượng hạt nhân, phản đối ô nhiễm, phản đối công nghiệp hiện đại ! 】
+
+ 【0101; các ngươi? Các ngươi là ai? Cái gì tổ chức? 】
+
+ Lâm Hồng hỏi xong những lời này về sau, đối phương thật lâu đều không có trả lời, nhưng là Lâm Hồng lại chứng kiến đối phương giờ phút này đang online chưa log out.
+
+ 【ZERO; ngươi có thể gọi chúng ta là tổ chức cứu Trái Đất, STEO. Ngươi nếu như đối với những thứ nội dung ta vừa nói không hiểu, có thể tự đi tìm hiểu. Đương nhiên, chính thức công bố tư liệu thường thường đều là nói dối, ta nghĩ dùng kỹ thuật của ngươi không khó chạm đến chân tướng. Nếu như ngươi nghĩ thông suốt, Nhưng dùng dùng tài khoảng dưới đây liên hệ ta… 】
+
+ Tiếp theo đối phương phát ra một chuỗi ký tự, đây là một cái BITMessager tài khoản.
+
+ Bọn hắn trò chuyện như vậy chấm dứt.
+
+ Song phương đều theo máy chủ lui ra.
+
+ "STEO, tổ chức cứu Trái Đất?"
+
+ Lâm Hồng trong miệng nhắc đi nhắc lại những từ này.
+
+ Trên thực tế, hắn không nghĩ tới đối phương còn có như thế cao thượng lý tưởng, đưa bọn chúng đoàn đội tôn chỉ tăng lên tới cứu vớt địa cầu.
+
+ Cái này tôn chỉ hoặc là nói khẩu hiệu đến cùng phải hay không thật sự đâu này?
+
+ Có thể là một cái cớ để hắn lừa dối người khác bán mạng cho hắn?
+
+ Kỳ thật, vừa rồi cùng đối phương đối thoại thời điểm Lâm Hồng rất muốn hỏi một câu; "Các ngươi những hành động hiện tại, tựa hồ đối lập với tôn chỉ các ngươi."
+
+ Chế tạo Worm tìm thông tin, cái này Lâm Hồng ngược lại là không có ý kiến gì, dù sao hắn cũng làm như thế rồi, cũng không tạo thành cái gì lực phá hoại.
+
+ Nhưng là cướp ngân hàng, sát hại người vô tội loại chuyện này một tổ chức cứu Trái Đất có thể làm ra sao?
+
+ Lâm Hồng lắc đầu, hắn đối vói tổ chức này rất phản đối, cho dù đối phương chí hướng rộng lớn, nhưng là hành động của bọn hắn không thể tiếp nhận.
+
+ Lâm Hồng cũng không có đem chuyện này để ở trong lòng.
+
+ Chính mình không quản chuyện bọn hắn, bọn hắn muốn làm cái gì tùy bọn hắn đi, chỉ cần không ảnh hưởng đến cuộc sống của mình là được rồi.
+
+ Đây là hắn cùng ZERO lần thứ nhất tiếp xúc thẳng đến rất nhiều năm về sau, hắn mới lần nữa cùng ZERO tại trên internet gặp nhau, bất quá lúc kia, hắn cũng đã có một cái cường đại đoàn đội, không còn là giống như bây giờ đơn thương độc mã, phảng phất một cái độc hành hiệp.
+
+ Ngày hôm sau, Lâm Hồng sau khi luyện công buổi sáng trở về, phát hiện Lamarr phu nhân đã ra ngoài rồi, hỏi người giúp việc thì nàng cũng không biết, Lamarr phu nhân tuy tuổi tác đã cao, nhưng là độc lập tính cũng rất mạnh, thường xuyên một người đi ra ngoài.
+
+ Gia đình của nàng, Lâm Hồng cũng đại khái có chút hiểu rõ.
+
+ Nàng còn có một nhi tử, bất quá cũng không tại Boston, mặc dù đối phương nhiều nói muốn cho nàng đến đó ở với hắn, nhưng đều bị Hedy Lamarr cự tuyệt. Nàng nói là không muốn quấy rầy nhi tử sinh hoạt, trên thực tế là nàng muốn làm thí nghiệm, hiện tại có Lâm Hồng phối hợp, càng thêm không muốn.
+
+ Người giúp việc còn nói cho Lâm Hồng, nàng hôm nay gọi điện thoại gọi công nhân bốc vác, đem trong phòng cái kia chút ít đã nghiêm trọng thiêu hủy máy móc đều dọn đi rồi.
+
+ Xem ra Lamarr phu nhân là đi xử lý chuyện các thiết bị nha, nhiều như vậy thiết bị quí giá bị hủy đi, tổn thất thực không phải bình thường.
+
+ Lâm Hồng vốn định để bản thân gánh chịu một bộ phận tổn thất, bất quá về sau vẫn không nói ra miệng.
+
+ Lamarr phu nhân ở Hollywood dốc sức làm nhiều năm như vậy, đến cùng đã kiếm bao nhiêu tiền, hắn cũng không rõ ràng lắm, chỉ biết là Lamarr phu nhân đối với sinh hoạt phi thường chú ý, sử dụng cũng không phải thứ đồ tầm thường, giá cả lại để cho Lâm Hồng líu lưỡi. Vốn là hắn còn cho là mình cái kia thân đắt tiền nhất quần áo đã là thế giới đỉnh cấp trang phục rồi, Nhưng là ở Lamarr phu nhân trang phục trước mặt, cái gì cũng không phải.
+
+ Cùng nàng so sánh với, Lâm Hồng chính là một cái chưa từng gặp qua các mặt của xã hội Hai lúa.
+
+ Trong khoảng thời gian này, Lamarr phu nhân cũng cho Lâm Hồng rất nhiều trợ giúp, kể cả nhân sinh kinh nghiệm, cách đối nhân xử thế cùng với một ít thượng lưu xã hội kinh nghiệm thưởng thức quy tắc ngầm các loại.
+
+ Lâm Hồng ăn điểm tâm thời điểm, nhận được Đại sư huynh Trương Thừa gọi điện thoại tới, hai người hàn huyên một chút có quan hệ võ quán sự tình.
+
+ Hình Ý Đạo Quán gần đây phát triển thế phi thường không tệ, ngắn ngủn hai tháng thời gian, người đến học, cũng đã nhanh đạt đến một nửa của trước đó quy mô.
+
+ Rất hiển nhiên, Trương Thừa đối với Hình Ý Đạo Quán cải tiến làm ra rõ rệt tác dụng.
+
+ Hình Ý Đạo Quán trước mắt đã thực hiện thu chi cân đối, kế tiếp muốn bắt đầu lợi nhuận rồi.
+
+ Hơn nữa, Trương Thừa nói còn phát hiện hai hạt giống luyện võ rất tốt, một người là du học sinh Trung Quốc ở Mỹ, một người khác thì là ABC (America born Chinese; Hoa kiều sinh ra ở Mỹ), hắn quan sát hai người này một thời gian ngắn, cảm thấy hai người này phẩm tính cũng không tệ lắm, quyết định đưa bọn chúng đều thu làm môn hạ, trọng điểm bồi dưỡng.
+
+ Cuối cùng, Trương Thừa hỏi Lâm Hồng gần đây tình huống, nói được nghỉ hè đều chẳng qua xem, đạo quán rất nhiều đệ tử đều nhớ đến vị trưởng lão trẻ tuổi.
+
+ Lâm Hồng ngẫm lại, thật sự mình cũng có một thời gian ngắn không có đi New York rồi, vì vậy quyết định vài ngày tới đi New York.
+
+ Bởi vì tìm không thấy Hedy Lamarr, Lâm Hồng đành phải cùng người giúp việc nói chuyện, sau đó mang Laptop đi lên xe bus đi New York.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

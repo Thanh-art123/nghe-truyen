@@ -1,0 +1,129 @@
+Chương 129: Ngôn Ngữ Biên Soạn Hệ Điều Hành
+
+Lâm Hồng giờ phút này cũng không biết trên thực tế, hệ thống giao diện thao tác windows của APPLE làm ra trước Microsoft, Microsoft đúng là chứng kiến hệ điều hành windows của APPLE về sau mới lập tức khẩn cấp triệu tập nhân thủ làm ra đấy.
+
+ Về sau công ty APPLE cùng Microsoft vì chuyện này kiện cáo rất nhiều. Nhưng đáng tiếc, APPLE cũng không có thể thắng được quan tòa, bởi vì APPLE công ty cũng cũng không là người thứ nhất sử dụng Windows hệ thống đấy. Trước hết nhất nghiên cứu phát minh Windows hệ điều hành chính là một công ty khác, đó là một vĩ đại công ty, nhưng lại không biết như thế nào đem hắn thương nghiệp hóa, ceo APPLE Steven chứng kiến cái này hệ thống về sau, rất là rung động, dùng trăm phương ngàn kế mà đào đi từ công ty đó nhiều kỹ thuật viên, từ đó mới lấy được hệ thống kỹ thuật của công ty này.
+
+ Khi Steven biết được tin tức này về sau, rất là căm tức, bởi vì lúc ấy hắn và Bill Gates quan hệ còn coi như không tệ, tại rất nhiều công việc hai bên có quan hệ mật thiết, Steve đối với Gates nói; "Bill, ngươi thật sự là quá xấu bụng, uổng ta như vậy tin tưởng ngươi!"
+
+ Vì vậy, APPLE kiện Microsoft ra tòa.
+
+ Đối mặt việc Steven lên án mình copy, Bill Gates nhún nhún vai, đối với hắn nói; "Chúng ta có cùng một tên hang xóm lắm tiền, khi ta vừa leo cửa sổ vào trộm thì đã phát hiện bên ngươi trộm trước nha."
+
+ Lâm Hồng ở trong đáy lòng suy nghĩ một chút về sau, liền bắt đầu chính thức nghe giảng bài lão sư Mike giảng, bất quá nghe trong chốc lát, phát hiện mình căn bản nghe không hiểu, đối phương hiện tại giảng nội dung, đã là nội dung sau của ngôn ngữ c rồi, đoạn đầu hắn chưa học.
+
+ Vì vậy, Lâm Hồng liền rất sáng suốt lựa chọn tự học, đây là hắn trước sau như một học tập phương thức.
+
+ Trong tay cái giáo trình là toàn Anh văn đấy, dựa theo mặt chữ ý tứ, quyển sách này đích danh xưng tựu là 《ngôn ngữ lập trình c》.
+
+ Lâm Hồng đã có BASIC cùng tổng hợp lập trình trụ cột, trong nội tâm biết rõ. Đây là một loại lập trình ngôn ngữ khác.
+
+ Hắn đầu tiên theo bài tựa xem, bài tựa bộ phận giới thiệu cái môn này ngôn ngữ Khởi Nguyên sinh ra đời, phát minh tác giả cùng với quá trình phát triển.
+
+ Sau khi xem xong, Lâm Hồng mới ý thức tới, chính mình sẽ phải học tập loại này lập trình ngôn ngữ, là một loại ngôn ngữ công năng phi thường cường đại. Nó đã có cao cấp ngôn ngữ đặc điểm, lại có hợp ngữ đặc điểm.
+
+ Trên thực tế, ngôn ngữ c chính là tại trên cơ sở ngôn ngữ B được thiết kế đi ra đấy, mà ngôn ngữ B là ngôn ngữ biên soạn ra hệ điều hành UniX. Nói cách khác, ngôn ngữ c là một loại lập trình ngôn ngữ có thể dùng để biên soạn hệ điều hành. Điểm ấy BASIC là vô luận như thế nào đều so kém đấy. Chứng kiến điểm này, Lâm Hồng tựu quyết định, nhất định phải học giỏi cái môn này ngôn ngữ.
+
+ Vừa nhìn thấy biên soạn hệ điều hành chuyện này, hắn lại không tự chủ được mà nhớ tới LUS.
+
+ "Không biết hắn biên soạn hệ điều hành, là sử dụng loại nào lập trình ngôn ngữ.."
+
+ Đem trong đầu tạp niệm dứt bỏ, Lâm Hồng bắt đầu tập trung tinh thần đọc trong tay tài liệu giảng dạy.
+
+ Cái này giáo trình ghi lại rất có hệ thống. So lúc phần giới thiệu BASIC trong sách đỏ còn cụ thể hơn.
+
+ Tác giả của cuốn sách này ví dụ đầu tiên cũng là in ra màn hình dòng chữ “Hello World!”, lại để cho Lâm Hồng có một chút ấn tượng.
+
+ Sau đó, cơ bản ngữ pháp bắt đầu chậm rãi biến đổi triển khai tự thuật, nội dung sâu sắc, lời lẽ dễ hiểu, đặc sắc lộ ra, cùng lúc đó còn có rất nhiều ví dụ thực tế có thể cung cấp tham khảo, Lâm Hồng rất nhanh tựu đắm chìm trong đó.
+
+ Tại Lâm Hồng một mình đọc sách thời điểm, Arthur nhưng vẫn tại phía sau hắn quan sát đến hắn, ánh mắt lập loè như có điều suy nghĩ.
+
+ Rất nhanh. Mike sẽ đem tiết khóa kiến thức căn bản nói xong rồi, sau đó lại để cho mọi người bắt đầu chính mình động thủ thao tác, nói có chỗ nào không hiểu, tùy thời có thể nhấc tay hỏi thăm.
+
+ Bởi vì Lâm Hồng là học sinh mới nên Mike đối với hắn rất chú ý. Vừa rồi tại khi đi học cũng đã quan sát đến Lâm Hồng tại chính mình làm chuyện của mình, đương nhiên, hắn đối với cái này cũng không có bất kỳ ý kiến, dù sao đây là tự do của bọn hắn, đệ tử nếu như không nghe hắn giảng bài, đó là do hắn giảng chương trình học quá buồn tẻ không thú vị, không cách nào hấp dẫn ở đệ tử chú ý lực.
+
+ Nếu như đệ tử cảm thấy lão sư giảng bài đối với chính mình không hề trợ giúp, là có thể lựa chọn không nghe đấy. Thậm chí càng nghiêm trọng người, còn có thể dốc lòng cầu trường học đưa yêu cầu thay đổi lão sư, nếu như học sinh cùng ý kiến tương đối nhiều, hơn nữa trường học cũng cho rằng đây là có tất yếu, Mike còn có thể thật sự bị mất việc.
+
+ "Này, thật cao hứng khi thấy ngươi. Ta là Mike, ngươi tên là gì?" Mike đi đến Lâm Hồng bên người, thấy hắn chính đang chuyên tâm đọc sách, không khỏi khẽ gật đầu, ưa thích học tập đệ tử ở nơi nào cũng được lão sư hoan nghênh.
+
+ Lâm Hồng đem ánh mắt theo sách vở thượng dời. Quay đầu nhìn vị này hói đầu nam nhân, nói ra; "Ta cũng thật cao hứng nhìn thấy ngươi. Ta là Stone Lin."
+
+ "Stone, ngươi là lần đầu tiên đến đi học, đúng không?"
+
+ Lâm Hồng gật đầu; "Đúng vậy "
+
+ "Ngươi tới tự ở đâu? Nhìn về phía trên là Á Châu người? Nhật Bản?"
+
+ "Không, không phải." Lâm Hồng vội vàng lắc đầu, "Ta là người Châu Á, đến từ Bắc Kinh, là trao đổi sinh."
+
+ "Úc, vậy sao? Ngươi dĩ nhiên là đến từ Bắc Kinh trao đổi sinh!" Mike cảm thấy phi thường ngạc nhiên, tại đây cũng là có một ít Hoa kiều đệ tử đấy, Nhưng thật là nhiều đều là quốc tịch Mỹ Hoa kiều, chính thức đến từ Bắc Kinh đệ tử lại phi thường rất thưa thớt.
+
+ Gặp Lâm Hồng không có nói tiếp, chỉ là vẻ mặt nghi hoặc mà nhìn xem hắn, có thể lo lắng Lâm Hồng hiểu lầm hắn, hắn vội vàng nói
+
+ "Không có ý tứ gì, ta chỉ là có chút ngoài ý muốn, không có ý tứ gì khác. Ta muốn nói, ngươi cần gì trợ giúp sao?"
+
+ "Trợ giúp?" Lâm Hồng do dự một chút, thật đúng là đưa ra một vấn đề; "Lão sư, ta muốn hỏi một chút, trình biên dịch ngôn ngữ c ở chỗ nào thế.
+
+ "Mike, ngươi trực tiếp bảo ta Mike là được rồi." Mike cải chính, sau đó hắn hỏi tiếp, "Trước ngươi có tiếp xúc qua lập trình ngôn ngữ sao?"
+
+ Hắn sở dĩ hỏi như vậy, đây là bởi vì Lâm Hồng hỏi vấn đề mấu chốt, nếu như là sơ học giả, đối với trình biên dịch loại vật này không có gì khái niệm.
+
+ Biên dịch trong tiếng anh ý là "Thu thập, tổng hợp", về sau căn cứ tình cảnh phiên dịch thành tiếng Trung, là được "Biên dịch", hoặc là “phiên dịch”.
+
+ Cao cấp ngôn ngữ xuất hiện hoàn toàn là để tiện cho lập trình viên, giảm xuống lập trình độ khó, nhưng là đối với máy vi tính mà nói, cao cấp ngôn ngữ giống như là một loại ngôn ngữ nước ngoài, nhưng nói nó không hiểu.
+
+ Vì vậy liền cần lợi dụng một cái "Phiên dịch" . Đem cao cấp ngôn ngữ phiên dịch thành máy vi tính có thể lý giải ngôn ngữ máy, trình biên dịch tác dụng là làm người trung gian, hắn đã có thể nghe hiểu cao cấp ngôn ngữ cái môn này "Ngoại ngữ", lại hiểu máy vi tính "Thổ dân ngôn ngữ" .
+
+ Đương nhiên, phiên dịch kỳ thật cũng có hai chủng bất đồng loại hình. Một loại là nghe được "Ngoại ngữ" đồng thời, cái này phiên dịch viên nói được ngoại ngữ này, vừa nghe vừa nói, này chủng loại kiểu ngôn ngữ được xưng là "Giải thích hình ngôn ngữ" .
+
+ Mặt khác một loại phiên dịch, thì là trước nguyên vẹn mà nghe ngươi nói xong, sau đó lại toàn bộ đem những nội dung này phiên dịch tốt, hình thành một cái phiên dịch bản thảo, cuối cùng vứt cho máy vi tính lại để cho hắn đi chấp hành. Ở trong quá trình này, phiên dịch khả năng còn có thể căn cứ máy vi tính cái này "Thổ dân" đích thói quen. Đem phiên dịch bản thảo tiến hành một phen sửa sang lại, lại để cho hắn càng thêm lưu loát hơn nữa không có ngữ pháp sai lầm, để có thể làm cho "Thổ dân" rất tốt mà đi chấp hành những nhiệm vụ này. Như vậy ngôn ngữ mới thật sự là "Biên dịch hình ngôn ngữ" .
+
+ Mà trên thực tế, BASIC ngôn ngữ thuộc về loại đầu, mà ngôn ngữ c thì là thứ hai, chỉ có điều trước mắt Lâm Hồng cũng không hiểu tầng này đạo lý, cho rằng cái này hai chủng ngôn ngữ phiên dịch quá trình đều không sai biệt lắm.
+
+ Đối mặt Mike vấn đề, Lâm Hồng gật đầu nói; "Đúng vậy. Ta học qua BASIC."
+
+ "Ờ, rất không tồi! Nếu như là vậy, vậy ngươi học tập ngôn ngữ c cũng có thể sẽ rất thuận lợi, tuy nhiên chúng là hai chủng bất đồng ngôn ngữ, nhưng về lập trình tư tưởng có nhiều chỗ giống nhau." Mike khẽ cười nói.
+
+ "Lập trình tư tưởng?" Lâm Hồng đối với cái từ này hợp thành phi thường lạ lẫm.
+
+ Mike cho rằng Lâm Hồng không nghe rõ ràng, dù sao đối với từ bên ngoài đất nước đến đệ tử mà nói, rất nhiều phương diện ngôn ngữ chướng ngại, Lâm Hồng là hắn bái kiến dễ dàng nói chuyện nhất nước ngoài đệ tử một trong, cho nên hắn lập tức thả chậm mà đem cái này từ ngữ lập lại một lần.
+
+ "Cái gì là lập trình tư tưởng?" Lâm Hồng hỏi.
+
+ Mike nghe được vấn đề của hắn, hơi chút suy tư một chút, sau đó mới dùng chính mình cho rằng nhất dễ hiểu phương thức nói ra
+
+ "Đó là một rất lớn chủ đề. Liên quan đến phạm vi rất rộng. Đơn giản mà nói, cái này như là phương thức chúng ta suy nghĩ, lập trình tư tưởng tựu là chúng ta dùng máy vi tính lập trình đến giải quyết thực tế vấn đề bằng phuwong thức tư duy."
+
+ Lâm Hồng cái hiểu cái không gật đầu.
+
+ Tiếp theo bọn hắn hàn huyên vài câu nữa, Mike liền đem ngôn ngữ c trình biên dịch theo trong máy vi tính khởi động, sau đó lại đại khái mà nói cho hắn giải một chút cái này trình biên dịch cơ bản thao tác. Tỷ như lưu, sửa chữa, cùng vận hành chương trình, hơn nữa, những cái này thao tác đều có Phím tắt tương ứng. đề cao rất nhiều tốc độ và hiệu suất làm việc.
+
+ Mặt khác, Lâm Hồng lại hỏi cái vấn đề. Hắn phát hiện cái này đài máy APPLE vậy mà cũng có một vật hình bầu dùng cắm dây nối với máy tính ở bên phải của hắn, hơn nữa, vật này cùng hắn tiếp đãi gia đình vật kia còn có chút bất đồng, bên trên cũng không phải hai cái phím ấn, mà là chỉ có một phím ấn.
+
+ Mike cười cho hắn giải thích cặn kẽ một chút, nói thứ này gọi "Con chuột", APPLeII tại vừa lúc mới bắt đầu cũng không có phân phối cái này, nên con chuột này là sau này mới có, nên khác những con khác
+
+ Đúng lúc này, có mặt khác một vị đệ tử đang hô hoán lấy Mike danh tự, hắn liền rời đi.
+
+ Cái này Mike hình tượng tuy nhiên thoạt nhìn rất khó tiếp cận bộ dạng nam nhân, nhưng lại phi thường hữu hảo cùng nhiệt tâm, Lâm Hồng nhìn ra được, hắn đối với đệ tử khác cũng rất tốt, bọn hắn giống như bạn của nhau vậy, đó là giáo dục của nước Mỹ.
+
+ Bởi vì Lâm Hồng vừa đến nơi đây, trong nội tâm không tự chủ được mà cầm những chuyện này cùng trong nước tình hình tiến hành so sánh, tuy nhiên hắn chỉ ở S trung một đoạn thời gian ngắn, nhưng lại đã cơ bản đối với S bên trong đích dạy học tình huống hiểu rõ được không sai biệt lắm. Hắn phát hiện, Trung Mỹ hai nước rất nhiều phương diện tồn tại khác nhau phi thường lớn.
+
+ Đương nhiên, hắn hiện còn không cách nào đoán được cái nào là tốt, cái nào lại là không khoa học đấy.
+
+ Lâm Hồng phảng phất lại nhớ tới lần thứ nhất học tập ngôn ngữ BASIC thời điểm, hắn bắt đầu dựa theo tài liệu giảng dạy ví dụ, gõ từng chữ vào trình biên dịch rồi vận hành.
+
+ Màn hình rất nhanh tựu xuất hiện "Hello_world!" ký tự.
+
+ Trọng yếu bước đầu tiên đã làm ra, nhìn xem màn hình kết quả, Lâm Hồng mỉm cười, tiếp tục đọc trong đó.
+
+ Lượng biến đổi, số liệu cùng tính toán, chương trình thiết kế kết cấu, tuần hoàn, kim đồng hồ,..
+
+ Lâm Hồng phát hiện, ngôn ngữ c cùng BASIC có khác nhau rất lớn, có rất nhiều chỗ BASIC không chuẩn bị công năng, trong đó có chút công năng, càng tiếp cận với hợp ngữ, liên quan đến đã đến bộ nhớ cùng tầng dưới chót thao tác. Lâm Hồng hoàn toàn bị những nội dung này hấp dẫn, giống như bọt biển đồng dạng nhanh chóng hấp thụ lấy trong đó hơi nước.
+
+ Đang lúc hắn nhìn mê mẫn thời điểm, hắn đột nhiên nghe được "Tít" vang lên, Lâm Hồng đối với thanh âm này phi thường quen thuộc, hắn biết rõ đây là tiếng loa máy tính.
+
+ Lâm Hồng vô ý thức mà ngẩng đầu nhìn thoáng qua màn hình, lại phi thường khiếp sợ phát hiện, chính giữa màn hình không biết lúc nào xuất hiện một cái màu đen khung vuông, tại nơi này màu đen khung vuông bên trong, có một màu xanh lá văn tự, làm hắn khiếp sợ không thôi.
+
+ “Nếu như ngươi ưa thích máy vi tính, ta có thể dạy ngươi”
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

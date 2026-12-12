@@ -1,0 +1,109 @@
+Chương 388: Người trung gian công kích
+
+Tuy nhiên windows3. 1 cũng đã thiết kế quyền hạn khống chế, hơn nữa đem hệ thống tiến hành phân tầng, nhưng là ở phương diện này làm được cũng không tốt, thậm chí có thể nói là tương đương thô ráp.
+
+ Bất quá điều này cũng có thể lý giải, dù sao cái này hệ thống vừa mới ra ngoài, hơn nữa bọn họ lúc ấy vì có thể mau chóng đẩy ra, cũng vô cùng đang vội, đem một ít trọng yếu chức năng đầu tiên thực hiện, đối với bình thường người sử dụng mà nói, bọn họ thiết kế quyền hạn khống chế thể hệ đã muốn căn bản có thể thỏa mãn yêu cầu.
+
+ windows3x hệ liệt thao tác hệ thống, căn vốn cũng không phải là là thật lúc thao tác hệ thống mà khai phá, thực thời hệ thống, bọn họ có đặc biệt windowsnt hệ liệt, hắn quyền hạn khống chế liền so cái này muốn hoàn thiện nhiều, ổn định tính cũng thật lớn tăng cường. Bất quá, đồng dạng đạo lý, bọn họ muốn đối nt hệ thống tiến hành định chế sửa chữa khó khăn cũng là càng lớn, tổng thể nói đến, còn không có trực tiếp sử dụng cái này tới được thuận tiện.
+
+ Hơn nữa, windows hệ liệt hệ thống đều là Bế Nguyên, nói trắng ra là đây là buôn bán phần mềm, ngươi nghĩ sử dụng, nhất định phải tiến hành mua sắm, bọn họ như bây giờ sử dụng, là không tuân theo kiến thức quyền tài sản pháp, sử dụng là sách lậu. Nếu như bị Microsoft phát hiện, bọn họ là có thể thông qua tư pháp đường lối tiến hành khởi tố. Dĩ nhiên, về phần quốc nội Pháp Viện bị không bị lý, cái này lại là một chuyện khác rồi.
+
+ windows3. 1 hệ thống quyền hạn hệ thống tuy nhiên đơn giản, nhưng là tại người sử dụng tầng, muốn đối hệ thống tầng tiến hành thao tác đây là tuyệt đối cấm, bởi vì sẽ uy hiếp đến hệ thống ổn định tính, chỉ cần phá hư hệ thống nào đó một cái mấu chốt số liệu kết cấu, rất có thể tựu sẽ khiến hệ thống tan vỡ.
+
+ Đề cập đến hệ thống tầng dưới chót thao tác, đều là thông qua Microsoft cho ra sdk bên trong bọc hệ thống hàm số tiến hành thực hiện. Những thứ này hệ thống hàm số, sẽ không loạn thao tác Ram bên trong mấu chốt số liệu, mà là sẽ dựa theo hệ thống lập trình viên sở kỳ vọng phương thức thực hiện có chút chức năng.
+
+ Làm như vậy, cũng không sẽ ảnh hưởng hệ thống ổn định tính cùng tính an toàn, lại có thể khiến biên soạn ứng dụng phần mềm lập trình viên đạt được muốn chức năng, còn có thể đơn giản hoá thao tác trình tự, để cho bọn họ không cần quan tâm tầng dưới chót vận hành cơ chế, quả thực là một công ba việc thật tốt biện pháp.
+
+ Dĩ nhiên, cũng cũng không phải nói hệ thống tầng đồ vật bên trong, người sử dụng tầng hoàn toàn phỏng vấn không được, những thứ kia Virus Trojan muốn thực hiện công năng của mình, rất lớn trình độ bên trên chính là lợi dụng hệ thống chỗ sơ hở, đạt được vượt qua người sử dụng tầng quyền hạn.
+
+ Bất quá, bọn họ cái này hệ thống, đã bị bọn họ trải qua cực độ ưu hoá, một ít thông thường chỗ sơ hở, cũng trên căn bản cho đánh lên rồi mụn vá, nếu muốn tìm ra như vậy một cái chỗ sơ hở, vẫn là rất khó khăn.
+
+ Cho nên, Dư Ba đang nghe Lâm Hồng chém gió mà không biết ngượng nói "Quyền hạn muốn chính mình động thủ đi lấy, sẽ không tự động đưa tới cửa." Thời điểm, không khỏi lạnh lùng cười một tiếng, phản bác
+
+ "Ngươi nói được ngã nhẹ, có bản lãnh ngươi bắt một cái xem một chút?"
+
+ Dư Ba trong lòng còn đối Lâm Hồng có chút ý kiến, dù sao đúng là hắn đến, mới đưa đến đại nhà lòng người bàng hoàng, lo lắng cho mình lâm vào công tác thật nhiều năm tâm huyết được tôn sùng đến lặp lại. Ngoài ra, hắn cũng đối Lâm Hồng hời hợt thái độ rất là không ưa, cho dù công ty của các ngươi chính mình biên soạn ra rồi một cái hệ thống điều khiển, nhưng là cũng không có thể như vậy ăn nói lung tung đi?
+
+ Bọn họ ở nơi này hệ thống bên trên chìm đắm lâu như vậy , từ cho là mình đối với cái này hệ thống hiểu rõ, chỉ là gần với những thứ kia khai phá hệ thống người.
+
+ Hắn dĩ nhiên biết quyền hạn muốn chính mình đi lấy, cũng sẽ không tự động đưa tới cửa, nhưng là, nói về dễ dàng làm lên đến khó khăn, có một số việc là đứng nói không đau thắt lưng, người như vậy, hắn thấy được nhiều.
+
+ Dư Ba cho rằng là Lâm Hồng muốn tại bọn họ lãnh đạo trước mặt biểu hiện mình, mới cố ý như vậy "Lỗ mũi cắm hành tây." —— trang giống.
+
+ Lâm Hồng nghe được lời của hắn, cười rồi xuống, không có để ở trong lòng, mà là đối Tào Hưng Bình cùng Từ Trực Trung nói
+
+ "Tình huống này ta phía trước là gặp phải qua. Rất nhiều Trojan cùng worm, chính là thông qua trọng viết hệ thống tầng dưới chót hàm số đến ngăn nước số liệu. Cái này tại hệ thống an toàn lĩnh vực, có một cái đặc biệt danh từ, tên là 'Người trung gian công kích' ."
+
+ Người trung gian công kích, tại Hacker lĩnh vực là một loại vô cùng cổ xưa hơn nữa hữu hiệu công kích phương thức.
+
+ Hắn bản chất nguyên lý, chính là tại số liệu lưu động liên trên đường, xuyên tiếp một cái người công kích chính mình "Phát khí", do đó đạt đến tìm tòi đánh cắp số liệu mục đích.
+
+ Tình hình như thế, giống như đem một cái ống nước cho đoạn đoạn, sau đó ở phía trên liên tiếp một cái chính mình bật đầu, cái này bật đầu chắc là sẽ không ảnh hưởng ống nước bên trong nước chảy bình thường lưu động, nó chỉ là đối nước chảy tiến hành quản chế, một khi phát hiện nước chảy bên trong có một con cá trải qua, nó liền phụ trách đem tin tức này cho ghi chép có trong hồ sơ, thậm chí, nó còn có cái khác một ít tương đối thần kỳ chức năng, tỷ như, đem cái này con cá thay thành một con lươn.
+
+ Mà ống nước hai đầu người, bởi vì thiếu hụt khai thông, căn bản không biết những thứ này nước chảy tại lưu động trong quá trình rốt cuộc xảy ra chuyện gì.
+
+ Bọn họ không biết mình tự mình gửi đi cá bị người khác quản chế rồi, thậm chí bị người đánh tráo, gửi đi phương cho là mình gửi đi rồi một con cá, mà tiếp thu phương thì cho là đối phương gửi đi rồi một con lươn.
+
+ Tại Internet lĩnh vực, cái này người trung gian thậm chí có thể là một bàn máy tính, người sử dụng a hướng người sử dụng b gửi đi tin tức, lại bị người trộm khiến tin tức lưu chạy đến máy tính c phía trên đi rồi một vòng, mà ab người sử dụng nhưng căn bản không biết mình tin tức đã bị người nghe lén rồi. Bởi vì máy tính c chỉ là đối số theo tiến hành phục chế cùng dành trước, hoàn toàn không đúng tin tức tiến hành sửa chữa, là bị động hành văn, cho nên ab là rất khó phát hiện loại hành vi này.
+
+ Mà ở máy rời bên trong, người trung gian công kích càng nhiều là chính là giống như lần này như vậy, đối một cái đốt hoặc là hàm số tiến hành tiếp quản, tương đương với ở bên ngoài mặt khác chụp vào một tầng, nếu muốn phỏng vấn chân thực nội dung, phải cần từ trung gian người nơi này tiến vào.
+
+ Lâm Hồng Siêu Cấp worm đối số theo tiến hành sưu tập, trên thực tế cũng là nguyên lý này, từ ngoài mặt nhìn, đã bị lây nhiễm hệ thống cùng nguyên lai hệ thống là căn bản không có bất kỳ khác nhau, sẽ không ảnh hưởng đến số liệu bình thường lưu động, cũng sẽ không ảnh hưởng hệ thống ổn định tính.
+
+ Mà bọn họ hiện tại cái này Rađa hệ thống điều khiển, rất hiển nhiên cũng là như vậy, có nào đó một cái đồ đúng lúc tiếp quản bọn hắn hệ thống bên trong sở điều phối sử dụng một cái hệ thống hàm số, chỉ là, đối phương tại xử lý cái kia tầng dưới chót hàm số thời điểm, có cái địa phương không có xử lý tốt, đưa đến bọn họ tại điều phối sử dụng cái này hàm số thời điểm, căn bản không có điều phối sử dụng thành công, kết quả là không có trở về trị giá.
+
+ Từ Trực Trung cùng Tào Hưng Bình hai người liếc mắt nhìn nhau, sau đó Từ Trực Trung hỏi; "Tiểu Hồng, ngươi có thể khẳng định là cái nguyên nhân này sao?"
+
+ Lâm Hồng theo như lời nói, thông tục dễ hiểu, bọn họ cũng nghe rõ.
+
+ Tuy nhiên tám chín phần mười, nhưng là vì bảo hiểm để đạt được mục đích, Lâm Hồng vẫn phải là chính mình động thủ nghiệm chứng một chút mới có thể bảo đảm.
+
+ "Như vậy đi, nếu như thuận tiện, ta liền khiến cho dùng ta phương thức của mình tiến hành nghiệm chứng một chút." Hắn nói.
+
+ Từ Trực Trung hơi chút suy nghĩ một chút, liền gật đầu đồng ý.
+
+ Tại Tào Hưng Bình ra hiệu xuống, Dư Ba không thể làm gì khác hơn là nhượng xuất rồi chỗ ngồi của mình.
+
+ Lâm Hồng ngồi lên, sau đó điều tra trình biên dịch, lập tức động thủ biên soạn một cái tiểu công cụ.
+
+ Cái này tiểu công cụ vô cùng đơn giản, chỉ có một cái chức năng, đó chính là kéo dài không ngừng mà đối phía trước cái kia hàm số tiến hành điều phối sử dụng, sau đó sử dụng Ram dum p phương thức, đem Ram bên trong chỉ định số liệu bảo tồn tại một cái văn bản văn kiện bên trong, cùng lúc đó, cũng giám sát cái kia hàm số trở về kết quả.
+
+ Tiếp theo, Lâm Hồng liền đem Dư Ba phía trước làm quá trình một lần nữa làm một lần, trọng khải, sau đó tiến vào yên lặng trạng thái, lại lần nữa khôi phục..
+
+ Một cái tân văn kiện liền bị tạo thành rồi.
+
+ Lâm Hồng sử dụng biên tập khí đem mở ra, bắt đầu phân tích văn bản văn kiện nội dung bên trong.
+
+ Đứng ở Lâm Hồng phía sau, muốn nhìn hắn trò hay Dư Ba nhất thời có chút trợn tròn mắt.
+
+ Cũng không biết Lâm Hồng là cố ý vẫn là sao, động tác của hắn thật nhanh, viết số hiệu cũng cảm giác giống như là trong lòng từ lâu biên soạn qua vô số lần như vậy, trực tiếp nhanh như chớp liền biên soạn tới, hơi chút chữa trị vài cái bởi vì sơ hốt mà đưa đến sai lầm lúc sau, cái này tiểu công cụ liền rất nhanh liền viết xong. Toàn bộ quá trình, dùng không tới ba phút.
+
+ Dư Ba đứng ở phía sau vẫn con mắt không nháy mắt trông chừng cũng không có đuổi theo bước tiến của hắn. Tuy nhiên xem hiểu rồi ý tứ đại khái, nhưng là hắn chi tiết cũng là hoàn toàn lý giải không được, không biết đối phương tại sao như vậy biên soạn.
+
+ Mà nhìn đến cuối cùng tạo thành cái kia văn bản văn kiện, hắn lại càng há hốc mồm, bởi vì nội dung bên trong theo lý thuyết tới, là căn bản phỏng vấn không tới, là hệ thống tầng Ram số liệu.
+
+ "Cái này không thể.." Dư Ba còn muốn nói điều gì, bất quá lập tức có ngậm miệng, bởi vì sự thật bày ở trước mắt, hắn lại nói tiếp không thể nào, đây không phải là một câu nói nhảm sao?
+
+ Lâm Hồng đem ghi chép nhanh chóng nhìn một lần, cuối cùng gật đầu nói
+
+ "Quả thế. Bên trong đúng là có một cái ẩn tàng trình tự, tiếp quản rồi cái này hàm số."
+
+ Cái này log văn kiện bên trong ghi chép, vô cùng rõ ràng cho thấy, tiến vào yên lặng trạng thái thời điểm, Ram bên trong hàm số sạn có rồi tương đối rõ ràng biến hóa, số liệu biểu hiện một cái tân hàm số bị ép vào rồi sạn.
+
+ Sạn là số liệu kết cấu bên trong một cái tương đối đặc thù số liệu kết cấu, kỳ đặc điểm chính là "Tiên tiến sau ra", tỷ như băng đạn chính là một cái điển hình sạn kết cấu, tử đạn cất vào đi thời điểm, trước ép vào, tiếp tục bắn ra ra, đầu tiên đựng vào là cuối cùng bị bắn ra.
+
+ Tại trình tự ở bên trong, hàm số bên trong các cái số liệu cùng lượng biến đổi, cũng là dựa theo nhất định thứ tự, từng bước từng bước "Ép vào", thi hành hoàn tất lúc sau, lại từng bước từng bước "Bắn ra" .
+
+ Nếu muốn quản chế hàm số biến hóa, cũng chỉ muốn quản chế chỉ định vị trí cái kia sạn kết cấu là được. Lâm Hồng từ Ram bên trong dum p ra tới số liệu, chính là sạn đồ vật bên trong.
+
+ Cái kết quả này, tại đây ba người kia sắc mặt đều có chút thay đổi.
+
+ Cái này ý nghĩa, Lâm Hồng theo như lời nói là chính xác, hệ thống tầng dưới chót đúng là có một cái ẩn tàng trình tự đang bí mật hoạt động, mà bọn họ phía trước đối với cái này lại không biết chút nào.
+
+ Từ Trực Trung hoàn hảo, đã có chuẩn bị tâm tư, Tào Hưng Bình cũng là sắc mặt trở nên cực kỳ khó nhìn.
+
+ "Vậy tại sao tại vừa mới bắt đầu khởi động thời điểm không có cái vấn đề này, mà tiến vào yên lặng trạng thái mới có thể xuất hiện?"
+
+ Lúc này, Dư Ba đột nhiên chen lời hỏi, hắn lúc này, đã không có tâm tư đi cách ứng với Lâm Hồng rồi.
+
+ "Đây là bởi vì tại hệ thống khởi động thời điểm, các ngươi cái này xác trình tự ưu tiên khởi động, sau đó đối phương mới khởi động, như vậy liền căn bản không có đã bị nó ảnh hưởng, hai người bình an vô sự. Nhưng là tiến vào yên lặng trạng thái thời điểm, xác trình tự hội yếu đóng cửa, lần nữa khởi động thời điểm, cái kia ẩn tàng trình tự đã hoàn toàn tiếp quản rồi toàn bộ hàm số tiếp lời , khả năng là đối phương ở nơi này một khối không có xử lý tốt, đưa đến hai người sinh ra xung đột, xác trình tự điều phối sử dụng cái kia hàm số không có có thể trở về hữu hiệu trị số, mà các ngươi vừa vặn vừa rồi không có đối với cái này trở về trị giá tiến hành phán đoán xử lý, cuối cùng đưa đến toàn bộ xác trình tự tan vỡ."

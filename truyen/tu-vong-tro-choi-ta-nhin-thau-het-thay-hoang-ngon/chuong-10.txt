@@ -1,0 +1,181 @@
+Chương 10: Quyền năng thiếu vị thế giới
+
+Chương 10; Quyền năng thiếu vị thế giới
+
+"Bàn cờ bên trên chung 5x5=25 cái điểm. Như tùy cơ điểm rơi, đoán đối xác suất tự hồ chỉ có 1/25, kì thực không phải. " 
+
+"Bởi vì, bàn cờ bên trên không có khắc cố định trục toạ độ. " 
+
+Bạch Quỷ sắc mặt cứng đờ. 
+
+"Cho nên, căn cứ cần, ngươi có thể lấy bàn cờ bốn cái góc bên trong tùy ý một cái góc coi như tọa độ nguyên điểm đến thành lập trục toạ độ. " 
+
+Hình vuông bàn cờ bên trên có bốn cái góc, thiết bốn cái góc phân biệt là ABCD, AB tại Bạch Quỷ một bên, mà CD tại Lâm Sóc một bên. 
+
+Vừa rồi, Bạch Quỷ lấy tới gần Lâm Sóc trái phía dưới bên cạnh C điểm coi như nguyên điểm, nhưng kỳ thật hắn cũng có thể từ còn lại 3 cái điểm bên trong mặc cho chọn một coi như tọa độ nguyên điểm. 
+
+"Ngoài ra, x trục cùng y trục cũng không cố định. Ngươi đã có thể dùng con số coi như x trục, cũng có thể dùng chữ cái coi như x trục. Tổng hợp đến xem, kỳ thật ngươi chân chính cần suy tính phạm vi chỉ có bàn cờ một góc, cũng chính là một khối 3x3 khu vực, mà khu vực này bên trong chỉ có 9 cái điểm. " 
+
+"Đương nhiên, ngay cả như vậy, 1/9 xác suất cũng không cao, còn cần tiếp tục thu nhỏ phạm vi. " 
+
+"Nơi này, dùng tới một chút tâm lý học bên trên kỹ xảo. " 
+
+Lâm Sóc không vội không chậm mà giải thích; "Tại cái này 9 cái điểm bên trong, trung ương điểm sẽ bị đầu tiên bài trừ. Từ xác suất nhìn lên, bất luận chọn cái nào điểm coi như nguyên điểm, cái này điểm tọa độ đều là 3C. " 
+
+"Lại nhìn biên giới bên trên 5 cái điểm, bọn nó vừa đúng ở vào bàn cờ bên ngoài chu hai cái thêm thô hắc bên cạnh, vị trí cũng tương đối đặc thù. Một đường tuyến cũng bị gọi 「Tử tuyến」 hơn nữa còn làm thêm thô xử lý, dễ thấy bao là nguy hiểm tín hiệu, bị tuyển xác suất không cao. " 
+
+"Hơn nữa, từ trên tâm lý đến nói, người tại đối mặt không hiểu rõ tình hình huống lúc, thường thường sẽ vô ý thức mà đem chính mình giấu ở không thấy được, tương đối tới gần trung tâm vị trí, cái này là 「Trung vị đếm hiệu ứng」 Thể hiện, mà cái này 5 cái điểm đều bại lộ tại tối cạnh ngoài biên giới. " 
+
+"Bởi như vậy, 9 cái điểm bên trong liền có 6 cái điểm bị bài trừ, chỉ còn lại cuối cùng liên tuyến vì "└" Hình dáng 3 cái điểm. Nếu như chiếu ngươi vừa mới thành lập cái kia trục toạ độ đến xem, cái này 3 cái điểm tọa độ liền theo thứ tự là 2C, 2B cùng với 3B. " 
+
+http//p9readingsign.fqnovelpic.com/novelpicr/d5f98930b2e71dbc6e76537d296a6f9d~tplvnoop.jpeg?lk3s=8d963091&xexpires=1808597168&xsignature=mnO83FEqq2I7uOZvkW%2FxPpegjJo%3D
+
+Như đồ
+
+Lâm Sóc nhìn xem Bạch Quỷ mắt; "Nhưng trên thực tế, cái này 3 cái điểm cũng có thể coi như là một cái điểm, cũng chính là 2B. " 
+
+"Bởi vì, ngươi ngoại trừ có thể cải biến chữ cái trục tổng số chữ trục vị trí bên ngoài, còn có thể đối số chữ trục làm tiến thêm một bước xử lý. " 
+
+"Ví dụ như, lấy 0 mở đầu, đầu này trục chính là 0, 1, 2, 3, 4； lấy 1 mở đầu, đầu này trục chính là 1, 2, 3, 4, 5. Kể từ đó, tại linh hoạt biến hóa phía dưới, "2B" Vừa vặn có thể bao quát cái này 3 cái điểm tọa độ. " 
+
+"Cái này căn bản cũng không phải là cái gì biết trước. Ngươi bất quá là tại nhìn đến ta tuyển điểm sau, lấy cải biến trục toạ độ phương thức đến để cho tọa độ vừa đúng phù hợp chính mình đáp án thôi. " 
+
+Lại nói đến tận đây, còn lại kỳ thật cũng liền không cần giải thích thêm. 
+
+Trò chơi này chỉ có thể chơi một lần, bởi vì lần thứ hai đại khái tỷ lệ liền cần cải biến trục toạ độ mới có thể đối lên đáp án, như vậy liền sẽ lập tức lộ hãm. 
+
+Cho nên, Bạch Quỷ nhất định phải cam đoan Lâm Sóc trước lạc tử. Nếu như hắn trước lạc tử, bất luận Lâm Sóc đoán đoán không đúng, trục toạ độ cũng đã thành lập. 
+
+Bởi như vậy, đến tiếp sau liền chỉ có thể ở phía trước một vòng thành lập tốt tọa độ hệ bên trong đoán tọa độ, đoán đối xác suất cực thấp. 
+
+Nghe xong những cái này, Bạch Quỷ im miệng một lát. 
+
+Hắn hít sâu một hơi, hiếm thấy mà lộ ra một vòng ngũ vị tạp trần cười. 
+
+".. Ngươi thắng. " 
+
+Hắn thở dài một ngụm trọc khí; "Có chơi có chịu. Hiện tại, ngươi có thể hỏi ta bốn cái vấn đề. Tại cho phép phạm vi bên trong, ta sẽ tận lực cho ra trả lời. " 
+
+Thái độ của hắn ngược lại cũng tính toán thẳng thắn. 
+
+Nếu như đều nói như vậy, Lâm Sóc cũng không khách khí, mở miệng hỏi; "Ta bị tuyển tới nơi này lý do, vì sao cùng bọn hắn không một dạng? " 
+
+"Ngươi cùng bọn hắn xác thực bất đồng, bọn hắn không có trải qua liên tục bảy ngày vấn đề khiêu chiến. " 
+
+"Vì cái gì? " 
+
+Bạch Quỷ cười mỉm; "Có lẽ, là bởi vì ngươi là bị người nào đó chỉ định đặc thù tồn tại a. Càng sâu, ta cũng không rõ ràng. " 
+
+"Vấn đề thứ hai. Tại trong trò chơi tử vong, là chân chính tử vong sao? " 
+
+"Chưa hẳn. " 
+
+"Chưa hẳn? " 
+
+"Thí luyện cửa khẩu kết thúc sau, ngươi đem trở thành chính thức người chơi. Chính thức người chơi có thể tham dự cơ sở trò chơi loại hình có hai loại, phân biệt là 「Tinh năng trò chơi」 Cùng 「Tử vong trò chơi」. " 
+
+Đây cũng không phải là cái gì bí mật không thể nói, Bạch Quỷ giải thích nói; "Tại tinh năng trò chơi bên trong chiến thắng, có thể tích lũy 「Tinh năng」 trái lại tức thì mất đi 「Tinh năng」. Chỉ cần 「Tinh năng」 Không là số âm, sẽ không phải chết. " 
+
+"Nhưng nếu như là tử vong trò chơi, tại này quy tắc trò chơi phạm vi bên trong tử vong, chính là chân chính tử vong. " 
+
+"Bị tuyển nhập tử vong trò chơi xác suất, là Ngũ Phân Chi Nhất. " 
+
+"Thuận tiện nhắc tới, thí luyện quan cũng có thể coi như là 「Tinh năng trò chơi」. " 
+
+Thì ra là thế. 
+
+"Vấn đề thứ ba, ngươi đến tột cùng là ai? " 
+
+"Ta? " 
+
+Bạch Quỷ ha ha cười; "Vô danh tiểu tốt thôi.. Phục thị tại vĩ đại 「Chấp hành quan」 ——『 Ngu Giả』 thuần phục chi nhân. " 
+
+"Chấp hành quan? Ngu Giả? " 
+
+Nghe giống như là【 Ngũ Phân Chi Nhất】 cái này hệ thống cơ cấu bên trong nhân vật cao tầng. 
+
+Lâm Sóc thuật lại một lần đối phương lời nói, nhưng nhìn Bạch Quỷ thần sắc, tỏ rõ hắn sẽ không lại lộ ra càng nhiều. 
+
+"Vấn đề thứ tư. " 
+
+Hắn hít sâu một hơi; "Các ngươi thiết trí những trò chơi này mục đích, là cái gì? " 
+
+"Mục đích..." 
+
+Bạch Quỷ thì thào, trong mắt lộ ra một tia mê mang. 
+
+"Nếu như, ta nói【 Ngũ Phân Chi Nhất】 tồn tại mục đích là vì cứu vớt thế giới, ngươi tin sao? " 
+
+"Cứu vớt thế giới? " 
+
+Lâm Sóc một sững sờ, không nghĩ tới cũng tìm được đáp án này. 
+
+Nói như vậy, cứu vớt thế giới đều là hoạt hình bên trong nam tử học sinh cấp 3 hoặc phổ thông dân đi làm. 
+
+"Không hiểu. " 
+
+Hắn lắc đầu; "Ta không có nhìn ra thế giới sắp sửa hủy diệt dấu hiệu, nói gì cứu vớt? " 
+
+"Nghe nói, hôm nay chúng ta chỗ dựa vào sinh tồn phương này Thiên Địa, tồn tại 「Quyền năng thiếu vị」 Vấn đề. " 
+
+"Thông qua phó bản, đến tôi luyện cùng ban cho, cuối cùng tuyển chọn ra có thể giải quyết vấn đề này siêu cấp người chơi. " 
+
+Luật học bên trên tồn tại cái gọi là quyền năng thiếu vị chuyên nghiệp thuật ngữ, chỉ là tại cái nào đó pháp luật quan hệ bên trong, mỗ phương nên được hưởng quyền lợi hoặc nên có đủ năng lực không thể đạt được đầy đủ bảo đảm hoặc thực hiện, dẫn đến hắn không cách nào toàn diện mà bảo vệ chính mình hợp pháp quyền lợi. 
+
+Nhưng tại Bạch Quỷ lời nói này bên trong, hiển nhiên không phải phương diện này ý tứ. 
+
+Lâm Sóc nhíu mày; "Thông qua phó bản tuyển chọn ra giải quyết vấn đề người chơi? Cái này nghe vào có chút..." 
+
+Hắn còn muốn tiếp tục hỏi, Bạch Quỷ lại khoát tay áo. 
+
+"Nói thật, ta bất quá là【 Ngũ Phân Chi Nhất】 vô số dẫn đạo giả bên trong một vị, biết không nhiều. Bởi vậy, mới vừa nói những cái kia, trong đó không ít cũng chỉ là ta nói nghe đồn đãi có được đồ vật, chưa hẳn là thật, không cần quá chăm chỉ. " 
+
+"Nêu câu hỏi khâu kết thúc, ngươi nên thời điểm nên ly khai. " 
+
+"Vừa nhận được tin tức, đã có 「Truyền thuyết」 Cấp bậc khế linh coi trọng ngươi. " 
+
+Nói, hắn lại lộ ra một tia hâm mộ chi sắc; "【 Ngũ Phân Chi Nhất】 người chơi chừng hơn mười vạn, nhưng 「Truyền thuyết」 Cấp bậc khế linh thủy chung chỉ có 36 vị. " 
+
+Không chờ kinh ngạc, đối phương kế tiếp lời nói càng làm cho Lâm Sóc con mắt quang chấn động. 
+
+"Tiếp tục xông đi xuống a. " 
+
+"Có lẽ có một ngày, ta nói là có lẽ, ngươi có thể tìm được ngươi thất lạc thân nhân..." 
+
+"Ngươi——" 
+
+Lời còn chưa dứt, ý thức bắt đầu biến đến mơ hồ. 
+
+Thanh âm, quang mang, nhân ảnh.. Hết thảy nhanh chóng đi xa. 
+
+Phảng phất rơi vào lạnh như băng đáy hồ. 
+
+Mặt khác, tống biệt Lâm Sóc, Bạch Quỷ trên mặt ra vẻ cao thâm nụ cười nhanh chóng rút đi. 
+
+Vừa nghĩ tới vừa rồi chính mình bị đối phương liên tiếp chất vấn nói không ra lời nói bộ dáng, hắn liền cảm giác trên mặt nóng rát, lúng túng! 
+
+"Đến tột cùng là ai đem gia hoả này kéo vào trong trò chơi đến ? ! " 
+
+...
+
+"Hô! " 
+
+Lâm Sóc đột nhiên từ trên giường kinh tỉnh, đồng tử co rút lại, miệng lớn thở dốc. 
+
+Mộng? 
+
+Không.. Không phải là mộng. 
+
+Hết thảy, đều là thật sự. 
+
+Bỗng nhiên, có đồ vật gì chặn dương quang, khiến cho hắn trên mặt xuất hiện một mảnh ám sắc bóng mờ. 
+
+Ngẩng đầu nhìn lên——
+
+Màu trắng tiêm phát, giống như tua cờ rủ xuống. 
+
+Màu đỏ đồng tử, như óng ánh châu thạch. 
+
+Tinh xảo khuôn mặt, như ấm chạm ngọc mài. 
+
+Một vị phảng phất là từ trong tranh đi ra đến nữ hài, lẳng lặng mà đứng ở bên cạnh phía trước cửa sổ.

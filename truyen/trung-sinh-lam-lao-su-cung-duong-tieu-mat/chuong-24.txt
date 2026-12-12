@@ -1,0 +1,65 @@
+Chương 23: : Tới Bắc Kinh?
+
+Chương 23; ; Tới Bắc Kinh?
+
+Lâm Thâm suy tư một chút, hồi đáp; "Nếu như hàm số f(x) tại khoảng (a, b) bên trong, f '(x) 0, như thế hàm số tại cái khu vực này giản đơn điều tăng lên; nếu như f '(x) 0, thì đơn điệu giảm dần."
+
+"Rất tốt, chúng ta tới đó thử xem đạo đề này." Dương Tiểu Kinh viết xuống đề mục; Cầu hàm số f(x) = x³ 3x² 9x + 5 đơn điệu khoảng.
+
+Lâm Thâm cầm bút lên, bắt đầu tính toán; "Đầu tiên cầu dẫn, f '(x) = 3x² 6x 9. Khiến f '(x) = 0, tức 3x² 6x 9 = 0, hóa giản đến x² 2x 3 = 0, giải đến x1 = 1, x2 = 3."
+
+Hắn tại bản nháp trên giấy vẽ lên một cái mấy trục, đánh dấu ra 1 cùng 3 hai cái này điểm."Hai cái này điểm tướng định nghĩa vực chia ba cái khoảng; (∞ 1) (1, 3) (3, +∞). Tiếp đó phán đoán mỗi cái khoảng bên trong f '(x) phù hiệu. Lấy x= v2 vào f '(x)=3*(2)² 6*(2)9=12+129=150, cho nên tại (∞ 1) TOP điều tăng lên; lấy x=0, f '(x)= 90, cho nên tại (1, 3) TOP điều giảm dần; lấy x=4, f '(x)=3*16249=48249=150, cho nên tại (3, +∞) TOP điều tăng lên."
+
+"Đáp án chính xác, trình tự rõ ràng." Dương Tiểu Kinh tán thưởng gật gật đầu, "Vậy nếu như tiến thêm một bước, như thế nào cầu cái này hàm số cực trị đây?"
+
+Lâm Thâm xuôi theo mạch suy nghĩ trả lời; "Cực trị điểm bình thường xuất hiện tại dẫn mấy là số không điểm hoặc là không thể dẫn điểm. Nơi này chỉ có x=1 cùng x=3. Căn cứ đơn điệu tính, x=1 bên trái tăng bên phải giảm, cho nên là cực đại điểm;x=3 bên trái giảm bên phải tăng, cho nên là cực nhỏ giá trị điểm. Thay vào nguyên hàm số có thể tính ra cụ thể cực trị."
+
+Hai người lại thảo luận lợi dụng dẫn mấy cầu hàm số đáng giá nhất, đơn giản vi phân phương trình khái niệm, thậm chí hơi chạm đến một chút điểm tích lũy định nghĩa —— cầu khúc bên cạnh hình thang diện tích.
+
+Lâm Thâm cho thấy lý giải tốc độ cùng suy một ra ba năng lực, để Dương Tiểu Kinh càng dạy càng là thích thú. Loại này một điểm liền rõ ràng, trầm tĩnh chuyên chú học sinh, đối với bất luận cái gì lão sư tới nói, đều là một loại hưởng thụ.
+
+Thời gian tại quyết liệt tư duy trong đụng chạm phi tốc trôi qua, đảo mắt lại gần sát chạng vạng tối.
+
+Dương Tiểu Kinh nhìn trước mắt cái ánh mắt này trong suốt, năng lực học tập kinh người thiếu niên, cuối cùng nhịn không được hỏi ra xoay quanh ở trong lòng thật lâu vấn đề; "Tiểu Lâm a, nhìn ngươi học nhanh như vậy, lý giải như vậy sâu, ngươi hiện tại là đọc cao? Lớp mười hai?"
+
+Lâm Thâm ngẩng đầu, yên lặng trả lời; "Dương lão sư, ta khai giảng mới lên mùng ba."
+
+"Ban đầu.. Mùng ba? !" Mặc dù trong lòng Dương Tiểu Kinh có chuẩn bị, nghe được đáp án này vẫn là không nhịn được khẽ hô lên tiếng, trên mặt viết đầy khó có thể tin. Hắn nguyên bản suy đoán Lâm Thâm ít nhất là cái thiên tư thông minh học sinh cấp ba, thậm chí khả năng là lớp mười một, vạn vạn không nghĩ tới đối phương cũng chỉ là cái sơ trung mới tốt nghiệp hài tử!
+
+Cái này tự học năng lực cùng kiến thức dự trữ, vượt xa khỏi hắn đối ở độ tuổi này nhận thức cực hạn.
+
+Sau khi hết khiếp sợ, một cỗ mãnh liệt quý tài tâm tự nhiên sinh ra. Dạng này hạt giống tốt, nếu như vẻn vẹn bởi vì địa vực hoặc giáo dục tài nguyên có hạn mà bị mai một, vậy thì thật là đáng tiếc. Trong lòng hắn khẽ động, một cái ý nghĩ nháy mắt thành hình.
+
+Hắn đè xuống trong lòng gợn sóng, thần sắc biến đến trịnh trọng lên, nhìn xem Lâm Thâm, nghiêm túc hỏi; "Tiểu Lâm, ngươi có muốn hay không tới Bắc Kinh học trung học? Tiếp đó đại học, trực tiếp thi Thanh Hoa?"
+
+Lâm Thâm cơ hồ không hề nghĩ ngợi, thốt ra; "Muốn!" Thanh âm không lớn, lại cực kỳ kiên định. Đây là nội tâm hắn chỗ sâu rõ ràng nhất khát vọng, là tham quan Thanh Hoa viên sau liền cắm rễ ở tâm mục tiêu.
+
+Dương Tiểu Kinh thỏa mãn gật gật đầu, tiếp đó đưa mắt nhìn sang một bên đồng dạng bị cái này lời thoại kinh sợ Trần Hiểu Cầm. Hắn từ mang theo người trong túi công văn, lấy ra một cái màu lam đậm giấy chứng nhận kẹp, trịnh trọng mở ra, đem giấy hành nghề của mình đưa tới Trần Hiểu Cầm trước mặt.
+
+"Vị nữ sĩ này, ngươi là Tiểu Lâm mẫu thân a? Ngài khỏe chứ, chính thức tự giới thiệu mình một chút, ta là Thanh Hoa đại học khoa số học học hệ giáo sư, Dương Tiểu Kinh."
+
+Ngữ khí của hắn bình thản mà thẳng thắn.
+
+"Ta quan sát cùng hướng dẫn Tiểu Lâm học tập có mấy ngày, phi thường nhìn kỹ hắn tại toán học, thậm chí khoa học tự nhiên trên học tập thiên phú và tiềm lực. Nhất là hắn loại kia siêu việt tuổi tác lực chuyên chú cùng tự học năng lực, phi thường hiếm thấy. Ta cho rằng, nếu như hắn có thể tới Bắc Kinh tiếp nhận càng có ưu thế chất cao trung giáo dục, tương lai thi vào Thanh Hoa, thậm chí tại quốc tế học thuật trên sân khấu có lập nên, đều là vô cùng có khả năng."
+
+Trần Hiểu Cầm nhìn xem thẻ công tác bên trên rõ ràng "Thanh Hoa đại học" "Khoa số học học hệ" "Giáo sư; Dương Tiểu Kinh" đẳng chữ, cùng cái kia Trương Nghiêm cung kính giấy chứng nhận chiếu, khiếp sợ trong lòng tột đỉnh.
+
+Nàng vốn cho là chỉ là một vị nhiệt tâm lão sư hoặc là học giả, không nghĩ tới dĩ nhiên là Thanh Hoa giáo sư! Hơn nữa đối phương đối nhi tử mình đánh giá cao như thế!
+
+Dương Tiểu Kinh thu về thẻ công tác, tiếp tục nói
+
+"Ta biết, chuyện này đối với ngài cùng nhà của ngài đình tới nói, khả năng cực kỳ đột nhiên, cũng cần cẩn thận suy nghĩ. Làm bỏ đi ngài lo nghĩ, ta hiện tại đem Thanh Hoa đại học phòng giáo vụ làm việc điện thoại, cùng cá nhân ta văn phòng điện thoại viết cho ngài."
+
+Hắn lấy ra lời ghi chép giấy, tinh tế viết xuống hai cái số điện thoại, đưa cho Trần Hiểu Cầm.
+
+"Ngài có thể tùy thời gọi phòng giáo vụ điện thoại xác minh thân phận của ta, cũng có thể tại Thanh Hoa đại học quan phương trên website thẩm tra đến tin tức của ta. Ta dùng Thanh Hoa đại học thân phận giáo sư hướng ngài bảo đảm, ta đưa ra đề nghị này, hoàn toàn là từ quý tài, không hy vọng nhìn thấy một cái hạt giống tốt bị mai một." Dương Tiểu Kinh thái độ thành khẩn tột cùng.
+
+Theo sau, hắn lần nữa nhìn về phía Lâm Thâm, trong ánh mắt tràn ngập cổ vũ cùng chờ mong; "Tiểu Lâm, chúng ta làm ước định, thế nào? Ngươi sau khi trở về, toàn lực ứng phó chuẩn bị trung khảo. Nếu như ngươi tại trung khảo lúc, có thể thi đến 720 phân trở lên thành tích, ta liền nghĩ biện pháp, giúp ngươi tranh thủ tới Bắc Kinh học trung học cơ hội. Ngươi cảm thấy thế nào?"
+
+Hắn biết, một cái đầy đủ chói mắt trung khảo thành tích, là đánh vỡ địa vực hạn chế, thao tác việc này mạnh mẽ nhất nước cờ đầu.
+
+Lâm Thâm nghênh tiếp Dương Tiểu Kinh ánh mắt, không có chút nào lùi bước, ánh mắt trong suốt bên trong tràn ngập sự tự tin mạnh mẽ, hắn dùng sức gật đầu một cái, chém đinh chặt sắt trả lời; "Tốt! Dương lão sư, ta nhất định làm đến!"
+
+Trở lại khách sạn, Trần Hiểu Cầm khó nén trên mặt xúc động cùng một tia bất an, lập tức đem hôm nay tại thư viện kỳ ngộ, nhất là Thanh Hoa giáo sư Dương Tiểu Kinh lời nói kia cùng cái kia kinh người ước định, đầu đuôi nói cho trở về Lâm Kiến Dân.
+
+"Thứ gì? Thanh Hoa giáo sư? Nói chúng ta sâu oa nhi là thiên tài? Còn muốn làm hắn đến Bắc Kinh tới học trung học?" Lâm Kiến Dân phản ứng đầu tiên là không thể tin được, hắn nhíu mày, ở trong phòng bước đi thong thả hai bước, "Hiểu Cầm, ngươi xác định không lầm? Hiện tại lừa đảo có rất nhiều, giả mạo giáo sư, lãnh đạo cũng không phải không đến."

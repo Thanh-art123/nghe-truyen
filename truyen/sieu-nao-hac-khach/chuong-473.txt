@@ -1,0 +1,95 @@
+Chương 469: Overflow lỗ hổng
+
+Lão Vương cũng là nhân viên kỹ thuật xuất thân, hơn nữa trải qua phong phú, người đến trung niên rồi nhìn người cũng tương đối chính xác. Tại đây nhiều người như vậy trong đó, lão Vương duy chỉ có đối Lâm Hồng tương đối coi trọng, cũng chỉ có hắn trình độ so với mình cao hơn.
+
+ Lão Vương tính cách tương đối nội liễm, rất Thiếu chủ động cùng người khác tiến hành đến gần, nhưng là nội tâm nhưng có một loại vọng động, muốn làm quen Lâm Hồng. Người trẻ tuổi này, thật sự quá đột ngột, mấu chốt nhất là, hắn còn rất trẻ tuổi.
+
+ Nhìn hắn, lão Vương thậm chí có một loại mơ hồ hâm mộ cùng đố kỵ, trẻ tuổi chính là lớn nhất tư bản a!
+
+ Đối mặt lão Vương hỏi thăm, Lâm Hồng cười cười, cũng không có giấu diếm, hồi đáp
+
+ "Tiểu đệ ta cùng bằng hữu mở rồi một cái công ty, đặc biệt làm Hệ thống phần mềm nhúng phương diện khai phá."
+
+ Lâm Hồng lúc này mới chú ý tới, lão Vương đùi phải có chút không tiện, hoặc là nói là dị dạng, bước đi thời điểm, khập khễnh.
+
+ Thấy Lâm Hồng đem ánh mắt đặt ở hắn trên đùi phải, lão Vương lạnh nhạt nói; "Khi còn bé bệnh bại liệt trẻ em rơi xuống tàn tật."
+
+ Lâm Hồng hiểu rõ khẽ gật đầu.
+
+ Bệnh bại liệt trẻ em cũng chỉ là tuỷ sống chất xám viêm, trước kia chữa bệnh điều kiện sai, tiểu hài tử cũng rất ít đánh vắcxin phòng bệnh, được loại bệnh này người tỷ lệ tương đối cao, hơn nữa sẽ lưu lại vô cùng nghiêm trọng di chứng, lão Vương phải là những người này trong đó một thành viên.
+
+ "Lão Vương, ngươi trước mắt là ở đâu cái công ty đi làm?" Lâm Hồng cũng có chút ngạc nhiên hỏi một câu.
+
+ Lão Vương lắc đầu; "Cùng ngươi giống nhau, cũng là chính mình làm cái công ty nhỏ, đặc biệt nghiên cứu giết virus phần mềm. Đúng rồi, đây là ta danh thiếp, sau đó không chuẩn hai người chúng ta công ty còn có cơ hội hợp tác."
+
+ Vừa nói, lão Vương liền từ trong túi áo rút ra một tờ màu trắng danh thiếp.
+
+ Danh thiếp rất đơn giản, không có bất kỳ hoa văn, chỉ ấn tên, liên hệ điện thoại cùng với công ty tên. Chỉ thấy trên đó viết "Bắc Kim thành phố Đông Minh công nghệ cao công ty hữu hạn."
+
+ "Chê cười, quan danh công nghệ cao. Thật ra thì khoa học kỹ thuật hàm lượng cũng không cao. Chỉ là ta bản thân là cái tàn chướng nhân sĩ. Có thể lái được cái công ty vô cùng không dễ dàng, hữu quan ban ngành đặc biệt chiếu cố." Lão Vương trên mặt lộ ra một tia tự giễu thần sắc.
+
+ Lâm Hồng tự nhiên sẽ không đối với cái này mà phát biểu ý kiến gì, hắn đem lão Vương danh thiếp thu lại. Bỏ vào miệng túi, nói; "Chờ diễn tập sau khi chấm dứt, ta đi ngươi công ty thăm quan một chút. Sau đó hẳn là sẽ có cơ hội hợp tác."
+
+ "Vô cùng hoan nghênh!"
+
+ Tiếp theo. Bọn họ cũng bắt đầu đối với đối thủ Server cùng thiết bị tiến hành rà quét dò xét.
+
+ Lão Vương nhìn đến phản hồi về đến tin tức, nhất thời nói; "Được, bọn họ cũng dùng là là UNIX hệ thống!"
+
+ Lâm Hồng nghe được lời của hắn, cũng khiến dùng lưới lạc mệnh lệnh dò xét từ các cái góc độ dò xét một chút, lão Vương nói không sai, trong đó có một bàn trên thiết bị sử dụng hệ thống, là OPENBSD, cái này chi nhánh phiên bản, so FREEBSD còn muốn ngắn hơn. Năm ngoái thời điểm mới chính thức khởi động.
+
+ Bất quá, bởi vì cái này hệ thống là căn cứ vào NETBSD, tiến triển cũng thật nhanh. Năm ngoái tháng bảy phần thời điểm ra 1. 2 bản. Chỉ là ngắn ngủn ba tháng lúc sau, liền đi ra 2. 0 bản.
+
+ Cái này hệ thống. Thậm chí có thể nói chú trọng hơn an toàn phương diện tính năng.
+
+ "Xem ra Lam Quân cũng có cao thủ." Lâm Hồng gật đầu, "Bất quá như vậy mới có còn có ý tứ!"
+
+ "Ngươi nói rất đúng !" Lão Vương đối Lâm Hồng nói thâm chấp nhận, kỳ phùng địch thủ mới là để cho bọn họ cao hứng chuyện tình.
+
+ Tiếp theo, bọn họ đem mọi người triệu tập lại, một lần nữa bố trí một chút nhiệm vụ, mỗi người đều phụ trách một bộ phận nội dung, sau đó bắt đầu từng người dò xét đối phương mục tiêu.
+
+ Chuyện kế tiếp rất khô khan, chính là không ngừng mà đi điều tra đối phương tin tức, sau đó tiến hành phân tích, tiến tới từ đó tìm ra lỗ hổng.
+
+ Lâm Hồng phát hiện, đối phương cũng mở rồi 80 port, hơn nữa mở rồi APACHE phục vụ, xem ra đối phương dùng cho thông tin phương thức, là thông qua WEB phục vụ.
+
+ Đơn từ điểm đó nhìn lại, đối phương liền có điểm lạc hậu hơn Hồng Quân rồi.
+
+ APACHE phối trí tốt, tuy nhiên lỗ hổng rất ít tương đối mà nói cũng rất an toàn, nhưng cái này dù sao vẫn là có lỗ hổng. Ít nhất Lâm Hồng liền có vài loại phương thức có thể thành công đột phá đi vào. Hắn nắm giữ những thứ này lỗ hổng, có chút là APACHE bản thân, mà có chút, còn lại là lập trình ngôn ngữ nội bộ thiếu sót.
+
+ Bất quá, Lâm Hồng cũng không có gấp gáp động thủ, mà là từ từ tiến hành dò xét, xem một chút có bao nhiêu loại phương thức có thể thành công đột phá, đồng thời cũng tính ra một chút đối phương trình độ.
+
+ Có chút lỗ hổng, cũng không phải là đối phương nghĩ bổ là có thể bổ sung, những thứ này lỗ hổng tồn tại, cũng không phải nói đối phương trình độ không được, mà là bình thai bản thân tồn tại, tỷ như Bộ định tuyến bên trong lỗ hổng, nếu như không có đặc biệt nghiên cứu qua, căn bản không biết nơi này còn có thể làm văn.
+
+ Lâm Hồng cùng lão Vương tại dò xét đối phương đồng thời, cái khác người cũng không có nhàn rỗi.
+
+ Bọn họ, có như tiểu Tưởng tiếp tục cho mình hệ thống gia tăng phòng ngự, phối trí an toàn sách lược, có thì như Lưu Huy, vội vàng biểu hiện mình, từ chính mình tư nhân "Bảo khố" ở bên trong, lấy ra "Đại sát khí", bắt đầu điên cuồng mà đối với đối phương tiến hành số liệu gió lốc công kích.
+
+ Số liệu gió lốc công kích, cũng chỉ là hồng thủy công kích, hắn nguyên lý chính là lợi dụng ba lần nắm tay hiệp nghị thiếu sót, đại lượng giả tạo liên tiếp thỉnh cầu.
+
+ Bởi vì những thứ này xin phép liên tiếp thỉnh cầu là giả tạo, nguyên quán chỉ là giả, phát ra thuyết minh lúc sau, đối phương Server liền vẫn cứ tiến hành đối ngoại đáp lại truyền thanh, yêu cầu Thân thỉnh giả lần nữa tiến hành xác nhận hoặc là cự tuyệt, nếu là không có người lần nữa đáp lại, Server sẽ gặp vẫn tiếp tục như vậy, tạo thành đại lượng nửa liên tiếp trạng thái, như vậy port nửa liên tiếp đội ngũ rất nhanh cũng sẽ bị chất đầy, đối cái khác hữu hiệu thỉnh cầu liền không thể cung cấp phục vụ.
+
+ Cho nên, loại này hồng thủy công kích, cũng gọi là cự tuyệt phục vụ công kích.
+
+ Lấy Lưu Huy hiện tại loại trình độ này hồng thủy công kích, đối với bọn hắn Server giải thông mà nói, hiệu quả cũng không lớn. Chỉ có phân bố thức cự tuyệt phục vụ công kích tiếp xúc DDOS mới có thể phát huy lớn nhất hiệu quả. Bất quá, nếu muốn sử dụng DDOS công kích, nhất định phải đại lượng máy móc tham dự đi vào.
+
+ Dĩ nhiên, có thể tiêu hao một ít đối phương mạng lưới tài nguyên, cũng là không tệ, cũng không thể nói Lưu Huy giờ phút này công kích không có ý nghĩa, ít nhất cũng nhiễu loạn một chút đối phương tầm mắt.
+
+ Lâm Hồng cũng không phải là rất thích số liệu gió lốc thức công kích, bởi vì loại này công kích không có gì kỹ thuật hàm lượng, thiếu hụt kỹ xảo, liền giống như đánh nhau thời điểm, hoàn toàn bằng vào tự thân cậy mạnh cùng đối phương chiến đấu, lại ít trí tuệ.
+
+ Hắn không muốn sử dụng vô cùng kinh hãi thế tục lỗ hổng, quyết định từ bình thường góc độ bắt đầu, nhằm vào đối phương hệ thống làm một cái tràn ra công kích trình tự. Tuy nhiên hắn đối OPENBSD nghiên cứu cũng không phải là rất nhiều, nhưng là có một chút có thể xác định, bên kia là UNIX sêri hệ thống, khẳng định tồn tại như vậy như vậy tràn ra công kích lỗ hổng.
+
+ Đây không phải là hệ thống quyết định, mà là lập trình ngôn ngữ quyết định.
+
+ UNIX sêri hệ thống, đều là sử dụng C ngôn ngữ biên soạn, mà C ngôn ngữ có một cái trọng yếu đặc điểm, đó chính là rất dễ dàng xuất hiện tràn ra lỗ hổng. Đây không phải là ngôn ngữ thiếu sót, mà là lập trình viên không nghiêm cẩn mà tạo thành.
+
+ Hệ thống bên trong trình tự thật sự là nhiều lắm, số hiệu cũng là ngàn vạn hành, luôn là sẽ có người sơ ý, không có nghiêm khắc kiểm tra các loại Ram biên giới, cái này liền cho người công kích để lại thừa dịp cơ hội.
+
+ Lâm Hồng thông qua riêng chỉ lệnh đối phương Server tiến hành tuần tra, cho ra rồi đối phương APACHE phiên bản hào, phát hiện cũng không phải là mới nhất phiên bản, hắn nhớ được ban đầu mình ở mắc trang web thời điểm, từng phát hiện qua APACHE một cái tràn ra lỗ hổng ( Overflow Vulnerability ), lúc ấy cũng không có xâm nhập nghiên cứu.
+
+ Hắn từ phía chính phủ trang web FTP bên trên đem cái này phiên bản cho download xuống tới, sau đó trực tiếp tại chính mình bản cơ bên trên, tiến hành điều chỉnh thử theo dõi. Trực tiếp dựa theo trí nhớ, đối cái kia tràn ra lỗ hổng tiến hành khảo nghiệm, cuối cùng phát hiện, chỗ sơ hở này đến nay không có bị chữa trị.
+
+ Rất có thể là cái này tràn ra lỗ hổng quá mức nhỏ bé cùng bí ẩn, cũng không có khiến cho khai phá tổ chú ý, cũng không có khiến cho cái gì nguy hại, cho nên vẫn không có bị phát hiện.
+
+ Đã có như vậy một cái đột phá khẩu, Lâm Hồng cũng là không có suy nghĩ tiếp biện pháp khác, mà là tiếp tục đối với cái này tràn ra lỗ hổng tiến hành phân tích, xem một chút có hay không có thể làm cho nó thi hành chính mình riêng tràn ra trình tự.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

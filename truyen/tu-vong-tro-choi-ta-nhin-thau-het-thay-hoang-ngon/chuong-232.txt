@@ -1,0 +1,129 @@
+Chương 108: Tối ưu mạch suy nghĩ
+
+Chương 108; Tối ưu mạch suy nghĩ
+
+Như vậy, nên dùng phương pháp gì đến tiến hành cái này trình tự suy luận đâu? 
+
+Lúc này, tin tưởng trước màn hình đại bộ phận tiểu khả ái nhóm phản ứng đầu tiên đều là nhị phân pháp. 
+
+Xác thực, tại tất cả phương pháp bên trong, nhị phân pháp giải quyết vấn đề trình tự kỳ vọng phi thường không sai, nhìn như là cái biện pháp tốt. 
+
+Nhưng mà, tại cái này quy tắc trò chơi hạn chế phía dưới, nhị phân pháp nhưng là đụng cũng không thể đi đụng cạm bẫy! 
+
+Liền cầm Lâm Sóc trước mắt trạng thái đến nói, hắn dùng mất hai cái mạng, chỉ còn lại ba cái mạng, trước mắt 10 ~ 99 cái này khu trong phòng tất cả đồ vật với hắn mà nói đều là chưa biết tồn tại. 
+
+Như vậy, giả thiết đáp án phạm vi tại 32 ~ 33 hai cái này nguy hiểm chỉ số ở giữa, bởi vì hắn mới đầu không biết đáp án này, nếu là tùy tiện chọn dùng nhị phân pháp, đem sẽ xuất hiện tình huống gì? 
+
+Đầu tiên, đem cái này con số từ trung gian cắt đứt, cũng chính là từ 54 bắt đầu hai phần. 
+
+Sau đó, hắn chết, còn thừa lại hai cái mạng. 
+
+Như vậy, kế tiếp đâu? 
+
+Tiếp tục hai phần, đại khái chính là từ 32 bắt đầu. 
+
+Sau đó, lại chết, chỉ còn lại một cái mạng. 
+
+Lúc này, bởi vì cơ hội chỉ còn một lần cuối cùng, hắn liền không thể không từ 11 bắt đầu, từng bước một hướng phía sau chuyển, dùng loại này nguyên thủy nhất ngu xuẩn biện pháp đến xác nhận đáp án. 
+
+Bởi như vậy, thời gian liền biến thành đại phiền toái. 
+
+Thông qua phía trước hai bước, còn lại thời gian đại khái chỉ còn lại 8 phút, cũng liền có nghĩa là tại như vậy một chút thời gian bên trong bình quân mỗi phút cần khai mở 2 ~ 3 cánh cửa. Nhưng mà, chỉ là mở cửa động tác này liền cần tiêu phí đại khái 20s mới có thể hoàn thành, cái này cũng chưa tính trên đường bôn ba thời gian, không tính liên tục mở cửa dẫn đến cơ bắp mệt nhọc. 
+
+Bởi như vậy, cuối cùng hầu như không có khả năng tại quy định thời gian bên trong thông quan. 
+
+Như vậy, đổi một loại càng thêm bảo hiểm phương thức. Không sử dụng nhị phân pháp, mà là áp dụng trục cấp bên trên nhảy biện pháp, trước một bước xác nhận thô sơ giản lược phạm vi, sau đó lại dùng một cái mạng đến tiến hành cẩn thận suy luận. 
+
+Như vậy có thể sao? 
+
+Chúng ta tới nhìn xem. 
+
+Ví dụ như; Đầu tiên, lựa chọn nguy hiểm chỉ số vì 20 gian phòng coi như mục tiêu, nếu như không chết, liền lựa chọn nguy hiểm chỉ số vì 30 gian phòng coi như mục tiêu.. Dùng cái này suy ra. 
+
+Nếu tại lựa chọn nguy hiểm chỉ số vì 50 gian phòng coi như mục tiêu sau chết đi, như vậy kế tiếp liền chỉ cần từ 41 từng cái một hướng lên trên lần lượt thí nghiệm, nhiều nhất đến 49, liền có thể đạt được đáp án. 
+
+Mặt ngoài đến xem, cái này tựa hồ là một cái biện pháp không tệ. Mặc dù nó không thể như nhị phân pháp nhanh chóng như vậy bài trừ đại lượng sai lầm đáp án, nhưng làm gì chắc đó, một bước một cái dấu chân, tương đối an tâm. 
+
+Thế nhưng là, thật là như vậy sao? 
+
+Nơi này, cần cân nhắc một loại cực đoan tình huống, cũng chính là đáp án vì 99 ~ 100. 
+
+Giả thiết là như vậy, liền có nghĩa là người chơi cần một mực hướng lên trên thúc đẩy; 20, 30, 40, 50, 60, 70, 80, 90, tổng cộng 8 lần. 
+
+Thẳng đến lúc này, mới ý thức tới đáp án tại 90 ~ 100 ở giữa. 
+
+Tại cái này trò chơi bên trong, gian phòng nguy hiểm chỉ số trục cấp tăng cao, hiện lên long vẫy đuôi thức xếp đặt, có nghĩa là người chơi trên đường cần tiêu phí đại lượng thời gian chạy đi —— từ một đầu chạy đến bên kia, đối với thời gian cùng thể lực đều là hao tổn. 
+
+Hơn nữa, đến tiếp sau còn muốn trục cấp hướng lên; 91, 92, 93, 94, 95, 96, 97, 98, 99, tổng cộng 9 lần. 
+
+Thẳng đến lúc này, mới ý thức tới nguyên lai đáp án là 99 ~ 100. 
+
+Nói cách khác, nếu như chọn dùng cái này phương thức, nhiều nhất cần nếm thử 9 + 8 = 17 lần, mới có thể được đến xác thực đáp án. 
+
+Hơn nữa, cái này 17 lần bên trong 8 lần còn cần đại lượng bôn ba, cái này đem dẫn đến thời gian biến đến dị thường khẩn trương. 
+
+Dù sao làm không được khiêu chiến thì phải chết, Lâm Sóc đương nhiên không có khả năng cược chính xác đáp án liền tại 11 ~ 20 ở giữa, hắn nhất định phải cân nhắc đến tình huống xấu nhất, cái này là đối với chính mình sinh mệnh phụ trách. 
+
+Tốt! Lúc này, tin tưởng trước màn hình đại thông minh, lớn xinh đẹp nhóm đều khai khiếu, nghĩ tới một loại càng xảo diệu biện pháp để hoàn thành trò chơi ——
+
+Đem cái thứ nhất nhị phân pháp cùng cái thứ hai đẳng cấp tăng lên pháp kết hợp lại, liền có thể càng thêm hiệu suất cao mà đạt được chính xác đáp án! 
+
+Đầu tiên, dùng nhị phân pháp đem số liệu hai phần, xác định một cái đại khái phạm vi. 
+
+Nếu như chết, liền chứng minh chính xác đáp án tại 10 ~ 54 ở giữa； nếu như không chết, liền chứng minh chính xác đáp án tại 55 ~ 100 ở giữa. 
+
+Bởi vì hai người đồng giá, cho nên nơi này liền cầm phía trước một loại tình huống nêu ví dụ. 
+
+Xác định như vậy một cái phạm vi sau, liền tiếp tục sử dụng phương pháp hai mạch suy nghĩ, từ thấp đến cao tăng lên, cũng chính là 20, 30, 40...
+
+Tại loại này tình huống phía dưới, dù là gặp được cực đoan tình huống, cũng chính là chính xác đáp án vì 48 ~ 49（ tức người chơi tại 49 tầng tử vong） cũng chỉ cần nếm thử
+
+54 — 1 lần. 
+
+20, 30, 40, 50 — 4 lần. 
+
+41, 42, 43, 44, 45, 46, 47, 48, 49 — 9 lần. 
+
+Tổng cộng; 1 + 4 + 9 = 14 lần. 
+
+So sánh với phía trước 17 lần, 14 lần hiển nhiên đã tại cái này cơ sở bên trên có rất lớn đề thăng. Bởi như vậy, người chơi cũng không cần như vậy nhiều lần mà chạy trốn, cũng chính là chạy đi quá trình sẽ không lại hao phí quá nhiều thời gian. 
+
+Hiển nhiên, nếu như chọn dùng biện pháp này, dù là gặp được phiền toái nhất tình huống, chỉ cần tay chân đầy đủ nhanh nhẹn, hẳn là cũng có thể tạp điểm hoặc là tiếp cận tạp điểm địa thành công còn sống, thông quan trò chơi. 
+
+Đối với đại bộ phận người chơi mà nói, nghĩ đến tầng này không sai biệt lắm cũng chính là cực hạn. 
+
+Dù sao thời gian không đợi người, nhất định phải mau chóng hành động. 
+
+Nếu như còn muốn ham muốn cuối cùng ban thưởng, lại nhiều lề mề một hồi lời nói, làm không tốt liền biện pháp này đều không thể thực hiện được. 
+
+Nhưng mà, cũng liền tại cân nhắc đến biện pháp này đồng thời, Lâm Sóc cùng trước màn hình nhất thông minh ngươi muốn đến một cái cùng loại này phương án giải quyết tương tự, lại lại càng thêm đặc thù, càng thêm xảo diệu biện pháp! 
+
+Nếu như muốn dùng một câu hình dung phương pháp này, đó chính là
+
+Trục cấp tăng lên, đẳng cấp giảm dần. 
+
+Bước đầu tiên, cùng phương án ba nhất trí, đồng dạng là thông qua nhị phân pháp trước xác định một lần phạm vi. 
+
+Nhưng bước thứ hai, đã có chỗ bất đồng. 
+
+Tại phương án tam trung, lựa chọn phá đề phương thức vì mỗi gian phòng cách 10 cái đếm liền tiến hành một lần khảo thí, nhưng tại Lâm Sóc lựa chọn chọn phương án tứ trung, cái này khoảng cách đếm lại tùy thời phát sinh cải biến
+
+19, 27, 24, 40, 45, 49, 52
+
+Nói cách khác, lần thứ nhất lựa chọn khoảng cách vì 9（10 + 9） lần thứ hai lựa chọn khoảng cách vì 8（19 + 8） lần thứ ba lựa chọn khoảng cách vì 7（27 + 7）... Dùng cái này suy ra, mỗi hướng lên trên đi một bước, khoảng cách con số liền giảm bớt một cái. 
+
+Để cho chúng ta đến nhìn một chút làm như vậy chỗ tốt. 
+
+Giả thiết tại 19 thời điểm chết, kế tiếp liền cần lần lượt nếm thử 10 ~ 19 ở giữa gian phòng, tình huống xấu nhất phía dưới cần nếm thử 11, 12, 13, 14, 15, 16, 17, 18, tổng cộng 8 lần, tăng thêm lúc trước 54, 19, tổng cộng 8 + 2 = 10 lần, giải quyết vấn đề. 
+
+Giả thiết tại 27 thời điểm chết, kế tiếp liền cần lần lượt nếm thử 19 ~ 27 ở giữa gian phòng, tình huống xấu nhất phía dưới cần nếm thử 20, 21, 22, 23, 24, 25, 26, tổng cộng 7 lần. Tăng thêm lúc trước 54, 19 cùng 27, tổng cộng 7 + 3 = 10 lần, giải quyết vấn đề. 
+
+...
+
+Giả thiết tại 52 thời điểm còn không chết, như vậy trực tiếp có thể xác định đáp án vì 53 ~ 54. Tổng cộng nếm thử số lần vì; 54, 19, 27, 34, 40, 45, 49, 52, tổng cộng chỉ cần 8 lần. 
+
+Phát hiện sao? 
+
+Không sai, dùng loại này phương pháp, mặc kệ chính xác đáp án ở vào cái nào khu ở giữa, cho dù là tình huống xấu nhất, tối đa cũng chỉ cần tiêu phí 10 lần liền có thể giải quyết vấn đề! 
+
+Trước mắt còn thừa lại 10 phút, dù là thật sự gặp được tình huống xấu nhất, bình quân 1 phút cũng chỉ cần khai mở một cánh cửa, thời gian tuyệt đối đầy đủ, thậm chí dư xài!

@@ -1,0 +1,135 @@
+Chương 253: Dùng Worm Diệt Worm
+
+Ban đêm, Lâm Hồng ngồi ở trước máy vi tính, xem xét lấy thông tin mà BITMessager truyền về.
+
+ Worm Ghost hiệu suất phi thường cao, Lâm Hồng đã cài đặt một số từ khó liên quan đến Tesla cho nó, tỷ như tên của hắn, "truyền điện không dây", " cuộn dây Tesla", "sóng Tesla”,…
+
+ Một khi worm Ghost phát hiện tài liệu hay hình ảnh có những từ khóa này nó sẽ sử dụng BITMessager thông qua tính năng chia sẻ dữ liệu truyền các file này về máy của Lâm Hồng.
+
+ Bởi vì Lâm Hồng hạn định Worm tính chất biệt lập, mỗi một máy vi tính chỉ cho phép vận hành một thực thể Ghost, cho nên không chiếm bộ nhớ nhiều.
+
+ Ghost có thể vận hành ở ngay trạng thái ẩn nấp.
+
+ Bình thường thời điểm, nó dùng trạng thái hình thức bảo tồn tại ổ đĩa cứng trong đó, đương nhiên, cũng không thể tìm thấy ở hệ thống văn kiện, vô luận là đối với người sử dụng hay nhân viên quản lí hệ thống đều là che dấu đấy, hiện tại những công cụ kia cũng tìm không ra nó.
+
+ Tại ẩn nấp trạng thái, nó chỉ vận hành bí mật một tính năng giám sát trình download của máy, như vậy sẽ rất ít tốn tài nguyên máy, coi như là tìm từng bước thật kỹ cũng tìm không thấy.
+
+ Lâm Hồng sử dụng che dấu kỹ thuật, là chính bản thân hắn sáng tạo, trực tiếp sửa đổi kết cấu lưu trữ dữ liệu trong process, những hệ thống kiểm tra của máy không thể nào phát hiện ra. Đến thật lâu sau này, mới có người sáng tại ra một loại kỹ thuật tên là “nootkit”, khá tương tự.
+
+ Một khi giám sát và điều khiển trình download phát hiện ra nội dung có trong danh sách hoạt động của nó, Ghost sẽ vận hành hành động tương ứng.
+
+ Lúc này, khi Ghost hoạt động nó sẽ bị lộ trên process, nhưng lập tức sẽ biến mất.
+
+ Nói cách khác, chỗ duy nhất để phát hiện ra nó, là ở đây.
+
+ Ngoài cơ chế này, vì không cho ghost tràn lan ra, Lâm Hồng còn có thể đối với tổng số Ghost tiến hành khống chế, do đó có thể đem hắn khống chế tại nhất định trong phạm vi.
+
+ Mặt khác Ghost còn có thể trợ giúp máy chủ diệt virus.
+
+ Bởi vì Lâm Hồng lo lắng nếu như virus hoặc worm khác quay nhiễu, máy chủ sẽ trục trặc, lúc đó nhân viên quản lí hệ thống sẽ chú ý, như vậy thì khó thu thập thông tin rồi.
+
+ Vì vậy, Lâm Hồng liền cho Ghost thêm một chút tính năng tốt, giúp đỡ máy chủ trong lĩnh vực phòng ngự.
+
+ Thế nên nếu máy chủ có bị nhiễm worm hoặc virus gì thì sẽ bị Ghost diệt trừ.
+
+ Những ngày này, Lâm Hồng kiếm được nhiều tư liệu lắm, thế cho nên ổ cứng của hắn không chứa nổi.
+
+ Hắn không thể không đi thị trường điện tử tìm mua ổ cứng lớn.
+
+ Cũng may hắn đối với phần cứng kỹ thuật phi thường hiểu rõ, tuy laptop không hộ trợ nâng cấp cấu hình, nhưng là hắn vẫn thành công mở rộng dung lượng ổ cứng, thông qua một chương trình kết nối ổ cứng tự chế.
+
+ Hắn những ngày này ngoại trừ phối hợp với Hedy Lamarr phu nhân làm một ít kỳ kỳ quái quái thí nghiệm, trên cơ bản đều ngốc trong phòng đọc những tài liệu này.
+
+ Tesla thật sự là quá giàu có truyền kỳ sắc thái, hơn nữa thứ hắn nghiên cứu cùng phát minh nhiều lắm, thế cho nên chỉ là tư liệu của hắn liền đã đầy ổ cứng 40 Mb rồi.
+
+ Trong đó đại bộ phận là hình ảnh tài liệu được scan vào, hơn nữa có chút mơ hồ không rõ, nhiều khi còn có vết bẩn cùng thiếu trang, cái này cho Lâm Hồng đọc cùng nghiên cứu đã mang đến phi thường lớn khó khăn.
+
+ Lamarr phu nhân nghiên cứu nhiều lĩnh vực của Tesla hoàn toàn chính xác là có tồn tại, Lâm Hồng đã tìm được rất nhiều tư liệu với tư cách bằng chứng, thậm chí có cả về trường u linh, thậm chí có thể dùng ngay.
+
+ Tesla lúc tuổi già đều là nghiên cứu làm thế nào để "Mượn" vô cùng vô tận năng lượng.
+
+ Hắn phát minh ra máy phát xạ năng lượng không gian tựu là dùng để thu hoạch một lượng năng lượng dựa theo Tesla lúc ban đầu kế hoạch, hắn ý định tại toàn bộ thế giới thành lập các tòa tháp tên là "tháp năng lượng Tesla", New York có cái thứ nhất, thứ hai ở Amsterdam, thứ ba ở Trung Quốc, thứ tư cùng thứ năm ở nam cực và bắc cực.
+
+ Theo Tesla bút ký Lâm Hồng chứng kiến hắn đối với cái này năm tòa năng lượng tháp thành lập về sau sẽ như thế nào, hắn cho rằng lúc đó có thể đem địa cầu thành một hệ thống, hơn nữa có thể thông qua những thiết bị hắn có thể khống chế, đạt được vô cùng vô tận năng lượng mà chỉ có tác dụng với hắn mà thôi, đến lúc đó, hắn thậm chí có thể thực hiện những năng lực như các vị thần trong truyền thuyết.
+
+ Về Tesla năng lượng tháp cũng được một ít nhà khoa học chú ý.
+
+ Lâm Hồng thấy được rất nhiều tài liệu nghiên cứu, điều tra của họ về tháp năng lượng Tesla.
+
+ Rất nhiều người cho rằng Tesla lúc trước thành lập cái kia cái tháp thứ nhất đã có nhiều người thấy và họ sẽ biết. Về sau có người đã từng đi điều tra những người dân ở cạnh cái tháp thứ nhất.
+
+ Lâm Hồng đại khái nhìn một chút, những tài liệu này độ tin cậy khá cao, người bị điều tra, tên tuổi, địa chỉ đều ghi rõ ràng.
+
+ Thậm chí có nhà khoa học còn hoài nghi, vụ nổ ở rừng Tungus vùng Siberia của Nga năm 1908 là kiệt tác của Tesla. Vụ nổ lần đó tương đương với 15 triệu – 20 triệu tấn TNT, diện tích ảnh hưởng 2000km2, làm 60 triệu cây ngã.
+
+ "Tích tích —— "
+
+ Đang tại đọc tư liệu Lâm Hồng không khỏi sững sờ, hoán đổi đến giao diện BITMessager.
+
+ Hắn Laptop hắn phát ra tiếng này, nghĩa là Ghost đã bị phát hiện.
+
+ Rất nhanh, BITMessager giao diện xuất hiện một địa chỉ IP.
+
+ Lâm Hồng do dự một chút, cuối cùng vẫn copy lấy IP này, sau đó khởi động một tiểu công cụ chuẩn bị phân tích nó..
+
+ Mấy phút đồng hồ sau, hắn liền thành công xâm nhập tiến vào máy chủ có IP đó.
+
+ "Vậy mà nhanh như vậy liền phát hiện Ghost tồn tại, người quản lí của mạng cũng không tệ."
+
+ Lâm Hồng lẳng lặng một bên quan sát trong chốc lát lập tức không khỏi có chút mỉm cười.
+
+ Không nghĩ tới đối phương phát hiện Ghost phương thức, dĩ nhiên là lợi dụng worm làm mồi nhử, phát hiện dị thường về sau, tiến hành kiểm tra mà lần ra Ghost.
+
+ Cái này thật đúng là một cái phi thường hữu hiệu phương thức.
+
+ Lâm Hồng lại tiếp tục quan sát một chút, lại để cho hắn cảm thấy kinh ngạc chính là, đối phương tựa hồ căn bản không có ý định đối với Ghost tiến hành tiêu diệt, mà là không ngừng sử dụng Worm dụ Ghost, rồi phân tích hoạt động cùng tốc độ của nó, cuối cùng thử phục chế Ghost.
+
+ "Bọn hắn đến cùng muốn làm cái gì?"
+
+ Lâm Hồng chứng kiến bọn hắn giống như là muốn mang Ghost đi lây cho máy khác.
+
+ Lâm Hồng tò mò đối với cái máy tính kia xem xét, cuối cùng phát hiện dị thường, nguyên lai máy kia đã nhiếm worm và cơ hồ đình trệ hoạt động.
+
+ "Bọn hắn vậy mà muốn dùng Ghost để diệt worm kia, đem Ghost trở thành phần mềm diệt virus rồi."
+
+ Lâm Hồng biết được kết quả này, lập tức có chút dở khóc dở cười.
+
+ Hắn thuận tay dò xét tình hình các tiết điểm khác, để giám sát tình hình liên lạc của đối phương, cái này mới phát hiện, nguyên lai giờ phút này toàn bộ SPAN đều bị đình trệ vì worm này.
+
+ Hơn nữa worm tree như bọn hắn gọi, cũng như Ghost vậy, đánh cắp thông tin.
+
+ Chỉ có điều loại Worm này cách ăn uống quá khó coi, chẳng những no bụng mà còn đẻ ra lung tung, chỉ có như vậy mới nhanh chóng thu thập được dữ liệu.
+
+ Những chuyên gia bảo mật bó tay, cuối cùng trong lúc vô tình phát hiện ra Ghost, liền đem khu trừ Worm nhiệm vụ ký thác vào Ghost.
+
+ "Lần này tư liệu cũng kiếm được không sai biệt lắm, các ngươi đã phát hiện Ghost tồn tại, vậy thì giúp các ngươi một chút, xem như phí tổn a."
+
+ Lâm Hồng vốn là muốn đợi thu thập dữ liệu chấm dứt, sẽ để cho Ghost tự hủy, nhưng là hiện đã quyết định giúp bọn hắn một chút.
+
+ Vì vậy, hắn lập tức khởi động một chương trình đã biên soạn trước, đem tính năng truyền tin của Ghost đóng lại, như vậy cho dù đối phương bắt được hàng mẫu của Ghost, cũng căn bản phân tích không được ý đồ chân chính của Ghost.
+
+ Sau đó, hắn đem số lượng hạn chế bỏ đi.
+
+ Hoàn thành hai bước này, chỉ là hai cái chốt mở mà thôi. Rồi hắn sử dụng tính năng câu lệnh IRC trên BITMessager, trực tiếp dùng BITMessager ra lệnh cho Ghost lan truyền ra.
+
+ Đó cũng không phải bí mật, những người khác nhìn mã nguồn của BITMessager về sau, cũng có thể nhìn ra, về phần dùng để làm việc tốt hay xấu, hắn không quản được.
+
+ Theo hắn quyết định đem BITMessager chính thức công bố mã nguồn, hắn cũng đã không hề đối với hắn tiến hành điều khiển nữa rồi. Những công việc này đều giao cho cộng đồng chính mình hoàn thành.
+
+ Hắn xây dựng một khung xương, mọi người có thể lợi dụng làm việc của mình. Giống như là việc crack máy tính TI series cũng vậy, chỉ có như vậy, mới có thể tụ tập mọi người trí tuệ, dù sao một người lực lượng luôn có hạn đấy.
+
+ Theo Lâm Hồng đối với hạn chế số lượng Ghost gải trừ, Edward cũng kinh hỉ kêu lên, vì hắn đã thành công lây truyền worm bí ẩn đi máy khác, và máy chủ đã nhiễm worm tree cơ hồ ngay lập tức đã khôi phục.
+
+ Lại nói tiếp cũng thật sự là không dễ dàng, vì nghiên cứu Ghost, Edward đã hủy mất máy ổ cứng, phải thay mới được. Cũng may máy của công ty DEC đều giống nhau về cấu hình, bằng không thì, chắc hắn phải kiếm cái máy chủ khác để dùng.
+
+ Sau khi thay đổi, hắn vẫn đối các máy mới làm một loạt thí nghiệm, Nhưng là đều không có bất kỳ phản ứng, Ghost thành thật ở địa bàn của mình, không chịu đi ra ngoài.
+
+ Về sau Edward nhớ tới đặc tính mạng của worm, trong nội tâm khẽ động, đem hắn sinh sôi trên mạng, không nghĩ tới liền hiệu quả, Worm Ghost cuối cùng cũng xuất kích, đem những máy chủ dính worm tree diệt không còn một mảnh.
+
+ Edward gặp phương thức của mình là có thể thực hiện , diệt Worm tree cũng có hi vọng, lập tức tâm tình thật tốt.
+
+ Đúng lúc này, điện thoại vang lên, hắn thuận tay tiếp lấy; "Này? Ta là Edward của trung tâm bảo mật."
+
+ "Edward tiên sinh, các ngươi đến cùng làm cái gì, trước đó ngươi không phải là đã tới sao? Tại sao lại phái người đến? Mà còn nhiều người như vậy, phòng máy của ta làm sao hoạt động được bình thường đây?" Điện thoại truyền ra tiến Anthony phàn nàn.
+
+ Edward nghe vậy lập tức sửng sốt, lại phái người đi qua? Ta như thế nào không biết? Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

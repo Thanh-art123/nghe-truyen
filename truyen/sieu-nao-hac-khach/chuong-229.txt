@@ -1,0 +1,153 @@
+Chương 226: Thầy Tu
+
+Học viện MIT thư viện.
+
+ Lâm Hồng vừa mới tìm được POSIX tiêu chuẩn, đem hắn cầm xuống đến về sau, lại từ lỗ thủng đó nhìn thấy quái nhân vừa gặp ở cửa.
+
+ Xuyên thấu qua cái lỗ sách, đối phương hướng Lâm Hồng cười cười.
+
+ Lâm Hồng đành phải gật đầu.
+
+ Quái nhân theo bên cạnh đi qua, ánh mắt của hắn dừng lại tại Lâm Hồng trong tay POSIX tiêu chuẩn bên trên, trong ánh mắt tựa hồ đối với Lâm Hồng mượn bộ sách này rất kỳ quái.
+
+ "Xin chào, ta là Richard Stallman" quái nhân chủ động hướng Lâm Hồng tự giới thiệu mình.
+
+ "Ngươi tốt." Lâm Hồng dừng lại một chút, cuối cùng lại bổ sung nói, "STONE."
+
+ "Trước đó ngươi nghe nói qua POSIX?"
+
+ "Đúng vậy. Ta theo một vị bằng hữu trong miệng biết rõ bộ sách này, tìm đã lâu rồi, mới ở chỗ này tìm được."
+
+ Hai người dù sao cũng chưa quen thuộc, chỉ là tại thư viện ngẫu nhiên đụng phải mà thôi, Lâm Hồng trả lời đối phương cái vấn đề về sau, liền ôm sách vở, đi tới phòng đọc bên cạnh thư viện, Richard hiển nhiên đối với Lâm Hồng cảm thấy hứng thú, liền đi theo.
+
+ Lâm Hồng đầu tiên đem 《POSIX tiêu chuẩn 》 đại khái nhìn một chút, phát hiện nội dung bên trong phi thường kỹ càng, kỹ càng mà quy định UNIX hệ thống ở dưới một loạt hữu ích, thiết thực phần mềm API, đương nhiên, cũng kể cả hệ thống thuyên chuyển.
+
+ Cái này bốn bản sách nội dung thật sự quá nhiều, Lâm Hồng cũng không có ý định dùng hết tất cả các lệnh trong đó, chỉ là rất nhanh xem một chút mục lục rồi chọn đọc vài chương.
+
+ Hắn cũng không có ghi chép, mà là quyết định đem những nội dung này toàn bộ ghi nhớ , lúc trở về lại nhớ lại là được rồi.
+
+ Điểm ấy Lâm Hồng tự tin mình có thể làm được, trí nhớ luôn luôn là thế mạnh của hắn.
+
+ Richard ở bên cạnh quan sát một hồi lâu, cuối cùng thừa dịp Lâm Hồng đổi cuốn sách thời điểm, rốt cục nhịn không được chen lời nói
+
+ "Ngươi có thể xem hiểu?"
+
+ Lâm Hồng gật đầu; "Những điều này đều là API tiêu chuẩn, cũng không có thiết kế đến cụ thể thực hiện code, cũng không khó lý giải."
+
+ "Có thể hay không nói cho ta biết, xem những cái này tiêu chuẩn mục đích sao?"
+
+ "Là như thế này đấy, ta cùng bằng hữu của ta ý định biên soạn một cái đơn giản hệ điều hành, nghe người khác nói POSIX có rất nhiều cùng UNIX kiêm dung API tiêu chuẩn, vì vậy ta tựu đến nơi đây rồi."
+
+ Lâm Hồng có thể cảm giác được, đối phương nội tâm tựa hồ đối với chính mình phi thường tò mò.
+
+ "Chính mình biên soạn một cái hệ điều hành?" Richard không nghĩ tới Lâm Hồng đáp án dĩ nhiên là cái này, hơi sững sờ về sau, lập tức cảm thán nói, "Cái này thật sự là một cái vĩ đại lý tưởng! Bất quá, một lần nữa thiết kế một cái hệ điều hành thật sự là quá khó khăn. Chúng ta vì thế đã cố gắng đã nhiều năm, Nhưng là hệ thống nhân một mực không thể thực hiện yêu cầu của mình."
+
+ Xác nhận nội tâm suy đoán, Richard liền tại Lâm Hồng mà bên người ngồi xuống.
+
+ Hắn lần này chính thức hướng Lâm Hồng giới thiệu một chút chính mình, kể cả chính mình cuộc đời, cùng với trước đó làm những chuyện hắn làm, đây là hắn cùng người khác làm thời điểm thường dùng phương thức này.
+
+ Rất hiển nhiên, hắn cái này phương thức phi thường hữu hiệu.
+
+ Nghe đối phương nói, Lâm Hồng mới biết được, nguyên lai trước mắt vị này bị người xưng là quái nhân trung niên nam nhân, là người sáng lập kế hoạch GUN!
+
+ Tuyên ngôn Gun nối tiếng chính là hắn khởi thảo đồng thời phát ra bên ngoài đấy.
+
+ Nói cách khác POSIX tiêu chuẩn cũng là tại hắn khởi xướng mà xuất hiện, mặt khác GPL cũng là hắn tự mình sáng tác đấy.
+
+ Cái này không khỏi lại để cho Lâm Hồng cảm thán, MIT bên trong quả nhiên đại sư rất nhiều, như vậy một vị quái nhân, dĩ nhiên là người được xưng là cha của phần mềm miễn phí nổi tiếng trong giới hacker!
+
+ Trước đó Lâm Hồng nghe LEFTHAND nói người này thường xuyên hướng người khác tuyên truyền phần mềm miễn phí, còn tưởng rằng hắn chỉ là một vị phần mềm miễn phí người ủng hộ mà thôi, lại không nghĩ rằng, hắn là thủy tổ của phong trào này thật là một người có cá tính.
+
+ Richard thấy Lâm Hồng nghe nói qua phần mềm miễn phí, hiển nhiên cảm thấy rất là cao hứng, từ năm 1985, hắn giống như là một cái thầy tu đồng dạng, hướng tất cả mọi người tuyên truyền lý niệm phần mềm miễn phí của hắn, hiện tại liền một cái mười mấy tuổi thiếu niên cũng vậy mà nghe nói qua GUN kế hoạch, đây thật là một việc để cho người cao hứng.
+
+ Richard ngay sau đó hỏi thăm cách nhìn của Lâm Hồng đối với phần mềm miễn phí, Lâm Hồng đối với cái này ngược lại không có ý kiến gì, hắn cảm thấy phần mềm miễn phí cùng buôn bán phần mềm cũng không tệ, chỉ cần phần mềm đủ tốt, thì cũng nguyện ý trả tiền.
+
+ Lại không nghĩ rằng, cái quan điểm này bị Richard một hồi bác bỏ. Nói ý nghĩ như vậy không được, đây là đối với những cái kia buôn bán công ty dung túng, lại để cho bọn hắn có thể lớn mạnh.
+
+ "Sở hữu tất cả phần mềm đều phải miễn phí, chúng ta nhất định phải hiểu rõ phần mềm bên trong từng cái chi tiết, tỉ mĩ, nếu không công có tất cả mã nguồn trong đó thì chúng ta mất tự do!"
+
+ "Chúng ta xã hội chính càng ngày càng ỷ lại máy vi tính, chúng ta sử dụng phần mềm đối với tương lai xã hội tự do rất quan trọng. Phần mềm miễn phí khiến chúng ta có thể khống chế kỹ thuật chúng ta sử dụng , lại để cho kỹ thuật tạo phúc cho cá nhân cùng xã hội, mà không phải để cho kỹ thuật bị buôn bán công ty hoặc chính phủ khống chế, dùng để hạn chế hoặc giám sát chúng ta. . ."
+
+ . . .
+
+ Richard có chút kích động mà hướng Lâm Hồng chào hàng chính mình lý niệm.
+
+ Chung quanh đệ tử chứng kiến hắn cái dạng này, nhao nhao rời xa cái này khu vực, bọn hắn thừa biết "Thầy tu" Richard lại bắt đầu hướng những người khác truyền bá tôn giáo phần mềm miễn phí của hắn rồi.
+
+ "Phần mềm trời sinh tựu là miễn phí đấy, sớm nhất là những phần mềm truyền bá trong đám hacker với nhau, Nhưng là có chút người chịu không nổi tiền tài hấp dẫn, bắt đầu hạn chế những người khác đối với phần mềm tiến hành lưu trữ, nếu như muốn sử dụng phần mềm, thì nhất định phải trả đắt đỏ phí tổn, đây tuyệt đối không phải là ước nguyện ban đầu của những người đầu tiên làm ra phần mềm! . . ."
+
+ Tại Richard cách nhìn, những cái kia phần mềm độc quyền cùng với những hành vi mã hóa code của phần mềm, đều là trở ngại sự phát triển của phần mềm, vi phạm với phần mềm miễn phí tinh thần.
+
+ Lâm Hồng phát hiện Richard tựa hồ có một loại đặc biệt sức cuốn hút, có thể làm cho người nghe tư duy không tự chủ được đi theo cách tư duy của hắn đi theo lý niệm của hắn.
+
+ "Lập trình viên hao tốn đại lượng thời gian đi biên soạn phần mềm, chẳng lẻ không nên thu thù lao sao?" Lâm Hồng nghĩ một lát về sau, hỏi.
+
+ Richard xử lý loại vấn đề này hiển nhiên đã không phải là lần thứ nhất, hắn trả lời ngay nói
+
+ "Đương nhiên có thể. Nhưng là không phải bán code lấy tiền, mà là cung cấp chất lượng tốt phục vụ. Nói cách khác, từ dùng bán code làm trung tâm, chuyển biến làm dùng bán phục vụ làm trung tâm. Ngươi xem a, cuối thế kỷ này hoặc thế kỷ sau, phần mềm ngành sản xuất nhất định sẽ đại biến cách, phần mềm miễn phí toàn diện phục hưng!"
+
+ Bán phục vụ?
+
+ Lâm Hồng tỏ vẻ không thể hiểu được ý của hắn.
+
+ "Phần mềm miễn phí tựu là nhân loại tự do!" Richard nói ra chính mình chính yếu nhất quan điểm, "Nếu như chúng ta về sau không muốn triệt để mất đi tự do, nhất định phải phát triển phần mềm miễn phí. Code phần mềm không chỉ là một sản phẩm để bán, quan trọng hơn nó là một bộ phần của tự do nhân loại. Nếu như chúng ta muốn bảo vệ tự do, nhất định phải ủng hộ phần mềm miễn phí. Ngươi có thể sử dụng phần mềm buôn bán, nhưng là ngươi nên ủng hộ phần mềm miễn phí, bởi vì không có nó, sẽ không có tự do của chúng ta, không chỉ tương lai như thế mà hiện tại cũng như thế."
+
+ Phần mềm miễn phí = nhân loại tự do? Hiện tại đã như thế?
+
+ Cái này nhìn như phi thường vớ vẩn đẳng thức, cùng với câu phía sau, lại làm cho Lâm Hồng sinh ra không ít liên tưởng.
+
+ Hắn nghĩ tới SAS hệ thống, nghĩ tới AURORA hệ thống, nghĩ tới những người khả năng đang bị nghe lén. . . Đồng thời cũng nghĩ đến phần mềm BIT người mang tin của mình.
+
+ Có lẽ có một ngày, mọi người sinh hoạt cùng máy vi tính phần mềm không thể chia lìa thời điểm, cái đẳng thức này mới có ý nghĩa a?
+
+ Lúc đó, chính phủ thống trị những người khác không cần phải sử dụng các cơ quan quyền lưc, mà chỉ cần thông qua phần mềm là được rồi.
+
+ Ngay sau đó, trong lòng của hắn khẽ động, chẳng lẽ Richard cũng biết mấy thứ đó?
+
+ ※※※※※
+
+ Diana trở lại công ty về sau, bị lão bản của mình hung hăng mà phê bình một chầu, bởi vì nàng không chỉ có không thể hoàn thành nhiệm vụ, còn có chút đắc tội SAM công ty thành viên, tuy nhiên sau đó đã tiến hành xin lỗi, nhưng là tổng thể tình huống để cho lão bản không hài lòng.
+
+ Nhân vật mấu chốt STONE đến nay không chịu đem trong tay tia hồng ngoại độc quyền bán cho bọn hắn, trong đó khẳng định mấu chốt là vì thái độ của Diana trước đó.
+
+ Đối với cái này, Diana cảm thấy phi thường phiền muộn.
+
+ Cách làm của nàng cũng cũng không thể nói là sai, tại buôn bán lĩnh vực, chú ý chính là binh bất yếm trá, vì đạt thành mục đích, tất cả mọi người dùng các loại thủ đoạn đều tầng tầng lớp lớp. Sách lược của nàng hoàn toàn không có vấn đề, bình thường đối với công ty nhỏ tiến hành thu mua, bình thường sẽ áp dụng phương thức như vậy. Nàng phạm sai lầm ở chỗ cũng chưa tinh tường SAM công ty tình huống cụ thể.
+
+ Diana như thế nào cũng không nghĩ ra, như vậy một cái nho nhỏ công ty, thật không ngờ phức tạp, chẳng những chia làm hiệp hội cùng công ty, hơn nữa mấu chốt kỹ thuật độc quyền lại vẫn nắm giữ ở trong tay tư nhân , đây mới là nàng hành động lần này thất bại nguyên nhân chủ yếu.
+
+ Tâm tình phiền muộn, Diana đi quán cafe mà chính mình hay lui tới, Blue Mountain, tại quán Blue Mountain, nghe nói cafe trực tiếp mang đến từ Brazil, Diana rất thích mùi vị này.
+
+ Nàng tìm một chỗ ngồi gần cửa sổ, sau đó như thường ngày gọi một ly cafe, rồi lặng yên nhìn qua ngoài cửa sổ nghĩ miêng mang, suy nghĩ nên như thế nào ra giá, theo vị kia Trung Quốc thiếu niên trong tay đem tia hồng ngoại độc quyền thu mua tới.
+
+ "Này, Diana, thật là xảo."
+
+ Một vị mặc chức nghiệp âu phục trung niên nam tử đi tới bên người Diana, nhiệt tình mà cùng nàng chào hỏi.
+
+ Người nam nhân này gọi Miller, tại INTEL công tác, Diana đã từng cùng đối phương có hợp tác, cho nên lẫn nhau cũng coi như có nhận thức.
+
+ "Đúng vậy a, thật là xảo." Diana trên mặt lộ ra công việc tính nụ cười. ( khái niệm mới =)) )
+
+ "Ta có thể ngồi ở đây sao?" Miller rất là thân thiện mà hỏi thăm.
+
+ "Thỉnh tùy ý." Diana nhìn chung quanh một chút, hoàn toàn chính xác chỉ có nơi này còn trống, huống chi đối phương cũng coi như là người quen, tuy nàng giờ phút này rất muốn yên lặng một chút, Nhưng là sau này nàng có thể còn làm ăn với người này, không thể đắc tội người ta.
+
+ Miller cũng chọn một ly cà phê về sau, liền theo miệng hỏi
+
+ "Gần đây trôi qua như thế nào đây?"
+
+ "Cũng tạm được a." Diana qua loa nói.
+
+ "Ngươi hôm nay tựa hồ không rất cao hứng, cái này không giống như là tính cách của ngươi. Công tác có cái gì không vui sự tình sao? Không ngại nói ra, có thể sẽ cảm giác tốt hơn một chút. Ta nghĩ, ta là một người nghe tốt."
+
+ "Cũng khá tốt , chuyện nhỏ. Chỉ là bởi vì một vụ thu mua độc quyền không thành công, vừa mới bị BOSS giáo huấn cho một chầu."
+
+ "Ah? Đây không phải chuyện rất bình thường sao? Chúng ta mỗi ngày ở bên ngoài chạy, BOSS nên thông cảm chúng ta ah. Không có đàm tốt, Nhưng có thể tiếp tục đàm nha." Miller theo Diana mạch suy nghĩ nói ra.
+
+ "Hai ngày trước, ta đi một chuyến Boston, mục đích một vụ mua bán BOSS giao. . ."
+
+ Diana đem chính mình thất bại hành trình chậm rãi cho Miller nói, mặc dù chỉ là đơn giản tự thuật, cũng cảm giác mình trong lòng xác thực dễ chịu nhiều hơn, không có trước đó như vậy phiền muộn trong lòng.
+
+ Bất quá, nàng không có chú ý tới chính là, Miller nghe được nàng nói về SAM công ty sử dụng hồng ngoại vô tuyến giao thức cụ thể tham số tính năng thời điểm, ánh mắt lập tức sáng lên.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

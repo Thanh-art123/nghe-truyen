@@ -1,0 +1,141 @@
+Chương 191: Linux
+
+Lâm Hồng tại MINIX một lần nữa biên dịch CQCQ phần mềm vốn không có đồ hình hóa giao diện, là chuyên môn cho người dùng biết một chút về kỹ thuật dùng, muỗn làm gì cũng phải dùng câu lệnh.
+
+ Hắn sử dụng mệnh lệnh nhìn danh sách online, phát hiện giờ phút này thậm chí có ba người online, một cái là chính bản thân hắn, một người khác là Phyllis, còn có một số CQ 10002 , nick name là Lucy.
+
+ Xem ra, cái này Lucy tựu là Phyllis tỷ muội.
+
+ 【 Phyllis, cải tiến sau đích phiên bản cảm giác như thế nào đây? 】
+
+ Lựa chọn cùng Phyllis trò chuyện, cho nàng phát một đầu tin tức.
+
+ 【 Thạch Đầu đại thúc, ngươi online hả? Phiên bản mới so với trước muốn xịn nhiều lắm, quá dễ dàng! Của ta hảo tỷ muội Lucy cũng đang dùng, hơn nữa ta cũng không cần dạy nàng, rất nhanh tựu dùng được rồi. 】
+
+ 【 vậy sao? Vậy thì tốt quá. Mặt khác, ta đã ở thêm văn bản tài liệu chia sẻ công năng, ngươi có thể dùng thử một chút. 】
+
+ 【 thấy được, ta vừa mới cho Lucy truyền một file đây này! Ta dùng cái này phần mềm đã lâu như vậy, có thay đổi gì, lập tức tựu sẽ biết. Còn có một chat room công năng đúng không? Ta khai mở một cái phòng, chúng ta ba người cùng một chỗ ở bên trong nói chuyện phiếm a? 】
+
+ 【 ta hiện tại có chút việc, lần sau đi. Ngươi có thể tìm thêm bạn ngươi cùng sử dụng, nếu như bọn hắn có cái gì đề nghị, ngươi giúp ta đều thu thập lại, mặc kệ tốt xấu cũng có thể, tí nữa đưa ta xem. 】
+
+ 【 cái này hoàn toàn không có vấn đề, hiện tại cái này phiên bản rất dễ dàng sử dụng, ta tin tưởng các nàng sẽ rất nguyện ý gia nhập đấy! 】
+
+ 【 ta đây offline trước nhé, còn có chút việc. 】
+
+ 【 Ân! Ngày mai ta sẽ phái người đi đón ngươi, Đừng quên mất nhé! 】
+
+ Chứng kiến Phyllis phản hồi, Lâm Hồng tâm tình cũng cao hứng phi thường.
+
+ Thứ chính mình làm ra, có thể có được người khác tán thành, loại cảm giác này hoàn toàn chính xác không tệ. Đám Hacker không ngừng mà thăm dò lấy thế giới bí ẩn, sau đó miễn phí công bố chính mình thành quả, ngoại trừ bản thân hứng thú động lực, có rất lớn nhân tố chính là vì như vậy.
+
+ Từ một góc độ nào đó, đây cũng là một loại lòng hư vinh, chỉ có điều nó hàm súc hơn, bọn hắn dùng loại này đặc biệt phương thức để thỏa mãn chính mình nội tâm lòng hư vinh, có thể ngay cả chính bọn hắn đều không có ý thức được điểm này.
+
+ Bởi vì MINIX còn chưa có phần mềm email nên Lâm Hồng không thể gửi cho LINUS được, không thể không đem phần mềm vừa biên soạn ra cùng với mã nguồn copy vào đĩa mềm. Sau đó lại hoán đổi đến MSDOS hệ thống , sử dụng EMAIL đem CQCQ phần mềm gửi cho LINUS.
+
+ Như vậy, bọn hắn có thể dễ dàng liên lạc hơn rồi.
+
+ Tiếp theo Lâm Hồng liền một lần nữa đăng nhập đến CQCQ treo nick đó, một bên nghiên cứu lấy mã nguồn của MINIX, thỉnh thoảng refresh danh sách online.
+
+ Phyllis phát tin tức tới hỏi thăm tại sao lại lên, mời hắn cùng nhau gia nhập nói chuyện phiếm, Lâm Hồng đành phải tiến vào Phyllis sáng tạo chat room trò chuyện trong chốc lát.
+
+ Có thể nhìn ra được, cái kia Lucy tính cách so với Phyllis còn muốn càng thêm hoạt bát, một mực hỏi thăm Lâm Hồng một ít tin tức, vấn đề này rất rõ ràng rằng đối phương hoàn toàn đem Lâm Hồng cho rằng là Phyllis bạn trai mà hỏi chuyện, khiến cho Lâm Hồng khó có thể chống đỡ, chỉ có thể qua loa lập lờ nước đôi mà nói.
+
+ Lần nữa nhìn một chút danh sách online về sau, ánh mắt của hắn không khỏi sáng ngời, bởi vì chứng kiến xuất hiện thành viên thứ tư, LINUS.
+
+ Rốt cục lên!
+
+ Lâm Hồng vội vàng cùng hai cái nữ hài nói một tiếng, theo chat room thoát ra, sau đó chủ động cùng LUS đánh trò chuyện.
+
+ 【STONE; ngươi tốt, LINUS, ta là STONE. 】
+
+ 【LINUS; ngươi tốt, ha ha! Ngươi thật sự là cho ta một kinh hỉ, không nghĩ tới ta vừa mới đem GCC chia sẻ cho ngươi, ngươi liền làm ra một chương trình liên lạc! 】
+
+ 【STONE; code đều có sẵn đấy, ngươi biết, đó cũng không phải rất khó. 】
+
+ 【LINUS; tại MINIX trực tiếp cùng ngươi đối thoại cảm giác coi như không tệ! STONE, ngươi cho ta kinh hỉ không chỉ có riêng cái này. 】
+
+ 【LINUS; ta còn nhớ rõ, tại không lâu trước đó, ngươi vẫn là một cái đối với máy vi tính hoàn toàn không có khái niệm, mà bây giờ, ngươi nắm giữ kỹ thuật cùng tri thức, đã cùng ta không sai biệt lắm. 】
+
+ 【STONE; thứ ta muốn học tập còn rất nhiều. 】
+
+ 【LINUS; ngươi vẫn hay khiêm tốn! STONE, cái này CQCQ phần mềm, phải hay là không tuyên bố ngươi nguyện ý chính thức tham gia dự án của ta? 】
+
+ 【STONE; đương nhiên! Ta đã hoàn toàn thích cái này hệ thống, ta thích loại hiểu rõ hết thảy cảm giác! Ta quyết định tại trong thời gian tới, đem những đoạn code trong mã nguồn mà ngươi gửi tới đọc hết. 】
+
+ 【LINUS; thật là một cái không tệ chú ý! Tiểu nhị, ta hiện tại có một cái kế hoạch mới, ngươi biết, MINIX mã nguồn của nó vẫn chưa có share ra toàn bộ, tác giả đối với nó còn có giữ lại, cho nên ta muốnmột lần nữa làm lại hệ thống. 】
+
+ 【LINUS; ngươi nghe nói qua GNU sao? 】
+
+ 【STONEGNU? Hoàn cảnh thúc đẩy GCC ra đời sao? Hình như trong sách có thấy qua, tựa hồ là cái gì đó có liên quan với phần mềm miễn phí, nhưng cái gì cụ thể thì không nhớ rõ. 】
+
+ 【LINUS; GNU là một kế hoạch nhằm tạo ra một loạt phần mềm miễn phí dành cho một hệ điều hành miễn phí UNIX, mục tiêu là thành lập một hoàn cảnh thuận lợi để thúc đẩy việc ra đời những phần mềm miễn phí, tương thích với UNIX, để khiến UNIX trở thành một hệ điều hành miễn phí hoàn toàn. Kế hoạch này, sớm nhất là do Richard Stallman tại 1983 năm khởi động , nó là khoản ngân sách đầu tiên dành cho phần mềm miễn phí. 】
+
+ 【LINUS; tuy nhiên những năm gần đây này GNU tuy nhiên phát triển không tệ, xuất hiện nhiều phần mềm ưu tú, nhưng bộ phận trọng yếu nhất của nó, phần nhân của hệ điều hành – HURT, thì vô cùng phức tạp, gò bó, chậm chạp. 】
+
+ 【LINUS; ta đầu tuần đi tham gia một buổi diễn thuyết của một người khởi xướng phong trào phần mềm miễn phí, cảm thấy bọn hắn đề xuất ra một thứ gọi là giấy phép rất là hay, một người bằng hữu của ta cũng mãnh liệt đề nghị ta gia nhập GNU tự do phần mềm trận doanh.. 】
+
+ Tiếp theo LINUS kỹ càng cho Lâm Hồng giải thích một chút về giấy phép kỹ càng nội dung, hơn nữa hỏi ý kiến Lâm Hồng.
+
+ 【STONE; ngươi nói là muốn làm cho bất cứ ai cũng có thể miễn phí download cài đặt và sử dụng ư? 】
+
+ 【LINUS; đúng vậy. Tuy nhiên MINIX cũng phi thường không tệ, nhưng là cái này chỉ dùng cho giáo dục lĩnh vực, ngươi biết, lúc trước ta vì mua sắm bộ hệ thống này , cũng là tốn không ít tiền cùng thời gian. 】
+
+ LINUS đến nay đối với cái chuyện này vẫn canh cánh trong lòng, hắn là đợi ít nhất một tháng thời gian, hao tốn hơn 100 đôla mới cuối cùng đem MINIX lắp đặ những hệ thống khác, đều là buôn bán hệ thống, muốn sử dụng, phải trả giá không nhỏ phí tổn tiến hành mua sắm.
+
+ Vì những người yêu thích máy tính trên toàn thế giới biên soạn ra một cái hoàn toàn miễn phí và công năng lại phi thường cường đại hệ điều hành, cái này thật sự là một suy nghĩ táo bạo, bất quá cái này phi thường khốc, không phải sao?
+
+ Lâm Hồng đối với cái này tự nhiên có thể là tỏ vẻ mãnh liệt ủng hộ.
+
+ Vì vậy, hắn và LINUS tại CQCQ phần mềm thảo luận một lần nữa chi tiết kế hoạch để thiết kế hệ điều hành mới.
+
+ Ở phương diện này, LINUS so Lâm Hồng muốn càng có kinh nghiệm, bởi vì hắn tại đây đã nghiên cứu lâu rồi, hơn nữa có MINIX tham khảo kinh nghiệm, cho nên trên cơ bản đều là hắn giảng cho Lâm Hồng.
+
+ Nhân của MINIX chính là sử dụng thiết kế vi nhân (nhân siêu nhỏ).
+
+ Vi nhân kết cấu vô cùng đơn giản gồm một “phần cứng trừu tượng” và một số câu lệnh hệ thống. Những câu lệnh này là những phần bắt buộc cho một hệ thống, như trình download quản lý, địa chỉ không gian, cùng tiến trình liên lạc các loại.
+
+ (mình nghĩ trừu tượng chắc là mô phỏng ra thôi, nhưng lại cũng nghĩ có thể nó chính là cái CPU, thế nhưng trong truyện viết quá sơ sài không rõ chỉ tiết nó là phần cứng hay mềm, thấy nó gồm các câu lệnh thì giống phần mềm hơn mà tư liệu về cái này tìm mãi không có nên mấy chương này tha cho nhé  )
+
+ Nói đơn giản, tựu là nhân phi thường nhỏ. Loại này thiết kế tư tưởng mục đích, là vì đem hệ thống phục vụ cùng hệ thống cơ bản thao tác hoàn toàn tách ra, đem quan hệ bọn chúng trong đó làm nhạt đến thấp nhất trình độ.
+
+ Tỷ như văn bản tài liệu hệ thống tại bên trong nhân cũng chỉ là một tiến trình, hỏng mất cũng không có vấn đề gì, giống những phần mềm khác, khởi động lại là được.
+
+ Tanenbaum, tác giả của MINIX bản thân chính là một cái hệ điều hành thiết kế phương diện giáo sư, tại thiết kế cái này hệ thống thời điểm tựu hấp thu lúc ấy tiên tiến nhất thiết kế tư tưởng, Vi nhân tựu là một loại nhân tốt nhất và mới nhất.
+
+ Nhưng là LINUS tựa hồ cũng không thích cái này thiết kế, hắn cho rằng đem rất nhiều hệ thống kết cấu cùng thao tác toàn bộ bỏ ở ngoài nhân, thì sẽ rất lo ngại cho phương diện bảo mật, rất dễ dàng bị công kích. Mặt khác, vi nhân bên trong vô cùng đơn giản, hắn tiến trình quản lý cùng gián đoạn quản lý năng lực cũng phi thường có hạn, đối với MINIX đơn giản như vậy món đồ chơi mà nói, hoàn toàn chính xác có thể thỏa mãn yêu cầu, nhưng là nếu như muốn thực hiện càng thêm phức tạp hệ thống, tựu có chút cảm giác vô lực.
+
+ Vi nhân kết cấu, thích hợp hơn với những hệ thống đơn giản, như vậy hệ thống thậm chí ngay cả văn bản tài liệu quản lý hệ thống đều không cần, hơn nữa đã cấu hình tương đối thấp, nhân tự nhiên càng nhỏ càng tốt.
+
+ Cùng vi nhân tương đối ứng kết cấu, tựu là nhân lớn.
+
+ MSDOS sử dụng đúng là cơ cấu nhân lớn, cái này cơ cấu chia làm nhân không gian cùng người sử dụng không gian.
+
+ Nội hạch đem phần cứng kết cấu bao lại, hình thành một mối nối giả thuyết tương đối cao cấp, cung cấp người sử dụng không gian để tiến hành điều phối sử dụng chương trình.
+
+ 【LINUS; ta có khuynh hướng sử dụng nhân lớn cơ cấu, như vậy thì các phần code của chương trình bên trong hệ điều hành sẽ chặt chẽ hơn, tuy nhiên có thể sẽ xuất hiện một bug nào đó dẫn đến sụp đổ hệ thống, nhưng là nếu như trải qua tỉ mỉ thiết kế cùng cải thiện, vấn đề như vậy là có thể tránh được. 】
+
+ 【LINUS; càng quan trọng hơn là, như vậy nhân sẽ để cho hệ điều hành tại phần cứng vận hành hiệu suất rất cao, tính an toàn cũng càng mạnh. 】
+
+ Lâm Hồng nghe hắn vừa nói như vậy, cũng hiểu được có nhất định được đạo lý.
+
+ Kỳ thật ở trong mắt hắn , dùng cách nào cũng được chỉ là như thế nào thực hiện nó.
+
+ Bởi vì vừa lúc mới bắt đầu, dự án này là từ MINIX bắt đầu khởi động , nhưng có thể là do LINUS bị cái hệ điều hành này MINIX làm cho phản cảm rồi, nên muốn tách ra.
+
+ 【STONE; như vậy, cho cái này hệ thống lấy một cái tên a. 】
+
+ 【LINUS; ta đã sớm nghĩ kỹ, FREAX, đến từ từ đơn tiếng Anh FREAK, ý nghĩa là”ý tưởng hão huyền”, ngươi cảm thấy như thế nào đây? 】
+
+ 【STONE; nghe không tệ. Cuối cùng cải thành X giống như là MINIX cải theo UNIX sao? 】
+
+ 【LINUS; đúng vậy a, X phát âm nghe càng khốc, không phải sao? 】
+
+ 【STONE; nếu không cứ gọi LINUX a, tựu là tên của ngươi sau một vị chữ cái cải thành X. Ta cảm thấy được cái tên này so FREAX càng tốt một chút. 】
+
+ 【LINUS; như vậy không tốt sao, quá dùng cá nhân làm trung tâm rồi. 】
+
+ 【STONE; ta cảm thấy được cái này không tệ ah, đây chỉ là một danh hiệu. Nói sau, cái này dự án vốn chính là ngươi khởi xướng đấy, tựu dùng cái này a, "LINUX", đọc lấy tới cũng rất thuận miệng đấy. 】
+
+ 【LINUS; OK, nghe lời ngươi, đã kêu LINUX! 】
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

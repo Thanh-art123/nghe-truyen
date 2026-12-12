@@ -1,0 +1,137 @@
+Chương 22: Tiến công Khổng Hạo
+
+"Reng reng reng. . ."
+ 
+ Rạng sáng năm giờ điện thoại thanh đem Ngô Sở Chi bắt đầu ồn ào lên, liền nên đem điện thoại tuyến nhổ!
+ 
+ "Sở Sở, mau tới đây! Bản thiên tài nghĩ ra được! Nhanh lên! Nhanh lên!"
+ 
+ Nghĩ muốn mắng chửi người, quải điệu điện thoại, Ngô Sở Chi dở khóc dở cười.
+ 
+ Quả nhiên, làm khoa học kỹ thuật đều là tên điên, không chọc nổi tồn tại!
+ 
+ Đơn giản tẩy một cái nước lạnh mặt, mặc quần áo, Ngô Sở Chi liền đến đến Khổng Hạo nhà.
+ 
+ Khổng Hạo đóng lại cửa thư phòng, thật hưng phấn kêu to, "Ta là thiên tài! Sở Sở ngươi biết sao, ta quả nhiên chính là thiên tài!"
+ 
+ Khổng Hạo mở sách bàn bên trên hình lớn giấy, liền làm Ngô Sở Chi sang đây xem.
+ 
+ "Đương! Đương! Đương! Sở Sở, ngươi đến xem!"
+ 
+ Ngô Sở Chi trong lòng tự nhủ, ta có một câu đặc meo không biết nên nói không nên nói.
+ 
+ Ta là học sinh khối văn, ngươi gọi ta xem cái chuy!
+ 
+ Bản vẽ là A1 lớn nhỏ, này loại giấy tại thiết kế viện thực phổ biến, chỗ tốt liền một cái chữ; Đại!
+ 
+ To lớn bản vẽ bên trên nửa bên là topol đồ, này cái Ngô Sở Chi ngược lại là nhận biết, mặt bên trên chữ cùng chữ cái hắn cũng nhận biết, hợp lại cùng nhau xem, nhìn hiểu cái cọng mao a.
+ 
+ "A, quên ngươi xem không hiểu, tới, ta kể cho ngươi nói ta này thiên tài cấu tứ." Khổng Hạo xem Ngô Sở Chi mờ mịt ánh mắt, bừng tỉnh đại ngộ.
+ 
+ Ngô Sở Chi bóp bóp nắm tay, cố nén đem Khổng Hạo đánh chết xúc động.
+ 
+ "Ngươi xem a, sớm nhất không bàn hệ thống chọn dùng cơ bản khung đều là chọn dùng Novell Netware 3.11 hoặc Novell Netware 3.12 làm server màn hình làm việc, công tác đứng lấy IPX phương thức đăng nhập. Lúc ấy chúng ta xưng nó là IPX không bàn mạng lưới, chủ yếu là dùng cho dạy học mạng lưới, ứng dụng chương trình chủ yếu lấy DOS làm chủ."
+ 
+ "Sau tới lấy nhân phẩmL phương thức đăng nhập không bàn mạng lưới chiếm cứ chủ lưu, server đoan nhưng lấy lựa chọn Novell Netware 4.1 hoặc Windows NT 4.0 Server, tại này trong lúc, hơi mềm đẩy ra Windows 95 hoàn toàn bản, nó bao hàm mạng lưới lắp đặt mệnh lệnh Netsetup, làm không bàn hệ thống ở quán internet áp dụng được đến duy trì, cũng liền là này mấy năm chúng ta ở quán internet trông thấy không bàn hệ thống."
+ 
+ "Sau tới Win98 hủy bỏ này cái duy trì, khuyết thiếu hệ điều hành thăng cấp duy trì, không bàn hệ thống tại phần cứng duy trì thượng càng ngày càng kéo hông."
+ 
+ "Chúng ta nhưng chọn dùng mới nhất win2000, nhưng bởi vì win2000 không hỗ trợ viễn trình khởi động, này bên trong ta yêu cầu móc nối intel công khai PXE hiệp nghị, Qualstem công khai Litenet công cụ, 3Com giả lập ổ cứng." Khổng Hạo càng nói càng hưng phấn, cũng mặc kệ Ngô Sở Chi nghe hiểu được còn là nghe không hiểu.
+ 
+ . . .
+ 
+ "Công tác đứng sau khi mở máy, tự khởi động chip thu hoạch được khống chế quyền phía trước trước làm bản thân kiểm tra, sau đó lấy radio hình thức phát ra một điều thỉnh cầu FIND bức. Nếu như server thu được công tác đứng sở đưa ra yêu cầu, liền sẽ đưa về DH cp đáp lại, nội dung bao quát người sử dụng quả nhiên địa chỉ IP, dự thiết thông tin thông đạo, cùng khởi động máy hình ảnh văn kiện. Nếu không, server sẽ xem nhẹ này cái yêu cầu." Tiến công Khổng Hạo ngữ tốc càng lúc càng nhanh.
+ 
+ "BootROM từ TFTP thông tin hiệp nghị theo server download khởi động máy hình ảnh đương, này cái hình ảnh đương liền là nhuyễn bàn chiếu giống như văn kiện. Công tác đứng sử dụng TFTP hiệp nghị tiếp thu khởi động văn kiện sau, đem khống chế quyền chuyển giao khởi động khối, dẫn đạo hệ điều hành, hoàn thành viễn trình khởi động."
+ 
+ . . .
+ 
+ "Cuối cùng, ta đem đây hết thảy tổng thể tại chính chúng ta trung gian tầng phần mềm mặt bên trên là được." Khổng Hạo biểu thị đối thiên tài mà nói đây hết thảy cũng không tính là cái gì, chỉ cần nghe hiểu + tiếng vỗ tay.
+ 
+ Ngô Sở Chi nghe hiểu câu nói sau cùng, thế là làm bộ sờ sờ cằm, "Vậy làm sao bảo đảm người khác nhất định phải trả tiền mới có thể sử dụng."
+ 
+ "Sở hữu khởi động cần muốn lấy được chúng ta server phản hồi nghiệm chứng mã là được."
+ 
+ "Hảo a, ý tứ là chính chúng ta cũng phải đáp một cái server mới được đúng không?"
+ 
+ "Đó là đương nhiên!" Khổng Hạo giống như xem đồ ngốc đồng dạng xem Ngô Sở Chi.
+ 
+ "Này cái để ta giải quyết, ngươi đại khái cần phải bao lâu có thể làm ra tới?" Ngô Sở Chi biểu thị ba ba không cùng nhi tử bình thường tính toán, hiện tại ngươi là gia.
+ 
+ "5 7 ngày tả hữu." Khổng Hạo rất là tự tin.
+ 
+ Ngô Sở Chi kinh ngạc, "Như vậy nhanh?"
+ 
+ "Ta lại không là đơn đả độc đấu làm, ta đem hồng khách tổ chức bên trong người quen biết lôi kéo cùng nhau làm. Này loại sự tình chúng ta thường xuyên làm." Khổng Hạo phiên một cái liếc mắt, làm hắn chính mình làm, một cái nghỉ hè đều làm không hết.
+ 
+ "Cần phải trả tiền liền nói, không thể để cho ngươi nợ nhân tình." Như vậy nhiều bên ngoài bao, Ngô Sở Chi đầy là đau lòng.
+ 
+ Khổng Hạo cảm thấy Ngô Sở Chi tại vũ nhục hắn tín ngưỡng, "Đòi tiền còn gọi hồng khách?"
+ 
+ Có thể không trả tiền liền tốt, hồng khách thật là một bang đồng chí tốt!
+ 
+ . . .
+ 
+ —— —— ——
+ 
+ Giải quyết kỹ thuật con đường sự tình, Khổng Hạo như là xì hơi đồng dạng, mí mắt cũng không ngẩng lên được.
+ 
+ Ngô Sở Chi nhìn một chút đã phát sáng sắc trời, "Có muốn ăn chút gì hay không đồ vật ngủ tiếp? Ta hạ đi mua một ít bữa sáng đi lên?"
+ 
+ "Không được, ta 3 điểm qua mới ăn xong mỳ tôm thêm lạp xưởng hun khói, ta ngủ, ngươi đi ra ngoài khép cửa lại, dễ đi không tiễn!" Khổng Hạo cởi giày, trực tiếp hướng giường bên trên liền là một nằm sấp.
+ 
+ Ngô Sở Chi lắc đầu, Khổng Hạo này là hướng về hậu thế lập trình viên, công thành sư, khạc ra máu nhà phương hướng không ngừng rảo bước tiến lên.
+ 
+ Nhiều lần, chính là một trận tiếng lẩm bẩm truyền đến.
+ 
+ Ngô Sở Chi yên lặng đem bên cạnh mì ăn liền thùng cùng rác rưởi thu thập xong, nhẹ nhàng đóng cửa lại, lặng lẽ rời đi.
+ 
+ "Cám ơn! Ta huynh đệ!"
+ 
+ . . .
+ 
+ —— —— —— —— —— ——
+ 
+ Về nhà thay tốt trang bị, Ngô Sở Chi xuống lầu bắt đầu chạy bộ, một bên chạy trước, một bên tử suy nghĩ tỉ mỉ tác tương lai đường.
+ 
+ Nếu như tiến triển cấp tốc lời nói, tại đại học trước khi vào học, dựa vào quán net không bàn hệ thống giải quyết phương án, hắn liền có thể lấy được nhất đại bút tài chính khởi động, có phải hay không nên khởi động chữ số sản phẩm chiến lược, làm Trần Hán Thăng đến lúc đó không đường có thể đi?
+ 
+ Ngô Sở Chi vô sỉ suy nghĩ miên man.
+ 
+ Tính, trùng sinh người vẫn là muốn đoàn kết lại.
+ 
+ Chip? Nguồn năng lượng mới? Điện thương? Còn là kiếp trước quen thuộc nhất đầu tư?
+ 
+ Ngô Sở Chi cũng không có đầu mối, này cái thời đại khắp nơi đều có cơ hội, cũng khắp nơi là hố.
+ 
+ Đi đầu một bước là tiên phong, đi đầu hai bước là tiên liệt.
+ 
+ Chạy xong bước, như cũ cùng Tần Hoàn cùng một chỗ ăn điểm tâm, Ngô Sở Chi lần này không có lại rót chính mình ba lồng bánh bao hấp, rốt cuộc thân thể không chỉ là chính mình.
+ 
+ Hắn hảo, nàng cũng tốt.
+ 
+ "Hoàn Hoàn, này mấy ngày ta đều sẽ đi tiểu cữu kia giúp đỡ, ngươi không giúp ta mua bản bốn sáu cấp từ ngữ sách." Xem muốn nói lại thôi Tần Hoàn, Ngô Sở Chi chủ động nói chính mình hành trình.
+ 
+ Chủ động báo cáo chuẩn bị hành tung, có thể cho nữ sinh rất lớn an toàn cảm giác.
+ 
+ Này là kiếp trước đại học phòng ngủ bên trong nào đó tra nam kinh nghiệm.
+ 
+ Mà nữ sinh an toàn cảm giác càng cao, tự nhiên cũng sẽ cho nam sinh càng nhiều thời gian.
+ 
+ Thời gian quản lý tinh túy ở chỗ không muốn không có ý nghĩa lãng phí thời gian, không cho nữ sinh an toàn cảm giác, này kỳ thật thực lãng phí thời gian.
+ 
+ "Ân! Hôm nay muốn ăn cái gì? Không cho nói tùy tiện." Nghe Ngô Sở Chi lời nói, Tần Hoàn quả nhiên thực an tâm.
+ 
+ Nàng muốn hỏi, lại lại lo lắng Ngô Sở Chi chê nàng dính quá gấp, không có một chút không gian.
+ 
+ Mụ mụ giáo sáo lộ quả nhiên dùng tốt, đối phó nam hài tử chính là muốn dùng dẫn dắt thức hướng dẫn, "Lời nói không thể nói tẫn" này năm chữ thật tốt.
+ 
+ Sở Sở, sáo lộ là ta học, liêu ngươi là thực tình.
+ 
+ Tần Hoàn vui vẻ nghĩ, về sau muốn học thêm chút.
+ 
+ Ngô Sở Chi nghĩ nghĩ, xác thực, "Tùy tiện" mới là khó nhất làm đồ ăn, thế là mở miệng gọi món ăn; "Tối nay làm một cái cá hầm ớt, làm một cái tay xé sen bạch, lại đến cái thức ăn chay canh?"
+ 
+ "Cá hầm ớt hảo giống như rất khó đi?" Tần Hoàn cho rằng cá hầm ớt tính là món chính, món chính không là bình thường đều rất khó làm sao?
+ 
+ ( bản chương xong )

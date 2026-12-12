@@ -1,0 +1,133 @@
+Chương 189: Gói Bưu Kiện
+
+Thứ bảy buổi sáng, SAM hiệp hội phòng hoạt động.
+
+ Latin trường học SAM tổ bốn người đang tại phòng hoạt động kiểm tra CDAD gửi đi hồng ngoại tín hiệu cường độ.
+
+ "Có thể tiếp thu, tín hiệu rất mạnh! Năm gạch." Đứng ở góc tường, Matthew báo cáo.
+
+ Phỏng theo vô tuyến điện tín hiệu cường độ quy tắc, Lâm Hồng đem hồng ngoại tín hiệu cường độ phân làm năm cấp bậc, phân biệt dùng năm cái gạch để biểu thị, năm gạch là mạnh nhất, một gạch yếu nhất, nếu ngay cả một gạch đều không có, tựu là hoàn toàn không có tín hiệu, không cách nào tiến hành dữ liệu truyền dẫn.
+
+ "Ta tại đây tín hiệu cường độ cũng có thể thu được, tín hiệu cường độ bốn gạch." Arthur vị trí so Matthew muốn càng xa một chút, đã ở nơi xa nhất.
+
+ "Bốn gạch." Pisen nói rất ngắn gọn, chỗ hắn cùng Arthur không xa lắm.
+
+ Kế tiếp, bọn hắn phân biệt khởi động máy tính bên trong đồng bộ chương trình.
+
+ Cái này chương trình là chuyên môn biên soạn dùng để cùng CDAD tiến hành liên hệ đấy, khởi động về sau, sẽ tự động truy cập vào máy chủ, tỷ như danh sách phần mềm mới nhất
+
+ Cái này phần mềm công năng kiểm tra cũng sớm đã hoàn thành, trước khi tại cải tiến qua máy tính đã thử vận hành rồi, đã thành công vận hành. Hiện tại đem kho dữ liệu chuyển dời đến máy chủ , cũng cũng không có xuất hiện cái gì ngoài ý muốn tình huống, Matthew bọn hắn rất thuận lợi mà tựu cùng máy chủ đã thành lập được kết nối, hơn nữa từ đó rất nhanh mà cài đặt thành công phần mềm.
+
+ "STONE, ngươi gửi đi một cái thông báo thử xem." Matthew đối với Lâm Hồng nói ra.
+
+ "Tốt."
+
+ Lâm Hồng nhanh chóng tại phần mềm gõ một câu, sau đó ấn vào “gửi đi”.
+
+ "Tốt rồi."
+
+ Matthew bọn hắn tiến hành đồng bộ về sau, trong tay máy tính màn hình lập khắc bắn ra một cái thông báo nội dung, phải ấn nút xác nhận mới được.
+
+ Kế tiếp, bọn hắn tiếp tục tiến hành một số kiểm tra khác, kết quả chứng minh hiệu quả cũng phi thường không tệ, có thể đối với máy chủ tất cả dữ liệu tiến hành download.
+
+ "Thật tốt quá, hết thảy bình thường!" Matthew không khỏi hoan hô một tiếng. Lúc này đây điều chỉnh thử kiểm tra thử cái gì cũng tốt khiên bọn hắn có chút không quen, trước khi làm kỹ thế nào cũng có vài BUG nhỏ, không nghĩ tới lần này vậy mà duy nhất một lần tựu thông qua .
+
+ Điều chỉnh thử hoàn tất về sau, lại đem CDAD thiết bị ưu hóa một chút, trên cơ bản SAM hiệp hội lần này nâng cấp đã xong.
+
+ Kế tiếp tựu xem Matthew năng lực rồi, muốn đem cái này thiết bị lắp đặt tại căn tin , cũng không phải tùy tùy tiện tiện có thể được cho phép đấy, hắn phải tự mình đi một chuyến đến phòng làm việc của hiệu trưởng, đạt được hiệu trưởng ký tên mới được.
+
+ Đương nhiên, mặt khác, bọn hắn còn phải chính mình đi lắp ráp một máy tính, cấu hình không cần quá tốt, chỉ cần có thể nối mạng, hơn nữa có thể vận hành đồng bộ phần mềm là được rồi.
+
+ Bất quá còn có một vấn đề, cái kia chính là phòng hoạt động cách căn tin quá xa, không thể trực tiếp theo phòng hoạt động dẫn dây mạng qua, nếu có thể mà nói.., tốt nhất là khai thông một cái đường dẫn internet khác, chỉ cần dial up phổ thông được rồi, cũng không cần IP tĩnh.
+
+ "Hôm sau tựu là ngày Cá tháng Tư, chúng ta muốn tranh thủ đem những công việc này hoàn thành , sau đó cho mọi người một kinh hỉ!"
+
+ Matthew làm cuối cùng động viên.
+
+ Hắn hiện đang quyết định đi phòng làm việc của hiệu trưởng tìm hiệu trưởng, nếu hiệu trưởng hôm nay nghỉ ngơi, hắn tựu đi đến nhà hắn tự mình cùng hắn nói chuyện.
+
+ Mà Arthur Lâm Hồng bọn hắn thì đi thị trường mua một ít linh kiện lắp một máy vi tính giá rẻ.
+
+ "Cái kia. . . Có một việc muốn cùng các ngươi nói một chút." Lâm Hồng gặp Matthew hấp tấp mà tựu phải ly khai, lập tức hô.
+
+ "Chuyện gì?"
+
+ "Tựu là lần trước ta và các ngươi nói liên lạc phần mềm sự tình, ta. . ."
+
+ "STONE, đừng phí cái kia khí lực rồi, hiện tại không có có bao nhiêu người sử dụng như vậy phần mềm." Matthew trực tiếp ngắt lời nói, "Chat Messenger có lẽ là tựu xuất hiện, hiện tại có nhiều rồi, mà tính năng cũng rất đầy đủ rồi, mọi người đều hài lòng."
+
+ Arthur tuy nhiên cũng không nói gì thêm, nhưng là rất hiển nhiên hắn cũng nghĩ vậy.
+
+ Lâm Hồng lời muốn nói cũng không thể nói ra, vốn là hắn còn muốn chính mình CQCQ cùng một chỗ thừa dịp ngày Cá tháng Tư thời điểm tuyên bố ra, miễn phí cho mọi người sử dụng, đã bọn hắn cũng không nhìn tốt, quên đi a.
+
+ Lâm Hồng trong nội tâm suy nghĩ, chính mình xem ra muốn đem cái này đầu cái phần mềm vận hành trên máy chủ dời đi, dù sao hiện tại xem ra nếu như hắn bí mật để ở đó vậy là chiếm dụng hiệp hội tài nguyên cũng không nên.
+
+ Tiếp theo bọn hắn chia nhau hành động, vi công tác cuối cùng bắt đầu làm chuẩn bị.
+
+ Lâm Hồng, Arthur cùng Pisen ba người chạy một chuyến đến điện tử thị trường, cuối cùng mua sắm trở về một đám linh kiện, phần lớn đều là đồ second hand, bất quá cái này cũng không có vấn đề gì, chỉ cần dùng tốt là được.
+
+ Bọn hắn trở lại phòng hoạt động, đem cái này đài máy vi tính lắp ráp lên, ngay cả màn hình đều không có, tạm thời mượn màn hình máy chủ, đem tất cả phần mềm cài đặt xong.
+
+ Khi bọn hắn đem phần mềm thành công lắp đặt về sau, Matthew cũng đã mang đến tin tức tốt. Do hôm nay là cuối tuần, trường học hiệu trưởng Brown thật đúng là không có tới trường học, bất quá cũng không sao, hắn trực tiếp lái xe đi nhà thầy Brown .
+
+ Cũng không biết hắn là như thế nào cùng thầy nói chuyện, hắn chẳng những thuyết phục đối phương đồng ý tại căn tin lối vào lắp đặt bọn hắn nhất sản phẩm mới CDAD, lại đồng ý theo trường học dẫn ra một đường internet đến đó, đem thiết bị kết nối vào mạng của trường.
+
+ Bởi như vậy, ngay cả đường dẫn internet vấn đề cũng thuận tiện giải quyết, hơn nữa về sau nếu muốn ở trường học địa phương khác lắp đặt một cái CDAD thiết bị khác, cũng có thể trực tiếp làm.
+
+ "Matthew, ngươi rốt cuộc là như thế nào cùng thầy Brown nói chuyện dzị?" Arthur thật sự cảm thấy hiếu kỳ.
+
+ "Kỳ thật ta cũng không có phí bao nhiêu miệng lưỡi, lão đầu kia đã sớm đối với chúng ta có nghe thấy, nhất là STONE, Trở Về Trường vũ hội ngày đó hắn suất lĩnh chúng ta trường học đội thắng được trận đấu thời điểm, hắn ngay tại sân xem bóng, hắn đối với STONE khen không dứt miệng, ta đang cùng hắn nói chuyện thời điểm, hắn một mực đều đang không ngừng cảm thán, vì cái gì STONE không gia nhập trường học đội bóng, vi trường học làm vẻ vang."
+
+ Nói lên cái này, Lâm Hồng cũng có chút bất đắc dĩ.
+
+ Từ lần trước Trở Về Trường vũ hội trận đấu qua đi, có không ít người đến tìm hắn, mục đích đều đồng dạng, muốn cho hắn gia nhập đội bóng.
+
+ Đầu tiên là Carter, sau đó là cái kia Walker, lại về sau, thậm chí đội Gấu Ngựa huấn luyện viên đều đến, bọn hắn đều cho rằng Lâm Hồng không chơi bóng thật sự là đáng tiếc, lãng phí thiên phú của mình.
+
+ Thế nhưng mà Lâm Hồng thật sự không có hứng thú, ngẫu nhiên chơi một chút coi như cũng được, nếu như đem toàn bộ thời gian đi chơi bóng, cái kia thật sự là quá không thú vị rồi, đây không phải hắn muốn sinh hoạt.
+
+ Matthew đi nhà hiệu trưởng thời điểm, mang tới một cái máy tính, biểu diễn cho hiệu trường xem một số phần mềm đối với học sinh rất tốt, tỷ như thời khóa biểu, mọi người hoàn toàn không cần lo lắng chính mình nhớ lầm chương trình học, còn có thể dựa theo cái này bản khai để thuật lợi sắp xếp thời gian. Còn có tin tức mới nhất của nhà trường cũng có thể qua cái này gửi đi.
+
+ Mặt khác, Matthew còn tỏ vẻ sẽ tiếp tục khai phát một số phần mềm khác, cùng trường học từng cái xã đoàn liên hệ hợp tác, vi mọi người học tập sinh hoạt thuận lợi hơn. Cuối cùng hắn còn đem SAM hiệp hội kế tiếp muốn tiến hành kế hoạch nói ra.
+
+ Vì vậy, Brown tại thế công của hắn rốt cục gật đầu.
+
+ Buổi trưa, bốn người bọn họ người vội ra ngoài trường làm một chầu rồi đi về trường tiếp tục công việc.
+
+ Cứ như vậy, một mực bận đến hơn bốn giờ chiều thời điểm, mới cuối cùng đem tất cả việc cần phải làm làm tốt.
+
+ Bởi vì bọn họ đem phòng hoạt động bên trong máy chủ cũng liên kết vào mạng trường, như vậy bọn hắn có thể tại lúc cần thiết, có thể đối với máy tính trong căn tin gửi dữ liệu, thông qua đó điều khiển nó.
+
+ Kế tiếp, bọn hắn đem một ít phần mềm trên forum sửa sang lại, sau đó có lựa chọn một số công bố vào ngày mai.
+
+ Bất quá, những chuyện này Lâm Hồng ngày mai sẽ không tham dự, bởi vì hắn ngày mai có chuyện còn muốn đi New York, vì vậy sớm xin phép nghỉ rồi, dù sao chuyện kế tiếp vô cùng đơn giản, những người khác hoàn toàn có thể OK.
+
+ Lâm Hồng cùng Arthur về đến nhà thời điểm, đã là gần 5 giờ.
+
+ "STONE, ngươi hôm nay có một gói bưu kiện." Đã bắt đầu chuẩn bị bữa tối Venus lúc này từ phòng bếp đi ra nói .
+
+ "Ah? Ta sao?" Lâm Hồng hơi sững sờ.
+
+ "Đúng vậy a, từ Phần Lan gửi đến đấy, ngươi không biết sao?"
+
+ "Ta nhớ ra rồi, là bạn của ta gửi cho ta đấy!"
+
+ Lâm Hồng nghe vậy lập tức đại hỉ, hắn nhớ tới, LINUS hai tuần trước đó tựu cho hắn gửi qua bưu điện phần hệ điều hành MINIX, những ngày này loay hoay vậy mà đem việc này quên mất rồi. Hơn nữa, hắn cũng thời gian rất lâu không có đăng nhập email, không có cùng LINUS tiến hành liên hệ rồi.
+
+ "Đây là cái gì?"
+
+ Arthur gặp Lâm Hồng vẻ mặt cao hứng mà đem gói bưu kiện mở ra, bên trọng lộ ra 2 cái đĩa mềm hình vuông kích thước khoảng 3,5 tấc Anh, dung lượng 1,44Mb, không khỏi tò mò hỏi.
+
+ "Đây là tài liệu về hệ điều hành MINIX ." Lâm Hồng chi tiết nói "Một người bạn của ta tại Phần Lan gửi đến."
+
+ "MINIX ?" Arthur hiển nhiên nghe nói qua cái này hệ điều hành, "Đây chỉ là một dạy học hệ điều hành a? Công năng vô cùng đơn giản, hoàn toàn không cách nào dùng, chỉ có thể dùng để học tập. Ngươi định học biên soạn hệ điều hành?"
+
+ "Ý định nghiên cứu một chút nội dung về phương diện này, ta đối với hệ điều hành tầng dưới chót đồ vật so sánh cảm thấy hứng thú." (tầng dưới là tầng máy móc)
+
+ Arthur hiển nhiên đối với cái này hứng thú không nhiều, MINIX trong mắt hắn quả thực quá đơn sơ rồi, căn bản không thể xưng là một cái hệ điều hành, chỉ có thể nói là một cái món đồ chơi. So sánh với hệ thống của Apple thì kém nhiều lắm, như trời với đất.
+
+ Hắn cũng không có ý định học hệ điều hành tầng dưới chót lập trình hoặc là nguyên lý, hắn cảm thấy hứng thú , là mạng lưới internet, thiết thực phần mềm phương diện nội dung.
+
+ Lâm Hồng đem hai cái đĩa mềm cầm tới tay, giống như nâng bảo bối chạy nhanh về phòng của mình.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

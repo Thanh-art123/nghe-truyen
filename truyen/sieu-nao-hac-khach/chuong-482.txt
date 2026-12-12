@@ -1,0 +1,123 @@
+Chương 478: Bắt đầu truyền tải!
+
+Bộ định tuyến là một cái rất trọng yếu mạng lưới thiết bị, nhưng là nó cũng không có thu đến tương đương trình độ coi trọng, rất nhiều mạng lưới nhân viên quản lý, thường xuyên cho mình hệ thống kịp thời đánh mụn vá, thăng cấp phần mềm phiên bản, lấy đề cao tính an toàn , nhưng là bọn họ chưa từng có ý thức, đi chủ động thăng cấp Bộ định tuyến hệ thống.
+
+ Bởi vì Bộ định tuyến thể tích bình thường đều tương đối nhỏ, nhìn qua cũng là cùng "Mèo" ( tiếp xúc Modem ) không sai biệt lắm, rất nhiều người trong tiềm thức, đem nhìn thành là cùng "Mèo" giống nhau thiết bị, bọn họ cho là bên trong chỉ có phần cứng cấu tạo, không có phần mềm đồ, cho nên căn bản không cần lo lắng an toàn vấn đề.
+
+ Mà trên thực tế là như vầy phải không?
+
+ Rất nhiều người căn bản không biết, Bộ định tuyến trên thực tế liền tương đương với một cái cỡ nhỏ server, bên trong mạng lưới chức năng trên thực tế rất đầy đủ, nếu như thật tốt lợi dụng lời nói, hoàn toàn có thể thực hiện rất nhiều không tưởng được chức năng.
+
+ Rất nhiều mũ đen Hacker, chính là thông qua công kích Bộ định tuyến mà thực hiện chính mình phi pháp mục đích, lấy ra mạng lưới bên trên gói dữ liệu, nghe trộm mọi người tại thư gửi hoặc là nói chuyện phiếm phần mềm bên trong tiết lộ hoặc là mật mã loại cơ mật tài liệu.
+
+ Bọn họ tại xâm nhập Bộ định tuyến thời điểm, thường thường sẽ cho Bộ định tuyến tạo thành một ít ảnh hưởng, tỷ như khiến mất kết nối mạng, hoặc là trực tiếp trực tiếp chết máy, mà lúc này đây, rất nhiều người một phản ứng với, là cho là Bộ định tuyến bản thân hệ thống không ổn định, mà chưa bao giờ sẽ đi suy nghĩ, cái này Bộ định tuyến là bị người xâm nhập rồi.
+
+ Bởi vì Bộ định tuyến bên trong hệ thống tương đối đơn giản, lại là cố hóa tại ROM bên trong, trực tiếp ấn xuống REBOOT phím, tại một phút đồng hồ bên trong, liền có thể một lần nữa khởi động hoàn tất. Nếu như gặp phải mất kết nối mạng, hoặc là đột nhiên rớt tuyến, mọi người bình thường cách làm, chính là trực tiếp ấn xuống REBOOT phím , chờ đợi Bộ định tuyến Restart.
+
+ Lâm Hồng đầu tiên sử dụng mạng lưới mệnh lệnh, truy tung một chút đối phương IP địa chỉ, sau đó thuận lợi tìm được rồi đối phương Bộ định tuyến tiết điểm.
+
+ Hắn dò xét một chút cái kia Bộ định tuyến tin tức, khiến hắn cảm thấy ngoài ý muốn là, thế nhưng cũng là Cisco Systems Company Bộ định tuyến. Hơn nữa loại cùng bọn họ cái này là giống nhau.
+
+ Hơi chút một suy tư, hắn cũng liền có thể lý giải.
+
+ Dù sao, trong quân đội thiết bị mua sắm, một loại đều là thống nhất. Sẽ không từ cá nhân tự mình mua sắm.
+
+ Nếu cũng là Cisco Systems Company Bộ định tuyến, vậy kế tiếp liền dễ làm nhiều.
+
+ Ít nhất, hắn nguyên bản cũng biết, cái này Bộ định tuyến có không ít cự tuyệt phục vụ lỗ hổng có thể lợi dụng, nếu như chỉ là để cho bọn họ Bộ định tuyến quải điệu, đối Lâm Hồng mà nói, căn bản không cần phí bao nhiêu tâm tư.
+
+ Bất quá. Như không phải là cần thiết lời nói, Lâm Hồng cũng không muốn làm một bước này, dù sao như vậy cũng không có gì khiêu chiến, đồng thời, trừ bỏ có thể làm cho bọn họ ngắt kết nối mạng, cũng không thể đạt được đối phương tình báo cùng số liệu.
+
+ Lâm Hồng muốn nhìn một chút, có thể hay không thành công xâm nhập tiến vào cái này hệ thống, do đó ở bên trong cắm vào một cái tương tự với lúc trước hắn tại chính mình cái này nhất phương lắp đặt cái chủng loại kia.. Lưu lượng quản chế hệ thống.
+
+ Nếu như có thể làm được một bước này. Cái kia trên căn bản liền có thể hoàn toàn nắm giữ đối phương tình báo, không chuẩn còn có thể nghe lén đến đối phương cơ mật số liệu, tỷ như mật mã gì gì đó.
+
+ Ý nghĩ là tốt đẹp chính là. Nhưng là trên thực tế nếu muốn thực hiện điểm này, lại không phải bình thường khó khăn.
+
+ Đầu tiên, vô luận là Cisco Systems Company Bộ định tuyến, vẫn là những công ty khác Bộ định tuyến, dưới tình huống bình thường đều là không cho phép tiến hành viễn trình đăng ký, nếu muốn quản lý, trừ bỏ trực tiếp thông qua CONSOLE liên tiếp tuyến, trực tiếp cùng Bộ định tuyến liên tiếp đăng ký, còn có chính là thông qua mạng nội bộ máy móc, tiến hành WEB Giới diện quản lý.
+
+ Nhưng là nếu như là mạng bên ngoài IP đối hắn tiến hành xin phép liên tiếp. TELNET gói dữ liệu sẽ bị Bộ định tuyến cho trực tiếp vứt bỏ.
+
+ Nếu muốn thực hiện điểm này, có hai loại phương pháp.
+
+ Một loại chính là xâm nhập đối phương cấp dưới cơ cấu máy móc, sau đó đem khống chế , với tư cách Khôi lỗi máy móc tiến hành trung chuyển, sau đó lại sử dụng cái kia IP tiến hành liên tiếp, đã lừa gạt Bộ định tuyến IP phân biệt.
+
+ Hai loại phương pháp. Chính là thông qua phát hiện Bộ định tuyến lỗ hổng, trực tiếp tại Bộ định tuyến bên trong lắp đặt một cái chính mình biên soạn trình tự, thông qua chính mình trình tự, cho mình mở một cái viễn trình liên tiếp cửa sau, do đó thực hiện đối hắn khống chế.
+
+ So sánh với tới, Lâm Hồng cảm thấy thứ hai phương pháp còn có tính khiêu chiến một điểm, cho nên trọng điểm tốn nghiên cứu cái này phương thức.
+
+ Hắn không ngừng mà đối Bộ định tuyến tiến hành khảo nghiệm, bởi vì hai cái Bộ định tuyến đều là giống nhau, hắn có thể phân biệt tại hai cái Bộ định tuyến bên trên đều tiến hành khảo nghiệm, có chút có thể sẽ sinh ra đường từ Restart hoặc là chết máy phương pháp, Lâm Hồng liền lựa chọn tại bản địa, như vậy có thể tránh khỏi đối phương Restart nhiều lần, khiến cho bọn họ hoài nghi.
+
+ Thời gian lại tại không ngừng mà khảo nghiệm trong đó dần dần trôi qua.
+
+ Mấy ngày qua cường độ cao công tác, mọi người giấc ngủ cũng không phải là rất tốt, trên căn bản trừ bỏ ngủ, chính là ngốc trước máy vi tính trông chừng, mấy ngày qua, rất nhiều người trên miệng cũng đã dài ra rồi râu ria tử.
+
+ Phòng máy bên trong , vừa mới bắt đầu thời điểm còn cấm hút thuốc , nhưng là tới rồi phía sau, cái này cấm lệnh cũng hủy bỏ, bởi vì mọi người cần dùng thuốc lá nâng cao tinh thần.
+
+ Lão Vương gần đây luôn luôn tại nghiên cứu đối phương cấp dưới cơ cấu lỗ hổng, tuy nhiên đúng là có một chút phát hiện, bất quá lại không có gì có giá trị lợi dụng.
+
+ Hắn đứng lên, hoạt động một chút thân thể, sau đó vuốt vuốt có chút chua xót ánh mắt. Thời gian dài công tác, khiến trong ánh mắt của hắn hiện đầy tia máu, tính chất của vật chất có chứa dầu đầu tóc giờ phút này cũng dính hồ, một bó một bó dính tại cùng nơi, bị hắn rất cẩn thận được cố định mũ nồi trên da.
+
+ Lão Vương nhìn một chút bên cạnh Lâm Hồng, chỉ thấy hắn không ngừng mà tại đầu cuối cùng trình biên tập trong lúc đó chuyển tiếp, lộ ra vẻ hết sức bận rộn, đang muốn hỏi một chút tình huống của hắn, lại đột nhiên nhìn đến trước mắt mình Computer góc dưới bên phải đột nhiên có một cái k tiêung nhỏ túa ra tới, phía trên biểu hiện ra một câu nói; "Có dữ liệu luồng vào. . ."
+
+ Lão Vương đầu tiên là hơi sững sờ, ngay sau đó trên mặt liền lộ ra vẻ mừng rỡ như điên, hắn nhìn quanh vừa nhìn cái khác đang tại trên mặt đất ngả ra đất nghỉ ngủ cái khác người, kiềm chế ở vui sướng trong lòng, tay phải vung lên quyền, thấp giọng hoan hô nói; "Thành rồi!"
+
+ Đang tại xây dựng một cái biên giới Gateway hiệp nghị gói dữ liệu Lâm Hồng, nghe được lời của hắn, không khỏi quay đầu lại nhìn hắn một cái, hỏi; "Lão Vương, chuyện gì cao hứng như thế? Tìm được tân lỗ hổng rồi?"
+
+ Lão Vương trên mặt lộ ra nụ cười sáng lạn, mấy ngày qua mỏi mệt tựa hồ trở thành hư không, hắn mặt mày hớn hở nói; "Là trước kia worm, không có bị bọn họ phát hiện, đã bắt đầu truyền tải văn kiện rồi!"
+
+ Lâm Hồng nghe vậy, cũng lập tức đứng lên, đi vào bên cạnh hắn.
+
+ Lão Vương cũng một lần nữa làm, sau đó điều đi một cái luôn luôn tại hậu đài vận hành cửa sổ nhỏ.
+
+ Trong lúc đó cái này cửa sổ nhỏ bên trong, xuất hiện một cái tiến độ con, phía trên biểu hiện ra từng bước từng bước tỉ lệ phần trăm "0. 3%", ở nơi này tiến độ con bên phải, còn có một không ngừng nhảy lên con số, mấy cái chữ này. Biểu hiện là giờ phút này văn kiện truyền tải tốc độ.
+
+ Cái này ý nghĩa, bọn họ phía trước mai phục worm, giờ phút này đã bắt đầu công tác, đang tại hướng lão Vương trong cơ khí len lén truyền tải tại đối phương server bên trên phát hiện văn kiện.
+
+ Lâm Hồng nhìn đến cái này hình ảnh. Trên mặt cũng lộ ra nụ cười; "Ha hả, xem ra cái này worm cũng không có bị bọn họ phát hiện."
+
+ "Đúng vậy a, xem ra vận khí của chúng ta không tệ." Vừa nói, lão Vương lại lắc đầu, nói, "Cũng không có thể nói là vận khí, điều này nói rõ chúng ta phía trước sách lược có hiệu quả rồi."
+
+ Bọn họ phía trước. Vì có thể làm cho cái này worm tránh được đối phương phát hiện, chẳng những từ văn kiện truyền tải cơ chế tiến tới được rồi tỉ mỉ thiết kế, hơn nữa còn vi nó thành công lẻn vào đánh yểm trợ, thật có thể nói là dụng tâm lương khổ.
+
+ Bây giờ nhìn lại, những thứ này tâm huyết cũng không có uổng phí.
+
+ Đây thật là tốt tin tức, nếu là lần này truyền tải có thể thuận lợi hoàn thành, rất có thể lần này diễn tập bọn họ liền cũng đã thắng.
+
+ Dĩ nhiên, cũng không có thể loại bỏ. Đối phương rất có thể tại trên văn kiện làm cái gì tay chân, rốt cuộc sẽ truyền về một những thứ gì, trước mắt còn không biết. Được truyền tải sau khi chấm dứt mới có thể thấy rõ ràng.
+
+ Bởi vì suy nghĩ đến bí ẩn tính nhân tố, cái này truyền tải quá trình, sẽ kéo dài một đoạn thời gian rất dài, đây là bởi vì suy nghĩ đến đối phương rất có thể cũng có quản chế lưu lượng thi thố, cho nên tại truyền tải văn kiện thời điểm, cũng không phải là một lần kéo dài truyền, mà là sẽ chia làm rất nhiều lần, toàn bộ văn kiện cũng bị phân cách thành rồi vô số mảnh vụn khối, mỗi một lần truyền tải vừa đến hai cái mảnh nhỏ, như phảng phất là một cái bình thường đáp lại gói dữ liệu giống nhau. Nhìn qua cũng không có gì dị thường.
+
+ Đợi những thứ này mảnh nhỏ toàn bộ truyền tải đến lão Vương trong máy vi tính lúc sau, liền có thể dựa theo bên trong sở bao hàm hướng dẫn tra cứu tin tức, tiến hành một lần nữa tổ hợp, cuối cùng đem toàn bộ văn kiện trở lại như cũ đi ra.
+
+ Nguyên lý này, cùng Bit Messenger văn kiện chia xẻ nguyên lý là giống nhau, chính là Lâm Hồng phía trước đặc biệt vì lần này xâm nhập làm cái này worm định chế.
+
+ "Xem ra muốn cho bọn họ gia tăng công kích." Lâm Hồng đề nghị nói.
+
+ "Đúng vậy." Lão Vương gật đầu.
+
+ Mặc dù chỉ là chia làm mảnh nhỏ truyền tải. Nhưng là nếu như một mình chỉ có này chủng loại hình số liệu lời nói, rất dễ dàng sẽ cho đối phương phát hiện đến chỗ khả nghi, gia tăng cung cấp , có thể thích hợp cho những thứ này truyền tải đánh đánh yểm trợ.
+
+ Mặt khác, nên công kích thủ đoạn, một cái cũng không có thể thiếu, tốt nhất là để cho bọn họ mệt mỏi ứng phó những phương diện khác công kích, càng thêm không có thời gian đến chú ý phương diện này nội dung.
+
+ Kết quả là, tại lão Vương theo đề nghị, Tiền đội trưởng bắt đầu khiến mọi người triển khai tân một vòng toàn diện công kích, các loại phương thức đều cho dùng tới rồi, chỉ cần có thể cho đối phương tạo thành phiền toái là tốt rồi.
+
+ Mà Lâm Hồng thì tiếp tục nghiên cứu chính mình phía trước nghiên cứu.
+
+ Lúc trước hắn nhiều lần thử muốn cho đối phương Bộ định tuyến bên trong cắm vào chính mình cửa sau trình tự, bất quá cuối cùng kết quả cũng không lý tưởng, tuy nhiên Cisco Systems Company cái kia IOS đích xác là có lỗ hổng không giả, nhưng là muốn thực hiện viễn trình đăng ký, lại cũng không là đơn giản như vậy.
+
+ Đối phương lập trình viên, tại ban đầu thiết kế thời điểm, liền suy tính điểm này, đối với cái này đặc biệt có định hướng tiến hành qua an toàn sách lược thiết kế, Lâm Hồng tạm thời không có tìm được đột phá khẩu.
+
+ Bất quá, Lâm Hồng nghiên cứu lâu như vậy, cũng không thể không có phát hiện.
+
+ Hắn trái lại phát hiện một cái tân có ý tứ khả năng lỗ hổng.
+
+ Lâm Hồng phía trước đang nghiên cứu là một cái tên là Border Gateway Protocol cũng chỉ là "Biên giới Gateway hiệp nghị" hiệp nghị.
+
+ Cái hiệp nghị này, là internet bên trên một cái hạch tâm đi đến trung tâm hóa tự trị đường từ hiệp nghị. Nó thông qua duy trì IP đường từ bày tỏ hoặc "Tiền tố" bày tỏ đến thực hiện tự trị hệ thống trong lúc đó có thể đạt tới tính, thuộc về véctơ đường từ hiệp nghị. BGP không sử dụng truyền thống nội bộ Gateway hiệp nghị chỉ tiêu, mà sử dụng căn cứ vào đường nhỏ, mạng lưới sách lược hoặc quy tắc tập đến quyết định đường từ. Vì vậy, nó thích hợp hơn được gọi là véctơ tính hiệp nghị, mà không phải đường từ hiệp nghị.
+
+ Lâm Hồng đang nghiên cứu cái hiệp nghị này thời điểm, tình cờ trong lúc phát hiện, Cisco Systems Company Bộ định tuyến tồn tại một cái cự tuyệt phục vụ lỗ hổng, hơn nữa chỗ sơ hở này, chỗ sơ hở này, vô cùng đơn giản, nhưng là có thể sinh ra uy lực lại vô cùng lớn, hơn nữa tựa hồ có phổ biến tính.
+
+ Lâm Hồng thích nhất như vậy lỗ hổng.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

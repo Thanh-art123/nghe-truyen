@@ -1,0 +1,113 @@
+Chương 222: BITMessager
+
+Tốc độ biên soạn bản CQCQ mới rất nhanh, dù sao trước đó Lâm Hồng đã từng có kinh nghiệm lập trình cùng loại này, trong đó thực rất nhiều đoàn code cũng có thể tiến hành dùng lại, bất quá bởi vì cơ cấu biến hóa khá lớn, nên cần sửa đổi đa số các đoạn code.
+
+ Dựa theo thiết kế mới, máy chủ trung chuyển không tồn trữ những nội dung gì bí mật của người dùng, kể cả tài khoản, mật mã, thông tin cá nhân, thông tin nhận gửi, người cùng họ liên lạc,..
+
+ Máy chủ trung chuyển bị Lâm Hồng mệnh danh là "máy chủ Mục lục" chỉ là bảo tồn danh sách người dùng online trong mạng, từng người sử dụng phần mềm này cũng có thể là máy chủ trung chuyển.
+
+ Khi một người gửi thông tin cho một người khác, thông tin sẽ được trung chuyển vòng vèo qua nhiều máy chủ trung chuyển, mỗi lần đến một cái thì cái máy chủ trung chuyển đó chỉ có thông tin là nó nhận được từ máy nào, và nó sẽ gửi cho máy nào, còn máy gửi cho nó nhận được từ máy nào và máy nó gửi đến sẽ gửi tiếp đi đâu, nó không biết.
+
+ Không có một cái máy trung chuyển nào được nhận đầy đủ một gói tin, mà gói tin được chia nhỏ làm nhiều gói, trong mỗi gói có một cái khóa, như vậy để đảm bảo tính an toàn nếu có người muốn chặn đường cướp hàng.
+
+ Cái chìa khóa này người gửi và người nhận đều không biết, chìa khóa này cùng với đường đi của thông tin đều là tùy cơ và thay đổi theo mỗi 10 phút.
+
+ Lâm Hồng làm như vậy chính là vì mục đích phòng ngừa bị đọc trộm thông tin.
+
+ Bởi vì không muốn sử dụng trung ương máy chủ phương thức cho nên các thông tin phải phân tán ra máy người dùng
+
+ An toàn nhất phương thức, chính là mỗi người đều giữ hết thông tin người dùng khác, như vậy vô luận cái đó một máy biến mất, đều không cần lo lắng chính mình tin tức sẽ mất đi, những thứ này sử dụng mã hóa an toàn, nên chẳng thể lo lắng bị ai phá giải, cho dù phá giải cũng vô dụng, đơn giản là những thông tin mà thôi, những đoạn tin tức gửi đi và nhận được không được giữ lại.
+
+ Nhưng là nếu như sử dụng loại phương thức này, mới đầu thì không sao vì mấy cái thông tin đó cũng chẳng tốn bao nhiêu bộ nhớ nhưng về sau nếu nhiều người thì không ổn.
+
+ Từng cái mới đăng kí người sử dụng, phải download thông tin người dùng của tất cả, như vậy nếu nhiều mà nói, cái HDD có thể no quá mà bể bụng a.
+
+ Lâm Hồng liền thay đổi một phương thức hợp lý hơn, cái kia chính là từng người dùng chỉ bảo tồn thông tin của bạn bè mình.
+
+ Nói cách khác, khi ngươi tăng thêm một cái hảo hữu thời điểm, tin tức của ngươi sẽ gửi cho đối phương và tin tức của đối phương cũng sẽ gửi cho ngươi.
+
+ Vậy thì dung lương sẽ giảm lại rất nhỏ, mỗi người ghê lắm cũng chỉ được 1000 bạn bè, số lượng thông tin đó mã hóa lại rồi nén lại thì dung lượng cũng không bao nhiêu cả.
+
+ Bất quá bởi như vậy, cũng sẽ có một số tình huống xuất hiện. tỷ như những người mà bạn bè ít, hoặc là quanh năm bạn bè không online thì mất tài khoản cũng mật mã rồi.
+
+ Bất quá Lâm Hồng nghĩ lại, người sử dụng mà không có bạn bè add, vậy thì căn bản không phải người sử dụng, cái tài khoản này bảo lưu lại cũng không có ý nghĩa gì , nếu như lại muốn dùng thì đăng ký cái khác là được.
+
+ Tài khoản sẽ được lưu trữ ở nhiều máy chủ trung chuyển, một cách tùy cơ, sau một thời gian không dài thì hủy đi để tránh bị người lợi dụng.
+
+ Vốn là đây chỉ là một cái phần mềm rất đơn giản , nhưng là vì để cho hắn có được đầy đủ giữ bí mật đặc tính cùng tính an toàn, Lâm Hồng đem độ phức tạp của hắn tăng lên một cấp bậc, có thể nói là vắt hết óc, hao hết tâm tư.
+
+ Cuối cùng biên soạn ra chương trình, vẫn là chia làm hai bộ phân, một phần dành cho “máy chủ mục lục” để lưu trữ thông tin kết cấu để xây dựng mạng lưới các tiết điểm.
+
+ Mặt khác một bộ phận là dành cho người dùng nhưng người dùng cũng có chức năng trung chuyển.
+
+ Sáng sớm thời điểm, toàn bộ CQCQ bản mới đã được biên soạn ra.
+
+ Lâm Hồng hào hứng bừng bừng mà đăng nhập CQCQ bản cũ báo cho LINUS, Nhưng là online về sau mới nhớ tới, đối phương đã đi nghĩa vụ quân sự.
+
+ Vì vậy, hắn đăng nhập SAM forum, viết một đề tài mới giới thiệu kỹ càng phần mềm, truyền ra để mọi người cùng kiểm tra, sử dụng.
+
+ Bất quá, khi ngón tay của hắn gần bấm nút enter thì dừng lại.
+
+ Cái này phần mềm là Lâm Hồng tự mình thiết kế đấy, tự nhiên tinh tường một khi công bố về sau sẽ đối với thế giới internet tạo thành cái dạng gì ảnh hưởng, thậm chí cũng sẽ đối với thế giới thật tạo thành trùng kích.
+
+ Có thể nhiễm nói, cái này là một thanh kiếm 2 lưỡi, đám Hacker có thể dùng hắn tiến hành tự do liên lạc, tội phạm phần tử cũng có thể nó để làm một ít trái pháp luật sự tình, đối với bọn họ mà nói nhất định là một cái tuyệt hảo tin tức.
+
+ Nhưng là, đối với chính phủ các nước mà nói, cái này là cái tin tức xấu. Phải chuẩn bị sẳn sang việc phần mềm này bị phản đối
+
+ Lâm Hồng đem ngón tay đặt ở phím enter thu về, ngồi ở máy vi tính suy nghĩ thời gian thật dài, cuối cùng ấn backspace xóa hết.
+
+ Vừa rồi hắn trong đầu mô phỏng một chút, nếu cái phần mềm này công bố thì sẽ tạo ra ảnh hưởng gì.
+
+ Cuối cùng mô phỏng kết quả là, chính mình có thể sẽ bị người của FBI mời đi uống cà phê, hoặc là như Kevin vậy vượt qua mai danh ẩn tích lưu vong sinh hoạt.
+
+ Hai loại tình huống này hắn tạm thời còn chịu không nỗi, cũng không muốn bởi vì nguyên nhân này mà làm cho phần mềm còn không có lớn mạnh đã bị bóp chết tại trong nôi.
+
+ Hiện tại Lâm Hồng đã bắt đầu đã có che dấu thân phận của mình ý thức, điểm ấy Kevin đã sớm nói với hắn, hắn cũng không muốn lại để cho tên của mình xuất hiện trên cuốn sổ đen.
+
+ "haizz!"
+
+ Lâm Hồng thở dài, hiện tại thật sự là có chút phiền muộn.
+
+ Chính mình bỏ ra suốt một ngày một đêm thời gian, đem cái này phần mềm biên soạn ra , Nhưng là không có đảm lượng đem hắn công bố ra ngoài, thật sự là đủ phiền muộn đấy. Không biết trong lịch sử máy vi tính có hay không một trường hợp như hắn.
+
+ Lâm Hồng nghĩ nửa ngày, cuối cùng nghĩ ra một cách là lén lút xâm nhập vào một máy chủ rồi để nó làm máy chủ mục lục, rồi nạp danh công bố phần mềm này để mọi người dùng.
+
+ Nhưng là bây giờ Lâm Hồng đối với xâm nhập phương diện kỹ thuật còn cũng không phải rất giỏi, nếu như mạo muội làm, cũng rất dễ dàng bị người móc ra, đến lúc đó không cẩn thận bại lộ, kết quả cùng chính mình trực tiếp tiến hành công bố giống nhau.
+
+ "Xem ra vẫn phải là tốn chút tâm tư nghiên cứu một chút xâm nhập kỹ thuật."
+
+ Lâm Hồng trước đó tuy cảm giác mình cũng có thể học tập một chút xâm nhập kỹ thuật, chỉ để đề phòng không cho người ta xâm nhập mà thôi, nhưng giờ lại thấy đôi khi xâm nhập được vào máy người khác cũng giải quyết được nhiều việc.
+
+ Hắn xem nhìn thời gian, cách luyện công buổi sáng còn có nửa giờ, lại tiếp tục bắt tay vào cải tiến cái này phần mềm.
+
+ Tên vẫn là CQCQ là không thích hợp rồi.
+
+ Hắn quyết định cho cái phần mềm này lấy một cái tên mới.
+
+ Vốn là dựa theo hắn kết cấu, Lâm Hồng muốn đặt tên là "Mứt quả, ý nói thông qua nhiều tiết kiểm như cái xâu mứt quả, nhưng mà nghĩ lại thấy cái tên này dễ bị nhận ra là người Á Đông làm ra.
+
+ Cuối cùng đích danh xưng định vì "BITMessager" nghĩa là “BIT người mang tin tức” viết tắt là BM.
+
+ Cùng CQCQ bất đồng chính là, BITMessager cũng không có dùng dãy số làm ID, mà chuyển thành một dãy gồm 13 ký tự, gồm số chữ hoa chữ thường, gọi là địa chỉ BC.
+
+ Thông qua một thuật toán mà đảm bảo tính duy nhất của mỗi địa chỉ, mỗi người đều có duy nhất địa chỉ, thông qua cái này địa chỉ có thể thêm đối phương làm hảo hữu.
+
+ Mục đích làm như vậy, là Lâm Hồng không hy vọng người khác có thể đơn giản thêm số vào để có được ID rồi từ đó phá giải mật mã.
+
+ Bất quá rất hiển nhiên, làm như vậy BC địa chỉ rất khó nhớ rồi, chỉ có thể copy paste mà lưu lại thôi, tại Lâm Hồng tưởng tượng, BITMessager lúc ban đầu người sử dụng hẳn là những người hiểu máy vi tính kỹ thuật hoặc là Hacker, chỉ có bọn hắn tạm thời mới có nhu cầu này. Về phần tội phạm, căn bản không tải phạm vi mà hắn có thể lo lắng được, có thể có người giỏi kỹ thuật trong đám tội phạm, như thế thì chúc mừng nhưng đã tìm được một kênh liên lạc an toàn.
+
+ Mặt khác, Lâm Hồng còn thêm vào cho BITMessager một tính năng tự động cập nhật phiên bản.
+
+ Bởi vì BITMessager bản thân sử dụng có chế điểmđốiđiểm nên khi một người sử dụng download xong thì nó trở thành host cho những người khác download sau, như vậy càng nhiều người download thì càng nhanh.
+
+ Trên lý luận mà nói, BITMessager là hoàn toàn không bị bất luận kẻ nào khống chế, Lâm Hồng một khi công bố, hắn cũng lập tức đối với nó mất đi quyền khống chế, hắn cũng không cách nào đọc trộm bất kỳ ai, hoặc là nói, không có bất kỳ người nào có thể đọc trộm thông tin. Toàn bộ thế giới bằng phẳng, tất cả bình đẳng, không có ai có thể khống chế ai.
+
+ Bất quá Lâm Hồng vẫn tạo cho mình cửa sau, chính là tính năng tự động thêm mới chức năng. Đây là nơi duy nhất hắn tiến hành khống chế. Chức năng này có thể cho chương trình càng cường đại hơn, cũng có thể lại để cho chương trình mất đi tác dụng.
+
+ Vừa lúc mới đầu, Lâm Hồng là không có thiết kế này đấy, nhưng là tại khoảnh khắc hắn muốn ấn enter, nội tâm của hắn đột nhiên sinh ra một loại không hiểu cảm giác, không thể nói là hưng phấn hay là sợ hãi, rất phức tạp.
+
+ Sauk hi suy nghĩ kỹ hắn quyết định tạo một cửa sau, bởi vì hắn thật sự không cách nào biết trước, đến cùng cái này chương trình công bố về sau sẽ sinh ra cái dạng gì ảnh hưởng.
+
+ "Nếu như cái chương trình này thực sự không nên tồn tại, như vậy tựu khiến nó biến mất a." Lâm Hồng đối với chính mình nói.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

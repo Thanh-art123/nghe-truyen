@@ -1,0 +1,117 @@
+Chương 249: BITMessager Bản Chính thức
+
+BITMessager sau quá trình bộc phát mạnh ban đầu bây giờ đang dần ổn định.
+
+ Mọi người cũng không còn xem cái phần mềm này như thần khí hay báu vật như trước.
+
+ Nó sử dụng kỹ thuật trên thực tế cũng không phải cái gì kỹ thuật mới, điểmđốiđiểm truyền dẫn kỹ thuật trên thực tế đã sớm xuất hiện tại trên internet, chỉ có điều còn không có giống như này hữu ích, thiết thực mà thôi.
+
+ Theo sử dụng nhân số ổn định, mọi người cam chịu mà đã tiếp nhận cái phần mềm này tồn tại. Trên thực tế, không tiếp thụ cũng không được, cái này phần mềm căn bản không có trung tâm, muốn ngăn cản căn bản không có khả năng.
+
+ Trên cơ bản có một số nhân viên kỹ thuật cần làm việc gì đó đòi hỏi sự bí mật họ cũng dùng nó, thậm chí một số nhân viên của chính phủ cũng dùng nó.
+
+ Trước tình hình đó, BITMessager v1.0, bất ngờ được truyền ra ngoài.
+
+ Lần nâng cấp này, chủ yếu thêm một thuật toán dẫn đường mới, cùng với gia tăng thêm một tính năng chia sẻ dữ liệu.
+
+ Trước khi ra phiên bản này, trên internet phải tồn tại mục lục máy chủ đối với toàn bộ mạng lưới internet topol kết cấu tiến hành duy trì, mục lục máy chủ một khi biến mất, thì từng người dùng cần hao phí thật dài thời gian đi trên internet tìm người mình muốn tìm và liên lạc.
+
+ Trên thực tế, loại tình huống này bình thường đều không ai chịu được, trên cơ bản cùng với không liên lạc chẳng khác gì nhau.
+
+ BITMessager v0.2 công bố về sau, FBI ngoại trừ đối với "Nhà của BitMessager" tiến hành điều tra, còn niêm phong mấy cái mục lục máy chủ, từng làm cho BITMessager thông tin một lần lâm vào đình trệ, về sau có người ở nước ngoài một lần nữa bố trí mục lục máy chủ về sau mới khôi phục đến bình thường trình độ.
+
+ Cho nên, Lâm Hồng tại phiên bản mới có một thuật toán tìm đường để đề phòng trường hợp này xảy ra.
+
+ Không hề cần mục lục máy chủ để duy trì mạng lưới topol, mà là triệt để cải tiến thành mỗi người dùng đều có vị trí ngang nhau.
+
+ Tại nơi này mới đích thuật toán ở bên trong, từng cái người dùng đều lưu vài con đường, những bản đồ đó chỉ dẫn đến địa chỉ của bạn bè họ, tất cả được mã hóa, tất cả người dùng tập hợp lại tạo thành một hệ thống tìm đường rất hữu hiệu.
+
+ Tính năng thứ hai quan trọng hơn, tựu là chia sẻ dữ liệu.
+
+ Chức năng này Lâm Hồng kỳ thật đã sớm muốn cho nó ra đời.
+
+ Chỉ có điều trước đó một mực không nghĩ ra thuật toán phù hợp, cho nên đem đến giờ mới có.
+
+ BITMessager chia sẻ dữ liệu giao thức, là thành lập tại tcp/ip giao thức trụ cột, và các ứng dụng của nó. Cái giao thức này bản thân cũng đã bao hàm rất nhiều giao thức khác, tỷ như irc giao thức cùng với p2p giao thức.
+
+ BITMessager chia sẻ dữ liệu công năng, một mặt là có thể trực tiếp chia sẻ điểmđốiđiểm, giống như là hướng bằng hữu gửi đi tin tức vậy, trực tiếp gửi dữ liệu cho đối phương.
+
+ Trừ lần đó ra, BITMessager người sử dụng, còn có thể chia sẻ dữ liệu của mình cho những người khác.
+
+ Bất quá muốn muốn sử dụng một bước này, nhất định phải thông qua BITMessager chế tác một file “phong thư”, sau đó mang file này upload lên forum, như vậy những người khác có thể thông qua qua nó tải dữ liệu về.
+
+ Loại chia sẻ thông qua một file này cũng là sự theo nguyên lý điểmđốiđiểm, không cần máy chủ tồn tại, chia sẻ thời điểm, là trực tiếp chia sẻ file trong máy tính của mình. Hơn nữa, một khi có người thành công download dữ liệu đó thì máy của họ lại biến thành máy chủ, trở thành máy chủ phục vụ cho những người download tiếp sau.
+
+ Dựa theo nguyên lý này, số người download càng nhiều, tốc độ cũng lại càng nhanh, bởi vì trên internet có rất nhiều người trở thành máy chủ phục vụ cho họ, mỗi người gánh chịu một băng thông nhỏ, nhưng nhiều người thì tốc độ sẽ lớn.
+
+ Bản chất của file “phong thư” là một file văn bản trong đó có hai nội dung là tin tức chỉ đường và tin tức của file.
+
+ Tin tức chỉ đường là là địa chỉ IP của máy chủ nguồn, con đường này để chia sẻ dữ liệu, cùng với con đường khi liên lạc với nhau hoàn toàn khác nhau.
+
+ Mà tin tức của file là một sản phẩm từ việc căn cứ vào file cần chia sẻ và một thuật toán, nguyên lý của nó là sử dụng thuật toán giả thuyết cắt thành nhiều khối nhỏ bằng nhau, trong phần tin tức đó chứa hướng dẫn tra cứu tin tức, cách nào rắp các mảnh lại để tạo thành file hoàn chỉn .
+
+ BITMessager v1.0 công bố về sau, lập tức lại một lần mang đến sự chú ý của khắp nơi.
+
+ Các công ty buôn bán phần mềm, như là Microsoft, APPLE, sun.. đều coi hắn là đại địch. Bởi vì BITMessager chia sẻ dữ liệu công năng sẽ để cho phần mềm lậu phát triển đến một tầm cao mới.
+
+ Bill Gates đối mặt truyền thông phỏng vấn thời điểm tỏ vẻ; "Đó là một tin tức làm người ta tiếc nuối."
+
+ Mà CEO công ty APPLE John Sculley cũng tỏ vẻ; "Cái này đối với nghành công nghiệp phần mềm đả kích rất lớn."
+
+ Trái với quan điểm của bọn hắn, Richard Stallman nói "BITMessager là một bước quan trọng thúc đẩy xã hội đi đến tự do, nó đem xúc tiến xã hội tiến bộ." Hơn nữa hô hào, BITMessager tác giả mau chóng đem mã nguồn mở của phần mềm này công bố, để mang nó gia nhập vào GNU.
+
+ Lại để cho tất cả mọi người không ngờ là ngay sau khi Richard nói chuyện đó một ngày, ở forum Nhà của BitMessager xuất hiện một chủ đề 《 Mã nguồn mở của Bitmessager 》 , kèm một câu ngắn gọn
+
+ "Vì tự do, BITMessager triệt để công khai mã nguồn! Chức năng tự cập nhật phiên bản mới bị loại bỏ, phần mềm này về sau việc cải tiến sẽ do cộng động cùng tiến hành, tác giả không tham dự nữa."
+
+ Dưới đoạn chữ này, là một file “phong thư” chứa địa chỉ.
+
+ Vừa mới đầu, mọi người còn tưởng đây là trò đùa, nhưng là khi người đầu tiên thử download về sau, lập tức phát hiện, thứ hắn download về đúng là mã nguồn của phần mềm này!
+
+ Tin tức này lập tức truyền khắp toàn bộ thế giới Hacker , bất kể mũ đen hay mũ trắng, mọi người cùng truy cập forum để download về.
+
+ "Có lẽ là bị cảm hóa bởi Richard Stallman, BITMessager tác giả, ngay sau một ngày sau khi Richard kêu gọi, liền đem mã nguồn của BITMessager conong bố tại forum, tất cả Hacker lập tức điên cuồng, forum Nhà của BitMessager bởi vì không cách nào thừa nhận nhiều người truy cập mà tê liệt, cũng may BITMessager có tính năng chia sẻ dữ liệu, không cần máy chủ, nếu không chẳng có máy chủ nào có thể đáp ứng nổi.."
+
+ Tại vài năm sau, trong một cuốn sách có tên là 《 máy vi tính Hacker anh hùng truyện 》 đã có những miêu tả như vậy về thời điểm đó, nói lên cảm xúc của chính bản thân tác giả cuốn sách tại thời điểm ấy.
+
+ BITMessager công bố mã nguồn lại để cho rất nhiều người đều thở dài một hơi, những lo lắng trong nội tâm cuối cùng cũng tiêu tan.
+
+ Mặc dù mọi người còn không có phát hiện BITMessager có bất kỳ chỗ nào không đúng, nhưng là phần mềm mã háo là một thứ phần mềm nhạy cảm, đã dùng phần mềm này, tự nhiên chẳng ai muốn bị lộ cả, phần mềm chưa công bố mã nguồn, thì họ cảm thấy sợ, sợ tác giả phần mềm tại trong phần mềm để lại cái cửa sau nào đó, đọc trộm thông tin của mình.
+
+ Thậm chí có người suy đoán, phần mềm này của người của chính phủ làm ra và công bố, để dễ giám sát hơn. Và nhiều tin đồn đủ dạng khác.
+
+ Tuy nhiên BITMessager đã xuất hiện lâu như vậy, vẫn có rất nhiều người chỉ tin chính mình, không tin người khác, y nguyên sử dụng lấy phương thức này để liên lạc.
+
+ Mà BITMessager công bố mã nguồn, triệt để đem tất cả đồn đãi triệt tiêu.
+
+ Lúc mà phần đông đám hacker vui mừng vì phần mềm đó công bố mã nguồn, thì đám chuyên gia bảo mật của mạng SPAN đang đau đầu vì worm tree vẫn đang phát tán rộng ra.
+
+ Khi Worm tree vào một máy vi tính về sau, nó liền sẽ lập tức bắt đầu phục chế, sau đó bắt đầu sau đó nó bắt đầu gửi đến những máy tính khác kết nói với máy tín đó một phần bản sao, rồi tìm trong mạng lưới xem các máy đang hoạt động, rồi bắt đầu thử kết nối, nếu có mật mã thì nó sẽ tự theo từ điển mật mã mà tiến hành tự thử.
+
+ Trong quá trình này nó sử dụng những username và mật mã phổ biến nhất, đại bộ phận là các username và mật mã mặc định.
+
+ Tỷ như "system", "decnet" tài khoản, bình thường mật mã cũng giống như vậy đấy. Worm sẽ ưu tiên kiểm tra những username và mật mã mặc định kia trước. Trên thực tế, loại cách làm này rất thành công, rất nhiều người dùng máy vi tính căn bản sẽ không thay đổi chúng.
+
+ Bởi vì khi bọn hắn nghĩ, máy vi tính của mình trong một mạng lưới rộng vậy, đám Hacker nếu muốn tìm đến chính mình xác suất tựu cùng trúng xổ số không sai biệt lắm.
+
+ Cho nên, mật mã của bọn hắn cũng không khó, đôi khi vài ký tự đơn giản, hoặc vài con số liên tiếp, thậm chí ngay cả sửa cũng không them sửa, trực tiếp sử dụng hàng mặc định. Bọn hắn cho rằng, đám Hacker trộm lấy tài khoản mật mã, đều là thử mật mã bằng tay, trên thực tế là sử dụng phần mềm.
+
+ Biên soạn một phần mềm đoán mật mã, sau đó lập từ điển mật mã, tự động thử từng cái, thì việc phá giải chỉ là vấn đề thời gian. Nếu như máy vi tính cấu hình tốt tốt, thời gian còn có thể rút ngắn.
+
+ Nếu như thông thường mật mã không cách nào đăng nhập thành công, Worm tree sẽ sử dụng kho mật mã người dùng mà nó thu thập được để thử.
+
+ Nhiều khi, nhiều tài khoản đều ưa thích sử dụng cùng một cái mật mã, bởi vì mọi người có khuynh hướng lười biếng như nhau, đối với phần đông việc phải nhớ mật mã là một việc rất là nặng nhọc, cho nên bình thường có nhiều username cùng mật mã. Cái này lại là một điều có thể để cho worm tree lợi dụng.
+
+ antitree an toàn tiểu tổ tăng giờ làm việc đối với Worm tree mã nguồn tiến hành phân tích, cuối cùng rốt cục có một tí đầu mối.
+
+ Worm này quả thật là để trộm dữ liệu, chúng chuyên môn thông tin theo một từ khóa, khi tìm được thì sao chép một phần rồi gửi về email.
+
+ Email không chỉ có một, mà là phi thường nhiều, những cái này email đều là miễn phí đăng ký.
+
+ An toàn tiểu tổ không thể không chia làm hai bộ phân, một bộ phận tiếp tục nghiên cứu phương pháp tiêu trừ Worm tree , một bộ phận tiến hành truy tung những email này.
+
+ Cũng may theo Worm khuếch tán, bọn hắn an toàn tiểu tổ bên trong nhân viên cũng ngày càng nhiều, không hề cực hạn tại NASA thành viên.
+
+ Trải qua liên tục tăng ca chiến đấu hăng hái, Edward rốt cục biên soạn ra phần mềm diệt worm.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

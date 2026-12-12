@@ -1,0 +1,87 @@
+Chương 61: Vì Cái Gì Không Chính Mình Biên Soạn Một Cái
+
+LUS ông ngoại qua đời về sau, VIC20 liền đã trở thành hắn cá nhân máy tính, hắn dùng cái này máy tính làm rất nhiều chuyện, ngoại trừ biên soạn như là Mã Morse điện báo chuyển đổi các loại tiểu công cụ chương trình, hắn còn biên soạn qua nhiều cái trò chơi nhỏ, là tự nhiên mình làm ra đấy, cũng có bắt chước một ít buôn bán trò chơi đấy.
+
+ Cái này máy tính một mực sử dụng đến hắn mười sáu tuổi thời điểm.
+
+ Hắn thứ hai đài máy vi tính ngay tại lúc này vẫn còn sử dụng Sinclair_QL. Ngay lúc đó Máy vi tính công năng cũng không cường đại, vì vậy hắn lựa chọn loại này tương đối nhỏ CPU dùng Chip 68008 máy vi tính. Cái này máy tính tại lúc ấy là vô cùng tân tiến đấy, hệ điều hành QDOS. Nó bộ nhớ cũng đạt tới 128K Bytes, cái này có thể so sánh hắn trước kia cái kia đài VIC20 3. 5K bộ nhớ nhiều hơn gấp mấy chục.
+
+ Vì mua cái này đài máy vi tính, hắn tiêu hết tất cả học bổng, nhưng là vẫn không đủ, không thể không lại hướng phụ thân của mình cho mượn một khoản tiền.
+
+ LUS đối với cái này máy tính còn là phi thường hài lòng đấy, nó chẳng những mạnh, hơn nữa kiểu phi thường khốc, phi thường phù hợp LUS thẩm mỹ quan. Nó toàn bộ thân máy cùng bàn phím đều là màu đen đấy, hơn nữa tạo hình không giống trên thị trường lưu hành cái kia chút ít máy vi tính như vậy hình cầu mập mạp đấy, mà là góc cạnh rõ ràng, bàn phím cũng cùng thùng máy là liền cùng một chỗ đấy.
+
+ Về sau, LUS mua rất nhiều ngoại bộ thiết bị, tỷ lắp thêm một cái đọc thẻ EEPROM (thẻ nhớ dung lượng thấp, có thể thay đổi nội dung, không mất dữ liệu khi ngắt nguồn điện), cùng một cái bệ mềm.
+
+ Bởi vì Sinclair_QL máy vi tính phi thường ít người dùng, tại Phần Lan căn bản tìm không thấy cửa hang bảo hành sửa chữa, vì mua sắm những này nguyên bộ đồ vật, hắn không thể không nghĩ biện pháp đọc qua rất nhiều sản phẩm mục lục cùng điện thoại mục lục, mới cuối cùng nhất đã tìm được nhà máy địa chỉ cùng điện thoại, tốn sức thiên tân vạn khổ mới từ Anh quốc đặt hàng đến những cái này bộ kiện. Hơn nữa cuối cùng, bởi vì quanh đó thiếu khuyết sử dụng loại này máy vi tính kẻ yêu thích câu lạc bộ, hắn cuối cùng nhất vẫn không thể không chính mình biên soạn ra driver (driver là một phần mềm nhằm giúp máy nhận biết và điều khiển một phần cứng) phần cứng, cho thiết bị này có thể hoạt động.
+
+ Cái này máy vi tính tại sơ kỳ hoàn toàn chính xác có thể thỏa mãn LUS nhu cầu, nhưng là gần đây hắn đối với cái này đài máy móc càng ngày càng không hài lòng rồi.
+
+ "Tiểu nhị, ngươi biết không, cái này đài máy móc chỉ xứng để hệ điều hành, ngươi không cách nào đối với cái này hệ điều hành làm ra cái gì cải biến, cái này quá bất tiện rồi." LUS tại radio bên trong phàn nàn nói, "Còn có, gần đây ta phát hiện, chỉ cần một vận hành một chương trình phức tạp thực hiện nhiều nhiệm vụ, cái này máy móc sẽ chết máy. Cái này quá không xong rồi, phải biết rằng, tại nhà máy tuyên truyền sổ tay rõ ràng nói cái này đài máy móc là có thể đảm nhiệm nhiều nhiệm vụ đấy.. Quá ghê tởm! Bọn hắn đem có nghiêm trọng BUG hệ thống đẩy ra thị trường, cuối cùng nhất để cho chúng ta những..này người sử dụng tính tiền, hơn nữa thời gian dài như vậy đi qua, thậm chí căn bản cũng không có cân nhắc qua muốn đem hệ điều hành thăng cấp một chút, quá ác rồi!"
+
+ Một mực nghe vui vẻ thoải mái Lâm Hồng đáp lại nói; "Bằng hữu của ta, ngươi quả thực quá hạnh phúc rồi, đây đã là ngươi thứ hai máy vi tính, mà ta thẳng cho tới hôm nay ngay cả máy vi tính là bộ dáng gì đều chưa từng gặp qua."
+
+ LUS trầm mặc một hồi về sau rồi mới lên tiếng; "Phi thường thật có lỗi, tiểu nhị, ta có thể không phải cố ý đấy."
+
+ Lâm Hồng trả lời; "Ta vừa rồi chỉ là mở một cái thiện ý vui đùa. Tiểu nhị, đã bọn hắn hệ thống không chịu được, ngươi vì cái gì không chính mình thử biên soạn một cái hệ điều hành đâu này? Dựa theo ngươi ý nguyện của mình đi xếp đặt thiết kế, đi biên soạn, ta tin tưởng ngươi có thể thành công đấy."
+
+ Lúc này đây LUS ngừng một đoạn thời gian rất dài không có trả lời.
+
+ Thật lâu về sau, hắn rốt cục nói ra; "Chính mình biên soạn một cái hệ điều hành? Hắc! Cái chủ ý này nghe không tệ, nhưng là muốn biên soạn một cái hệ điều hành lượng công việc quá lớn, ta có thể hoàn thành sao?"
+
+ "Bất cứ chuyện gì đều là từ giản lược đơn bắt đầu đấy. Ngươi trước tiên có thể làm đơn giản hệ thống, trước thỏa mãn nhu cầu của mình, sau đó lại chậm rãi mở rộng công năng, Ân, tại vừa mới bắt đầu thiết kế thời điểm phải cân nhắc tốt điểm ấy." Lâm Hồng nhớ tới chính mình chế tác điện đài vô tuyến quá trình. Hắn tin tưởng, chỗ có chuyện đều là có cách nghĩ thông suốt đấy, tại là dựa theo cái này mạch suy nghĩ đưa ra đề nghị của mình.
+
+ "Tiểu nhị, không thể không nói ta bị ngươi thuyết phục rồi, ngươi nói đúng, đã QDOS không cách nào thỏa mãn nhu cầu của ta, ta vì cái gì không chính mình biên soạn một cái đâu này? Bất quá ta vẫn cảm thấy, ta cái này đài máy móc đã quá hạn rồi, ta quyết định bắt đầu tiết kiệm tiền, trù bị của ta đệ Tam máy vi tính. Tiểu nhị, ngươi cũng cố gắng lên a, nghĩ biện pháp lấy tới một đài máy vi tính nói sau, ngươi nhất định sẽ thích cái này thần kỳ mà tràn ngập mị lực thế giới đấy. Chờ mong cùng ngươi cùng một chỗ biên soạn chính mình hệ điều hành."
+
+ Hai người lại trò chuyện trong chốc lát, LUS đã buồn ngủ lắm, hắn không thể không lên giường ngủ.
+
+ Mà Lâm Hồng tại chấm dứt liên lạc về sau, đại não lại một lần nữa ở vào cực độ phấn khởi bên trong.
+
+ LUS kinh nghiệm đối với hắn trùng kích rất lớn, hắn là thật tâm hâm mộ LUS tại như vậy lúc nhỏ có thể tiếp xúc đến máy vi tính, hơn nữa dùng máy vi tính làm ra nhiều như vậy chuyện thú vị, mà hắn năm nay sẽ phải vượt qua mười ba tuổi sinh nhật, Nhưng là đến nay nhưng lại ngay cả máy tính đều không có xem qua.
+
+ Phải như thế nào mới có thể có được chính mình máy vi tính đâu này?
+
+ Vấn đề này hiện tại với hắn mà nói giống như rất không thực tế, hắn đem ý nghĩ này tạm thời không hề để tâm, lại nghĩ tới mẹ của mình.
+
+ Hắn nhìn đồng hồ, đã hơn một giờ chiều, bụng ở thời điểm này cũng bắt đầu xì xào mà kêu lên, hắn cơm trưa còn không có ăn đây này.
+
+ Ta bây giờ là không phải cần phải trở về?
+
+ Mụ mụ sẽ không lại ly khai a?
+
+ Nghĩ tới đây, Lâm Hồng rốt cuộc ngồi không yên, đứng lên, ra khỏi phòng, đem cửa phòng khóa kỹ, lập tức hướng trong nhà chạy tới.
+
+ Hắn thật sự rất lo lắng, nếu mụ mụ lại đã đi, vậy hắn nên làm cái gì bây giờ?
+
+ Nghĩ tới đây, hắn càng chạy càng nhanh, kết quả tại trải qua một cái bờ ruộng thời điểm, không cẩn thận dưới chân sụp một cước, toàn bộ đùi phải trực tiếp dẫm vào ruộng nước bên trong, chẳng những giầy toàn bộ ướt đẫm, đùi phải quần cũng dính đầy nước bùn.
+
+ Hắn không nghĩ nhiều như vậy, rất nhanh chạy trở về nhà.
+
+ Đem làm hắn thở hồng hộc đi vào nhà mình đại viện thời điểm, nội tâm lo lắng rốt cuộc cũng có thể yên xuống.
+
+ Hắn chứng kiến mẹ của chính buộc lên một khối tạp dề đang bận rộn trong nhà.
+
+ Trong nhà bầy đặt một cái bàn tròn, trên đó đã bày đầy thức ăn, phi thường phong phú.
+
+ Phùng Uyển đem một bàn Lâm Hồng yêu nhất ăn thịt kho tàu đặt ở trên bàn, đang muốn lại để cho Lâm Xương Minh đi đem nhi tử tìm trở về, ngẩng đầu lại chứng kiến hắn đang đứng tại cửa ra vào.
+
+ "Tiểu Hồng, mau tới, mụ mụ làm cho ngươi ngươi yêu nhất ăn đồ ăn." Phùng Uyển trên mặt lộ ra dáng tươi cười.
+
+ Lâm Hồng chậm chạp mà đi tới.
+
+ Lúc này, Phùng Uyển mới nhìn đến nhi tử bên ống quần đều bị nước bùn ướt đẫm, không khỏi quan tâm mà hỏi thăm; "Ngươi làm sao vậy? Đấu vật sao?"
+
+ Nàng vội vàng đi đến Lâm Hồng bên người; "Có hay không tổn thương ở đâu?"
+
+ Lâm Hồng lắc đầu.
+
+ Phùng Uyển nắm tay của con trai, đi vào buồng trong, tại Lâm Hồng nhắc nhở, đã tìm được quần cùng giầy dùng để tắm rửa.
+
+ Tuy nhiên hiện trong nhà điều kiện kinh tế đã có tốt hơn, nhưng là Lâm Hồng quần áo cũng rất ít, đại bộ phận đều lúc lễ mừng năm mới ăn tết thời điểm mua đấy, hai năm qua thân thể của hắn lớn nhanh, nên quần áo đều nhỏ đi.
+
+ Phùng Uyển nhìn xem nhi tử những cái kia giặt rửa được cũng đã có chút phai màu quần áo, vụng trộm mà xoa xoa nước mắt.
+
+ Đem làm nàng muốn cho nhi tử thay quần áo, Lâm Hồng lại cố chấp mà cự tuyệt. Hắn trốn trong phòng chính mình đổi tốt quần, sau đó lại thuận tay đem vừa thay ra làm dơ quần cùng giầy ngâm ở trong chậu, sau đó đổ bột giặt, tính toán đợi ăn cơm trưa xong về sau lại đến tẩy trừ.
+
+ Phùng Uyển vẫn nhìn nhi tử làm lấy chuyện của mình, nước mắt nhịn không được lần nữa chảy xuống.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

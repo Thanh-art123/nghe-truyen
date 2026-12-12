@@ -1,0 +1,121 @@
+Chương 144: Virus Monkey
+
+Lâm Hồng rất chưa từ bỏ ý định mà khởi động lại thêm hai lần nữa, màn hình như trước biểu hiện ra một chuyến văn tự; “invalid drive specification”
+
+ Cũng may hắn hiện tại đã không phải là cái gì cũng không hiểu newbie rồi, đối với loại tình huống này đại khái cũng biết một ít, sẽ không kinh hoảng như trước.
+
+ Bất quá, hắn tạm thời vẫn không thể giải quyết vấn đề này. Không có biện pháp, đành phải xin giúp đỡ Arthur rồi, Arthur ở phương diện này rất có kinh nghiệm.
+
+ Hắn nhìn đồng hồ, trời vừa rạng sáng, Arthur giờ phút này không biết ngủ chưa?
+
+ Nếu bình thường, hắn khẳng định sớm liền ngủ mất rồi, nhưng là hai ngày này đoán chừng giấc ngủ của hắn sẽ có hỗn loạn.
+
+ Lâm Hồng đi ra bên ngoài, lẳng lặng đứng tại Arthur ngoài cửa phòng nghe trong chốc lát, quả nhiên bị hắn đã nghe được một ít động tĩnh, vì vậy hắn liền gõ vài cái cửa phòng.
+
+ "Đông đông đông."
+
+ Chỉ nghe thấy bên trong động tĩnh đột nhiên lớn lên, bất thình lình tiếng đập cửa tựa hồ kinh hãi đã đến Arthur.
+
+ Một lát sau, hắn mới hỏi nói; "Ai đó?"
+
+ "Là ta, STONE." Lâm Hồng thấp giọng đáp.
+
+ Cửa phòng bị mở ra ra, Arthur vẻ mặt kinh ngạc nhìn xem Lâm Hồng; "Ngươi còn chưa ngủ sao?"
+
+ "Ngươi cũng bất đồng dạng chưa ngủ sao?" Arthur đối với hắn cười cười, "Hôm nay mới bắt net, quá hưng phấn, một mực lướt net đây này."
+
+ "Ta cũng ngủ không được, ngươi biết, vì chương trình máy tính kia. Matthew hiện tại cũng không ngủ, online cùng ta hàn huyên đã lâu rồi."
+
+ Arthur đem Lâm Hồng nghênh tiến gian phòng, sau đó rón ra rón rén mà đem cửa phòng cho đóng lại, nếu như bị cha mẹ của hắn nghe được, cái kia sẽ phải bị mắng rồi.
+
+ "Tiến triển như thế nào đây?"
+
+ Lâm Hồng chứng kiến, trong máy vi tính Arthur mở ra một cái chương trình biên tập, hiển nhiên là hắn đã ở trong giai đoạn thiết kế.
+
+ "Ta đang tại biên soạn một cái bong bàn trò chơi." Arthur ngồi trở lại chỗ ngồi, "Ngươi nên biết a? bong bàn tại Trung Quốc rất lưu hành."
+
+ Lâm Hồng gật gật đầu, hắn lập tức đã minh bạch Arthur ý tứ; "Có thể Online đối chiến sao?"
+
+ "Đúng. Cái trò chơi này tuy đơn giản, nhưng là nếu như có thể đem hai cái máy tính kết nối chơi cùng mà nói, thú vị hơn. Một khi hoàn thành cái này chúng ta còn có thể đem nhiều trò chơi nhiều người cùng chơi khác mang vào TI82.
+
+ Hắn và Matthew thương lượng thật lâu, cuối cùng quyết định trước muốn đem Online vấn đề giải quyết, sau đó lại suy nghĩ nội dung trò chơi, chỉ cần có thể thành công mà đem hai cái máy tính kết nối, bình thường trò chơi cũng trở nên thú vị.
+
+ Trở Về Trường vũ hội đã muốn đến, bọn hắn muốn trước khi vũ hội bắt đầu đem cái trò chơi này hoàn thành.
+
+ Lâm Hồng đồng ý bọn hắn ý nghĩ này, theo miệng hỏi; "Ngươi trước kia có nghiên cứu qua tia hồng ngoại kỹ thuật sao?"
+
+ Arthur lắc đầu; "Cái này kỹ thuật tư liệu thật sự quá ít, ta tra xét một chút, thông tin phương diện này có rất nhiều, cũng không có thống nhất tiêu chuẩn, hơn nữa không thích hợp chúng ta."
+
+ "Đức Châu dụng cụ công ty chính thức dùng loại giao thức (phương thức giao tiếp, phương thức trao đổi thông tin) nào?" Lâm Hồng nhớ rõ bọn hắn bản thân là có một cái kèm theo thư từ qua lại công năng đấy.
+
+ "Ta không rõ ràng lắm bọn hắn cụ thể dùng chính là cái nào giao thức, bọn hắn cũng không có công khai." Nói đến đây, Arthur cảm xúc có chút vội vàng xao động, "Thời gian quá ngắn, chỉ còn lại có một ngày thời gian, chúng ta khẳng định không cách nào tại trước khi vũ hội bắt đầu đem hắn làm xong!"
+
+ Lâm Hồng hôm nay ở trường học thời điểm, đã có đọc một chút về giao thức TCP/IP, đối với vấn đề này cũng không phải mù như xưa, cho nên hiện tại hắn có thể cùng Arthur thuận lợi tiến hành đối thoại.
+
+ Hắn biết rõ, tia hồng ngoại thông tin khẳng định có giao thức của mình, nhưng không nghĩ tới căn bản còn không có hình thành thống nhất tiêu chuẩn, mọi người từng người tự sản xuất, cơ hồi mỗi xưởng dùng một giao thức khác nhau.
+
+ "Ngươi bóng bàn chương trình hoàn thành được ra thế nào rồi?"
+
+ "Đã không sai biệt lắm, chỉ còn vấn đề kết nối hai máy với nhau thôi, nếu như không cách nào kết nối thì cũng chả cần phải làm tiếp làm gì."
+
+ Lâm Hồng vỗ vỗ Arthur bả vai; "Tiểu nhị, không nên gấp, nếu giao thức của bọn hắn không thể đáp ứng được chúng ta, chúng ta làm ra bộ giao thức khác là xong."
+
+ "Chính mình làm ra?" Arthur nghe được hắn mà nói có chút ý động, "Đích thật là ý kiến hay, nhưng là còn kịp sao?"
+
+ "Đương nhiên là kịp, chúng ta còn có một ngày thêm một đêm thời gian, vậy là đủ rồi, chúng ta sẽ cùng thiết kế bộ giao thức này. Bất quá, trước đó, ta cần ngươi giúp ta một cái bề bộn." Lâm Hồng rốt cục nói ra chuyện của mình.
+
+ "Chuyện gì?"
+
+ "Máy tính ta đã không cách nào khởi động rồi."
+
+ Đi vào Lâm Hồng gian phòng, Arthur chỉ nhìn thoáng qua màn hình, đã biết rõ chuyện gì phát sinh rồi.
+
+ "Trong máy vi tính virus rồi."
+
+ "Ta biết rõ, cái này đều là lỗi của ta." Lâm Hồng có chút buồn bực mà đem vừa rồi chính mình làm việc ngốc cùng Arthur nói một lần.
+
+ Arthur tỏ vẻ đối với loại tình huống này xuất hiện phi thường lý giải, hắn nói newbie giai đoạn, đều sẽ xuất hiện loại tình huống này, hiện tại mạng lưới internet hoàn cảnh đã không giống như trước kia, bắt đầu xuất hiện đủ loại virus cùng Trojan, tân thủ tiến vào mạng lưới internet, rất dễ dàng dính virus.
+
+ Arthur theo bên trong phòng của mình tìm đến một cái thẻ mềm, sau đó một lần nữa khởi động, rất nhanh hãy tiến vào một cái giao diện (cái đoạn này mình nghĩ là Boot HĐH từ đĩa mềm), hắn đưa vào một ngón tay về phía sau, nói ra
+
+ "Ổ cứng HDD không thấy rồi."
+
+ Lâm Hồng nghe vậy cả kinh!"Làm sao lại như vậy? Ta cũng không hủy đi qua cái này đài máy móc."
+
+ "Ha ha, ngươi đừng lo lắng." Arthur gặp hù đến hắn rồi, lập tức nở nụ cười, "Ý của ta là, virus đem hệ thống dẫn đường đến HDD phá hết, cho nên ta hiện tại sử dụng hệ thống từ đĩa mềm vào không tìm thấy HDD."
+
+ Sau đó hắn dùng một tiểu công cụ, sau đó đưa vào mấy cái mệnh lệnh kiểm tra một chút, phát hiện ổ cứng HDD không thấy.
+
+ "Đây là một cái biến chủng của Virus Monkey." Hắn đã biết virus loại hình.
+
+ "Virus Monkey?" Lâm Hồng nghe xong lập tức tinh thần tỉnh táo, đây là hắn lần thứ nhất kinh nghiệm bản thân dính virus, cũng không phải đối với nó sợ hãi, ngược lại có một loại khác hưng phấn cảm giác.
+
+ "Đúng vậy. Cái kia Australia Hacker chính mình đối với Virus Monkey đã tiến hành sửa chữa, bất quá hắn kỹ thuật hiển nhiên vẫn chưa đến nơi đến chốn, bằng không khởi động thời điểm, sẽ không xuất hiện loại tình huống này đấy. . ."
+
+ Trải qua Arthur giới thiệu, Lâm Hồng thế mới biết, cái này Virus Monkey bản thân đích thật là một cái phi thường lợi hại virus, vậy mà có thể sửa chữa máy vi tính ổ cứng HDD bên trong đó khu dẫn đường, đem thông tin vốn là tồn trữ tại khu dẫn đường thứ nhất đến đến khu thứ ba, sau đó chính mình chiếm cứ lấy chỗ đó, như vậy tại máy vi tính khởi động thời điểm, thì đem nó mang đến bên trong bộ nhớ, sau đó mới có thể khởi động hệ thống, như vậy sẽ thực hiện mục đích che giấu của mình, người không rõ nguyên lý hoạt động của nó, giết thế nào cũng không được.
+
+ Máy vi tính ổ cứng HDD kết cấu là thành hình tròn đấy, nguyên lý đại khái cùng đĩa nhạc không sai biệt lắm, đĩa nhớ của ổ cứng HDD không ngừng xoay tròn, như vậy Head có thể đọc đến dữ liệu lưu trong đó. Bình thường, ổ cứng HDD dữ liệu khu vực phân chia thành khu theo hình rẻ quạt đấy, cùng với Trung Quốc quạt xếp kết cấu đồng dạng, sở dĩ làm như vậy, là vì định vị dữ liệu tại ổ đĩa cứng vị trí, ngoại trừ vị trí mỗi khu hình rẻ quạt đó, còn có Cylinder cùng Track các loại tham số, cái này mấy cái tham số hợp thành địa chỉ tọa độ dữ liệu tại ổ cứng HDD. Thông qua cái này tọa độ, lập trình viên có thể rất thuận tiện mà tiến hành lưu trữ dữ liệu cùng đọc. Cho nên, quá trình head tìm kiếm dữ liệu gọi là “tìm chỉ”.
+
+ Khu dẫn đường của ổ cứng của HDD ở vị trí track số 0, Cylinder số 0 khu số 1 (tọa độ là 【0,0,1】) đây là khu vực bắt đầu của đĩa cứng.
+
+ Nếu ổ cứng HDD nếu như HDD là một cái đĩa xoay quanh một đường cao tốc thì khu dẫn đường là lối vào. Tại nơi này lối vào, đặt một tấm "Địa đồ" trên bản đồ có xa lộ cao tốc này trọng yếu tin tức ( tin tức dẫn đường MBR cùng phân khu bề ngoài DPT), đường đi rất phức tạp, chả có lái xe nào đi quen được cả, cho nên mỗi khi vào đoạn đường cao tốc này lái xe đều phải lấy một tấm bản đồ mà đi.
+
+ Monkey là rất thông minh, hắn đi vào trong con đường, đến lối vào, lấy đi bản đồ rồi đặt bản đồ ở vị trí cách đó 2km nữa (tức là mang bản đồ về track0 cylinder0 khu3 【0,0,3】) rồi làm cái bản đồ giả vứt lại cửa vào, ngụy trang đứng ở cửa vào, chờ lái xe đến (lái xe giống như là luồng thông tin đang truy xuất dữ liệu trong đĩa cứng) thì nó theo đó mà núp vào thùng xe (bộ nhớ). Nấp ở đó chờ cơ hội.
+
+ Monkey thông minh chỗ ở chỗ, nó tại tiến vào đường cao tốc trước khi liền thành công núp ở thùng xe, như vậy, cho dù lái xe hoài nghi đường cao tốc xảy ra vấn đề, mời đến hắn oan gia đối thủ “cảnh sát”, đối với trên đường chướng ngại tiến hành quét sạch, cũng căn bản phát hiện không được sự hiện hữu của hắn, mỗi lần quét sạch hắn đều có thể thuận lợi tránh kiểm tra, và cười nhạo kẻ đồng hành ngu xuẩn. =))
+
+ Bất quá, Lâm Hồng hiện tại gặp được một tên cướp khá nghiệp dư =)), lúc hắn ngụy trang, tay nghề không tới nơi tới chốn, vậy mà đem đường cao tốc dẫn tới một cái đường rẽ lên, do đó lập tức bị phát hiện dị trạng.
+
+ Arthur hiện tại làm công tác, tiến hành sửa chữa cửa vào, khiến cho lái xe đi đúng hướng.
+
+ "ok, đã chữa trị tốt rồi." Arthur đem đĩa mềm rút ra, một lần nữa khởi động máy vi tính, tự kiểm tra, hệ thống quả nhiên thành công tiến nhập quen thuộc DOS giao diện.
+
+ "Cảm ơn." Lâm Hồng hiện tại đã đối với loại dẫn đường virus đã có tương đối sâu khắc nhận thức.
+
+ Tiếp theo Arthur đối với Lâm Hồng download xuống chính là cái kia chương trình đã tiến hành một phen nghiên cứu, cuối cùng phát hiện, cái này chương trình lại còn là cái phần mềm Trojan, hắn ngụy trang thành quay số điện thoại đăng nhập Software, để tránh phí lên mạng là ngụy trang, lừa gạt chưa quen thuộc người sử dụng đưa vào tài khoản cùng mật mã, sau đó thông qua chương trình gửi email ẩn dấu trong đó gửi thông tin đi, đem tài khoản cùng mật mã gửi đi đến đối phương chỉ định email, như vậy đối phương có thể lấy trộm người sử dụng lên mạng tài khoản rồi.
+
+ Lâm Hồng biết được tình huống này về sau không khỏi cảm thấy phi thường ngạc nhiên, lúc trước hắn hoàn toàn không có ngờ tới nguyên lai trên internet vậy mà vẫn tồn tại như vậy bẩy rập, bất quá hắn rất nhanh tựu đối với loại tình huống này tỏ vẻ lý giải rồi, trên internet chủ thể cũng là người, sự thật trong sinh hoạt sở hữu tất cả hành vi cùng thói quen, đều chiếu đến trên internet, hơn nữa bởi vì nặc danh đặc điểm, những cái này mặt trái cảm xúc cùng hành vi càng thêm phóng đại, trở nên làm trầm trọng thêm lên.
+
+ Tóm lại, mạng lưới internet cũng không có hắn trong tưởng tượng tốt đẹp như vậy, mạng lưới internet có phong hiểm, lên mạng cần cẩn thận! Cũng may đối phương tại phía xa Australia, cho dù đã nhận được hắn tài khoản mật mã cũng không có cái gì tác dụng, hơn nữa hắn hiện tại đã đã biết chuyện này, cũng có thể lập tức đổi mật mã, phòng ngừa người khác lấy trộm.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

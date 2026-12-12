@@ -1,0 +1,97 @@
+Chương 145: Bản Thảo
+
+Arthur giúp Lâm Hồng giết hết virus về sau, liền trở về gian phòng của mình, Lâm Hồng cũng đi theo phía sau hắn, theo chỗ của hắn cầm đến hai quyển sách , đều là có quan hệ phương diễn giao thức tia truyền dẫn bằng tia hồng ngoại thông tin, mặt khác còn có một đĩa mềm, là cùng trong đó một quyển sách nguyên bộ đấy, trên đó có một ít ví dụ thực tế bổ sung cho cuốn sách.
+
+ Arthur giờ phút này đã phi thường buồn ngủ, hắn đã không cách nào kiên trì, chỉ có thể ngày mai ban ngày lại tiếp tục rồi.
+
+ Lâm Hồng nói hắn sẽ hỗ trợ tự làm một giao thức mới dùng cho máy tính TI82, Arthur đối với cái này cũng không ôm cái gì hi vọng, ở trong mắt hắn, Lâm Hồng trước đó ngay cả tia hồng ngoại thông tin rốt cuộc là cái gì cũng không biết, làm sao có thể tại trong thời gian ngắn tựu làm ra một bộ giao thức mới?
+
+ Bất quá, hắn cũng không có đả kích Lâm Hồng nhiệt tình, bởi vì có một số việc không chính mình tự nhận lấy kinh nghiệm, thì không cách nào đạt được khắc sâu giáo huấn đấy, tựu như là trước khi trúng virus đồng dạng, lúc trước hắn cũng cũng không có đặc biệt nhắc nhở lại để cho Lâm Hồng chú ý, ở trong mắt hắn, có một số việc phải tự mình cảm thụ một chút.
+
+ Bất quá, Arthur lại không đến rằng, Lâm Hồng nói những lời này thời điểm, trên thực tế là có nhất định nắm chắc đấy, ở trong mắt hắn xem ra, thông tin về giao thức cũng không khó, đó là cảm thụ của hắn vì đã đọc quá sách vở về giao thức TCP/IP. Hắn lần thứ nhất đọc tựu triệt để lý giải về thứ gọi là giao thức này, giao thức nói trắng ra là quy tắc,những quy tắc được tạo ra vì trao đổi số liệu, như các quy tắc trong sinh hoạt hàng ngày vậy.
+
+ Hơn nữa Lâm Hồng cũng theo trước đó những cuốn sách đã hiểu cơ bản về lĩnh vực này. Ở trong mắt hắn, trao đổi qua lại bằng tia hồng ngoại cùng vô tuyến điện thư hoàn toàn là tương thông đấy, tia hồng ngoại cũng thuộc về vô tuyến điện, mà vô tuyến điện đúng là sở trường của hắn, hắn có lẽ là trước kia, tựu xem qua rất nhiều có quan hệ phương diện này chuyên nghiệp tính sách vở, tuy nhiên về sau trong sinh hoạt hữu ích, thiết thực lại rất ít, nhưng những cái kia nội dung nhưng vẫn tại hắn trong đầu tồn phóng, không có nửa điểm quên đi.
+
+ Tia hồng ngoại là một loại ánh sáng mắt thường không nhìn thấy được, là trong sinh hoạt thường thấy nhất một loại sóng điện từ, trên thực tế, hết thảy sáng lên, nóng lên, phát nhiệt vật thể, mỗi thời mỗi khắc đều tại tản ra tia hồng ngoại. Tại Lâm Hồng trước khi vô tuyến điện thông tin kiếp sống ở bên trong, tia hồng ngoại đều là với tư cách quấy nhiễu sóng điện mà xuất hiện đấy, cũng không có đối với hắn tiến hành xâm nhập nghiên cứu. Lại không nghĩ rằng, nguyên lai rất sớm đã có người đem hắn dùng làm truyền dẫn số liệu . Bất quá bởi vì hắn bước sóng đặc thù,nên bình thường chỉ có thể dùng cho cự ly ngắn truyền dẫn, hơn nữa không cách nào xuyên thấu chướng ngại vật, số liệu truyền dẫn chỉ có thể ở trong phòng tiến hành.
+
+ Lâm Hồng sau khi trở lại căn phòng của mình, cũng không có lập tức bắt đầu bắt tay vào làm tiến hành nghiên cứu tia hồng ngoại, mà là vận hành Software, bắt đầu viết ra trong cuộc đời hắn đệ nhất phong email.
+
+ Bởi vì hắn nhớ tới, chính mình còn không có cùng LUS tiến hành liên hệ, đối phương lúc trước cho hắn một cái địa chỉ email là , hắn hiện tại đã có thể lên mạng rồi, như vậy cho đối phương gửi một bức thư ân cần thăm hỏi một chút, thuận tiện nghe ngóng hạ hắn hệ điều hành hạng mục tiến triển được như thế nào.
+
+ Lâm Hồng trước đó đăng kí 'Tulip" forum thời điểm, tự động đã lấy được một cái miễn phí email, hắn giờ phút này tựu là dùng cái này email để viết thư cho LUS.
+
+ Sauk hi gửi bức email đầu tiên, Lâm Hồng kế tiếp mới bắt đầu chính thức nghiên cứu tia hồng ngoại trao đổi dữ liệu kỹ thuật.
+
+ Tia hồng ngoại bước sóng phạm vi là 0.70μm～1mm, bất quá tại trong phạm vi bước sóng này , tính ổn định của truyền dẫn dữ liệu cũng không giống nhau, dưới khoảng tại 850nM~900nM là ổn định nhất.
+
+ Trên thực tế, chỉ cần giao thức phù hợp, hơn nữa phần cứng thỏa mãn điều kiện, tia hồng ngoại truyền thông tin tốc độ cũng có thể đạt tới phi thường cao tốc độ , Lâm Hồng chứng kiến, đã có nhà máy đạt đến tốc độ 100Kbit/s đã ngoài, hơn nữa trên lý luận còn có thể đạt tới tốc độ cao hơn.
+
+ Giao thức trao đổi dữ liệu bằng tia hồng ngoại trên thực tế cùng giao thức TCP/IP có rất nhiều chỗ tương tự , hơn nữa so cái giao thức này muốn càng thêm tinh giản, tại trong quá trình truyền dẫn , cũng phải đi qua mã hóa cùng giải mã quá trình.
+
+ Cái này là lĩnh vực của phần cứng, Đức Châu công ty đã đem công việc này làm rất tốt, Lâm Hồng hiện tại phải làm hoàn toàn là Software phương diện đấy, chỉ cần kết hợp với những phần cứng này viết ra một giao thức cho nó là ổn.
+
+ Matthew trước đó để cho Đức Châu gửi qua bưu điện tư liệu giờ phút này đã tại Lâm Hồng trên mặt bàn để đó, bên trong có quan hệ tia hồng ngoại thu phát thiết bị sơ đồ mạch điện.
+
+ Đẩy đèn bàn xuống một chút, Lâm Hồng trong chốc lát cầm lấy máy tính tham khảo tư liệu nhìn một chút, rồi lại cầm cuốn sách về giao thức nhìn một chút, rồi lại vẽ vẽ gì đó ra tờ giấy trăngs.
+
+ Thời gian vô tình trôi qua, mặt trời lại mọc lên từ phương đông, một ngày mới đã đến.
+
+ Trên cành cây bên hồ, con chim không biết tên gì đang vui sướng mà kêu to, tại trên nhánh cây gọi tới gọi lui, nhấm nháp lấy tiên vị ngon miệng bữa sáng.
+
+ Dưới gốc cây, Lâm Hồng, Arthur cùng Matthew ba người đang tại luyện công buổi sáng.
+
+ "Arthur, ngươi xác định chúng ta không cần đứng như Stone chứ?"
+
+ Đang tại áp chân vặn eo Matthew nhìn cách đó không xa đang tại đứng Tam Thể Thức Lâm Hồng thấp giọng hỏi.
+
+ "Ngươi tựu an tâm luyện a, chúng ta bây giờ còn không có đạt tới Tam Thể Thức trình độ." Arthur giờ phút này chính trong đầu mô phỏng lấy vài loại thông thường công kích phương thức, thỉnh thoảng mà cúi đầu lách mình, sau đó rất nhanh cho ra phản kích, thật giống như ở trước mặt của hắn có một vị nhìn không thấy người tàng hình đang tại cùng hắn đánh nhau.
+
+ "Tam — thể — thức?" Matthew đối với Arthur thuyết pháp, phi thường miễn cưỡng mà dùng Hán ngữ phát âm đem ba chữ kia thuật lại một lần.
+
+ "Đúng, Tam Thể Thức, tựu là STONE hiện tại đứng thẳng phương thức." Arthur làm một cái liên tiếp phản kích động tác, sau đó hơi thở dồn dập mà ngừng lại, "Đây là một loại kiến thức cơ bản, nghe STONE nói, phi thường phức tạp, không thể tùy tiện đứng, nếu không có thể sẽ xuất hiện các loại không cũng dự đoán đau đớn."
+
+ "Úc, Oh My GOD, cảm tạ ngươi kịp thời nhắc nhở!" Matthew lại càng hoảng sợ, hắn vốn là tựu suy nghĩ, các loại sau khi trở về bắt chước Lâm Hồng tư thế vụng trộm tự luyện đấy .
+
+ "Xem ra ta còn là dựa theo STONE đề nghị, thành thành thật thật luyện tập a. Dùng đại não luyện công, thật đúng là thần kỳ luyện tập phương thức."
+
+ Matthew thành thành thật thật bắt đầu dựa theo Lâm Hồng chỉ bảo rèn luyện, tuy nhiên trong lòng còn có nghi hoặc, nhưng dù sao sống sờ sờ ví dụ tựu bày ở trước mắt của hắn, lại để cho hắn không thể không tin. Bất quá luyện công buổi sáng cảm giác tựa hồ cũng không tệ, nhìn xem yên lặng mà rộng lớn đường cái, ánh mắt có thể đụng trong phạm vi, đều nhìn không tới một bóng người, đại đa số bạn cùng lứa tuổi giờ phút này đều nằm ở trên giường ngủ nướng, chỉ có ba người bọn họ tại vất vả cần cù mà nỗ lực, lại để cho hắn có một loại sắp siêu việt người khoái cảm.
+
+ Luyện công buổi sáng hoàn tất, từng người về nhà.
+
+ Venus như trước đúng giờ chuẩn bị bữa sáng, nhìn thấy Arthur ăn nhiều hơn, trên mặt của nàng lộ ra sáng lạn dáng cười, trước kia Arthur dậy sớm để ăn sớm là rất ít có, thậm chí thường xuyên không ăn điểm tâm tựu đi học.
+
+ Hơn nữa, nàng cũng rất rõ ràng mà cảm nhận được, Arthur hiện tại trên mặt bắt đầu sinh ra dáng tươi cười cùng tự tin, cái này tại trước kia là rất ít chứng kiến đấy. Những điều này đều là phi thường đáng mừng biến hóa, đều là tại Lâm Hồng vào ở về sau mới phát sinh đấy, rất hiển nhiên, những điều này đều là Lâm Hồng công lao.
+
+ "Arthur, đợi lát nữa đến phòng ta một chút, có thứ gì cho ngươi xem ." Ăn quá bữa sáng, Lâm Hồng nói khẽ với Arthur nói ra.
+
+ Arthur lập tức rất nhanh ăn sạch cháo yến mạch, sau đó cùng Lâm Hồng sau lưng đi gian phòng của hắn, hắn cho rằng, có thể lại là Lâm Hồng máy vi tính xuất hiện vấn đề, tìm hắn hỗ trợ.
+
+ Đi vào gian phòng về sau, Lâm Hồng theo trên mặt bàn, xuất ra một chồng giấy trắng đưa cho hắn.
+
+ Arthur hiếu kỳ nói; "Đây là cái gì?"
+
+ "Giao thức truyền dẫn dữ liệu sơ thảo ta đã hoàn thành, ngươi nhìn một chút, nhìn xem phải hay là không còn có cái gì cần cải biến địa phương."
+
+ "Cái gì?" Arthur hoài nghi là mình nghe lầm.
+
+ "Ngươi trước nhìn kỹ hẵn nói a, đây chính là ta ngày hôm qua cả đêm thành quả."
+
+ Arthur nhìn Lâm Hồng hai mắt, cầm trong tay bản thảo bắt đầu nhanh chóng nhìn lại, những cái này giấy viết bản thảo, có văn tự có dấu hiệu, còn có hình ảnh, phi thường ngắn gọn, hắn thấy cũng rất nhanh. Có giống như đã từng quen biết cảm giác, nhưng là lại có một ít hắn xem không rõ sáng tạo cái mới, nhưng là Arthur giờ phút này còn không có nghĩ đến trong tay những cái này bản thảo thế nào, chỉ là cảm thấy Lâm Hồng hiệu suất rất cao, rõ ràng nhanh như vậy tựu thật sự đem cái này làm ra.
+
+ "Ngươi đêm qua cả đêm không ngủ?" Arthur nhìn xem trong tay giấy viết bản thảo, một chồng, chí ít có hơn mười trang, muốn viết tay ra đều cần không ít thời gian.
+
+ "Hắc, tinh thần của ta không tệ, chỉ cần rất ngắn giấc ngủ." Lâm Hồng nói được rất uyển chuyển, "Có nhiều chỗ cần cải tiến , nhưng là thời gian quá gấp gáp, trước tiên có thể đem nó làm ra , về sau lại ưu hóa."
+
+ Arthur gật gật đầu; "Chúng ta mang tới trường học đi nhìn kỹ một chút, nếu như cảm thấy có thể, tựu tới trường học phòng máy kiểm tra một chút, nhìn xem được hay không được."
+
+ Hắn đối với cái này cũng không có bao nhiêu hi vọng, một buổi tối có thể làm ra cái gì ? Huống chi, ngày hôm qua Lâm Hồng tìm hắn muốn sách thời điểm, đã là rạng sáng , tại lúc kia, Lâm Hồng đối với tia hồng ngoại truyền dẫn dữ liệu còn hoàn toàn không biết gì cả đây này.
+
+ Giao thức truyền dẫn dữ liệu là cái gì? Đây chính là tranh luận tiêu điểm của tất cả công ty nổi tiếng sản xuất thiết bị nhiều năm qua ni , theo hắn biết, bởi vì hồng ngoại truyền dẫn dữ liệu thiếu khuyết một cái tiêu chuẩn mà được tất cả mọi người thống nhất tán thành , làm cho trên thị trường tồn tại rất nhiều loại sản phẩm, những cái này sản phẩm từng cái, tnwgf nhà sản xuất đều có một giao thức riêng, rất hỗn loạn. Mới đây các xưởng còn có ý định ngồi lại bàn bạc làm ra một cái thống nhất, dù sao đây mới là cuối cùng nhất xu thế, tựu như là TCP/CIP đồng dạng, thống nhất giao thức, ngươi tốt, ta cũng tốt.
+
+ Lâm Hồng dù sao cũng là một mảnh hảo tâm, khổ cực một buổi tối, giày vò ra nhiều như vậy trang giấy viết bản thảo, bản thân tựu là một kiện rất giỏi sự tình, cho nên hắn tuy nhiên trong nội tâm không cho là đúng, bất quá lại sẽ tỏ vẻ đầy đủ tôn trọng. Huống chi, Lâm Hồng sở dĩ muốn thức đêm đem hắn làm ra , có thể nói cũng là vì trợ giúp chính mình.
+
+ Thời gian cấp bách, Arthur đem chính mình biên soạn tốt chương trình copy vào đĩa mềm, ý định có thời gian tựu đi phòng máy hoàn thành.
+
+ Đi tới trường học về sau, Arthur lớp đầu tiên là lại tiết sử , hắn đối với cái này không có gì hứng thú, là liền đem Lâm Hồng cho tay của hắn bản thảo đem ra, một lần nữa nhìn lại.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

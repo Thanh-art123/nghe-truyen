@@ -1,0 +1,105 @@
+Chương 627: Đột biến tính toán lực
+
+Đối với Bit tiền, Lâm Hồng ký thác kỳ vọng, tại tương lai của hắn quy hoạch ở bên trong, Bit tiền chiếm cứ lấy vô cùng vị trí trọng yếu, cho nên hắn hy vọng Bit tiền có thể thuận lợi phát triển đứng lên.
+
+ Đây là một lần tiền tệ thí nghiệm, một lần đủ để đối toàn bộ thế giới tạo thành cực kỳ sâu xa ảnh hưởng, coi như Bit tiền thất bại, Lâm Hồng cũng sẽ không dừng lại đối điện tử tiền tệ tìm kiếm, hắn sẽ hút lấy kinh nghiệm giáo huấn, tiếp tục bắt đầu mặt khác một lần, hơn nữa vẫn tiếp tục như vậy.
+
+ 51% công kích , tức nếu có người nắm giữ Bit tiền toàn mạng vượt qua 51% tính toán lực, như vậy hắn liền có thể khống chế toàn bộ mạng lưới thực hiện chính mình một ít "Phi pháp" mục đích. Tỷ như gửi đi chính mình giả dối giao dịch tin tức, tại hợp pháp xác nhận tin tức còn chưa tới đạt phía trước, liền đem chính mình giả tạo xác nhận tin tức gửi đi đi qua, cứ như vậy liền tương đương với ngụy tạo tiền tệ.
+
+ Đạo lý này liền tương đương với người kia ví tiền đón nhận người khác một khoản chi trả khoản tiền, sau đó hắn chờ đợi khoản này khoản tiền hợp pháp nơi phát ra xác nhận, một khi có vượt qua năm người cho hắn gửi đi rồi xác nhận tin tức, nói số tiền kia là hợp pháp, như vậy hắn liền cho là đây là một khoản hữu hiệu giao dịch.
+
+ Nhưng là một khi có người nắm giữ toàn mạng vượt qua 51% tính toán lực, như vậy hắn liền có thể giả tạo những thứ này xác nhận tin tức, để cho người khác lầm cho là mình nhận được hợp pháp Bit tiền, mà trên thực tế là này cá nhân chính mình giả tạo.
+
+ Ngoài ra, nếu như nắm giữ toàn mạng vượt qua 51% tính toán lực, đào lên quặng đến lại càng dễ dàng vô cùng , có thể tại đông đảo thợ đào mỏ đào quáng trong khi hành động lấy được rõ ràng ưu thế, đem phần lớn sinh ra Bit tiền thu về chính mình tất cả.
+
+ Dựa theo Bit tiền thiết kế, đại khái mỗi mười phút đồng hồ sẽ có một cái Bit tiền "Kim khối" sinh ra ( bốn năm trước một cái kim khối vi 50 cái Bit tiền, từ nay về sau mỗi bốn năm giảm phân nửa ), cái tốc độ này là Lâm Hồng từ lâu cài đặt tốt, vô luận ngươi tính toán lực bao nhiêu, tại mười phút bên trong, cũng chỉ có thể cùng toàn mạng tất cả thợ đào mỏ đến tranh đoạt cái này "Kim khối" .
+
+ Vì đạt đến cái này một hiệu quả, Lâm Hồng mặt khác thiết kế một cái khó khăn tham số, cái này khó khăn tham số là biết căn cứ toàn mạng tổng thể tính toán lực tiến hành tùy thời biến hóa, tính toán lực càng lớn. Khó khăn cũng là càng lớn.
+
+ Mà nếu có người nắm giữ vượt qua 51% tính toán lực, loại này tính công bình liền bị đánh vỡ.
+
+ Cứ thế mãi, Bit tiền tuyệt đối công bình nguyên tắc liền triệt để phá hủy, tự nhiên, Bit tiền cũng là bị hủy rồi.
+
+ Lâm Hồng lái xe, bằng mở tốc độ trở lại Tứ hợp viện. Sau đó lập tức mở ra máy tính, tra xét lên Bit tiền toàn mạng giải toán tốc độ đồ thị.
+
+ Đây là một cái lấy thời gian vi hoành độ, lấy toàn mạng giải toán tốc độ vi tung độ 2D đồ thị. Toàn mạng giải toán tốc độ đơn vị là HASH/S. Tiếp xúc mỗi giây có thể thử nghiệm giải toán bao nhiêu tổ giá trị HASH.
+
+ Hiện tại tốt nhất CPU giải toán tốc độ, một cái CPU giải toán tốc độ đại khái tại 0. 1 triệu HASH/S chừng, cũng chính là một giây đồng hồ có thể tái diễn thử nghiệm giải toán đại khái 100 tổ chừng giá trị HASH.
+
+ Vừa mới bắt đầu thời điểm, toàn mạng giải toán tốc độ chỉ là Lâm Hồng một người cống hiến, hiện tại tại đồ thị bên trên cơ hồ nhìn chưa ra, chỉ là sát dưới đáy đi về phía trước, mà qua sau một khoảng thời gian, có rồi toàn thế giới một ít Bit tiền kẻ yêu thích cùng người ủng hộ gia nhập, toàn mạng giải toán tốc độ đã muốn nhảy lên tới rồi 10 triệu lượng cấp. Nhưng là hiện tại, số này trị giá cũng đã cực nhanh đề thăng, đột nhiên trong lúc đó lật ra ít nhất gấp ba trở lên. Vượt qua 37 triệu. . . Cái này ý nghĩa có đại lượng tính toán lực tiến vào Bit tiền mạng lưới, cũng đạt tới Lâm Hồng phía trước cài đặt tốt báo động trước điều kiện.
+
+ Cái này nguyên bản là một kiện đáng giá cao hứng sự việc, dù sao tính toán lực càng lớn càng tốt , nhưng là hiện tại loại này tính toán lực đột nhiên trong lúc đó tăng mạnh tình huống lại làm cho Lâm Hồng có chút cao hứng không nổi.
+
+ Vừa mới bắt đầu thời điểm tăng mạnh một chút có thể lý giải, dù sao số đếm tương đối nhỏ, gấp bội dễ dàng , nhưng là mấy ngày qua, tốc độ gia tăng tốc độ đã muốn ổn định, trên căn bản là một cái chậm chạp bay lên đường cong. Mà bây giờ, cái này con đường cong biến thành đột nhiên trèo lên thẳng tắp, rồi lại không có có cái gì đặc biệt nhân tố đưa đến rất nhiều người chú ý Bit tiền, cái này có chút đáng giá khả nghi rồi.
+
+ Nếu như những thứ này đột nhiên gia tăng tính toán lực đều là cùng một người cống hiến lời nói, như vậy hắn hiện tại sở nắm giữ tính toán lực đã muốn vượt qua một nửa. Nói cách khác 51% công kích đang tại tiến hành.
+
+ Đối phương rốt cuộc là ai?
+
+ Có mục đích gì?
+
+ Sử dụng phương thức gì tiến vào mới có lớn như thế tính toán lực? Rất nhiều máy tính? Cũng hoặc là siêu cấp máy vi tính?
+
+ Có lẽ cái này công kích cũng không phải cố ý, có lẽ này cá nhân chỉ là một cái Bit tiền kẻ yêu thích, hắn cũng không biết sẽ tồn tại loại này công kích, đúng lúc hắn nắm giữ trong tay rồi như vậy đại tính toán lực cũng đem dùng cho Bit tiền đào quáng.
+
+ Toàn bộ còn có đợi giải quyết tranh chấp đào móc.
+
+ Lâm Hồng ngồi trên trước máy vi tính, bắt đầu bắt tay vào làm triển khai điều tra.
+
+ Hắn thiết kế Bit tiền client thời điểm. Hắn cơ cấu cùng Bit tiền không sai biệt lắm, thợ đào mỏ cụ thể IP là bảo mật, nói cách khác ngăn cản sạch bị người tiến hành truy tung định vị nguy hiểm.
+
+ Bất quá, nhưng có một loại phương thức có thể đại khái thống kê những thứ này tính toán lực rốt cuộc đến từ cái gì khu vực, bởi vì hấp thụ Bit tiền thiết kế kinh nghiệm, toàn thế giới bố trí một ít chủ yếu P2P nòng cốt tiết điểm, những thứ này tiết điểm hoàn toàn do Bit tiền người ủng hộ miễn phí không có đền bù cung cấp, phụ trách đầy đủ địa bảo tồn tất cả dữ liệu, hơn nữa xử lý đại lượng tính toán lực dữ liệu trao đổi.
+
+ Tất cả những thứ này dữ liệu cũng là có ghi chép có thể điều tra, thông qua thống kê những thứ này tiết điểm giải toán năng lực, liền có thể biết đến từ một cái địa khu tổng thể giải toán tốc độ bao nhiêu.
+
+ Lâm Hồng lập tức biên soạn rồi một cái chức năng, đối với mấy cái này chủ yếu tiết điểm tính toán lực tiến hành thống kê, sau đó cùng phía trước dữ liệu tiến hành đối lập, xem một chút rốt cuộc là những tiết điểm tính toán lực đột nhiên tăng mạnh.
+
+ Cuối cùng nhìn đến kết quả khiến Lâm Hồng trong lòng thở phào nhẹ nhõm, bởi vì hắn phát hiện những thứ này tính toán lực chủ yếu đến từ năm cái tiết điểm, hơn nữa tính toán lực đều vô cùng tiếp cận.
+
+ Nói cách khác, những thứ này tính toán lực phân biệt đến từ năm cái bất đồng địa phương, thì là cùng một người sở cống hiến xác suất trở nên phi thường nhỏ.
+
+ Bit tiền vật sở hữu đều là nguồn mở, những thứ này dữ liệu, chẳng những là Lâm Hồng có thể nhìn đến, cái khác người cũng có thể nhìn đến, chỉ cần đối phương liền vào mạng lưới, sau đó đối với mấy cái này dựa theo riêng cách thức bảo tồn xuống tới dữ liệu tiến hành phân tích, thống kê cũng đủ.
+
+ Lâm Hồng tiến thêm một bước phân tích phát hiện, cái này năm cái tiết điểm tính toán lực biến hóa thời gian là bất đồng.
+
+ Đến từ Mỹ quốc một cái tiết điểm tính toán lực đầu tiên xuất hiện tăng mạnh hiện tượng, rất nhanh, lại một cái Mỹ quốc cùng một cái Anh quốc hai cái tiết điểm phân biệt xuất hiện dị động, tiếp theo, ban đầu Mỹ quốc cái kia cỗ tính toán lực lại một lần nữa kéo dài đột biến gia tăng, vượt qua phía sau cái kia hai cỗ tổng hợp, mà lúc này đây, Phần Lan cùng cùng Liên Bang Nga cũng phân biệt xuất hiện một cổ cường đại tính toán lực.
+
+ Từ nay về sau, cái này năm cỗ tính toán lực kéo dài tiến hành điều chỉnh lớn mạnh, cuối cùng dần dần đạt đến một loại tương đương trạng thái.
+
+ Lâm Hồng nhìn cái này nhật ký ghi chép, trong lòng có loại cảm giác kỳ quái, như phảng phất là Bit tiền mạng lưới bên trong đột nhiên xuất hiện một cái phá rối giả, sau đó dẫn phát rồi một sêri liên hệ phản ứng.
+
+ Lâm Hồng có loại cảm giác, cái này năm cổ cường đại tính toán lực trong đó, khẳng định có ít nhất hai cỗ là chính diện lực lượng , tức vì bảo vệ Bit tiền mạng lưới không bị ác ý giả công kích mà xuất hiện.
+
+ Có người so với hắn sớm một bước đối công đánh tiến hành phòng ngự.
+
+ Nhìn thấy tình huống này, hắn thở phào nhẹ nhõm đồng thời trong lòng cũng rất cao hứng, dù sao hắn thiết kế đồ bị người khác tán thành, hơn nữa hoa thật lớn tâm tư đối hắn tiến hành che chở, cảm giác như vậy tương đối khá.
+
+ Điều này nói rõ vẫn có người tán thành Bit tiền, hắn cũng không là một người một mình chiến đấu hăng hái, còn có một chút không biết đồng minh.
+
+ Lâm Hồng suy đoán, lúc sau mặt vài cổ tính toán lực trong đó, hẳn là có một cỗ là thuộc về ESSI, dù sao nàng sớm nhất biết Bit tiền cái này thiếu sót hơn nữa phát email nhắc nhở chính mình, nếu như hắn không có đoán sai, hắn cảm thấy hẳn là đầu tiên ứng đối hai cỗ tính toán lực, cũng chính là đến từ Anh quốc cái kia cỗ tính toán lực.
+
+ Lâm Hồng thống kê một chút cái này năm cái chủ yếu tiết điểm tính toán lực tổng hợp, kết quả phát hiện, chỉ chiếm rồi tân tăng tính toán lực đại khái một nửa tỷ lệ, nói cách khác, còn có đại khái 10 triệu hash mỗi giây giải toán lực là do cái khác người cống hiến.
+
+ Phát hiện này khiến Lâm Hồng có chút nghi hoặc, hắn tiếp tục đối với so một chút cái khác tiết điểm ghi chép, phát hiện cái này bộ phận giải toán lực dĩ nhiên là đến từ hơn bốn ngàn cái tiết điểm.
+
+ Chẳng lẽ là mới tăng rồi hơn bốn ngàn cái thợ đào mỏ gia nhập đào quáng hàng ngũ?
+
+ Cái này hiện tượng khiến Lâm Hồng có chút kỳ quái.
+
+ Hắn điều tra nhìn một chút Bit tiền nguồn mở cộng đồng bên trên thảo luận, có người cũng phát hiện tính toán lực cấp tốc kéo lên hiện tượng, tất cả mọi người rối rít tại thảo luận cái này sự việc, trong đó cũng không thiếu có người đoán được nói có khả năng có ai tại nhằm vào Bit tiền mạng lưới tiến hành công kích.
+
+ Mặc dù có một số người biểu thị chính mình sẽ dùng thực tế hành động duy trì Bit tiền , nhưng là Lâm Hồng căn cứ những thứ này thiếp mời phát biểu thời gian cùng xem đếm nhìn, xa xa không đạt tới 4000 cái số lượng.
+
+ Gần đây lại không có gì tương đối lớn tin tức, tỷ như một cái người sử dụng đàn vô cùng lớn cộng đồng đối Bit tiền tiến hành tuyên truyền các loại. Cái này hơn bốn ngàn cái tính toán lực là tại toàn mạng tính toán lực phát sinh dị thường thay đổi trong thời gian rất ngắn tiến vào, phân biệt đến từ thế giới các nơi.
+
+ Cái này 10 triệu tính toán lực, nhìn qua phi thường giống là đến từ tự nhiên thợ đào mỏ, nhưng là Lâm Hồng luôn là cảm thấy có chỗ nào có cái gì không đúng.
+
+ Lâm Hồng cẩn thận phân tích những thứ này ghi chép, hắn rốt cục nhìn ra chỗ khả nghi rồi, bên kia là cái này bộ phận tiến vào tính toán lực thật sự là quá là yếu rồi, hơn nữa mỗi một cái tiến vào tính toán lực tốc độ đều vô cùng đều đặn, cơ hồ mỗi một phần đều tương đương, nếu như dựa theo hiện tại máy vi tính bình thường giải toán, nếu muốn đạt đến 10 triệu giải toán lực, căn bản không cần phải hơn bốn ngàn cái CPU, tính toán tốc độ cũng căn bản sẽ không như thế đều đặn.
+
+ Lâm Hồng suy nghĩ một chút, nếu muốn thực hiện phương thức này, chỉ có một khả năng, đó chính là lợi dụng thịt gà (là Victim; ngày xưa ai chơi Perfec keylog thì biết cái này ) tiến hành đào quáng.
+
+ Thịt gà tại Hacker lĩnh vực chỉ là Khôi lỗi máy móc, là chỉ có thể đã bị xâm nhập thành công, cũng có thể bị viễn trình khống chế máy móc, Hacker hoặc là tin tặc có thể tùy ý khống chế những thứ này máy móc hoàn thành một ít chức năng.
+
+ Thường thấy nhất đúng là lợi dụng những thứ này máy móc đến dùng cho phân bố thức cự tuyệt phục vụ công kích. . . Nếu như Lâm Hồng không có phán đoán sai lầm lời nói, khẳng định là có người lợi dụng đại lượng thịt gà đang tiến hành đào quáng.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

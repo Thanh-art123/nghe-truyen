@@ -1,0 +1,91 @@
+Chương 33: : Khảo nghiệm (2)
+
+Chương 33; ; Khảo nghiệm (2)
+
+Bước thứ hai, thiết lập điểm P tọa độ
+
+"Thiết lập P(x, x² 4x + 3) trong đó 1 x 3(thứ tư góc vuông, x0, y0, thay vào hàm số biết tại A, B ở giữa y0)."
+
+Bước thứ ba, biểu đạt hình tam giác ABP diện tích
+
+"AB là đường đáy, chiều dài là |31| = 2. Cao là điểm P đến x trục khoảng cách, bởi vì P tại thứ tư góc vuông, y0, cho nên cao làm |y| = y = (x² 4x + 3) = x² + 4x 3."
+
+"Cho nên diện tích S = 1/2 * AB * cao = 1/2 * 2 * (x² + 4x 3) = x² + 4x 3."
+
+Bước thứ tư, cầu diện tích cực đại nhất
+
+"S = x² + 4x 3 = (x² 4x) 3 = (x² 4x + 4 4) 3 = (x2)² + 4 3 = (x2)² + 1."
+
+"Bởi vì lần thứ hai hạng hệ số là âm, cho nên đường vòng cung mở miệng hướng phía dưới, làm x = 2 lúc, S đạt được cực đại nhất 1."
+
+Bước thứ năm, cầu điểm P tọa độ
+
+"Làm x=2 lúc, y = 2² 4*2 + 3 = 4 8 + 3 = 1. Cho nên P(2, 1)."
+
+Lâm Thâm viết lưu loát, suy luận rõ ràng, cơ hồ là một mạch mà thành.
+
+Nhưng mà, tại bước thứ ba biểu đạt diện tích lúc, hắn trực tiếp viết ra S = x² + 4x 3, nhảy qua "S = 1/2 * đáy * cao" cơ sở này công thức thay vào trình tự, trực tiếp đưa ra hóa giản sau kết quả. Đây là hắn tự học cao trung thậm chí tầng thứ cao hơn toán học sau đã thành thói quen, nghiêng về trực tiếp bắt được hạch tâm biểu thức đại số tiến hành tính toán.
+
+Triệu lão sư nhìn xem trên bảng đen giải đáp, trong mắt đầu tiên là hiện lên một chút cực lớn bất ngờ cùng tán thưởng. Đáp án trọn vẹn chính xác! Hơn nữa giải đề mạch suy nghĩ rõ ràng, tính toán chuẩn xác. Đây cũng không phải là một cái đi học thời điểm toán học mới đạt tiêu chuẩn học sinh có thể tuỳ tiện làm được! Nhưng ngay sau đó, hắn liền chỉ ra vấn đề.
+
+"Rất tốt! Đáp án chính xác!"
+
+Triệu lão sư trước đưa cho khẳng định, tiếp đó cầm lấy phấn viết, tại Lâm Thâm giải đáp bên cạnh nói bổ sung; "Nhưng mà Lâm Thâm, ngươi nhìn nơi này, hình tam giác diện tích công thức S = 1/2 * đáy * cao, cái trình tự này không thể tiết kiệm hơi.
+
+Ngươi trực tiếp viết ra S liên quan tới x biểu đạt thức, tuy là kết quả là đúng, nhưng chấm thi lão sư cần nhìn thấy ngươi là như thế nào nghĩ đến cái đồng hồ này đến kiểu.
+
+Có lẽ dạng này viết; S_ABP = 1/2 * |AB| * |y_P| = 1/2 * 2 * |x² 4x + 3|. Bởi vì điểm P tại thứ tư góc vuông, tại A, B ở giữa, cho nên y_P 0, bởi vậy |y_P| = y_P = (x² 4x + 3) = x² + 4x 3. Cho nên S = 1/2 * 2 * (x² + 4x 3) = x² + 4x 3. Dạng này viết, trình tự mới hoàn chỉnh, mới sẽ không trừ điểm."
+
+Lâm Thâm nghiêm túc nhìn xem Triệu lão sư bổ sung cùng giảng giải, lập tức minh bạch vấn đề. Hắn khiêm tốn gật gật đầu; "Cảm ơn Triệu lão sư, ta hiểu được, sau đó sẽ chú ý viết trình tự hợp quy tắc tính."
+
+Triệu lão sư đối Lâm Thâm loại này không kiêu không gấp, khiêm tốn tiếp nhận thái độ phi thường hài lòng.
+
+Hắn gặp qua không ít thành tích đột nhiên tiến bộ học sinh, rất dễ dàng xuất hiện ngạo khí, cảm thấy chính mình đáp án đối là được, trình tự không quan trọng. Nhưng trung khảo, thi đại học chấm thi là theo trình tự cho phân, hợp quy tắc viết thói quen cực kỳ trọng yếu.
+
+Lâm Thâm có thể lập tức nhận thức đến cũng tiếp nhận chỉ ra chỗ sai, cái này khiến hắn cảm thấy hài tử này tâm tính chính xác trầm ổn.
+
+Tiết thứ hai tan học, là nghỉ giữa khóa thao thời gian. Các đồng học nhộn nhịp đứng dậy, tuôn hướng thao trường. Lâm Thâm cùng Trần Giang theo lấy dòng người một chỗ đi ra ngoài.
+
+Đi trên đường, Lâm Thâm có thể cảm giác được một cách rõ ràng xung quanh quăng tới đủ loại ánh mắt. Cùng lớp các đồng học trải qua buổi sáng tiết tiếng Anh cùng số học khóa biểu hiện, đối với hắn càng là tràn ngập tò mò. Mấy nữ sinh tụ cùng một chỗ, thấp giọng nghị luận
+
+"Thấy không? Lâm Thâm tiếng Anh nói đến rất tốt đi."
+
+"Toán học khóa đạo kia đề khó như vậy, hắn rõ ràng làm được! Triệu lão sư còn khen ngợi hắn!"
+
+"Hắn dường như thật biến, không giống lấy trước như vậy.. Ân.. Bình thường."
+
+"Là thật không đồng dạng, cảm giác.. Rất có cảm giác an toàn?" Một người nữ sinh nhỏ giọng nói xong, chính mình trước đỏ mặt.
+
+Kiều Duyệt Hân cùng bạn tốt của nàng Lưu Xán cũng đi trong đám người. Lưu Xán lấy cùi chỏ đụng đụng Kiều Duyệt Hân, hướng Lâm Thâm phương hướng cố bĩu môi; "Hân Hân, xem đi, ta liền nói hắn không giống với lúc trước. Liền Triệu Diêm Vương cũng khoe hắn đây."
+
+Kiều Duyệt Hân ánh mắt không tự chủ được lần nữa rơi vào Lâm Thâm rắn rỏi bóng lưng cùng trầm tĩnh trên gò má. Nàng nhẹ nhàng "Ân" một tiếng, không có nói thêm cái gì, nhưng trong ánh mắt tìm tòi nghiên cứu ý vị càng đậm. Mùa hè này, trên người hắn đến cùng phát sinh cái gì?
+
+Lâm Thâm đối xung quanh nghị luận cùng ánh mắt giống như chưa tỉnh, vẫn như cũ cùng Trần Giang cười cười nói nói, thảo luận vừa mới đề toán một loại khác giải pháp, dáng vẻ tự nhiên.
+
+Đến thao trường, hắn dựa theo vị trí đứng vững, nghiêm túc hoàn thành mỗi một tiết tập thể dục theo đài động tác, động tác giãn ra, không giống có chút Đồng Học dạng kia qua loa cho xong. Làm xong thao, hắn lại cùng Trần Giang một bên trò chuyện, một bên theo lấy dòng người chậm rãi đi trở về phòng học.
+
+Tiết thứ ba là ngữ văn khóa, cũng là chủ nhiệm lớp Lý lão sư khóa. Lý lão sư đứng ở trên giảng đài, thần tình so bình thường càng nghiêm túc.
+
+"Các đồng học, từ hôm nay trở đi, các ngươi liền là mùng ba học sinh!"
+
+Hắn đi thẳng vào vấn đề, âm thanh vang dội, "Điều này có ý vị gì? Mang ý nghĩa các ngươi trong đời cái thứ nhất trọng yếu đường ranh giới, đã bày tại các ngươi trước mặt! Quốc gia thực hiện chính là chín năm giáo dục bắt buộc, nói cách khác, tốt nghiệp trung học, giáo dục bắt buộc giai đoạn liền kết thúc.
+
+Cao trung, là cần các ngươi dựa vào bản thân bản sự đi thi! Thi đậu một cái cấp ba, liền mang ý nghĩa ngươi một chân đã đạp vào đại học tốt bậc cửa! Trái lại.."
+
+Hắn dừng một chút, ánh mắt đảo qua dưới đài mỗi một trương còn non nớt lại sắp gặp phải áp lực khuôn mặt; "Nếu như thi không đậu cao trung, hoặc là chỉ thi đậu rất bình thường cao trung, như thế các ngươi tương lai đường, liền sẽ gian nan rất nhiều. Cho nên, một năm này, không có đường lui, nhất định cần nắm chắc! Cố gắng! Cố gắng!"
+
+Một phen dõng dạc huy động phía sau, Lý lão sư mới bắt đầu chính thức giảng bài.
+
+Hắn không có như tiếng Anh lão sư cùng số học lão sư dạng kia điểm danh vấn đề, nhưng tại giảng bài trong quá trình, ánh mắt của hắn nhiều lần rơi vào Lâm Thâm trên mình.
+
+Hắn nhìn thấy Lâm Thâm từ đầu tới cuối duy trì lấy chuyên chú nghe giảng trạng thái, lúc thì ghi chép, lúc thì ngưng thần suy nghĩ, cái kia nghiêm túc bộ dáng tuyệt không phải ngụy trang. Trong lòng Lý lão sư âm thầm gật đầu, nhìn tới Trần Hiểu Cầm nói không sai, hài tử này, là thật bắt đầu phát lực.
+
+Buổi sáng khoá trình toàn bộ kết thúc. Tiếng chuông tan học vang lên, các học sinh như là xuất lồng chim, tuôn hướng nhà ăn cùng cửa trường.
+
+Phòng giáo sư làm việc bên trong, tiếng Anh Vương lão sư, toán học Triệu lão sư cùng chủ nhiệm lớp Lý lão sư tiến tới một chỗ.
+
+Vương lão sư vừa sửa sang lại giáo án, một bên nói; "Cái này Lâm Thâm, hôm nay trên lớp biểu hiện quả thật không tệ, trả lời vấn đề cực kỳ lưu loát, cảm giác nội tình vững chắc không ít."
+
+Triệu lão sư đẩy một cái mắt kính, tiếp lời nói; "Đâu chỉ không tệ! Toán học tư duy cực kỳ nhanh nhẹn, ta ra đạo kia đề hắn rất nhanh liền giải đi ra, liền là trình tự có chút nhảy, thói quen không được, bất quá chỉ ra sau thái độ rất tốt, lập tức liền tiếp nhận."
+
+Lý lão sư cười cười; "Nhìn tới Trần lão sư không khoa trương, hài tử này mùa hè này là thoát thai hoán cốt. Cũng không biết cỗ sức mạnh này có thể bảo trì bao lâu, lần này thi tháng có thể thi thành dạng gì."

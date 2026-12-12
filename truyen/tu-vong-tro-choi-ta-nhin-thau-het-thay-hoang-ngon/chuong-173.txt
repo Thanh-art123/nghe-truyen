@@ -1,0 +1,187 @@
+Chương 49: Một vòng lấy được giải biện pháp
+
+Chương 49; Một vòng lấy được giải biện pháp
+
+Một vòng. 
+
+May mắn, tại cái này trò chơi bên trong, người chơi giữa lẫn nhau tin tức không liên hệ. 
+
+Nếu không, nghe được đáp án này, bất luận Mạch Ngư vẫn là Khoáng ca, sợ đều sẽ là kinh ngạc mà con mắt trừng lớn, thực tế cái sau càng là sẽ không biết làm sao. 
+
+Khoáng ca vốn tưởng rằng chính mình biện pháp đã là tại truyền thống nhị phân pháp bên trên có chỗ cải tiến, dù là không phải tốt nhất, cách tốt nhất phương án chênh lệch cũng sẽ không quá lớn. 
+
+Kết quả tỏ rõ, hắn sai có chút thái quá. 
+
+Đến nỗi Lâm Sóc, hắn không có vội vã lợi dụng cán cân nghiêng bắt đầu thí nghiệm, mà là một tên tiếp theo một tên mà mở ra bảo rương, đồng thời từ đó bên trong lấy ra số lượng nhất định kim tệ. 
+
+Tổng cộng năm phút suy nghĩ thời gian, vì nghĩ ra biện pháp này, hắn đại khái hao tốn 50s. 
+
+Trên thực tế, Mạch Ngư biện pháp kia tại nào đó trình độ đến nói đã tương đối tiếp cận hắn hoàn mỹ phương án, trong đó một ít tư tưởng là tương thông. 
+
+Đáng tiếc, nàng không có có thể đột phá cái kia mấu chốt nhất điểm, từ đó làm cho kết quả cuối cùng xuất hiện cách biệt một trời một vực. 
+
+Không bao lâu, Lâm Sóc liền hoàn thành toàn bộ công tác chuẩn bị. 
+
+Chỉ thấy hắn đem chung 136 mai kim tệ cùng nhau đặt ở cán cân nghiêng một mặt —— đúng vậy, chỉ để một mặt, một chỗ khác cái gì đều không thả. 
+
+Nói cách khác, hắn cũng không sử dụng cán cân nghiêng tương đối nặng nhẹ công năng, mà vẻn vẹn chỉ là sử dụng hắn ước lượng vật phẩm công năng. 
+
+Đón lấy, quét mắt phía dưới biểu hiện con số, tức những cái này kim tệ tổng chất lượng. 
+
+Kết quả; 13613. 
+
+"Trang bị thật kim tệ cái rương, là 13 số bảo rương. " 
+
+Hắn cho ra đáp án. 
+
+Đến tận đây, liền kết thúc. 
+
+Kỳ thật, cái này tư duy vô cùng đơn giản, khác nhau chỉ ở tại có thể hay không mạch suy nghĩ rõ ràng, tránh đi đạn khói quấy nhiễu ——
+
+Tại cái này trò chơi bên trong, dùng cán cân nghiêng tả hữu tương đối sức nặng chỉ là một cái ngụy trang. Nếu như ý thức không đến điểm này, liền sẽ lâm vào vào trước là chủ chỗ nhầm lẫn. 
+
+Trên thực tế, tại bắt đầu ước lượng phía trước, cần làm duy nhất công tác chuẩn bị chính là căn cứ tiêu hào lớn nhỏ phân biệt từ 1 ~ 16 số trong rương lấy ra 1 ~ 16 mai kim tệ. 
+
+Bởi như vậy, tất cả kim tệ số lượng chi cùng chính là 136. 
+
+Đầu tiên, giả thiết tất cả kim tệ đều là giả kim tệ. Làm giả kim tệ chất lượng phân biệt là 99 g, 100 g, 101 g thời điểm, tổng trọng phân biệt là 13464 g, 13600 g, 13736 g. 
+
+Nhưng mà, thực tế tình huống là, tại cái này chồng kim tệ bên trong tồn tại x mai thật kim tệ. 
+
+Giả thiết tổng trọng vì y, giống như phía dưới quan hệ
+
+Giả kim tệ trọng 99 g, như vậy thật kim tệ chính là 100 g. Cuối cùng sức nặng trị số tất nhiên có thể dẫn vào công thức
+
+99 * （136 x） + 100x = y
+
+Giả kim tệ trọng 100 g, thật kim tệ so nó nhẹ 1 g hoặc trọng 1 g, cuối cùng sức nặng trị số tất nhiên có thể dẫn vào dưới đây hai cái công thức bên trong một cái
+
+100 * （136 x） + 99x = y hoặc 100 * （136 x） + 101x = y
+
+Giả kim tệ trọng 101 g, như vậy thật kim tệ chính là 100 g. Cuối cùng sức nặng trị số tất nhiên có thể dẫn vào công thức
+
+101 * （136 x） + 100x = y
+
+Đến nơi đây mới thôi, kết quả là rất rõ ràng. 
+
+Cuối cùng, những cái này kim tệ tổng chất lượng vì 13613, cho nên giả kim tệ tất nhiên không phải 99 g, bởi vì loại này tình huống phía dưới tổng trọng cao nhất chỉ có 13480 g. Cũng không thể nào là 101 g, bởi vì loại này tình huống phía dưới tổng trọng thấp nhất cũng có 13720 g. 
+
+Cho nên, giả kim tệ chỉ có thể là 100 g. 
+
+Bởi vậy, cuối cùng xưng đến sức nặng tất nhiên là （13600+x） hoặc là （13600 x bên trong） một cái. 
+
+Lại từ tại x = bảo rương đánh số đếm, kế tiếp chỉ cần thông qua đơn giản thêm giảm tính toán, liền có thể được đến đáp án. 
+
+13613 13600 = x = 13. 
+
+Đến tận đây, liền có thể nhẹ nhõm suy luận ra đáp án; Trang bị thật kim tệ cái rương, chính là đệ 13 số bảo rương hơn nữa thật kim tệ trọng lượng là 101 g. 
+
+Bạch Dương Dương ánh mắt tại Lâm Sóc trên thân dừng lại thêm một lát, chợt cười nói; "Rất tốt. " 
+
+"Như vậy, thỉnh ngươi làm sơ nghỉ ngơi, chờ đợi kết quả. " 
+
+Vị kế tiếp, Thất Hi. 
+
+Cuối cùng, Thất Hi cho ra giải đáp phương án cùng Lâm Sóc phương pháp hoàn toàn nhất trí, chỉ cần một bước liền có thể được đến kết quả. 
+
+Vì vậy, kết quả ra lò
+
+Lâm Sóc, Thất Hi đặt song song đệ nhất, ít nhất nhiều nhất hao phí 1 bước, 1+1 = 2 . 
+
+Mạch Ngư lần chi, ít nhất 1 bước nhiều nhất 4 bước, 1+4 = 5. 
+
+Khoáng ca kém cỏi nhất, ít nhất 3 bước nhiều nhất 4 bước, 3+4 = 7. 
+
+Trò chơi kết thúc. 
+
+Rất nhanh, bốn vị người chơi đều đồng bộ chiếm đến phần này kết quả. 
+
+Đối với cái này, Lâm Sóc cùng Thất Hi cũng không ngoài ý muốn, Mạch Ngư có chút kinh ngạc có chút nghĩ mà sợ, chỉ có Khoáng ca sắc mặt tái nhợt. 
+
+"Khục khục. " 
+
+Bạch Dương Dương hắng giọng một cái; "Hiện tại tuyên đọc thưởng phạt biện pháp. " 
+
+"Khoáng ca cuối cùng một tên, trừng phạt vì tại chỗ chết bất đắc kỳ tử. " 
+
+"Mạch Ngư đếm ngược thứ hai, không trừng phạt không ban thưởng. " 
+
+"Tiêu Viêm, Thất Hi đặt song song đệ nhất, ban thưởng vì 100 khí vận, nên điểm số đem tại【 tử vong sân thi đấu】 trò chơi kết thúc sau thống nhất kết toán. " 
+
+Chết bất đắc kỳ tử? ! 
+
+Khoáng ca lập tức kinh khủng vạn phần, lập tức mất trí! 
+
+"Không, không muốn! " 
+
+"Mẹ nó, ngươi cái này đáng chết dê... ! " 
+
+"Lão tử giết ngươi! " 
+
+Hắn rút ra trong ngực cây đao, điên cũng giống như mà hướng Bạch Dương Dương đánh tới, cái sau nhưng chỉ là thần sắc thương cảm mà quét mắt nhìn hắn một cái ——
+
+Một đao đâm vào, lại giống như là đâm vào bông, tất cả lực lượng đều như trâu đất xuống biển, không có có thể cho Bạch Dương Dương tạo thành bất cứ thương tổn gì. 
+
+Mà Bạch Dương Dương chỉ là nhẹ nhàng đưa tay đặt tại Khoáng ca giữa lông mày, liền thấy Khoáng ca vọt tới trước tình thế đột nhiên trì trệ, giống như là đột nhiên không có điện người máy, bất luận là biểu lộ vẫn là động tác đều cứng lại tại một khắc này. 
+
+Ngay sau đó, xuất hiện làm cho người nghẹn họng nhìn trân trối một màn
+
+Một chút xanh biếc dây leo đúng là từ Khoáng ca miệng, lỗ mũi, lỗ tai thậm chí trong con ngươi rút cành nẩy mầm, nhanh chóng lớn lên, mà hắn nhục thân thì tại quá trình này bên trong bị nhanh chóng rút khô dịch thể, nhanh chóng khô quắt đi xuống! 
+
+Vẻn vẹn hơn mười giây, những cái kia rút ra dây leo liền kết xuất xinh đẹp đóa hoa, mà Khoáng ca nhục thân thì là trừ khử vô hình, phảng phất từ không tồn tại! 
+
+"Sách..." 
+
+Bạch Dương Dương nhẹ nhàng lắc đầu, dùng cừu nhỏ đề kẹp tiếp theo cánh hoa múi, đặt ở trước mũi hít hà. 
+
+"Tốt hương a..." 
+
+"Thật hoài niệm cổ này hương vị, giống như là Thiếu Nữ đại nhân mùi thơm cơ thể..." 
+
+Một mặt tự nói, một mặt ly khai gian phòng, đóng cửa phòng ——
+
+Răng rắc. 
+
+Nên gian phòng thuộc về vì tịch diệt hư vô. 
+
+...
+
+Rất nhanh, còn lại BCD ba cái gian phòng bên trong. 
+
+"Như vậy, chúc mừng ba vị đi tới một vòng cuối cùng. " 
+
+Bạch Dương Dương nói ra, thanh âm bên trong sung sướng, tựa hồ tâm tình không tệ. 
+
+"Cái này trò chơi không phức tạp, khảo nghiệm điểm cũng rất đơn giản, mấu chốt từ vì; Ăn ý. " 
+
+"Có lẽ ba vị trước đó đối lẫn nhau hiểu rõ cũng không nhiều, không tính quen thuộc. Nhưng trải qua lúc trước hơn mười vòng chiến đấu, coi như kề vai chiến đấu đồng đội, hẳn là sẽ không để ý đem phía sau lưng giao cho đối phương a? " 
+
+"Bởi vậy, cái này một vòng vấn đề..." 
+
+Nói, hắn nhẹ nhàng thổi khẩu khí. 
+
+Nháy mắt, không gian xê dịch, trùng điệp, biến hóa, ba cái gian phòng bị nhanh chóng liều tiếp đến cùng một chỗ! 
+
+Lâm Sóc, Thất Hi cùng Mạch Ngư, ba người cộng đồng ở vào một cái lớn gian phòng bên trong, nhưng ở vào một cái tam giác đều ba đầu bên cạnh, lại ánh mắt hướng ra ngoài, cũng chính là lẫn nhau lưng tựa lưng. 
+
+"Vấn đề vì; 【 còn lại ba người này bên trong, hiện tại chỉ có thể lựa chọn một người sống sót ly khai, xin hỏi, tuyển ai? 】. " 
+
+Ba người đáy lòng hơi chấn. 
+
+Chỉ có thể có một người sống sót ly khai? 
+
+"Đương nhiên rồi, ta người này cũng không ác thú vị, trò chơi này cũng không có như vậy tàn khốc. " 
+
+Bạch Dương Dương ha ha cười một tiếng; "Chỉ cần các ngươi ba người cho ra đáp án bảo trì nhất trí, liền cho phép các ngươi ba người đồng thời ly khai. Nhưng nếu như không bảo trì nhất trí, đến phiếu nhiều nhất người ly khai, còn lại hai người tử vong； nếu như cũng phải một phiếu, tức thì trò chơi không có kết quả, tiếp tục vòng tiếp theo, mãi đến đạt được kết quả mới thôi. " 
+
+"Tất cả mọi người đều phải tại trò chơi hiệp bên trong trả lời cái này nêu câu hỏi, hiệp kết thúc sau công bố mọi người đáp án. Nếu như không trả lời, tức thì toàn bộ thành viên chết bất đắc kỳ tử. " 
+
+"Mỗi vòng trò chơi, duy trì liên tục 40s. " 
+
+"Trò chơi quá trình bên trong, trên nguyên tắc mà nói, các ngươi giữa lẫn nhau không cho phép bất luận cái gì ngôn ngữ, thủ thế, ám hiệu giao lưu. Bất quá, các ngươi cũng có thể thử gian lận. " 
+
+"Nhưng là, một khi bị ta phát hiện các ngươi các ngươi gian lận thủ pháp, tức thì ba người đồng thời chết bất đắc kỳ tử. " 
+
+"Như thế nào, cái này quy tắc có phải hay không tương đối đơn giản? " 
+
+"Như vậy, trò chơi bắt đầu. "

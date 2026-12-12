@@ -1,0 +1,137 @@
+Chương 331: Ta muốn
+
+Biên soạn hệ điều hành là một kiện phi thường phức tạp sự tình, phải đối với hệ thống máy tính trung từng cái chi tiết, tỉ mĩ đều hiểu rõ tinh tường, mở điện về sau, từng cái phần cứng tại lúc ban đầu trạng thái, bên trong bảo tồn lấy những cái kia dữ liệu, code là như thế nào từng bước một mà chấp hành đấy.. Vân vân và vân vân.
+
+ Lâm Hồng chủ yếu sử dụng lập trình ngôn ngữ, là c ngôn ngữ, đương nhiên, trong đó còn sẽ có có nhiều chỗ cần dùng đến hợp ngữ, tỷ như lúc ban đầu dẫn đạo khởi động cái kia bộ phận code bootloader.
+
+ c ngôn ngữ đích thật là một loại phi thường cường đại ngôn ngữ, cơ hồ hiện tại đại bộ phận lưu hành hệ điều hành đều là c ngôn ngữ, hoặc là kỳ biến loại ngôn ngữ mà biện thành ghi đấy, tỷ như unix, linux, thậm chí inix hệ thống hạ biên soạn linux nhân, mà bây giờ, Lâm Hồng thì tại linux hệ thống xuống, biên soạn linx nhân. (đoạn này thằng tg bị loạn hdh ha sao ý |)
+
+ Bởi vì Lâm Hồng đã có không ít hệ thống lập trình kinh nghiệm, hắn Vừa mới đầu tiến độ là phi thường nhanh đến.
+
+ Đầu tiên, code biên soạn hoàn cảnh là có sẵn đấy, căn bản không cần lại hoa mặt khác thời gian cùng tinh lực đi phối trí.
+
+ Muốn muốn biên soạn một cái hệ điều hành, hắn lập trình hoàn cảnh cũng là có nhất định phức tạp tính đấy, cũng không nói có thể biên soạn hữu ích, thiết thực phần mềm hoàn cảnh có thể, mà là cần đặc biệt định chế (*hàng đặt theo yêu cầu), một bước này bình thường cần hao phí lập trình viên tương đối lớn tinh lực cùng thời gian. Bởi vì ngươi cần biên soạn hệ thống rất có thể là một cái hoàn toàn mới hệ thống, hiện hữu phần mềm cùng công cụ khả năng không thỏa mãn được nhu cầu của ngươi, cho nên không thể không chính mình động thủ đi thực hiện những cái này công cụ phần mềm.
+
+ Cái này giống như là, ngươi muốn chế tạo một đài máy móc, nhưng lại không hữu hiệu công cụ
+
+ Còn phải tự mình đi phát minh một đài máy tiện dùng để chế tạo ô tô linh kiện. Có thể nghĩ, phát minh máy tiện thời gian khả năng tựu cần hao phí một đoạn thật dài thời gian.
+
+ Bởi vì cái gọi là "Ngồi mài đao cũng không làm mất kỹ thuật đốn củi(*)", muốn muốn đốn củi chém vào nhanh, nhất định phải phải có sắc bén dụng cụ cắt gọt, nhưng là mài đao cũng là cần tốn hao thời gian đấy.
+
+ Mà Lâm Hồng hiện tại một bước này có thể trực tiếp tỉnh lược rồi. Bởi vì hắn khai phát hoàn cảnh hoàn toàn có thể cùng linux khai phát hoàn cảnh nhất trí, bởi vì sử dụng lập trình ngôn ngữ là giống nhau.
+
+ Tiếp theo, như là bootloader như vậy dẫn đạo chương trình cũng cơ hồ là có sẵn đấy, chỉ cần sửa chữa chút ít code có thể trực tiếp đem nguyên lai tiến hành trọng dụng.
+
+ Cho nên, hắn tại rất nhanh thời gian ở trong, liền đem cái thứ nhất lệ trình "hellolinx" biên soạn đi ra.
+
+ Khởi động lại về sau, dẫn đạo tiến vào hắn mới biên soạn hệ điều hành, màn hình, liền bắt đầu gián đoạn tính đóng dấu "hello" cùng với "linx" cái này hai cái từ ngữ.
+
+ Chính như năm đó linus biên soạn cái thứ nhất nhiều tiến trình chương trình đồng dạng, hắn cái này cũng thực hiện hai cái trình download, cái này hai cái trình download đồng thời vận hành tại cpu ở bên trong, cộng hưởng lấy cpu thời gian phiến.
+
+ Tuy sớm đã ngờ tới kết quả như vậy, nhưng là Lâm Hồng vẫn nhìn một chút hiệu quả.
+
+ Đây là nhóm lập trình viên thường xuyên làm sự tình, tuy đã sớm ngờ tới chương trình chấp hành kết quả, nhưng là vẫn chọn tự mình đưa vào một lần, sau đó vận hành lại nhìn máy tính chạy một lần. Như vậy có thể có một cái cảm tính nhận thức, đồng thời cũng là đối với chính mình một loại tiềm ẩn khích lệ, nhìn mình tự mình biên soạn ra đến chương trình dần dần thành hình, lại để cho máy tính thể hiện ra các loại hiệu quả, trong đó tự hào cảm giác là không lời nào có thể diễn tả được đấy.
+
+ Quen thuộc tâm lý học Lâm Hồng tự nhiên biết rõ, cái này trên thực tế là người khống chế bản năng, nhất là nam hài tử, từ nhỏ đã có loại này khống chế **. Bọn hắn hi vọng chơi điều khiển ô tô, hi vọng chơi trò chơi, đều là đồng dạng đạo lý.
+
+ Ghi code thời gian trôi qua thật nhanh, nguyên một đám chi tiết, tỉ mĩ điều chỉnh thử đi qua, trong lúc bất tri bất giác thiên tựu phát sáng lên.
+
+ Từ hôm nay trở đi, những học sinh mới cuộc sống đại học chính thức khởi động.
+
+ Đầu tiên là khai giảng, lựa chọn lớp cán bộ cùng với nghe phụ đạo viên đại khái giới thiệu một chút tình huống cụ thể, cùng một cái lớp học người cũng lẫn nhau trông thấy mặt, nhận thức một chút.
+
+ Lâm Hồng đem toàn bộ hết gì đó đều bảo tồn tốt, liền đóng cửa Laptop (bút kí).
+
+ Hiện tại đã đến luyện công buổi sáng thời gian, hắn nhìn nhìn y nguyên trên giường nằm ngáy o.o.. những người khác, cũng không có đánh thức bọn hắn, trực tiếp đến toilet rửa mặt hoàn tất liền đi ra ngoài rồi, địa điểm là trường học thao trường.
+
+ Đại học đại học, đầu tiên diện tích khẳng định phải đại.
+
+ Thủy Mộc đại học trải qua nhiều năm như vậy phát triển, chiếm đoạt diện tích, theo vừa mới đầu kiến trường học thời điểm 450 mẫu, đến bây giờ suốt lật ra gấp 10 lần đã ngoài, đạt tới hơn năm ngàn mẫu, hơn nữa cái số này còn đang gia tăng chính giữa.
+
+ Ở trong nước, một chỗ đại học chính là một cái thành trong thành, bình thời là cùng ngoại giới cách ly ra đấy, nghiêm cấm ra ngoài trường người không liên quan sĩ đi vào trường học, đây thật là đối với đệ tử một loại bảo hộ, nhưng là đồng dạng cũng đã tạo thành một loại hiệu ứng nhà kính, các học sinh sau khi ra ngoài, thường thường tại một đoạn thời gian rất dài nội đều có chút đối với trên xã hội hoàn cảnh rất không thích ứng.
+
+ Lâm Hồng đi tới sân vận động bên cạnh thao trường, 400m nhựa plastic đường băng, nhân tạo thảm cỏ phủ kín toàn bộ sân bóng.
+
+ Giờ phút này là hơn sáu giờ một điểm, ngày mới sáng không lâu, nhưng là trên bãi tập cũng đã có không ít người tại làm luyện công buổi sáng rồi.
+
+ Có khoa thể dục đệ tử đang tiến hành thông lệ huấn luyện, cũng có mặt khác viện hệ vận động kẻ yêu thích tại đường băng thượng chạy bộ, thậm chí còn có mấy người tại trên sân bóng mang theo bóng đá tại có tính nhắm vào luyện tập.
+
+ Lâm Hồng cũng không có lập tức bắt đầu luyện công, mà là quyết định trước quay chung quanh thao trường chạy một vòng, nhìn xem hoàn cảnh.
+
+ Còn không có chạy rất xa, sau lưng lại truyền đến có người hô; "Lão đại, chờ ta với."
+
+ Lâm Hồng quay đầu nhìn lại, trương đạt đang từ ký túc xá bên kia phương hướng chạy tới.
+
+ "Ngươi vậy mà rời giường, ngươi uống rượu không lên đầu?" Lâm Hồng có chút ngoài ý muốn.
+
+ "Ta uống bia cũng may, tựu là bụng trướng đến sợ. Ta bắt đầu đi nhà nhỏ WC thời điểm, vừa hay nhìn thấy ngươi vừa đi ra ngoài. Lão đại, ta quyết định, ta muốn học công phu! Đây là ta một mực mộng tưởng, cho dù học không được cũng muốn học!" Trương đạt lời thề son sắt nói.
+
+ Lâm Hồng đối với cái này ngược lại không sao cả ngoài ý muốn, chỉ là lạnh nhạt gật đầu; "Ân, đi. Vừa chạy vừa nói, ta giới thiệu cho ngươi một chút đại khái tình huống."
+
+ Nói xong, hắn liền bắt đầu vây quanh chạy đến luyện tập thân thể bằng cách chạy bộ tập thể dục, trương đạt vội vàng đuổi theo.
+
+ "Ta luyện quyền Hình Ý Quyền." Lâm Hồng vừa chạy vừa nói, "Đây là một loại chú trọng thực chiến chiến đấu nội gia quyền pháp."
+
+ "Hình Ý Quyền? Ta trước đó nghe nói qua, nghe nói cũng gọi là tâm ý quyền."
+
+ Lâm Hồng gật gật đầu; "Đúng vậy, bất quá hiện tại đã chia làm nhiều cái lưu phái, tâm ý quyền trước mắt tại hải ngoại phát triển được không tệ. Của ta sư thừa là Lĩnh Nam Tôn Cảnh Thái. Bất quá ta hiện tại muốn dạy ngươi, nhưng lại Hình Ý Đạo.."
+
+ Lâm Hồng đón lấy đem Hình Ý Đạo chân tướng, cùng với tôn chỉ cùng mục tiêu nói với hắn một lần.
+
+ "Đại sư huynh của ngươi vậy mà khai tông lập phái, hơn nữa đem võ quán ở nước ngoài phát triển được tốt như vậy!"
+
+ Trương đạt nghe xong Hình Ý Đạo Quán phát triển tình huống về sau, không khỏi hai mắt sáng lên, đối với Trương Thừa kính nể không thôi. Đồng thời, hắn cũng phi thường tán thành Hình Ý Đạo phát triển lý niệm, trước mắt trong nước võ thuật hoàn toàn chính xác rất ít cách nhìn, người bình thường căn bản tiếp xúc không đến, chỉ nghe hắn âm thanh không thấy hắn hình, tiếp tục như vậy, có thể khỏe mạnh phát triển mới là lạ.
+
+ Ngược lại là Nhật Bản nhu đạo, cùng với Hàn Quốc Taekwondo gần đây tại trong đại thành thị bắt đầu chậm rãi lưu hành lên.
+
+ "Hình Ý Đạo tuy nguyên ở Hình Ý Quyền, nhưng là vẫn có rất nhiều bất đồng đấy. Điểm ấy cùng với Tiệt Quyền Đạo đồng dạng, nguyên ở Vịnh Xuân, nhưng là nhằm vào thời đại phát triển đặc điểm, trải qua thật lớn cải biến. Loại này cải biến tuy tạm thời còn không cách nào phán đoán là tiến bộ vẫn rút lui, nhưng ít ra là phù hợp tình huống trước mắt đấy."
+
+ "Ân, ta đối với Hình Ý Đạo coi được. Sự tình chính là như vậy, cùng tắc thì tư biến, biến tắc thì thông, quy tắc chung đạt. Nếu như một mực cố thủ quy tắc có sẵn, chết ôm trước kia đồ vật không làm một điểm cải biến, sớm muộn sẽ lâm vào suy sụp."
+
+ Có thể thi vào Thủy Mộc đại học, trương đạt tự nhiên là tự nhiên mình chỗ độc đáo, chỉ số thông minh chỉ cao hơn chớ không thấp hơn.
+
+ "Hình Ý Đạo đã quyết định đem tổng bộ bàn hồi trong nước, sau đó sẽ gặp bắt đầu ở cả nước thành lập phân công quản lý. Ta ý định tại Thủy Mộc trong sân trường thành lập một cái Hình Ý Đạo xã đoàn, bất quá ta chính mình không có thời gian gì, ngươi phải có ý lời mà nói.., đã giúp ta quản lý một chút."
+
+ Trương đạt nghe xong liền tới hào hứng; "Xử lý xã đoàn? Tốt nghĩ cách! Chỉ là của ta cũng là vừa vặn tiếp xúc Hình Ý Đạo, có thể đảm nhiệm sao?"
+
+ "Ha ha, không có việc gì, vừa mới đầu dạy người khác thì ra là chút ít kiến thức cơ bản, nếu gặp được phiền toái gì, ta lại ra mặt OK là được. Bất quá, đã muốn làm, khẳng định phải làm tốt, ta không hy vọng cái này xã đoàn cũng gần kề chỉ (cái) là trở thành một cái bài trí."
+
+ "Ta làm việc, ngươi yên tâm! Ha ha!"
+
+ Trương đạt đối với chính mình còn là phi thường có lòng tin đấy, từ nhỏ đến lớn, chỉ cần hắn chịu chăm chú đi làm một chuyện, có rất ít không thành công đấy.
+
+ "Lão đại, ngươi đừng nói nhiều như vậy, tranh thủ thời gian dạy ta Hình Ý Đạo a!"
+
+ Khi Lâm Hồng cùng trương đạt luyện công buổi sáng hoàn tất, thuận tiện đi căn tin đem bữa sáng cùng một chỗ mua.
+
+ Trở lại phòng ngủ về sau, Ngô đông từ lâu rời giường, đem ngày hôm qua chưa kịp tắm giặt quần áo cho tẩy sạch, thuận tiện đem trương đạt ngày hôm qua thay cho đến quần áo cũng cùng nhau tẩy rồi.
+
+ Trương đạt thấy thế cảm động đến nước mắt ào ào đấy, ôm lấy Ngô đông nói hắn quá hiền lành rồi, muốn lấy thân báo đáp.
+
+ Bọn hắn đùa giỡn phía dưới, không cẩn thận đụng ngã một trương ghế gỗ, loảng xoảng lang một tiếng, y nguyên nằm ngáy o.o.. Lý Kỳ đột nhiên bắn lên, hỏi; "Làm sao vậy, làm sao vậy?"
+
+ Trương đạt cười nói; "Không có việc gì! Nhanh học rồi, tranh thủ thời gian rời giường a."
+
+ Mọi người cùng nhau ăn điểm tâm thời điểm, Ngô đông đối với Lâm Hồng nói ra; "Lão đại, có chuyện muốn mời ngươi giúp một việc."
+
+ Trương đạt thấy hắn như vậy nhăn nhó, không khỏi nói; "Có việc liền trực tiếp nói quá, cùng lão đại còn khách khí làm gì."
+
+ Lâm Hồng cũng nói; "Lão Nhị nói đúng, đều là huynh đệ mình, có việc có thể nói thẳng. Như vậy nhăn nhăn nhó nhó có chút quá khách khí rồi. Ngươi có phải hay không muốn ước Trịnh Giai đồng học đi ra hẹn hò? Không có vấn đề, ta cái này giúp ngươi ước."
+
+ Ngô đông nghe xong Lâm Hồng lời mà nói.., mặt lập tức trướng đến đỏ bừng, vội vàng nói; "Không phải, không phải, không có việc này!"
+
+ "Ah ~~~" trương đạt thấy thế quái thanh kêu lên.
+
+ Lý Kỳ cũng đi theo hô; "Ah ~~~ "
+
+ Hai người bọn họ còn không biết Ngô đông đối với Trịnh Giai có ý tứ, giờ phút này nhìn thấy Ngô đông cái này bộ dáng, làm sao không biết chuyện gì xảy ra.
+
+ "Các ngươi đừng nghĩ lung tung.." Ngô đông vội vàng giải thích.
+
+ "Không cần giải thích, giải thích tựu là che dấu!" Trương đạt đánh gãy hắn mà nói, "Lão Tam, ta nói ngươi một cái đại nam tử hán, lại là Sơn Đông đàn ông, như thế nào như một đại cô nương giống như
+
+ Quá khó chịu nhanh. Ưa thích nữ hài thì thế nào? Đây không phải chuyện rất bình thường sao?"
+
+ Lâm Hồng gặp Ngô đông trên ót gân xanh đều cho gấp đi ra, vội vàng nói; "Tốt rồi, tốt rồi. Chúng ta với ngươi chỉ đùa một chút mà thôi. Ngươi nói đi, cụ thể sự tình gì?"
+
+ Lần này Ngô đông sảng khoái mà nói ra ý nghĩ của mình; "Ta muốn cùng ngươi học máy tính kỹ thuật." Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

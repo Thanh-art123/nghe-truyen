@@ -1,0 +1,61 @@
+Chương 30: KOCH Phương Pháp Huấn Luyện
+
+Tuy nói Lâm Hồng đối với ba năm qua một mực chỉ đứng Tam Thể Thức cũng không có ý kiến, nhưng hắn dù sao vẫn còn con nít, ở một trình độ nào đó, vẫn có loại tiểu hài tử ưa thích những thứ mới lạ, đó là thiên tính rồi, rốt cục có thể học được thực tế luyện pháp, hắn là cảm thấy cao hứng phi thường đấy.
+
+ Cho nên những ngày tiếp theo, ngoại trừ tiếp tục đứng Tam Thể Thức, hắn lại thêm mặt khác hoạt động, không thể không nhiều rút ra hai giờ đánh quyền.
+
+ Thân làm một cái HAM , Lâm Hồng vậy mà chưa từng có tham gia tương quan trận đấu, cái này không thể không nói là một cái tiếc nuối. Cho nên hắn quyết định quyết định tham gia năm nay CQWW DX contest, một phương pháp khiến cho cuộc sống đỡ buồn tẻ, một mặt lại kiểm tra xem trình độ của mình thế nào.
+
+ Thông qua lần trước cùng OH3LUS trò chuyện, Lâm Hồng trong nội tâm cũng có chút cảm xúc, muốn không ngừng tiến bộ, nhất định phải chủ động đi thử cái mới, không thể bởi vì ngươi tạm thời không có hứng thứ mà bỏ qua những vấn đề đó được.
+
+ Từ đó về sau, Lâm Hồng lần nữa cùng OH3LUS liên lạc qua mấy lần, kỹ càng hiểu được thoáng một phát CQWW DX trận đấu một ít chi tiết, tỉ mĩ, bởi vì đối phương đã tham gia nhiều lần như vậy trận đấu, kinh nghiệm phi thường phong phú, cho Lâm Hồng không ít trợ giúp cùng đề nghị.
+
+ CQWW DX contest chia làm ba cái hình thức phân tổ, cân nhắc đến chính mình thiết bị cùng hoàn cảnh nhân tố nguyên nhân, Lâm Hồng quyết định tham gia CW hình thức cá nhân. CW hình thức là gửi một bức điện tín, sử dụng công tắc điện tiếp nhận cùng gửi đi những đoạn mã Morse.
+
+ Mã Morse điện báo là một loại thông dụng tín hiệu, loại này tín hiệu này là thông qua những cách sắp xếp các tín hiệu khác nhau nhằm biểu thị những ký tự tiếng latin khác nhau, con số cùng dấu chấm câu các loại. Nó do Samuel Morse phát minh, cuối cùng trở thành toàn bộ thế giới điện báo vô tuyến một cái thông dụng tiêu chuẩn.
+
+ Tỷ như, chữ cái U dùng công tắc điện biểu thị tựu là "Tích tích tè", UG là "Tích tích tè tè tích tích" .
+
+ Sở dĩ lựa chọn CW hình thức dự thi, chủ yếu là bởi vì CW mạch xung tín hiệu đối với thiết bị yêu cầu tương đối thấp, bình thường cần một phần mười công suất so với yêu cầu thiết bị của SSB hình thức ( giọng nói hình thức ), hơn nữa tín hiệu truyền bá xa, hơn nữa không dễ dàng đã bị quấy nhiễu.
+
+ Quyết định dự thi về sau, Lâm Hồng mà bắt đầu vi trận đấu tiến hành chuẩn bị.
+
+ Những ngày này, hắn đều tại huấn luyện chính mình Mã Morse điện báo tốc kí cùng gửi đi năng lực.
+
+ Trước đó, hắn tuy nhiên nương tựa theo chính mình siêu cường trí nhớ, đối với sử dụng công tắc điện tiếp nhận cùng gửi đi Mã Morse điện báo tốc độ đều cũng không tệ lắm, nhưng lại là cảm giác được có chút không được tự nhiên.
+
+ Lúc trước hắn cách làm là tại trong đầu của mình thành lập một bảng mã, tỷ như cái nào chữ cái đại biểu là bao nhiêu tích bao nhiêu tè, đều trong đầu nhớ rõ rành mạch. Như vậy, hắn muốn gửi đi chữ cái "A", trước trong đầu tìm tòi A đối ứng mã hóa "tích tích", sau đó lại thông qua công tắc điện đem cái này lên tín hiệu phát đưa ra ngoài. Tiếp thu tín hiệu cũng là như thế này, mỗi lần nghe được "tích tích" thanh âm, đầu tiên cần trong đầu tìm tòi đối ứng chữ cái, sau đó lại ghi chép tại giấy viết bản thảo thượng.
+
+ Trên thực tế, loại này hiệu suất là tương đối thấp đấy, khi chậm còn làm được, nhưng là tốc độ một khi tăng lên đi lên, hắn cũng có chút cố hết sức cảm giác. Bình thường như vậy liên lạc hắn hoàn toàn không có vấn đề, nhưng là thông qua OH3LUS hắn hiểu rõ đến, đến lúc đó trận đấu thời điểm, toàn bộ thế giới mấy ngàn mấy vạn cái HAM đều tại cùng thời khắc đó gửi đi tín hiệu, muốn muốn đạt được rất tốt điểm tích lũy cùng thứ tự, tốc độ chậm khẳng định là không được.
+
+ Lâm Hồng cũng hỏi qua OH3LUS cụ thể phương pháp huấn luyện, đối phương nói cho hắn biết trên thế giới có một phương pháp huấn luyện gọi là "phương pháp huấn luyện KOCH” do một cái ID tên là N1IRZ người Mỹ công bố. Kỳ thật rất đơn giản.
+
+ Vừa lúc mới bắt đầu, theo hai chữ mẫu bắt đầu nhằm vào huấn luyện, tốt nhất là có một đài máy vi tính có thể tùy cơ hội tự động thông báo hai chữ mẫu tổ hợp mã điện báo tín hiệu, sau đó ở một bên lắng nghe, nhanh chóng đem nghe được nội dung ghi chép lại. Không ngừng tuần hoàn lặp lại huấn luyện, thẳng đến xác suất trúng đạt tới 90% đã ngoài. Sau đó lại dần dần đề cao chữ cái số lượng, ba cái, bốn cái.. Thậm chí hơn mười cái.
+
+ Thông báo tốc độ phải ngay từ đầu muốn tốc độ cao nhất tiến hành, không cho phép theo chậm đến nhanh. Mục đích làm như vậy, tựu là không cho phép ngươi tại trong ý nghĩ thành lập một trương như vậy đối ứng bề ngoài, muốn đem mã điện báo tín hiệu hoàn toàn chuyển biến làm chính mình bản năng, thật giống như bình thường nói chuyện đồng dạng, nghĩ cái gì thì nói cái đó, mà không phải trước hết nghĩ đến một cái ý tứ, sau đó lại chuyển đổi thành phù hợp ngôn ngữ, sau đó nói đi ra.
+
+ Cái này là có máy vi tính phụ trợ chỗ tốt một trong rồi.
+
+ Lâm Hồng tự nhiên là không có điều kiện như vậy, bất quá hắn suy nghĩ cái biện pháp, lại để cho OH3LUS dùng máy vi tính tùy cơ hội gửi đi một đoạn hai chữ mẫu tín hiệu, sau đó hắn đem thu được âm tần dùng máy nghe nhạc cá nhân thu lại, vì việc này, còn lãng phí Tôn Vũ một bản "Tiểu Hổ đội" ca khúc được yêu thích băng từ.
+
+ Tôn Vũ vừa lúc mới bắt đầu cũng không biết việc này, Lâm Hồng luyện xong ngày hôm sau hắn liền đem băng từ cầm tới trường học đi, còn đem máy nghe nhạc cá nhân cấp cho cho một vị MM nghe ca nhạc, bởi vì cái kia MM là tiểu Hổ đội trung thực Fans hâm mộ, kết quả trong tai nghe nghe được nội dung nhưng lại "Tích tích tè tè" kỳ quái.. Tôn hổ lúc ấy mặt đều xanh rồi, làm sao không biết thanh âm này tựu là Lâm Hồng buổi tối thường xuyên làm không biết mệt trêu ghẹo những vật kia.
+
+ Ngoại trừ huấn luyện Mã Morse điện báo tốc độ, Lâm Hồng bình thường cũng bắt đầu bắt tay vào làm chuẩn bị một ít phần cứng phương diện đồ vật, tỷ như vì trận đấu mà chuyên môn thu thập tài liệu chế tác anten, chế tác bản ghi chép dùng cho cuộc thi,.
+
+ CQWW_DX CW trận đấu thời gian là cuối tháng 11 hàng năm, hiện tại vẫn chỉ là đầu tháng mười một, thời gian còn có hai mươi ngày tả hữu, Lâm Hồng có nguyên vẹn thời gian dùng để chuẩn bị.
+
+ CQWW_DX trận đấu là một cuộc thi thế giới, hàng năm đều hấp dẫn lấy vô số HAM tham gia, là có thể tại thi đấu lấy được thành tích tốt, vậy thì chứng minh ngươi kỹ thuật tương đối ngưu bức, tại HAM nói chuyện tự nhiên cũng có phân lượng, còn được vô số người kính nể cùng sung bái.
+
+ Tại Lâm Hồng đâu vào đấy mà làm lấy chuẩn bị thời điểm, Trung Quốc địa phương khác cũng có không thiếu cũng bởi vì lần này trận đấu mà tích cực trù bị lấy. Lâm Hồng gần đây một thời gian ngắn thường thường nghe được có người tại radio thượng nói chuyện này, hơn nữa rất nhiều người đều tại hô bằng hữu gọi bằng hữu, vì tràng thi đấu này mà tích cực chuẩn bị.
+
+ Thời gian một ngày một ngày đi qua, cách CQWW DX contest bắt đầu thi đấu ngày cũng càng ngày càng gần rồi.
+
+ Đông Lăng thành phố phía đông vùng ngoại thành một cái tiểu viện ở bên trong, bốn người ước chừng mười bảy mười tám tuổi thanh niên đang tại vây ngồi chung một chỗ thương lượng, trước mặt bọn hắn, trên cái bàn gỗ có một tờ giấy trắng.
+
+ Nếu như Lâm Hồng ở đây, liếc một cái cũng nhận ra trên tờ giấy vẽ sơ đồ anten Bát Mộc, một tờ khác thì vẽ anten hình chữ V ngược.
+
+ Cái này mấy thanh niên đều là Đông Lăng thành phố vô tuyến điện câu lạc bộ chủ yếu thành viên, mà bọn hắn giờ phút này thảo luận đấy, đúng là có quan hệ tham gia lần này CQWW DX contest sự tình.
+
+ Mà tại phía xa ở ngoài ngàn dặm Bắc Kinh mỗ bộ trong đại viện, đồng dạng cũng có mấy cái thanh niên để việc này mà tích cực chuẩn bị lấy.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

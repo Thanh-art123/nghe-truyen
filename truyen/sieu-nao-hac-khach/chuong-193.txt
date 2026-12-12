@@ -1,0 +1,61 @@
+Chương 193
+
+trình thiết kế ngôn ngữ, nó định nghĩa các loại lượng biến đổi cùng tham số, cũng cung cấp rất nhiều tại đẳng cấp cao ngôn ngữ để khống chế máy tính, dù tuần hoàn hay chi nhánh.
+
+ Đã có cái Shell này , có thể nói, hệ thống đã qua LINUS cải tạo này, công năng đã hoàn toàn có thể so sánh với DOS hệ thống rồi, càng quan trọng hơn là, cái này hệ điều hành là mã nguồn mở, Lâm Hồng có thể xem xét tất cả đoạn code một cách chi tiết, mà DOS hệ điều hành thì là một cái hộp đen, hoàn toàn không biết tầng dưới chót vận hành cơ chế.
+
+ Lâm Hồng lập tức thích cái hệ thống này , LINUS quả nhiên lợi hại, vậy mà đem một cái hệ điều hành bị cắt bỏ gần hết cải tạo đến trình độ như vậy!
+
+ Bởi vì cái này hệ thống bên trong không có một chương trình nào duyệt web tương tự như TELNET, cũng không có phần mềm đọc gửi email, Lâm Hồng tạm thời ra khỏi MINIX, một lần nữa lựa chọn MSDOS hệ thống tiến vào.
+
+ Hắn đầu tiên nhận email, phát hiện LINUS tại vài ngày trước tựu cho mình phát một phong email, hỏi thăm phải chăng đã nhận bưu kiện mà hắn gửi qua?
+
+ Lâm Hồng lập tức hồi âm, bảo hôm nay vừa lấy được, không thể chờ đợi được mà đem hắn lắp đặt đến trong máy vi tính, đối với bên trong công năng cường đại cảm thấy phi thường sợ hãi thán phục, hắn về sau cũng sẽ tham gia cải tạo, sửa chữa cho hệ thống này, hy vọng có thể giữ liên lạc mà chia sẻ tiến độ.
+
+ Cuối cùng, Lâm Hồng còn nhắc tới mình đã biên soạn một cái phần mềm chat trên cơ sở giao thức IRC, hắn sẽ mau chóng đem cái này phần mềm chat đưa đến MINIX hệ thống , như vậy, bọn hắn có thể kịp thời tiến hành online liên hệ.
+
+ Email phát ra sau, không đến hai phút thời gian, không đợi Lâm Hồng rời khỏi email hệ thống, tựu nhắc nhở có email mới đến.
+
+ Lâm Hồng chứng kiến email tiêu đề về sau hơi sững sờ, không nghĩ tới LINUS giờ cũng đang online.
+
+ "Này, bằng hữu, thật cao hứng rốt cục thu được ngươi hồi âm! Dựa theo thời gian suy tính, cái bưu kiện đó cũng phải đến vài ngày rồi chứ, xem ra nó bị trễ mấy ngày. Ngươi nói cái kia phần mềm chat ta rất cảm thấy hứng thú, phi thường chờ mong ngươi đem nó vào trong hệ thống này, ngươi biết, phần mềm trong hệ thống này quá ít và đơn điệu. Mà ta thì bởi vì bề bộn sữa chữa những Bug ở tầng dưới, tạm thời không có thời gian chú ý những nội dung này. Đúng rồi, trong đoạn thời gian này, ta có tăng thêm mấy công năng cho hệ thống, nếu ngươi dùng bọn nó thì xem ở phần file đính kèm nhé.
+
+ Bằng hữu của ngươi LINUS."
+
+ Lâm Hồng lập tức đem cái này phong email bên trong đích hai cái file đính kèm download xuống.
+
+ Một cái rất nặng còn một cái là một file văn bản.
+
+ Lâm Hồng đem file văn bản mở ra, đọc lên.
+
+ "GCC?"
+
+ Hắn thấy trong file văn bản này chủ yếu là hướng dẫn cách cài đặt GGC.
+
+ "Dĩ nhiên là trình biên dịch ngôn ngữ lập trình !"
+
+ Nhìn đến nội dung, Lâm Hồng lập tức con mắt sáng ngời.
+
+ Hắn đang vì vấn đề này mà phiền não, bởi vì lúc trước hắn dùng MINIX hệ điều hành thời điểm, căn bản không có tìm ra được phần mềm nào để lập trình, bởi vậy hắn chẳng làm được gì.
+
+ Bởi vì hệ điều hành đều bất đồng, nên mỗi phần mềm biên dịch như thế chỉ có thể sử dụng trên một hẹ điều hành, căn bản không thể sử dụng ở hệ điều hành khác.
+
+ GCC tên đầy đủ là "Trình biên dịch ngôn ngữ C GNU ", đây là một bộ phần mềm dưới dạng giấy phép công cộng GNU GPL (cứ hiểu là nó miễn phí). Tại rất nhiều Unix hệ điều hành có thể thấy nó, công năng rất mạnh.
+
+ LINUS đem nó đã tiến hành sửa chữa, khiến cho có thể thuận lợi cài đặt đến MINIX hệ điều hành ở bên trong, bởi như vậy, có thể thành công tại nơi này hệ điều hành trực tiếp lập trình phần mềm, mà không cần chuyên môn đi hệ điều hành khác làm.
+
+ GCC trình biên dịch cài đặt thành công, cùng BASH chương trình đồng dạng, có trọng yếu ý nghĩa.
+
+ Lâm Hồng đối với cái này cũng hiểu được phi thường kích động, hắn lập tức dựa theo file bên trong nói rõ, đem GCC trình biên dịch thuận lợi cài đặt vào MINIX.
+
+ Hắn cũng không có đình chỉ, mà là lần nữa khởi động lại hoán đổi về DOS đem toàn bộ code của CQCQ copy vào đĩa mềm, lại lần nữa khởi động lại tiến vào MINIX hệ thống, từ toàn bộ code được copy từ đĩa mềm, hắn đã thành công đem CQCQ coding lại trên hệ thống MINIX!
+
+ Tại DOS, để thuận tiện cho Phyllis sử dụng hắn đã cải tạo đồ hình hóa giao diện cho dễ dụng.
+
+ Nhưng là tại MINIX, tạm thời không cho phép dùng chuột, đồ hình hóa giao diện hoàn toàn bị từ bỏ, những đoạn code chính phục vụ nguyên lí hoạt động của nó. Bởi vì CQCQ bản thân nó là code ngôn ngữ C, cho nên Lâm Hồng quá trình coding rất thuận lợi, nhằm vào giao diện tiến hành một lần nữa thiết kế về sau, hắn sử dụng GCC đem chương trình này biên dịch ra.
+
+ Lâm Hồng đưa vào tài khoản cùng mật mã, tiến hành đăng nhập, kết quả phát hiện vì quá vội nên có một lỗi nhỏ, hắn lại sửa và biên dịch lại.
+
+ Lần nữa khởi động về sau, rốt cục hết thảy bình thường. Đưa vào tài khoản cùng mật mã, Lâm Hồng thuận lợi đăng nhập được rồi.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

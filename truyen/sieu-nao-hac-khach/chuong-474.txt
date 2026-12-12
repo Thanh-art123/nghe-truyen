@@ -1,0 +1,113 @@
+Chương 470: Chương 470 Kỳ phùng địch thủ
+
+Tràn đầy, danh như ý nghĩa, chính là đồ đựng đã đầy, đồ từ bên trong chạy ra.
+
+ Tại máy vi tính trong lĩnh vực, tràn đầy bình thường chỉ là Ram bên trong "Sạn" kết cấu tràn đầy."Sạn" là Ram bên trong một cái tương tự với bình số liệu kết cấu, bên trong dựa theo "Trước vào sau ra" quy tắc bảo tồn các loại lượng biến đổi cùng chỉ lệnh.
+
+ Bình thường số hiệu, tại sạn đầy thời điểm, liền có thể tiến hành phán đoán, sau đó tiến hành tương ứng xử lý, sẽ không tại hắn đầy lúc sau, còn tiếp tục hướng trong đó ép vào số liệu, mà là sẽ dừng lại ép vào, hoặc là trống rỗng sạn bên trong số liệu, lại tiếp tục ép vào.
+
+ Mà rất nhiều lập trình viên trong biên chế ghi phần mềm thời điểm, thường thường sẽ đối với một bước này tiến hành quên, hoặc là quên mất đối một bước này tiến hành kiểm tra.
+
+ Mọi người đều biết tràn đầy nguy hại, nhưng là vẫn là tồn tại rất nhiều như vậy ví dụ, nguyên nhân ngay tại ở quá trình này là lập trình hàm số tự động tiến hành, tỷ như C ngôn ngữ, chỉ cần lập trình viên chính mình biên soạn một cái hàm số, khẳng định như vậy sẽ có một cái "Sạn" kết cấu bị tạo dựng lên, cái này hàm số bên trong lượng biến đổi cùng số liệu toàn bộ ép vào cái này sạn ở bên trong, sau đó lại dựa theo thi hành thứ tự, từng bước từng bước bắn ra.
+
+ Hàm số là trình tự bên trong tất nhiên sẽ dùng đến, hơn nữa là đại lượng dùng đến, nói cách khác, sạn cái này kết cấu cũng là tùy ý có thể thấy được , nhưng là nếu là không đúng trong đó biên giới điều kiện làm nghiêm khắc kiểm tra nói, rất có thể liền có thể sinh ra tràn đầy lỗ hổng, nhất là một ít đề cập đến thao tác hạch tâm số liệu hàm số.
+
+ Lâm Hồng đối loại này lỗ hổng lợi dụng quả thực là thuận buồm xuôi gió, ban đầu hắn phá giải (Crack) Đức Châu máy móc dụng cụ máy tính thời điểm, sử dụng phương thức chính là giảm xóc khu tràn đầy phá giải (Crack), thành công khiến máy tính một cái giảm xóc khí tràn đầy, sau đó thi hành hắn phá giải (Crack) số hiệu.
+
+ Còn lần này, hắn nghĩ việc cần phải làm cũng giống như vậy, như là đã phát hiện như vậy tràn đầy khả năng, hắn kế tiếp phải làm, chính là muốn biện pháp đem chính mình số hiệu cắm vào đi vào, sau đó thông qua tràn đầy phương thức, thi hành chính mình không trao quyền số hiệu.
+
+ Phương thức này. Có điểm giống là cho một cái bình nhỏ càng không ngừng ép vào đồ, sau đó lại đối phương đầy thời điểm, mặt khác tại chỗ miệng bình tiếp một chỗ ngoặt uốn cái ống, đem dữ liệu luồng hướng dẫn từ chính mình cái ống bên trong qua một lần. Sau đó lại đem dữ liệu luồng dẫn hồi trong bình.
+
+ LINUX có chỗ tốt, rất nhiều thứ cũng có thể lấy cắm kiện hình thức tiến hành lắp đặt, vì có thể làm cho APACHE vận hành, Lâm Hồng trực tiếp đem hai trong một UNIX văn kiện hệ thống đeo năm đi vào, sau đó lại đem cùng Lam Quân giống nhau phiên bản APACHE lắp đặt tại bổn địa, tái sử dụng điều chỉnh thử công cụ tiến hành theo dõi điều chỉnh thử.
+
+ Đây là một cái tỉ mỉ việc, từ điều chỉnh thử công cụ bên trong chỗ đã thấy nội dung. Đều là 16 tiến chế máy móc mã, nếu muốn đọc hiểu trong đó mấu chốt số hiệu, phải cần đối tổng hợp cùng máy móc mã tương đương hiểu rõ.
+
+ Lâm Hồng có định hướng đối với cái này tràn đầy lỗ hổng tiến hành điều chỉnh thử, tương đối mà nói tiến triển vẫn là rất nhanh, từng bước từng bước đến gần hắn muốn lấy được kết quả.
+
+ Lâm Hồng tại điều chỉnh thử số hiệu thời điểm, cái khác người cũng không còn nhàn rỗi.
+
+ Lưu Huy tiếp tục đối với Lam Quân mục tiêu tiến hành hồng thủy công kích, không những mình trên máy móc lắp đặt rồi cái này phần mềm, hắn trả lại cho cái khác mấy đài vận hành windows hệ thống máy móc cũng lắp đặt rồi cái này phần mềm. Gia tăng một chút công kích độ mạnh yếu.
+
+ Đáng tiếc là, hắn cái phương pháp này, thật sự là vô cùng đơn sơ rồi điểm. Kéo dài sử dụng giống nhau máy móc tiến hành công kích. Đối phương rất dễ dàng đem IP gia nhập loại bỏ sổ đen, đối với hắn tất cả giả tạo thỉnh cầu cũng không ngữ hưởng ứng, lời như vậy, hắn làm chỉ có thể là vô dụng công.
+
+ Hơn nữa, Lâm Hồng đại khái biết một chút hắn sử dụng phần mềm, hắn toàn cục theo hồng thủy công kích, thật sự là vô cùng nguyên thủy rồi, như vậy điểm máy móc công kích, hiệu quả khẳng định không tốt .
+
+ Chân chính muốn đạt đến làm cho đối phương cự tuyệt phục vụ hiệu quả, phải cần sử dụng DDOS. Cũng chỉ là phân bố thức cự tuyệt phục vụ công kích, sử dụng hàng trăm hàng ngàn đài máy móc đồng thời đối mục tiêu tiến hành số liệu gió lốc oanh tạc, như vậy, đối phương không cách nào phân biệt chính xác IP nơi phát ra, mới có thể có một chút hiệu quả.
+
+ Ngoài ra, hồng thủy công kích trên thực tế cũng là có rất nhiều loại. Lưu Huy sử dụng loại này, là cơ bản nhất đơn giản nhất một loại, là đơn thuần S YN hồng thủy, cũng chỉ là tại một lần nắm tay thời điểm chính là cái giả dối xin phép, không có hữu hiệu nguyên quán chỉ.
+
+ Tình huống như thế, có chút tương tự với, đột nhiên có người gọi điện thoại tới đây cắt đứt, làm Serverside trở về gọi quá khứ thời điểm, lại phát hiện đối phương số điện thoại căn bản không tồn tại.
+
+ Mà hết lần này tới lần khác Serverside đầu óc cũng không phải là rất thông minh, hoặc là nói, đề cập hắn người tạm thời không có suy nghĩ đến điểm này, cho nên hắn liền thật sự cho là có người gọi điện thoại cho hắn, cho nên cầm lấy điện thoại vẫn trần truồng , chờ đối phương tiếp nghe. Mà hắn bản thân đồng thời chỉ có thể tiếp nghe nhất định số lượng điện thoại, làm người như vậy mấy càng nhiều, hắn tất cả điện thoại đều cho cầm lên, người khác liền đánh không vào đến đây, tương đương với hắn cự tuyệt phục vụ rồi.
+
+ Lưu Huy phần mềm sở thực hiện chức năng, chính là chỗ này cái giả tạo gọi điện thoại quá trình.
+
+ Nguyên lý này là chính xác, nhưng là tại hiện tại trường hợp này bên trong lại cũng không thích hợp sử dụng, vài cái số điện thoại mà thôi, chỉ cần Serverside nhân viên quản lý nói với hắn, cái này vài cái mã số là giả, đừng động tới hắn, là có thể tránh khỏi cự tuyệt phục vụ tình huống xuất hiện.
+
+ Lưu Huy chính mình cũng nên biết tình huống này, nhưng là hắn cũng không còn biện pháp, hắn có thể đủ việc làm có hạn, đối phương sử dụng hệ thống, đại bộ phận đều là không phải là WINDOWS sêri, hắn căn bản không có đất dụng võ, chỉ có thể thông qua cái này phương thức đến nổi bật sự hiện hữu của mình cùng tầm quan trọng.
+
+ Tiểu Tưởng đã đem chính mình hệ thống cũng phối trí hoàn tất, hắn hiện tại bắt đầu thi hành Tiền đội trưởng giao cho nhiệm vụ của hắn, đem Lam Quân bên kia mạng lưới topol kết cấu cho vẽ đi ra, làm mọi người có cái tham khảo.
+
+ Mạng lưới topol kết cấu, thật ra thì chính là máy tính liên tiếp phương thức, xem một chút đối phương máy tính, rốt cuộc là tinh hình liên tiếp, vẫn là vòng tròn, cũng hoặc là giao nhau liên tiếp.
+
+ Mỗi một máy tính, có thể xem là một cái điểm, ở giữa dây mạng lưới chính là một cái liên tiếp đoạn thẳng, như vậy đem toàn bộ kết cấu trừu tượng đi ra, liền tạo thành Internet topol kết cấu.
+
+ Nếu muốn dọ thám biết cái này kết cấu , có thể đi thực địa tra xét, dĩ nhiên cũng có thể thông qua kỹ thuật thủ đoạn đến thực hiện.
+
+ Hắn nguyên lý, chính là theo dõi dữ liệu luồng động tiết điểm đường nhỏ, thông qua hắn trở về số liệu, là có thể đem toàn bộ kết cấu cho suy đoán ra đến.
+
+ Thông qua rà quét mạng lưới bên trên còn sống máy móc, được biết rồi đối phương IP. Mà nếu muốn biết từ đối phương cái kia quá máy móc cùng mình ở giữa, rốt cuộc trải qua bao nhiêu cái tiết điểm, là có thể sử dụng hệ thống bên trong riêng mạng lưới mệnh lệnh đến thực hiện.
+
+ Tỷ như tại UNIX hệ thống xuống, trực tiếp sử dụng Tra ce thịtte mệnh lệnh, là có thể trực tiếp đem mình và mục tiêu máy móc đường nhỏ cho tìm kiếm đi ra.
+
+ Thông qua những thứ này phản hồi về đến tin tức, rất dễ dàng liền có thể đem toàn bộ Internet topol kết cấu cho vẽ đi ra.
+
+ Chỉ bất quá, nếu như bằng tay lời nói, quá trình này có chút phức tạp, cũng may bọn họ người cũng nhiều, làm lên tới cũng thuận tiện.
+
+ Lão Vương giờ phút này đang làm gì đấy?
+
+ Hắn rà quét rồi một trận đối phương máy móc, cũng không có phát hiện cái gì có thể lợi dụng lỗ hổng, bình thường thủ đoạn không thể thực hiện được, hắn liền muốn làm điểm đặc biệt. Hắn lão bản hành là nghiên cứu Virus, tự nhiên nghĩ tại cái này phía trên nghĩ cách.
+
+ Tạm thời hai biên soạn một cái Virus, vậy khẳng định là không thực tế, Virus cũng không phải là tùy tùy tiện tiện là có thể làm ra đến, trong chuyện này sở đề cập đến đồ quá nhiều, có đôi khi còn phải dựa vào vận khí cùng thiên phú.
+
+ Trong lòng hắn nghĩ là, đem chính mình trước kia nghiên cứu một cái worm Virus sửa chữa một chút, sau đó tìm một cơ hội cho đối phương len lén lây đến thông qua phương thức này đến đạt được đối phương tác chiến tình báo.
+
+ Nghĩ như vậy, lão Vương liền đối với Lâm Hồng nói; "Bọn họ phòng được thật là nghiêm mật a, hoàn toàn không có bất kỳ thừa dịp cơ hội. Ngươi bên này như thế nào? Có biện pháp gì hay không?"
+
+ Lâm Hồng chi tiết nói; "Bọn họ sử dụng là APACHE, nhưng là không phải là mới nhất bản, ta phát hiện một cái tràn đầy lỗ hổng, hiện tại đang nghiên cứu, làm sao thật tốt lợi dụng chỗ sơ hở này."
+
+ "Nga?" Lão Vương nghe vậy ánh mắt sáng lên, "Nếu có thể làm lên nói. . . Ta tính toán đem trước kia nghiên cứu một cái worm đổi đổi."
+
+ "Cái chủ ý này không tệ." Lâm Hồng khẽ mỉm cười, "Hẳn là rất nhanh, ta điều chỉnh thử được không sai biệt lắm."
+
+ Lâm Hồng cùng lão Vương thương lượng hảo lúc sau, hai người tiếp tục lấy tay trong tay mình công tác.
+
+ Thời gian một chút xíu trôi qua.
+
+ Hồng Quân đối Lam Quân tạm thời không có biện pháp gì, Lam Quân đồng dạng cũng là như thế.
+
+ "Như thế nào, tìm được đối phương Server rồi không có?" Lý Ngọc Sơn đi vào Đinh Hoa Huy bên người hỏi.
+
+ "Tìm được rồi!" Đinh Hoa Huy nhả ra Khí đạo, "Đối phương thật đúng là giảo hoạt, khẳng định là sử dụng dùng để ngụy trang trả lời trình tự, ta nhiều lần đều muốn cái này đài máy móc cho quên tới."
+
+ Lam Quân tin tức đối kháng đại đội người, tìm nửa ngày đều không có tìm được đối phương Server IP địa chỉ là người , vừa mới bắt đầu thời điểm, còn tưởng rằng đối phương không tuân theo rồi quy định, cũng không có đem Server cho tiến vào đến mạng lưới bên trong.
+
+ Nhưng là kỳ quái là, đạo diễn bộ cũng không có gợi ý nói, đối phương đã muốn không tuân theo quy định. Điều này nói rõ, đối phương khẳng định là sử dụng thủ đoạn gì đem cái này đài Server cho che dấu rồi.
+
+ Cho nên, Lý Ngọc Sơn phía trước làm cho lấy đệ tử Đinh Hoa Huy tự mình phụ trách điều tra. Đinh Hoa Huy trải qua cẩn thận phân tích, cuối cùng vẫn là bị hắn phát hiện dị thường, thành công đem đối phương Server cho xác định xuống tới.
+
+ Đinh Hoa Huy tiếp tục nói; "Căn cứ ta điều tra ra tin tức, bọn họ hệ thống, hẳn là FREEBSD."
+
+ "Xem ra đối phương cũng có cao thủ trấn giữ a!" Lý Ngọc Sơn có chút ngoài ý muốn nói.
+
+ Điểm này, cùng bọn họ phía trước sở nắm giữ tình báo cũng không phù hợp.
+
+ Dựa theo Lam Quân ngành tình báo sở cung cấp tài liệu, nói đối phương hẳn là không có gì cao thủ, chỉ là từ địa phương bên trên mời vài cái không chính hiệu quân trợ trận, cùng bọn họ so với, quả thực không biết nhắc tới .
+
+ Bây giờ nhìn lại, tình huống tựa hồ có điều xuất nhập.
+
+ "Đích xác là cao thủ." Đinh Hoa Huy gật đầu, "Bọn họ Server mở rồi 80 port, nhưng là đăng ký cần tiến hành IP nghiệm chứng, hơn nữa cái này nghiệm chứng cũng không phải là căn cứ vào WEB trình tự, mà là căn cứ vào số liệu bao IP nghiệm chứng, mở phục vụ cũng vô cùng ít, quả thực có thể nói kiên cố như thiết môn."
+
+ Đinh Hoa Huy ý tứ chính là, hắn căn bản bắt cái này đài Server không có bất kỳ biện pháp nào. Trừ bỏ 80 port, cái khác tất cả port đều cho đóng cửa, mà hết lần này tới lần khác cái này 80 port vẫn là căn cứ vào số liệu bao IP nghiệm chứng, coi như là giả tạo IP tiến vào, còn phải đưa vào người sử dụng danh cùng mật mã, nếu muốn thành công đột phá, khó càng thêm khó.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

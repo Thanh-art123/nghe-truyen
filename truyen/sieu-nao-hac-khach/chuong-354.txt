@@ -1,0 +1,101 @@
+Chương 351: Thiên nhãn
+
+Đem thông thường Logic mạch điện thực hiện đi ra lúc sau, Lâm Hồng dị thường hưng phấn.
+
+ Cái này có thể lý giải, dù sao đây là hắn tại trong đại não bước ra trọng yếu một bước, tới rồi cái trình độ này, hắn Siêu não hệ thống đã muốn xuất hiện ánh rạng đông, đây cũng là thân thủ của hắn chế tạo ra đến phần cứng.
+
+ Rèn sắt khi còn nóng, hắn lập tức bắt đầu bắt tay vào làm tiến hành Phép cộng máy chế tạo.
+
+ Cơ số hai phép cộng nguyên tắc trên thực tế là cùng thuật toán không sai biệt lắm, cũng là vị cùng vị đối ứng gia tăng, tỷ như hàng đơn vị thêm hàng đơn vị, mười vị thêm mười vị, đề cập đến thêm con số thời điểm khác tính. Cơ số hai cũng kém không nhiều lắm, cũng là đối ứng gia tăng, hắn căn bản nguyên tắc vi
+
+ 0 + 0 0
+
+ 0 + 1 1,
+
+ 1 + 0 1,
+
+ 1 + 1 0 + thêm con số 1.
+
+ Căn cứ quy tắc này, đem kết quả phân biệt dùng hai bộ phận đến biểu thị, một bộ phận vi "Cùng", mặt khác một bộ phận vi "Thêm con số", hai bộ phận này có thể tách ra tiến hành tính toán, cứ như vậy so thuật toán phép cộng muốn đơn giản không ít.
+
+ Một vị cơ số hai phép cộng là đơn giản nhất, kết quả của nó dùng một vị "Cùng" cùng một vị "Thêm con số" đến biểu thị là được rồi, hắn cực đại chính là 1 thêm 1, cùng là 0 thêm con số vi 1, biểu thị trị số vi "2" .
+
+ Mà muốn tiến hành càng lớn trị số gia tăng, chỉ cần sử dụng..song song tính toán, đối âm mấy tiến hành phát triển là được.
+
+ Thực hiện đơn giản nhất bộ phận, tiến hành phát triển liền dễ dàng nhiều, trên căn bản liền chỉ là một cái tái diễn quá trình, chỉ cần kỹ thuật cho phép tùy ý thực hiện bao nhiêu vị cũng có thể.
+
+ Bởi vì hiện tại CPU vị mấy đã đạt đến 32 vị, Lâm Hồng cũng tính toán trực tiếp thiết kế một cái 32 vị Phép cộng máy.
+
+ Bởi vì CPU thiết kế đã có có sẵn tham khảo tài liệu, Lâm Hồng kế tiếp quá trình hoàn toàn là một cái "Thể lực sống", không có gì tính khiêu chiến, cần chỉ là tinh lực cùng thời gian.
+
+ Bất quá, bởi vì hắn Phép cộng máy là vì thực lúc thao tác hệ thống mà thiết kế, hắn cũng không có rập khuôn INTEL hoặc là AMD thiết kế, mà là tiến hành nhất định sửa chữa.
+
+ Hắn đem 32 vị Phép cộng máy trực tiếp chia ra làm hai, chia làm thấp 16 vị Phép cộng máy cùng cao 16 vị Phép cộng máy, lại đem thấp 16 vị Phép cộng máy thêm con số vận chuyển thành tựu lựa chọn tín hiệu, dùng cho lựa chọn cao 16 vị Phép cộng máy cùng thi đậu 27 vị thêm con số vận chuyển.
+
+ Thứ 27 vị thêm con số vận chuyển là dùng đến tại tràn ra Logic phán đoán bên trong sử dụng.
+
+ Thông qua như vậy xử lý, đem một cái 32 vị Phép cộng máy đơn giản hoá 4 liền thành rồi hai cái 16 vị Phép cộng máy, cuối cùng lại lấy 4 vị vi đơn nguyên phân chia vi nhỏ hơn khuông khối, những thứ này khuông khối kết cấu trên căn bản là nhất trí.
+
+ Như vậy một thiết kế, Lâm Hồng liền chỉ cần đem tinh lực tập trung ở 4 vị Phép cộng máy phía trên, đem tổng cộng 8 cái đơn nguyên toàn bộ thực hiện lúc sau, tái sử dụng một loại truyền lại ăn khớp thông lộ đem giải toán kết quả truyền lại đi qua, cuối cùng là có thể cho ra cuối cùng cũng kết quả.
+
+ Nghĩ thông suốt điểm này lúc sau, Lâm Hồng rất nhanh ngay tại bản vẽ Thượng tướng toàn bộ Phép cộng máy ăn khớp bản thiết kế tìm ra ngoài.
+
+ Đang tiến hành rồi một lần ăn cơm, bổ sung năng lượng lúc sau, hắn tiếp tục khởi động Công tắc Protein sinh ra khí, tại đầu óc của mình nội bộ sinh ra cần Công tắc Protein.
+
+ Những thứ này Công tắc Protein thể tích phi thường nhỏ, mặc dù là phân tử kết cấu, nhưng là hắn thể tích so với thông thường phân tử nhỏ hơn rất nhiều, đường kính đại khái chỉ có 20 Nano chiều dài, mà bây giờ Intel mới nhất CPU chế tạo công nghệ là 035 micrômét, cũng chỉ là 350 Nano.
+
+ Lâm Hồng tại trong đại não bộ sinh ra những thứ này Công tắc Protein, số lượng tuy nhiên khổng lồ, nhưng là thể tích nhỏ, căn bản cảm thụ không ra. Bất quá hắn vẫn là có thể rõ ràng cảm giác được những thứ này Công tắc Protein sở sinh ra bộ vị, ở vào Lâm Hồng trán hai hàng lông mày trong lúc đó chỗ sâu địa phương.
+
+ Cảm giác như vậy, giống như chính mình tạo thành rồi con mắt thứ ba giống nhau, Lâm Hồng tra xét tài liệu, hắn đoán, cái chỗ này rất có thể là một cái tại y học bên trên bị gọi là "Tùng quả thể" địa phương.
+
+ Tùng quả thể ( tiếng Anh pinealbady, phải là pineal bady mới đúng t g vl ), ở vào giữa não não trước đồi cùng khâu não trong lúc đó. Làm một màu nâu đỏ đậu hình dáng tiểu thể. Vi trưởng 5~8 MM, rộng rãi vi 3~5 MM hôi màu đỏ hình bầu dục tiểu thể, trọng 120~200MG, ở vào thứ ba não thất đỉnh, cố lại xưng là Não thượng tuyến.
+
+ Tùng quả thể là Tây y thuyết pháp, Lâm Hồng tại cái khác bộ sách bên trên đã từng đã từng gặp giới thiệu, nói trúng quốc lộ gia tướng cái chỗ này xưng là "Thiên nhãn", mà Phật gia thì kêu nó "Thức hải" .
+
+ Lâm Hồng không biết tại sao Công tắc Protein sẽ xuất hiện ở cái địa phương này, cũng không biết cái chỗ này cùng người Tinh Thần lực có quan hệ gì, tóm lại Tùng quả thể là nhân thể bên trong một cái vô cùng kỳ lạ kết cấu.
+
+ Lâm Hồng rất thích "Thiên nhãn" cái này thuyết pháp, cho nên hắn trực tiếp đem Siêu não hệ thống CPU mệnh danh là "Thiên nhãn" .
+
+ Lâm Hồng tại thực hiện Logic mạch điện cùng Phép cộng máy trong quá trình, hắn liên tiếp mạch điện máy phát là vẫn mở ra, tần số định tại 133MHZ, cái này tần số là INTEL công ty mới nhất CPU lao nhanh MMX công tác tần số, tuy nhiên cái này CPU đã muốn hoàn thành được không sai biệt lắm, nhưng là lại còn không có chính thức tuyên bố, đoán chừng còn có một gần hai tháng liền có thể đối ngoại chính thức đẩy ra.
+
+ Bế quan vẻn vẹn một ngày sau đó, Lâm Hồng liền đem Phép cộng máy cho thực hiện ra ngoài.
+
+ Đây đã là một cái tương đối phức tạp kết cấu rồi, tuy nhiên suy nghĩ tới toàn bộ CPU mà nói, nó chỉ là đơn giản nhất tạo thành bộ phận, giống như một bộ máy móc đinh ốc giống nhau, nhưng là tại lúc ban đầu thời điểm, chế tạo đinh ốc cũng không phải là chuyện dễ dàng, nhớ ngày đó, Trung Quốc liền cái này nho nhỏ đồ đều muốn từ nước ngoài nhập khẩu.
+
+ Phép cộng máy chế tạo ra đến đây, Lâm Hồng chơi đến bất diệt nhạc hồ.
+
+ Hắn giản lược đơn bắt đầu, dùng 32 cái Công tắc Protein biểu thị số cộng, mặt khác 32 cái Công tắc Protein biểu thị số bị cộng, sau đó khởi động giải toán, trong nháy mắt, bị dùng làm vận chuyển Công tắc Protein liền có biến hóa, vận chuyển rồi chính xác trị số.
+
+ Lâm Hồng hiện tại quan sát kết quả, hay là muốn đi mấy nút mở, tỷ như giả thiết kết quả là 2 như vậy phía trước từ trái sang phải, phía trước ba mươi Công tắc Protein đều là tách ra trạng thái, thứ ba mươi mốt cái là khép lại trạng thái, thứ ba mươi hai cái cũng là tách ra trạng thái.
+
+ Đây là Lâm Hồng tự tay thiết kế, mặc dù biết trong đó khẳng định không có sai lầm, nhưng là hắn vẫn là thêm được bất diệt nhạc hồ, đem thuật toán chuyển đổi vi cơ số hai, tính toán hoàn thành lúc sau, lại đem cơ số hai chuyển đổi hồi thuật toán.
+
+ So sánh một chút tiêu chuẩn đáp án, kết quả chính xác, phát hiện là chính xác, liền cao hứng phi thường cùng hưng phấn.
+
+ Đây là một cái nhiều hạn chế cùng khô khan quá trình, nếu như là không hiểu người nhìn đến hiện thực trong sinh hoạt một cái như vậy trang bị, nhất định sẽ cho là chỉ là một cái món đồ chơi.
+
+ Bất quá, năm đó chính là một cái như vậy món đồ chơi, cuối cùng trở thành bây giờ chức năng cường đại máy vi tính, nhỏ đến làm số học giải toán, lớn đến lên trời xuống đất, đều không thể rời bỏ cái này nó phụ trợ.
+
+ Lâm Hồng đem liên tiếp mạch điện một lần nữa thiết kế một chút, cộng thêm xoay tròn mạch điện lúc sau, liên tiếp mạch điện bản vẽ liền bước đầu xác định xuống tới, hắn đem sơ đồ mạch điện đều tập trung vào một cái diêm hộp lớn nhỏ cỡ nhỏ bo mạch chủ bên trên, hắn năng lượng nơi phát ra là nạp điện pin, cùng di động không sai biệt lắm, sau đó lại thiết kế một cái tương đối bề ngoài tương đối khéo đưa đẩy vỏ ngoài, đúng lúc có thể đem bo mạch chủ cùng pin cùng nơi cất vào đi.
+
+ Sau đó Lâm Hồng liền đem bản vẽ phát cho rồi Phan Phán, đột nhiên hắn tìm nhà máy cho hắn làm bên trên một nhóm như vậy trang bị, nhóm đầu tiên số lượng hai trăm cái, xem như hàng mẫu đến làm, yêu cầu vỏ ngoài sử dụng cường độ vô cùng cao hợp kim titan, không cần suy nghĩ phí tổn vấn đề.
+
+ Tuy nhiên người khác lấy đến cái này bản vẽ cũng trên căn bản nhìn không hiểu cái gì, nhưng là vì tránh khỏi phiền toái, Lâm Hồng khiến Phan Phán bí mật tiến hành chuyện này, tìm nhà máy gia công thời điểm, chia làm vài cái trình tự tách ra tiến hành, tỷ như bo mạch chủ in ấn một cái xưởng, nguyên linh kiện hàn một cái xưởng, hợp kim titan vỏ ngoài sản xuất một cái xưởng, cuối cùng lắp ráp thì từ người mình đến tự mình hoàn thành.
+
+ Phan Phán cũng không biết vật này rốt cuộc là cái gì, nhưng là thấy Lâm Hồng như thế coi trọng mà thận trọng, hắn tự nhiên sẽ không phớt lờ.
+
+ Hắn lúc này, đã muốn không còn là vừa mới tốt nghiệp trung học lúc ấy, trải qua thời gian dài như vậy tôi luyện, hắn đã muốn chững chạc rất nhiều, bởi vì Tam Sắc Hỏa khoa học kỹ thuật phát triển thuận lợi, hắn cũng dần dần nhận biết rồi không ít người, trên đầu nắm giữ một ít tài nguyên. Chế tạo một cái vật như vậy, tự nhiên là không nói chơi.
+
+ Trước mắt, Tam Sắc Hỏa khoa học kỹ thuật đã tại nghiệp giới có chút danh tiếng, lắp ráp cơ thị trường kéo dài lớn mạnh, Tam Sắc Hỏa khoa học kỹ thuật chiếm trước vào ưu thế, chẳng những bắt lại rồi rất nhiều nhãn hiệu quyền đại lý, hơn nữa còn đẩy ra rất nhiều tính giới so không tệ máy tính tổ hợp phương án, càng thêm mấu chốt là, những thứ này lắp ráp cơ giá tiền so liên tưởng đều muốn tiện nghi một mảng lớn, đây đối với dân chúng mà nói, lực hấp dẫn là trí mạng.
+
+ Mặt khác, Tam Sắc Hỏa khoa học kỹ thuật là nghiệp bên trong cái thứ nhất công khai thành lập BBS công ty, tại diễn đàn bên trên tụ tập một nhóm lớn máy tính kẻ yêu thích, cũng cho máy tính tiêu thụ mang đến xúc tiến tác dụng. Bất quá BBS cho Tam Sắc Hỏa khoa học kỹ thuật mang đến hơn nữa là một loại đối ngoại hình tượng, khiến mọi người xem tới rồi, đây là một nhà thật tình làm việc, là kỹ thuật công ty. Trước đó còn không có bất kỳ một nhà công ty có như vậy mở ra ý chí, thậm chí đem bán sau vấn đề bỏ vào internet bên trên.
+
+ Lâm Hồng dặn dò Phan Phán bọn họ, tiếp tục gia tăng nhân viên kỹ thuật tuyển dụng, tân chiêu đến công nhân viên cũng không thể khiến bọn họ nghỉ ngơi, cần không ngừng sai khiến hạng mục cho bọn hắn đi làm, mục đích đúng là vì bồi dưỡng bọn họ kỹ thuật năng lực.
+
+ Kế tiếp, Lâm Hồng việc cần phải làm, chính là lấy Phép cộng máy làm trụ cột, tiếp tục hoàn thành "Thiên nhãn" CPU bên trong cái khác khuông khối, tỷ như phép trừ khí, phép nhân phép chia khí, số học đơn vị logic, trình tự máy tính, bộ vi sử lý, floating point tính toán. . .
+
+ Công trình tuy nhiên to lớn, nhưng là Lâm Hồng đã có rõ ràng vô cùng quy hoạch, làm ra đến chỉ là vấn đề thời gian, không giống như trước kia như vậy không có nửa điểm đầu mối.
+
+ Bất quá Siêu não dù sao cùng máy tính bất đồng, hoặc là nói có vô cùng lớn khác nhau, cũng không thể trực tiếp toàn bộ rập khuôn tới đây, Lâm Hồng nếu muốn thuận lợi đem thiên nhãn nghiên cứu chế tạo ra ngoài, còn có một đoạn rất dài đường muốn đi, không có một cái khuông khối đều cần trải qua nhiều lần lặp lại không ngừng mà thiết kế cùng khảo nghiệm, cuối cùng tìm ra tối ưu phương án.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

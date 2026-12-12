@@ -1,0 +1,99 @@
+Chương 592: Số hiệu (code) kho hàng
+
+nx thông dụng phiên bản tuyên bố cùng nguồn mở, hấp dẫn một bộ phận kỹ thuật kẻ yêu thích đầu nhập vào rồi nx khai phá trận doanh trong đó đến.
+
+ Bọn họ bắt đầu sinh động tại cộng đồng bên trong, vi nx khai phá cùng hoàn thiện bày mưu tính kế, đồng thời cũng cống hiến hệ thống số hiệu(code), biên soạn cũng chia xẻ cái này trên bình đài phần mềm.
+
+ Phía chính phủ nguồn mở cộng đồng, cũng không giống như trước kia lạnh như vậy thanh, dần dần trở nên náo nhiệt lên.
+
+ nx ưu điểm ở chỗ khéo léo, module hóa cùng độ cao thích ứng tính, chỉ cần phù hợp nhất định cơ cấu, vô luận phần cứng cỡ nào cũ kỹ, vô luận phối trí cỡ nào thấp, nó đều có thể thuận lợi ở phía trên vận hành đứng lên.
+
+ nx thông dụng phiên bản tuyên bố lúc sau mấy ngày thời gian bên trong, liền có không ít người tuyên bố bọn họ tại lão gia của mình cơ, máy chơi game, cùng với các loại thiên kỳ bách quái loại máy vi tính trên thiết bị thành công lắp đặt rồi nx.
+
+ nx cái này đặc điểm, hấp dẫn một nhóm lớn điện tử say mê công việc đầu nhập nó trận doanh, thậm chí đưa tới rất nhiều người chính mình y máy vi tính cuồng nhiệt hứng thú, chính bọn hắn tìm kiếm hoặc là chế tạo đủ loại kỳ quái linh kiện, sau đó đem bọn họ vô cùng thô ráp thủ công hàn nối ở chung một chỗ, cuối cùng tạo thành một bàn tạo hình xấu xí kỳ lạ, nhưng đúng là có thể vận hành máy vi tính.
+
+ Từ vừa lúc đầu, nx nguồn mở cộng đồng, liền dần dần tạo thành một loại đặc biệt máy vi tính y văn hóa, một nhóm lớn lập chí vào muốn chế tạo chính mình máy vi tính phần cứng Hacker nhóm trú đóng ở nơi này, tham thảo chia xẻ máy vi tính y phương diện kiến thức, những người này rất nhiều đều là các đại đầu sỏ trong công ty kỹ thuật nòng cốt, bọn họ vi nx sơ kỳ phát triển cùng mở rộng làm ra vô cùng lớn cống hiến.
+
+ Lâm Hồng tại nx nguồn mở lúc sau. Liền bắt đầu đầu nhập thời gian biên soạn một bộ đầy đủ có liên quan nguyên số hiệu(code) đệ trình cùng phiên bản khống chế phương diện phần mềm.
+
+ Hiện tại nguyên số hiệu(code) quản lý vẫn còn so sánh so sánh nguyên thủy, rất nhiều nguồn mở phần mềm, đều là chính mình mắc Ftp hoặc là cái khác văn kiện cùng hưởng phần mềm, sau đó vài cái thành viên trọng yếu sử dụng Ftp tiến hành upload bao trùm.
+
+ Như vậy sẽ đưa đến thường xuyên xuất hiện phiên bản xung đột, hoặc là thấp kém số hiệu(code) bao trùm ưu tú số hiệu(code) tình huống, cho hạng mục tạo thành rồi rất tổn thất lớn cùng phiền toái.
+
+ Lâm Hồng căn cứ kinh nghiệm của mình cùng mọi người cung cấp ý kiến trở lại, phí thời gian một tuần liền biên soạn rồi một cái tên là "Số hiệu(code) kho hàng" phân bố thức phiên bản khống chế phần mềm. Tiếng Anh tên vi "dehub", cũng đem nguồn mở.
+
+ Truyền thống phiên bản khống chế phần mềm, đều là tập trung thức tiến hành quản lý. Tất cả số hiệu(code) đều tồn tại server bên trên, mọi người muốn số hiệu(code), liền từ server trung hạ năm. Mà muốn cống hiến số hiệu(code), liền trực tiếp từ bản địa upload đến server bên trên, tiến hành bao trùm.
+
+ Mà "Số hiệu(code) kho hàng" thì sử dụng phân bố thức phiên bản khống chế, mỗi một cái khai phá giả trên máy vi tính đều có một cái server kho số liệu sao chép, bọn họ có thể tại bản địa sáng tạo chi nhánh phiên bản, hơn nữa tại bản địa đệ trình đi tới, cùng server bên trên phiên bản tiến hành đồng bộ.
+
+ Mà chủ yếu khai phá giả có thể căn cứ bọn họ chi nhánh, đối với mấy cái này số hiệu(code) tiến hành đối lập cùng xét duyệt, cuối cùng xác định là hay không đem điều này chi nhánh cùng chủ phiên bản tiến hành thống nhất bao trùm.
+
+ Dĩ nhiên, nếu như cái khác khai phá giả phát hiện chủ phiên bản bên trong số hiệu(code) bug. Thì có thể tại bản địa chế tạo mụn vá, sau đó đem mụn vá gửi đi cho chủ khai phá giả, khiến hắn quyết định có hay không đem ứng dụng đến công cộng server bên trên.
+
+ Như vậy, lợi dụng phương thức này, tốt lắm giải quyết phía trước tập trung thức phiên bản khống chế các loại tệ đoan. Cực đại đề cao không có ở đây cùng một chỗ khai phá giả lẫn nhau tiến hành hiệp đồng khai phá hiệu suất.
+
+ Trừ lần đó ra, số hiệu(code) kho hàng còn cụ bị tức thì khai thông chức năng Hòa Nhật chí bị quên khai thông chức năng, đoàn đội người hợp tác có thể tại chính mình đoàn đội nói chuyện phiếm trong phòng tiến hành tức thì khai thông, cũng có thể trực tiếp đệ trình đoàn đội nhật ký tiến hành kéo dài khai thông, hạng mục người phụ trách còn có thể đem nhiệm vụ trực tiếp sai khiến cho đoàn đội bên trong thành viên, khiến hắn chuyên môn phụ trách nào đó một cái chức năng khai phá.
+
+ Tóm lại."Số hiệu(code) kho hàng" biên soạn ước nguyện ban đầu, chính là vì khiến toàn thế giới các nơi khai phá giả, có thể tốt hơn vi nx cống hiến số hiệu(code), dễ dàng hơn càng có hiệu suất tiến hành tương đối phân tán đoàn đội hiệp tác khai phá.
+
+ Số hiệu(code) kho hàng nguồn mở lúc sau, lập tức đưa tới nguồn mở nghiệp giới chú ý.
+
+ Cái này phần mềm, so sánh với hiện tại chủ lưu những thứ kia phiên bản khống chế phần mềm tới, quả thực chính là một cái Thần khí, cơ hồ giải quyết tất cả đã muốn tồn tại các loại làm người đau đầu vấn đề khó khăn, khiến nhân viên developer có thể đem tinh lực toàn bộ thả vào khai phá bên trên, mà không phải là vì giải quyết những vấn đề này mà thương thấu đầu óc.
+
+ "Số hiệu(code) kho hàng" vừa mới bắt đầu vẫn chỉ là tại nx khai phá giả quần thể giữa dòng truyền , nhưng là nó thật sự là quá ưu tú quá thực dụng rồi, những thứ này khai phá đám người tại thói quen số hiệu(code) kho hàng tiện lợi tính sau này, thật sự không cách nào nhịn được công ty mình hoặc là cái khác nguồn mở hạng mục sử dụng những thứ kia phiên bản khống chế phần mềm, mãnh liệt yêu cầu những thứ này hạng mục người phụ trách tiến hành phần mềm thăng cấp, đem phiên bản khống chế phần mềm thay đổi thành "Số hiệu(code) kho hàng" .
+
+ Tại internet bên trên, tin tức truyền bá tốc độ so bất kỳ truyền thống truyền thông đều muốn nhanh chóng, tại mạng lưới cao hứng lúc sau, có người cũng đã nói, internet đem toàn bộ trái đất biến thành một cái thôn xóm.
+
+ Số hiệu(code) kho hàng truyền ra ngoài hơn nữa nguồn mở lúc sau, lập tức ở nghiệp bên trong đưa tới oanh động, thậm chí vượt xa nx hệ thống bản thân nguồn mở sự kiện này.
+
+ nux người sáng lập nus đầu tiên làm ra phản ứng, hắn tại nx nguồn mở phiên bản trên cơ sở, tiến hành một ít chi tiết phương diện sửa chữa, sau đó thối lui ra khỏi nhằm vào nux hệ thống khai phá phiên bản khống chế phần mềm, tên là t.
+
+ Bởi vì số hiệu(code) kho hàng nguồn mở hiệp định mở ra được vô cùng triệt để, chỉ cần không cần dùng cho buôn bán kiếm lời, bất luận kẻ nào cũng có thể tùy ý sử dụng cùng sửa chữa trong đó số hiệu(code).
+
+ Bởi vì "Số hiệu(code) kho hàng" phần mềm, nx tại nguồn mở nghiệp giới địa vị thẳng tắp bay lên, nus tại lần đầu truyền thông sâm tìm ở bên trong, chính miệng khen ngợi "Số hiệu(code) kho hàng" dùng tốt phi thường, giải quyết từ xa xưa tới nay nghiêm trọng khốn nhiễu đầu của hắn đau vấn đề, hơn nữa nói hy vọng có cơ hội có thể cùng nx người sáng lập gặp mặt.
+
+ nus căn bản không biết, nx người sáng lập, chính là năm đó bạn tốt của hắn ne.
+
+ Thời gian vội vã mà qua, trong nháy mắt thời gian đã muốn bất tri bất giác mua vào 98 năm cánh cửa, qua nữa hơn một tháng, nông lịch năm mới liền muốn bắt đầu.
+
+ Lâm Hồng mấy ngày này tới, vẫn cắm rễ ở công ty, không để ý đến chuyện bên ngoài, một lòng chỉ làm kỹ thuật nghiên cứu phát triển.
+
+ Hắn trở về lúc sau, nx khai phá tiến triển nhanh chóng đẩy mạnh, phiên bản đổi mới tần số rõ ràng tăng tốc, hơn nữa mỗi một lần đổi mới, đều có vô cùng lớn cải tiến.
+
+ Có thể làm được điểm này, một mặt là được nhờ sự giúp đỡ nx nguồn mở, hấp dẫn càng ngày càng nhiều ưu tú khai phá giả gia nhập nx khai phá trận doanh, đem chính mình nghiệp dư thời gian toàn bộ tốn hao ở phía trên.
+
+ Còn bên kia mặt, điều này cũng cùng Lâm Hồng tích cực thôi động cùng cống hiến số hiệu(code) không thể rời bỏ.
+
+ Hắn tuy nhiên cũng không có toàn bộ hành trình tham dự khai phá , nhưng là mỗi một lần tới rồi thời khắc mấu chốt, đều không thể thiếu thân ảnh của hắn, một ít tại người khác trong mắt thoạt nhìn khả năng mấy tháng đều làm không được vấn đề khó khăn, ở trong tay hắn lại phảng phất biên soạn "Ngươi hảo, thế giới" như vậy nhập môn trình tự một loại, thường thường là trong vòng vài ngày liền có thể đưa ra phương án giải quyết, hơn nữa phân phối nhiệm vụ, sau đó mọi người tốn hao không tới 12 tuần thời gian là có thể đem cái vấn đề khó khăn này phá được hoàn tất.
+
+ Lâm Hồng trừ bỏ tốn tâm tư tại chuyện của công ty tình phía trên, về phương diện khác, thời gian chủ yếu hoa ở "Siêu não cấu tạo dụng cụ" nghiên cứu chế tạo bên trên.
+
+ Không có biện pháp, Thư Tiểu Nhàn ngày ngày ghé vào lỗ tai hắn nhắc mãi nàng cũng muốn Siêu não hệ thống, bí mật vẫn hỏi, lúc nào cho nàng bỏ lên.
+
+ Mấy ngày qua, Tư Thiến trong đại não Siêu não hệ thống vận hành hài lòng, cho cuộc sống của nàng cùng công tác đều mang đến thật lớn tiện lợi tính, dùng lời của nàng mà nói, cảm giác hiện tại trở thành rồi một cái người máy, một ít đề cập đến tính toán phương diện đồ, căn bản không làm khó được nàng.
+
+ Hơn nữa, Tư Thiến còn thích chụp ảnh, dĩ nhiên, là dùng hai mắt của mình chụp ảnh.
+
+ Mỗi khi nàng xem đến cảnh đẹp hoặc là có ý nghĩa hình ảnh thời điểm, nàng sẽ gặp đem điều này cảnh tượng cho chụp được tới, sau đó từ từ thưởng thức.
+
+ Máy ảnh kỹ thuật số trước mắt mới vừa mới cao hứng, quốc nội còn rất ít có thể mua được như vậy sản phẩm, bất quá nàng nhưng bây giờ đã tại sử dụng, hơn nữa là chức năng phi thường cường đại máy ảnh kỹ thuật số.
+
+ Ít nhất, Tư Thiến biết, vô luận là truyền thống cameras vẫn là máy ảnh kỹ thuật số, hắn quay chụp ra tới ảnh chụp, đều là mặt bằng, tập trung ở một cái tiêu điểm phía trên.
+
+ Dùng Lâm Hồng nói mà nói, chính là thiếu hụt rồi hai cái dùng để biểu thị ánh sáng phương hướng tham số.
+
+ Đúng vậy, ánh sáng cũng có phương hướng, mà truyền thống camera quay chụp ra tới ảnh chụp, đem cái này hai cái tham số trực tiếp quên rồi, cuối cùng quay chụp ra tới ảnh chụp, hoàn toàn là mặt bằng, cái đó và chúng ta dùng ánh mắt nhìn đến hình ảnh là bất đồng.
+
+ Mà cùng dùng cameras quay chụp ảnh chụp bất đồng, sử dụng ánh mắt quay chụp ảnh chụp có một cái rõ ràng đặc điểm nếu không có tiêu cự. Nói cách khác, cũng không tồn tại một cái địa phương rõ ràng mà những địa phương khác mơ hồ hiện tượng, mỗi một chỗ đều là rõ ràng, hơn nữa cụ bị lập thể cảm.
+
+ Dùng Lâm Hồng nói, chính là thực hiện Da Vinci trước đó tư tưởng thiết bị , có thể bắt mỗi một cái quang học cảnh tượng.
+
+ Tư Thiến sử dụng chụp ảnh phần mềm phiên bản, là Lâm Hồng trải qua nhiều lần cải tiến lúc sau.
+
+ Ánh mắt sở dĩ có tiêu điểm, là bởi vì phóng tại võng mạc bên trên ánh sáng vị trí có bất đồng, do đó đối cảm quang tế bào có bất đồng hiệu quả , nhưng là ánh sáng bản thân là không có rõ ràng cùng mơ hồ chi phân, Lâm Hồng sau lại trong biên chế viết thăng cấp phiên bản thời điểm, liền chuyên môn đối điểm này tiến hành đặc biệt xử lý, trừ bỏ không gian ba chiều ba cái hàm số, mặt khác còn dẫn vào rồi hai cái biểu thị ánh sáng phương hướng hàm số, hợp thành năm vị toàn quang trường hàm số.
+
+ Dĩ nhiên, phương diện này lý luận, Lâm Hồng cũng không phải là hắn phát hiện, mà là từ « tự nhiên » khoa học trên tạp chí chỗ đã thấy, đã có khoa học gia tại phương diện nghiên cứu thời gian rất lâu, hơn nữa đưa ra "Quảng trường chụp ảnh" lý luận, tịnh xưng cái này một lý luận, đem mang đến một vòng mới thành như cách mạng.
+
+ Rất nhiều người dự tính, cái này lý luận nếu muốn biến thành hiện thực, ít nhất cần mười năm, mà Lâm Hồng lại tại cái này lý luận tuyên bố lúc sau không lâu, liền đem hắn tại Siêu não hệ thống bên trong thực hiện đi ra.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,81 @@
+Chương 397: Cực lớn dung lượng cùng tốc độ
+
+Đối với lập trình viên mà nói, văn kiện hệ thống chính là phần mềm vấn đề, một cái tốt văn kiện hệ thống , có thể cho toàn bộ hệ thống mang đến vô cùng lớn tính năng ưu hoá. Windows văn kiện hệ thống lúc ban đầu là FAT hệ liệt, tỷ như FAT16, FAT32, sau lại lại có một loại thăng cấp hình NTFS, mà LINUX văn kiện hệ thống là EXT cách thức, bọn họ hệ thống đều có hơn thiệt, bất quá căn bản nguyên lý không kém nhiều.
+
+ Văn kiện hệ thống bên trong số liệu, là bảo tồn tại phần cứng bên trên.
+
+ Nếu muốn thiết kế văn kiện hệ thống, tất nhiên cùng hắn lưu trữ thiết bị vật lý phần cứng kết cấu —— phần cứng mật không thể phân.
+
+ Tại máy vi tính lúc đầu, là không có phần cứng cái này một kết cấu, đối máy vi tính lập trình, dùng là là khoan giấy, đem trình tự biên chế tại khoan trên giấy, sau đó cắm vào đọc đến thiết bị, từ trong đó qua một lần, máy vi tính liền đem trình tự cho đọc được rồi Ram trong đó, sau đó lại giao cho CPU đi thi hành.
+
+ Sau lại, bàn thức băng từ xuất hiện, đối với máy vi tính lưu trữ thiết bị mà nói, đây là một cái khổng lồ bay vọt. Một mâm băng từ có thể lưu trữ số liệu, thậm chí lấy GB làm đơn vị, hơn nữa số liệu cực kỳ có thể tin, ít nhất có thể bảo tồn hai mươi năm trở lên, lập tức trở thành UNIX hệ liệt máy chủ số liệu dành trước chủ yếu lưu trữ thiết bị.
+
+ Băng từ thành tựu lưu trữ thiết bị tồn hoạt rồi một đoạn rất dài thời gian, hơn nữa xuất hiện nhiều loại bất đồng cách thức, tỷ như QIC, DLT, SLR loại.
+
+ 1953 năm thời điểm, IBM701 máy vi tính dùng một loại tân Memory —— từ cổ, lợi dụng nhôm cổ đồng mặt ngoài bôi che từ tính tài liệu đến lưu trữ số liệu. Bởi vì cổ đồng xoay tròn tốc độ rất cao, vì vậy tồn thủ tốc độ nhanh, nó là thành tựu Ram trữ khí sử dụng
+
+ Từ cổ xuất hiện, cho disk để xuống trọng yếu kỹ thuật trụ cột.
+
+ Tại disk xuất hiện trước kia còn có một loại quá độ lưu trữ thiết bị, đó chính là từ tâm. Đây là từ Mỹ quốc nhà vật lý học Vương An 1950 năm đưa ra lợi dụng từ tính tài liệu chế tạo Memory tư tưởng, sau đó phúc Lôi Tư Đặc thì đem cái này một tư tưởng biến thành hiện thực. Từ tâm lưu trữ từ 20 thế kỷ 50 niên đại, 60 niên đại, cho đến 70 niên đại sơ, vẫn là máy vi tính chủ tồn tại tiêu chuẩn phương thức.
+
+ Thời năm 1970 sơ kỳ đĩa mềm thành tựu nhanh và tiện lưu trữ thiết bị cũng xuất hiện ở mọi người trong mắt, đây thật ra là IBM lưu trữ thiết bị ngành nghiên phát tân băng từ thiết bị không có kết quả lúc sau kết quả, bởi vì hắn nhanh và tiện tính, sau lại đĩa mềm cùng nhuyễn khu, trở thành cỡ nhỏ máy tính tiêu chuẩn phối trí, cho tới bây giờ, đĩa mềm cũng còn tại rộng khắp sử dụng.
+
+ Trên thực tế, sớm tại 1956 năm thế giới đệ nhất đài máy móc phần cứng Memory liền cũng đã từ IBM công ty phát minh, hắn loại vi IBM350RAMA C bộ này hệ thống cũng dung lượng chỉ có 5B, chung sử dụng 5 cái đường kính vi 24 in (inches) disk, hắn thể tích có hai cái tủ lạnh lớn nhỏ, thật là một cái rất to lớn đại
+
+ Không sai, lại là IBM, cái công ty này đích xác là một cái vô cùng vĩ đại công ty, cho máy vi tính phát triển mang đến cực kỳ sâu xa ảnh hưởng có thể nói, nếu như không có IBM, máy vi tính nếu muốn đạt đến hôm nay cái này tài nghệ , khả năng còn muốn một đoạn rất dài thời gian.
+
+ Đối với lúc ấy đã muốn tương đối lưu hành băng từ, từ cổ cùng từ tâm kỹ thuật, cái này khổng lồ phần cứng quả thực giống như là một cái món đồ chơi, một cái cồng kềnh nguyên thủy khủng long nhưng là hắn sử dụng kỹ thuật, rồi lại là một cái bay vọt.
+
+ Tại máy vi tính trong lịch sử, tất cả thiết bị đều căn bản tuần hoàn một cái từ lớn đến tiểu nguyên tắc đầu tiên là các khoa học gia đem thiết bị nguyên hình cho làm ra tới, chứng minh hắn khả thi, sau đó lại nhằm vào cái này nguyên hình không ngừng mà tiến hành ưu hoá, cỡ nhỏ hóa, cuối cùng tiến vào thực dụng giai đoạn.
+
+ Máy móc phần cứng kết cấu đại khái là do disk cùng đầu từ tạo thành, disk không ngừng mà xoay tròn đầu từ bất động lời nói, là có thể tại bàn trên mặt vẽ ra một cái nhìn bằng mắt thường không thấy từ đạo disk bên trên tin tức chính là dọc theo như vậy quỹ đạo lưu trữ, mà đầu từ đọc đến phía trên kỹ thuật, chính là từ ngăn cùng cự từ ngăn kỹ thuật, hắn độ bén nhạy tăng lên, trực tiếp đưa tới máy móc phần cứng lưu trữ dung lượng tăng lên.
+
+ Lâm Hồng nếu muốn thực hiện lưu trữ thiết bị, tự nhiên là không cách nào tại trong đại não chế tạo ra một cái nói cho xoay tròn disk kết cấu, cũng không cách nào chế tạo ra siêu cấp bén nhạy có thể tùy thời tiến hành tìm chỉ đầu từ.
+
+ Bất quá, điều này cũng không quan hệ, trừ bỏ máy móc phần cứng, còn có một loại phần cứng , tức trạng thái cố định phần cứng. Đây là một loại từ khống chế đơn nguyên cùng lưu trữ đơn nguyên tạo thành phần cứng, nói đơn giản chính là dùng trạng thái cố định điện tử lưu trữ Chip hàng ngũ mà chế thành phần cứng. Loại này phần cứng, trên thực tế tại 80 niên đại mạt liền cũng đã xuất hiện, bất quá bởi vì các loại nguyên nhân, đến nay còn dừng lại tại trong phòng thí nghiệm, cũng không có được thông dụng cùng thương nghiệp hóa.
+
+ Trạng thái cố định phần cứng lại chia làm hai loại, một loại là chọn dùng FLASH Chip thành tựu lưu trữ chất môi giới, không cần nguồn điện cũng có thể bảo tồn số liệu. Mặt khác một loại, còn lại là căn cứ vào DRAM phải cần chuyên dụng nguồn điện bảo vệ số liệu an toàn. Cái này hai loại kỹ thuật, nói trắng ra là, chính là phía trước ROM lưu trữ kỹ thuật cùng Ram kỹ thuật tiến thêm một bước thăng cấp, đem dung lượng mở rộng mà thôi.
+
+ Trạng thái cố định phần cứng đặc điểm, chính là tồn thủ tốc độ nhanh, tốc độ kia có thể cùng Ram cùng so sánh, tốc độ kia liền có thể nghĩ. Không được hoàn mỹ là, hắn chế tạo phí tổn cũng vô cùng cao, so máy móc phần cứng cao hơn nhiều, hắn thương nghiệp hóa tiến trình vô cùng chậm chạp.
+
+ Lâm Hồng đối với mấy cái này tân kỹ thuật vô cùng chú ý, hứng thú của hắn một trong, đúng là hiểu rõ cùng nghiên cứu những thứ này còn dừng lại tại phòng thí nghiệm trong đó cao đoan kỹ thuật.
+
+ Bởi vì, những thứ này kỹ thuật đại biểu tương lai phát triển phương hướng, dựa theo điện tử hành nghề phát triển tốc độ, những đồ này, trong tương lai năm tới trong vòng mười năm, cũng rất có thể sẽ biến thành hiện thực.
+
+ Lâm Hồng tại chính mình "Thiên nhãn" bên trong chế tạo không ra máy móc phần cứng, cũng là có thể chế tạo ra trạng thái cố định phần cứng, hắn chế tạo quá trình, trên thực tế cùng chế tạo cái khác phần cứng kết cấu không kém nhiều, thậm chí còn muốn càng thêm đơn giản một ít, bởi vì những thứ này kết cấu, căn bản đều là giống nhau, giống như bình nguyên giống nhau bằng phẳng, mênh mông bát ngát.
+
+ Lâm Hồng đánh giá tính toán một cái, sử dụng Công tắc Protein thay thế FLASH Chip lời nói, hắn phần cứng mật độ có thể vượt qua 1TB vuông tấc Anh, 1TB cũng chỉ là 1000GB, cái này dung lượng, đối với hiện tại phần cứng lưu trữ thiết bị mà nói, là tương đương kinh người, bởi vì hiện tại dừng lại tại phòng thí nghiệm giai đoạn phần cứng mật độ, lớn nhất cũng duy trì tại 100GB bình thường in (inches) tài nghệ, chỉ tương đương với mấy một phần mười.
+
+ Hơn nữa, cái này lưu trữ kết cấu, chẳng những có thể làm phần cứng sử dụng, cũng có thể làm Ram sử dụng.
+
+ Bởi vì hắn số liệu đọc viết tốc độ thật nhanh, máy móc phần cứng căn bản không cách nào cùng hắn so sánh với. Bởi vì trạng thái cố định phần cứng cũng không có đầu từ, cũng không cần tiêu hao tìm chỉ thời gian, trực tiếp chính là tín hiệu tốc độ ánh sáng truyền lại, hiện tại phòng thí nghiệm những thứ kia Ram tồn thủ thời gian, đại khái tại 8 nạp giây chừng, mà trong đại não truyền tốc độ muốn xa xa thấp hơn cái tốc độ này, theo Lâm Hồng tính ra, chỉ tương đương với phần trăm mấy.
+
+ Bởi vì sinh vật kết cấu đặc thù tính, Lâm Hồng tại cấu tạo lưu trữ phần cứng thời điểm, cũng không cần giống như truyền thống trạng thái cố định phần cứng chế tạo như vậy, sử dụng bẹp kết cấu, mà là có thể sử dụng lập thể phương thức, đem toàn bộ phần cứng cho quăn xoắn, tạo thành một cái lập thể kết cấu, cứ như vậy, hắn chiếm đoạt thể tích, liền tương đương nhỏ, hoàn toàn có thể thỏa mãn nhu cầu của hắn.
+
+ Hắn nếu muốn đem văn kiện hệ thống cấu tạo đi ra, nhất định phải trước đem cái này phần cứng kết cấu cho chế tạo ra đến.
+
+ Bởi vì có rồi liên tiếp mạch điện phụ trợ, hắn bây giờ đối với Công tắc Protein thao tác so với trước hiệu suất cao hơn rất nhiều.
+
+ Lâm Hồng đầu tiên là phí vài cái giờ, trước chế tạo ra một ít khối lưu trữ khu vực , với tư cách Ram kết cấu sử dụng, sau đó bắt đầu bắt đầu hướng bên trong viết vào nguyên thủy nhất chỉ lệnh số hiệu, hắn chức năng vô cùng đơn giản, chính là dựa theo thứ tự không ngừng mà tạo thành Công tắc Protein hơn nữa Initialization.
+
+ Muốn cho Lâm Hồng chủ động đi không nghe tạo thành tái diễn lưu trữ khu vực, cái kia công trình thật sự là quá lớn, cái này không giống làm CPU, CPU các bộ phận còn căn bản bất đồng, làm thời điểm còn muốn động điểm đầu óc, chia làm nhiều bộ phận từng bước từng bước hoàn thành như vậy cũng là bất tri bất giác. Mà lưu trữ kết cấu thì hoàn toàn nhất trí, là một cái không ngừng lặp lại quá trình, hơn nữa số lượng rất nhiều, nếu như hoàn toàn dựa vào "Tay động" lời nói, quả thực nhân vật quan trọng mạng già.
+
+ Cũng may đến lúc này, Lâm Hồng đã muốn có thể đối với thiên nhãn tiến hành đơn giản lập trình, quá trình này, giống như là nguyên thủy nhất máy vi tính sử dụng khoan giấy mang lập trình giai đoạn tương tự, tuy nhiên bên trong không có cường đại thao tác hệ thống, nhưng là lại có thể thi hành đơn giản trình tự.
+
+ Lâm Hồng trước đánh cái cơ sở sở, sau đó lại ở nơi này trên cơ sở khiến hắn tự động thi hành. Liền tương đương với là tiên tạo một cái đơn giản công cụ, lại tiếp tục tạo tương đối tinh vi máy tiện mẫu giường, mẫu giường chế tạo đi ra lúc sau, liền có thể lợi dụng nó lại chế tạo càng thêm tinh vi máy tiện.
+
+ Lâm Hồng cài đặt hảo phạm vi cùng lớn nhỏ lúc sau, sẽ không có xen vào nữa nó, trực tiếp khiến hắn tự động ở bên trong không ngừng lặp lại tạo thành Công tắc Protein, hơn nữa đem Initialization vi lưu trữ kết cấu.
+
+ Kế tiếp, hắn Siêu não hệ thống liền tiến vào vô cùng mấu chốt một bước —— lắp đặt LINX VO. 1 bản, vì cùng trên máy tính LINX lấy bày ra khác nhau, hắn đem điều này hệ thống mệnh danh là B LINX, B vì cái gì đại não thủ chữ cái viết tắt.
+
+ Vì cùng "Thiên nhãn" phần cứng kết cấu cùng thích ứng, trừ bỏ nội hạch, bên ngoài vô cùng nhiều số hiệu đều phải một lần nữa sửa, khu động cũng phải căn cứ thực tế tình huống mà viết, dĩ nhiên, B LINX tính năng khẳng định so LINUX cao hơn rất nhiều, đây là từ phần cứng kết cấu trực tiếp quyết định, hoàn toàn không thể so sánh.
+
+ Bởi vì hiện tại "Thiên nhãn" Siêu não hệ thống bên trong khai phá hoàn cảnh còn không có mắc, Lâm Hồng hiện tại chỉ có thể ở hắn sửa chữa LINUX dưới bình đài tiến hành M LINX khai phá, sau đó lại sử dụng lốc xoáy kỹ thuật truyền đến "Thiên nhãn" bên trong.
+
+ Lễ mừng năm mới thời điểm, người Trung Quốc bận rộn nhất đúng là thăm người thân, bất quá vô luận là Lâm Xương Minh vẫn là Phùng Uyển, cũng không có cái này nhức đầu vấn đề. Lâm Xương Minh bên này thân thích cho tới bây giờ liền không thấy bóng dáng, nghe nói còn có, bất quá chạy đến đài W bên kia đi rồi. Mà Phùng Uyển bên này, bọn họ vừa mới từ bắc J trở lại, đã sớm nói sẽ không đi qua.
+
+ Cho nên chỉ còn lại có thân bằng hảo hữu cùng đồng nghiệp trong lúc đó đi lại, những thứ này căn bản đều cùng Lâm Hồng không có có quan hệ gì. Cho nên tết mùng một đến sơ tứ mấy ngày qua thời gian bên trong, hắn lại xưng là siêu cấp trạch nam một quả, trừ phi ăn cơm, đều là tại bên trong phòng của mình vượt qua.
+
+ Tuy nhiên chỗ ở, nhưng là chuyên chú, làm sự tình hiệu suất vô cùng cao, ông trời của hắn nhãn phần cứng tại hôm nay đã chuẩn bị kết thúc, mà B LINX cải tạo công tác cũng là như thế, đúng lúc có thể đuổi tại phần cứng hoàn thành thời điểm, đối Siêu não hệ thống tiến hành lắp đặt.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

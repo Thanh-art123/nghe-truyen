@@ -1,0 +1,113 @@
+Chương 113: Kỳ Quái Văn Bản Tài Liệu
+
+"Nhanh đem cái này nối vào xem một chút hiệu quả."
+
+ Cố Vĩ vừa nói xong câu đó, tựu lập tức ý thức được chính mình phạm vào cái cấp thấp sai lầm.
+
+ Giờ phút này máy sao chép chip kết cấu có thể nói đã tiến hành cải biến, hơn nữa là nguyên lý cải biến,
+
+ Trước khi chính là cái kia nguyên bộ Software đã không thể dùng.
+
+ "Đúng rồi, cái này Software đã không thể dùng!" Cố Vĩ há hốc mồm nói.
+
+ "Đúng vậy a, ta mở rộng mấy B, Software đã không phù hợp." Lâm Hồng tự nhiên biết rõ điểm ấy.
+
+ "Cái kia thế nào xử lý? Chẳng phải là làm vô dụng công rồi hả?"
+
+ Coi như là Lâm Hồng cải tạo cái này máy sao chép chip có thể có tác dụng, nhưng là không có tương ứng Software nguyên bộ sử dụng, thì cũng làm không được.
+
+ "Lại để cho ta suy nghĩ, ta có mấy cái bằng hữu hiểu lập trình kỹ thuật. . . Bất quá bọn hắn đại bộ phận đều là sửa sửa trò chơi cái gì đấy, đối lập trình và tầng dưới chót lập trình không quá am hiểu. . . ."
+
+ Cố Vĩ miệng thì nói đầu thì nghĩ xem nên tìm ai để biên soạn cái chương trình này.
+
+ Mà lúc này đây, Lâm Hồng đã làm tại máy vi tính trước, bắt đầu khởi động trình biên dịch BASIC hệ điều hành P là thích hợp với chip 80 khác hoàn toàn APPLE nhưng BASIc thì giống nhau.
+
+ Cố Vĩ nghe được bên tai tiếng đánh cách cách bàn phím vang lên. Quay đầu chứng kiến Lâm Hồng đang đánh gì đó, vì vậy kinh ngạc mà hỏi thăm
+
+ "Ngươi đang làm cái gì?"
+
+ "Lập trình ah, biên soạn một chương trình cho máy.”
+
+ "Ngươi ngay cả cái này đều biết?"
+
+ "Học qua một ít."
+
+ Cố Vĩ triệt để không nói gì rồi, hắn còn nghĩ đến tìm một người bạn tới hỗ trợ, nhưng lại không có nắm chắc có thể đủ tại trong thời gian ngắn biên soạn tốt nguyên bộ Software. Lại không nghĩ rằng Lâm Hồng giờ phút này đã bắt đầu lập trình. Lâm Hồng sở dĩ có cái này nắm chắc, hoàn toàn là vì đã hiểu thấu máy sao chép chip cơ bản nguyên lý trụ cột. Quá trình này nhìn như rất phức tạp. Kỳ thật nguyên lý là đơn giản đấy, chính là quét dữ liệu từ trong chip truyền đến máy tính.
+
+ Lâm Hồng giờ phút này gõ bàn phím theo kiểu “mổ cò” =)) nhưng tốc độ cũng nhanh lắm. Hắn thậm chí không them nhìn vì đã thuộc vị trí của các phím rồi. Cố Vĩ ở bên cạnh thấy quả thực muốn ngốc mất. Hắn thật sự không cách nào tưởng tượng hai cái ngón tay cũng có thể đánh chữ nhanh như vậy, lại không them nhìn cũng đánh được. Chẳng lẽ đối phương đã đem bàn phím vị trí nhớ hết và khả năng gõ đã đạt tới trình độ khủng bố? Quá biến thái rồi!
+
+ Lâm Hồng hoàn toàn không biết Cố Vĩ này thành đã đem hắn quy thành loại "Biến thái nhân vật", hắn toàn bộ tinh thần tập trung vào chương trình. Cái này tại vài chục năm về sau, tựu tương đối đơn giản, tùy tiện một cái máy vi tính chuyên nghiệp tốt nghiệp đoán chừng cũng biết biên soạn. Nhưng là tại hiện ở thời điểm này, những cái này kỹ thuật còn phải hoàn toàn dựa vào từ nước ngoài.
+
+ Đương nhiên, Lâm Hồng hoàn toàn không biết điểm này.
+
+ Bởi vì Lâm Hồng biên soạn cái này công cụ, là chuyên môn nhằm vào hắn cải tạo máy sao chép chip mà biên soạn. So sánh với trước khi chính là đơn giản hơn nhiều nên chỉ cần khoảng 500 câu lẹnh e là xong trong đó 5060 là hợp ngữ.
+
+ Tại Cố Vĩ tràn ngập khiếp sợ cùng sùng bái dưới ánh mắt, hắn tiếp tục điều chỉnh thử mấy lần về sau. Cuối cùng đem dup chương trình thuận lợi hoàn thành. Cái này chương trình chủ yếu công năng cùng trước khi nguyên bộ chương trình không sai biệt lắm, nhưng có chỗ khác nhau, theo đó mới đầu phục chế số liệu thì nó chạy ở chế độ 0 sau khi đạt 8 MB thì chuyển qua chế độ 1.
+
+ "Có thể bắt đầu nếm thử dup rồi."
+
+ Lâm Hồng đối với Cố Vĩ nói ra. Cố Vĩ liền tranh thủ lắp chip vào rảnh rồi khởi động máy tính. Lâm Hồng gõ lên trên trình biên dịch, sau đó ở màn hình góc dưới bên trái hiện lên con số tỉ lệ.
+
+ 1%. . . .
+
+ 2%. . . .
+
+ 5%. . . .
+
+ Không có hình ảnh biểu thị, chỉ có chữ số như vậy, quá trình đang tại dần dần hoàn thành. Muốn muốn thực hiện có hình biểu thị Lâm Hồng cũng là có thể thực hiện đấy, chỉ là hiện tại tựa hồ không cần. Quan trọng là có thể dup được dữ liệu ra không. Còn lại chỉ cần xem hiểu là đủ. Cố Vĩ có thể chứng kiến, lúc này đây tốc độ dup, xác thực so với trước phải nhanh rất nhiều, giờ mới chứng thực được công dụng của phi tuyến.
+
+ 48%. . . .
+
+ Sắp đến 8Mb rồi, Lâm Hồng cùng Cố Vĩ hai người này tâm tình đều giống nhau – hồi hộp.
+
+ 49%. . . .
+
+ 50%. . . .
+
+ 51%. . .
+
+ "Hoàn thành!"
+
+ Cố Vĩ cao hứng mà kêu một tiếng.
+
+ Lâm Hồng trên mặt cũng lộ ra dáng tươi cười, tuy nhiên hắn rất có tự tin, nhưng tận mắt thấy chính mình thiết kế mạch điện tạo nên tác dụng, trong nội tâm còn là phi thường vui vẻ đấy. Quá trình này rất nhanh thì đến được 100%, Cố Vĩ không thể chờ đợi được nữa mà nhanh chóng tìm đến file vừa đọc được, một file văn bản. Xuất dữ liệu ra. Phế đi lớn như vậy tâm tư đem những cái này số liệu dẫn xuất ra, trong lòng của hắn ẩn một chút chờ mong cảm giác. Hắn dùng mệnh lệnh tra nhìn một chút văn bản tài liệu lớn nhỏ, đại khái 4 MB, Lâm Hồng chứng kiến, hơi sững sờ, nghi hoặc nói; "Như thế nào chỉ có nhỏ như vậy?"
+
+ "Đúng vậy." Cố Vĩ giải thích nói, "Máy chơi game hộp băng bên trong dung lượng thì nhà sản xuất dùng đoan vị bits mà máy tính dùng bytes nên hiển thị ở máy tính chỉ bằng 1/8.”
+
+ Cố Vĩ dùng chương trình biên tập văn bản để mở file đó, phát hiện trong đó ghi là những mã thập lục phân, xem không hiểu nên hắn dùng phần mềm đóng gói lại để thử chạy trên chương trình giả lập. Kết quả là màn hình vẫn đen thui, ấn bàn phím không có phản ứng gì.
+
+ "Kỳ quái, chuyện gì xảy ra.."
+
+ Phí hết lớn như vậy tâm tư lấy đủ dữ liệu mà cuối cùng chẳng ra gì khiến hắn rất buồn bực.
+
+ "Chẳng lẽ là dẫn xuất số liệu thời điểm xảy ra vấn đề?"
+
+ Cố Vĩ quay đầu nhìn nhìn Lâm Hồng.
+
+ Nếu như tại dup số liệu thời điểm xảy ra vấn đề, hoàn toàn chính xác cũng sẽ xuất hiện tượng như vậy, có thể vì phần mềm đồng bộ với máy sao chép chip có lỗi gì đó nên không làm việc được. Lâm Hồng đã ở yên lặng tự hỏi đến cùng cái khâu nào xảy ra vấn đề.
+
+ Cố Vĩ rời khỏi cửa sổ trò chơi, sau đó một lần nữa bắt đầu phân tích dẫn xuất đến chính là cái kia dữ liệu. Hắn quyết định mang cái file này đi phản biên dịch xem đến cùng nó có nội dung gì. Rồi từ đó phán đoán xem rút cuộc lỗi ở đâu. Quá trình này là hắn thường xuyên làm cho nên phi thường thuần thục. Trực tiếp sử dụng software phản biên dịch để dịch ngược ngôn ngữ máy về chương trình nguyên bản. Đương nhiên, Cố Vĩ cái này Tool Software cũng không thể đem trọn cái trò chơi nguyên vẹn dịch ngược ra, bởi vì khi tiến hành làm trò chơi nhà sản xuất sẽ xen kẻ vào đó một ít phương pháp chống crack. Không phải không thể 100% crack hết, nhưng rất khó. Cố Vĩ còn không có đạt tới trình độ có thể đem trọn cái trò chơi dịch ngược ra. Bất quá, hắn như biên dịch ngược, lại phát hiện một cái tình huống dị thường.
+
+ "Kì quái, như thế nào toàn bộ là số liệu? Không có bất kỳ một câu lệnh."
+
+ Cố Vĩ phát hiện, toàn bộ số liệu trong file. Vậy mà không có bất kỳ một câu lệnh nào, trong đó hoặc dữ liệu đọc không hiểu hoặc ký tự đọc không hiểu. Hắn lần nữa dùng chương trình biên tập văn bản mở file văn bản vừa dịch ngược ra tìm qui luật nhưng chỉ khiến hắn hoa mắt thôi. Vì vậy hắn lại khiến chuwong trình biên dịch ngược mã thập lục phân thành mã nhị phân. Hắn làm bước này chỉ là thuận tay một cách máy móc mà thôi chứ dãy số 0 và 1 còn rối hơn nữa. =))
+
+ Hắn đem chương trình biên tập tắt đi, xoay đầu lại hướng Lâm Hồng nói ra
+
+ "Xem ra đoạn mã đó chỉ là bậy bạ thôi, chả có gì.”
+
+ Hắn nói được rất uyển chuyển, cũng không có nói thẳng là Lâm Hồng làm công cụ hoặc là nói chương trình vừa biên soạn có vấn đề. Lâm Hồng chau mày mà hồi tưởng đến những mã nhị phân vừa hiện lên màn hình. Không có trả lời Cố Vĩ. (Ôi mẹ ơi, nó hiểu hả.)
+
+ Cố Vĩ quay lại dùng những con chip khác thử cắm vào máy sao chép chip thử lại. “Ôi, vẫn bình thường mà”. Điều này làm cho Cố Vĩ càng thêm loạn.
+
+ Điều này nói rõ Lâm Hồng cải tạo về sau máy sao chép chip cùng biên soạn Software đều không có vấn đề, mà đoạn dữ liệu không có một câu lệnh kia mới có vấn đề. Rất hiển nhiên, chỉ có một giải thích, dữ liệu trong con chip kia chính là như thế. Đấy, căn bản không phải trò chơi gì.
+
+ “wtf, chẳng lẽ mệt cả buổi lại ra một đống rác rưởi?”. Cố Vĩ buồn bực.
+
+ "Là đứa nào rảnh không có việc gì làm lại đưa đám dữ liệu không có ý nghĩa là con chip đó chớ, thật phí của trời!"
+
+ 27320 là đồ tốt, là con chip lớn nhất mà Cố Vĩ từng thấy, trong nuowcs còn rất ít có. Đúng lúc này, một mực tại tập trung tư tưởng suy nghĩ Lâm Hồng đột nhiên đối với hắn nói ra
+
+ "Vĩ ca, phiền toái ngươi đem vừa mới cái kia văn bản tài liệu dùng chương trình biên tập văn bản lại mở ra thoáng cái."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,107 @@
+Chương 272: Siêu Não Hệ Thống
+
+Phùng Uyển đối với Lâm Hồng 5 năm sinh hoạt phi thường tò mò, nàng càng không ngừng hỏi đủ loại vấn đề, nếu không phải Lâm Hồng trước kia thật sự tại trên tàu chở hàng chấp hành qua nhiệm vụ, rất có thể muốn chống đỡ không nổi.
+
+ Khá tốt có Lâm Xương Minh giúp đỡ, mới thuận lợi vượt qua kiểm tra, cái này lại để cho Lâm Hồng không khỏi thở dài một hơi.
+
+ Chứng kiến cha mẹ giờ phút này có thể sự hoà thuận mà cùng một chỗ sinh hoạt, Lâm Hồng trong nội tâm kỳ thật cao hứng phi thường.
+
+ Kỳ thật, hắn trải qua như vậy 5 năm sinh hoạt, cũng không hối hận, thậm chí cho rằng may mắn khi mình có như vậy một đoạn kinh nghiệm, nếu không nhân sinh của mình nhất định sẽ ít đi rất nhiều đặc sắc nội dung.
+
+ Buổi tối, Lâm Hồng trở lại gian phòng của mình, mang ra thứ duy nhất mà hắn mang về—— một cái laptop cấu hình mới nhất, vốn là để lướt net xem một ít tin tức, Nhưng là đột nhiên nhớ tới tại đây tạm thời cũng không có bắt mạng, thật là không quen.
+
+ Lúc này, mọi người đã quen đem máy vi tính gọi là máy tính, bởi vì máy vi tính công năng đã có thể so sánh với bộ não rồi, thậm chí có thể hoàn thành rất nhiều công việc bộ não không thể thực hiện được.
+
+ Máy tính không có mạng lưới internet, phảng phất như là một cái đảo hoang, không cách nào cùng ngoại giới tiến hành liên hệ.
+
+ Cái laptop này cài hệ điều hành Linux, hơn nữa là nhân mới nhất v1.2.0.
+
+ Lúc này Linux đã thông qua công bố mã nguồn mở cho cộng đồng mà đã phát triển mạnh mẽ khắp thế giới.., hai năm trước công bố Linux 1.0 bản, lấy chạy ổn định và tương thích với nhiều loại máy tính.
+
+ Tại một năm trước, lại công bố Linux v1.2.0 , nghe nói v2. 0 bản ổn định sắp sửa công bố.
+
+ Lúc này Linux đã hoàn toàn thành một hệ điều hành hoàn chỉnh, hơn nữa đã phổ biến khắp thế giới. .
+
+ Lâm Hồng có chút tiếc nuối, chính hắn không thể thăm dự trong công việc làm ra Linux, nếu không phải 5 năm vừa rồi đã xảy ra những chuyện kia, hiện tại trong hệ điều hành này có code của hắn.
+
+ Lúc trước hắn trên thực tế tựu biên soạn rất nhiều code, bất quá Laptop còn sót lại tại nhà Hedy Lamarr rồi, bên trong có không ít trọng yếu tư liệu, cũng không biết cái kia laptop trước mắt ở nơi nào. Cũng may hắn đối với laptop của hắn đã mã hoá, hơn nữa người khác không có mật mã, căn bản không cách nào tiến vào.
+
+ Trong khoảng thời gian này ra, Lâm Hồng nhàn rỗi một mực tại nghiên cứu code nhân linux, lúc đó đã viết ra khoảng 250000 dòng code, Lâm Hồng không thể không thừa nhận, công bố mã nguồn là mọt việt rất đúng.
+
+ Khả năng cho tới bây giờ đều không có người nghĩ đến, vậy mà sẽ có nhiều như vậy lập trình viên cùng Hacker tự nguyện giúp đỡ, đóng góp code của mình vào hệ điều hành này.
+
+ Năm đó Bill Gates phán đoán triệt để sai lầm, Linux cùng với các phần mềm mã nguồn mở đều thành công, không nghi ngờ là một cái tát vang dội.
+
+ Trước mắt người sử dụng Linux đã rất nhiều, Lâm Hồng tự nhiên cũng là một người trong đó.
+
+ Bất quá Lâm Hồng cũng không có ý định trực tiếp cứ như vậy sử dụng, hắn quyết định đối với nhân linux tiến hành làm lại theo ý hắn, nói cách khác, hắn muốn sửa lại những nội dung cốt lỗi của hệ thống để nó trở thành một Linux không hỗ tương thích với hệ điều hành nào khác, chắn hạn như thế thông văn kiện, hệ thống sao lưu dữ liệu.
+
+ Làm công việc gián điệp thương mại đã dạy cho Lâm Hồng, căn bản không có tuyệt đối an toàn hệ thống.
+
+ Luôn sẽ có một người thiên phú trác tuyệt có thể tìm được những lỗ hổng mà không ai ngờ tới. Tuy Lâm Hồng tự tin chính mình kỹ thuật đã đầy đủ cường đại, nhưng là vì chắc ăn.. Hoặc là nói thói quen nghề nghiệp, hắn quyết định làm một hệ điều hành tương thích đơn hướng.
+
+ (Tương thích đơn hướng tức là có 2 máy A và B, máy A có thể tương thích cho máy B tức là có thể đọc các đuôi dữ liệu, có thể copy file từ B qua A, mà ngược lại thì không được, một ví dụ cụ thể mình nghĩ là giống như trong máy B có một file nén đuôi rar, người ta copy file.rar qua máy A, ở máy A người ta không dùng winrar nữa, người ta tự viết ra một phần mềm có cấu trúc và nguyên lý nén khác hẳn winrar giả sử nó tên là wxczxc, phần mềm wxczxc vì nó không phổ biến (mà thực ra chỉ 1 người dùng) và nguyên lý nên khác hẳn, nên file.zxc sản phẩm của nó thì winrar không thể giải nén ra, mà nó có tương thích với winrar và giải nén được file.rar. Đó là tương thích đơn hướng, tóm lại là thay đổi cấu trúc dữ liệu để mà nếu có thể mang được những dữ liệu từ máy A qua máy khác, thì cũng không thể làm gì được, mà theo như trên kia thì đã thay đổi hẳn cấu trúc sao lưu dữ liệu, nên việc mang dữ liệu qua máy khác đã là điều không thể rồi. Ngoài ra công việc nó còn làm ra một hệ điều hành hoàn toàn mới, khi hacker thây máy đó, thì họ không biết đó là hệ điều hành gì, không biết cơ chế hoạt động của nó, nên chịu.)
+
+ Như vậy, chỉ có hắn có thể chấp hành những chương trình từ những máy khác, nhưng là cho dù người khác trong lúc vô tình tại trên internet phát hiện máy tính của hắn, cũng không cách nào xâm nhập, bởi vì đối phương căn bản không biết máy vi tính của hắn dùng hệ điều hành gì.
+
+ Cơ cấu của Linux là đa nhiệm đa người dùng, có thể cho nhiều người cùng sửa chữa, trên căn bản là cơ cấu module, cho nên sửa chữa bắt đầu phi thường đơn giản, nó kế thừa một tư tưởng quan trọng của Unix, "everything is a file", tức "Tất cả mọi thứ là một file" . .
+
+ Vô luận là file, hay folder, bàn phím, ., toàn bộ những thứ đó, đều có thể xem là một file, chỉ cần sử dụng thao tác như với một file để thao tác chúng là đủ. Tỷ như, muốn truy cập một file khu đĩa mềm thì làm đĩa vào folder ứng với đĩa mềm là được.
+
+ Thậm chí toàn bộ hệ thống quản lý văn kiện cũng rất dễ gỡ bỏ và lắp đặt. Trên thực tế, Linux trước mắt đã có vài bộ hệ thống văn kiện, trải qua nhiều năm như vậy phát triển, từ hệ thống văn kiện ban đầu của MINIX, đã mở rộng đến hệ thống văn kiện ext, lại đến bây giờ có hệ thống văn kiện ext2, qua nhiều lần thay đổi, còn có thêm một hệ thống văn kiện ext3.
+
+ So sánh với hệ thống văn kiện Fat của Windows, thì Linux thuật tiện hơn ở chỗ có thể thay đổi rất đơn giản, giống như là những hệ thống đó như những cái thẻ vậy, dùng thì cắm vào, không thích thì rút ra.
+
+ Lâm Hồng vì bảo đảm an toàn cho hệ thống, ngay cả hệ thống văn kiện cũng đã tiến hành sửa chữa, chủ yếu kết cấu cùng là dựa trên ext2, dù sao đây là một kết cấu rất khoa học, tính ổn định cùng tính mở rộng cũng phi thường tốt, chỉ có điều Lâm Hồng đối với hắn đã tiến hành một ít sửa chữa.
+
+ Ở trong đó, Lâm Hồng cài đặt số tham số làm chốt mở, nếu như Lâm Hồng không đem hắn mở ra, thì bình thường các hệ điều hành khác không thể đọc được các file đó, các hệ điều hành đó sẽ báo lỗi file đã hư hỏng.
+
+ Dựa theo Lâm Hồng kế hoạch, là muốn biên soạn một phần mềm máy ảo, nếu như muốn xem nhiều file của nhiều hệ điều hành khác thì có thể vào máy ảo xem, như thế có thể tương thích nhiều hệ điều hành mà không có ảnh hưởng gì đến hệ điều hành chính.
+
+ Bất quá theo máy tính phần cứng càng ngày càng phân mảnh, công việc biên soạn phần mềm máy ảo càng lớn, hắn tạm thời còn không có nhiều như vậy thời gian cùng tinh lực đi làm chuyện này. Hắn có chuyện càng trọng yếu phải làm.
+
+ Cái kia một lần thí nghiệm, lại để cho Lâm Hồng tiến nhập một loại phi thường huyền diệu trạng thái, tại loại trạng thái này, hắn và hoàn cảnh chung quanh dung làm một thể, hơn nữa có thể dùng ý niệm di động vật thể.
+
+ Đây là một loại đem toàn bộ thế giới đều khống chế trong tay cảm giác, Lâm Hồng lúc ấy đắm chìm ở trong đó không cách nào tự kiềm chế, thế cho nên không có kịp thời phát hiện Claire ác ý ý đồ.
+
+ Lâm Hồng giờ phút này còn nhớ rõ, lúc ấy hắn tâm niệm vừa động, một khối kim loại cự đại liền hướng Claire cấp tốc vọt tới, cuối cùng đánh trúng cổ tay của đối phương. Hắn hiện tại có chút hối hận, ngay lúc đó tâm địa còn chưa đủ cứng, cái khối kim loại kia nên bắn thẳng vào đầu.
+
+ Niệm lực năng lượng, tại loại này đặc thù trạng thái xuống, bị kích phát đến mạnh nhất.
+
+ Đáng tiếc, tại bình thường trạng thái, Lâm Hồng căn bản không có loại năng này.
+
+ Lâm Hồng phỏng đoán, Trường U Linh là bao giờ cũng tồn tại ở trong không gian, nhưng lại cần điều kiện nhất định mới có thể cùng hắn sinh ra "Cộng minh" hoặc là nói "Cộng hưởng", chỉ có tại loại này trạng thái, niệm lực của não chấn động mới có thể đối với hắn sinh ra ảnh hưởng.
+
+ Trên thực tế, tại một khắc này, Lâm Hồng hoàn toàn chính xác cảm nhận một cái lưới năng lượng, hắn giống như là trong đó một cái máy vi tính, cùng cái trường năng lượng này đã thành lập nên "Network", hơn nữa nhận được vài tin tức khó hiểu.
+
+ Những tin tức này thật giống như tự nhiên mà mà xuất hiện tại trong đầu óc của hắn, rất là giống thứ gọi là linh cảm.
+
+ Lâm Hồng tin tưởng, những thiên tài trong suốt lịch sử thế giới, rất có thể là trong lúc vô tình cùng với trường năng lượng này lập nên “Network”, do đó sinh ra những thứ ý nghĩ vượt qua thời kỳ, như Da Vinci, Tesla, Newton, Einstein..
+
+ Mà Lâm Hồng chính mình, cũng bởi vì lần kia thí nghiệm về sau, sinh ra một suy nghĩ điên cuồng mà đến hắn cũng không thể tưởng tượng nổi.
+
+ Ý nghĩ này tại lúc ban đầu thời điểm, bởi vì trí nhớ thiếu thốn, hắn một mực áp chế tại đáy lòng của mình, cho tới bây giờ đều không có chăm chú suy nghĩ qua, vẫn cho là chỉ một ý nghĩ vớ vẩn mà thôi.
+
+ Bất quá, khi hắn khôi phục trí nhớ về sau, ý nghĩ này tựa như cỏ dại không cách nào ngăn chặn, từ dưới đáy lòng điên cuồng mà lớn lên
+
+ Đám nhà khoa học nổi tiếng kia bọn hắn làm gì có từ trường mạnh, mà là bằng vào bản thân lực lượng mà đạt tới cộng hưởng đấy. Như vậy, phải chăng con người có thể tự làm ra cảm giác này, do đó thực hiện cộng hưởng đâu này?
+
+ Rất hiển nhiên, như vậy cũng không cần mượn nhờ máy gia tốc hạt tạo ra từ trường khổng lồ, chỉ cần cái đầu của con người là được rồi.
+
+ Lâm Hồng trực giác tự nói với mình, đây nhất định là có thể thực hiện đấy, hắn trước kia tựu từng nhiều lần tiến vào cộng hưởng biên giới trạng thái, tại loại này trạng thái, học tập của hắn hiệu suất cùng lĩnh ngộ năng lực có thể sâu sắc tăng lên.
+
+ Lần kia thí nghiệm tuy lại để cho Lâm Hồng tiến nhập mất trí nhớ trạng thái, nhưng là cũng đã mang đến cho hắn một ít chỗ tốt, trong đó quan trọng nhất là tinh thần lực lần nữa đột phá, khiến cho hắn có thể điều khiển tinh thần lực của mình từ tầm vĩ mô với tầm vi mô.
+
+ Tuy y nguyên không cách nào trực tiếp đối với ngoại giới vật thể tiến hành điều khiển, nhưng lại có thể ảnh hưởng năng lượng cùng kết cấu của bộ não.
+
+ Năng lực này, lúc trước một mực bị Lâm Hồng dùng để khống chế triệt để các cơ quan trên cơ thể, tỷ như sử dụng nó để bắn súng chính xác vô cùng, hoặc là khả năng khống chế cơ bắp mà người khác không thể tin nổi, cùng với thính giác, xúc giác, khứu giác các loại ngũ quan năng lực thật lớn tăng cường.
+
+ Trên thực tế, những năng lực này tại hắn tiến vào ám kình cấp độ về sau đã xuất hiện, nhưng là hắn đối với những năng lực này lợi dụng cùng khống chế, chỉ là dừng lại tại tầm vĩ mô, không cách nào biết rõ chi tiết trong đó. Mà tinh thần lực của hắn lần nữa đột phá về sau, hắn đã có được phi thường thần kỳ nội thị năng lực, có thể quan sát những tín hiệu năng lượng truyền tới truyền đi.
+
+ Cái này lại để cho hắn đối với đầu óc của mình tiến hành chính xác khống chế trở thành khả năng.
+
+ Vì có thể kiểm soát được trạng thái của bộ não để có thể đối với trương u linh tiến hành cộng hưởng, Lâm Hồng quyết định đối với bộ não của mình tiến hành lập trình, tức là biên soạn một hệ thống phụ trợ cho bộ não —— siêu não hệ thống!
+
+ (Cũng logic =)) nếu mà nó có thể điều khiển được những tia năng lượng trong từng nơron thần kinh thì chuyện lập trình cho bộ nào là có thể, vì máy tinh cũng thế thôi, kết cấu của máy tính là các tính hiệu điện tắtmở ứng với 10.)
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

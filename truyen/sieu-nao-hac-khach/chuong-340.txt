@@ -1,0 +1,123 @@
+Chương 337: Trang web ra lò
+
+Không thể không nói, trương đạt mạch suy nghĩ nhanh nhẹn, chứng kiến những cái này ảnh chụp, hắn lại muốn đến làm một ngườicái trang web đối với mấy cái này ảnh chụp tiến hành chấm điểm, tuy hắn không hiểu kỹ thuật, nhưng lại trên trực giác cho rằng đây là có thể thực hiện đấy.
+
+ Lâm Hồng suy tư một chút chuyện này ý nghĩa, trên thực tế, bỏ phiếu quá trình có thể xem như một loại thuật toán, thông qua phạm vi lớn công tác thống kê, đem chất lượng tốt kết quả cho sàng chọn đi ra, không nói cái này thuật toán biểu hiện bên ngoài, hắn sau lưng chỗ ẩn hàm ý nghĩa lại phi thường có ý tứ.
+
+ Cái này trên thực tế cũng là một loại đối với tập thể trí tuệ khống chế quá trình, thông qua tập thể trí tuệ tìm kiếm tốt nhất đáp án.
+
+ Lâm Hồng cuối cùng đồng ý xuống, hắn đem chuyện này trở thành một lần thí nghiệm, rất muốn nhìn một chút cuối cùng nhất là hay không thật có thể đủ như đoán trước cái kia dạng, tìm ra tối ưu chất kết quả.
+
+ Lâm Hồng nói ra; "Có thể là có thể làm, chỉ là không biết sẽ có bao nhiêu người tham gia đến quá trình này trung đến."
+
+ "Cái này ngươi yên tâm, ta phụ trách đến tuyên truyền!" Lý Kỳ xung phong nhận việc nói.
+
+ Hắn đối với chính mình giao tế năng lực hayvẫn rất tự tin đấy, trên cơ bản như vậy hai ngày xuống, trong lớp tất cả nam sinh hắn đều biết rồi, hơn nữa tại đồng nhất tầng các lớp khác cấp nam sinh hắn cũng nhận thức không ít.
+
+ Trương đạt đề nghị nói; "Chúng ta tốt nhất là có thể đuổi tại huấn luyện quân sự trước đó đem hắn làm ra ra, bằng không thì muốn các loại ba cái cuối tuần về sau rồi."
+
+ "Ân, nên phí không mất bao nhiêu thời gian."
+
+ Nói làm liền làm, Lâm Hồng lập tức bắt đầu động thủ.
+
+ Hắn ý định trực tiếp sử dụng chính mình Laptop (bút kí) làm máy chủ, ở phía trên thành lập một cái như vậy trang web.
+
+ Ba người khác căn bản không hiểu phương diện này kỹ thuật, chỉ có thể đứng tại Lâm Hồng sau lưng vây xem.
+
+ Chế tác website tại cái thời kỳ này, cũng là một loại phi thường cao đoan công tác, người bình thường ngay cả trang web cơ bản vận hành nguyên lý cũng không biết, chớ nói chi là chế tác websites rồi.
+
+ Lâm Hồng cố ý cho bọn hắn phổ cập phương diện này tri thức, khai thác tầm mắt, cho nên hắn một bên bắt đầu bố trí máy chủ cùng khai phát hoàn cảnh, một bên cho bọn hắn giải thích
+
+ "Ta hiện tại làm cái này trang web, là cần thông qua trình duyệt truy cập đấy, bởi vì như vậy càng trực quan, còn có thể trực tiếp xem hình ảnh. Trình duyệt là một loại có thể truy cập internet máy chủ phần mềm, nó có thể theo máy chủ trung đọc đến đặc biệt cách thức tập tin, sau đó dùng mặt khác một loại cách thức đem hắn biểu hiện ra đi ra."
+
+ Lâm Hồng dừng lại một chút, cảm thấy như vậy khả năng có chút trừu tượng, đánh cho cái cách khác; "Nó giống như là một cái người phiên dịch, đem websites lập trình ngôn ngữ phiên dịch thành cho chúng ta có thể xem hiểu văn bản ngôn ngữ. Trình duyệt máy chủ tầm đó sử dụng giao thức là một loại gọi là http giao thức, full name tựu là "HyperText Transfer Protocol", nó cho phép đem siêu văn bản dấu hiệu ngôn ngữ, thì ra là sử dụng html biên soạn file theo l ngôn ngữ, hơn nữa biên soạn một cái đơn giản "helloword" chương trình cho bọn hắn làm mẫu.
+
+ Loại này ngôn ngữ vô cùng đơn giản, hơn nữa rất nhiều các thẻ đều là thành đôi xuất hiện đấy, cho nên Ngô đông bọn hắn đều nghe hiểu rồi.
+
+ "Lợi dụng html ngôn ngữ, chúng ta có thể làm ra nội dung phi thường phong phú websites." Lâm Hồng tiếp tục nói, "Nhưng là những cái này websites đều là trạng thái tĩnh đấy, nếu như muốn muốn cho trong đó nội dung phát sinh biến hóa, tỷ như trương đạt theo như lời đấy, cho bọn hắn chấm điểm, sau đó thực lúc cho thấy ra, cái này liên quan đến đến động thái ngôn ngữ phương diện nội dung rồi, hơn nữa còn cần bảo tồn dữ liệu, lợi dụng đến kho dữ liệu."
+
+ Lâm Hồng cũng không trông cậy vào duy nhất một lần liền trực tiếp đưa bọn chúng toàn bộ dạy hiểu, chỉ là lại để cho bọn hắn có một cái trực quan nhận thức, nếu như về sau chính mình có hứng thú, Nhưng dùng tiến thêm một bước tiến hành nghiên cứu. Cho nên hắn giảng giải trên cơ bản đều là một lần qua, không mà quản xem bọn hắn làm khỉ gió gì có thể nghe hiểu hay vẫn không có nghe hiểu.
+
+ Hắn ý định sử dụng động thái lập trình ngôn ngữ hay là hắn am hiểu c ngôn ngữ, thông qua một loại "Thông dụng Gateway tiếp lời (cgi)" kỹ thuật đến cùng người sử dụng tiến hành lẫn nhau, ghi chép người sử dụng so sánh phiến cho điểm.
+
+ cgi ngôn ngữ là do nước Mỹ quốc gia siêu cấp máy tính hữu ích, thiết thực trung tâm khai phát một loại kỹ thuật, 1993 năm tựu xuất hiện, về sau rất nhanh liền tại internet thượng lưu đi mà bắt đầu.., trở thành chủ lưu động thái web lập trình kỹ thuật, nó lập trình ngôn ngữ có thể có nhiều loại, thông thường có perl ngôn ngữ, đương nhiên mặt khác như là unix shell mệnh lệnh, pytho
+
+ c cùng với c++ cũng có thể dùng để khai phát cgi chương trình.
+
+ Lâm Hồng đối với cái này một khối phi thường quen thuộc, cho nên hắn rất nhanh liền đem máy chủ hoàn cảnh cho bố trí hoàn tất, đem cgi module treo chở được đi, sau đó biên soạn một cái đơn giản toán cộng lẫn nhau chương trình, lại để cho người sử dụng có thể ở phía trên đưa vào hai cái con số sau đó điểm xác nhận, có thể đem kết quả của nó cho tính toán đi ra.
+
+ "Lão Nhị, ngươi đi ngươi trên máy vi tính truy cập nhìn xem." Lâm Hồng nói ra.
+
+ "Cái này là được rồi? Như thế nào truy cập?" Trương đạt còn có chút mơ hồ.
+
+ "Trực tiếp đưa vào của ta địa chỉ IP là được rồi."
+
+ Trương đạt đem chính mình máy tính mở ra, khởi động trình duyệt chương trình, sau đó tại thanh địa chỉ thượng đưa vào Lâm Hồng địa chỉ IP, xác nhận về sau, hắn chứng kiến trình duyệt trung xuất hiện một cái toán cộng máy tính giao diện.
+
+ Hắn thử đưa vào một ngườicái "1+2", điểm kích [ấn vào] "Đưa ra" về sau, giao diện thượng lập tức cho thấy một cái "3" .
+
+ Mặc dù chỉ là một cái đơn giản công năng, nhưng là bọn hắn đều cảm thấy cái này phi thường thần kỳ.
+
+ "Lão đại, cái này tựu là ngươi vừa mới biên soạn chương trình?" Ngô đông có chút hăng hái mà hỏi thăm.
+
+ "Đúng vậy, đây chỉ là đơn giản nhất chương trình, nhưng là cũng thực hiện tương tác lẫn nhau, không đơn giản chỉ là trạng thái tĩnh websites rồi."
+
+ Vừa mới quá trình kia, trên thực tế trương đạt đưa ra về sau, sẽ ở Lâm Hồng cái này notebook thượng vận hành một cái tên là add. cgi chương trình, đây là một cái dùng c ngôn ngữ biên soạn về sau lại biên dịch qua đi có thể chấp hành chương trình, công năng tựu là tiếp nhận theo websites lối vào đưa ra tới dữ liệu, sau đó lại tiến hành xử lý.
+
+ Trước đó, ba người bọn họ đều cảm thấy trang web chế tác cùng lập trình đều vô cùng đơn giản, nhưng là hôm nay chứng kiến Lâm Hồng như vậy làm mẫu một chút, cái này khối thần bí cái khăn che mặt rốt cục bị vạch trần, bọn hắn phát hiện cũng không gì hơn cái này.
+
+ Đương nhiên, quá trình này nếu như không phải từng nhìn, bọn hắn khả năng còn cần một đoạn thời gian rất dài mới có thể hiểu rõ đến ở trong đó cơ bản nguyên lý. Cái này là có sư phụ hoặc là đạo sư chỗ tốt chỗ rồi, Nhưng dùng tiết kiệm chính mình đã rất nhiều thời gian cùng tinh lực, thiểu đi rất nhiều đường quanh co.
+
+ Kế tiếp là được thiết kế dữ liệu kết cấu, Lâm Hồng sử dụng kho dữ liệu là mysql, tuy khởi đầu số này theo phần mềm công ty năm trước mới bắt đầu khởi đầu, nhưng là bọn hắn tuyên bố đi ra số này dữ liệu nhưng lại Khai Nguyên đấy, hơn nữa dùng tốt phi thường, rất nhanh ngay tại trên internet lưu hành lên.
+
+ Bởi vì công năng đơn giản, liên quan đến đến dữ liệu bảo tồn chỉ có cho điểm trị số, cho nên Lâm Hồng chỉ (cái) thiết kế một trương bề ngoài, dùng để bảo tồn số này giá trị. Về phần về sau công tác thống kê kết quả, tắc thì chỉ cần tại nơi này trên cơ sở tiến hành tương ứng tính toán là được rồi.
+
+ Tuy ảnh chụp không ít, nhưng là Lâm Hồng linh hoạt sử dụng mệnh lệnh đi trực tiếp từ động hóa xử lý, đem những cái này ảnh chụp tiến hành đặt lại tên sau đó import vào đến kho dữ liệu ở bên trong, tính danh cùng đơn giản văn tự nội dung cũng cùng một chỗ import vào.
+
+ Gần mất không đến nửa giờ thời gian, Lâm Hồng sẽ đem cái sáng ý nguyên hình cho thực hiện ra rồi.
+
+ Ngô đông ba người bọn họ đứng tại Lâm Hồng sau lưng, quả thực thấy không kịp nhìn, Vừa mới đầu Lâm Hồng còn giải thích vài câu, đã đến đằng sau, bởi vì thiết kế đến tri thức điểm tương đối nhiều, một hai câu cũng nói không rõ ràng, hắn liền trực tiếp cho tỉnh lược rồi, bởi như vậy, tốc độ của hắn liền lập tức nhanh..mà bắt đầu.
+
+ "Đã biên tốt rồi." Lâm Hồng điều tra một ngườicái đồ hình hóa trình duyệt, trực tiếp đưa vào localhost, một cái đơn giản giao diện liền biểu hiện ra, bên trên biểu hiện ra từng dãy ảnh chụp, Nhưng dùng dựa theo viện hệ tiến hành phân loại xem.
+
+ Trương đạt; "Ngưu bức ah!"
+
+ Lý Kỳ; "Thật nhanh ah!"
+
+ Ngô đông; "Ta như thế nào mới có thể đạt tới loại trình độ này đâu này?"
+
+ Ba người bọn họ thật sự là không cách nào hình dung chính mình giờ phút này tâm tình, tuy bọn hắn cũng không hiểu kỹ thuật, Nhưng là cũng biết trước đó Lâm Hồng cái kia một phen hành vân lưu thủy giống như biểu diễn, cũng không phải tùy tiện người nào đều có thể làm được đấy.
+
+ "Khả năng còn có chút bug, các ngươi tới kiểm tra một chút, các loại không có vấn đề gì lớn về sau, lại công bố ra ngoài." Lâm Hồng đem chỗ ngồi lại để cho đi ra.
+
+ Lập trình viên bởi vì tinh tường chính mình mà biện thành ghi phần mềm hết thảy chi tiết, tỉ mĩ, cho nên chính bọn hắn kiểm tra thời điểm, thường thường đều dựa theo chính mình lý giải đi sử dụng phần mềm, kết quả như vậy nếu không có bất luận cái gì bug. Cho nên giống như ; bình thường phụ trách phần mềm kiểm tra đều là mặt khác người phụ trách, như vậy mới có thể tìm được một ít không tưởng được bug.
+
+ Lý Kỳ lập tức ngồi ở Lâm Hồng trên vị trí.
+
+ Mà trương đạt tắc thì vội vàng chạy đến chính mình trên máy vi tính, đổi mới chính mình trang web, cũng đồng dạng thấy được hiệu quả.
+
+ Hắn điểm đi vào Chương 1; ảnh chụp, sau đó thấy được có cho điểm tuyển hạng, đưa vào cho điểm về sau, dưới tấm ảnh mặt lập tức xuất hiện cho điểm ghi chép. Mà bảng xếp hạng chỗ ấy, cái này đồng học lập tức xếp hạng đệ nhất vị, đây là bởi vì tạm thời còn chỉ có một mình nàng có cho điểm ghi chép.
+
+ Bọn hắn bắt đầu so sánh phiến tiến hành chấm điểm.
+
+ Ngô đông mặc dù không có cướp được vị trí, bất quá hắn cũng không thèm để ý, đứng tại Lý Kỳ sau lưng không ngừng hô hào "5 phân, 3 phân, 4 phân.."
+
+ Vài phút về sau, trương đạt đề ngoại trừ cái thứ nhất bug; "Ta đưa vào thời điểm, không phải con số cũng có thể tiếp nhận, tỷ như trực tiếp đưa vào a.."
+
+ Lâm Hồng gật đầu nói; "Đích thật là cái vấn đề, ta quên đối với đưa vào đi phán đoán rồi, nên hạn chế một chút, chỉ có thể đưa vào 1 đến 10 con số, hoặc là ta dứt khoát trực tiếp đem hắn làm như cái nút hình thức, không cho bọn hắn tiến hành đưa vào."
+
+ Tiếp theo Lý Kỳ cũng đưa ra một vấn đề; "Giống như cho điểm không có hạn chế à? Một người có thể một mực lặp lại cho điểm, bởi như vậy rất dễ dàng xoát điểm a?"
+
+ Lâm Hồng; "Cái này có thể thông qua hạn chế ip đến thực hiện, cùng một cái ip cùng một cái ảnh chụp tối đa cho phép bốn phiếu vé tốt rồi."
+
+ Ngô đông; "Ta cảm thấy được bài danh thuật toán còn phải tiến hành ưu hóa một chút, trực tiếp như vậy cộng lại lại tương trừ thuật toán có chút vô cùng đơn giản, nên đem cao nhất phân cùng thấp nhất phân loại bỏ mất, bài trừ những cái này dị thường dữ liệu quấy nhiễu."
+
+ Lâm Hồng; "Có đạo lý."
+
+ Trải qua bọn hắn không ngừng mà đưa ra các loại vấn đề, Lâm Hồng cũng tiếp tục mà đối với cái này chương trình tiến hành xong thiện, mới đầu có chút đơn giản nguyên hình, dần dần trở nên phức tạp lên. Ở trong quá trình này, chính hắn cũng nhận được không dẫn dắt mà sinh ra một ít linh cảm, tỷ như đụng phải điểm đồng dạng hai người thời điểm, sẽ gây ra một cái khác cơ chế, lưỡng tấm hình cùng lúc biểu hiện, sau đó lại để cho người phán đoán cái đó một trương càng đẹp mắt, vì vậy sẽ thêm một cái đằng trước rất loại nhỏ (tiểu nhân) trị số đến tiến hành phân chia.
+
+ Tại bốn giờ hơn thời điểm, toàn bộ trang web trên cơ bản đều không sai biệt lắm, bọn hắn đều cảm thấy cũng tìm không được nữa bất luận cái gì có thể cải tiến địa phương.
+
+ Vì vậy, Lý Kỳ chạy tới trường học cửa hàng mua được hồng giấy cùng với văn chương, trực tiếp thiết kế một trương tuyên truyền ápphích, sau đó tại đi căn tin phải qua mà —— tuyên truyền lan bên trên dán đi ra.
+
+ Ápphích tiêu đề là "96 giới bảng xếp hạng mỹ nữ bình xét ảnh hưởng lẫn nhau, tác động qua lại tiến hành lúc!", chính văn nội dung cũng ghi được cực kỳ kích động tính, trong lúc nhất thời đưa tới rất nhiều Thủy Mộc đệ tử vây xem. Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

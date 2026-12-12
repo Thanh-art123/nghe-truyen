@@ -1,0 +1,115 @@
+Chương 151: Lam Ưng Gặp Chuyện Không May
+
+Lâm Hồng trước đó chỉ cấp LUS đánh cái bắt chuyện, còn đối phương hồi âm cho hắn lại ghi rất dài, trên cơ bản đưa hắn gần đây tình huống đều ghi rõ ràng, nhất là có quan hệ hắn mới nhất máy vi tính 386 cùng hệ điều hành MINIX nội dung, đều kỹ càng mà viết ra rồi.
+
+ Đồng thời, LUS trong thư có viết, biên soạn hệ điều hành là một cái phi thường khổng lồ hạng mục, trước mắt hắn đang tại hướng phương diện này cố gắng, nhưng lại nhất định phải trước đem trụ cột tri thức tốt nói sau. Hắn có một cái mơ hồ tư tưởng, hy vọng có thể căn cứ vào MINIX, chậm rãi đối với cái này hệ thống tiến hành mở rộng, dần dần đem công năng của nó tiến hành hoàn thiện, đến khi hoàn thiện toàn bộ.
+
+ Andrew là đem UNIX tinh giản , kết quả là ra MINIX, mà LUS thì hi vọng chính mình từng bước hoàn thiện MINIX, cuối cùng nhất đạt tới UNIX trình độ. Điều này hiển nhiên là một cái dài dằng dặc và phức tạp quá trình, nhưng là LUS đã bắt đầu bắt tay vào làm làmhắn tại MINIX hệ thống ở bên trong, gia tăng lên nhiều hơn mình biên soạn công cụ. Mà mục tiêu kế tiếp, tựu là muốn biên soạn một cái "chương trình giả lập máy đầu cuối" lại để cho chính mình máy vi tính có thể cùng hắn đại học UNIX máy chủ tiến hành kết nối, như vậy hắn có thể tại trong nhà của mình thao tác được máy chủ, đọc đến bên trên trong tin tức.
+
+ Tại cuối thư , LUS cực lực mời Lâm Hồng cũng cùng một chỗ tham dự đến cái này hạng mục , dù sao một mình hắn làm cái này hạng mục, đôi khi có loại cảm giác vô lực, gặp được vấn đề thời điểm, không cùng ai tiến hành thảo luận, có nhiều lần đều thiếu chút nữa đem cái này hạng mục buông tha. Hơn nữa, hắn còn viết ra một vài tựa đề sách, nếu Lâm Hồng có thời gian có thể tìm đọc thêm.
+
+ Trong những quyển sách đó còn có một quyển ảnh hưởng rất lớn đến LUS; 《 hệ điều hành; thiết kế cùng chấp hành 》.
+
+ Lâm Hồng đọc xong về sau thì lập tức cho đối phương hồi âm, lập tức cho đối phương hồi âm.
+
+ Tại thư tín ở bên trong, hắn cũng đem chính mình đến nước Mỹ về sau gặp được sự tình đại khái cùng đối phương nói một chút, sau đó tỏ vẻ chính mình đối với cái này hạng mục phi thường cảm thấy hứng thú. Hắn quyết định chờ giải quyết tình hình kinh tế mua được cái máy tính kha khá một chút, tựu lập tức gia nhập vào hạng mục này. Trong đoạn thời gian này, hắn sẽ đem LUS đề cử mấy bản sách hảo hảo nghiên cứu một chút, tranh thủ đến lúc đó có thể đuổi kịp bước tiến của hắn.
+
+ Bấm nút gửi, phong email tung bay qua biển, dùng tốc đố 300 triệu m/s mà truyền đến hướng Phần Lan.
+
+ Kế tiếp, Lâm Hồng bắt đầu tiếp tục hoàn thiện crack software.
+
+ Vừa lúc mới bắt đầu, hắn crack cái này máy tính hoàn toàn là bởi vì chính mình cá nhân hứng thú, muốn cho chính mình tùy thân có thể có một đài giản dị máy vi tính mà thôi. Bất quá kế hoạch tựa hồ vĩnh viễn cản không nổi biến hóa, SAM tiểu tổ thành lập, lại để cho cái này máy tính hạng mục có một mục tiêu lớn hơn, cái kia chính là ít nhất phải crack hết tất cả máy tính trường Latin.
+
+ Cái mục tiêu này, là Matthew định ra đấy, vốn là dựa theo ý của hắn, là hi vọng học sinh trung học toàn nước Mỹ đều sử dụng như vậy máy tính, bất quá Lâm Hồng cùng Arthur đều cảm thấy cái mục tiêu này có chút quá lớn, không quá sự thật, vì vậy hắn sửa một chút, đem phạm vi thu nhỏ lại đến chỗ ở mình Latin trường học.
+
+ Mặc dù như thế, toàn bộ Latin trường học đệ tử vẫn có rất nhiều đấy, chí ít có mấy ngàn người, nếu để cho bọn hắn từng bước từng bước mà đi crack, hiển nhiên muốn chiếm dụng rất lớn thời gian cùng tinh lực.
+
+ Hôm nay tại tủ chứa đồ kiểm tra các loại tham số, Lâm Hồng trên thực tế liền nghĩ đến vấn đề này.
+
+ Muốn muốn một vật rất nhanh lưu hành tất nhiên không thể thiết trí quá phức tạp, càng đơn giản càng tốt. Đây là Lâm Hồng theo các loại thư tịch thấy kinh nghiệm. Tỷ như trong lịch sử, những phiên bản cau chuyện, bài hát, lời đồn trong dân gian đều là đơn giản và dễ hiểu.
+
+ Rất hiển nhiên, muốn cái này hạng mục thành công, nhất định phải giảm xuống crack độ khó, nếu như như trước Matthew nói như vậy, còn sẽ đối máy tính tiến hành phần cứng cấp độ cải tạo, thi để rất nhanh lưu hành khả năng phi thường thấp, cái này không chỉ là cải tạo cần thiết tốn hao thời gian, tinh lực cùng với tiền tài vấn đề.
+
+ Về sau Lâm Hồng suy nghĩ một chút, cảm thấy hiện tại loại này crack phương thức cũng có chút phiền toái, nhất định phải đem máy tính kết nối đến trên máy vi tính, sau đó lại phải copy chương trình vào, nói cách khác, máy tính còn nhất định phải trải qua tay bọn hắn SAM tiểu tổ mới có thể crack.
+
+ Như vậy thì là sao không cải tiến một chút cái này crack phương thức, không cần bọn hắn tự mình đối với máy tính tiến hành thao tác liền đem hắn crack đâu này?
+
+ Lâm Hồng tìm ra trước đó Đức Châu dụng cụ công ty cho hắn gửi qua bưu điện, một lần nữa nghiên cứu một lần, kết hợp với chính mình cái kia đoạn crack dấu hiệu, cuối cùng thật đúng là bị hắn tìm ra phương án giải quyết.
+
+ Quá trình kỳ thật cùng trước khi cũng không sai biệt lắm, hắn đem chính mình crack software cải tiến một chút, đem hắn ngụy trang thành một cái TIBASIC chương trình, như vậy hệ thống sẽ cho rằng đây là phù hợp hắn vận hành tiêu chuẩn có thể chấp hành chương trình, có thể được vận hành.
+
+ Nhưng là khởi động về sau, trên thực tế vận hành lại là Lâm Hồng làm ra crack software.
+
+ Cân nhắc đến máy tính thực tế tồn trữ không gian tương đối nhỏ Lâm Hồng đem cái này chương trình tiến hành tinh giản một chút, cuối cùng nhất áp súc vào chỉ có khoảng 5KB cho dù sử dụng máy tính kèm theo tia hồng ngoại giao thức tiến hành truyền dẫn, cũng không đến một giây đồng hồ có thể truyền dẫn hoàn tất.
+
+ Đương nhiên, cuối cùng nhất viết ra chương trình đến cùng có thể hay không có tác dụng, Lâm Hồng còn phải trải qua khảo thí. Nhưng là bây giờ trong tay hắn vừa rồi không có máy tính chưa bị crack, cái này đã có thể có chút khó làm rồi.
+
+ Hắn nhìn đồng hồ, đã nhanh tám giờ, sắc trời giờ phút này đã hoàn toàn đen lại.
+
+ Vì vậy, Lâm Hồng ra khỏi phòng, gõ vang Arthur cửa phòng.
+
+ Arthur giờ phút này đang tại cải tiến lấy trước khi Xếp Gạch trò chơi, đem hắn cải tạo thành có thể thực hiện hai người Online đối chiến, dẫn vào lại tranh giành cơ chế sẽ vui hơn.
+
+ Lâm Hồng đem ý nghĩ của mình cùng Arthur nói một lần. Arthur đương nhiên biết rõ cái này crack phương thức ý nghĩa, bởi như vậy, bọn hắn SAM tiểu tổ đạt được thành công tỷ lệ có thể sâu sắc tăng lên.
+
+ "Nếu như có thể thực hiện, cái kia quả thực quá tuyệt vời!" Arthur kinh hỉ nói, "Chúng ta lập tức đi nội thành mua sắm mới đích máy tính!"
+
+ "Mua mới đích?" Lâm Hồng có chút do dự, "Một đài máy tính cần 100 đôla đâu rồi, chẳng lẽ mua về đến chính là vì tiến hành khảo thí sao? Thi kiểm tra xong về sau đâu rồi, cho ai dùng?"
+
+ "Đây thật là cái vấn đề." Arthur gãi gãi đầu, "Có lẽ, chúng ta có thể hướng những bạn học khác mượn một cái dù sao chúng ta sớm muộn muốn giúp bọn hắn crack, Ân, cứ làm như thế! Lại để cho ta suy nghĩ, Nhưng cùng ai mượn.."
+
+ Nghĩ tới nghĩ lui, ngoại trừ Matthew, Arthur vậy mà tìm không thấy một cái có thể mượn máy tính đồng học, cái này thật sự là một kiện làm cho người uể oải sự tình.
+
+ Cuối cùng nhất Lâm Hồng nói ra; "Nếu không hướng Tư Thiến mượn a, ta biết rõ điện thoại của nàng cùng địa chỉ, nàng ký túc tại Joanna trong nhà."
+
+ Vừa nghe đến Joanna, Arthur cũng có chút kích động; "Chúng ta bây giờ đi Joanna trong nhà sao? Ta muốn hay không mang vừa mới mới mua đích lễ phục?"
+
+ "Mặc lễ phục làm gì?" Lâm Hồng kinh ngạc.
+
+ "Làm cho nàng nhìn một chút cùng nàng lễ phục nhan sắc phải chăng xứng đôi nha? 
+
+ "Ách.. Ta nghĩ là không cần a, coi như là không xứng đôi, cũng không có thời gian lại đi mua mới lễ phục rồi."
+
+ "Cũng đúng, tựu theo như ngươi nói làm."
+
+ Bọn hắn trước khi đi, trước cho bên kia gọi điện thoại, nói rõ một chút nguyên do.
+
+ Lâm Hồng cùng Arthur hai người là chạy xe máy qua, không làm kinh động Venus cùng Orlando, cái này chiếc vùng núi motor là thúc thúc hắn về sau mua lại cho hắn đấy, nhãn hiệu cùng trước đó giống như đúc.
+
+ Hai người bọn họ tại cách nhà Joanna một đoạn tựu ngừng lại, sau đó đi bộ qua, để không làm kinh động cha mẹ đối phương , liền đem hai cái máy tính mượn đến tay. Tuy nhiên Joanna cực lực mời bọn hắn đi vào nhà ngồi một chút, nhưng là cái này hai cái trạch nam đều không quá nguyện ý, hiện tại thời gian đã quá muộn hơn nữa về nhà còn có chuyện, liền vội vàng cưỡi motor về.
+
+ Đã có cái này hai cái máy tính, kế tiếp công tác tiến triển được rất thuận lợi, trải qua mấy lần điều chỉnh thử về sau, crack là thành công rồi.
+
+ Tại điều chỉnh thử quá trình, Lâm Hồng đột nhiên nghĩ lại, cuối cùng viết ra một chương trình khóa về như cũ, vận hành cái này chương trình có thể cho đã bị crack máy tính một lần nữa khôi phục đến trước khi bị phá giải trạng thái.
+
+ Arthur khảo nghiệm mấy lần về sau cảm thán, sớm biết như vậy cũng không cần vất vả đi một chuyến rồi, bất quá hắn cũng chỉ là ngoài miệng nói thế mà thôi, nhìn ra được, trước khi cùng Joanna gặp mặt về sau, hắn toàn bộ buổi tối tâm tình đều phi thường vui sướng.
+
+ Cuối cùng, Arthur đem Xếp Gạch Online bản cũng xong rồi, sau đó lại thử một chút crack cùng truyền dẫn phương diện công năng, cuối cùng nhất xác định không có bất cứ vấn đề gì, lúc này mới yên lòng lên giường ngủ.
+
+ Mà Lâm Hồng tắc thì tiếp tục lên mạng lướt net.
+
+ Bởi vì Tulip forum là cái forum thứ nhất hắn lên, cho nên hắn đối với cái này forum có chút cảm tình, mỗi lần đều đầu tiên đi cái này forum nhìn một chút mới nhất chủ đề, hắn chú ý nhất chính là hai box, một cái là tin tức, một cái khác thì là người sử dụng tác phẩm chia sẻ. Đương nhiên, mấy cái khác có đôi khi cũng sẽ đi dạo một vòng, nhìn xem có cái gì thú vị đồ vật.
+
+ Xem hết Tulip forum, hắn lại đăng nhập một ít forum khác hắn biết rõ tiến hành xem xét. Cái này mấy cái forum địa chỉ đều là hắn theo những người thấy được, bằng không hắn còn thật không biết nên như thế nào đi tìm.
+
+ Tại Lâm Hồng xem ra, internet giống như là một cái hải dương, những cái này trang web tựu là một đám đảo hoang trong hải dương, tuy nhiên có thể thông qua đội thuyền đến mấy cái này hòn đảo này, nhưng là nếu như ngươi không biết những cái này hòn đảo cụ thể tọa độ mà nói.., cái này chút ít trang web trên cơ bản tựu không người hỏi thăm.
+
+ Dân Pro bởi vì kinh nghiệm tích lũy, đối với mấy cái này trang web hoặc là cái kia địa chỉ đều tinh tường, mỗi lần cần có thể đến, nhưng là đối với newbie mà nói, phát hiện những cái này hòn đảo hiển nhiên cần nhất định được thời gian cùng tinh lực.
+
+ "Nếu có người lập một đề tài, ở bên trong đem một ít nổi tiếng forum cùng trang web đều danh sách ra, tin tưởng sẽ giúp được rất nhiều người, bất kể là newbie hay là dân Pro." Lâm Hồng trong đầu nghĩ đến một cái chủ đề như vậy, "Nội dung không cần quá nhiều, chỉ cần tên và link là được. Bất quá toàn bộ thế giới tồn tại nhiều như vậy website, nếu như muốn đưa bọn chúng đều danh sách ra, một cái chủ đề tựa hồ không đủ.. Cái này chủ đề muốn cho càng nhiều nữa người chứng kiến, tốt nhất là có được một cái vô cùng đơn giản địa chỉ Internet.. Ân, có lẽ chuyên môn chế tác như vậy một cái dẫn đạo trang web càng tốt , không cần mặt khác phức tạp công năng.." (ý tượng này tạo ra google chăng )
+
+ Lâm Hồng một bên xem lấy chủ đề, một bên trong đang nghĩ đến thứ đó.
+
+ Khi hắn đăng nhập đến một cái tên là "Hacker tin tức" forum thời điểm, phát hiện có một cái từ ngữ nhiều lần hắn nhìn thấy, — Lam Ưng Hacker tổ chức.
+
+ "Lam Ưng Hacker tổ chức chuyện gì xảy ra?"
+
+ "Theo tin cậy tin tức Lam Ưng thủ lĩnh bị FBI bắt, đến cùng phải hay không thật sự?"
+
+ "Lam Ưng diễn đàn đã vào không được nữa!"
+
+ "Trọng đại tin tức, xế chiều hôm nay, FBI đối với Lam Ưng forum đã phát động ra công kích.."
+
+ "Lam Ưng?" Lâm Hồng trong nội tâm cả kinh, "Đây không phải Arthur chỗ Hacker tổ chức sao?"
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,63 @@
+Chương 190: Di Thực
+
+Lâm Hồng trở lại gian phòng của mình, tâm tình kích động mà đem cái đĩa mềm cắm vào ổ đĩa mềm, sao đó tiền vào kiểm tra dữ liệu trong đó.
+
+ Trong đó có một folder tên là SourceCode, Lâm Hồng tiến vào cái này folder, lại dùng mệnh lệnh DIR liền liệt kê ra một danh sách dài các file văn bản.
+
+ Lâm Hồng đại khái xem một chút, phát hiện cái này đĩa mềm lưu trữ toàn bộ code của hệ điều hành, phân loại mà để trong các folder khác nhau, chủ yếu chia làm bộ xử lí trung tâm, bộ nhớ quản lý, cùng văn bản tài liệu hệ thống ba đại bộ phận, ngoài ra có một ít code hướng dẫn, code driver cho các phần cứng.
+
+ Đem cái này khối đĩa mềm rút ra, Lâm Hồng tra nhìn một chút cái đĩa mềm kia.
+
+ Cái này đĩa mềm nội dung bên trong mới là MINIX, dùng trực tiếp khối đĩa mềm này để cài đặt.
+
+ Hiện tại dung lượng đĩa mềm đã so trước kia lớn hơn, hơn nữa LINUS trực tiếp đem cái này hệ thống nén lại, cho nên một cái đĩa mềm là đủ.
+
+ Lâm Hồng muốn lập tức tựu tiến hành cài đặt, Nhưng là nghĩ lại, chính mình đối với cái này hệ thống cũng không phải rất quen thuộc, nếu như đem hệ thống cũ xóa bỏ rồi, hắn rất nhiều chuyện tựu không làm được rồi, tỷ như lên mạng cùng tiến hành phát triển phần mềm.
+
+ Vì vậy, hắn quyết định tại ổ cứng HDD cài đặt song song hai hệ điều hành, có thể tại khởi động thời điểm đối với hệ điều hành tiến hành lựa chọn, như vậy có thể dựa theo ý muốn mà vào hệ thống bất đồng.
+
+ Bất quá Lâm Hồng tạm thời đối với việc cài đặt song song hai hệ thống cũng không hiểu rõ, vì vậy tạm thời đem việc này buông, trước đi lướt web xem một chút tương quan tư liệu.
+
+ Tại mấy cái forum dạo một vòng, Lâm Hồng tựu trên cơ bản hiểu rõ rồi, hắn giờ đã có vững chắc trụ cột, trong nội tâm cũng có một cái mơ hồ khái niệm, chỉ là không muốn lãng phí thời gian lại đi thí nghiệm lục lọi, học tập một chút mọi người kinh nghiệm có thể tiết kiệm thời gian cùng tinh lực.
+
+ Song song hai hệ thống kỳ thật rất đơn giản.
+
+ Tại ổ cứng HDD khu số một ghi chép lưỡng cái trọng yếu trọng yếu khu vực, theo thứ tự là MBR cùng phân khu bề ngoài.
+
+ Cái này hai cái khu vực đều rất trọng yếu, nhưng là cùng khởi động có quan hệ thì chỉ có MBR. Tại đây khối khu vực này, lắp đặt một cái "Khởi động máy quản lý chương trình", cái này chương trình mới được là mấu chốt, chỉ cần đem "Khởi động máy quản lý chương trình" của hệ thống mới cũng ghi vào ổ cứng HDD, như vậy tại khởi động máy thời điểm, sẽ chứng kiến có hai cái quản lý chương trình, lựa chọn đối ứng menu, có thể tiến vào hệ thống bất đồng.
+
+ Nguyên lý này, giống như là tại siêu thị cửa ra vào thấy hai cái hướng dẫn, một cái là chỉ hướng DOS hệ thống, một cái khác thì là chỉ hướng MINIX hệ thống.
+
+ Sau khi đi xuống lầu ăn cơm tối xong , Lâm Hồng lần nữa trở lại gian phòng, chính thức bắt đầu cài đặt MINIX.
+
+ Vì thuận lợi đem MINIX "Khởi động máy quản lý chương trình" ghi vào MBR, Lâm Hồng còn tốn đi một phen tâm tư, vừa mới bắt đầu mấy lần vẫn không có thể thành công, may mắn lúc trước hắn đã đem MBR cũ ghi nhớ lại rồi, nếu không hệ thống cũ cũng có khả năng không thể khởi động rồi.
+
+ Trải qua mấy lần nếm thử, Lâm Hồng rốt cục thành công đem MINIX cài đặt vào HDD.
+
+ Hắn không thể chờ đợi được mà khởi động lại máy vi tính, sau đó lựa chọn MINIX trên menu, enter.
+
+ Màn hình lập tức xuất hiện rất nhiều kiểm tra đo lường tin tức, không ngừng mà hiện ra, cái này đài máy vi tính sở hữu tất cả phần cứng đều bị kiểm tra một lần, toàn bộ đều OK về sau, cuối cùng mới tiến nhập giao diện.
+
+ Bởi vì Lâm Hồng trước đó cũng đã xem qua bản 《 hệ điều hành; thiết kế cùng thực hiện 》, cho nên đối với Minix hệ thống mệnh lệnh phi thường quen thuộc, hắn rất nhanh tựu đem sở hữu tất cả nhớ kỹ mệnh lệnh đều thử một lần.
+
+ Tiếp theo Lâm Hồng tại trong hệ điều hành bên trong đã tìm được một phần sổ tay trợ giúp , đây là LINUS viết đấy, bên trong liệt kê những chỗ hắn đã sửa chữa.
+
+ Trong đó, làm cho Lâm Hồng cảm thấy kinh ngạc chính là, LINUS vậy mà đã thuận lợi hoàn thành máy mô phỏng thiết bị “đầu cuối” kia.
+
+ Nói cách khác, dùng cái này hoàn toàn có thể cùng một máy chủ tiến hành kết nối rồi.
+
+ Lâm Hồng lập tức động thủ thử một chút, đầu tiên điền vài ID và password sử dụng mạng, đưa IP của máy chủ SAM vào để kết nối, rồi lại nhập ID cùng password của máy chủ.
+
+ Trong chương trình mô phỏng hiện ra giao diện quen thuộc.
+
+ Kế tiếp, Lâm Hồng dựa theo LINUS liệt kê những công năng kia dùng thử qua, hắn phát hiện vốn chỉ là dùng để với tư cách dạy học dùng tinh giản bản hệ thống, công năng vậy mà đã cường đại như vậy, thậm chí so APPLE máy vi tính giai đoạn trước mấy cái phiên bản hệ thống đều cường đại hơn.
+
+ Để cho nhất Lâm Hồng động tâm công năng, là LINUS vậy mà ở bên trong có một cái chương trình tên là Bash Shell.
+
+ Cái này chương trình trên thực tế tại hệ thống vừa khởi động thời điểm tựu vận hành, chỉ có điều Lâm Hồng cũng không có phát giác, về sau nhìn file mới phát hiện, nguyên lai hắn chứng kiến mệnh lệnh đi giao diện cũng không phải của MINIX, mà là đã bị LINUS thành công thay thế.
+
+ Shell tức xác ngoài chương trình, gọi là xác ngoài là để phân biệt với nhân trong, tức là một cái giao diện ngoài để cung cấp cho người dùng, bình thường biểu hiện hình thức chính là một cái giao diện mệnh lệnh bằng ký tự, tỷ như DOS cũng là một cái xác.
+
+ Thông qua tiếp nhận người sử dụng đưa vào mệnh lệnh, Shell chuyển chấp hành tương ứng chương trình.
+
+ Mặt khác, Shell cũng là một loại chương trình thiết kế ngôn ngữ, nó có thể giải thích cùng chấp hành người sử dụng đưa vào mệnh lệnh, hoặc là tự động mà giải thích cùng chấp hành thiết lập những câu lệnh liên tiếp. Với tư

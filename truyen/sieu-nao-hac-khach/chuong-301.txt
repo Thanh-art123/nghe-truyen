@@ -1,0 +1,131 @@
+Chương 298: HELLC tái xuất giang hồ
+
+Thị trường điện tử thành phố Lâm Hồng trước đó cũng không có đi qua, vừa vặn thừa dịp đi đi mua phần mềm, liền đi dạo một vòng.
+
+ Nơi này có điểm giống với thị trường ngầm ở Trung Quan thôn, cũng có máy chơi game cùng linhbán, đương nhiên, càng nhiều nữa là máy tính linh kiện cùng phần mềm, cùng với một ít cơ bản điện tử linh kiện.
+
+ Hạ Thiên mua phần mềm địa phương, cạnh bên là 23 cái tiệm bán game, bởi vì nơi này phần mềm mới cập nhật, tại toàn bộ thành phố Trường Sa đều có chút danh tiếng. Hạ Thiên nhận thức cái này chủ tiệm tên là Tạ Kim Huy, hai mươi tuổi, bởi vì trong nhà xếp hạng thứ ba, cho nên lại có người gọi hắn lão Tam hoặc Tiểu Tam.
+
+ Hắn phi thường nhiệt tình mà tiếp đãi Hạ Thiên, mấy ngày qua, Hạ Thiên cũng không có việc gì đều hướng bên này chạy, hơn nữa hai người bọn họ tính cách hợp, thường xuyên qua lại đây, hai người phi thường quen thuộc.
+
+ "Lão Tam, đây là ta hảo huynh đệ, Lâm Giang, ta dẫn hắn qua nhìn xem." Hạ Thiên cũng không có nói thẳng Lâm Hồng là Tam Sắc Hỏa Khoa Kỹ lão bản, mà chỉ nói là đồng sự.
+
+ (Sửa tên công ty thành tên hán việt cho nó xuôi tai, nghe vietphrase quê quá.)
+
+ "Ơ, khách quý lâm môn, nị hạo nị hạo a =)), hoan nghênh hoan nghênh!" Tạ Kim Huy tuy tuổi trẻ, nhưng là nhiều năm buôn bán, luyện thành khéo léo tính cách, đối nhân xử thế phương diện cũng lộ ra phi thường lão luyện.
+
+ "Xin chào, Tạ lão bản." Lâm Hồng hướng hắn gật gật đầu, cũng không có nhiều lời. Mời vào hoàn tất về sau, hắn liền đem ánh mắt tập trung vào khay chứa đồ trên đó một ít đĩa mềm.
+
+ Tạ Kim Huy gặp Lâm Hồng cũng không thế nào ưa thích nói chuyện với nhau, cũng liền không có lại quấy rầy hắn, mà là ngược lại đối với Hạ Thiên nói
+
+ "Hạ Thiên, những phần mềm ngươi muỗn ta đều đã chuẩn bị, bên trong cái vài phần mềm để nén, tỷ như arj,lha cùng zip."
+
+ "Cám ơn!"
+
+ "Này, hai anh em chúng ta còn phải nói tạ?" Tạ Kim Huy phất phất tay, "Những cái này phần mềm đều là tải trên mạng Huệ Đa đấy, ngươi trước giờ chẳng lẽ không có online lần nào sao?"
+
+ (Huệ Đa là cfido đấy, nhắc lại cho mấy ông nhớ.)
+
+ "Không có. Ta trước đó cho tới bây giờ chưa nghe nói qua cái này, lần trước lên mạng internet tìm diễn đàn trong nước, kết quả một cái cũng tìm không ra." Hạ Thiên ăn ngay nói thật.
+
+ (Cái chỗ diễn đàn ấy nguyên gốc là bbs, từ lâu mình đã tự đổi qua diễn đàn rồi, vì ở VN mình nghĩa ngang bằng của nó là diễn đàn, VN không có dùng từ bbs nhưng ở CN thì nhiều lắm, nghĩa gốc thì còn vài tiện ích nữa, nhưng kệ thật ra cũng tương tự như diễn đàn thôi. Thật ra thì bbs convert ra diễn đàn còn diễn đàn thì convert ra forum =)) có sự lộn xộn đó là vì converter lười edit=)) )
+
+ "Ta ngược lại là thường xuyên online CFIDO, ra, ngươi nếu là thật chưa quen thuộc thì ta có thể hướng dẫn một chút."
+
+ "Vậy thì tốt quá!" Hạ Thiên nghe vậy nhìn Lâm Hồng.
+
+ Tạ Kim Huy tại ngồi xuống trước máy tính, khởi động máy tính, tiến nhập CCDOS hệ thống.
+
+ "Lão Tam, ngươi như thế nào vẫn còn dùng CCDOS? Lần trước ta không phải đã nói với ngươi, window95 đã ra sao?" Hạ Thiên có chút kỳ quái hỏi.
+
+ "Cái kia hệ thống tốt thì tốt, nhưng quá tốn tài nguyên, cái máy này của ta chịu không nổi." Tạ Kim Huy có chút tiếc nuối nói, "Hơn nữa, trước mắt windows95 đối với khả năng tích hợp tiếng Trung không tốt lắm, tiến vào CFIDO phần mềm đều vận hành không được, bởi vì những phần này cần hệ thống tích hợp tiếng Trung của DOS, mà windows95* hệ thống sử dụng ký hiệu ASCII, xung đột với các phần mềm tiếng Trung."
+
+ (chỗ này tác giả ghi là CFIDO nhưng mà thấy win95 có vẻ là đúng hé?)
+
+ Lâm Hồng thấy hắn ở bên cạnh bắt đầu thao tác, nên cũng đi tới.
+
+ Chỉ thấy Tạ Kim Huy khởi động một cái tên là "telix" phần mềm, giao diện DOS màu đen, giao diện menu đầy sắc màu, bên trong văn tự đều là chữ Hán, bên trên biểu thi đây là một phiên bản tiếng Trung.
+
+ "Đây là phần mềm dial up kết nối CFIDO, một căn điện thoại tuyến, một máy tính, một cái modem và phần mềm này, có thể thành công online mạng Huệ Đa rồi." Tạ Kim Huy giới thiệu.
+
+ Cái này phần mềm, có điểm giống với phần mềm dial up mạng internet, nhưng là hai hai mạng này dùng giao thức khác nhau, mạng Huệ Đa sử dụng giao thức là căn cứ vào zmodem giao thức, mà internet thì là tcp/ip giao thức.
+
+ "Ta thường xuyên xem diễn đàn Nắng Sớm, còn có diễn đàn Ponysoft, ta hiện tại truy cập Ponysoft cho các ngươi xem nha."
+
+ (Hai cái tên không chính xác lắm, text lởm quá.)
+
+ Tạ Kim Huy quay số hoàn thành, liền chạy một phần mềm tên là bwave, nó tiếng Trung gọi là "Sóng Xanh EMS".
+
+ (quay số tức là quay số bằng phần mềm dial up ấy, nếu mà nhà ai dùng mạng từ những giai đoạn đầu sẽ biết cái này, còn giờ khó mà thấy.)
+
+ "Sóng Xanh EMS là phần mềm đăng nhập CFIDO phổ biến nhất hiện nay, vì nó có thể trực tiếp kết nối tất cả diễn đàn của mạng."
+
+ Tạ Kim Huy nói xong, đưa vào một điện thoại dãy số, mã vùng là của khu vực Trường Sa đấy, enter, giao diện hiển thị đang kết nối.
+
+ Rất nhanh, toàn bộ màn hình biến thành một mảnh màu xanh da trời, một ngiao diện của diễn đàn hiện ra, trên cùng hiển thị ngày tháng, phía dưới chia ra thành các box, đại khái có "Box Trường Sa", "Box Anti Virus", "Box Các Phần Mềm Hữu Ích", "Box Bạn Bè Quốc Tế", "Box Bí Quyết Chơi Game", "Box Chat Online" ..
+
+ Có thể dùng các phím tắt để vào các chủ đề hoặc các box
+
+ Phía dưới có hình ảnh tên diễn đàn "ponysoft", cùng với chủ diễn đàn “Ponyma”.
+
+ Tạ Kim Huy tiếp tục giới thiệu nói; "Cái này ponysoft chủ diễn đàn tên là Mã Hóa Đằng, diễn đàn này tốc độ truy cập rất nhanh, nghe nói tổng cộng có bốn đường điện thoại. Giả chắc không rẻ, chắc cũng vài chục ngàn."
+
+ Hạ Thiên nghe vậy không khỏi có chút líu lưỡi”Làm một cái diễn đàn đắt vậy sao?"
+
+ "Đương nhiên mắc! Chẳng qua nếu như chỉ dùng một dây điện thoại mà nói.., ngược lại không dùng nhiều tiền như vậy, trước mắt giá cả, một đường dây thì khoảng gần 10000, khoảng 70008000. Bất quá nếu vậy thì số người có thể cùng kết nối rất ít, không có lợi cho sự phát triển của forum. Mã Hóa Đằng này khẳng định không đơn giản, bởi vì có thể đồng thời kéo bốn đường dây điện thoại để làm diễn đàn, đây cũng không phải là người bình thường có thể làm được đấy."
+
+ Làm diễn đàn mức như vậy, vậy thì làm nó làm gì nhỉ?
+
+ Nghĩ tới đây, Hạ Thiên hỏi; "Lão Tam, những diễn đàn này làm sao kiếm được tiền? Các ngươi truy cập muốn thu phí sao?"
+
+ "Thu phí?" Tạ Kim Huy có chút kỳ quái nhìn Hạ Thiên liếc, "Không cần ah, đều là miễn phí đấy."
+
+ "Vậy bọn họ chẳng phải là hàng năm đều thua lỗ? Cái đó có nhiều như vậy tiền để ném vào đó sao?"
+
+ Mấy chục ngàn, ở thời điểm này là một con số rất lớn, bình thường lão bản bề bộn quanh năm suốt tháng, đều không nhất định có thể kiếm được mấy ngàn.
+
+ "Cái này ta cũng không biết. Thứ này, người nghèo căn bản chơi không nổi, đều là kẻ có tiền mới có thể chơi." Tạ Kim Huy cảm thán nói.
+
+ Hạ Thiên nghe vậy, không khỏi cảm giác sâu sắc đồng ý.
+
+ Nếu là không có gặp được Lâm Hồng, hắn căn bản tiếp xúc không đến những vật này. Phải biết rằng, lúc trước nhà bọn hắn ngay cả mỗi ngày ăn cái gì cũng phải tính toán.
+
+ Mà bây giờ, hắn tiếp xúc đồ vật, một máy tính muốn tiếp gần 10000, một cái modem muốn hơn một ngàn, vào internet cũng mỗi giờ hơn 10 nhân dân tệ.
+
+ Ở Đối lập thật sự là quá xa rồi. Hoàn toàn là hai loại bất đồng sinh hoạt, hai cái bất đồng giai tầng.
+
+ Tại Lâm Hồng trong mắt, diễn đàn thành lập tại mạng Huệ Đa, trên thực tế cùng diễn đàn ở internet không kém mấy, chỉ có điều hơi có vẻ đơn sơ mà thôi.
+
+ Tạ Kim Huy cuối cùng nói câu nói kia, hắn cũng tỏ vẻ đồng ý. Trước mắt mà nói, có thể chơi loại này đấy, tuyệt đối là kẻ có tiền, đối với gia đình bình thường mà nói, nghĩ cũng đừng nghĩ.
+
+ Bất quá Lâm Hồng tin tưởng, những cái này phí tổn sớm muộn sẽ hạ xuống, trước mắt mắc như vậy, chủ yếu là bởi vì những vật này vẫn còn tương đối thưa thớt, các loại dần dần phổ cập, giá cả cũng sẽ xuống, phí internet đồng dạng cũng là như thế. Đến lúc kia, mới chính thức là mùa xuân của internet.
+
+ Lâm Hồng bọn hắn lúc trở về, bởi vì lo cái modem ở công ty dùng không được, nên từ trên thị trường điện tử mua một cái second hand về.
+
+ Sau khi trở về, Lâm Hồng liền lập tức kết nối với cái diễn đàn mà hắn thấy Tạ Kim Huy truy cập, đem bên trong tất cả chủ đề toàn bộ nhìn một lần, sau đó lại đăng nhập các diễn đàn khác, cũng đem một ít trọng yếu nội dung đều quét một lần, cuối cùng cũng đối với mạng Huệ Đa này hiểu kha khá rồi.
+
+ Mạng Huệ Đa có tính toàn cầu, ở nước ngoài cũng tồn tại mạng như vậy.
+
+ Cái này mạng Huệ Đa quản lý cũng tham chiếu nghiệp dư vô tuyến điện quản lý quy tắc, từng máy chủ có một số thứ tự của riêng mình, tựu tương đương với là ID đồng dạng.
+
+ Mạng Huệ Đa cả cái tổ chức kết cấu từ trên xuống dưới theo thứ tự là châu khu, khu, mạng, tiết điểm, các máy chủ. Số thứ tự của máy chủ tựu là dựa theo quy tắc này mệnh danh đấy.
+
+ Hơn nữa từng châu khu, khu, mạng đều có người điều phối, châu khu hay khu cũng có người điều phối, bình thường phụ trách quản lý, căn đối những hoạt động trong mạng.
+
+ Tổng thể nói đến, toàn bộ mạng Huệ Đa hạch tâm người sử dụng, đều là HAM.
+
+ Bọn hắn thống nhất đặc thù là yêu kỹ thuật, ưa thích đồ chơi mới, đối với mới lạ sự vật tiếp nhận năng lực rất mạnh, hơn nữa kinh tế cũng khá, có thể làm những gì mình ưa thích.
+
+ Nhóm này, có thể nói là so với HAM càng thêm thiểu số.
+
+ Lâm Hồng tìm hiểu đến đây về sau, kinh ngạc đồng thời cũng cao hứng phi thường, dù sao, trong nước tại lĩnh vực này không có lạc hậu như hắn tưởng, vẫn có rất nhiều người kỹ thuật có thể nói là hàng đầu thế giới. Bọn hắn thông qua CFIDO, thảo luận lấy những chủ đề thú vị, trong đó có không ít các đề tài hàm lượng kỹ thuật cao, tỷ như hệ điều hành cùng với virus, còn có kỹ thuật mạng internet.
+
+ Sở dĩ lựa chọn CFIDO, một mặt là bởi vì trong nước internet phát triển lạc hậu, một mặt khác thì có thể là căn nhắc đến tính tiết kiệm cho người dùng.
+
+ Lâm Hồng muốn tiến thêm một bước hiểu rõ trong đó kỹ thuật chi tiết, tỷ như zmodem giao thức cụ thể hoặc là cấu hình phần cứng phần mềm của các máy chủ diễn đàn, bất quá hắn cũng không tìm được những thứ hắn cần ở các chủ đề.
+
+ Vì vậy, hắn liền phân biệt vào các forum Nắng Sớm, Trường Sa ponysoft, cùng với Hai Bánh Kem các loại mấy cái quy mô khá lớn diễn đàn lập vài chủ đề, hỏi thăm kỹ thuật chi tiết
+
+ "Ta đối với hệ điều hành linxu tương đối quen thuộc, đây là một cái diễn đàn mã nguồn mở rất tuyệt, ta muốn biên tập lại phần mềm dial up CFIDO và phần mềm truy cập diễn đàn trên Linux, hi vọng các vị vui lòng chỉ giáo, cám ơn! ——hellc "
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,133 @@
+Chương 197: Ngày Cá Tháng Tư Lễ Vật
+
+Lâm Hồng bỏ ra hai giờ thời gian, cuối cùng đem NCSATelnet rút nhỏ lại còn một nửa, đem một ít cơ bản không dùng được công năng toàn bộ trừ đi, vì thế có thể đạt tốc độ nhanh nhất.
+
+ Đương nhiên, hắn cũng không có ý định đem cái này phiên bản phân phát ra ngoài , cái này dù sao cũng là hắn sửa để cho mình dùng theo thói quen riêng, máy vi tính người khác cấu hình cao thì không cần rồi.
+
+ Lâm Hồng đăng nhập đến SAM hiệp hội Forum tra nhìn một chút, phát hiện hôm nay người truy cập forum rất nhiều, hiện tại cũng còn có hơn trăm người online.
+
+ Hắn theo thói quen mà bắt đầu xme những đề tài mới nhất trong hai box.
+
+ Hắn phát hiện SAM hiệp hội thành viên khác hôm nay đã tại trên Forum bắt đầu tạo thế rồi.
+
+ Lúc ban ngày Matthew ngay tại trên Forum phát thông báo, tại ngày Cá tháng Tư rạng sáng 0 giờ đưa ra bản crack V2. 0, đến lúc đó sẽ có phi thường khốc, làm cho người kinh hỉ công năng xuất hiện. Tất cả người sử dụng cũng có thể lựa chọn nâng cấp lên phiên bản mới, đương nhiên, không muốn nâng cấp cũng được, chỉ là không thể hưởng thụ những công năng đến sau khi nâng cấp.
+
+ Mọi người xem thông báo về sau, lập tức đã bắt đầu tại trên Forum thảo luận, bọn hắn nhao nhao suy đoán, "Phi thường khốc", "làm người kinh hỉ" công năng rốt cuộc là cái gì?
+
+ Có người nói hiện tại crack đã tương đương triệt để rồi, không cần phải tăng lên 2. 0.
+
+ Cũng có người nói SAM đã cũng đã phát thông báo rồi, chắc chắn sẽ không tùy tiện nói khoác lác, tất nhiên sẽ có công năng gì đó khiến hai mắt người dùng tỏa sáng. =))
+
+ Bất quá SAM hiệp hội thành viên cũng không có lộ ra, chỉ là uyển chuyển reply trả lời vài vấn đề, chỉ chờ tới 12h mới biết.
+
+ Lâm Hồng đọc đề tài này xong, trên mặt không khỏi lộ ra vẻ tươi cười.
+
+ Bởi vì có người hỏi, SAM hiệp hội tổng cộng bảy người, tại diễn đàn đã xuất hiện sáu người, như thế nào không thấy thủ tịch nhân viên kỹ thuật HELLC?
+
+ Kết quả Matthew trả lời, HELLC đang đang kiểm tra những khâu cuối cùng của phiên bản mới, vì để mang đến cho mọi người sản phẩm ổn định nhất.
+
+ Matthew tại tuyên truyền tạo thế phương diện, thật đúng là rất rất có tài!
+
+ Lâm Hồng cảm thấy nếu để cho chính mình làm, khẳng định làm không được trình độ này. Tỷ như loại chuyện này, hắn khẳng định không thể dừa nổi những người kia. Hoặc là, căn bản không thể nghĩ đến lợi dụng cơ hổi để đạt được mục đích tuyên truyền, căn bản là không có loại này ý thức.
+
+ Có ít người, trời sinh thích hợp làm một công việc khác nhau, đây là bản thân tính cách, cùng hoàn cảnh sống quyết định.
+
+ Lâm Hồng tại forum xem trong chốc lát, sau đó truy cập đến vài forum khác xem một chút tin tức kỹ thuật mới đây, rồi thoát khỏi thối TELNET .
+
+ Đúng lúc này, LINUS đã logout rồi.
+
+ Lâm Hồng suy nghĩ một chút, quyết định đem chương trình đọc gửi email làm lại trên MINIX.
+
+ Trên thực tế, Lâm Hồng rất sớm tựu hiểu rõ qua giao thức truyền dẫn email, chính là SMTP, tên đầu đủ là giao thức truyền dẫn thư điện tử đơn giản .
+
+ Tại lúc trước hắn xem TCP/IP giao thức thời điểm, tựu có quan hệ với SMTP giao thức nội dung. Mặt khác, hắn đang tìm kiếm IRC giao thức thời điểm, cũng tiếp xúc qua nội dung liên quan đến nó.
+
+ Bởi vì SMTP là thành lập trên cơ sở của FTP, loại này giao thức vẫn là thuộc nhóm con của giao thức TCP/IP , tác dụng của nó tựu là trợ giúp mỗi máy vi tính gửi hoặc là trung chuyển một thư điện tử đến một máy vi tính khác. Thông qua SMTP giao thức máy chủ gửi có thể đem email gửi đến máy chủ nhận.
+
+ SMTP trọng yếu đặc tính một trong là hắn có thể vượt qua mạng lưới internet truyền dẫn bưu kiện, tức "SMTP bưu kiện trung chuyển nối tiếp" .
+
+ Trên thực tế, SAM tia hồng ngoại trung chuyển trang bị CDAD sử dụng trung chuyển nối tiếp giao thức, tựu là bắt chước SMTP giao thức tiến hành biên soạn đấy.
+
+ Bởi vì đã có biên soạn CQCQ phần mềm, đơn giản hóa TELNET, cùng với tia hồng ngoại tương quan phần mềm phương diện lập trình kinh nghiệm, Lâm Hồng hiện tại đối với này chủng loại lập trình này hoàn toàn thuận buồm xuôi gió.
+
+ Hắn hiện tại càng ngày càng cảm thấy trình biên dịch GCC dùng rất tốt, nó có tính mở rộng rất lớn, rất thuận tiện khi muốn tự tạo hàm.
+
+ (Trong các trình biên dịch thì thường có các hàm, những hàm là một dãy các câu lệnh để làm một việc gì đó, ngoài những hàm hệ thống cho thì người dùng cũng được quyền tự định nghĩa hàm của mình, nhớ cái hồi còn học C bài tập của mình có bài là về viết lại những hàm hệ thống cho ra kiểu hàm người dùng định nghĩa T_T rất là khó đấy s)
+
+ Trong biên chế quá trình, Lâm Hồng phát hiện, rất nhiều đoạn code trên thực tế sử dụng rất nhiều.
+
+ Tỷ như đăng nhập máy chủ mô phỏng, chỉ cần là những phần mềm liên quan đến truy cập internet trên cơ bản đều dùng những dãy code như vậy, cơ chế tầng dưới chót hoàn toàn giống nhau.
+
+ Vì vậy, Lâm Hồng trực tiếp đem những đoạn code đó tách ra, định nghĩa thành hàm, rồi lưu vào kho của GCC, sau này khi cần dùng chỉ cần gọi hàm không cần đánh lại code nữa.
+
+ Việc tận dụng những đoạn code có sẵn là một việc rất cần thiết với mỗi lập trình viên, như vậy có thể gia tăng tốc độ lập trình, tiết kiệm lập trình viên thời gian cùng tinh lực, không cần mỗi lần cứ gặp vấn đề giống vậy cứ phải gõ ra một đoạn code dài, những lập tình viên có kinh nghiệm thì thường định nghĩa ra hàm và lưu vào kho. (Trên thực tế người ta còn cất những hàm này, khóa mật mã bảo mật nó lại nữa, cái kho này rất quý, đôi khi ảnh hưởng đến tốc độ làm sản phẩm của một công ty ~> ảnh hưởng đến hiệu quả cạnh tranh)
+
+ Đương nhiên, có một ít đoạn code dùng quá nhiều, thì hệ thống sẽ tự định nghĩa hàm cho nó rồi, như vậy những hàm này sẽ trở thành hàm hệ thống, người nào cài trình biên dịch thì đều có thể dùng. (tỉ như mấy hàm như printf, gets, puts,… là hàm hệ thống đấy)
+
+ Lâm Hồng rất nhanh liền đem phần mềm nhận gửi email biên soạn ra, cân nhắc đến tính thông dụng của những thói quen người dùng sử dụng, hắn chừa lại cho mọi người một chỗ ghi nhớ máy chủ email, địa chỉ email và mật mã email để mọi người có thể đem những tin này ghi vào bên trong, như vậy có thể tự động đối với máy chủ tiến hành kết nổi kiểm tra inbox, hoặc là thông qua máy chủ SMTP tiến hành gửi email.
+
+ Hắn đem phần mềm đọc gửi email này gọi là MXMAIL.
+
+ Sauk hi làm ra, hắn truy cập forum Tulip, upload phần mềm này lên cho mọi người sử dụng và tìm BUG cho hắn.
+
+ Bởi vì tác giả phần mềm đối với phần mềm sử dụng như lòng bàn tay, từng cái chi tiết, tỉ mĩ đều phi thường tinh tường, cho nên chính mình tại sử dụng phần mềm thời điểm, sẽ dựa theo thiết kế mà thao tác, nên sẽ không tìm được bất luận cái gì sai lầm. Vì cái loại chủ tư duy quán tính này mà có thể tác giả sẽ không bao giờ tìm được bất kì một cái bug gì.
+
+ Biện pháp tốt nhất tựu là đem cái này phần mềm công bố ra ngoài, để cho tất cả mọi người đến sử dụng.
+
+ Mặt khác người sử dụng bởi vì cũng không rõ phần mềm nguyên lý, cho nên thường thường sẽ tiến hành một số những thao tác không theo lẽ thường, kết quả là tìm ra đủ loại kỳ quái BUG theo quá trình kiểm tra mà xuất hiện.
+
+ Cho nên nói, đối với một cái phần mềm mà nói, người sử dụng phản hồi rất trọng yếu, những phản hồi này bao gồm bug, bao gồm những bất tiện khi sử dụng.
+
+ Một phần mềm tốt là tác giả và người dùng không ngừng tương tác, không ngừng tối ưu hóa mà nên.
+
+ Lâm Hồng rất nhanh mà xử dụng phần mềm này kết nối vào máy chủ email Tulip mà hắn thường sử dụng, phần mềm download “nhãn” của các email về máy.
+
+ “Nhãn” chỉ bao quát một ít tất yếu tin tức, tỷ như cái này phong bưu kiện từ đâu tới , phát đi nơi nào, còn có bưu kiện tiêu đề, không cso nội dung.
+
+ Ở đây cũng cho người dùng tiến hành lựa chọn, hoặc là download một email nào đó về, hoặc là download tất cả về.
+
+ "Ân?"
+
+ Lâm Hồng vốn cho là sẽ không có thư mới, lại không nghĩ rằng giờ phút này nhận được một bức thư, tiêu đề là "Ngày Cá tháng Tư khoái hoạt, nho nhỏ lễ vật dâng!" .
+
+ Hắn nhìn một chút bưu kiện địa chỉ, thấy là địa chỉ của Pisen.
+
+ Lâm Hồng vì vậy đem nội dung của bức email download về, phát hiện cái này phong bưu kiện bên trong có một cái file đính kèm, mà khi biên soạn MXMAIL hắn quên mất công năng này.
+
+ Vì vậy hắn lại đành phải một lần nữa bắt đầu mở ra trình biên tập GCC, viết thêm công năng này.
+
+ Điều chỉnh một thời gian, rốt cục cũng download về được file đính kèm Pisen gửi.
+
+ Lại để cho hắn cảm thấy bất ngờ chính là, trong file đính kèm có hai phần văn bản tài liệu có thể mở được mở DOS và Apple.
+
+ Hai file này nội dung rất nhỏ, chỉ có mấy KB, văn bản tài liệu tên là lễ vật, hơn nữa đều là có thể chấp hành văn bản tài liệu.
+
+ File có thể chạy trên DOS đuôi là exe, mà file có thể chạy trên Apple thì đuôi bin, nghĩa là văn bản tài liệu gồm mã nhị phân.
+
+ Nhưng mà Lâm Hồng giờ đang dùng MINIX nên không thể mở được. Bất quá theo tiêu đề, Lâm Hồng suy đoán, hẳn là Pisen chia sẻ cho người khác một loại phần mềm đùa giỡn, thì một giờ nữa là cá tháng tư mà.
+
+ Ngày Cá tháng Tư, là một ngày lễ dân gian ở các quốc gia phương tây, Lâm Hồng trước đó cũng mới biết đến.
+
+ Tại ngày hôm nay, mọi người nói dối với nhau, vô luận người lớn hay tiểu hài tử, đều diễn đủ loại ném đá dấu tay, lừa nhau các loại, bởi vì đây là ngày lễ, người bị lừa sẽ hiểu, và sẽ không tức giận.
+
+ Bất quá quy định là chỉ được lừa dối vui vẻ đến 12 giờ, sau 12 giờ không còn là giỡn nữa .
+
+ Bởi vì Lâm Hồng còn muốn tiếp tục hoàn thiện MXMAIL, nên đành tập trung vào công việc, tí nữa sẽ hoán đổi đến DOS hệ thống , nhìn xem đến cùng là vật gì.
+
+ Tuy biết rất rõ ràng có thể là đối phương đùa , nhưng là trong nội tâm vẫn là cảm thấy rất tò mò cái này trong đó rốt cuộc là cái gì nội dung.
+
+ Lâm Hồng tiếp tục hoàn thiện công năng, hắn hấp thụ lần trước biên soạn CQCQ kinh nghiệm, tại thiết kế giao diện thời điểm, chú ý tính đơn giản, mặc dù chỉ là ký tự giao diện, nhưng thiết kế tốt , có thể đẩy nhanh tốc độ thao tác của người dùng.
+
+ Tuy nhiên hiện tại hệ thống này chỉ có hai người dùng đài, có thể chỉ có hắn và LINUS hai người sử dụng cái này phần mềm, nhưng là Lâm Hồng lại cân nhắc đến về sau LINUX hệ thống chính thức ra đời, sẽ đem phần mềm này mang lên đó.
+
+ Thời gian rất nhanh đến 12h, MXMAIL cũng cơ bản hoàn thành.
+
+ Hắn một lần nữa kết nối với máy chủ email, lần này có hai thứ mới, của Matthew và của Fire.
+
+ Tiêu đề đều giống nhau, đều là "Ngày Cá tháng Tư khoái hoạt, nho nhỏ lễ vật dâng!" .
+
+ Lâm Hồng đem email download xuống, phát hiện phụ kiện rõ ràng cùng nội dung giống như của Pisen.
+
+ "Chẳng lẽ là theo chỗ của hắn phát tới sao?" Lâm Hồng tự hỏi.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

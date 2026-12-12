@@ -1,0 +1,101 @@
+Chương 248: Lây Lan
+
+Đương nhiên, hắn cũng không có cách nào đạt được toàn bộ mã nguồn của worm, chỉ có thể có phiên bản chấp hành bằng mã nhị phân.
+
+ Nhưng là, cái này cũng chỉ có thể như thế, rồi lại biên dịch ngược ra code, độ khó tăng nhiều, cũng may bọn hắn thường xuyên xử lí công việc như thế này.
+
+ Bởi vì Worm tên là "Tree", cho nên file của worm có tên là “Tree” .
+
+ Edward bắt được bản sao về sau, lập tức bắt đầu bắt tay vào làm phân tích.
+
+ Đem mã nhị phân biên dịch ngược ra hợp ngữ về sau, hắn phát hiện để đọc được mã nguồn này là một điều khó khăn. Code của worm Tree này rất dài, hơn nữa kết cấu rất hỗn loạn, thường thường là hắn xem hết phía trước một đoạn code về sau, nhất định phải chuyển tới sau đó một đoạn thật dài rồi mới đọc tiếp, sau đó đọc tầm mười dòng nữa, lại phải lùi về trước đó đọc lại.
+
+ Hắn không thể không nhìn tới nhìn lui như vậy, cùng lúc đó, hắn cũng không ngừng ghi chép những tính năng của đoạn những đoạn code, từ những công việc mà code thực hiện, tiến hành suy đoán động cơ của việc tấn công mạng SPAN lần này là gì.
+
+ Cùng lúc đó, hắn cũng cảnh báo sự nguy hiểm của worm này với toàn mạng SPAN, chỉ ra sự nguy hiểm của nó, bởi vì nó lợi dụng phản ứng trong vô thức của mọi người khi gặp thời điểm khó khăn.
+
+ Khi mọi người gặp tình huống không thể khống chế được, bình thường đều mất đi sự tỉnh táo cùng lý trí, não bộ lúc đó sẽ không suy nghĩ, nếu bên ngoài có một mệnh lệnh nào nó, họ sẽ làm theo vô điều kiện.
+
+ Nguyên lý đơn giản này được rất nhiều tay lừa đảo sử dụng, tại tội phạm lĩnh vực loại này sự kiện tầng tầng lớp lớp, là đơn giản nhất mà hữu hiệu lừa dối thủ pháp, tuy nhiên biểu hiện hình thức có nhiều, nhưng khá là giống nhau.
+
+ Nhưng là, xuất hiện tại trên internet tựa hồ là lần đầu tiên.
+
+ Mọi người trong máy vi tính đều có trọng yếu phi thường tập tin, một khi những cái này dữ liệu mất đi, sẽ tạo thành không cách nào làm cho người thừa nhận hậu quả, cho nên khi mọi người mở ra máy vi tính, chứng kiến màn hình biểu hiện đang xóa những file đó, sẽ lâm vào trạng thái sợ hãi.
+
+ Khi bọn hắn chứng kiến những dòng chữ cuối màn hình, sẽ vô thức mà làm theo, coi như là có người ý thức được mật mã có khả năng bị trộm, nhưng là so với cứu vãn file trong ổ đĩa cứng quan trọng hơn sao?
+
+ Edward đối với tình huống này, từ nhiều nhân viên quản lí mà biết được, cho nên hắn kết luận, worm này rất nguy hiểm.
+
+ Không may, Edward cái này cảnh báo tuyên bố quá muộn.
+
+ Những trung tâm bảo mật khác khi nhận cảnh báo thì điện thoại của bọn hắn cũng sớm đã bị đánh bại rồi. Thậm chí, ngay cả máy tính của trung tâm cũng dính.
+
+ NASA là trạm thứ nhất, ngay sau đó Bộ năng lượng Mỹ báo cáo xuất hiện cùng loại tình huống, ngoài ra một vài trung tâm nghiên cứu cũng xuất hiện tình huống này, và số lượng máy tính bị nhiễm đang tăng lên.
+
+ Worm Tree gây chú ý rất lớn cho các trung tâm bảo mật, khi bọn hắn biết tốc độ và hiệu suất lây lan, cảm thấy thập phần khiếp sợ.
+
+ Một nhóm khẩn cấp mang tên “antitree” ngay lập tức được thành lập, gồm nhiều chuyên gia bảo mật đến từ cả nước, và một vài chuyên gia bảo mật của DEC.
+
+ Edward tuy nói chỉ là một nhân viên quản lí, không phải nhân viên bảo mật, nhưng là do hắn quen thuộc VMS hệ thống, hơn nữa tại VMS hệ thống virus lĩnh vực nghiên cứu có chút sâu, thường xuyên tại diễn đàn nội bộ phát biểu một ít thứ vừa nghiên cứu được, cho nên lúc này đây hắn cũng được người phụ trách của nhóm này, Theodore nhận vào.
+
+ Worm lây lan vấn đề càng ngày càng nghiêm trọng, không ngừng các nơi nhân viên quản lí hệ thống hướng antiTree tiểu tổ gọi điện thoại tới báo cáo tiến triển mới nhất.
+
+ Cách nhiệm vụ của căn cứ không quân bị hủy, lúc nào có thể hoạt động lại còn không biết.
+
+ Lần này lại trì hoãn khiến các nhà khoa học phản đối, bởi vì trên tàu có các thí nghiệm khoa học của bọn hắn, bọn hắn vì lần này đã đợi quá lâu, tuy nhiên cứ mỗi lúc gần phóng thì lại hủy.
+
+ Bất quá cái này không có cách nào, máy tính của NASA đang lâm vào trì trệ, ngày càng nhiều Worm sinh ra khiến máy tính không chịu nổi, trở nên càng ngày càng chậm, mà các chuyên gia bảo mật chưa có biện pháp xử lí.
+
+ "Edward, Phân tích worm như thế nào rồi? Có phát hiện gì không?" Một người đeo hình tròn kính mắt đầu trọc trung niên nam nhân đi vào Edward văn phòng. Hắn là người được ủy nhiệm làm antiTree tiểu tổ tổ trưởng Theodore.
+
+ Việc không may lần này để cho hắn vốn là trụi lủi đỉnh đầu trở nên càng thêm bóng loáng rồi.
+
+ Tại đây thành viên trừ hắn cùng Edward, cũng không có những người khác. Tiểu tổ thành viên khác đều tại chỗ của mình tiến hành nghiên cứu, thông qua định kỳ tổ chức hội nghị qua điện thoại.
+
+ Edward đang ngồi ở máy vi tính, mở to con mắt nhìn màn hình những đoạn code rậm rạp, không ngừng mà dùng bàn phím kéo lên kéo xuống, để tiến hành đọc.
+
+ "Code của worm này thật quá hại não rồi!" Edward cảm thán nói, "Giống như là một đĩa mỳ Ý vậy, khi ta kéo ra một sợi, thì thấy đuôi của nó lại rối với một cuộn khác rồi! Gã tác giả nhất định là cố ý đấy, hắn đối với code đã tiến hành mã hóa, phòng ngừa bị phá giải. Trước mắt duy nhất có thể khẳng định chính là, cái Worm này có được tính năng học tập rất mạnh, nó thu thập username và mật mã của mọi người, rồi sẽ đối với những máy chưa nhiễm tiến hành công kích, thậm chí căn cứ vào các username và mật mã suy ra quy luật, tiến hành suy đoán username và mật mã của các máy chưa nhiễm, để lây càng nhiều máy vi tính.. Cái này thật sự là quá hại não, ta lần thứ nhất đụng phải một tổ hợp worm cường đại như vậy."
+
+ Theodore nghe được tin tức này về sau, mặt càng khó coi. NASA không ngừng có có quan chức gọi tới thúc giục bọn hắn xử lý lẹ. Bởi vì từ khi Worm bộc phát về sau, bọn hắn cơ hồ tê liệt, việc gì cũng làm bằng tay.
+
+ Bọn hắn không thể không sốt ruột, những máy tính của NASA trong mạng SPAN lưu lắm thứ dữ liệu quý giá, tuy còn chưa sửa cấp bậc bảo mật của những tin tức này, nhưng bên trong tư liệu là cực kỳ trân quý đấy, để thu thập và phân tích chúng là một thời gian rất dài.
+
+ Mỗi 1s qua đi, có thể sẽ có thêm một máy tính bị nhiễm.
+
+ Một ít nhân viên quản lí bị worm làm sợ, vì để không lây đến các máy khác trong mạng nên bọn hắn ngắt kết nối mạng, bởi vì trong mạng của bọn hắn còn kết nối với máy của nhiều nhân viên nghiên cứu khoa học khác.
+
+ Tỷ như phòng thí nghiệm máy bay phản lực bang, nhân viên quản lí hệ thống bị Worm làm cho sợ hãi, vì phòng thí nghiệm này có đến 6000 nhân viên, hơn nữa có mối quan hệ chặt chẽ đến viện công nghệ California, bọn hắn chỉ có thể lựa chọn ngắt kết nối mạng để giữ an toàn cho mạng lưới của mình.
+
+ Tuy rằng khi ngắt kết nối sẽ không thể cập nhật dược bản vá của tổ bảo mật, nhưng mà cũng phải đợi khi nào bản vá ra đời rồi nói sau.
+
+ Theodore tổ chức hội nghị qua điện thoại, hi vọng mọi người thông qua đây, đẩy nhanh tốc độ phân tích và phá giải worm.
+
+ Nhưng là, lại để cho hắn thất vọng chính là, thành viên khác cũng không có phát hiện gì.
+
+ Bọn hắn bình thường làm làm vài phần mềm hoặc giải quyết vài thuật toán đơn giản thì được, nhưng là đối với vấn đề an toàn của VMS hệ thống, thì không có mấy người nghiên cứu.
+
+ Đây là bởi vì hệ thống VMS rất ít xuất hiện vấn đề về an toàn, trung tâm mạng SPAN cũng ít khi tuyển dụng nhân viên thành thạo về bảo mật trong VMS.
+
+ Ngay cả Edward cũng không phải chính thức nhân viên, chỉ là bị Theodore điều tới hỗ trợ đấy. Kỹ sư Tod, một người rất quen thuộc với giao thức cuối cùng cung cấp một thông tin không chắc chắn.
+
+ Hắn am hiểu chính là giao thức phân tích, cho nên quan tâm đến vấn đề worm có gửi ra ngoài dữ liệu gì không.
+
+ Hắn phát hiện worm Tree gửi thông tin ra ngoài một cách ngẫu nhiển, căn cứ theo những gì hắn phân tích được khi hắn phân tích những gói dự liệu bị bắt lại, phát hiện là những dữ liệu của NASA. Cho nên, hắn phỏng đoán, Worm Tree có khả năng đang ăn trộm dữ liệu của NASA.
+
+ Mọi người nghe được tin tức này về sau lập tức khiếp sợ không thôi!
+
+ Nói cách khác, cái Worm này cũng không phải giống như vài virus hoặc worm trước đó, chỉ là trò chơi của vài thiếu niên thiên tài, đây là một loại Worm đánh cắp thông tin mật !
+
+ Theodore không thể không đem tin tức này báo cáo cho lãnh đạo của trung tâm dữ liệu vũ trụ quốc gia Goddard.
+
+ Khi bọn hắn tổ chức hội nghị qua điện thoại thời điểm, số lượng máy tính bị lây nhiễm từ từ tăng lên.
+
+ Bộ năng lượng Mỹ, Bộ Quốc Phòng Mỹ, FBI, Bộ giáo dục.. những tiết điểm quan trọng trên SPAN lần lượt bị lây nhiễm.
+
+ Trong những cơ quan này, tồn tại nhiều thông tin mật, thậm chí tồn tại nhiều thông tin ở cấp độ tuyệt mật.
+
+ Tỷ như Bộ năng lượng Mỹ có hai nhóm nghiên cứu, một bộ phận thì công khai, bọn hắn vẻn vẹn tiến hành dân dụng nguồn năng lượng nghiên cứu, một bộ phận thì rất là ngưu bức, bình thường nghiên cứu đều là năng lượng hạt nhân, boom nguyên tử, boom Hidro.
+
+ Bây giờ đã không còn chỉ là chuyện của NASA.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

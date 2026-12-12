@@ -1,0 +1,147 @@
+Chương 239: Rốt Cuộc Là Ai
+
+MIT vô tuyến điện hiệp hội phòng hoạt động, Murray giáo sư đang ngơ ngác nhìn trên bảng đen nội dung không nói lời nào.
+
+ Harvey tò mò hỏi; "Giáo sư? Làm sao vậy?"
+
+ Thế nhưng mà, Murray giáo sư tựa hồ căn bản không có nghe được, hắn liền tiến đến, chăm chú xem trong chốc lát, sau đó lập tức đem trong tay tập tài liệu đo đạc, liếc mắt nhìn bản ghi chép, lại liếc mắt nhìn trên bảng đen nội dung.
+
+ Vừa mới đầu, hắn nhíu mày lại rất sâu, càng không ngừng so sánh trên bảng đen cùng bản thảo nội dung, suy đoán tại sao phải như vậy xếp đặt.
+
+ Harvey hô một lần về sau, gặp thầy của mình không có trả lời, liền không có lên tiếng nữa rồi.
+
+ Hắn phi thường tinh tường Murray giáo sư tính nết, tại gặp được cảm thấy hứng thú sự tình thời điểm, sẽ trở nên đặc biệt chuyên chú, tự động đem ngoại giới bất luận cái gì quấy nhiễu đều che đậy mất.
+
+ Trên bảng đen ghi cái kia chút ít con số, rốt cuộc là cái gì dữ liệu? Lại có thể lại để cho giáo sư như thế mê muội?
+
+ Harvey cũng cảm thấy phi thường kỳ quái.
+
+ Murray giáo sư, là chuyên gia lĩnh vực vô tuyến liên lạc, ở phương diện này tạo nghệ, tại trên quốc tế đều xếp hàng đầu, Harvey thân là học sinh của hắn, tự nhiên là biết rõ điểm này đấy.
+
+ Năm đó, hắn tựu là tại dưới tay giáo sư học xong nghiên cứu sinh về sau mới đi gây dựng sự nghiệp đấy, lĩnh vực hắn làm cũng cùng vô tuyến liên lạc có mật thiết liên hệ, hắn lúc này đây trở về, tựu là đại biểu công ty, muốn thuê giáo sư hướng dẫn kỹ thuật cho bọn hắn, hơn nữa tranh thủ có thể cùng MIT thành lập mật thiết hợp tác quan hệ, đem MIT trở thành nơi dự trữ nhân tài của bọn hắn.
+
+ Tò mò, Harvey cũng đi tới, quan sát trên bảng đen nội dung.
+
+ Vừa mới đầu, hắn chứng kiến những cái này dữ liệu còn có chút mơ hồ, dù sao hắn cũng không có tham dự qua cái này dự án, nhưng là hắn chứng kiến Murray giáo sư thỉnh thoảng mà đem trong tay ghi chép bản cùng trên bảng đen dữ liệu so sánh thời điểm, lập tức có chút minh bạch.
+
+ "Trên bảng đen những cái này con số, đây là mã hóa chip những tín hiệu mà các học sinh đã đo đạc?" (Chip ở đây không liên quan đến máy tính đâu, nó là đơn vị cơ của tín hiệu hữu dụng trải phổ nhảy tần.)
+
+ Vừa nghĩ như thế, Harvey cũng chăm chú nhìn lại.
+
+ Trên bảng đen nội dung đã hoàn toàn đem Murray giáo sư hấp dẫn lấy.
+
+ Hắn phát hiện, tất cả dữ liệu phía trên này, đều dựa trên cơ sở tập tài liệu ghi chép số liệu quan trắc, sau đó lựa chọn một ít mã hóa chip ghi lại trên bảng.
+
+ Cũng không phải đơn giản trích ra, mà là chọn lựa, mỗi cách một khoảng cách, sẽ chọn lựa ra liên tục một chuỗi con số.
+
+ Sau đó, đem những cái này con số tạo thành ma trận, lại trải qua đặc biệt biến hóa, tựu biến thành một cái ma trận khác .
+
+ Kế tiếp ra, lại đem cái ma trận vừa lập được, chọn thêm một ma trận khác rồi lại tính toán, sau đó đã nhận được một cái bị phóng đại rất nhiều lần ma trận.
+
+ Murray không biết, tại sao phải chọn lựa những cái này dữ liệu, nhưng nhìn đến trên bảng đen những kết quả sau khi tính toán, trong lòng của hắn lại là phi thường chấn kinh rồi!
+
+ Bởi vì, đã đến một bước này, hắn đều có thể nhìn ra những cái này con số ẩn chứa một ít quy luật.
+
+ "Cái này dĩ nhiên thuật toán Denoising !"
+
+ Một người trải qua một thời gian dài cùng vô tuyến điện liên lạc và vệ tinh liên lạc mã hóa làm việc như hắn , tự nhiên có thể minh bạch quá trình này đến cùng đại biểu cho cái gì, thực là vì như thế, hắn mới cảm thấy phi thường khiếp sợ!
+
+ Phải biết rằng, ở liên lạc vệ tính, mấu chốt nhất chính là thuật toán Denoising, bởi vì theo vệ tinh bình thường đều các Trái Đất hàng chục ngàn km, hơn nữa là sử dụng pin để làm việc, công suất truyền tải không thể nào là lớn, khi nó gửi tín hiệu về Trái Đất, còn phải xuyên qua các lớp dày của tầng điện ly, đến địa cầu thời điểm, tín hiệu còn lại rất yếu, thậm chí bị chìm trong các loại sóng khác ở mặt đất.
+
+ Trên địa cầu anten chảo, vẫn có thể đủ tiếp thu được yếu ớt tín hiệu, nhưng phân tích được tín hiệu là một nan đề.
+
+ Tỷ như, bọn hắn sử dụng anten chảo bán kính 1,8 mét, có thể đem tiếp thu đến tín hiệu chủ động phóng đại 300 lần, những mà như thế vẫn chưa thỏa mãn.
+
+ Còn phải đối với mấy cái này tín hiệu tiến hành đặc thù xử lý.
+
+ Đầu tiên, vệ tinh thượng tín hiệu mã hóa kỹ thuật cũng không thể sử dụng bình thường mã hóa phương thức, mà là phải sử dụng một loại tên là "Trải phổ nhảy tần" kỹ thuật.
+
+ Từ xa xưa tới nay, trải phổ nhảy tần kỹ thuật chủ yếu dùng cho liên lạc quân sự cũng như trong lĩnh vực đối kháng điện tử, cho nên loại này kỹ thuật là cực độ cơ mật đấy, người bình thường căn bản tiếp xúc không đến.
+
+ Bởi vì Murray thân phận giáo sư đặc thù, hắn có tư cách tiếp xúc loại này kỹ thuật đấy, bất quá, hắn cũng không rõ ràng lắm loại này kỹ thuật chính thức người phát minh là ai.
+
+ Murray giáo sư chỉ biết là loại này kỹ thuật đã sớm xuất hiện tại giữa những năm 50 của thế kỷ này, nước Mỹ hải quân đã chia sẻ độc quyền cho công ty vô tuyến điện Hoffman, để họ sản xuất máy định vị bằng sóng âm thanh cũng như máy liên lạc dành cho máy bay, để liên lạc giữa các máy bay và giữ máy bay với trạm.
+
+ Bất quá, ở trong giấy tờ độc quyền, tên người phát minh bị xóa đi, tên người này là thông tin tuyệt mật, ngay cả công ty được chia sẻ độc quyền cũng không biết đó là ai.
+
+ Trải phổ nhảy tần kỹ thuật đích thực là một kỹ thuật mạnh mẽ, mạnh đến mức khiến ngườ ta không thể tưởng tượng nổi.
+
+ Nó có rất nhiều ưu điểm, tỷ như tính chống gây nhiễu rất tốt, tính ẩn nấp rất mạnh, ngoài ra còn đề cao năng suất sử dụng các loại tần số.
+
+ Thông thường liên lạc mã hóa kỹ thuật, được xưng là "công nghệ truyền thông băng tần hẹp" .
+
+ Truyền dẫn bất kỳ tin tức gì, đều cần nhất định băng thông, tỷ như giọng nói tin tức băng thông ước chừng là 20hz~20000hz, bình thường TV tin tức băng thông ước chừng là 6mhz.
+
+ Vì để lợi dụng tốt tài nguyên tần số, nên bình thường băng thông được hạn chế đến mức tối thiểu. Như điện thoại mọi người bình thường đem băng thông hạn chế tại khoảng 3400hz .
+
+ Nhưng là, trải phổ nhảy tần kỹ thuật lại mở ra một con đường riêng, nó thuộc về băng thông rộng liên lạc kỹ thuật, bình thường có khuếch đại tín hiệu băng thông cùng tin tức băng thông mở rộng mấy trăm đến mấy ngàn lần.
+
+ Loại này kỹ thuật, là dùng độ dài đổi lấy độ chính xác. Đem tin tức mở ra dài hơn, sau đó lợi dụng đặc biệt mã hóa thuật toán, để tăng độ chính xác.
+
+ Tỷ như, vốn là chỉ có một tín hiệu, đại biểu mã hóa là "1", nhưng là vì để tránh cho cái tín hiệu này hoàn toàn bị những yếu tố gây nhiễu khác trong không gian làm mất đo, nên sẽ đem nó mở rộng ra một đoạn mã hóa 10 tín hiệu, thậm chí 100 tín hiệu.
+
+ Thông qua loại phương thức này, cho dù trong đó bị mất đi một đoạn mã ngắn, nhưng là đối với chỉnh thể mà nói, là râu ria đấy, trải qua giải mã, vẫn có thể đầy đủ mã hóa ra là “1” .
+
+ Tín hiệu tại vệ tinh thời điểm, phải dựa theo một quy tắc thích hợp tiến hành trải phổ, quá trình này tựu tương đương tiến hành mã hóa, trên đoạn thông tin cũ thêm vào nhiều đoạn thông tin mới, khiến số chip của nó tăng lên n lần.
+
+ Nhưng là đến mặt đất về sau, tựu muốn tiến hành làm ngược lại, tiến hành giải mã.
+
+ Quá trình này, giống như là lúc xuống giường mang đồ lót rồi mang quần áo, lúc lên giường phải cởi quần áo trước lại cởi đồ lót sau.
+
+ Nhưng mà không phải ai muốn nó cởi là nó cởi hết đâu, mà là muốn cho nó một cái giải mã danh sách, tương ứng với một cái chìa khóa gì thì sẽ giải mã như thế nào, từ đó mới giải mã được thông tin ban đầu.
+
+ Nhưng là, nhưng mà chìa khóa là bí mật, người ta chẳng ai mang đi cho. Mà dự án này của giáo sư Murray, chính là thông qua việc tính toán một số lượng khổng lồ các dữ liệu, có thể tìm ra chìa khóa đó.
+
+ Chỉ cần tìmđược cái chìa khóa đó, thì có thể khống chế các vệ tinh rồi.
+
+ Nhưng là, quá trình này lại là phi thường phức tạp và gian nan đấy. Cái này dự án theo thành lập đến bây giờ, đã hơn một năm, giáo sư Murray vì thế đã dùng hơn mười loại mô hình toán học, nhưng là vẫn không có sờ được chìa khóa.
+
+ Thế nhưng mà, hôm nay, hắn tại phòng hoạt động trên bảng đen, vậy mà thấy được cái bóng của chìa khóa rồi!
+
+ Trên bảng đen con số ma trận biểu hiện, tựa hồ trải qua mấy lần ma trận tính toán, các tín hiệu tạp âm đã bị tẩy trừ, nói cách khác, loại phương thức này đem tín hiệu khôi phục đến một trạng thái gần với ban đầu rồi.
+
+ Nếu tiếp tục, rất có thể có thể sẽ giải mã được như lúc đầu!
+
+ Mà lúc này đây, Murray giáo sư đã đem trên bảng đen nội dung xem xong rồi, cuối cùng một cái ma trận chỉ có một nửa, đằng sau toàn bộ đã bị xóa đi.
+
+ "Như thế nào lau rồi hả?" Murray giáo sư hoảng sợ nói, "Vì cái gì lau! Ai lau đấy!"
+
+ Hắn chính chứng kiến chỗ mấu chốt, lại phát hiện đã không có, loại cảm giác này, giống như là đang cùng lão bà mình làm “chuyện ấy”, sắp lên đỉnh rồi, bỗng dưng có chậu nước lạnh giội từ đầu đến chân, khiến mất hết sảng khoái.
+
+ Phần sau là phần mấu chốt, lại bị người lau mất, cái này lại để cho giáo sư Murray cảm thấy phi thường đáng tiếc đồng thời lại rất là phẫn nộ.
+
+ Murray giáo sư mắt trợn tròn, chỉ mong có thể từ những dấu phấn mờ vừa bị xóa có thể đọc được gì, Nhưng là hắn cái này kỳ vọng rơi vào khoảng không, đối phương đã triệt để xóa sạch, ngay cả rất nhỏ dấu vết đều không có để lại.
+
+ Đối mặt loại tình huống này, hắn quả thực có chút phát điên khuynh hướng.
+
+ "Giáo sư, những nội dung này. . ." Harvey thấy giáo sư phục hồi tinh thần lại, vội vàng mở miệng.
+
+ Không đợi hắn nói xong, giáo sư Murray liền trực tiếp nói; "Harvey, công ty các ngươi không phải muốn một sản phẩm liên lạc vệ tinh sao? Cái này là mấu chốt!"
+
+ "Cái gì?" Harvey nghe vậy tinh thần lập tức chấn động, tiến tới có chút kinh hỉ!
+
+ Hắn biết rõ, thầy của mình không phải cái loại ăn nói lung tung, hắn nói đúng, vậy khẳng định là đúng.
+
+ Hắn lần này tới, trên thực tế còn có một mục đích, cái kia chính là hi vọng giáo sư Murray có thể đưa hắn kỹ thuật trải phổ này ứng dụng cho dân dụng.
+
+ Nhưng là, Murray giáo sư đối với cái này lại rất không hợp tác, bởi vì cái này kỹ thuật là cơ mật kỹ thuật, hắn đã ký qua giao ước đảm bảo giữ bí mật, tuy nói hiện tại chính phủ đối với lĩnh vực này không chặt như trước, nhưng là vẫn không thể tiết lộ.
+
+ "Những nội dung này, rốt cuộc là ai ghi trên bảng đen vậy?"
+
+ Murray giáo sư cũng không trả lời Harvey lời nói, mà là trong đầu bắt đầu tiến hành loại trừ những người không có khả năng.
+
+ Đầu tiên là MIT vô tuyến điện hiệp hội thành viên, Bailey? Sofia? Không, bọn hắn cũng còn không có đạt tới cái này trình độ.
+
+ Một giáo sư khác ở lĩnh vực vô tuyến điện?
+
+ Murray giáo sư trong đầu tìm một vòng, cũng không tìm ra người thích hợp.
+
+ Tại MIT, hắn không biết có ai có thể giỏi hơn hắn ở lĩnh vực này.
+
+ Giáo sư Murray một lần nữa đem phía trước nội dung nghiên cứu nhiều lần, hắn vẫn không thể hiểu được nhiều nội dung trên đó.
+
+ Người viết ra những thứ này, ở bên trong tỉnh lược quá nhiều trình tự, giống như là, đối phương chỉ là đem đáp án ghi tại đây.
+
+ Rốt cuộc là ai?
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

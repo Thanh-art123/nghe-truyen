@@ -1,0 +1,145 @@
+Chương 146: Trò Chơi Bóng Bàn
+
+Cùng internet giao thức đồng dạng, Lâm Hồng thiết kế cái này tia hồng ngoại giao thức cũng có phân chia tầng kết cấu, tổng cộng batầng , từ dưới lên trên, theo thứ tự là tầngvật lý , tầng mạng hữu ích, tầng thiết thực, so sánh với giao thức cũ càng thêm đơn giản.
+
+ Những điều này đều là kiến thức cơ bản về giao thức , trước đó Arthur xem qua cái kia chút ít giao thức của các nhà máy không sai biệt lắm, nhưng là từ trang thứ hai bản thảo bắt đầu, nội dung bắt đầu đã có biến hóa, Arthur trên mặt thần sắc cũng bắt đầu chậm rãi trở nên chăm chú lên.
+
+ "Dị bộ cùng song công truyền dẫn dữ liệu? Hình sóng áp súc?" Arthur kinh ngạc . (Dị bộ là cho phép truyền dẫn giữa hai thiết bị không đồng bộ giữa ký tự, song công là cho phép hai thiết bị cùng truyền dẫn)
+
+ Những cái này kỹ thuật đã là phi thường cao thâm , theo Arthur biết, chỉ có vẹn vẹn có mấy công ty có thể thực hiện cái này bộ phận nội dung.
+
+ "Cái này.." Arthur trên mặt bắt đầu xuất hiện vẻ khiếp sợ, "Cái này mã hóa giải mã nguyên lý như thế nào chưa từng có gặp qua?"
+
+ Hắn xem tới trong bản thảo miêu tả mã hóa cùng giải mã nguyên lý vậy mà cùng hiện tại lưu hành cái kia chút ít giao thức hoàn toàn bất đồng, cái này lại để cho hắn rất là khiếp sợ.
+
+ Hiện hữu tia hồng ngoại truyền dẫn dữ liệu đều là căn cứ vào thiết bị thu phát truyền dẫn dữ liệu dị bộ UART làm cơ sở đấy, đã bị nó hạn chế tốc độ truyền dẫn dữ liệu, hiện tại tất cả công ty thực hiện giao thức cao nhất tốc độ đều chỉ có thể đạt tới 115.2KBPS , đây chính là máy vi tính truyền dẫn dữ liệu cao nhất tốc độ. —
+
+ Thế nhưng mà, Arthur lại chứng kiến, Lâm Hồng thực hiện số liệu truyền dẫn nguyên lý là "thông qua điều chế vị trí xung để truyền dẫn dữ liệu, " truyền dẫn dữ liệu nguyên lý vậy mà cùng trước kia hoàn toàn bất đồng, nhưng lại lại có thể kiêm dung trước đó truyền dẫn dữ liệu giao thức, càng làm cho Arthur cảm thấy có ý tứ chính là, chọn dùng nguyên lý này thì cao nhất truyền dẫn dữ liệu tốc độ thậm chí có bay vọt về chất! đến hàng MBPS.
+
+ 4MBPS ah đây là cái gì khái niệm? Gần bốn mươi lần tăng lên!
+
+ Arthur rốt cuộc ngồi không yên hắn chẳng quan tâm học hành gì hết, tại lão sư cùng những bạn học khác kinh ngạc ánh mắt, thu dọn đồ đạc, chạy ra phòng học, hướng Matthew chỗ phòng học chạy tới, sau đó gọi Matthew đang học kinh tế học.
+
+ "Arthur, đến cùng sự tình gì, vội vả như vậy?" Matthew hỏi.
+
+ Vừa mới hắn chứng kiến Arthur xuất hiện tại phòng học của mình cửa ra vào thời điểm, không do dự chút nào liền trực tiếp đi ra. Tại nước Mỹ, tuy nhiên dạy học hoàn cảnh tương đối rộng rãi nhưng là như thế này công khai cúp học cũng là không bị đề xướng đấy, nếu như giảng bài lão sư khó tính, rất có thể là bị gọi đi phòng hiệu trưởng tiến hành nói chuyện đấy.
+
+ "Ngươi máy tính tại trên người sao?" Arthur không đáp hỏi lại.
+
+ "Ở đây." Arthur vỗ vỗ tùy thân mang theo túi sách, từ khi phá giải về sau, hiện tại vật này tất nhiên là bất ly thân rồi, trước kia bình thường chỉ có tại lớp số học hoặc là khảo thi thời điểm mới có thể mang tại trên người.
+
+ "Chúng ta bây giờ đi trường học phòng máy." Arthur nói xong xoay người rời đi.
+
+ "Chờ một chút." Matthew liền vội vàng kéo hắn, "Đến cùng là chuyện gì, ngươi trước nói với ta một chút."
+
+ "Khả năng đem truyền dẫn dữ liệu vấn đề giải quyết!" Arthur có chút hưng phấn mà nói ra.
+
+ "Thật vậy chăng?" Matthew lập tức tinh thần chấn động, "Ngươi tìm được thích hợp máy tính giao thức rồi hả?"
+
+ Đêm qua hai người bọn họ tại trên mạng thảo luận đến đêm khuya mới thiếp đi, bất quá nhưng là có thể không tìm được phù hợp phương án giải quyết, không phải thực hiện bắt đầu tương đối khó khăn tựu là phần cứng thượng không đạt được yêu cầu, bất quá tựu là truyền dẫn dữ liệu tốc độ thật sự quá chậm, hoàn toàn không cách nào thỏa mãn chơi trò chơi cần có tiêu chuẩn.
+
+ Vốn là Matthew cũng cho rằng không cách nào tại vũ hội trước khi bắt đầu đem vấn đề này giải quyết hết, không nghĩ tới lúc này mới tiết khóa thứ nhất, Arthur tựu nói tìm được phương pháp.
+
+ "Không phải ta tìm được chính là Stone.." Arthur đến nay khó mà tin được, "Ngươi khẳng định tưởng tượng không nổi, cái giao thức này là STONE tại trong mấy giờ một tay biên soạn ra đến đấy!"
+
+ Hắn theo trong túi xách xuất ra một chồng bản thảo quơ quơ.
+
+ "STONE thật sự là quá khốc rồi!" Matthew thuận miệng tán dương.
+
+ Arthur thấy hắn chỉ là hơi chút tỏ vẻ kinh ngạc, biết rõ hắn giờ phút này còn không có nhận thức đến trong tay hắn những cái này bản thảo đại biểu ý nghĩa.
+
+ Hắn lắc đầu; "Cái này không chỉ là khốc có thể hình dung được rồi! Ngươi biết trên lý luận cái giao thức này lớn nhất truyền thâu tốc độ có thể đạt tới bao nhiêu sao?"
+
+ Matthew thấy hắn cái dạng này, không khỏi ngây ngẩn cả người; "Có thể đạt tới bao nhiêu? Chẳng lẽ nói có thể đạt tới cực hạn 115.2KBPS? Nếu là như vậy lời mà nói.., ta đây thật muốn đối với STONE bội phục sát đất rồi!"
+
+ Hắn đối với tia hồng ngoại truyền dẫn dữ liệu cũng tiến hành tìm hiểu, biết rõ cái này tốc độ bình thường cũng chỉ là trên lý luận đấy, trên thực tế rất nhiều công ty thì không cách nào đạt tới cái này độ cao đấy, ngay cả Đức Châu công ty thực hiện cái giao thức kia, đều chỉ có thể đạt tới đáng thương 9.6KBPS.
+
+ "Ngươi sai rồi, mười phần sai!" Arthur vẻ mặt tự hào, lớn tiếng nói, "Trên lý luận, STONE thực hiện cái giao thức này, có thể đạt tới 4MBPS!"
+
+ "Thật có lỗi, ngươi có thể lặp lại một chút sao?"
+
+ "Ha ha, ngươi lý giải không có sai lầm, ta cũng không có nói sai, thật là 4MKBPS!" Nhìn thấy trong dự liệu phản ứng, Arthur đắc ý nở nụ cười.
+
+ Matthew kéo lại Arthur; "Ngươi đang nói đùa sao? Điều này sao có thể? Ta trước khi cũng có đối với tia hồng ngoại truyền dẫn dữ liệu giao thức tiến hành nghiên cứu qua đấy, 115.2KBPS là tốc độ lớn nhất, đây là hạn mức cao nhất."
+
+ "Mấu chốt ngay ở chỗ này." Arthur rút ra một trương bản thảo, sau đó chỉ vào bên trên nói đến, "STONE sử dụng truyền dẫn dữ liệu phương thức cũng không phải như dĩ vãng như vậy, dựa theo điều chế xung tín hiệu, mà điều chế vị trí xung, đúng vậy, tựu là thông qua điều chế vị trí xung. Chính là vì vậy , đem tia hồng ngoại truyền dẫn dữ liệu tốc độ đề cao đến 4MKBPS! Càng khó được chính là, cái giao thức này lại vẫn có thể kiêm dùng những giao thức trước đó, đây quả thực quá khó có thể tin!"
+
+ Matthew nghe vậy một đoạt lấy Arthur trong tay bản thảo nhìn lại.
+
+ "Úc, Oh My GOD, ngươi cẩn thận một chút, đừng làm hỏng !" Arthur nhắc nhở.
+
+ Matthew nhìn hồi lâu, nhìn không hiểu phía trên này họa đồ đến cùng có nghĩa gì, hắn tại Software lĩnh vẫn, vẫn kém hơn Arthur.
+
+ Hắn đem bản thảo trả lại cho Arthur; "Ý của ngươi là nói, STONE có thể sáng tạo ra một cái giao thức truyền dẫn dữ liệu so với các công ty khác còn muốn mạnh hơn?"
+
+ Arthur hơi sững sờ, lập tức gật đầu; "Đúng, có thể nói như vậy."
+
+ "Oa ah, thật sự là khốc !"
+
+ Matthew đầu tiên nghĩ đến chính là cái giao thức này nếu như bị những cái kia công ty biết về sau, đến cùng sẽ khiến bao nhiêu oanh động.
+
+ "Arthur, ngươi biết cái này ý vị như thế nào sao? Đôla, đại lượng đôla!"
+
+ Matthew đối với buôn bán rất hiểu rõ cũng không phải Arthur có khả năng bằng được đấy, hắn nghĩ tới phần này giao thức buôn bán ý nghĩa, trước mắt tất cả đại nhà máy hiệu buôn đều bởi vì truyền dẫn dữ liệu giao thức tiêu chuẩn mà trnah nhau túi bụi để được nhận thức giao thức của mình là ưu tú nhất đấy, Nhưng là bọn hắn tuyệt đối không thể tưởng được, hiện tại một cái đến từ Trung Quốc học sinh trung học, chỉ tốn mấy giờ , tựu biên soạn ra so với bọn hắn cái kia chút ít giao thức ưu tú không biết bao nhiêu lần, bọn hắn nếu như biết rõ, nhất định sẽ xấu hổ muốn chết a.
+
+ Arthur vừa mới hoàn toàn bị tốc độ truyền dẫn của cái giao thức này chấn trụ , căn bản không có hướng phương diện này suy nghĩ. Hiện tại kinh qua hắn nhắc nhở như vậy, ngẫm lại đích thật là như vậy, trong tay hắn cái này hơn mười trương bản thảo, thật sự là một đống đôla.
+
+ "Vậy..", Arthur cũng trong lúc nhất thời cũng không nên làm sao bây giờ rồi, "Hiện tại tựu đi trả lại cho STONE sao?"
+
+ "Nó nhất định là thuộc về STONE đấy, nhưng là chúng ta vẫn là xem trước một chút, cái giao thức này phải chăng thật có thể đủ tại chúng ta máy tính có tác dụng a, chúng ta đi trước phòng máy đem nó phần thử." Cuối cùng Matthew vẫn là muốn tận mắt nhìn xem, cái giao thức này phải hay không như Arthur nói.
+
+ Vì vậy, hai người bọn họ rất nhanh đi tới trường học phòng máy.
+
+ Sau đó bắt đầu dựa theo giao thức miêu tả biên soạn tương ứng code. Arthur bóng bàn trò chơi đã xong chỉ còn lại có truyền dẫn dữ liệu vấn đề này, nên rất nhanh sử dụng ngay giao thức này.
+
+ Buổi sáng chương trình học, Arthur cùng Matthew hai người đều cúp mất rồi. Bọn hắn đã hoàn toàn đắm chìm tại cái giao thức này, ít nhất trước mắt muốn xem, còn không có có phát hiện chỗ nào không ổn.
+
+ Rất nhanh, chương trình được thuận lợi viết ra, Arthur đem hắn biên dịch thành ngôn ngữ máy, sau đó đem trò chơi chương trình phân biệt copy đến máy tính hai người bọn họ .
+
+ "Hy vọng có thể thành công!" Arthur nhịn ở nội tâm kích động nói ra.
+
+ "Ha ha, không sai được rồi!" Matthew giờ phút này đã hoàn toàn tràn ngập tin tưởng."Phần này giao thức là nguyên vẹn đấy, đều đã đến một bước này rồi, còn có thể có vấn đề gì sao?" Hai người bọn họ phân biệt khởi động tên là "PING PONG.." trò chơi chương trình, thiết bị thu phát tia hồng ngoại của máy tính bật lên.
+
+ Chỉ thấy máy tính trên màn hình bắt đầu biểu hiện
+
+ "Tín hiệu đang tìm kiếm.." .
+
+ "Tìm thấy thiết bị, xin xác nhận phải chăng kết nối…”
+
+ Xác nhận!
+
+ "Đang kết nối….”
+
+ "Kết nối đã thành công thành lập.”
+
+ Chứng kiến cái này nhắc nhở tin tức, Arthur cùng Matthew liếc nhau một cái, đồng thời hoan hô mà kêu một tiếng
+
+ "YES.."
+
+ Sau đó liền chạy trò chơi, màn hình bọn hắn màn hình bọn hắn phân biệt xuất hiện mày đen tiểu cầu biểu thị bóng bàn, và hai hình ảnh biểu thị vợt bóng bàn, hai cái vợt bóng bàn đang di động.
+
+ Tại màn hình chính giữa, có một cái hình chữ nhật khung vuông, biểu thị lưới.
+
+ Trò chơi bắt đầu, đầu tiên do Arthur tiến hành phát bóng.
+
+ Đề phím phát bóng sau, một cái màu đen hình tròn tiểu cầu xuất hiện tại màn hình .
+
+ Arthur di động vợt bóng bàn đến bên phải, sau đó nhấn xuống nút đánh cầu, chỉ nghe thấy máy tính phát ra một tiếng"Tít" , tiểu cầu bắt đầu dùng hình cung lộ tuyến hướng phía trước bay đi, khi bay đến đỉnh cao nhất thời điểm, màu đen tiểu cầu đột nhiên biến mất không thấy gì nữa. Bất quá, lại nháy mắt sau đó, đột nhiên xuất hiện ở màn hình máy tính trong tay Matthew , hơn nữa xem hắn quỹ tích, hoàn toàn cùng trước đó Arthur phát ra cái kia tiểu cầu quỹ tích ăn khớp.
+
+ Matthew gặp tiểu cầu xuất hiện, trên mặt lộ ra hưng phấn dáng tươi cười, lập tức đè phím di động vợt, tại tiểu cầu rơi vào bàn và bắn lên thì vợt bóng bàn vừa vặn đập tại tiểu cầu .
+
+ "Tít "
+
+ Tiểu cầu lại lần nữa đã bay trở về.
+
+ Lúc này đây, Arthur lại không có thể kịp phản ứng, tiểu cầu đã rơi vào bên ngoài.
+
+ Theo vài tiếng đơn giản âm điệu qua đi, bọn hắn từng người trên màn hình phân đừng xuất hiện bất đồng kết quả.
+
+ Arthur màn hình có chữ; "Ngươi thua!" Góc trên bên phải, 0; 1.
+
+ Matthew màn hình; "Ngươi thắng!" Góc trên bên phải, 1; 0
+
+ Nhấn phim xác nhận, làm hiệp khác…
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

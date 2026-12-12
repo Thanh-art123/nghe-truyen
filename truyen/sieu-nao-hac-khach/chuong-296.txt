@@ -1,0 +1,95 @@
+Chương 293: Mạng
+
+Lúc chiều, người của bưu điện kéo dây điện thoại đến để nối mạng, để bọn hắn chờ suốt một tuần lễ, theo như nhân viên lắp đặt nói thì như thế là nhanh rồi, vì bọn họ là công ty tư nhân nên được làm sớm, chứ bình thường phải chờ 1 tháng.
+
+ Không có biện pháp, đến nơi này muốn nhập gia tùy tục, Lâm Hồng càng rõ sự chênh lệch giữa trong nước là ngoài nước rồi.
+
+ Về nước về sau, Lâm Hồng vẫn không có thể lên mạng, suốt gần hai tháng thời gian, cái này với hắn mà nói, hoàn toàn là một loại dày vò.
+
+ Năm 1996, windows 95 sớm đã ra đời, Lâm Hồng cũng có đĩa cài nhưng laptop của hắn không dùng hệ điều hành này.
+
+ Phan Phán cùng Hạ Thiên hai người đứng tại Lâm Hồng sau lưng, nhìn xem hắn khởi động Laptop, sau đó tiến vào hệ thống.
+
+ Giao diện lại để cho bọn hắn có chút nghi hoặc, bởi vì bọn hắn chưa từng thấy qua.
+
+ "Đây là cái gì hệ thống?" Hạ Thiên hỏi. Những ngày này, hắn tiến hành lắp đặt kiểm tra hệ điều hành, không phải DOS thì windows 95, cái này hắn chưa từng thấy qua.
+
+ "LINUX, đây là một hệ điều hành mã nguồn mở, ban đầu từ một sinh viên Phần Lan khởi xướng, về sau ngày càng nhiều người tham gia biên soạn, đến nay đã phát triển năm năm.."
+
+ Lâm Hồng một bên giải thích, một tìm kiếm mã nguồn của phần mềm dial up, dựa theo địa chỉ máy chủ phía bưu điện, mà tiến hành sửa chữa code lại, rồi nhanh chóng biên dịch và kết nối vào internet.
+
+ Phan Phán cùng Hạ Thiên lúc này mới biết được, nguyên lai trên thế giới cũng không chỉ là tồn tại DOS cùng WINDOWS có rất nhiều bất đồng hệ điều hành, tỷ như APPLE hệ điều hành, UNIX, LINUX..
+
+ Phan Phán ở bên cạnh xem trong chốc lát, cuối cùng lắc đầu nói; "Thoạt nhìn cũng không có dễ dùng như windows."
+
+ "Ừ, tính dễ dùng thì LlNUX hoàn toàn kém windows, trên thực tế điểm ấy có thể lý giải, bởi vì trước mắt đại bộ phận người dùng là nhân viên kỹ thuật, lập trình viên, người ta chú ý tính năng chứ không chú ý giao diện."
+
+ Phan Phán cũng không phải là người thứ nhất nói như vậy.
+
+ "Nhưng là, ngươi phải tinh tường wndows là một phần mềm thương mại, tất cả code đều bí mật, muốn sử dụng, phải trả tiền bản, nếu không tựu là sử dụng hàng lậu, tại nước Mỹ là trái với pháp luật mà LINUX thì là mã nguồn mở, có thể tùy ý sử dụng cùng sửa chữa. Tại trong mắt nhân viên kỹ thuật, LINUX công năng càng cường đại hơn."
+
+ "Cái này hệ điều hành nhìn bề ngoài rất phức tạp bộ dạng, sơ học giả căn bản không cách nào nắm giữ a? Với lại, ở trong nước, giống như không có cái khái niệm phần mềm lậu cả." Phan Phán tiếp tục nói "Hồng tử, nếu chúng ta cho người khác cài máy, bên cài cái hệ điều hành nào?"
+
+ "Có thể cài cho họ DOS hoặc là LINUX, về phần WINDOWS, cũng có thể cài cho họ, nhưng là không thể dùng danh nghĩa công ty. Nếu không sẽ gặp rắc rối với pháp luật."
+
+ Lâm Hồng dã tâm rất lớn, không hề chỉ thoả mãn với cực hạn tại một tòa thành thị hoặc là trong nước mà là phải đi hướng thế giới. Hắn phi thường tinh tường, nếu muốn trở thành một công ty quốc tế lớn, phương diện này phải cẩn thận, mà ngay cả bọn hắn ban đầu ở trường học thời điểm làm một cái công ty nhỏ, đều thiếu chút nữa bị Đức Châu công ty nắm lấy, huống chi hiện tại?
+
+ Tuy hiện ở trong nước ở phương diện này cũng không trái pháp luật, nhưng là cũng không thể biểu hiện quá lộ, chỉ cần hơi chút biến báo một chút, là có thể tránh khỏi về sau có phiền toái tìm tới cửa.
+
+ LINUX trong câu nói của Lâm Hồng, cũng không phải phiên bản trong máy tính hắn, mà là phiên bản quốc tế, bất quá vẫn là cần bọn hắn tiến hành sửa chữa, tỷ như, trên quốc tế phát hành LlNUX phiên bản, trước mắt cũng không có phiên bản tiếng Trung, rất nhiều phần mềm cũng chỉ cung cấp Anh văn giao diện, bọn hắn ngược lại có thể sửa chữa, bỏ đi vào tính năng.
+
+ Hạ Thiên đối với LINUX hệ điều hành ngược lại phi thường cảm thấy hứng thú, hắn nghe hiểu theo như lời Lâm Hồng mã nguồn mở đến cùng ý vị như thế nào, so với Phan Phán chỉ quan tâm hệ điều hành giao diện cùng công năng, hắn càng đối với nguyên lý cơ bản là mã nguồn quan tâm hơn.
+
+ Tại Lâm Hồng dẫn đạo, Hạ Thiên tại chính mình máy vi tính độc lập lắp đặt một bộ LINUX hệ thống, sau đó mua một vài hệ điều hành nguyên lý cùng với lập trình ngôn ngữ phương diện sách vở nghiên cứu lấy.
+
+ Lúc chiều, đem Router lắp đặt lên, rồi lập một mạng LAN cỡ nhỏ trong công ty, nên cả ba người có thể lên mạng.
+
+ Phan Phán cùng Hạ Thiên lên mạng chủ yếu là học tập cùng tìm thông tin mới nhất. Phan Phán chủ yếu chú ý IT phương diện tin tức, mà Hạ Thiên thì trọng điểm tại kỹ thuật phương diện. Bởi vì bọn họ Anh văn cũng không giỏi, bọn hắn thấy rất gian nan. Nhưng là bọn hắn đều không có bị cái này khó khăn hù ngã, một người tay nâng một bản anh Hán từ điển, gặp được không nhận từ vựng, có thì hỏi, hỏi không ra thì tra từ điển.
+
+ Cái thời kỳ này, nước Mỹ internet lên mạng nhân số đã đạt đến 20.000.000, Nhưng ở trong nước, toàn bộ thủ đô những cổng trên 2000 trống không, không gặp được đường dây bận tình huống, nói cách khác, toàn bộ thủ đô khai thông mạng lưới internet nhân số cũng chưa tới 2000 người, chớ nói chi là những thành thị khác rồi. Cái này cũng khó trách, bởi vì mới tháng một vừa rồi ở trong nước mới khai thông mạng internet.
+
+ Lúc này trang web tiếng Trung ít đến thê thảm, tìm cả buổi, bọn hắn mới tìm được một cái tên là "Lợi Phương online" trang web, mới khai thông hơn một tháng. Hai năm sau, cái trang web này cùng một trang thông tin khác xác nhập, đổi tên là Sina, trở thành một cổng thông tin nổi tiếng trong nước.
+
+ Về sau có lục tục đã tìm được mấy cái tiếng Trung trang web, bất quá tại cái thời kỳ này, toàn cầu cùng sở hữu 100000 trang web, mà trong nước trang web lại có thể đếm được trên đầu ngón tay, Lâm Hồng trước đó nói cũng không có sai, cái thời kỳ này, Trung Quốc internet tựu là một mảnh hoang vu, nhìn nghèo nàn nhưng thực tế chứa dưới đất cả đống vàng.
+
+ Vào lúc này, trong nước tốc độ đường truyền phi thường chậm, chỉ có 14K, chỉ bằng một phần mấy của nước ngoài, hơn nữa lên cước rất đắt, một giờ muốn 30 nhân dân tệ, nhưng là tóm lại là có thể lên mạng rồi, Lâm Hồng chỉ có thể chấp nhận mà dùng.
+
+ Buổi tối thời điểm, hắn bắt đầu theo trên internet download dữ liệu, những cái này dữ liệu đều là trong đoạn thời gian này, thông qua siêu cấp Worm phiên bản cải tiến mà sưu tập đến, tạm thời được lưu giữ ở khắp mạng internet, chỉ có hắn mới có thể tải về.
+
+ Cái này siêu cấp Worm là Lâm Hồng tại khôi phục trí nhớ về sau biên soạn đấy, mục đích chỉ dùng để sưu tập hết thảy có quan hệ Claire tin tức cùng cái kia tổ chức thần bí tin tức.
+
+ Lâm Hồng đối với hắn đã tiến hành cải tiến, lại để cho hắn so với trước kia càng thêm khó có thể bị phát hiện. Tại không có chương trình khác tiến hành dữ liệu trao đổi thời điểm, siêu cấp Worm cũng sẽ không gửi đi hoặc là tiếp thu dữ liệu, hơn nữa, đối với các đồng loại Worm khác cũng có tính chất biệt lập, chính thức tuyệt đối che giấu.
+
+ Dữ liệu download tiến hành một đoạn thời gian rất dài mới cuối cùng hoàn toàn tải hết.
+
+ Lâm Hồng đối với mấy cái này dữ liệu tiến hành rất nhanh phân tích, một khi gặp được khả nghi dữ liệu, liền đánh dấu, để qua một bên, chờ đợi về sau kỹ càng tiến hành xem xét.
+
+ Một buổi tối thời gian qua rất nhanh, Lâm Hồng đem sưu tập đến tin tức toàn bộ phân tích một lần, cuối cùng kết quả lại để cho hắn có hơi thất vọng, hắn cũng không có tìm được bất luận cái gì minh xác cùng Claire có liên quan tin tức.
+
+ Trong mấy năm này, internet cũng phát sinh qua không ít Hacker sự kiện, nhưng là những cái này công khai Hacker sự kiện, Lâm Hồng đều từng bước từng bước tìm qua, cũng không có phát hiện người khả nghi
+
+ "Không có để lại dấu vết nào.."
+
+ Tạo thành loại tình huống này, Lâm Hồng phỏng đoán đoán chừng có hai loại nguyên nhân.
+
+ Một loại tựu là đối phương căn bản không có lại tại trên internet hoạt động, bởi vì các loại nguyên nhân gì đó mà chỉ làm việc offline hoặc dùng mạng khác. Nhưng Lâm Hồng cảm thấy tình huống này khả năng cũng không lớn.
+
+ Mặt khác một loại tình huống, thì rất có thể là hắn siêu cấp Worm cũng không có lây đến đối phương máy vi tính. Tạo thành loại tình huống này nguyên nhân lớn nhất rất có thể là đối phương sử dụng hệ điều hành cũng là một loại Lâm Hồng không biết.
+
+ Lâm Hồng cảm thấy loại khả năng này phi thường lớn, bởi vì Claire tuy không cách nào biết rõ hắn là như thế nào thực hiện điểm này, nhưng cũng đã được chứng kiến cái Worm này uy lực, chắc chắn sẽ không tái phạm đồng dạng sai lầm.
+
+ Đương nhiên, không có sưu tập đến cái tin tức gì cũng là một tin tức tốt, ít nhất chứng minh đối phương đến nay y nguyên vẫn còn ẩn nhẫn, cũng không có gì quá lớn động tác.
+
+ Trừ đó ra, Lâm Hồng còn tìm hiểu được một chút BITMessager phát triển tình huống, trước mắt, cái này phần mềm đã bị chính thức nhét vào kế hoạch GUN, LINUX phát hành thời điểm, cũng có kèm theo phần mềm này trong gói phần mềm cơ bản.
+
+ Tại mấy năm qua, BITMessager đã tiến hành mấy lần nâng cấp, chủ yếu thuật toán cùng cơ cấu cũng không có cải biến, chỉ là hoàn thiện một ít giao diện. Theo phương diện này cũng có thể thấy được, lúc trước Lâm Hồng thiết kế cơ cấu phi thường tốt, thuật toán mã hóa vẫn chưa bị giải mã, khả năng bảo mật của BITMessager vẫn chưa bị đánh bại.
+
+ Lại để cho Lâm Hồng có chút tiếc nuối chính là, SAM công ty cũng không có kiên trì nổi, cuối cùng bán cho APPLE, hơn nữa đã trở thành một bộ phận của phòng PDA của Apple. Thị trường của Apple ngày càng nhỏ, hoàn toàn bị liên minh Intel đánh tan rã. Trước mắt, Apple đang phát triển dòng máy PDA, nhưng kết quả không khả quan.
+
+ Arthur cùng Matthew hai người đều đã lên đại học, y nguyên duy trì lấy SAM hiệp hội vận chuyển. Bất quá tạm thời Lâm Hồng cũng không có nghĩ sẽ liên hệ với bọn hắn.
+
+ "Tiến độ vẫn quá chậm." Lâm Hồng âm thầm suy nghĩ, "Phải nắm chặt thời gian. Lần này đi Quảng Châu tốt nhất là có thể duy nhất một lần thỏa thuận luôn cung ứng linh kiện trong thời gian dài."
+
+ Hừng đông về sau, Lâm Hồng sớm đi sân bay, vừa lúc xuống máy bay, hắn gặp Cố Vĩ.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

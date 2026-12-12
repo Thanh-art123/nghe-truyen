@@ -1,0 +1,115 @@
+Chương 326: Dị thường kết nối
+
+Đối mặt Ngô đông vấn đề, Lâm Hồng cố ý cho bọn hắn phổ cập những cơ sở này tri thức, vì vậy đã tiến hành một phen kỹ càng giải thích.
+
+ Proxy khí tồn tại lịch sử đã có thời gian rất lâu rồi, hơn nữa cũng nhưng là rất nhiều người khả năng cho tới bây giờ đều không có cơ hội tiếp xúc vật này.
+
+ Rất nhiều không phải nhân viên kỹ thuật thậm chí không cách nào lý giải, tại sao phải tồn tại loại này phục vụ.
+
+ Nói đơn giản ra, cái này kỳ thật giống như là một đạo thông đạo, cái lối đi này có thể trợ giúp ngươi hoàn thành một sự tình, nhưng là do ở ngươi cần theo cái lối đi này thông qua, cho nên cũng đem tại cái lối đi này trung lưu lại dấu vết.
+
+ Lợi dụng proxy khí xâm nhập, có đôi khi tuy khả năng chỉ (cái) có một đạo ván cầu, nhưng là chính là vì đạo này ván cầu tồn tại, hệ số an toàn có thể tăng lên gấp bội.
+
+ Nếu như là tại internet lên, loại này ưu thế càng thêm rõ ràng, bởi vì ngươi sử dụng proxy khí, có lẽ là một cái khác quốc gia mỗ hẻo lánh đấy, cho dù đối phương muốn truy tra, trừ mình ra đối với nên máy chủ tiến hành xâm nhập, hoặc là tựu liên hệ nhân viên quản lý yêu cầu điều lấy ghi chép, hoặc là trực tiếp đi proxy khí chỗ phòng máy, đăng nhập hắn máy chủ tiến hành thẩm tra.
+
+ Thoạt nhìn tựa hồ là một ngườicái vô cùng đơn giản trình tự, Nhưng là làm bắt đầu lại thập phần khó khăn.
+
+ Mà nếu người xâm nhập kỹ thuật hơi chút cao một chút như vậy điểm, cái kia proxy khí là người xâm nhập chính mình tạo đấy, mà không phải trực tiếp sử dụng người khác phục vụ lời mà nói.., như vậy truy tung lên độ khó vừa muốn tăng lên rất nhiều lần.
+
+ Dù sao, thiếp lập như vậy một cái proxy phương thức vô cùng đơn giản, hơn nữa như nếu như đối phương còn kịp thời mà đem máy chủ bên trong ghi chép định kỳ thanh lý lời mà nói.., cái kia một vài thượng có thể thực hiện khá lớn ẩn nấp tính. Trừ phi là cao thủ, hay không lại chỉ có thể "Lực bất tòng tâm" .
+
+ Lâm Hồng nhất rồi nói ra; "Trước mắt trên internet là lưu hành nhất một cái proxy khí phần mềm tựu là BITMessager, cái này phần mềm bởi vì sử dụng đặc biệt thiết kế kết cấu cùng mạnh phi thường kính mã hóa thuật toán, cơ bản có thể thực hiện chính thức nặc danh. Bởi vì nó là căn cứ vào điểm đối với điểm giao thức đấy, tại Local Area Network bên trong trên thực tế cũng có thể sử dụng, đương nhiên, điều kiện tiên quyết là cái này Local Area Network bên trong có đủ nhiều tiết điểm."
+
+ BITMessager.. Ở đây ba người đều nghe được rất cẩn thận, nghe được Lâm Hồng như thế trịnh trọng giới thiệu cái này phần mềm, đều để tâm, quyết định quay đầu lại hảo hảo nghiên cứu một chút.
+
+ "Vì thực hiện tương đối an toàn ngụy trang, ta cần trước tiên ở mặt khác trên máy móc thiết lập proxy khí, hơn nữa không cho cái này proxy khí bảo tồn truy cập ghi chép, thực hiện phương pháp cũng rất đơn giản, tựu là sinh ra ghi chép, tựu lập tức xóa bỏ.."
+
+ Lâm Hồng nói xong, liền bắt đầu chính thức bắt tay vào làm tiến hành xâm nhập rồi.
+
+ "Ta trước đó đã viết một cái tiểu công cụ, cái này công cụ chủ yếu công năng có hai cái, một cái là quét chỉ định ip đoạn trên trên internet hoạt động máy tính, xem xét có nào máy tính online; một cái khác công năng tựu là quét chỉ định máy tính, nhìn xem nó mở port nào hoặc phục vụ."
+
+ Tại trước kia, muốn muốn phát hiện trên internet hoạt động máy chủ, đám Hacker nhất định phải tay động biên soạn đặc biệt mệnh lệnh tiến hành quét cổng, nếu như phát hiện mục tiêu máy chủ, còn phải chậm rãi phân tích đối phương đến cùng mở nào port, trên căn bản là từng bước từng bước đi kiểm tra.
+
+ Rất hiển nhiên, loại này thủ công phương thức chẳng những rườm rà hơn nữa hiệu suất tương đối thấp.
+
+ Về sau liền có người bắt đầu biên soạn các loại tự động hoá công cụ, tất cả công đoạn đều tự động xử lý, chỉ cần tác giả đưa vào đặc biệt tham số là được rồi. Thậm chí tại đồ hình hóa giao diện xuống, tác giả chỉ cần điểm vài cái con chuột, liền lập tức có thể hoàn thành những cái này động tác.
+
+ Lâm Hồng biên soạn cái này công cụ là mệnh lệnh đi xuống đấy, phải phối hợp các loại tham số sử dụng.
+
+ Lâm Hồng trước sử dụng mạng lưới internet mệnh lệnh tra nhìn một chút chính mình ip, sau đó lại cùng tung một chút gói dữ liệu gửi đi đường nhỏ, hiểu rõ Gateway tình huống, sau đó tại công cụ của mình phía dưới đưa vào một cái ip đẳng địa chỉ. Quay trở lại xe về sau, mệnh lệnh giao diện liền bắt đầu không ngừng mà hướng lên xoát động lên quét đến tin tức.
+
+ Những tin tức này đều là Anh văn đấy, hơn nữa là các loại cố định chuyên nghiệp thuật ngữ cùng viết tắt, Ngô Đạt ba người bọn họ đứng ở phía sau nhìn xem, chỉ cảm thấy mắt hoa quấn loạn, hoàn toàn xem không hiểu cái gì ý tứ.
+
+ Bất quá loại này ký tự không ngừng hướng lên xoát động tình cảnh, rất phù hợp bọn hắn trong tưởng tượng Hacker xâm nhập máy tính tình tiết, hận không thể mình chính là cái này cào làm máy tính người. Bên trên nội dung bọn hắn tuy xem không hiểu, nhưng lại có một điểm có thể để xác định, đó chính là bọn họ phòng ngủ lão đại máy tính kỹ thuật rất ngưu bức.
+
+ Bọn hắn đã chọn máy vi tính chuyên nghiệp, tự nhiên cũng là đối với máy vi tính phi thường cảm thấy hứng thú, cố mà tới được lúc này, bọn hắn đều đối với Lâm Hồng bội phục sát đất, trong nội tâm suy nghĩ về sau nhất định phải làm cho hắn chỉ điểm một chút.
+
+ Quét quá trình rất nhanh đình chỉ, Lâm Hồng mở ra một file, cái này tập tin là quét kết quả, bên trong bảo tồn có trước mắt online thượng hoạt động máy chủ, cùng với máy chủ một cái đại khái tình huống, tỷ như địa chỉ IP, cổng hệ thống, chỗ bắt đầu khẩu vân..vân, đợi một tý.
+
+ Những cái này máy chủ, có rất nhiều người khác cá nhân máy tính, cũng có trường học thiết lập một ít máy chủ, cân nhắc đến ổn định tính vấn đề, Lâm Hồng liền lựa chọn máy chủ.
+
+ Đại bộ phận máy chủ lắp đặt hệ thống, đều là window hoặc là unix, cái này hai loại hệ thống Lâm Hồng cũng biết một ít lỗ hổng, bất quá hắn sử dụng đấy, đều là một ít đã thông thường bị phơi bày ra lỗ hổng xâm nhập. Đương nhiên, những cái này lỗ hổng chỉ truyền lưu với đất nước bên ngoài một ít bên trong Hacker diễn đàn, người bình thường cơ bản nhìn không tới.
+
+ Lâm Hồng kiện chỉ như bay, hắn một bên xâm nhập, một bên cho ký túc xá mấy người kỹ càng giảng giải mình rốt cuộc dùng nào kỹ thuật, toàn bộ quá trình quả thực thật giống như sách giáo khoa giống như bình thường làm từng bước, hành vân lưu thủy. Hắn đối với từng cái khâu đều rõ như lòng bàn tay, phảng phất trước đó cũng sớm đã xâm nhập vô số lần đồng dạng.
+
+ 604 phòng ngủ ba người khác tắc thì nghe được như si mê như say sưa, bọn hắn cũng không phải ý nghĩ ngu dốt người, hơn nữa tại Lâm Hồng tận lực giải thích phía dưới, mặc dù không có toàn bộ sáng tỏ, nhưng là cơ bản quá trình cùng nguyên lý cũng đã nghe hiểu rồi. Lâm Hồng theo như lời tin tức lượng tuy rất lớn, nhưng là loại này hiện trường biểu thị thức dạy học, cho bọn hắn phi thường ấn tượng khắc sâu, đối với bọn họ về sau sinh ra thật lớn ảnh hưởng.
+
+ Lâm Hồng tay mình động mắc nối được ba cái proxy khí, sau đó mới dùng cái này vi ván cầu, bắt đầu hiển nhiên mà tìm kiếm phòng giáo vụ chính là cái kia kho dữ liệu máy chủ.
+
+ Hắn sử dụng phương pháp, tựu là tìm kiếm Ngô Đạt theo như lời chính là cái kia phần mềm.
+
+ "Kế tiếp công tác thì có điểm buồn tẻ rồi, bởi vì không biết máy chủ địa chỉ IP, cũng chỉ có thể từng bước từng bước thử rồi, các loại phương pháp cũng có thể, tỷ như còn có thể trực tiếp tìm được phụ đạo viên máy tính, lại thông qua cái kia máy tính lại đi tìm, dù sao như thế nào thuận tiện làm sao tới. Ta hiện tại lợi dụng một cái lỗ hổng, trên căn bản là máy tính mặc định thiết trí vấn đề, những cái này mặc định thiết trí, bởi vì người sử dụng không có kịp thời sửa chữa, cho người xâm nhập thừa dịp chi cơ.."
+
+ Nhìn xem Lâm Hồng không ngừng kết nối với người khác máy tính, Ngô Đạt ba người bọn hắn không khỏi mồ hôi lạnh liên tục, nhất là Ngô Đạt cùng Lý Kỳ, bọn hắn trước kia là sử dụng bị điện giật não đấy, Nhưng là chưa bao giờ biết rõ, nguyên lai người khác có thể khinh địch như vậy mà tiến vào chính mình máy tính xem xét thứ đồ vật.
+
+ Rất nhanh, Lâm Hồng liền từ một máy tính thượng tìm được manh mối, hắn phát hiện một cái phần mềm, cái kia phần mềm không ngừng cùng mặt khác một máy tính giao đổi tin tức, lấy ra mấy cái dữ liệu bao phân tích một chút, tin tức cũng không phải mã hóa đấy, mà là văn bản rõ ràng gói tcp/ip dữ liệu .
+
+ Gói tcp/ip dữ liệu loại vật này, Ngô Đạt bọn hắn trước đó căn bản là không có tiếp xúc qua, cũng chưa từng có tưởng tượng qua, nguyên lai bình thường bọn hắn đối ngoại dữ liệu giao đổi dĩ nhiên là dùng loại phương thức này tiến hành đấy.
+
+ Chứng kiến Lâm Hồng giống như bóc măng đồng dạng đem dữ liệu nguyên một đám tróc bong đi ra, bọn hắn phát hiện mình muốn học đồ vật còn thật không ít, đồng thời cũng trong nội tâm nghi hoặc đối phương rốt cuộc là như thế nào học được những kiến thức này hay sao? Lớn tuổi gia đô không sai biệt lắm, như thế nào chênh lệch tựu lớn như vậy chứ?
+
+ Một ít độ khó khá lớn trình tự, Lâm Hồng cũng tựu tạm thời không có theo chân bọn họ giảng giải rồi, mấy cái trình tự chợt lóe lên, khi bọn hắn còn không có kịp phản ứng trước đó, hắn đã cầm xuống kho dữ liệu máy chủ truy cập quyền, sau đó lại tiến hành đề quyền cào làm, quyền khống chế liền tới tay.
+
+ Đây là một đài sun máy chủ, vận hành hệ thống là unix, kho dữ liệu phần mềm là oracle công ty đấy.
+
+ Những vật này nhất thời bán hội cũng giải thích không rõ ràng lắm, Lâm Hồng cũng tựu tỉnh lược rồi, dù sao về sau còn có cơ hội.
+
+ Hắn theo chính mình phần mềm trong bọc điều tra một cái phần mềm, đây là kết nối oracle kho dữ liệu công cụ, điền tốt tài khoản mật mã các loại tin tức về sau, hắn liền kết nối với kho dữ liệu.
+
+ "Tốt rồi, hiện tại đã kết nối vào phòng giáo vụ kho dữ liệu máy chủ, chúng ta bây giờ có thể đối với bên trong dữ liệu tiến hành thẩm tra rồi."
+
+ Bởi vì muốn chiếu cố đến bạn cùng phòng, Lâm Hồng cái này xâm nhập quá trình làm được có chút hạnh khổ, vốn là dựa theo cách làm của hắn, Nhưng dùng rất nhanh tìm được mục tiêu nhập vào xâm thành công, mà bây giờ lại quấn một vòng lớn, hắn hiện tại sử dụng thủ pháp trên căn bản là thường dùng phương thức.
+
+ Ngô Đạt nghe vậy lập tức tinh thần chấn động; "Cái kia nữ hài gọi Tô Mị, nhanh tra một chút tin tức của nàng."
+
+ Tên của nàng là tiếng Trung, vốn là linux đối với tiếng Trung ủng hộ cũng không tốt, cũng may Lâm Hồng trở lại về sau, đã tiến hành một phen cải tạo, hơn nữa đem chữ Hán hệ thống cho chỉnh hợp tiến vào, nếu không thật đúng là không tốt như thế nào tiến hành xuống dưới.
+
+ Lâm Hồng tại" name" chữ đẳng trung đưa vào "Tô Mị", sau đó thiết trí thẩm tra điều kiện, quay trở lại xe về sau, lập tức xuất hiện mười cái ghi chép.
+
+ Lý Kỳ thấy thế, lập tức kinh ngạc nói; "Trường học của chúng ta vậy mà có nhiều như vậy gọi Tô Mị hay sao?"
+
+ "Hiện tại người ngày càng nhiều, hai chữ danh tự trùng tên hoàn toàn chính xác rất nhiều." Ngô đông nói ra, "Chúng ta phòng ngủ bốn người đều là hai chữ đấy, để đợi chút nữa tra một chút, nhìn xem có bao nhiêu trùng tên đấy."
+
+ "Ý tứ nói không sai, chờ một chút nhất định phải tra một chút." Trương đạt đối với đề nghị của hắn cũng phi thường cảm thấy hứng thú.
+
+ Cho thấy đến ghi chép là Thủy Mộc đại học kiến trường học đến nay tất cả đăng kí đệ tử, sớm nhất một vị thậm chí còn là 76 năm đấy.
+
+ "Thấy được, nguyên lai là quản lý học viện đấy, năm nay đọc đại nhị [ĐH năm 2], ở tại nữ sinh ký túc xá 5 tràng 307.." vẫn là trương đạt ánh mắt sắc bén, hắn rất nhanh tựu đem mặt khác vô dụng tin tức đã cho lọc rồi, đã tìm được thực chính là muốn tìm nội dung.
+
+ Hắn vội vàng tìm đến giấy bút, đem những tin tức này cho ghi chép xuống.
+
+ Lý Kỳ "Lão đại, ngươi thật sự là quá trâu rồi! Hiện tại toàn bộ trường học tất cả thầy trò tin tức đều nắm giữ ở chúng ta trong tay!"
+
+ "Chúng ta là không phải nên dùng những tin tức này làm chút gì đó?" Trương đạt bắt đầu có chút ý kiến rồi.
+
+ Ngô chủ nhà; "Làm cái gì? Những tin tức này không thể công khai a? Nếu như công khai rồi, chẳng phải là nói cho người khác biết chúng ta xâm nhập trường học hệ thống?"
+
+ Lý Kỳ; "Đúng đấy, tựu là tự chúng ta nhìn xem thì tốt rồi, chớ liên lụy lão đại."
+
+ Đang lúc bọn hắn lẫn nhau thảo luận thời điểm, Lâm Hồng lại đem chú ý lực đặt ở trên máy vi tính, bởi vì hắn phát hiện, giờ phút này đăng nhập kho dữ liệu máy chủ người ở bên trong, có chút dị thường, chính xác ra, cái kia liên tiếp ; kết nối địa chỉ IP tương ứng lưới [NET] đẳng, là thuộc về đệ tử ký túc xá bên này.
+
+ "Có người cùng chúng ta đồng dạng, cũng xâm nhập số này dữ liệu máy chủ."
+
+ Lâm Hồng lời mà nói.., đem ba người khác chú ý lực lập tức hấp dẫn quay trở lại màn hình.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

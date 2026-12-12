@@ -1,0 +1,109 @@
+Chương 185: CQCQ
+
+Lâm Hồng gần đây tính cách đều là nói là làm, tại ngay cái đêm mà hắn đạt được giao thức liên lạc, hắn liền đem phần mềm nguyên hình làm ra. Hắn đặt tên là "CQCQ", tức là thuật ngữ CQ khi hắn sử dụng điện đài vô tuyến . Hơn nữa dựa theo quy tắc đặt tên phiên bản, hắn gọi phiên bản hiện tại là v0.01.
+
+ Đương nhiên, vừa lúc mới bắt đầu những tiện ích đều đơn giản, chỉ có điểmđốiđiểm, loại phần mềm này tại mạng LAN rất hữu dụng, bởi vì mạng LAN máy tính có hạn, chỉ cần ping hết tất cả IP trong mạng LAN, nếu như phát hiện có máy vi tính online, vì vậy liền thử gửi đi tin tức tiến hành kết nối, một khi có đáp lại, thì chứng tỏ trên máy đó cũng đang mở phần mềm này.
+
+ Nhưng đối với internet thì khá khó khăn. Nhất định phải biết rõ IP của đối phương, nếu không thì cả thế giới nhiều như vậy, ping bao giờ mới xong.
+
+ Bất quá, ngày hôm sau, khi Lâm Hồng hào hứng bừng bừng mà đem tin tức này nói cho Arthur cùng Matthew thời điểm, bọn hắn đối với phần mềm này chẳng có chút hứng thú nào.
+
+ "Cái kia Xaric không tệ ah, công năng cũng có thể thỏa mãn nhu cầu của chúng ta, không cần phải làm ra một cái mới nha?" Matthew nói.
+
+ "Ân, ta cũng cho rằng không cần." Arthur cũng cho rằng phần mềm kia đã đủ.
+
+ "Cái này.." Lâm Hồng tràn ngập nhiệt tình giống như bỗng nhiên ngay lúc đó bị một chậu nước lạnh từ đầu giội đến chân, "Nhưng mà DOS không có a, ta bình thường không cách nào liên lạc với các ngươi."
+
+ "Nếu không ngươi lại mua một cái máy vi tính Apple?" Matthew đề nghị .
+
+ ".." Lâm Hồng im lặng, "Không cần phải a? Cái kia rất tốt, hơn nữa ta cảm thấy được IBMPC ngày càng lưu hành, sẽ là xu thế mới trong tương lai."
+
+ Lâm Hồng hiện tại đã không phải là máy vi tính newbie, đối với máy vi tính ngành sản xuất tình huống cũng là có nhất định hiểu rõ.
+
+ APPLE tuy nhiên tiếp tục đẩy ra công năng càng cường đại hơn, giao diện càng khốc hơn máy vi tính, nhưng lại bởi vì hắn bảo thủ phong bế sách lược, nên địa bị bá chủ trong nghành máy vi tính cá nhân dần dần bị lung lay, nhất là khi series 80386 ra đời, APPLE máy vi tính đã cơ hồ triệt để đánh mất trước kia bá chủ Địa Vị, ngược lại biến thành máy vi tính thiểu số rồi.
+
+ Lâm Hồng cũng hiểu rõ , nhân viên kỹ thuật trọng yếu nhất của Apple, Wozniak ra đi mở công ty riêng, nguyên nhân là không quá đồng ý APPLE vô cùng phong bế bảo thủ sách lược. Hắn là một hacker, ưa thích cởi mở ưa thích giày vò máy móc, tựa như hắn thiết kế APPLEII, chuyên môn vì đám Hacker chuẩn bị nhiều ra 8 cái rãnh dành cho thẻ tính năng, thùng máy cũng cố ý thiết kế thành có thể mở rộng tùy ý.
+
+ Thế nhưng mà về sau APPLEIII, cùng những sản phẩm mới nhất, đem sự cởi mở trước đó bỏ đi, Steven Jobs không cho phép người sử dụng tùy tiện đối với APPLE công ty thiết kế máy vi tính tiến hành sửa chữa, hắn cũng không dùng IBMPC, phần cứng cùng phần mềm tương thích với nhau thành riêng một hệ thống, điều này khiến Apple mất đi ưu thế cạnh tranh.
+
+ Cái này có thể lý giải, dù sao một bên là tất cả máy vi tính cứng mềm liên minh trận doanh, kể cả IBM, Microsoft, Compaq, Dell ,… địch với một bên chỉ có Apple.
+
+ Gặp Lâm Hồng vì không cách nào cùng mọi người liên lạc mà phiền não, Arthur ngược lại đưa ra một cái phương án giải quyết.
+
+ "Forum bản thân cũng có như vậy cùng loại công năng, ban đầu ta đem công năng này ẩn đi, như vậy chúng ta có thể chat qua TELNET rồi."
+
+ "Cái này.. Được rồi."
+
+ Lâm Hồng hào hứng có chút sa sút, dù sao mình làm ra thứ mà không thể đạt được người khác tán thành, đây là một việc khiến cho người không vui.
+
+ Bất quá, muốn cho Lâm Hồng như vậy buông tha cái phần mềm này, thì lại có chút không cam lòng, cái này dù sao cũng là sản phẩm đầu tiên của hắn cho mạng internet, hơn nữa hắn còn hùng tâm tráng chí mà nói qua với tác giả giao thức IRC, chính mình muốn làm một cái phần mềm đa nền tảng, so với những phần mềm chat khác tốt hơn, công năng mạnh hơn.
+
+ Buổi tối sau khi về đến nhà, Lâm Hồng cũng không có lại trên internet tìm người thử phần mềm của mình, nghĩ nghĩ một chốc, hắn cho Phyllis gọi một cú điện thoại.
+
+ Phyllis vốn đang tại trong phòng tắm đầy bong bóng xà phòng, điện thoại để cạnh bồn tắm, chứng kiến điện thoại reo, quay đầu lại nhìn thoáng qua, đột nhiên chứng kiến là Lâm Hồng đánh tới , lập tức trực tiếp đứng lên, sau đó lập tức nhận điện thoại.
+
+ "Này, Thạch Đầu đại thúc sao?"
+
+ Nhận được Thạch Đầu đại thúc điện thoại, đem nàng cao hứng hư mất. Mấy ngày hôm trước vẫn luôn là nàng chủ động cho Lâm Hồng gọi điện thoại, một cuộc tựu là nửa giờ đã ngoài, tắm rửa thời điểm đem điện thoại để ở bên cạnh, chính là muốn chuẩn bị cùng thạch đầu đại thúc nấu cháo điện thoại tiếp, lại không nghĩ tới hôm nay hắn chủ động gọi tới rồi.
+
+ "Xin chào, Phyllis, có rảnh không?"
+
+ "Đương nhiên là có!" Phyllis vội vàng nói, "Ta vừa tắm rửa xong.. Ách xì!"
+
+ Đang nói, nàng đột nhiên hắt hơi một cái, vội vàng một lần nữa nằm xuống.
+
+ "Ngươi làm sao vậy? Cảm lạnh sao?"
+
+ "Không có, vừa mới chỉ là cái mũi có chút ngứa. Ngươi tiếp tục, ta nghe đây này."
+
+ "Cái kia.. Gian phòng của ngươi có máy vi tính sao?"
+
+ "Có! Ta có một laptop, làm sao vậy?"
+
+ "Ngươi giúp ta kiểm tra một cái phần mềm nhé?"
+
+ ".."
+
+ "Này, Phyllis, ngươi còn có ở đó không?"
+
+ "Ân, vẫn có đây, cho ta năm phút đồng hồ thời gian, năm phút đồng hồ về sau ta lại gọi cho ngươi!"
+
+ ※※※※※
+
+ Bởi vì máy tính crack chuyện này nguyên nhân, SAM hiệp hội rất nhanh nổi tiếng toàn nước Mỹ, tuy về sau cũng có không ít tổ chức khác tuyên bố bọn hắn thành công crack những loại máy tính khác, nhưng mà thứ nhất mới nổi chứ thứ hai thứ ba thì bình thường rồi.
+
+ Hơn nữa, những hiệp hội kia căn bản không thể làm có được phần truyền dẫn thông tin mạnh như của SAM, rất nhiều hiệp hội thử qua về sau, dần dần buông tha ý nghĩ muốn cùng SAM khiêu chiến, mà những kẻ yêu kỹ thuật trong đó dần dần hướng về SAM, mỗi ngày đều tại SAM hiệp hội Forum nghiên cứu, chia sẻ lấy chính mình sáng tạo, đồng thời cũng hưởng thụ lấy người khác cống hiến thành quả.
+
+ Bởi vì SAM hiệp hội về sau cơ bản không có tại Latin trường học tuyển nhận thành viên, bình thường chẳng có hoạt động gì, cho nên tại mọi người trong mắt,SAM hiệp hội là thần bí nhất đấy, nhưng là nó lực ảnh hưởng lại không có vì vậy mà giảm xuống, ngược lại theo sự phát triển của phần mềm và game trên máy tính, nó càng nổi tiếng.
+
+ SAM hiệp hội quyên tiền, cùng với tài trợ kế hoạch tiến triển được phi thường thuận lợi, chẳng những là Latin trường học đồng học đối với hắn phi thường quyên tiền, mà những người ở địa phương khác hưởng thụ đến máy tính crack mang đến tiện lợi cũng nhao nhao vi SAM hiệp hội quyên tiền.
+
+ Tại quyên tiền kế hoạch phát ra được một tuần, bọn hắn cũng đã thu được số tiền bỏ ra, và còn dư ra một chút.
+
+ Đúng lúc này, Matthew tạm dừng quyên tiền kế hoạch, ngược lại bắt đầu đi tìm nhà tài trợ. Hắn định ra phương án là tại trong phần mềm crack có đặt LOGO quảng cáo, như vậy khi máy tính khởi động sẽ có 3 giây hiện lên LOGO quảng cáo.
+
+ Kế hoạch này, vừa mới bắt đầu Lâm Hồng cùng Arthur biểu thị ra bất đồng ý kiến, bọn hắn cho rằng cái này có thể sẽ cho người sử dụng cảm thấy khó chịu, có thể bị mọi người tẩy chay.
+
+ Nhưng là cuối cùng Matthew theo forum thu thập đến điều tra biểu hiện, phản đối chuyện này mặc dù có, nhưng là phi thường ít. Hơn nữa những người này tại SAM hiệp hội phát thông báo giải thích cụ thể nguyên nhân về sau, cũng biểu thị ra lý giải.
+
+ Dù sao SAM hiệp hội là một cái không mưu cầu lợi nhuận tính tổ chức, muốn duy trì, nhất định phải có thu nhập. Đã không quyên tiền, tìm tài trợ cũng là có thể lý giải đấy, loại hiện tượng này tại nước Mỹ rất thông thường.
+
+ Trong sân trường rất nhiều xã đoàn bình thường gom góp tài chính phương thức đều là thông qua tìm kiếm tài trợ mà thu hoạch được đấy, tỷ như tạp chí xã muốn in ấn tạp chí, chính mình không có tài chính, bình thường đều là đi tìm một ít nhà tài trợ, hứa hẹn ở bên trong để đặt nhất định được quảng cáo để báo đáp lại. Mà Thương gia cũng vui vẻ trả tiền, so sánh với báo chí, TV hoặc là truyền thông thì tiền tài trợ kiểu này chẳng khác gì chín con trâu mà mất sợi lông, nhưng lại thường thường có thể đạt được không tệ quảng cáo hiệu quả.
+
+ Matthew năng lực hiển nhiên rất không tầm thường, lần thứ nhất đi ra ngoài cũng đã tìm được phí tài trợ.
+
+ Nhà tài trợ có hai nhà, một là CocaCola với 3000 đôla phí tài trợ. Mà công ty kia, thì là APPLE công ty, phụ trách tiếp đãi Matthew chính là cái kia trưởng phòng đang nghe Matthew nói chuyện tuyên truyền về sau, lập tức tìm người hiểu một chút tình huống, kết quả nhân viên đánh giá rất cáo SAM hiệp hội, vì vậy liền ký cho Matthew một chi phiếu 7000 đôla, chỉ cần tại khởi động máy biểu hiện thời điểm, APPLE LOGO muốn xuất hiện trước Cocacola LOGO và lâu hươn một chút.
+
+ Cuối cùng Matthew định ra đến phương án là, tổng cộng ba giây quảng cáo thời gian, APPLE công ty LOGO biểu hiện hai giây, mà Coca Cola công ty lại biểu hiện một giây.
+
+ Vì vậy, tại Matthew mãnh liệt đề nghị, nên Lâm Hồng đành ngưng việc làm phần mềm của mình mà tập trung nâng cấp chương trình.
+
+ Nếu là nâng cấp chương trình, tự nhiên phải có công năng mới , nhưng là tại máy tính cái này đơn giản hệ thống ở bên trong, muốn được như thế thì không dễ dàng.
+
+ Hơn nữa biết rõ chương trình mới nâng cấp có quảng cáo, nên mọi người sẽ không nâng cấp thì sao giờ?
+
+ Như vậy, như thế nào mới có thể đạt tới trình độ thu hút được người dùng sử dụng phiên bản mới đây?
+
+ Vì vậy, vào lúc đêm, SAM hiệp hội bảy vị thành viên online thượng mở một lần hội nghị, cân nhắc đến có mấy người không có sử dụng APPLE máy vi tính ( chủ yếu là Lâm Hồng ), lúc ban ngày Arthur đẩy nhanh tốc độ đem tính năng chat box trên forum mở ra, cho nên, SAM hiệp hội lần này hội nghị Lâm Hồng có thể có cơ hội tại chính mình trên máy tính tham gia.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

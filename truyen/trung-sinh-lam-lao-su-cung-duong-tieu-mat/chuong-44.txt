@@ -1,0 +1,171 @@
+Chương 39: : Cha mẹ biến hóa
+
+Chương 39; ; Cha mẹ biến hóa
+
+Cái sau cần vốn liếng, mà trước mắt hắn thiếu nhất liền là tài chính khởi động. Như thế, tiền kỳ có thể nhất dựa vào, liền là bản thân kỹ thuật năng lực. Dù cho không thể trở thành đỉnh tiêm kỹ thuật Đại Ngưu, nhưng ít ra muốn có thể lý giải kỹ thuật suy luận, có thể cùng nhân viên kỹ thuật khơi thông, thậm chí có thể chính tay thực hiện đơn giản một chút ý nghĩ, xây dựng đến ban đầu nguyên hình.
+
+"Kỹ thuật không hiểu, ta có thể học!" Ý nghĩ này vô cùng kiên định. Nắm giữ hệ thống ban cho chuyên chú, ký ức cùng tự hạn chế, hắn tin tưởng không có cái gì là gặm không nổi tới xương cốt cứng rắn.
+
+Mục tiêu rõ ràng, mạch suy nghĩ rõ ràng, Lâm Thâm không do dự nữa.
+
+Hắn bỗng nhiên đứng dậy, đi vào gian phòng, từ trên bàn sách cầm lấy cái kia bồi bạn hắn một cái nghỉ hè, viết đầy toán học suy luận cùng kiến thức sắp xếp màu lam vỏ cứng bản bút ký, lại tỉ mỉ kiểm tra một chút bút trong túi bút máy cùng bút chì.
+
+Tiếp đó, hắn đổi lên giày, mang lên chìa khoá cùng mẫu thân lưu cơm trưa tiền, trực tiếp ra ngoài, lần nữa hướng đi cái hắn kia vô cùng quen thuộc địa phương —— Tân Hoa nhà sách.
+
+Quốc khánh nghỉ dài hạn Tân Hoa nhà sách, so bình thường càng thêm náo nhiệt một chút, có không ít học sinh dáng dấp người trẻ tuổi hoặc tại giá sách ở giữa lưu luyến, hoặc ngồi trên mặt đất đắm chìm tại biển sách bên trong. Lâm Thâm coi thường văn nghệ tiểu thuyết khu cùng hấp dẫn tạp chí khu dòng người, mục tiêu rõ ràng, thẳng đến máy tính kỹ thuật loại thư tịch khu vực.
+
+Cái này khu vực đối lập quạnh quẽ một chút. Trên giá sách thư tịch chủng loại kém xa hậu thế phong phú, trang bìa thiết kế cũng phần lớn mộc mạc thậm chí có chút dáng vẻ quê mùa. Hắn dọc theo giá sách chậm rãi đi tới, ánh mắt đảo qua từng quyển từng quyển gáy sách bên trên tên sách
+
+« máy tính kiến thức căn bản » « DOS hệ điều hành nhập môn » « WPS làm việc phần mềm nói rõ » « FoxPro kho số liệu trình tự thiết kế ».. Đây đều là thời đại này chủ lưu.
+
+Ánh mắt của hắn cuối cùng lưu lại tại mấy quyển liên quan tới ngôn ngữ lập trình trên sách.
+
+« ngôn ngữ C trình tự thiết kế » « Visual Ba sic 6.0 từ nhập môn đến tinh thông » « HTML cùng website chế tạo ». Hắn biết ngôn ngữ C là cơ sở, rất nhiều tầng dưới chót phần mềm cùng hệ thống đều không thể không có nó;VB đối lập đơn giản dễ học, thích hợp nhanh chóng khai phá một chút Windows bình đài tiểu công cụ; mà HTML là tạo dựng website cơ sở.
+
+Hắn đầu tiên rút ra bản kia « ngôn ngữ C trình tự thiết kế (thứ hai bản) » trang bìa là trắng xanh đan xen, tác giả là đàm lớn mạnh.
+
+Hắn lật ra trang sách, bên trong là lít nha lít nhít dấu hiệu cùng giảng giải. Lại nhìn một chút « Visual Ba sic 6.0 từ nhập môn đến tinh thông » trang bìa lôi cuốn một chút, mang theo rõ ràng Microsoft phong cách. Hắn hơi suy nghĩ một chút, đem hai quyển sách đều cầm ở trong tay. Đối với HTML, hắn tạm thời không cầm, cảm thấy có thể tại giải lập trình cơ sở sau lại nói.
+
+Ôm lấy cái này hai bản thật dày, tản ra mực in thanh hương "Cục gạch" hắn lần nữa đi tới cái kia dựa vào tường, hắn chuyên môn xó xỉnh, ngồi trên mặt đất, đem bản bút ký mở ra tại trên đầu gối.
+
+Hắn đầu tiên lật ra « ngôn ngữ C trình tự thiết kế ». Chương 1; tóm tắt cùng cơ bản khái niệm. Hắn từng chữ từng câu đọc.
+
+"Ngôn ngữ C là một loại thông dụng, quá trình kiểu máy tính trình tự thiết kế ngôn ngữ. . ."
+
+"Trình tự từ một cái hoặc nhiều cái hàm số tạo thành, trong đó nhất định cần có lại chỉ có một cái chủ hàm số main. . ."
+
+"Số liệu loại hình; Làm hình (int) ký tự hình (char) nổi điểm hình (float). . ."
+
+"Đại lượng biến thiên trước hết tuyên bố, sau sử dụng. . ."
+
+"Tính toán phù cùng biểu đạt thức. . ."
+
+Những cái này khái niệm đối với không cơ sở Lâm Thâm tới nói, như là thiên thư. Mỗi một cái thuật ngữ đều lộ ra lạ lẫm mà trừu tượng. Nhất là nhìn thấy cái thứ nhất đơn giản "Hello, World!" Trình tự thí dụ mẫu lúc
+
+#include s cmnio. h
+
+int main
+
+printf( "Hello, World! n ");
+
+return 0;
+
+Hắn cau mày, cố gắng lý giải mỗi một đi hàm nghĩa.
+
+"#include s cmnio. h" là cái gì? Tại sao muốn có nghề này?"int main" lại đại biểu cái gì?"printf" là làm gì?"n" cái này phản nghiêng gạch thêm n là có ý gì?"return 0" lại là cái tác dụng gì?
+
+Hắn cảm thấy một trận mãnh liệt choáng váng cùng cảm giác bị thất bại.
+
+Cái này so hắn lúc trước nhìn cao trung toán học lúc phải khó khăn hơn nhiều, đây là một loại hoàn toàn xa lạ phương thức tư duy cùng ngôn ngữ hệ thống. Rất nhiều nơi, trên sách giải thích hắn thấy như là luận chứng tuần hoàn, nhìn đằng sau quên phía trước.
+
+Nếu là lúc trước hắn, chỉ sợ sớm đã bực bội khép lại sách, đem nó quy về "Không phải là mình cái kia đụng đồ vật". Nhưng giờ phút này, cái kia trải qua hệ thống thiên chuy bách luyện "Chuyên chú MAX" cùng "Tự hạn chế MAX" hiệu quả bắt đầu hiển hiện.
+
+Hắn không có cho phép bực bội tâm tình lan tràn, mà là hít sâu một hơi, cưỡng ép đem như là thoát cương ngựa hoang lực chú ý kéo về đến trên trang sách.
+
+Hắn cầm bút lên, tại trên sổ ghi chép bắt đầu sao chép cái này đơn giản trình tự, một bên chép, một bên tính toán lý giải mỗi cái phù hiệu khả năng hàm nghĩa. Xem không hiểu? Vậy liền lại nhìn một lần giải thích. Vẫn là không hiểu? Hắn thử nghiệm tại trên sổ ghi chép vẽ ra trình tự chấp hành quá trình đồ, tưởng tượng máy tính sẽ như thế nào từng bước một xử lý những cái này mệnh lệnh.
+
+"#include s cmnio. h" trên sách giải thích là "Bao hàm tiêu chuẩn truyền vào thu phát đầu văn kiện" hắn lý giải làm "Nói cho trình biên dịch, ta muốn sử dụng một chút đã viết xong, dùng cho ở trên màn ảnh biểu hiện văn tự công cụ" .
+
+"int main" là "Chủ hàm số, trình tự bắt đầu chấp hành địa phương" .
+
+"printf" là "Đóng dấu thu phát hàm số" liền là đem dấu ngoặc kép bên trong nội dung hiện ra.
+
+"n" đại biểu "Đổi đi" .
+
+"return 0" biểu thị "Trình tự bình thường kết thúc" .
+
+Hắn đem những cái này lý giải, dùng mình, xiêu xiêu vẹo vẹo chú thích tại sao chép dấu hiệu bên cạnh. Tuy là lý giải khả năng còn cực kỳ nông cạn, thậm chí khả năng tồn tại sai lệch, nhưng hắn ép buộc chính mình trước tiếp nhận những cái này cơ bản thiết lập, kiên trì nhìn xuống.
+
+Gặp được hoàn toàn không cách nào lý giải khái niệm, tỉ như "Kim chỉ nam" "Bộ nhớ địa chỉ" hắn ngay tại trên sổ ghi chép tiêu ký đi ra, tạm thời nhảy qua, đọc tiếp nội dung phía sau, hi vọng thông qua đến tiếp sau ví dụ mẫu cùng trên dưới văn có thể ngược lại trợ giúp lý giải.
+
+Cái quá trình này vô cùng buồn tẻ, đốt não, tiến triển chậm chạp giống như ốc sên bò sát. Đại não bởi vì xử lý xong toàn bộ xa lạ tin tức mà phát ra kháng nghị ong ong. Nhưng hắn bằng vào cỗ kia như là như tảng đá tự hạn chế, gắt gao đính tại tại chỗ, ánh mắt một mực khóa chặt tại trang sách cùng bản bút ký ở giữa, từng lần một xem, sao chép, suy nghĩ, chú thích.
+
+Buổi tối về đến nhà, tắm rửa hoàn tất, Lâm Thâm cũng không có lập tức nằm xuống.
+
+Hắn ngồi ở trước bàn sách, mở ra cái kia màu lam bản bút ký, tại một trang mới bên trên, bắt đầu làm chính mình quy hoạch tiếp xuống căng thẳng mà phong phú thời gian.
+
+Đều Chương 40; Tự ngược
+
+Thương nghiệp là xa thời điểm mục tiêu, là thay đổi gia đình vận mệnh mấu chốt, điểm ấy không thể nghi ngờ. Nhưng hắn thanh tỉnh hơn nhận thức đến, đối với hiện giai đoạn chính mình mà nói, học tập, nhất là hệ thống tính nắm giữ cấp hai, cấp ba kiến thức, thuận lợi thông qua trung khảo, thi vào ước vọng cao trung thậm chí đại học, mới là áp đảo hết thảy cơ sở, tuyệt không thể lẫn lộn đầu đuôi.
+
+Hắn sau khi cẩn thận cân nhắc, quyết định mỗi ngày bền lòng vững dạ rút ra hai giờ, dùng cho chiều sâu nghiên cứu internet kỹ thuật.
+
+Hai giờ này, bình thường an bài ở buổi tối hoàn thành trường học làm việc cùng cao trung chuẩn bị bài phía sau, xem như một ngày học tập kết thúc. Tuy là này lại đè ép thời gian nghỉ ngơi, nhưng đây là hắn làm tự mình lựa chọn, thông hướng tương lai thương nghiệp con đường nhất định cần trả ra đại giới.
+
+Mà thời gian còn lại, nhất định cần hiệu suất cao phân phối cho hiện tại học nghiệp.
+
+Hắn ý thức đến, cao trung kiến thức hệ thống cùng sơ trung hoàn toàn khác biệt, độ khó cùng chiều sâu đều lên mấy cái bậc thang.
+
+Phía trước hắn có thể nhanh chóng xem lớp mười hai toán học, càng nhiều là ỷ lại người trưởng thành tư duy logic cùng đối bộ phận rõ ràng khái niệm trước đó hiểu, còn lâu mới được xưng là hệ thống học tập.
+
+Trên thực tế, đi qua một tháng, hắn lợi dụng mảnh vụn thời gian, cũng vẻn vẹn sơ bộ nắm giữ số ít mấy khoa lớp mười đi học thời điểm bộ phận kiến thức điểm, lý giải còn chưa đủ đi sâu, luyện tập cũng xa xa không đủ. Hắn nhất định cần đầu nhập càng nhiều, càng hệ thống thời gian.
+
+Lại càng không cần phải nói, ban ngày tại trường học phần lớn thời gian còn cần dùng cho nghiêm túc nghe giảng, củng cố mùng ba kiến thức, hoàn thành cùng ngày làm việc. Vẻn vẹn dựa vào sớm tối cùng nghỉ trưa lẻ tẻ thời gian tới nhìn cao trung sách giáo khoa, năng suất thực tế quá thấp.
+
+"Thời gian tựa như bọt biển bên trong nước, chỉ cần nguyện chen, dù sao vẫn là có." Lâm Thâm tại trên sổ ghi chép viết xuống những lời này, ánh mắt kiên định. Hắn quyết định áp súc tất cả nhàn rỗi, đem mỗi một ngày đều bổ sung đến cực hạn.
+
+Hắn nhanh chóng chế định một phần tường tận đến gần như hà khắc thời gian đồng hồ
+
+Buổi sáng 600; Rời giường, tắm rửa. Tại nhà tiến hành nửa giờ sáng sớm đọc, thay thế củng cố tiếng Anh từ đơn, bài khoá cùng ngữ văn thơ cổ văn, kiến thức căn bản.
+
+630; Cửa, chạy bộ đi học. Hắn biết rõ, vô luận tương lai đi đâu con đường, một bộ cường tráng thể phách mới là chống đỡ hết thảy hạch tâm.
+
+Buổi sáng; Tại trường học trong lúc đó, toàn tâm đầu nhập mùng ba khoá trình, theo sát lão sư mạch suy nghĩ, bảo đảm lớp học năng suất trăm phần trăm.
+
+Nghỉ giữa khóa mười phút đồng hồ; Không còn nói chuyện phiếm hoặc đùa giỡn, lấy ra chuẩn bị tốt mùng ba bài tập tập, tận dụng mọi thứ xoát mấy đạo đề, củng cố mới học kiến thức điểm.
+
+Nghỉ trưa (12001330); Nhanh chóng sau khi ăn cơm trưa xong, cự tuyệt hết thảy giải trí cùng xã giao, trực tiếp lấy ra lớp mười toán học, vật lý hoặc hóa học sách giáo khoa, tiến hành hệ thống tính chuẩn bị bài, đánh dấu chỗ khó.
+
+Buổi chiều; Tiếp tục chuyên chú mùng ba khoá trình học tập, lợi dụng tiết tự học hiệu suất cao hoàn thành cùng ngày làm việc.
+
+Sau khi tan học (17301830); Chạy bộ về nhà. Ăn cơm, làm sơ nghỉ ngơi.
+
+Buổi tối (18302200); Hạch tâm thời gian học tập. Đoạn trước tập trung chuẩn bị bài cao trung các khoa kiến thức, làm bút ký, thử nghiệm khóa sau bài tập; sau đoạn đại lượng xoát mùng ba nâng cao đề, tổng hợp quyển, tra rò bổ sung.
+
+Buổi tối (22002400); Internet kỹ thuật thời gian học tập. Bền lòng vững dạ hai giờ, gặm đọc sách lập trình tịch, lý giải khái niệm, tại trên sổ ghi chép mô phỏng dấu hiệu suy luận.
+
+2400; Đúng giờ đi ngủ, bảo đảm chí ít sáu tiếng ngủ.
+
+Quy hoạch quyết định, Lâm Thâm không chần chờ chút nào. Từ quốc khánh kỳ nghỉ sau khi kết thúc ngày đầu tiên lên, hắn tựa như giống như trên gấp dây cót tinh vi đồng hồ, bắt đầu nghiêm ngặt thực hiện phần này thời gian đồng hồ.
+
+Tiếp xuống nửa tháng, mùng ba (năm) lớp các đồng học, cùng trường học các lão sư, đều chính mắt thấy cái gì gọi là "Khắc khổ đến cực hạn" .
+
+Sáng sớm, làm đại đa số Đồng Học còn tại còn buồn ngủ chạy tới trường học lúc, Lâm Thâm đã chạy tiến bước vào cửa trường, trên trán mang theo mồ hôi mịn, ánh mắt trong trẻo.
+
+Buổi sáng trên lớp học, hắn tư thế ngồi thẳng thớm, ánh mắt thủy chung đi theo lão sư, bút ký rõ ràng tóm tắt, trả lời vấn đề lúc mạch suy nghĩ nhanh nhẹn. Tiếng chuông tan học một vang, làm người khác bận buông lỏng lúc, hắn đã nhanh chóng lấy ra bài tập tập, vùi đầu diễn toán.
+
+Lúc nghỉ trưa ở giữa, trong phòng học ngã sấp một mảnh, chỉ có hắn, lẳng lặng mà ngồi tại xó xỉnh, trước mặt mở ra chính là rõ ràng không giống với sơ trung tài liệu giảng dạy « cao trung toán học (bắt buộc một) » hoặc « cao trung vật lý » lông mày lúc thì cau lại, lúc thì giãn ra.
+
+Buổi chiều khoá trình cùng tự học, hắn đồng dạng hiệu suất cao. Tiếng chuông tan học đối với hắn mà nói, phảng phất là một cái khác giai đoạn bắt đầu, hắn thu thập túi sách động tác nhanh chóng lưu loát, tiếp đó chạy bộ rời khỏi.
+
+Buổi tối tại nhà, càng là bền lòng vững dạ học tập cùng kỹ thuật nghiên cứu.
+
+Một ngày, hai ngày, một vòng, nửa tháng.. Mỗi ngày như vậy, mỗi thời mỗi khắc như vậy. Thân ảnh của hắn phảng phất bị như ngừng lại "Học tập" trong cái trạng thái này. Loại kia chuyên chú, đầu nhập và kiên trì bền bỉ sức mạnh, để ban đầu còn có chút chất vấn hắn thi tháng thành tích người triệt để ngậm miệng lại, thay vào đó là từ nội tâm kính nể.
+
+"Ta xem như phục, Lâm Thâm gia hỏa này, quả thực là cái học tập cơ khí.."
+
+"Đáng kiếp hắn thi thứ nhất, cái này cố gắng trình độ, ai so sánh được?"
+
+"Ngươi nhìn hắn nghỉ trưa còn tại nhìn cao trung sách giáo khoa, cũng quá liều a!"
+
+Các lão sư trong phòng làm việc, cũng thường thường nói đến Lâm Thâm.
+
+"Lâm Thâm cái này học tập cường độ, ta nhìn đều đau lòng, so hiện tại lớp mười hai lớp chọn học sinh còn liều!" Vật lý Tôn lão sư cảm thán.
+
+Toán học Triệu lão sư tiếp lời nói; "Mấu chốt là, hắn mặc dù mình tại học cao trung nội dung, nhưng đối mùng ba khoá trình một điểm không rơi xuống, lên lớp nghe tới so với ai khác đều chuyên chú, làm việc hoàn thành đến so với ai khác đều tốt. Điểm ấy quá khó đến!"
+
+Chủ nhiệm lớp Lý lão sư tràn đầy cảm xúc tổng kết; "Ta cũng đã gặp không ít thông minh học sinh, thậm chí có chút sơ trung liền đem cao trung kiến thức học xong hơn phân nửa cái gọi 'Thiên tài' .
+
+Nhưng bọn hắn đại bộ phận có cái bệnh chung, liền là ngạo khí, cảm thấy sơ trung kiến thức quá đơn giản, lên lớp liền không thế nào nghiêm túc.
+
+Nhưng bọn hắn không biết rõ a, cao trung là làm đại học học chuyên nghiệp đặt nền móng, mà sơ trung, là làm cao trung kiến thức hệ thống đặt nền móng! Cơ sở không tốn sức, đất rung núi chuyển. Lâm Thâm điểm ấy liền làm đến phi thường tốt, cước đạp thực địa, một bước một cái dấu chân."
+
+Cùng lúc đó, "Giá trị bộ mặt MAX" hiệu quả tại kéo dài hơn hai tháng sau, cũng thay đổi đến bộc phát rõ ràng.
+
+Chiều cao của hắn ổn định tại 1m75 trở lên, thân hình rắn rỏi. Bộ mặt đường nét càng rõ ràng hài hoà, làn da trơn bóng tinh tế, cơ hồ nhìn không tới cái tuổi này thường thấy mụn nhọt.
+
+Làm người khác chú ý nhất là cặp kia mắt đào hoa, mắt hình hoàn mỹ, đuôi mắt chau lên, lông mi thon dài, làm hắn ngưng thần suy nghĩ hoặc lơ đãng giương mắt lúc, sóng mắt lưu chuyển ở giữa phảng phất kèm theo thâm tình kính lọc, lại thêm phần kia từ trong ra ngoài tản ra, dung hợp thành thục trầm ổn, thiếu niên triều khí cùng nồng đậm thư quyển khí đặc biệt khí chất, để hắn trong đám người lộ ra đặc biệt xuất chúng.
+
+Rất nhanh, Lâm Thâm danh tự cùng hình tượng bắt đầu tại trong sân trường càng rộng khắp hơn lưu truyền.
+
+Không chỉ cùng năm cấp các nữ sinh ánh mắt càng nhiều lưu lại tại trên người hắn, liền lớp dưới học muội cùng cao trung các học tỷ, cũng không ít người bị hắn bề ngoài cùng trong truyền thuyết "Học bá" cùng "Ôn nhu" khí chất hấp dẫn.

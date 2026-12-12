@@ -1,0 +1,55 @@
+Chương 111: Phụ Gia Mạch Điện Phi Tuyến
+
+Máy sao chép nguyên lý Lâm Hồng thấy rõ ràng, tổng thể mà nói, so với nguyên lý vận hành của máy vi tính thì đơn giản hơn nhiều, Lâm Hồng rất nhanh tựu trong đầu thành lập nổi lên cái này máy sao chép mô hình, hắn thậm chí có thể lăng không tưởng tượng số liệu rốt cuộc là như thế nào tiến hành lưu động đấy.
+
+ Không thể không nói trí tuệ của nhân loại là vô cùng, Lâm Hồng không biết là ai phát minh ra cái máy này, cái này máy sao chép tuy nhiên đơn giản, nhưng nguyên lý so với nguyên lý máy tính đọc HDD cũng khá giống.
+
+ “Phần này bản thuyết minh, ngươi xem một nửa là đủ rồi, nửa phía sau quá phức tạp, dành cho kỹ thuật sư đọc đấy."
+
+ Cố Vĩ gặp Lâm Hồng đang xem bắt tay vào làm sách phần sau bộ phận vì vậy mở miệng nhắc nhở, cái kia bộ phận nội dung, đối với hắn mà nói cũng vô cùng phức tạp rồi.
+
+ Hắn là xuất thân nông thôn, tuy nhiên có thể xem hiểu một ít thông thường bộ phận mạch điện, nhưng là một liên quan đến đến hơi chút phức mạch điện, hắn cũng có chút luống cuống rồi, hoàn toàn xem không hiểu.
+
+ Bất quá cái này hoàn toàn có thể lý giải, đây là bệnh chung của những người yêu thích nghiệp dư, dù sao bọn hắn cũng không phải muốn làm nghiên cứu khoa học, có thể xem hiểu bộ phận nội dung cũng đã phi thường không tệ rồi, bình thường cũng đủ để thỏa mãn nhu cầu của mình.
+
+ Tựu như là cái này máy sao chép, hắn cũng không cần hoàn toàn lý giải nó vận hành nguyên lý, chỉ cần biết rõ nó có thể dùng để hoàn thành sự tình gì là được rồi.
+
+ Cố Vĩ cũng thật không ngờ, trên thực tế, Lâm Hồng đã hoàn toàn đem cái này sơ đồ mạch điện xem hiểu rồi.
+
+ Đây là kết quả của việc hắn trụ cốt về điện tử rất vững và hắn xem qua sách đỏ. So sánh với lúc trước hắn chỗ đã thấy nội dung, cái này sơ đồ mạch điện coi như so sánh đơn giản đấy.
+
+ Cố Vĩ rất nhanh liền đem số liệu bên trong tất cả 2764 Chip dup đi. Hắn đem những..này số liệu dựa theo nhất định trình tự kéo vào đến một cái tiểu công cụ.
+
+ "Đây là phần mềm sắp xếp lại, trong những cái file vừa thu được ta cũng chả biết cái này là ảnh cái nào là âm thanh cả, phần mềm tự động phân biệt sắp xếp lại”. “Còn đây là phần mềm giả lập máy chơi game”, Cố Vĩ bật lên một phần mềm khác trên đó có dòng chữ tiếng anh “Xin chọn file”.
+
+ “Ta sở dĩ phải mô phỏng chết độ 80 là để tạo ra một môi trường giống như ở máy trò chơi xu, đê lừa gạt chương trình trò chơi” Cố Vĩ bấm vào phím tắt rồi tìm đến đường dẫn file vừa sắp xếp, chọn ENTER, kết quả màn hình lập tức biến thành đen rồi, cái gì đều nhìn không tới."Ồ? Sai rồi hả?" Cố Vĩ hơi sững sờ, vốn là có thập phần nắm chắc sự tình, kết quả lại xuất hiện vấn đề, hắn đè lại Phím tắt thối lui ra khỏi máy mô phỏng chương trình. Hắn từ trong ổ cứng tìm ra một game khác cho chạy trên trình giả lập thấy chạy bình thường. “Chẳng lẽ dữ liệu không đủ sao” hắn nhíu mày."
+
+ Lấy cầm lấy cái bản mạch trong máy trò chơi vừa lấy được xem lại, cuối cùng tìm được một con chip 27320, nhìn con chip này hắn không nhịn được mắng; “Mẹ nó!” lâm Hồng; “Sao vậy?” “Ở đây còn có một con chip, 27320 con chip này dung lượng quá lớn máy sao chép của ta không đọc được loại lớn như thế này chip.”
+
+ Nghe hắn nói vậy Lâm Hồng mới nhớ trong cuốn sách kia hắn đọc được máy sao chép chỉ có thể đọc được chip có dung lượng dưới 8 Mb, nguyên lí của loại chip này khá giống ổ cứng, nhưng khác nhau ở bán dẫn, cái này sử dụng một điện áp rất lớn để lập trình sau đó dùng tia tử ngoại khi dữ liệu lên.
+
+ 2764 chỉ có 64kB lớn nhỏ, bởi vì rất rẻ, cho nên dùng được tương đối nhiều. Mà 27320 dung lượng đạt tới 32 MB, so 2764 dung lượng muốn lớn hơn nhiều, loại này chip trên thực tế là rất ít nhìn thấy đấy, theo lý mà nói, tại cái trò chơi này xuất hiện thời điểm, không có loại chip này, chắc là cái máy chơi game này đã được tu sửa qua.
+
+ Cố Vĩ cuối cùng nhất có chỗ phát hiện. Hắn chứng kiến chung quanh con Chip cái có dấu hàn lại, nói cách khác, cái này khối mạch đã từng đã bị người sửa chữa qua. Lại để cho hắn cảm thấy kỳ quái chính là, những..này dấu vết giống như bị người cẩn thận từng li từng tí mà đặc biệt xử lý qua, người bình thường căn bản nhìn không ra, nếu không phải hắn để ý, bản thân tựu mang tìm kiếm dấu vết tâm tư, căn bản là nhìn không ra. Đây cũng là vì cái gì lúc trước hắn nhìn không ra nguyên nhân.
+
+ Cố Vĩ cảm thấy phi thường kỳ quái, cái này Chip xuất hiện tại đây khối mạch thật là khiến người khó hiểu. Lâm Hồng theo miệng hỏi; "Cái này khối mạch ngươi là từ đâu kiếm được?" "Của ta một cái Đông Bắc đồng hương mang tới, hắn cái gì sinh ý đều làm, nhà buôn ngươi biết a, tựu thường xuyên chạy Soviet bên kia bán đồ, của ta rất nhiều mạch đều là theo trong tay hắn mua được, bên kia hiện tại giá hàng phi thường tiện nghi, hắn tùy tiện dùng điểm sinh hoạt đồ dùng tựu đổi đã đến không ít vật như vậy. Kỳ thật những vật này, nói trắng ra là rác rưởi, từ nước ngoài nhập khẩu đấy.."
+
+ Lâm Hồng khẽ gật đầu; "Nói cách khác, cái này bản khả năng bị người ta cho một lần nữa sửa đổi?" "Đúng vậy a." Cố Vĩ có chút bất đắc dĩ, "Lớn như vậy Chip, ta cái này máy sao chép căn bản đọc không ra, thật sự là đáng tiếc ah, cũng không biết bên trong chút ít vật gì tốt, vậy mà dụng một con chip 27320, theo ta được biết 《 Salaman 》 cũng không dùng đến một con chip to như vậy. Người bên kia kỹ thuật cũng phi thường trâu bò đấy, bên đó chắc là có những thiết bị tốt hơn." Cố Vĩ trong nội tâm tiếc nuối không thôi, hắn giờ phút này phi thường muốn đem cái này Chip bên trong đích số liệu dup ra, tuy nhiên lại không có tương ứng thiết bị, "Theo ta được biết, toàn bộ Trung Quan thôn trên thị trường trong thời gian ngắn cũng rất khó tìm đến máy sao chép lớn như vậy, đoán chừng muốn theo Quảng Châu bên kia tạm thời đặt hàng. Không có biện pháp rồi, chỉ có thể bỏ cuộc thôi." Cố Vĩ ý định buông tha cho.
+
+ Có lẽ.. Ta có biện pháp đem nó bên trong số liệu dup đi ra." Lâm Hồng ở bên cạnh trầm mặc sau nửa ngày về sau đột nhiên nói ra.
+
+ Ngươi có biện pháp?" Cố Vĩ lập tức mở to con mắt nhìn xem hắn, "Ngươi có biện pháp nào?" dưới tình huống không có đại dung lượng máy sao chép, một cái newbie vậy mà nói hắn có biện pháp đem 27320 bên trong số liệu cho dup đi ra, cái i để cho hắn cảm thấy có chút buồn cười, hắn tại đây đi ngây người nhiều năm như vậy, đều thúc thủ vô sách, chớ nói chi là là newbie. Cố Vĩ tin tưởng, cho dù là sư phụ của mình ở chỗ này cũng đồng dạng không có biện pháp."Ta vừa mới nhìn một chút cái này máy sao chép sơ đồ mạch điện, ta cảm thấy được bởi vì nó truy cầu tính ổn định, ngược lại hy sinh không ít hiệu suất, do đó tựu hạn chế mất khả năng của nó, bên trong vô cùng nhiều mạch điện kỳ thật đều là dư thừa rườm rà, có thể đơn giản một chút.”
+
+ Lâm Hồng xuất ra máy sao chép sử dụng sổ tay, mở ra sơ đồ mạch điện cái kia một tờ, nói tiếp; "Kỳ thật, hoàn toàn có thể ở chỗ này thêm một cái phụ gia mạch điện, sau đó từ nơi này, sau đó tại đây bỏ đi, như vậy còn lại mạch điện đều hoàn toàn có thể tinh giản mất. Mà thông qua cái này phụ gia mạch điện, có thể tăng dung lượng đọc được 4 lần là 32 MB" Nói xong, Lâm Hồng dùng móng tay tại máy sao chép nguyên lý đồ thượng vẽ lên một đầu tuyến. Cố Vĩ vẻ mặt kinh ngạc mà nhìn xem Lâm Hồng, ánh mắt của hắn phảng phất thấy được một người ngoài hành tinh.
+
+ "Đừng nói cho ta ngươi đã hoàn toàn đem nguyên lý này đồ xem hiểu rồi hả?"
+
+ "Đại khái xem hiểu rồi."
+
+ “Con mẹ nó!”, ba từ là đủ biểu đạt hắn giờ phút này tâm tình.
+
+ Lâm Hồng theo như lời nói, tựa hồ có lí, hắn tin một nửa. Tuy nhiên hắn rất muốn toàn bộ tin tưởng, nhưng việc này thật sự là quá khoa trương, làm hắn hoàn toàn không cách nào tiếp nhận. Cố Vĩ vội vàng tìm đến giấy bút, lại để cho Lâm Hồng đưa hắn theo như lời phụ gia mạch điện vẽ ra. Lâm Hồng cũng không khách khí, nhắc bút tại trên tờ giấy trắng xoát xoát vài cái tựu vẽ ra một cái tương đối đơn giản mạch điện. Từ cái trình độ vẽ mạch điện, Cố Vĩ đã biết rõ Lâm Hồng là cái người trong nghề, chẳng những từng cái điện nguyên linh kiện ký hiệu hoàn toàn phù hợp quốc gia tiêu chuẩn, hơn nữa tiện tay vẽ ra một đường còn so với hắn dùng thước vẽ còn thẳng hơn. (thẳng hơn thế nào thì bó tay =)))
+
+ "Chuyên nghiệp, thực quá chuyên nghiệp rồi!" Cố Vĩ chứng kiến hắn sơ đồ mạch điện, rõ ràng có loại tự ti mặc cảm cảm giác, giống như đồ lậu gặp mặt bản chính ấy =)). "Cái này mạch điện tựu là cho máy sao chép gia tăng thêm hiệu suất phân biệt dùng được 0, 1, 2, 3 bốn loại trạng thái, như vậy tựu tương đương với có 4 cái không gian mỗi cái 8MB để sử dụng. Phi tuyến thì liền tại cái này hai cái điểm, đương nhiên, phi tuyến có cần hay không cũng có thể, chỉ là sử dụng phi tuyến có thể nhanh hơn thoáng một phát dup tốc độ, căn cứ của ta tính toán, tốc độ tăng lên gấp đôi."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

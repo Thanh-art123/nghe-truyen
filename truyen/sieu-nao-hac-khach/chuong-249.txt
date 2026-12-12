@@ -1,0 +1,157 @@
+Chương 246: Worm
+
+Ngày thứ năm của kỳ nghỉ hè, Lâm Hồng chính thức chuyển ra khỏi nhà Arthur.
+
+ Hắn cũng không thuê phòng nào khác, ở tại Lamarr phu nhân trong nhà.
+
+ Những ngày này, hắn ngoại trừ phối hợp Lamarr phu nhân làm đơn giản một chút kiểm tra, phần lớn thời gian đều là tại MIT trong thư viện đọc sách.
+
+ Hắn lập một thời gian biểu rất chi tiết, chương trình trong một ngày bề đem thời gian phân chia hợp lý.
+
+ Hắn sớm liền quyết định tốt, kỳ nghỉ hè này chính là điên cuồng đọc.
+
+ Lĩnh vực của hắn cũng không hạn chế tại điện tử cùng máy vi tính lĩnh vực, khoa học xã hội cùng tâm lý học cũng học, sau đó sau khi gặp Hedy Lamarr lại gia tăng thêm vật lý học, sinh vật học cùng triết học nội dung.
+
+ Lamarr phu nhân những ngày này nhằm vào hắn thiết kế rất nhiều cái tiểu thí nghiệm.
+
+ Tỷ như, có một cái minh tưởng thí nghiệm, đo đạc Lâm Hồng đại não phát ra những “sóng Tesla”.
+
+ Dựa theo Tesla lý luận, nhân loại đại não đều phát ra một loại phi thường đặc biệt sóng, loại này sóng cùng sóng điện từ cùng loại nhưng lại lại hoàn toàn bất đồng.
+
+ Dựa theo Maxwell phương trình điện từ , sóng điện từ là một loại sóng ngang, cao thấp chấn động.
+
+ Mà ngoại trừ sóng ngang, thiên nhiên vẫn tồn tại một loại sóng dọc, nó chấn động phương hướng trùng với hướng lan truyền, thường thấy nhất đúng là sóng âm cùng sóng địa chấn.
+
+ Tesla cho rằng, nhân loại đại não phát ra sóng, cũng là một loại đặc thù sóng dọc, loại này sóng tần suất có thể thụ đại não khống chế, do đó thực hiện bất đồng năng lượng truyền dẫn. Heidy gọi sóng này là "sóng Tesla " .
+
+ Như sự cộng hưởng của sóng âm thanh,sóng Tesla cũng tồn tại cộng hưởng hiện tượng.
+
+ Một khi lại để cho sóng Tesla cùng chất môi giới phát sinh cộng hưởng có thể đối với Trường U Linh sinh ra tác dụng, thậm chí điều khiển bên trong năng lượng đạt tới mục đích của mình.
+
+ Nghe nói, Tesla đã thành công đã sử dụng điện tử cùng cơ giới trang bị sinh ra loại sóng này, từ đó sinh ra một lực lượng huyền bí.
+
+ Đó là một ngày năm 1903, Tesla dùng thử máy máy phát điện vô tuyến của mình.
+
+ Thí nghiệm tại nửa đêm tiến hành. Đêm đó, New York thị dân chính mắt trông thấy vô số tia chớp điện cực dài phóng lên trời, trên bầu trời sinh ra một loại cảnh sắc đẹp mắt.
+
+ Mọi người cụ thể nhìn thấy gì, cũng không được biết, sở hữu tất cả thông tin đều bị người chê giấu.
+
+ Hedy Lamarr muốn lặp lại Tesla thí nghiệm, nhưng là nàng đối với điện tử kỹ thuật nghiên cứu còn chưa đủ sâu, trước đó vẫn muốn làm một thiết bị như của Tesla, nhưng lại đều đã thất bại
+
+ Lúc này đây nàng quyết định lấy lui cầu tiến, không dùng thiết bị nhân tạo nữa, mà lại sử dụng người có tinh thần lực cường đại để kiểm tra.
+
+ Cái này thí nghiệm phân làm hai giai đoạn.
+
+ Giai đoạn thứ nhất; nàng lại để cho Lâm Hồng ngồi ở giữa từ trường, sau đó dựa theo nàng phát minh một bộ phương thức mà tiến hành minh tưởng, huấn luyện Lâm Hồng có thể khống chế tần suất sóng Tesla.
+
+ Khi Lâm Hồng khống chế thuần thục về sau, tựu tiến hành giai đoạn thứ hai , lợi dùng sự cộng hưởng và tính điệp gia của sóng dọc, đối ngoại vật tiến hành điều khiển.
+
+ Đương nhiên cái này thí nghiệm cũng không dễ dàng.
+
+ Thí nghiệm cho thấy, Lâm Hồng đại não hoàn toàn có thể sinh ra sóng Tesla , Heidy sử dụng một máy đo sóng chấn động đo được.
+
+ Nhưng là, muốn tiến hành khống chế tần suất sóng thì không dễ, thí nghiệm kẹt tại một bước này, một mực không có đột phá.
+
+ Buổi tối thời điểm, Lâm Hồng phần lớn thời gian đều lướt net xem tin tức.
+
+ Từ nhà Arthur chuyển ra về sau, hắn lập tức đi cửa hàng máy vi tính mua một cái laptop hiệu IBMrồi cài LINUX vào.
+
+ Hắn hiện tại đã có thể không cần dùng MINIX nữa, tất cả những chức năng cần có đều có thể thực hiện bằng LINUX.
+
+ Laptop mặc dù cấu hình yếu hơn máy bàn, nhưng lại nhẹ nhàng, thuận tiện mang theo.
+
+ Hơn nữa, Lâm Hồng đặc biệt nâng cấp phần cứng cho laptop, tốc độ cũng nhanh, so với một số máy Apple trên thị trường cũng nhanh hơn.
+
+ Tại Hedy Lamarr ảnh hưởng, Lâm Hồng đối với Nicolas Tesla sinh ra phi thường lớn hứng thú, hắn đối với Tesla rất hiếu kỳ cùng khâm phục trình độ, thậm chí vượt qua Da Vinci.
+
+ Sau khi cân nhắc, Lâm Hồng quyết định làm một việc —— Biên soạn virus máy tính đầu tiên của hắn.
+
+ Lâm Hồng hiện tại đối với virus nhận thức cũng tương đối sâu.
+
+ Từ khi hắn sử dụng máy vi tính đến nay, đã nhiều lần dính virus.
+
+ Đương nhiên, đó là lúc hắn vẫn còn newbie.
+
+ Về sau bởi vì hắn sử dụng máy vi tính dùng MINIX hoặc là LINUX nên chẳng bao giờ dính virus.
+
+ Trên thực tế, Lâm Hồng đối với virus một mực chú ý.
+
+ Nghiêm khắc mà nói, đây là một loại chương trình máy tính đặc thù viết bằng code.
+
+ Lâm Hồng cảm thấy có ý tứ địa phương, là loại code này có thể tiến hành phục chế, giống như tế bảo sinh vật.
+
+ Phục chế cùng truyền bá, những đặc điểm đặc thù của sinh mệnh thể giờ lại xuất hiện ở máy vi tính.
+
+ Tựa hồ trong lịch sử còn chưa bao giờ xuất hiện qua như vậy ví dụ.
+
+ Từ khi Lâm Hồng lần thứ nhất dính virus về sau, hắn mà bắt đầu chú ý phương diện này nội dung.
+
+ Nhất là, lần trước ngày Cá tháng Tư âm nhạc virus, vậy mà lại để cho SAM thành viên khác đều trúng chiêu rồi, điểm ấy đối với Lâm Hồng trùng kích rất lớn.
+
+ Từ đó, hắn liền quyết định xâm nhập nghiên cứu loại kiến thức này.
+
+ Trên thực tế, virus tại lúc ban đầu thời điểm, cũng không phải dùng cho phá hoại đấy, chẳng qua đó là một trò chơi mà ba người trẻ tuổi trong Bell labs viết ra.
+
+ Cái kia trò chơi bản thân tựu là bắt chước thiên nhiên mà biên soạn đấy, hai phe tiến hành đối chọi, vừa mới bắt đầu chỉ có mỗi bên một con, sau đó đối với dữ liệu của đối phương phục chế và thôn phệai thông phệ được nhiều dữ liệu của đối phương hơn thì thắng.
+
+ Về sau, trải qua máy vi tính kỹ sư không ngừng ưu hóa cùng mở rộng, máy vi tính virus kỹ thuật triệt để mở ra.
+
+ Đám Hacker ưa thích loại này, bởi vì nó càng có thể thể hiện chính mình kỹ thuật, cũng càng có ý tứ.
+
+ Ghi một cái virus, thật giống như sáng tạo một thứ mới, lại để cho bọn hắn có cảm giác thành tựu giống như chúa tạo ra sinh mạng.
+
+ Tại máy vi tính virus bên trong, có một loại đặc thù virus gọi là Worm.
+
+ Worm cùng virus bình thường khác nhau ở chỗ nó có đủ mạng lưới internet đặc tính, có thể tự chủ mà tại trên internet tiến hành truyền bá. Hơn nữa, Worm có thể tự chủ độc lập tồn tại, không cần kèm theo trong một chương trình khác, cũng không cần người khác đi tay động chân mà chấp hành, những chuyện này, chính nó cũng có thể làm được.
+
+ So sánh với bình thường virus, Worm càng tiếp cận với một sinh mạng.
+
+ Lúc ban đầu Worm, là máy vi tính kỹ sư vì giảm bớt công tác của mình gánh nặng mà phát minh phụ trợ công cụ. Thiết kế mục đích là khi mạng lưới internet nhàn rỗi, chương trình máy tính rảnh rỗi thì không có gì cả. Khi có máy móc phụ tải quá nặng , chương trình sẽ từ trên mạng tìm một máy nào đó rãnh, mượn ít tài nguyên của nó.
+
+ Bất quá tại năm 1988 , tình huống đã có cải biến.
+
+ Tại một trường đại học, có một cái nghiên cứu sinh năm nhất đệ tử, tên là Robert Morris, hắn vì chứng thực máy vi tính chương trình có thể tự tiến hành phục chế và truyền bá, tựu đã viết một chương trình.
+
+ Vì chương trình có thể thuận lợi tiến vào máy khác, hắn viết thêm một đoạn code để phá giải người sử dụng.
+
+ 5 giờ, ngày 2/11/1988, Con Worm này bắt đầu cuộc hành trình của nó, nó quả nhiên không có cô phụ Morris kỳ vọng; nó lây lan mấy ngàn máy tính, khiến chúng nó chết máy, tạo ra tổn thất kinh tế 96 triệu đôla.
+
+ Hai năm sau, Morris bởi vì chế tạo ra loại Worm này mà bị phạt 3 năm tù treo, phạt tiền 10.000 Đôla, lao động công ích 400 giờ.
+
+ Morris sự kiện chấn kinh cả nước Mỹ thậm chí toàn bộ thế giới.
+
+ Mà sự kiện này ảnh hưởng càng lớn hơn chính là; Hacker từ nay về sau chính thức biến thành đen, Hacker luân lý mất đi ước thúc, Hacker truyền thống bắt đầu gián đoạn. Hơn nữa, máy vi tính virus từ nay về sau chính thức leo lên sân khấu lịch sử.
+
+ Lâm Hồng là ở một tạp chí đọc được cái câu chuyện này đấy.
+
+ Cái câu chuyện này , lại để cho hắn sinh ra một cái linh cảm, có thể giải quyết một vấn đề mà hắn suy nghĩ đã mấy ngày.
+
+ Bởi vì Tesla tin tức cơ bản đều bị chính phủ niêm phong cất vào kho, vì vậy Lâm Hồng quyết định thông qua kỹ thuật Hacker để tìm tin tức.
+
+ Hắn tin tưởng rằng theo máy vi tính ngày càng phổ biến, khẳng định tại một ổ cứng nào đó của một máy nào đó của chính phủ sẽ cất giữ thông tin về Tesla.
+
+ Thế nhưng mà, cụ thể ở máy nào thì hắn chịu.
+
+ Trên internet hiện tại tồn tại nhiều như vậy máy vi tính, hắn không có khả năng xâm nhập từng máy một.
+
+ Mà "Morris Worm" lại cho hắn một cái giải pháp —— hắn quyết định cũng biên soạn một cái "Tesla Worm", để tìm thông tin về Tesla.
+
+ Lâm Hồng theo Kevin chỗ ấy biết được, máy vi tính của chính phủ đều đại bộ phận là máy AXW. Cho nên, hắn quyết định biên soạn một Worm nhắm vào loại máy này, như vậy ảnh hưởng đối với công chúng sẽ tương đối nhỏ.
+
+ Lâm Hồng cẩn thận phân tích Morris Worm, cảm thấy có rất nhiều chỗ có thể cải tiến.
+
+ Tỷ như, Morris Worm sẽ tạo thành máy vi tính trục trặc, mà Lâm Hồng lại không muốn khiến cho người khác chú ý.
+
+ Mục đích của hắn, chỉ là vì sưu tập thông tin, đương nhiên là "Vụng trộm mà vào thôn, thì không nên bắn súng ầm lên" . Cho nên, hắn làm cho Worm tại trên máy tính có tính chất biệt lập , nói cách khác, khi cái này đài máy tính tồn tại Worm thời điểm, cũng không cần lại tiếp tục phục chế, nếu không có thể sẽ tạo thành chiếm dụng quá nhiều tài nguyên mà ảnh hưởng đến máy vi tính bình thường công tác.
+
+ Tiếp theo, bởi vì là sưu tập thông tin, cho nên tìm được nội dung nhất định phải gửi về.
+
+ Thường thấy nhất phương thức tự nhiên là sử dụng email.
+
+ Nhưng là loại phương thức này dễ dàng bị người truy tung đến, một khi bị người truy tung đến email máy chủ, rất dễ dàng cũng sẽ bị phát hiện Worm mục đích thực sự.
+
+ Mà Lâm Hồng sưu tập Tesla tin tức, cũng hy vọng có thể giữ bí mật không làm cho người khác chú ý.
+
+ Cho nên, hắn quyết định đem cái này Worm cùng BITMessager kết hợp lại, một khi phát hiện tin tức, tựu thông qua BITMessager truyền dẫn đến một một người đang online khác, như vậy những người khác cho dù phát hiện Worm tồn tại, cũng truy tra không được cụ thể tin tức hướng đi cùng nội dung.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

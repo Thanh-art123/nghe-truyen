@@ -1,0 +1,123 @@
+Chương 105: OPCODE
+
+Cổ Hy Lạp một cái triết học gia có một câu như vậy danh ngôn ——
+
+ Người tri thức tựu giống với một vòng tròn, trong vòng tròn là đã biết, bên ngoài vòng tròn là không biết. Ngươi biết được càng nhiều, vòng tròn cũng lại càng lớn, ngươi biết càng ít thì thứ ngươi không biết cũng càng nhiều.
+
+ Lâm Hồng là trên tạp chí chứng kiến những lời này đấy.
+
+ Hắn đối với những lời này cảm xúc rất sâu, cho nên ấn tượng cũng đặc biệt tinh tường.
+
+ Hắn thường xuyên sẽ không tự chủ được mà nhớ tới những lời này, tỷ như giờ này khắc này.
+
+ Trên màn hình, một cái màu trắng tiểu cầu, tại trên màn hình không ngừng mà qua lại va chạm rồi bật về, bốn phía đều có tường trắng vây quanh.
+
+ Khi tiểu cầu cùng mặt tường va chạm thời điểm, tựu sẽ phát sinh mặt kính bắn ra, hơn nữa loa cùng lúc phát ra "xẻng".
+
+ Lâm Hồng ngồi ở máy APPLE trước mặt, ngơ ngác nhìn màn hình, ánh mắt tiêu điểm nhưng lại không biết đã phát tán đã đến nơi nào.
+
+ Hắn theo trường học sau khi trở về, trong đầu tựu không ngừng hiển hiện lấy Hứa Văn Tĩnh hỏi hắn vấn đề kia.
+
+ Sau khi lớn lên, muốn trở thành một cái dạng người gì?
+
+ Đây là hắn chưa từng có nghĩ tới sự tình, trước đó, hắn mơ ước lớn nhất tựu là muốn một nhà ba người đoàn tụ, mình có thể như hắn gia đình hắn đồng dạng, vượt qua cuộc sống bình thường.
+
+ Bất quá hắn chưa từng có đối với tương lai của mình từng có cái gì triển vọng.
+
+ Như những bạn học khác như vậy, mộng muốn trở thành nhà khoa học? Hoạ sĩ? Nhà âm nhạc?
+
+ Cũng hoặc là như Từ gia gia như vậy ngay cả quốc gia đều coi trọng vô tuyến điện chuyên gia?
+
+ Hắn đã tiếp xúc với các loại nghề nghiệp xưởng trưởng, võ thuật tông sư, quân nhân, giáo sư..
+
+ Đối với những nghề nghiệp này, hắn đều không có gì quá lớn cảm giác, mặc dù có chút ưa thích đấy, nhưng lại không thể xác định, là không phải có thể đem hắn làm vì chính mình vi cả đời này phấn đấu mục tiêu.
+
+ Hắn giống như là một tiểu cầu, chung quanh tiếp xúc đến ngoại giới thật sự quá nhỏ, thế cho nên không cách có đầy đủ tin tức, lại để cho hắn làm ra quyết định chính xác cùng đạt được thoả mãn đáp án.
+
+ Lâm Hồng cũng không biết, hắn giờ phút này trạng thái, tại tâm lý học, đây là một quá trình nhận thức “ý thức cá nhân”, hắn bắt đầu nghĩ về mình.
+
+ Hắn bắt đầu ý thức được thiếu sót của mình, chính mình chỗ thiếu hụt, sau đó sẽ có ý thức mà đi áp dụng biện pháp đền bù những cái này chưa đủ.
+
+ Dưới bình thường tình huống, nếu như không có người tận lực dẫn đạo, hoặc gặp đặc biệt kích thích, quá trình này là cần tại hơn hai mươi tuổi đến 30 tuổi thời điểm mới có thể xuất hiện đấy, tại cái đó giai đoạn người tri thức kết cấu cùng kinh nghiệm cuộc sống đều đã có đầy đủ tích lũy, tự nhiên mà vậy sẽ sinh ra loại này "ý thức cá nhân" tự nhiên thức tỉnh.
+
+ Lâm Hồng nghĩ nửa ngày, thủy chung không cách nào đạt được muốn đáp án, vì vậy chỉ có thể tạm thời buông tha cho.
+
+ "Thuận theo tự nhiên a."
+
+ Lâm Hồng cho mình một cái an ủi, những lời này là sư phụ hắn thường xuyên đối với người nói.
+
+ Có một số việc, miễn cưỡng ngược lại không tốt, có thể sẽ tạo thành hiệu quả trái ngược.
+
+ Đem cái này tâm tư buông, hắn bắt đầu tiếp tục đọc sách đỏ.
+
+ Ngoại trừ màn hình cố kiện phương diện nội dung, mặt khác ngoại bộ thiết bị cố kiện dấu hiệu cùng nguyên lý hắn cũng thấy không sai biệt lắm.
+
+ Hiện tại hắn muốn xem đấy, là trong máy vi tính trọng yếu nhất bộ vị —— Bộ xử lý trung tâm, tức CPU.
+
+ APPLE_II dùng CPU MOS version 6502 1.0 Mhz, ở thời điểm đó là hiệu năng mạnh nhất CPU. Đương nhiên, tại lúc máy APPLE được sản xuất, nó đã không phải là mạnh nhất, trên thực tế, vừa mới bắt đầu làm thời điểm, người thiết kế Wozniak sử dụng Chip cũng không phải 6502, về sau sở dĩ dùng thành cái loại này, chủ yếu là vì cân nhắc tiết kiệm thành phẩm.
+
+ 6502 giá chỉ bằng 1/6 so với các loại CPU khác, nhưng là tính năng phương diện lại không kém bao nhiêu, thậm chí so những bộ xử lí bát vị khác còn phải nhanh hơn. Vì những lí do này mà nó rất được hoan nghênh
+
+ APPLE_II là một trong hai sản phẩm vĩ đại sử dụng con chip loại này, một cái khác cũng khá nổi tiếng, là Nintendo máy chơi game gia đình, thường được gọi là Máy đỏ trắng.
+
+ CPU bị gọi là máy vi tính "Đại não" cùng "Trái tim", đó cũng không phải tùy tiện gọi đấy. Bởi vì trong máy vi tính sở hữu tất cả chấp hành cùng tính toán, đều phải thông qua CPU để hoàn thành.
+
+ Cái gọi là lập trình máy vi tính chủ yếu là đối với CPU lập trình, chỉ có điều bình thường thao tác nhằm vào nó, bị cách ly, những lập trình viên sử dụng ngôn ngữ bậc cao thập chí không biết CPU tồn tại, cũng không biết nguyên lý hoạt động của nó, chỉ cần biên soạn "1+1", sau đó nhận quả. Mà trên thực tế, không biết rằng phép toán đó có được từ một loạt tiến trình phức tạp.
+
+ Đầu tiên trình biên dịch đem ngôn ngữ lập trình dịch thành ngôn ngữ máy, sau đó bắt đầu đem chương trình giao cho CPU đến khống chế, trải qua chắt lọc, giải mã, chấp hành, trả về.. một loạt động tác, cuối cùng tính toán ra kết quả, sau đó lại đem kết quả biểu thị ở màn hình.
+
+ Quá trình này tuy phức tạp, nhưng là tốc độ thật nhanh, lúc máy vi tính vừa mới ra đời, tốc độ khả năng cùng dùng bàn tính tính toán không sai biệt lắm, nhưng đã đến hiện tại, đó là việc của một nháy mắt.
+
+ Nho nhỏ một khối Chip bên trong, ẩn chứa đồ vật lại là phi thường hơn.
+
+ Tại trước kia, CPU là sử dụng cầu dao điện các loại cơ bản chốt mở nguyên linh kiện để thực hiện đấy, những cái này nguyên linh kiện chẳng những thể tích khổng lồ, hơn nữa không đáng tin, rất dễ hư. Ống chân không xuất hiện dần dần thay thế cầu dao điện, thẳng về sau bóng bán dẫn xuất hiện khiến cho kỹ thuật chết tạo CPU vọt lên một tầm cao mới.
+
+ Mạch điện hợp thành đem đại lượng bóng bán dẫn đều tập trung ở một cái nho nhỏ con chip, sâu sắc rút nhỏ CPU thể tích, hơn nữa không dễ dàng hư hao, tính ổn định cũng tăng lên nhiều. Cái thời kỳ máy vi tính mới trở thành đúng nghĩa, mới bắt đầu xuất hiện máy vi tính mini.
+
+ Sách đỏ ở bên trong, đối với 6502 giới thiệu phi thường kỹ càng, rõ đến từng tác dụng của CPU, nhỏ đến thiết bị xuất nhập, thiết bị giải mã, cùng đủ thứ thiết bị khác đều có kỹ càng tranh minh họa.
+
+ Những cái này tranh minh hoạ, toàn bộ là tay vẽ đấy, nguyên tác giả đúng là APPLE công ty đích thiên tài máy vi tính kỹ sư Wozniak.
+
+ Đường thẳng đều có chút cong do tay vẽ bản đồ hình xuất hiện tại máy vi tính sổ tay ở bên trong, cái này nếu vào hôm nay, sẽ cho người một loại phi thường không chuyên nghiệp cảm giác, nhưng là tại sách đỏ xuất bản phát hành thời điểm, đúng là những cái này tay vẽ tranh minh hoạ lại để cho toàn bộ thế giới sở hữu tất cả kẻ yêu thích máy vi tính cùng nhân viên nghiên cứu chịu si mê.
+
+ Có thể nói, APPLE_II hoàn toàn là vì kẻ yêu thích máy vi tính mà thiết kế đấy, mà sách đỏ, thì vừa dành cho những người yêu thích vừa dành cho một số người chuyên nghiệp, bởi vì người thiết kế là Wozniak, thuần túy một kỹ sư máy tính.
+
+ Bất quá APPLE công ty CEO Steven Jobs đối với cái sản phẩm này không ưa lắm, hắn cũng không phải nhân viên kỹ thuật, hắn cũng không hy vọng những người dùng máy tính APPLE đều có thể giỏi như những kỹ sư chuyên nghiệp hết.
+
+ Đây không phải là sản phẩm mà Steven muốn, cho nên từ đó về sau APPLE liên tục ra nhiều phiên bản máy vi tính, nhưng không cách nào được như APPLE II bởi vì vô cùng bảo thủ mà khiến công ty lâm vào nguy cơ phá sản, sau đó mới một lần nữa vực dạy cái này nói sau.
+
+ Lâm Hồng đối với cái này bộ phận nội dung rất cẩn thận, nhìn lấy CPU bên trong tất cả bộ kiện mạch điện nguyên lý, hắn trong đầu mô phỏng lấy toàn bộ CPU tính toán quá trình. Vốn là hắn còn cho là mình lý giải bắt đầu sẽ có nhất định độ khó, nhưng là về sau phát hiện, hắn rất thuận lợi mà tựu lý giải toàn bộ CPU vận hành nguyên lý.
+
+ Số học Logic đơn nguyên, thiết bị nhập, máy đếm, đồng hồ báo thức máy phát, thiết bị trả về..
+
+ Lâm Hồng cảm thấy vô cùng kinh ngạc sao một con chip nhỏ như vậy lại có thể chứa được chừng đó rắc rối linh kiện, một mặt khác vừa trầm mê tại đây chút ít thiết kế tinh diệu mạch điện mà không thể nào tự kềm chế.
+
+ Điện đài vô tuyến nguyên linh kiện mạch điện cùng nguyên lý, đều là có thể thấy được mò được đấy, Nhưng là CPU bên trong những vật này, lại bị khóa lại trong một con chip nhỏ, chỉ có thể thông qua ngoại bộ đối với hắn tiến hành thao tác, điều này không khỏi làm cho Lâm Hồng cảm thấy phi thường khiếp sợ.
+
+ Cái này một cái hộp đen, sở hữu tất cả đưa vào phát ra tín hiệu, toàn bộ nhờ cái kia mấy cây châm đến thực hiện, thông qua đối với châm trên chân gây các loại cao thấp bất đồng điện áp, tựu thực hiện số liệu xử lý cùng tính toán, thiết kế thật xảo diệu, khiến người khen mãi.
+
+ Thông qua xảo diệu mạch điện xử lý, máy vi tính các khoa học gia phát minh một loại được xưng là "OPCODE" máy móc ngôn ngữ, dùng nó tiến hành khống chết CPU để tính toán.
+
+ Máy móc ngôn ngữ chính là ngôn ngữ nhị phân, là cấp thấp nhất nguyên thủy nhất ngôn ngữ, cũng là máy vi tính bộ xử lí có thể trực tiếp lý giải ngôn ngữ. Tỷ như "0000" nghĩa là bảo CPU thêm một chương trình, mà "0001" nghĩa là nói cho nó hiểu ta muốn lưu trữ một thứ gì đó.
+
+ Có 4 chữ số, mỗi chữ số đó được sử dụng hoặc là 0 hoặc là 1, vậy là có cả thảy 2x2x2x2 16 loại mệnh lệnh thao tác.
+
+ 16 loại thao tác lúc đầu còn có thể thỏa mãn, Nhưng về sau máy vi tính CPU càng ngày càng phức tạp, thao tác chỉ lệnh cũng ngày càng nhiều, cái này đã không cách nào thỏa mãn nhu cầu rồi, vì vậy liền bắt đầu tiến hành mở rộng, dùng 8 chữ số hoặc là 12 chữ số số nhị phân tiến hành biểu thị.
+
+ Trực tiếp dùng số nhị phân đến biên dịch phần mềm, thật sự là thật là làm cho người ta nhức đầu rồi, đầy màn hình đều là rậm rạp chằng chịt 0 cùng 1, con mắt đều có mỏi.
+
+ Về sau các nhà khoa học liền tìm ra một cái biện pháp, đem số nhị phân chuyển đổi thành hệ thập lục phân tiến hành xử lý, mỗi bốn vị số nhị phân vừa vặn đối ứng một cái số hệ thập lục phân vừa vặn đối ứng, như vậy tựu sâu sắc đơn giản hoá đối với trí nhớ cùng với đưa vào lượng yêu cầu.
+
+ Lại càng về sau, mọi người cảm thấy nhớ một số thập lục phân cũng là một kiện khó có thể tiếp nhận sự tình, vì vậy bắt đầu dùng chữ cái từ đơn viết tắt đến đối ứng máy vi tính thao tác chỉ lệnh, ngôn ngữ máy cùng hợp ngữ ra đời.
+
+ Tỷ như câu lệnh MOV tựu là Anh văn "MOVE" viết tắt, ý tứ là di động, công năng cũng là đem một vài thứ theo một chỗ di động đến một chỗ khác.
+
+ Cái này câu lệnh rất hữu dụng, tỷ như muốn tại trên màn hình biểu hiện chữ cái "A" cũng chỉ muốn đem A đối ứng ngôn ngữ máy móc "MOV" tới thiết bị hiển thị, trên màn hình sẽ đem "A" in ra.
+
+ Sách đỏ tại nơi này chương và tiết bên trong, kỹ càng giới thiệu 6502 OPCODE máy móc mã, mạch điện trong bo mạch chủ, chính là sử dụng loại mã này.
+
+ Lâm Hồng cho tới giờ khắc này mới tính toán chính thức lý giải rồi, vì cái gì nói máy vi tính thế giới là được tạo thành từ 0 và 1.
+
+ TIPS; Nhớ nhé các bạn đọc, vì sao mà nói máy tính tạo ra từ hai chữ số 0 và 1. =))
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

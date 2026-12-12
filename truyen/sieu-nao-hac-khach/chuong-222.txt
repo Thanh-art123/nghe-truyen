@@ -1,0 +1,119 @@
+Chương 219: Chuyện Trọng Yếu
+
+Chuyện này, tuy vô luận là luật sư hay là gia trưởng đều cho rằng bởi vì không có tiền lệ, hơn nữa bọn hắn lại là học sinh gây dựng sự nghiệp, coi như là bị phạt, cũng sẽ không quá nghiêm trọng, nhưng àm cũng khiến những thành viên của SAM cảm thấy lo lắng.
+
+ Dù sao đây là bọn hắn lần thứ nhất gặp được loại tình huống này, trước đó căn bản không có nghĩ tới loại này vấn đề.
+
+ Bọn hắn phát hiện, muốn chính thức làm tốt một việc, ngoại trừ vùi đầu giải quyết kỹ thuật phương diện , còn sẽ đụng phải một số tình huống không lương trước được. Trước đó những việc vặt này đều bị Matthew một người xử lý, tại trong những người này, Matthew xem như đối ngoại năng lực mạnh nhất một người.
+
+ Nhưng là bây giờ, chuyện này xuất hiện, lại để cho bọn hắn cảm thấy được sức ép đến từ bên ngoài cổng trường. Những chuyện này nếu như chỉ là an phận ở trường học, tuyệt đối không gặp được. SAM công ty đã trở thành thứ mang bọn hắn hòa vào xã hội, cho bọn hắn Lâm Hồng, Arthur cùng với Matthew ba người nội tâm đều đã tạo thành khá lớn ảnh hưởng, thế cho nên về sau bọn hắn từng người gây dựng sự nghiệp thời điểm, đều nghĩ lại chuyện này, xem việc mình làm có đúng với pháp luật chưa, chuẩn bị sẵn mọi tình huống?
+
+ Lâm Hồng trở lại gian phòng của mình, đem chuyện này không hề để tâm, tiếp tục bắt đầu hoàn thiện hệ thống giáo diện BASH.
+
+ Bởi vì đã hoàn thành phần cơ bản, thực hiện tốc độ làm việc nhanh hơn gấp mười lần, nền tảng làm tốt thì những phần còn lại dễ thôi.
+
+ Cho nên, tại 12 giwof nửa đêm hôm trước, hắn đã hoàn thành tổng cộng hơn 20 cái hệ thống điều phối, những tính năng mà LINUS mang đến MINIX thì hắn cũng từ đó mà sửa chữa và dùng được ở LINUX.
+
+ Hắn online CQCQ, chứng kiến LINUS vừa vặn đã online, vì vậy liền phát một tin nhắn cho hắn, sau đó đem toàn bộ mã nguồn gửi cho hắn.
+
+ 【LINUS; tiểu nhị, hiệu suất của ngươi thực nhanh, làm xong BASH thì về sau công việc biện soạn thiết kế cũng nhanh hơn! 】
+
+ 【STONE; bước tiếp theo là mang GCC chỉnh sửa cho tương thích với LINUX há? Như vậy chúng ta có thể phải đổi qua hệ điều hành MINIX để biên soạn phần mềm rồi, có thể làm trực tiếp ở LINUX. 】
+
+ 【LINUS; ta suốt hai ngày nay đã định làm rồi, nhưng mà bỗng nhiên có một ý tưởng mới. 】
+
+ 【STONE; nói nghe một chút. 】
+
+ 【LINUS; ta cảm thấy chúng ta nên làm một hệ thống văn kiện khác với MINIX. 】
+
+ Trước đó, vì giảm xuống biên soạn code độ khó, LINUS theo MINIX tham khảo rất nhiều đoạn code, trong đó có hệ thống văn kiện là bê nguyên qua.
+
+ 【LINUS; MINIX là dùng để giảng dạy, để cho học sinh dễ hiểu, căn bản không cách nào chính thức dùng tại cỡ lớn hệ điều hành , tại tính năng có trí mạng thiếu hụt, ta nghĩ ngươi cũng có thể phát hiện điểm ấy. 】
+
+ Lâm Hồng đối với cái này tỏ vẻ đồng ý.
+
+ Hệ thống này của MINIX rất chậm, vừa lúc mới bắt đầu còn cảm giác không được, nhưng là khi hắn biên dịch, tựu cực kỳ rõ ràng rồi, văn bản tài liệu càng nhiều, khả năng xử lí càng chậm. Ở điểm này, còn kém hơn cả DOS .
+
+ MINIX hệ thống văn kiện là bắt chước Unix hệ thống kiện mà thiết kế đấy, dữ liệu kết cấu chỉnh thể cùng Unix hệ thống văn kiện đại khái giống nhau, đại khái cũng có thể chia làm dẫn đạo khối, siêu khối, Cylinder, tiết điểm các loại.
+
+ Nhưng là tác giả Andrew lại thiết kế hệ điều hành này để giảng dạy, cho nên tại thiết kế thời điểm, tựu cân nhắc đến muốn cho đệ tử có thể dễ dàng lý giải, đem bên trong một ít phức tạp tựu tỉnh lược đi, chỉ lưu lại khung xương, thích hợp tiến hành sửa , có thể sử dụng bình thường với một văn bản nhỏ.
+
+ Khi mà số lượng tương đối ít thì sẽ không nhận ra sự khác biệt. Nhưng là, LINUS trong quá trình biên soạn LINUX, code cũng không nhiều nhưng cũng 12.000 code, nhưng là 12000 code cũng không phải chỉ ở một file bên trong, mà là phân bố trong trong hơn 10 file với các mục lục.
+
+ Trong biên dịch hệ thống thời điểm, trình biên dịch sẽ những hướng dẫn tra cứu đến chỗ nào đó rồi nó sẽ truy xuất đến đó, rồi mới biên dịch.
+
+ Theo lý thuyết , chỉ có như vậy điểm văn bản tài liệu, quá trình này hẳn là thật nhanh đấy, nhưng là sự thật chứng minh, để biên dịch ra LINUX v0.00 phải mất 40 phút.
+
+ Lúc trước Lâm Hồng biên dịch PKZIP hoặc những cái tools nhỏ khác cũng mất 10 phút.
+
+ Hiệu suất như vậy thật sự quá thấp, nếu tại Unix hoặc là DOS thì chỉ tốn 1/5 hoặc 1/10.
+
+ LINUS vì vậy liền bắt đầu tìm kiếm nguyên nhân vì sao lại chậm thế.
+
+ Cuối cùng hắn phát hiện, nguyên lai đây là MINIX đã lược đi rất nhiều của cái chương trình này, hắn cảm thấy cần tiến hành cải tiến, mang cái này vào LINUX thì giống như bữa ăn đang ngọn lại gắp trúng con ruồi buồn nôn.
+
+ Thân là một người giỏi kỹ thuật, LINUS là tuyệt đối không cho phép tình huống như vậy xuất hiện tại LINUX .
+
+ Lâm Hồng cũng hiểu được vấn đề này hoàn toàn chính xác rất trọng yếu, hệ thống văn kiện là hệ điều hành cơ sở, nếu như nền tảng không tốt, sẽ trực tiếp ảnh hưởng đến tầng cao hơn.
+
+ 【LINUS; ta gần đây trong khoảng thời gian này đã tìm hiểu chỗ này rồi, chuẩn bị biên soạn thôi, nhưng mà ta gặp phải một việc trọng yếu. 】
+
+ 【STONE; việc gì mà càng trọng yếu hơn? 】
+
+ 【LINUS; mỗi một người nam nhân đều muốn trải qua sự tình ah, ngươi hiểu đấy, ha ha! 】
+
+ 【STONE; không hiểu. 】
+
+ 【LINUS; . . . Thiếu chút nữa quên tuổi của ngươi tựa hồ so với ta muốn nhỏ hơn không ít. Ta muốn theo đuổi một cô gái, đã hiểu a? 】
+
+ Lâm Hồng chứng kiến LINUS lời nói.., lập tức có chút xấu hổ. Hắn vừa mới hoàn toàn chính xác không có kịp phản ứng, điều này cũng không có thể trách hắn, vừa mới bọn hắn vẫn còn thảo luận kỹ thuật phương diện vấn đề, bỗng nhiên ngay lúc đó tựu nhảy lên đến truy cầu nữ hài chủ đề , làm một ông nhóc 14 tuổi còn đang nghĩ đó là việc gì đó liên quan đến kỹ thuật
+
+ 【STONE; thì ra là thế. Vậy cầu chúc ngươi mã đáo thành công, sớm ngày ôm mỹ nhân về. 】
+
+ 【LINUS; ha ha, cám ơn! 】
+
+ 【LINUS; đúng rồi, trước đó quên nói cho ngươi, ngươi làm BASH thời điểm nên theo tiêu chuẩn POSIX a, như vậy thì tính kiêm dung dẽ càng lớn, sau này người dùng UNIX chuyển qua LINUX cũng dễ hơn. 】
+
+ 【STONEPOSIX ? 】
+
+ 【LINUS; đây là một loại tiêu chuẩn mà IEEE muốn các phần mềm của hệ điều hành UNIX phải tuân theo, nó được ra đời năm 1985… 】
+
+ Tiếp theo LINUS bắt đầu cho Lâm Hồng giới thiệu một chút về nội dung của tiêu chuẩn này
+
+ Trên thực tế, LINUS trước đó đối với cái này cũng không rõ lắm, chỉ là nghe lão sư đã từng nói, những tiêu chuẩn này là của riêng những phần mềm trên UNIX để thống nhất về mặt mệnh lệnh, thao tác,….
+
+ Vì vậy, vừa lúc mới bắt đầu, hắn liền tại MINIX bưu kiện thảo luận tổ trung ban bố một cái xin giúp đỡ chủ đề, tìm kiếm có quan hệ POSIX tương quan tiêu chuẩn download địa chỉ, Nhưng là cái này chủ đề cũng không có đạt được mấy người chú ý cùng đáp lại, hắn không có tìm được POSIX tương quan tư liệu.
+
+ Vì vậy, hắn đành phải lui mà cầu tiếp theo, tìm đến một phần SUN máy chủ UNIX sử dụng sổ tay, dựa theo bên trên mệnh lệnh thuyên chuyển nguyên một đám đối với mấy cái này hệ thống mệnh lệnh tiến hành thực hiện… Những phần này trong số tay UNIX có rất chi tiết.
+
+ Tỷ như mệnh lệnh LS , sổ tay có miêu tả những kết quả của lệnh này cũng như những tham số theo sau, như "LS ALL" là liệt kê tất cả các tập tin kể cả bị ẩn đi.
+
+ Cụ thể thực hiện phương thức, thì là LINUS dựa theo hệ thống văn kiện nguyên lý mà nghĩ ra được, tỷ như đầu tiên phải tìm được ổ đĩa, sau đó lại phân tích thông tin của các tập tin, từ nơi này biết được tên, ngày tạo tập tin, loại, ngày sữa chữa,… và hiển thị nó ra.
+
+ Muỗn thực hiện những tính năng này phải hiểu rõ phần dưới chót của máy tính, đương nhiên cái này cũng không thể làm khó LINUS, nếu không hắn còn có thể tự biên soạn hệ điều hành sao?
+
+ Hắn dựa theo UNIX sổ tay cùng 《 hệ điều hành; thiết kế cùng thực hiện 》 tư liệu, tổng cộng thực hiện được 20 loại hệ thống điều phối, chính là những thứ mà Lâm Hồng mới làm lại vừa rồi.
+
+ 【LINUS; trước đây không lâu có một người bạn cho ta gửi mấy cuốn POSIX sổ tay, bất quá đã hiện tại ngươi đã bắt đầu sửa BASH rồi, kế tiếp công việc ngươi cứ tiếp tục làm lấy a. 】
+
+ 【STONE; Làm sao để có POSIX sổ tay đây? 】
+
+ 【LINUS; điểm ấy ta cũng không rõ lắm. bất quá ngươi ở Mỹ, không khó kiếm, chỉ cần đi tiệm sách hoặc thư viện nào đó là có thôi. Nhà xuất bản trong cuốn sách của ta là… 】
+
+ Tiếp theo LINUS đem nhà xuất bản cùng địa chỉ tin tức toàn bộ cung cấp cho Lâm Hồng, lại nói hắn nếu như thật sự tìm không thấy, cứ dựa theo những tin tức này đi tìm, trực tiếp hướng nhà xuất bản viết thứ đặt hàng cũng được.
+
+ 【LINUS; còn có, một người bạn của có có một cái máy chủ APPLE, bữa trước thấy qua chương trình CQCQ của ngươi, hắn có thể làm máy chủ dịch vụ, ý ngươi như thế nào? 】
+
+ Việc LINUX nói, là lần trước Lâm Hồng bảo phải kiếm máy chủ khác để làm vai trò máy chủ client cho CQCQ, vì vậy LINUS tựu để ý một chút.
+
+ 【STONE; Cũng được, ta đem nhưng trình quản lí dịch vụ gửi cho ngươi. 】
+
+ Theo người sử dụng tăng lên, cái máy chủ của SAM có chút dùng không đủ, hơn nữa gần đây lại xuất hiện Đức Châu công ty cái kia sự tình, Lâm Hồng cuối cùng đồng ý đem máy chủ dịch vụ chuyển đi.
+
+ Vốn là Lâm Hồng còn ý định đem CQCQ công bố ra ngoài, lại để cho càng nhiều người sử dụng, và cũng lại tiếp tục cải tiến, Nhưng là lần trước cùng Kevin tán gẫu qua một lần về sau, hắn kế hoạch này liền bị hoãn lại rồi rồi.
+
+ Hắn quyết định một lần nữa thiết kế CQCQ kết cấu, gia tăng tính an toàn, sau đó lại công bố đi ra ngoài.
+
+ Trước mắt cái này phiên bản, tạm thời tựu dùng để vài người liên lạc với nhau, chờ sau khi dời máy chủ thì Lâm Hồng đề cử phần mềm này với thành viên của SAM.
+
+ Cùng LINUS chấm dứt trò chuyện ngày sau, Lâm Hồng liền bắt đầu chính thức bắt tay vào làm một lần nữa thiết kế CQCQ phần mềm. Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

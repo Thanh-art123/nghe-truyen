@@ -1,0 +1,133 @@
+Chương 583: LINUX nguồn mở
+
+Khi Lâm Hồng chứng minh nhiều ý thức có thể cùng tồn tại vào một cái ý thức không gian lúc sau, hắn liền từ bên trong lui đi ra.
+
+ Cụ thể rốt cuộc như thế nào mới có thể đạt đến một bước này, Lâm Hồng tạm thời còn không có hiểu rõ ràng, duy nhất có thể để xác định là, hắn có loại năng lực này.
+
+ Khi Trần Thanh Hà cùng Trần Thanh Liên hai tỷ muội rời đi Lâm Hồng văn phòng lúc sau, vẫn âm thầm chú ý Trương Cẩn liền tới tới rồi Lâm Hồng văn phòng.
+
+ "Lâm đại ca, cái này ban ngày, ngươi cũng không cần vội vã như vậy đi?" Trương Cẩn vẻ mặt ngoạn vị nói, "Như vậy còn chưa tính , nhưng là ngươi cũng phải chú ý một chút ảnh hưởng, đem cửa phòng làm việc cho đóng kín đi?"
+
+ Lâm Hồng nhìn nàng ngẩn người, tùy cơ mới hiểu được ý của nàng.
+
+ Hắn không khỏi cười khổ nói; "Ngươi nghĩ chỗ nào rồi, không giống như ngươi tưởng tượng có chuyện như vậy. Vừa mới các nàng hai tỷ muội tìm ta có chút việc, mà ta cũng vậy đúng lúc tìm bọn hắn làm một cái tiểu thí nghiệm."
+
+ Trương Cẩn hồ nghi nhìn Lâm Hồng nửa ngày, cuối cùng vẫn là nửa tin nửa ngờ tạm thời lựa chọn tin tưởng Lâm Hồng.
+
+ Nàng nhún nhún vai nói; "Những chuyện này không phải là ta quản hạt phạm vi, ta cũng vậy cũng không muốn nói nhiều. Hôm nay ta liền đến đây chấm dứt, ngày mai bắt đầu nghỉ phép."
+
+ Lâm Hồng gật đầu nói; "Hảo, ngươi nghỉ ngơi thật tốt một trận, công ty chuyện tình liền giao cho ta đi."
+
+ Lâm Hồng đã quyết định quyết tâm, trong khoảng thời gian này, tốt hơn hảo phát triển công ty, khiến công ty tiến vào cấp tốc phát triển quỹ đạo.
+
+ . . .
+
+ Hai ngày sáng sớm, Lâm Hồng liền mời Li NX bộ phận kỹ thuật toàn thể hội nghị.
+
+ Trên thực tế, Lâm Hồng đối Li NX tiến triển tốc độ là không hài lòng, lâu như vậy đi qua, cũng chỉ là đối trước kia phiên bản tiến hành một ít chức năng phát triển, tu tu bổ bổ, căn bản không có cái gì đáng được khen cách mạng tính cải tiến nơi, vẫn là tại nguyên lai hắn định ra dàn giáo tiến hành.
+
+ Bất quá điều này cũng không có thể quái bộ phận kỹ thuật nhân viên developer, bọn họ có thể làm được điểm này đã muốn tương đối khá rồi, bọn họ dù sao cũng không thể cùng Lâm Hồng so sánh với, ở quốc nội, bọn họ ở nơi này lĩnh vực kỹ thuật trình độ đã muốn tương đương với là đỉnh cao rồi.
+
+ Dĩ nhiên, cùng trên thế giới một ít cao thủ nhất lưu so với, vẫn có nhất định chênh lệch.
+
+ Lâm Hồng cho là, nếu muốn khiến Li NX nhanh chóng phát triển lớn mạnh, cuối cùng trưởng thành trở thành có thể cùng hiện tại U NiX, Li NUX cùng với Wi NDOW cùng so sánh hệ điều hành, phải cần giống như Li NUX như vậy, mượn nguồn mở lực lượng, thành lập khai phá giả cộng đồng, khiến toàn thế giới nhóm lập trình viên đều tham dự đến cái này hạng mục trong đó đến.
+
+ Đây chính là dựa thế, tụ tập đầy đủ mọi người trí tuệ vì cái này hạng mục phục vụ, cuối cùng sinh ra khổng lồ hiệu ứng.
+
+ Li NUX sở dĩ có thể như thế nhanh chóng phát triển lớn mạnh, chính là bởi vì toàn thế giới có rất nhiều nhóm lập trình viên tại vì hắn yên lặng cống hiến số hiệu(code).
+
+ Li NX muốn nguồn mở.
+
+ Khi Lâm Hồng đem tin tức kia hướng mọi người tuyên bố thời điểm, trong khoảng thời gian ngắn cũng đưa tới mọi người rối rít nghị luận.
+
+ Có người tán thành, có người phản đối.
+
+ Phản đối người, trên căn bản đều là lo lắng hệ thống vấn đề về an toàn.
+
+ Dù sao, hiện tại Tam Sắc Hỏa công ty đã cùng quân đội hợp tác, một ít trọng yếu quân bị bên trên sử dụng hệ thống chính là Li NX, nếu như đem nguồn mở, có hay không sẽ đưa đến xâm nhập sự kiện phát sinh?
+
+ Mà đồng ý người, lại cho rằng, tuy nhiên nguồn mở rất có thể sẽ mang đến một ít vấn đề về an toàn, nhưng điều này cũng chỉ có thể nói là tạm thời.
+
+ Nếu như chỉ là bởi vì giữ bí mật mà mang đến an toàn, cái kia khẳng định không phải chân chính an toàn, cuối cùng những thứ này lỗ hổng nhất định sẽ có cho hấp thụ ánh sáng ngày đó, thay vì như thế, còn không bằng đem số hiệu(code) mở ra đi ra, khiến toàn thế giới cao thủ đều tiến hành kiểm tra, như thế, số hiệu(code) mới có thể càng ngày càng cường tráng, lỗ hổng cũng mới sẽ càng ngày càng ít.
+
+ Trên căn bản, có tầng này lo lắng, chủ yếu là Quốc phòng khoa kỹ đại học những thứ kia điều tạm tới đây nhân viên kỹ thuật, cứ việc nguồn mở đích xác là một cái rất không tệ phương án giải quyết, nhưng đối với quân sự hệ thống mà nói, cũng không phải một cái tốt vô cùng lựa chọn.
+
+ Tại bọn họ xem ra, Li NX tốt nhất là định vị tại quân sự hệ thống lĩnh vực, nghiêm khắc khống chế nguyên code giữ bí mật cấp bậc, bảo đảm lớn nhất hạn độ hệ thống an toàn.
+
+ Bộ phận kỹ thuật những người này chia làm vô cùng rõ ràng hai phái, mọi người tại hội trường theo lý cố gắng, biểu đạt quan điểm của mình, toàn bộ hội trường cơ hồ trở thành rồi một trận biện luận hội.
+
+ Lâm Hồng cũng không có nghĩ đến quyết định này của mình đưa tới mọi người như vậy đại phản ứng.
+
+ Bất quá, hắn đối Li NX nguồn mở quyết tâm nhưng không có vì vậy mà dao động.
+
+ Li NX an toàn hay không, cũng không ở chỗ nguyên code có hay không mở ra, chân chính cao thủ, coi như ngươi không ra phóng nguyên code cũng giống nhau có thể tìm được lỗ hổng, dù sao, có chút lỗ hổng cũng không phải là hệ thống bản thân, mà là căn cứ vào hiện tại đã muốn tồn tại những thứ kia hiệp định phía trên, hệ thống lại an toàn, cũng hay là muốn tuân thủ hiện hành những thứ này hiệp định, nếu không thì căn bản không tồn tại thông dụng tính, tất phải hoàn toàn chính mình khai phá tất cả đồ.
+
+ Wi NDOWS là nguồn đóng, nguyên code nghiêm khắc giữ bí mật , nhưng là không cùng một dạng trăm ngàn chỗ hở? Thường xuyên cao cao treo tại không an toàn hệ thống đơn bảng hàng đầu?
+
+ Lâm Hồng thủy chung tin chắc, căn bản không có tuyệt đối an toàn hệ thống, không an toàn nhất nhân tố ở chỗ người.
+
+ Dĩ nhiên, phản đối phương lo lắng cũng là có đạo lý, bất quá Lâm Hồng nhưng có mặt khác phương án giải quyết, cũng không phải nói hệ thống cùng dân sự hệ thống xài chung đồng dạng số hiệu(code) hệ thống.
+
+ Bất quá, điểm này hắn nhưng không có tại hội nghị nâng lên đi ra, mà là trực tiếp vô cùng độc tài thức nói; "Li NX nguồn mở, ta cũng không phải là trưng cầu mọi người ý kiến, mà chỉ là tuyên bố một chút sự thật này. Lần này hội nghị đến đây chấm dứt, tan họp."
+
+ Nghiêm chỉnh mà nói, đây là công ty cải tổ di chuyển lúc sau tổ chức lần đầu hội nghị, cũng là Lâm Hồng làm ra một cái tương đối có tranh luận tính quyết định.
+
+ Đối với công ty tiền kỳ phát triển, Lâm Hồng tuyệt đối không cho phép công ty nội bộ có cái gì phản đối thanh âm, nhất là tại kỹ thuật lĩnh vực.
+
+ Tin tức kia rất nhanh liền truyền khắp toàn bộ công ty trên dưới.
+
+ Có thể nói, rất nhiều người lần đầu thấy được Lâm Hồng cường thế.
+
+ Mà mấy người già thì cảm thấy tình huống này rất là bình thường, tại kỹ thuật lĩnh vực, Lâm Hồng có tuyệt đối quyền uy, bọn họ đã muốn theo thói quen tuyệt đối phục tùng, không phải là bọn họ không phản đối, mà là bọn họ cảm giác mình cùng ông chủ chênh lệch thật sự quá lớn, hai người căn bản không phải một cái lực lượng cấp bậc.
+
+ Cuối cùng, tin tức kia truyền đến tại nghỉ phép Trương Cẩn trong tai.
+
+ Trương Cẩn nghe được lúc sau, cũng không có giống như đối phương yêu cầu, cho Lâm Hồng gọi điện thoại khuyên nhủ hắn cái quyết định này, mà chỉ là nhàn nhạt nói; "Hắn mới là công ty tổng tài, đồng thời cũng là lớn nhất cổ đông."
+
+ Dĩ nhiên, bí mật cuối cùng Trương Cẩn vẫn là cho Lâm Hồng gọi điện thoại, hỏi hắn có hay không đem tin tức kia thông báo rồi quân đội hữu quan ban ngành, cuối cùng, chuyện này vẫn là từ nàng hoàn thành.
+
+ Li NX cuối cùng vẫn là đối ngoại nguồn mở rồi.
+
+ Cũng không có gióng trống khua chiêng đối ngoại tuyên truyền, mà chỉ là thành lập rồi một cái nguồn mở cộng đồng, âm thầm liền xuất hiện ở mạng lưới bên trên.
+
+ Mạng lưới như hải dương, mỗi ngày cũng có tân trang web xuất hiện, cũng có trang web từ nơi này hải dương bên trong biến mất.
+
+ Số hiệu(code) nguồn mở tự nhiên sẽ tạo thành rất nhiều phiên bản, Li NUX trước mắt chính là như vậy, tuy nhiên vừa mới đi ra không lâu, nhưng là diễn thân phiên bản lại đã có rất nhiều loại, nhiều loại phiên bản tạo thành rất nhiều cái nền tảng, tất cả mọi người tại chính mình nền tảng bên trong từng người khai phá, như vậy tuy nhiên tạo thành trăm hoa đua nở cục diện, tăng thêm rất nhiều bất đồng lựa chọn, nhưng là lại phân tán mọi người lực lượng, tạo thành rồi rất nhiều tái diễn tính khai phá, lãng phí tài nguyên.
+
+ Li NX thì bất đồng, vừa bắt đầu liền thành lập rồi một cái phía chính phủ cộng đồng.
+
+ Bất kể ngươi có cái gì không chi nhánh, phía chính phủ thủy chung sẽ duy trì một cái phiên bản, không đơn thuần là nội hạch phiên bản, còn bao gồm hệ thống bên ngoài phần mềm phiên bản.
+
+ Tam Sắc Hỏa công ty sẽ căn cứ thực tế tình huống chế định một sêri tiêu chuẩn, sau đó lại khiến nhóm lập trình viên dựa theo những thứ này tiêu chuẩn tiến hành lập trình, để hết sức có thể thống nhất quy tắc cùng nền tảng, lấy thực hiện lớn nhất hai trong một tính.
+
+ Li NX nguồn mở tin tức, chỉ là tại trong phạm vi nhỏ trong vòng luẩn quẩn truyền bá, khuếch tán, hơn nữa chủ yếu cực hạn ở quốc nội, mọi người đối Li NX hiếu kỳ ở chỗ, đây là quốc nội công ty khai phá hệ điều hành, vẻn vẹn bằng vào điểm này, liền cũng đã hấp dẫn đầy đủ rất nhiều nhân viên kỹ thuật tại trong lúc nhất thời bỏ chạy đến phía chính phủ nguồn mở cộng đồng FTP bên trên đem nguyên code download đến bản địa tiến hành nghiên cứu.
+
+ Bất quá, cái này trước mắt, Li NX tạm thời chỉ là một cái thời gian thực editing mod hệ điều hành, vẫn không thể trực tiếp vận hành tại PC cơ phần cứng bên trên, chỉ là cái này ngưỡng cửa, liền loại bỏ rồi rất nhiều nghĩ tham gia náo nhiệt người.
+
+ Mà trên căn bản download xuống tới hơn nữa thành công vận hành người, đều là chân chính trong vòng nhân sĩ.
+
+ Vừa mới bắt đầu, mọi người cũng không có đối với cái này ôm bao nhiêu hy vọng, dù sao Tam Sắc Hỏa công ty xuất hiện ở mọi người trong tầm mắt thời gian cũng không dài , vừa mới bắt đầu vẫn chỉ là một nhà hơi có chút kỹ thuật hai trong một máy máy tính tiêu thụ công ty, trong nháy mắt liền nói biên soạn ra rồi hệ điều hành, trong lúc này chiều ngang cũng quá lớn đi?
+
+ Bất quá, làm mọi người đọc đến số hiệu(code), thấy được Li NX siêu cường phần cứng thích xứng tính thời điểm, bọn họ liền có chút ít kinh ngạc, sự thật vượt xa bọn họ tưởng tượng.
+
+ Rất nhanh, Li NX liền tại trong vòng luẩn quẩn truyền miệng, hắn ưu mỹ đơn giản thiết kế tư tưởng cùng kết cấu, chiếm được rất nhiều người tán thành.
+
+ Dần dần, nước ngoài cũng có một ít phần cứng cùng editing mod cộng đồng tiếp xúc đến cái này hệ thống, một ít linh tinh người sử dụng bắt đầu xuất hiện, Li NX phía chính phủ nguồn mở diễn đàn bên trên, cũng bắt đầu lục tục xuất hiện một ít nghi vấn bài viết.
+
+ . . .
+
+ Tại làm ra Li NX nguồn mở sau khi quyết định, Lâm Hồng cho Li NX hạng mục tổ thành viên phân phối một cái nhiệm vụ, chính là cho đem Li NX biên soạn thông dụng hệ điều hành khu động module, khiến Li NX có thể tại thông dụng PC phần cứng bên trên thành công vận hành đứng lên.
+
+ Dĩ nhiên, vì tiết kiệm thời gian, Lâm Hồng trực tiếp đem đại khái dàn giáo làm xong, hơn nữa còn hoàn thành đại bộ phận nguyên code.
+
+ Lâm Hồng cho cái này module hạn định thời gian là một tuần.
+
+ Tuy nhiên hắn máy vi tính xách tay bên trong đã có như vậy hệ thống nguyên hình, bất quá có một chút số hiệu(code) cùng kỹ thuật tạm thời cũng không thích hợp công khai.
+
+ Nếu muốn khiến Li NX ảnh hưởng tiến thêm một bước mở rộng, khiến càng nhiều là lập trình viên tham dự đến khai phá trong đó, nhất định phải đề thăng Li NX diện tích che phủ, hiển nhiên, PC bưng phần cứng trước mắt đến xem là nhiều nhất, cũng là dễ dàng nhất đạt được.
+
+ Cho nên Lâm Hồng đem Li NX thông dụng hệ điều hành module khai phá xếp hạng rồi một vị.
+
+ Bởi vì Lâm Hồng trở về, Li NX phát triển triệt để tiến vào đường cao tốc, cứ việc giờ mới bắt đầu, bất quá tin tưởng tại không lâu tương lai, Li NX sẽ trở thành máy vi tính trong lĩnh vực một cái không thể bỏ qua hệ điều hành.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

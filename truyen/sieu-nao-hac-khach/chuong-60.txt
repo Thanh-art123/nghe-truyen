@@ -1,0 +1,61 @@
+Chương 60: Chỉ Đơn Giản Như Vậy
+
+Đại khái là tại LUS mười một tuổi thời điểm, ngoại công của hắn rốt cục ôm trở về cái thứmáy vi tính đầu tiên, tên là VIC20. Cái này đài máy vi tính tựu là LUS tiếp xúc đệ nhất đài chính thức trên ý nghĩa máy vi tính, hắn về sau tựu hoàn toàn trầm mê tại nơi này thần kỳ trong thế giới.
+
+ VIC20 là sớm nhất gia dụng máy vi tính một trong, chỉ là một khối case đủ thứ linh kiện, rất nhỏ, cần kết nối vào TV với tư cách màn hình. ông ngoại LUS chỉ là đem hắn làm nâng cấp một chút, mà trên thực tế cái này đài máy vi tính công năng cũng cũng không phải rất cường đại, nhưng là cái này đài máy vi tính đối với LUS mà nói, nhưng lại có trọng yếu phi thường ý nghĩa.
+
+ VIC20 tuy nhiên rất đơn giản, nhưng lại có thể sử dụng Ngôn ngữ BASIC biên dịch phần mềm, mà cái này đã trở thành LUS về sau lớn nhất niềm vui thú.
+
+ Ngôn ngữ BASIC là một loại ngôn ngữ khá đơn giản trong số các ngôn ngữ lập trình cao cấp, thích hợp nhất cho người mới học.
+
+ LUS đến nay còn đối với hắn cái thứ nhất máy tính chương trình ấn tượng phi thường khắc sâu, đó là một phần mềm nhỏ để in ra màn hình không ngừng những chữ HELLO, là hắn dựa theo sổ tay lập trình kiểu mẫu mà đưa vào trình biên dịch BASIC bên trong đấy, rất đơn giản, chỉ có hai hàng dấu hiệu. Dòng thứ nhất câu lệnh in ra chữ HELLO, dòng thứ hai câu lệnh cho chương trình trở lại dòng thứ nhất.
+
+ Dưới tình huống bình thường, máy vi tính chấp hành chương trình thời điểm, là từ trước đến sau theo như trình tự chấp hành đấy, nhưng là nếu như con người làm ra mà chỉ định quay lại mà nói.., hắn sẽ ngoan ngoãn mà đến ngươi chỉ định địa phương một lần nữa bắt đầu chấp hành.
+
+ Cho nên, LUS biên soạn cái thứ nhất chương trình tựu là không ngừng in ra các chữ "HELLO", về sau muội muội của hắn chứng kiến về sau, tựu lại để cho hắn đem cái này chương trình đã tiến hành sửa chữa, đem nội dung in ra là " Sara là trên thế giới giỏi nhất!" .
+
+ LUS rất nhanh liền đem Ngôn ngữ BASIC dùng thuần thục, hắn có thể sử dụng loại này lập trình ngôn ngữ đến trợ giúp ông ngoại đến giải quyết một ít phức tạp tính toán vấn đề, hắn đã trở thành ông ngoại trợ thủ đắc lực. Đúng lúc này, hắn mới thắm thiết cảm nhận được, lập trình máy vi tính đối với cuộc sống mình cải biến.
+
+ Từ đó về sau, hắn dùng Ngôn ngữ BASIC biên soạn thiệt nhiều chương trình, đại đa số đều là duy nhất một lần đấy, ghi xong sau xóa bỏ đỡ nặng. Hắn đem chính mình đủ loại kỳ tư diệu tưởng đều dùng lập trình thực hiện ra, hắn tìm ra niềm vui thú bên ngoài vô tuyến điện. Hơn nữa hắn bắt đầu thử đem máy vi tính cùng hắn điện đài vô tuyến liên hệ với nhau. Dù sao đều là điện tử sản phẩm, cả hai tầm đó vẫn có lấy một ít liên hệ đấy, hắn đem chính mình tiền tiêu vặt tiết kiệm ra, mua một ít thứ để liên kết hai thứ lại cuối cùng cũng có thể đem máy vi tính cùng chính mình radio liên kết. Hơn nữa bắt đầu nếm thử sử dụng Ngôn ngữ BASIC biên soạn một cái chương trình, dùng cái này chương trình dùng để chuyển đối ký tự latin sang mã morse và ngược lại.
+
+ Nói cách khác chỉ cần đem cần gửi đi văn tự nội dung đưa vào đi, cái này chương trình tựu sẽ tự động đem những..này ký tự chuyển hóa làm "tích tè" hình thức Mã Morse điện báo, sau đó thông qua kết nối tại trên máy tính cáp điện tuyến truyền lại cho máy phát tin, từ đó đem tín hiệu phát ra ngoài.
+
+ Đây là một cái phi thường thực dụng chương trình, đã có cái này, đơn giản hóa tiến trình liên lạc giữa hắn và người khác, đem công tắc điện để bấm mã morse vứt luôn.
+
+ Bỏ ra đại khái một tháng thời gian, hắn chương trình đích thật là biên soạn tốt rồi, Anh văn ký tự có thể thuận lợi chuyển đổi vi "tích tè" tín hiệu, nhưng là hắn gặp một cái đau đầu nan đề, hắn không biết như thế nào đem những..này tín hiệu thông qua số liệu tuyến truyền lại cho máy phát tin.
+
+ Điều này cần làm tinh tường những kiến thức cơ bản nhất về nguyên lý truyền tin, nhưng là Ngôn ngữ BASIC không có nội dung này.
+
+ Hắn bỏ ra đại lượng thời gian đến nghiên cứu vấn đề này, nhưng là nhưng vẫn không có đầu mối. Thẳng đến có một ngày, hắn theo một vị nghiệp dư vô tuyến điện bằng hữu chỗ đó đã nhận được như vậy một cái chương trình.
+
+ Cái này chương trình công dụng cùng LUS trước khi tư tưởng công dụng là giống nhau, hơn nữa có thể bình thường công tác, thuận lợi đem CW các loại bức báo phát đưa ra ngoài. Đối với LUS mà nói, là tối trọng yếu nhất cũng không phải cái này chương trình công năng, mà là biên soạn cái này chương trình ngôn ngữ.
+
+ Trước đó, hắn vẫn cho là máy vi tính lập trình tựu là BASIC lập trình, cho rằng trong máy vi tính có mà lại chỉ có BASIC một loại lập trình ngôn ngữ. Đối với máy vi tính tầng dưới chót đến cùng như thế nào công tác, hắn cũng không có một cái nào vô cùng rõ ràng lý giải.
+
+ Mà cái này phần mềm nhỏ hướng hắn mở ra máy vi tính tầng dưới chót nguyên lý đại môn.
+
+ Cái kia HAM bằng hữu chẳng những đem biên dịch tốt chương trình cho hắn, tới bổ sung còn có cái này phần mềm nhỏ dấu hiệu.
+
+ LUS kinh ngạc phát hiện, cái này chương trình cũng không phải do Ngôn ngữ BASIC biên soạn đấy, mà là một ít kỳ quái con số, vừa lúc mới bắt đầu hắn một chút cũng xem không hiểu, nhưng cái này cũng không có ảnh hưởng hắn đối với cái này tiến hành xâm nhập nghiên cứu hứng thú. Về sau hắn mới biết được, nguyên lai những..này con số là một loại thập lục phân được xưng là ngôn ngữ máy. Những..này con số, dựa theo cố định quan hệ, Nhưng rất dễ dàng đem hắn chuyển đổi thành một dãy chữ số gồm 0 và 1.
+
+ Mà "0" cùng "1" mới được là bản chất cơ bản nhất của ngôn ngữ máy.
+
+ Ngôn ngữ BASIC chỉ là thành lập trên cơ sở của ngôn ngữ máy, BASIC là một loại cao cấp ngôn ngữ, sở dĩ phát minh ra nó là để lập trình viên khỏi phải tốn công nhớ, giảm thiểu độ khó cho công việc lập trình.
+
+ Đạo lý này, tựu như là những cái kia thành ngữ điển cố đồng dạng, tuy nhiên chỉ có ngắn ngủn mấy chữ, lại khả năng bao hàm lấy một đại đoạn nội dung. Lập trình viên trước đó sớm có học qua những cái này "Điển cố", cho nên bọn hắn biên dịch phần mềm thời điểm, tựu như là tại ghi văn vẻ, tùy tâm sở dục mà sử dụng lấy những cái này thành ngữ điển cố. Nhưng là máy vi tính lại tương đối "Đần", nó không cách nào trực tiếp lý giải những cái này điển cố, phải thông qua "Trình biên dịch" loại này công cụ phiên dịch thoáng một phát, đem thành ngữ điển cố giải thích thành một loại ngôn ngữ mà máy tính có thể dễ hiểu, như thế nó mới hiểu được.
+
+ Lập trình viên thậm chí không cần quan tâm những cái này điển cố kỹ càng nội dung, như điển cố phát sinh thời gian địa điểm cùng liên quan đến đến cụ thể nhân vật, bọn hắn chỉ cần biết đại khái cái này điển cố có thể từ lúc nào sử dụng là được rồi. Dù sao còn có "Trình biên dịch" làm công việc phiên dịch, lập trình viên muốn nói gì nó đều có thể nói lại cho máy tính hiểu.
+
+ Chỗ tốt thì rất rõ ràng, lập trình viên có thể tiết kiệm đại lượng thời gian cùng tinh lực, thông qua sử dụng "Điển cố", Nhưng dùng rất nhanh chóng, có thể biên soạn ra chữ chương trình cần có.
+
+ Bất quá, cái này cũng có rất lớn tai hại. Bởi vì nếu như lập trình viên không biết những..này "Điển cố" chân tướng lời mà nói.., không cách nào làm cẩn thận. Tựu như là LUS trước đây vậy, hắn chỉ học qua BASIC, mà cũng không biết BASIC cuối cùng nhất đến cùng sẽ bị phiên dịch thành cái dạng gì máy móc mã, không biết trong đó số liệu truyền thâu chi tiết, tỉ mĩ, cho nên cũng tựu không cách nào biên soạn ra cái này chương trình.
+
+ Cái này trên thực tế là chỗ làm cho BASIC hạn chế đấy, bản thân nó thiết kế có chỗ thiếu hụt nên nó không cách nào thao tác những..này tầng dưới chót đồ vật.
+
+ Mà thông qua cái này phần mềm nhỏ, LUS đã biết nguyên lai tại Ngôn ngữ BASIC phía dưới, vẫn tồn tại một loại được gọi là "ngôn ngữ máy", mà phía dưới ngôn ngữ máy còn có “mã nhị phân”.
+
+ Khi biết ngôn ngữ này thì có thể trực tiếp giao tiếp với phần cứng rồi."0" là mở chốt ngăn ra, mà "1" thì là đóng chốt ngăn lại. Làm một cái thâm niên HAM , đối với loại này đơn giản mạch điện hắn vô cùng nhất quen thuộc bất quá.
+
+ Hắn bây giờ mới biết, nguyên lai nguyên lý hoạt động của máy tính đơn giản như vậy.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

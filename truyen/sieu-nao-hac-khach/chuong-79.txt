@@ -1,0 +1,79 @@
+Chương 79: Hỏa Chủng
+
+Tại trong lịch sử, đệ nhất khoản APPLE_II máy tính tại 1977 năm tháng 6 ngày 5 đưa ra thị trường, 1MHz6502 bộ xử lí, có được 4KB bộ nhớ cùng với dùng để đọc chương trình và số liệu băng từ .
+
+ 4K bộ nhớ? Lưu trữ thông tin bằng băng từ?
+
+ Không cần hoài nghi, ngay lúc đó bộ nhớ hoàn toàn chính xác chỉ có 4K, cái này vẫn so sánh đời thứ nhất APPLE muốn lớn hơn nhiều rồi.
+
+ Sử dụng băng từ với tư cách tồn trữ thiết bị, nguyên lý cùng âm nhạc băng từ không sai biệt lắm, chỉ có điều âm nhạc băng từ tồn trữ chính là mô phỏng tín hiệu, mà số liệu băng từ tồn trữ mà là những con số tín hiệu.
+
+ Bất quá Lâm Hồng trước mắt trong tay cái này đài máy móc, tồn trữ số liệu lại không phải băng từ, mà là sử dụng 5. 25 in cái đế đặt máy tính. Đây là 1978 năm cải tiến loại, bên ngoài tiếp thức 5. 25 tấc Anh nhuyễn khu DISK_II đã đem băng từ thay thế mất, đó là một thiên tài giống như xếp đặt thiết kế, mà khi sơ hắn người chế tạo Steven Wozniak sở dĩ muốn chính mình xếp đặt thiết kế như vậy một thứ gì, hoàn toàn là vì tiết kiệm tiền tiết kiệm thành phẩm, bởi vì bọn hắn lúc ấy gây dựng sự nghiệp thời điểm rất nghèo, cùng đến ngay cả mua một đài chính mình chế tác sản phẩm tiền cũng không đủ.
+
+ "Tiết kiệm tiền" là APPLE_II một cái trọng yếu xếp đặt thiết kế lý niệm, Wozniak sử dụng rất nhiều kỳ tư diệu tưởng cùng cao trào công trình kỹ thuật kỹ xảo đến thực hiện cả cái mục đích, cái này đài máy móc sử dụng nguyên linh kiện chủ chốt đều là ít nhất rẻ nhất cùng với trên thị trường thường thấy nhất đấy.
+
+ Tỷ như, cái này đài máy móc văn tự cùng hình vẽ hệ thống sử dụng tại lúc ấy đã thuộc quá hạn kết nối phương thức, nghe nói là Wozniak cho rằng như vậy có thể tiết kiệm một cái Chip.
+
+ Nhưng là, cái này máy tính đưa ra thị trường về sau, cũng rất nhanh thịnh hành toàn cầu, trở thành đệ nhất đài tại trên buôn bán lấy được cực lớn thành công cá nhân máy vi tính, đã bị phần đông máy vi tính kẻ yêu thích truy tìm cùng cải tiến.
+
+ "Sách đỏ" đại khái bảy mươi trang cũng không dày, nhưng là Lâm Hồng lại thấy rất chậm cũng rất cẩn thận.
+
+ Tuy nhiên hắn giờ phút này trong đầu đã đọc một bản sơ cấp từ điển, nhưng là trong đó vẫn có một ít từ đơn không biết, những..này từ đơn trên cơ bản đều là một ít gần đây vài chục năm mới xuất hiện chuyên nghiệp tính từ ngữ cùng viết tắt.
+
+ Bất quá, cái này cũng không ảnh hưởng hắn đọc, ngoài một tí chuyên nghiệp từ ngữ viết tắt, mặt khác từ đơn hắn căn cứ cao thấp văn ngay cả mông mang đoán cũng có thể biết đại khái ý tứ.
+
+ Cái này bản sổ tay tổng cộng phân bốn bộ phận.
+
+ Bộ phận thứ nhất tự nhiên là đối với cái này đài máy vi tính cơ bản giới thiệu, cái này bộ phận mới được là cho tuyệt đại đa số người sử dụng xem nội dung.
+
+ Bộ phận thứ hai thì là giới thiệu APPLE_II bên trong bản thân kèm theo INTEGER BASIC ngôn ngữ lập trình. Cái này ngôn ngữ là Wozniak tại một loại tên là Ngôn ngữ TINY_ BASIC trên cơ sở tiến hành ưu hóa một lần nữa thiết kế đấy, ngữ pháp tuy nhiên không sai biệt lắm, nhưng là tính toán tốc độ cùng công năng đều đã có rất lớn tăng lên. Wozniak tại xếp đặt thiết kế thời điểm, đem loại này ngôn ngữ chương trình trực tiếp lưu tiến vào máy móc ROM bên trong, như vậy cho dù cài lại hệ thống, Ngôn ngữ BASIC y nguyên còn ở bên trong, sẽ không mất đi.
+
+ Cái này bộ phận ngôn ngữ nội dung giảng phi thường kỹ càng, chẳng những có cơ bản ngữ pháp cùng quy tắc, còn có một chút chương trình ví dụ thực tế, lại để cho sơ học giả có thể đối với chiếu vào dấu hiệu đưa vào đi.
+
+ Cái thời kỳ này vô cùng nhiều chương trình, cũng phải cần sơ học giả một chữ mẫu một chữ mẫu gõ đi vào mới có thể chứng kiến hiệu quả. Đây là máy vi tính kẻ yêu thích niềm vui thú chỗ, nhưng là điều này hiển nhiên chỉ là ít người yêu thích, tuyệt đại bộ phận người đối với cái này căn bản không quan hệ, muốn bọn hắn tại máy vi tính trước ngồi trên nửa giờ đưa vào như vậy một đoạn dấu hiệu, sau đó cuối cùng nhất vận hành kết quả nhưng kết quả chỉ là mấy cái vòng tròn trên màn hình các loại, thì chắc những người đó phải điên lắm.
+
+ Bộ phận thứ ba cùng bộ 4 phân phân biệt kỹ càng giới thiệu APPLE_II cố kiện cùng phần cứng.
+
+ Cố kiện là ghi trong EROM( bộ lưu trữ chỉ đọc ) bên trong đích chương trình, thông tục lý giải tựu là "Cố hóa Software" . Càng nói đơn giản, cố kiện chính là phần mềm BIOS, nhưng lại cùng bình thường Software hoàn toàn bất đồng, nó là cố hóa tại mạch điện hợp thành bên trong chương trình dấu hiệu, phụ trách khống chế cùng cân đối mạch điện hợp thành công năng. Tỷ như hiển thị gì đó ra màn hình thì có hệ thống cố hóa Software, đối với máy bi tính điều khiển sắp xếp các ô màu trên màn hình và cho ra các hình cần hiển thị.
+
+ (Chữ cố ở trên kia tức là cố định, ý là những phần mềm đó được có định trên ROM không xóa được, có là những phần mềm cơ bản của máy tính, những phần mềm này chạy sau chương trình BIOS – Basic input output system, hệ thống xuất nhập dữ liệu cơ bản được chạy, chữ xuất nhập là đủ hiểu rồi, sau chương trình, các phần mềm cố hóa này được nạp vào, những chương trình này quản lý những tài nguyên phần cứng của máy tính, gồm những thiết bị input và output, từ đó mới có thể điều khiển máy tính thực thi những yêu cầu của người dùng. )
+
+ Không thể không nói, quyển sách này bao dung nội dung phi thường kỹ càng, Lâm Hồng hoàn toàn lâm vào trong đó không cách nào tự kềm chế.
+
+ Lúc trước hắn tiếp xúc đến vô tuyến điện kỹ thuật, đều hoàn toàn là vật lý cấp độ mạch điện thật thể, cho dù sóng vô tuyến điện không cách nào dùng mắt thường chứng kiến, nhưng cũng là một loại sự thật tồn tại đồ vật, có thể dùng thiết bị giám sát đến.
+
+ Nhưng là, hắn hôm nay tiếp xúc đến Software, lại một loại vô hình đồ vật.
+
+ Software cùng với ngôn ngữ văn tự đồng dạng, là nhân loại bịa đặt phát minh đi ra đấy.
+
+ Để cho nhất hắn cảm thấy kỳ diệu chính là, Software vận hành nhưng lại thành lập tại trên cơ sở phần cứng.
+
+ Software nghiễm nhiên đã trở thành cầu nối giữa người và máy, máy móc có vấn đề gì, có thể thông qua software nói cho người dùng, mà người muốn máy móc tiến hành thao tác, trực tiếp cùng Software "Nói một tiếng" là được rồi.
+
+ Lâm Hồng trước kia tại buổi tối nhàn rỗi thời điểm, tựu suy nghĩ qua về phương diễn mối quan hệ giữa người và động vật.
+
+ Khi còn bé, theo tin vỉa hè, hắn cho rằng linh hồn thật là tồn tại đấy, nhưng khi hắn nắm giữ tri thức ngày càng nhiều, loạn thất bát tao tạp thư cũng thấy nhiều hơn, cũng dần dần minh bạch, linh hồn tựa hồ là không tồn tại đấy, ít nhất chưa từng có người chứng thực qua.
+
+ Tuy nhiên hắn chưa từng có hệ thống học tập qua sinh vật học phương diện tri thức, nhưng hắn cũng mơ hồ có thể ý thức được ngôn ngữ cùng trí tuệ là nhân loại khác biệt với động vật trọng yếu nhân tố. Hơn nữa dần dần tạo thành một cái mơ hồ nhận thức, hắn cảm thấy ngôn ngữ cùng trí tuệ tựu tương đương với là người linh hồn.
+
+ Hôm nay, đem làm hắn hiểu rõ đến Software cơ bản nguyên lý về sau, hắn trong đầu đột nhiên toát ra một cái cùng loại ý niệm —— Software không phải là máy móc linh hồn sao?
+
+ Ý nghĩ này còn rất mơ hồ, chỉ là hắn trong đầu linh quang lóe lên, căn bản không có bất luận cái gì lý luận chèo chống, hoàn toàn là cảm giác của hắn mà thôi.
+
+ Bất quá, đây cũng là một khỏa Tiểu Hỏa chủng, từ giờ trở đi một mực thật sâu trú đóng ở đáy lòng của hắn, từ nay về sau một mực nương theo lấy hắn phát triển mà phát triển, cuối cùng nhất hình thành lửa cháy lan ra đồng cỏ xu thế.. Đương nhiên, đây là nói sau.
+
+ Đằng sau cố kiện cùng phần cứng bộ phận, có rất nhiều sơ đồ mạch điện cùng cơ bản nguyên lý, Lâm Hồng nhất thời bán hội thấy cũng không có gì đầu mối, không cách nào hoàn toàn lý giải, cho nên hắn chỉ là đại khái đơn giản quét thoáng một phát. Hiện tại cũng không nóng nảy, chờ hắn đem phía trước xem hết, lại quay đầu cẩn thận nghiên cứu.
+
+ Hắn đang tại đọc quyển sách này thời điểm, trên đường Tôn Vũ từng đã gọi điện thoại ra, hai người tại trong điện thoại trò chuyện trong chốc lát, Tôn Vũ nghe được Lâm Hồng kế tiếp vài ngày có thể sẽ đi theo mụ mụ đem Bắc Kinh du lãm một lần thời điểm, lập tức mãnh liệt yêu cầu cùng một chỗ đồng hành. Phụ thân của hắn có thể không có thời gian cùng hắn đi dạo Bắc Kinh. Hai người ước định tốt thời gian về sau, lúc này mới cúp điện thoại.
+
+ Tuy nhiên Lâm Hồng mới lần thứ nhất sử dụng điện thoại, bất quá lại không có bất kỳ chướng ngại tâm lý, phải biết rằng, hắn trước kia mỗi ngày đều tại đánh miễn phí "Quốc tế đường dài", điện thoại trong mắt hắn, quả thực quá đơn sơ rồi.
+
+ Hắn nhìn đồng hồ, đã nhanh tiếp cận năm giờ, mẫu thân hắn ra ngoài mua thức ăn vẫn chưa về.
+
+ Bụng của hắn đã sớm đói bụng đến chịu không được, đành phải đi đến đại sảnh đem trước khi đặt ở án mấy thượng quả táo miệng lớn bắt đầu ăn, trước kê lót bụng nói sau.
+
+ Hiện tại mọi sự đã chuẩn bị, chỉ còn chờ cơ hội.
+
+ Hắn đi vào trước bàn sách, lại một lần nữa khởi động APPLE_II, "Tích ——" thanh âm vang lên về sau, rất nhanh liền xuất hiện trước khi cái kia hắc đáy ngọn nguồn màu xanh lá hình ảnh.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

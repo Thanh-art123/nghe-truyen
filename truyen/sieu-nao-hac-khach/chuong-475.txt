@@ -1,0 +1,107 @@
+Chương 471: Lam Quân tính toán
+
+Thâm sơn hồng diệp Lý Ngọc Sơn điều tra nhìn một chút Đinh Hoa Huy kết quả, đối người học sinh này nói bày tỏ sâu sắc nhận đồng, đối phương tuy nhiên thả rồi một bàn như vậy Server ở phía trên , nhưng là lại tương đương với không có phóng. Bọn họ chỉ mở rồi 80 port , nhưng là lại từ cái này port bên trong dò xét không tới bất kỳ tin tức gì.
+
+ Bọn họ phòng thủ, so với mình cái này phương còn muốn càng thêm nghiêm mật .
+
+ Dĩ nhiên, có thể đụng phải đối thủ như vậy, Lý Ngọc Sơn cũng là cảm thấy rất là cao hứng, dù sao bọn họ tới nơi này một chuyến, nếu là cái gì thu hoạch cũng không có, đây chẳng phải là đến không rồi?
+
+ Lý Ngọc Sơn lại đem cái khác dò xét số liệu nhìn một chút, sau đó làm ra quyết định; "Nếu Server khó như vậy gặm, vậy trước tiên để ở một bên. Từ cái khác cá nhân máy tính bắt đầu, ta xem có vài đài đều giả là WINDOWS, hẳn là không khó bắt lại, xem một chút có thể hay không từ nơi này thành tựu đột phá khẩu."
+
+ . . .
+
+ Lâm Hồng tiếp tục tại điều chỉnh thử APACHE trình tự, lập các điểm ngắt ( Breakpoint ), theo dõi số hiệu.
+
+ Trên thực tế, hắn giờ phút này đã muốn có thể lợi dụng chỗ sơ hở này làm rất nhiều chuyện rồi.
+
+ Tỷ như, cơ bản nhất một điểm, thông qua giả tạo dị dạng tin nhắn tiến hành đệ trình, trực tiếp có thể vòng qua đối phương IP nghiệm chứng cơ chế, làm cho đối phương APACHE trình tự tiến vào trạng thái chết giả, khiến chỉ huy của bọn hắn hệ thống điều khiển lâm vào trạng thái tê liệt.
+
+ Nhưng là, làm như vậy, cũng không có ý nghĩa, tê liệt lúc sau, bọn họ vẫn là có thể một lần nữa khởi động, lúc tạm thời không thể truy cập mà thôi.
+
+ Hơn nữa, chỗ sơ hở này một khi lợi dụng, cũng không thể loại bỏ đối phương có thể hay không phát hiện, rất có thể đối phương phát hiện có chỗ sơ hở này tồn tại, liền có thể suy nghĩ trực tiếp sử dụng mới nhất APACHE phiên bản, hoặc là nghĩ biện pháp đem chỗ sơ hở này cho chắn, lấp, bịt.
+
+ Lâm Hồng muốn một bước đúng chỗ, trực tiếp đem chỗ sơ hở này giá trị lợi dụng lớn nhất hóa, đặt lần này tin tức đối kháng diễn tập thắng cục.
+
+ Hắn tiếp tục phân tích số hiệu, tình huống như thế, thật ra thì đã muốn rất ít xuất hiện.
+
+ Muốn là chính bản thân hắn một mình xâm nhập hệ khác thống. Hắn sẽ chọn dễ dàng hơn phương thức. Trực tiếp thông qua tầng dưới chót nhất lỗ hổng để đạt tới mục tiêu, đã mau lẹ lại thuận tiện, còn có thể không làm cho đối phương chú ý.
+
+ Nhưng là bây giờ là diễn tập. Nhiều người như vậy nhìn, hắn cũng không muốn vô cùng kinh hãi thế tục, cũng không muốn biểu hiện được cao hơn mọi người trình độ quá nhiều.
+
+ Lão Vương vẫn còn đang tại biên soạn hắn worm trình tự. Mặc dù chỉ là sửa, nhưng là cải biến có chút lớn rồi.
+
+ Nếu muốn đạt đến mục tiêu, chẳng những muốn lây nhiễm đối phương trình tự, ẩn tàng dấu vết, hơn nữa phải cần có upload cùng download chức năng, cái này đề cập đến văn kiện truyền tải hiệp nghị. Lão Vương mặc dù đối với những thứ này bộ phận kỹ thuật đều tương đối quen thuộc, nhưng là muốn đem những nội dung này chỉnh hợp, đã cảm thấy có chút khó giải quyết rồi.
+
+ Thời gian liền như vậy từng giây từng phút đi qua.
+
+ Song phương càng không ngừng lẫn nhau thử dò xét, sau đó làm một ít không liên quan đau khổ hồng thủy công kích..
+
+ Hai bên đều có cao thủ. Phòng thủ tất cả cũng rất nghiêm mật , mấy ngày đi qua, song phương đều không có gì tiến triển.
+
+ Âu Dương Sở Sở tại diễn tập tối hôm đó liền đi trở về. Nơi này cách Lam Quân căn cứ cũng không xa. Nàng qua lại đều rất dễ dàng.
+
+ Lâm Hồng hiện tại tại tham gia diễn tập, cũng không có thời gian để ý nàng. Nàng vội vàng trở về. Đem lần này từ Lâm Hồng chỗ ấy học được đồ tổng kết một chút, sau đó cho bọn hắn nghiên cứu trung tâm viết một phần báo cáo, đề cử nghiên cứu trung tâm bắt đầu trọng điểm nghiên cứu LINUX hệ thống, cùng Lâm Hồng công ty thành lập hợp tác lui tới.
+
+ Trong khoảng thời gian này xuống tới, Lâm Hồng cùng lão Vương căn bản đều ở cùng nơi vượt qua, cùng nhau ăn cơm, làm việc với nhau, thậm chí cũng tại cùng một cái túc xá. Hai người bọn họ trong lúc đó chung sống được cũng tương đối quen thuộc rồi.
+
+ Đối với lão Vương tình huống, Lâm Hồng cũng có sở hiểu rõ, do đó càng phát ra đối với cái này tuổi hơn bốn mươi trung niên nam nhân bội phục không dứt.
+
+ Lão Vương trên thực tế tại 38 tuổi thời điểm mới bắt đầu chính thức học tập máy vi tính, trước đó, hắn vẫn luôn là làm quang cơ điện thiết kế cùng công khống phần mềm thiết kế, chủ yếu tiếp xúc đều là máy móc thiết bị.
+
+ Mà một lần vô tình, hắn mới có thể tiếp xúc máy vi tính, sau đó liền càng không thể thu thập, bắt đầu tiến hành tự học. Sau lại lại tại trên tạp chí thấy được một thiên có liên quan máy vi tính Virus đưa tin, lại một đầu đâm vào rồi phản Virus nghiên cứu lĩnh vực trong đó, ngắn ngủn hai ba năm thời gian bên trong, liền trở thành cái này lĩnh vực số một số hai chuyên gia.
+
+ Vừa mới bắt đầu thời điểm, lão Vương là miễn phí nghĩa vụ biên soạn các loại Virus chuyên sát công cụ, cung người khác download cùng phim âm bản, sau lại phát hiện như vậy chuyên sát công cụ một đám đi tới lại bản sao thật sự là quá phân tán, cho nên hắn dứt khoát đem những thứ này chuyên sát công cụ tổng thể ở một cái phần mềm trong đó, liền tạo thành hắn hiện tại cái công ty này chủ đánh sản phẩm —— có thể đồng thời sát mười mấy loại Virus sát độc trình tự.
+
+ Lão Vương chuyện xưa, đích xác là một cái vô cùng dốc lòng chuyện xưa.
+
+ Rất nhiều người, đều cảm giác mình số tuổi quá lớn rồi, không thích hợp học tập máy vi tính loại này mới phát chỉ là cùng kỹ thuật, coi như học cũng học không tinh, lão Vương lại dùng sự thực phản bác bọn họ tính trơ cùng tiếp lời, chứng minh chỉ cần có tâm, coi như là phía trước cho tới bây giờ chưa có tiếp xúc qua máy vi tính người, cũng là có thể tại trong đoạn thời gian trở thành cao thủ.
+
+ Lâm Hồng cùng lão Vương vừa ăn xong bữa ăn sáng trở lại phòng máy, liền nghe được tất cả mọi người tại nghị luận rối rít.
+
+ "Thật giống như chuyện gì xảy ra." Lão Vương hơi sững sờ.
+
+ Lúc này, tiểu Tưởng bước nhanh tới; "Lão Vương, Lâm Hồng đồng chí, các ngươi đã tới, đội trưởng nói cho các ngươi sau khi đến, phải đi một chuyến phòng làm việc của hắn."
+
+ Tiền đội trưởng văn phòng, thật ra thì chính là cách vách một cái phòng đơn, đơn giản thu thập một chút, thả rồi một cái bàn, hành động phòng làm việc tạm thời, bình thời dùng để tiến hành tự mình nói chuyện dùng.
+
+ Lâm Hồng cùng lão Vương cũng không biết rốt cuộc chuyện gì đã xảy ra, có chút không giải thích được đi vào Tiền đội trưởng văn phòng, nhìn thấy sắc mặt của hắn không phải là rất tốt nhìn.
+
+ Lão Vương; "Tiền đội trưởng, ngươi tìm chúng ta?"
+
+ Tiền đội trưởng gật đầu; "Chúng ta máy móc bị Lam Quân cho công hãm rồi."
+
+ Lời của hắn, khiến Lâm Hồng cùng lão Vương liếc nhau một cái, rất là ngoài ý muốn, đồng thời lại rất kỳ quái.
+
+ "Ngươi là nói. . . Bọn họ công chiếm chúng ta Server?" Lâm Hồng nghi ngờ hỏi.
+
+ Lão Vương cũng nói; "Chúng ta Server chỉ mở rồi 80 port, hơn nữa cài đặt vô cùng nghiêm khắc quyền hạn nghiệm chứng, đối phương hẳn là sẽ không thuận lợi như vậy, chẳng lẽ bọn họ kỹ thuật mạnh như vậy?"
+
+ Tiền đội trưởng lắc đầu; "Không phải là Server. Server vẫn là thật tốt, ta là nói cá nhân máy tính. Chúng ta thật tốt mấy đài cá nhân máy tính cũng bị đối phương thành công xâm nhập rồi, ngay tại các ngươi ăn điểm tâm thời điểm."
+
+ Nghe được lời của hắn, Lâm Hồng trong lòng vừa nghĩ, nói; "Ngươi là nói cái kia mấy đài lắp đặt rồi windows máy móc?"
+
+ Tiền đội trưởng sắc mặt như cũ không phải là rất tốt nhìn được gật đầu.
+
+ Lâm Hồng thấy thế trái lại không có làm sao cảm thấy bất ngờ rồi.
+
+ Hắn đối với cái này sớm có chuẩn bị tâm tư.
+
+ Cái kia mấy đài lắp đặt có WINDOWS máy móc, là có Lưu Huy cái kia gà mờ phụ trách đánh mụn vá, Lâm Hồng đối với hắn căn bản cũng không có ôm cái gì hy vọng. Dĩ nhiên, cũng không có thể đem trách nhiệm hoàn toàn đẩy tới trên người của hắn, WINDOWS hệ thống, bản thân liền không thế nào an toàn, nổi danh lỗ hổng nhiều. Microsoft công ty, đem trọng tâm đặt ở cải tiến người sử dụng thể nghiệm cùng tinh mỹ Giới diện phía trên, tại an toàn phương diện thì có điều thiếu thốn, hoặc là nói tạm thời không có rất coi trọng.
+
+ Lâm Hồng cùng lão Vương cũng biết cái này mấy đài máy móc là cái không an toàn nhân tố, bất quá phòng ngự của bọn họ làm được rất tốt, coi như cái này mấy đài máy móc có vấn đề, cũng không ảnh hưởng đại cục, cũng là không có đi quản chuyện này, dù sao những thứ kia chỉ thói quen dùng WINDOWS hệ thống người, hay là muốn dùng, cũng không thể để cho bọn họ trực tiếp rời khỏi lần này diễn tập.
+
+ Hai người bọn họ có chút kỳ quái, Tiền đội trưởng vì chuyện này không cần thiết như vậy buồn bực đi? Mấy đài cá nhân máy tính mà thôi, bị đen liền đen, không liên quan lớ lắm.
+
+ Tiếp theo, nghe Tiền đội trưởng lời nói, bọn họ lúc này mới chợt hiểu hiểu ra, thầm hô đối phương thật đúng là dùng bất cứ thủ đoạn tồi tệ nào, quả thực quá hèn hạ.
+
+ Nguyên lai, mấy ngày qua, song phương đều không có gì tiến triển, Lam Quân bên kia tựa hồ có chút nóng nảy.
+
+ Cho nên, bọn họ sử dụng một cái quỷ kế, cố ý hướng trọng tài bộ trách cứ Hồng Quân, nói bọn họ Server có vấn đề, không tuân theo rồi diễn tập quy tắc.
+
+ Cho nên, trọng tài bộ đặc biệt phái người tới đây điều tra tình huống.
+
+ Vừa lúc đó, Lam Quân đột nhiên phát động công kích, liên tiếp đem Hồng Quân phòng máy cái này mấy đài lắp đặt có WINDOWS hệ điều hành máy tính cho xâm nhập, hơn nữa phá hư hệ thống văn kiện đưa đến không cách nào mở máy.
+
+ Bọn họ mục đích làm như vậy, là vì tại trọng tài nhân viên trước mặt biểu hiện một chút, do đó đạt được thêm điểm. Dù sao, song phương đều không có chút nào tiến triển, bọn họ có như vậy một cái tiểu chiến quả, cũng có thể nổi bật bọn họ so Hồng Quân muốn càng lợi hại hơn rồi.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

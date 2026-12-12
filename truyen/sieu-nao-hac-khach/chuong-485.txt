@@ -1,0 +1,81 @@
+Chương 481: Mạng lưới bom nguyên tử
+
+Máy vi tính từ sự ra đời của hắn, chính là vi Nhân loại mà phục vụ, làm người nhóm cung cấp các loại tiện lợi , trợ giúp cùng phụ trợ mọi người hoàn thành công tác, vì mọi người cung cấp giải trí. . vv.. vv.
+
+ Cho nên, máy vi tính các loại chức năng, cũng bị xưng là phục vụ, mà cường đại máy vi tính, dùng để cung cấp các loại chức năng cùng phục vụ, cũng bị xưng là server.
+
+ Tại máy vi tính trong lĩnh vực, cự tuyệt phục vụ, cũng không phải là chủ động hành động, mà là bị động, ý là, cái khác người khiến máy vi tính cự tuyệt phục vụ, mà không phải máy vi tính chính mình chủ động cự tuyệt phục vụ.
+
+ Cự tuyệt phục vụ, danh như ý nghĩa, chính là Hacker, bao gồm mũ trắng hoặc là mũ đen, khiến mục tiêu cự tuyệt cho người khác cung cấp phục vụ, có rất nhiều phương thức có thể đạt đến loại này mục đích.
+
+ Thường thấy nhất, chính là lợi dụng số liệu gió lốc hồng thủy công kích, cũng tiếp xúc ba lần nắm tay lỗ hổng, khiến server kết nối sạn chất đầy, kết quả cái khác người bị chèn ép ở bên ngoài, căn bản không cách nào thành lập kết nối.
+
+ Trừ lần đó ra, còn có thể trực tiếp khiến server đình chỉ, chết máy, hoặc là trở nên cực kỳ chậm chạp, không cách nào kết nối bên trên.
+
+ Dĩ nhiên, trừ bỏ đối máy vi tính trực tiếp công kích, công kích cái khác mạng lưới thiết bị cũng có thể đạt đến cái mục đích này.
+
+ Tỷ như hiện tại Lâm Hồng sắp sửa tiến hành, đối Bộ định tuyến tiến hành công kích, cũng có thể khiến server cự tuyệt phục vụ, hơn nữa còn là thẳng thắn nhất, trực tiếp đem đối phương server ngắt kết nối mạng kết nối.
+
+ Cùng phía trước giống nhau, Lâm Hồng bắt đầu xây dựng một cái tương đối đặc biệt gói dữ liệu, chỉ bất quá, cái này gói dữ liệu cũng không phải là bình thường IP gói dữ liệu, mà là đặc biệt dùng cho biên giới Gateway hiệp nghị truyền bá.
+
+ Loại này gói dữ liệu, thuộc về trực tiếp tại internet bên trên Gateway máy chủ trong lúc đó trao đổi tuyển đường tin tức số liệu, dưới tình huống bình thường, người bình thường căn bản tiếp xúc không tới loại này gói dữ liệu, bởi vì những thiết bị này, đều là trực tiếp dùng cho trọng yếu cơ cấu trong lúc đó tiến hành truyền tin.
+
+ Lâm Hồng sở xây dựng cái này gói dữ liệu, muốn so bình thường BGP gói dữ liệu lớn hơn một chút, hơn nữa các cái số liệu cách thức trong lúc đó di chuyển vị trí tiến hành chếch đi.
+
+ Đây là Lâm Hồng cố ý làm như vậy, loại này dị dạng gói dữ liệu. Sẽ trước lấy mảnh nhỏ hình thức truyền bá đi qua, sau đó lại tại Cisco Systems Company Bộ định tuyến cái kia một mặt một lần nữa tổ hợp, nhưng là, bởi vì Lâm Hồng cố ý cài đặt phi pháp chếch đi lượng. Tổ hợp thời điểm, sẽ gặp xảy ra vấn đề, bởi vì Cisco Systems Company Bộ định tuyến tại xử lý loại này số liệu thời điểm, cũng không có tương ứng cơ chế.
+
+ Lâm hồng phía trước trải qua khảo nghiệm, gặp phải loại này gói dữ liệu, Cisco Systems Company Bộ định tuyến biết sử dụng rất nhiều tài nguyên dùng với xử lý tình huống như thế, do đó tiến vào đình chỉ trạng thái. Cự tuyệt phục vụ.
+
+ Bởi vì phía trước đối với cái này đã muốn nghiên cứu qua thật lâu, gói dữ liệu xây dựng quá trình tiến triển được vô cùng thuận lợi, cũng rất cấp tốc, Lâm Hồng vẻn vẹn tiền phí tổn rồi không tới năm phút, liền tỉ mỉ xây dựng một cái mập mạp gói dữ liệu, sau đó, hắn đem điều này gói dữ liệu phục chế rồi rất nhiều lần, một lát liền xây dựng rồi một nhóm lớn như vậy gói dữ liệu.
+
+ So sánh với cái khác gói dữ liệu đến. Loại này gói dữ liệu chính là một cái tiểu mập mạp, thể tích muốn so cái khác gói dữ liệu lớn hơn rất nhiều.
+
+ Lâm Hồng mở ra một cái tiểu công cụ phần mềm, lựa chọn đối phương Bộ định tuyến IP. Sau đó đưa vào mệnh lệnh, bắt đầu hướng đối phương Bộ định tuyến gửi đi loại này số liệu, như nhau ban đầu, Mỹ quốc Không quân phi công Tibbetts nhấn xuống "Tiểu mập mạp" bom nguyên tử đưa lên cái nút.
+
+ "Tiểu mập mạp" gói dữ liệu liên tục không ngừng từ Lâm Hồng trong máy vi tính gửi đi đi ra ngoài, mục tiêu —— Lam Quân Bộ định tuyến mười mấy giây đồng hồ lúc sau, Lam Quân tin tức đối kháng đại đội phòng máy liền cảm nhận được uy lực của nó.
+
+ "Triệu đội trưởng, chúng ta mất kết nối mạng rồi, tất cả mọi người liền không vào được mạng." Một gã tin tức đối kháng quan quân giống như Lam Quân tin tức đối kháng đại đội Triệu đội trưởng báo cáo.
+
+ Triệu đội trưởng so sánh với Hồng Quân Tiền đội trưởng mà nói xuất thân muốn tốt hơn một điểm, hắn tốt nghiệp ở Quốc phòng khoa kỹ đại học, có máy vi tính ứng dụng chuyên nghiệp thạc sĩ học vị. Cái này văn bằng, tại toàn bộ quân khu đều là số một số hai.
+
+ Nghe được thủ hạ chính là báo cáo, Triệu đội trưởng lập tức đi tới Lý Ngọc Sơn bên người.
+
+ Lần này tin tức đối kháng diễn tập, trên thực tế vẫn là từ Lý Ngọc Sơn chủ đạo, dù sao hắn trình độ cùng tư lịch còn tại đó, liền hắn cái này Quốc phòng khoa kỹ đại học thạc sĩ nghiên cứu sinh đều chỉ có thể dựa vào bên trạm.
+
+ Triệu đội trưởng hỏi; "Lý lão sư. Là tình huống nào?"
+
+ Lý Ngọc Sơn từ lâu phát hiện cái vấn đề này, đang tại tiến hành nghiên cứu.
+
+ "Trước mắt đến xem, tựa hồ là Bộ định tuyến có vấn đề . Khả năng là do ở đối phương công kích, tạo thành mạng lưới không ổn định, mà đưa đến Bộ định tuyến cũng ra rồi điểm tật bệnh. Tiểu Đinh, anh đi Restart một chút Bộ định tuyến."
+
+ Lý Ngọc Sơn hiện tại căn bản không có ý thức được, đây là bởi vì Hồng Quân cái kia phương đặc biệt nhằm vào Bộ định tuyến tiến hành công kích, suy nghĩ của hắn vẫn còn có chút quán tính, đối mặt tình huống như thế, theo thói quen cho là có thể là Bộ định tuyến bản thân không ổn định trục trặc.
+
+ Nhưng mà, Gà vàng Tiểu Đinh ấn xuống Bộ định tuyến REBOOT phím lúc sau , chờ đợi một phút đồng hồ chừng thời gian, Lý Ngọc Sơn như cũ phát hiện hoàn toàn PING bất đồng Gateway IP, hắn chân mày không khỏi nhíu lại.
+
+ "Chẳng lẽ là Bộ định tuyến hỏng mất rồi?" Triệu đội trưởng cũng là hiểu công việc người, nhìn thấy tình huống như thế, không khỏi nói ra phán đoán của mình.
+
+ "Có khả năng này." Lý Ngọc Sơn có chút không xác định gật đầu.
+
+ Hắn chạy đến Bộ định tuyến trước mặt, điều tra nhìn một chút Bộ định tuyến chỉ thị đèn, trong lúc đó phía trên trục trặc đèn chợt lóe chợt lóe, biểu hiện trước mắt Bộ định tuyến cũng không có bình thường công tác.
+
+ Hắn lần nữa Restart một chút, kết quả trục trặc đèn biểu hiện trong chốc lát bình thường, tiếp theo lại bắt đầu biến sắc rồi.
+
+ Lý Ngọc Sơn đang muốn xác nhận Triệu đội trưởng phán đoán thời điểm, học sinh của hắn Đinh Hoa Huy lúc này đi tới, báo cáo nói; "Lý lão sư, phía dưới mấy người thuộc hạ đơn vị, cũng phản ứng bọn họ mạng lưới đã muốn tách ra rồi."
+
+ "Nga?" Lý Ngọc Sơn nghe vậy không khỏi kinh ngạc nhìn Đinh Hoa Huy, trên mặt vẻ mặt giật mình "Đều tách ra rồi mạng lưới?"
+
+ Đinh Hoa Huy gật đầu; "Đúng vậy a, đã có hai cái địa phương gọi điện thoại đã tới."
+
+ Hắn vừa dứt lời, bên kia điện thoại lại vang lên rồi.
+
+ Lần này, là Lam Quân bộ chỉ huy đánh tới, bên kia trở lại, bọn họ mạng lưới cũng đã không thông.
+
+ "Cái này. . ." Lý Ngọc Sơn không khỏi triệt để ngây ngẩn cả người "Đây chẳng lẽ là công kích của đối phương?"
+
+ Đinh Hoa Huy kinh ngạc nói; "Cái này rất không có khả năng đi? Làm sao có thể trong nháy mắt liền đem nhiều như vậy Core network làm tê liệt rồi?"
+
+ Mà trên thực tế, Đinh Hoa Huy cũng không biết, ở hắn nói những lời này thời điểm, toàn bộ quân khu mạng lưới giờ phút này đã hoàn toàn tê liệt, bao gồm Lâm Hồng chính bọn hắn mạng lưới tiết điểm, cũng trong lúc bất chợt là đi rồi đáp ứng.
+
+ Hơn nữa, nếu như đem mỗi một cái Bộ định tuyến đều xem là mạng lưới tiết điểm bên trong một chiếc đèn lời nói, giây phút này, toàn bộ Bắc J quân khu mạng lưới đèn sáng đang lấy cực nhanh tốc độ dập tắt, Lâm Hồng phía trước gửi đi đi ra ngoài những thứ kia "Tiểu mập mạp" gói dữ liệu, giống như thật sự giống như mạng lưới bom nguyên tử một loại, lấy Lam Quân tin tức đối kháng đại đội làm trung tâm, trực tiếp nổ tung, trong nháy mắt phóng xạ đến chung quanh cái khác mạng lưới, hơn nữa lấy vài miếng đất tốc độ lan tràn ra. . .
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

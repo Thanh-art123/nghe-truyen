@@ -1,0 +1,123 @@
+Chương 210: Đồng Ý
+
+Lâm Hồng đầu tiên chỉnh sửa chính là cấu trúc của BASH, đem trọn cái cấu trúc chỉnh sửa hoàn tất về sau, tốc độ cũng nhanh hơn, có thể nói, nền tảng đã tạo tốt rồi, thì tốc độ làm việc cũng nhanh.
+
+ Sau khi chỉnh sửa cấu trúc, Lâm Hồng lập tức sử dụng thử lệnh biểu hiện danh mục LS, Mặc dù chỉ là một lệnh đơn giản nhưng ẩn chứa trong đó rât phức tạp, tỷ như tăng thêm tham số có thể sắp xếp theo bất đồng phương thức biểu hiện các loại.., tạm thời còn không có thực hiện.
+
+ "Đem BASH chỉnh sửa xong, sau đó lại đem lại đem GCC chỉnh sửa lại, như vậy, như vậy là có thể biên dịch ở LINUX mà không cần biên dịch ở MINIX nữa rồi."
+
+ Lâm Hồng thoả mãn gật đầu, cái này buổi tối thu hoạch không nhỏ, hắn cho tới bây giờ mới có lòng tin sẽ có một ngày hiểu rõ về hệ điều hành, trước kia vẫn cảm thấy hệ điều hành rất thần bí, bởi vì không cách nào tìm tòi nghiên cứu bên trong vận hành cơ chế, hiện tại triệt để hiểu rõ về sau, phát hiện chỉ cần tốn hao đầy đủ thời gian cùng tinh lực, sẽ có một ngày tìm hiểu hết về nó.
+
+ Xem nhìn thời gian, đã hơn sáu giờ, Lâm Hồng thoát khỏi hệ thống, tắt máy máy vi tính, đi tới bên cạnh cửa sổ, mở cửa sổ ra hít vài hơi thật sâu không khí mát mẻ.
+
+ Tính toán thời gian, chính mình đến nước Mỹ đã hơn hai tháng, nhưng là hai tháng này ra, hắn cảm giác mình thật sự phát triển không ít.
+
+ Hiện tại Lâm Hồng, đã không còn là lúc trước vừa mới bước ra biên giới thời điểm sững sờ tiểu tử, vô luận kiến thức hay là tri thức, đều đã có rất lớn tăng trưởng.
+
+ "Xem ra, quyết định đến nước Mỹ làm trao đổi sinh, đích thật là cái sáng suốt quyết định."
+
+ Lâm Hồng suy nghĩ một chút, cầm lấy điện thoại quyết định gọi về nhà. Giờ phút này Trung Quốc bên kia đúng là buổi tối, cơ bản đều ở nhà. Hắn đầu tiên gọi cho là mẹ của hắn Phùng Uyển.
+
+ Tuy nhiên bình thường đều có trò chuyện, nhưng là Phùng Uyển vẫn đối với Lâm Hồng gọi điện thoại tới cảm thấy cao hứng phi thường, nàng tựa hồ hỏi không hết việc, từ sinh hoạt đến học tập.
+
+ Tuy nhiên hiện tại bọn hắn khoảng cách xa xôi, nhưng là mẹ con bọn hắn quan hệ của hai người lại càng thêm thân mật. Đã rất giống là gia đình bình thường mẫu tử nói chuyện.
+
+ Trò chuyện trong chốc lát, Lâm Hồng suy nghĩ một chút, vẫn là quyết định đem chính mình đem độc quyền bán đi sự tình nói cho mẫu thân
+
+ "Mẹ, còn nhớ rõ Cook giúp ta xin cái kia độc quyền sao?"
+
+ "Nhớ rõ ah. Làm sao vậy? Đúng rồi, ngươi cũng nên đi gặp hắn nha?"
+
+ "Ân, gặp rồi. Là như thế này đấy, có một cái công ty đối với ta cái này độc quyền rất cảm thấy hứng thú, đưa ra một giá vừa ý, vì vậy ta liền đem độc quyền bán đi. Tổng cộng bán đi.."
+
+ "Nhanh như vậy tựu bán đi? Cái kia không tệ ah." Phùng Uyển không đợi Lâm Hồng nói bao nhiêu tiền, tựu đã cắt đứt hắn mà nói, "Ta lúc đầu còn tưởng rằng Cook chỉ là nhất thời tâm huyết dâng trào nha, không nghĩ tới thật đúng là có công ty vừa ý cái kia kỹ thuật."
+
+ "Mẹ, ngươi hãy nghe ta nói hết, cái này độc quyền, ta cuối cùng bán được .."
+
+ "Tiểu hồng. Ngươi bán đi bao nhiêu mụ mụ mặc kệ, tiền này đều là tiền của ngươi, ngươi giữ lại dùng a." Phùng Uyển rất là sảng khoái nói, "Cho dù bán đi 10.000 đôla, cũng không cần phải cùng mụ mụ báo cáo. Khó trách ngươi những ngày này luôn nói tiền của mình đủ, tiểu Hồng, bình thường đừng quá tiết kiệm, có cần thì cứ dùng, hết thì báo mụ mụ, mụ mụ lại gửi qua. Hoặc là, ngươi trực tiếp đi tìm Mộ Tư Đồng a di, nàng là tiểu phú bà nha.."
+
+ Lâm Hồng mấy lần thử nói cho mẫu thân giá bán, chính mình thế mà có thể bán được 12 triệu đôla, Nhưng là đối phương vẫn không có cho hắn cơ hội, vừa nhắc tới đến tựu thao thao bất tuyệt. Cuối cùng, Lâm Hồng vẫn là buông tha cho, việc này sau này hãy nói a, dù sao mẫu thân cũng không thiếu tiền dùng, sau này có cơ hội lại nói.
+
+ Cúp điện thoại về sau, Lâm hồng gọi vào nhà máy của phụ thân, bất quá là một người khác nghe đấy, hắn nói xưởng trưởng đi xưởng rồi, nhất thời không có ở văn phòng, Lâm Hồng đành phải cúp điện thoại.
+
+ Lâm Xương Minh xẻ gỗ nhà máy tại năm nay lợi nhuận rất không tệ, hắn một mực loay hoay chân không chạm đất, để cho tiện liên hệ nghiệp vụ, một tháng trước hắn tại văn phòng cũng trang bị một bộ điện thoại.
+
+ Những ngày này, Lâm Hồng ngược lại là cùng hắn gọi qua hai lần, đều là đối phương gọi tới, hắn gọi tới văn phòng thường xuyên không có người.
+
+ Tiếp theo Lâm Hồng lại cho sư phụ ngắn ngủi mà hàn huyên trò chuyện. Đơn giản là tâm sự bình thường luyện công thời điểm chính mình cảm ngộ đến một ít tâm đắc, hai người bọn họ cùng chủ đề tương đối ít, chỉ có công phu. Hơn nữa bởi vì Lâm Hồng là gọi đường dài, Tôn Cảnh sợ tốn tiền của hắn, mỗi lần trò chuyện đều rất nhanh, hơi nói vài câu tựu thúc giục Lâm Hồng tắt điện thoại. Dùng hắn lời nói, chỉ cần Lâm Hồng trong nội tâm còn nhớ rõ hắn cái lão già này là được rồi, không cần thường xuyên gọi điện thoại.
+
+ Bất quá lúc này đây, Tôn Cảnh Thái lại để cho Lâm Hồng nhắn cho hắn Đại sư huynh Trương Thừa một câu, nói đồng ý Trương Thừa ở nước ngoài một lần nữa mở quán thụ đồ, hắn muốn như thế nào thì dạy như thế đó, chỉ cần đối phương có thể phù hợp tổ sư gia lập hạ đích quy củ, mặc kệ đối phương là người Châu Á còn là người ngoại quốc, đều không sao cả.
+
+ Về phần Trương Thừa theo như lời đấy, muốn học Lý Tiểu Long lập phái khác, Tôn Cảnh Thái cũng không có ý kiến, yêu cầu duy nhất tựu là thừa nhận chính mình một chi là từ Hình Ý phân ra, bái đồng dạng tổ sư.
+
+ Tôn Cảnh Thái tại trong điện thoại cảm thán, hiện tại người trẻ tuổi đều tâm tình nóng nảy, quả thực một đời không bằng một đời.
+
+ Lâm Hồng nghe lời của hắn, truy vấn một chút mới biết. Nguyên lai, trước đó vài ngày, kinh thành Hình Ý Môn người đến, đều là Dương gia người trẻ tuổi. Sở dĩ tới, là vì Hình Ý Môn môn chủ thay người rồi, tân nhiệm môn chủ đúng là lão môn chủ con thứ ba Dương Phàm. Mà Tôn Cảnh Thái là trước mắt Hình Ý Môn bối phận cao nhất một vị, Hình Ý Môn thay chủ, tự nhiên phải đến cùng hắn nói một tiếng.
+
+ Bất quá, Lâm Hồng nghe được sư phụ đối với cái này tân môn chủ cảm thấy phi thường thất vọng.
+
+ An ủi sư phụ vài câu, Lâm Hồng cúp điện thoại.
+
+ Lâm Hồng bấm Kevin điện thoại, nói vài câu về sau, liền lại nói hắn đưa điện thoại di động chuyển cho Đại sư huynh Trương Thừa.
+
+ "Paul, ngươi tốt, ta là STONE."
+
+ Lâm Hồng đối với Kevin xưng hô vẫn là hắn thân phận mới, đây là sợ có người nghe lén điện thoại của bọn hắn, bại lộ Kevin thân phận.
+
+ "Ngươi tốt. Nghĩ như thế nào gọi điện thoại cho ta?"
+
+ "Ta có chuyện tìm sư huynh của ta, hắn có ở bên cạnh ngươi không? Nếu như có mà nói vậy phiền toái ngươi đưa điện thoại di động giao cho hắn, được không nào?"
+
+ "Không có vấn đề, chúng ta vừa lúc ở cùng một chỗ."
+
+ "Này? Tiểu Hồng sao?"
+
+ "Đúng vậy, sư huynh."
+
+ "Ngươi cú điện thoại này tới quả thực quá kịp thời rồi, ngươi không gọi cho ta, ta cũng muốn điện thoại cho ngươi đấy. Nói cho ngươi biết một cái tin tức tốt, ngày mai chúng ta võ quán mới muốn khai trương!"
+
+ "Nhanh như vậy?" Lâm Hồng hơi sững sờ.
+
+ "Đúng vậy a. Tiểu sư đệ, ngươi xế chiều hôm nay cứ tới đây a, ngày mai ngươi tới giúp sư huynh ta trấn ở đây đấy. Hai ngày hôm nay vì võ quán sự tình, ta thật sự là bận quá rồi, rõ ràng ngay cả cái này đều quên mất, thật sự là váng đầu."
+
+ "Được rồi." Lâm Hồng ngẫm lại, buổi chiều đi qua cũng còn kịp, dù sao hôm nay là thứ sáu, buổi chiều vừa vặn không có lớp, coi như là có tiết thì cũng kịp, dù sao buổi chiều hai ba giờ tựu đã về.
+
+ "Sư huynh, hôm nay ta cho sư phụ gọi điện thoại tới, hắn nhắn cho ngươi một việc."
+
+ "Ah? Ngươi mau nói cho ta biết!" Trương Thừa lộ ra có chút vội vàng. Đoạn trước thời gian, hắn cho sư phụ gọi qua một lần điện thoại, đem ý nghĩ của mình cho sư phụ nói tất cả một lần, kết quả bị sư phụ mắng cẩu huyết xối đầu.
+
+ Bất quá, Tôn Cảnh Thái phản đối, cũng không có bỏ đi quyết tâm của hắn, hắn dứt khoát không quan tâm rồi, quyết định tiền trảm hậu tấu. Mà trên thực tế, trong lòng của hắn đối với sư phụ ý kiến thật là coi trọng đấy. Dù sao hắn từ nhỏ sẽ không có phụ thân, sư phụ tựu tương đương với là phụ thân của hắn.
+
+ "Sư phụ triệt để minh bạch, đồng ý ngươi khai mở tân võ quán. Nhưng là có một điểm, ngươi phải thừa nhận xuất từ Hình Ý Quyền, cùng Hình Ý đồng dạng, bái cùng một cái tổ sư! Đây chính là hắn ý tứ."
+
+ "Thật tốt quá!" Trong nội tâm tâm thần bất định Trương Thừa lập tức đại hỉ, "Sư phụ hắn rốt cục đã đáp ứng! Ha ha ha.."
+
+ Cười to một hồi về sau, Trương Thừa nói tiếp; "Tiểu sư đệ, ta đây bề bộn nhiều việc, tựu không với ngươi nhiều lời. Xế chiều hôm nay, ngươi nghĩ biện pháp ngồi xe tới, ở Boston có trực tiếp đến New York xe buýt, ngươi sau khi tới một lần nữa cho Paul gọi điện thoại, ta lại để cho người đi đón ngươi."
+
+ Nói xong, Trương Thừa liền cúp điện thoại.
+
+ Khi Lâm Hồng rửa mặt xong thời điểm, Arthur cũng rời giường.
+
+ Dưới bình thường tình huống, trừ phi một ngày trước buổi tối ngủ quá muộn, hắn trên cơ bản sáng sớm đều có thể kiên trì dậy sớm.
+
+ Từ khi luyện tập công phu về sau, Arthur tính cách cũng đã xảy ra biến hóa rất lớn. Nhất là lần kia cùng Carter quyết đấu, hắn chiến thắng trước kia nhu nhược tính cách, dần dần trở nên sáng sủa lên.
+
+ Mà trở thành SAM hiệp hội thành viên về sau, hắn cũng dần dần trở thành trường học danh nhân, bắt đầu có nhiều người chú ý.
+
+ Đương nhiên, quan trọng nhất là Joanna đối với hắn thái độ cũng dần dần có đổi mới.
+
+ Arthur bản thân chính là một người cảm tình tinh tế tỉ mỉ, tự nhiên biết rõ vừa lúc mới bắt đầu Joanna đối với với hắn chỉ một chút đồng tình, hảo cảm. Vừa lúc mới bắt đầu hai người bọn họ cùng một chỗ, hoàn toàn là do Joanna làm chủ. Mà bây giờ, theo hắn cải biến, hai người bọn họ Địa Vị bắt đầu chậm rãi thay đổi.
+
+ Những biến đổi này, đều bắt đầu từ khi Lâm Hồng đến, hoặc là nói, là hắn luyện tập Trung Quốc công phu về sau mới phát sinh biến hóa.
+
+ Arthur thích loại cuộc sống này, đây mới là hắn trước kia nằm mộng cũng muốn cuộc sống.
+
+ Hôm nay luyện công buổi sáng, Matthew cũng không đến. Từ khi SAM công ty thành lập về sau, bọn hắn SAM tổ ba người bình thường tụ cùng một chỗ thời gian cũng không phải rất nhiều.
+
+ "Ta xế chiều hôm nay ý định lại đi New York, ngươi đi không?" Đứng hết Tam Thể Thức về sau Lâm Hồng hỏi Arthur.
+
+ Đang đánh quyền, Arthur nghe vậy lập tức ngừng lại.
+
+ "Xế chiều hôm nay đi New York?" Arthur trên mặt lộ ra vẻ khó xử, "STONE, ta cũng muốn cùng ngươi đi nhưng ta cùng Joanna quyết định tốt rồi, ngày mai cùng đi dã ngoại dạo chơi dùng bữa ngoài trời, Tư Thiến cũng sẽ cùng đi. STONE, nếu không ngươi xế chiều ngày mai lại đi New York như thế nào ? Đến lúc đó ta cùng đi với ngươi. Ngày mai buổi sáng mấy người chúng ta cùng đi dã ngoại mất rồi."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

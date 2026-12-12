@@ -1,0 +1,147 @@
+Chương 228: Hộ Tống
+
+Rất nhiều Hacker đều không thể quên được chính mình lần đầu tiên xâm nhập, như các chàng trai cô gái không thể quên được lần đầu tiên của mình vậy.
+
+ Lâm Hồng lúc này đây xâm nhập, mặc dù có rất lớn thành phần là vận khí, nhưng hoàn toàn chính xác để cho hắn thể nghiệm đã đến xâm nhập khoái cảm.
+
+ Đoán mật mã phương pháp này, tại máy vi tính người sử dụng hệ thống ra đời cũng đã xuất hiện. Tuy đơn giản, lại chưa từng lỗi thời, thậm chí vài chục năm sau phương pháp này vẫn hiệu quả.
+
+ Máy vi tính xâm nhập, trên thực tế tựu là đối với nhân tính xâm nhập. Mặc ngươi hệ thống máy tính phòng hộ cẩn thận ra sao, luôn sẽ tồn tại làm sao một ít người sử dụng, trong lòng còn không có bất kỳ ý thức gì về an toàn, tuy nhiên biết rõ chính mình thiết trí mật mã rất đơn giản, nhưng là hết lần này tới lần khác vì để bớt việc, trong lòng còn tự nhủ chẳng ai may mắn đoán ra mật mã của mình đâu.
+
+ Vì vậy, bọn hắn đem mật mã đơn giản là "12345678", "654321", mật mã cùng nick name giống nhau, nick name + con số, nick name + sinh nhật.. Các loại thường thấy nhất tổ hợp.
+
+ Mà đám Hacker thích nhất là những người sử dụng này, bọn hắn đem những cái này thông thường mật mã sưu tập lại, đồng thời cũng nhắm vào những người dùng mà đi tìm các tin tức về họ, tỷ như đối phương email nick name, đối phương ngày sinh, thậm chí đối với phương thân hữu tính danh cùng ngày sinh đều không buông tha.
+
+ Có Hacker, trực tiếp tự đoán từng cái, như Lâm Hồng lúc này đây, cần nhiều vận khí.
+
+ Mà có Hacker thì trực tiếp đem sưu tập đến tin tức tiến hành xếp đặt tổ hợp, hình thành hơn một cái danh sách hơn 100 khả năng, sau đó sử dụng chính mình biên soạn phần mềm không ngừng mà tiến hành tự đăng nhập, cuối cùng có rất lớn xác suất có thể đăng nhập thành công.
+
+ Loại phương thức này, gọi là mạnh mẽ bẻ khóa.
+
+ Nếu như mật mã chỉ là đơn giản con số tổ hợp, dùng một đài tính năng không tệ máy vi tính, chỉ cần mất thời gian rất ngắn có thể đem những khả năng kia thử hết.
+
+ Thông qua lần này xâm nhập, Lâm Hồng có chút lý giải Kevin vì cái gì nói, hắn chủ yếu nhằm vào là nhân loại đại não xâm nhập, mà không chỉ .. là nhằm vào máy tính xâm nhập.
+
+ Thành công đăng nhập Unix máy chủ về sau, Lâm Hồng bắt đầu xem xét chính mình cái này người sử dụng đến cùng có cái gì quyền hạn.
+
+ Hắn tại chính mình có khả năng truy cập mục lục không ngừng xem xét lấy các loại tập tin nội dung, đồng thời kiểm tra cái này người sử dụng vốn có quyền hạn.
+
+ Tuy nhiên đó cũng không phải nhân viên quản lý tài khoản, nhưng là có một kinh hỉ, cái kia chính là cái này tên là eric người sử dụng vậy mà có được trình biên dịch GCC chấp hành quyền hạn.
+
+ Điều này có nghĩa, Lâm Hồng có thể tại đây trên đài máy chủ vận hành chính mình chương trình.
+
+ Vì vậy, hắn lợi dụng CAT mệnh lệnh, bắt đầu biên soạn một cái phần mềm nhỏ.
+
+ Cái này chương trình rất nhỏ, nhưng là công năng lại không đơn giản, nếu như thuận lợi chấp hành, có thể thành công đem ký tự phía trước của người dùng thêm ký tự #, cũng ý nghĩa quyền hạn thật lớn tăng lên.
+
+ Cái này phần mềm nhỏ lợi dụng chính là một lỗ hổng tràn bộ nhớ đệm của UNIX .
+
+ Một hồi lách tách bàn phím thanh âm qua đi, cái này chương trình sở hữu tất cả code liền đã biên soạn ra.
+
+ Lâm Hồng sử dụng GCC tiến hành biên dịch, sau đó chữa trị mấy cái vấn đề nhỏ về sau, biên dịch, sau đó chạy.
+
+ 【OK! 】
+
+ Màn hình xuất hiện nhắc nhở tin tức lại để cho Lâm Hồng thấp giọng hoan hô.
+
+ "YES!"
+
+ Quả nhiên, màn hình bên trái cái kia không ngừng chớp động nhắc nhở, lập tức biến thành "#" ký hiệu.
+
+ Đã đến một bước này, cũng tựu ý nghĩa Lâm Hồng chính thức đem cái này thành lũy triệt để công chiếm, hắn đã có được quyền hạn lớn nhất, có thể làm thé gì hắn muốn ở máy chủ này.
+
+ Kế tiếp, Lâm Hồng bắt đầu xem xét máy chủ bây giờ có ai sử dụng không, hắn nhìn xuống thời gian, giờ phút này đã là rạng sáng hai giờ, theo lý mạng lưới internet nhân viên quản lý đang ngủ ở nhà, nếu có người khác đăng nhập thì cũng là hacker.
+
+ Lâm Hồng bắt đầu sử dụng mệnh lệnh xem xét hiện tại vận hành tiến trình, nhìn xem có thể tra những người đang đăng nhập hay không.
+
+ Màn hình không ngừng mà hiện lên các loại tin tức, Lâm Hồng nhìn không chuyển mắt mà chằm chằm vào những tin tức này, ánh mắt lấy cực nhanh tốc độ run rẩy, không buông tha bất kỳ một cái nào tin tức.
+
+ Giờ phút này đăng nhập người sử dụng chỉ có một mình hắn.
+
+ Mà vào trình kiểm tra sau khi chấm dứt, cũng cũng không có phát hiện ai đang đăng nhập.
+
+ Tiếp theo hắn bắt đầu giám sát và điều khiển port máy chủ.
+
+ Những cái này port, tựu là cái này tòa thành lũy thông hướng ra phía ngoài cửa thành, có một ít là thành chủ ( nhân viên quản lý ) chính mình mở ra đặc thù thông đạo, tỷ như cửa số 21, mọi người chỉ có thể nhìn xem, theo cái lối đi này tlấy ra ít thứ, nhưng là lại không thể tiến đến, hơn nữa có thể nhìn một ít thôi, địa phương khác đều là Cấm khu, bị nghiêm khắc hạn chế thông hành.
+
+ Mà còn có một chút ít cửa thành chủ không biết, có lẽ là cái này tòa thành lâu đài tại lúc xây nên có người lén làm cửa sau, có lẽ là đám Hacker vụng trộm đào ra một cái.
+
+ Lâm Hồng chứng kiến những port đang mở; "23", "512", "79" ..
+
+ "Ân? port 111 cũng mở ra?"
+
+ Lâm Hồng hơi sững sờ.
+
+ Những port khác không sao, bất quá cái này 111 port tựu có chút vấn đề rồi.
+
+ Tại UNIX , port 111 là dành cho chương trình SUN RPC, chủ yếu dùng cho tiến hành liên lạc với các máy khác trong hệ thống.
+
+ Nhưng là, theo Lâm Hồng biết, SUN RPC có một cái khá lớn lổ hỗng , tựu là trong đó có một hàm xdr_array có lỗ hỗng tràn bộ nhớ , từ đó có thể lấy được quyền root.
+
+ Đây là một thông thường lổ hỗng , nếu như Lâm Hồng trước đó tựu từ nơi này bắt đầu xâm nhập mà nói.., thì căn bản không cần tốn hao nhiều thời gian như vậy, hơn nữa cũng không cần dựa vào vận khí mới có thể xâm nhập cái này hệ thống.
+
+ Sở dĩ không có phát hiện cái port này , là vì Lâm Hồng kiểm tra các port từ nhỏ đến lớn, kết quả đến sau này đã mất đi tính nhẫn nại, cải biến xâm nhập sách lược, sau đó lại vận khí tốt, vừa vặn đoán được mật mã.
+
+ Lâm Hồng chính muốn tiếp tục tra một chút, nhìn xem phải chăng có người lợi dụng lỗ hổng này xâm nhập đến bên trong, bỗng nhiên ngay lúc đó tại màn hình xuất hiện một câu.
+
+ 【 không nghĩ tới ngươi lâu như vậy mới bắt đầu xâm nhập. 】
+
+ Lâm Hồng lập tức hơi kinh hãi, hắn lập tức minh bạch, đây là có người gửi tin tức cho mình, nói cách khác, trên máy chủ đó có một người đang tồn tại, hơn nữa đối phương rất có thể một mực quan sát hành vi của mình.
+
+ Kết hợp những lời này nội dung, hắn phán đoán đối phương là Kevin, Nhưng là lại không thể xác định.
+
+ Vì vậy, Lâm Hồng đành phải bảo trì trầm mặc, hơn nữa đã quyết định, một khi phát hiện không đúng, hắn tựu lập tức logout.
+
+ 【 đừng lo lắng, là ta, người cho ngươi danh sách . 】
+
+ Quả nhiên là Kevin.
+
+ Lâm Hồng chứng kiến những lời này, lập tức trầm tĩnh lại, hắn trả lời
+
+ 【eric; làm ta sợ nhảy dựng, còn tưởng rằng bị nhân viên quản lý phát hiện. 】
+
+ 【 ha ha, cái này đài máy chủ nhân viên quản lý cũng không như vậy chịu khó, hắn tại 5h30 thời điểm đúng giờ tan tầm. Hơn nữa cái này đài máy chủ là Duke đại học khoa máy tính, chuyên môn dùng để cho đệ tử học tập Unix đấy, tuy ngươi bây giờ đăng nhập có chút kỳ quái, nhưng là có đôi khi cũng là có học sinh tại rạng sáng đăng nhập đấy. 】
+
+ Lâm Hồng chứng kiến Kevin lời nói.., lập tức lại yên tâm không ít. Hắn vừa lúc mới bắt đầu, một mực lo lắng cho mình tại xâm nhập thời điểm, vừa vặn đụng phải nhân viên quản lý online, sau đó phát hiện mình đang tại đăng nhập người khác tài khoản.
+
+ Khi Lâm Hồng đem cái này lo lắng nói cho Kevin về sau, Kevin nói cho hắn biết một cái câu chuyện.
+
+ Năm đó Kevin vì xâm nhập một cái máy chủ, bởi vì đối phương an toàn biện pháp rất tốt, Kevin nghĩ hết các loại biện pháp đều không có thành công.
+
+ Cuối cùng hắn chỉ phải sử dụng tuyệt chiêu, thông qua điện thoại cùng ngụy trang thành bộ phận kỹ thuật trưởng phòng, nói đối phương gửi qua bưu điện những tư liệu liên quan đến cho trưởng phòng.
+
+ Sau đó, hắn ngụy trang thành người nhận bưu kiện, đến thăm lấy bưu kiện, nhưng là tại một khắc này, hắn vừa vặn đụng phải trưởng phòng đến thăm nhân viên quản lí, hắn và đối phương mặt đối mặt, bất quá cuối cùng vẫn bị hắn nương tựa theo "Thiên phú" biến nguy thành an, hơn nữa thuận lợi đem những tài liệu kia photocopy một phần.
+
+ Kevin nói cho Lâm Hồng, Hacker phải tuyệt đối tỉnh táo, coi như là đụng phải tình huống nguy hiểm nhất, cũng không thể rối loạn , bởi vì không tới cuối cùng một khắc, ai cũng không thể biết rõ sự tình đến cùng sẽ hướng cái gì phương hướng phát triển.
+
+ 【eric; làm sao ngươi biết ta hôm nay sẽ xâm nhập cái này đài máy chủ? 】
+
+ 【 ta cài đặt xâm nhập cảnh báo nhắc nhở. Ta đưa cho ngươi cái kia một loạt máy chủ đều là tương đối an toàn máy chủ, hoặc là trong đại học cho đệ tử dùng cho luyện tập đấy, hoặc là nhân viên quản lý trình độ thường thường, hơn nữa rất ít online. Ngươi chỉ cần dựa theo trình tự xâm nhập, tin tưởng ngươi kỹ thuật có thể đạt được rất lớn đề cao. 】
+
+ 【eric; cám ơn ngươi. 】
+
+ Kevin như thế nhiệt tâm trợ giúp chính mình, Lâm Hồng cảm thấy phi thường cảm kích, có thể nói, ở phương diện này, Kevin hoàn toàn là hắn vỡ lòng lão sư.
+
+ Lâm Hồng nói xong câu đó về sau, đối phương chậm chạp không có trả lời.
+
+ Còn đang nghi hoặc, đối phương đột nhiên phát tới tin tức
+
+ 【 có biến, hôm nay nhân viên quản lý không biết vì cái gì hiện tại online rồi. Tuy nhiên không có vấn đề gì lớn, bất quá ta đề nghị ngươi tốt nhất trước Logout. Bởi vì eric bình thời là một cái nghe lời đệ tử, rất ít tại rạng sáng hai giờ hơn thời điểm liên tiếp ; kết nối máy chủ, rất dễ dàng sẽ khiến nhân viên quản lý sinh nghi. 】
+
+ 【 ta sẽ giúp ngươi thanh lý dấu vết. 】
+
+ Cuối cùng, Kevin lại bổ sung một câu.
+
+ Lâm Hồng hơi sững sờ về sau, không kịp nghĩ nhiều, lập tức ngăn ngắt kết nối với máy chủ kia. Tại một khắc này, trái tim của hắn đập kịch liệt.
+
+ Tuy coi như là bị phát hiện cũng không có quan hệ gì, nhưng là Lâm Hồng vẫn cảm thấy khẩn trương, cùng lúc đó còn có một loại không hiểu kích thích cảm giác. Giống như là làm chuyện xấu, đột nhiên tựu muốn bị người phát hiện đồng dạng.
+
+ Lâm Hồng nghĩ nghĩ, rồi quyết định đăng nhập CQCQ vốn tưởng Kevin sẽ như lần trước dùng nó liên lạc nhưng chờ cả buổi không có gì.
+
+ Hắn rất muốn lại đăng nhập đến cái kia đài máy chủ nhìn một chút, Nhưng là lại lo lắng bạo lộ hành tung, bị đối phương phát hiện.
+
+ Trong nội tâm mâu thuẫn, Lâm Hồng cuối cùng tạm thời đem chuyện này bỏ qua.
+
+ Hắn hoán đổi đến MINIX hệ thống, tiếp tục xây dựng phong phú thêm kho câu lệnh của giao diện BASH cho LINUX, dù sao POSIX tiêu chuẩn sách vở đã mượn trở về rồi, sớm chút làm xong rồi nói sau.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

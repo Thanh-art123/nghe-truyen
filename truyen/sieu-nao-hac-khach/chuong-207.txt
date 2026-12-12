@@ -1,0 +1,133 @@
+Chương 204: Người Máy
+
+"Ngươi biết điều chế kỹ thuật a?" .. Mark hỏi Lâm Hồng.
+
+ Lâm Hồng gật gật đầu.
+
+ Điều chế kỹ thuật là đem tín hiệu khởi đầu biến hóa thành truyền dẫn tín hiệu kỹ thuật. Nó đem mô phỏng tín hiệu lấy mẫu định lượng về sau, dùng số nhị phân con số tín hiệu "1" hoặc '0' đối với quang tải sóng tiến hành thông đoạn điều chế, đồng tiến mạch xung mã hóa.
+
+ Lâm Hồng tại trước đó nghiên cứu vô tuyến điện thời điểm tựu tiếp xúc qua phương diện này nội dung, gần đây nghiên cứu tia hồng ngoại vô tuyến truyền dẫn, càng là tại nội dung này lý giải kỹ càng.
+
+ "Vô tuyến điện điều khiển sử dụng đúng là mạch xung điều chế kỹ thuật. Một cái điều khiển hệ thống gồm bộ phận phát tín hiệu và bộ phận thu tín hiệu."
+
+ Mark đem trong tay điều khiển từ xa cầm lên, chỉ vào góc dưới bên trái một con Chip nói ; "Cái này là phần quan trọng của bộ phận phát ra, nó phụ trách đem tiếp thu tính hiệu điều khiển chế thành tín hiệu cao tầng rồi phát ra ngoài. Tại đây bên trong có một cái cao tần chấn động mạch điện, khi chúng ta dùng cần điều khiển để điều khiển hướng, thì cái kim này sẽ dịch chuyển, mạch điện khép kín, đúng lúc này sẽ sinh ra cố định điện mạch xung."
+
+ Nói tới chỗ này, Mark theo một cái rương khác bên trong lấy ra một cái xe đồ chơi, sau đó khởi động nguồn điện, đẩy cần điều khiển trên điều khiển từ xa. Xe con lập tức chạy ra ngoài.
+
+ "Cái cần này đẩy về mỗi hương khác nhau thì tạo ra mạch xung khác nhau. Tỷ như về phía trước tín hiệu, khi phát ra phía trước sẽ có một mạch xung đóng vai trò danh sách, còn có đằng sau còn theo đó 10 cái mạch xung, như vậy khi bộ phận thu tín hiệu thu được, tựu sẽ biết, đây là tiến lên tín hiệu. Nếu như theo sau là mạch xung biểu thị đi lui, như vậy tựu là đi lui tín hiệu.."
+
+ "Ta nói như vậy, ngươi có thể hiểu được sao?" Cuối cùng Mark dừng lại, hỏi thăm Lâm Hồng một câu.
+
+ "Ân, cơ bản hiểu được. Ta trước đó nghiên cứu qua hồng ngoại vô tuyến truyền dẫn, nguyên lý không sai biệt lắm, tương đối mà nói, loại này đơn giản hơn nhiều. Ta nghĩ bên trong máy thu tín hiệu nên có thêm một thiết bị lọc bỏ sóng quấy nhiễu a. Dù sao trên không trung vô tuyến điện tín hiệu số lượng cũng không ít."
+
+ "Ngươi nói không sai!" Mark gặp Lâm Hồng lại có thể suy một ra ba, lập tức con mắt sáng ngời, "Ngươi nghiên cứu qua hồng ngoại vô tuyến truyền dẫn?"
+
+ "Mark, STONE tại hồng ngoại vô tuyến truyền dẫn lĩnh vực là chuyên nghiệp cấp bậc đấy, cao thủ trong cao thủ!" Arthur đúng lúc này đã đi tới, hắn vừa vặn đã nghe được thúc thúc câu nói sau cùng, lập tức chen lời nói, "Hắn phát minh một bộ hồng ngoại vô tuyến truyền dẫn giao thức, hiệu suất so với cái kia buôn bán công ty giao thức phải nhanh rất nhiều bị, nếu không phải hiện tại phần cứng không ủng hộ, trên lý luận có thể đạt tới 4MBIT mỗi giây.."
+
+ Tiếp theo Arthur đem SAM hiệp hội ở trường học sự tích kỹ càng mà giới thiệu một lần, sau đó vẻ mặt đắc ý nhìn xem Mark.
+
+ Hắn sở dĩ như vậy, là vì bình thường đều là thúc thúc hắn ở trước mặt hắn khoe khoang, luôn tự cho mình là kỹ thuật cao thủ , Nhưng là Arthur am hiểu lĩnh vực là máy vi tính và mạng lưới internet, căn bản không thể so sánh, cùng Mark nói hắn cũng nghe không hiểu.
+
+ Mà bây giờ, hắn rốt cục có một cái đáng giá nói khoác hạng mục rồi, tự nhiên sẽ không bỏ qua tại Mark trước mặt khoe khoang cơ hội tốt.
+
+ "Thật vậy chăng?" Mark nghe vậy lập tức mừng rỡ phi thường.
+
+ "Đương nhiên thật sự!" Arthur bất mãn nói, "Ngươi chẳng lẽ hoài nghi ta lừa ngươi? Chúng ta hiệp hội bây giờ đang ở cả nước cũng đã có chút danh tiếng!"
+
+ "Không, không phải." Mark vội vàng lắc đầu, "Ta nói là, STONE thật sự ở phương diện này lợi hại như vậy? Vậy mà có thể chính mình phát minh giao thức?"
+
+ "Đương nhiên." Arthur không nghĩ tới hắn hỏi chính là vấn đề này, có chút ngây người, "Giao thức của hắn ngay cả APPLE người sáng lập Wozniak đều khen không thôi, hiện tại đã xin độc quyền rồi."
+
+ "Thật tốt quá!" Mark lập tức bước nhanh đi đến Lâm Hồng bên người, một phát bắt được tay của hắn, "STONE, không nghĩ tới ngươi vậy mà tại lĩnh vực này tạo nghệ cao như vậy, ta đây vừa vặn đụng phải một vài vấn đề, có thể hay không giúp một chút?"
+
+ "Cái này .."
+
+ Lâm Hồng liền tranh thủ rút tay ra, quả thực không cách nào thừa nhận hắn loại này nhiệt tình.
+
+ "Ta có thể giúp đỡ cái gì?"
+
+ "Ngươi chứng kiến những cái này xe đồ chơi chưa?" Mark lập tức giải thích nói, "Chúng tầm đó chính là thông qua tia hồng ngoại máy truyền cảm tiến hành liên hệ đấy, ta nhờ bằng hữu giúp ta biên soạn một cái nho nhỏ thông tin chương trình, khiến chúng nó giữa chúng có thể kết nối, nhưng là cái này chương trình tựa hồ có chút vấn đề, chẳng những tốc độ rất chậm, mà còn để mất vài tính hiệu điều khiển quan trọng." (tốc độ đây ko phải tốc độ xe nhé, của tính hiệu, tạo ra sự delay)
+
+ Mark nói lại để cho Lâm Hồng cùng Arthur hai người đều cảm thấy có chút kinh ngạc.
+
+ Bọn hắn xem trên mặt đất cái này bảy tám chiếc xe con đồ chơi , không nghĩ tới chúng dùng hồng ngoại vô tuyến tiến hành khống chế đấy.
+
+ "Mark, ngươi chừng nào thì bắt đầu chơi loại này cao cấp đồ vật rồi hả? Ngươi không phải đều là tinh khiết cơ giới đấy sao?" Arthur đầu tiên đặt câu hỏi.
+
+ Hoàn toàn chính xác, dĩ vãng Mark chế tạo tạo máy móc, đều là một ít thuần túy công nghiệp sản phẩm, lợi dụng chính là bánh răng hoặc là dây xích để truyền lực, bày ra một cảm giác rất nặng nề, thô bạo.
+
+ Nhưng là hôm nay, Mark nói cho hắn biết, hắn sử dụng tia hồng ngoại để kết nối nhiều chết xe, cái này thật là làm cho hắn cảm thấy ngoài ý muốn.
+
+ "Đây là dùng để làm cái gì?" Lâm Hồng cũng có chút tò mò.
+
+ Hắn vừa mới một mực lưu tâm tại điều khiển từ xa , đối với trên mặt đất món đồ chơi xe con cũng không có lưu tâm, hiện tại mới phát hiện, những cái này món đồ chơi xe con! Vậy mà đều có một cái bảng mạch, bên trên có máy phát tính hiệu hồng ngoại và máy nhận tính hiệu hồng ngoại.
+
+ "Hắc hắc, chờ một chút các ngươi sẽ biết." Mark cười không đáp, mà nói ra, "STONE, thừa dịp hiện tại còn kịp, ngươi có thể xem thử không, giúp ta nhìn xem đến cùng chuyện gì xảy ra?"
+
+ "Ta thử xem a." Lâm Hồng đồng ý.
+
+ Hắn trên thực tế cũng rất tò mò Mark đến cùng muốn dùng những cái này xe con làm cái gì.
+
+ Hắn và Arthur hai người đều tiến nhập Mark phòng ngủ, phát hiện bên trong càng thêm mất trật tự, khắp nơi đều là đủ loại điện tử linh kiện, thậm chí bên trong cũng có hàn điện, đương nhiên, để cho nhất Lâm Hồng cùng Arthur cảm thấy hứng thú đấy, là trên mặt bàn bày biện một cái mới tinh Laptop.
+
+ "Oa ah!" Arthur lập tức vọt tới, tại cái laptop mới nhìn tới nhìn lui
+
+ "Ông trời..ơ..i, dĩ nhiên là mới nhất T3200sxc!"
+
+ Cái laptop này cấu hình tuy xa xa không bằng máy tính để bàn của hắn , nhưng cái này dù sao cũng là sản phẩm mới nhất , ưu điểm là tính cơ động.
+
+ Mark nói cái này hắn bình thường căn bản không cần, chính là bằng hữu của hắn tới giúp hắn điều chỉnh thử chương trình thời điểm dùng một chút.
+
+ Tại chỉ dẫn của hắn, Arthur rất nhanh tìm ra đoạn code để điều khiển xe đồ chơi.
+
+ Lâm Hồng cũng ở một bên mà nhìn, hoàn toàn chính xác phát hiện không ít vấn đề, chủ yếu là vì tín hiệu, nhiều như vậy xe đồ chơi , đồng thời sử dụng tia hồng ngoại tiến hành truyền dẫn dữ liệu , tự nhiên sẽ có vấn đề.
+
+ "Cái này là muốn thực hiện cái gì công năng?" Arthur theo miệng hỏi, "Ta xem đoạn code trong đó thấy công việc hẳn phải đơn giản a."
+
+ "Đúng là đơn giản. Mục đích của ta, chỉ cần cầu bọn hắn hoàn thành cơ bản nhất động tác, chỉ cần ra lệnh. Thì các chiếc xe phải vượt qua các cướng ngại về đích, nếu xe trước gặp chướng ngại thì gửi tín hiệu cho xe sau né nó…"
+
+ Mark giải thích cặn kẽ một chút hắn muốn dùng những cái này xe con làm gì.
+
+ Nguyên lai, hắn vừa mới tại trong sân bầy đặt những vật kia, chính là chướng ngại vật, hắn muốn cho những chiếc xe này xuyên qua con địa hình phức tạp đó, khiến cho xe con đến đích.
+
+ "Thuật toán có vấn đề rồi." Arthur không lưu tình chút nào nói, "Như vậy cuối cùng kết quả, là tất cả xe đều chạy lộn xộn."
+
+ "Ta biết rõ, nhưng là không cần quản nó, chỉ cần nó hoàn thành được yêu cầu của ta là được." Mark đối với cái này sớm đã có dự đoán.
+
+ Arthur tuy khả năng cũng có thể OK, nhưng là hắn tại hồng ngoại giao thức phương diện căn bản không có quen thuộc, phải đi xem cơ chế một thời gian mới sửa được.
+
+ Nhưng thời gian đã không cho phép rồi, Mark một mực ở bên cạnh thúc giục, đành phải đứng lên nhường chỗ cho Lâm Hồng.
+
+ Lâm Hồng nhìn kỹ trong chốc lát, tổng kết ra hai điểm. Tốc độ phản ứng với tín hiệu của xe chậm là vì giao thức, mà thường xuyên mất tín hiệu thì là vì thuật toán loại bỏ tín hiệu viết chưa xong.
+
+ Bởi vì thời gian cấp bách, hắn không có thời gian thay đổi, thay thế giao thức , chỉ giúp hắn sửa một chút, lập tức sử dụng thiết bị sửa đổi vào ROM một chút.
+
+ Mark đơn giản mà kiểm tra một chút, phát hiện hoàn toàn chính xác so với trước muốn tốt hơn nhiều, lập tức vô cùng vui sướng.
+
+ "Ha ha ha, Orlando, lần này ngươi tuyệt đối không thắng được!" Mark rất là thoải mái mà cười ha hả.
+
+ "Ba ba của ta cũng muốn tới?" Arthur lúc này mới biết được tin tức này.
+
+ Hắn vừa dứt lời, hắn tựu chứng kiến một cỗ xe tải lúc này lái vào nhà kho, phụ thân của hắn từ phía trên nhảy xuống .
+
+ "Orlando, ngươi rốt cuộc đã tới!" Mark lập tức nghênh đón tiếp lấy, "Lần này tựu lại để cho thua tâm phục khẩu phục!"
+
+ "Vậy sao? Mark, ngươi có thể đừng cao hứng quá sớm. Đã quên nói cho ngươi biết, chúng ta phòng thí nghiệm vừa mới có đột phá hả."
+
+ "Ah? Vậy sao?" Mark đối với cái này không thèm để ý, "Lần trước ngươi cũng nói như thế, kết quả là như thế nào? Ha ha ha!"
+
+ "Tốt rồi, hai người các ngươi cũng không sợ hai cái hài tử cười cho sao." Venus đúng lúc này đi ra phía trước nói ra, "Đến cùng ai sẽ thắng, tranh thủ thời gian đọ sức một chút, tí nữa còn phải đi biểu diễn!"
+
+ "Venus nói đúng, vội vàng đem người máy tháo xuống."
+
+ Orlando không có nói cái gì nữa, mà người cùng đi với hắn thì mang xuống từ thùng xe tải một người máy như trong phim viễn tưởng.
+
+ Lâm Hồng cùng Arthur hai người chứng kiến về sau, lập tức cảm thấy hứng thú, vì người máy bề ngoài nhìn thật sự là rất giống khoa học viễn tưởng trong phim ảnh người máy rồi.
+
+ Ngoại trừ chân là bánh xích, mặt khác đều là dựa theo người kết cấu thiết kế đấy, thân thể, cánh tay, đầu, cùng với ngũ quan trông rất sống động.
+
+ Lâm Hồng chú ý tới, cái này người máy hai cánh tay vươn về trước, bên trên vừa vặn ôm một laptop.
+
+ "Quá khốc rồi!" Arthur sợ hãi thán phục hướng người máy đi đến, "Ba ba, người máy này là nghiên cứu mới nhất của phòng thị nghiệm sao?
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

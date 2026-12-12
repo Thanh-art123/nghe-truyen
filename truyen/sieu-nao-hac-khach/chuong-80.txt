@@ -1,0 +1,81 @@
+Chương 80: Hello World!
+
+Nhìn xem màu đen màn hình trung biểu hiện màu xanh lá ký tự, Lâm Hồng lúc này đã không như trước kia như vậy mờ mịt rồi.
+
+ Hắn hiện tại đã biết rõ, những dòng chữ trên đó là cái này đài trong máy vi tính hệ điều hành danh xưng cùng với số phiên bản.
+
+ Lâm Hồng cái này đài APPLE_II dùng hệ điều hành là APPLE_DOS hệ điều hành mới nhất phiên bản V3. 3, trước đó còn có V3. 1 cùng V3. 2, bất quá trước khi phiên bản công năng không có lớn như vậy, hơn nữa là căn cứ vào băng từ tồn trữ thiết bị đấy. Cái này phiên bản đồng thời cũng là APPLE_DOS nổi danh nhất cũng là hữu ích, thiết thực được rộng nhất đích một cái phiên bản. Về sau máy vi tính APPLE, hệ thống đã đổi thành PRO_DOS, là do Microsoft công ty chuyên môn định chế làm theo yêu cầu.
+
+ APPLE_DOS là APPLE công ty cái thứ nhất căn cứ vào ổ đĩa cứng hệ điều hành, tại ở trong đó tự nhiên lại không thể thiếu thiên tài máy vi tính kỹ sư Wozniak thân ảnh, hắn tham dự trong đó đại bộ phận biên soạn.
+
+ Nhìn xem màn hình cái kia nhảy lên màu xanh lá "|" ký hiệu, Lâm Hồng duỗi ra hai cái ngón trỏ, nhưng cúi đầu nhìn xem trên bàn phím ấn phím, tại trên bàn phím, in ấn có đối ứng chữ cái, hắn chậm chạp và gian nan mà nhấn xuống mấy cái khóa, trên màn hình chậm chạp và gian nan xuất hiện "CATALOG" từ đơn.
+
+ Lâm Hồng rất là không hiểu vì cái gì đem bàn phím từng cái chữ cái bố cục thành như vậy, A cùng B sao mà cách xa nhau thế.
+
+ Thật lâu về sau, hắn mới biết được, nguyên lai loại này bàn phím bố cục được xưng là "QWERTY bàn phím", phát minh ra ở giữa thế kỷ 19, ban đầu phát minh ra nó dùng cho máy đánh chữ.
+
+ Sở dĩ làm thành như vậy bố cục, nguyên nhân vì kết cấu của máy đánh chữ, những đòn bẩy được đẩy xuống đè lấy bản in khiến nó ra, nhưng có một vấn đề là nếu đồng thời cùng đánh hai phím cạnh nhau thì sẽ bị kẹt, nhưng tương đối hai cái cách xa nhau khá xa chữ chì đúc tựu sẽ không phát sinh vấn đề giống như trước, (xem lại bàn phím đi, các bàn phím cạnh nhau tổ hợp ra mấy từ tiếng anh chả có nghĩa gì cả). Về sau máy vi tính xuất hiện về sau, cái này bố cục này tiếp tục được dùng.
+
+ Gian nan mà gõ nhập mệnh lệnh này về sau, Lâm Hồng hắn đè xuống ENTER khóa, trên màn hình rốt cục đã có biến hóa, một cái thật dài danh sách lập tức cho thấy ra, đây là một cái mục lục biểu hiện mệnh lệnh, những nội dung này đúng là ổ đĩa cứng bên trong sở chứa có đồ vật.
+
+ Chứng kiến kết quả này, Lâm Hồng trên mặt lộ ra cao hứng dáng tươi cười.
+
+ Đây là hắn đưa vào cái thứ nhất máy vi tính thao tác mệnh lệnh, tuy nhiên quá trình rất đơn giản, nhưng y nguyên lại để cho hắn cảm thấy rất hưng phấn, cũng rất kích động.
+
+ Nhìn xem cái này đài máy vi tính tại chính mình thao tác, sau đó bắt đầu có chỗ phản ứng, loại này một Thiết Đô tại chính mình trong khống chế chinh phục cảm giác là rất khó dùng ngôn ngữ miêu tả đấy.
+
+ Cái này có lẽ tựu là nam hài tử ưa thích các loại món đồ chơi, các loại máy móc nguyên nhân chủ yếu a.
+
+ Kế tiếp, Lâm Hồng bắt đầu căn cứ sách tham khảo thượng đã nói nội dung, đem chỗ có mệnh lệnh từng cái từng cái mà thí nghiệm lấy, sau đó quan sát đến kết quả. Nhìn xem trên màn hình không ngừng hiện lên các loại tin tức, trong lòng của hắn cảm giác thành tựu không lời nào có thể diễn tả được.
+
+ APPLE_DOS hệ điều hành đơn giản, lật qua lật lại cũng tựu như vậy mấy cái hệ thống mệnh lệnh, tỷ như trước khi Lâm Hồng dùng "CATALOG", Anh văn có ý tứ là "Mục lục", công năng tựu là đem ổ đĩa cứng bên trong văn bản tài liệu mục lục cho cho thấy đến. Còn có "INTBASIC", tựu là tiến vào Ngôn ngữ lập trình INTIGER_ BASIC trạng thái, đánh vào mệnh lệnh này về sau, có thể bắt đầu ghi nhập dấu hiệu tiến hành lập trình.
+
+ Cái gọi là hệ thống mệnh lệnh, kỳ thật chính là một cái cái Tool Software. Hệ điều hành bên trong giống như đều bổ sung một ít so sánh thông thường Software, đem hắn khóa lại tại hệ thống bên trong, cũng liền trở thành hệ thống mệnh lệnh.
+
+ Nếu như đối với hệ thống bên trong những..này mệnh lệnh không hài lòng, cảm giác mình có thể dùng rất tốt phương pháp đem đồng dạng công năng thực hiện ra, cũng có thể chính mình biên soạn một cái nhỏ như vậy công cụ, sau đó đem nguyên lai chính là cái kia Software thay thế mất.
+
+ Lâm Hồng chơi trong chốc lát hệ thống mệnh lệnh về sau, liền bắt đầu động thủ tiến hành Ngôn ngữ BASIC lập trình luyện tập.
+
+ Máy vi tính lập trình ngôn ngữ, danh như ý nghĩa, tựu là ngôn ngữ ở giữa người và máy tính. Sở dĩ bị phát minh đi ra, chính là vì dễ dàng bị người lý giải. Máy vi tính vừa mới bắt đầu được phát minh thời điểm, những Mãnh đều là trực tiếp dùng máy móc ngôn ngữ đối với máy vi tính tiến hành thao tác đấy.
+
+ Lập trình ngôn ngữ đại khái có thể chia làm cấp thấp ngôn ngữ cùng cao cấp ngôn ngữ, mà cấp thấp ngôn ngữ gồm máy móc ngôn ngữ cùng hợp ngữ.
+
+ Tại đây nói cấp thấp cũng không phải nói loại này ngôn ngữ công năng không tốt, mà là theo sơ học giả có thể nắm giữ khó dễ trình độ đến phân chia đấy. Trên thực tế, cấp thấp ngôn ngữ công năng càng cường đại hơn, biên soạn ra đến chương trình hiệu suất rất cao.
+
+ Cao cấp ngôn ngữ là về sau xuất hiện ngôn ngữ, mục đích là vì để cho người dễ lý giải, đã rất tiếp cận với mọi người bình thường tiến hành viết văn tự rồi.
+
+ BASIC tựu là cao cấp ngôn ngữ một loại, nó là "Beginner's Allpurpose Symbolic Instruction Code" viết tắt, tiếng Trung ý tứ tựu là "Sơ học giả toàn bộ phương vị phù thức chỉ lệnh dấu hiệu" .
+
+ Loại này ngôn ngữ là nước Mỹ hai vị máy vi tính nhà khoa học chuyên môn vì các sinh viên trường đại học sáng tạo cao cấp ngôn ngữ, mục đích là để sinh viên dễ dàng sử dụng máy vi tính. Cho dù sơ kỳ BASIC chỉ vẹn vẹn có hơn mười đầu câu nói, nhưng bởi vì BASIC tại lúc ấy tương đối dễ dàng học tập, nó rất nhanh theo sân trường đi về hướng xã hội, trở thành sơ học giả học tập máy vi tính chương trình thiết kế chọn lựa đầu tiên ngôn ngữ.
+
+ Về sau một ít máy vi tính công ty máy vi tính kỹ sư cùng chuyên gia đối với BASIC tiến hành mở rộng, lại để cho BASIC xuất hiện càng thêm phức tạp công năng, apple công ty INTEGER_BASIC tựu là kỹ sư trưởng cùng mặt khác hai vị đồng sự cộng đồng hợp tác tại nơi này trên cơ sở phát triển đi ra đấy.
+
+ Đối với sơ học giả mà nói, Ngôn ngữ BASIC hiển nhiên là lựa chọn tốt nhất, đây cũng là những năm tám mươi là lưu hành nhất lập trình ngôn ngữ.
+
+ Lâm Hồng trực tiếp tại mệnh lệnh nhắc nhở phù phía dưới đánh xuống hai hàng dấu hiệu
+
+ 01_PRINT_ "HELLO,WORLD!"
+
+ 02_
+
+ Sau đó, hắn trực tiếp gõ vào "RUN" chỉ lệnh.
+
+ Chỉ thấy tiếp theo, lập tức xuất hiện "HELLO,WORLD!" Nội dung.
+
+ "Hello, world!" Lâm Hồng cao hứng phi thường mà nắm chặt nắm đấm, chiếu vào màn hình bên trong đích Anh văn lớn tiếng đọc chậm đi ra.
+
+ Tuy nhiên sổ tay thượng sớm đã có như vậy giao diện kết quả, nhưng là chính bản thân hắn động thủ thao tác cảm giác rồi lại không giống với.
+
+ Đây chỉ là một cực kỳ đơn giản phần mềm nhỏ, vô luận học tập cái gì ngôn ngữ, từng cái sơ học giả học tập lập trình thời điểm, trên cơ bản cái thứ nhất chương trình đều là cái này "HELLO,WORLD", cái này trên cơ bản đã đã trở thành nhóm lập trình viên ước định thành một cái thói quen.
+
+ "Xin chào, thế giới!"
+
+ Đây là một cái như thế đơn giản chương trình, mặc dù không có bất kỳ trụ cột, sơ học giả cũng hoàn toàn có thể nhẹ nhõm lý giải, nhưng nó cũng không phải đơn giản đấy, nó có chứa một cái chương trình ngôn ngữ tươi sáng rõ nét đặc sắc, thể hiện lập trình ngôn ngữ cơ bản nhất tư tưởng cùng đặc thù.
+
+ Chữ này phảng phất như là sơ học giả đối với máy vi tính thế giới một tiếng hò hét, tiêu chí của bọn hắn từ nay về sau bước vào cái này đặc sắc nhân tạo thế giới, bao hàm lấy tuyên cáo, cũng bao hàm lấy sơ học giả cảm nhận được thành công biên soạn ra nhân sinh cái chương trình đầu tên niềm vui.
+
+ Lâm Hồng giờ phút này tâm tình chính là như vậy, hắn cảm giác cái này hai cái đơn giản từ đơn, vừa vặn nói ra hắn giờ phút này tiếng lòng.
+
+ "Hello,world" Khởi Nguyên sớm nhất muốn ngược dòng tìm hiểu đến 1972 năm, Bell phòng thí nghiệm nổi tiếng nghiên cứu viên Brian_Kernighan tại sáng tác "Giáo trình ngôn ngữ B (đời trước của C)” lúc lần đầu sử dụng ngôn ngữ này, về sau hắn tại ngôn ngữ C giáo trình sử dụng bài tập này để mở đầu, về sau càng được phổ biến.
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

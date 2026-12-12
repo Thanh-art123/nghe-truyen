@@ -1,0 +1,89 @@
+Chương 465: Prồ thật sự prồ
+
+Xác định xuống tới hệ điều hành, là Server hệ thống, cũng không phải nói toàn bộ hệ thống đều sử dụng FREEBSD, cái này không có cần thiết, dù sao tất cả mọi người có từng người hiểu rõ hệ thống, cưỡng ép yêu cầu bọn họ sử dụng cái này hệ thống, có chút cái được không bù đắp đủ cái mất.
+
+ Mọi người am hiểu dùng cái nào, tại chính mình trên máy móc, vẫn là dùng cái nào, chỉ bất quá, an toàn bên trên vẫn còn cần tăng cường, không làm cho người khác xâm nhập rồi chính mình máy tính, làm ván cầu trở lại xâm nhập Server.
+
+ Cho nên, Lưu Huy cũng không phải là không có chuyện gì làm, cái khác người sử dụng WINDOWS máy tính, chủ yếu từ hắn đến gia cố.
+
+ Mà lắp đặt hệ thống chuyện tình thì giao cho lão Vương, Lâm Hồng cùng với cái kia tiểu Tưởng, dù sao những người này trong đó, cũng là chỉ có ba người bọn họ đối với cái này hệ thống hiểu rõ.
+
+ Kế tiếp, chính là thảo luận nội bộ tin tức khai thông hệ thống vấn đề.
+
+ Đây cũng là lần này quy định một trong.
+
+ Dù sao, hệ thống làm, vẫn còn cần tiến hành thông tin cùng số liệu trao đổi, bằng không đem tất cả đối ngoại mạng lưới phục vụ đều đóng cửa, chỉ lưu lại đối ngoại truy cập đơn hướng chức năng, đem làm thành một bàn máy rời sử dụng, coi như là kỹ thuật dù cho người, đối với cái này cũng không có biện pháp gì.
+
+ Do vì diễn tập, tự nhiên cũng muốn có cái diễn tập bộ dạng.
+
+ Song phương tác chiến số liệu, đặt ở Server bên trên, là cần để cho bộ chỉ huy tiến hành đọc đến, viết vào, hơn nữa còn có thể thông qua cái này hệ thống, hướng những nghành khác tuyên bố tin tức, tiến hành truyền tin.
+
+ Lần này diễn tập, cũng là có đạo diễn bộ, những người này cũng mời chuyên nghiệp nhân sĩ tại toàn xưng quản chế, bọn họ sẽ thông qua mạng lưới tiết điểm, quản chế mạng lưới bên trong dữ liệu luồng động, đồng thời, cũng sẽ tùy thời kiểm tra song phương Server có hay không vẫn liền tại mạng lưới bên trên, thông qua bộ chỉ huy quyền hạn tiến hành truy cập, có hay không có thể bình thường thu hoạch văn kiện, viết vào số liệu.. vv.
+
+ Nếu như phát sinh tình huống dị thường, bọn họ thì sẽ đặc biệt phái người đã tới giải, một khi phát hiện có người không tuân theo rồi quy định, thì sẽ khấu trừ tương ứng điểm số.
+
+ Cái này một bộ. Hoàn toàn là từ cái khác diễn tập bên trong dời qua đến, cũng rất dùng tốt, dù sao trên đại thể nguyên tắc là như vậy.
+
+ Lưu Huy lại lên tiếng rồi; "Nếu không trực tiếp sử dụng OICQ đi? Cái này phần mềm rất tốt dùng, hơn nữa còn là kịp thời truyền tin. Chúng ta muốn tuyên bố tin tức gì, trực tiếp tại client bên trên cùng bọn họ online khai thông là được."
+
+ Lời của hắn nói không sai, OICQ đúng là tương đối dễ dàng, hơn nữa là trước mắt quốc nội sắp tới lúc truyền tin cái này một khối làm được tốt nhất, liên hệ cái khác vô cùng thuận tiện.
+
+ Nhưng là, cái này dù sao cũng là quân sự diễn tập, trực tiếp sử dụng như vậy một cái dân sự sản phẩm. Không tuân theo rồi căn bản giữ bí mật nguyên tắc. OICQ phía trên tin tức, là muốn trải qua phần mềm công ty Server tiến hành trung chuyển, nói cách khác, tất cả tin tức, đối phương đều có thể sẽ lưu lại dành trước. Đối với bọn hắn mà nói, những tin tức này đều là trong suốt.
+
+ Mà phương diện quân sự tin tức đều là giữ bí mật tính vô cùng nghiêm khắc, trực tiếp đem tin tức bại lộ tại mắt của bọn hắn da dưới, khẳng định là không tuân theo giữ bí mật nguyên tắc.
+
+ Chỉ dựa vào điểm này. Lưu Huy cái này phương án liền trực tiếp bị phủ quyết rồi.
+
+ Tiểu Tưởng nói; "Có thể suy nghĩ WEB phục vụ. Chúng ta phía trước cũng mắc qua một cái đơn giản BBS, dùng để tuyên bố tin tức, cũng rất thuận tiện."
+
+ Lão Vương nói; "Mắc WEB phục vụ nói. Ta càng có khuynh hướng sử dụng FTP phục vụ. Tương đối mà nói, FTP muốn so WEB phục vụ an toàn rất nhiều."
+
+ WEB phục vụ, cũng chỉ là bình thường theo lời trang web phục vụ, thông qua một cái như vậy phục vụ, đối ngoại mở ra cổng80, người khác có thể sử dụng trình duyệt tiến hành trực tiếp truy cập.
+
+ Cái này xác thực tương đối dễ dàng, nhưng là lỗ hổng cũng là nhiều nhất, rất nhiều cái gọi là Hacker, trên thực tế chính là thông qua xâm nhập WEB Server đến khoe khoang chính mình kỹ thuật.
+
+ Tuy nhiên những thứ này kỹ thuật rất có thể chỉ là vô cùng đầu cuối, nhưng là bởi vì phương thức này biểu hiện vô cùng trực tiếp. Sửa chữa trong đó websites số hiệu, lại có thể thay thế bày tỏ mình đã công chiếm cái này trang web, cho nên đã bị rất nhiều sơ học giả hoan nghênh.
+
+ Mà mắc FTP phục vụ, thì sử dụng là FTP hiệp nghị, một loại văn kiện trao đổi hiệp nghị, cần sử dụng riêng FTP phần mềm mới có thể tiến hành truy cập. Hơn nữa có thể tiến hành nghiêm khắc quyền hạn khống chế, tương đối mà nói, xâm nhập đứng lên so WEB phục vụ xâm nhập cánh cửa muốn cao hơn một điểm, tính an toàn cũng càng cao điểm.
+
+ Lâm Hồng thì nói thẳng; "Ta đề nghị sử dụng Bit Messenger."
+
+ Bit Messenger?
+
+ Rất nhiều người ánh mắt bên trong đều trực tiếp lộ ra khổng lồ vấn hào, chỉ có lão Vương như có điều suy nghĩ.
+
+ "Đây cũng là một cái tức thì truyền tin phần mềm, tính an toàn so OICQ cao nhiều." Lâm Hồng giải thích.
+
+ Lưu Huy vừa nghe, nhất thời nói; "Stop đê. ~~ ta còn tưởng rằng là vật gì tốt đâu rồi, nguyên lai cũng là một cái như vậy phần mềm, tính an toàn dù cho, không phải là có tức thì truyền tin phần mềm vết thương trí mệnh?"
+
+ Cái khác người cũng có cái này nghi hoặc.
+
+ Lâm Hồng lắc đầu; "Bit Messenger là thành lập tại điểm đối điểm truyền tin trên cơ sở, không có trung tâm hóa Server, muốn quản chế cũng ít khả năng, vô cùng an toàn."
+
+ Cái này phần mềm hạch tâm số hiệu là chính bản thân hắn biên soạn, hắn đối với cái này tự nhiên lại rõ ràng bất quá. Tuy nhiên hiện tại Bit Messenger phát triển đến bây giờ, đã muốn thăng cấp rồi nhiều lần, nhưng hạch tâm số hiệu cùng nguyên lý cùng mã hóa phép tính cũng là không có thay đổi.
+
+ "Nói đùa gì vậy? Tức thì truyền tin phần mềm không có trung tâm Server làm sao vận hành? Lại nói, làm sao có thể quản chế không được, có như vậy phần mềm còn không lộn xộn rồi!" Lưu Huy phản bác.
+
+ Lâm Hồng nhìn hắn một cái, lại không nói cái gì nữa. Hắn căn bản đề không nổi hướng đối phương tiếp tục giải thích hứng thú.
+
+ "Ta nghe đã nói cái này phần mềm." Lão Vương lúc này chen lời nói "Nó nguyên lý vô cùng phức tạp, phía trước ta nghiên cứu qua, không phải là rất hiểu. Bất quá, Lâm Hồng nói được hẳn là không sai, cái này phần mềm thiết kế, là đặc biệt vì mã hóa mà ra đời. Không có trung tâm hóa Server, mã hóa đặc tính cũng vô cùng cường tráng, ở nước ngoài 'giới hacker', cái này phần mềm vô cùng lưu hành, thậm chí liền rất nhiều nổi tiếng an toàn tổ chức đều sử dụng cái này phần mềm tiến hành truyền tin."
+
+ Tiền đội trưởng vừa nghe lão Vương lời nói, trái lại đối Bit Messenger cái này phần mềm cảm thấy hứng thú.
+
+ "Lâm Hồng đồng chí, ngươi có thể hay không đơn giản cho mọi người giới thiệu một chút cái này phần mềm căn bản nguyên lý?"
+
+ Đang ngồi đối với cái này phần mềm một chút cũng không hiểu rõ, Tiền đội trưởng muốn cho mọi người xem nhìn, cái này phần mềm có hay không thật sự pro.
+
+ Cho nên, Lâm Hồng trực tiếp tại hội nghị nghị phòng phía trước bảng đen bên trên dùng phấn viết vừa vẽ bên giải thích.
+
+ Đang ngồi đều là nhân viên kỹ thuật, hơn nữa có một chút trình độ, một ít căn bản khái niệm cùng kiến thức, hắn cũng là trực tiếp lược qua rồi, chỉ đem Bit Messenger trọng yếu nhất nguyên lý giới thiệu một chút.
+
+ ". . . Nguyên lý trên căn bản là như vậy. Hơn nữa, cái này phần mềm là nguồn mở, nếu như chúng ta muốn nội bộ sử dụng nói , có thể hơi chút tiến hành sửa chữa một chút, hạn định một chút lưới đoạn phạm vi, như vậy dữ liệu luồng là có thể chỉ ở nội bộ mạng lưới lưu động, không đối ngoại trao đổi , có thể bảo đảm lớn nhất hạn độ an toàn."
+
+ Lâm Hồng nói xong, quay đầu lại nhìn một chút mọi người, thấy rất nhiều người ánh mắt bên trong đều một mảnh mê mang, đối với hắn phía trước theo lời nội dung, trên căn bản cũng chỉ là kiến thức nửa vời, cái hiểu cái không.
+
+ Trái lại lão Vương, bởi vì lúc trước đặc biệt nghiên cứu qua, hiện tại kinh qua Lâm Hồng như vậy một giải thích, nhất thời có loại bừng tỉnh đại ngộ cảm giác.
+
+ "Cao, thật sự cao!" Lão Vương tán thán nói "Cái này phần mềm tác giả khẳng định là một vị máy vi tính khoa học cùng mật mã học phương diện Đại sư, rất khó tưởng tượng, hắn tại nhiều năm như vậy phía trước, ở phương diện này nghiên cứu liền đã đạt đến trình độ như vậy, đem cái này hai môn ngành học dung hợp được như thế khoa học!"
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

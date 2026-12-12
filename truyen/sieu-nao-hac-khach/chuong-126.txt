@@ -1,0 +1,157 @@
+Chương 126: Hệ Điều Hành Windows
+
+Lâm Hồng chứng kiến màn hình bắt đầu không ngừng hiện lên liên tiếp Anh văn ký tự.
+
+ Hắn biết rõ, đây là một cái máy vi tính tự kiểm quá trình, đầu tiên sẽ nói cho người thao tác, hiện tại đang tại kiểm tra đo lường cái gì, sau đó lại cho thấy kiểm tra đo lường ra kết quả.
+
+ Tự kiểm, tức hệ điều hành đối với phần cứng kiểm tra.
+
+ Đây là máy vi tính tại khởi động thời điểm, hệ điều hành nhất định phải làm một cái quá trình.
+
+ Bởi vì hệ điều hành cần khởi động, phải thỏa mãn một cái thấp nhất tiêu chuẩn, nếu như nó phát hiện bộ phận phần cứng đột nhiên xuất hiện vấn đề hoặc là thiếu thốn, nó căn bản tìm không thấy cái này phần cứng, hoặc là phân biệt không được, như vậy cái này khởi động quá trình tựu sẽ lập tức gián đoạn, màn hình sẽ nhắc nhở cụ thể nguyên nhân, làm cho người thao tác căn cứ nhắc nhở tin tức đối với máy vi tính phần cứng tiến hành kiểm tra.
+
+ Cái này chút ít tin tức trên thực tế là cho nhân viên kỹ thuật xem đấy, bình thường người sử dụng căn bản xem không hiểu, thế cho nên về sau có chút hệ điều hành sẽ đem cái tự kiểm hình ảnh trực tiếp dùng hình ảnh thanh process bar thay thế rồi, đem những tin tức này triệt để hướng bình thường người sử dụng đã tiến hành che dấu, chỉ có tại đụng phải vấn đề thời điểm, mới có thể nhắc nhở ra cụ thể sai lầm tin tức.
+
+ "stantingMSDOS.. [ đang tại khởi động MSDOS.. ] "
+
+ "MSDOS?"
+
+ Lâm Hồng hơi sững sờ, cái này hệ điều hành hắn cũng chưa có tiếp xúc qua, bất quá căn cứ hậu tố hắn đoán là cùng với APPLE DOS không khác lắm.
+
+ Cùng lúc đó, hắn cũng chú ý tới, cái này hệ điều hành giao diện cùng màu sắt ký tự khác của APPLE.
+
+ Quả táo ký tự nhan sắc là màu xanh lá đấy, mà cái này MSDOS nhưng lại màu trắng đấy.
+
+ Đại khái hơn mười giây qua đi, cái này đài máy móc tự kiểm cuối cùng kết thúc, phần cứng hết thảy bình thường đều thuận lợi thông qua được kiểm tra.
+
+ Ngay sau đó trên nền màu đen xuất hiện chữ viết ở góc trái trên cùng giao diện biểu hiện ra
+
+ "C> "
+
+ Sau đó là một con trỏ ngang màu trắng đang không ngừng chớp động.
+
+ Lâm Hồng biết rõ, đây là nhắc nhở người thao tác, nó đã chuẩn bị hoàn tất, đang tại chờ lệnh , thông qua bàn phím cho nó chỉ lệnh, làm cho nó chấp hành.
+
+ Lâm Hồng vô ý thức mà dùng bàn phím gõ nhập "catalog" sau đó ENTER.
+
+ Bất quá lúc này đây, mệnh lệnh này lại không chạy rồi, hệ thống nhắc nhở mệnh lệnh này không cách nào phân biệt.
+
+ "Thỉnh một lần nữa đưa vào, cần phải trợ giúp, thỉnh đưa vào 'help' hoặc là '/?" ENTER."
+
+ Sau khi thấy mặt câu này nhắc nhở, Lâm Hồng con mắt sáng ngời, đây chính là hắn muốn đấy.
+
+ Từ điểm đó Lâm Hồng cảm nhận được, chi tiết này rất tri kỷ, thực vì hộ khách cân nhắc, APPLE chính là cái kia hệ thống cũng không có như vậy nhắc nhở.
+
+ Vì vậy, Lâm Hồng lập tức gõ nhập "HELP" sau đó ENTER.
+
+ Ngay sau đó, màn hình lập tức ra chậm rãi một màn hình ký tự.
+
+ Tại một chỗ bắt đầu, có mấy cái ký tự kép, sau đó tại nó bên phải, tắc thì có đoạn ngắn ngắn gọn nói rõ.
+
+ Lâm Hồng dựa theo chính mình lý giải thử mấy cái mệnh lệnh, quả là thế.
+
+ Tỷ như biểu hiện mục lục mệnh lệnh không còn là trước khi "catalog" mà là dùng "DIR" ba chữ kia mẫu viết tắt thay thế rồi, đây là Anh văn "dinectony.." viết tắt, mặc dù không có từ đơn như vậy trực quan, nhưng lại càng thêm ngắn gọn, giảm bớt số phím bấm, phi thường thuận tiện.
+
+ Lâm Hồng thử mấy cái mệnh lệnh về sau, chứng kiến một cái "win" câu lệnh, nó giới thiệu là đây là "windows" chỉ lệnh.
+
+ "Cửa sổ?"
+
+ "windows" tại Anh văn tựu là cửa sổ ý tứ, Lâm Hồng đối với cái này cảm thấy rất nghi hoặc, cũng không biết cái này chỉ lệnh rốt cuộc là làm cái gì, tại máy APPLE bên trong, cũng không có cùng loại chỉ lệnh.
+
+ Mang theo hiếu kỳ tâm tư, Lâm Hồng gõ vào mệnh lệnh này,ENTER.
+
+ Chỉ thấy màn hình lập tức lóe lên, biến thành một bức màu xanh da trời hình ảnh, trung ương biểu hiện ra một LOGO "Micnosft.." Tại đây xuyến ký tự góc trên bên phải, tắc thì có một vòng tròn vòng lấy một chữ.
+
+ Tại nó phía dưới, còn có mấy chữ, đệ nhất biểu hiện ra "windows/386" thứ hai đi "VERION_2. 1" đệ tam đi thì là một ít có quan hệ bản quyền (copyright) phương diện thanh minh.(R)
+
+ “phần mềm siêu nhỏ?"
+
+ Dựa theo cái kia cái cự đại LOGO mặt chữ ý tứ, Lâm Hồng phiên dịch thành tiếng Trung tựu là "phần mềm siêu nhỏ" trước đó, hắn cũng chưa có tiếp xúc qua cái từ này hợp thành, tựa hồ là do hai cái từ đơn tiếng Anh hợp thành mà đến đấy.
+
+ Cũng (chiếc) có, hắn tại vừa mới khởi động hình ảnh cũng nhìn thấy cái này từ đơn, xem ra MSDOS phía trước hai chữ phù cũng là cái này từ đơn viết tắt.
+
+ Tại nơi này hình ảnh về sau, đón lấy liền xuất hiện một cái sâu sắc khung vuông, tại khung vuông chính giữa, biểu hiện ra một ít nội dung.
+
+ "Cửa sổ. ?"
+
+ Nhìn xem cái này khung vuông, Lâm Hồng có chút lý giải trước khi chính là cái kia "windows" ý tứ.
+
+ Như vậy nhìn về phía trên, cái này khung vuông hoàn toàn chính xác có điểm giống là một cái cửa sổ, từ nơi này cái cửa sổ nhìn sang, Nhưng dùng chứng kiến bên trong "Phong cảnh" .
+
+ Từ nơi này cái cửa sổ, Lâm Hồng có thể chứng kiến một ít quen thuộc văn bản tài liệu danh tự, đây là hắn vừa mới sử dụng "DIR" mệnh lệnh đã từng gặp đấy, biết rõ những cái này đúng là mục lục ở dưới văn bản tài liệu.
+
+ Đã không có mệnh lệnh nhắc nhở, Lâm Hồng trong lúc nhất thời có chút không biết như thế nào tiến hành tiếp tục cảm giác.
+
+ "Hiện tại làm như thế nào tiếp tục?"
+
+ Hắn bắt đầu ở trên bàn phím bấm bừa, cuối cùng nhất phát hiện đè xuống đè phím thời điểm, bên trên hình ảnh rốt cục đã có biến hóa, có —khung vuông chỉ thị, theo hắn ấn phím mà di động, Lâm Hồng rất mà biết như vậy có nghĩa là cái kia văn bản tài liệu bị chọn trúng, sau đó đánh nút Enter, thì có thể mở ra cái kia chương trình.
+
+ Thông qua cái này phương thức, Lâm Hồng phát hiện rất nhiều có ý tứ tiểu công cụ, tỷ như đồng hồ báo thức) có máy tính, cờ ca rô trò chơi. . vân vân.
+
+ Những vật này đều lúc trước không có đấy, máy APPLE bên trên Software quá ít, hơn nữa mệnh lệnh cũng ít, so sánh với lúc trước hắn cái kia đài, cái này đài máy vi tính quả thực cường đại nhiều lắm. Hơn nữa hắn cũng chú ý tới, cái này đài máy móc tính toán tốc độ cũng so trước kia nhanh hơn rất nhiều, trước kia hắn vận hành một cái trò chơi, bình thường đều phải đợi cả buổi sáng.
+
+ Trước kia là lão Ngưu kéo xe, hiện tại quả thực ngồi lên kiệu nhỏ xe, thể nghiệm đến cảm giác không hề giống nhau!
+
+ Hắn lục lọi một hồi, phát hiện loại này thao tác phương thức, so ký tự giao diện muốn càng thêm thuận tiện, đây là một loại đồ hình hóa giao diện.
+
+ Lâm Hồng kỳ thật lúc trước tựu nghĩ tới vấn đề giống như trước, vi trò chơi gì cùng Software có thể làm thành đồ hình hóa đấy, mà trước khi nhìn thấy hệ điều hành nhưng lại lạnh như băng màu đen ký tự giao diện, ngoại trừ mệnh lệnh nhắc nhở phù, cái gì khác đều nhìn không tới, bình thường người sử dụng căn bản không biết nên như thế nào đi thao tác máy vi tính. Đây cũng nguyên nhân mẹ của hắn cùng Mộ Tư Mẫn hai người từ khi có được máy vi tính về sau, cơ hồ tựu không sử dụng nguyên nhân.
+
+ Nếu có loại này đồ hình giao diện, vậy thì hữu tốt hơn nhiều, coi như là cho tới bây giờ người chưa có tiếp xúc qua máy vi tính, đơn giản quen thuộc về sau, cũng có thể tiến hành thao tác. Đương nhiên, nếu như giao diện có thể thiết kế được càng hình tượng điểm vậy thì càng hoàn mỹ.
+
+ Cái này tên là "WIN. exe" Software, công năng thật sự là cường đại.
+
+ Đã bị cái này windows dẫn dắt, Lâm Hồng trong đầu dần dần bắt đầu suy nghĩ.
+
+ Hắn quen thuộc một hồi, đột nhiên phát hiện bên phải trên mặt bàn còn có một hình bầu dục đồ vật, phần đuôi có một dây điện.
+
+ "Đây là cái gì?"
+
+ Lâm Hồng đem hắn cầm lên, nhìn xuống, phát hiện vật này cuối cùng có một cái viên cầu, cầm ở trong tay nặng trịch đấy. Men theo cáp điện tuyến một đường nhìn sang, hắn phát hiện, vật này dĩ nhiên là kết nối tại máy vi tính đấy.
+
+ "Cái này cũng là máy vi tính ngoại bộ thiết bị?"
+
+ Lâm Hồng đem ánh mắt trở về tới màn hình, đột nhiên chứng kiến chính giữa có một cái tiểu mũi tên bỗng nhúc nhích.
+
+ Trong lòng của hắn khẽ động, đem trong tay thứ đồ vật thả lại đến mặt bàn, sau đó cầm lấy thượng xuống di động lấy.
+
+ Tại hắn di động trong tay vật này đồng thời, màn hình bên trong đích tiểu mũi tên cũng đang di động lấy, hơn nữa di động phương hướng cùng biên độ, hoàn toàn cùng hắn động tác trong tay nhất trí.
+
+ Lâm Hồng kinh ngạc vô cùng!
+
+ Thứ này, giống như là ký tự con trỏ thăng cấp phiên bản, con trỏ có thể thông qua phương hướng khóa đến khống chế hắn trước sau tiến hành di động, mà cái này mũi tên, nhưng có thể tại toàn bộ màn hình trung thượng hạ di động, thông qua trong tay hắn vật này tiến hành khống chế, vậy mà linh hoạt vô cùng, tựu như cùng là cánh tay mình kéo dài.
+
+ Tiếp theo Lâm Hồng phát hiện, theo tiểu mũi tên di động, màn hình bên trong đích hình ảnh cũng bắt đầu xuất hiện biến hóa, loại biến hóa này cùng hắn dùng phương hướng khóa đến tiến hành khống chế hiệu quả là giống nhau.
+
+ Mặt khác, hắn rất nhanh phát hiện, thiết bị này còn có hai nút bấm, bên phải thì như phím ENTER bên trái thì mở ra menu chức năng.
+
+ Đã có cái này thiết bị phụ trợ, Lâm Hồng thao tác máy vi tính tốc độ ít nhất tăng lên gấp bội.
+
+ Đây quả thực quá dễ dàng!
+
+ Lâm Hồng trong nội tâm cảm thán.
+
+ Bởi như vậy, cái này máy vi tính so lúc trước hắn apple_ii cường đại nhiều lắm, cái này nhìn như con chuột vậy, tuy nhiên nhìn như rất đơn giản, tăng lên tốc độ thao tác máy tính rất nhiều.
+
+ Máy vi tính giống như là một bản sách ma pháp, mà là thiết bị ngoại vi chính là ma trượng, sử dụng để khống chết ma pháp, thể hiện ra hình ảnh cùng công năng.
+
+ "Xem cái này đài máy vi tính, giống như có lẽ đã có đã nhiều năm lịch sử rồi, nói cách khác, mấy năm trước Venus trong nhà tựu dùng tới như vậy máy vi tính, ở phương diện này trong nước cùng tại đây thật sự là không thể so sánh."
+
+ Lâm Hồng vi có thể đến nơi đây tiếp xúc đến cái này đài máy vi tính mà cao hứng, đồng thời cũng vì trong nước một khối lạc hậu quá nhiều mà có chút cảm thán.
+
+ Lâm Hồng ý nghĩ này mặc dù có chút buồn, nhưng thực tế tình huống cũng không kém là bao nhiêu, tại cái thời kỳ này, Trung Quốc máy vi tính phổ cập trình độ hoàn toàn chính xác phi thường thấp, máy vi tính ở trong nước còn là một xa xỉ phẩm, chỉ có tất cả đại trường cao đẳng cùng nghiên cứu khoa học cơ cấu mới có chỗ hữu ích, thiết thực.
+
+ Lâm Hồng lúc này rất muốn mở thùng máy ra xem, nhìn xem bên trong phần cứng kết cấu, Nhưng là tại đây dù sao không phải là nhà mình, máy vi tính cũng không là chính bản thân hắn đấy, vừa đến nơi đây, không được quá càn rỡ rồi.
+
+ Vì vậy, hắn lại quen thuộc trong chốc lát thao tác, liền tắt điện.
+
+ Hắn đối với cái này đài máy vi tính phần cứng cùng Software đều hiểu rõ được rất ít, tuy nhiên Software hữu ích, thiết thực đã làm cho quen thuộc, Nhưng là đối với hắn tiến thêm một bước thao tác lại khuyết thiếu tương ứng rất hiểu rõ. Tỷ như lập trình, hắn tìm một chút, phát hiện trong lúc này cũng không có BASIC, căn bản không có đường nào. Vẫn phải là quay đầu lại nhìn xem tương quan phương diện sách vở mới được.
+
+ Hắn ngửa mặt nằm ở trên giường, hít thở, chẳng nghĩ gì cả.
+
+ Trong chốc lát nghĩ đến vừa mới windows giao diện, hắn trong đầu tự hỏi, nếu như muốn thực hiện như vậy công năng, cần từ chỗ nào bắt đầu.
+
+ Vẽ giao diện cái này tương đối dễ dàng, chỉ là như thế nào đem hai cái cửa sổ chồng lên nhau mà không ảnh hưởng đâu này? Nhiều như vậy đồ hình, tốn bộ nhớ, ta cái kia đài máy móc, vận hành không nổi chương trình như vậy.
+
+ "LUS nói hắn đang biên soạn hệ điều hành, không biết hắn chính là cái kia hạng mục tiến hành được ra thế nào rồi. Đúng rồi, hắn cho ta một cái email địa chỉ, ta làm như thế nào liên hệ với hắn?"
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,129 @@
+Chương 240: Thiên Sứ Đầu Tư
+
+Ngày hôm sau, Murray giáo sư cùng Harvey hai người lại tới vô tuyến điện hiệp hội phòng hoạt động, đúng lúc này, trên bảng đen nội dung đã bị người triệt để lau sạch sẽ rồi.
+
+ Bất quá cái này cũng không trọng yếu, bởi vì những nội dung trên đó đã ghi lại rồi.
+
+ Bọn hắn tới nơi này nguyên nhân, là muốn hỏi các thành viên, đến cùng có biết ai ghi những thứ đó lên bảng.
+
+ Thế nhưng mà tất cả mọi người nhao nhao lắc đầu.
+
+ Có ít người căn bản là không thấy những con số đó, một ít có thấy nhưng không biết.
+
+ Mà người duy nhất biết chuyện Ngô Phi, lại bởi vì bạn gái hắn bị trẹo chân chưa khỏe, vì phải chăm sóc nàng nên chưa đến, cho nên giáo sư Murray cũng không có biết được cái gì hữu dụng manh mối.
+
+ Phiền toái nhất chính là, hai ngày trước MIT vô tuyến điện hiệp hội vừa vặn nghênh đón hai nhóm người tới thăm, những người kia thành viên lai lịch đều phức tạp, có người thì từ đại học khác đến, cũng có một số người hoạt động công tác xã hội là bạn của đám HAM trong hiệp hội.
+
+ Cho nên, cũng không nhất định là người trong MIT, cũng có khả năng là người bên ngoài. Murray giáo sư hỏi thăm mấy người về sau, đều không có được hữu dụng tin tức.
+
+ "Rốt cuộc là ai?"
+
+ Murray giáo sư thật sự là không nghĩ ra.
+
+ Hắn đem những người có thể cơ bản đã nghĩ qua, đều không phải.
+
+ Cho nên, chỉ còn lại có một cái khả năng, đối phương là người ngoài trường.
+
+ Murray giáo sư hỏi mấy lần về sau, trong nội tâm tuy tiếc nuối, nhưng lại không hề ôm cái gì hi vọng rồi.
+
+ Nhưng là, Harvey cũng không có buông tha cho, mà cầm lấy phấn viết, tại trên bảng đen đã viết một cái ngắn gọn tin vắn.
+
+ Nội dung rất đơn giản, tựu là treo giải thưởng tìm kiếm người mà mấy hôm trước khi trên bảng cái đống số kia, nếu như ai biết đó là ai, xin liên hệ với hắn qua số điện thoại xxxxxxxxxxx, hơn nữa, vì để tránh hiểu lầm hắn còn nói rõ là vì đối với thuật toán của đối phương cảm thấy có hứng thú.
+
+ Harvey cũng không có nói cụ thể là cái gì ban thưởng, bởi vì hắn bản thân tại vô tuyến điện hiệp hội tựu có chút danh tiếng, dù sao hắn là Murray giáo sư môn sinh đắc ý, chỉ cần là vô tuyến điện hiệp hội Lão Nhân, thì đều nghe từ trong miệng giáo sư một ít về hắn.
+
+ ※
+
+ Trên thực tế, Lâm Hồng cũng không biết trải phổ nhảy tần kỹ thuật, kỹ thuật mã hóa vô tuyến điện mà hắn biết chỉ là công nghệ truyền thông băng tần hẹp.
+
+ Cho nên, tại trên bảng đen tính toán theo công thức thời điểm, hắn căn bản không có một cái minh xác mục đích, chỉ là cảm thấy sử dụng phương pháp này có thể tính ra được thông tin ban đầu.
+
+ Về đến nhà về sau, hắn lập tức đem trên bảng đen cái kia chút ít nội dung một lần nữa tính toán theo công thức.
+
+ Hơn nữa, lúc này đây không có tính bằng tay, mà là sử dụng máy vi tính, đem tất cả dữ liệu lưu lại ở một file, sau đó biên soạn một cái phần mềm nhỏ, dựa theo đặc biệt thuật toán đọc tính toán dữ liệu trong file đó theo công thức của hắn, cuối cùng thu được các đoạn chip bất đồng.
+
+ Thông qua cuối cùng đạt được một bảng danh sách chip, Lâm Hồng tiến hành suy diễn ngược, cuối cùng đem danh sách đó giải mã được.
+
+ Dựa theo vốn là chip trình tự, chỉ cần sử dụng cái này giải mã danh sách, sau đó dựa theo chỉ định phương pháp tiến hành tương thừa hoặc là cộng giảm ma trận biến hóa, có thể thuận lợi đạt được cuối cùng chân thật dữ liệu.
+
+ Tuy nhiên trong tay hắn chỗ nắm giữ tư liệu rất ít, cái này giải mã danh sách cũng không nhất định là 100% chính xác, nhưng là hắn biết rõ, chính mình phương pháp này là không có sai đấy, vấn đề là dữ liệu đo đạc được, còn việc có một danh sách chính xác chỉ là vấn đề thời gian.
+
+ Bất quá, tiến hành đến một bước này về sau, hắn tựu không cách nào tiếp tục nữa rồi.
+
+ Hắn không biết đoạn danh sách chip đó đến cùng mã hóa cái gì.
+
+ Thậm chí không rõ ràng lắm, tại sao phải trải qua như vậy biến hóa mới có thể đạt được cái này mã hóa.
+
+ Hoàn cảnh mà hắn gặp, có thể gọi là “biết nó nhưng không biết giá trị của nó”, hắn lấy được cái chìa khóa, hoàn toàn chỉ là bằng vào cảm giác của mình, nhưng sau khi lấy được hắn chẳng biết làm gì với nó.
+
+ Hắn chỉ là trong đầu có một cái mơ hồ ấn tượng, hắn đem quá trình giải mã vô tuyến điện, về phần tại sao làm như vậy, thì cũng không phải rất rõ ràng, trên thực tế hắn cũng cảm thấy kỳ quái, vốn chỉ có một đoạn chip tin tức, tại sao phải khiến cho phức tạp như vậy? Chỉ để mã hóa sao?
+
+ Cái học kỳ này rất nhanh kết thúc, trường học chương trình học cũng càng ngày càng ít, một ít môn học tự chọn đã thi xong.
+
+ Tại cuộc thi, cũng rất đặc biệt, đa số là thi luận, nhất là môn học tự chọn. Lão sư bình thường đều là bố trí cho ngươi một cái đề tài, sau đó phải viết một bài luận về nó.
+
+ Về phần viết như thế nào, tựu xem chính ngươi phát huy, đến thư viện hoặc đi tìm vài người tỏng nghề hỏi cũng được.
+
+ Tuy nhiên Lâm Hồng đối với thành tích cũng không phải rất coi trọng, nhưng là vẫn chăm chú đi hoàn thành những cái này đề tài, bởi vì tại hoàn thành luận văn toàn bộ quá trình, có thể học được nhiều thứ. Hắn cũng nhìn ra được, cuối cùng viết ra luận văn cũng không phải mục đích, mấu chốt ở chỗ quá trình này, ở chỗ đệ tử động thủ đi điều tra, đi giải quyết vấn đề năng lực.
+
+ Đức Châu công ty công ty đối với SAM công ty thu mua mặc dù không có thành công, nhưng là gần đây SAM công ty phát triển lại không tệ.
+
+ Hiện tại SAM công ty lại mới tăng ba thành viên, đều là kỹ thuật viên thuê ở ngoài, có phần mềm có phần cứng.
+
+ Tại gần đây một thời gian ngắn, SAM công ty đối với sản phẩm khai phát một mực không có đình chỉ.
+
+ CDAD trang bị, trước mắt đã cho ra mắt nhiều phiên bản.
+
+ Trước đó thiết kế phiên bản, là vì tại nơi công cộng dùng để quảng cáo cùng phục vụ mọi người, cho nên thiết kế thời điểm, sử dụng rất nhiều máy phát tia hồng ngoài, bắn ra các phía.
+
+ Rồi sau đó SAM công ty phát hiện, rất nhiều người dùng mua sắm CDAD, trên thực tế đều là lắp đặt tại phòng ngủ của mình, có người thậm chí lắp đặt cái này, chỉ là để cho tiện chính mình cùng người trong nhà liên hệ, bởi vì so với điện thoại mà nói, cái này kinh tế hơn.
+
+ Nhất là tin nhắn công năng, tại cái thời kỳ này, trên điện thoại di động còn cũng không có xuất hiện loại công năng này, gửi tin nhắn trên máy tính là một bước đi tiên phong. Cho nên, cái này phần mềm một khi công bố lập tức nhận lấy tất cả mọi người hoan nghênh.
+
+ Cái này phần mềm, cũng là phần mềm được hoan nghênh nhiều nhất trong số những phần mềm dùng cho máy tính.
+
+ Hiện tại các học sinh cùng những bạn bè khách liên lạc phương thức, đã không còn là thông qua email hoặc là điện thoại, đều là trực tiếp sử dụng máy tính, thậm chí tại trên lớp học, tất cả mọi người vụng trộm mà sử dụng cái này gởi tin.
+
+ Cho nên, vì thỏa mãn yêu cầu này, SAM công ty chuyên môn đưa ra CDAD thiết bị phiên bản gia đình , tại phiên bản này, còn có cả màn hình cùng phím bấm, không hề chỉ là đồng bộ trang bị, mà còn có được tính năng như máy vi tính, thậm chí so với một số máy tính còn tốt hơn, ở góc này thì nó đã vượt qua máy vi tính.
+
+ Mà SAM công ty cũng thực hiện thực hiện được lời hứa mà Matthew đã nói với hiệu trưởng, làm ra những phần mềm phục vụ học tập. Giống như là bài giảng cùng đề bài của giáo viên có thể upload lên CDAD, các học sinh có thể download ở đó.
+
+ Trường học có cái gì quan trọng phải truyên bố, cũng có thể gửi vào máy tính của mọi người, đề cao cực đại hiệu suất thông báo.
+
+ Dựa theo Matthew tư tưởng, tốt nhất là tính năng kết nối mạng của máy tính lên máy CDAD, như vậy, chỉ cần trực tiếp kết nối mạng mà không cần phải thông qua một máy tính để kết nối gián tiếp.
+
+ Đương nhiên, chức năng này tạm thời cũng không có thực hiện, chỉ là phương hướng phát triển sau này.
+
+ Đức Châu công ty cùng SAM công ty đàm phán mấy lần, cuối cùng vì điều kiện của bọn hắn còn nhỏ, nên không thu mua.
+
+ Bất quá, SAM công ty gần đây phát triển lại đưa tới một ít thiên sứ người đầu tư chú ý.
+
+ Thiên sứ đầu tư, cũng là một loại đầu tư mạo hiểm. Thiên sứ người đầu tư bình thường đều là chỉ đầu tư vào những công ty của những người trẻ tuổi bắt đầu khởi nghiệp.
+
+ Đối với người vừa gây dựng sự nghiệp mà nói, có nhiều ý tưởng nhưng thiếu tài chính, nếu có một người đầu tư có thể khiến họ phát triển nhanh hơn, sáng tạo kỳ tích. Những người này, đối với người mới lập nghiệp mà nói, như là thiên sứ vậy, đối với người mới gây dựng sự nghiệp trợ giúp phi thường lớn, như than sưởi ấm trong những ngày tuyết rơi, cho nên bọn hắn gọi thân mật là thiên sứ người đầu tư.
+
+ Thiên sứ người đầu tư có thể là cá nhân, cũng có thể là tổ chức, bình thường đều là những nhà đầu tư cỡ nhỏ hoặc trung, tiền đầu tư cũng có lớn có nhỏ, thậm chí có thể là chỉ có mấy chục ngàn đôla, cùng với những khoản đầu tư mạo hiểm mấy trăm ngàn hoặc mấy triệu đôla khác nhau xa.
+
+ Những ngày này, đã có mấy cái thiên sứ người đầu tư hướng SAM công ty biểu thị ra đầu tư hứng thú.
+
+ So với việc trực tiếp đem trọn cái công ty bán đi, mọi người càng có khuynh hướng tiếp nhận đầu tư, tiếp tục đem SAM công ty phát triển, cung cấp các sản phẩm tốt nhất, nên đối với thiên sứ đầu tư, mọi người cũng không bài xích.
+
+ Hiện tại SAM công ty tuy đã tạo lợi nhuận, nhưng là lợi nhuận cũng không phải rất lớn, muốn vững bước phát triển cũng là có thể đấy, nhưng nghành sản phẩm điển tử phát triển rất nhanh, nếu như một mực cứ như vậy, rất có thể sẽ bị những công ty khác vượt qua, do đó bị thị trường đào thải.
+
+ Đó cũng không phải nói chuyện giật gân, bởi vì hiện tại trên thị trường đã bắt đầu xuất hiện cùng loại công ty rồi, nhất là có người biết được, hồng ngoại dữ liệu hiệp hội sắp công bố tia hồng ngoại tiêu chuẩn liên lạc giao thức về sau, đã có rất nhiều công ty bắt đầu trù bị cùng loại nghiệp vụ, thậm chí ngay cả Đức Châu công ty cũng đã thành lập một phòng chuyên quản lí lĩnh vực này, nghiên cứu phát minh cùng loại CDAD trang bị đồng loại sản phẩm.
+
+ Mọi người tựa hồ đều nhìn thấy khối bánh ngọt này, mà tia hồng ngoại liên lạc là phương án tốt nhất.
+
+ Trước đó tất cả công ty lớn đều độc chiến, độc lập tiến hành nghiên cứu, không chỉ có truyền dẫn tốc độ cùng hiệu suất phi thường thấp, hơn nữa các phương diện kỹ thuật tham số đều không thống nhất, không có thông dụng tiêu chuẩn, làm cho tất cả những thiết bị của họ không có tương thích với nhau.
+
+ Hiện tại tốt rồi, đã có hồng ngoại dữ liệu hiệp hội làm đội trưởng, chế định thống nhất tiêu chuẩn, sau đó tất cả mọi người gia nhập vào đó, có thể khiến cho nghành sản xuất thiết bị dùng tia hồng ngoại này phát triển nhanh hơn nhiều.
+
+ Bất quá, rất ít người biết rõ, hồng ngoại dữ liệu hiệp hội hạch tâm kỹ thuật là từ một cái mười mấy tuổi thiếu niên trong tay mua sắm đấy.
+
+ Thời gian lặng yên trôi qua, bắt đầu từ ngày mai, trường học mà bắt đầu được nghỉ hè.
+
+ Trước khi ta học, Lâm Hồng tựu nhận tin nhắn của Tư Thiến.
+
+ "Sau khi tan học, cùng đi a."
+
+ Chương trình ủng hộ Thương hiệu Việt của Tàng Thư Viện
