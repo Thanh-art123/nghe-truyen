@@ -1,0 +1,44 @@
+Chương 1656. Biến thái quy tắc tranh tài
+
+Chương 1656; Biến thái quy tắc tranh tài
+Nhìn đến so thi đấu quy tắc thời điểm tất cả mọi người ngây ngẩn cả người.
+"Tranh tài năm nay quy tắc chính là như vậy." Ngũ trưởng lão cũng là phi thường bất đắc dĩ nói.
+Lúc này trên quyển trục mặt viết là lần này sơn môn thi đấu quy củ, cái quy củ này cùng năm trước chênh lệch quá xa.
+Lần này sơn môn thi đấu quy củ là; Điểm tích lũy chế.
+Đệ tử áo trắng ba người tiến hành đoàn chiến, đánh bại một vòng đối thủ liền thu hoạch được một điểm tích lũy.
+Mỗi cái sơn môn có thể tiến hành bốn lần ngẫu nhiên đối chiến, mỗi lần đều là rút thăm phương thức, chiến thắng một lần đến một điểm tích lũy, nếu như xuất hiện có mấy tổ đồng thời thu hoạch được bốn điểm tích lũy, như vậy cuối cùng mấy tổ sẽ tiến hành một lần hỗn chiến, cuối cùng chiến thắng người đem lần nữa thu hoạch được một điểm tích lũy.
+Sau đó tiến hành Thanh y đệ tử đối chiến, biến thái nhất cũng không phải là Thanh y đệ tử đối chiến, mà là Thanh y đệ tử đối chiến thời điểm là Thanh y đệ tử cùng đệ tử áo trắng cùng nhau đối kháng, sáu người đấu đối kháng.
+Quy củ vẫn là ngẫu nhiên rút thăm chế.
+Bất quá một lần chiến thắng là hai điểm tích lũy, nếu như cuối cùng có mấy tổ tại một vòng này đồng thời thu hoạch được tám điểm tích lũy, vậy sẽ đặt ở một cái trên lôi đài lần nữa tiến hành một lần tổng quyết chiến, chiến thắng đội ngũ lại thu hoạch được hai điểm tích lũy.
+Sau đó là đệ tử áo vàng ở giữa đối chiến.
+Đệ tử áo vàng đối chiến chính là đệ tử áo vàng + Thanh y đệ tử + đệ tử áo trắng chín người cùng nhau cùng đối phương đối chiến, một lần chiến thắng có thể thu hoạch được ba điểm tích lũy, hết thảy bốn vòng.
+Cuối cùng chính là áo đỏ đệ tử ở giữa quyết đấu.
+Áo đỏ đệ tử ở giữa quyết đấu cũng cùng những năm qua không đồng dạng, mặc dù so đấu vẫn là trận pháp, luyện khí cùng luyện đan, nhưng là lần này luyện đan, luyện khí, trong trận pháp ở giữa có thể thay người, dạng này liền có thể đền bù linh khí bên trên không đủ, hơn nữa còn có thể hợp tác luyện đan, chỉ cần là đệ tử bản môn, cái kia không quản là đệ tử áo vàng, vẫn là Thanh y đệ tử hoặc là đệ tử áo trắng đều có thể hỗ trợ, nhưng một lần nhiều nhất chỉ có thể có một người đi hỗ trợ, áo đỏ đệ tử ở giữa quyết đấu một lần mười điểm tích lũy.
+Không thể không nói, hôm nay tranh tài đại biến dạng, Thiên Lại thành chủ lần này xem trọng là đoàn đội thi đấu, dĩ vãng đều là cá nhân đối chiến, nhưng là lần này thế mà ít nhất là ba người đối chiến, nhiều nhất là chín người.
+Như vậy, vậy phải xem lẫn nhau ở giữa phối hợp.
+Mặc dù Thanh y đệ tử cùng đệ tử áo vàng đối chiến bên trong đệ tử áo trắng đều có thể tham chiến, nhưng tất cả mọi người chỉ cho rằng đệ tử áo trắng chỉ là đi lên cho đủ số, căn bản liền sẽ không lớn bao nhiêu tác dụng, dù sao đệ tử áo vàng tùy tiện vung tay lên liền có thể đánh bại đệ tử áo trắng .
+Vì lẽ đó cũng không có người xem trọng cái đoàn đội này thi đấu.
+"Lần này điểm tích lũy thi đấu phi thường trịnh trọng, trước khi đến sơn chủ liền phân phó, các ngươi thu hoạch được một điểm tích lũy, cái kia sơn môn liền ban thưởng một vạn cống hiến tệ, nếu như có thể đem Thiếu Thất Sơn cho làm tới chúng ta phía dưới đi, vậy liền một người có thể thu hoạch được năm ngàn cống hiến tệ, nếu như có thể cầm tới trước ba danh ngạch, như vậy ban thưởng gấp bội." Ngũ trưởng lão khích lệ nói.
+Kiểu khen thưởng này cơ chế đối với những người này đến nói phi thường có tác dụng.
+Đặc biệt là đệ tử áo vàng trở xuống.
+Đệ tử áo trắng bình thường muốn thu hoạch được một trăm điểm tích lũy đều là phi thường khó khăn, hiện tại chỉ cần chiến thắng, ba người liền có thể thu hoạch được một vạn cống hiến tệ, cái này không thể không nói là muốn phát đại tài, mà lại càng về sau chiến đấu lấy được điểm tích lũy liền sẽ càng cao, cái kia cống hiến tệ tự nhiên cũng sẽ càng nhiều.
+Khó trách nhiều người như vậy đều nghĩ đến tham gia lần này sơn môn thi đấu, phần thưởng này cũng quá phong phú.
+Lúc này hiện trường những người này từng cái tất cả đều là nhiệt huyết sôi trào.
+"Tranh tài chính là ba ngày sau, đều chuẩn bị xong, hai ngày này tận lực chớ cùng người khác giao thủ, bảo tồn thể lực." Ngũ trưởng lão ra lệnh, sau đó hắn nhìn về phía Hạ Thiên bọn người tiếp tục nói ra; "Đúng rồi, ta trước nói với các ngươi một thanh tám Đại Sơn Môn năng lực đi, dạng này các ngươi đối chiến thời điểm cũng có thể có chuẩn bị tâm lý."
+Nghe đến đó thời điểm, hiện trường chỗ ngẫu nhiên gặp người tất cả đều nhìn về phía Ngũ trưởng lão, trừ áo đỏ đệ tử bên ngoài, những người khác đều không hiểu rõ cái khác mấy cái sơn môn cao thủ năng lực, bọn hắn hiện tại vừa vặn có thể nghe một chút
+"Chúng ta Thiên Linh Sơn cũng không cần nói, nói một chút Cự Phong Sơn đi, Cự Phong Sơn chiêu thu đệ tử thời điểm, chủ yếu thuộc tính chính là thổ nước hai thứ này thuộc tính, vì lẽ đó bọn hắn cái sơn môn này phương thức công kích đại bộ phận là lấy bảo thủ mà lấy xưng, bọn hắn sơn môn mạnh nhất liền gọi là phòng ngự tuyệt đối, là thổ nước song thuộc tính phòng ngự; núi Thanh Thành lợi hại nhất là thối pháp, thân pháp của bọn hắn phi thường tinh diệu, tốc độ cực nhanh, mà lại trên đùi công phu phi thường cao minh; Thiếu Thất Sơn người tạp mà không tinh, nhưng bọn hắn thường thường có thể ra ngoài không dễ công lúc bất ngờ; thần lâm sơn toàn núi đều là Mộc thuộc tính, bọn hắn phương thức công kích tương đối đơn nhất, cảnh giới càng cao người thực lực càng mạnh."
+Ngũ trưởng lão kiên nhẫn giải thích nói.
+Nghe được Ngũ trưởng lão nói tới chỗ này thời điểm, mọi người minh bạch, trọng đầu hí liền muốn tới.
+Bởi vì còn lại ba cái sơn môn chính là mạnh nhất ba cái sơn môn, cái này ba cái sơn môn chính là dĩ vãng ba vị trí đầu.
+"Đoán Kim Sơn mạnh nhất bản sự liền luyện khí, hàng năm luyện khí cái này mười điểm tích lũy đều là bọn hắn, không ai có thể cướp đi, mà lại bọn hắn Linh khí rất nhiều, vì lẽ đó bình thường đối chiến thời điểm thủ đoạn sẽ có vẻ tầng tầng lớp lớp, đây cũng là bọn hắn vì cái gì có thể một mực bảo trì đệ nhất nguyên nhân; Diệu Đan Sơn mạnh nhất bản sự là luyện đan, hàng năm luyện đan mười điểm tích lũy là bọn hắn, bọn hắn công kích phương thức phi thường bạo lực, bởi vì bọn hắn không quan tâm đan dược tiêu hao, có tiêu hao liền ăn đan dược; Thần Trận Sơn, bọn hắn công kích cũng không phải là quá mạnh, nhưng cũng không ít cao thủ, bọn hắn mạnh nhất là trận pháp, hàng năm trận pháp mười điểm tích lũy là bọn hắn ."
+Ngũ trưởng lão đem tám Đại Sơn Môn chỗ lợi hại tất cả đều giảng giải một lần.
+Hiện trường những người này yên lặng đem hắn nói tới tất cả đều ghi tạc trong lòng, bởi vì tất cả mọi người minh bạch, cái này liên quan đến bọn hắn tiếp xuống đối chiến, đụng phải đối thủ như thế nào liền sử dụng dạng gì năng lực.
+"Nhớ kỹ, mặc dù sơn môn xuất ra ban thưởng, nhưng là nếu như các ngươi ngay cả thứ năm vị trí đều không có bảo trụ, cái kia sơn môn tất cả ban thưởng liền tất cả đều hủy bỏ." Ngũ trưởng lão nói.
+"Yên tâm đi, Ngũ trưởng lão liền bao trên người chúng ta đi." Lúc này bọn hắn mỗi một cái đều là ý chí chiến đấu sục sôi.
+"Vậy thì tốt, ta liền nhìn các ngươi, đúng, Hạ Thiên vết thương trên người còn chưa tốt, đối chiến thời điểm các ngươi tận lực bảo hộ điểm hắn, mà lại hắn cũng có thể xuất kỳ chế thắng." Ngũ trưởng lão nhìn xem mọi người ở đây nói.
+"Ta cũng không có yếu ớt như vậy." Hạ Thiên mỉm cười.
+"Chú ý an toàn." Ngũ trưởng lão nhắc nhở.
+"Trưởng lão, không xong, trận Viện Viện sư tỷ cùng Thiếu Thất Sơn người đánh nhau." Đúng lúc này vừa rồi đi gọi trận Viện Viện Thanh y đệ tử chạy trở về.
+"Cái gì?" Ngũ trưởng lão lông mày lập tức nhíu một cái; "Cái này trận Viện Viện a, sao có thể ở thời điểm này gây chuyện đâu, đám kia Thiếu Thất Sơn gia hỏa khẳng định sẽ tìm phiền phức, hiện tại tốt, lại trúng kế, đi, chúng ta đi xem một chút, không thể để cho người khác khi dễ chúng ta Thiên Linh Sơn không ai."
+Ngũ trưởng lão vung tay lên, đám người trực tiếp đi theo ra ngoài.
+Làm bọn hắn đi vào trên đường cái thời điểm, phát hiện trận Viện Viện lúc này đã cùng một tên áo đỏ nữ đệ tử đánh lên, bất quá hiển nhiên trận Viện Viện căn bản cũng không phải là đối thủ của đối phương.

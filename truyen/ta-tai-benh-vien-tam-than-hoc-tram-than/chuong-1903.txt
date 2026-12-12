@@ -1,0 +1,53 @@
+Chương 1903. Sám Hối Chúng Thần
+
+Chương 1903 ; Sám Hối Chúng Thần
+Ống kính máy quay chậm rãi di chuyển theo hướng chỉ dẫn của người quay phim, dần dần hé lộ một cảnh tượng kỳ lạ nơi chân trời xa xăm. Giữa biển xanh mênh mông, gầm gừ cuộn sóng, một hòn đảo màu bạc trắng sừng sững hiện ra, bất chấp sự hung hãn của đại dương.
+“Đảo màu bạc?” Giọng phóng viên pha lẫn chút kinh ngạc, “Nhưng mà… trên bản đồ không hề ghi nhận có đảo nào ở khu vực này…”
+“Sóng càng lúc càng lớn! Nhanh! Lái về phía hòn đảo đó!!”
+Thuyền trưởng như vớ được cọc, vội vàng hô lớn ra lệnh. Thủy thủ đoàn lập tức trở về vị trí, điều khiển con tàu hướng về hòn đảo bạc bí ẩn kia.
+Càng tiến gần, toàn cảnh hòn đảo dần hiện ra trước mắt mọi người. Giữa biển trời cuồng nộ, một thành trì màu bạc trắng vươn mình sừng sững như ngọn núi khổng lồ. Những bức tường thành cao vút, in hằn dấu vết thời gian và sự tàn phá, bất chấp những con sóng cao hàng chục mét vỗ vào chỉ như bọt nước.
+Mọi người trên boong tàu đều há hốc mồm kinh ngạc, ngay cả thuyền trưởng cũng đứng lặng người, quên mất việc tiếp tục chỉ huy.
+“Đây là… cái gì?” Phóng viên lẩm bẩm, “Thành lũy? Trên Đông Hải từ khi nào lại có một pháo đài lớn đến như vậy?”
+“Vùng biển này gần biên giới, thường xuyên bị Mê Vụ bao phủ, là khu vực cấm bay và đậu thuyền của quân đội.” Một thủy thủ lão luyện lên tiếng, gương mặt cũng tràn đầy vẻ kinh ngạc, “Ngay tại biên giới Đại Hạ… một thành trì lớn như vậy, với tường thành cao vời vợi… là để phòng thủ thứ gì?”
+Phóng viên bỗng giật mình, quay sang một người bên cạnh, nhỏ giọng hỏi
+“Vậy chẳng phải chúng ta đã xâm nhập trọng địa quân sự, còn phát sóng trực tiếp hình ảnh ra ngoài? Sẽ không sao chứ?”
+“Trước khi xuất phát, chúng ta đã xin phép đi qua khu vực này, phía trên cũng không hề từ chối… Hơn nữa, anh xem, pháo đài này hình như không có người ở? Có khi nào nó đã bị bỏ hoang?”
+Nghe được câu trả lời, phóng viên phần nào an tâm. Dù sao, phía trên đã phê duyệt hành trình, chắc sẽ không có vấn đề gì lớn.
+“Vậy bây giờ chúng ta phải làm sao?”
+“Thử liên lạc với bên trong bằng radio để cầu cứu… Sóng lớn như vậy, thân tàu sắp không chịu nổi nữa.” Thuyền trưởng nhìn bức tường thành cao ngất trước mặt với vẻ nghi hoặc, “Nhưng mà… cửa chính của nơi này rốt cuộc ở đâu?”
+Thuyền trưởng điều khiển con tàu, gian nan di chuyển dọc theo bức tường thành giữa những con sóng dữ. Một thuyền viên đã bật radio, thử liên lạc với bên trong.
+Khi họ tiếp tục di chuyển, những ký tự khổng lồ dần hiện ra trên bề mặt tường thành
+——A011, 【 Nặng Long 】
+Những chữ này được khắc trên tường, cao vút chạm trời. Con tàu nhỏ bé giữa biển cả thậm chí không thể nhìn thấy hết chữ “Nặng”. Dấu “√” ở góc dưới bên trái chữ cũng lớn đến mức mọi người phải ngẩng đầu lên mới có thể thấy toàn cảnh.
+“Nặng Long?” Phóng viên nhìn cảnh tượng này, lẩm bẩm, “Cái tên thật bá đạo…”
+Cùng lúc đó, màn hình tràn ngập những dòng bình luận.
+【 Căn cứ quân sự lớn như vậy? Bên trong sẽ không chứa vài quả bom hạt nhân chứ? 】
+【 Tôi từng phục vụ trong quân đội vài năm, chưa bao giờ nghe nói đến căn cứ ‘Trầm Long’… Số hiệu và cách thức đặt tên ở đây đều khác với những căn cứ khác, rốt cuộc đây là nơi nào? 】
+【 Nơi đây cần @ Quân đội Đại Hạ! 】
+【 Tôi đã từng thấy thứ tương tự! Thật sự! Ông nội tôi sống trên núi gần biên giới. Hai năm trước, tôi leo núi chơi rồi bị lạc, đi đến một đỉnh núi, nhìn thấy phía trước biên giới Mê Vụ có một thứ màu bạc trên núi, lúc đó tôi còn tưởng là tuyết 】
+【 À đúng rồi, dưới nhà tôi cũng có một cái (Đầu chó) 】
+【 Nói thật, tôi đã sớm cảm thấy Đại Hạ có thể may mắn sống sót trong Mê Vụ, không phải chỉ vì lý do địa thế và từ trường như các chuyên gia nói… Biết đâu, thật sự có thứ gì đó trong bóng tối bảo vệ chúng ta 】
+【 Tôi cũng đã nghĩ như vậy! Tôi còn viết vài bài luận thiên văn, nhưng đều bị gỡ xuống… Sau đó có người từ mạng lưới tin tức tìm đến, bảo tôi đừng tin vào tin vịt và tin đồn, còn cảnh cáo tôi một trận 】
+【 Mê Vụ đột nhiên tan biến, bóng dáng thiên thần sáu cánh hư hư thực thực, siêu thành lũy biên giới Đại Hạ… Trời ơi, dạo này rốt cuộc là chuyện gì thế này? 】
+【 … 】
+“Không được, radio không có ai trả lời.” Giọng thuyền viên vang lên trong đoạn phim.
+“Đổi loa!” Thuyền trưởng lấy một chiếc micro từ bảng điều khiển, hít sâu một hơi, sau đó giọng nói của anh ta vang lên giữa biển cả, “Đây là ‘Tiên phong đội thăm dò’ số 2, chúng tôi gặp bão trên biển, yêu cầu quân đội trợ giúp… Lặp lại, đây là…”
+Giọng nói cứng rắn của thuyền trưởng bỗng dưng im bặt.
+Trong đoạn phim, anh ta đứng trước cửa sổ thủy tinh lớn của buồng lái, hai mắt mở to, nhìn chằm chằm về một hướng nào đó, bất động như tượng.
+Ngay sau đó, bao gồm cả phóng viên, tất cả mọi người khác cũng đều sững sờ!
+Ống kính từ từ hạ xuống, hướng về một góc khoang thuyền, rồi đột nhiên dừng lại bất động. Có vẻ như người cầm máy quay cũng nhìn thấy thứ gì đó, khiến cả khoang thuyền chìm vào im lặng…
+Tiếng thở hổn hển nặng nề vang lên qua sóng radio, truyền đến tai từng người xem trước màn hình.
+“Đó là… cái gì?”
+Khoảng năm, sáu giây sau, ống kính mới bắt đầu rung lên, cuối cùng hướng thẳng lên đỉnh tường thành!
+Trên đỉnh tường thành đầy vết máu đỏ sậm và lỗ hổng, mười ba cây Thập tự giá khổng lồ đang sừng sững. Mỗi cây Thập tự giá đều cao hơn trăm mét, phía trên dường như bị trói chặt những hình thù khác nhau. Dưới bầu trời u ám, người ta chỉ có thể miễn cưỡng nhìn thấy hình dáng của con người.
+【 Cái gì vậy? Hình ảnh quá mờ, không nhìn rõ! 】
+【 Chắc là do ánh sáng bên kia có vấn đề, cộng thêm chất lượng hình ảnh bị giảm, chúng ta chỉ có thể nhìn thấy một chút bóng dáng… 】
+【 Trên căn cứ quân sự, tại sao lại dựng Thập tự giá? Mà cây Thập tự giá này cũng quá lớn! Dùng để hành hình người khổng lồ sao? 】
+【 Khoan đã! Mọi người nhìn kỹ xem, trên những cây Thập tự giá đó có phải là người không?! 】
+【 Đừng nói đùa, người nào có thể cao lớn đến như vậy? 】
+【 … 】
+Xoẹt xẹt——!!
+Đúng lúc màn hình tràn ngập bình luận, một tia sét tái nhợt xẹt qua tầng mây, chiếu sáng bầu trời u ám trong khoảnh khắc. Giờ phút này, mọi người trước màn hình cuối cùng cũng nhìn rõ toàn cảnh những cây Thập tự giá!
+Những thi thể thần linh tràn đầy uy áp bị đóng đinh trên Thập tự giá, thân thể nhuốm đầy máu tươi!
+Mười ba cây Thập tự giá đóng đinh Thần Thi, hướng về phía nội địa Đại Hạ, đầu cúi thấp…
+Như thể đang sám hối.

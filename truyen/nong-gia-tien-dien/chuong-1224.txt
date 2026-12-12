@@ -1,0 +1,74 @@
+Chương 1239. Đại Ô Long
+
+Chương 1239; Đại Ô Long
+Nông thực tư quan viên nghành xét duyệt, đối Lý Thanh Vân cái này khối linh điền, đã rất tinh tường, đối Lý Thanh Vân bản thân cũng rất tinh tường.
+Bởi vì như Lý Thanh Vân còn trẻ như vậy người, tại ngắn ngủn một năm trong thời gian, liên tục đào tạo ra vài loại mới linh thực, nhưng lại có thể phạm vi lớn mở rộng, tịnh thụ đến rộng lớn đại tu sĩ yêu thích linh thực cao thủ, cực kỳ hiếm thấy.
+Huống chi, Lý Thanh Vân ra tay cực kỳ hào phóng, nông thực tư quan viên mỗi lần tới linh điền khảo sát, đều có tiền lì xì dâng. Cho nên, toàn bộ người nông thực tư, đều cam tâm tình nguyện cùng Lý Thanh Vân liên hệ.
+Những quan viên này dưới công vụ Phi Xa, thái độ hòa ái mà cười cười, cùng Lý Thanh Vân bắt chuyện, liền xét duyệt làm cho Công Dương triều đô đối Lý Thanh Vân lễ ngộ có gia.
+/* dzung kiều ; dựa theo quy mô thì tương đương Cục Nông Nghiệp thôi */
+Lần này xét duyệt mới linh thực có ba hạng, là rau quả loại linh thực, có ớt xanh, đậu giác, quả cà, vì đào tạo những này rau quả, Lý Thanh Vân phí hết không ít công phu, thật đúng là học được không ít linh thực tương quan tri thức.
+Dựa theo trước kia sáo lộ, Lý Thanh Vân tại thỉnh bọn hắn tiến vào linh điền thời điểm, tiền lì xì cũng đã vụng trộm nhét vào quan viên trong tay, tiến vào linh điền xét duyệt, chỉ là đi một cái đi ngang qua sân khấu.
+Lần này cũng không ngoại lệ, Công Dương hướng làm xét duyệt làm cho, nhận được giống như trước đây đại hồng bao, không có hai lời, phải cho Lý Thanh Vân đào tạo ra mới linh thực, ghi một cái cao nhất đánh giá.
+Mọi người cười cười nói nói, tại bên trong linh điền đi dạo nửa canh giờ, linh thực tư người lên trên công vụ Phi Xa ly khai, Lý Thanh Vân chờ thu lớn Linh Thạch ban thưởng, cùng với tiến hành tương quan thủ tục là được.
+Những này mọi người ly khai, bên cạnh hàng xóm Tả Tu Bình chắp hai tay sau lưng, dáng tươi cười chân thành xuất hiện tại Lý Thanh Vân trước mặt.
+“Lý đạo hữu, gần nhất mà có kỳ ngộ gì? Tẩy Tủy Thần Đan còn gì nữa không? Tuy nhiên ta không có Phong Ấn thuật, nhưng Linh Thạch ta có không ít, tốt nghiệp ta tích góp từng tí một trên trăm năm gia nghiệp.”
+“Nào có nhiều như vậy kỳ ngộ, Tẩy Tủy Thần Đan còn có mấy khỏa, bất quá ta muốn giữ lại chính mình dùng. Ngươi cũng biết, ta tu luyện chính là lôi môn bí thuật, tấn chức khó khăn, cần nhiều chuẩn bị một chút ít linh đan diệu dược. Linh Thạch đâu rồi, ta cũng không thiếu, nhưng nếu như số lượng có thể đả động ta, cũng không phải là không thể được.”
+“20k một khỏa, ngươi thấy thế nào? Đây chính là một kiện Cửu phẩm pháp bảo giá cả a. Uy uy uy, chớ đi a, 30 k một khỏa như thế nào đây? Kỳ thật cũng không phải ta dùng, ta có mấy cái bạn cũ, bọn hắn kẹt tại tấn chức biên giới mấy chục năm, muốn Tẩy Tủy Đan, tìm kiếm tấn chức cơ hội.”
+“50k Linh Thạch một khỏa, thiếu nửa khối đều không được.” Lý Thanh Vân ngừng bước chân, một bộ nói một không hai giá thức, làm lũng đoạn người, chính là bá đạo như vậy.
+Lập tức muốn quay trở lại Trái Đất rồi, Lý Thanh Vân muốn kiếm lấy càng nhiều nữa Linh Thạch, vi bà con bạn bè tồn trữ tu luyện tài nguyên. Về phần có thể hay không bạo lộ trên người bí mật, Lý Thanh Vân cảm thấy còn lại mấy tháng, liền tính ra cách một chút ít, cũng không nhất định sẽ khiến thế lực lớn quan tâm.
+“Đi, Linh Thạch dễ nói, ngươi bây giờ có mấy khỏa, ta làm cho các bằng hữu chuẩn bị Linh Thạch. Từ khi chứng kiến ta thành công tấn chức, kéo dài tuổi thọ, bọn hắn phi thường trông mà thèm, cũng không quan tâm cái này mấy vạn Linh Thạch rồi.”
+“Chuẩn bị cho tốt Linh Thạch, cho ta phát linh đài tin tức, chúng ta tại học viện Bàn Cổ môn * dễ dàng.” Lý Thanh Vân đã nghĩ kỹ, tại trước khi rời đi, nhất định chỉ có thể là nhiều tích lũy Linh Thạch.
+Nói xong, Lý Thanh Vân Ngự Kiếm phi hành, chậm rãi hướng học viện Bàn Cổ phương hướng bay đi.
+Nhìn xem Lý Thanh Vân bóng lưng, Tả Tu Bình thì thào lẩm bẩm; “Người trẻ tuổi này, càng ngày càng tham lam rồi, Linh Thạch chúng ta có, cũng không biết ngươi có thể hay không nuốt được xuống. Tẩy Tủy Thần Đan a, công hiệu quá thần kỳ, ta không dám để lộ ra đi, chỉ dám cùng mấy cái bạn cũ nhắc tới..”
+Lý Thanh Vân dựa theo đường cũ trở về, con đường này, hắn đã đi qua rất nhiều lần, bình thường cũng có rất nhiều người đi đường, hôm nay người đi đường, tựa hồ có chút cổ quái, thỉnh thoảng dùng thần thức đảo qua chính mình.
+Loại này nhìn xem, tuy nhiên yếu ớt ẩn nấp, nhưng Lý Thanh Vân thần thức cực độ cường đại, một điểm ý niệm trong đầu đều có thể phát giác.
+“Ân? Lại có người nghĩ xuống tay với tự mình? Ngày. Hắn. Trước. Người bản bản, cái thế giới này, đối lão tử tràn ngập ác ý a, nghĩ yên ổn vài ngày đều không được.”
+Lý Thanh Vân trong nội tâm thầm mắng, đồng thời đã chuẩn bị cho tốt mười hai căn đồng trụ, nếu như tình huống không đúng, trước bố trí xuống mười hai căn đồng trụ, ngăn cản hết thảy công kích, trước làm thanh địch nhân là ai nói sau.
+Lúc này, Kim Thiệu Nguyên sử dụng huyễn hình pháp bảo biến thành một người trung niên tráng hán, cưỡi một cái phi hành Hồ Lô, chậm rãi theo Bên người Lý Thanh Vân bay qua.
+Tại hắn linh đài chính giữa, thỉnh thoảng có người phát tới mới nhất tin tức.
+“Thiệu Nguyên, chúng ta đã quan sát vài vòng rồi, xác thực chỉ có Lý Thanh Vân một cái người, chu vi không có một cái nào giúp đỡ, có thể động thủ.”
+“Kim huynh, mấy người chúng ta đã mai phục tại dự định địa điểm, tùy thời có thể phát ra mạnh nhất công kích, đối phó một cái Kim Đan sơ kỳ tu sĩ, có loại đao ngưu giết gà cảm giác.”
+“Đã bắt đầu sao? Ta đã không thể chờ đợi được muốn gặp được máu tươi rồi, hung hăng làm, làm xong chúng ta đi Thiên Hương lâu uống rượu, chỗ đó mới tới mấy cái xinh đẹp nữ yêu, hình ảnh thật câu người a.”
+Kim Thiệu Nguyên kỳ thật có chút khẩn trương, hắn là cái linh hệ thực vật tu sĩ, rất ít động thủ. Nhưng là sự tình đã đến một bước này, hắn vì mặt mũi, cũng sẽ không bỏ dở hành động.
+Vì vậy hắn ý niệm trong đầu khẽ động, rốt cục tại linh đài ở bên trong, cho mấy vị bạn bè phát ra một cái tin tức; “Đi, các anh em chuẩn bị động thủ.”
+Lúc này, sát thủ Tri Ly cũng liên hệ rồi mấy cái giúp đỡ, tịnh bố trí tốt một cái tuyệt sát chi trận, chờ Lý Thanh Vân xuất hiện.
+“Tri Ly, Bên người Lý Thanh Vân giống như gia tăng lên mấy cái người khả nghi, có phải hay không hắn thỉnh giúp đỡ?”
+“Cùng vô cùng gần, bên trong một cái kỵ Hồ Lô trung niên, rõ ràng sử dụng huyễn hình pháp bảo, Lý Thanh Vân đi ra ngoài thời điểm, liền theo ở phía sau. Hiện tại Lý Thanh Vân trở về, hắn còn theo ở phía sau, nhất định là cùng.”
+“Ân, ta cũng hiểu được là cùng, ngươi xem Lý Thanh Vân cái kia nhàn nhã lạnh nhạt biểu lộ, một điểm phòng bị đều không có, nếu như không phải cùng, hắn chắc chắn sẽ không lại để cho lạ lẫm tu sĩ nhờ thân cận quá. Mặc kệ, chờ bọn hắn tới gần chúng ta sát trận, cùng một chỗ đem bọn họ vòng đi vào diệt sát.”
+Tri Ly tại linh đài ở bên trong, chứng kiến mấy vị giúp đỡ phát tới tin tức. Những này giúp đỡ, đều là kinh nghiệm phong phú sát thủ đồng hành, cũng là đã từng hợp tác qua bạn bè, giao tình không tệ, ánh mắt rất chuẩn.
+Thoáng suy tư một cái, lập tức gật đầu, đồng ý nói; “Đi, liền theo như mọi người nói xử lí, toàn bộ diệt sát, một tên cũng không để lại.”
+Lý Thanh Vân cảm thấy sau lưng mấy người tu sĩ, khí cơ phi thường không đúng, sát ý càng ngày càng đậm, đã có thể phán định, cái này mấy người đều là địch nhân.
+Đang lo lắng có phải hay không sử dụng Tiểu Không Gian, lập tức bắt bọn nó thu vào đi diệt sát đâu rồi, đột nhiên cảm giác được phía trước sát cơ càng đậm, như một cái mở ra miệng khổng lồ quái thú, tùy thời đều có thể thôn phệ chính mình.
+“Ân?” Lý Thanh Vân cảm giác được cực lớn uy hiếp, do dự một cái, phi kiếm một chầu, đứng ở giữa không trung.
+Cái này dừng lại trận, lòng mang làm loạn hai ba người đồng thời cho rằng, Lý Thanh Vân phát hiện chính mình, cần lập tức động thủ.
+“Giết!”
+“Động thủ!”
+Sau lưng có vài đạo chói mắt quang mang, đánh úp về phía Lý Thanh Vân, pháp bảo trên không trung sinh ra tốc độ siêu âm bạo âm, giống như Kinh Lôi, bao phủ Lý Thanh Vân.
+Trước người không gian vẫn còn như một loại nước gợn, phát ra từng vòng trong suốt vòng tròn, trống không một thổ địa, vụt vụt vụt vụt, xuất hiện từng đống tảng đá, vô biên vô hạn, loạn thạch xuyên không.
+Thiên Địa thoáng cái điên đảo rồi, tảng đá bay trên trời, mây trắng tại dưới chân chảy xuôi, thụ gợn sóng ảnh hưởng, công liên tiếp đến Lý Thanh Vân sau lưng mấy trượng chỗ pháp bảo, cũng như quăng vào mảnh côn trùng, chậm chạp mà ngốc đình trệ tại giữa không trung.
+Đồng thời, phi nói thật nhỏ quang mang, không bị gợn sóng ảnh hưởng, theo loạn thạch ở giữa bay vụt, công hướng Lý Thanh Vân cùng với phía sau hắn mấy tên tu sĩ.
+“Hỗn đản, rõ ràng có mai phục.”
+“Không tốt, bị lừa rồi, chúng ta trúng kế rồi.”
+“Kim đại ca, nhanh dùng trận khí phòng ngự, chúng ta ngộ nhập địch nhân trận pháp rồi.”
+Trong hỗn loạn, có người kinh hô, nhưng đã động thủ, liền giữ lời trong có chút ít nghĩa khác, cũng không có người quan tâm.
+Lý Thanh Vân lại là nghe được rõ ràng, trước sau hai ba người, rõ ràng thậm chí nghĩ giết chính mình, lại bởi vì hiểu lầm, giúp nhau đỗi đi lên?
+Hắn một quyền đánh bạo mấy khối kỳ dị đá vụn, đồng thời lấy ra mười hai căn đồng trụ, một tiếng ầm vang, đồng thời cắm ở dưới chân.
+Bất kể là mây trắng, hay vẫn là Tảng đá, chỉ cần mười hai căn đồng trụ bày ra đến, chính là một cái nguyên vẹn trận khí, phòng ngự hiệu quả rất mạnh.
+Xì xì xì xì.. mười hai căn đồng trụ giống như cắm ở trong đám mây trắng, Càn Khôn Điên Đảo, nhưng Lý Thanh Vân không bị bất luận cái gì ảo giác ảnh hưởng, ngồi xếp bằng tại đồng trụ ở giữa, bình tĩnh nhìn đồng trụ bên ngoài chém giết.
+Pháp bảo cùng pháp bảo nối, nối tiếp, thuật pháp cùng vũ kỹ mà liều giết, lập tức tầm đó, đối chiến trên trăm hiệp, giấu ở trận pháp tảng đá lớn đằng sau sát thủ, cũng có người rú thảm lấy thổ huyết, bị thương không nhẹ.
+tảng đá lớn rơi vào mười hai đồng trụ lên trên, rõ ràng có cực lớn khe hở, lại không xuyên qua được, cũng rơi không đến Bên người Lý Thanh Vân .
+Ầm ầm, tảng đá lớn nứt vỡ, bụi bậm đầy trời, lại thương không đến Lý Thanh Vân mảy may.
+Kim Thiệu Nguyên chân đạp Hồ Lô, đỉnh đầu có một miếng tiền tài phát ra tử quang hộ thể, trong mắt mang theo hận ý, điên cuồng ném ra nguyên một đám gốm sứ tiểu bình.
+Oanh! Oanh!
+Gốm sứ tiểu bình bay đến giữa không trung, liền đột nhiên bạo tạc, phát ra từng đạo đáng sợ Lôi Điện, như tiểu mặt trời đồng dạng chói mắt, phàm là sóng xung kích Lôi Quang ảnh hướng đến phạm vi, khoáng thạch cùng mây trắng đều thành bột mịn.
+“Chết chết chết, các ngươi đều đáng chết, âm hiểm tiểu nhân, sẽ đùa nghịch âm mưu thủ đoạn. Các nàng hai cái là của ta, ngươi không có tư cách thành vì bọn nàng đạo lữ. Hôm nay mặc kệ trả giá cái gì một cái giá lớn, cũng phải đem ngươi diệt sát.”
+Kim Thiệu Nguyên điên cuồng gầm rú, ném ra một cái lại một cái lôi từ đào bình, đây là số tiền lớn mua sắm đại sát khí, từng giá trị một vạn Linh Thạch, mỗi lần bạo tạc, đều có thể hủy diệt phạm vi nửa dặm chỗ có cái gì.
+Lý Thanh Vân trốn ở mười hai đồng trụ bên trong, cũng sóng xung kích sinh ra mãnh liệt chấn động, trùng kích được lung la lung lay, tựa hồ đồng trụ tùy thời đều ngã xuống.
+Đồng trụ mặt ngoài phù văn, đã ở bạo liệt ở giữa mơ hồ vặn vẹo, phòng ngự hiệu quả giảm yếu ớt quá nhanh.
+Mà trốn ở sát trận tảng đá lớn đằng sau sát thủ, thương vong dần dần tăng, bị lôi từ đào bình nổ không nhẹ, người sống sót cũng nảy sinh ác độc, sử xuất âm độc pháp bảo, diệt sát Kim Thiệu Nguyên người bên cạnh.
+“Tựa hồ không đúng? Chẳng lẽ lại những người này, không phải Lý Thanh Vân giúp đỡ?” Tri Ly có chút nghi hoặc, bởi vì hắn phát hiện, Kim Thiệu Nguyên ném ra lôi từ đào bình, chủ yếu nhằm vào đồng trụ bên trong Lý Thanh Vân, bị đồng trụ bắn ra sau đó, mới làm bị thương chính mình giúp đỡ.
+Thế nhưng mà, không kịp suy tư, vô số tảng đá lớn bị lôi từ đào bình tạc không rồi, ẩn núp tại tảng đá lớn đằng sau sát thủ không chỗ có thể ẩn nấp, 2 bên đã chém giết cùng một chỗ.
+Tiên Huyết Phi Tiên, pháp bảo mảnh vỡ bay tứ tung, khủng bố Linh khí chấn động rung động ở đây mỗi một người tu sĩ.
+Chỉ có Lý Thanh Vân ngồi ở mười hai đồng trụ chính giữa, bình tĩnh được giống như nhập định lão tăng, yên tĩnh xem của bọn hắn chém giết. Huyễn hình pháp bảo trong chiến đấu bị hủy, Kim Thiệu Nguyên lộ ra nguyên trạng, Tri Ly lộ ra nguyên trạng.
+Lý Thanh Vân giật mình, nguyên lai là bọn hắn, cái này quả thật là duyên phận cái đó, cái này Đại Ô Long, giúp mình giảm đi rất nhiều sự tình. Hôm nay có thể diệt sát cái này hai ba người, rời đi Tiểu Yêu giới thời gian, cũng có thể an tâm.
+Convert by; Hoang123anh reconverter ; dzung kiều

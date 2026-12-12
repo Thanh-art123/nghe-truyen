@@ -1,0 +1,69 @@
+Chương 1354. Cam chịu số phận
+
+Chương 1354; Cam chịu số phận
+converter Dzung Kiều
+thanks bạn ase13192 đã vote vé tháng mừng muốn khóc
+
+Ngày thứ hai, Lý Thanh Vân phát ra phái Thục sơn trận chiến này tưởng thưởng, ban thưởng ra nguyên thạch rất nhiều, linh thạch cùng pháp bảo bắt đầu khống chế số lượng, dẫu sao vật lấy hiếm là quý.
+Vốn định cùng ngày lên đường, chạy tới cực bắc băng nguyên, nhưng là em dâu Dương Ngọc Điệp cùng Duẫn Tuyết Diễm lại tới, nói là đi thân thích, nhưng thật ra là đến tìm Lý Thanh Vân đòi giải thích.
+Lần trước Duẫn Tuyết Diễm đám cưới, phát sinh các loại bất ngờ, cuối cùng Lý Thanh Vân không ưa chú rể người một nhà, lại ngay trước mọi người "Cướp cưới" để cho Duẫn Tuyết Diễm người một nhà vừa mừng vừa sợ.
+Lúc ấy mặc dù lắc lư đi qua, nói là vì Duẫn Tuyết Diễm lo nghĩ, không muốn nhìn nàng nhảy vào hố lửa. Nhưng là, dù sao cũng là ngay trước mấy trăm người mặt, nói ra "Duẫn Tuyết Diễm ta muốn ".
+Trải qua những ngày qua lắng đọng xử lý, song phương đã có thể nhìn thẳng cùng ngày chuyện xảy ra.
+Lý Thanh Vân chẳng qua là thuận miệng nói, nhưng Duẫn Tuyết Diễm trải qua kịch liệt trong lòng đấu tranh, cùng với trưởng bối trong nhà khuyên, thật ra thì rất muốn gả cho Lý Thanh Vân.
+Bây giờ nhiều phụ nữ tranh một cái vợ chồng, không gọi vợ bé, trực tiếp là phục cổ cách gọi, xưng là tiểu thiếp.
+/*Dzung Kiều ; danh chính ngôn thuận hơn */
+Không sai, Duẫn Tuyết Diễm mục tiêu của hôm nay, chính là muốn vì mình tranh một cái vị trí tiểu thiếp. Mà em dâu Dương Ngọc Điệp, ngoài mặt chẳng qua là đi cùng, nhưng thật ra là muốn dò tìm tòi ý, muốn cho mình cũng tranh cái vị trí.
+Bất quá Dương Ngọc Điệp biết mình thân phận lúng túng, dù là Duẫn Tuyết Diễm có thể tranh đến một vị trí, mình cũng không có bao nhiêu hy vọng, bởi vì nàng là Lý Thanh Vân em dâu, là Dương Ngọc Nô em gái ruột.
+"Anh rể a, nghe nói đêm qua nơi này phát sinh đại quy mô chiến đấu? Kia nổ ánh lửa, xa ở thành phố Vân Hoang cũng có thể thấy, rốt cuộc chuyện gì xảy ra?" Dương Ngọc Điệp một chút cũng không khách khí, cũng không kiêng kỵ người ngoài ánh mắt khác thường.
+Duẫn Tuyết Diễm cũng nói; "Đúng đúng, chúng ta lo lắng phái Thục sơn an toàn, cho nên tới hỏi thăm sức khỏe một chút. Đồng thời muốn vào điểm hàng, mở rộng một chút làm ăn."
+Lý Thanh Vân cười một tiếng, nhìn bên người vợ một cái, là ý nói, tình huống này làm thế nào?
+Dương Ngọc Nô cũng rất không biết làm sao a, mọi người quan hệ rất phức tạp, một người trong đó lại là em gái, nhưng là thân là chánh bài phu nhân, nhất định phải bảo vệ mình địa vị và tôn nghiêm.
+"Một chút chuyện nhỏ, để cho các ngươi lo lắng. Các ngươi thật xa tới, nên mệt không, sắp đến nhà ta bên trong nghỉ ngơi một chút, ăn chút trái cây uống chút linh trà. Đúng rồi, Ngọc Điệp trở về trước khi tới, còn không có cho ba mẹ gọi điện thoại chứ ? Ba mẹ cũng nhớ ngươi, một hồi ta mời 2 ông bà tới, chúng ta buổi trưa ăn cơm chung."
+Dương Ngọc Nô ở tuyên kỳ chủ quyền, hơn nữa nàng cũng cởi Lý Thanh Vân tâm tư, ít nhất trước mắt không có lại ý định thu tiểu thiếp.
+Dương Ngọc Điệp vừa nghe chị muốn mời cha mẹ tới, nhất thời kinh sợ, mặt đầy chột dạ; " Chị, không cần kêu ba mẹ tới, chúng ta ăn cơm trưa liền đi. Trong thành làm ăn rất bận rộn, ta chị Tuyết Diễm bận rộn cơm cũng không để ý ăn, nếu là thấy ba mẹ, khẳng định không thiếu được quở trách một trận."
+Dương Ngọc Nô không có động tĩnh, tiếp tục nói; "Người một nhà chung một chỗ ăn cơm trưa, không làm chậm trễ ngươi kiếm tiền. Nói sau, điều hàng không cần thời gian? Em trai gần đây thần chí lại khôi phục một chút, ngươi liền không muốn nhìn một chút em trai? Khi còn bé, các ngươi hai cái cảm tình tốt nhất."
+"Cái này. . . Kia. . . Được rồi." Dương Ngọc Điệp bất đắc dĩ thở dài một cái, quét bên người Duẫn Tuyết Diễm một cái, đối phương giống vậy tuyệt vọng.
+Nếu là mọi người đều ở đây, có mấy lời, tốt như vậy ý nói ra khỏi miệng?
+Mà Lý Thanh Vân chứ ? Đem các nàng hai người mời vào phòng khách sau đó, nói phái Thục sơn có đang chuyện bận rộn sống, không thể ở chỗ này bồi các nàng, xoay người rời đi.
+Duẫn Tuyết Diễm nhớ tới trước kia, còn có thể cùng Lý Thanh Vân đùa giỡn một chút, thậm chí đùa giỡn mấy câu, bây giờ mọi người khoảng cách, tựa hồ càng ngày càng xa.
+Đặc biệt là "Cướp hôn" sau đó, mọi người ngay cả cơ bản điện thoại liên lạc đều không cách nào duy trì.
+Bên ngoài, Trịnh Hâm Viêm đã chuẩn bị xong, thấy Lý Thanh Vân đi ra, liền nói; "Chưởng môn, ta thu thập thỏa đáng, bây giờ liền lên đường sao?"
+Lý Thanh Vân phải dẫn hắn đi cực bắc băng nguyên thám hiểm, có lẽ nói là đi cứu Diệp Xuân cùng Xa Linh San, đây là thần phục cơ hội tốt, cũng là tăng trưởng kiến thức cơ hội tốt, Trịnh Hâm Viêm đã sớm không kịp chờ đợi.
+" Chờ khách rời đi sau đó mới nói, nếu như hết thảy thuận lợi, ban đêm lên đường." Lý Thanh Vân nhìn trời một chút, cảm thấy có một số việc,
+Tốt nhất giải quyết.
+Lúc này, mấy đứa bé cãi nhau ầm ỉ, Sở Phi, Đồng Đồng, Mao Mao thật biết bay, mà Kha Kha cùng Trùng Trùng chẳng qua là sử dụng thuật pháp, miễn cưỡng phi hành, động tác cứng ngắc, thời khắc lo lắng thuật pháp lúc hiệu quả vấn đề, bay có chút nhỏ quấn quít.
+Liền cái này hay là tu luyện Lý Thanh Vân từ yêu giới nhỏ mang về đắt tiền công pháp, lúc này mới có hôm nay cục diện, giống như Lý Thanh Vân khi đó, đến tầng 4 mới có thể miễn cưỡng phi hành. Tầng ba lúc phi hành, chỉ có thể coi như là bay lượn, hoặc giả nói là nhảy sôi trào.
+"Ba, con có phải hay không bay rất cao?" Kha Lạc Y hưng phấn khuôn mặt nhỏ nhắn đỏ bừng, ríu rít cười hỏi.
+"Đúng vậy, cục cưng của ba rất lợi hại, ba giống như ngươi vậy đại, chỉ biết chạy nhanh, cũng sẽ không bay." Lý Thanh Vân tán dương.
+"Ha ha, ta so với ba lợi hại rồi." Trùng Trùng nghe được, dương dương đắc ý, gân giọng giống như người khác khoe khoang.
+"Ngu ngốc em trai, ba khiêm tốn một chút, ngươi liền tưởng thật? Ngây thơ!" Kha Lạc Y bất mãn khiển trách.
+". . ." Chúng đều không có ngữ, nhìn qua lại vội vả bọn nhỏ, hồi lâu chưa có trở về qua thần. Đem đánh nhau truy đuổi dung nhập vào cuộc sống, so với mình những người này tuổi thơ mạnh hơn nhiều.
+Buổi trưa, Lý Thanh Vân ba vợ người một nhà tới, em vợ Dương Ngọc Long cũng ngồi ở trên bàn, mặc dù không ăn cơm, nhưng nhìn mọi người nói chuyện phiếm, trên mặt ấm áp có mấy phần nhân khí.
+Bất tiện nhất không ai bằng Dương Ngọc Điệp, nhìn người một nhà cười cười nói nói nói tới chuyện trước kia tình, nàng cảm thấy mình trước kia bỏ quên quá nhiều đồ, quá mức trân quý, đều đã không cách nào tìm về.
+Sắc mặt một đống thức ăn ngon, Duẫn Tuyết Diễm cũng giống như nhai đèn cầy. Cùng Dương Ngọc Nô cướp chồng, cảm thấy có chút ân đền oán trả ý. Trước kia thiên địa dị biến chi mới, là Dương Ngọc Nô cho các nàng hai người cung cấp gây dựng sự nghiệp cơ hội, cùng với lực lượng cường đại bảo vệ.
+Mà Lý Thanh Vân sở dĩ "Cướp hôn" đồng dạng là vì giúp nàng hả giận, giúp gia tộc của nàng chỗ dựa, cũng không phải thật muốn nàng.
+Quấn quít, quẫn bách, lúc tới thương lượng xong kế hoạch, vô số cuộc sống mới nổi lên dũng khí, cũng ở đây từng điểm từng điểm tiêu tán.
+Sau khi ăn xong, Dương Ngọc Điệp cùng Duẫn Tuyết Diễm mặt đầy bất đắc dĩ rời đi, không biết làm sao trung mang một tia quấn quít, tựa hồ đã cam chịu số phận.
+Các nàng tới một cái đoàn xe, có nhiều hộ vệ nhân viên đi theo, có các nàng mình đào tạo ra được người, cũng có Dương Ngọc Nô vì các nàng an bài người tu luyện hộ vệ, ở yêu thú này hoành hành thế giới, vì các nàng cung cấp bảo vệ.
+"Đừng xem, các nàng đã đi xa, nếu như ngươi hối hận, gọi điện thoại, các nàng là có thể mừng rỡ như điên trở lại." Dương Ngọc Nô trêu ghẹo nói.
+"A a, ngươi suy nghĩ nhiều, đối với các nàng từng có thưởng thức, thậm chí có qua ảo tưởng, nhưng chúng ta không thích hợp, ta không sẽ cho mình tìm không vui." Lý Thanh Vân cười một tiếng, cảm thấy cùng các nàng từ đầu đến cuối không có duyên phận, như vậy bình thản kết thúc, có lẽ đối với mọi người đều tốt.
+"Cuối cùng nghe được ngươi nói một câu lời thật, không dễ dàng." Dương Ngọc Nô cười trêu ghẹo.
+". . ." Ở trai gái chuyện cảm tình thượng, Lý Thanh Vân không muốn cùng vợ tranh luận, bởi vì thắng thua đều là đàn ông thua thiệt.
+Đêm, trước khi đi.
+Lý Thanh Vân 1 chiếc nhẫn không gian đưa cho vợ, bên trong có một ít đắt tiền công pháp ngọc giản, cùng với nhiều pháp bảo, linh thạch, linh đan, nếu như phát sinh bất ngờ, bằng vào những thứ này, cũng đủ chống đỡ một trận mô hình nhỏ chiến tranh.
+"Lần đi cát hung khó dò, những thứ này đặt ở ngươi trên người, ta cũng có thể yên tâm một ít. Sau này đối với bọn nhỏ muốn nghiêm nghị một ít, tu luyện không phải trò đùa, chỉ có khắc khổ nghiêm túc, mới có thể bồi dưỡng được cường giả chân chính."
+"Chồng, đi cực bắc băng nguyên gặp nguy hiểm sao? Nếu không, ta cùng ngươi cùng đi?" Dương Ngọc Nô lo lắng nói.
+"Không, ngươi bồi ta đi, ta lo lắng hơn. Có ngươi ở Thục Sơn, ta mới có thể yên tâm đi thám hiểm. Ta không có ở đây Thục Sơn khoảng thời gian này, trong môn đại sự có mấy vị lập phái trưởng lão bàn, nhà đại sự có ngươi quyết định."
+"Yên tâm đi chồng, ta sẽ chiếu cố tốt cả nhà già trẻ. Mấy tên đệ tử, ta cũng sẽ giúp ngươi đốc thúc, không để cho bọn họ lười biếng. Một ít người thân bạn tốt đứa trẻ muốn tu luyện, ta sẽ hết sức châm chước, phái Thục sơn không thu, cá nhân ta nhận lấy, sẽ không cho ngươi mất thể diện."
+"Khổ cực vợ, tùy duyên đi, không cần tận lực bảo vệ cái gì." Lý Thanh Vân nói xong, cùng vợ ủng chớ.
+Mà vợ nhỏ Michelle mặc dù quá bận rộn nghiên cứu khoa học, bận bịu với tân tiến hóa dịch chế tạo, Lý Thanh Vân cũng không có quên nàng, giống vậy cho nàng lưu một ít bảo toàn tánh mạng đồ, để cho nàng ở thời điểm mấu chốt sử dụng.
+Nông trường số một bên ngoài trên đại lộ, Trịnh Hâm Viêm đã chờ đã lâu, thấy Lý Thanh Vân đi ra, nhất thời thở phào nhẹ nhõm.
+"Ha ha, thật sợ ngươi một đêm không ra được, thiếu niên anh hùng, nhi nữ tình trường. . . Ách không đúng không đúng, ngươi là ông chủ, ngươi là chưởng môn, ta không nên nói bậy bạ." Trịnh Hâm Viêm miệng rộng, ở Lý Thanh Vân trước mặt, cải thiện không ít.
+"Đi thôi." Lý Thanh Vân cười một tiếng, cũng không giải thích cái gì, theo thân phận và địa vị biến hóa, rất nhiều thứ đều thay đổi, an ủi chỉ sẽ để cho mọi người quan hệ càng lúng túng.
+Hai người bay ra trấn Thanh Long địa giới, trăng sáng nhô lên cao, gió mát từ từ, bóng đêm đẹp không thể tả.
+Bay qua tân hình hợp lại vũ khí nổ qua phế tích, đứng ở loạn thạch trong buội rậm, Lý Thanh Vân cẩn thận suy tư một trận, không tính ra có cần gì cảnh giác địa phương, lúc này mới nhanh chóng phi hành, ngự kiếm bay về phía cực bắc băng nguyên.
+Lúc này, cực bắc băng nguyên ranh giới một tòa băng trong phòng, Chân Cường cầm điện thoại di động, trở về một cái tin tức, sau đó khẩn trương đối với băng phòng chính giữa một vị hắc bào tu sĩ nói; "Tiên sinh, Lý Thanh Vân đã lên đường, ngày mai sẽ có thể tới đạt cực bắc băng nguyên vùng lân cận."
+Hắc bào tu sĩ mở mắt ra, khẽ mỉm cười, không biết từ nơi nào móc ra một quyển kinh không trọn vẹn, cầm trong tay hiểu, trên người khí tức nho nhã để cho người như tắm gió xuân.
+"Kêu ta tiên sinh Đông Quách, chớ thêm chữ hoặc là giảm chữ, nếu không ta để cho con lừa đá bể ngươi đầu. Từ hôm nay trở đi, không nên cùng Lý Thanh Vân liên lạc, để cho chính hắn tìm đầu mối, nếu không ta sẽ đích thân bóp vỡ ngươi đầu."
+Tiên sinh Đông Quách cười nói ra lời, lại để cho người rợn cả tóc gáy, Chân Cường bị sợ run run một cái, người cung phải thấp hơn.
+" Dạ, tuyệt đối không cùng Lý Thanh Vân liên lạc, cũng sẽ không cùng gặp mặt hắn, không muốn hắn bất kỳ lễ vật." Chân Cường nhắc nhở lần nữa mình, từ thấy cái này lời nói nho nhã, làm việc nhưng như ông lão ác ma, mình đời người đã mất đi tự do.

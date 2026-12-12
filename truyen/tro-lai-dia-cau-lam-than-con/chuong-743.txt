@@ -1,0 +1,65 @@
+Chương 743. Đường Suối Vàng
+
+Chương 743; Đường Suối Vàng
+Dzung Kiều cảm ơn bạn Linhbbrq2k17 bachnhatmi và ๖ۣۜTiến ๖ۣۜVô đã tặng nguyệt phiếu
+Minh giới, Phong Đô thành bên ngoài, gà vàng lĩnh đỉnh.
+"Chỉ như vậy để cho hắn một người đợi ở Phong Đô thành, có thể được ư?" Từ Thiên Nhu đứng ở đỉnh núi, xem phương xa kiến trúc sụp đổ một nửa Phong Đô thành phế tích, không khỏi hướng Trương Tử Lăng hỏi.
+"Phong Đô quỷ tử hôm nay đã thành thần, bất quá còn không có đứng hàng tiên ban.. Tự nhiên sẽ có người đi tìm hắn." Trương Tử Lăng cười khẽ, mặc cho gió nhẹ lướt qua "Bởi vì ta đã trồng, chính là cần chờ đợi thu quả."
+"Liền tiên đều trở thành con cờ à.." Từ Thiên Nhu lần nữa nhìn một cái phương xa Phong Đô thành, nhẹ giọng đọc.
+Chốc lát sau, Từ Thiên Nhu phục hồi tinh thần lại, xoay người nhìn về phía gà vàng lĩnh mặt khác ︰ "Qua gà vàng lĩnh, phía trước chính là đường Suối Vàng. Trong thần thoại địa phương, đến tột cùng là như thế nào một cái phong cảnh?"
+"Đường Suối Vàng, cầu Nại Hà, sông Vong Xuyên, canh Mạnh Bà, đá Tam Sanh, đài Vọng Hương.." Trương Tử Lăng nhìn ra xa hướng phương xa, khóe miệng hơi giơ lên "Nghe nhiều nên quen tên chữ, nhưng chưa bao giờ gặp qua như vậy phong cảnh, đã từng làm sao từng nghĩ qua có thể thấy?"
+/*Dzung Kiều; xem hình đá Tam Sanh http//www.dajiyuan.eu/assets/uploads/2013/10/20131015073932934722x377.jpg
+đài Vọng Hương https//www.amtfweb.org/cost%20&%20effect%20jpg/diyu053.jpg */
+"Ngươi trước kia không có nghĩ tới Minh giới đi dạo một vòng?" Từ Thiên Nhu không khỏi nhìn về phía Trương Tử Lăng, trong mắt có chút nghi ngờ.
+Theo lý thuyết, lấy Trương Tử Lăng thực lực, thiên địa tam giới nơi nào cũng có thể đi..
+"Ai có thể nghĩ tới chứ?" Trương Tử Lăng cười khẽ "Đi thôi, Izanami các nàng hình như là trực tiếp rơi vào cầu Nại Hà hậu phương, chúng ta qua cầu Nại Hà liền có thể tìm được các nàng."
+" Ừ." Từ Thiên Nhu gật đầu một cái, cũng có chút mong đợi nhìn về phía trước, mơ hồ có một cái huyết sắc con sông ở sương mù chính giữa.
+Nơi đó có đá Tam Sanh, có đài Vọng Hương.. Có thể nhìn thấy rất nhiều.
+Trương Tử Lăng cùng Từ Thiên Nhu không có ở gà vàng lĩnh tiếp tục lưu lại, tung người bay đi.
+..
+Lối vào đường Suối Vàng, biển Hoa bỉ ngạn.
+"Đây chính là đường Suối Vàng chứ?" Từ Thiên Nhu đi tới nơi này, xem chung quanh vừa nhìn vô giới hạn biển Hoa bỉ ngạn, một cái đại đạo xen kẽ ở trong đó, nhẹ nhàng thở dài nói.
+Hoa bỉ ngạn phát ra ánh đỏ, khắp bầu trời bị ánh chiếu phải đỏ nhạt, có gió nhẹ thổi qua, sẽ thổi lên vô số Hoa bỉ ngạn múi ở trên trời phiêu vũ, cực kỳ xinh đẹp.
+Nhìn bầu trời trung hạ nổi lên hoa vũ, Hoa bỉ ngạn múi rơi xuống, Từ Thiên Nhu đột nhiên sợ run thần, tựa hồ là nhớ lại gì à, nhẹ nhàng nắm lên quả đấm.
+"Hoa bỉ ngạn.." Từ Thiên Nhu nhẹ giọng đọc, suy nghĩ bay xa.
+Trương Tử Lăng đứng ở Từ Thiên Nhu bên cạnh, xem điều này tựa hồ không có cuối đường Suối Vàng, phát hiện không hề thiếu đuổi đi đầu thai quỷ hồn trước khi đi vội vả.
+Bọn họ thật giống như cũng không có tâm tư đi thưởng thức vậy biển cánh hoa, chỉ muốn mau sớm đi hết đạo này.
+"Chúng ta đi thôi." Trương Tử Lăng nhìn một cái rơi vào suy nghĩ chính giữa Từ Thiên Nhu, nhẹ giọng nói.
+Bị Trương Tử Lăng thanh âm thức tỉnh, Từ Thiên Nhu phục hồi tinh thần lại, gật đầu liên tục "Xin lỗi, ta, ta nhớ lại một ít chuyện cũ."
+Đối với Từ Thiên Nhu nói xin lỗi, Trương Tử Lăng nhẹ giọng cười một tiếng "Nếu là ngươi muốn tiếp tục tưởng nhớ, ta cũng có thể ở nơi này chờ ngươi."
+"Đừng đừng!" Từ Thiên Nhu vội vàng khoát tay lắc đầu "Chúng ta vẫn là mau chút tiến về trước đi."
+Từ Thiên Nhu cũng không muốn bởi vì là mình trễ nãi Trương Tử Lăng hành trình.
+Liên quan tới Hoa bỉ ngạn trí nhớ, đã là 200300 năm trước chuyện, nếu không phải tự mình đi tới nơi này, có lẽ những cái kia trí nhớ, liền vĩnh viễn niêm phong ở chỗ sâu trong óc.
+Gặp Từ Thiên Nhu nói như vậy, Trương Tử Lăng cũng chỉ tốt gật đầu một cái, dẫn đầu bước vào đường Suối Vàng.
+Cùng tưởng tượng bất đồng, đường Suối Vàng mặt đất nhỏ mềm, đạp lên sẽ để cho mặt đất hơi vùi lấp đi xuống, vậy cổ bắn ngược xúc cảm để cho người cảm giác rất thoải mái.
+Hoặc giả là bởi vì là quỷ hồn không có sức nặng duyên cớ, chỉ có Trương Tử Lăng cùng Từ Thiên Nhu sẽ để cho mặt đất hơi hạ vùi lấp, bất quá hình thay đổi trình độ nhỏ vô cùng, nếu những thứ khác quỷ hồn không chú ý nhìn, căn bản là không phát hiện được Trương Tử Lăng cùng Từ Thiên Nhu khác thường.
+Những thứ khác quỷ hồn bất đồng, Trương Tử Lăng cùng Từ Thiên Nhu cũng không vội đi cầu Nại Hà, đi khá là nhàn nhã, một bên không ngừng có người đi đường quỷ hồn vượt qua Trương Tử Lăng cùng Từ Thiên Nhu, mỗi một cái quỷ hồn ở đi qua Trương Tử Lăng cùng Từ Thiên Nhu bên cạnh lúc này đều không khỏi xem Trương Tử Lăng 2 người một cái, tựa hồ là rất kinh ngạc Trương Tử Lăng cùng Từ Thiên Nhu tại sao không gấp đi đầu thai.
+Bất quá cũng bọn họ kinh ngạc thuộc về kinh ngạc, cũng không có một cái quỷ hồn tiến lên hỏi, tất cả đều là liếc về một cái liền đi về phía trước chạy tới, rất sợ là chậm sẽ gặp gì à vậy.
+"Trương công tử, tại sao bọn họ đều như vậy cấp? Đi tới đường Suối Vàng, liền khẳng định có thể chuyển thế chứ?" Từ Thiên Nhu nhìn chung quanh một chút, trong mắt không khỏi có chút nghi ngờ "Hơn nữa chung quanh đây cũng không có gì à chuyện nguy hiểm vật."
+"Có lẽ bọn họ có gì à đặc biệt lý do chứ?" Trương Tử Lăng đối với lần này cũng không phải rất rõ, chuẩn bị tùy tiện bắt một cái quỷ tới hỏi hỏi.
+"Ta nói 2 ngươi tự thế nào như vậy nhàn nhã, không gấp đi đầu thai?"
+Liền làm Trương Tử Lăng chuẩn bị tùy tiện bắt một cái quỷ tới hỏi một chút lúc này một vị bộ dáng thiếu niên quỷ hồn đi tới Trương Tử Lăng cùng Từ Thiên Nhu bên cạnh "Ta vào đường Suối Vàng thời điểm liền thấy các ngươi ở chỗ này chậm rãi đi, các ngươi cũng thật là không sợ chết!"
+"Vì sao như vậy nói?" Nghe được thiếu niên mà nói, Trương Tử Lăng chân mày nhỏ chọn, mở miệng hỏi.
+Trong này tựa hồ có khác ẩn tình.
+"2 ngươi tự không biết?" Thiếu niên tựa hồ là rất kinh ngạc, luôn miệng âm đều không khỏi cao mấy phần bối.
+"Biết gì à?" Từ Thiên Nhu rất mờ mịt, hỏi.
+Đang xác định Trương Tử Lăng 2 người không có cùng mình làm trò đùa sau đó, thiếu niên nhất thời có chút đồng tình xem Trương Tử Lăng 2 người, khẽ lắc đầu một cái "Thật may các ngươi gặp ta, nếu không thế nào chết cũng không biết."
+"Nghe ngươi như vậy nói, chẳng lẽ cái này đường Suối Vàng gặp nguy hiểm?" Trương Tử Lăng chân mày hơi nhíu, hướng thiếu niên hỏi.
+Hắn trước đã điều tra qua đường Suối Vàng chung quanh, trừ Hoa bỉ ngạn trở ra, căn bản cũng không có những chuyện khác vật, lại nói chi là nguy hiểm?
+"Đương nhiên là có nguy hiểm! Hơn nữa còn là đại nguy hiểm!" Thiếu niên lập tức liền nhảy cỡn lên "Chúng ta vừa đi vừa nói, đừng lãng phí thời gian!"
+Sau đó, thiếu niên lại đi về phía trước, tốc độ hơi mau.
+Trương Tử Lăng cùng Từ Thiên Nhu nhìn nhau một cái, cũng sẽ không nhàn nhã đi, thật nhanh đi theo thiếu niên.
+"Anh bạn trẻ, mau nói cho chúng ta một chút, nơi này kết quả có gì à nguy hiểm?" Từ Thiên Nhu mở miệng hỏi.
+"Cái này đường Suối Vàng bản thân là không có nguy hiểm, nhưng có một nhóm quỷ tu chiếm cứ ở nơi này trên đường Suối Vàng, không định kỳ xuất hiện." Thiếu niên thật nhanh nói "Bọn họ đều là lợi hại quỷ tu, thủ đoạn vô cùng tàn nhẫn, cũng không muốn đầu thai, thích ở đường Suối Vàng đùa bỡn phổ thông quỷ hồn, nếu như đụng phải bọn họ lời nói.."
+Nói tới chỗ này, thiếu niên hung hăng nuốt nước miếng một cái, trong mắt lóe lên một chút sợ hãi.
+"Nam có lẽ sẽ bị hành hạ chết, vận khí tốt, bọn họ hành hạ mệt mỏi, còn không có hồn phi phách tán, chỉ cần gảy tay gảy chân liền bị bỏ qua, có thể thuận lợi thông qua đường Suối Vàng."
+"Nhưng mà nữ lời nói.." Thiếu niên nhìn một cái Từ Thiên Nhu "Nhất là giống như chị Cả ngươi loại này sắc đẹp, sợ rằng sẽ bị bọn họ cướp ra đường Suối Vàng, nhốt lại, cho đến bọn họ chơi ngán mới ngưng, kết quả cực kỳ thê thảm."
+"Lẽ nào lại như vậy? Cũng chưa có người quản quản?" Nghe được thiếu niên mà nói, Từ Thiên Nhu trong mắt không khỏi thoáng qua một chút tức giận.
+Giống như loại này quỷ tu, đơn giản là biến thái đến trình độ cao nhất.
+"Ai quản?" Thiếu niên cười khổ "Phổ thông quỷ hồn căn bản cũng không có quỷ tu quan tâm, hơn nữa các quỷ tu là cũng trực tiếp lựa chọn bay qua đường Suối Vàng, căn bản cũng không biết đi nơi này, bọn họ một nhóm quỷ tu, hoàn toàn chính là chỗ này thiên."
+"Chúng ta vẫn là đi nhanh lên đi, nhanh lên thông qua cái này đường Suối Vàng, nếu là gặp phải đám kia quỷ tu, ta cùng vị đại ca này anh vận khí tốt còn có thể sống sót thuận lợi đầu thai, nhưng mà vị đại tỷ này chị, nhất định là phải tao ương!"
+Thiếu niên khuyên nhủ, lại tăng nhanh tiến về trước bước chân.
+Từ Thiên Nhu mặc dù đối với đám kia quỷ tu cách làm giận, nhưng mà cũng không có gì à biện pháp, dẫu sao nàng không thể nào một mực đợi ở trên đường Suối Vàng chờ những quỷ tu kia làm ác, cho nên chỉ có thể than nhẹ một tiếng, đi theo thiếu niên bước chân.
+"Đội Quỷ tu" Trương Tử Lăng khẽ đọc một tiếng "Lấy hành hạ phổ thông quỷ hồn làm thú vui, chết không đầu thai.. Thật đúng là một đám phế vật."
+Trương Tử Lăng lắc đầu cười một tiếng, nhất thời đối với những quỷ này tu mất đi hứng thú, bước nhanh đi theo lên.
+Converter Dzung Kiều cầu ủng hộ bộ này nhé http//truyencv.com/sieucapcovo/
