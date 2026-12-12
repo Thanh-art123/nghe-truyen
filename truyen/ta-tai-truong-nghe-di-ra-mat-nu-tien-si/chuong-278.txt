@@ -1,0 +1,45 @@
+Chương 278. Diệu! Diệu a
+
+Chương 278; Diệu! Diệu a
+“Ngôn ngữ Cẩu Quốc không thích hợp máy tính lập trình? Hồ ngôn loạn ngữ! Nói hươu nói vượn! Thêu dệt vô cớ!” Trần Dương còn chưa lên tiếng, đứng ở bên cạnh Hứa Sĩ Cường lập tức đứng ra, vẻ mặt nộ khí.
+“Trên mạng không phải rất nhiều tin tức, đều nói thực hiện Long Văn lập trình sao? Vì cái gì Ngôn ngữ Cẩu Quốc liền không thích hợp máy tính lập trình? Cái này mẹ nó cùng lúc trước nói chúng ta Người Cẩu Quốc tạo không ra đường sắt, Người Cẩu Quốc tạo không ra Bom nguyên tử, Người Cẩu Quốc lên không được quá chỉ có cái gì khác nhau!”
+Hứa Sĩ Cường giờ phút này kích động vạn phần, lại không để ý tới nhã nhặn.
+Bộ trưởng Tôn nhìn xem mang theo nộ khí Hứa Sĩ Cường, cười khổ một tiếng, nói; “Trên mạng nói những cái kia, ngươi cẩn thận truy đến cùng, liền sẽ phát hiện, bọn hắn cái gọi là Long Văn lập trình, đều chẳng qua là tại tiếng Anh máy tính ngôn ngữ trên cơ sở lại nhiều một đạo phiên dịch mà thôi. So nguyên bản tiếng Anh phiên dịch, còn muốn rườm rà.”
+Sau đó, đối với Trần Dương nói rằng; “Chúng ta trước đó cũng đã làm rất nhiều cố gắng, nhưng là, đều thất bại, quy kết lên, có mấy cái nguyên nhân, hàng đầu nguyên nhân là, ngôn ngữ là công cụ, mục đích là biểu đạt cùng giao lưu.
+Lúc đầu một đời máy tính, dùng cho Bom nguyên tử tính toán, chỉ có thể phân biệt số nhị phân 0 cùng 1, mỗi cái chỉ lệnh, đều cần một chuỗi dài 010101 ký tự xuyên biểu đạt, hết sức phức tạp.
+Tới đời thứ hai ngôn ngữ, chính là đem cái này những chữ này phù chuỗi dài tiến hành tổng hợp đóng gói, dùng đơn giản chữ Anh phù thay thế, người có thể nhìn hiểu chữ Anh phù, nhưng là, máy móc không cách nào đọc đến chữ Anh phù, cần đi qua hợp thành viết chương trình, cũng chính là phiên dịch chương trình phiên dịch về sau, khả năng đọc hiểu người ý tứ, chấp hành tương quan chỉ lệnh, nhưng là bởi vì cấy ghép tính chênh lệch, tối nghĩa khó hiểu, lại phát triển ra đời thứ ba ngôn ngữ.
+Cũng ngay tại lúc này dùng cao cấp ngôn ngữ C ngôn ngữ, JAVA chờ, nhưng là, những này ngôn ngữ, giống nhau máy móc đọc không hiểu, cần trình biên dịch phiên dịch thành 01010 máy móc ngôn ngữ, khả năng đọc hiểu chấp hành.
+Mà trên mạng lưu truyền những cái được gọi là Long Văn lập trình, bất quá là tại tiếng Anh phiên dịch trước đó, lại nhiều một đạo Long Văn phiên dịch thành tiếng Anh, hơn nữa máy tính ngôn ngữ, càng đơn giản càng tốt, công hao càng ít, tin tức tổn thất càng ít, loại tình huống này, chúng ta Ngôn ngữ Cẩu Quốc lập trình, làm sao có thể có ưu thế?”
+Vừa mới phẫn nộ Hứa Sĩ Cường nhíu mày, trầm mặc một lát nói rằng; “Có hay không có thể hiểu như vậy.
+“Thì tương đương với ta là kia máy móc u cục, chỉ hiểu chúng ta Tứ Xuyên và Trùng Khánh lời nói, đời thứ nhất, ngôn ngữ chính là trực tiếp toàn thế giới tất cả mọi người học Tứ Xuyên và Trùng Khánh lời nói cho ta giao lưu.
+Đời thứ hai thì tương đương với, ta học xong viết chữ, ta nghe không hiểu, nhưng là ta nhận thức chữ, thông qua chữ Hán, ta có thể hiểu được tất cả Người Cẩu Quốc cho ta hạ chỉ thị, cái này Cẩu Quốc chữ chính là biên dịch chương trình. Nhưng là Cẩu Quốc chữ cũng khó học, người ngoài nhất định phải trước nắm giữ Cẩu Quốc chữ, khả năng cho ta giao lưu, chuyên nghiệp yêu cầu cao.
+Đời thứ ba thì tương đương với, ta có cái tinh thông toàn cầu ngôn ngữ phiên dịch, bất luận kẻ nào đều có thể đem tiếng nói của mình phiên dịch Ngôn ngữ Cẩu Quốc, ta lại thi hành mệnh lệnh. Có phải hay không ý tứ này?”
+Nghe được Hứa Sĩ Cường lời nói, Bộ trưởng Tôn bọn người sững sờ, mặt mày kinh sợ nhìn xem Hứa Sĩ Cường; “Tướng Hứa, có thể a! Ngươi cái này sức hiểu biết không kém đi? Mặc dù không phải trăm phần trăm tinh chuẩn, nhưng không sai biệt lắm là như vậy cái ý tứ,”
+“Kia là, không phải ta có thể trở thành sinh viên?” Hứa Sĩ Cường vẻ mặt đắc ý nói.
+Hiểu như vậy về sau, hắn cũng có chút minh bạch, vì cái gì Ngôn ngữ Cẩu Quốc không thích hợp máy tính lập trình, bởi vì bọn họ máy tính đản sinh tại Hoa Kỳ, đản sinh tại Hoa Kỳ ngữ hệ bên trong!
+“Bất luận là hợp ngữ, vẫn là trình biên dịch, lại hoặc là phát triển thành thục chương trình bao đều là tiếng Anh viết, huống chi đã có mấy chục năm phát triển cùng tích lũy, mong muốn dùng Ngôn ngữ Cẩu Quốc thay thế, căn bản không có khả năng! Huống chi, ngôn ngữ là một môn giao lưu công cụ, toàn thế giới tất cả quốc gia công trình sư đều tại tiếng Anh lập trình, Cẩu Quốc Long Văn lập trình, người ngoại quốc căn bản xem không hiểu, thế nào giao lưu?” Bộ trưởng Tôn nói rằng.
+Nghe nói như thế, đám người trầm mặc!
+Nói cho cùng, là Hoa Kỳ sáng tạo ra thứ này, nếu như là Cẩu Quốc phát minh thứ này, nó tất nhiên là nói Ngôn ngữ Cẩu Quốc!
+“Giáo sư Trần, không phải ta giội ngươi nước lạnh, thật sự là.. Nó có khó có thể dùng vượt qua hồng câu. Liền giống bây giờ đại bối cảnh hạ, chúng ta không có khả năng cưỡng ép mở rộng Tứ Xuyên và Trùng Khánh lời nói xem như toàn cầu ngôn ngữ thông dụng, bởi vì nó đã đã mất đi xem như toàn cầu ngôn ngữ thông dụng thời đại cơ sở. Đạo lý giống vậy, chúng ta cũng giống nhau không có khả năng, mở rộng Ngôn ngữ Cẩu Quốc xem như toàn cầu thông dụng máy tính ngôn ngữ.”
+Nghe được Bộ trưởng Tôn giải thích, đám người gật đầu, Tướng Hứa cũng hiếm có không tiếp tục càu nhàu, hiển nhiên, hắn cũng tiếp nhận sự thật này.
+Theo máy tính, tới điện thoại di động, lại đến các loại điện tử linh kiện chủ chốt, trí năng hệ thống, tất cả đều tại dùng tiếng Anh viết, luôn có một loại cảm giác không thoải mái, nhưng là, không có cách nào.
+“Giáo sư Trần, lần này khả năng ngươi đến sửa đổi một chút phương hướng.” Hứa Sĩ Cường tướng quân khuyên.
+Bộ trưởng Tôn sợ Trần Dương tâm lý nghĩ quẩn, nói lần nữa; “Kỳ thật, ngôn ngữ bản thân chỉ là một loại công cụ, bất luận là cái gì ngôn ngữ, tới cuối cùng suy cho cùng vẫn là muốn biểu đạt ăn khớp! Chỉ cần ngài có cường hoành ăn khớp cơ sở, cùng lắm thì chúng ta lại cho ngài phân phối mấy người thông dịch chính là. Ta Cẩu Quốc hiện tại nhà đại nghiệp đại nhân mới nhiều, điểm này vốn liếng vẫn phải có.”
+Trần Dương một.. Cười, sau đó nhìn xem mọi người nói; “Nếu như, ta cải biến máy móc biết chữ quen thuộc đâu?”
+“Có ý tứ gì?” Hứa Sĩ Cường vội vàng hỏi.
+“Hiện tại máy tính tính toán cơ sở là số nhị phân phép tính, chẳng những hiệu suất thấp, hơn nữa trạng thái thiếu. Phải biết rất nhiều chuyện, không phải không phải đen tức là trắng, là không an phận sáng, vẫn tồn tại rất nhiều không biết, không xác định. Hơn nữa, phương tây là nhận Cẩu Quốc 《 Chu Dịch 》 âm dương hai nguyên tố tư tưởng dẫn dắt, mới sáng lập số nhị phân, nắm chắc học cơ sở mới phát minh máy tính.
+Nhưng là, bọn hắn học nghệ không tinh, không biết rõ, Cẩu Quốc ngoại trừ có âm dương hai tượng bên ngoài, còn có một câu; Nhất sinh nhị, nhị sinh tam, tam sinh vạn vật!
+Hiện tại máy tính; Trí tuệ nhân tạo, sở dĩ không cách nào giải quyết rất nhiều vấn đề, là bởi vì bọn họ là số nhị phân, không có khả năng hai sinh vạn vật! Chỉ có ba tiến chế có thể! Tam sinh vạn vật! Cho nên, nhất định phải đẩy ngã làm lại. Đã muốn đẩy ngã làm lại, vậy tại sao còn muốn kiên trì dùng tiếng Anh, dùng Ngôn ngữ Cẩu Quốc tốt bao nhiêu?”
+Hứa Sĩ Cường đầu tiên là sững sờ, nhấm nuốt nửa ngày, hai mắt sáng lên, vẻ mặt hưng phấn vỗ đùi gọi tốt.
+“Diệu a! Diệu a! Giáo sư Trần, ta hiện tại cảm thấy ngươi lại đi! Mười phần có thể thực hiện!”
+Bên cạnh đám người, nghe được Trần Dương lời nói, có người như có điều suy nghĩ, có người lại cười khổ không thôi, Bộ trưởng Tôn càng thêm lo lắng!
+Gần mực thì đen gần đèn thì sáng, đi theo người gì học người gì!
+Mới vừa cùng Hứa Sĩ Cường chờ đợi không đến ba giờ, đều thành cái thứ hai ăn khớp quỷ tài!
+Ta bây giờ nói chính là máy tính ngôn ngữ, thế nào kéo tới 《 Chu Dịch 》 đi lên.
+“Giáo sư Trần, ta mặc dù nói không nên lời không đúng chỗ nào, nhưng là, luôn cảm giác là lạ.” Bộ trưởng Tôn nói rằng. “Vẫn là đề nghị ngươi có thể lại thận trọng suy tính một chút. Hơn nữa, Ngôn ngữ Cẩu Quốc một chữ nhiều ý, biểu tượng phức tạp, tại biểu đạt lúc, hơi không chú ý, sẽ xuất hiện ăn khớp hỗn loạn tình huống, thực sự không phù hợp ăn khớp chương trình đơn giản rõ ràng yêu cầu.”
+Tướng Hứa nghe xong, lập tức không vui.
+Chỉ vào Bộ trưởng Tôn nói rằng; “Lão Tôn, ta liền nhìn không được ngươi cái này lo trước lo sau dạng! Trước ngươi không phải nói để cho ta muốn đối Giáo sư Trần có lòng tin sao? Ta hiện tại liền đối Giáo sư Trần đặc biệt tín nhiệm! Ta cảm thấy Giáo sư Trần nói tam sinh vạn vật không có tâm bệnh! Có làm đầu!
+Hơn nữa, chớ nói Giáo sư Trần nói muốn tạo ba tiến chế máy tính, liền xem như Giáo sư Trần cho ta nói, hắn hiện tại đứng ở chỗ này tè dầm có thể đem mặt trời thử diệt, ta đều làm theo tin!”
+“..” Trần Dương.
+“..” Bộ trưởng Tôn.
+“..” Đám người.
