@@ -1,0 +1,43 @@
+Chương 136. Mã Minh Hiên giảm chiều không gian đả kích, Benford định luật
+
+Kiểm toán là một cái vô cùng phiền phức sự tình, cho dù nắm giữ sau thành phố tối chính xác đơn giản nhất kiểm toán phương thức, nhưng bởi vì cái thời đại này sổ sách bản ghi chép tới liền vô cùng rườm rà, cho nên Mã Minh Hiên nếu như muốn cặn kẽ tra ra nam tử bên trong mỗi một cái trương mục vấn đề, chỉ sợ cần mười mấy cái Tinh Thông toán học người hỗ trợ, tốn mấy ngày thời gian mới có thể giải quyết.
+Bất quá tốt tại Mã Minh Hiên cũng không cần cụ thể biết Nam Trực Lệ trương mục ra cái nào vấn đề, hắn chỉ cần xác định một điểm, Nam Trực Lệ trương mục là có vấn đề, cái này là đủ rồi!
+Chỉ cần xác định điểm này, liền có thể tiến tới xác định những thôn dân kia không có nói sai, bọn hắn nói đều là thực sự, Chu Hoàn xác thực làm qua những cái kia chuyện ác, như vậy Mã Minh Hiên liền có thể đối với Chu Hoàn động thủ.
+Đến nỗi xác định trương mục có không có vấn đề phương pháp, kỳ thực cũng rất đơn giản, đây là tới từ ở đời sau một cái vô cùng vĩ đại môn thống kê định luật, Benford định luật!
+“Điện hạ, bây giờ ngài chỉ cần giúp ta cái cuối cùng vội vàng, đó chính là thống kê một chút trên tay chúng ta những chữ số này, một đến chín, mỗi một cái đều có bao nhiêu đầu!”
+“Làm xong đây hết thảy, ta lại hướng ngài giảng giải là chuyện gì xảy ra!”
+Chu Tiêu có chút nghi ngờ gãi đầu một cái, nhưng cuối cùng vẫn là gật đầu đồng ý.
+không có cách nào, ai kêu đây là tiện nghi của hắn biểu đệ đâu, hơn nữa vị này biểu đệ rất có ý tứ, cũng rất thông minh, càng quan trọng chính là biểu đệ là cái tốt người, hắn nguyện ý lại tin tưởng biểu đệ một lần, cứ việc biểu đệ bây giờ để cho hắn làm chuyện vô cùng hoang đường!
+Thế là, hai người trở lại Đông Cung về sau, bắt đầu thống kê trên tay bọn họ vừa mới ghi chép những con số kia tin tức, cuối cùng thống kê kết quả quả nhiên là có vấn đề.
+Cái này cũng đang lời thuyết minh, hôm nay ban ngày tìm hắn lão nhân gia kia nói chuyện đều là thực sự, Chu Hoàn xác thực cùng Định Viễn huyện phía trên quan viên cấu kết, tăng thêm đủ loại thuế má điều mục, thậm chí còn làm giả sổ sách.
+Mã Minh Hiên nhìn qua trên tay thống kê ra tới mỗi cái con số số lượng, thầm nói; “Nam Trực Lệ thuế má cũng dám động, bọn hắn lòng can đảm không nhỏ nha...”
+Bên cạnh, Chu Tiêu đã không kịp chờ đợi mở miệng hỏi thăm.
+“Biểu đệ, những chữ số này cũng đã gom đi ra, ngươi còn không có nói đây, những chữ số này đến cùng có ích lợi gì?”
+Mã Minh Hiên nhìn xem Chu Tiêu, xấp xếp lời nói một chút, miễn cưỡng mở miệng giải thích; “Điện hạ, kế tiếp ta nói chuyện ngài có thể sẽ nghe không hiểu!”
+“Nhưng mà không trọng yếu, ngươi chỉ cần biết ta nói đều là thực sự là được rồi.”
+“Điện hạ nhìn kỹ trên tay chúng ta thống kê ra tới những chữ số này, trong đó, con số một hai ba chiếm hơn không phải cao nhất, tương phản, con số năm, sáu bảy chiếm hơn xa xa cao hơn con số một hai ba, chỉ bằng điểm này liền có thể phán đoán, vừa mới Nam Trực Lệ cái đám kia trương mục là có vấn đề!”
+Mã Minh Hiên thử dùng thông tục ngôn ngữ kỹ càng cùng Chu Tiêu giải thích một lần.
+Nhưng Chu Tiêu nghe được Mã Minh Hiên lời nói về sau lại lâm vào ngốc trệ.
+Vì cái gì vị này biểu đệ nói mỗi một chữ hắn đều có thể nghe hiểu, gom lại thành một liền nghe không hiểu đâu?
+Sau một lúc lâu, gặp Chu Tiêu đại não tốt giống đứng máy Mã Minh Hiên chỉ có thể bất đắc dĩ lắc đầu, tiếp tục nói; “Điện hạ!”
+“Chúng ta con số này một đến chín đại biểu cho cái gì? Ngài còn nhớ chứ?”
+“Con số một đời bày tỏ chính là vừa mới những cái kia trương mục bên trong, ghi lại đủ loại số lượng bên trong, lấy một là mở đầu, dựa theo một loại nào đó đặc định quy luật tới nói, tại chúng ta tổng kết bên trong những số lượng này, lấy vừa mở đầu con số hẳn là nhiều nhất, thứ yếu là hai, thứ yếu là ba, nói cách khác con số càng lớn, cái này chồng trương mục bên trong xuất hiện tương ứng con số mở đầu số lượng hẳn là càng ít!”
+“Nhưng bây giờ ngược lại là lấy năm, sáu bảy vì mở đầu đối ứng số lượng là nhiều nhất, cái này không phù hợp đầu kia đặc định quy luật, cho nên trương mục là có vấn đề!”
+Mã Minh Hiên lại một lần nữa miễn cưỡng mở miệng giải thích một lần.
+Lần này Chu Tiêu cuối cùng xem như có chút nghe hiểu rồi.( !)
+Hắn trong đầu tử suy nghĩ tỉ mỉ lấy một chút về sau lại đột nhiên hỏi; “Biểu đệ, ngươi chính là thông qua cái để phán đoán trương mục này có phải hay không có vấn đề?”
+“cái này có phải hay không quá qua loa vì cái gì tất cả trong sổ sách số lượng muốn phù hợp ngươi nói cái quy luật này đâu? Chẳng lẽ liền không có không phù hợp sao? Vạn nhất đây chỉ là một trùng hợp đâu?”
+Nghe vậy, Mã Minh Hiên trên mặt không có chút nào vẻ ngoài ý muốn, là hắn biết Chu Tiêu sẽ hỏi như vậy.
+Trên thế giới này toán học đã bắt đầu dần dần bị mọi người xem trọng, chậm rãi phát triển, nhưng mà chỉ có toán học, còn không có môn thống kê vật này.
+Đến nỗi càng thâm ảo hơn một điểm, cùng một loại nào đó quy luật có liên quan môn thống kê càng là không người biết đến.[]
+Benford định luật, chính là như vậy một đầu, vì hậu thế người quen thuộc vô cùng chính xác, vô cùng vĩ đại, cùng môn thống kê cùng với toán học quy luật có liên quan định luật.
+Nó đại khái nội dung là, trong giới tự nhiên bất luận cái gì một tổ ngẫu nhiên con số, hắn mở đầu vị thứ nhất con số phân bố là không quy luật, trong đó lấy vừa mở đầu con số chiếm đại khái ba thành, lấy hai mở đầu con số chiếm đại khái hai thành, càng sau này con số chiếm hơn lại càng thấp.
+Định luật này thích hợp với trên thế giới này bất luận cái gì ngẫu nhiên số tự nhiên căn cứ, tỉ như trên thế giới tất cả con sông chiều dài, một mảnh tinh không bên trong ngôi sao số lượng, một cái sổ sách bên trong mỗi một cái số liệu các loại.
+Cái quy luật này bị phát hiện về sau, một trận đưa tới oanh động.
+Lúc đó trên thế giới rất nhiều tài chính công ty đều bị tuôn ra trương mục làm bộ, tại giới tài chính đưa tới một hồi động đất, cho nên từ đó về sau, đời sau làm bộ thủ đoạn trở nên càng thêm cao minh, bắt đầu hướng đầu này quy luật chỗ dựa vào lũng, nghĩ bằng vào đầu này quy luật một mắt nhìn ra trương mục phải chăng làm bộđã không được.
+Bất quá rõ ràng tại dưới mắt cái này ngay cả toán học đều còn không có phát triển bao xa thời đại mà nói, Benford định luật vẫn là một loại cao minh vô cùng, lại căn bản không có khả năng có người phát hiện định luật, Hộ Bộ làm bộ những cái kia trương mục, càng không khả năng cố ý đi gần sát đầu này định luật.
+Hơn nữa, tuân theo người tâm lý học quy luật, bị làm bộ trương mục bên trong, thường thường lấy năm, sáu bảy mấy cái này ở giữa con số là mở đầu số liệu sẽ trở nên đặc biệt nhiều, bởi vì mọi người bình thường cho rằng con số ở giữa sẽ không đặc biệt để người chú ý.
+“Điện hạ, cụ thể là vì cái gì, ta rất khó giải thích rõ!”
+“Đây thật ra là ta từ một bản trong cổ thư nhìn thấy cái này cổ thư tên là môn thống kê môn thống kê ý tứ chính là chúng ta có thể đem lượng lớn con số đi thí nghiệm tổng kết tổng kết ra quy luật nhất định tới, chúng ta không cách nào trước mắt có thể giảng giải loại quy luật này vì sao lại xuất hiện, nhưng mà thông qua số lớn thí nghiệm đến ra, một số chuyện nào đó chính là phù hợp quy luật này, không cần hỏi nguyên nhân!”
+“Thí dụ như điện hạ có thể tùy ý tìm một chút ngươi tự nhận là không có vấn đề trương mục đi thống kê một chút, trong đó sổ sách bên trong mỗi một đầu số liệu mở đầu mấy cái chữ kia, từ thấp đến cao sắp xếp, nó chiếm đoạt tỉ trọng nhất định là từ cao đến thấp.”
+Chu Tiêu chỉ cảm thấy đầu óc của mình một đoàn bột nhão, hắn rất muốn phản bác một chút Mã Minh Hiên nhưng mà Mã Minh Hiên lại lấp kín hắn tất cả lời phản bác.

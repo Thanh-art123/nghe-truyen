@@ -1,0 +1,150 @@
+Chương 253. Kỹ thuật
+
+Chương 253; Kỹ thuật
+Đặng Sao là thôn bên trong một vị tuổi trẻ lập trình viên, hắn một mực mơ ước có thể nghiên cứu ra một cái ưu tú người máy phần mềm. Đi qua thời gian dài nỗ lực cùng nghiên cứu, hắn cuối cùng thành công! Thế là, hắn quyết định đem cái này phần mềm đưa cho hắn bằng hữu Lâm Thần.
+Một ngày, Đặng Sao đi tới Lâm Thần trong nhà, cầm trong tay hắn một chiếc laptop, phía trên vận hành chính hắn nghiên cứu người máy phần mềm. Hắn hưng phấn mà hướng Lâm Thần lộ ra được cái này phần mềm công năng cùng đặc điểm.
+"Lâm Thần, ngươi tốt! Ta nghiên cứu một cái hoàn toàn mới người máy phần mềm, ta nghĩ tặng cho ngươi." Đặng Sao vừa cười vừa nói.
+Lâm Thần nghe cao hứng phi thường, hắn biết Đặng Sao một mực đang vì giấc mộng này nỗ lực, cho nên hắn phi thường cảm kích.
+"Quá bổng! Cám ơn ngươi, Đặng Sao! Ta biết ngươi vì giấc mộng này bỏ ra rất nhiều nỗ lực." Lâm Thần kích động nói ra.
+Đặng Sao đem laptop đưa cho Lâm Thần, để chính hắn dùng thử một cái cái này phần mềm. Lâm Thần mở ra máy tính, thấy được tinh xảo giao diện cùng phong phú công năng, hắn không khỏi tán thán nói; "Cái này phần mềm thiết kế đến thật sự là quá bổng!"
+Đặng Sao vừa cười vừa nói; "Ta hi vọng cái này phần mềm có thể trợ giúp ngươi càng tốt hơn quản lý phi thuyền cùng thăm dò không biết tinh tế thế giới."
+Lâm Thần biểu thị ra cảm tạ, hắn quyết định lập tức đem cái này phần mềm lắp đặt đến mình phi thuyền hệ thống bên trong, để trong tương lai thám hiểm bên trong có thể càng thêm tiện lợi sử dụng.
+"Đặng Sao, ngươi thật sự là quá bổng! Ta sẽ hảo hảo lợi dụng cái này phần mềm." Lâm Thần hưng phấn mà nói ra.
+Đặng Sao gật đầu cười, hắn biết, chỉ cần Lâm Thần có thể đem cái này phần mềm phát huy đến cực hạn, liền có thể tại tinh tế thám hiểm bên trong lấy được càng thêm huy hoàng thành tựu. Hắn vì chính mình bằng hữu cảm thấy kiêu ngạo cùng tự hào, cũng vì mình mộng tưởng cuối cùng thực hiện cảm thấy vui mừng cùng thỏa mãn. Đây là một cái đáng giá chúc mừng thời khắc, cũng là một cái mới điểm xuất phát, Lâm Thần tinh tế thám hiểm hành trình sẽ bởi vậy trở nên càng thêm đặc sắc cùng tràn ngập khả năng!
+Lâm Thần phi thuyền chậm rãi đáp xuống một khỏa tinh cầu bên trên, đây là một viên lạ lẫm mà thần bí tinh cầu, bốn phía tràn ngập một cỗ nồng hậu dày đặc khí tức, tràn đầy bất ngờ cùng thần bí.
+"Oa, nơi này nhìn lên đến thật sự là kỳ diệu!" Lâm Thần sợ hãi than nói.
+Nhưng vào lúc này, trong lúc bất chợt, phi thuyền sạc pin phát ra cạp cạp rung động âm thanh, ngay sau đó, một tiếng to lớn nổ tung vang lên, toàn bộ phi thuyền đều bị nổ đến chia năm xẻ bảy, mảnh vỡ văng tứ phía.
+"Không tốt!" Lâm Thần quá sợ hãi, hắn vội vàng nhảy ra phi thuyền, tìm kiếm an toàn chỗ tránh nạn.
+Tại bạo tạc trùng kích vào, xung quanh mặt đất đều bị nhấc lên một mảnh khói bụi, tầm nhìn trở nên cực thấp. Lâm Thần lục lọi bốn phía đi lại, ý đồ tìm tới một cái an toàn địa phương, đồng thời cầu nguyện mình đám bằng hữu cũng có thể bình an vô sự.
+Nhiều lần trắc trở, rốt cuộc tìm được một cái tương đối an toàn sơn động. Lâm Thần vào sơn động, dựa vào vách tường ngồi xuống, hít sâu một hơi, tâm tình càng nặng nề.
+"Ta phi thuyền a, đều bị nổ hủy." Lâm Thần cảm khái vạn phần.
+Đúng lúc này, hắn nghe được một trận rất nhỏ âm thanh, phảng phất là có người tại sơn động chỗ sâu kêu cứu. Lâm Thần lập tức đứng dậy, đi theo âm thanh hướng phía sơn động chỗ sâu đi đến.
+Đi một đoạn lộ trình về sau, hắn rốt cuộc tìm được âm thanh đầu nguồn —— một cái tổn thương nhà thám hiểm đang nằm trên mặt đất, hắn chân bị đá lớn ngăn chặn, vô pháp nhúc nhích.
+"Ngươi tốt, ngươi tổn thương sao?" Lâm Thần lo lắng hỏi.
+"Phải, ta chân bị đè lại, ta vô pháp nhúc nhích." Nhà thám hiểm âm thanh có chút suy yếu nói ra.
+Lâm Thần tâm tư thiện ý, hắn quyết định trợ giúp cái này tổn thương người. Hắn sử dụng ra toàn thân khí lực, ý đồ đem đá lớn dời đi, đi qua một phen gian khổ nỗ lực, cuối cùng thành công đem nhà thám hiểm từ dưới tảng đá lớn cứu ra.
+"Cám ơn ngươi, ngươi thật sự là ta ân nhân cứu mạng!" Nhà thám hiểm cảm kích nói ra.
+"Không khách khí, đây là ta phải làm." Lâm Thần khẽ cười nói.
+Bọn hắn trợ giúp lẫn nhau lấy, cùng một chỗ trở lại sơn động lối vào. Lúc này, khói bụi dần dần tán đi, xung quanh cảnh tượng cũng dần dần rõ ràng lên.
+"Xem ra chúng ta phải nghĩ biện pháp rời đi nơi này, tìm tới trợ giúp." Lâm Thần nói ra.
+"Phải, ta đồng ý." Nhà thám hiểm nhẹ gật đầu.
+Thế là, Lâm Thần cùng nhà thám hiểm cùng lúc xuất phát, hướng về phụ cận thôn trang xuất phát. Bọn hắn ở trên đường gặp phải một chút khó khăn cùng khiêu chiến, nhưng cuối cùng vẫn thuận lợi đã tới thôn trang, cũng tìm được nơi đó cư dân.
+Các cư dân nhìn thấy bọn hắn tổn thương bộ dáng, nhao nhao tiến lên trợ giúp, vì bọn họ cung cấp chữa bệnh cùng đồ ăn. Lâm Thần tâm tư cảm kích, hắn quyết định tại thôn trang này bên trong tạm thời đặt chân, chữa trị phi thuyền cũng tiếp tục hắn tinh tế mạo hiểm hành trình.
+Cứ việc phi thuyền sạc pin nổ tung, mang đến cho hắn một chút quấy nhiễu, nhưng Lâm Thần cũng không có nhụt chí!
+Lâm Thần tại trong thôn trang vượt qua mấy ngày chữa trị thời gian, hắn quyết định đem sạc pin thăng cấp làm càng cao hơn hiệu ma pháp bình sạc pin, để càng tốt hơn ứng đối tương lai khiêu chiến. Thế là, hắn bắt đầu tay tiến hành cái này công trình.
+Đầu tiên, Lâm Thần hướng trong thôn trang một vị am hiểu chế tác ma pháp hàng mỹ nghệ lão sư phó tìm kiếm trợ giúp. Vị lão sư này phó tên là A La, là trong thôn trang ma pháp công nghệ đại sư, tinh thông đủ loại ma pháp chế tác kỹ nghệ.
+"A La tiên sinh, ngươi tốt, ta cần ngài trợ giúp." Lâm Thần cung kính hướng A La thỉnh giáo.
+"A, là Lâm Thần a, ngươi cần trợ giúp gì?" A La hỏi.
+"Ta nghĩ đem ta phi thuyền sạc pin thăng cấp thành ma pháp bình sạc pin, ngài có thể giúp ta sao?" Lâm Thần khẩn cầu.
+"Đương nhiên có thể, cái nhiệm vụ này với ta mà nói là một bữa ăn sáng." A La vừa cười vừa nói.
+Thế là, Lâm Thần cùng A La cùng một chỗ bắt đầu sạc pin thăng cấp công tác. Đầu tiên, bọn hắn cần thu thập một chút đặc thù ma pháp vật liệu, những tài liệu này có thể tăng cường sạc pin năng lượng chuyển đổi hiệu suất, cũng thăng cấp hắn nạp điện tốc độ cùng tính ổn định.
+Bọn hắn đi tới thôn trang phụ cận ma pháp rừng rậm, nơi này là thu thập ma pháp vật liệu đất lành nhất điểm. Ma pháp rừng rậm bên trong sinh trưởng đủ loại kỳ lạ thực vật, những cái này thực vật tản ra thần bí ma pháp năng lượng, là chế tác ma pháp hàng mỹ nghệ nguyên liệu tốt nhất.
+Lâm Thần cùng A La vừa đi vừa thu thập, bọn hắn cẩn thận từng li từng tí đem những cái kia hiếm có ma pháp thực vật hái xuống, để vào đặc chế trong thùng. Những ma pháp này thực vật đều có cường đại ma pháp năng lượng, có thể vì sạc pin thăng cấp cung cấp sung túc nguồn năng lượng.
+Trở lại thôn trang về sau, Lâm Thần cùng A La bắt đầu sạc pin cải tạo công tác. Bọn hắn trước dùng ma pháp lô luyện hóa thu thập đến ma pháp thực vật, đem rút ra đưa ra bên trong ma pháp tinh hoa, sau đó lại đem những ma pháp này tinh hoa rót vào sạc pin nội bộ.
+Trải qua mấy ngày nữa vất vả cần cù lao động, cuối cùng hoàn thành sạc pin thăng cấp công tác. Mới ma pháp bình sạc pin không chỉ nạp điện tốc độ càng nhanh, với lại có thể tự động hấp thu xung quanh ma pháp năng lượng, không cần ngoại giới nguồn điện ủng hộ, đề cao thật lớn phi thuyền sử dụng hiệu suất cùng tính ổn định.
+"Quá bổng, máy phát điện này so trước đó mạnh hơn nhiều!" Lâm Thần cao hứng nói ra.
+"Đúng vậy a, chúng ta nỗ lực không có uổng phí, máy phát điện này là ngươi mạo hiểm hành trình cung cấp cường đại ủng hộ." A La vừa cười vừa nói.
+Lâm Thần cảm kích nhìn qua A La, trong lòng tràn đầy lòng cảm kích!
+Lâm Thần cùng hắn đám cộng sự đi tới sao cốc thần, đây là một viên tràn ngập sức sống cùng sinh cơ tinh cầu. Bọn hắn mục đích là thăm dò cái này thần bí mà mỹ lệ địa phương, nhìn xem có thể phát hiện thứ gì thú vị sự tình.
+Khi bọn hắn phi thuyền đáp xuống sao cốc thần thổ địa bên trên thì, lập tức bị trước mắt cảnh tượng rung động. Vô tận màu xanh biếc bao trùm lấy mặt đất, bày biện ra một vài bức yên tĩnh mà mỹ lệ hình ảnh. Bọn hắn cảm nhận được tinh cầu tản mát ra năng lượng thần bí, phảng phất có thể cảm nhận được thiên nhiên hô hấp.
+"Oa, nơi này thật sự là quá đẹp!" Lâm Thần hưng phấn mà nói ra.
+"Không sai, ta cho tới bây giờ chưa thấy qua xinh đẹp như vậy địa phương!" Bạch Lộ cũng hưng phấn mà nói ra.
+Bọn hắn đi theo tinh cầu thủ hộ giả nông phu chi thần cùng một chỗ bắt đầu bọn hắn thám hiểm hành trình. Bọn hắn dọc theo chật hẹp mà uốn lượn đường nhỏ hành tẩu, tại rậm rạp rừng rậm bên trong ghé qua, thưởng thức tinh cầu bên trên đủ loại kỳ lạ thực vật.
+"Nơi này là chúng ta sao cốc thần khu vực trung tâm, cũng là ta thích nhất địa phương một trong." Nông phu chi thần chỉ vào nơi xa nói ra.
+Bọn hắn đi tới một mảnh rộng lớn thảo nguyên, trên thảo nguyên cỏ xanh Nhân Nhân, gió nhẹ thổi qua, cây cỏ chập chờn, tựa như một bức mỹ lệ tranh cuộn. Nơi xa, một đám động vật hoang dã trên đồng cỏ nhàn nhã kiếm ăn, bọn chúng thân ảnh dưới ánh mặt trời lóe ra.
+"Những động vật này nhìn lên đến đều thật đáng yêu!" Quý Oánh Oánh hưng phấn mà nói ra.
+Bọn hắn tại trên thảo nguyên buông lỏng thể xác tinh thần, hưởng thụ lấy thiên nhiên quà tặng, cảm thụ được tinh cầu mang đến Hòa Hài cùng bình tĩnh.
+Tiếp theo, nông phu chi thần dẫn theo bọn hắn đi tới một tòa cự đại vườn trái cây. Trong vườn trái cây mọc đầy đủ loại hoa quả cây, Cam Tử, quả táo, chuối tiêu, đủ mọi màu sắc hoa quả treo đầy nhánh cây, tản mát ra mê người hương khí.
+"Những này hoa quả nhìn lên đến thật là đẹp" Kê ca nhịn không được nói ra.
+Bọn hắn thử đủ loại hoa quả, mỗi một loại đều mang đến khác biệt vị giác hưởng thụ, để bọn hắn cảm nhận được sao cốc thần mỹ vị cùng phong phú.
+Sao cốc thần thám hiểm hành trình vẫn còn tiếp tục, Lâm Thần cùng hắn đám cộng sự đầy lòng hiếu kỳ cùng chờ mong, đang mong đợi tại cái này thần bí tinh cầu bên trên phát hiện càng nhiều kinh hỉ cùng kỳ tích.
+Tại sao cốc thần thám hiểm trong quá trình, nông phu chi thần đột nhiên cảm thấy thân thể mệt mỏi, bước chân dần dần trở nên nặng nề lên. Hắn dừng bước, trên mặt lộ ra một tia vẻ mệt mỏi.
+"Nông phu chi thần, ngài thế nào?" Lâm Thần đi ra phía trước hỏi, lo lắng mà nhìn xem hắn.
+"Ta. . . Ta chỉ là có chút mệt mỏi." Nông phu chi thần miễn cưỡng cười cười, hắn âm thanh để lộ ra một tia bất đắc dĩ.
+"Đừng lo lắng, ta đi cấp ngài tìm chút tuyết sơn nước suối, ngài uống sẽ tinh thần một chút." Lâm Thần nói ra, sau đó quay người rời đi.
+Hắn dọc theo đường nhỏ đi một đoạn lộ trình, rất nhanh liền đi tới một chỗ thanh tịnh dòng suối bên cạnh. Hắn cúi người, dùng tay vốc lên một chút nước, đặt ở bên miệng nếm nếm, mát mẻ ngọt nước suối lập tức thoải mái hắn khoang miệng, để hắn cảm thấy một cỗ tươi mát cảm giác.
+Hắn dùng ấm nước tràn đầy nước suối, sau đó bước nhanh trở lại nông phu chi thần bên người.
+"Nông phu chi thần, đây là tuyết sơn nước suối, uống một ngụm a, sẽ để cho ngài cảm giác tốt một chút." Lâm Thần đưa cho hắn ấm nước.
+Nông phu chi thần tiếp nhận ấm nước, uống một ngụm, lập tức cảm thấy một cỗ mát mẻ chảy vào thể nội, hắn ánh mắt trở nên có chút thanh tịnh, tinh thần cũng thoáng tỉnh lại một chút.
+"Cám ơn ngươi, Lâm Thần." Nông phu chi thần khẽ cười nói, "Ngươi thật là một cái hảo hài tử."
+"Không khách khí, nông phu chi thần, ngài vất vả." Lâm Thần cười trở về đáp.
+Đám cộng sự cũng vây quanh, lo lắng hỏi thăm nông phu chi thần tình huống. Nhìn thấy hắn uống nước xong sau tinh thần tốt một chút, mọi người đều nhẹ nhàng thở ra, cùng một chỗ ngồi vây chung một chỗ, tiếp tục hưởng thụ lấy sao cốc thần cảnh đẹp các loại hài.
+"Nông phu chi thần, ngài cảm thấy thế nào?" Bạch Lộ lo lắng mà hỏi thăm.
+Nông phu chi thần lắc đầu, khẽ cười nói; "Ta cảm giác tốt hơn nhiều, cám ơn các ngươi quan tâm. Hiện tại ta cảm thấy tinh thần gấp trăm lần!"
+Lâm Thần cùng đám cộng sự đều cười lên, bọn hắn biết, chỉ cần mọi người một lòng đoàn kết, liền có thể vượt qua bất kỳ khó khăn, hưởng thụ được càng thật đẹp hơn tốt thời khắc. Đoạn này khúc nhạc dạo ngắn cũng đã trở thành bọn hắn sao cốc thần chi hành bên trong khó quên một bộ phận.
+Tại sao cốc thần thám hiểm trên đường, Lâm Thần cùng đám cộng sự quyết định cho nông phu chi thần một kinh hỉ. Bọn hắn cho rằng, một chiếc hiện đại hoá cày người máy có thể giúp nông phu chi thần giảm bớt công tác gánh vác, đề cao nông làm hiệu suất, bởi vậy quyết định đưa cho hắn một chiếc.
+"Nông phu chi thần, chúng ta vì ngài chuẩn bị một phần lễ vật." Lâm Thần cười đối với nông phu chi thần nói ra.
+"Lễ vật?" Nông phu chi thần vẻ mặt vô cùng nghi hoặc mà nhìn xem bọn hắn.
+"Phải, đây là một chiếc cày người máy, có thể giúp ngài trồng trọt, đất cày, đề cao nông làm hiệu suất." Lâm Thần giới thiệu nói.
+"A, đây. . . Đây quá hiện đại hoá!" Nông phu chi thần giật nảy mình, hắn luôn luôn đối với khoa kỹ sản phẩm so sánh lạ lẫm, nhìn thấy như vậy trước vào người máy, không khỏi có chút sợ hãi.
+"Đừng lo lắng, nông phu chi thần, đây chỉ là vì trợ giúp ngài càng tốt hơn quản lý thổ địa, đề cao nông làm hiệu suất." Bạch Lộ cười an ủi.
+"Ta. . . Ta làm như thế nào sử dụng nó đâu?" Nông phu chi thần có chút không biết làm sao mà hỏi thăm.
+"Chúng ta sẽ dạy ngài như thế nào thao tác, đừng lo lắng." Lâm Thần vừa cười vừa nói.
+Thế là, Lâm Thần cùng đám cộng sự bắt đầu cho nông phu chi thần giảng giải như thế nào sử dụng cày người máy. Bọn hắn kiên nhẫn hướng nông phu chi thần giới thiệu mỗi một cái cái nút cùng công năng, để hắn quen thuộc người máy thao tác phương pháp.
+Mặc dù nông phu chi thần ngay từ đầu có chút bận tâm, nhưng tại Lâm Thần cùng đám cộng sự kiên nhẫn chỉ đạo dưới, hắn rất nhanh liền nắm giữ người máy phương pháp sử dụng. Hắn thử thao tác mấy lần, phát hiện thao tác lên so trong tưởng tượng đơn giản, không khỏi lộ ra nụ cười.
+"Đây. . . Đây thật là quá thần kỳ!" Nông phu chi thần sợ hãi than nói, "Cám ơn các ngươi, ta thật không biết nên nói cái gì."
+"Không khách khí, nông phu chi thần, chúng ta chỉ là muốn trợ giúp ngài giảm bớt một ít công việc gánh vác." Lâm Thần vừa cười vừa nói.
+Từ ngày đó trở đi, nông phu chi thần mỗi ngày đều sẽ sử dụng cày người máy đến trồng trọt thổ địa, hắn phát hiện dạng này không chỉ hiệu suất cao hơn, với lại cũng càng nhẹ nhõm vui sướng.
+Tại tiễn biệt nông phu chi thần sau đó, Lâm Thần cùng đám cộng sự tâm tình thoải mái mà đi tới Đặng Sao cửa nhà. Bọn hắn hẹn nhau cùng đi tham gia nhảy dây trận đấu, thư giãn một tí, hưởng thụ vui vẻ thời gian.
+"Đặng Sao, chuẩn bị xong chưa?" Lâm Thần cười gõ cửa một cái.
+Đặng Sao mở cửa, nhìn thấy tới chơi đám bằng hữu, lộ ra xán lạn nụ cười, "Chuẩn bị xong! Ta đã đã đợi không kịp."
+Mọi người cùng nhau đi vào Đặng Sao gia, chuẩn bị xuất phát tiến về sân thi đấu. Đường bên trên, bọn hắn trò chuyện, cười vui vẻ đàm luận trận đấu sự tình.
+"Các ngươi cảm thấy chúng ta có thể thắng được trận đấu sao?" Bạch Lộ hưng phấn mà hỏi.
+"Đương nhiên! Chúng ta là un sinka Ble đoàn đội!" Lâm Thần phấn chấn hồi đáp.
+Cuối cùng, một đoàn người đi tới sân thi đấu. Sân bãi bên trên đã tụ tập rất nhiều tuyển thủ cùng người xem, bầu không khí nhiệt liệt mà vui sướng.
+"Mọi người cố lên!" Lâm Thần khích lệ đám cộng sự, "Để cho chúng ta cùng một chỗ thỏa thích hưởng thụ trận đấu này."
+Trận đấu bắt đầu, mọi người kích động đứng tại trên sàn thi đấu, chờ đợi trọng tài khẩu lệnh. Ra lệnh một tiếng, bọn hắn nhao nhao bắt đầu nhảy dây, động tác nhanh nhẹn, tiết tấu thanh thoát.
+Đặng Sao thể hiện ra hắn đặc biệt kỹ xảo, hai chân nhẹ nhàng đạp trên dây thừng, nhảy nhẹ nhàng như thường. Bạch Lộ thể hiện ra nàng linh hoạt dáng người, Yumi xoay người nhảy vọt. Mà Lâm Thần thì lại lấy cứng cỏi nghị lực cùng ổn định tiết tấu, dẫn đầu đoàn đội một đường hướng về phía trước.
+Khán giả thấy say sưa ngon lành, vỗ tay cùng tiếng hoan hô bên tai không dứt. Trận đấu tiến hành đến hừng hực khí thế, mỗi người đều thỏa thích hưởng thụ lấy trận đấu niềm vui thú.
+Cuối cùng, trận đấu kết thúc, trọng tài công bố trận đấu kết quả. Lâm Thần cùng đám cộng sự nhất cử đoạt được trận đấu quán quân, bọn hắn reo hò nhảy nhót, cao hứng ôm nhau cùng một chỗ.
+"Chúng ta thắng!" Bạch Lộ cao hứng hô.
+"Phải! Đây là một cái khó quên thắng lợi!" Đặng Sao vừa cười vừa nói.
+"Chúng ta thật sự là un sinka Ble đoàn đội!" Lâm Thần kích động nói ra.
+Mọi người cao hứng bừng bừng chúc mừng lấy thắng lợi, hưởng thụ lấy thắng lợi vui sướng!
+Lâm Thần cùng đám cộng sự tại sau khi cuộc tranh tài kết thúc cao hứng bừng bừng rời đi sân thi đấu, bọn hắn quyết định đi xem một chút Tiểu Lý Tử, đồng thời cho nàng mang đến một chút cây đào mật, bởi vì bọn hắn biết Tiểu Lý Tử thích ăn nhất hoa quả.
+Bọn hắn đi tới Tiểu Lý Tử bình thường huấn luyện sân bãi, đây là một cái rộng rãi mà sáng tỏ sân bãi, ánh nắng vẩy vào trên mặt đất, nổi bật một mảnh thoải mái không khí. Tiểu Lý Tử đang tại trong sân chuyên chú luyện tập, động tác nhanh nhẹn mà hữu lực, thể hiện ra nàng chuyên nghiệp tố dưỡng cùng nghị lực.
+"Tiểu Lý Tử, ngươi tốt!" Lâm Thần hô.
+Tiểu Lý Tử dừng tay lại bên trong huấn luyện, xoay người lại, nhìn thấy tới chơi đám bằng hữu, nàng lộ ra xán lạn nụ cười, "Oa, các ngươi tới rồi! Quá tốt rồi!"
+"Chúng ta nghe nói ngươi gần đây đang huấn luyện cực kỳ nỗ lực, cho nên cố ý ghé thăm ngươi một chút." Bạch Lộ vừa cười vừa nói.
+"Đúng vậy a, ngươi huấn luyện hiệu quả nhất định rất không tệ!" Đặng Sao hưng phấn mà nói ra.
+Tiểu Lý Tử cảm nhận được đám bằng hữu quan tâm cùng cổ vũ, nàng xoa xoa trên trán mồ hôi, vừa cười vừa nói; "Cám ơn các ngươi! Ta đang cố gắng huấn luyện, hy vọng có thể lấy được càng tốt hơn thành tích."
+"Đây là cho ngươi lễ vật." Lâm Thần đưa cho Tiểu Lý Tử một cái giỏ cây đào mật, "Hi vọng ngươi sẽ thích."
+Tiểu Lý Tử tiếp nhận cây đào mật, vui mừng nói; "Oa, quá bổng! Cây đào mật là ta yêu nhất! Cám ơn các ngươi!"
+Đám cộng sự cười nhìn Tiểu Lý Tử mở ra cây đào mật, hưởng thụ lấy ngọt ngào nước trái cây, trong lòng bọn họ tràn đầy đối với Tiểu Lý Tử ủng hộ và chúc phúc.
+"Tiểu Lý Tử, chúng ta tin tưởng ngươi nhất định sẽ lấy được ưu dị thành tích!" Bạch Lộ khích lệ nói.
+"Phải! Cố lên!" Đặng Sao hưng phấn mà gia nhập nói.
+Tiểu Lý Tử cảm nhận được đám bằng hữu cổ vũ cùng ủng hộ, nàng tràn ngập lòng tin nói; "Cám ơn các ngươi! Ta sẽ tiếp tục nỗ lực!"
+Đám cộng sự cùng một chỗ cùng Tiểu Lý Tử trò chuyện, chia sẻ lấy lẫn nhau cố sự.
+Lâm Thần cùng đám cộng sự mang theo một chiếc hoàn toàn mới công nghệ cao máy tính, đi tới Stella trong nhà. Stella là một cái đối với máy tính trò chơi có tình cảm nữ hài, nàng đối với mới nhất trò chơi kỹ thuật luôn là tràn ngập tò mò cùng hướng tới.
+"Hắc, Stella! Chúng ta tới nhìn ngươi rồi!" Lâm Thần hưng phấn mà hô.
+Stella mở cửa ra, thấy được tới chơi đám bằng hữu, trong mắt nàng lóe ra kinh hỉ hào quang, "Oa, các ngươi tới rồi! Quá bổng!"
+"Đúng vậy a, chúng ta mang theo một chiếc siêu cấp khốc huyễn máy tính cho ngươi!" Bạch Lộ vừa cười vừa nói.
+Stella hưng phấn mà nhảy lên, "Thật sao? Quá tốt rồi! Ta chờ lâu như vậy!"
+Lâm Thần lấy ra máy tính, để lên bàn, sau đó mở ra màn hình, cho thấy hoa lệ cửa sổ trò chơi. Stella nhãn tình sáng lên, nàng kích động ngồi vào trước máy vi tính, không kịp chờ đợi loay hoay bàn phím cùng con chuột.
+"Đây là một cái mới nhất trò chơi, ta tin tưởng ngươi nhất định sẽ ưa thích!" Đặng Sao hưng phấn mà nói ra.
+Stella con mắt nhìn chằm chằm màn hình, nàng không kịp chờ đợi điểm kích bắt đầu cái nút, trò chơi hình ảnh lập tức sôi nổi mà ra, thể hiện ra làm cho người sợ hãi thán phục 3D hiệu quả cùng rất thật phân cảnh.
+"Oa, cực giỏi a!" Stella sợ hãi than nói.
+Nàng hết sức chăm chú đầu nhập vào trò chơi bên trong, quên đi xung quanh tất cả, chỉ lo hưởng thụ trò chơi mang đến niềm vui thú cùng kích thích. Đám cộng sự vây quanh ở bên người nàng, cùng một chỗ quan sát nàng biểu hiện, chia sẻ lấy nàng vui sướng cùng kích động.
+"Stella, cố lên a!" Lâm Thần khích lệ nói.
+"Phải! Đem trò chơi chơi đến càng tốt hơn!" Bạch Lộ vừa cười vừa nói.
+Stella hưng phấn mà quơ trong tay con chuột, đầu nhập vào trò chơi thế giới bên trong, nàng cho thấy kinh người trò chơi thiên phú và kỹ xảo, trở thành trò chơi bên trong một con ngựa ô.
+Thời gian ở trong game cực nhanh, Stella hưởng thụ lấy trò chơi mang đến vui vẻ cùng khiêu chiến, nàng không ngừng đột phá mình cực hạn, cho thấy phi phàm trò chơi kỹ năng cùng sức quan sát.
+"Stella, ngươi quá lợi hại!" Đặng Sao hưng phấn mà nói ra.
+Stella mỉm cười, nàng cảm nhận được đám bằng hữu ủng hộ và cổ vũ, nàng tràn ngập lòng tin tiếp tục khiêu chiến lấy trò chơi cửa ải, hưởng thụ lấy trò chơi niềm vui thú cùng kích tình.
+Nương theo lấy tiếng cười cười nói nói cùng trò chơi chơi đùa, bọn hắn vượt qua vui sướng thời gian.
+Tại một mảnh tiếng cười cười nói nói bên trong, Lâm Thần cùng hắn đám cộng sự đi tới một nhà tràn ngập sức sống KTV, chuẩn bị tham gia một trận náo nhiệt ca hát trận đấu. KTV ánh đèn lóe ra ngũ thải ban lan hào quang, âm nhạc tiết tấu trong không khí chảy xuôi, cho người ta một loại vui vẻ cảm giác.
+"Ha ha, hôm nay bầu không khí thật tốt a!" Bạch Lộ hưng phấn mà nói ra.
+"Đúng vậy a, ta đã không kịp chờ đợi muốn bắt đầu so tài!" Đặng Sao vừa cười vừa nói.
+Đám cộng sự một bên trò chuyện, một bên tìm tới chính mình ghế lô, ngồi xuống. Ghế lô vải bố lót trong đưa đến phi thường ấm áp thoải mái, lẫn nhau giữa lộ ra một loại thân thiết không khí.
+"Đến, chúng ta tới điểm ca a!" Lâm Thần đề nghị.
+Mọi người cùng nhau xem lấy ca đơn, chọn mình thích ca khúc. Ca đơn bên trên có đủ loại ca khúc được yêu thích cùng kinh điển lão ca, để mắt người hoa hỗn loạn, khó mà lựa chọn.
+"Ta muốn hát « Thanh Tạng cao nguyên »!" Dương Mật hưng phấn mà nói ra.
+"Vậy ta chọn « Đại Hải »!" Bạch Lộ vừa cười vừa nói.
+"Tốt, chúng ta tới so tài một chút nhìn ai hát đến càng tốt hơn!" Đặng Sao khiêu khích nói ra.
+Mọi người nhao nhao chọn tốt ca khúc, chờ đợi trận đấu bắt đầu. Ghế lô bên trong bầu không khí phi thường náo nhiệt, nương theo lấy vui sướng âm nhạc, bọn hắn cho thấy mình ca hát thiên phú và kích tình, thỏa thích phóng thích ra mình âm thanh cùng tình cảm.
+"Bắt đầu đi!" Lâm Thần hưng phấn mà nói ra.
+Nương theo lấy âm nhạc tiết tấu, bọn hắn theo thứ tự lên đài biểu diễn, dụng tâm đầu nhập vào mỗi một bài hát khúc bên trong, cho thấy kinh người âm nhạc tài hoa cùng biểu diễn kỹ xảo. Bọn hắn tiếng ca kích động toàn bộ ghế lô, hấp dẫn xung quanh những người khác chú mục cùng reo hò.
+"Oa, bọn hắn hát quá bổng!" Một cái người xem tán thán nói.
+"Đúng vậy a, bọn hắn thật là ngón giọng cao minh!" Một cái khác người xem cảm thán nói.
+Trận đấu tiến nhập gay cấn giai đoạn, mỗi người đều toàn lực ứng phó triển hiện mình thực lực cùng phong thái, tranh đoạt trận đấu thắng lợi. Tại tiếng cười cười nói nói bên trong, trận đấu càng ngày càng nghiêm trọng!
+.. .

@@ -1,0 +1,401 @@
+Chương 3: Tàu U Bằng module danh sách (hoàn chỉnh thuộc tính, không thích chớ vào~)
+
+Chương 3; Tàu U Bằng module danh sách (hoàn chỉnh thuộc tính, không thích chớ vào~)
+
+[Chương Chưa Edit.]
+
+【Dreadnought —— tàu U Bằng (LV. 36)】
+
+Danh sách Module tiêu chuẩn
+
+【Pháo chính siêu cấp】; 0/2
+
+—— hai cái pháo chính siêu cấp cái hộc, còn không có xem xét đến thích hợp module, tạm thời lỗ hổng.
+
+【Pháo chính】; 3/8
+
+1, Supernova Burst Cannon (màu vàng) (LV. 15) cường độ công kích; 120, thời gian bổ sung năng lượng; 30 S, thời gian bổ sung năng lượng lại (thời gian hòa hoãn); 150 S.
+
+Thuộc tính công kích; Xạ tuyến năng lượng cao, dòng hạt hỗn hợp công kích, tiêu hao năng lượng; 900 điểm / phát.
+
+Đặc tính; Tinh bạo, sẽ đối với lấy điểm đạn làm trung tâm trong 2.5 năm ánh áng tất cả đơn vị tạo thành tổn thương.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 2000;2, Thái Tinh 8 đơn vị.
+
+—— Supernova Burst Cannon, pháo chính sát thương phạm vi lớn, chiến trường dị không gian không thể thiếu được hành hạ người mới thần khí, vì tàu U Bằng lập xuống công lao hiển hách!
+
+2, Scorpio Death Cannon (màu cam) (LV. 10) cường độ công kích 1500, thời gian bổ sung năng lượng; 10 S, thời gian hòa hoãn; 20 S.
+
+Thuộc tính công kích; Death ray, tiêu hao năng lượng; 1000 điểm / phát.
+
+Đặc tính; Scarlet Scourge, tạo thành tổn thương, tại trong 12 giờ không cách nào bị lấy bất kỳ phương thức nào chữa trị.
+
+Chú thích; Lắp đặt bình thường cần ít nhất thỏa mãn điều kiện phía dưới
+
+1, động cơ công suất lớn nhất tại 500 trở lên.
+
+2, cần ngoài định mức chiếm dụng một cái rãnh module phụ trợ.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 1800;2, Thái Tinh 9 đơn vị.
+
+—— Scorpio Death Cannon, châm đối với sinh vật đại sát khí, tàu U Bằng dựa vào nó lũ gram cường địch, công kiên khắc nan thật là tốt kỹ năng!
+
+3, pháo trùng kích Positron (màu vàng) (LV. 0); Cường độ công kích; 100, thời gian bổ sung năng lượng; 60S, thời gian bổ sung năng lượng lại (thời gian hòa hoãn); 300 S.
+
+Thuộc tính công kích; Positron, tiêu hao năng lượng; 500 điểm / phát.
+
+Đặc tính; Liệt Dương, đối với mục tiêu năng lượng thuộc tính âm, tạo thành không nhìn phòng ngự 300% tổn thương.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 500;2, Thái Tinh 1 đơn vị;3, thủy tinh diệu quang 1 đơn vị.
+
+—— nhằm vào năng lượng âm mục tiêu đặc tính công dụng hình pháo chính, tại lúc đối mặt u linh chiến hạm, cho thấy qua nghiền ép tính nhằm vào hiệu quả.
+
+【Trang giáp】
+
+Trang giáp lưu ngân Immortal (màu vàng) (LV. 1) cường độ phòng ngự; 80, chất liệu; Hợp kim lưu ngân.
+
+Thuộc tính phòng ngự; Động năng 92% hạt 22% laser 22% thần bí 12%
+
+Đặc tính; Immortal, tự động khôi phục vị trí bị tổn thương, tốc độ khôi phục 6.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 500;2, mỏ Lưu Ngân 20 tấn;3, Thái Tinh 2 đơn vị.
+
+—— sớm nhất, vì dò tìm bí mật hành tinh mỏ sâu trong khu vực khai thác mỏ vành đai tiểu hành tinh, khả năng tồn tại mỏ Thái Tinh, mà cố ý mua nhằm vào hình trang giáp.
+
+Bởi vì "Black Hole Ranger" tồn tại, cái này trang giáp phẩm chất màu vàng, lộ ra ảm đạm vô quang.
+
+【Tấm chắn】
+
+Black Hole Ranger (màu đỏ) (LV. 5) độ bền tấm chắn; 27000, tốc độ khôi phục; 300 / S, tiêu hao năng lượng; 3 điểm / S.
+
+Tốc độ kích thích; 9S, thời gian mở lại quá tải; 55 phút.
+
+Loại hình tấm chắn; Trường dẫn lực.
+
+Thuộc tính phòng ngự; Động năng 85% hạt 85% laser 85% thần bí 85%
+
+Đặc tính
+
+1, Ranger, có thể coi nhẹ 99.99% dẫn lực đối với bổn hạm tạo thành ảnh hưởng, hạng đặc tính này không cách nào tiếp tục tăng lên.
+
+Đề nghị; Cho dù là hố đen, cũng không cách nào ngăn trở bước chân tự do.
+
+2, kẻ thôn phệ, cường độ thấp hơn 180 điểm công kích, sẽ bị tấm chắn trường dẫn lực cắn nuốt, độ bền tấm chắn sẽ không vì vậy hạ thấp.
+
+Đề nghị; Nghỉ chân đưa mắt nhìn hố đen, hố đen cũng đang đưa mắt nhìn ngươi.
+
+Chú thích; Lắp đặt bình thường cần ít nhất thỏa mãn điều kiện phía dưới
+
+1, kết cấu thân hạm phẩm chất màu vàng trở lên.
+
+2, cần chiếm dụng hai cái rãnh module phụ trợ.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 1400;2, Thái Tinh 8 đơn vị;3, hỏa chủng chiến hạm phẩm chất màu xanh lá cây.
+
+—— màu đỏ, truyền kỳ phẩm chất tấm chắn! Tàu U Bằng tốt nhất thần bảo hộ!
+
+Tính năng của nó, không thể nghi ngờ, không hổ là Vương Động mạo hiểm nguy hiểm tánh mạng, từ trong miệng hố đen đoạt thức ăn.
+
+【Động cơ】
+
+Lò phản ứng năng lượng vật chất tối Death Shadow (màu cam) (LV. 10) công suất lớn nhất; 6000, tiêu hao năng lượng; 20 đơn vị / giờ.
+
+Đặc tính
+
+1, người tự do, ý chí bất khuất hướng tới tự do, hiệu quả khiến cho tốc độ tàu chiến hạm bị khắp mọi mặt nhân tố ảnh hưởng hạ thấp 60%
+
+2, vật chất tối, lò phản ứng này, có thể rút ra vật chất tối trong vũ trụ, đổi thành năng lượng, khiến cho tất cả module chiến hạm tiêu hao năng lượng hạ thấp 60%
+
+Sử dụng bình thường cần ít nhất có điều kiện phía dưới
+
+1, cần ngoài định mức chiếm dụng 2 cái rãnh module phụ trợ.
+
+2, hỏa chủng chiến hạm phẩm chất màu xanh lá cây trở lên.
+
+Đề nghị; Mỗi cái văn minh, sinh ra đều hướng tới tự do.
+
+Tiếc nuối chính là, tuyệt đại đa số văn minh, dù là hao hết tất cả tiềm lực.
+
+Cũng không cách nào chân chính đạt được, ở trong vũ trụ tự do sinh tồn kéo dài quyền lực.
+
+Có lẽ văn minh sẽ mông muội, mất hướng tới đối với tự do.
+
+Nhưng trong đó, luôn có một chút cá thể, sẽ gánh vác phần hướng tới này, giơ cao cờ xí, kiên định không thay đổi ở trong bóng tối mầy mò tiến lên.
+
+Tự do chi hồn, vĩnh viễn không bao giờ tắt!
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 1800;2, Thái Tinh 6 đơn vị;3, thủy tinh u ám 6 đơn vị.
+
+—— cái này phẩm chất màu cam động cơ, không chỉ vì tàu U Bằng cung cấp mạnh mẽ động lực, mấu chốt hơn, là có thể đại đại tiết kiệm tàu U Bằng năng lượng hao tổn.
+
+Tăng cường năng lực bay liên tục tàu U Bằng.
+
+【Radar tuần tra】
+
+Con Mắt Thâm Uyên (màu cam) (LV. 5) phạm vi dò xét; 200, độ chính xác; 200
+
+Đặc tính; Kẻ biến dị, cắn nuốt module chiến hạm cùng loại hình, có xác suất thu hoạch nguyên đặc tính hoặc đặc tính biến dị (1/2)
+
+Sau khi Con Mắt Thâm Uyên cắn nuốt thật nhiều module chiến hạm cùng loại hình, có tỷ lệ đạt được đặc tính mới, cũng tăng phẩm chất lên (15/100)
+
+1, Spiritual Vision (màu vàng) có thể thám thính được phạm vi 15 phút ánh sáng tất cả module chiến hạm chưa bị chiến hạm hỏa chủng lắp, cũng biểu hiện phương vị.
+
+Đề nghị; Tiến hóa con đường ngàn vạn cái, một cái thích hợp mình nhất kia, mới đúng.
+
+Chú thích; Lắp đặt bình thường cần ít nhất thỏa mãn điều kiện phía dưới
+
+1, kết cấu thân hạm phẩm chất màu vàng trở lên.
+
+2, cần chiếm dụng hai cái rãnh module phụ trợ.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 1200;2, Thái Tinh 6 đơn vị;3, Sinh Mệnh Thủy Tinh 6 đơn vị.
+
+—— ít nhất yêu cầu cắn nuốt radar tuần tra phẩm chất màu tím, mới có thể thu được phẩm chất tăng lên tiến độ hệ thần bí module.
+
+"Kẻ biến dị" đặc tính, phối hợp với chức năng "Module đặc tính tự do" hệ thống phụ trợ, để cho Vương Động đối với nó tràn đầy mong đợi.
+
+【Kết cấu thân hạm】
+
+Kết cấu thân hạm cấp độ sử thi (màu cam) (LV. 15) cường độ kết cấu thân hạm; 360, độ phù hợp; 200% rãnh module phụ trợ; 36.
+
+Đặc tính
+
+1, Sâm La Vạn Tượng (màu cam) số lượng rãnh module phụ trợ chiến hạm gấp đôi.
+
+2, Bí Ẩn Bất Hủ (màu cam) bổn hạm nắm giữ chức năng chữa trị bản thân cực mạnh, cũng có thể cắt giảm 50% tất cả tổn thương nhận được.
+
+3, Bí Ẩn Thời Gian (màu cam) thời gian bổ sung năng lượng cùng hòa hoãn tất cả module bổn hạm giảm phân nửa.
+
+4, Tàu ChiếnTuần Dương (Màu Vàng) tốc độ bổn hạm tăng lên 50% hỏa lực tăng lên 100% phòng ngự tăng lên 50%.
+
+5, Dreadnought (màu cam) bổn hạm hỏa lực tăng lên 200% phòng ngự tăng lên 200% tốc độ tàu tăng cao 50%.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 24000;2, Thái Tinh 24 đơn vị;3, phẩm chất màu tím hỏa chủng chiến hạm.
+
+—— module kết cấu thân hạm phẩm chất màu cam, là chiến hạm hỏa chủng cao nhất phẩm chất bắt đầu.
+
+Vương Động cùng tàu U Bằng kết hợp.
+
+Đã là Vương Động may mắn, đồng dạng cũng là tàu U Bằng may mắn.
+
+Giữa hai người, có thể nói hỗ trợ lẫn nhau.
+
+【Hỏa chủng】
+
+Hỏa chủng chiến hạm (màu tím) (LV. 5) Buff toàn bộ thuộc tính 60%
+
+Đặc tính
+
+1, người ngụy trang (màu tím) tại lúc gửi đi tin tức thân phận bổn hạm, có thể tiến hành ẩn núp hoặc là sửa đổi, cũng đối với bề ngoài bổn hạm, làm ra che giấu nhất định (độ ưu tiên 60).
+
+2, cộng hưởng nguyên lực (màu tím); Bổn hạm tiến vào chiến trường dị không gian, xác suất xuất hiện tại không vực nguyên lực tập trung cao tăng cao 5% (không thể tăng lên).
+
+3, Ngao Du Hư Không (màu vàng); Tốc độ bổn hạm tăng cao 30%.
+
+Thăng cấp cần thiết nguyên điểm; Nguyên điểm 60000.
+
+—— phẩm chất màu tím hỏa chủng chiến hạm, tỉ mỉ chọn lựa ra ba loại đặc tính.
+
+Nó cường hóa chỉ cần tiêu hao nguyên điểm, tức có thể được Buff toàn bộ thuộc tính.
+
+Đối với hệ thống phụ trợ nơi tay Vương Động mà nói.
+
+Cấp bậc cường hóa hỏa chủng chiến hạm, chính là bảo đảm hắn vĩnh viễn tiến bộ tốt nhất một trong tiền đặt cuộc.
+
+【Module phụ trợ】; 20+7 (tấm chắn 2, radar 2, động cơ 2, Thiên Yết 1) / 36
+
+1, Huy Chương Tật Phong (màu tím) (LV. 5) đặc tính; Thiên Mệnh Tật Phong, khiến cho không cao hơn 1000 chiếc chiến hạm tiến vào trạng thái tập kích bất ngờ, tốc độ tàu tăng cao 20%
+
+Tiêu hao năng lượng; 10 điểm / chiếc, thời gian bổ sung năng lượng; 5 phút, thời gian kéo dài; 2 giờ, thời gian hòa hoãn; 50 phút.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 800;2, Thái Tinh 2 đơn vị.
+
+—— loại chiến lược module, nhưng lại có thể vì đơn hạm phục vụ, tăng cao tốc độ tàu, rất thực dụng chức năng.
+
+2, Khế Ước Liên Minh Người Cải Cách (màu tím) (LV. 5) điều khoản; 1/1.
+
+(1) bất đắc dĩ bất kỳ phương thức nào tiết lộ bất kỳ tin tức gì có quan hệ bổn hạm.
+
+Vị trí; 7/15
+
+(Tư Mã Trọng Đạt, Thi Tôn Hầu, Chu Thái, Vu Bạch Y, Cao Loan Cầm, Vương Quan Nam, liễu chích).
+
+Chú thích; Hạm trưởng viết điều khoản khế ước, sau khi xác định không cách nào sửa đổi.
+
+Thành viên chiến hạm tự nguyện ký kết khế ước này về sau, sẽ phải chịu nhân tố phe thần bí ảnh hưởng, tuân thủ nội dung khế ước một cách nghiêm chỉnh.
+
+Đề nghị; Ý chí tiên liệt, dù chết không hối!
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 800;2, Thái Tinh 2 đơn vị.
+
+—— đã từng rất yêu cầu, hiện tại cũng bất quá thời điểm module.
+
+3, Vương Miện Thánh Giả (màu tím) (LV. 5) vì thành viên chiến hạm chỉ định cung cấp một cái tấm chắn đơn thể có thể tự động kích hoạt, độ bền tấm chắn vì 100 điểm.
+
+Vị trí; 11/15
+
+(Vương Động, Tư Mã Trọng Đạt, Thi Tôn Hầu, Chu Thái, Vu Bạch Y, Cao Loan Cầm, liễu chích, Tử tước, ba tiểu chỉ).
+
+Chú thích; Kích hoạt tấm chắn này không nhìn khoảng cách hạn chế, nhưng tấm chắn quá tải về sau cần trở lại trong hạm bổ sung năng lượng.
+
+Đề nghị; Thánh giả che chở, người tin được sống!
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 800;2, Thái Tinh 2 đơn vị.
+
+—— vì thành viên chiến hạm cung cấp thực lực mạnh mẽ bảo vệ hệ thần bí module.
+
+4, hệ thống Thận Lâu (màu vàng) (LV. 10) tiêu hao năng lượng; 200 đơn vị / lần, thời gian bổ sung năng lượng; 40 phút, thời gian kéo dài; 96 giờ, thời gian hòa hoãn; 14 giờ.
+
+Đặc tính; Thận Lâu, chiến hạm tiến vào trạng thái ẩn nấp, có tính bí mật rất mạnh (cấp ưu tiên 180).
+
+Chú thích; Lúc vũ khí chiến hạm bổ sung năng lượng, sẽ thoát khỏi trạng thái ẩn nấp.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 1500;2, Thái Tinh 6 đơn vị.
+
+—— tàu U Bằng module hạc tâm.
+
+Trạng thái ẩn nấp, saikou!
+
+5, khoang chữa bệnh hệ sinh hóa (màu tím) (LV. 10) có thể chữa trị vi sinh vật cùng virus sinh hóa lây nhiễm cấp bốn trở xuống.
+
+Đặc tính; Chỉ số cách ly sinh hóa, phòng dịch sinh hóa tăng cao ba cấp.
+
+Điều kiện cần để thăng cấp; 1, 1200 nguyên điểm;2, thủy tinh u ám 3 đơn vị.
+
+—— tinh tế viễn hàng cần thiết bảo đảm.
+
+6, mũi khoan Gunantes (màu tím) độ sâu đào mỏ; 10 ngàn mét, tốc độ đào mỏ; 10 mét khối / giây, tiêu hao năng lượng; 10 / giờ.
+
+Điều kiện cần để thăng cấp; 1, 400 nguyên điểm;2, Tinh Kim 1 đơn vị.
+
+—— hai món đồ đào mỏ, nó khai thác qua Thái Tinh, cũng tiếp xúc thân mật qua vũ trụ kỳ vật.
+
+7, máy dò xét Ultrawave phạm vi lớn (màu tím) phạm vi dò xét; 100 ngàn mét, tốc độ dò xét; 60 giây, tiêu hao năng lượng; 10 / giờ.
+
+Điều kiện cần để thăng cấp; 1, 400 nguyên điểm;2, Bí Ngân 1 đơn vị.
+
+—— hai món đồ đào mỏ, nó trước "Nhìn thấy" Thái Tinh, sau đó lại "Nhìn thấy" vũ trụ kỳ vật.
+
+8, đạn thép trang bị chuyển tiếp (màu vàng) (LV. 5) tốc độ tàu; 400 lần tốc độ ánh sáng, năng lượng hao tổn; 300 đơn vị / lần.
+
+Thời gian bổ sung năng lượng; 55 phút, thời gian hòa hoãn; 19 giờ.
+
+Đặc tính; Tự do cường tập, bổn hạm nhưng tại 2 giây ánh sáng trong phạm vi, tiến hành định điểm thuấn chợt hiện chuyển tiếp.
+
+Nên đặc tính tiêu hao nguồn năng lượng 2000 đơn vị / lần, thời gian hòa hoãn 7 giờ.
+
+Chú thích; Tự do cường tập định điểm thuấn chợt hiện chuyển tiếp có thể không nhìn phẩm chất màu vàng phía dưới tấm chắn.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 500;2, Thái Tinh 2 đơn vị.
+
+—— lấy được từ một người nào đó hình cơ giáp thịnh hành di tích văn minh, có tương đối cao tính thực dụng.
+
+9, Mũ Miện Thợ Săn Tinh Tế (màu vàng) (LV. 10) cường độ công kích tất cả vũ khí toàn hạm gia tăng 50%
+
+Đặc tính; Thợ săn, tiêu hao 50 điểm năng lượng, cho trong 10 giây ánh sáng tùy ý 10 cái mục tiêu lưu lại đạo tiêu, sau đó trong 1300 ngày có thể tiến hành tầm xa truy lùng.
+
+Thăng cấp cần thiết; 1, 1500 nguyên điểm;2, Thái Tinh 3 đơn vị.
+
+—— vô luận là thuộc tính cơ bản, vẫn là đặc tính "Thợ săn" đều cực kỳ thực dụng.
+
+10, Lớp Màng Bên Ngoài Bào Tử Màu Tím (màu tím) (LV. 5) có thể phòng ngừa sinh mệnh ký sinh cấp bốn trở xuống xâm phạm.
+
+Đặc tính; Ngụy trang sinh mệnh, hiệu quả ngụy trang cùng ẩn nấp của chiến hạm tăng cao 30%.
+
+Điều kiện cần để thăng cấp; 1, 800 nguyên điểm;2, Sinh Mệnh Thủy Tinh 2 đơn vị.
+
+—— tinh tế viễn hàng cần thiết bảo đảm.
+
+11, Điêu Khắc Người Bảo Vệ (màu xanh da trời) tăng lên hiệu quả phòng ngự hệ thần bí 10%.
+
+—— duy nhất một cái module phẩm chất màu xanh da trời.
+
+12, Insect Totem (màu vàng) (LV. 10) tăng lên cường độ công kích tất cả module loại hình công kích 100 điểm, tăng lên cường độ phòng ngự tất cả module loại hình phòng ngự 100 điểm.
+
+Chú thích; Đây là tạo vật thần kỳ tới từ chấp niệm báo thù của một cái văn minh cố chấp, sau khi bị Trùng tộc hủy diệt ký thác hình thành.
+
+Lắp module này, sau mỗi lần tàn sát đủ số lượng Trùng tộc, hấp thu huyết nhục cùng linh hồn của bọn nó.
+
+Buff thuộc tính đồ đằng, sẽ có được tăng cao.
+
+Trong khi hấp thu máu thịt cùng linh hồn Trùng tộc, đạt tới trình độ nhất định về sau, đồ đằng này sẽ hướng phẩm chất cao hơn lên cấp, cũng có thể đạt được đặc tính mới!
+
+Tiến độ trước mắt; 15/100
+
+Điều kiện cần để thăng cấp; 1, 1500 nguyên điểm;2, máu thịt Trùng tộc 3000 đơn vị.
+
+—— cắn nuốt máu thịt Trùng tộc không ngừng trưởng thành "Hung vật" nó đối với Supernova Burst Cannon Buff hiệu quả, tương đối rõ rệt.
+
+13, Gông Cùm Chiến Tranh (màu vàng) (LV. 5) cường độ chùm sáng kéo từ lực gia tăng 30%
+
+Đặc tính; Prisoner, tiêu hao 500 điểm năng lượng, hướng trong 0.6 giây ánh sáng, nhiều nhất 8 cái mục tiêu bắn ra xiềng xích chùm sáng kéo mạnh mẽ, tạo thành lực trường trói buộc.
+
+Mục tiêu liên kết càng nhiều, mức năng lượng càng cao, hình thành lực trường trói buộc càng cường đại.
+
+Thăng cấp cần thiết; 1, 1000 nguyên điểm;2, Thái Tinh 2 đơn vị.
+
+—— từ thiết giáp hạm liên bang Cytisus lên lấy được module, có nó, liền nắm giữ "Tử chiến đến cùng" tính chủ động.
+
+1416, Kèn Lệnh Ancient (màu vàng) (LV. 10); Tiêu hao năng lượng; 1000 điểm / lần.
+
+Thời gian bổ sung năng lượng; 20 phút, thời gian kéo dài; 15 phút, thời gian hòa hoãn; 480 giờ.
+
+Đặc tính; Ancient Mê Sảng, đối với mục tiêu lưu lại ấn ký Ancient.
+
+Sau khi kích hoạt, có thể không nhìn quấy nhiễu cùng chướng ngại, tại trong khoảng cách 110 năm ánh sáng, cùng mục tiêu nắm giữ ấn ký Ancient tiến hành thời gian thực câu thông.
+
+Số lượng ấn ký; 2/3 (tọa hạm Tử tước tàu Foxtail Lily, tọa hạm Lâm Tiểu Khuê tàu Dawn Goddess)
+
+Chú thích; Sử dụng bình thường, cần chiếm dụng 3 cái rãnh module phụ trợ.
+
+Thăng cấp cần thiết; 1, 1500 nguyên điểm;2, Thái Tinh 3 đơn vị;3, Sinh Mệnh Thủy Tinh 3 đơn vị.
+
+—— hiếm thấy hệ thần bí siêu truyền tin tầm xa module.
+
+17, não sinh hóa Domus (màu vàng) (LV. 0) có thể tăng năng lực tính toán quang não chiến hạm lên cực lớn.
+
+Đặc tính; Sao chép linh hồn, phạm vi tác dụng 1 giây ánh sáng, hạn chế đối tượng thành viên văn minh cấp một.
+
+Có thể sao chép được ký ức cùng chấp niệm linh hồn tiêu tan trong phạm vi tác dụng.
+
+Cũng lấy hình thức văn bản tư liệu có thể bị nhận biết, chứa đựng ở trong trí não, để cung cấp tra cứu.
+
+Chú thích; Trí não sinh hóa bán thành phẩm đang nghiên cứu chế tạo, là tọa độ mấu chốt quan trọng bản văn minh chuyển tiếp hướng cây khoa học kỹ thuật tinh thần hệ.
+
+Tại trong quá trình văn minh Domus huỷ diệt, chịu qua mười tỉ linh hồn sinh linh tiêu tan tiến trình tẩy lễ, phát sinh dị biến.
+
+Điều kiện cần để thăng cấp; 1, 500 nguyên điểm;2, linh hồn thủy tinh 2 đơn vị.
+
+—— có thể thôn phệ linh hồn chân chính vật bất tường.
+
+18, Bùa Hộ Mệnh Ăn Mòn (màu tím) (LV. 0) chủ động thả ra 0 hoàn ăn mòn kết tinh, đối với mục tiêu tiến hành 5% ăn mòn hiệu quả phụ trợ, thời gian kéo dài 20 giây.
+
+Tiêu hao năng lượng; 100 điểm / phát.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 400;2, thủy tinh u ám 1 đơn vị
+
+—— rất có tiềm lực hệ thần bí module.
+
+19, U Tinh Hoán Linh (màu vàng) tự động hấp thu năng lượng hư không, vì chiến hạm cung cấp năng lực tự lành, tốc độ tự lành, mỗi giờ 0.1%
+
+Đặc tính; Hư Không Chữa Trị, tiêu hao 1000 nguyên điểm, khẩn cấp hồi phục chiến hạm sở thụ tổn thương 30% thời gian hòa hoãn; 240 giờ
+
+Chú thích; Bởi vì chịu tàn nhẫn đối đãi, mà bị nhân công đổi thành u linh chiến hạm. Có thể bảo tồn lại, chỉ có một phần chấp niệm bảo vệ sau cùng.
+
+Dù cho ở trong bóng tối trầm luân vạn năm, vẫn không quên sơ tâm.
+
+Tuân theo đặc tính năng lượng âm u linh chiến hạm sinh sản tinh thể quý báu, có thể lợi dụng năng lượng hư không, sinh ra biến hóa về mặt bản chất nhất, khép lại thân hạm.
+
+Nhắc nhở; Module này tại sau khi hấp thu đủ số lượng sinh vật linh hồn, có thể tăng phẩm chất lên.
+
+Tiến độ trước mắt; 1.9/100.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 400;2, Thái Tinh 1 đơn vị;3, thủy tinh u ám 1 đơn vị
+
+—— chiếm được từ u linh chiến hạm hệ thần bí module, có khôi phục nhanh chóng năng lực!
+
+20, tử đằng la bàn (màu tím) tăng cao bổn hạm tuần tra phạm vi dò xét radar dò xét 10%.
+
+Điều kiện cần để thăng cấp; 1, nguyên điểm 400;2, Thái Tinh 1 đơn vị
+
+—— cái này chiếm được từ học viện tuần tra Hoàng gia khen thưởng module phẩm chất màu tím, là Vương Động nhất định phải đồ vật.
