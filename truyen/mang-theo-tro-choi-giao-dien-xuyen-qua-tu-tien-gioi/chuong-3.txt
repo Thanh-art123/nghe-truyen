@@ -1,0 +1,169 @@
+Chương 03: Giao diện chi tiết tìm hiểu một chút
+
+Bắn ra giao diện cùng nàng trò chơi thì có một chút khác biệt, bộ phận công năng không biết là ẩn tàng vẫn là bị mất, tỷ như, nói chuyện phiếm trang nhiệm vụ cột cùng hoạt động cột đều không có biểu hiện ở trên mặt bản.
+ 
+ Chỉ còn lại đáy khung kỹ năng, cùng phía bên phải thanh công cụ, cùng với góc trên bên trái nhân vật cột.
+ 
+ Khung kỹ năng mười mấy hố trống rỗng, chỉ có một Tự Dũ Thuật cùng bên cạnh không chiếm hố vị đòn công kích bình thường.
+ 
+ Điểm kích khung kỹ năng cuối cùng icon, bắn ra kỹ năng trang.
+ 
+ Kỹ năng trang tổng cộng chia làm ba đại khối, chiến đấu kỹ năng, sinh hoạt kỹ năng, cùng kỹ năng đặc thù.
+ 
+ Chiến đấu kỹ năng trình thụ tình huống sắp hàng, trừ đỉnh chóp nhất Tự Dũ Thuật, mặt khác tất cả đều là màu xám chưa giải khóa .
+ 
+ Nàng điểm kích Tự Dũ Thuật, bên cạnh phô bày kỹ năng chi tiết giới thiệu.
+ 
+ Tự Dũ Thuật; Gần tác dụng ở tự thân chữa bệnh kỹ năng, sử dụng sau lập tức khôi phục tự thân 30% huyết lượng, cùng ở sau đó 30s bên trong, liên tục khôi phục ngang nhau huyết lượng.
+ 
+ Phục hồi; 30s, mỗi lần thăng một cấp khôi phục huyết lượng thêm 1% phục hồi giảm bớt 0. 5s, ít nhất bảo trì 3s phục hồi, max cấp; 60.
+ 
+ Nàng nhân vật trò chơi là phụ trợ, mà Tự Dũ Thuật là phụ trợ nhân vật một cấp giải tỏa chữa bệnh kỹ năng, bất quá chỉ có thể chữa bệnh chính mình.
+ 
+ Theo sau nàng mở ra sinh hoạt kỹ năng trang
+ 
+ Sinh hoạt kỹ năng cùng sáu, luyện khí, luyện đan, chế phù, nấu nướng, công nghệ, gieo trồng.
+ 
+ Sáu cái kỹ năng trước mắt đều là màu xám chưa kích hoạt trạng thái.
+ 
+ Bên cạnh có một hàng chữ nhỏ chú thích; Nhân vật cấp bậc đạt tới cấp 10 có thể thông qua mở ra thiên công khai vật hộp quà đạt được ngẫu nhiên sinh hoạt sách kĩ năng.
+ 
+ Ân. . . Lại là một cái cấp 1 tiểu bạch không xứng đặt chân module.
+ 
+ Sau cùng kỹ năng đặc thù trang thì là trống rỗng.
+ 
+ Kỹ năng đặc thù là thông qua sử dụng kỹ năng đặc thù thư đến thu hoạch mà kỹ năng đặc thù thư thì là ở trung tâm thương mại sang quý hộp quà trung xác suất khai ra .
+ 
+ Nói ngắn gọn cái này chính là khắc kim trang.
+ 
+ Trống rỗng trang phảng phất viết đầy nghèo phê cùng xui xẻo nhóm không thể nói nói đau.
+ 
+ Nàng đóng đi kỹ năng trang, mở ra phía bên phải thanh công cụ, thanh công cụ mở ra sau triển khai nhiều icon, bao khỏa, trung tâm thương mại, tổ đội, bang hội, gia viên, linh thú, tọa kỵ, sư đồ, luyện thể chờ.
+ 
+ Chẳng qua trước mắt chỉ có bao khỏa cùng trung tâm thương mại là sáng, mặt khác đều là màu xám .
+ 
+ Nàng không tin tà điểm điểm bang hội, nhảy ra một cái nhắc nhở; Bang hội công năng sẽ tại cấp 30 mở ra.
+ 
+ Lại điểm điểm gia viên, nhắc nhở; Gia viên công năng sẽ tại cấp 20 mở ra.
+ 
+ Điểm tọa kỵ, nhắc nhở; Tọa kỵ công năng sẽ tại cấp 15 mở ra.
+ 
+ Lại điểm điểm luyện thể, nhắc nhở; Luyện thể công năng sẽ tại ở cấp 10 mở ra.
+ 
+ Tổ đội, nhắc nhở; Tổ đội sẽ tại cấp 5 mở ra.
+ 
+ Mỗi một điều nhắc nhở đều là đối một cấp tiểu bạch sáng loáng nhục nhã!
+ 
+ Nàng giận dữ mở ra bọc, trống rỗng bao khỏa bên trong phóng một cái tay mới hộp quà.
+ 
+ Mở ra hộp quà, 【 đạt được cấp 1 bình thường mộc trượng ×1, cấp 1 bố giáp ×1, cấp 1 thúc chân quần ×1, cấp 1 giày vải ×1, cấp 1 bố mũ ×1, màu đỏ dược thảo ×50, xanh biếc dược thảo ×50, bánh nướng ×1, nước suối ×1, cấp 5 tay mới hộp quà ×1 】
+ 
+ Ân. . . Một đống thấp cấp đồ tân thủ chuẩn bị, cùng 1 đến cấp 20 thường xuyên sử dụng đỏ lam thuốc.
+ 
+ Cấp 5 tay mới hộp quà; Cần chờ cấp đạt tới cấp 5 mới có thể sử dụng.
+ 
+ Cấp 1 bình thường mộc trượng; Công kích thêm 1.
+ 
+ Cấp 1 bố giáp, cấp 1 thúc chân quần, cấp 1 bố mũ, này ba kiện trang bị thuộc tính đều là; Phòng ngự thêm 1.
+ 
+ Cấp 1 giày vải; Tốc độ thêm 1.
+ 
+ Màu đỏ thảo dược; Thấp giai hồng dược, sử dụng sau được ở 30s trong liên tục khôi phục 200 điểm huyết lượng, đồng thời cũng là dùng để luyện chế một ít đan dược nguyên vật liệu.
+ 
+ Xanh biếc thảo dược; Thấp giai lam dược, sử dụng sau được ở 30s trong liên tục khôi phục 200 điểm pháp lực trị, đồng thời cũng là dùng để luyện chế một ít đan dược nguyên vật liệu.
+ 
+ Kỳ thật nàng vẫn có nghi vấn, vì sao hồi huyết gọi màu đỏ dược thảo, mà quay về lam lại gọi xanh biếc dược thảo? Nó vì sao không gọi màu xanh dược thảo?
+ 
+ (•᷄ࡇ•᷅)? ?
+ 
+ Bánh nướng; Được đỡ đói.
+ 
+ Nước suối; Dùng cho giải khát, hoặc chưng cất rượu, đồng thời cũng là chế tác mặt khác phức tạp vật phẩm nguyên vật liệu chi nhất.
+ 
+ Nàng lại mở ra trung tâm thương mại mắt nhìn
+ 
+ Trung tâm thương mại có ba khối, hệ thống thương thành, lẫn nhau trung tâm thương mại, tiệm tạp hoá.
+ 
+ Thế nhưng hiện tại lẫn nhau trung tâm thương mại là màu xám cấm xem xét.
+ 
+ Trương Vân Thanh hừ lạnh một tiếng, tỏ vẻ đối hệ thống trào phúng, vẽ rắn thêm chân, liền tính không phải màu xám thì thế nào đâu? Chẳng lẽ nàng thật đúng là có thể tìm tới người chơi cùng nàng giao dịch không thành?
+ 
+ Nàng đem ánh mắt chuyển hướng về phía hệ thống thương thành cùng tiệm tạp hoá.
+ 
+ Hệ thống thương thành sở bày ra vật phẩm là căn cứ cấp bậc dần dần giải tỏa .
+ 
+ Cho nên mua trang thương phẩm, chỉ có nàng trước mắt cấp bậc có thể sử dụng vật phẩm, có bổ sung đỏ lam dược thảo, còn có cấp 1 bình thường trang bị chờ.
+ 
+ Mặt sau cấp bậc tăng lên về sau, trong thương thành vật phẩm cũng sẽ theo cấp bậc mà dần dần phong phú.
+ 
+ Mà tiệm tạp hoá trang thì có ý tứ nhiều
+ 
+ Bánh nướng; Giá 10 ngân lượng.
+ 
+ (ps; 1. Thế gian ngân lượng không thể đổi trò chơi giao diện ngân lượng, trò chơi ngân lượng là tiền trò chơi, nó chỉ là gọi tên này mà thôi, cũng không phải thật sự chỉ bạc.
+ 
+ 2. Cái trò chơi này trong thấp nhất tiền là ngân lượng, cao nhất tạm không hiểu rõ kịch bản, cho nên tuyệt đối không cần dùng trong hiện thực giá hàng để cân nhắc trò chơi giá hàng a.
+ 
+ 3. Lúc trước đem tên định vì ngân lượng thời điểm không nghĩ đến sẽ khiến cho hiểu lầm, thế nhưng hiện tại đổi mới đến mặt sau không tốt sửa lại, thỉnh chư vị nhiều chịu trách nhiệm, cảm tạ! )
+ 
+ Nước suối một ly; Giá 10 ngân lượng.
+ 
+ Pháo hoa; 20 ngân lượng.
+ 
+ Gối thêu hoa, đồ làm bếp, nông cụ, phân chờ chút. . .
+ 
+ Cái gì cũng có, tóm lại tạp không thể lại tạp .
+ 
+ Trung tâm thương mại xem sau đó, nàng đóng đi trang, nhìn về phía nhân vật cột
+ 
+ Avatar là trước mắt cấp bậc; Cấp 1.
+ 
+ Bên cạnh có cái huyết điều, huyết điều phía dưới có cái thanh mana, thanh mana phía dưới là cái màu vàng thanh điểm kinh nghiệm.
+ 
+ Trước mắt huyết điều là mãn thanh mana mặc dù thiếu một góc, nhưng đang chậm rãi khôi phục, chỉ có màu vàng thanh điểm kinh nghiệm trống rỗng, nhìn xem có chút thê lương.
+ 
+ (ps; Huyết điều chỉ là nhân vật sinh mệnh trị, thanh mana là chỉ người vật này sử dụng kỹ năng thời điểm sẽ tiêu hao pháp lực trị, mà đánh chết quái vật hoặc là hoàn thành nhiệm vụ khi thanh điểm kinh nghiệm hội tăng. (￣▽￣)~*)
+ 
+ Nàng điểm kích góc trên bên trái nhân vật cột, tiến vào nhân vật thông tin trang.
+ 
+ Phía trên nhất triển lãm là nhân vật của nàng ô trang bị tử.
+ 
+ Sáu chủ ô trang bị mục nhỏ tiền đều là giải tỏa trạng thái, chỉ có bên cạnh vật phẩm trang sức ô vuông chưa giải tỏa.
+ 
+ Mà thứ nhất thời trang ô vuông trong lại không phải trống không, Trương Vân Thanh điểm một cái thời trang ô vuông trong sơn đen nha hắc đồ vật, biểu hiện; Một kiện không biết tên tổn hại quần áo.
+ 
+ Xem ra, là trên người nàng mặc quần áo cùng áo choàng .
+ 
+ Không nghĩ đến nơi này quần áo lại bị phân biệt thành thời trang, cũng là không sai !
+ 
+ Theo sau nàng điểm một cái bên cạnh một khóa trang bị, trong túi một cấp tiểu bạch trang bị lập tức bị điền đến sáu chủ ô trang bị tử trong.
+ 
+ Mà bên dưới triển lãm thì là của nàng cơ bản thông tin, làm bên trên trang bị biến hóa thời điểm phía dưới thông tin cũng theo có biến hóa.
+ 
+ Chức nghiệp phân loại; Phụ trợ
+ 
+ Cấp bậc; Cấp 1.
+ 
+ (ps; Phía dưới thiết lập chỉ viết một lần, có cần bằng hữu có thể ở chỗ này tăng thêm thẻ đánh dấu sách, mặt sau cảm thấy số liệu chỗ không rõ có thể trở lại xem. )
+ 
+ Điểm thuộc tính; 0, (mỗi lần thăng một cấp thêm 5 điểm, được phân phối tại cơ bản trên thuộc tính. ps; Phân phối tại sinh mệnh thì 1 điểm thuộc tính =10 sinh mệnh trị, phân phối cho mặt khác thuộc tính thì là 1 điểm. )
+ 
+ Sinh mệnh; 100, (cơ sở sinh mệnh mỗi lần thăng cấp sau thêm (cấp bậc *10) điểm sinh mệnh + đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ Công kích; 3, (cơ sở công kích [ mỗi lần thăng cấp sau thêm (cấp bậc *2) điểm công kích ]+ đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ Phòng ngự; 4, (cơ sở phòng ngự [ mỗi lần thăng cấp sau thêm (cấp bậc *1) điểm phòng ngự ]+ đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ Tốc độ; 2, (cơ sở tốc độ [ mỗi lần thăng cấp sau thêm (cấp bậc *1) điểm tốc độ ]+ đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ Né tránh; 1, (cơ sở né tránh [ mỗi lần thăng cấp sau thêm (cấp bậc *1) điểm né tránh ]+ đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ Mệnh trung; 1, (cơ sở mệnh trung [ mỗi lần thăng cấp sau thêm (cấp bậc *1) điểm chính xác ]+ đoán thể thuộc tính + trang bị thuộc tính + đột phá thuộc tính + mặt khác)
+ 
+ . . .
+ 
+ Trang trừ nàng cơ bản thông tin ngoại, còn có một chút cái khác cái nút, chẳng qua trước mắt mấy cái này cái nút đều là cấm dùng cho nên nhìn không ra chi tiết.
+ 
+ Nhìn xem không sai biệt lắm, lại đem mặt khác có thể điểm địa phương đều điểm một lần, cũng không thể tìm đến rời khỏi trò chơi địa phương, nàng thở dài liền đem giao diện tắt đi.
+ 
+ Không bao lâu, tiên thuyền ngừng lại ; trước đó lĩnh nàng người thiếu niên kia đi tới, "Ngươi đi theo ta, ta dẫn ngươi đi tạp dịch cư trú ngoại viện.".
