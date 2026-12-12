@@ -1,0 +1,105 @@
+Chương 469: Bất ngờ BUG
+
+Chương 469; Bất ngờ BUG Tiểu Thuyết; Trọng Hoạt 1995 Tác Giả; Một cây 147
+
+ "Làm sao, nói cho ta một chút. )" Cao Viên Viên đưa tay ở trước ngực hắn nhẹ nhàng an ủi, nàng không cảm thấy có chuyện gì là Lý Phi Đằng không cách nào đối mặt cùng chịu nổi.
+
+ "Cũng không có cái gì cùng lắm, chính là ta Tân Thư ở Web lượng tiêu thụ cũng không được, lại chỉ có đếm xem mấy trăm người mua đặt mua, để ta rất thất vọng.." Lý Phi Đằng chậm rãi phun ra, trong lòng hắn cũng dễ chịu một chút.
+
+ Cao Viên Viên nghe xong hết sức kinh ngạc, nàng không dám tin tưởng hỏi; "Không nên a, làm sao mới mấy trăm người đây?"
+
+ "Đúng đấy, làm sao mới mấy trăm người, rõ ràng tán gẫu phòng ở gián điệp số đã đột phá 2 Vạn Nhân, hoàng toản Hội Viên đã đem như 6000 người, trong trương mục của bọn họ nhưng là 5000 Phi Đằng đọc tệ."
+
+ Lý Phi Đằng đồng dạng buồn bực không ngớt, hắn đột nhiên ngồi thẳng người, nói rằng; "Có thể hay không là hệ thống xuất hiện một chút bug, đặt mua không có chân chính cho thấy đến?"
+
+ Cao Viên Viên khẳng định gật gù; "Ta cảm thấy hẳn là dáng dấp như vậy, Lão Công, ngươi ở toàn quốc Độc Giả nơi nào mới ngần ấy người, quá không thể có thể rồi!"
+
+ Nhìn nàng như vậy tin tưởng chính mình, Lý Phi Đằng vui vẻ không thôi, đưa tay ở mũi của nàng trên nhẹ nhàng ngắt một thoáng, hôn Cao Viên Viên cái trán một thoáng, chính là từ trong túi tiền lấy điện thoại ra, gọi cho lưu lại ở công ty trách nhiệm mạng lưới Quản Lý Nhân Viên.
+
+ "Đợi được hừng đông 1 điểm sau khi, đem Server đóng kiểm tra tra một chút đặt mua hệ thống, nhìn có vấn đề gì."
+
+ "Được rồi ông chủ."
+
+ Ở trong công ty trách nhiệm mạng lưới Quản Lý Nhân Viên, hắn cúp điện thoại sau khi, liếc mắt nhìn thời gian, vội vã ở trên trang web tuyên bố thông cáo, thông báo Độc Giả Server hừng đông giữ gìn tin tức.
+
+ Chờ đến hừng đông 1 điểm thời điểm, hắn đóng Server. Vùi đầu trước máy vi tính thật lòng kiểm tra lại hệ thống đến.
+
+ Bất tri bất giác. Hơn một giờ đi qua. Cái này mạng lưới Kỹ Sư Mộ Nhiên ngẩng đầu tự nói; "Không trách, đồng thời có năm ngàn người phỏng vấn đặt mua ông chủ Tân Thư, kết quả dẫn đến hệ thống Caton, làm vẫn hết ở đây!"
+
+ Mạng lưới Kỹ Sư phát hiện cái vấn đề này sau khi, hắn lập tức bắt đầu nắm chặt công tác, thật lòng bắt đầu chữa trị cùng cải chính hệ thống bug.
+
+ Bởi vì chỉ có một mình hắn, vì lẽ đó công tác suốt đêm đến sáng sớm sáu giờ thời điểm, mới đem Website hệ thống chữa trị số. Lại lần nữa mở ra Server.
+
+ Hắn rất khốn, ngã vào trên bàn làm việc liền bắt đầu ngủ, mãi đến tận bên tai truyền đến một chút tiếng vang, Đồng Sự tiếng kêu.
+
+ "Vương Uy, ngươi làm sao ngủ?"
+
+ Nguyên lai cái này mạng lưới Kỹ Sư gọi Vương Uy, hắn ngẩng đầu xoa mịt mù không rõ con mắt, đưa tay sờ soạng nửa ngày, vẫn là được sự giúp đỡ của Đồng Sự, mới mang theo con mắt.
+
+ Ninh Tài Thần sau khi vào sở đi tới, dò hỏi; "Ngươi trách nhiệm làm cái gì. Như thế vất vả?"
+
+ Vương Uy lập tức trạm lên, giải thích nói rằng; "Ninh tổng. Tạc Thiên lão bản gọi điện thoại cho ta, để ta kiểm tra Website hệ thống, ta phát hiện đặt mua hệ thống có vấn đề, ông chủ thư đặt mua nhân số không phải 365 người, mà là 5365 người."
+
+ Ninh Tài Thần vừa nghe, miệng mở lớn, hắn lập tức mở ra máy tính, Trái Tim có chút sốt sắng gấp gáp nhảy, hắn muốn xác định một thoáng có phải là thật hay không.
+
+ Máy vi tính này là thuộc về Biên Tập máy tính, có một cái chuyên môn đổ bộ Phi Đằng Server Biên Tập Hậu Trường, hiện tại thư trên, cái gì đặt mua tin tức đều vừa xem hiểu ngay.
+
+ Xếp đặt ở đặt mua trong ngoài, cái thứ nhất ( trở lại Minh Triều khi (làm) Hoàng Đế ) đặt mua, quả thực là để Ninh Tài Thần kinh hỉ bắt đầu cười lớn.
+
+ ( trở lại Minh Triều khi (làm) Hoàng Đế ) tổng đặt mua 10200, bình quân đặt mua; 3400 người, cao nhất đặt mua 5418.
+
+ Lại nhìn Ninh Tài Thần chính mình Tân Thư, một quyển tên là ( làm bộ thanh thuần ) cố sự tập, bởi vì tổng cộng số lượng từ chỉ có hơn 30 vạn tự, vì lẽ đó hắn lựa chọn 6 vạn chữ liền lên giá thu phí, hiện nay cao nhất đặt mua lượng chỉ có 702 người.
+
+ Lý Tầm Hoan ( Mất Tích ở mạng lưới cùng trên thực tế Ái Tình ), cao nhất đặt mua ngược lại có 1021 người.
+
+ Annie Bảo Bảo ( Bỉ Ngạn hoa ), cao nhất đặt mua lại cũng có 1850 người.
+
+ Vi Tiểu Bảo ( Ma Pháp Sư ), cao nhất đặt mua 764 người.
+
+ Bảo đình tin tức ( Ma Pháp Kỵ Sĩ đó Anh Hùng truyền kỳ 2 ), cao nhất đặt mua 484 người.
+
+ Từ Tinh Lôi ( Phi Phàm nam tử ), cao nhất đặt mua 1056 người.
+
+ Tàng Kiếm giang nam ( Flange Đại Lục truyền kỳ ), cao nhất đặt mua 650 người.
+
+ Y người ( Giang Hồ Vấn Kiếm Hiệp Nghĩa chuyện tình ), cao nhất đặt mua 209 người.
+
+ Du Bạch Mi ( Vô Địch ba ca ), cao nhất đặt mua 148 người.
+
+ "Không nói ông chủ thư, chỉ có Lý Tầm Hoan, Annie Bảo Bảo, Từ Tinh Lôi ba cái Tác Giả đặt mua đột phá một ngàn, trong đó Từ Tinh Lôi vẫn là Minh Tinh, viết nhân vật chính vẫn là Lý Phi Đằng, mà Lý Tầm Hoan cùng Annie Bảo Bảo lại là hai cái tên id.
+
+ Ninh Tài Thần vẫn là thở dài không ngớt, chính hắn đặt mua kém rất bình thường, bởi vì làm căn bản không tính là là Tiểu Thuyết.
+
+ Ngược lại còn lại mấy vị Tác Giả, toàn bộ đều là trước mặt chủ lưu Tiểu Thuyết, hơn nữa đều là có Xuất Bản qua, Tiểu Thuyết lượng tiêu thụ Thành Tích là vô cùng tốt.
+
+ Vào lúc này, Ninh Tài Thần điện thoại vang lên, hắn không cần nghĩ, khẳng định là ông chủ đánh qua gọi điện thoại tới.
+
+ Hắn đem đặt mua tin tức toàn bộ đều nói cho Lý Phi Đằng.
+
+ "Thành tích này không sai à, Bảo Kiếm phong hòa Tàng Kiếm giang nam hai cái Tác Giả thư cũng có thể Đại Lực mở rộng một thoáng, lúc cần thiết có thể trên toàn bộ con đường đề cử."
+
+ "Này, ông chủ, thành tích này có thể không?" Ninh Tài Thần đều không thể tin vào tai của mình, ông chủ mong đợi cũng quá thấp một chút chứ?
+
+ "Mới thần, ngươi đây liền không hiểu, lên giá mới 12 giờ, ngoại trừ ta, Annie, Từ Tinh Lôi đánh rất bao rộng báo cho nước ngoài, những người khác đều không có trên cái gì lớn sân khấu đề cử, các loại (chờ) toàn bộ web đề cử đi tới, bọn họ đặt mua tự nhiên sẽ tăng lên dữ dội."
+
+ "Ta rõ ràng."
+
+ Ở nhà, Lý Phi Đằng cúp điện thoại, cúi đầu tiếp tục ăn Cao Viên Viên làm Sandwich, uống sữa bò, tâm lý phi thường ôn hòa.
+
+ Vẻn vẹn 12 giờ có thể có 3400 đều đính, trực tiếp tiến vào Phi Đằng Tinh Phẩm Tiểu Thuyết, hắn chờ một tháng nữa, đều đính ít nhất là cao hơn 5000 đều đính trở lên.
+
+ Ở trong thời đại này, hắn đại diện cho Võng Lạc Tiểu Thuyết cao nhất đặt mua tồn tại, có thể mạng lưới tay bút không cách nào làm việc, thế nhưng Lý Phi Đằng cảm thấy, hắn các độc giả một khi hình thành đang bay vút lên trên xem tiểu thuyết thói quen, đương nhiên liền không ngừng xem chính mình một quyển tiểu thuyết.
+
+ Hắn nếu là có 5000 người Độc Giả, cái kia những khác mạng lưới tay bút, cũng có thể có thể có hơn một nghìn đặt mua.
+
+ Chờ đến Lý Phi Đằng đặt mua đột phá 1 vạn thời điểm, cái kia người khác cũng có thể viết đến Tinh Phẩm.
+
+ Thậm chí nói, các loại (chờ) Võng Lạc Văn Học hình thành quy mô sau khi, nhất định sẽ có người vượt qua Lý Phi Đằng, bởi vì hắn không phải chân chính mạng lưới tay bút, Tác Giả không phải nghề nghiệp của hắn, vẻn vẹn là ham muốn.
+
+ Mạng lưới tay bút cái nghề này, chỉ có tác giả viết chuyên nghiệp, mới có thể chân chính nắm giữ Võng Văn Độc Giả.
+
+ Lý Phi Đằng không được, hắn sẽ không viết Tiểu Bạch đồng, chỉ có thể Khiêu Chiến càng gặp nạn hơn độ, càng thêm vào hơn Văn Học thời đại tính chất Tác Phẩm.
+
+ Thậm chí, hắn sau đó còn muốn sáng tác ra có chứa Chính Trị tính chất Tác Phẩm, vì chính mình cung cấp tiện lợi, đạt đến chính mình những phương diện khác lợi ích. (chưa xong còn tiếp. . )(bài này thuận theo đứng đầu phát)
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,163 @@
+Chương 389: Chiến lược buổi họp báo, Baidu xuất thủ (1)
+
+Chương 389; Chiến lược buổi họp báo, Baidu xuất thủ (1)
+
+"Đúng vậy, chủ tịch, Nvidia cùng Qualcomm làm lên!" Từ Minh Nghĩa cười nói.
+
+Mấy tháng trước, Qualcomm bốn hạch kỳ hạm thông báo, Nvidia bốn hạch máy xử lý xuống đến 15 đô la.
+
+Bây giờ Qualcomm bốn hạch chính thức đưa ra thị trường, Nvidia bốn hạch vậy mà lần thứ hai xuống đến 12 đô la!
+
+Bất quá suy nghĩ một chút cũng bình thường, Qualcomm 28 nano bốn hạch máy xử lý đều lên, Nvidia 40 nano chỉ có thể vừa giảm lại hàng.
+
+Đương nhiên, trong đó cũng có Nvidia cố ý mở ra giá cả chiến, buồn nôn Qualcomm ý tứ.
+
+Qualcomm APQ8064, xem như toàn cầu đệ nhất khoản 28 nano bốn hạch kỳ hạm Chip, nguyên bản chuẩn bị bán giá cao, riêng là máy xử lý liền muốn bán đến 25 đô la, tăng thêm baseband bán đến 38 đô la.
+
+Hiện tại tốt, Nvidia đem máy xử lý ép đến 12 đô la, Qualcomm máy xử lý cho dù là 28 nano, cũng không dám lại bán 25 đô la giá cao, nhiều nhất 18 đô la.
+
+Nếu là so Nvidia bốn hạch đắt một lần, điện thoại công ty thà rằng từ bỏ Qualcomm bốn hạch, cũng sẽ lựa chọn càng tiện nghi Nvidia bốn hạch.
+
+Dù sao đều là bốn hạch máy xử lý, chế trình tiên tiến lại như thế nào?
+
+40 nano cũng không phải là không thể dùng, còn tiện nghi như vậy nhiều. . .
+
+Chi phí hiệu quả từ trước đến nay đều là buộc chặt tính toán.
+
+Bất quá việc này đối Vương Dật liền càng hữu hảo.
+
+Vương Dật cùng Qualcomm có thể là tại nửa năm trước, liền ký APQ 8064 mua sắm thỏa thuận.
+
+Lúc trước Qualcomm vì cướp bốn hạch máy xử lý đơn đặt hàng, cùng Vương Dật ước định, APQ 8064 cho Vương Dật cung cấp hàng giá cả không cao tại Nvidia tegra 3!
+
+Bây giờ Nvidia tegra 3 đều bán đến 12 đô la, cái kia tốt, Qualcomm APQ8064 cho mặt khác doanh nghiệp muốn 18 đô la, thậm chí 20 đô la, có thể dựa theo hợp đồng, cho Vương Dật chỉ có thể không cao tại tegra 3, cũng chính là 12 đô la!
+
+Cái này tiện nghi lớn!
+
+Mới nhất 28 nano kỳ hạm máy xử lý, chỉ cần 12 đô la, thật sự là đủ tiện nghi.
+
+Không có cách, Qualcomm phàm là dám cao hơn giá cả, Vương Dật Xphone 2 đại khái có thể tiếp tục áp dụng Nvidia tegra 3.
+
+Mặc dù 28 nano so 40 nano dẫn trước một đời, nhưng nếu là đắt một lần vậy liền hoàn toàn không có giá trị.
+
+Đến mức Xphone 2 baseband giá cả, đạt được tình huống.
+
+Lập tức APQ 8064 nguyên bộ baseband có hai khoản, MDM 8215 cùng MDM 9615.
+
+Cả hai đều là 28 nano hoàn toàn mới baseband, nhưng tính năng kém không ít.
+
+MDM 8215 là 3G baseband, không ủng hộ điện tín, giá cả sẽ mỹ lệ một chút.
+
+Nhưng nếu là dùng MDM 9615, giá cả kia liền cao, dù sao hỗ trợ điện tín 3G, còn hỗ trợ 4G.
+
+Kiếp trước Xiaomi 2 cùng Xiaomi 2S bản tiêu chuẩn baseband, chính là MDM 8215, hỗ trợ di động 2G, China Unicom 2G, 3G, không ủng hộ điện tín.
+
+Mà điện tín bản thì áp dụng MDM 9615, trừ di động 2G, China Unicom 2G, 3G, cũng hỗ trợ điện tín 3G, xem như là mười phần toàn võng thông phiên bản.
+
+Đồng dạng, iPhone 5 cũng là áp dụng MDM 9615 baseband, hỗ trợ toàn võng thông.
+
+Mặc dù Xiaomi 2/2S điện tín bản cùng iPhone 5 đều dùng hỗ trợ 4G MDM 9615 baseband, nhưng ba khoản mô hình đều không ủng hộ 4G.
+
+Không khác, baseband hỗ trợ 4G, có thể ba khoản điện thoại thu phát khí RT R8600 RF, không ủng hộ 4G tín hiệu thu phát, cho nên chỉ là 3G điện thoại.
+
+Ngược lại là năm 2013 iPhone 5s, áp dụng MDM 9615 baseband + WTR1605L 4G thu phát khí, mới hỗ trợ 4G.
+
+Đồng dạng, Xphone 2 cũng đối mặt dùng cái gì baseband cùng thu phát khí vấn đề.
+
+Nếu là dùng 3G baseband 8215, Vương Dật muốn nhiều, giá cả có thể nói tới 11 đô la.
+
+Dạng này 8064 Chip + 8215 baseband, tổng cộng 23 đô la, chi phí hiệu quả cao, nhưng không ủng hộ điện tín.
+
+Nếu là lựa chọn Qualcomm tối cường baseband MDM 9615, giá cả kia liền đắt.
+
+Dù sao Qualcomm MDM 9615 baseband hỗ trợ 4G, cho dù Vương Dật muốn nhiều, đều phải 13 đô la, thậm chí 15 đô la.
+
+Xử lý như vậy khí +9615 baseband, liền muốn 25 đô la, thậm chí 27 đô la.
+
+Cũng chính là bởi vậy, kiếp trước Xiaomi 2 bản tiêu chuẩn, dùng đều là APQ8064+8215 baseband, không hề hỗ trợ điện tín.
+
+Mà Xiaomi 2 điện tín bản, mới là 8064 + MDM 9615 baseband, hỗ trợ điện tín 2G, 3G toàn võng thông.
+
+Đương nhiên, Xiaomi 2 điện tín bản giá cả cũng muốn đắt 200.
+
+Đến mức bên trên 4G?
+
+Ý nghĩa không lớn.
+
+Quốc nội 4G là năm 2013 cuối năm chia bài chiếu, năm 2014 mới bắt đầu đẩy tới.
+
+Tại năm 2012, căn bản không cần.
+
+Nói trắng ra, MDM 9615 mặc dù hỗ trợ 4G, nhưng tại năm 2012 vẫn là làm 3G dùng.
+
+Xiaomi như vậy, iPhone 5 cũng là dạng này.
+
+Tinh Dật điện thoại đồng dạng không cần thiết cưỡng ép bên trên 4G.
+
+Đầu năm nay, tính năng so Qualcomm APQ 8064 còn cường một chút Côn Bằng 700, hack cũng là 3G baseband.
+
+Nếu là Xphone 2 năm nay bên trên Qualcomm 4G, sang năm Qualcomm máy xử lý, baseband đều đổi thành từ nghiên cứu Côn Bằng 700+ Dực Long 3000, ngược lại không ủng hộ 4G.
+
+4G thay đổi 3G, càng lên cấp càng kém, vậy nhưng phải?
+
+Đương nhiên không được!
+
+Tiếp xuống Côn Bằng hệ liệt Chip sản xuất hàng loạt về sau, đều sẽ toàn diện thay thế Qualcomm, Nvidia Chip.
+
+Đây là lớn phương châm, không có sai.
+
+Vương Dật hạ quyết tâm, Xphone 2 vẫn là làm 3G, đợi đến sang năm tháng chín Xphone 3, lại làm 4G.
+
+Côn Bằng 9000 SOC tổng thể Dực Long 4000 baseband, chính là 4G baseband.
+
+Nhưng nhìn tiến độ, sang năm ba bốn tháng phần mới có thể tapeout thành công, giữa năm mới năng lượng sinh, vừa vặn dùng cho sang năm tháng chín Xphone 3.
+
+Đến mức năm nay tháng chín Xphone 2, chỉ có thể trước dùng 3G quá độ một năm, dù sao quốc nội 3G tại năm 2014 mới bắt đầu đẩy tới.
+
+Đến mức MDM 9615 vẫn là 8215, phải xem Qualcomm báo giá.
+
+Buổi tối, Vương Dật bấm Qualcomm chủ tịch Jacob điện thoại.
+
+Điện thoại bên kia truyền đến Jacob thanh âm hưng phấn; "Vương đổng, buổi sáng tốt lành, không, chào buổi tối, cuối cùng đợi đến điện thoại của ngươi."
+
+Qualcomm bốn hạch máy xử lý đều lên thị, Vương Dật lại một mực không có lại hạ đơn, chỉ có nửa năm trước 500 vạn APQ 8064 đơn đặt hàng.
+
+Ngược lại đối với Nvidia tegra 3 Chip, không ngừng thêm đơn, cái này để Jacob đều suýt nữa ngồi không yên.
+
+Nhưng việc này, Jacob còn không thể chủ động.
+
+Một khi chủ động, liền ra vẻ mình gấp gáp, cái kia bàn lại giá cả, liền mất đi quyền chủ động.
+
+Vương Dật cười nói; "Đây không phải là sợ ngươi bận rộn."
+
+"Không vội vàng, Vương đổng ngài điện thoại, ta vĩnh viễn không vội vàng." Jacob khách khí nói.
+
+Hiện tại Tinh Dật khoa kỹ thành điện thoại bá chủ, Xphone 1 cùng Xphone 1pro song song nhiệt tiêu, không quản là Nvidia, vẫn là Qualcomm, đều phải cầu Vương Dật.
+
+Không có cách, khách hàng lớn, kim chủ ba ba.
+
+Chỉ cần có Nvidia, Qualcomm không cách nào lũng đoạn, cũng không dám cùng kiếp trước đồng dạng phách lối.
+
+Một phen khách sáo, hai người thẳng vào chính đề; "Liên quan tới mới máy xử lý cùng baseband báo giá. . ."
+
+"Yên tâm, Vương đổng, chúng ta dựa theo phía trước hợp đồng tới. 28 nano APQ 8064, cho mặt khác doanh nghiệp muốn 20 đô la, cho ngươi dựa theo không cao tại Nvidia tegra 3 giá cả, chỉ cần 12 đô la!"
+
+"Đến mức baseband, MDM 9615 hỗ trợ 4G cùng toàn võng thông, cùng Chip buộc chặt tiêu thụ cho hữu thương 17 đô la, cho ngài 15 đô la."
+
+"MDM 8215 không ủng hộ 4G cùng điện tín, cùng Chip buộc chặt tiêu thụ cho hữu thương 15 đô la, cho ngài 13 đô la."
+
+Nghe vậy, Vương Dật rơi vào trầm mặc.
+
+Chịu hợp đồng trói buộc, máy xử lý giá cả không đắt, đều là 12 đô la.
+
+Nhưng baseband giá cả so Vương Dật dự liệu, đều đắt ba bốn đô la.
+
+Vương Dật hiểu, Jacob đây là mắt thấy máy xử lý không kiếm tiền, cho nên nghĩ từ baseband bên trên kiếm về a!
+
+Biết chơi.
+
+Chỉ là Vương Dật cũng không phải ăn chay.
+
+"Jacob tiên sinh, ngài baseband báo giá, thành ý không đủ a. Năm ngoái ta mua 500 vạn viên, kỳ hạm baseband Chip cho ta 13 đô la một viên. Bây giờ ta số lượng nhiều rất nhiều, ngươi cho ta muốn 15 đô la?"
+
+Jacob hơi biến sắc mặt; "Vương đổng, chủ yếu là MDM 9615 thăng cấp quá nhiều, lại là 4G, lại là toàn võng thông, chi phí tại cái này để đó."

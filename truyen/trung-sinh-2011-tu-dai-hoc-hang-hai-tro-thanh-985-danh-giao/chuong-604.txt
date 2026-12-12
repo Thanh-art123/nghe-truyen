@@ -1,0 +1,147 @@
+Chương 418: Chip đại chiến, mặt ngựa váy thông báo! (4)
+
+Chương 418; Chip đại chiến, mặt ngựa váy thông báo! (4)
+
+"Cái này không có vấn đề, Côn Bằng 510 bốn cái CortexA53, lại thêm hai cái CortexA53 chính là Côn Bằng 700, sáu hạch thiết kế không có độ khó." George gật gật đầu, tiếp lấy lời nói xoay chuyển
+
+"Đến mức GPU bộ phận, hiện nay tiến triển thuận lợi. Sang năm Qualcomm soái hạm mới Adreno 330 GPU nhất định càng thêm cường đại, MaliT604 cũng ép không được, vì thế chúng ta dùng càng cường đại MaliT658."
+
+Vương Dật rất là đồng ý; "MaliT658 không sai, có thể vừa đến tám nhân, ngươi thiết kế đến mấy hạch?"
+
+"MaliT658 M P4, bốn hạch có lẽ đầy đủ nghiền ép Qualcomm đời kế tiếp Adreno 330 GPU, nếu là nhiều hơn nữa, ta vẫn là lo lắng công hao vấn đề. Chờ chút một đời, có thể tiếp tục tăng lên."
+
+Vương Dật thỏa mãn gật gật đầu; "Không sai, cứ như vậy chỉnh."
+
+Làm Chip, đủ liền được, kiêng kỵ nhất lòng tham liều lĩnh, dẫn đến lật xe.
+
+Nvidia đời đời lật xe, chính là ví dụ tốt nhất.
+
+Côn Bằng 700, sáu hạch CortexA53 CPU 2.0G hertz, MaliT658 M P4 bốn hạch GPU, đầy đủ treo lên đánh Qualcomm 800 cùng Qualcomm 801 CPU, GPU!
+
+Duy nhất không bằng chính là không có tổng thể baseband.
+
+Sau đó Vương Dật nhìn hướng Trương Triều.
+
+Trương Triều nói; "Côn Bằng 900 mấu chốt là tổng thể baseband, bởi vậy CPU cùng GPU bộ phận cùng Côn Bằng 700 nhất trí, không làm bất kỳ thay đổi nào, lấy tốc độ nhanh nhất thực hiện baseband tổng thể!"
+
+"Có thể, Côn Bằng 700 tính năng đầy đủ trấn áp cùng thế hệ, mau chóng tổng thể baseband, mau chóng đẩy ra Côn Bằng 900 trọng yếu nhất."
+
+Vương Dật rất là đồng ý, tiếp lấy lời nói xoay chuyển
+
+"Bất quá Côn Bằng 700 cùng Côn Bằng 900 giống nhau như đúc CPU cùng GPU, đồng dạng tính năng, đều so đời sau Qualcomm mạnh, vậy liền không cần thiết chia hai cái hệ liệt, dễ dàng để người nghĩ lầm Côn Bằng 700 rất kém cỏi."
+
+"Đúng." Mọi người nhộn nhịp gật đầu.
+
+Côn Bằng 700 tính năng đều so Qualcomm 800, 801 mạnh, sao có thể tại mệnh danh bên trên thấp một đoạn?
+
+Để người tiêu dùng nghĩ lầm Côn Bằng 700 so Qualcomm 800 kém xa, vậy cũng không có lời.
+
+Vương Dật quả quyết đổi tên; "Dạng này, không mang baseband Côn Bằng 700 đổi thành Côn Bằng 901, tổng thể baseband Côn Bằng 900 đổi thành Côn Bằng 902!"
+
+"Đến mức đời sau càng mạnh Côn Bằng 900S, không mang baseband, đổi tên Côn Bằng 905. Chờ Williams nghiên cứu phát minh xong Côn Bằng 510 SOC, lại nghiên cứu phát minh đời sau Côn Bằng 905, đối ghi rõ năm tháng 9 Apple A7 máy xử lý, cùng với Qualcomm bên dưới đời sau kỳ hạm!"
+
+Cũng chính là Snapdragon 805!
+
+"Tốt!" Williams đáp ứng.
+
+Nguyên bản Côn Bằng 905(vốn là Côn Bằng 900S) là đối đánh dấu A6X, nhưng cũng tiếc, Côn Bằng 901(vốn là Côn Bằng 700) thiết kế quá mức xuất sắc, trực tiếp vượt qua A6X.
+
+Cho nên Côn Bằng 905 liền trực tiếp tiến thêm một bước, đối đánh dấu Apple đời sau A7!
+
+Vương Dật tiếp tục nói; "Đến mức thiết kế phương án. . . Côn Bằng 905 vẫn như cũ là 28 nano, có khả năng ép không được CortexA57, vậy liền trực tiếp bên trên tám nhân CortexA53 CPU, 2.0G hertz."
+
+Không sai, thủ phát tám nhân!
+
+"Đến mức GPU cũng làm đến sáu hạch, MaliT658 mp6!"
+
+So Côn Bằng 901 tăng lên 50% đầy đủ vượt qua Snapdragon 805 GPU!
+
+"Mặt khác, lại làm một khoản tổng thể baseband phiên bản, mệnh danh là Côn Bằng 906!"
+
+Vương Dật tiếp tục nói; "Sau này Tinh Dật máy xử lý đều làm thành hai cái phiên bản, cuối cùng số chẵn mang baseband, dùng cho điện thoại. Cuối cùng số lẻ không mang baseband, dùng cho máy tính bảng, TV, máy chơi game chờ thiết bị, dùng cái này phân chia."
+
+"Tốt!" Mọi người nhộn nhịp đáp ứng.
+
+Trương Triều nhưng là mở miệng; "Chủ tịch, tất nhiên không có Côn Bằng 700, cái kia Côn Bằng 510 cùng Côn Bằng 500 muốn hay không thăng cấp đến Côn Bằng 700 hệ liệt?"
+
+Vương Dật suy nghĩ một chút, Côn Bằng 510 đều có thể cùng APQ 8064, cũng chính là Snapdragon 600 chia năm năm, cũng không có cần phải tự hạ thân phận làm 510.
+
+Vạn nhất để người cảm thấy Côn Bằng 510 không bằng Snapdragon 600, cái kia không lỗ?
+
+Dứt khoát nói; "Có thể, Côn Bằng 500 đổi thành Côn Bằng 700, Côn Bằng 510 đổi thành Côn Bằng 702, đều tổng thể baseband."
+
+Một cái video hội nghị, đối với sang năm nguyên một năm điện thoại Chip nghiên cứu phát minh, Vương Dật đều làm tốt quy hoạch.
+
+Sang năm cuối năm thông báo Côn Bằng 905 tám nhân máy xử lý, nghiền ép Qualcomm 805, đến lúc đó Qualcomm nhất định chó cùng rứt giậu.
+
+Tăng thêm Côn Bằng 905 áp dụng tám nhân A53, Qualcomm vì lật về thế cục, năm sau thế tất bên trên bốn hạch A57+ bốn hạch A53, cũng chính là Snapdragon 810!
+
+Đến lúc đó Qualcomm nghĩ không lật xe, cũng khó khăn!
+
+Kiếp trước Qualcomm chính là bị Samsung song bốn hạch cùng liên kết phát khoa tám nhân A53, ép đến làm ra Snapdragon 810!
+
+Đến mức Samsung song bốn hạch, chính là tám cái hạch tâm, bốn cái lớn hạch bốn cái nhỏ hạch, phân hai phê công tác, không cách nào tám nhân làm việc với nhau, cho nên kêu song bốn hạch.
+
+Đối với cái này, Vương Dật đều cảm thấy Samsung là cái nhân tài, có thể làm ra như thế củi mục thiết kế.
+
+Đối với CPU bộ phận, Vương Dật sẽ không quá mức cấp tiến, trên cơ bản CPU đều sẽ tính năng quá thừa, đủ liền được, không lật xe vị thứ nhất.
+
+Mà GPU tính năng, mới là quyết định máy xử lý tổng hợp tính năng mấu chốt.
+
+Giống như là kiếp trước năm 2014 thứ ba quý đưa ra thị trường liên kết phát khoa tám nhân thần U MT6752, tám nhân A53, CPU so Snapdragon 801 đều mạnh, thế nhưng GPU kéo hông, không bằng Snapdragon 805, bởi vậy chỉ là năm 2014 cuối năm trung cấp máy xử lý.
+
+Mà Tinh Dật khoa kỹ Côn Bằng 905, CPU cũng là tám nhân A53, cùng liên kết phát khoa 6752 một dạng, thế nhưng GPU áp dụng MaliT658 mp6 sáu hạch GPU, so với liên kết phát khoa 6752 mạnh mấy lần.
+
+Bởi vậy Côn Bằng 905 không những nghiền ép Snapdragon 801, còn có thể vượt qua Snapdragon 805, thuận tiện mang đi lật xe Snapdragon 810!
+
+Có thể nói, sang năm cuối năm ban bố Côn Bằng 905, có hi vọng chế bá toàn bộ năm 2014, nửa cái năm 2015, mãi đến năm 2015 giữa năm, 14 nano Samsung chòm Orion 7420 đưa ra thị trường.
+
+Đến lúc đó, Tinh Dật khoa kỹ cũng sẽ có soái hạm mới Chip ứng đối.
+
+Chip đại chiến, sớm đã vận sức chờ phát động, mà sang năm năm sau càng sẽ là đạt đến đỉnh phong, hừng hực khí thế.
+
+Sau đó, Vương Dật nhìn hướng Bàng Lập Quả; "Lão Bàng, baseband Chip nghiên cứu phát minh đến thế nào?"
+
+"Chủ tịch, 40 nano 3G baseband Chip đã giải quyết, cùng Côn Bằng 510, không, Côn Bằng 702 thực hiện chỉnh hợp, tháng sau cùng nhau tapeout."
+
+"28 nano 3G baseband, nghiên cứu phát minh thuận lợi, dự tính cuối tháng 11 có thể tapeout."
+
+"28 nano 4G baseband, liền phải sang năm."
+
+"Tốt, cố gắng." Vương Dật hoàn toàn yên tâm, lại hỏi tới Hồ lão 40 nano công nghệ lương chủng loại dẫn đầu.
+
+Đã đạt tới 70% so với phía trước 63% lại có đột phá.
+
+Tháng sau 40 nano công nghệ chính thức sản xuất hàng loạt, không có bất cứ vấn đề gì.
+
+Lập tức Tinh Dật chất bán dẫn giấu tài, nhưng rất nhanh liền sẽ cho toàn bộ điện thoại ngành nghề, cho toàn cầu một kinh hỉ, một cái tiếp một cái kinh hỉ lớn!
+
+Chỉ là liền sợ có chút doanh nghiệp, không chịu nổi!
+
+Tinh Dật chất bán dẫn sự tình, ngoại giới biết có hạn.
+
+Chỉ cho là Tinh Dật chất bán dẫn nghiên cứu phát minh 10 W cấp thấp sạc nhanh Chip cùng nguồn điện quản lý Chip.
+
+Không hề biết Tinh Dật chất bán dẫn đã thực hiện điện thoại Chip đột phá, cùng với Chip chế tạo đột phá!
+
+Có thể càng là như vậy, càng tốt.
+
+Vương Dật cầu còn không được.
+
+Nhưng mà, ngoại giới càng nhiều quan tâm, vẫn là Mỹ Dữu sản phẩm mới buổi họp báo, cùng với 《 Lang Gia Bảng 》 bạo hỏa.
+
+Ngày 13 tháng 9 rạng sáng, iPhone 5 buổi họp báo đúng hạn tổ chức.
+
+Nhưng lần này, thức đêm nhìn buổi họp báo Hạ quốc người sử dụng ít đi rất nhiều.
+
+Ngược lại nhìn xong hai tập 《 Lang Gia Bảng 》 liền tắm một cái đi ngủ, dù sao ngày mai còn phải dậy sớm, đi Mỹ Dữu, Chân Dữu kỳ hạm cửa hàng xếp hàng mua hán phục.
+
+Nào có rảnh thức đêm nhìn iPhone 5 buổi họp báo?
+
+Liền truyền thông đều hào hứng không lớn, ngược lại tập thể bay đến Tế Châu, chuẩn bị tham gia ban ngày Mỹ Dữu sản phẩm mới buổi họp báo.
+
+Cùng với chiến lược phần mềm buổi họp báo.
+
+Mười giờ sáng, buổi họp báo chính thức tổ chức.
+
+Bất quá ra sân không phải Vương Dật, mà là Tống Tư Ngưng, mặc mặt ngựa váy!

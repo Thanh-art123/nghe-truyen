@@ -1,0 +1,129 @@
+Chương 665: Mặt mũi, lớp vải lót? Intel đầu hàng! (2)
+
+Chương 665; Mặt mũi, lớp vải lót? Intel đầu hàng! (2)
+
+"Nhưng nếu là Tinh Dật khoa kỹ dẫn đầu tiến quân RISCV, vậy liền sẽ gây nên phản ứng dây chuyền!"
+
+"Đến lúc đó, AMD cũng sẽ đi theo tiến quân RISCV."
+
+"Một khi bọn họ đều tiến quân RISCV, cái kia cái khác Software Company, người sử dụng vân vân, cũng sẽ đi theo ôm RISCV."
+
+"Cái kia RISCV sinh thái đều đem cấp tốc xây dựng, đây đối với chúng ta X86 đến nói, đều là trí mạng uy hiếp!"
+
+"Thậm chí đối toàn bộ Intel đến nói, đều là trí mạng uy hiếp!"
+
+"Cái này. . ." Tất cả mọi người trầm mặc.
+
+Nhưng cũng có cũng bày tỏ chất vấn; "AMD sẽ từ bỏ X86, chuyển hướng RISCV kiến trúc tập lệnh sao? Có lẽ không thể nào, những năm này bọn họ một mực tại nghiên cứu phát minh X86 kiến trúc tập lệnh!"
+
+"Làm sao không biết? Ta cho ngươi biết, AMD một mực đang tìm kiếm mặt khác kiến trúc tập lệnh, nghĩ đến thay thế X86! Nhất là năm 2000 chúng ta chèn ép AMD về sau, bọn họ liền đã có ý khác!"
+
+"Đúng đấy, dùng X86 kiến trúc tập lệnh, AMD sẽ một mực bị chúng ta nắm. Dù cho bọn họ cầm tới phía trước X86 độc quyền trao quyền, cũng chưa chắc có thể cầm tới đến tiếp sau X86 độc quyền trao quyền. Căn cứ vào loại này lo lắng, AMD vẫn muốn nhìn về phía RISCV loại này càng mở ra không bị bóp cổ kiến trúc tập lệnh!"
+
+"Việc này rất có thể, vô cùng có khả năng.
+
+Liền Brian Krzanich đều gật gật đầu; "Trên thực tế, không chỉ là AMD tại suy nghĩ RISCV kiến trúc tập lệnh, Hạ quốc bên kia doanh nghiệp doanh nghiệp cũng tại cân nhắc RISCV kiến trúc tập lệnh, nếu là Tinh Dật khoa kỹ lại thêm vào, cái kia RISCV liền thành, đối chúng ta Intel đều là trí mạng xung kích!"
+
+"Loại này sự tình thà rằng tin là có, không thể tin là không."
+
+"Mà còn tỉ lệ lớn là ván đã đóng thuyền."
+
+"Một khi Tinh Dật khoa kỹ cùng AMD liên hợp lại, cùng nhau ruồng bỏ X86, cộng đồng phát lực RISCV kiến trúc tập lệnh, vậy đối với ta bọn họ Intel đều là tin dữ, đều là trí mạng xung kích!"
+
+"Đến lúc đó, nguyên bản một nhà độc đại, gần như lũng đoạn P C thị tràng X86 kiến trúc tập lệnh, cũng đem mất đi đại lượng thị trường số định mức, đối mặt RISCV xung kích."
+
+"Đúng, một khi Tinh Dật khoa kỹ xuất thủ, AMD chuyển hướng RISCV kiến trúc tập lệnh, là ván đã đóng thuyền." Những người khác cũng mở miệng nói.
+
+"Ta cũng hoài nghi AMD sẽ cùng theo ruồng bỏ X86!"
+
+"Chớ hoài nghi, đây là chuyện tất nhiên, nhìn xem mới nhất tin tức."
+
+"Làm sao vậy?"
+
+"Chân trước Tinh Dật khoa kỹ mới vừa phát thông báo, AMD cũng đi theo phát một cái thông báo."
+
+"Mặc dù nội dung khác biệt, nhưng ý tứ giống nhau, trong câu chữ đều đang ám chỉ bọn họ cũng tại bố cục RISCV kiến trúc tập lệnh. . ."
+
+"Uy hiếp! Fuck! Đây chính là uy hiếp!"
+
+"Tinh Dật khoa kỹ mới vừa phát biểu thanh minh, AMD liền theo phát biểu tương tự thanh minh, rõ ràng chính là song phương viễn trình kết minh, cộng đồng đối phó chúng ta Intel!"
+
+"Một khi chúng ta phát động độc quyền chiến, Tinh Dật khoa kỹ cùng AMD đều sẽ toàn diện từ bỏ X86, chuyển hướng RISCV!"
+
+"Thật giỏi a, bọn họ vậy mà bão đoàn sưởi ấm, cộng đồng đối phó chúng ta Intel!"
+
+"Ai! Sợ điều gì sẽ gặp điều đó, quả nhiên, chuyện lo lắng nhất vẫn là phát sinh!"
+
+Brian Krzanich sắc mặt ngưng trọng tới cực điểm; "Chỉ là ta không nghĩ tới, AMD sẽ lấy loại này hình thức, như vậy trực tiếp sảng khoái biểu lộ rõ ràng thái độ!"
+
+"Chủ tịch, cái này cũng không ngoài ý muốn, phía trước chúng ta chèn ép AMD chèn ép quá độc ác, AMD có thể nói kìm nén đầy bụng tức giận. Chỉ là sức một mình không cách nào đem RISCV làm lớn, cũng chỉ có thể nhẫn nhịn."
+
+"Hiện tại có Tinh Dật khoa kỹ gia nhập, song phương cộng đồng phát lực RISCV kiến trúc tập lệnh, phần thắng tăng nhiều, AMD tự nhiên sẽ không bỏ qua cơ hội này, cạo chết cơ hội của chúng ta!"
+
+"Chủ yếu nhất, AMD cùng Tinh Dật khoa kỹ kết minh, có thể không có đơn giản như vậy. Ta lo lắng AMD còn có mặt khác mưu đồ."
+
+"Cái gì mưu đồ?"
+
+"Năm nay AMD lạc hậu một nguyên nhân quan trọng chính là GlobalFoundries 32 nano công nghệ quá mức lạc hậu, để AMD Chip lật xe, vì thế bọn họ mưu cầu cùng TSMC hợp tác. Nhưng TSMC chủ yếu là sinh sản điện thoại Chip, tân tiến nhất 20 nano công nghệ, sẽ không cho AMD."
+
+"Ý của ngươi là, Tinh Dật chất bán dẫn cũng là AMD mới lựa chọn?" Brian Krzanich sắc mặt đại biến.
+
+Phó tổng giám đốc gật gật đầu; "Không sai. AMD một khi cùng Tinh Dật khoa kỹ toàn diện kết minh, không những cộng đồng phát lực RISCV kiến trúc tập lệnh, còn có thể đem Chip đơn đặt hàng giao cho Tinh Dật chất bán dẫn tiến hành làm thay. Cứ như vậy, chúng ta nhưng là phiền phức lớn rồi."
+
+Brian Krzanich nhưng là xua tay; "Vấn đề không lớn, Tinh Dật chất bán dẫn hiện nay tân tiến nhất sản lượng cũng bất quá là 28 nano công nghệ, dù cho cho AMD làm thay cũng là 28 nano Chip. Tại năm nay cũng tạm được, nhưng đến sang năm, 28 nano công nghệ tính là cái gì! Sang năm chúng ta chipset Intel trực tiếp bên trên 14 nano công nghệ!"
+
+"Đúng a, 14 nano công nghệ có thể hiệu quả so, đối Tinh Dật khoa kỹ 28 nano công nghệ có thể tạo thành nghiền ép ưu thế. Dù cho AMD từ Tinh Dật khoa kỹ làm thay, đều không quan trọng. Chúng ta 14 nano công nghệ, chính là vô địch."
+
+"Cũng là, một góc độ này đến nói, cái kia uy hiếp liền nhỏ rất nhiều."
+
+"Không những AMD uy hiếp nhỏ rất nhiều, sang năm chúng ta đẩy ra căn cứ vào 14 nano CPU, Tinh Dật CPU uy hiếp đều sẽ nhỏ rất nhiều."
+
+"Mặc dù hạch lộ ra bộ phận có thể còn không bằng Tinh Dật khoa kỹ, nhưng CPU bộ phận, chúng ta có thể trên phạm vi lớn nghiền ép."
+
+"Nói như vậy, sang năm chúng ta ưu thế rất lớn, vậy chỉ cần ổn định Tinh Dật khoa kỹ cùng AMD tiếp tục dùng X86, là được rồi."
+
+"Là như vậy, chỉ cần bọn họ tiếp tục dùng X86, liền sẽ một mực lạc hậu chúng ta Intel, dù sao X86 chính là chúng ta làm, tân tiến nhất kỹ thuật đều là chúng ta trước dùng."
+
+"Chỉ khi nào bọn họ từ bỏ X86, toàn diện phát lực RISCV kiến trúc tập lệnh, vậy liền khó mà nói."
+
+"Thật vạn nhất làm thành, cái kia X86 không những mất đi đại lượng thị trường số định mức, sẽ còn đối mặt một cái khủng bố lại cường đại đối thủ."
+
+"Đúng vậy a, không thể tiếp tục đâm kích Tinh Dật khoa kỹ cùng AMD, đến ổn định bọn họ, để bọn họ tiếp tục dùng X86!"
+
+"Tốt, cứ như vậy."
+
+Brian Krzanich gật gật đầu; "Nhẫn nhất thời gió êm sóng lặng, độc quyền chiến sự tình. . . Được rồi."
+
+"Vậy chuyện này nói thế nào? Muốn phát cái thanh minh sao?"
+
+"Khẳng định đến phát a, không phát thanh minh, Tinh Dật khoa kỹ cùng AMD không biết thái độ của chúng ta, tiếp tục từ bỏ X86, làm RISCV kiến trúc tập lệnh, cái kia chẳng phải xong?"
+
+"Có thể cái này thanh minh một khi phát, đây chẳng phải là rất mất mặt?"
+
+"Chẳng phải là tương đương với chúng ta đường đường Intel rủ xuống cao ngạo đầu? Chẳng phải là chúng ta hướng Tinh Dật khoa kỹ cùng AMD cúi đầu?"
+
+"Chúng ta không muốn mặt mũi?"
+
+"Cái này. . ."
+
+Nghe vậy, tất cả mọi người sắc mặt xanh xám.
+
+Phái bảo thủ tiếp tục giữ yên lặng, mấy cái phái cấp tiến cao tầng càng là trực tiếp chửi ầm lên
+
+"Fuck! Mất mặt a!"
+
+"Quá mẹ nó mất mặt!"
+
+"Dạng này thanh minh, không phải liền là đang nói 'Intel sai, Intel sợ, chúng ta không độc quyền khởi tố, cầu các ngươi tiếp tục dùng X86 kiến trúc tập lệnh, tuyệt đối không cần dùng RISCV kiến trúc tập lệnh!' "
+
+"Ta liền hỏi các ngươi, mất mặt không?"
+
+"Quá mất mặt!"
+
+Nghe vậy, tất cả mọi người trầm mặc.
+
+Liền phái bảo thủ sắc mặt, đều rất là khó coi.
+
+Cuối cùng, vẫn là Brian Krzanich đánh vỡ trầm mặc
+
+"Ta biết, lúc này phát dạng này thanh minh, liền tương đương với chúng ta Intel cúi đầu trước Tinh Dật khoa kỹ nhận thua, liền tương đương với chúng ta Intel sợ, xác thực rất mất mặt, rất mất mặt!"

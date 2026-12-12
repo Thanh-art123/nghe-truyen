@@ -1,0 +1,111 @@
+Chương 665: Mặt mũi, lớp vải lót? Intel đầu hàng! (3)
+
+Chương 665; Mặt mũi, lớp vải lót? Intel đầu hàng! (3)
+
+"Nhưng ta muốn nói là, mặt mũi và lớp vải lót cái nào trọng yếu?"
+
+"Các ngươi là muốn nhất thời mặt mũi, vẫn là muốn Intel lớp vải lót, muốn Intel tương lai?"
+
+"Cái này. . ." Lần này, phái cấp tiến đều nhất thời nghẹn lời.
+
+Brian Krzanich tiếp tục nói; "Tốt, liền tính chúng ta sĩ diện, không phát cái này thanh minh, không hướng Tinh Dật chất bán dẫn cùng AMD cúi đầu, không có vấn đề. Có thể tiếp xuống đâu? Tinh Dật chất bán dẫn cùng AMD sẽ nhanh chóng từ bỏ X86, chuyển hướng RISCV kiến trúc tập lệnh. Kết quả kia sẽ như thế nào?"
+
+"Không cần đến mấy năm, X86 kiến trúc tập lệnh thị trường số định mức liền phải trên phạm vi lớn rút lại, RISCV kiến trúc tập lệnh liền sẽ cấp tốc trưởng thành."
+
+"Chủ yếu nhất, không chỉ là RISCV kiến trúc tập lệnh, còn có ARM kiến trúc tập lệnh, đều đang ngó chừng PC Chip thị trường!"
+
+"Các ngươi cho rằng PC Chip thị trường như thế phong phú, ARM liền một điểm ý nghĩ đều không có?"
+
+"Các ngươi cho là chúng ta đều đối di động Chip thị trường động tâm, ARM đối PC Chip thị trường một điểm không có hào hứng?"
+
+"Cái này. . ." Mọi người tiếp tục trầm mặc, chỉ là sắc mặt thay đổi đến càng thêm khó coi.
+
+Brian Krzanich tiếp tục nói; "Chúng ta Intel vẫn đang ngó chừng di động Chip thị trường bánh ngọt, còn làm mấy đời di động Chip, chỉ là thất bại mà thôi."
+
+"Đồng dạng, ARM cũng tại nhìn chằm chằm PC Chip thị trường, cũng muốn đến PC Chip thị trường kiếm một chén canh!
+
+"Chỉ là PC Chip thị trường tương đối ổn định, chúng ta Intel x86 kiến trúc tập lệnh một nhà độc đại, ARM một mực không tìm được cơ hội tốt mà thôi."
+
+"Nhưng nếu là chúng ta không cúi đầu, cùng Tinh Dật khoa kỹ, AMD quyết liệt, đó chính là RISCV cơ hội tốt nhất, cũng là ARM tiến quân P C thị tràng cơ hội tốt nhất!"
+
+"Mặc dù RISCV kiến trúc tập lệnh còn chưa đủ thành thục, trong ngắn hạn có thể khó mà thành sự. Nhưng ARM kiến trúc tập lệnh rất thành thục, mà còn Tinh Dật khoa kỹ điện thoại Chip đều là căn cứ vào ARM kiến trúc tập lệnh nghiên cứu, bọn họ kinh nghiệm phong phú."
+
+"Thật đem Tinh Dật khoa kỹ ép, bọn họ có thể lập tức từ bỏ X86 kiến trúc tập lệnh, trực tiếp đem ARM kiến trúc tập lệnh Côn Bằng Chip, thăng cấp một cái, sửa lại, chuyển tới PC bên trên!"
+
+Nghe vậy, mọi người sợ run tim mất mật, liền phía trước cự tuyệt cúi đầu phái cấp tiến đều mồ hôi lạnh ứa ra
+
+"Nếu là như vậy, vậy nhưng thật xong. Một khi Tinh Dật khoa kỹ mở cái này đầu, cái kia mặt khác doanh nghiệp cũng sẽ nhộn nhịp bắt chước, đi theo làm như vậy!"
+
+"Đúng vậy a, Qualcomm, Samsung, Apple, Huawei, đều sẽ lập tức đem ARM kiến trúc tập lệnh di động Chip tiến hành thăng cấp, cấy ghép đến PC lĩnh vực, vậy nhưng thật xong!"
+
+"Nhất là Apple, bọn họ mac bản bút ký, vốn là từ nghiên cứu mac os hệ thống, lại từ nghiên cứu ARM kiến trúc tập lệnh PC Chip không có bất cứ vấn đề gì."
+
+"Còn có Qualcomm, đang di động Chip bị Tinh Dật chất bán dẫn ngược chết đi sống lại, thị trường số định mức không ngừng sụt giảm, khẳng định phải tìm mới đường ra, tiến quân PC Chip thị trường, làm ARM kiến trúc tập lệnh PC Chip chính là tốt nhất đường ra!"
+
+"Samsung cũng giống như thế, bọn họ có nhà mình bản bút ký, có chính mình nhà máy Tinh Viên, có từ nghiên cứu chòm Orion Chip, hoàn toàn có thể đẩy ra ARM kiến trúc tập lệnh máy tính Chip, dùng cho Samsung máy tính!"
+
+"Chuyện này quá đáng sợ! Hiện tại những này doanh nghiệp còn không có xuất thủ, chỉ khi nào Tinh Dật khoa kỹ xuất thủ, đẩy ra ARM kiến trúc tập lệnh máy tính Chip, Apple, Samsung, Qualcomm, đều sẽ đi theo đẩy ra ARM kiến trúc tập lệnh máy tính Chip!"
+
+"Vậy coi như thật xong, mấy đại cự đầu cùng một chỗ phát lực ARM, cộng đồng vây quét x86, lại thêm nhìn chằm chằm RISCV kiến trúc tập lệnh, chúng ta X86 tiền đồ đều đem thảm đạm đến cực điểm!"
+
+"Đừng quên Nvidia, có khả năng bọn họ cũng sẽ xuất thủ."
+
+"Đúng, Nvidia cũng là lão lục! Nvidia đã sớm làm ARM kiến trúc tập lệnh điện thoại Chip, chỉ là baseband không được, tegra 4 điện thoại Chip bán rất kém cỏi, có thể làm PC máy xử lý không cần baseband!"
+
+"Một khi Nvidia cũng đi theo phát lực ARM kiến trúc tập lệnh, làm ra ARM kiến trúc tập lệnh PC máy xử lý, lại phối hợp Nvidia card màn hình, trực tiếp thực hiện đóng vòng!"
+
+"Vậy chúng ta Intel liền thật phiền phức lớn!"
+
+"Fuck! arm vậy mà so RISCV kiến trúc tập lệnh còn đáng sợ hơn! Quá đáng sợ!"
+
+"Tuyệt đối không thể để ARM tại PC lĩnh vực làm lớn!"
+
+"Một khi ARM tại PC lĩnh vực làm lớn, chính là chúng ta Intel tận thế. Tuyệt không thể để một ngày này đến!"
+
+"Nhất định phải nhanh phát biểu thanh minh, muốn thái độ chân thành, hướng Tinh Dật chất bán dẫn cùng AMD cúi đầu, đồng thời cam đoan chúng ta cũng không tiếp tục cầm X86 kiến trúc tập lệnh làm văn chương, nếu không chính là tìm đường chết!"
+
+"Đúng, cái này tư tưởng mới chính xác, không thể tìm đường chết, nếu không thật sẽ chết!"
+
+Mọi người nhộn nhịp mở một chút, mồm năm miệng mười, triệt để nhận rõ hiện thực.
+
+Phía trước phái cấp tiến đều thái độ khác thường, yêu cầu lập tức nhận sợ, đầu hàng!
+
+Rất nhanh, Intel thông báo thanh minh
+
+【X86 là hiệu suất cao nhất thành thục nhất máy tính CPU kiến trúc tập lệnh, có huy hoàng tiền cảnh. . . 】
+
+【X86 kiến trúc tập lệnh không chỉ thuộc về Intel, mà là thuộc về tất cả sử dụng X86 kiến trúc tập lệnh doanh nghiệp. . . 】
+
+【 Intel căn cứ hợp tác cùng có lợi tư thái, một mực kỳ vọng cùng các đại hữu thương cộng đồng đẩy tới x86 sinh thái hoàn thiện cùng phát triển. . . 】
+
+Nhìn xem dạng này thanh minh, Vương Dật cười; "Tử Nghiên, ngươi giải đọc bên dưới."
+
+Giản Tử Nghiên gật gật đầu
+
+"Tầng ba ý tứ, tầng thứ nhất, X86 kiến trúc tập lệnh rất tốt, các ngươi phải tiếp tục dùng a!"
+
+"Tầng thứ hai, X86 không chỉ là Intel, về sau sẽ lại không cầm X86 kiến trúc tập lệnh tiến hành độc quyền khởi tố, thuộc về tất cả doanh nghiệp."
+
+"Tầng thứ ba, Intel sợ, để chúng ta đừng từ bỏ X86 kiến trúc tập lệnh, tiếp tục dùng X86 kiến trúc tập lệnh."
+
+Vương Dật gật gật đầu; "Không sai, chính là như vậy."
+
+"Chủ tịch kia, chúng ta tiếp xuống làm thế nào? Đời sau CPU, tiếp tục căn cứ vào X86 kiến trúc tập lệnh? Vẫn là đổi thành mặt khác?"
+
+Vương Dật thở dài; "ARM kiến trúc tập lệnh thả tới PC bên trên công hao thấp, nhưng tính năng có hạn, không bằng X86. RISCV kiến trúc tập lệnh hiện nay không thành thục, trong thời gian ngắn cũng không được dùng. Đến mức chúng ta từ nghiên cứu kiến trúc tập lệnh còn cần chút thời gian. Tạm thời cho Intel cái mặt mũi a, lại dùng hai năm X86 kiến trúc tập lệnh, hai năm sau, từ nghiên cứu cơ cấu toàn diện thành thục, chính là X86 cút đi thời điểm!"
+
+"Ân đâu, dạng này ổn thỏa nhất!"
+
+Sau đó Vương Dật nhìn hướng Williams; "William, đối đánh dấu đời thứ tư I7 X7 4800 cao cấp máy xử lý, nghiên cứu thế nào?"
+
+X3, X5 phân biệt đối đánh dấu đời thứ tư I3, i5, nhưng đối đánh dấu đời thứ tư I7 X7 4800, còn chưa đủ thành thục, chưa thể cùng một chỗ thông báo.
+
+"Chủ tịch, X7 4800 hiện nay tiến triển coi như thuận lợi, dự tính tháng này có thể tapeout, nếu là thuận lợi, cuối tháng phía trước liền có thể chính thức sản xuất hàng loạt, tháng sau cùng card màn hình cùng một chỗ thông báo, không có vấn đề."
+
+"Rất tốt, so X5 chậm hai tháng, cũng không tệ lắm." Vương Dật nói ra; "Đến lúc đó Tinh Dật siêu cấp vốn S1pro cũng cùng nhau thông báo, tất nhiên hữu thương chống lại mua sắm chúng ta card màn hình, vậy chúng ta liền đẩy chính mình siêu cấp vốn, S1 thông báo, S1pro cũng thông báo!"
+
+"Còn có trò chơi vốn, chỉ cần card màn hình làm ra đến, đều cho ta thông báo!"
+
+"Hữu thương không mua chúng ta CPU cùng card màn hình, chúng ta liền làm lớn chính mình nhãn hiệu, đẩy Tinh Dật trò chơi vốn, Tinh Dật siêu cấp vốn, Tinh Dật máy tính để bàn!"
+
+"Không phải không mua chúng ta card màn hình cùng CPU sao? Bọn họ bản bút ký cùng máy tính cũng đừng bán! Chúng ta trực tiếp cướp bọn họ thị trường!"

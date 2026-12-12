@@ -1,0 +1,92 @@
+Chương 513. Tính toán tỉ mỉ
+
+Chương 513; Tính toán tỉ mỉ
+Buổi sáng 900, Diệp Phong theo Phương Nghệ Hoa đi vào chủ tịch văn phòng.
+Vừa vào cửa, thì nhìn đến Thiệu Dật Phu đang ngồi tại bàn làm việc sau lật xem một chồng giấy viết bản thảo, đó là Diệp Phong giao cho Phương Nghệ Hoa không trung nghĩ cách cứu viện kịch bản.
+Phương Nghệ Hoa bước nhanh về phía trước, hướng Thiệu Dật Phu nhắc nhở; "Chủ tịch, Diệp Phong tới."
+Thiệu Dật Phu thả xuống trong tay giấy viết bản thảo, hướng Diệp Phong mỉm cười nói; "Diệp Phong, ngươi viết cái này không trung nghĩ cách cứu viện điện ảnh kịch bản vô cùng đặc sắc. Chỗ khác ta cũng không có ý kiến, chỉ có một đầu, ngươi có thể hay không đem trong phim chuyến bay phi hành điểm cuối đổi thành Hồng Kông?"
+Diệp Phong hơi suy nghĩ một chút, liền minh bạch Thiệu Dật Phu ý tứ. Đem phi hành điểm cuối đổi thành Hồng Kông, liền có thể sử dụng số lớn người Hoa làm diễn quần chúng, dạng này đã có thể tiết kiệm một bộ phận tiền tài, cũng có thể để TVB nghệ sĩ có ra kính chạy vai quần chúng cơ hội.
+Diệp Phong; "Chủ tịch, ngài là muốn cho TVB nghệ sĩ tại cái này bộ phim bên trong chạy vai quần chúng sao?"
+Thiệu Dật Phu; "Cái này còn không phải chính yếu nhất, ta là muốn đem quay chụp địa đặt ở Hồng Kông, cũng chính là tại chúng ta Thiệu thị phim trường bên trong quay chụp."
+Diệp Phong vội nói; "Chủ tịch, quay chụp cái này bộ phim cần dựa theo một so một mô hình kiến tạo một tòa mô phỏng chân thật máy bay hành khách, công ty chúng ta đạo cụ sư có thể làm được sao?"
+Thiệu Dật Phu; "Cái này ngươi không cần lo lắng, ta sẽ phái người theo nước Mỹ nhập khẩu một bộ phận thiết bị, dùng đến kiến tạo một tòa đại hình máy bay mô hình."
+Phương Nghệ Hoa ở một bên mở miệng nói; "Cái này bộ phim nếu có thể ở Hồng Kông chế tác, các loại điện ảnh quay xong về sau, công ty chúng ta thì nhiều một tòa máy bay mô hình, về sau lại đập tương tự điện ảnh, liền có thể tiết kiệm đại bút chi tiêu."
+Diệp Phong nghe vậy ở trong lòng âm thầm đậu đen rau muống, cái này hai ông bà thực sẽ tính toán tỉ mỉ. Cứ như vậy, cho dù cái này bộ phim bị vùi dập giữa chợ, Thiệu thị cũng sẽ không tạo thành quá lớn hao tổn.
+"Chủ tịch, Phương tiểu thư, tại Hồng Kông bên này quay chụp, ta là không có ý kiến bất quá, cái này bộ phim bên trong cần đại lượng ngoại tịch diễn viên quần chúng, cái này còn mời công ty sớm làm tốt dự án."
+Phương Nghệ Hoa; "Cái này ngươi thì càng không cần lo lắng, Hồng Kông bên này ngoại tịch nhân khẩu rất nhiều, muốn tìm hơn mười vị ngoại tịch vai khách mời, cũng không phải là việc khó gì."
+"Được, vậy ta cứ yên tâm."
+Thiệu Dật Phu lại nói; "Diệp Phong, ngươi tại kịch bản Ryan hàng cái kia châu Á nhân vật, chuẩn bị để người nào đến biểu diễn?"
+Diệp Phong; "Chủ tịch, cái này nhân vật là vì Lý Liên Kiệt thiết kế, ta tin tưởng, có hắn tham diễn cái này bộ phim, khẳng định sẽ lấy được không tệ phòng bán vé."
+Thiệu Dật Phu lắc đầu nói; "Ngươi ý nghĩ này rất không thỏa đáng."
+Diệp Phong nghi hoặc nói; "Vì cái gì?"
+Thiệu Dật Phu; "Cái này bộ phim đầu tư vượt qua 10 triệu USĐ, trong phim chỉ như vậy một cái trọng yếu châu Á nhân vật, cho Lý Liên Kiệt quá lãng phí. Ngươi phải biết, Lý Liên Kiệt không phải chúng ta công ty nghệ sĩ, hắn hôm nay có thể giúp chúng ta quay phim, ngày mai cũng có thể giúp khác công ty quay phim, chúng ta tuyệt không thể dùng tiền nâng đỏ một ngoại nhân."
+Diệp Phong vội la lên; "Chủ tịch, công ty chúng ta nghệ sĩ danh khí đều không đủ, dùng người khác, ta không cách nào cam đoan cái này bộ phim lấy được một cái tốt phòng bán vé."
+Thiệu Dật Phu mỉm cười nói; "Diệp Phong, ngươi liền không có nghĩ qua chính mình đến biểu diễn cái này nhân vật sao?"
+Diệp Phong kinh ngạc nói; "Ta đến diễn?"
+Phương Nghệ Hoa; "Diệp Phong, ta cùng chủ tịch đều cảm thấy ngươi thích hợp nhất biểu diễn cái này nhân vật."
+"Có thể ta sẽ không nói tiếng Anh."
+Phương Nghệ Hoa cười nói; "Cái này không là vấn đề, chúng ta có thể giúp ngươi an bài một cái phiên dịch, lại nói, Lý Liên Kiệt cũng sẽ không tiếng Anh a? Hắn có thể làm, ngươi vì cái gì không được?"
+"Vậy các ngươi lại để ta suy nghĩ một chút."
+Thiệu Dật Phu; "Ngươi không lại dùng cân nhắc, cái này bộ phim chúng ta đầu tư lớn như vậy, tuyệt đối không thể đi nâng đỏ một ngoại nhân."
+Diệp Phong; "Chủ tịch, ngài nhìn để Châu Nhuận Phát đến đóng vai cái này nhân vật như thế nào?"
+Thiệu Dật Phu khoát tay nói; "Cái kia kẻ phản bội càng thêm không được, dùng người nào cũng không thể dùng hắn."
+Phương Nghệ Hoa hướng Diệp Phong giải thích nói; "Châu Nhuận Phát hợp đồng cuối năm liền muốn đến kỳ, nghệ sĩ bộ bên kia nhiều lần tìm hắn hợp đồng, đều bị hắn lấy các loại lý do cự tuyệt. Chắc hẳn hắn đã sớm tìm xong xuống nhà, chuyên các loại hợp đồng đến kỳ thì sẽ rời đi."
+Diệp Phong bất đắc dĩ nói; "Vậy được rồi, cái này nhân vật ta tiếp."
+Phương Nghệ Hoa; "Còn có một việc, bộ phim này đạo diễn, ngươi cảm thấy để người nào đến đạo diễn so sánh phù hợp?"
+Diệp Phong chần chờ nói; "Nguyên bản Ngô Vũ Sâm đạo diễn thích hợp nhất đạo diễn cái này bộ phim, nhưng hắn tại quay chụp bản sắc anh hùng thành công về sau, liền cùng ta giữ một khoảng cách, chắc là kiêng kỵ ta cùng nội địa quan hệ quá thân cận."
+Thiệu Dật Phu; "Diệp Phong, ngươi phải nhớ kỹ, loại này vong ân phụ nghĩa người, cho dù là có tài hoa đi nữa, cũng không thể trọng dụng."
+Diệp Phong gật đầu nói; "Ta minh bạch."
+Phương Nghệ Hoa; "Diệp Phong, đạo diễn nhân tuyển, ngươi chậm rãi chọn, thực sự không được, thì theo nước Mỹ chọn lựa một vị đạo diễn tốt."
+Diệp Phong lắc đầu nói; "Phương tiểu thư, ta cảm thấy vẫn là phải chọn lựa Hồng Kông bên này đạo diễn, cái này bộ phim có thể hay không đánh nhập Bắc Mỹ thị trường, vẫn là ẩn số, chúng ta cần phải đặt chân tại Á Châu thị trường, tranh thủ tại Bắc Mỹ thị trường lấy được đột phá."
+Thiệu Dật Phu; "Diệp Phong, ngươi có thể nghĩ như vậy ta cứ yên tâm. Đạo diễn nhân tuyển, liền từ ngươi phụ trách chọn lựa, chờ người tuyển xác định về sau, các ngươi cùng ta cùng một chỗ tiến về nước Mỹ chọn lựa diễn viên."
+Diệp Phong giật mình nói; "Để cho ta đi nước Mỹ chọn lựa diễn viên?"
+Phương Nghệ Hoa cười nói; "Chủ tịch quyết định để ngươi đến giám chế cái này bộ phim, chọn lựa diễn viên sự tình tự nhiên cũng muốn ngươi tự thân tiến về."
+"Có thể ta gần nhất còn muốn đi nội địa một chuyến."
+Phương Nghệ Hoa cau mày nói; "Cổ kim đại chiến Tần Dũng tình đều đập xong, ngươi còn đi nội địa làm cái gì?"
+Diệp Phong ngượng ngùng nói; "Ta trong bang địa giám chế một bộ phim truyền hình, gọi Tiểu Lý Phi Đao, ta muốn qua đi xem bọn họ một chút quay chụp tiến độ."
+Phương Nghệ Hoa nghe xong lời này, nhất thời mặt thì hắc, nàng vừa định trách cứ Diệp Phong vài câu. Thiệu Dật Phu vượt lên trước cười nói; "Vậy ngươi thì đi sớm về sớm, không thể chậm trễ cái này bộ phim chuẩn bị công tác."
+Diệp Phong vội nói; "Được."
+Thiệu Dật Phu lại hướng Diệp Phong căn dặn vài câu, liền để hắn rời đi.
+Các loại Diệp Phong sau khi đi, Phương Nghệ Hoa buồn bực nói; "Cái này Diệp Phong cái gì cũng tốt, cũng là rất ưa thích xen vào việc của người khác. Ngươi nói hắn không có việc gì chạy tới nội địa giúp Ương thị giám chế một bộ phim truyền hình làm cái gì?"
+"A Hoa, ngươi chú ý tới không có, Đài Loan bên kia muốn mở ra lão binh hồi hương."
+Phương Nghệ Hoa nghi hoặc nói; "Chủ tịch, ngươi ý tứ là Diệp Phong sớm hướng nội địa lấy lòng, hắn đi một bước này là thành công?"
+Thiệu Dật Phu; "Nào chỉ là thành công, hắn bây giờ thâm thụ nội địa quan viên tín nhiệm, muốn không phải tiểu tử này không có dã tâm, phía Bắc khẳng định sẽ đại lực đến đỡ hắn."
+Phương Nghệ Hoa; "Ta chỉ lo lắng hắn như thế công khai địa thân cận nội địa, tương lai có thể hay không chuyển đầu đi qua."
+"Hẳn là sẽ không, tiểu tử này có cái trí mạng khuyết điểm, cũng là hắn tại nữ sắc lên không có thể tự chế."
+Phương Nghệ Hoa cười nói; "Chủ tịch nói đúng, hắn chỉ cần ở trên đây cải biến không, thì không cách nào tại nội địa cắm rễ đi xuống."
+..
+Màn đêm buông xuống, Châu Huệ Mẫn nằm sấp ở trên bàn sách liếc nhìn trong tay một phần giấy báo. Nhu hòa ánh đèn chiếu xuống, nàng lông mi tựa như là màu đen cánh bướm, nghỉ rơi vào trắng nõn trên gương mặt, nhìn qua lộ ra ôn nhu mà nhã nhặn.
+Châu Huệ Mẫn cầm trong tay một phần Minh Báo, phía trên nội dung là liên quan tới Thiệu thị cùng Đông Ánh công ty hùn vốn quay chụp một bộ đầu tư 10 triệu USĐ điện ảnh tin tức.
+Bởi vì Gia Hòa nhiều lần trùng kích Bắc Mỹ thị trường đều không thể lấy được thành công, truyền thông đối Thiệu thị cùng Đông Ánh công ty lần này hợp tác cũng không coi trọng.
+Có mấy nhà truyền thông đặc biệt chỉ ra, nói Thiệu thị Kim bài giám chế Diệp Phong tuy nhiên tại châu Á liên tiếp lấy được thành công, nhưng hắn đối Bắc Mỹ điện ảnh thị trường hoàn toàn không biết gì cả, rất khó ở bên kia lấy được đột phá.
+Nhìn lấy trên báo chí xem nhẹ Diệp Phong bài văn, Châu Huệ Mẫn trong miệng nhỏ giọng thầm nói; "Sẽ chỉ nói ngồi châm chọc, có bản lĩnh các ngươi cũng đi đập một bộ phòng bán vé bán chạy điện ảnh đi ra nha."
+"Tiểu Mẫn, ngươi đang nói gì đấy?"
+Chu mụ mụ bưng lấy một chén canh nóng, đẩy cửa đi tới, hướng nữ nhi hỏi.
+"Không có gì, mẹ, ngươi làm sao trả không có nghỉ ngơi?"
+Chu mụ mụ đi đến bên cạnh bàn, đem bát bày đặt ở trước mặt con gái, "Ngươi mỗi ngày đi làm vất vả, mẹ cho ngươi nấu một nồi táo đỏ hạt sen canh, ngươi uống lúc còn nóng."
+"Mẹ, ta bữa tối đã ăn no, hiện tại không muốn lại uống cái này."
+"Không muốn uống cũng phải uống, ta nghe người ta nói cái này canh uống có thể làm đẹp, ngươi uống chỉ có chỗ tốt, không có chỗ xấu."
+"Vậy ngươi thì thả ở chỗ này, ta chờ một lúc lại uống."
+Châu Huệ Mẫn nói xong, gặp lão mụ còn không có ra ngoài ý tứ, liền thúc giục nói; "Mẹ, ngươi còn có việc sao?"
+Chu mụ mụ; "Tiểu Mẫn, ngươi có phải hay không cùng Tiểu Phong giận dỗi?"
+"Mẹ, ngươi tại nói mò gì đây."
+"Ta nói mò? Ngươi là ta nữ nhi, trong lòng ngươi suy nghĩ gì, mụ mụ sẽ không biết sao? Mấy ngày nay ta gặp ngươi luôn luôn không yên lòng, Tiểu Phong lại không tìm đến ngươi, liền biết giữa các ngươi khẳng định là giận dỗi."
+"Không có rồi! A Phong gần đây bận việc lấy giúp công ty viết kịch bản, hắn mới không có thời gian đến xem ta."
+"Thật sao? Ngươi không có gạt ta a?"
+"Ta thật không có lừa ngươi rồi! Mẹ, ngươi nhanh đi nghỉ ngơi đi."
+"Vậy ngươi ngày mai gọi Tiểu Phong tới nhà ăn cơm, mẹ mới tin tưởng ngươi."
+Châu Huệ Mẫn vừa định tìm cái lý do chối từ đi qua, chỉ nghe thấy cửa phía ngoài chuông reo.
+Chu mụ mụ nghe tiếng ra đi mở cửa, Châu Huệ Mẫn nhẹ nhàng vỗ vỗ ở ngực, ngay sau đó đưa tay đâm một cái giấy báo, nhỏ giọng nói; "Ngươi muốn là lại không tìm đến ta bồi lễ xin lỗi, ta về sau thì không để ý tới ngươi."
+Nàng vừa dứt lời, chỉ nghe thấy bên ngoài truyền đến mẫu thân kinh hỉ thanh âm, "Là Tiểu Phong a, ta mới vừa rồi còn cùng Tiểu Mẫn nói về ngươi đây."
+Phòng khách bên này, Chu mụ mụ nhiệt tình đem Diệp Phong nghênh vào nhà bên trong.
+Diệp Phong thả xuống trong tay dẫn theo một túi nước quả, ánh mắt hướng Châu Huệ Mẫn phòng ngủ nhìn liếc một chút, "Bá mẫu, Tiểu Mẫn làm cái gì ở bên trong?"
+"Vừa mới ta cho nàng đưa một chén canh đi vào, thấy được nàng ở bên trong xem báo chí đây."
+"Vậy ta vào xem nàng."
+"Đi thôi."
+Diệp Phong đẩy cửa đi vào Châu Huệ Mẫn phòng ngủ, nhìn đến tiểu nha đầu mặc lấy một đầu sen xanh biếc phim hoạt hình váy ngủ đứng tại bên bàn đọc sách, một đôi mắt to ngập nước u oán ngưng mắt nhìn hắn.
+Trở tay đóng cửa phòng, Diệp Phong bước nhanh về phía trước, thân thủ ôm Châu Huệ Mẫn thân thể mềm mại, liếm láp mặt cười nói; "Tiểu Mẫn, đều nhiều ngày trôi qua, ngươi khí cũng nên tiêu tan đi."
+Châu Huệ Mẫn thân thủ đến tại Diệp Phong ở ngực, mân mê cái miệng nhỏ nhắn nói; "Ngươi đừng đụng ta, ta còn tại giận ngươi đây."
+"Nữ hài tử sinh khí dễ dàng có nếp nhăn, có nếp nhăn thì không xinh đẹp."
+"Có xinh đẹp hay không lại chuyện không liên quan ngươi."
+"Không cho phép nói mò, ngươi hết thảy đều cùng ta có quan hệ, về sau không cho phép ngươi nói lời như vậy nữa."
+"Ta lại muốn nói, thì không liên quan ~ ô ô ô.."

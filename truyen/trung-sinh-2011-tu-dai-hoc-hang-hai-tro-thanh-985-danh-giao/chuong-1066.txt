@@ -1,0 +1,151 @@
+Chương 576: Từ nghiên cứu kiến trúc tập lệnh, vạn ức lớn quỹ ngân sách! (1)
+
+Chương 576; Từ nghiên cứu kiến trúc tập lệnh, vạn ức lớn quỹ ngân sách! (1)
+
+Tinh Dật X1 nghiên cứu phát minh cơ bản đã hoàn thành, bất quá lúc ấy dùng Chip đều là Côn Bằng 902, sẽ chờ Côn Bằng 906 tapeout thành công.
+
+"Tốt, tổng giám đốc Chu, ta cái này liền sắp xếp người cho ngươi đóng gói!"
+
+"Cảm ơn." Chu Trường Lâm đáp.
+
+Trương Triều ngược lại nhìn hướng Vương Dật; "Chủ tịch, bây giờ Côn Bằng 906 nghiên cứu phát minh thành công, chúng ta đoàn đội tiếp xuống làm cái gì? Nghiên cứu phát minh Côn Bằng 920?"
+
+Đời sau Côn Bằng 910, George đoàn đội tại nghiên cứu phát minh bên trong, Trương Triều đoàn đội ngược lại trống không xuống dưới.
+
+Vương Dật xua tay; "Không, Côn Bằng 920 không nóng nảy, chờ sang năm George đoàn đội giải quyết Côn Bằng 910 về sau, lại bắt đầu Côn Bằng 920 nghiên cứu phát minh."
+
+"Vậy chúng ta. . ." Trương Triều bối rối, đối với bọn họ sự tình!
+
+Bị biên giới hóa?
+
+Không nên a, Côn Bằng 906 vô cùng thành công a.
+
+Vương Dật cười nói; "Ngươi có nhiệm vụ trọng yếu hơn, mang theo ngươi huynh đệ, công thành, nghiên cứu phát minh chính chúng ta cơ cấu, làm chính Tinh Dật khoa kỹ kiến trúc tập lệnh!"
+
+"Cái gì? Nghiên cứu phát minh chính mình cơ cấu, chỉ thị của mình tập!"
+
+Trương Triều giật nảy mình, George cùng Williams giật nảy mình.
+
+Liền Chu Trường Lâm đều một mặt mộng bức.
+
+Chủ tịch dã tâm lớn, thật lớn!
+
+Bây giờ Chip thị trường cách cục rất là rõ ràng.
+
+ARM chế bá di động Chip thị trường, Intel chế bá PC Chip lĩnh vực.
+
+Nhất là ARM đang di động Chip thị trường, có thể nói thâm căn cố đế, người nào đều không thể rời đi.
+
+Không quản là Tinh Dật khoa kỹ, vẫn là Qualcomm, Apple, Samsung, MediaTek, Huawei, đều áp dụng ARM V7, V8 kiến trúc tập lệnh cơ cấu.
+
+Làm mỗi một viên Chip, đều phải cho ARM giao tiền.
+
+Không sai, Chip chi phí một bộ phận, chính là cho ARM giao trao quyền phí.
+
+May mắn ARM thu phí không cao, nếu không các đại công ty đều phải tập thể xuất huyết nhiều.
+
+Nhưng hôm nay, Vương Dật lại muốn bố cục chỉ thị của mình tập cùng cơ cấu!
+
+Chỉ có thể nói Vương Dật dã tâm, không phải bình thường lớn.
+
+Vương Dật mở miệng nói; "ARM V8 cơ cấu rất không tệ, nhưng vẫn là tồn tại rất nhiều vấn đề. Ví dụ như A57 lớn hạch phát nhiệt liền rất nghiêm trọng, rất dễ dàng lật xe. Còn có công bản cơ cấu GPU, cũng không phải đặc biệt cường đại, thậm chí có đôi khi không bằng Qualcomm GPU cường đại."
+
+"Chủ yếu hơn, hiện tại chúng ta mua V8 cơ cấu vĩnh cửu bản quyền, có thể chờ mấy năm về sau, ARM đẩy ra hoàn toàn mới V9 cơ cấu, nếu là không bán cho chúng ta, vậy làm sao bây giờ? Nếu là ngay tại chỗ lên giá, rao giá trên trời, cái kia sẽ làm thế nào?"
+
+"Cái này. . ." Mọi người toàn bộ trầm mặc.
+
+Đều rõ ràng, Vương Dật nói rất đúng.
+
+"Người khác cơ cấu, vĩnh viễn là người khác cơ cấu!"
+
+"Vĩnh viễn bị quản chế tại người, vĩnh viễn bị người bóp cổ."
+
+"Bởi vậy, chúng ta đến nghiên cứu phát minh chính chúng ta kiến trúc tập lệnh, chính mình cơ cấu!"
+
+Trương Triều rất là đồng ý; "Chỉ có toàn diện từ nghiên cứu, mới có thể thoát khỏi đối ARM ỷ lại, thoát khỏi bị kẹt cái cổ vận mệnh."
+
+"Chủ tịch, mặc dù cái này nhiệm vụ rất gian khổ, nhưng ta có lòng tin!"
+
+"Rất tốt! Côn Bằng 920, Côn Bằng 930, đều giao cho George nghiên cứu phát minh. Mà tự chủ nghiên cứu kiến trúc tập lệnh cùng cơ cấu, giao cho ngươi."
+
+Vương Dật nhìn hướng Trương Triều; "Cần cái gì hỗ trợ, cứ việc nói, tập đoàn toàn lực ủng hộ!"
+
+"Tốt!" Trương Triều gật gật đầu; "Từ nghiên cứu kiến trúc tập lệnh cùng cơ cấu rất khó, nhưng ta có lòng tin. Trong vòng hai năm làm ra đến, có chút khó, dạng này, ba năm, trong ba năm, chúng ta tự chủ nghiên cứu kiến trúc tập lệnh, tất nhiên ra mắt! Ta lập quân lệnh trạng!"
+
+"Ba năm, rất tốt!" Vương Dật thỏa mãn gật gật đầu.
+
+Tự chủ nghiên cứu kiến trúc tập lệnh cùng cơ cấu, thời gian ba năm bên trong có thể làm được, đã coi như là rất tốt, rất thành công.
+
+Còn có EDA công nghiệp phần mềm, năm ngoái tháng mười liền bố cục.
+
+Bây giờ hơn một năm đi qua, mặc dù tiến độ tương đối có thể nhìn, nhưng cách nghiên cứu phát minh thành công, còn rất rất xa.
+
+Trước trước sau sau, cũng phải thời gian ba năm mới có thể nghiên cứu phát minh thành công.
+
+Đây đều là chuyện không có cách nào khác.
+
+Loại này nghiên cứu phát minh, lượng công việc to lớn, độ khó to lớn, cơ bản đều phải ba năm mài một kiếm.
+
+Bất quá dù cho ba năm, có thể làm ra đến, cũng rất khá.
+
+Tính toán thời gian, EDA công nghiệp phần mềm năm 2015 cuối năm.
+
+Từ nghiên cứu kiến trúc tập lệnh muốn năm 2016 trước cuối năm phía sau.
+
+Về thời gian nhìn, còn tốt, không phải quá muộn.
+
+Có thể trước ở khoa học kỹ thuật chiến bộc phát phía trước, trước ở gạo cũ chó cùng rứt giậu phía trước.
+
+Còn có Photoresist, lớn silic phiến đẳng chờ, đều tại nửa năm trước liền bố cục nghiên cứu phát minh, cũng lấy được nhất định thành tích.
+
+Lại có cái một hai năm tả hữu, đều có thể có chỗ sản xuất.
+
+Đến mức DUV Stepper, có lớn quỹ ngân sách đầu tư, cùng quan phương cao độ coi trọng, cũng có hi vọng mau chóng giải quyết.
+
+Lại thêm Tinh Dật khoa kỹ đã mua đại lượng DUV Stepper.
+
+Kể từ đó, năm 2016 trước cuối năm, liền có thể tạm thời thực hiện chiến lược an toàn.
+
+Dù cho đến lúc đó gạo cũ chó cùng rứt giậu, toàn diện mở ra chất bán dẫn chiến tranh, Vương Dật đều có thể không chút phí sức.
+
+Bất quá Stepper sự tình, cũng phải đầu tư.
+
+Chỉ là làm sao đầu tư, đầu tư cái kia một nhà, là cái vấn đề.
+
+Vương Dật nhớ tới, Thượng Hải vi điện tử, Cáp Công Đại, Hoa Trác Tinh Khoa, Khoa Ích Hồng Nguyên quang điện, đều là nên lĩnh vực cự đầu.
+
+Thượng Hải vi điện tử cũng không cần nói, hiện nay 90 nano quốc sản Stepper, chính là bọn họ làm, đại biểu đương hạ quốc sinh Stepper cao nhất trình độ.
+
+Kiếp trước, mười năm sau quốc sản DUV Stepper, cũng là nên doanh nghiệp dẫn đầu làm ra.
+
+Lớn quỹ ngân sách toàn lực ủng hộ, thực lực không thể nghi ngờ.
+
+Ngoài ra, Cáp Công Đại đồng dạng nội tình thâm hậu, nhất là EUV Stepper vô cùng tử ngoại nguồn sáng kỹ thuật bên trên lấy được đột phá, đánh vỡ kỹ thuật phong tỏa, là EUV Stepper sản xuất hàng loạt đặt vững kỹ thuật cơ sở.
+
+Còn có Hoa Trác Tinh Khoa nghiên cứu chế tạo Stepper song linh kiện đài, Khoa Ích Hồng Nguyên quang điện nguồn sáng kỹ thuật, đều là đột phá phong tỏa lợi kiếm, nghiên cứu phát minh EUV Stepper lợi kiếm.
+
+Nhưng làm sao đầu tư, làm sao đầu tư.
+
+Là trực tiếp tài chính đầu nhập, vẫn là thành lập mũi nhọn nghiên cứu phát minh đoàn đội, cùng Cáp Công Đại chờ đơn vị cộng đồng nghiên cứu phát minh?
+
+Đều phải thật tốt quy hoạch.
+
+Đối với cái này, Vương Dật tính toán đợi lớn quỹ ngân sách xuất thủ về sau, nhìn xem lớn quỹ ngân sách quy hoạch, hắn lại tra lậu bổ khuyết.
+
+Lớn quỹ ngân sách đã ném đơn vị, cái kia Vương Dật liền mặc kệ, có lớn quỹ ngân sách vững tâm, tài chính không là vấn đề.
+
+Nhưng những cái kia lớn quỹ ngân sách tạm thời không vừa ý, mà có hạch tâm thực lực tồn tại, là Vương Dật đầu tư trọng điểm.
+
+Chỉ có đoàn kết lên tất cả lực lượng có thể đoàn kết, mới có thể mau chóng nghiên cứu ra cao cấp DUV Stepper, thậm chí EUV Stepper.
+
+Nếu là EDA công nghiệp phần mềm, kiến trúc tập lệnh cơ cấu, Photoresist, lớn silic mảnh, Stepper Chờ một chút, toàn bộ thực hiện đột phá.
+
+Như vậy khoa học kỹ thuật chiến liền triệt để thắng.
+
+Gạo cũ phong tỏa cũng đã thành trò cười, sẽ chỉ biến thành đưa đi ngoại quốc cự đầu chuông tang!
+
+Nhưng cái này không dễ dàng, đường đi hiểm trở, núi cao xa dài!
+
+"Chủ tịch, tất nhiên Côn Bằng 906C cũng thành công tapeout, muốn hay không lại làm một khoản Tinh Dật máy tính bảng 2 ultra! Tiếp nhận Tinh Dật máy tính bảng 1 Ultra thị trường?"
+
+"Có thể!" Vương Dật gật gật đầu; "Tinh Dật máy tính bảng series 2 lập tức thông báo, đến mức Tinh Dật máy tính bảng 2Ultra, hiện tại bắt đầu nghiên cứu phát minh, tại 2pro cơ sở bên trên toàn diện thăng cấp, thăng cấp Côn Bằng 906C máy xử lý, thăng cấp chuyển tồn, thăng cấp tồn trữ, thăng cấp màn hình!"

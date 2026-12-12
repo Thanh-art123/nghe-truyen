@@ -1,0 +1,577 @@
+Chương 232: Meiyou oanh động toàn bộ mạng, Lôi Bố Tư đường ra
+
+Chương 232; Meiyou oanh động toàn bộ mạng, Lôi Bố Tư đường ra
+
+Mặc dù Chip nhà máy vấn đề không lớn, có đế đô cung cấp, Vương Dật có thể tiết kiệm phía dưới mấy chục ức.
+
+Nhưng bên trong dây chuyền sản xuất, máy quang khắc chờ thiết bị, đều phải Vương Dật tự mình giải quyết.
+
+Những cái này mới là đắt tiền nhất, phỏng đoán cẩn thận sau này đầu nhập cũng phải 150 ức cất bước.
+
+Giống như là máy quang khắc, 2010 năm Ars mạch liền đẩy ra EUV máy quang khắc TWINSCAN NXE3100.
+
+Kiếp trước, 2013 năm Ars mạch lại đẩy ra EUV máy quang khắc NXE3300.
+
+Bất quá những thứ này tân tiến EUV máy quang khắc, Vương Dật liền không suy tính, không thực tế, không có khả năng đối nội mà xí nghiệp bán ra.
+
+Kiếp trước bên trong tâm quốc tế mua một đài EUV máy quang khắc, hoa 1.2 ức USD, tiền đều thanh toán, cuối cùng bởi vì đế quốc ngăn cản, Ars mạch cũng chậm trễ không có giao hàng.
+
+Tương phản, nội địa xí nghiệp có thể mua được, cũng chính là rớt lại phía sau thực rất nhiều DUV máy quang khắc.
+
+Tỉ như 2016 năm ra NXT 1980Di, là kiếp trước nội địa xí nghiệp mua được tiên tiến nhất máy quang khắc một trong, cũng là bên trong tâm quốc tế chủ lực mô hình.
+
+Tân tiến hơn DUV máy quang khắc NXT2000i, cũng mua không được, chớ nói chi là NXT2050i.
+
+NXT 1980Di nguyên bản dùng chế tạo 300nm38nm chế trình, nhị trọng lộ ra ánh sáng sau có thể đạt đến 19nm chế trình.
+
+Bên trong tâm quốc tế, hoa lực chờ xí nghiệp, cũng là dùng NXT 1980Di nhị trọng lộ ra ánh sáng, sản xuất hàng loạt 2819nm Chip.
+
+Đồng dạng, phải dùng NXT1980Di tới chế tạo 14nm, 7nm Chip, vậy thì phải dựa vào đa trọng lộ ra ánh sáng kỹ thuật, đối với xưởng kỹ thuật yêu cầu vô cùng cao, sản xuất hàng loạt Chip chi phí cũng rất cao.
+
+Ban sơ, Đài Tích Điện dùng NXT1980Di tới chế tạo 7nm Chip, hiệu quả rất không lý tưởng, sản phẩm tốt tỷ lệ thấp, chi phí cao, cuối cùng vẫn là thay đổi EUV máy quang khắc, mới thực hiện hoàn mỹ 7nm.
+
+Nhưng bên trong tâm quốc tế mua không được EUV máy quang khắc, chỉ có thể nhắm mắt dùng NXT 1980Di tiến hành tam trọng lộ ra ánh sáng, tứ trọng lộ ra ánh sáng, thậm chí ngũ trọng lộ ra ánh sáng.
+
+May mắn Lương lão năng lực nhô ra, tại đa trọng lộ ra ánh sáng lĩnh vực tạo nghệ rất sâu, quả thực là đẩy ra N+1, N+2 công nghệ, dùng NXT 1980Di loại này rớt lại phía sau máy quang khắc, thực hiện 14nm, 10nm, thậm chí 7nm.
+
+Lương lão hai trọng lộ ra ánh sáng kỹ thuật, chẳng những đem bên trong tâm quốc tế 28nm sản phẩm tốt tỷ lệ từ 50% Nhắc tới 90% phía trên, chi phí cũng sẽ không tăng thêm quá nhiều.
+
+Khiến cho bên trong tâm quốc tế 28nm công nghệ đại quy mô sản xuất hàng loạt, có thể thỏa mãn số đông Chip nhu cầu.
+
+14nm cần tam trọng lộ ra ánh sáng, bằng vào Lương lão kỹ thuật, sản phẩm tốt tỷ lệ cùng chi phí cũng có thể cam đoan.
+
+Có thể 7nm chế trình, liền muốn dùng NXT 1980Di tứ trọng lộ ra ánh sáng, phương diện kỹ thuật Lương lão đều có thể giải quyết, nhưng sản phẩm tốt tỷ lệ cùng chi phí liền không nói được rồi.
+
+Không bột đố gột nên hồ.
+
+Cầm NXT 1980Di làm EUV3300 dùng, thực sự là quá làm khó.
+
+Bất quá, tại hàng nội địa máy quang khắc trước khi đột phá, cái này cũng là ép bất đắc dĩ biện pháp.
+
+Đương nhiên, 2011 năm NXT 1980Di còn không có tuyên bố.
+
+Vương Dật lập tức có thể mua được máy quang khắc loại hình, là 2009 năm đẩy ra NXT; 1950i, cùng năm nay vừa đẩy ra NXT; 1960Bi.
+
+Kỳ thực 1950i/1960Bi/1970ci/1980Di, cái này bốn kiểu máy quang khắc cũng là đồng dạng nguồn sáng hệ thống, đơn lần lộ ra ánh sáng đều tại 38nm trở lên, đa trọng lộ ra ánh sáng đều có thể sinh sản 28nm, 16nm, 14nm, 12nm, thậm chí 7nm.
+
+Sau này NXT; 1960Bi, 1970Ci, 1980Di, bất quá là tại NXT; 1950i tiến hành bộ phận thăng cấp, đề cao sản phẩm tốt tỷ lệ cùng độ chính xác, trên bản chất không kém nhiều.
+
+Giống như là Tam Tinh Đài tích điện tương lai mấy năm 28nm, 22nm, 20nm, 16nm, 14nm, 10nm, rất nhiều cũng là dùng NXT; 1950i!
+
+Dù sao tam tinh, Đài Tích Điện 2016 năm sản xuất hàng loạt 10nm Chip thời điểm, NXT; 1980Di máy quang khắc mới bắt đầu sản xuất hàng loạt!
+
+7nm trước đây chế trình, Tam Tinh Đài tích điện dùng cũng là 1950i, 1960Bi, 1970Ci chờ loại cũ.
+
+Chỉ cần không sản xuất hàng loạt 7nm, đều không áp lực.
+
+Đồng dạng, Vương Dật 12 inch đĩa bán dẫn nhà máy, nếu là mua được NXT; 1950i cùng 1960Bi, cũng có thể từ sang năm 28nm, một mực dùng đến 22nm, 20nm, 16nm, 14nm, 10nm, thậm chí 7nm.
+
+Nhưng năm nay mới ra 1960Bi không quá thực tế, đoán chừng Ars mạch không bán.
+
+Bất quá đời cũ 1950i vận hành một chút, vẫn là có hi vọng .
+
+Lập tức Âu Mỹ đối với quốc nội phong tỏa hạn chế, còn không phải nghiêm mật như vậy.
+
+Nếu là thừa cơ ra tay, nhiều đặt trước một nhóm, cái kia sau này liền gối cao không lo .
+
+Dù là hơn giá mua, cũng không thành vấn đề!
+
+Vương Dật nhớ kỹ, kiếp trước EUV máy quang khắc muốn 1.2 ức USD, 1980Di muốn 7200 vạn USD.
+
+Mà lập tức 1950i đoán chừng sẽ rẻ hơn một ít.
+
+Vì thế, Vương Dật lấy điện thoại di động ra, bắt đầu tra số liệu.
+
+Quả nhiên, một đài 1950i máy quang khắc muốn 4000 vạn Euro, 5470 vạn USD, cũng chính là 3.5 ức nhân dân tệ.
+
+Tiến bên trên mười đài, chính là 35 ức.
+
+20 đài chính là 70 ức!
+
+Vì cái gì duy nhất một lần tiến nhiều như vậy? Còn không phải sợ làm lớn bị chuy!
+
+Đương nhiên thừa dịp lập tức danh tiếng không kín, nắm chặt nhiều tiến một chút!
+
+Dạng này sau này sản lượng mở rộng, đều đủ, một mực dùng đến 2018 năm 1980di cũng sẽ không tiếp tục cấm bán.
+
+Đương nhiên, không thể chỉ đè Ars mạch, tháng ngày bên kia cũng phải xem.
+
+Nguyên bản máy quang khắc Tam cự đầu Ars mạch, Nikon, giai năng.
+
+Bây giờ giai năng đã bỏ đi cao cấp, dừng lại ở 55nm, lại hướng lên hoàn toàn làm bất động.
+
+Ars mạch không những ở DUV máy quang khắc lĩnh vực dẫn đầu độc chiếm, hơn nữa bắt đầu phát lực EUV máy quang khắc, tiến quân 7nm trở xuống chế trình.
+
+Mà Nikon còn tại đau khổ kiên trì, cao cấp lĩnh vực không có hy vọng, thế nhưng là trung đê đoan lĩnh vực vẫn là không có vấn đề.
+
+Tỉ như Nikon NSRS620D cùng Ars mạch 1950i, tính năng không kém là bao nhiêu, đa trọng lộ ra ánh sáng sau cũng có thể làm 1028nm, thậm chí 7nm.
+
+Hơn nữa giá cả càng tiện nghi, chỉ cần 3000 vạn USD.
+
+Intel lập tức đơn đặt hàng, cũng là lấy Nikon NSRS620D làm chủ, chút ít Ars mạch 1950i.
+
+Đồng dạng, Vương Dật cũng có thể hai bên áp chú.
+
+Nếu là Ars mạch xuất hàng không nhiều, tiến triển không thuận lợi, Nikon bên này cũng hoàn toàn có thể dùng.
+
+Thẳng đến 7nm phía dưới, Nikon mới hoàn toàn tụt lại phía sau .
+
+2810nm, Nikon vẫn là có thể một trận chiến .
+
+Vương Dật có tính toán, chờ Chip nhà máy việc này ổn, phải tìm thời gian đi một chuyến Nikon cùng Ars mạch, đàm luận một chút máy quang khắc đơn đặt hàng.
+
+Loại này đơn đặt hàng không phải đặt hàng liền có hàng tương phản, cũng là sớm một năm đặt trước.
+
+Vương Dật bây giờ đặt hàng, sang năm đến hàng cũng không tệ rồi.
+
+Đến lúc đó, vừa vặn Chip nhà máy cũng gần như thành lập xong rồi, trực tiếp thiết bị vào ở, tiếp đó lắp đặt điều chỉnh thử, thuận lợi, năm sau liền có thể sản xuất hàng loạt Chip .
+
+Đương nhiên, liền sợ không thuận lợi!
+
+Dù sao lập tức muốn mua Ars mạch máy quang khắc, Ars mạch đều biết sớm phái một chi khảo sát đoàn đội, đến đây khảo sát.
+
+Lại tổng hợp đánh giá chất bán dẫn xí nghiệp quy mô, sản lượng, tài chính tình trạng sau đó, mới có thể xuất hàng.
+
+Tầm thường tiểu xí nghiệp, mới xí nghiệp, Ars mạch căn bản không thèm để ý.
+
+Dù sao lập tức máy quang khắc ngành nghề, là tuyệt đối người bán thị trường, căn bản cung không đủ cầu.
+
+Bất quá loại này khảo sát đoàn đội, vậy là tốt rồi thao tác.
+
+Giống như là kiếp trước Seoul hoằng tâm, dù là vừa thành lập, dù là ngàn ức âm mưu, vẫn như trước tại 2018 năm liền lấy đến 1980Di máy quang khắc.
+
+Đến nỗi nguyên nhân, cũng là bởi vì có có đem lão tọa trấn.
+
+Đem lão tại Đài Tích Điện làm nhiều năm như vậy, tiếp thu trên trăm đài Ars mạch máy quang khắc, tất cả Ars mạch cao tầng đều biết hắn.
+
+Liền hướng về phía đem già mặt mũi, cái gọi là khảo sát đều biết thuận lợi thông qua, máy quang khắc đều phải giao phó.
+
+Mặc dù này đài máy quang khắc lập tức liền bị hoằng tâm thế chấp cho ngân hàng, thu được 5.8 ức nguyên cho vay, đem lão cũng bị bẫy kém chút thân bại danh liệt...
+
+Chỉ có thể nói hoằng tâm tư bản cục, quá mẹ nó cao cấp .
+
+Đồng dạng, Tinh Dật chất bán dẫn bên này, nếu là có thể trực tiếp đặt hàng máy quang khắc, vậy dĩ nhiên tốt nhất.
+
+Nhưng nếu là đặt hàng không được, cũng phải tìm đại lão tọa trấn, cái kia liền không có áp lực.
+
+Vương Dật coi trọng nhất vẫn là Lương lão.
+
+Nhưng tiếc là, Lương lão trước mắt vừa nhậm chức tam tinh chất bán dẫn, lại bị Đài Tích Điện cáo .
+
+Trận kiện cáo này một mực kéo dài đến 2015 năm mới có kết quả, kiếp trước 2017 năm Lương lão mới tiến vào bên trong tâm quốc tế.
+
+Vương Dật muốn đem Lương lão đào tới, cũng rất phiền phức.
+
+Không nói trước tam tinh có nguyện ý hay không thả người, Đài Tích Điện bên kia như thế nào giải quyết, cũng là cái vấn đề lớn!
+
+Trừ phi Tinh Dật chất bán dẫn, Đài Tích Điện Lương lão tam phương đạt tới hợp tác, Lương lão rời đi tam tinh chất bán dẫn gia nhập vào Tinh Dật chất bán dẫn, Đài Tích Điện rút đơn kiện, Vương Dật cho Đài Tích Điện lớn đơn, nhường ra bộ phận lợi ích.
+
+Dạng này Đài Tích Điện phải đúng lúc, cũng phong sát đối thủ một mất một còn tam tinh chất bán dẫn quật khởi.
+
+Tinh Dật chất bán dẫn dẫn vào Lương lão, cũng có thể dẫn tới đại phát triển.
+
+Đến nỗi Tinh Dật chất bán dẫn đối với Đài Tích Điện uy hiếp? Đây không phải vấn đề.
+
+So với tam tinh loại quái vật khổng lồ này, Tinh Dật chất bán dẫn không đáng giá nhắc tới, Đài Tích Điện căn bản vốn không nhìn ở trong mắt.
+
+Huống chi Âu Mỹ hạn chế EUV máy quang khắc, Đài Tích Điện không cảm thấy Tinh Dật chất bán dẫn có thể làm lớn.
+
+Nhiều nhất cấp thấp Chip chính mình sinh sản, cao cấp Chip đơn đặt hàng, vẫn là phải Đài Tích Điện gia công, nhiều một cái khách hàng lớn, cũng coi như là hợp tác cơ sở.
+
+Đương nhiên, cái này tiền đề là Tinh Dật điện thoại làm lớn, Tinh Dật Chip nghiên cứu phát minh thành công, đạt đến mấy ngàn vạn cấp, mới có tư cách đi vận hành chuyện này, mới có tư cách cùng Đài Tích Điện hợp tác.
+
+Hơn nữa chưa hẳn dễ dàng, cho nên Vương Dật còn phải chuẩn bị plan B!
+
+Tối thiểu nhất tại Lương lão tự do phía trước, Vương Dật phải tìm chất bán dẫn Đại Ngưu, mang theo Tinh Dật chất bán dẫn giải quyết 28nm cùng 14nm công nghệ.
+
+Cái này thật không dễ dàng.
+
+Người bình thường mới tốt đào, không có nhiều ước thúc.
+
+Lập tức bên trong tâm quốc tế nội đấu không ngừng, rất nhiều người mới đô đầu đại địa muốn rời đi, Vương Dật duỗi ra cành ô liu, đãi ngộ phong phú, bọn hắn tự nhiên nguyện ý gia nhập vào.
+
+Còn có Đài Tích Điện tam tinh bên kia, cũng có thể đào!
+
+Có thể lĩnh thủ lĩnh vật, khó khăn!
+
+Vương Dật hạ quyết tâm, tìm thời gian trước gặp gặp một lần Lương lão, sớm trò chuyện chút việc này!
+
+......
+
+“Đúng, Meiyou quốc tế bên kia, tinh châu Tống huy hoàng 1 ức đại diện phí tới sổ Lý Tông Dương lại chuyển 80 triệu .” Tống Tư Ngưng nghĩ lên việc này.
+
+“Bọn hắn chuyển tiền ngược lại là nhanh, xem ra giàu đến chảy mỡ!” Vương Dật nhịn không được cười lên.
+
+Tinh châu người giàu có quá nhiều, cao cấp chân dữu bán sánh bằng dữu đều hảo.
+
+Bởi vậy Lý Tông Dương thà bị từ bỏ Meiyou độc nhất vô nhị đại diện, cũng muốn lựa chọn Meiyou + Chân dữu song nhãn hiệu đại diện hình thức.
+
+Nếu là Lý Tông Dương chỉ đại diện Meiyou, Tống huy hoàng đại diện chân dữu, cái kia Lý Tông Dương cũng không khóc đi.
+
+Chân dữu có thể sánh bằng dữu kiếm tiền nhiều.
+
+“Mặt khác, Âu Mỹ Nhật Hàn thị trường, cũng tại cấp tốc tiến lên bên trong!” Tống Tư Ngưng êm tai nói
+
+“Kế tiếp mỗi tháng, hải ngoại các nước đều sẽ có Meiyou, chân dữu kỳ hạm điếm, cửa hàng, lần lượt gầy dựng. Đến sang năm ba tháng, mỗi cái quốc gia phát đạt đều sẽ có Meiyou, chân dữu thực thể cửa hàng!”
+
+“Rất tốt, sang năm ba tháng xuân về hoa nở, Âu Mỹ Nhật Hàn cửa hàng đều gầy dựng, vừa vặn bên trên thuần dục phong cách quần áo!” Vương Dật rất là hài lòng.
+
+Bởi vì HM đạo văn sự kiện, Meiyou quốc tế hóa tiến trình đề cao thật lớn.
+
+Không có cách nào, thị trường ngoài nước Vương Dật không làm, liền sẽ bị khác hữu thương đạo văn, sơn trại, chỉ có thể gia tốc tiến lên.
+
+Bosideng toàn cầu đều có hơn 1W 4000 cửa tiệm, Vương Dật cũng không thể không gia tốc.
+
+“Hậu thiên tuyên bố nặng cân sản phẩm mới, hy vọng lại độ bán chạy!”
+
+Tống Tư Ngưng nói, vẫn còn có chút lo lắng.
+
+“Vấn đề không lớn, sẽ bán chạy !”
+
+Nói, Vương Dật ôm lấy Tống Tư Ngưng tay lại bắt đầu không thành thật.
+
+Tống Tư Ngưng sắc mặt đại biến; “Bại hoại, hôm nay không thể, ta... Đau. Ngươi thoả đáng cá nhân nha!”
+
+Vương Dật cười; “Hảo, hôm nay làm người, ngày mai làm thần!”
+
+Tống Tư Ngưng im lặng đến cực điểm; “...”
+
+Sau đó lôi kéo Vương Dật đi đến phòng cách vách, chỉ vào người trên đất tham, A Giao chờ hộp quà, cười nói
+
+“Thật vất vả trở về một chuyến, buổi chiều không cần bồi ta buổi tối cũng không cần về thăm nhà một chút người nhà a! Lễ vật ta đều mua cho ngươi tốt!”
+
+Không có cách nào, Tống Tư Ngưng thật sự sợ!
+
+Nam nhân ban ngày nói lời, đến buổi tối đều không đếm.
+
+Chỉ cần Vương Dật lưu lại, tất phải thú tính đại phát, vậy nàng xong, ngày mai còn lên không được ban.
+
+Vẫn là để Vương Dật về thăm nhà một chút người nhà, nàng hoãn một chút lại nói.
+
+Vương Dật nhịn không được cười lên, trong nháy mắt hiểu rồi Tống Tư Ngưng tâm tư, thở dài
+
+“Tưởng nhớ ngưng, ngươi thay đổi.”
+
+Tống Tư Ngưng ; “...”
+
+“Ngươi không thích ta ngươi đuổi ta đi!”
+
+Tống Tư Ngưng ; “...”
+
+“Thương tâm!” Nói, Vương Dật đặt mông ngồi ở trên giường, một mặt uể oải.
+
+Tống Tư Ngưng im lặng đến cực điểm; “...”
+
+Cái này phong cách vẽ không đúng sao?
+
+Những lời này không phải là nàng nói sao? Như thế nào Vương Dật cho đoạt?
+
+“Ta... Ta... Ta không có, chỉ là hôm nay thật không thuận tiện.” Tống Tư Ngưng có chút gấp gáp, liền vội vàng tiến lên ôm lấy Vương Dật
+
+“Đêm mai có hay không hảo, để ta nghỉ ngơi một đêm, khôi phục lại. Dù sao hậu thiên còn phải buổi họp báo, ngươi cũng không muốn ta ngay trước nhiều người như vậy xấu mặt a?”
+
+Vương Dật trong lòng lý giải, ngoài miệng lại là lạnh rên một tiếng; “Đây không phải lý do!”
+
+“Ai!” Tống Tư Ngưng thở dài; “Thối đệ đệ, chỉ biết khi dễ tỷ tỷ.”
+
+Lập tức ngồi xổm người xuống, mở ra...
+
+Sau một thời gian ngắn, đánh răng xong Tống Tư Ngưng từ phòng vệ sinh đi ra, tràn đầy u oán
+
+“Đời trước thực sự là thiếu ngươi, bây giờ thư thái a?”
+
+“Nhất thiết phải thoải mái, Đế Vương cấp hưởng thụ!” Vương Dật cười nói.
+
+“Sắc lang!” Tống Tư Ngưng mắt trợn trắng; “...”
+
+Vương Dật đem Tống Tư Ngưng dẹp đi trong ngực, tâm tình thật tốt; “Tưởng nhớ ngưng, có ngươi thật hảo.”
+
+“Hừ! Ngươi biết liền tốt.” Tống Tư Ngưng nhếch miệng, có chút tê dại.
+
+“Kia buổi tối có thể lưu lại đi?”
+
+“Không được, ngươi nên trở về nhà nhìn một chút.” Tống Tư Ngưng quả quyết phản bác, mới không muốn lại mệt mỏi một lần.
+
+Vương Dật cũng không tốt lại khi dễ Tống Tư Ngưng ; “Đi, vậy ta về nhà trước xem, xế chiều ngày mai trở lại.”
+
+“Hảo.” Tống Tư Ngưng nhẹ nhàng thở ra, tiễn đưa Vương Dật xuống lầu.
+
+Đi tới Meiyou cao ốc, lại dạo qua một vòng, Vương Dật kêu lên Ngô Sương, thẳng đến cò trắng trấn.
+
+Trước gặp gặp một lần ba vị lão nhân, đưa lên Tống Tư Ngưng chuẩn bị thuốc bổ.
+
+Lần trước kiểm tra sức khoẻ + Ung thư si tra, kết quả sớm đi ra, ba vị thân thể của lão nhân đều rất khỏe mạnh, không có vấn đề gì lớn.
+
+Liền chủ nhiệm lớp lão Lưu, cũng không có ung thư, xem ra trúng chiêu là một, hai năm sau chuyện.
+
+Một năm hai lần si tra, phát hiện kịp thời, vẫn có thể chữa trị .
+
+Ung thư thời kỳ đầu, chữa trị kịp thời, vẫn là có hi vọng chữa trị .
+
+Trung kỳ cũng có hy vọng.
+
+Chỉ khi nào đến cuối cùng, đều khuếch tán dời đi, thần tiên khó cứu.
+
+Nói trắng ra là, đến cuối cùng, trị bệnh bằng hoá chất không thay đổi liệu, phần lớn là nửa năm mệnh.
+
+Kiếp trước cùng thôn một vị lão đại gia, cũng là màn cuối, trị bệnh bằng hoá chất bốn tháng, tốn không ít tiền, chịu nhiều tội như thế, cũng không sống qua nửa năm.
+
+Còn không bằng bảo thủ trị liệu, an hưởng sau cùng nửa năm, không nhận cái kia tội...
+
+“Lão bản, muốn hay không đi mua một ít đồ ăn, buổi tối ta nấu cơm!” Ngô Sương nhịn không được mở miệng.
+
+Nàng ngoại trừ bảo tiêu bên ngoài, còn cầm đầu bếp tiền lương, có thể một tháng cũng làm không có bao nhiêu cơm.
+
+“Không cần làm phiền, nối liền ba vị lão nhân, chúng ta đi ăn hầm gà rừng!”
+
+“Hảo!” Ngô Sương tới hứng thú.
+
+Đại tửu điếm đồ ăn phần lớn là dự chế đồ ăn, cũng liền so chuyển phát nhanh tinh xảo, so chuyển phát nhanh quý, Ngô Sương rất không thích.
+
+Trên thực tế không chỉ là đại tửu điếm đồ ăn, liền đặt cơm tất niên, tiệc cưới tiệc rượu các loại, một bàn một ngàn đến hơn mấy ngàn, phần lớn là dự chế đồ ăn.
+
+Phàm là thạo nghề đều không thích những thứ này.
+
+Ngược lại nông thôn tiệc cơ động, lại là cá sống hiện giết, đầu bếp hiện xào!
+
+Còn có nông thôn chính gốc tiệm cơm, có thể mở mười năm trở lên, cũng đều là hiện xào, đều có chính mình một bộ chiêu bài đồ ăn.
+
+Dù sao offline 10 dặm tám hương liền những người kia, dựa vào là chính là khách hàng quen.
+
+Một khi làm được không tốt, không chân chính một truyền mười, mười truyền trăm, rất nhanh liền mọi người đều biết không người đến chỉ có thể đóng cửa.
+
+Vương Dật tới trước đến nhà bà ngoại.
+
+Mỗ mỗ vui mừng nhướng mày; “Tiểu Dật, tới thì tới, lại mua nhiều đồ như vậy, ăn không được.”
+
+Vương Dật yên lặng; “Không có việc gì, mỗ mỗ, những đồ bổ này đều thả ở, từ từ ăn.”
+
+“Ai, ngoại tôn biết đau mỗ mỗ .”
+
+“Tiểu Sương cũng tới, mau vào.”
+
+“Mỗ mỗ hảo.” Ngô Sương cười nói, rất ưa thích Vương Dật người một nhà không khí.
+
+“Lại đẹp lên, mỗi ngày đi theo tiểu Dật, khổ cực ngươi .” Mỗ mỗ cười nói.
+
+“Không khổ cực, lão bản đối với ta rất tốt.”
+
+“Hừ! Nếu là hắn dám khi dễ ngươi, ngươi cho mỗ mỗ nói, mỗ mỗ tìm hắn tính sổ sách!”
+
+“Cảm tạ mỗ mỗ.” Ngô Sương lộ ra nụ cười, cả người đều buông lỏng.
+
+“Buổi tối mỗ mỗ cho các ngươi bao bánh sủi cảo!”
+
+Vương Dật khoát tay áo; “Mỗ mỗ, không cần làm phiền, một hồi chúng ta ra ngoài ăn, xuống quán ăn, ăn hầm gà rừng, cái kia thịt nát nhừ, ngài cắn được hết!”
+
+“Đi, nối liền gia gia ngươi, nãi nãi, ta và ngươi nãi nãi chuyện trò một chút gặm!”
+
+“Hảo, cũng cho cha mẹ ta một cái tin, để bọn hắn tan tầm trực tiếp chạy tới!”
+
+“Đều nghe ngoại tôn !” Mỗ mỗ mặt mũi tràn đầy vui mừng.
+
+Cùng mỗ mỗ hàn huyên một hồi, Vương Dật lại đi gia gia gia.
+
+Sau đó nối liền ba vị lão nhân, trực tiếp lên núi, hầm gà rừng, cá nướng, thịt muối, lại điểm một chút rau quả, cháo...
+
+Cũng là đầu bếp hiện xào, mùi ngon.
+
+Rất nhanh, Vương Khánh Chi cùng Vương Thư Lâm cũng đến .
+
+Một cái gia đình hòa thuận, ăn như gió cuốn.
+
+“Tiểu Sương, dùng bữa, nhìn ngươi gầy!”
+
+“Tốt, a di, ta ăn nhiều.”
+
+“Nhi tử, cho tiểu Sương đổ nước trái cây, không còn!” Vương Khánh Chi đạo.
+
+Vương Dật cầm lấy nước trái cây, Ngô Sương vội vàng nói; “Không có việc gì, lão bản, ta tự mình tới.”
+
+“Đều như thế.” Vương Dật cho Ngô Sương rót, lại cho lão nhân rót rượu, châm trà.
+
+Ngô Sương rất là xúc động, một cái gia đình đều không làm giá, ngược lại cầm nàng làm khách nhân, thậm chí người nhà đối đãi.
+
+Có thể tìm tới ông chủ như vậy, đại khái chính là đi làm người kết cục tốt nhất .
+
+Vương Dật bên này người một nhà hòa thuận, một bên khác tin tức truyền ra, từng cái tin tức leo lên hot search, oanh động toàn bộ mạng.
+
+【 Meiyou khoa học kỹ thuật sản phẩm mới buổi họp báo hậu thiên tổ chức, nặng cân sản phẩm mới sắp tuyên bố.】
+
+【 Meiyou 4.0 sắp nội trắc, tiểu thuyết kênh thượng tuyến. Nặng cân tiểu thuyết, Ma Đạo Tổ Sư .】
+
+【 Meiyou viện khoa học kỹ thuật đặt nền móng nghi thức, Vương đổng tự mình có mặt!】
+
+【 Oa! Vương đổng bản tôn hiện thân, rất đẹp trai, quốc dân nam thần!】
+
+【 Vương đổng; HM không xứng làm Meiyou đối thủ.】
+
+【 Vương đổng; Tinh Dật điện thoại tháng mười hai đưa ra thị trường, trăm vạn hàng có sẵn!】
+
+.....
+
+Vương Dật tại đặt nền móng trong nghi thức nói lời, toàn bộ đều lên hot search.
+
+Liền Vương Dật lộ diện cái kia một đầu hot search, càng là vọt tới bảng hot search một.
+
+Trước đây Vương Dật ẩn cư phía sau màn, cũng là Tống Tư Ngưng tới xuất đầu lộ diện.
+
+Lần này, đem Tống Tư Ngưng chỉnh không tiện Vương Dật chỉ có thể tự mình đến.
+
+Phía dưới bình luận càng là đặc sắc tới cực điểm
+
+“Vương đổng quá đẹp rồi, lại trẻ tuổi lại soái, hoàn toàn có thể tự mình làm người phát ngôn!”
+
+“Không tệ, liền hướng về phía Vương đổng nhan, Meiyou mua bán cái gì, ta đều mua!”
+
+“Nhìn thấy Vương đổng phía trước, bọn tỷ muội, kiếm tiền không dễ, muốn lý trí. Nhìn thấy Vương đổng sau, bọn tỷ muội, cái gì là lý trí? Đều mua cho ta mua một chút!”
+
+“Vương đổng rất đẹp trai, muốn cho hắn sinh con!”
+
+“Phi! Trên lầu, ngươi dè đặt một chút, sinh con khỉ đều không tới phiên ngươi!”
+
+“Liền hướng Vương đổng nhan trị, tháng mười hai phần Tinh Dật điện thoại nhất thiết phải mua!”
+
+“Còn có tiếp xuống sản phẩm mới buổi họp báo, tuyên bố cái gì, ta mua cái gì.”
+
+“iPhone rất tốt, nhưng Vương đổng đẹp trai hơn, tiếp theo bộ điện thoại Tinh Dật điện thoại!”
+
+“Liền tiểu thuyết đều lên, ta thích nhất.”
+
+“《 Ma Đạo Tổ Sư 》 là cái gì văn, Vương đổng đều mãnh liệt đề cử, vậy nhất định dễ nhìn.”
+
+“Cái gì idol? Lão công? Vương đổng thương nghiệp đại lão, cực phẩm nam thần, mới là lão công ta!”
+
+“Vương đổng, ngươi thiếu đối tượng sao? Không, ngươi để ý không ngại nhiều cái đối tượng?”
+
+“Xong, những thứ này nữ đều điên rồi...”
+
+“Không trách các nàng. Vương đổng muốn nhan trị có nhan trị, có tài hoa có tài hoa, muốn sự nghiệp có sự nghiệp, thỏa đáng cực phẩm nam thần. Ta nếu là nữ, ta đều nguyện ý cho hắn làm ba!”
+
+“Quả nhiên, chỉ có nam thần mới biết được, nữ hài tử đến cùng có thể có bao nhiêu chủ động. Bất quá ta mong đợi nhất, vẫn là Tinh Dật điện thoại.”
+
+“Đối với, Vương đổng nói sẽ không để cho đại gia thất vọng, vậy chờ một chút!”
+
+“Đáng chết Tiểu Mễ điện thoại, phía trước một mực cướp không bên trên, bây giờ tốt, Tinh Dật điện thoại tới, ai còn cướp Tiểu Mễ?”
+
+“Đối với, cảm tạ Tiểu Mễ không bán chi ân, để ta có thể giữ lại tiền, mua Tinh Dật điện thoại!”
+
+...
+
+Vừa xuống đất đế quốc Lôi Bố Tư, nhìn thấy những tin tức này, khuôn mặt đều tái rồi
+
+“Quả nhiên, Tinh Dật điện thoại trăm vạn hàng có sẵn, trực tiếp dẫn đến Tiểu Mễ điện thoại không thơm !”
+
+“Này liền phản bội? Bột gạo độ trung thành không đủ a!”
+
+“Nhức đầu!”
+
+Lôi Bố Tư thở dài, tâm loạn như ma, càng ngày càng cảm thấy Tiểu Mễ tiền đồ càng u tối.
+
+“Thực sự cân nhắc đường lui, Tiểu Mễ điện thoại đoán chừng không được.”
+
+“Không đối với, ta có thể tránh Tinh Dật điện thoại di động phong mang, đổi chiến trường chiến đấu a!”
+
+Lôi Bố Tư xem như nhân tinh, lập tức nghĩ tới đường ra
+
+“Tinh Dật điện thoại ở trong nước bán, vậy ta liền đi ngược lại con đường cũ, từ bỏ quốc nội, ra ngoại quốc bán!”
+
+“Quốc gia phát đạt không được, dễ dàng bị độc quyền khởi tố, nhưng mà a Tam nơi đó có thể! Bọn hắn cũng có hơn tỷ người, thị trường rất lớn, hơn nữa không có nhiều đối thủ cạnh tranh!”
+
+“Tiểu Mễ điện thoại ở trong nước là chết, phóng tới a Tam chính là sinh, chính là thần cơ a!”
+
+Lôi Bố Tư nhãn tình sáng lên, triệt để thấy rõ tiền đồ.
+
+Lịch sử lúc nào cũng kinh người tương tự.
+
+Kiếp trước Tiểu Mễ điện thoại ở trong nước làm lớn sau đó, liền phát lực a Tam thị trường, một trận làm đến a Tam trước ba.
+
+Lần này, quốc nội bị Tinh Dật điện thoại ám sát, Lôi Bố Tư dự định trực tiếp phát lực a Tam.
+
+“Ân, cứ như vậy cả, quốc nội có thể làm lên tới tốt nhất. Vạn nhất quốc nội không có đứng lên, cái kia liền đi Ấn Độ phát triển!”
+
+Lôi Bố Tư mỉm cười; “Lộ cũng là người đi ra. Bất kể như thế nào, đều phải để Qualcomm Chip thêm đơn, đều phải tăng gia sản xuất Tiểu Mễ điện thoại. Quốc nội bán bất động, cũng có thể mở miệng a Tam bên kia!”
+
+Trong lúc nhất thời, Lôi Bố Tư tâm tình tốt không thiếu.
+
+Hắn không biết là, cái này cũng là Vương Dật một bộ phận kế hoạch.
+
+Đoạt Tiểu Mễ thị trường quốc nội, a Tam liền để cho Tiểu Mễ.
+
+Vương Dật cũng không quá muốn đi a Tam phát triển.
+
+Một cái có thể sử dụng tương lai pháp luật, chế tài lập tức quốc độ, quá mẹ nó ma huyễn .
+
+Dù sao CocaCola đều bị a Tam giày vò mà vài lần sống không bằng chết...
+
+Liền a Tam Bộ nông nghiệp đều nói thẳng, CocaCola phối phương có thuốc trừ sâu, dẫn đến CocaCola chẳng những lượng tiêu thụ giảm mạnh, thật đúng là bị a Tam người cầm đi diệt trùng...
+
+CocaCola tức giận không thôi, đem a Tam Bộ nông nghiệp kiện ra công pháp quốc tế tòa.
+
+Nhưng a Tam không thèm quan tâm, nói thẳng CocaCola cách điều chế liền có thuốc trừ sâu, nếu muốn chứng minh không có độc, vậy thì lấy ra phối phương tới!
+
+Không bỏ ra nổi phối phương, vậy thì không cách nào chứng minh phối phương không độc.
+
+CocaCola bảo vệ trên trăm năm cách điều chế, làm sao có thể lấy ra?
+
+Rơi vào đường cùng, chỉ có thể ra khỏi a Tam thị trường.
+
+Về sau lại trở về trở về a Tam sau, CocaCola học thông minh, vừa ra chuyện liền giao phí bảo hộ.
+
+Chỉ cần giao phí bảo hộ, lập tức nguy cơ giải trừ.
+
+Dạng này quốc độ, Vương Dật là thực sự chướng mắt.
+
+Trong ngắn hạn Tinh Dật điện thoại thị trường quốc nội đều bão hòa không được, căn bản vốn không cân nhắc a Tam thị trường.
+
+Dù là về sau phát lực a Tam thị trường, cũng sẽ cùng nơi đó cự đầu hợp tác, trước tiên kiểu sau hàng.
+
+Dạng này a Tam muốn bắt chẹt, phải phạt kiểu, đều phạt nơi đó đại lý thương, cùng Tinh Dật khoa học kỹ thuật không quan hệ.
+
+Cuối cùng xuất tiền cũng đều là chính bọn hắn người, Vương Dật mới mặc kệ những thứ này.
+
+Bất quá Tiểu Mễ như thế nào vận hành, đó chính là Lôi Bố Tư chuyện.
+
+Chúc Lôi Bố Tư hảo vận!
+
+Tinh Dật điện thoại, Meiyou sản phẩm mới buổi họp báo, Vương Dật chờ từ mấu chốt, lũng đoạn tối nay hot search.
+
+Dù là uông phong phát ca khúc mới, đều không xông lên hot search.
+
+Không chỉ như vậy, liền nước ngoài, đều có rất nhiều truyền thông phát đưa tin.
+
+Dù sao bây giờ Meiyou, đã coi như là quốc tế nhãn hiệu, lại thêm HM sự kiện, vô cùng có lưu lượng.
+
+Đại gia đối với ngày hôm sau nặng cân sản phẩm mới buổi họp báo, cũng nhiều rất nhiều chờ mong.
+
+Nhất là Vương Dật câu kia, thu đông thần khí, để nữ hài tử mùa đông đều có thể bảo trì dáng người, càng làm cho rất nhiều nữ tính người tiêu dùng rục rịch!
+
+Rất nhiều người đều đang suy đoán, đến cùng là thần khí gì.
+
+Sau bữa ăn, Vương Dật đem ba vị lão nhân đưa về nông thôn, mới về đến nhà.
+
+Ngô Sương sớm nằm ngủ, Vương Dật cùng phụ mẫu hàn huyên.
+
+“Nhi tử, đuôi đơn trang phục sinh ý còn tại làm, thu vào có chỗ trượt, nhưng vẫn là rất lớn.”
+
+Vương Thư Lâm cầm một cái sổ sách, đưa tới; “Thu vào đều nhớ kỹ đâu, ngươi xem một chút.”
+
+Vương Dật khoát tay áo; “Các ngươi tồn lấy là được, ta không cần đến. Mẹ, ngươi xem cả chính là.”
+
+“Đứa nhỏ này!” Vương Thư Lâm có chút bất đắc dĩ; “Nhiều tiền như vậy đều tại ngân hàng tồn lấy, cũng không phải chuyện gì a!”
+
+Vương Khánh Chi cũng gật gật đầu; “Hơn mấy trăm vạn đâu, nhiều tiền như vậy, phải nghĩ cái đáng tin cậy đầu tư con đường. Nhi tử, ngươi có đề nghị gì sao?”
+
+Vương Dật đã hiểu, phụ mẫu hay không ưa thích xa xỉ sinh hoạt.
+
+Dù là có mấy trăm vạn, đều không nỡ xài, còn nghĩ an ổn đầu tư.
+
+Đối với cái này, Vương Dật cũng đành chịu, chỉ có thể thỏa mãn bọn hắn; “Cha, mẹ, mua nhà a, mua học khu phòng!”
+
+“Học khu phòng?”
+
+“Đối với!” Vương Dật êm tai nói; “Bây giờ học khu phòng khái niệm vừa cất bước, lại thêm phần lớn là lão phá tiểu, còn không đáng tiền, giá cả rất thấp. Chờ bốn, năm năm sau, liền sẽ trở nên vô cùng đáng tiền, thậm chí trở thành đáng giá nhất phòng ở.”
+
+“Khoa trương như vậy?” Nhị lão có chút khó có thể tin.
+
+Vương Dật gật gật đầu; “Ít nhất gấp năm sáu lần tỉ lệ hồi báo, thích hợp các ngươi!”
