@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a0f0a">
+<title>Đại Thiên Tông — Nghe Truyện</title>
+<link rel="manifest" href="manifest.json">
+<style>
+  :root{
+    --bg:#17100b; --panel:#241811; --panel2:#2f2015; --gold:#e8b34b; --gold2:#c9932f;
+    --text:#f3e9d7; --dim:#b9a888; --line:#3d2b1a; --accent:#b3392e;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);height:100%;
+    font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;}
+  body{display:flex;flex-direction:column;min-height:100dvh}
+  header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#241207,#1a0f0a);
+    border-bottom:1px solid var(--line);padding:12px 14px 10px;text-align:center}
+  header h1{margin:0;font-size:19px;letter-spacing:2px;color:var(--gold);font-weight:800}
+  header p{margin:2px 0 0;font-size:12px;color:var(--dim)}
+  main{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;
+    max-width:720px;margin:0 auto;padding:12px 12px 200px}
+  main.top{justify-content:flex-start}
+  .tabs{display:flex;gap:8px;margin:4px 0 12px}
+  .tabs button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);
+    background:var(--panel);color:var(--text);font-size:15px;font-weight:600}
+  .tabs button.on{background:var(--gold);color:#241207;border-color:var(--gold)}
+  .book{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:13px 14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .book b{font-size:16px}
+  .book span{color:var(--dim);font-size:13px;display:block;margin-top:2px}
+  .book .go{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:9px 14px;font-size:14px;font-weight:700;white-space:nowrap}
+  .book .del{background:none;border:1px solid var(--line);color:var(--dim);border-radius:9px;padding:9px 11px;font-size:14px}
+  .btnrow{display:flex;gap:8px}
+  .chap{display:flex;justify-content:space-between;align-items:center;background:var(--panel);
+    border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin-bottom:8px}
+  .chap b{font-size:15px;font-weight:600}
+  .chap.now{border-color:var(--gold)}
+  .chap .pos{color:var(--gold);font-size:12px}
+  .backbtn{background:none;border:0;color:var(--gold);font-size:15px;padding:6px 0;font-weight:700}
+  textarea{width:100%;min-height:170px;background:var(--panel);color:var(--text);
+    border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px;line-height:1.5}
+  input[type=text]{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);
+    border-radius:12px;padding:12px;font-size:15px;margin-bottom:10px}
+  .rowbtn{display:flex;gap:8px;margin-top:10px}
+  .rowbtn button,.filebtn{flex:1;padding:12px;border-radius:10px;border:1px solid var(--line);
+    background:var(--panel2);color:var(--text);font-size:15px;font-weight:600;text-align:center}
+  .rowbtn button.primary{background:var(--gold);color:#241207;border-color:var(--gold)}
+  .radioBox{text-align:center;padding:18px 6px 8px}
+  .radioIcon{font-size:72px;line-height:1.1}
+  #readerTitle{font-size:20px;color:var(--gold);margin:12px 0 4px;line-height:1.4}
+  #radioProg{height:9px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:18px 2px 10px}
+  #radioBar{height:100%;width:0;background:linear-gradient(90deg,var(--gold2),var(--gold))}
+  #radioStat{color:var(--dim);font-size:14px}
+  /* ------- player bar ------- */
+  #player{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#120b06f2;
+    border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  #player .inner{max-width:720px;margin:0 auto}
+  #nowTitle{font-size:13px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #nowTitle b{color:var(--gold);font-size:14px}
+  .controls{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px}
+  .controls button{background:var(--panel2);border:1px solid var(--line);color:var(--text);
+    border-radius:50%;width:46px;height:46px;font-size:18px}
+  .controls button#btnPlay{width:60px;height:60px;font-size:25px;background:var(--gold);color:#241207;border-color:var(--gold)}
+  .controls button.small{width:40px;height:40px;font-size:14px;border-radius:10px}
+  .controls button.lit{border-color:var(--gold);color:var(--gold)}
+  .settings{display:flex;gap:8px;margin-top:10px}
+  .settings label{flex:1;font-size:11px;color:var(--dim);display:block}
+  .settings select,.settings input[type=range]{width:100%;margin-top:3px;accent-color:var(--gold)}
+  .settings select{background:var(--panel2);color:var(--text);border:1px solid var(--line);
+    border-radius:8px;padding:7px;font-size:13px}
+  .hidden{display:none!important}
+  .note{color:var(--dim);font-size:13px;line-height:1.55}
+  #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:195px;z-index:20;
+    background:#000d;border:1px solid var(--gold);color:var(--gold);padding:9px 16px;
+    border-radius:20px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:88vw;text-align:center}
+  #toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <h1>ĐẠI THIÊN TÔNG</h1>
+  <p>Nghe truyện audio — chọn truyện, bấm nghe, máy tự đọc</p>
+</header>
+
+<main>
+  <div class="tabs">
+    <button id="tabLib" class="on">📚 Kho truyện</button>
+    <button id="tabUp">⬆ Tải truyện lên</button>
+  </div>
+
+  <!-- Kho truyện -->
+  <section id="viewLib">
+    <div id="bookList"></div>
+    <div id="chapWrap" class="hidden">
+      <button class="backbtn" id="btnBackBooks">← Tất cả truyện</button>
+      <h3 id="bookTitle" style="margin:4px 0 10px;color:var(--gold)"></h3>
+      <div id="chapList"></div>
+    </div>
+  </section>
+
+  <!-- Tải truyện lên -->
+  <section id="viewUp" class="hidden">
+    <input type="text" id="upTitle" placeholder="Tên truyện (để trống = tự lấy dòng đầu / tên file)">
+    <textarea id="upText" placeholder="Dán nội dung truyện vào đây… Nếu văn bản có các dòng “Chương 1”, “Chương 2”… thì app tự tách thành từng chương."></textarea>
+    <div class="rowbtn">
+      <label class="filebtn">📂 Chọn file .txt (chọn nhiều file = nhiều chương)<input type="file" id="upFiles" accept=".txt,text/plain" multiple class="hidden"></label>
+    </div>
+    <div class="rowbtn">
+      <button id="btnSaveUp" class="primary">💾 Lưu vào kho truyện</button>
+      <button id="btnHearNow">▶ Nghe ngay</button>
+    </div>
+    <p class="note">Truyện tải lên được lưu ngay trong máy này (trong trình duyệt), tắt app mở lại vẫn còn. Muốn xóa: vào Kho truyện, bấm 🗑 ở truyện đó.</p>
+  </section>
+
+  <!-- Màn đọc -->
+  <section id="viewRead" class="hidden">
+    <button class="backbtn" id="btnBackLib">← Quay lại</button>
+    <div class="radioBox">
+      <div class="radioIcon">🎧</div>
+      <h3 id="readerTitle"></h3>
+      <div id="radioProg"><div id="radioBar"></div></div>
+      <div id="radioStat"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast"></div>
+<audio id="bgm" src="nhac-nen.mp3" loop preload="none"></audio>
+
+<!-- Thanh nghe -->
+<div id="player">
+  <div class="inner">
+    <div id="nowTitle">Chưa chọn chương nào</div>
+    <div class="controls">
+      <button id="btnPrevChap" title="Chương trước">⏮</button>
+      <button id="btnBack10" title="Tua lùi 1 câu">⏪</button>
+      <button id="btnPlay">▶</button>
+      <button id="btnFwd10" title="Tua tới 1 câu">⏩</button>
+      <button id="btnNextChap" title="Chương sau">⏭</button>
+      <button id="btnMusic" class="small" title="Nhạc nền">🎵</button>
+      <button id="btnTimer" class="small" title="Hẹn giờ tắt">⏱</button>
+    </div>
+    <div class="settings">
+      <label>Giọng đọc<select id="selVoice"></select></label>
+      <label style="flex:.8">Tốc độ <span id="rateVal">1.0×</span>
+        <input type="range" id="rngRate" min="0.7" max="1.6" step="0.05" value="1">
+      </label>
+      <label style="flex:.8">Âm lượng <span id="volVal">100%</span>
+        <input type="range" id="rngVol" min="0" max="100" step="5" value="100">
+      </label>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+// ================= Trạng thái =================
+var S = {
+  book: null, chapIdx: -1, paras: [], sentIdx: 0,
+  playing: false, voice: null, rate: 1.0, vol: 1.0, timer: null, timerEnd: 0,
+  mode: 'lib' // lib | paste
+};
+var voices = [];
+var $ = function(id){ return document.getElementById(id); };
+function toast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('show');
+  clearTimeout(t._h); t._h=setTimeout(function(){ t.classList.remove('show'); },2600); }
+function savePos(){ try{ localStorage.setItem('nghe_truyen_pos', JSON.stringify({
+  book: S.book ? S.book.id : null, chap: S.chapIdx, sent: S.sentIdx, mode: S.mode })); }catch(e){} }
+function loadPos(){ try{ return JSON.parse(localStorage.getItem('nghe_truyen_pos')||'null'); }catch(e){ return null; } }
+
+// ================= Kho lưu trong máy (IndexedDB) =================
+var idb = null;
+function idbOpen(){ return new Promise(function(res, rej){
+  if (idb) return res(idb);
+  var rq = indexedDB.open('nghe-truyen-kho', 1);
+  rq.onupgradeneeded = function(){ rq.result.createObjectStore('books', { keyPath: 'id' }); };
+  rq.onsuccess = function(){ idb = rq.result; res(idb); };
+  rq.onerror = function(){ rej(rq.error); };
+}); }
+function idbAll(){ return idbOpen().then(function(db){ return new Promise(function(res, rej){
+  var out = [], rq = db.transaction('books').objectStore('books').openCursor();
+  rq.onsuccess = function(){ var c = rq.result; if (c){ out.push(c.value); c.continue(); } else res(out); };
+  rq.onerror = function(){ rej(rq.error); }; }); }); }
+function idbPut(book){ return idbOpen().then(function(db){ return new Promise(function(res, rej){
+  var rq = db.transaction('books','readwrite').objectStore('books').put(book);
+  rq.onsuccess = function(){ res(); }; rq.onerror = function(){ rej(rq.error); }; }); }); }
+function idbDel(id){ return idbOpen().then(function(db){ return new Promise(function(res, rej){
+  var rq = db.transaction('books','readwrite').objectStore('books').delete(id);
+  rq.onsuccess = function(){ res(); }; rq.onerror = function(){ rej(rq.error); }; }); }); }
+
+// ================= Giọng đọc (web: speechSynthesis · app APK: plugin native) =================
+var NT = null;
+try { NT = (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.TextToSpeech) || null; } catch(e){}
+var ENGINE = NT ? 'native' : 'web';
+function voiceSort(a,b){ var av=/vi|viet/i.test(a.lang+' '+a.name)?0:1, bv=/vi|viet/i.test(b.lang+' '+b.name)?0:1; return av-bv; }
+var voiceTries = 0;
+function fillVoices(){
+  var sel = $('selVoice'); sel.innerHTML='';
+  var sorted = voices.slice().sort(voiceSort);
+  sorted.forEach(function(v,i){
+    var o=document.createElement('option'); o.value=i;
+    o.textContent = v.name + (v.lang ? ' (' + v.lang + ')' : '');
+    sel.appendChild(o); });
+  var saved = null;
+  try { saved = localStorage.getItem('nghe_truyen_voice'); } catch(e){}
+  var pick = 0;
+  sorted.forEach(function(v,i){ if (v.name===saved) pick=i; });
+  if (sorted.length){ S.voice = sorted[pick]; S.voiceIdx = voices.indexOf(sorted[pick]); sel.value = pick; }
+}
+function fallbackToWeb(){
+  if (ENGINE !== 'native') return;
+  if ('speechSynthesis' in window){ ENGINE = 'web'; voiceTries = 0; refreshVoices(); }
+}
+function refreshVoices(){
+  if (ENGINE === 'native'){
+    try {
+      NT.getVoices().then(function(r){
+        voices = (r && r.voices) || [];
+        if (!voices.length && voiceTries < 6){ voiceTries++; setTimeout(refreshVoices, 800); var s0=$('selVoice'); if(!s0.options.length) s0.innerHTML='<option>Đang tải giọng…</option>'; return; }
+        if (!voices.length) return fallbackToWeb();
+        fillVoices();
+      }).catch(function(){ if (voiceTries < 6){ voiceTries++; setTimeout(refreshVoices, 800); } else fallbackToWeb(); });
+    } catch(e){ fallbackToWeb(); }
+    return;
+  }
+  voices = speechSynthesis.getVoices();
+  if (!voices.length && voiceTries < 12){
+    voiceTries++;
+    var sel0 = $('selVoice');
+    if (!sel0.options.length) sel0.innerHTML = '<option>Đang tải giọng…</option>';
+    setTimeout(refreshVoices, 700);
+    return;
+  }
+  fillVoices();
+}
+if (ENGINE === 'native'){ setTimeout(function(){ try { refreshVoices(); } catch(e){ fallbackToWeb(); } }, 400); }
+else if ('speechSynthesis' in window){
+  refreshVoices();
+  speechSynthesis.onvoiceschanged = refreshVoices;
+} else {
+  toast('Thiết bị này không có giọng đọc.');
+}
+$('selVoice').addEventListener('change', function(){
+  var sorted = voices.slice().sort(voiceSort);
+  S.voice = sorted[+this.value];
+  S.voiceIdx = S.voice ? voices.indexOf(S.voice) : null;
+  if (S.voice) try { localStorage.setItem('nghe_truyen_voice', S.voice.name); } catch(e){}
+  if (S.playing) speakFrom(S.sentIdx);
+});
+$('rngRate').addEventListener('input', function(){
+  S.rate = +this.value; $('rateVal').textContent = (Math.round(S.rate*100)/100) + '×';
+  if (S.playing) speakFrom(S.sentIdx);
+});
+
+// ================= Chia câu / tách chương =================
+function splitSentences(text){
+  var out = [];
+  String(text||'').split(/\n+/).forEach(function(para){
+    para = para.trim(); if (!para) return;
+    var parts = para.match(/[^.!?…]+[.!?…]+["”’']?|[^.!?…]+$/g) || [para];
+    var buf = '';
+    parts.forEach(function(p){
+      p = p.trim(); if (!p) return;
+      if ((buf + ' ' + p).length <= 190) buf = buf ? buf + ' ' + p : p;
+      else { if (buf) out.push(buf); buf = p; }
+    });
+    if (buf) out.push(buf);
+  });
+  return out;
+}
+function splitChapters(text){
+  var lines = String(text||'').split(/\n/), chapters = [], cur = null;
+  var re = /^\s*(chương|chuong|chapter|hồi|hoi)\s+(\d+)\b.*$/i;
+  lines.forEach(function(ln){
+    var m = ln.match(re);
+    if (m){ if (cur) chapters.push(cur); cur = { title: ln.trim(), text: '' }; }
+    else if (cur) cur.text += ln + '\n';
+    else { cur = { title: 'Phần đầu', text: ln + '\n' }; }
+  });
+  if (cur) chapters.push(cur);
+  chapters = chapters.filter(function(c){ return c.text.trim().length > 0 || chapters.length === 1; });
+  if (!chapters.length) chapters = [{ title: 'Chương 1', text: String(text||'') }];
+  if (chapters.length === 1 && chapters[0].title === 'Phần đầu') chapters[0].title = 'Chương 1';
+  return chapters;
+}
+
+// ================= Đọc =================
+function stopSpeak(){
+  seq++;
+  if (ENGINE === 'native'){ try { NT.stop(); } catch(e){} } else { speechSynthesis.cancel(); }
+  S.playing=false; $('btnPlay').textContent='▶';
+}
+function nowText(){
+  if (!S.book) return 'Đang nghe truyện dán vào';
+  return '<b>' + S.book.title + '</b> · ' + S.book.chapters[S.chapIdx].title +
+         ' · câu ' + (S.sentIdx+1) + '/' + S.paras.length;
+}
+var seq = 0; // mã phiên đọc — tăng mỗi lần đổi/dừng để cắt vòng chờ cũ (native)
+function estimateMs(text){ return Math.max(500, text.length / (12.5 * (S.rate || 1)) * 1000); }
+function waitSlice(ms, token){
+  return new Promise(function(res){
+    var left = ms;
+    (function step(){
+      if (token !== seq || !S.playing || left <= 0) return res();
+      var d = Math.min(150, left); left -= d; setTimeout(step, d);
+    })();
+  });
+}
+function advance(token){
+  if (token !== seq || !S.playing) return;
+  if (S.sentIdx < S.paras.length - 1) speakFrom(S.sentIdx + 1);
+  else nextChapterOrStop();
+}
+function nativeSpeak(text, token){
+  try { NT.stop(); } catch(e){}
+  setTimeout(function(){
+    if (token !== seq || !S.playing) return;
+    var t0 = Date.now();
+    var opts = { text: text, lang: (S.voice && S.voice.lang) || 'vi-VN', rate: S.rate, pitch: 1.0, volume: S.vol, queue: false };
+    if (S.voiceIdx != null && S.voiceIdx >= 0) opts.voice = S.voiceIdx;
+    NT.speak(opts).then(function(){
+      if (token !== seq || !S.playing) return;
+      var wait = estimateMs(text) * 0.92 - (Date.now() - t0);
+      if (wait > 150) waitSlice(Math.min(wait, 25000), token).then(function(){ advance(token); });
+      else advance(token);
+    }).catch(function(){ advance(token); });
+  }, 60);
+}
+function speakFrom(idx){
+  if (!S.paras.length) return;
+  S.sentIdx = Math.max(0, Math.min(idx, S.paras.length-1));
+  S.playing = true; $('btnPlay').textContent='⏸';
+  $('nowTitle').innerHTML = nowText();
+  highlight(); savePos();
+  var token = ++seq;
+  var text = S.paras[S.sentIdx];
+  if (ENGINE === 'native'){ nativeSpeak(text, token); return; }
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  if (S.voice) u.voice = S.voice;
+  u.lang = (S.voice && S.voice.lang) || 'vi-VN';
+  u.rate = S.rate;
+  u.volume = S.vol;
+  u.onend = function(){ advance(token); };
+  u.onerror = function(e){ if (e.error !== 'canceled' && e.error !== 'interrupted') advance(token); };
+  speechSynthesis.speak(u);
+}
+function highlight(){
+  var total = S.paras ? S.paras.length : 0;
+  var st = $('radioStat'), bar = $('radioBar');
+  if (st) st.textContent = total ? ('Câu ' + (S.sentIdx+1) + ' / ' + total) : '';
+  if (bar) bar.style.width = total ? Math.round((S.sentIdx+1)/total*100) + '%' : '0%';
+}
+function nextChapterOrStop(){
+  if (S.mode==='lib' && S.book && S.chapIdx < S.book.chapters.length-1){
+    openChapter(S.book, S.chapIdx+1, true);
+  } else { S.playing=false; $('btnPlay').textContent='▶'; toast('Đã hết. 🎉'); }
+}
+$('btnPlay').addEventListener('click', function(){
+  if (!S.paras.length){ toast('Hãy chọn 1 chương hoặc dán truyện trước.'); return; }
+  if (S.playing){ stopSpeak(); } else {
+    if (!voices.length) toast('Máy chưa nạp được giọng đọc — ông chủ thử mở app bằng Chrome, hoặc kiểm tra Google TTS tiếng Việt trong Cài đặt máy.');
+    speakFrom(S.sentIdx);
+  }
+});
+$('btnBack10').addEventListener('click', function(){ if (S.paras.length) speakFrom(S.sentIdx-1); });
+$('btnFwd10').addEventListener('click', function(){ if (S.paras.length) speakFrom(S.sentIdx+1); });
+$('btnPrevChap').addEventListener('click', function(){
+  if (S.mode==='lib' && S.book && S.chapIdx>0) openChapter(S.book, S.chapIdx-1, S.playing); });
+$('btnNextChap').addEventListener('click', function(){
+  if (S.mode==='lib' && S.book && S.chapIdx<S.book.chapters.length-1) openChapter(S.book, S.chapIdx+1, S.playing); });
+$('btnTimer').addEventListener('click', function(){
+  var opts=[0,15,30,45,60];
+  var cur = S.timerEnd ? Math.max(0, Math.round((S.timerEnd-Date.now())/60000)) : 0;
+  var i = opts.indexOf(cur); if (i<0) i=0;
+  var next = opts[(i+1)%opts.length];
+  clearTimeout(S.timer); S.timerEnd = 0;
+  if (next>0){ S.timerEnd = Date.now()+next*60000;
+    S.timer = setTimeout(function(){ stopSpeak(); toast('Đã hết giờ hẹn, tắt đọc. 😴'); }, next*60000);
+    toast('Hẹn tắt sau ' + next + ' phút ⏱');
+  } else toast('Đã hủy hẹn giờ');
+});
+// Nhạc nền
+var bgm = $('bgm');
+function applyVol(){ bgm.volume = 0.16 * S.vol; }
+var savedVol = parseFloat(localStorage.getItem('nghe_truyen_vol'));
+if (!isNaN(savedVol) && savedVol >= 0 && savedVol <= 1){
+  S.vol = savedVol; $('rngVol').value = Math.round(savedVol * 100);
+  $('volVal').textContent = Math.round(savedVol * 100) + '%';
+}
+applyVol();
+$('rngVol').addEventListener('input', function(){
+  S.vol = (+this.value) / 100;
+  $('volVal').textContent = this.value + '%';
+  localStorage.setItem('nghe_truyen_vol', String(S.vol));
+  applyVol();
+  if (S.playing) speakFrom(S.sentIdx);
+});
+$('btnMusic').addEventListener('click', function(){
+  if (bgm.paused){
+    bgm.play().then(function(){ $('btnMusic').classList.add('lit'); toast('Đã bật nhạc nền 🎵'); })
+    .catch(function(){ toast('Chưa gắn được bài nhạc nền.'); });
+  } else { bgm.pause(); $('btnMusic').classList.remove('lit'); toast('Đã tắt nhạc nền'); }
+});
+
+// Lấy nội dung 1 chương của kho sẵn: ưu tiên bản đã lưu trong máy (nghe offline),
+// thiếu thì lấy bản đóng sẵn trong app, vẫn thiếu thì tải từ kho trực tuyến rồi lưu lại.
+function fetchChapterText(ch){
+  var ck = 'nt_ch_' + ch.file;
+  var cached = null;
+  try { cached = localStorage.getItem(ck); } catch(e){}
+  if (cached) return Promise.resolve(cached);
+  function ok(r){ if (!r.ok) throw new Error('http ' + r.status); return r.text(); }
+  function keep(t){ try { localStorage.setItem(ck, t); } catch(e){} return t; }
+  return fetch(LIB_BASE + ch.file).then(ok)
+    .catch(function(){ return fetch(ch.file).then(ok); })
+    .then(keep);
+}
+
+// ================= Mở chương =================
+function renderReader(title, text){
+  $('readerTitle').textContent = title;
+  S.paras = splitSentences(text);
+  show('viewRead');
+  $('nowTitle').innerHTML = 'Đang nghe: <b>' + title + '</b>';
+}
+function openChapter(book, idx, autoplay){
+  stopSpeak();
+  S.book = book; S.chapIdx = idx; S.mode='lib';
+  var ch = book.chapters[idx];
+  function done(txt){
+    renderReader(book.title + ' — ' + ch.title, txt);
+    S.sentIdx = 0;
+    var pos = loadPos();
+    if (pos && pos.book===book.id && pos.chap===idx && pos.sent>0) S.sentIdx = Math.min(pos.sent, S.paras.length-1);
+    highlight(); savePos();
+    if (autoplay) speakFrom(S.sentIdx);
+  }
+  if (typeof ch.text === 'string') done(ch.text);
+  else {
+    $('nowTitle').innerHTML = 'Đang tải: <b>' + ch.title + '</b>…';
+    fetchChapterText(ch).then(done)
+    .catch(function(){ toast('Không tải được chương này. Kiểm tra mạng rồi thử lại.'); });
+  }
+}
+
+// ================= Kho truyện =================
+var LIB = [];      // truyện có sẵn trên GitHub
+var LOCAL = [];    // truyện người dùng tải lên (IndexedDB)
+// Nguồn kho trực tuyến: app tự lấy danh sách + chương mới từ đây, không cần cài lại app.
+// (Cho phép ghi đè bằng localStorage 'nghe_truyen_libsrc' để kiểm thử.)
+var LIB_BASE = 'https://raw.githubusercontent.com/Thanh-art123/nghe-truyen/main/';
+try { var _ls = localStorage.getItem('nghe_truyen_libsrc'); if (_ls) LIB_BASE = _ls; } catch(e){}
+if (LIB_BASE.slice(-1) !== '/') LIB_BASE += '/';
+function show(id){
+  ['viewLib','viewUp','viewRead'].forEach(function(v){ $(v).classList.toggle('hidden', v!==id); });
+  window.scrollTo(0,0);
+}
+function allBooks(){ return LIB.concat(LOCAL); }
+/* Mục lục v2: books.json là manifest nhỏ {id,title,author,slug,n,toc,chapters:[]},
+   danh sách chương ở toc/<slug>.json nạp lười khi mở cuốn. Bản cũ
+   (chapters đầy đủ trong books.json) vẫn đọc được. */
+function chapCount(b){
+  if (!b) return 0;
+  if (typeof b.n === 'number') return b.n;
+  return (b.chapters || []).length;
+}
+function normalizeBook(b){
+  b.chapters = b.chapters || [];
+  if (typeof b.n !== 'number') b.n = b.chapters.length;
+  if (!b.toc || (b.n > 0 && b.chapters.length === b.n)) b._tocLoaded = true;
+  return b;
+}
+function ensureChapters(b){
+  if (!b || b._tocLoaded || !b.toc) return Promise.resolve(b);
+  if (b._tocPromise) return b._tocPromise;
+  function apply(j){
+    var titles = (j && j.titles) || [], nums = (j && j.nums) || null;
+    var slug = b.slug || b.id;
+    b.chapters = titles.map(function(t, i){
+      return { title: t, file: 'truyen/' + slug + '/chuong-' + (nums && nums[i] != null ? nums[i] : i + 1) + '.txt' };
+    });
+    b.n = b.chapters.length; b._tocLoaded = true;
+    return b;
+  }
+  function ok(r){ if (!r.ok) throw new Error('http ' + r.status); return r.json(); }
+  b._tocPromise = fetch(LIB_BASE + b.toc).then(ok)
+    .catch(function(){ return fetch(b.toc).then(ok); })
+    .then(apply)
+    .catch(function(e){ b._tocPromise = null; throw e; });
+  return b._tocPromise;
+}
+function renderBooks(){
+  var wrap=$('bookList'); wrap.innerHTML='';
+  var books = allBooks();
+  if (!books.length){ wrap.innerHTML='<p class="note">Kho đang trống. Bấm tab “Tải truyện lên” để dán truyện hoặc chọn file .txt — truyện sẽ lưu vào kho trong máy này. Đại Yêu cũng sẽ đưa thêm truyện lên kho sẵn theo link ông chủ gửi.</p>'; return; }
+  books.forEach(function(b){
+    var d=document.createElement('div'); d.className='book';
+    var info=document.createElement('div');
+    var t=document.createElement('b'); t.textContent=b.title;
+    var s=document.createElement('span');
+    s.textContent=chapCount(b) + ' chương' + (b.local ? ' · đã tải lên máy này' : (b.author ? ' · ' + b.author : ''));
+    info.appendChild(t); info.appendChild(s); d.appendChild(info);
+    var row=document.createElement('div'); row.className='btnrow';
+    var btn=document.createElement('button'); btn.className='go'; btn.textContent='Mở ▸';
+    btn.addEventListener('click', function(){ renderChapters(b); });
+    row.appendChild(btn);
+    if (b.local){
+      var del=document.createElement('button'); del.className='del'; del.textContent='🗑';
+      del.addEventListener('click', function(){
+        if (confirm('Xóa truyện “' + b.title + '” khỏi kho trong máy này?')){
+          idbDel(b.id).then(function(){ return refreshLocal(); }).then(function(){ toast('Đã xóa truyện.'); });
+        }
+      });
+      row.appendChild(del);
+    } else {
+      var del2=document.createElement('button'); del2.className='del'; del2.textContent='🗑';
+      del2.addEventListener('click', function(){
+        if (confirm('Xóa truyện “' + b.title + '” khỏi app trên máy này? App sẽ không tự tải truyện này về máy này nữa. Kho online vẫn giữ nguyên, máy khác không bị ảnh hưởng.')){
+          deleteLibBook(b);
+        }
+      });
+      row.appendChild(del2);
+    }
+    d.appendChild(row); wrap.appendChild(d);
+  });
+}
+function renderChapters(b){
+  $('bookList').classList.add('hidden'); $('chapWrap').classList.remove('hidden');
+  $('bookTitle').textContent = b.title;
+  var wrap=$('chapList'); wrap.innerHTML='';
+  if (b.toc && !b._tocLoaded){
+    wrap.innerHTML='<p class="note">Đang tải mục lục…</p>';
+    ensureChapters(b).then(function(){ renderChapters(b); })
+      .catch(function(){ wrap.innerHTML='<p class="note">Không tải được mục lục — kiểm tra mạng rồi thử lại.</p>'; });
+    window.scrollTo(0,0);
+    return;
+  }
+  var pos = loadPos();
+  b.chapters.forEach(function(ch,i){
+    var d=document.createElement('div'); d.className='chap' + (pos && pos.book===b.id && pos.chap===i ? ' now':'');
+    var left=document.createElement('b'); left.textContent=ch.title;
+    d.appendChild(left);
+    if (pos && pos.book===b.id && pos.chap===i && pos.sent>0){
+      var s=document.createElement('span'); s.className='pos'; s.textContent='đang nghe dở ▸'; d.appendChild(s); }
+    d.addEventListener('click', function(){ openChapter(b, i, true); });
+    wrap.appendChild(d);
+  });
+  window.scrollTo(0,0);
+}
+$('btnBackBooks').addEventListener('click', function(){
+  $('chapWrap').classList.add('hidden'); $('bookList').classList.remove('hidden'); });
+$('btnBackLib').addEventListener('click', function(){ show('viewLib'); });
+function refreshLocal(){
+  return idbAll().then(function(list){ LOCAL = list || []; renderBooks(); })
+  .catch(function(){ LOCAL = []; renderBooks(); });
+}
+// Truyện đã xóa trên máy này: ghi nhớ danh sách id để mỗi lần đồng bộ không kéo lại.
+// Chỉ xóa khỏi máy này — kho online vẫn giữ nguyên, máy khác không bị ảnh hưởng.
+function deletedBookIds(){ try { return JSON.parse(localStorage.getItem('nt_deleted_books') || '[]'); } catch(e){ return []; } }
+function isDeletedBook(id){ return deletedBookIds().indexOf(id) >= 0; }
+function deleteLibBook(b){
+  var ids = deletedBookIds();
+  if (ids.indexOf(b.id) < 0){ ids.push(b.id); try { localStorage.setItem('nt_deleted_books', JSON.stringify(ids)); } catch(e){} }
+  (b.chapters || []).forEach(function(c){ if (c.file) try { localStorage.removeItem('nt_ch_' + c.file); } catch(e){} });
+  var pos = loadPos(); if (pos && pos.book === b.id){ try { localStorage.removeItem('nghe_truyen_pos'); } catch(e){} }
+  if (S.book && S.book.id === b.id){ stopSpeak(); S.book = null; S.chapIdx = -1; S.paras = []; }
+  LIB = LIB.filter(function(x){ return x.id !== b.id; });
+  renderBooks();
+  // Báo cho vỏ PC (nếu đang chạy trong app PC) để xóa luôn các file MP3 đã thu của truyện này
+  try { window.parent.postMessage({ type: 'nt-delete-book', id: b.id, title: b.title }, '*'); } catch(e){}
+  toast('Đã xóa “' + b.title + '” khỏi app trên máy này.');
+}
+// Nạp kho sẵn theo 3 lớp, lớp sau mới hơn lớp trước (chỉ nhận khi mới hơn, tránh bản cũ về sau đè bản mới):
+// 1) bản đóng sẵn trong app — mở tức thì, không cần mạng · 2) bản đã đồng bộ lần trước · 3) bản mới nhất trên mạng.
+var _libStamp = -1;
+function setLIB(books, stamp){
+  if (stamp < _libStamp) return;
+  _libStamp = stamp;
+  LIB = (books || []).map(normalizeBook).filter(function(b){ return !isDeletedBook(b.id); });
+  renderBooks();
+}
+fetch('books.json').then(function(r){ return r.json(); }).then(function(j){
+  setLIB(j.books || [], 2);
+}).catch(function(){ setLIB([], 0); });
+try {
+  var _lc = localStorage.getItem('nghe_truyen_lib_cache');
+  if (_lc) setLIB(JSON.parse(_lc), 1);
+} catch(e){}
+fetch(LIB_BASE + 'books.json?ts=' + Date.now(), { cache: 'no-store' })
+.then(function(r){ if (!r.ok) throw new Error('http'); return r.json(); })
+.then(function(j){
+  if (j && j.books && j.books.length){
+    try { localStorage.setItem('nghe_truyen_lib_cache', JSON.stringify(j.books)); } catch(e){}
+    setLIB(j.books, 3);
+  }
+}).catch(function(){});
+refreshLocal();
+
+// ================= Tabs + tải lên =================
+function setTab(up){
+  $('tabLib').classList.toggle('on', !up); $('tabUp').classList.toggle('on', up);
+}
+$('tabLib').addEventListener('click', function(){ setTab(false); show('viewLib'); });
+$('tabUp').addEventListener('click', function(){ setTab(true); show('viewUp'); });
+var upFileTexts = null; // [{name, text}]
+$('upFiles').addEventListener('change', function(){
+  var files = Array.prototype.slice.call(this.files||[]);
+  if (!files.length) return;
+  upFileTexts = [];
+  var pending = files.length;
+  files.sort(function(a,b){ return a.name.localeCompare(b.name, 'vi', { numeric: true }); });
+  files.forEach(function(f, i){
+    var rd = new FileReader();
+    rd.onload = function(){ upFileTexts[i] = { name: f.name, text: String(rd.result||'') };
+      if (--pending === 0) toast('Đã nạp ' + files.length + ' file. Bấm “Lưu vào kho truyện”.'); };
+    rd.readAsText(f);
+  });
+});
+function buildUploadBook(){
+  var title = $('upTitle').value.trim();
+  var chapters = null;
+  if (upFileTexts && upFileTexts.length){
+    if (!title) title = upFileTexts[0].name.replace(/\.txt$/i,'');
+    if (upFileTexts.length === 1) chapters = splitChapters(upFileTexts[0].text);
+    else chapters = upFileTexts.map(function(f, i){
+      return { title: f.name.replace(/\.txt$/i,'') || ('Chương ' + (i+1)), text: f.text }; });
+  } else {
+    var txt = $('upText').value;
+    if (txt.trim().length < 20) return null;
+    if (!title){ var first = txt.trim().split(/\n/)[0].trim(); title = first.slice(0, 60) || 'Truyện chưa đặt tên'; }
+    chapters = splitChapters(txt);
+  }
+  return { id: 'up-' + Date.now(), title: title, author: '', local: true, chapters: chapters };
+}
+$('btnSaveUp').addEventListener('click', function(){
+  var book = buildUploadBook();
+  if (!book){ toast('Hãy dán nội dung truyện hoặc chọn file .txt trước.'); return; }
+  idbPut(book).then(function(){
+    return refreshLocal();
+  }).then(function(){
+    toast('Đã lưu “' + book.title + '” vào kho (' + book.chapters.length + ' chương) 💾');
+    $('upText').value=''; $('upTitle').value=''; upFileTexts=null; $('upFiles').value='';
+    setTab(false); show('viewLib');
+  }).catch(function(){ toast('Lưu không được — bộ nhớ trình duyệt có thể đã đầy.'); });
+});
+$('btnHearNow').addEventListener('click', function(){
+  var book = buildUploadBook();
+  if (!book){ toast('Hãy dán nội dung truyện hoặc chọn file .txt trước.'); return; }
+  stopSpeak(); openChapter(book, 0, true);
+});
+// Cầu nối cho bản PC (Electron): cho phép thanh công cụ PC lấy chương đang nghe để tải MP3.
+// Trên web/điện thoại không ai gọi tới, vô hại.
+window.NT_API = {
+  current: function(){
+    if (!S.book || S.chapIdx == null || !S.paras || !S.paras.length) return null;
+    return { name: S.book.title + ' - ' + S.book.chapters[S.chapIdx].title, text: S.paras.join(' '), sentences: S.paras.slice() };
+  },
+  bookTitle: function(){ return S.book ? S.book.title : ''; },
+  chapters: function(){
+    if (!S.book) return [];
+    return S.book.chapters.map(function(c){
+      return { title: c.title, file: (typeof c.text === 'string') ? null : c.file, text: (typeof c.text === 'string') ? c.text : null };
+    });
+  }
+};
+// Giữ màn hình không tắt khi đang đọc (nếu máy hỗ trợ)
+document.addEventListener('visibilitychange', function(){
+  if (S.playing && document.visibilityState==='visible' && navigator.wakeLock){
+    navigator.wakeLock.request('screen').catch(function(){});
+  }
+});
+// Đăng ký service worker (để cài thành app thật + nghe offline phần đã tải)
+if ('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(function(){}); }
+setInterval(function(){ // Chrome Android hay tự ngắt utterance dài — watchdog nối lại
+  if (ENGINE === 'web' && S.playing && !speechSynthesis.speaking && !speechSynthesis.pending){
+    if (S.sentIdx < S.paras.length) speakFrom(S.sentIdx);
+  }
+}, 4000);
+</script>
+</body>
+</html>
