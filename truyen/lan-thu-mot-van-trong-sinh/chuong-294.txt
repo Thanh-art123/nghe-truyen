@@ -1,0 +1,57 @@
+Chương 294. Một cái đẳng thức uy lực
+
+Chương 294; Một cái đẳng thức uy lực
+Cùng lúc đó, tại cách Bằng Thành vịnh số 1 chỉ có không đến một cây số Đông Hải quốc tế căn hộ cái nào đó trong phòng.
+Trong phòng có hơn mười cái công tác nhân viên, đang nghe nghe lén thiết bị bên trong truyền đến nói.
+Từ Trần Lạc xuất hiện tiến vào Tô Thi Lâm gian phòng, mãi cho đến hắn nói ra có P đối với NP vấn đề giải pháp, bên trong cả gian phòng mười mấy người đều yên lặng xuống tới.
+"Lập tức liên hệ Bằng Thành vịnh vật nghiệp người tra người này là ai!"
+"Vâng, Vương Xử!"
+Một người sau khi chào, lập tức vội vàng rời khỏi phòng.
+"Tiểu Văn, cái này P đối với NP vấn đề, rốt cuộc là thứ gì. Ta lần trước nghe ngươi nói nửa ngày, vẫn là như lọt vào trong sương mù."
+Vương Xử tuổi chừng ngoài ba mươi, hai mắt sáng ngời có thần, nhìn qua khí vũ phi phàm.
+Hắn phân phó xong người kia sau đó, ánh mắt đã chuyển hướng một cái hơn hai mươi tuổi người trẻ tuổi.
+Tiểu Văn nghe vậy lập tức liền cung kính nói ra, "Vương Xử, vấn đề này sớm nhất là New York la đức đảo bên trên Kurei số học sở nghiên cứu nói ra, bọn hắn là một nhà tận sức tại truyền bá số học phi lợi nhuận cơ cấu.
+Bọn hắn nổi danh nhất là dưới cờ Thiên Hi kỹ thuật thưởng, bọn hắn hướng có thể giải quyết thế giới bên trên bảy đại khó khăn nhất một vấn đề bất luận kẻ nào cung cấp 100 vạn tiền thưởng, P đối với NP vấn đề chính là một trong số đó.
+Dùng đơn giản nhất nói đến nói, P đối với NP nói là, phải chăng mỗi cái có thể tại tính toán trên máy nghiệm chứng giải thích quyết phương pháp vấn đề, cũng có thể mượn nhờ máy tính rất nhanh giải quyết đi ra.
+Nghe lên rất đơn giản, nhưng trên thực tế không phải, nó là khó giải chi mê, một chút số học, vật lý cùng máy tính phương diện chuyên gia đến nay đều không có biện pháp giải quyết nó.
+Cho tới bây giờ đã qua tám năm, cơ hồ tất cả nghiên cứu vấn đề này chuyên gia đều tuyên bố thất bại, đây dẫn đến bây giờ không có một cái nào nhà số học, nhà vật lý học hoặc là máy tính nhà khoa học tin tưởng P thật tương đương NP."
+Vương Xử vẫn là một mặt đau đầu biểu tình, "Ngươi nói quá phức tạp đi, chúng ta cùng ngươi không giống nhau, học không phải máy tính chuyên nghiệp, ngươi dùng đơn giản phương thức giải thích một chút."
+Không chỉ Vương Xử là như thế này cảm giác, trong phòng những người khác cũng đều là một mặt mờ mịt, hiển nhiên không để ý tới giải Tiểu Văn nói tới.
+Tiểu Văn suy nghĩ một chút, hắn lần nữa mở miệng nói, "Vậy ta nói lại đơn giản một điểm, cái này P đối với NP vấn đề trên thực tế nói là, phát ra vấn đề một cái giải, bình thường so nghiệm chứng một cái đứng yên giải thời gian tiêu phí muốn bao nhiêu cỡ nào.
+Ví dụ như một người nói cho ngươi, 1371 7421 có thể viết thành hai cái nhỏ bé đếm tích số, ngươi khả năng không biết là có hay không hẳn là tin tưởng hắn.
+Nhưng là nếu như hắn nói cho ngươi, nó có thể phân giải làm 3607 ngồi lên 3803, như vậy ngươi liền có thể dùng một cái máy tính rất dễ dàng nghiệm chứng đây là đúng.
+Trong quá trình này, nghiệm chứng đáp án quá trình so phát ra vấn đề giải liền thực sự nhanh hơn nhiều.
+Thế là liền có ít học gia phỏng đoán, phải chăng loại vấn đề này, tồn tại một cái xác định tính phép tính, có thể tại đa thức thời gian bên trong, trực tiếp tính ra hoặc là tìm kiếm ra chính xác đáp án, đây chính là trứ danh P phải chăng tương đương NP vấn đề."
+Vương Xử đám người nghe xong cảm giác vẫn còn có chút được vòng, hắn bất đắc dĩ thở dài, "Ngươi vẫn là trực tiếp nói cho chúng ta biết, giải quyết vấn đề này, đến cùng có chỗ tốt gì a."
+Tiểu Văn trên mặt xuất hiện một vệt cực kỳ hướng tới biểu tình, hắn chậm rãi mở miệng nói, "Nếu như P=NP, vậy sẽ là một cái nghĩ đến đáp án cùng nghiệm chứng đáp án cần thiết thời gian tương đương thế giới.
+Tất cả mật mã đem rất dễ dàng bị phá giải, rất nhiều quấy nhiễu mọi người số học vấn đề sẽ có biện pháp được giải quyết.
+Trọng yếu nhất là, nó có thể dùng tất cả hiện đại mã hóa phương pháp đều mất đi hiệu lực, phối hợp tương ứng phần mềm, ngươi liền có thể xâm nhập thế giới bên trên tất cả hệ thống, dù ai cũng không cách nào ngăn cản ngươi.
+Chỉ cần người kia lại tinh thông máy tính học, vậy hắn sẽ trở thành toàn bộ thế giới lợi hại nhất hacker, không có bất kỳ người nào có thể ngăn cản.
+Hắn có thể dễ như trở bàn tay hack vào tồn trữ cùng ghi chép màn hình giám sát ổ cứng, đồng thời tùy ý sửa chữa phía trên thời gian đâm, sản xuất không ở tại chỗ chứng cứ.
+Hắn còn có thể dễ như trở bàn tay hack vào hệ thống ngân hàng, đem bọn hắn tiền từng chút từng chút trộm mất, mà không bị bọn hắn phát giác."
+Gian phòng bên trong tất cả người đều tại thời khắc này bị sợ ngây người, hiển nhiên ai cũng không ngờ tới điểm này.
+"Đây chính là một cái đẳng thức, làm sao khả năng lợi hại như vậy?"
+Vương Xử một mặt kinh ngạc nhìn Tiểu Văn, hiển nhiên vẫn là thật không dám tin tưởng hắn nói tới.
+Tiểu Văn lắc đầu, "Vương Xử, ta cũng không phải là nói chuyện giật gân, sự thật thật là như thế.
+Cái gọi là mã hóa đó là thiết lập một chút rất khó vấn đề, từ đó để máy tính vô pháp giải ra, mà giải quyết P đối với NP vấn đề, ngươi liền có thể rất nhanh sàng chọn xong tất cả kết quả từ đó phá giải mật mã.
+Như vậy, ngươi liền có thể tùy ý ra vào thế giới lên bất luận cái gì một đài server, nó là một thanh vạn năng chìa khoá, đồng thời cũng là sáng tạo vạn năng chìa khoá chìa khoá.
+Khi ngươi có cái này phương pháp giải quyết, ngươi chỉ cần biên soạn tương ứng dấu hiệu đến vận dụng nó, thế giới giả tưởng liền đều ở ngươi trong lòng bàn tay.
+Nếu như người kia thật đã chứng minh vấn đề này, sẽ cho con số bảo an ngành nghề mang đến mang tính cách mạng cải biến!"
+Vương Xử thần sắc bỗng nhiên biến đổi, "Đây có phải hay không là ý vị này, nếu như hắn nguyện ý, thậm chí có thể xâm lấn chúng ta hệ thống?"
+Tiểu Văn sắc mặt nghiêm túc nhẹ gật đầu, "Phải, không chỉ chúng ta hệ thống, trên đời này bất kỳ quốc gia nào an toàn bộ cửa hệ thống đối với hắn đến cùng nhà mình cửa sau một dạng, có thể tới đi tự nhiên!"
+"Vậy ngươi cảm thấy hắn giải quyết vấn đề này có độ tin cậy cao bao nhiêu?"
+Tiểu Văn thần sắc có một chút chần chờ, "Vương Xử, ta đến bây giờ cũng không dám tin tưởng có người thật có thể giải quyết vấn đề này, bởi vì ở phương diện này đã có thật nhiều toàn cầu đỉnh cấp chuyên gia nghiên cứu qua, đều không thể chứng minh P=NP.
+Nhưng là loại chuyện này, tình nguyện tin là có, không thể tin là không."
+Vương Xử mắt sáng lên, lập tức hạ lệnh, "Nói cho Ngô giáo sư, nhớ kỹ người kia tướng mạo, nhất định phải xác định hắn là có hay không có vấn đề kia giải pháp!"
+"Vâng, Vương Xử!"
+Một cái công tác nhân viên lập tức bắt đầu cầm lên trên bàn thiết bị, bắt đầu hướng tại Tô Thi Lâm căn hộ bên trong cái kia trung niên nam tử truyền đạt chỉ lệnh.
+Chỉ chốc lát sau, vừa nhận được mệnh lệnh rời phòng người lại vội vàng trở lại phòng bên trong, cấp tốc báo cáo nói, "Vương Xử, người kia gọi Trần Lạc, là hôm nay mới chuyển vào số 7 công quán, Trương gia người vừa rồi đem ngôi biệt thự kia sang tên cho hắn."
+"Liền một cái tên?"
+Vương Xử nhíu mày, hiển nhiên cảm thấy có chút bất mãn.
+Cái kia người nói gấp, "Bởi vì hôm nay vừa rồi vào ở, tin tức đều còn chưa tiến hành đăng ký, vật nghiệp người cũng không dám đi chủ động muốn. Ta đã sắp xếp người đi liên hệ Trương gia người, hẳn là rất nhanh liền có thể cầm tới hắn tư liệu."
+Vương Xử lúc này mới nhẹ gật đầu, tựa hồ cảm thấy dạng này mới đúng.
+"Mặt khác, vừa rồi nhận được tin tức, hư hư thực thực CIA, MI6, F SB còn có Mossad người đều tại Bằng Thành xuất hiện."
+Vương Xử nghe vậy bỗng dưng cười lạnh một tiếng, "Thế giới tứ đại tổ chức tình báo đều tới, xem ra Tô Thi Lâm danh sách kia sức hấp dẫn rất lớn sao.
+Hừ, đã đến, chúng ta tự nhiên tận tận tình địa chủ hữu nghị, hảo hảo chiêu đãi một chút bọn hắn, không thể để cho người ta tay không trở về.
+Cho lạnh hạo mệnh lệnh, những cái kia ngoại quốc gián điệp nếu như xuất hiện ở Tô Thi Lâm xung quanh, ta liền lấy hắn đầu làm cầu để đá."
+"Vâng!"

@@ -1,0 +1,129 @@
+Chương 104: Tứ phía nở hoa
+
+Chương 104; Tứ phía nở hoa
+
+Bữa tiệc bên trên, Cảnh Khâm Minh lại nói; "Kỳ thật ta đọc đại học khoa học và công nghệ điện tử Trung Quốc sớm nhất là muốn làm một cái mình trò chơi, ta đề cương luận văn chính là cái này, chỉ tiếc sau khi ra ngoài liền không có cái kia thời gian, Lưu ca để cho ta giúp hắn làm máy tính trải, gần đây bận việc ghê gớm!"
+
+Vương Thước Vĩ liền nói; "Đúng, ta xem qua Trạch Trạch trò chơi lên kế hoạch, vẫn rất có ý tứ. Không tin Trạch Trạch ngươi cho Trương Thần nhìn!"
+
+Còn có thể nhìn cái gì?
+
+Trương Thần sững sờ, kết quả nhìn thấy Cảnh Khâm Minh liền đi lấy treo ở trên ghế đẩu cái kia màu đen tay nải, hắn xa nhà đều sẽ lưng như thế một cái đen tay nải, cái này đại khái cũng là lúc này rất nhiều hơn Ban tộc phù hợp, đồ lao động áo, túi đeo chéo.
+
+Hắn đem tay nải mở ra, lấy ra bên trong một cái sổ ghi chép, mở ra, phía trên lít nha lít nhít viết rất nhiều số liệu cùng tư duy đạo bức tranh, từng tờ từng tờ, cũng có rất nhiều số liệu chỉ lệnh ký hiệu, Trương Thần đời trước cũng là khoa máy tính tốt nghiệp, xem hiểu một chút cũng không khó.
+
+"Trong này có đại học ta đến bây giờ suy nghĩ thật là nhiều pháp, trước kia trung học phổ thông lúc đánh Tam quốc chí, đang đi học đi học liền không có biện pháp, liền làm cái vở, đem các loại bài binh bố trận thành trì cho vẽ lên đi, tại trên lớp học mô phỏng chiến đấu, đắm chìm vô cùng, về sau cái thói quen này liền dưỡng thành, đọc đại học khoa học và công nghệ điện tử Trung Quốc, cũng là nghĩ làm trò chơi, viết một chút kịch bản gốc, vận hành cái giản dị. Phía trên này là ta nghĩ một chút cái ba nước loại trò chơi. Đây là cái vai trò đóng vai, lại dung hợp ba nước vô song một chút cách chơi."
+
+Trương Thần lật ra bút ký trang mới nhất, nhìn thấy số trang bên trên viết một chút bút ký; "// võ tướng điểm nộ khí tích lũy phép tính "
+
+"void UpdateAnger(int damage){
+
+if(damage 100)currentAnger+=(damage*0.5);
+
+if(currentAnger= 100)TriggerSkill( "Vô song ");
+
+} "
+
+Vương Thước Vĩ hợp thời nói; "Xem đi, trước kia ta luôn cảm thấy không biết muốn làm gì, nhưng bây giờ quen biết Trạch Trạch bọn hắn, ta cũng muốn làm trò chơi, làm một cái mình trò chơi."
+
+Trương Thần nhìn xem cái này chút bút ký, đang nghe Vương Thước Vĩ nói, trong lòng cái này dời sông lấp biển, khá lắm, hóa ra đời trước các ngươi chính là cùng một chỗ làm trò chơi, sau đó thua lỗ mấy chục triệu đúng không!?
+
+Ở kiếp trước Vương Thước Vĩ cũng có cuộc sống của mình, cùng Trương Thần cũng không phải mỗi ngày như hình với bóng, chỉ là bản thân quỹ tích liền có chỗ cải biến, hắn là lúc nào gặp gỡ Trạch Trạch đám người này, cũng không biết, có lẽ chính là như vậy, Vương Thước Vĩ dạng này đi quán Internet thời điểm liền làm quen, chỉ là không có cùng hắn Trương Thần nói qua. Hoặc là nói tốt nghiệp cấp ba phía sau chuyện, sau đó hắn đi quán Internet quen biết Cảnh Khâm Minh ba người, dù sao Cảnh Khâm Minh bọn hắn phạm vi hoạt động là ở chỗ này.
+
+Trương Thần nghĩ thầm may mắn lúc này gặp được ta, bằng không về sau các ngươi một đám người may mà quần đều không thừa.
+
+Bất quá Trương Thần lòng dạ biết rõ Vương Thước Vĩ là không có mấy chục triệu, trước mắt mấy người cũng không giống là có thể kiếm ra đến, như vậy chỉ có thể nói bọn hắn khẳng định thành công qua, chỉ là về sau khả năng đạp sai, áp sai bảo.
+
+Tình huống như vậy cũng liền sáng suốt, trước mắt Cảnh Khâm Minh mấy người là có năng lực.
+
+Trương Thần liền nói; "Kỳ thật ta cũng ưa thích thiết kế trò chơi, cùng ngươi cũng như thế! Ta cũng ưa thích cầm mỹ thuật vở tô tô vẽ vẽ!"
+
+Vương Thước Vĩ làm chứng; "Là cái này bộ dáng, trung học cơ sở thời điểm tại Trương Thần nhà, hắn liền thường xuyên phát minh một chút cái gọi là 'Trò chơi' quá quan rpg loại kia, cùng ta chơi, có tu tiên, có võ hiệp!"
+
+"Vậy chúng ta xem như nghĩ đến cùng nhau đi! Ngươi có hứng thú hay không, về sau mọi người cùng nhau làm cái này! Bằng vào đầu óc của ngươi, hẳn là có rất nhiều sáng ý!" Cảnh Khâm Minh nói ra. May mắn mà có Vương Thước Vĩ cái này vai phụ, đương nhiên cũng có Trương Thần biểu hiện ra năng lực, Cảnh Khâm Minh, Tạ Vũ, La Thành Nhạc đối mời Trương Thần gia nhập đoàn thể cũng đã là cầu còn không được.
+
+"Có thể, ta ngược lại thật ra có ý nghĩ mới." Trương Thần liền đem Cảnh Khâm Minh vở lấy tới, dùng bút ở phía trên thêm thêm viết viết, vừa nói, vừa vẽ phác thảo, đại khái nói rồi cái bản kế hoạch.
+
+Đợi đến nói xong, bên này Cảnh Khâm Minh, Tạ Vũ, La Thành Nhạc ba cái người nhịn không được tán thưởng; "Cái ý tưởng này tốt!"
+
+"Tương lai đều là game online, hiện tại game offline xác thực rất khó, với lại bên trong dung lượng quá lớn, không phải chúng ta mấy người này có thể làm ra. Nhưng là website trò chơi xuất phát, vậy liền không đồng dạng." Cảnh Khâm Minh nghĩ nửa ngày sau gật đầu.
+
+"Cái này website trò chơi, thật có thể được?" Tạ Vũ hỏi.
+
+"Website trò chơi khai phát chu kỳ ngắn, chi phí thấp." La Thành Nhạc phân tích, "Nếu như muốn làm trò chơi, đây quả thật là thích hợp chúng ta."
+
+Cảnh Khâm Minh nói; "Có thể dùng Flash, Java hoặc ASP/PHP tạo dựng, phải xử lý đại lượng dị bước lẫn nhau, nhưng áp dụng PHP+MySQL sau cùng cơ cấu, đằng trước sử dụng Flash thực hiện động thái phủ lên. Kỹ thuật bên trên thực hiện không khó."
+
+Tạ Vũ hưng phấn nói; "Ta cảm giác chúng ta đi theo liền có thể làm!"
+
+"Trước tiên có thể thử một chút, ta hôm nay ban đêm dựng cái dàn giáo. . ." Cảnh Khâm Minh nói, bất quá mặt thoáng chua xót, "Liền là muốn thức đêm!"
+
+Vương Thước Vĩ thì là nhìn về phía Trương Thần; "Ngươi chừng nào thì ý nghĩ, làm sao không nói với ta?"
+
+Trương Thần nói; "Ngươi trước kia không phải liền là trực tiếp tới nhà ta chơi phải không, còn muốn nói gì với ngươi ý nghĩ."
+
+"Đó là trung học cơ sở thời điểm sự tình. Bất quá cũng thế, chúng ta rất lâu không có như thế thiết kế qua trò chơi, hiện tại ngươi ý nghĩ cũng thăng cấp, càng thành thục hơn! Không tệ không tệ!" Vương Thước Vĩ miệng đầy tán thưởng.
+
+Trương Thần nói; "Cụ thể bên sản xuất mặt không vội, trước tiến hành giai đoạn trước lên kế hoạch đi, trước viết cái dàn giáo đi ra, dù sao hôm nay chỉ là trí nhớ va chạm."
+
+"Cái này ta thích nhất. Vậy chúng ta đến lúc đó liền qq bên trên đụng!" Cảnh Khâm Minh nói. Ba người bọn họ mặc dù không có minh xác nghe ai, nhưng Cảnh Khâm Minh tính cách sinh động nhất, xem như trong ba người. Rất nhiều chuyện liền có thể đánh nhịp quyết định.
+
+Một đám người bữa tiệc thoải mái thỏa thích trò chuyện, định ra một cái hạng mục, đều vui mừng mà tán.
+
+Trương Thần cho bọn hắn ra kế hoạch là thiết kế một cái sách lược loại chiến tranh website trò chơi, dù sao bọn hắn bọn này mới thành lập đoàn đội, bằng vào yêu quý bắt đầu đoàn thể, nói muốn tiến hành một cái đại chế tác gì đó, cơ bản không khả năng.
+
+Với lại tương lai là game online thời đại, động một tí đầu nhập chính là mấy chục triệu, chuyên nghiệp trò chơi đoàn đội, cái này chút căn bản không thích hợp bọn hắn đến dựng đài tử.
+
+Nhưng nếu như có thể đem "Lên kế hoạch chế tác một cái kẻ yêu thích cấp bậc game online" xem như mục tiêu, đây chính là một cái tốt nhất đường ra.
+
+Một cái website trò chơi chế tác khai phát hay là bọn hắn có thể làm đạt được, với lại nếu như đầu nhập tài chính, Trương Thần hiện tại dựa vào chính mình cũng chịu đựng được. Mấu chốt nhất là, hắn biết rõ đây là có thị trường.
+
+Không nói kiếm lời lớn, lừa một khoản tiền vẫn là không có vấn đề, dưới mắt liền có Cảnh Khâm Minh dạng này đoàn thể, mang theo bọn hắn đi đến một đầu chinh phạt con đường, nhớ tới cũng là có chút đốt chuyện.
+
+Mà Trương Thần biết tương lai lửa nóng nhất trò chơi không ai qua được 《 truyền kỳ 》 đám lửa này trực tiếp mang phát hỏa quán Internet chuỗi ngành công nghiệp, hậu thế thống kê nóng nảy nhất lúc, cả nước nickname có một phần ba đều chơi qua trò chơi này, có người vô số cái thâu đêm suốt sáng cày quái cày đồ, cũng trực tiếp đem long trọng đưa lên Trung Quốc internet cự đầu, thậm chí ra đời trẻ tuổi nhất nhà giàu nhất.
+
+Trương Thần đương nhiên không có biện pháp can thiệp trò chơi này, bất quá trò chơi này mang tới phong trào là một thanh gió Đông, chính mình có thể để trước mắt tiểu đoàn thể, mượn cái này gió Đông lên đường.
+
+. . .
+
+. . .
+
+Trần Dục được nhận đến công ty Trương Trung Hoa thời điểm, vẫn còn có chút câu nệ. Hắn bị điều đến phòng hồ sơ, toàn bộ công ty Nam Quang đều mọi người đều biết.
+
+Hắn là chính thống chiêu nhập sinh viên, cha là công ty Nam Quang nhà máy thiết bị huyện Bi công nhân cũ, bởi vì nhà mình con trai tiến vào tổng bộ, lão tử tại gia thuộc lâu đơn giản đều là mở mày mở mặt, lúc ấy Trần Dục làm tới tổng công ty tổng giám đốc trợ lý, thật nhiều người ngày lễ ngày tết còn sẽ tới trong nhà hắn cho tặng lễ, từng cái đều nói chính là dễ nghe lời nói.
+
+Nhưng theo Trần Dục tại công ty Nam Quang chuyện truyền tới, truyền về cha hắn lỗ tai bên này, quê nhà thảo luận cũng đều là Trần Dục đứa bé này đáng tiếc, vốn là tổng giám đốc trợ lý vị trí, kết quả đứng sai đội, bị đày đi.
+
+Trần Dục cùng cha mình gọi điện thoại thời điểm, nghe được cha ở bên kia thở dài thở ngắn, nói xong; "Ngươi làm sao hồ đồ như vậy!" Trong lòng của hắn cũng không chịu nổi.
+
+Kỳ thật hắn cũng rất muốn nói, chính mình cái này cái gọi là tổng giám đốc trợ lý, kỳ thật còn có bảy tám người, thuộc về văn thư đoàn, hậu cần, không phải những người kia nghĩ cảnh tượng như vậy, đương nhiên, cũng xác thực có thể cùng lãnh đạo có tiến một bước quan hệ cá nhân cơ hội.
+
+Nhưng hắn trên bản chất cũng chính là nghĩ cẩn trọng làm việc, người một nhà đều là Nam Quang người, cha hắn cũng bởi vì hắn cái này tại tổng bộ thân phận tương đương kiêu ngạo. Chỉ là hiện tại liền xem như bị đày đi, hay là bởi vì hắn giúp Trương Trung Hoa, nhưng hắn người đối công ty Nam Quang vẫn rất có tình cảm, cho nên đã quyết định chủ ý, dù là Trương Trung Hoa mời chào hắn gia nhập công ty của hắn, Trần Dục cũng là sẽ không rời đi công ty Nam Quang.
+
+Dù là hắn chính là tại phòng hồ sơ làm việc vặt, Chu Bình những người kia cũng không có khả năng chèn ép hắn cả một đời, hắn tin tưởng sớm muộn có một ngày sẽ bình định lập lại trật tự, hắn có thể dựa vào chính mình năng lực một lần nữa trở lại mình nên đi cương vị.
+
+Cho nên Trương Trung Hoa để hắn đến thời điểm, Trần Dục vẫn là uyển chuyển nói rõ ý nghĩ của mình, Trương Trung Hoa ngược lại là cười để hắn tới xem một chút, nói không có ý định đào hắn rời đi.
+
+Thế là Trần Dục liền đến Trương Trung Hoa cái kia tại phụ cận văn phòng công ty khoa học kỹ thuật Thần Quang, kết quả hôm nay tới thời điểm, hắn không nghĩ tới Trương Trung Hoa dẫn hắn dưới lầu ăn mặt, sau đó liền gọi xe đi đến ủy ban nhân dân thành phố.
+
+Tại một phen thông báo dẫn dắt về sau, đi tới ủy ban nhân dân thành phố phòng họp số 3.
+
+Bàn gỗ lim dài bên trái, ngồi một chút hành chính áo jacket cùng tây trang người, Trần Dục cùng Trương Trung Hoa, cùng mấy cái nắng sớm khoa học kỹ thuật đoàn đội nhân viên ngồi tại đối diện với của bọn hắn.
+
+Trong không khí có trà Long Tỉnh cái chủng loại kia thấm vào ruột gan hương thơm và văn kiện mực in vị.
+
+Rất rõ ràng, đây là một cái chính phủ hội nghiên cứu và thảo luận.
+
+Về sau Trần Dục liền bị người ở chỗ này sĩ cùng thảo luận nội dung cho chấn kinh.
+
+Ở đây nhân sĩ; Đương nhiệm Dung Thành phó thị trưởng Hề Minh Vinh. Ủy ban cải cách và phát triển phó chủ nhiệm Vương Thế Kiệt. Cục trưởng cục quản lý sở hữu tài sản của ủy ban quản lý vốn nhà nước Triệu Chấn Quốc. Tập đoàn đầu tư công nghiệp Dung Thành chủ tịch Tần Kiếm.
+
+Bình thường đều thuộc về Trần Dục tại các loại trường hợp nhìn thấy tại trên đài cao tuyên truyền giảng giải cùng cắt băng nhân vật.
+
+Bây giờ liền ngồi tại đối diện với của bọn hắn.
+
+Chính phủ nhân viên công tác phát tại bọn họ mỗi người trên tay văn bản tài liệu, ngoại trừ một chút tinh thần cương lĩnh bên ngoài, trọng yếu nhất nghiên cứu và thảo luận tiêu đề là..《 liên quan tới FD 29 ống tia âm cực kỹ thuật độc quyền chất áp đầu tư bỏ vốn cùng thành lập công ty TNHH khoa học kỹ thuật Thần Quang Hiển chiến lược phương án 》.
+
+Trần Dục nhãn cầu lập tức trừng lớn!
+
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

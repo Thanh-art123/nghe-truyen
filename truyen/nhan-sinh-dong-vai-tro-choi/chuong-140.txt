@@ -1,0 +1,158 @@
+Chương 139: Chuyên gia khó khăn trầm trọng đả kích
+
+Trò chơi ban đầu đoạn nội dung này, độ khó tương đương thấp, có thể nhìn thành là dạy học cửa ải, chủ yếu để người chơi quen thuộc các loại parkour thao tác.
+ 
+ Nhưng Lưu Lương rất nhanh liền ý thức được không thích hợp.
+ 
+ Cái này bình đài làm sao rõ ràng so với trước phổ thông độ khó cao một đoạn?
+ 
+ Cái này nhảy vọt khoảng thời gian làm sao như thế lớn? Ta thật có thể nhảy qua đi sao?
+ 
+ Cái này leo núi lộ tuyến làm sao cùng trước đó so sánh rõ ràng dài ra..
+ 
+ Móa! Lại rớt xuống!
+ 
+ Lưu Lương đều bối rối, cũng còn không có gặp cái kia mới gặp giết Zombie đâu, chỉ là cùng những này lộ tuyến bên trong chướng ngại chống lại, hắn liền dễ dàng rơi xuống năm sáu lần, ở chỗ này đã bỏ ra nửa giờ, cũng như cũ chưa thể tiến vào xuống một cái bình đài.
+ 
+ "Không thích hợp a?
+ 
+ "Tốt a, nhìn chuyên gia khó khăn tăng lên xác thực không nhỏ, bất quá khả năng cũng chính là vừa mới bắt đầu không thích ứng.
+ 
+ "Chờ quen thuộc loại này parkour tiết tấu, đằng sau hẳn là cũng nhanh."
+ 
+ Tại loại này tín niệm chống đỡ dưới, Lưu Lương cắn răng tiếp tục kiên trì.
+ 
+ Kết quả, thật vất vả gặp được cái thứ nhất Zombie, cũng chính là tục xưng "Khuyên lui ca" về sau, hắn triệt để không kìm được.
+ 
+ Cái này mẹ nó không phải chuyên gia gì độ khó a, cái này mẹ nó căn bản chính là khác một trò chơi a!
+ 
+ Cùng trước đó thông thường độ khó khác nhau cũng quá lớn!
+ 
+ Cái này đã không chỉ là độ khó vấn đề gia tăng.
+ 
+ Kỳ thật đối với developer mà nói, chuyên gia độ khó so với thông thường độ khó chỉ làm ra hai cái cải biến, cái thứ nhất là hủy bỏ động thái độ khó, tất cả mọi người lấy ngầm thừa nhận độ khó khăn nhất tiến hành du ngoạn; thứ hai là có thể tự do thông thường bản đồ cùng ngẫu nhiên bản đồ.
+ 
+ Kỳ thật bình thường tới nói, nếu như người chơi trong lòng có chút số lời nói, đều hẳn là trước tuyển thông thường bản đồ chạy một lần chuyên gia độ khó.
+ 
+ Chờ đặc biệt thuần thục về sau, suy nghĩ thêm ngẫu nhiên bản đồ.
+ 
+ Nhưng không nghĩ tới chạy xong thông thường độ khó về sau, những này các dẫn chương trình tất cả đều lòng tự tin bành trướng, đám fan hâm mộ lại một châm ngòi thổi gió, liền tất cả đều không kịp chờ đợi lựa chọn chuyên gia độ khó, ngẫu nhiên bản đồ tiến hành du ngoạn.
+ 
+ Thoáng một cái liền lọt vào vô địch hố sâu!
+ 
+ Lưu Lương lúc này chính là như vậy trạng thái, mà bây giờ hắn nghĩ đổi lại cố định bản đồ, hiển nhiên không thể nào, khán giả căn bản sẽ không đồng ý.
+ 
+ Cũng chỉ có thể kiên trì tiếp tục chạy xuống đi.
+ 
+ Mà đối với người chơi tới nói, chuyên gia độ khó so với phổ thông khó khăn cải biến cũng không phải một chút điểm.
+ 
+ Đầu tiên là parkour độ khó tăng lên.
+ 
+ Nguyên bản người chơi nếu có nhược điểm, tỉ như có chút người chơi leo núi không được, có chút người chơi không quen nhảy xa.. Những này nhược điểm, trên cơ bản cũng sẽ ở động thái độ khó hạ được bù đắp.
+ 
+ Người chơi một lần không nhảy qua được đi, hai lần không nhảy qua được đi, nhưng chỉ cần rơi xuống mấy lần, tổng cũng có thể nhảy qua đi.
+ 
+ Phương diện này là bởi vì người chơi tại lần lượt nếm thử bên trong đúng là trở nên mạnh hơn một chút, nhưng nguyên nhân trọng yếu hơn ở chỗ, động thái độ khó sẽ rất nhỏ rút ngắn chướng ngại khoảng cách, để người chơi lại càng dễ thành công.
+ 
+ Mà về sau người chơi nhảy vọt, động thái độ khó trên cơ bản cũng sẽ ghi chép tương ứng số liệu, để người chơi vẫn như cũ có thể tại có thể tiếp nhận số lần bên trong nhảy vọt thành công.
+ 
+ Kể từ đó, trò chơi tương đương với đền bù người chơi nhược điểm, mà người chơi không ý thức được điểm này.
+ 
+ Đến chuyên gia độ khó, một cái nhược điểm cũng đủ để đem người chơi thẻ đến chết, không công khắc nhược điểm, căn bản là không qua được bậc cửa này.
+ 
+ Tiếp theo, Zombie AI cũng tăng lên.
+ 
+ Trước đó đang động thái khó khăn ảnh hưởng dưới, nếu như người chơi lặp đi lặp lại bị một cái nào đó Zombie hoặc là máy móc Liệp sát giả công kích, như vậy động thái độ khó sẽ hơi điều chỉnh một chút cái này Zombie hành động tốc độ cùng công kích dục vọng, điều chỉnh sẽ không rất lớn, nhưng đối người chơi thể nghiệm tới nói lại đủ để sinh ra chất biến.
+ 
+ Bây giờ không có động thái độ khó, mặc kệ tại đặc biệt Zombie hoặc là máy móc Liệp sát giả trên tay rơi xuống bao nhiêu lần, bọn chúng cũng sẽ không thủ hạ lưu tình, đối người chơi tới nói, thì càng là hỏng mất.
+ 
+ Ngươi tại thông thường độ khó bên trong không phải như vậy a!
+ 
+ Lần nữa, liền ngay cả tìm ra lời giải độ khó cũng đều tăng lên.
+ 
+ Nguyên bản thông thường độ khó bên trong đều là cơ sở tìm ra lời giải hình thức, trên cơ bản các người chơi chỉ cần hơi động một chút đầu óc, rất nhanh liền có thể giải ra, cơ bản sẽ không thẻ quan quá lâu.
+ 
+ Nhưng ở chuyên gia độ khó bên trong, cho dù là cùng một cái câu đố, cũng đều cùng phổ thông độ khó làm ra thăng cấp. Tỉ như mạch điện, phổ thông độ khó hạ chỉ cần điều chỉnh lộ tuyến kích hoạt ba cái điện nguyên liền có thể thông qua, mà chuyên gia độ khó thì cần muốn điều chỉnh tuyến đường kích hoạt năm cái điện nguyên mới có thể thông qua.
+ 
+ Lại thêm ngẫu nhiên bản đồ, ngẫu nhiên tìm ra lời giải sự kiện, ngẫu nhiên quái vật tạo ra cơ chế..
+ 
+ Các người chơi vĩnh viễn không biết một giây sau sẽ phát sinh cái gì, mỗi một giây đều là khiêu chiến hoàn toàn mới.
+ 
+ Kỳ thật những biến hóa này đơn thuần lấy ra một loại, có lẽ còn có thể tiếp nhận.
+ 
+ Nhưng những biến hóa này tất cả đều đặt chung một chỗ, cũng rất dễ dàng sinh ra phản ứng hoá học.
+ 
+ Thử nghĩ một chút, người chơi muốn quá quan, lại phát hiện ngẫu nhiên parkour lộ tuyến không có màu vàng sơn, không biết đường, parkour độ khó tăng lên, đuổi mình Zombie biến thông minh, vừa vặn gặp được một cái mình không am hiểu tìm ra lời giải, mà lại cái này tìm ra lời giải so sánh mình giải qua cái kia còn trở nên phức tạp hơn!
+ 
+ Dưới loại tình huống này, tâm tính không băng người chơi là số ít.
+ 
+ Nhưng Lộ Tri Hành tại thiết kế mới bắt đầu lúc đầu cũng không cân nhắc qua cái này, thông thường độ khó đã cho đủ thương hại, chuyên gia độ khó nha.. Là các ngươi nghĩ kỹ tốt hưởng thụ một chút, kia thì không thể trách ta rồi.
+ 
+ Cứ như vậy, vô số dẫn chương trình vừa mới ra gan bàn tay, lại nhập ổ sói.
+ 
+ Lúc đầu coi là « cùng ám đồng hành » thông thường hình thức chịu khổ xong không sai biệt lắm cũng nên chạy thoát, kết quả không nghĩ tới chuyên gia hình thức lại rơi vào một cái mới Địa Ngục!
+ 
+ Lần nữa rơi xuống núi rác thải.
+ 
+ Lưu Lương ngẩng đầu nhìn quen thuộc tràng cảnh, kia phía trên hắc ám bên trong mơ hồ lộ ra cao ốc hình dáng, hắn có thể đại khái nhận ra mỗi cái kiến trúc cụ thể là đằng sau quá trình bên trong cái nào chương tiết, nhưng lại như là chỉ xích thiên nhai đồng dạng, làm sao đều không bò lên nổi.
+ 
+ Hắn hiện tại hơi có chút hối hận.
+ 
+ Lúc trước buông xuống hào ngôn nói ba mười giờ thông quan chuyên gia độ khó.. Có phải hay không, có chút quá tự tin?
+ 
+ 
+ Không chỉ là Lưu Lương, tuyệt đại đa số dẫn chương trình cùng các người chơi, đều tại gặp đồng dạng tra tấn.
+ 
+ Mà lúc này các người chơi mới hiểu được, vì cái gì trò chơi này thông thường độ khó nhìn "Chúng sinh bình đẳng" ? Không ai chơi đến đặc biệt khó khăn, cũng không ai chơi đặc biệt đơn giản?
+ 
+ Hiển nhiên là bởi vì động thái độ khó cơ chế tồn tại!
+ 
+ Lần này, diễn đàn nhiệt độ lại vỡ tổ.
+ 
+ "Móa! Trò chơi này quá âm hiểm, khó lòng phòng bị a!"
+ 
+ "Trước đó thông thường độ khó cũng không ai xách động thái khó khăn sự tình a!"
+ 
+ "Kỳ thật mọi người sớm nên chú ý tới! Không phát hiện rất nhiều đồ ăn bức dẫn chương trình cùng đại thần dẫn chương trình trò chơi tiến độ kỳ thật không sai biệt lắm sao? Cái này bản thân liền là một kiện cực kỳ không hợp lý sự tình!"
+ 
+ "Đúng vậy a, trò chơi này động thái độ khó điều tiết qua, cho nên tương đối món ăn người chơi cũng sẽ bản thân cảm giác tốt đẹp. Âm mưu a! Âm mưu!"
+ 
+ "Lần này là đem heo lừa gạt tiến đến giết.. Đầu tiên là để đồ ăn bức dẫn chương trình cho là mình thiên phú dị bẩm, cùng những cái kia đại thần tại trò chơi này thiên phú bên trên kém không nhiều, sau đó chuyên gia hình thức trực tiếp lộ ra nguyên hình.."
+ 
+ "Nhưng có sao nói vậy, còn thật có ý tứ không phải sao? Nhìn xem các dẫn chương trình hai lần phá phòng còn rất có tiết mục hiệu quả!"
+ 
+ "Nhưng là mình chơi rất được khổ!"
+ 
+ "Chịu khổ? Loại trò chơi này ngươi không tuyển chọn mây thông quan mà là lựa chọn mình chơi thời điểm, liền nên minh bạch, chịu khổ đây không phải là tự tìm sao?"
+ 
+ "Cho nên nói như vậy, giống Tứ Diệp dạng này đại lão người chơi ngược lại càng có ưu thế a? Rốt cuộc bọn hắn tại thông thường hình thức dưới, động thái độ khó liền đã tiếp cận kéo căng, đến chuyên gia độ khó thích ứng đến cũng thật nhanh. Nếu như lựa chọn cố định lộ tuyến, thích ứng đến hẳn là càng nhanh."
+ 
+ "Vậy cái này trò chơi có phải hay không có chút không công bằng a? Vòng 1 cưỡng ép để thái điểu cùng đại lão một cái tiến độ."
+ 
+ "Nếu như không có chuyên gia hình thức lời nói, đúng vậy, nhưng có độ khó không giới hạn chuyên gia hình thức, liền cực kỳ công bằng!"
+ 
+ "Không sai, thông quan thông thường độ khó, chỉ có thể chứng minh ngươi tâm lý tố chất không tệ, tiếp nhận ngăn trở năng lực tương đối mạnh, lá gan cũng còn có thể; nhưng thông quan chuyên gia độ khó, kia mới có thể chứng minh ngươi là chân chính đại thần!"
+ 
+ "Có thể, tiếp tục khuyến khích càng nhiều dẫn chương trình đi chơi chuyên gia hình thức! Một cái cũng không thể thiếu!"
+ 
+ . . .
+ 
+ « cùng ám đồng hành » nhiệt độ, từng cơn sóng liên tiếp.
+ 
+ Các lớn trực tiếp ở giữa trang bìa, cơ hồ tất cả đều lục tục đổi thành « cùng ám đồng hành » nguyên họa, mà các dẫn chương trình lần nữa phá phòng thanh âm cũng liên tiếp không ngừng mà vang lên.
+ 
+ Mà những này các dẫn chương trình phá phòng cũng là có hồi báo.
+ 
+ Không chỉ có là tất cả truyền bá « cùng ám đồng hành » trực tiếp ở giữa nhiệt độ đều tại tiêu thăng, hoàn toàn đem mặt khác trò chơi nhiệt độ cho đè ép đến không còn hình bóng, càng quan trọng hơn là, còn có càng ngày càng nhiều dẫn chương trình bắt đầu tiếp nhận người xem áp lực, bị ép bắt đầu thể nghiệm vòng 1, hoặc là vòng 2 độ khó khăn nhất.
+ 
+ Đương nhiên, tại một đám phá phòng dẫn chương trình bên trong, cũng có một chút dẫn chương trình họa phong không giống nhau lắm.
+ 
+ Rốt cuộc lại thế nào khó khăn trò chơi, cũng chỉ có trời sinh liền am hiểu người.
+ 
+ Trong nước mấy cái nổi tiếng động bắt diễn viên, parkour đại thần cũng đều thể nghiệm trò chơi, biểu hiện đương nhiên so người chơi bình thường phải tốt hơn nhiều.
+ 
+ Bất quá bọn hắn đi vào trò chơi này bên trong cũng cũng chưa hoàn thành giảm chiều không gian đả kích, rốt cuộc trò chơi độ khó còn từ rất nhiều cái khác nguyên tố quyết định, tỉ như tìm ra lời giải, tỉ như cùng Zombie đấu trí đấu dũng, lại tỉ như đối kinh khủng đề tài năng lực chịu đựng.
+ 
+ Thật muốn nhìn tối cao trình độ, vẫn là phải xem những cái kia đỉnh tiêm nhanh thông các người chơi.
+ 
+ (tấu chương xong).

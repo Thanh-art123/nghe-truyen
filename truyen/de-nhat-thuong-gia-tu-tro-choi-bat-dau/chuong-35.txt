@@ -1,0 +1,135 @@
+Chương 35: Ghost Dragonbound Merchant
+
+Chương 35; Ghost Dragonbound Merchant
+
+Xe ngựa của Zed và Phượng Cửu chậm rãi hướng về thị trấn Wind Land. Khu vực phía nam ngày hôm nay đặc biệt đông đúc, có vô số đội mạo hiểm giả bản địa và người chơi đi ngược dòng với Zed, hướng ra vùng ngoại thành, khỏi nói cũng biết là muốn đi tìm vận may từ sự kiện rồng rơi xuống tối qua.
+
+Tuy nhiên, song song với dòng người chơi là lực lượng kị binh của hoàng gia Elyria và các công hội bản địa lớn, ép cho người chơi phải nép sát sang lệ đường. Bọn hắn sắc mặt bất thiện, e rằng sự kiện rồng rơi xuống này sẽ không ai húp được chỗ tốt.
+
+Zed mặc kệ bọn hắn, lúc này gã đang ngồi phía sau thùng xe cho Phượng Cửu đánh lái. Gã vén áo choàng lên để xem xét lại cơ thể mình. Kể từ khi dung hợp với Gratus Sigil, khắp người gã xuất hiện những hình xăm hoa văn bắt mắt, có màu đen sẫm, từ cánh tay kéo dài cho tới giữa ngực.
+
+Lilia bay bên cạnh hắn nhắc nhở; “Chủ nhân hãy kiểm tra lại bảng thông tin của mình đi ạ, ngài đã sở hữu Gratus Sigil một Thánh Vật Cổ Đại, đến phẩm chất này thì cả Thần Lục chỉ có một không hai.”
+
+“Chức nghiệp độc quyền Ghost Dragonbound Merchant của ngài vẫn còn có thể tiến hóa, hãy xem đi ạ.”
+
+Zed khịt cười, không ngờ tới quyết định liều mạng hôm qua đã khiến hắn chen chân vào tầng lớp tài phiệt của Trái Đất, chạm tay tới chức nghiệp ẩn độc quyền. Hàng tỉ người chỉ có mình hắn duy nhất.
+
+Zed lập tức mở bảng thuộc tính lên, về cơ bản thì các chỉ số không thay đổi, vẫn là một thương gia có thuộc tính chiến đấu yếu ớt. Chỉ có điều tên chức nghiệp đã thay đổi từ Ghost Merchant thành Ghost Dragonbound Merchant. Cấp độ đầu tiên vẫn là Tiểu Thương. Zed cần lên Level 20 mới có thể chuyển chức thành Thương Gia và mở khóa nhiều kỹ năng hơn.
+
+Thứ khiến Zed nở nụ cười hưng phấn chính là bảng kỹ năng của Ghost Dragonbound Merchant. Nó đã thay đổi chóng mặt, một bảng kỹ năng sa hoa.
+
+「Kỹ Năng Nhân Vật 」
+
+「Kỹ Năng Nghề Đặc Biệt Ghost Dragonbound Merchant Cấp Bậc Tiểu Thương」
+
+Bóng Ma Thương Gia Long Tộc 「Ghost Dragonbound Merchant」(Pasive)
+
+Hiệu quả; Để kích hoạt kỹ năng Bị Động này, Zed de Vincent phải lựa chọn một Cửa Hàng Cá Nhân để khóa lại.
+
+Sau khi kích hoạt, mọi chỉ số công kích của Zed de Vincent trở về 0, trở nên vô hại với mọi quái vật và người chơi, nhưng gã lại trở nên miễn nhiễm với mọi khống chế, tác động và toàn bộ sát thương từ bên ngoài. Có thể đi xuyên mọi vật thể, ma pháp và khả năng bay dựa trên chỉ số ma lực.
+
+Cách để giết Zed de Vincent đó là đánh sập toàn bộ thương nghiệp được khóa lại của Cửa Hàng Cá Nhân. Nếu Cửa Hàng Cá Nhân của Zed de Vincent phá sản, người chơi sẽ bị ban vĩnh viễn khỏi Thần Lục.
+
+「Nâng Cấp Kỹ Năng Cở Bản Cấp Tiểu Thương」
+
+Mặc Cả (Passive) update thành Đàm Phán Đế Vương (Passive)
+
+Hiệu ứng
+
+1. Giảm 30% giá mua từ mọi NPC, bao gồm cả thuế thương mại và phí vận chuyển.
+
+2. Khi thương lượng với NPC cấp cao (quan chức, thương hội, quý tộc) có 25% tỉ lệ khiến họ tự giảm giá hoặc tặng thêm hàng mẫu.
+
+3. Có thể mặc cả với cả hệ thống Thần Lục, giảm giá các gói vật phẩm hệ thống cố định như giấy phép, cửa hàng, thuế, thuê kho.
+
+4. Khi giao dịch với người chơi, tự động mở khung đàm phán ẩn, giúp người mua tin rằng họ có lời, tăng tỉ lệ chốt giao dịch +40%.
+
+Định Giá (Active) update thành Định Giá Long Lực (Active)
+
+Hiệu ứng
+
+1. Hiển thị giá trị thật, độ hiếm, nguồn gốc và chuỗi cung ứng của bất kỳ vật phẩm nào.
+
+2. Khi soi vật phẩm từ Boss hoặc từ người chơi, có thể nhìn thấy nguyên liệu cấu thành, cho phép chế bản sao giả hoặc sản phẩm nhái (nếu có xưởng và nguyên liệu).
+
+3. Có thể Định Giá Con Người, xem được tài sản, tín nhiệm, và khả năng vỡ nợ của NPC hoặc người chơi.
+
+Sổ Ghi Chép (Passive) update thành Sổ Tay Vĩnh Hằng (Passive)
+
+Hiệu ứng
+
+1. Ghi lại mọi giao dịch, biến động giá cả, và dòng tiền trong toàn bộ khu vực.
+
+2. Cho phép mở giao dịch tàng hình, mua bán ẩn danh không để lại dấu vết.
+
+3. Khi Zed chết, toàn bộ tài sản ghi trong sổ được giữ nguyên, không rơi vật phẩm, không mất vàng.
+
+Thuê Người (Active) update thành Long Tộc Nô Dịch (Active)
+
+Hiệu ứng
+
+1. Cho phép thuê 100 NPC thường trú trong hệ thống cửa hàng và 100 NPC lưu động hoạt động ở các vùng khác nhau (Vận chuyển, Outskirts, Harbor..).
+
+2. Có thể gán mỗi NPC một vai trò chức năng; thương lượng, hậu cần, thu mua, gián điệp kinh tế, bảo vệ.
+
+3. Có 10% tỉ lệ sinh ra “Nhân viên Huyền Thoại” NPC tự phát triển trí tuệ, kỹ năng độc quyền ví dụ; Kế Toán Ma Thuật, Đàm Phán Hoàng Gia, Gián Điệp Thị Trường.
+
+Bốn kỹ năng trước đó đã nâng cấp lên một tầm cao mới. Đặc biệt là Đàm Phán Đế Vương có thể giúp gã mua hàng với giá giảm 30% từ mọi NPC. Thậm chí còn có thể mặc cả với hệ thống Thần Lục nhằm giảm giá các gói vật phẩm hệ thống cố định như giấy phép, cửa hàng, thuế, thuê kho. Zed chỉ cần bao nhiêu đó là đủ, cái khác không quan tâm.
+
+Zed cảm thán. “Hỏi sao mà người chơi chức nghiệp độc quyền lại trở thành tầng lớp tách biệt ở Thần Lục. Các kỹ năng chiến đấu của họ chắc chắn cũng ở tầm vượt trội hơn người chơi thường vô số lần.”
+
+Nhưng cây kỹ năng của Zed không chỉ dừng lại ở đó. Đó chỉ mới là bốn kỹ năng cơ bản của giai cấp tiểu thương, được chức nghiệp Ghost Dragonboud Merchant thăng cấp. Còn kỹ năng riêng biệt của chức nghiệp này thì được chia thành hai loại, bị động và chủ động.
+
+Zed không đợi được mở bảng kỹ năng bị động lên xem. Ở đây có tổng cộng chín cái kỹ năng nhưng đã bị khóa tận 8 cái. Chỉ còn lại một cái đang mở là
+
+I. Long Khí Hồi Phục 「Draconic Vital Flow」
+
+Hiệu quả; Tăng khả năng tái tạo sinh lực. Hồi 5% HP và 5% MP mỗi 10 phút dù không nghỉ ngơi. Khi bị trọng thương, tốc độ hồi tăng gấp đôi trong 30 giây.
+
+“Mở khóa kỹ năng còn lại với giá mỗi cái 1.000 Vàng?” Zed trố mắt. Trái tim của Thiết Long Gratus cũng thật biết kiếm tiền a. 1.000 Vàng tương đương 100.000 Bạc hoặc hơn cho một cái kỹ năng bị động. Số tiền này hiện tại đối với Zed đúng là thiên văn.
+
+Mà kỹ năng chủ động cũng thế, chỉ mở khóa một kỹ năng là Long Nhãn Thẩm Định 「Dragon Eye of Valuation」Khi kích hoạt thì mắt phải của Zed tạm thời hóa rồng, nhìn xuyên ảo thuật, giả vật, và đánh giá vật phẩm bị nguyền hoặc phong ấn.
+
+Muốn mở thêm kỹ năng chủ động cứ việc đưa thêm 2.000 Vàng mỗi cái. Gấp đôi kỹ năng bị động.
+
+“Mẹ nó, thật biết cách bào tiền. Không hổ là dòng Kim Long Metallic Dragon, biểu trưng cho sự thịnh vượng và kho báu, danh xứng kỳ thực. Hơn nữa, các kỹ năng của nó đều liên quan tới thương gia, dù là kỹ năng chủ động nhưng sức chiến đấu cũng không có là bao.”
+
+Nhưng nói đi cũng phải nói lại, các kỹ năng của chức nghiệp Ghost Dragonbound Merchant thật sự đáng giá. Chỉ với Đàm Phán Đế Vương, trong đầu Zed đã mở ra một chuỗi cung ứng với lợi nhuận tăng trưởng gấp đôi so với kế hoạch cũ đã chuẩn bị.
+
+“Trong bối cảnh bị Merchant Guild và chính quyền Elyria tẩy chai, ta phải tận dụng triệt để hiệu quả của kỹ năng độc quyền mới được.” Zed lẩm bẩm.
+
+Vừa lúc Phượng Cửu đằng trước lo lắng gọi; “Zed, cổng thị trấn đang bị kiểm tra phong tỏa, chúng ta phải làm sao đây? Họ đang kiểm tra giấy tờ kìa, ngươi làm gì có giấy phép?!”
+
+Nghe cô nói vậy, Zed giật mình ló đầu nhìn ra.
+
+Sau biến cố Gratus, toàn bộ tuyến vào thị trấn đã bị phong tỏa. Quân đội Hoàng Gia Elyria, chính quyền Wind Land và Merchant Guild phối hợp kiểm tra quy mô lớn.
+
+Quân đội Hoàng Gia Elyria với hàng ngũ kỵ binh giáp bạc lập hàng rào ngay trước cổng, sau lưng là các pháp sư của 「Royal Mage Corps」 Quân đoàn Pháp Sư Hoàng Gia Elyria sử dụng Truy Nguyên Ma Pháp để dò vết năng lượng cổ đại. Bất cứ ai bị nghi ngờ nhiễm dư lượng ma lực đều bị tách khỏi hàng, giam trong khu tạm tra.
+
+Mệnh lệnh được gã đại úy truyền xuống rõ ràng; “Tìm vật phẩm mang năng lượng tương tự Gratus Sigil. Không được để lọt bất kỳ thương nhân hoặc vật phẩm khả nghi nào ra ngoài.”
+
+Hội đồng Dân Chính của chính quyền Wind Land thì dựng bàn kiểm tra ngay cạnh cổng. Mỗi người ra vào đều phải kê khai họ tên, nơi cư trú, mục đích đến, nghề nghiệp, mã tài khoản nếu là người chơi. Người không có giấy phép cư trú hoặc biên lai thuế tuần bị tạm giữ để tra soát.
+
+Phía đối diện, Merchant Guild chịu trách nhiệm giám định hàng hóa. Họ kiểm tra từng kiện hàng, xác nhận giấy phép thương nghiệp, biên lai thuế cảng và giấy thông hành vận tải. Thương nhân không có giấy phép Guild bị tịch thu toàn bộ hàng hóa với tội danh buôn lậu.
+
+Phượng Cửu sợ hãi tái mặt không còn chút máu. Cô vừa là người vô gia cư bị tước giấy phép cư trú ở Wind Land, vừa là người đang chở theo hàng lậu không có giấy tờ. Zed dù có thân phận người chơi nhưng hắn là Ghost Merchant bị Merchant Guild bài xích không có giấy phép thương nhân.
+
+Đâm đầu vào đó thì cầm chắc vé tour du lịch ngục giam mọt gông a!
+
+“Đây là cảm giác sợ hãi, hồi hộp khi buôn hàng trái pháp luật sao Zed? Làm gì bây giờ? Chạy không?” Phượng Cửu sợ hãi nắm lấy tay hắn, bàn tay cô run nhẹ.
+
+Zed lạnh mặt xuống; “Muộn rồi, đi tới đây còn quay đầu lại mới khiến bọn chúng chú ý. Hơn nữa, số da này mà để lâu hơn thì hỏng, coi như công sức mấy ngày hôm nay đổ sông đổ biển.”
+
+Nương theo lời hắn, Phượng Cửu mới nhận ra xung quanh cổng thành và dọc đường ra phía nam có rất nhiều kị binh hoàng gia đang đứng túc trực.
+
+Phượng Cửu lo lắng. “Vậy bây giờ phải làm sao? Nếu qua cổng thì làm sao chúng ta vượt qua được ba hàng kiểm tra đó?”
+
+Zed không đáp lời, hắn kiểm tra lại túi tiền còn 10 bạc của mình. Gương mặt hắn ngưng trọng suy nghĩ, hắn quan sát ba chốt chặn phía trước thật lâu rồi nói; “Theo ta, tùy cơ ứng biến.”
+
+Sổ Tay Zed Ngày thứ 6.
+
+Tài sản; 10 Bạc.
+
+Kho hàng; x40 Hide Wolves
+
+Nợ; Trống.

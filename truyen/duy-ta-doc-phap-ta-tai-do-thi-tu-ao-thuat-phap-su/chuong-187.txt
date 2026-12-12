@@ -1,0 +1,186 @@
+Chương 187. “Mạnh Quảng Khang —— tan học!!!”（6000 chữ đại chương, Canh 1 ）
+
+“Cổ Kiệt lại đầu!” Lưu Văn Kiêu một mặt hưng phấn.
+Cứ việc còn tại tết nguyên đán ngày nghỉ, nhưng trái bưởi khoa học kỹ thuật người trong phòng làm việc cơ hồ một cái đều không ít, tại Cổ Kiệt ném con nhận thua thời điểm, đều phát ra hưng phấn mà tiếng hoan hô.
+Không sai, ngày nghỉ lễ tự chủ tăng ca, còn một phân tiền tiền làm thêm giờ đều không cần cho, kiếm lời kiếm lời.
+Lưu Văn Kiêu không hiểu cờ vây, quy tắc cũng chỉ là kiến thức nửa vời, nhưng lần này tham dự vào quả quýt lớn mô hình 0.12 đang đối kháng với trong internet số liệu tăng cường làm việc, nhìn thấy quả quýt hai lần gọn gàng chiến thắng đương kim cờ vây người thứ nhất, Lưu Văn Kiêu đồng dạng cảm giác giống như vinh yên.
+“Đúng vậy a, lại đầu.” Hoa Trạch Thành một mặt thổn thức, trên mặt biểu lộ phi thường phức tạp.
+Cùng Lưu Văn Kiêu khác biệt, Hoa Trạch Thành xem như nửa cái cờ vây kẻ yêu thích, có khi cũng sẽ nhìn xem kỳ phổ cái gì.
+Càng là kẻ yêu thích, càng minh bạch trận chiến này ý vị như thế nào.
+Kế cờ vua đằng sau, nhân loại tại bài cờ loại trò chơi cuối cùng một rễ củ cư địa, đại biểu nhân loại trí lực chi đỉnh —— cờ vây, rốt cục bị trí tuệ nhân tạo phá vỡ.
+Cái này cũng mang ý nghĩa, tại không xa tương lai, có thể sẽ có càng ngày càng nhiều lĩnh vực, nhân loại sẽ bị người công trí năng thay thế.
+Sẽ có hay không có một ngày, bản thân nhân loại giống loài này, đều sẽ bị AI thay thế?
+Hoa Trạch Thành đột nhiên phát hiện, chính mình cái này làm trí tuệ nhân tạo người, mỗi ngày nhớ thương hi vọng sáng tạo ra cường nhân công trí năng AI nhà nghiên cứu, thật tự tay ấp ra một cái trí tuệ nhân tạo cũng trơ mắt nhìn xem nó tại nhân loại am hiểu nhất lĩnh vực đánh bại nhân loại lúc, chính mình phản ứng đầu tiên thế mà cũng không phải là hưng phấn, mà là sợ hãi.
+“Hoa lão sư, ngươi phát hiện sao? Quả quýt đang đối kháng với mạng lưới bản thân đánh cờ huấn luyện cùng thực tế trong trận đấu, sở dụng quyết sách cùng tìm kiếm cơ chế, cũng không phải là MCTS, cũng không có đứng trước vĩ độ bạo tạc cùng tính toán tài nguyên hạn chế?”
+MCTS là được đặc biệt Carlow cây tìm kiếm, là tại 10 năm trước nói lên một loại dùng cho quyết sách quá trình dẫn dắt thức tìm kiếm phép tính, đặc biệt thích hợp với đánh cờ trò chơi.
+Cơ hồ tất cả làm trí tuệ nhân tạo nghiên cứu người đều rõ ràng, nếu có một cái trí tuệ nhân tạo có thể tại cờ vây lĩnh vực đánh bại nhân loại, vậy nhất định phải dùng MCTS, nếu không máy tính sức tính toán căn bản là không có cách thỏa mãn 19*19 bàn cờ biến hóa.
+Hiện tại rất bao sâu độ học tập phép tính, MCTS là trong đó rất trọng yếu tạo thành bộ phận.
+Ở văn phòng cuồng nhiệt bầu không khí bên trong, Lục Ti trên mặt biểu lộ như cũ rất tỉnh táo, con mắt nhìn chằm chằm màn hình, phân tích cái này hai vòng đối cục bên trong quả quýt lớn mô hình chỗ chọn lựa phân tích quyết sách cơ chế đến cùng là thế nào làm ra.
+Nghe được Lục Ti nghi vấn, Hoa Trạch Thành lấy lại tinh thần, xoay người nhìn một hồi; “Xác thực như vậy, quả quýt quyết sách cơ chế tựa hồ muốn càng thêm trực tiếp, cũng không có nhằm vào mỗi một bước tiến hành cả cục tính toán mô phỏng, mà là sớm dự xếp đặt một cái xác suất. Lại căn cứ xác suất này tiến hành cắt khối tính toán, có thể giảm mạnh lượng tính toán.”
+“Vấn đề chính là ở chỗ, xác suất này nó là như thế nào cho ra.” Lục Ti chỉ vào màn hình, “nơi này ta từ đầu đến cuối không có quá hiểu rõ thu liễm quá trình, ta chuẩn bị ngày mai hỏi thăm lão bản.”
+Đang nói, liền thấy Lục Gia Ngôn cùng Thẩm Thư Yểu hai người vừa nói vừa cười từ trên lầu đi xuống, trong tay còn cầm hai cái túi lớn, bên trong đầy khí cầu loa loại hình đồ vật.
+“Hoa lão sư, Lục Ti Tả, chúng ta đi trước a.” Thẩm Thư Yểu cười đối với hai người lên tiếng chào.
+“Các ngươi đây là... Trường học có hoạt động?” Lục Ti quay đầu nhìn thoáng qua.
+Lục Ti cùng quan hệ của hai người hay là rất tốt.
+Thẩm Thư Yểu mạnh vì gạo, bạo vì tiền, Lục Gia Ngôn thiên nhiên ngốc, mặc dù hai người một cái đang làm nhân sự, một cái đang quản tài vụ, đều không phải là cái gì thụ chào đón cương vị, nhưng làm nhân sự không có không làm người sự tình, quản tài vụ cũng không có cắt xén tài vật, lại thêm tất cả đều là mỹ nữ, nhân duyên đương nhiên tốt.
+“Đúng vậy a, buổi chiều Phương Dự tại Đông Hải Thể Dục Quán có bóng rổ tranh tài, tổ chức chúng ta đồng học hiện trường ủng hộ đi. Các ngươi có muốn cùng đi hay không?” Thẩm Thư Yểu lung lay trong tay tay nhỏ đập, phát ra ba ba ba tiếng vỗ tay.
+Nói đi, Thẩm Thư Yểu còn đối với những người khác bổ sung một câu, “hôm nay có thật nhiều quốc lập nữ sinh đều đi hiện trường cố gắng lên a, nghe nói Kim Đại bên kia còn chuyên môn từ Doanh Châu mang theo UBA thi đấu vòng tròn đội cổ động viên tới.”
+Trái bưởi khoa học kỹ thuật đoàn đội kỹ thuật bên trong trừ Lục Ti, liền không có một nữ, tất cả đều là làm số liệu cùng phép tính chó độc thân, vừa nghe đến Doanh Châu Kim Đại đội cổ động viên, đều có chút xao động.
+Doanh Châu đội cổ động viên! Ở trên trận lộ đùi khiêu vũ đội cổ động viên!
+Nhuyễn nhuyễn nhu nhu điềm muội đội cổ động viên!
+UBA girls!
+Doanh Châu là Đại Chu lãnh thổ không thể chia cắt một bộ phận!
+Mà lại, trái bưởi Song Mỹ cũng đi xem bóng, bọn hắn thì càng muốn đi.
+Trải qua mấy ngày nay, những dân kỹ thuật này bọn họ không ít tự mình trò chuyện Thẩm Thư Yểu cùng Lục Gia Ngôn, rất nhiều người cũng đều đem các nàng tấm hình phát đến chính mình Wechat từng cái trong nhóm thổi bức.
+Không ít người mỗi ngày đi làm động lực chính là cùng các nàng tại một cái phòng làm việc.
+Hoa Trạch Thành kỳ thật cũng không có kết hôn, người khác đều gọi Tha Hoa lão sư là bởi vì hắn trước kia xác thực làm qua lão sư, mà lại tại ngành nghề bên trong giang hồ địa vị cao, nhưng thực tế niên kỷ cũng không lớn, năm nay cũng mới 32 tuổi.
+“Lục Ti, cũng vội vàng đã mấy ngày, muốn hay không chúng ta mang đoàn đội đi qua nhìn một chút? Ta nhìn mọi người cũng đều thật muốn đi.” Hoa Trạch Thành cố gắng làm ra không phải ta muốn thấy đội cổ động viên mà là thỏa mãn đoàn đội ý nguyện biểu lộ, lôi kéo Lục Ti cũng đi xem bóng.
+“Đi xem bóng?” Lục Ti đầu tiên là sững sờ, tiếp theo trong lòng hơi động, vừa vặn mình còn có vấn đề muốn hỏi Phương Dự, nếu như hắn đánh xong tranh tài, nói không chừng chính mình có thể vào hôm nay liền đem vấn đề giải quyết.
+Bất quá a, nếu như Thẩm Thư Yểu không đề cập tới, chính mình thật đúng là nghĩ không ra cái này một tay sáng lập toàn cầu đầu tiên trí tuệ nhân tạo thiên tài vẫn chỉ là cái ĐH năm 2 học sinh.
+Luôn luôn quên điểm này.
+Trái bưởi khoa học kỹ thuật hiện tại có năm chiếc đừng khắc thương vụ đỉnh phối, đều là ngày xuân du lịch dùng để chống đỡ thuế sau đó miễn phí cấp cho trái bưởi khoa học kỹ thuật sử dụng.
+Hoa Trạch Thành cùng Lục Ti đều là đơn độc phối xe những người khác có nhu cầu cũng có thể tùy thời xin mời sử dụng.
+Lục Ti cùng Hoa Trạch Thành Đô có bằng lái, hai người tất cả lái một xe xe, lôi kéo hôm nay chủ động tới tăng ca gia súc của công ty bọn họ, đi theo hướng dẫn liền đi tới Đông Hải Thể Dục Quán.
+Đông Hải Thể Dục Quán là chuyên môn bóng rổ sân thi đấu, cũng là Hải Tây Đội tại CBA thi đấu vòng tròn bên trong hai cái sân nhà sân bóng một trong, có thể chứa đựng hơn năm ngàn danh quan chúng.
+“Quốc lập đến xem bóng học sinh không ít a.” Hoa Trạch Thành tiến sân bóng, liền có chút kinh ngạc.
+Có thể chứa đựng hơn năm ngàn danh quan chúng sân bóng bị phong lại một nửa, còn lại không đến 3000 chỗ ngồi, cái này 3000 chỗ ngồi tỷ lệ ngồi thế mà vượt qua sáu thành.
+Nói như vậy, loại này sinh viên tranh tài, coi như CUBA, trừ phân khu thi đấu vòng bán kết trận chung kết hoặc là cả nước tứ cường thi đấu loại này trọng yếu tranh tài bên ngoài, mặt khác tranh tài đều có rất ít người nhìn.
+Chỉ là cái trường học tế thi đấu theo lời mời mà thôi, cũng không phải thi đấu vòng tròn, tại sao có thể có nhiều người như vậy?
+Mà lại trong đó không ít người nhìn số tuổi cũng không trẻ, làm sao còn sẽ đến nhìn loại này tranh tài?
+Bất quá, quốc lập nữ sinh thật nhiều a, chất lượng cũng còn có thể, không có trong truyền thuyết thảm như vậy.
+Hoa Trạch Thành không biết, này chủ yếu hay là quốc lập năm ngoái sát nhập xã khoa viện công lao, xinh đẹp phần lớn đều thi không đậu quốc lập.
+Trái bưởi khoa học kỹ thuật mười mấy người tại Thẩm Thư Yểu dẫn đạo bên dưới, ngồi xuống hàng thứ nhất dự lưu mười cái trên chỗ ngồi.
+Đầu tiên là song phương lãnh đạo nói chuyện, song phương tới quy cách cũng rất cao, quốc lập hiệu trưởng cùng Kim Đại Phái tới phó hiệu trưởng thứ nhất, sau đó lại là học sinh đại biểu nói chuyện, phát biểu bản thảo đều là sớm thẩm qua, ngược lại là không có náo ra yêu thiêu thân gì.
+Tiến vào sân vận động, bên trong có gió mát, Thẩm Thư Yểu cùng Lục Gia Ngôn còn có mặt khác mười cái quốc lập nữ sinh đã sớm đổi lại in quốc lập tiêu chí áo 3 lỗ bóng rổ cùng quần đùi, cầm khí cầu bổng cùng tay nhỏ đập sung làm đội cổ động viên, ở đây bên cạnh cho quốc lập ủng hộ.
+Mà đối diện, thì là 11 cái mặc càng thêm thanh lương, bình quân chất lượng viễn siêu trừ Lục Gia Ngôn cùng Thẩm Thư Yểu bên ngoài mặt khác quốc lập đội cổ động viên tuổi trẻ nữ sinh, cầm màu trắng loa, một bên triển lộ mỹ hảo dáng người, một bên cho Kim Đại góp phần trợ uy.
+“A? Biểu ca làm sao không có ra sân? Ở đây ngồi xuống lấy?” Song phương cầu thủ vừa vào sân, Lục Gia Ngôn liền phát hiện không thích hợp.
+Phương Dự xét duyệt tranh tài ngày đó hoàn ngược Lật Hải Đông video đã sớm tại quốc lập từng cái trong nhóm truyền ra, rất nhiều chú ý CUBA học sinh còn tại nhảy cẫng hoan hô, Lật Hải Đông + Phương Dự, năm nay CUBA ổn.
+Lật Hải Đông không có ra sân có thể lý giải, bản thân hắn chính là thể dục sinh, Phương Dự lại là vì cái gì không có bên trên?
+Thẩm Thư Yểu cũng không hiểu bóng rổ, nhưng hiểu đạo lí đối nhân xử thế, nhìn thấy Phương Dự cùng Mạnh Quảng Khang còn có rất nhiều cầu thủ biểu lộ liền biết, khẳng định trước đó xảy ra vấn đề gì.
+Đúng lúc này, Thẩm Thư Yểu điện thoại một vang, cầm lấy nhìn thoáng qua, đầu tiên là sững sờ, sau đó nhịn không được vui vẻ lên.
+Song phương xuất ra đầu tiên ra sân.
+Phương Dự ngồi tại ghế dự bị bên trên, bắt chéo hai chân, ôm Lưu Gia Thành bả vai, một bộ nhẹ nhõm diễn xuất.
+Mạnh Quảng Khang nhưng là không còn nhẹ nhàng như vậy nhìn thấy Kim Đại xuất ra đầu tiên ra sân đội hình trong nháy mắt, Mạnh Quảng Khang mặt đều đen.
+Cùng Kim Đại xuất ra đầu tiên cái kia đại tiền phong mặt một dạng đen.
+“Vô sỉ! Đây là làm trái quy tắc! Đã nói xong chỉ có thể bên trên phổ thông sinh viên chưa tốt nghiệp! Cái này sập ngựa là học sinh bình thường sao? Đường An? Sập ngựa còn có Chu Văn tên?” Nếu không phải trường học lãnh đạo đều ở nơi này, Mạnh Quảng Khang đã sớm bắt đầu chửi ầm lên.
+Dù là như vậy, Mạnh Quảng Khang hay là tranh thủ thời gian tìm tới ở đây bộ thể dục chủ nhiệm, báo cáo tình huống.
+Bộ thể dục chủ nhiệm cũng ngay tại cắn rụng răng, rõ ràng lúc trước câu thông tốt, không cho phép bên trên đặc chiêu sinh, Kim Đại đây là không nói võ đức a?
+Ngươi nói ngươi Kim Đại không có đặc chiêu sinh, cho nên chúng ta cũng không thể bên trên đặc chiêu sinh, ok không có vấn đề a, ngươi cái này làm ra thớt ánh nắng cầu vồng tiểu bạch mã tính chuyện gì xảy ra?
+Ngậm bồ hòn không thể ăn.
+Bộ thể dục chủ nhiệm quay người liền đi tìm Kim Đại huấn luyện viên chính.
+Không có năm phút đồng hồ, bộ thể dục chủ nhiệm liền một mặt xúi quẩy trở lại quốc lập khu nghỉ ngơi.
+“Con hàng này gọi A Mã Lý Thomas, lấy cái Chu Văn tên là Đường An, là Mại Quốc du học sinh, bình thường thi đến Kim Đại Lai cho nên bọn hắn không trái với quy định, mà lại, bọn hắn nói, danh sách đã sớm báo cho chúng ta chúng ta trước đó không có nói ra dị nghị, nhanh so tài, không có khả năng thay người.”
+“Ngươi làm sao không nói trước làm rõ ràng đâu? Cầu thủ danh sách hết thảy liền mười hai người, cái này còn có thể để lọt?” Bộ thể dục chủ nhiệm chỉ vào Mạnh Quảng Khang chính là một trận nhóm.
+Mạnh Quảng Khang cứng họng.
+Cái này có thể oán ta sao? Bọn hắn báo lên danh sách chủ lực tất cả phía trên, liền cái này một cái Đường An là mới thêm còn tại danh sách cuối cùng, mà lại, nhìn danh tự ai có thể biết hắn ưa thích hái cây bông a?
+Quốc lập năm tên xuất ra đầu tiên cầu thủ cũng là một mặt mộng.
+Chuyện gì xảy ra? Làm sao còn có cái hắc đại cá? Cái này khiến chúng ta đánh như thế nào?
+Không phải bọn hắn không có chí khí, chủ yếu là tại bóng rổ bên trên, ánh nắng cầu vồng tiểu bạch mã thống trị địa vị quá mạnh căn bản là sườn đồi thức dẫn trước, mà lại càng là nghiệp dư lĩnh vực, chênh lệch lại càng lớn.
+Không có cách nào, bóng rổ quần chúng cơ sở không giống với, coi trọng trình độ cũng không giống với.
+Đại Chu kỳ thật có rất nhiều cái gọi là đường phố vua bóng đá đi Mại Quốc cùng nơi đó cộng đồng tiểu bạch mã bọn họ đánh qua đường phố bóng, trình độ kia chênh lệch, so Đại Chu Đội cùng mộng tám ở giữa chênh lệch đều lớn.
+Mà lại, lúc này đột nhiên xuất hiện hắc đại cá, nếu là không có thực lực, cũng không có khả năng để hắn lên trận a.
+Quả nhiên, trọng tài tiếng còi một vang, quốc lập xuất ra đầu tiên năm người liền bắt đầu bị huyết ngược.
+Đường An Thân cao một mét chín, bắp thịt cả người u cục, chỉ so với Kim Đại xuất ra đầu tiên trung phong thấp hai centimét, thực tế một người cơ bản xử lý Tiểu Tiền, lớn trước, trung phong ba cái vị trí việc.
+Lại thêm Kim Đại vương bài Ngô Phẩm Duệ cùng Lâm Đông Ngạn cũng không phải ăn chay Lâm Đông Ngạn kỹ chiến thuật năng lực chỉ là Bỉ Lâm An hơi kém, nhưng Ngô Phẩm Duệ rất rõ ràng so với vị Lý Đông Đông mạnh hơn không ít.
+Tiết thứ nhất mười phút đồng hồ, quốc lập trên cơ bản một cái bảng bóng rổ cũng không có cướp được, nếu như không phải Kim Đại mặt khác hai tên cầu thủ trình độ xác thực cùng quốc lập có khoảng cách, nếu không quốc lập một phần đều được không được.
+“Bang!” Đường An trùng điệp một cái ném rổ, kết thúc tiết thứ nhất điểm số.
+256!
+Đỏ tươi điểm số hiển hiện ở đây bên cạnh 6 khối trên màn hình lớn.
+Sân thể dục bên trong trừ Kim Đại tiếng cười nói bên ngoài, lặng ngắt như tờ.
+Kim Đại hạ tràng trước, còn cố ý dùng bả vai đụng quốc lập cầu thủ, cái kia Ngô Phẩm Duệ càng là một mặt điểu điểu biểu lộ xông quốc lập đội viên dựng lên một cái hướng phía dưới ngón tay cái.
+“Mạnh huấn luyện viên, dạng này không được, chúng ta căn bản không phòng được hắn.” Hồ Vệ Siêu há miệng chính là phàn nàn.
+“Đối với, huấn luyện viên, chúng ta nhất định phải nghĩ cái biện pháp, đổi một cái chí ít thân thể có thể cùng hắn đối kháng.” Tần Đoan Trí vung lên quần áo chơi bóng lau vệt mồ hôi, lời nói này, còn kém trực tiếp cùng Mạnh Quảng Khang đề nghị đổi Phương Dự.
+Vừa mới hắn làm trung phong, tại Tiểu Tiền lớn trước đều không cách nào đơn độc bảo vệ tốt Đường An tình huống dưới, cùng Đường An không ít đối vị, thể lực tiêu hao rất lớn, nhưng thông qua lúc trước mấy ngày nay tiếp xúc, chính hắn cảm giác, cái này Đường An hẳn không có Phương Dự tố chất thân thể biến thái như vậy, Phương Dự nếu như nếu là lên, hẳn là chí ít có thể cực lớn hạn chế lại Đường An phát huy.
+Đến lúc đó, mặt khác mấy cái vị trí quốc lập đều so Kim Đại có ưu thế, coi như trước mặt chênh lệch không nhất định có thể kéo trở về, chí ít sẽ không thua thảm như vậy.
+Mạnh Quảng Khang sắc mặt tái xanh.
+“Không nhường nữa ta ra sân lời nói, quốc lập nhưng chính là thảm bại a.” Phương Dự tới lui chân bắt chéo, buồn bã nói.
+“Hừ!” Mạnh Quảng Khang khinh thường nhìn thoáng qua Phương Dự.
+Ngươi bên trên? Ngươi coi như so những người khác mạnh, còn có thể so cái kia lão Hắc mạnh?
+Ngươi cho điểm biểu điểm số không đủ, nói không thể lên liền không thể bên trên!
+Mạnh Quảng Khang nghiến răng nghiến lợi, không để ý tới Phương Dự, đổi một tên đại tiền phong, yêu cầu tên này đại tiền phong cùng trung phong thời khắc hai người bao bọc, phòng chết Đường An.
+Mấy tên giữa mùa đông còn mồ hôi đầm đìa đội viên vây quanh Mạnh Quảng Khang, liên tràng bên trên đội cổ động viên biểu diễn đều không có tâm tình liếc mắt một cái.
+UBA Girls dựa theo ngay từ đầu ước định, đã bắt đầu tiết thứ nhất đội cổ động viên biểu diễn.
+Hết thảy bốn tiết, tiết ở giữa nghỉ ngơi năm phút đồng hồ, giữa trận nghỉ ngơi mười phút đồng hồ.
+Đội cổ động viên ở trên trận nhảy ba phút múa, vẫy tay hạ tràng, trên khán đài quốc lập nam học sinh thế mà còn có mấy cái gọi tốt.
+“Tĩnh Nghi, vừa mới ngươi thấy không? Ngô Phẩm Duệ thật suất khí a ~ bắn bóng tốt chuẩn.” Một tên tướng mạo luôn vui vẻ đội cổ động viên nữ sinh lặng lẽ thọc bên cạnh đồng bạn.
+Gọi Tĩnh Nghi nữ sinh đồng bạn cười cợt một tiếng; “Lâm Giai Đình, ngươi có phải hay không lại muốn thông đồng cái tẩu tang? Ngô Phẩm Duệ là không tệ, nhưng vẫn là Đường An lợi hại hơn một chút.”（ Chú 1）
+Lâm Giai Đình ngọt ngào trên khuôn mặt lộ ra một tia ghét bỏ cùng hoảng sợ; “Quá đen rồi, ta mới không cần!”
+Tĩnh Nghi cười hì hì; “Ngươi thử qua thì biết rồi, thật siêu đột nhiên, chuột hamster nổi tiếng tiêu rồi ~”
+Lâm Giai Đình cười hắc hắc lắc đầu, đột nhiên cảm giác mình bị người va vào một phát, nhìn lại, nguyên lai là vừa mới một mực ngồi tại quốc lập ghế dự bị bên trên một cái soái ca đang cùng nàng sượt qua người.
+“Cho ăn, soái ca này cũng không tệ a, so Ngô Phẩm Duệ còn cao, cùng Đường An đều không khác mấy rồi, quốc lập làm sao không có để hắn lên trận?” Lâm Giai Đình hiếu kỳ cùng đồng bạn thầm nói.
+Tĩnh Nghi lắc đầu, một mặt khinh thường; “Không thể lên trận, đã nói lên thực lực không đủ thôi, mà lại bọn hắn bên này thực lực kém như vậy, tiết thứ nhất 25; 6 a, toàn trường đoán chừng ngay cả 20 phân đều không nhất định có thể được đến. A? Hắn chạy đến trên trận đi làm thôi?”
+Chỉ vuông dự tiện tay từ bên sân cầm lấy một viên bóng rổ, đập hai lần, chính là một cái chạy lấy đà.
+“Bang!” Một tay ném rổ!
+Kim Đại mấy tên đội viên đều đem ánh mắt quay lại.
+“Chút tài mọn, ánh sáng sẽ ném rổ có làm được cái gì, đội viên dự bị mà thôi, không cần nhìn rồi.”
+“A? Hắn vừa mới thủ thế có phải hay không đang gây hấn với?”
+“Còn giống như muốn chụp?”
+“Bang!” Quay người 360 độ!
+“Lực bật cũng không tệ lắm, thật là buồn cười a, chỉ là người dự khuyết, thế mà còn dám khiêu khích, vừa mới chúng ta đánh bọn hắn chủ lực 25; 6ấy.”
+“Bang!” Quay thân ném rổ!
+“...”
+Cầu thủ còn chưa chính thức ra sân thời điểm, Phương Dự liên tục ba cái ném rổ, đem sân bóng bên trong ánh mắt mọi người đều hấp dẫn đến trên người hắn.
+“Cho ăn! Mau nhìn, Phương Dự tại ném rổ!”
+“Chụp đến cho dù tốt thì thế nào? Còn không phải không thể lên trận?”
+“Không để cho hắn lên là đúng, hắn cũng không phải xuất thân chính quy, không có luyện bao lâu, bằng vào một cái video nhỏ nói rõ không được vấn đề.”
+“Lật Hải Đông có thể chưa hẳn đồng ý ngươi nói.”
+“Chớ ồn ào, hắn còn giống như muốn chụp? Làm sao cảm giác giống như kìm nén khẩu khí một dạng?”
+Đông! Đông! Đông!
+Phương Dự nhanh chóng chở mấy lần bóng, từ đường ném bóng bên ngoài một bước nhanh chóng lên nhảy, nhảy lên thật cao, đưa bóng trùng điệp rót vào trong rổ!
+“Bang!!!!!!”
+“Kẽo kẹt chi chi ~ đùng!”
+Tụ Giáp cơ bính ankin chua Giáp chỉ chế thành bảng bóng rổ tại một trận giãy dụa cùng vặn vẹo sau, ầm vang phá toái!
+Ô oa ~
+Sân bóng bên trong một mảnh xôn xao.
+Thế mà đem bảng bóng rổ chụp nát!?
+Loại chuyện này cũng liền Áo Ni Nhĩ mới làm đến qua đi?
+Nếu như nói trước mặt ba cái ném rổ còn có thể nói là khoa chân múa tay lời nói, cuối cùng đem bảng bóng rổ chụp nát lần này, đã vượt xa khỏi ở đây tất cả mọi người đối với lực lượng phạm vi hiểu biết!
+Loại này tuyệt đối lực lượng, cho dù là một cái chỉ luyện tập hơn mười ngày bóng rổ thường dân, tại loại này trong trận đấu, cũng hẳn là là tuyệt đối chủ lực!
+Chỉ dựa vào thân thể phòng thủ, liền có thể phòng chết đối phương vương bài cầu thủ!
+Vừa mới ngồi châm chọc không ngừng Kim Đại cầu thủ cùng huấn luyện viên, nhiều chuyện to đến có thể một người nhét một cái trứng luộc nước trà.
+“Khẳng định là bọn hắn bên này bảng bóng rổ chất lượng quá kém rồi.” Thật lâu, Kim Đại một tên đội viên mới nhỏ giọng thầm thì đạo.
+“Đối với, không sai!”
+“Nếu như hắn thật lợi hại như vậy, bọn hắn huấn luyện viên như thế nào lại không để cho hắn lên trận?”
+Đúng vậy a, Mạnh Quảng Khang vì cái gì không để cho hắn lên trận?
+Vấn đề này ở đây trường học lãnh đạo cũng đang hỏi bộ thể dục chủ nhiệm, bộ thể dục chủ nhiệm một mặt mồ hôi, trong lòng tự nhủ ta nào biết được Mạnh Quảng Khang vì cái gì không để cho quả cầu này viên ra sân?
+Nếu như chỉ là bởi vì đối phương lên cái tiểu bạch mã, quốc lập dù là thảm bại, bộ thể dục cùng Mạnh Quảng Khang đều có thể đem trách nhiệm đẩy đến không còn một mảnh.
+Nhưng nếu như nói, chính mình bản phương nguyên bản liền có cường lực cầu thủ, kết quả huấn luyện viên chết sống không để cho ra sân, dẫn đến sỉ nhục tính thảm bại, cái kia vấn đề coi như nghiêm trọng nhiều.
+Phương Dự đi xuống trận trước, ở giữa sân ngừng một chút, đối với Kim Đại ghế dự bị dựng lên một cái bóp lấy ngón út động tác.
+“Cơ hội cuối cùng a, nắm chặt đi, Mạnh chỉ đạo.” Phương Dự đi đến Mạnh Quảng Khang trước mắt, ở trên cao nhìn xuống nói ra.
+Mạnh Quảng Khang Khí trên cổ gân xanh đều kéo căng lên ba đầu.
+Quá phách lối! Quá phách lối! Quá phách lối!
+Trừ Mạnh Quảng Khang, nhức đầu nhất hay là Đông Hải Thể Dục Quán nhân viên công tác.
+Mẹ nó may mắn có chuẩn bị dùng bảng bóng rổ, tranh thủ thời gian phái nhân viên sửa chửa đi qua thay đổi, quét dọn hiện trường, nếu không còn thế nào đánh tiếp a?
+Quá gia súc!
+Thế mà lập tức đem bảng bóng rổ cho chụp nát, cái này cần là lực lượng bao lớn?
+Tuy nói chúng ta bảng bóng rổ hay là kiểu cũ bảng bóng rổ, nhưng thừa trọng cũng tuyệt đối vượt qua 300 kg, tiểu tử này nhìn qua lại không có nặng như vậy, làm sao chụp nát?
+Đến tìm quốc lập phải bồi thường! ——
+Mạnh Quảng Khang cũng là bị Phương Dự “miệng ra ác ngôn” mê tâm khiếu, hiện trường bởi vì bảng bóng rổ phá toái trọn vẹn kéo dài nghỉ ngơi 20 phút đồng hồ, ở giữa bộ thể dục chủ nhiệm cho hắn phát Wechat, để hắn tranh thủ thời gian thay người, kết quả hắn liền sửng sốt không để ý tới.
+Đợi đến hiện trường dọn dẹp sạch sẽ, tiết thứ hai bắt đầu, ở đây tất cả quốc lập người xem phát hiện, thế mà còn là vừa mới những cái kia ra sân nhân viên, thay đổi tới cũng không phải chụp nát bảng bóng rổ cái kia Phương Dự.
+Cái này ngốc x huấn luyện viên nghĩ gì thế?
+Mạnh Quảng Khang hai mắt xích hồng, răng đều nhanh cắn nát, trong lòng chính là một cái ý niệm trong đầu —— có ta ở đây, ngươi liền lên không được trận!
+Kết quả, vừa mới Phương Dự khiêu khích hay là lên hiệu quả, vừa mở màn, Ngô Phẩm Duệ ngay tại Đường An yểm hộ bên dưới hung hăng chụp một cái, ngay sau đó càng là toàn diện nở hoa, ngắn ngủi ba phút, chính là một cái 100 tiểu cao triều.
+Hiện trường điểm số đã đến 356.
+Trên cơ bản đại cục đã định, đổi ai cũng vô dụng.
+Đông Hải Thể Dục Quán bên trong một mảnh yên lặng.
+Cũng liền tại lúc này, hiện trường đột nhiên có cái nữ sinh hô một cuống họng.
+“Đổi Phương Dự!”
+“Đổi Phương Dự!”
+“Đổi Phương Dự!”
+Sau đó, bên người nàng đồng học cũng đi theo hô lên, ngắn ngủi vài giây đồng hồ, tiếng hò hét liền đã vang vọng toàn trường!
+“Đổi Phương Dự!!!!”
+“Đổi Phương Dự!!!!”
+“Đổi Phương Dự!!!!”
+Mạnh Quảng Khang đứng ở đây bên cạnh, hai tay ôm ngực, sắc mặt tái xanh, bờ môi nhấp chăm chú.
+Các ngươi những người này biết cái gì? Dựa theo ta cho điểm biểu, hắn chính là không nên ra sân! Chỉ cần dựa theo phương thức của ta kiên trì, dù là lần này thất bại, Quốc Lập Lam Cầu Đội cũng chỉ sẽ càng ngày càng mạnh!
+Các ngươi những này tầm nhìn hạn hẹp ngoài nghề!
+Các ngươi biết hay không cái gì gọi là đội bóng quản lý?
+Sân bóng bên trong tiếng hò hét càng lúc càng lớn, không biết từ lúc nào bắt đầu, cũng không biết là ai dẫn đạo, tiếng hò hét liền từ “đổi Phương Dự” dần dần thay đổi.
+Biến thành ——
+“Mạnh Quảng Khang! Tan học!”
+“Mạnh Quảng Khang! Tan học!”
+“Mạnh Quảng Khang! Tan học!”
+“Mạnh Quảng Khang! Tan học!”
+“Mạnh Quảng Khang! Tan học!”...
+Cái này Lục Ti không phải nữ chính một trong.
+Chú 1; Cái tẩu tang, dịch âm, mân nam ngữ.

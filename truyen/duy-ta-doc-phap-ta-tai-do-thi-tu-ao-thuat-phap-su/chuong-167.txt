@@ -1,0 +1,110 @@
+Chương 167. Nhân vật thiết lập tầm quan trọng （ Canh 2 4000 chữ ）
+
+“Căn cứ vào máy móc học tập sai lầm chỉnh lý mạnh thừa số mô hình dự đoán độ chính xác rõ rệt cao hơn đơn nhất mạnh thừa số mô hình.”
+“Đặc biệt là PITH phép tính tại sai lầm chỉnh lý phương diện hiệu quả tốt nhất, so với chưa chỉnh lý mạnh thừa số mô hình, PITH chỉnh lý sau mô hình tại đồng đều căn thức sai sót （RMSE） bình quân tuyệt đối sai sót （MAE） và bình quân tuyệt đối tỉ lệ phần trăm sai sót （MAPE） phương diện phân biệt thấp xuống 77.93% 88% cùng 88.77%.”
+Đồng Vĩnh Sơn nhìn xem cuối cùng một chuyến này thí nghiệm kết luận liền như là nhìn xem không mặc quần áo tuyệt thế mỹ nữ.
+Nếu như nói vừa mới dự đoán nghĩ ra hợp còn có ngẫu nhiên xảy ra tính nhân tố lời nói, vậy cuối cùng thí nghiệm trên báo cáo sai lầm chỉnh lý kết luận thì hoàn toàn nói rõ thí nghiệm này hữu hiệu tính!
+Trên thực tế, tài chính lĩnh vực rất nhiều mô hình, đại bộ phận đều không phải là dùng để dự đoán cụ thể chỉ số thị trường chứng khoán tin tức cùng cổ phiếu giá cả.
+Có chút mô hình là dùng tới làm đánh giá rủi ro có chút mô hình là dùng tới làm vĩ mô kinh tế phân tích, còn có chút mô hình là dùng tới làm thời gian danh sách ba động tính phân tích.
+Nhưng từ khi tính toán kinh tế học đản sinh ngày đó bắt đầu, vô số nhà toán học xuất thân tính toán nhà kinh tế học đều đã từng huyễn tưởng qua mình có thể chân chính dự đoán chỉ số thị trường chứng khoán ba động cùng cổ phiếu giá cả.
+Trên thực tế, bọn hắn cũng là hướng phía phương hướng này từng bước một tại đi.
+Từ quyền chọn định giá Black Tư Khoa Nhĩ Tư mô hình đến để dùng cho trọng tài định giá APT mô hình; Từ phong hiểm quản lý VAR đến quản lý lãi suất diễn sinh phẩm LMM.
+Tính toán nhà kinh tế học bọn họ thẳng tiến không lùi mở rộng lấy thế giới này tài chính phong hiểm, đem cái này thế giới đưa vào một lần lại một lần khủng hoảng tài chính.
+Đây hết thảy, đều đến từ bọn hắn nhắm ngay xác thực dự đoán khát vọng.
+Nhưng cái này lại nói nghe thì dễ.
+Dự đoán chỉ số thị trường chứng khoán cũng tốt, hay là tài chính diễn sinh phẩm cũng được, đều không chỉ là căn cứ đi qua xu thế làm ra mù quáng dự đoán, nói như vậy, tính toán nhà kinh tế học cùng ghi chép xổ số dãy số hy vọng có thể tổng kết ra số lượng quy luật ma bài bạc cũng không có gì khác biệt.
+Dự đoán mô hình, trên thực chất là đa trọng mô hình tổ hợp, càng phù hợp lớn mô hình định nghĩa, là nhiều loại khác biệt công dụng mô hình, tập hợp huấn luyện sau, tại MBA hoàn cảnh bên dưới, căn cứ vào chân thực số liệu dưới tình huống sinh ra thôi diễn, mà cũng không phải là đơn giản tổng kết quy luật.
+Nói tiếng người, chính là giả lập ra chân thực thị trường, lại căn cứ huấn luyện số liệu bên trong chân thực số liệu, tự phát diễn hóa xuất tương lai biến hóa xu thế.
+Nhưng cho tới hôm nay, cũng không có một cái chân chính có thể tương đối chuẩn xác dự đoán ra cái gì một loại tài chính sản phẩm giá cả biến hóa mô hình xuất hiện.
+Bởi vì lượng biến đổi nhiều lắm, lượng tính toán cũng quá lớn, tại trí tuệ nhân tạo sinh ra trước đó, đây cơ hồ là một cái nhiệm vụ không thể hoàn thành.
+Trước đó, truyền thống tính toán kinh tế học lĩnh vực, dự đoán xác suất trúng cao nhất chính là thời gian danh sách mô hình bên trong ARIMA mô hình cùng GARCH mô hình, hai cái này mô hình đều là 30 nhiều năm trước nói lên.
+Mà đưa ra GARCH trước đưa mô hình ARCH La Bá Đặc Ân Cách Nhĩ cùng Khắc Lai Phu Cách Lan Kiệt cũng thu được 3049 năm Nobel kinh tế học thưởng.
+Mặc dù như vậy, GARCH mô hình dự đoán ba động xác suất trúng cũng không cao hơn 50%.
+Mà tại máy móc học tập lĩnh vực, trước mắt có một bộ phận học giả và Hoa Nhĩ Nhai thiên tài thầy phân tích bọn họ cũng sử dụng dài ngắn kỳ ký ức thần kinh mạng lưới cơ cấu đối với tài chính sản phẩm giá cả làm ra dự đoán, nhưng dự đoán độ chính xác càng thêm không như ý muốn.
+Hiện tại mạnh thừa số mô hình cùng thần kinh mạng lưới phép tính kết hợp bên dưới, thế mà đem sai lầm suất thấp xuống nhiều như vậy, sai lầm suất thấp, đã nói lên dự đoán xác suất trúng đề cao cũng không phải là một cái tính ngẫu nhiên sự kiện!
+Đại thành công!
+Đúng rồi, cái này PITH phép tính là cái gì?
+Đối mặt Đồng Vĩnh Sơn nghi vấn, Phương Dự thản nhiên tự nhiên; “Đây là trái bưởi khoa học kỹ thuật khai thác một loại chiều sâu học tập phép tính mô hình, ta khảo nghiệm mấy loại khác biệt phép tính, cuối cùng PITH sai lầm chỉnh lý hiệu quả là tốt nhất, báo cáo phía sau có kèm theo mấy loại khác biệt phép tính sai lầm chỉnh lý ảnh hưởng.”
+“Ta phải cẩn thận lại nghiên cứu một chút báo cáo này, Tiểu Dự, ngươi chuẩn bị một chút, ngày mai tổ sẽ làm một lần hoàn chỉnh chải vuốt. Mặt khác, văn chương cũng có thể chuẩn bị đi lên, chỉ cần chúng ta xác minh thí nghiệm kết quả tính chính xác, liền có thể gửi bản thảo.” Đồng Vĩnh Sơn kiềm chế lại kích động trong lòng, mở ra chính mình máy tính, kết nối trái bưởi khoa học kỹ thuật server, bắt đầu từ phía trên download lần này thí nghiệm tất cả tư liệu.
+Phương Dự gật gật đầu; “Lão sư, trên thực tế luận văn thí nghiệm trong lúc đó đã viết không sai biệt lắm, đoán chừng cũng liền hai ba ngày, bổ sung bên trên kết quả cùng luận cứ bộ phận hẳn là có thể viết xong. Ngươi cảm thấy thiên văn chương này quăng tại chỗ nào tốt?”
+Đồng Vĩnh Sơn tán dương nhìn một chút Phương Dự, học sinh này, quá làm cho người ta bớt lo!
+Nhiều năm như vậy, liền không có mang qua như thế bớt lo học sinh!
+Đầu đề này từ mở đề đến bây giờ có tầm một tháng sao? Giống như cũng liền hơn hai mươi ngày đi?
+Thế mà đem một giai đoạn nội dung đã làm xong!
+Mà lại kết quả còn xa xa vượt qua bản thân đối với một giai đoạn mong muốn!
+Đồng Vĩnh Sơn không chút do dự; “Đương nhiên là ECTA（ tính toán kinh tế học tạp chí ）!”
+Giang Nam Trăn không biết lúc nào đã đi phòng vệ sinh xử lý xong, về tới Đồng Vĩnh Sơn phòng làm việc, đem vừa mới thầy trò hai người đối thoại nghe hơn phân nửa.
+Luận văn đều đã viết xong?
+Không thể nào?
+Giang Nam Trăn theo bản năng che miệng, kinh ngạc nhìn Phương Dự.
+Mặc dù nàng học thuật năng lực tương đối kém, nhưng dù sao cũng là nghiên cứu sinh tốt nghiệp, cơ bản học thuật tố dưỡng cùng ánh mắt vẫn phải có.
+Đầu đề này mặc dù trên cơ bản không thuộc về truyền thống tính toán kinh tế học lĩnh vực đầu đề, càng gần sát máy tính khoa học.
+Nhưng trong đó tính toán kinh tế học bộ phận mạnh thừa số mô hình như thế nào cải tiến mới có thể thích hợp với MBA phân tích, đối với đại đa số tính toán kinh tế học học giả tới nói, đều không phải là một chuyện dễ dàng.
+Dù là mở tám lần tổ tụ tập bên trong nghiên cứu và thảo luận đều chưa hẳn có thể làm ra đồ vật, cái này mới vừa vặn năm thứ hai đại học khoa chính quy tiểu sư đệ thế mà một người làm xong?
+Hơn nữa còn muốn ném ETCA!?
+Đây chính là ngũ đại đỉnh san!
+Có thể ném trúng một thiên, cũng đủ để ở trong nước bất kỳ một cái nào đỉnh cấp đại học kinh tế học hệ cầm tới giáo chức đỉnh cấp SSCI!
+Mà lại nghe Đồng Vĩnh Sơn ý tứ, giống như thiên văn chương này chỉ cần viết xong, liền nhất định có thể ném trúng?
+Có lợi hại như vậy sao?
+Giang Nam Trăn hâm mộ nhìn xem Phương Dự máy tính, hắn trong thiên văn chương này, nếu có thể cho ta cái đặt song song vừa làm, không, dù là cho ta cái hai làm cũng được a.
+Nếu không dứt khoát trộm hắn luận văn đoạt phát?
+Ý nghĩ này chỉ là một cái thoáng tức thì, nghĩ cũng biết không có khả năng.
+Đến lúc đó không cần phải nói sau đó các loại hội nghị cùng báo cáo chính mình không bỏ ra nổi đến, chỉ cần Đồng Vĩnh Sơn đi ra chỉ chứng chính mình, việc này liền không làm thành.
+Mình bây giờ ngay cả giới học thuật mông đít nhỏ cũng không tính là, đến lúc đó lại bị cài lên cái học thuật không quả thực cái mũ, ngay cả tài chính vòng đều trở về không được.
+Mà lại, mục đích của mình bản thân cũng không phải là vì học thuật, mà là thông qua học giả trèo lên trên a!
+A? Chờ chút!
+Giang Nam Trăn trong não điện quang lóe lên.
+Hồ đồ a!
+Chính mình ánh sáng đưa ánh mắt tập trung ở Đồng Vĩnh Sơn trên thân làm cái gì?
+Nhìn như vậy đứng lên, người tiểu sư đệ này tương lai tại giới học thuật tiềm lực không thể so với Đồng Vĩnh Sơn cái này đã hơn 50 tuổi lão đầu tử càng lớn?
+Vấn đề duy nhất chính là, người tiểu sư đệ này tựa hồ không tốt lắm giải quyết a.
+Mà lại, quá trẻ tuổi, nếu là không có thể dính vào kết hôn, chỉ là làm đến cùng đi, trừ có thể thoải mái một chút, tựa hồ lợi ích cũng không phải quá lớn.
+Được thật tốt suy nghĩ một chút.
+Bất quá, tiểu sư đệ này nhìn xác thực rất tài giỏi.
+Có muốn thử một chút hay không đâu?
+Giang Nam Trăn một đôi hồ ly nhãn tại Phương Dự trên thân đi lòng vòng.
+Nói đến dài, những này cũng bất quá là Giang Nam Trăn trong não trong nháy mắt suy nghĩ.
+Nàng chưa kịp suy nghĩ rõ ràng bước kế tiếp nên làm cái gì, liền nghe đến Phương Dự vừa tiếp tục nói; “Ngài là tính toán kinh tế học chiếu cố viên, lại là ETCA thẩm bản thảo người, ném ETCA nắm chắc xác thực lớn hơn một chút.”
+“Nhưng ta phải sớm cùng ngài nói xong, ta khẳng định phải là vừa làm, mặt khác trái bưởi khoa học kỹ thuật bên kia cũng còn có cái cộng đồng vừa làm, chỉ có thể cho ngài cái thông tin tác giả, ngài không có ý kiến chớ?”
+Giang Nam Trăn hơi kinh ngạc, học sinh có khí phách như vậy cùng đạo sư xách luận văn kí tên sự tình, dưới cái nhìn của nàng lá gan không khỏi có chút quá lớn, cũng quá trực tiếp.
+Để nàng cảm giác kỳ quái hơn chính là, Phương Dự lời nói này quá cứng rắn, nhưng nghe đứng lên tựa hồ không có như vậy chói tai?
+Hắn là thế nào làm được? （ Không phải pháp thuật ）
+Quả nhiên, nghe được Phương Dự lời nói, Đồng Vĩnh Sơn đối phương dự một chút bất mãn đều không có sinh ra, lộ ra dở khóc dở cười biểu lộ; “Ngươi tiểu tử này, ta còn có thể nhớ thương ngươi luận văn phải không?”
+“Trái bưởi khoa học kỹ thuật vừa làm tư cách ký hiệp nghị thời điểm không phải đã ký xong sao? Hiện tại thành quả đã có, ta đại cá như vậy chuyên gia, cũng không thể bội ước đi? Có gì có thể lo lắng?”
+“Không cần phải nói vừa làm, cái này văn chương hai làm ngươi cũng có thể chính mình chỉ định! Nên của người nào chính là của người đó, ta trong tổ không có nhiều chuyện như vậy.”
+Phương Dự nhếch miệng; “Ta liền biết ngài đức cao vọng trọng, có đức độ, quang minh lỗi lạc, cao khiết thanh nhã, giữ mình trong sạch...”
+Đồng Vĩnh Sơn tức giận; “Dừng lại dừng lại, làm sao giữ mình trong sạch đều đi ra? Tiểu tử ngươi thiếu nịnh nọt ta, nhanh đi về đem thí nghiệm số liệu chỉnh lý tốt, luận văn bổ sung xong, tranh thủ thời gian xét duyệt xong, còn có thể vượt qua cuối tháng thẩm bản thảo, ta còn có thể cho ngươi cắm cái đội, nếu là cuối tuần làm không hết, vậy liền lại được chờ lâu gần hai tháng.”
+Ha ha, giữ mình trong sạch là cho ngươi đề tỉnh một câu, cũng đừng khí tiết tuổi già khó giữ được cô phụ sư nương.
+Không thể không nói, Phương Dự trên thực tế đem một bộ phận đối với mẫu thân tình cảm bắn ra đến Triệu Sư Nương trên thân, bằng không hắn mới sẽ không quản Đồng Vĩnh Sơn vượt quá giới hạn không trệch đường.
+Phương Dự cười hắc hắc; “Ngài yên tâm đi, vậy ta đi trước a.”
+Đồng Vĩnh Sơn phất phất tay; “Đi thôi đi thôi, đi nhanh lên, nhìn thấy ngươi liền đến khí.”
+Vừa nói xong, Đồng Vĩnh Sơn lại nghĩ tới đến cái gì, đem Phương Dự gọi lại; “Luận văn nhớ kỹ dùng LaTeX a, đừng có dùng word, biết không?”
+Phương Dự khoát khoát tay không kiên nhẫn; “Biết biết, mô bản đều download xong.”
+Đồng Vĩnh Sơn không lấy là ngang ngược, cười mắng một tiếng, vui cùng cái phật Di Lặc giống như.
+Vừa ra cửa, Phương Dự liền thấy Giang Nam Trăn đi theo ra ngoài.
+“Tiểu sư đệ!” Giang Nam Trăn giẫm lên giày cao gót đi mau hai bước, đuổi kịp Phương Dự, trong tiếng nói mang một ít thở dốc.
+Phương Dự dừng bước lại; “Sư tỷ, chuyện gì?”
+“Lão sư đối với ngươi thật tốt, vừa mới ngươi cùng lão sư nói luận văn kí tên thời điểm ta đều dọa sợ, lão sư thế mà không có sinh khí, ngươi quá lợi hại! Làm sao làm được? Dạy một chút sư tỷ được hay không?” Giang Nam Trăn ngẩng đầu nhìn Phương Dự, tựa hồ mang theo đầy mắt sùng bái.
+“Làm sao làm được?” Phương Dự nghĩ nghĩ, “rất đơn giản a, chính mình viết một thiên có thể lên SSCI đỉnh san luận văn, sau đó cho hắn nhìn xem, trực tiếp xách là được rồi a.”
+Giang Nam Trăn sắc mặt cứng đờ, chỗ nào không biết Phương Dự là tại qua loa nàng.
+Phương Dự cũng đúng là qua loa Giang Nam Trăn, nếu như không phải hắn, đổi thành Trình Phong, dù là thiên văn chương này là Trình Phong độc lập viết, thí nghiệm là Trình Phong độc lập làm. Nếu như Trình Phong ở trước mặt cùng Đồng Vĩnh Sơn đưa ra yêu cầu này, coi như Đồng Vĩnh Sơn có đức độ đức cao vọng trọng đáp ứng Trình Phong yêu cầu, trong lòng một dạng cũng sẽ có điều không thích.
+Tại trong sinh hoạt hàng ngày, chúng ta thường xuyên sẽ đụng phải dạng này một loại tình huống.
+Nếu hai cái cống hiến giống nhau, chức vị giống nhau, các phương diện đều giống nhau người đưa ra một cái giống nhau yêu cầu, A nói lời này, cũng làm người ta cảm thấy chuyện đương nhiên; B nói đồng dạng yêu cầu, cũng làm người ta cảm thấy đại nghịch bất đạo được một tấc lại muốn tiến một thước.
+Tại sao phải sinh ra chênh lệch như vậy đâu?
+Là bởi vì hai người kia từ vừa mới bắt đầu, ngay tại trong mắt người khác thành lập người khác nhau thiết hình tượng.
+Phương Dự từ vừa mới bắt đầu, tại người khác trước mặt triển lộ hình tượng chính là có chủ kiến, có chuyện nói thẳng, có thù tất báo nhân vật thiết lập. Một khi người khác tiếp nhận loại người này thiết, như vậy thì sẽ đối với lời hắn nói ôm lấy cao hơn dễ dàng tha thứ độ.
+Mà nếu như Phương Dự từ vừa mới bắt đầu, tại người khác trước mặt triển lộ hình tượng là thói quen tại đem quyền chủ đạo chắp tay nhường cho người, sự tình gì đều là người khác nói tính. Như vậy, dù là hắn tại một việc bên trên đưa đến chính là chủ đạo tính thậm chí là tác dụng mang tính chất quyết định, khi hắn đối với người khác đưa ra yêu cầu thời điểm, người khác một dạng cũng sẽ cảm giác khó chịu.
+Bởi vì hắn đem người chung quanh đối với hắn độ chấp nhận quắc trị kéo đến quá cao.
+Mà tại người khi tiến vào một cái mới xã giao hoàn cảnh sơ kỳ, là tại cái này mới xã giao trong hoàn cảnh thành lập người mới thiết tốt nhất giai đoạn.
+Giai đoạn này, dù cho ngươi triển lộ ra rất mạnh bản thân ý thức, dù là làm quá phận một chút, đại đa số người cũng sẽ không như vậy cùng ngươi đoạn tuyệt lui tới hoặc mù quáng gây thù hằn, người bình thường logic đều là lại quan sát quan sát.
+Nói trắng ra là, chính là để cho người khác thích ứng ngươi quá phận.
+Một khi thay đổi một cách vô tri vô giác bên trong thích ứng, ngươi liền sẽ tại cái này mới xã giao trong hoàn cảnh, thu hoạch được lớn nhất độ tự do cùng lớn nhất xã giao đặc quyền.
+Cho dù là một tính cách hèn yếu người, chỉ cần ý thức được điểm này, khi tiến vào hoàn cảnh mới thời điểm cố ý cải biến chính mình, hắn cũng có thể tại hoàn cảnh mới trung thành công tạo nên ra cường ngạnh hình tượng, dù là đây chỉ là một loại mặt nạ, nhưng mặt nạ mang nhiều, dính tại trên mặt thời điểm, hắn liền thật cường ngạnh.
+Giang Nam Trăn trong lòng vận khí, cố gắng duy trì trên mặt ưu nhã; “Cái kia sư tỷ thế nhưng là học không được nữa, không có cách nào, sư tỷ đầu óc quá ngu ngốc. Đúng rồi, sư đệ, sư tỷ mời ngươi ăn cơm tối đi, chúc mừng ngươi học thuật thành công đột phá.”
+Phương Dự từ trên xuống dưới đánh giá một phen Giang Nam Trăn, ánh mắt phi thường trực tiếp.
+“Ha ha, ban đêm ngược lại là không có việc gì, bất quá sư tỷ có chuyện cứ việc nói thẳng đi, đều là đồng môn, có cái gì không thể nói.”
+Giang Nam Trăn bị Phương Dự ánh mắt dò xét lông tơ đều muốn dựng lên, cảm giác tựa như thân thể trần truồng bị người dùng tia laser quét nhìn một lần giống như.
+“Cái kia, sư đệ, ân...” Giang Nam Trăn ấp a ấp úng, cảm giác có chút ngượng ngùng, “ngươi bản luận văn này có thể hay không đem tên của ta cũng viết lên?”
+Phương Dự nhếch miệng cười một tiếng; “Sư tỷ là muốn cái hai làm?”
+Giang Nam Trăn cúi đầu; “Ngươi cũng biết, ta không có thiên phú gì, vừa mới lão sư cũng đã nói, hai làm tác giả ngươi cũng có thể chỉ định, nếu là danh ngạch còn đủ nói, có thể đem ta tăng thêm sao?”
+Một chương này học sinh cùng vừa tốt nghiệp tiến vào mới đơn vị tất nhìn.

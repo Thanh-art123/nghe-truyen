@@ -1,0 +1,141 @@
+Chương 222. Sớm tuyên bố （ Canh 1 4000 chữ! ）
+
+42% tỷ số thắng, cũng không phải là nói còn có bốn thành thắng cơ hội, mà là tại đối thủ không phạm sai lầm tình huống dưới, tất thua ý tứ.
+AlphaGo thật phải thua? Hơn nữa còn là chấp trắng thua?
+Phải biết, tại deepmind nội bộ xác định và đánh giá bên trong, tại hắc kỳ dán 7.5 mục đích hiện đại trong quy tắc, tương đương với không có bắt đầu bên dưới, hắc kỳ liền đã tổn thất một khối địa bàn, Bạch Kỳ tỷ số thắng rõ rệt cao hơn hắc kỳ.
+Máy móc đánh cờ bên dưới, alphaGo cầm Bạch Kỳ chiến thắng tỷ số thắng của mình vượt qua 55%.
+Kỳ thật mấy năm này nhân loại cờ vây giới cũng có giống nhau cách nhìn, nhất là tại Cổ Kiệt lực lượng mới xuất hiện sau.
+Cổ Kiệt năm ngoái chấp trắng cả năm chỉ thua qua một bàn, Bạch Kỳ tỷ số thắng 97% mà hắn chấp hắc kỳ tỷ số thắng lập tức liền ngã xuống 60%.
+Mà bây giờ, A Pháp Cẩu tại chấp trắng tình huống dưới, lại để cho thua?
+Hơn nữa còn là tại không có xuất hiện bug tình huống dưới thua mất?
+Không thắng được.
+Khi hắc kỳ thứ 125 tay Phi lần nữa chia cắt Bạch Kỳ đằng sau, liền ngay cả chỉ có nghiệp dư bốn đoạn thực lực Cáp Tát Bỉ Tư cũng nhìn ra, cả bàn cờ trên mặt, Bạch Kỳ thế yếu đã hết sức rõ ràng.
+Mà tới được Bạch Kỳ thứ 146 tay đằng sau, A Pháp Cẩu từ bình tỷ số thắng đã ngã xuống 12% trong vòng.
+Nhưng A Pháp Cẩu như cũ còn tại kiệt lực chống cự, nhưng ai cũng có thể nhìn ra, không có hy vọng gì.
+Đối thủ của nó quá cường đại!
+Làm sao có thể!?
+Làm sao có thể có dạng này kỳ thủ?
+Cáp Tát Bỉ Tư hoàn toàn không cách nào lý giải.
+Cầm trong tay Bạch Kỳ không ngừng lạc tử Hoàng Thế Kiệt cũng tương tự không thể nào hiểu được.
+Hắn là nghiệp dư lục đoạn, A Pháp Cẩu thực tế khai phát người, không có người so với hắn càng hiểu hơn A Pháp Cẩu tài đánh cờ, dù là đối mặt chính là Lý Thế Thực dạng này đỉnh tiêm kỳ thủ, hắn cũng có thể tự tin nói, hắn đối với AI mạch suy nghĩ lý giải so Lý Thế Thực chuẩn xác hơn.
+Nhưng bây giờ, Hoàng Thế Kiệt hoàn toàn xem không hiểu đối thủ đường cờ, cũng không dám nói mình có thể nhìn hiểu A Pháp Cẩu mạch suy nghĩ.
+Dù là đến mấy chục tay đằng sau, hắn đều như cũ xem không hiểu song phương tại sao phải như thế bên dưới. Chỉ biết là không hiểu thấu hắc kỳ tựa hồ liền chiếm thượng phong.
+Vì cái gì dưới rất nhiều chiêu thức là chính mình trước đó chưa từng thấy qua?
+Đối diện, thật là một kẻ nhân loại sao?
+Không, cho dù là AI, cũng giống vậy là muốn dùng nhân loại kỳ phổ tiến hành học tập chiêu số cũng không có chân chính thoát ly nhân loại suy nghĩ phạm trù, chỉ là đem nhân loại chiêu số thăm dò đến cực hạn mà thôi.
+Nhưng bây giờ tại đối thủ này, sử dụng chiêu số, vô luận từ bố cục, hay là cục bộ hình thái, hoàn toàn cùng nhân loại đã có sáo lộ không giống với.
+Trừ phi... Đối phương thật là cái AI, đồng thời chưa bao giờ học qua bất luận nhân loại nào chiêu số, chỉ bằng bản thân đánh cờ, bản thân học tập, bản thân suy luận, nắm giữ trò chơi này!
+Hoàng Thế Kiệt bị ý nghĩ của mình giật mình kêu lên.
+Nếu như suy đoán của hắn là thật, vậy liền mang ý nghĩa, đối phương không chỉ là đang huấn luyện bên trên đi tại deepmind phía trước, ở trên phép tính, càng là đem deepmind xa xa bỏ lại đằng sau!
+Trước đây bọn hắn cũng từng tưởng tượng qua để alphaGo hoàn toàn bản thân đánh cờ đến nắm giữ cờ vây, nhưng hiệu quả phi thường hỏng bét.
+Tại thí nghiệm bên trong, bọn hắn phát hiện, alphaGo sở dụng sách lược thê độ phép tính tại cân bằng thăm dò mới sách lược cùng lợi dụng đã biết sách lược ở giữa tồn tại nghiêm trọng không ổn định tính, dẫn đến AI không cách nào từ cả cục ưu thế góc độ đi lên cân nhắc thắng bại ưu thế.
+Mà lại, cờ vây thắng bại tín hiệu tạp âm quá mạnh nếu như không có sơ kỳ đã có tri thức dẫn đạo, sẽ dẫn đến mô hình tại sơ kỳ huấn luyện giai đoạn không cách nào hữu hiệu học tập.
+Trừ cái đó ra, còn cần giải quyết thần kinh mạng lưới “tai nạn tính lãng quên” vấn đề cùng không có ban đầu sách lược dưới đại lượng lập tức nước vấn đề.
+Có thể nói, trong này bất kỳ một vấn đề gì, khả năng đều cần rất nhiều nhân lực vật lực cùng cực kỳ thông minh đại não đến tốn hao thời gian mấy tháng tiến hành giải quyết.
+Nhất là “tai nạn tính lãng quên” loại này học được kiến thức mới liền quên cũ tri thức hiện tượng tại chiều sâu học tập lĩnh vực phi thường phổ biến, có thể nói, toàn bộ chiều sâu học tập lĩnh vực cho tới nay đều không có tìm tới biện pháp quá tốt ứng đối các loại nguyên nhân tạo thành tai nạn tính lãng quên.
+Cuối cùng, alphaGo đoàn đội như cũ chỉ có thể dùng nhân loại kỳ phổ huấn luyện alphaGo, trong khi trưởng thành đến trình độ nhất định sau, lại để cho nó bản thân đánh cờ, thay đổi tiến hóa.
+Mà bây giờ đối thủ này...
+Chỉ mong hắn là một kẻ nhân loại đi.
+Hoàng Thế Kiệt mặc dù không cần cân nhắc trên bàn cờ phức tạp biến hóa, nhưng trên trán như cũ rịn ra một tầng mồ hôi.
+——
+“Này, các vị, sắc mặt làm sao kém như vậy?” Tạ Nhĩ Cái Bố Lâm cùng Lạp Lý Bội Kỳ vừa mới chạy về phòng quan sát, liền thấy deepmind mỗi người đều sắc mặt tái xanh, trầm mặc không nói nhìn chằm chằm trên mặt bàn song song trưng bày mười mấy đài màn hình.
+“Bạch Kỳ rất nguy hiểm a, xem ra đối phương lập tức liền muốn đầu.” Tạ Nhĩ Cái Bố Lâm cũng sẽ đánh cờ vây, mà lại trình độ còn có thể, có nghiệp dư một hai đoạn trình độ, liếc mắt liền nhìn ra Bạch Kỳ rất nguy hiểm.
+“Này, cao hứng một chút, các ngươi sáng tạo ra lịch sử! Bọn tiểu nhị, Tam Bỉ Linh đánh bại Lý Thế Thực, đây không phải là nhân loại thất bại, mà là nhân loại một cái khác phen thắng lợi!” Tạ Nhĩ Cái Bố Lâm dùng sức vỗ vỗ cách gần nhất Đại Vệ Tịch Nhĩ Ngõa bả vai.
+Hắn thốt ra lời này, Đại Vệ Tịch Nhĩ Ngõa sắc mặt thì càng khó coi.
+Trong phòng quan sát càng là hoàn toàn yên tĩnh.
+“Tạ Nhĩ Cái, alphaGo... Là Bạch Kỳ.” Cáp Tát Bỉ Tư gian nan gạt ra một câu.
+A Pháp Cẩu là Bạch Kỳ? Tạ Nhĩ Cái Bố Lâm không khỏi ngạc nhiên, nhìn kỹ một chút màn hình, quả nhiên, A Pháp Cẩu hôm nay cầm trắng.
+“Là bị đối thủ tìm được bug sao?” Lạp Lý Bội Kỳ không hiểu cờ vây, nhưng hắn cũng rất rõ ràng A Pháp Cẩu cường đại, lúc trước mô phỏng đánh cờ bên trong, trừ phi bị đối thủ tìm được bug, nếu không A Pháp Cẩu gần như không có khả năng thua cờ.
+“Không có.” Đại Vệ Tịch Nhĩ Ngõa nhắm mắt nói, “hôm nay đối phương đánh cờ rất quái lạ, phía trước 30 tay liền có 3 nước cờ xuất hiện tại A Pháp Cẩu dự phán phạm vi bên ngoài, đến thứ 53 tay, mặc dù đối thủ như cũ hạ xuất khác thường cờ, nhưng từ giá trị trên internet nhìn, A Pháp Cẩu ứng đối vẫn như cũ là hợp lý.”
+Đại Vệ Tịch Nhĩ Ngõa chau mày, vụng trộm nhìn thoáng qua hai vị lão bản; “Hôm nay sau trận đấu, chúng ta sẽ còn một lần nữa lại phân tích ván cờ này, đến lúc đó mới có thể biết A Pháp Cẩu đến cùng xuất hiện vấn đề gì.”
+Tạ Nhĩ Cái Bố Lâm gãi gãi đầu tóc rối bời; “Ý của ngươi là nói, đối phương tài đánh cờ đã vượt qua A Pháp Cẩu? Có dạng này kỳ thủ sao?”
+Nghe được Hi Nhĩ Cái Bố Lâm lời nói, cơ hồ deepmind tất cả mọi người ở trong lòng đột nhiên đều muốn lên buổi sáng Phạm Huy nói đến cái tên đó.
+Quất Tử.
+Cái này thần bí ngoại viện là ngươi sao?
+Ngươi là nhân loại... Hay là...
+Cũng đúng lúc này, trên màn hình, A Pháp Cẩu tỷ số thắng rốt cục xuống tới 1%.
+AlphaGo resigned!
+AlphaGo tại cạnh góc chỗ tùy ý hạ một viên cờ sau, trên màn hình tung ra một nhóm áng văn.
+AlphaGo nhận thua!
+Hoàng Thế Kiệt từ trong hộp cờ xuất ra hai cái Bạch Kỳ, ngón tay run nhè nhẹ, bày ở trên bàn cờ.
+Sở hướng vô địch alphaGo, thế mà thật thua.
+Tạ Nhĩ Cái Bố Lâm nhìn thấy trên màn hình “A Pháp Cẩu nhận thua” mấy chữ này, sờ lên râu mép của mình.
+Sớm định ra chính mình cũng muốn tham gia sau trận đấu buổi họp báo, còn muốn hay không đi?
+Tạ Nhĩ Cái Bố Lâm đột nhiên có chút do dự.
+Không hiểu thấu Tạ Nhĩ Cái Bố Lâm đột nhiên nhớ tới hôm nay trong thang máy đụng phải cái kia người Châu Á thanh niên nói câu nói kia.
+“Hi vọng ban đêm các ngươi như cũ có thể có hảo tâm tình.”
+Nguyên bản cảm thấy thua một bàn cũng không có gì Tạ Nhĩ Cái Bố Lâm, đột nhiên tâm tình thật trở nên không xong.
+Vẫn là chờ thật thắng được trận đấu này, trở ra tham gia buổi họp báo đi.
+——
+“Thắng bên trong hắc tháp （ thắng lợi Hàn Quốc ngữ ）!!!” Hiện trường Hàn Quốc các phóng viên một mảnh vui mừng, cơ hồ tất cả phòng truyền hình bên trong cũng đều là mừng rỡ không thôi.
+“Đâm siết hắc tháp （ làm được tốt ）!!!”
+“Lý Cửu Đoàn! Đối với hôm nay thắng lợi ngươi có cái gì cảm tưởng!?”
+“Xin hỏi hôm nay trò chuyện với nhau cờ lấy được thắng lợi, phải chăng nói rõ đi qua hai trận thất bại là bởi vì ngươi đối với AI chiêu pháp không quen mà đưa đến thua cờ?”
+“Xin hỏi Lý Cửu Đoàn, hôm nay ngồi tại bên cạnh ngươi mang khẩu trang người là ai? Hắn tựa hồ cũng không phải là kỳ thủ chuyên nghiệp, ngươi có thể giới thiệu một chút không?”
+“Hôm nay cuộc cờ của ngươi gió tựa hồ cùng đi qua so sánh có biến hoá rất lớn, đây là ngươi đối với AI suy nghĩ đi ra vũ khí bí mật sao?”
+“Cáp Tát Bỉ Tư tiên sinh, đối với A Pháp Cẩu hôm nay thua cờ, ngươi có ý kiến gì không?”
+Lý Thế Thực cùng một mặt xúi quẩy vẫn còn muốn miễn cưỡng bảo trì phong độ Cáp Tát Bỉ Tư liếc nhau, tựa hồ cũng tại a trong mắt đối phương thấy được bất đắc dĩ.
+“Hôm nay ván cờ này phi thường đặc sắc, chúng ta cần trở về cẩn thận kiểm tra một chút, alphaGo hôm nay đến cùng xuất hiện vấn đề gì.” Cáp Tát Bỉ Tư cầm ống nói lên khô cằn nói một câu, liền không nói thêm gì nữa, nhìn về hướng Lý Thế Thực.
+Hắn đã sớm chuẩn bị xong hôm nay chiến thắng sau cảm nghĩ cùng phóng viên có thể sẽ hỏi vấn đề.
+Nhưng bây giờ thua, hắn cũng không biết nên nói cái gì không nên nói cái gì.
+Như thế nào đối mặt truyền thông, là một hạng chuyên nghiệp kỹ năng, đồng dạng cũng là muốn huấn luyện, thật không may, Cáp Tát Bỉ Tư đến bây giờ còn không có chân chính thuần thục nắm giữ kỹ năng này.
+Tuyệt thế thiên tài cũng không phải cái gì đều am hiểu.
+So sánh dưới, từ nhỏ liền đối mặt truyền thông Lý Thế Thực liền muốn thành thạo điêu luyện nhiều.
+“Phi thường thật có lỗi, ta trước hết tuyên bố, hôm nay trò chuyện với nhau cờ, cũng không phải là cá nhân ta thực lực.”
+“Căn cứ ta cùng Cao Lệ Kỳ Viện đạt thành hiệp nghị, bởi vì trước hai ván ta thất bại mà lại, ván thứ hai là hoàn toàn bại. Bởi vậy, ván này quyền chủ đạo cũng không tại ta chỗ này. Ta hôm nay nhân vật cùng Hoàng Bác Sĩ là giống nhau, ta đối với ván này kinh ngạc cũng không so mọi người thiếu.” Lý Thế Thực tế thanh tế khí đạo.
+Lý Thế Thực câu nói này vừa nói ra, hiện trường truyền thông đã là một mảnh xôn xao.
+Ai cũng không nghĩ tới như vậy kiêu ngạo Lý Thế Thực có thể tướng chủ dịch quyền thật nhường lại.
+Đến tột cùng xảy ra chuyện gì? Lại có cái nào kỳ thủ có thể cường đại như vậy, có thể cho không sợ trời không sợ đất Lý Thế Thực cam tâm giao ra chủ dịch quyền?
+“Về phần ta hợp tác, ta cũng không có gặp qua hắn, hắn hẳn là cũng không có tại hiện trường.”
+“Ta bên cạnh vị tiên sinh kia, chỉ là căn cứ vị này hợp tác thời gian thực truyền tới tin tức cáo tri ta điểm rơi. Về phần ta hợp tác danh tự, ta tin tưởng rất nhiều người mê cờ đều biết hắn, cũng đoán được hôm nay là hắn tại thay ta hoàn thành tranh tài, hắn chính là hai tháng trước tại trên internet tuần tự đánh bại Cổ Kiệt cùng thần của ta bí kỳ thủ, Quất Tử.”
+Quất Tử!!!
+Cái này nghe vào tựa như học tập quả táo danh tự chính thức xuất hiện tại đại chúng truyền thông trước mặt.
+Trước đây Quất Tử đánh bại Cổ Kiệt cùng Lý Thế Thực, chỉ là một phần nhỏ cờ vây kẻ yêu thích bên trong biết chuyện này, Cổ Kiệt thu hoạch được Mộng Bách Hợp quán quân thời điểm mặc dù cũng đã nói một câu, nhưng lực ảnh hưởng hiển nhiên cùng hiện tại là không thể so.
+Hiện tại đối mặt thế nhưng là toàn cầu truyền thông!
+Đã có thể tưởng tượng đạt được, không ra hai canh giờ, cái tên này liền sẽ truyền khắp toàn bộ thế giới, chiếm lĩnh vô số hot search!
+Lý Thế Thực sắc mặt lạnh nhạt.
+“Về phần Quất Tử đến tột cùng là thân phận gì, một hồi mọi người có thể hỏi thăm bên cạnh ta vị này Hoa tiên sinh.” Lý Thế Thực chỉ một chút giấu ở không đáng chú ý trong góc Hoa Trạch Thành.
+Đèn flash răng rắc răng rắc đối với như cũ mang theo khẩu trang Hoa Trạch Thành một trận đập.
+“Xin hỏi, Quất Tử đến cùng là ai? Nếu hắn có cường đại như vậy tài đánh cờ, vì cái gì không chính mình tự mình khiêu chiến alphaGo?”
+“Có người nói Quất Tử là trí tuệ nhân tạo, xin hỏi là thật sao?”
+“Ngươi như thế nào đối đãi tràng thắng lợi này?”...
+Hoa Trạch Thành bị các phóng viên như hình lúc nào tới vấn đề lập tức làm có chút mộng.
+Trên đầu của hắn mang trong tai nghe đột nhiên truyền đến thanh âm.
+Hoa Trạch Thành ngưng thần lắng nghe, không khỏi lộ ra vẻ mặt kinh ngạc, nhìn thoáng qua như cũ ngồi trên ghế Phương Dự, đã thấy Phương Dự hướng hắn nhẹ gật đầu.
+“Đúng vậy, Quất Tử đúng là trí tuệ nhân tạo.” Hoa Trạch Thành lấy xuống khẩu trang, cầm ống nói lên, giản lược nói tóm tắt hồi phục một câu, “Quất Tử là trái bưởi khoa học kỹ thuật nghiên cứu, toàn cầu đệ nhất cái chân chính trên ý nghĩa trí tuệ nhân tạo lớn mô hình.”
+Cáp Tát Bỉ Tư như gặp phải lôi cức.
+Trái bưởi khoa học kỹ thuật?
+Cái kia cổ chó vốn là muốn thu mua trái bưởi khoa học kỹ thuật? Quất Tử là bọn hắn khai thác?
+Lớn mô hình lại là thứ gì?
+Đáng chết!
+Trong nháy mắt, Cáp Tát Bỉ Tư liền nghĩ minh bạch mọi chuyện cần thiết.
+Hỏng! Đây là có dự mưu!
+Deepmind bị ngắm bắn!
+Cáp Tát Bỉ Tư sắc mặt trong nháy mắt trắng đi.
+Bị tức.
+Sớm biết không ký phần kia lúc trước hiệp nghị.
+Chủ quan a.
+——
+“Thế nào!? Ta cứ nói đi!?” Phòng quay truyền hình bên trong, Cổ Kiệt kích động đến đằng một chút nhảy đối với không trung đánh vài quyền, tựa như một cái một mét tám vài con khỉ.
+Mấy ngày nay hắn nhưng là bị chửi hỏng, hắn liền không rõ, như thế rõ ràng sự tình, làm sao nhiều người như vậy cũng đều nhìn không ra đâu?
+Gọi các ngươi mắng ta!?
+Đánh mặt đi?
+“Cái này, cái này...” Phòng quay truyền hình bên trong mặt khác ba tên người chủ trì đều nghẹn họng nhìn trân trối.
+“Ách, Lưu Giáo Thụ. Vừa mới phỏng vấn thảo luận Quất Tử trí tuệ nhân tạo là nhà này tên là trái bưởi khoa học kỹ thuật công ty khai thác, đối với công ty này, ngươi có hiểu rõ không?” Trần Dĩnh vội vàng chuyển đổi chủ đề, cho Lưu Tử Khánh đưa cái cái muôi bằng hồ lô mà.
+“A?” Lưu Tử Khánh còn ngốc đây, ngươi đây không phải hết chuyện để nói sao?
+Ta mẹ nó nào biết được trái bưởi khoa học kỹ thuật là làm gì?
+——
+“Trái bưởi khoa học kỹ thuật!”
+“Bang!”
+Ngô Ân Đức ảo não ở trên bàn trùng điệp nện cho một quyền, cũng không băn khoăn nữa mặt khác, cầm điện thoại lên liền cho Robert gọi tới.
+“Andrew, ta biết ngươi phải nói cái gì, ta sẽ cho ngươi một cái công đạo.” Ngô Ân Đức còn chưa lên tiếng, liền đã nghe được điện thoại bên kia Robert ôn hòa nhưng lại thanh âm kiên định, “Chihiro, hiện tại nhất định phải All in AI!”
+——
+“Không phải nói trận chiến cuối cùng lại công bố sao?” Thẩm Thư Yểu lôi kéo Phương Dự, lóe một cặp mắt đào hoa, nhỏ giọng hỏi.
+Phương Dự lắc đầu; “Không được, vừa mới ta xem một chút hiện trường không khí, hăng quá hoá dở.”
+“Nguyên bản ta là muốn Lý Thế Thực bị Tam Bỉ Linh đánh bại sau mới nhúng tay, nhưng không nghĩ tới Lý Thế Thực nhanh như vậy liền đã mất đi chiến ý, sớm tuyên bố trò chuyện với nhau cờ.”
+“Nếu như chỉ có hai trận tranh tài, mà lại là thắng bại đã phân đằng sau tranh tài, làm điểm mánh lới còn có thể. Nhưng bây giờ, trận đấu thứ ba Quất Tử sớm tham gia, làm cho tất cả mọi người thấy được nhân loại hy vọng chiến thắng, lúc này lại che giấu, đến cuối cùng một trận sau khi kết thúc lại công bố, sẽ bị người công kích trở thành mánh lới trêu đùa người xem, vậy liền rất khó làm.”
+“Cho nên, chỉ có thể hiện tại liền tuyên bố, sau đó chính diện khiêu chiến A Pháp Cẩu!”
+Nói đi, Phương Dự liền dùng tay áo bên trong Duy Nhĩ Đức yêu chiều hướng phía Hoa Trạch Thành thi triển một cái tứ hoàn “xảo ngôn lệnh sắc”.
+Chú 1; Hiện tại lớn mô hình LLM chỉ là lớn ngôn ngữ mô hình large language model, chủ yếu sử dụng transformer cơ cấu.
+LLM khái niệm, tại 2017 năm mới chính thức xuất hiện.
+Phần ngoại lệ bên trong Quất Tử lớn mô hình, cùng gpt loại này chủ yếu dựa vào lực chú ý cơ chế transformer cơ cấu lớn ngôn ngữ mô hình cũng không giống nhau, mà là căn cứ vào trái bưởi tầng dưới chót pháp tắc mà tạo dựng cũng do trái bưởi một lần nữa khai phát ra đối ứng thần kinh mạng lưới phép tính dựng mà thành. Bởi vậy, nơi này lớn mô hình chỉ cũng không phải là lớn ngôn ngữ mô hình, mà là chỉ đại sâm số mô hình.

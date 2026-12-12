@@ -1,0 +1,98 @@
+Chương 277. Đỏ rực tương lai
+
+Chương 277; Đỏ rực tương lai (Canh 2)
+Cứ việc lòng tin tràn đầy, nhưng có thể thuận lợi như vậy liền lấy được quả quýt lớn mô hình code gốc, hay là để Madeline mừng rỡ.
+Chihiro bộ an toàn cửa trong tay có đại lượng 0day lỗ thủng （ bị hacker phát hiện developer cùng người sử dụng không biết lỗ thủng ） bọn hắn chế làm ngựa gỗ chính là lợi dụng linux trong hệ thống mấy cái 0day lỗ thủng đến viễn trình chấp hành dấu hiệu cũng thu hoạch quyền hạn.
+Chihiro căn bản không có chờ quá lâu, cái kia mã hóa bao ngày thứ hai liền bị trái bưởi khoa học kỹ thuật giải mã điều dụng, bên trong quả nhiên là quả quýt lớn mô hình Alpha sau chữa trị phiên bản.
+Ngô Ân Đức sau khi rời đi, tiếp nhận hắn công tác Phó Viễn Sinh mặc dù miệng đầy quân lệnh trạng, nhưng trong lòng kỳ thật vẫn là thấp thỏm.
+Hắn là người trong nghề, mặc dù trước đây chưa có tiếp xúc qua quả quýt lớn mô hình loại hình này thần kinh mạng lưới, nhưng BP, LSTM, CNN, RNN, DNN, Seq2Seq các loại mô hình hay là chơi rất quen.
+Vô luận cái gì thần kinh mạng lưới, trên bản chất đều không có xóa bỏ số liệu kiểu nói này, chỉ có thể một lần nữa huấn luyện.
+Chiều sâu học tập cũng không phải là đem số liệu tư liệu tồn tại một ít địa phương thờ thần kinh mạng lưới điều động, mà là để thần kinh mạng lưới “học tập” những nội dung này, học tập sau đồ vật sẽ dẫn đến “thần kinh đột sờ” biến hóa, mà lớn mô hình “thần kinh đột sờ” chính là cái gọi là “tham số”.
+Những này tham số trị số biến hóa cùng lẫn nhau kết nối, tựa như nhân loại học tập thời điểm thần kinh đột sờ kết nối một dạng, mang ý nghĩa lớn mô hình chân chính “nắm giữ” huấn luyện tri thức.
+Tỉ như một cái tham số 13B（130 ức ） lớn mô hình, tồn tại một khối ổ cứng bên trên, khả năng lớn nhỏ có 20 cái G.
+Để nó tiếp nhận 2 cái T số liệu huấn luyện sau, khả năng nó lớn nhỏ hay là 20 cái G.
+Lớn nhỏ không có gì thay đổi, nhưng cái này 2 cái T tư liệu nó cũng đã hoàn toàn nắm giữ.
+Nhưng nếu là bắt chước nhân loại thần kinh hình thành trí tuệ nhân tạo mô hình, kỳ thật cũng tồn tại nhân loại trí năng một ít vấn đề.
+Tỉ như nói “lãng quên” vấn đề, chính là rõ ràng học được, qua một trận thời gian đằng sau lại phát hiện AI đem học qua đồ vật quên.
+AI quá độ huấn luyện sau, có thể sẽ xuất hiện đối với số liệu mới “chắc hẳn phải vậy” hiện tượng.
+Tựa như nhân loại đối mặt tân sinh sự vật lúc, rõ ràng cái gì đều không rõ, lại dùng qua hướng kinh nghiệm tiến hành giải thích, cái này tại AI trong lĩnh vực gọi “quá độ nghĩ ra hợp”.
+Một bài giảng lão sư giảng nửa bản sách, ba vị trí đầu trang ngươi còn có thể nghe rõ, đến phía sau chính là nghe Thiên Thư, đối với AI tới nói, chính là “tin tức quá tải.”
+Nhân loại tiếp xúc đến tin tức là phiến diện tình huống dưới, liền sẽ dẫn đến nhận biết sai lầm, AI số liệu nếu như tập trung tồn tại một loại nào đó hình thái ý thức nội dung, đồng dạng sẽ dẫn đến nhận biết sai lầm.
+Nhiều vô số.
+Thậm chí, vốn là tốt mô hình, người khác huấn luyện đều vô sự, ngươi đến huấn luyện, hoặc là không cách nào thu liễm đạt được kết quả （ có thể hiểu thành học không được ） hoặc là tai nạn tính lãng quên, hoặc là thê độ bạo tạc hoặc biến mất.
+Tại cơ cấu cùng tham số không có quá lớn cải biến tình huống dưới, có thể hay không huấn luyện được có thể dùng lớn mô hình, thậm chí là một môn huyền học.
+AI huấn luyện cùng điều ưu tràn đầy tính chất phức tạp cùng không thể dự đoán tính.
+Có đôi khi, một cái nhỏ bé tham số điều chỉnh hoặc số liệu xử lý trình tự biến hóa, liền có thể dẫn đến huấn luyện kết quả to lớn khác biệt.
+Coi như Phó Viễn Sinh nghiêm ngặt dựa theo khoa học phương pháp điều chỉnh siêu tham số, tỉ mỉ lựa chọn số liệu tập, cũng sử dụng tân tiến nhất phần cứng thiết bị, nhưng hắn như cũ cũng không đủ lòng tin tại ngắn ngủi 12 tuần thời gian bên trong, đem quả quýt lớn mô hình một lần nữa huấn luyện một lần khu trừ trái bưởi khoa học kỹ thuật tất cả vết tích.
+Nhưng thành lời nói, chính mình nhưng chính là AGI cha a!
+Thăng chức tăng lương a!
+Trở thành đệ nhất thế giới AI quyền uy a!
+Lại có mấy người có thể ngăn cản dụ hoặc như vậy đâu?
+Mà lại Chihiro đã sớm chuẩn bị xong, nếu như trái bưởi khoa học kỹ thuật bên kia phản kích, thậm chí thả ra quả quýt lớn mô hình là bọn hắn bản thân nghiên cứu thực chuy, Chihiro cũng không sợ.
+Nắm giữ mười mấy ức kinh phí quan hệ xã hội số 1 vị cũng không phải ăn chay!
+Hừ!
+Nhập quan đằng sau, tự có đại nho vì ta biện kinh.
+Trước quấy đục nước, vượt qua nửa năm lại kéo dài tuế nguyệt sách sử, trái bưởi khoa học kỹ thuật không bao lâu liền thành lịch sử chê cười!
+Phó Viễn Sinh trên thực tế tay đằng sau, càng là mừng rỡ cảm giác mình thiên mệnh gia thân.
+Quả quýt này lớn mô hình cùng trái bưởi huấn luyện dàn khung quá đạp mẹ dùng tốt.
+Vô luận dùng cái gì sách lược điều chỉnh tham số, cơ hồ huấn luyện hiệu quả đều rất tốt, hiệu suất kỳ cao.
+Hẳn là ba ngày liền có thể hoàn thành một vòng huấn luyện.
+Open Beta phiên bản quả quýt lớn mô hình khách quan bản beta 130 ức tham số lại làm bội kế tăng lên, khoảng chừng 1500 ức tham số.
+Phó Viễn Sinh chỉ huy chính mình ba cái trung thực chó săn, bốn người bắt đầu nhốt tại trong phòng tối bế quan, đi một bên trừ quả quýt lớn mô hình bên trong trái bưởi khoa học kỹ thuật vết tích, tính nhắm vào điều chỉnh tham số, một bên tiến hành lặp lại huấn luyện, tận khả năng bao trùm cái này lớn mô hình nguyên bản học tập tri thức.
+Nhất là loại kia “ngươi là ai sáng tạo?” Loại hình vấn đề, nhất định phải đối với lớn mô hình tiến hành giám sát học tập, để nó gặp được vấn đề tương tự đều có thể trả lời là “ta là “Văn Quân một lời” là một cái AI trợ thủ, Thiên Tầm Công Ti sáng tạo ra ta.”
+Hoặc, “Chihiro thiên tài kỹ sư bọn họ đêm ngày làm việc cùng cố gắng, mới khiến cho ta và ngươi gặp mặt, vui vẻ sao?”
+Vì triệt để tránh cho vấn đề xuất hiện, Phó Viễn Sinh bọn hắn thậm chí đem “trái bưởi khoa học kỹ thuật” “trái bưởi” cùng có thể liên tưởng đến những từ ngữ khác đều làm cấm từ, cấm chỉ sửa chữa sau “Văn Quân một lời” tại bất luận cái gì phương thức bên dưới đề cập đến.
+Đương nhiên, cái này vẫn không có khả năng giải quyết triệt để vấn đề, bất quá không quan hệ, Chihiro chỉ chuẩn bị Open Beta ba ngày, ba ngày sau, lập tức liền tuyên bố Open Beta kết thúc, hệ thống thăng cấp, thời gian còn lại từ từ làm.
+Luôn luôn có thể đem vấn đề này giải quyết hết.
+Phó Viễn Sinh thức đêm chịu con mắt đỏ bừng, đây là mệt mỏi đỏ sao?
+Không, đây là bị ta cái kia đỏ rực tương lai chiếu đỏ!
+——
+Trái bưởi khoa học kỹ thuật phía quan phương Microblogging tỏ thái độ, để tất cả quần chúng ăn dưa đều cảm thấy không rõ ràng cho lắm.
+Câu kia có ý tứ còn có thể giải thích là phản kích lời nói, phía trên dán tấm kia tập thể mặc ma pháp bào đoàn đội tấm hình có ý tứ gì?
+Muốn đối với Chihiro dùng cái a ngói đạt gặm dưa lớn?
+Ngươi chính là người trong cuộc a, gặm cái gì dưa?
+Nhìn thấy trái bưởi khoa học kỹ thuật phía quan phương phát Microblogging, đoán chừng là có tật giật mình, Chihiro tầng quản lý cơ hồ toàn thể xuất động, nhao nhao bắt đầu âm dương quái khí lên trái bưởi khoa học kỹ thuật.
+Ngưu Lượng, Microblogging chứng nhận Chihiro tài chính phục vụ sự nghiệp tổ phó tổng giám đốc; “Khó có thể lý giải được dạng gì trí thông minh, sẽ tin tưởng một nhà thành lập không đủ một năm công ty nhỏ có thể cải biến thế giới.”
+Kinh Hạo, Microblogging chứng nhận Chihiro gạo nếp tổng quản lý; “Mười năm mài một kiếm, là Chihiro lời khen, chúng ta mãi mãi cũng là cái kia truy cầu kỹ thuật cùng mơ ước thiếu niên! @Robert Lee”
+Viên Sơn Quân, Microblogging chứng nhận Chihiro vận chuyển buôn bán phó tổng giám đốc; “Truyện cổ tích rất tốt đẹp, nhưng cũng tiếc, thế giới hiện thực không tin truyện cổ tích. Chihiro từ 3057 năm liền đã tại AI lĩnh vực hàng năm chí ít đầu nhập trên trăm ức, cho tới bây giờ rốt cục nở hoa kết trái, thật đáng mừng. AI ngành nghề là tiền vốn dày đặc hình, kỹ thuật dày đặc hình ngành nghề, không phải nhà ai công ty nhỏ liền có thể người giả bị đụng.”
+Đối với những người này Microblogging, trái bưởi khoa học kỹ thuật đều làm phát, mỗi lần phát, cũng đều phối hợp câu kia “có ý tứ” cùng tấm kia đoàn đội tấm hình.
+Mà đường hướng của dư luận, cũng bắt đầu ở Chihiro kếch xù quan hệ xã hội phí tổn bên dưới, bắt đầu hướng công kích trái bưởi khoa học kỹ thuật phương hướng đi dẫn đạo.
+Những cái kia tỉnh táo phân tích trái bưởi khoa học kỹ thuật không thể nào là đạo văn người văn chương, cơ bản đều không có bất luận cái gì lưu lượng, mà trái bưởi khoa học kỹ thuật quan hơi phía dưới, thì tràn ngập thuỷ quân cùng không rõ chân tướng nhục mạ.
+99% hồi phục đều cho rằng trái bưởi khoa học kỹ thuật hồi phục là không lấy lấy làm hổ thẹn ngược lại cho là quang vinh.
+Mà đối với những người này, treo trái bưởi quan hơi Phương Dự căn bản không quan tâm, mở ra tiểu hào cùng theo một lúc mắng.
+Bởi vì mắng quá có đặc điểm, tiểu hào rất nhiều đầu Microblogging thế mà còn bị Chihiro rất nhiều cao quản phát.
+Chihiro cùng trái bưởi khoa học kỹ thuật Open Beta là cùng một ngày cùng một thời gian, đều là ngày năm tháng tư thanh minh ngày nghỉ sau ngày đầu tiên buổi sáng.
+Bởi vì trái bưởi khoa học kỹ thuật Open Beta thời gian đã sớm công khai tại ngày năm tháng tư mười giờ sáng, vì uống đầu ăn canh, Chihiro cố ý đem Open Beta thời gian trước thời gian một giờ ở trên buổi trưa 9h.
+Không giống với trái bưởi khoa học kỹ thuật án binh bất động, những ngày này đến, Chihiro có thể nói là bên ngoài gấp bên trong cũng gấp, truyền thông bên trên cố gắng điều khiển bình luận, nội bộ khua chiêng gõ trống bắt bug làm khảo thí.
+“Xin mời tập hợp ra tập đoàn 3061 năm tất cả nghiên cứu phát minh bộ môn ROI for R&D, cũng căn cứ tải lên khuôn mẫu hình thành một cái báo cáo.”Robert Lee đang đối thoại cột bên trong đưa vào một nhóm yêu cầu.
+“Văn Quân một lời” đồng dạng có xí nghiệp api, hiện tại Robert Lee chính là đem Chihiro dự bị server cùng xí nghiệp api tiến hành kết nối, tính nhắm vào khai phát ra Chihiro nội bộ ai quản lý trợ thủ.
+Thu đến chỉ lệnh sau, “Văn Quân một lời” rất nhanh chóng liền đem Chihiro 3061 năm tất cả nghiên cứu phát minh bộ môn ROI tiến hành tập hợp sắp xếp, cũng căn cứ nhiều tiêu chuẩn quyết sách phân tích （MCDA） phương pháp, đối với mấy cái này hạng mục tiến hành tổng hợp ước định, sau đó lại dùng mười mấy giây tạo ra ra ppt.
+Robert Lee mở ra ppt xem xét, hoắc, so bình thường CTO mang lên báo cáo còn rõ ràng.
+Về phần những khả năng kia lộ tẩy khảo thí, bọn hắn đã sớm làm xong.
+“Ba ba ba ba ba.” Nhìn thấy “Văn Quân một lời” ưu dị biểu hiện, Madeline dẫn đầu nâng lên chưởng.
+Mà mặt khác cao quản bọn họ, cũng đều đi theo vỗ tay.
+Từ hai tay ở trước ngực vỗ nhẹ, mãi cho đến hai tay giơ cao đỉnh đầu dùng sức vỗ tay, đang vỗ tay nội quyển tặc lôi kéo dưới, trong phòng họp lớn rất nhanh liền vỗ tay rung trời.
+Giống như ai vỗ tay động tác nhỏ, ai liền đối với công ty không có tán đồng cảm giác giống như.
+Robert Lee nhìn một chút Madeline, cho tới bây giờ, hắn như cũ cảm thấy trong lòng không quá an tâm, bởi vậy hắn vẫn luôn không có liền chuyện này phát Microblogging.
+Nhưng tình cảnh này bên dưới, hắn cũng chỉ có thể hoàn toàn như trước đây mỉm cười, còn vỗ vỗ Phó Viễn Sinh bả vai.
+“Robert, ngày mai sẽ là Open Beta ngươi làm Chihiro duy nhất lãnh tụ, có phải hay không cũng hẳn là tại trên xã giao truyền thông ủng hộ một chút “Văn Quân một lời”?.”Madeline mang theo người thắng mỉm cười, mặc dù là đề nghị giọng điệu, nhưng Robert trong lòng cũng hiểu được, đây chính là biến tướng mệnh lệnh.
+Robert Lee mím môi một cái, trầm mặc một hồi.
+“Robert?”Madeline đối với hắn đưa mắt liếc ra ý qua một cái.
+Robert lúc này mới phát hiện không khí chung quanh tựa hồ có chút cổ quái, đành phải hơi cười, lấy điện thoại cầm tay ra phát một đầu “ngày mai 9h, chứng kiến kỳ tích” Microblogging, sau đó trêu ghẹo đến; “Ta nhìn thấy trái bưởi khoa học kỹ thuật quan hơi đem chúng ta rất nhiều cao quản Microblogging đều phát cũng không biết ta đầu này có thể hay không cũng bị chuyển.”
+Lão bản phát Microblogging, phía dưới cao quản bọn họ cơ linh lập tức liền bắt đầu đi theo bình luận cùng phát.
+Đồng thời còn đến viết lên mấy trăm chữ tiểu tác văn, biểu đạt một chút đối với công ty đội ơn cùng đối với lão bản ngưỡng mộ cùng sùng bái.
+Tốc độ viết chữ nhanh nhất Mã Thí Tinh còn không có viết xong tiểu tác văn đâu, liền thấy đã có người phát.
+Thảo! Tay người nào nhanh như vậy?
+Mở ra xem, trái bưởi khoa học kỹ thuật?
+Hơn nữa còn ảnh nền?
+Chỉ bất quá lần này bọn hắn ngược lại là không có phối tấm kia đoàn đội mặc ma pháp bào chụp ảnh chung, mà là phối một tấm tất cả mọi người nhìn quen mắt có thể tường.
+吔S rồi ngươi. (Thành thục độc giả nên chính mình bổ hình)
+Tại AI lĩnh vực, bởi vì AI rương đen đặc tính, dẫn đến đạo văn cùng bộ bề ngoài so mặt khác IT lĩnh vực có rất lớn không giống với.
+Nhằm vào một cái phức tạp hệ thống tới nói, bộ da là rất phiền phức một sự kiện, ức cấp dấu hiệu số lượng, cái nào cạnh cạnh góc góc có chút chú thích cái gì, khả năng liền sẽ lộ tẩy.
+Nhưng lớn mô hình không phải cái phần mềm hệ thống, mà là là mấy chục hơn ngàn thậm chí hơn vạn ức tham số tạo thành thần kinh mạng lưới, cái này khiến đạo văn cùng bộ da hành vi khó mà trực tiếp thông qua dấu hiệu kiểm tra đến phân biệt, bởi vì lớn mô hình hạch tâm là tham số mà không phải lộ ra thức dấu hiệu logic.
+Mà mô hình bên trong tri thức, chỉ cần lặp lại huấn luyện số lần đủ nhiều, là có thể đem quá đi tri thức triệt để thanh tẩy bao trùm rơi.
+Đây cũng là vì cái gì lúc trước Tư Thản Phúc hai học sinh lá gan sẽ lớn đến đem Thanh Hoa llama pháo cỡ nhỏ trực tiếp bộ da nói thành tự mình làm lớn mô hình.
+Chuyện này tại tuôn ra đến mới bắt đầu, cũng chỉ là có người từ tính năng bên trên hoài nghi, bởi vì cái này ba cái học sinh xuất ra mô hình tính năng biểu hiện cùng pháo cỡ nhỏ quá giống.
+Lúc này ba người này đều không có thừa nhận là bộ da.
+Chỉ bất quá đám bọn hắn chỉ là học sinh, sức tính toán và số liệu cũng không quá đủ, không cách nào triệt để hoàn thành mô hình tri thức bao trùm, khiến bọn hắn mô hình thế mà có thể cùng pháo cỡ nhỏ đặc biệt đặc tính một dạng có thể phân biệt Thanh Hoa giản, lúc này mới thực chuy bọn hắn bộ da đạo văn.
+Pháo cỡ nhỏ sự kiện sở dĩ có thể nhanh như vậy giải quyết, là bởi vì pháo cỡ nhỏ đẩy ra so ba cái học sinh xuất ra mô hình sớm nhiều, đã sớm đánh ra danh khí, lại thêm có độc hữu đặc tính. Nhưng nếu như đạo văn không phải ba cái học sinh, mà là tài nguyên phong phú hơn nhà máy lớn đâu? Nếu như cả hai là đồng thời đẩy ra cơ hồ không có tuần tự đâu

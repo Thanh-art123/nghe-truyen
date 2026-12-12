@@ -1,0 +1,91 @@
+Chương 497: Giả thuyết Riemann
+
+Chương 497 Giả thuyết Riemann ~
+ζ ( s ) = 1 + 1 / 2^s+ 1 / 3^s+ 1 / 4^s+……=0 sở hữu phi bình phàm giải đều ở thẳng tắp x=1/2 thượng.
+Đây là Giả thuyết Riemann.
+Dùng tiếng Trung tới giải thích, chính là lê mạn hàm số Zeta sở hữu phi bình phàm 0 điểm thật bộ đều là 1/2.
+Ở cao tư về “Nhỏ hơn cấp định trị số tố mấy cái số” vấn đề cùng với Âu kéo tích số công thức tiến hành nghiên cứu, lê mạn đến ra lê mạn hàm số, lần đầu thành lập lê Zeta hàm số cùng tố số chi gian liên hệ, mở ra hiện đại tố số nghiên cứu đại môn.
+Lê mạn đối Zeta hàm số tiến hành hiểu biết tích duyên thác, mở rộng đến số nhiều, cũng tiến hành nhiều lần tinh diệu biến hóa cùng đảo ngược, cuối cùng được đến tố số tính toán hàm số chính xác công thức.
+A Đạt mã cùng đức. Kéo 0 ngói tới bố tang dọc theo lê mạn ý nghĩ, chứng minh rồi phi phàm 0 điểm sẽ không xuất hiện ở tới hạn mang biên giới, tức thật bộ vì 0 cùng 1 thẳng tắp thượng, mà chỉ có thể xuất hiện ở tới hạn mang bên trong, bởi vậy chứng minh rồi tố số định lý.
+Nhưng là, Giả thuyết Riemann vẫn chưa bởi vậy được đến giải quyết.
+Lê mạn chính mình ở “Giả thuyết Riemann” xuất hiện luận văn, chỉ là viết 8 trang nội dung, nhắc tới cái này phỏng đoán, trong đó liệt kê không ít chứng minh công thức, nhưng mấu chốt nhất địa phương toàn bộ lược qua đi.
+Có đôi khi, toán học chính là như vậy thần kỳ, một ít tinh diệu vô cùng công thức, phảng phất Chúa sáng thế sáng tạo, sau đó mượn từ một ít thiên tài toán học gia một lần là xong, đề bút viết ra.
+Đến nỗi vì cái gì công thức là cái dạng này, này đó thiên tài toán học gia chính mình cũng không biết, cũng chứng minh không ra.
+A Tam quốc Ramanujan là nhất điển hình ví dụ, rất nhiều thời điểm đều nói là nằm mơ mơ thấy.
+Giả thuyết Riemann cũng là như thế, lê mạn bản nhân cũng không có chứng minh, cũng vô pháp chứng minh.
+Đến nỗi rất nhiều truyền thông nói, lê mạn bản nhân là biết như thế nào chứng minh, nhưng hắn cùng thế nhân khai một cái vui đùa, chính là không đem chứng minh quá trình viết ra tới, làm hậu nhân chính mình đi đoán, hoàn toàn chính là lời nói vô căn cứ!
+Dương Mills phương trình tổ, là Dương lão cùng Mills hai người liên thủ viết ra, nhưng bọn hắn bản nhân hiện tại tồn tại, bọn họ có thể chứng minh sao?
+Không thể!
+Dương lão chính mình đều nói hắn chứng minh không ra!
+Triệu Mặc không cho rằng lê mạn so Dương lão có thể lợi hại đi nơi nào, truyền thông thổi phồng coi như làm đánh rắm hảo.
+“Hỗn độn, vô quy tắc, nhưng lại siêu thoát này thượng……”
+Trở lại Ngũ Đạo Khẩu sau, Triệu Mặc trước tiên đem chính mình nhốt ở văn phòng nội, lấy ra giấy cùng bút, bắt đầu rồi chính mình tính toán.
+Một cái tọa độ hệ bị vẽ ra tới, trong tay bút như nước chảy mây trôi, quay chung quanh tọa độ hệ họa ra một cái lại một cái vòng, có vòng tròn, có hình bầu dục vòng, đường cong quay chung quanh xoay tròn, dần dần phác họa ra một cái khổng lồ mà lại vô cùng tinh mỹ đường cong cấu tạo……
+Mỗi họa một cái tuyến, một cái công thức đã bị liệt ở bên cạnh, cùng với nên công thức kéo dài cùng Topology.
+“ζ ( s ) =∞/∑/n=1*1/ns=1/ns+2/ns……”
+“L ( 1, x ) ＞c1 ( logD ) 2022……”
+“……L ( σ, x ) ≠0 forσ＞1c2 ( logD ) 19 ( loglogD ) 1.”
+“Nơi này, đã biết Dirichlet đặc thù ~”
+“0 điểm nơi β∈ ( 1c/logD, 1 )……”
+……
+Đình đình đốn đốn, Triệu Mặc trong đầu ý tưởng không ngừng trào ra, không ngừng mà thông qua trong tay hắn bút lưu tại trang giấy thượng, xuất hiện ở cái này thế gian, tựa hồ vô cùng vô tận, tựa hồ không có trở ngại.
+Sắc trời dần dần đen xuống dưới ~
+Triệu Mặc ý thức cũng không có ý thức được điểm này, thẳng đến sắc trời dần dần ám đến hắn đã vô pháp lại thấy rõ trên giấy nội dung khi, hắn mới đứng lên mở ra đèn, nhưng cái này động tác cũng không có đem hắn ý thức từ tự hỏi trung lôi ra tới, hết thảy đều là vô ý thức, phảng phất thân thể bản năng động tác.
+Thái bân lại đây một chuyến, rón ra rón rén mở cửa nhìn thoáng qua, thấy hắn chính múa bút thành văn, không hề có chú ý tới hắn đã đến, lỗ tai chỉ còn lại có “Sàn sạt” viết chữ thanh âm, hô hấp thanh âm đều nghe không được, tức khắc trong lòng rùng mình, biết Triệu Mặc nghiên cứu tới rồi thời khắc mấu chốt, vì thế liền một lần nữa đóng cửa lại, sau đó ở văn phòng cửa thủ, không cho người ngoài tới quấy rầy.
+Triệu Mặc tự nhiên không biết chính mình cái này trợ thủ đã đến, hắn toàn bộ ý thức đều đã đắm chìm ở toán học này phiến hải dương bên trong.
+……
+“Đây là trí tuệ nhân tạo người máy sao?”
+Vãn 9 giờ rưỡi, toán học hệ chủ nhiệm văn phòng nội, vội xong rồi Chu Tá Kiến lúc này mới có thời gian nhìn mặt trăng cứu viện phát sóng trực tiếp video hồi phóng, đương nhìn đến hình người người máy vô cùng linh hoạt hoàn thành phản hồi khoang duy tu, an toàn đem ba gã hàng thiên viên dời đi đến phi thuyền, sau đó chính mình chủ động quay trở về phản hồi khoang, đi theo phản hồi khoang một khối hướng mặt trăng rơi xuống mà đi, hắn cả người đều sợ ngây người.
+Video trung xuất hiện người máy trí năng trình độ thật sự là khiếp sợ tới rồi hắn.
+Nếu này video không phải phát sóng trực tiếp hồi phóng, hắn khẳng định sẽ cho rằng này video là làm bộ, ở studio quay chụp khoa học viễn tưởng điện ảnh.
+Hiện tại sự thật bãi ở trước mắt, hắn không thể không tin tưởng.
+Sau đó, đối với quốc nội công nghiệp năng lực phát triển tốc độ cùng hiện tại trình độ, hắn tự đáy lòng cảm thấy khâm phục cùng chấn động, vì những cái đó quảng đại khoa học công tác giả cùng kỹ sư, lao động công nhân nhóm.
+Đương nhiên, càng khâm phục vẫn là tạo trí tuệ nhân tạo trí tuệ nhân tạo nghiên cứu trung tâm.
+“Trương hoa mậu tên kia xem như danh lưu sử sách!”
+Chu Tá Kiến đều nhịn không được sinh ra một chút đố kỵ, đố kỵ trương hoa mậu đoạt cái kia hảo sai sự.
+Không hề nghi ngờ, ở chúng ta thậm chí toàn bộ nhân loại khoa học kỹ thuật phát triển sử thượng, trương hoa mậu khẳng định sẽ lưu lại nồng đậm rực rỡ một bút, so với hắn muốn cao đến nhiều.
+Làm Triệu Mặc trên thực tế lão sư, hắn danh lưu sử sách là tất nhiên, nhưng phần lớn chỉ là làm Triệu Mặc phông nền. Không giống trương hoa mậu, cứ việc trí tuệ nhân tạo kỹ thuật là toàn thể nhân viên nỗ lực, nhưng làm người phụ trách, trương hoa mậu đạt được vinh dự cùng lực chú ý khẳng định là nhiều nhất.
+May mắn hắn cũng không để ý này đó, hiện tại hắn chỉ nghĩ đem công tác làm tốt, ở từ nhiệm trước tận khả năng đem Ngũ Đạo Khẩu toán học hệ chế tạo trở thành quốc nội thậm chí thế giới đệ nhất, đồng thời đem “Triệu Mặc toán học nghiên cứu trung tâm” cùng “Khâu giáo thụ toán học nghiên cứu trung tâm” này hai cái toán học nghiên cứu trung tâm chế tạo thành thế giới nhất lưu toán học nghiên cứu mà, vượt qua A Mỹ Lị Tạp Princeton.
+Đóng di động sau, Chu Tá Kiến nhớ tới Triệu Mặc; “Đúng rồi, hiện tại cứu viện hoàn thành, Triệu Mặc kia tiểu tử hẳn là đã trở lại đi?”
+Hắn công tác, rất lớn trình độ thượng là cho Triệu Mặc đánh phụ trợ, làm tốt hành chính quản lý thượng công tác, cấp Triệu Mặc cung cấp tự do nghiên cứu hoàn cảnh. Rốt cuộc, Triệu Mặc thành tựu càng cao, càng nhiều, hắn công tác mộng tưởng liền càng dễ dàng đạt thành.
+Nghĩ như vậy, Chu Tá Kiến dứt khoát đứng lên, cõng đôi tay đi ra văn phòng, đi tìm Triệu Mặc kia tiểu tử đi.
+Chậm rì rì xuyên qua khu dạy học, đi qua hành lang, hắn thực mau liền đi tới Triệu Mặc văn phòng phụ cận.
+“Chủ nhiệm ~”
+Ngồi canh ở ngoài cửa Thái bân nhìn thấy hắn đã đến, vội vàng đứng lên chào hỏi nói.
+Chu Tá Kiến “Ân” một tiếng, đi lại Triệu Mặc văn phòng cửa sau, thấy cửa văn phòng là đóng lại, cửa sổ lộ ra quang ra tới, vì thế thăm dò từ ngoài cửa sổ hướng bên trong nhìn lại.
+Triệu Mặc dựa bàn viết nhanh thân ảnh ngay sau đó xuất hiện ở hắn tầm mắt bên trong.
+“Bế quan sao?”
+Chu Tá Kiến thần sắc vui vẻ, cũng chưa tiến vào, mà là vội vàng hỏi Thái bân nói; “Hắn khi nào trở về? Loại trạng thái này thời gian dài bao lâu?”
+Thái bân trả lời nói; “Tiếp cận giữa trưa thời điểm trở về, vừa trở về liền bắt đầu viết, mãi cho đến hiện tại.”
+“Kia có gần mười cái giờ ~”
+Chu Tá Kiến nhìn nhìn biểu, lẩm bẩm tự nói một câu.
+Dựa theo dĩ vãng kinh nghiệm, Triệu Mặc đây là có đáp án, đang ở thẳng đến kết quả mà đi, không cần bao lâu sẽ có thành quả ra đời.
+Lấy Triệu Mặc hiện tại độ cao, có thể làm hắn toàn bộ thể xác và tinh thần đều nhào vào mặt trên nghiên cứu vấn đề hơn phân nửa là những cái đó thế giới cấp nan đề, thậm chí so dương Mills phương trình tổ càng khó nan đề.
+Hắn rất tưởng giống Thái bân giống nhau tại đây chờ, chờ Triệu Mặc thành quả ra tới, trước tiên một thấy vì mau.
+Đáng tiếc, hắn số tuổi lớn, không thể giống người trẻ tuổi như vậy thức đêm, cũng ngao bất động.
+Vì thế đợi đại khái mười tới phút thời gian, hắn phân phó Thái bân nói; “Triệu giáo thụ thành quả ra tới, trước tiên gọi điện thoại cho ta.”
+“Tốt!”
+Thái bân vội vàng đáp ứng nói.
+Chu Tá Kiến lúc này mới gật gật đầu, sau đó lưu luyến đi trở về.
+Rời đi thời điểm, còn lưu luyến mỗi bước đi, như là một khi tránh ra liền sẽ bỏ lỡ giống nhau.
+Thái bân nhìn hắn loại này phản ứng, cũng là dở khóc dở cười, nghĩ thầm; “Không nghĩ tới chủ nhiệm cũng như vậy ~ cũng có như vậy thú vị một mặt!”
+Làm hắn không nghĩ tới chính là, ở Chu Tá Kiến lúc sau, lục tục có không ít người lại đây nhìn liếc mắt một cái, bao gồm Dương Tinh giáo thụ, Lý ngọc tiến sĩ, thậm chí đang chuẩn bị tan tầm hiệu trưởng, gần nhất đều là hỏi Triệu Mặc duy trì cái này trạng thái đã bao lâu?
+Thái bân đều bị bọn họ đã đến làm mông, nghĩ thầm; “Trước kia không như vậy cần mẫn a?”
+Vì thế, hắn nhịn không được ở Lý ngọc tiến sĩ lại đây khi hỏi nàng nói; “Hôm nay đây là làm sao vậy?”
+Lý ngọc ho khan một tiếng, trả lời nói; “Ta chính là xem cái kia mặt trăng cứu viện quá kích động, cho nên muốn lại đây cùng lão sư tâm sự, không ý tưởng khác. Nếu lão sư ở làm quan trọng nghiên cứu, kia ta liền không quấy rầy.” Dứt lời liền trốn cũng dường như rời đi.
+“Hảo đi, mặt trăng cứu viện ~”
+Thái bân một trận bật cười lắc đầu.
+Sự thật tới xem, mặt trăng cứu viện đích xác quá mức kích động nhân tâm, bày ra khoa học kỹ thuật trình độ cũng quá mức với kinh người, cũng khó trách bọn họ sẽ tìm đến “Người khởi xướng” Triệu Mặc tới tán gẫu một chút.
+Ở cái này biến hóa kịch liệt thời đại, một hai ngày bế quan ra tới lại xem tin tức, đều sẽ có loại bị thời đại vứt bỏ cường lực cảm giác.
+Tại đây loại trạng thái hạ, mỗi người đều muốn tìm đến một cây định hải thần châm, cũng tới gần định hải thần châm, lấy này tới làm chính mình hoảng loạn cảm xúc ổn định xuống dưới.
+Không hề nghi ngờ, đi ở khoa học nghiên cứu tuyến đầu Triệu Mặc, chính là Ngũ Đạo Khẩu, quốc nội định hải thần châm!
+Chính hắn không cũng như thế sao?
+Rạng sáng thời điểm, hắn cùng những người khác thay đổi ban.
+Sáng sớm hôm sau, Thái bân lại sớm lại đây, cùng gác đêm nhân viên giao ban, một bên ăn bữa sáng, một bên xử lý công tác, đồng thời phụ trách phòng ngừa người khác quấy rầy đến Triệu Mặc.
+Không quá một hồi, hắn liền nhìn đến Chu Tá Kiến chủ nhiệm lại chạy tới.
+“Thế nào? Ra tới sao?”
+Chu Tá Kiến vô cùng lo lắng hỏi.
+Thái bân buồn cười nói; “Chủ nhiệm, còn không có đâu.”
+Chu Tá Kiến tức khắc thất vọng mà về, Thái bân còn có thể nghe được hắn chậc lưỡi thanh âm; “Như thế nào còn không có ra tới? Đều mau cấp ta! Không nên a?”
+Sau đó, Thái bân nghe được một tin tức, toàn bộ Ngũ Đạo Khẩu đều ở nghị luận Triệu giáo thụ lập tức có quan trọng thành quả muốn ra tới, lập tức lại đem chấn động toàn bộ thế giới……
+( tấu chương xong )

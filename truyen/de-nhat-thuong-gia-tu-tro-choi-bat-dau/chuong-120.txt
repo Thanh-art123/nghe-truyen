@@ -1,0 +1,157 @@
+Chương 120: Tiền Cọc
+
+Chương 120; Tiền Cọc
+
+Hợp đồng giao dịch ngầm giữa Zed Steelworks và tập đoàn Fluxwell chính thức bắt đầu, tất cả là thỏa thuận miệng giữa hai bên mà không có dòng điều khoản nào được ghi.
+
+Ở cuộc thỏa thuận này. Nhị Cao trình bày chương trình khuyến mãi của Zed Steelworks dành cho mặc hàng Flux Crystal Dust, tổng cộng có bốn mức. 
+
+Mức một, nếu Fluxwell nhập hàng với sản lượng từ 10 tới 29 tấn sẽ chiết khấu 5%. Tức là còn 19.000 Bạc/tấn. Ưu đãi bổ sung là miễn phí vận chuyển.
+
+Tại sao gọi là chiết khấu mà không phải giảm giá? Chiết khấu tức là một khoản ưu đãi có điều kiện, được áp dụng sau khi khách hàng đạt mốc mua hoặc thanh toán nhất định. Còn giảm giá là việc hạ giá bán trực tiếp của sản phẩm, không cần điều kiện cụ thể.
+
+Mức thứ hai là 30 – 49 tấn, chiết khấu 10% tức là 18.000 Bạc/tấn. Ưu đãi bổ sung là tặng kèm 1 tấn Quặng Sắt Đen nguyên chất.
+
+Mức thứ ba là 50 – 99 tấn, chiết khấu 15% còn 17.000 Bạc/tấn. Zed Steelworks sẽ hỗ trợ kho bãi, khi cần hàng thì Zed Steelworks sẽ chuyển tới ngay.
+
+Mức cuối cùng là từ 100 tấn trở lên, ở mức này sẽ chiết khấu 20% tức là còn lại 16.000 Bạc/tấn. Mức này sẽ thêm cấp chứng chỉ Strategic Industrial Partner + quyền Custom Alloy Blend. Tức chứng chỉ Đối tác công nghiệp chiến lược + Quyền pha trộn hợp kim tùy chỉnh.
+
+Khi có hai chứng chỉ này, Zed Steelworks sẽ dành cho tập đoàn Fluxwell chính sách hậu mãi hấp dẫn.
+
+Đầu tiên là nâng hạng mức bảo hành của chứng thư APC từ 90 ngày lên vĩnh viễn. Tiếp theo là hỗ trợ lưu kho bãi, bảo quản miễn phí với trọng lượng lên tới năm trăm tấn. Thứ ba là cứ sau hai chuyến hàng sẽ hoàn lại 2% tổng giá trị bằng bạc thật.
+
+Cuối cùng với sản lượng 100 tấn, Fluxwell được yêu cầu thay đổi thành phần từ Flux Crystal Dust sang vật liệu ma pháp khác mà vẫn áp dụng chính sách chiết khấu và hậu mãi tương tự.
+
+Nhị Cao mỉm cười nhẹ giọng; “Chính sách bảo hành của chúng tôi còn có hai điều khoản là Zed Steelworks sẽ chịu rủi ro đến khi hàng qua cổng kho Fluxwell. Nếu trọng lượng sai lệch trên 2% thì Zed Steelworks bồi hoàn 200% giá trị lô hàng.”
+
+“Tuy nhiên, chúng tôi phải nhận trước tiền cọc 20% và bảy ngày sau sẽ lấy phần còn lại khi hàng cập kho của Fluxwell.”
+
+Nhị Cao vừa dứt lời, Veyra liền gật gù, nàng và trợ lý nghiêng đầu thảo luận. Zed và Nhị Cao thì bình tĩnh tựa lưng xuống ghế chờ đợi, trước mặt bọn hắn là một hợp đồng cung ứng có giá trị cực lớn đối với Zed Corp.
+
+Muốn câu cá thì cần phải bình tĩnh chờ đợi, cá càng lớn thì càng phải rải mồi thơm. Thực tế thì những chương trình chiết khấu, chính sách hậu mãi, chính sách bảo hành và rủi ro này là một chiến thuật kinh doanh mà Zed đã dạy Nhị Cao, gọi là VOLUME–LOCK PREMIUM STRATEGY (CHIẾN LƯỢC KHÓA KHỐI LƯỢNG CAO CẤP). Kết hợp giữa VolumeBased Discount (Chiến lược chiết khấu theo khối lượng ) và Lockin Contract Strategy (Hợp đồng khóa chặt).
+
+Chiến thuật này sẽ khuyến khích mua số lượng lớn, giảm giá theo sản lượng. Và khóa chặt chuỗi cung ứng này bằng ưu đãi kỹ thuật, vận tải và bảo hành. Tạo thị trường phụ thuộc để khách hàng khó rời bỏ Zed Steelworks. Mục tiêu của chiến thuật này là bán sự phụ thuộc lâu dài chứ không chỉ đơn thuần bán hàng hóa.
+
+Qua một lúc sau, Veyra mới mỉm cười nhìn Zed; “Tốt, Fluxwell chấp nhận bảng hợp đồng cung ứng này. Tôi sẽ đặt lô hàng đầu tiên là 100 tấn Flux Crystal Dust, giao tại kho tập đoàn Fluxwell lại Cảng Wind Land.”
+
+“Chúng tôi sẵn sàng cọc 20% giá trị lô hàng, nhưng với một điều kiện.”
+
+“Mời cô nói.” Nhị Cao gật đầu. Hắn hiểu đối phương đề phòng như vậy là hợp lý, 20% giá trị lô hàng một trăm tấn đã nhiều hơn tổng tài sản thành lập Zed Steelworks rồi, nên nếu bọn hắn nhận tiền rồi bỏ trốn cũng có khả năng.
+
+Veyra nói; “Người trợ lý thân tín của ta sẽ theo các vị về tổng bộ phía sau màn, khảo sát nơi cung ứng hàng của bọn ta. Đây là điều kiện, nếu không thì chúng ta sẽ không có hợp đồng nào cả.”
+
+Nghe vậy, Nhị Cao mặt không đổi sắc nhìn sang Zed, gã trầm ngâm một chút rồi gật đầu; “Tốt. Ta đáp ứng. Dù sao chúng ta đều là thế lực chán ghét Merchant Guild, tính ra có thể xem là đồng minh.”
+
+Hơn nữa, tổng bộ của Zed Corp đặt tại Outskirts, nếu một ngày bọn hắn trở mặt, tố giác Zed Steelworks thì chính quyền cũng không làm gì được Zed Corp.
+
+An toàn!
+
+“Tốt, tính tiền đi.” Veyra gật đầu.
+
+Nhị Cao nghe vậy vội tính toán; “Tiểu thư Veyra đặt 100 tấn hàng, là hạn mức cao nhất của hợp đồng. Vậy thì giá sẽ chiết khấu 20% tức là 16.000 Bạc một tấn. Một trăm tấn là một triệu sáu trăm ngàn bạc, 20% tiền cọc là 320.000 bạc.”
+
+“Chúng tôi sẽ tặng quý tập đoàn thêm một tấn quặng sắt đen Black Iron Ore. Và cô có quyền gửi ở kho bãi chúng tôi nếu kho tập đoàn đang đầy, cô muốn gửi lại không?”
+
+“Không cần, kho của tôi có thể chất vài trăm tấn hàng dư sức.”
+
+Dứt lời, nàng ra lệnh; “Mang bạc vào đây.”
+
+Người trợ lý trung niên Khan lập tức cúi người bước ra ngoài. Veyra nhếch miệng
+
+“Cũng may mà bọn ta có chuẩn bị đủ bạc mang theo, vốn định nạp vào CEF Ledger, không ngờ lại đúng dip cần dùng.”
+
+Ngay sau đó, trợ lý Khan bước vào với mấy người nhân công của Fluxwell, bọn hắn khiên theo hai mươi rương bạc tươi, chất kín phòng riêng này. Nhị Cao siết chặt nắm đấm để cố giữ gương mặt bình tĩnh, còn Zed thì bước tới lô hàng, hắn mở kỹ năng Định Giá Long Lực lên, quét ngang những thùng hàng, xác nhận đúng là 320.000 bạc, mới quay sang Nhị Cao gật đầu.
+
+Tiền Cọc 100 Tấn Flux Crystal Dust +320.000 bạc.
+
+Nhị Cao hít một ngụm khí lạnh. Hắn thở ra một hơi dài lấy lại bình tĩnh, rồi đưa tay ra bắt với Veyra
+
+“Cảm ơn quý tập đoàn đã tin tưởng bọn ta. Bảy ngày sau, ngày 7 tháng 7, một trăm tấn hàng Flux Crystal Dust và hàng tặng sẽ có mặt tại kho của Fluxwell.”
+
+Veyra nhếch miệng bắt tay cùng hắn; “Bọn ta không hiền như thế đâu nhé. Fluxwell có đủ lực lượng mạo hiểm giả cấp cao để quét sạch bất kì thế lực ngầm nào ở Wind Land này. Các vị tốt nhất là đúng hẹn, giữ chữ tín đấy.”
+
+“Chữ tín là hàng đầu đối với bọn ta, thưa cô.” Nhị Cao gật đầu chắc nịt.
+
+Veyra gật đầu đứng dậy, nàng thâm ý nhìn Zed, giọng trầm bổng
+
+“Zed de Vincent?”
+
+Zed điềm tĩnh gật đầu; “Hân hạnh.”
+
+Veyra mỉm cười xoay người rời đi. Trợ lý Khan đi theo tiễn ra xe. Trong phòng chỉ còn lại Nhị Cao và Zed, hắn mới kích động đứng phất dậy nhìn đống rương bạc lấp lánh.
+
+Lần đầu tiên Nhị Cao không kiềm được cảm xúc mà mắng bậy; “Con mẹ nó! Chớp mắt cái có 447.500 bạc! Là 4.475 vàng đó đại ca! Đủ tiền để đào hầm ngầm an toàn của Zed Line luôn rồi!”
+
+“Bình tĩnh.” Zed nhắc nhở hắn.
+
+Nhị Cao vội vàng vuốt trán, thở ra mấy hơi lấy lại tỉnh táo
+
+“Khoan đã, vận chuyển một trăm tấn hàng tới Cảng ư? Một tuần nữa thì lúc đó Zed Steelworks dám chừng bị chính quyền Diego siết chặt rồi. Làm sao chuyển, một trăm chiếc xe ngựa đi cùng lúc ư?”
+
+“Liệu Black Ore Gang có đủ một trăm tấn Flux Crystal Dust nguyên chất không?”
+
+“Hơn nữa, làm sao hợp thức hóa số tiền này bây giờ? Đem lại Ngân hàng Quy đổi Trung ương CEF nạp vào như vậy có bị điều tra không?”
+
+Nhị Cao nhận được số tiền lớn mà quên bén mất, Zed lại tay không nhận đơn hàng lớn rồi ôm tiền khi không có gì đảm bảo chuyến hàng thành công cả!
+
+Mà số tiền 447.500 bạc trong phòng Zed Steelworks lúc này là bạc không rõ nguồn gốc, nếu nạp thẳng vào BLID Card thì khi bị thanh tra của Diego kêu chứng minh tiền ở đâu ra thì toi.
+
+Bảo là tài sản cá nhân của Nhị Cao hắn thì cũng không được, bởi vì CEFID của Nhị Cao từ khi thành lập tới giờ chỉ có vài bạc lẻ, đào đâu ra con số thiên văn này mà nạp vào BLID Zed Steelworks?
+
+Cho nên vấn đề bây giờ là Zed Corp vừa đánh trúng hợp đồng 100 tấn với Fluxwell, một cú nổ lớn đưa Zed Steelworks lên hàng doanh nghiệp chiến lược.
+
+Nhưng về tài chính, tài sản thực tế của Zed Steelworks có 447.500 bạc nhưng chưa thể hợp thức hóa do tiền đặt cọc, tiền không rõ nguồn gốc. Mọi khoản bạc buôn bán ngoài sổ Ledger đều là hàng lậu, nếu nạp thẳng vào ngân hàng CEF thì khi thanh tra tài chính yêu cầu chứng minh nguồn gốc sẽ không thể bào chữa.
+
+Tức là Zed Steelworks đang nắm trong tay một núi tiền không thể tiêu thực tế, giàu trên giấy, nghèo trong Ledger.
+
+Nhị Cao bất giác gãi đầu, mắng khẽ; “Mẹ kiếp, cái vương quốc này tồn tại mấy nghìn năm, đón không biết bao nhiêu mạo hiểm giả mà vẫn kiểm soát được kinh tế, chống lạm phát, đúng là có cái mạnh của nó.”
+
+“Cái hệ thống Ledger ID này thật sự quá khủng khiếp, nó giúp kẻ cầm quyền dễ phát hiện bất thường từ đột biến dòng tiền, nhập khẩu lớn. Có thể thu thuế tự động, tịch thu tài sản, phong tỏa hoạt động ngầm. Cuối cùng là bảo vệ lợi ích tập đoàn lớn và những kẻ nắm quyền.”
+
+“Những kẻ được chống lưng thì có thể nạp bạc vào mà không cần sợ gì cả. Còn chúng ta tứ bề thọ địch, BLID mà đột biến thì chính là điểm chết, dễ dàng bị bắt tội buôn hàng lậu.”
+
+Ban đầu thì chưa rõ sức mạnh của Ledger ID, nhưng khi càng tiếp xúc thì càng nhận ra, kẻ nắm giữ quyền kiểm soát Ledger ID chính là kẻ kiểm soát mọi luồng bạc hợp pháp, là kẻ cầm quyền lớn nhất vương quốc Elyria. Và ở Wind Land bây giờ là nhà Alexsander Banjemin!
+
+Ông ta sẽ định nghĩa thế nào là tiền hợp pháp
+
+Ông ta xác định ai có quyền sở hữu nó
+
+Và ông ta có thể thu hồi, đóng băng, hoặc xóa sổ cả một doanh nghiệp chỉ bằng một dòng lệnh trên Ledger.
+
+Trong bối cảnh Wind Land, Alexander không chỉ là quan tài chính, mà là chúa tể của cả mạng lưới sống còn của thương nghiệp. Mọi luồng bạc không đi qua nhà Alexsander đều là bạc bẩn, tội treo cổ theo Luật Kiểm Soát Tài Chính Elyria.
+
+Về mặt vương quốc, các Đảng phái khác dù nhận ra rằng quyền lực đang bị hệ thống Ledger ID trói buộc nhưng cũng không thể tùy ý tách khỏi hệ thống này, chỉ có thể từ từ đấu tranh chính trị rồi nắm quyền điều hành, bởi nếu không thì khi hệ thống Ledger ID sụp đổ, cả vương quốc lập tức lâm vào khủng hoảng tài chính, lạm phát, tự loạn trước chiến tranh Trung Địa. Vì vậy, mọi phe đều buộc phải giữ hệ thống này sống, dù họ căm ghét người cầm nó.
+
+Nhị Cao ngồi bệt xuống ghế, thở dài; “Muốn làm mạo hiểm giả thì không phải chức nghiệp độc quyền, đánh quái không được, kiếm tiền không xong, muốn làm thương nhân thì không có vốn, làm công chỉ đủ tiền ăn uống sinh hoạt, làm công suốt đời suốt kiếp cũng chẳng có được vốn. Muốn có vốn thì phải buôn lậu, mà buôn lậu thì nằm ngoài Ledger ID.”
+
+Nhị Cao cười khẩy; “Nhà Alexsander ép chết thương nhân mới. Cửa hàng tái thiết của chúng ta càng bán càng lỗ. Giờ kiếm được tiền tươi mà không được ghi sổ tại CEF thì đều là giao dịch bất hợp pháp. Bạc tươi ở đây dùng thì bị soi nguồn gốc, chết, không dùng thì không giải quyết nợ, phá sản, bị truy thu nguồn gốc cũng chết.”
+
+Nhị Cao nhắm mắt lại thở dài; “Zed Steelworks còn buôn ngầm thì còn phải đối mặt với nhà Alexsander. Giờ chúng ta còn nhỏ, chúng chưa buồn để mắt tới nên còn thở được. Chúng chỉ cần áp một chiêu giá trần cao hơn giá nhập để giết chúng ta. Nhưng khi Zed Steelworks vượt qua bài toán này để sống, chúng ta muốn tiếp tục lớn lên mà không dựa vào Ledger ID của bọn chúng, thì sớm muộn gì cũng bị đưa vào tầm ngắm để loại bỏ. Mà bọn đó có cả kho vũ khí chính trị để làm chuyện ấy.”
+
+Zed bật cười; “Sợ rồi hả?”
+
+“Không phải sợ, mà em cảm thấy chúng ta không đủ sức để chen chân vào cái bánh kinh doanh này của chúng. Nhưng mà một khi đã đặt chân vào con đường buôn lậu rồi thì chúng ta đã không còn đường lui nữa.” Nhị Cao thở dài.
+
+Hắn lắc đầu; “Anh cố lên nhé Hãn gia, anh mà không có chân trong chính quyền thì chúng ta sớm muộn gì cũng bị treo cổ cả lũ thôi. Zed Corp và nhà Alexsander chỉ một trong hai được sống.”
+
+“Lần đầu anh thấy mày mất tinh thần chiến đấu vậy đấy Nhị.” Zed buồn cười.
+
+“Anh dạy mày buôn hàng chứ chưa dạy mày rửa tiền đúng chứ?”
+
+“Chưa. Ở Trái Đất chúng ta chỉ có buôn hàng để sống, chưa từng rửa tiền bao giờ, anh chưa từng dạy. Em chỉ biết tiền bẩn bất hợp pháp chứ không biết cách biến nó thành hợp pháp.”
+
+Zed nghiêm giọng; “Vậy thì tỉnh táo lên đi, đợi sáng mai thằng Tứ đem tiền về, tao sẽ dạy hai thằng mày cách biến đống bạc này thành bạc thật có nguồn gốc rõ ràng, quang minh chính đại nạp vào CEF! Tất nhiên, tao phải đem phân nửa về Đông Trại Lớn để trả tiền hợp đồng và biến đó thành đồng tiền ngoại hối Black Coin.”
+
+Sổ Tay Zed Ngày thứ 30, tháng 6, năm 5.272, lịch Elyria.
+
+「Tài sản Zed Corp」
+
+Ngân Sách; 0 Vàng. 447.500 Bạc.
+
+Kho hàng; Trống
+
+Nợ; 150 vàng Lưu Diệc Phi. 180 vàng Trade Insurance Writ, 500 vàng Quỹ An Toàn. 69.375 Bạc Black Ore Gang. Quỹ Phúc Lợi Lao Động 35.100 bạc.
+
+Ngân sách Zed Steelworks; 0 Vàng. 0 Bạc.
+
+Ngân sách Zed WarCorp; 0 bạc.

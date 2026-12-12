@@ -1,0 +1,88 @@
+Chương 166. Số nhị phân
+
+Chương 166; Số nhị phân
+Đi qua nhiều năm học tập nghiên cứu Tiết Thư Dương phát hiện trận lý sử dụng phép tính phần lớn là thuật toán cùng phép thập lục tiến.
+Đối với mà nói, dùng những thứ này tiến chế dễ hiểu hơn, nhưng mà đối với đại trận tới nói cũng không nhất định là như thế này...
+Tiết Thư Dương nghĩ tới số nhị phân.
+Trận đạo có bát quái cùng sáu mươi bốn quẻ, những thứ này quẻ tượng hoàn toàn có thể lấy số nhị phân biểu đạt.
+Số nhị phân
+Bát quái 0–7
+Khôn 000, cấn 001, khảm 010, tốn 011, chấn 100, cách 101, đổi 110, càn 111.
+Tiên thiên tự sáu mươi bốn quẻ
+Từ khôn đến càn, nhưng là 000000 đến 111111, tức 0–63.
+Số nhị phân cùng bát quái chuyển đổi cực kỳ thuận tiện, hơn nữa đối trận đạo tới nói rất nhiều nơi dùng số nhị phân là càng là dị thường thuận tiện.
+Số nhị phân hai lựa chọn, 0 không, 1 là, so khác tiến chế tới nói lôgic đơn giản hơn.
+Khi Mặc Nhân Cư cách 3 năm lần nữa trở lại đỏ linh phường thị sau, Tiết Thư Dương đem số nhị phân lộ ra cho Mặc Nhân Cư.
+Mới đầu Mặc Nhân Cư cũng không quá mức để ý, hắn cho là cái này bất quá đệ tử thiên tài chính là một loại chơi đùa thôi.
+Bất quá đang cẩn thận nhìn qua, hơn nữa đi qua tỉ mỉ suy luận sau Mặc Nhân Cư ánh mắt sáng rõ.
+Hắn hưng phấn mà thậm chí xúc động linh lực trong cơ thể.
+Từng cỗ chấn động Thổ hành linh lực không ngừng từ trong cơ thể hắn phóng thích, để cho Tiết Thư Dương thật giống như bị một tòa nguy nga sơn phong đè xuống, có chút không thở nổi.
+Qua rất lâu hắn mới bình phục kích động
+“Đồ nhi, cái này số nhị phân ngươi là từ đâu xem ra..”
+Cái đồ chơi này tự nhiên là từ tiền thế học được.
+Ngũ hành bát quái bên trên lấy “—” Đại biểu dương, lấy “” Đại biểu âm.
+Đạo sinh nhất, nhất sinh nhị, nhị sinh tam, tam sinh vạn vật.
+Cái này hai chính là âm dương, ba chính là lấy âm dương lẫn nhau tổ hợp thành bát quái, bát quái sinh vạn vật.
+Nếu như đem bát quái bên trên “—” Cùng “” Biểu thị là không cùng một vậy thì trở thành số nhị phân.
+Số nhị phân là máy tính cơ sở, đi qua nghiên cứu Tiết Thư Dương phát hiện trận đạo cùng máy tính có rất nhiều tương tự chỗ, cho nên hắn liền nghĩ đến đem số nhị phân lành lặn lộ ra cho Mặc Nhân Cư.
+Đương nhiên, Tiết Thư Dương đối với số nhị phân cũng vẻn vẹn biết có chuyện như thế, cụ thể hắn đã sớm quên đi.
+Bất quá hắn tính toán lực hảo, thiên phú xuất chúng, mà số nhị phân lại không phức tạp, hắn đem số nhị phân cùng phép thập lục tiến chuyển đổi thử lại phép tính, đem số nhị phân nhân chia cộng trừ cùng với khác phương thức vận toán đều thôi diễn đi ra, chế định tính toán quy tắc.
+“Đây là đồ nhi tự động suy luận, đã có thuật toán có phép thập lục tiến vậy có thể hay không có bảy vào chế, ba tiến chế.”
+“Khi ta thôi diễn đến cuối cùng liền phát hiện số nhị phân, ta phát hiện nó rất có mỹ cảm, đối trận đạo nghiên cứu có trợ giúp!”
+“Đi qua khoảng thời gian này suy luận hoàn thiện, ta cố ý tại hôm nay đưa nó lộ ra cho sư phó, vì sư phó bày tiệc mời khách!”
+Tiết Thư Dương nói như vậy cũng không tính lớn lời nói, dù sao phía trước hắn khi nhìn đến thuật toán, phép thập lục tiến thời điểm quả thật có thôi diễn số nhị phân ý nghĩ, cuối cùng cũng là dựa vào chính mình thôi diễn đi ra.
+Chỉ bất quá hắn ngay từ đầu liền biết cái này số nhị phân có thể nở rộ như thế nào tia sáng, có thể nói số nhị phân mới kiếp trước lần thứ ba cách mạng công nghiệp cơ sở.
+“Ha ha ha, hảo, đồ nhi ngươi quả nhiên không hổ là thiên tài, ngươi có thể không biết này đối trận đạo ảnh hưởng!
+“Trận đạo sẽ vĩnh viễn nhớ kỹ hôm nay!”
+“Trận đạo lịch sử từ đây một phân thành hai!”
+“Nửa trước là cổ trận đạo, phần sau là tân trận đạo!”
+“Đồ nhi ngươi ta hai người liền như vậy tên lưu sử sách, giống như trận đạo đại sư mây đen tử...”
+“Đồ nhi, lúc này can hệ trọng đại ngươi không cần thiết đối với bất kỳ người nào nhấc lên, chờ lão phu trở về thật tốt thôi diễn một phen!”
+Mặc Nhân Cư vừa thôi diễn chính là một năm.
+Trong một năm này hắn không bước chân ra khỏi nhà, một mực uốn tại tại trong phòng nhỏ
+Đồng thời từng đạo đưa tin phù không ngừng từ trong phòng nhỏ đánh ra.
+Theo những thứ này đưa tin phù phát ra, cái thứ tư đại huyệt điểm huyệt tiến trình không ngừng đẩy về phía trước tiến.
+Lúc trước điểm huyệt gặp phải rất nhiều nan đề cũng tại không ngừng giải quyết.
+Một tin tức truyền khắp đỏ linh phường thị.
+“Mặc Nhân Cư Mặc lão, ngộ đạo!”
+“Hắn tại cái này mấu chốt trước mắt ngộ đạo!”
+“Trời phù hộ ta đỏ linh phường thị!”
+Đỏ linh phường thị đám người mừng rỡ như điên, một người làm quan cả họ được nhờ, hận không thể khoa tay múa chân.
+Tam đại phường thị kỳ thực một mực xây ở trên cùng một cái linh mạch cấp hai.
+Một đầu linh mạch cấp hai nhiều nhất có thể mở mang thất khổng, tạo thành bảy chỗ linh huyệt, mỗi một chỗ linh huyệt có thể tạo thành một cái phường thị.
+Theo lý thuyết nơi đây chắc có bảy đại phường thị mới đúng.
+Nhưng trên thực tế không phải như thế.
+Cái này linh huyệt mở, trước ba lỗ thủng vô cùng đơn giản, chỉ cần phổ thông trận đạo tu sĩ trên dưới mấy chục năm cố gắng, liền có thể xác định đại thế điểm xuống linh huyệt.
+Từ đệ tứ huyệt bắt đầu, linh huyệt mở ra độ khó chợt lên cao.
+Đệ tứ huyệt mở chẳng những cần chuyên môn học tập Vọng Khí Thuật Trúc Cơ kỳ vọng khí sư, hơn nữa cần mấy chục năm thậm chí trăm năm không ngừng cố gắng.
+Đến nỗi Đệ Ngũ Huyệt thì càng khó khăn, Đệ Ngũ Đại Huyệt chẳng những cần trên trăm năm không ngừng cố gắng, hơn nữa Đệ Ngũ Huyệt một khi điểm huyệt thất bại còn có thể đối với linh mạch tạo thành kinh khủng chấn động, loại này chấn động sẽ đối với toàn bộ linh mạch tạo thành xung kích.
+Có rất lớn xác suất đem phía trước tứ đại linh huyệt vọt thẳng suy sụp.
+Đệ lục huyệt thứ bảy thì càng không cần nói, một khi thất bại địa long xoay người, sẽ tạo thành cực kỳ đáng sợ hủy diệt tính kết quả.
+Cho nên bình thường tới nói cái thứ tư đại huyệt chính là tam đại phường thị giao phong mấu chốt.
+Là thắng bại tay.
+Một khi có thể trước tiên điểm ra đại huyệt chẳng những có thể trước tiên mở một chỗ mới Linh địa, còn có thể thay đổi linh mạch cấp hai phụ cận thiên địa đại thế.
+Để cho khác hai đại phường thị mấy chục năm cố gắng hoàn toàn thất bại trong gang tấc.
+Điểm huyệt giống như xếp gỗ tranh tài, một phương hoàn thành xếp gỗ thành lũy hai phe còn lại thành lũy liền sẽ trực tiếp đổ sụp, trong lúc này đầu nhập nhân lực, vật lực, tài lực toàn bộ uổng phí.
+Tại tam đại phường thị không ngừng cháy bỏng tiêu hao thời điểm, chủ trì lớn thứ tư huyệt điểm huyệt Mặc Nhân Cư đột nhiên ngộ đạo, đây chính là một cái thiên đại tin tức tốt.
+Bất quá vì phong tỏa tin tức, chuyện này kẻ đầu têu Tiết Thư Dương bây giờ còn cũng không làm người biết.
+Kỳ thực Tiết Thư Dương nội tâm đã làm tốt bị Mặc Nhân Cư độc chiếm thành quả chuẩn bị.
+Dù sao đạo sư xâm chiếm học sinh thành quả loại chuyện này rất phổ biến.
+Có được hay không quả không quan trọng, hắn không cần cái gì ghi tên sử sách thành tựu.
+Khi tương lai vô số năm sau, hắn tất cả thành quả đều biết bao phủ tại lịch sử trong bụi bậm, nhưng mà lúc kia hắn còn sống đâu.
+Lưu danh hắn không quan tâm, hắn chỉ cần thật sự lợi ích.
+Nếu như Mặc Nhân Cư có thể thiện tâm một chút cho hắn một chút lợi ích vậy thì cám ơn trời đất...
+Bất quá Tiết Thư Dương không nghĩ tới Mặc Nhân Cư so với hắn tưởng tượng... Phải hào phóng hơn.
+“Đồ nhi, món này phi toa pháp khí còn có bên trong tất cả mọi thứ liền tất cả đưa cho ngươi!”
+Xuyên vân toa, nhất giai cao cấp phi hành pháp khí, phẩm chất cũng là vô cùng tốt, là cực phẩm phẩm chất.
+Phi hành pháp khí cực quý, phần lớn tại 1 vạn linh thạch trở lên, món này cực phẩm phi hành chỉ sợ phải tính vạn linh thạch.
+Mấy vạn linh thạch, khi linh nông lời nói mấy trăm hơn ngàn năm mới có thể kiếm được.
+Đang phi toa bên trong còn có đại lượng khác đồ tốt.
+“Lão phu trước kia trận đạo có thành, sư phó nói với ta một câu nói; Phi toa phối mỹ nhân!”
+“Đồ nhi, ngươi cũng lớn rồi chứ đâu còn nhỏ nhưng có ái mộ nữ tử, chỉ cần tại đỏ linh trong phường thị lão phu đều có thể chen mồm vào được!”
+Cái này đương nhiên là có,
+Tiết Thư Dương không nghĩ tới đều không cần chính hắn thỉnh cầu, Mặc Nhân Cư liền mở miệng.
+Nguyên bản hắn nghĩ là Hạ Tử Vi, bởi vì nhìn cùng nàng cơ hội càng lớn.
+Nhưng là bây giờ...
+“Sư phó, đệ tử đối với Hạ Thanh La Hạ tiên tử ái mộ đã lâu, đáng tiếc đồ nhi tự hiểu tư chất thấp, lại không có gia sản, tự giác không xứng với đối phương!”
+“Đồ vật các Tam lão đầu nhà nha đầu a, hảo, lão phu liền vì ngươi làm cái này chủ!”
+...

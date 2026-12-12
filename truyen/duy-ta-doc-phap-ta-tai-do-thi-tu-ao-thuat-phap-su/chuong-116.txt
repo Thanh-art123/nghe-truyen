@@ -1,0 +1,88 @@
+Chương 116. Tiến tổ （ Canh 1 ）
+
+“Ngươi nhóm này số liệu bên trong, lặp lại giá trị là thế nào xử lý?”
+Trình Phong đẩy kính mắt, vụng trộm ngẩng đầu nhìn Phương Dự, nột nột hỏi.
+Đây là thể dục sinh đi? Đây là thể dục sinh đi? Đây là thể dục sinh đi?
+Thể dục sinh cũng bắt đầu xây mô hình sao?
+Phương Dự vừa vào cửa, tiếp cận một mét chín thân cao cùng to con dáng người liền mang cho Trình Phong rất lớn thị giác áp lực.
+Các loại Phương Dự sau khi ngồi xuống, Trình Phong càng là cảm giác được Phương Dự trên người có chủng như có như không uy 圧 cảm giác, để hắn có một loại tại đối mặt đạo sư lúc cảm giác.
+Phương Dự chỉ coi Trình Phong là cái con mọt sách học trưởng, không có quá để ý dị thường của hắn.
+Phương Dự không biết là, sinh mệnh bản chất liên tục tăng lên, để người bình thường đối mặt Phương Dự lúc, sẽ sinh ra một chút đê vị sinh vật đối mặt cao vị sinh vật e ngại.
+Hiện tại Phương Dự vẫn chỉ là một cái cấp hai pháp sư, chờ đến đẳng cấp cao hơn lúc, loại tình huống này sẽ càng thêm rõ ràng.
+Rất nhiều không muốn từ bỏ nhân loại bình thường xã giao sinh hoạt áo thuật pháp sư, liền sẽ lựa chọn sử dụng cùng loại “ôn hòa chi lực” vòng tay đạo cụ hoặc áo thuật phong ấn ngăn chặn chính mình thượng vị giả khí tức.
+Nghe được Trình Phong vấn đề, Phương Dự lộ ra suy nghĩ biểu lộ; “Dùng pandas duplicated phương pháp trở về một cái bố nhĩ hình Series, có thể phân biệt lặp lại giá trị, sau đó dùng drop hàm số hoặc keep hàm số xóa bỏ liền tốt.”
+“Nếu như là đặc thù tái diễn, liền muốn dùng corr phương pháp tính toán đặc thù độ tương tự, dùng method tham số chỉ định Khẳng Đức Nhĩ hoặc tư Pierre man tương quan hệ số.”
+Nghe được Phương Dự trả lời, Trình Phong không khỏi sững sờ, cái này hoàn toàn nằm ngoài sự dự liệu của hắn.
+Mặc dù Trình Phong hỏi chỉ là một chút cơ sở nội dung, nhưng có thể thu được rõ ràng như thế trả lời, cũng là hoàn toàn vượt quá Trình Phong dự liệu của mình.
+Trình Phong như cũ thật không dám nhìn Phương Dự, nhìn chằm chằm màn hình; “Cái kia rời đàn giá trị ngươi lại là làm sao phân biệt? Ta nhìn thấy ngươi dùng Winsorizing phương pháp điều chỉnh rời đàn giá trị, vì cái gì dùng winsorizing mà không phải dùng chúng số thay thế hoặc xóa bỏ?”
+Phương Dự lại suy tư một chút; “Đối với trị số hình số liệu, dùng rương tuyến hình cùng thẳng phương hình tiến hành phân biệt, đương nhiên cũng có thể dùng describe hàm số tạo ra miêu tả tin tức phân biệt, phân loại số liệu, dùng hình chữ nhật hình phân biệt, còn có một bộ phận chính thái phân bố số liệu dùng 3σ chuẩn tắc tiến hành phân biệt.”
+“Về phần nói xử lý, bởi vì xóa bỏ rời đàn giá trị sẽ để cho hàng mẫu số rõ rệt giảm bớt, ta lại không hiểu rõ đến tiếp sau phép tính đối với rời đàn giá trị phải chăng mẫn cảm, dùng chúng số thay thế nếu như che giấu số liệu biến dị tính có thể sẽ đối với kết quả sinh ra ảnh hưởng, cho nên áp dụng Winsorizing phương pháp điều chỉnh rời đàn giá trị.”
+Trình Phong nhìn một chút Phương Dự, nửa ngày không nói chuyện.
+Chí ít tại năm thứ hai đại học thời điểm, hắn khẳng định là không có trình độ này.
+Đừng nói Phương Dự chỉ là tài chính học chuyên nghiệp, liền xem như toán học chuyên nghiệp, ĐH năm 2 lúc cũng bất quá vừa mới bắt đầu tiếp xúc một chút sơ cấp cấu trúc dữ liệu cùng cơ sở lập trình. Tối đa cũng chính là vừa mới bắt đầu tiếp xúc số liệu thanh tẩy và số liệu thao túng tương quan nội dung.
+Rất nhiều người thẳng đến ĐH năm 4, thậm chí đến nghiên cứu sinh tiến tổ, còn không có hiểu rõ đến cùng như thế nào ước định rời đàn giá trị, nói không chính xác đánh giá lấy đánh giá lấy, đem bình thường giá trị cũng làm thành rời đàn giá trị thanh tẩy.
+Mà Phương Dự vừa mới đối với hai cái này cơ sở vấn đề trả lời, mặc dù ngắn gọn, nhưng rất rõ ràng đã thuần thục nắm giữ thanh tẩy số liệu tương quan kỹ năng.
+Càng quan trọng hơn là, hắn không chỉ có thể phân chia xử lý lặp lại giá trị ly hôn bầy đáng giá khác biệt phương pháp, còn có thể thảo luận khác biệt thống kê phương pháp áp dụng tràng cảnh, cũng cung cấp cụ thể dấu hiệu thực hiện.
+Cái này coi như không phải bình thường học sinh có thể nắm giữ trừ phi hắn đã sớm chiều sâu tham dự qua một chút số liệu xây mô hình hạng mục.
+Ngươi mẹ nó chơi ta đây đi? Như ngươi loại này học tài chính học thiếu gia, đem ứng dụng toán học học tốt như vậy làm gì? Có cần phải sao?
+Các ngươi không phải hẳn là tốt nghiệp liều tài nguyên đi sao? Làm gì cướp chúng ta những này tiểu trấn tố đề gia bát cơm?
+Mà lại, ngươi một cái tài chính chuyên nghiệp, là thế nào đem toán học học tốt như vậy? Bình thường không lên bài chuyên ngành sao?
+Kinh tế học cùng tài chính toán học là toán học cùng vật lý chuyên nghiệp đất phần trăm ngươi không biết sao?
+Ngươi cũng không nhìn một chút, trong trường những giáo sư này, cái nào khoa chính quy không phải đọc toán học cùng vật lý?
+Ngươi một cái kinh tế học viện đi theo đụng cái gì kinh tế học náo nhiệt a.
+Chẳng lẽ đây chính là chân thiên mới cùng tiểu trấn tố đề gia khác biệt sao?
+Không, các ngươi lớn nhất khác biệt là Phương Dự có treo.
+“Học trưởng?” Phương Dự nghi ngờ kêu một tiếng Trình Phong.
+Vừa mới trả lời bên trong, kỹ thuật phương diện đáp án đại đa số đều là Dữu Tử thông qua Ai Sắt Lãng chi hạch truyền tới, bất quá Phương Dự hay là hướng bên trong bổ sung một chút quan điểm tính đồ vật.
+“Phương Dự học đệ, ta không có...” Trình Phong vừa mới nói một nửa, liền nghe đến phòng thí nghiệm cửa ra vào truyền tới một thanh âm.
+“Nếu đến tiếp sau áp dụng tuyến tính trở về mô hình, ngươi chuẩn bị xử lý như thế nào nhóm này số liệu bên trong rời đàn giá trị cùng đặc thù độ tương tự?” Phương Dự vừa quay đầu lại, liền thấy Đồng Vĩnh Sơn đang từ cửa ra vào đi tới.
+Mà tại Đồng Vĩnh Sơn sau lưng, còn có một tên người mặc sườn xám hai mươi sáu hai mươi bảy tuổi nữ tử trẻ tuổi.
+Nữ nhân không tính thật xinh đẹp, Phương Dự chấm điểm lời nói, tướng mạo tối đa cũng liền có thể cho nàng đánh 70 phân.
+Dáng người ngược lại là cũng không tệ lắm, có thể có 80 phân.
+Nhưng gió này tình, thế nhưng là 90 phân trình độ.
+“Lão sư! Sư tỷ.”
+“Viện trưởng tốt.”
+Trình Phong mau từ trên ghế đứng lên, hướng đạo sư vấn an.
+Mà Phương Dự, cũng đứng người lên, lễ phép đối với nhà mình viện trưởng lên tiếng chào, sau đó lại hướng tên kia bị Trình Phong gọi là sư tỷ nữ tử trẻ tuổi nhẹ gật đầu.
+Kỳ Bào Nữ mím môi Ôn Uyển cười một tiếng, Thu Ba lưu chuyển, ánh mắt diễm liễm, cũng không cùng Phương Dự làm tự giới thiệu, thướt tha lắc eo, đi đến phòng giải khát, bắt đầu làm cà phê.
+“Không cần khách khí, trả lời vấn đề liền tốt.” Đồng Vĩnh Sơn chính mình dời cái ghế cũng ngồi tại Phương Dự đối diện, trong tay đảo Trình Phong in ra một gấp tư liệu.
+Phương Dự không kiêu ngạo không tự ti cũng ngồi xuống, thoáng suy nghĩ một chút; “Online tính trở về phân tích bên trong, rời đàn giá trị khả năng cực đại ảnh hưởng trở về hệ số cùng dự đoán độ chuẩn xác. Cho nên, đầu tiên chính là muốn chính xác phân biệt rời đàn điểm.”
+“Ta có thể sẽ thông qua chẩn bệnh hình, như tàn kém hình hoặc ảnh hưởng hình, đến phân biệt những này rời đàn điểm. Một khi xác định rời đàn giá trị, ta càng khuynh hướng áp dụng vững vàng trở về kỹ thuật đến giảm bớt những này điểm ảnh hưởng.”
+“Tỷ như sử dụng LAD trở về hoặc tiến hành biến hóa, như đối số chuyển đổi, lấy ổn định số liệu phương kém cũng cải thiện mô hình chỉnh thể biểu hiện.”
+“Về phần ngài vừa mới nâng lên đặc thù độ tương tự vấn đề, bởi vì độ cao tương quan giải thích lượng biến đổi khả năng dẫn đến đa trọng cộng tuyến tính vấn đề đối với tuyến tính trở về mô hình phi thường trọng yếu, bởi vậy, như thế nào chuẩn xác ước định đặc thù ở giữa độ tương tự là trọng yếu nhất vấn đề.”
+“Trong vấn đề này, ta có khuynh hướng sử dụng VIF đến ước định lượng biến đổi ở giữa ảnh hưởng lẫn nhau.”
+“Ta cảm thấy, thăm dò tính thừa số phân tích hoặc chủ thành phần phân tích có thể tại không tổn thất quá nhiều tin tức điều kiện tiên quyết, giảm bớt số liệu bên trong vĩ độ, phương pháp thoả đáng lời nói, khả năng hữu hiệu công bố giấu ở số liệu phía sau kết cấu tính liên hệ, từ đó ưu hóa mô hình dự đoán năng lực và giải thích lực.”
+“Cuối cùng, tại đặc thù độ tương tự phương diện, từ tương lai xu thế đến xem, cá nhân ta cho là không chỉ có muốn chú ý truyền thống tương quan hệ số, còn hẳn là cân nhắc thời gian danh sách số liệu chung chỉnh hợp tính chất hoặc lượng biến đổi ở giữa nhân quả quan hệ.”
+“Bởi vậy, sử dụng máy móc học tập kỹ thuật như nhân công thần kinh mạng lưới đến công bố lượng biến đổi ở giữa phức tạp phi tuyến tính quan hệ, có thể là tương lai trọng yếu nhất phương hướng phát triển.”
+“Viện trưởng, ta trả lời xong.” Phương Dự hai mắt nhìn thẳng Đồng Vĩnh Sơn, sắc mặt bình tĩnh.
+Nghe được Phương Dự trả lời, Trình Phong không khỏi hít sâu một hơi.
+Nếu như nói trước đó Phương Dự trả lời hắn vấn đề thời điểm chỉ cho thấy kỹ năng độ thuần thục cùng hạng mục kinh nghiệm, vậy bây giờ Phương Dự trả lời Đồng Vĩnh Sơn vấn đề này, thì là triệt để siêu việt bình thường nghiên cứu sinh học lực trình độ.
+Bình thường thạc sĩ nghiên cứu sinh, càng nhiều còn dừng lại tại học tập cùng ứng dụng giai đoạn, chỉ cần có thể thuần thục sử dụng số liệu xử lý công cụ, cũng đã là một tên hợp cách nghiên cứu khoa học chó.
+Mà vừa mới Phương Dự trả lời, đã hoàn toàn vượt ra khỏi giai đoạn này. Không chỉ biểu hiện ra đối với phức tạp số liệu phân tích lý luận xâm nhập lý giải, càng thể hiện ra tương đương bản gốc tính nghiên cứu năng lực, cùng đem kỹ thuật ứng dụng tại càng rộng rãi hơn vấn đề giải quyết năng lực.
+Chẳng lẽ cái này ĐH năm 2 học đệ thực lực chân thật, đã là một tên tiến sĩ cường giả?
+Thật sự là khủng bố như vậy!
+Đồng Vĩnh Sơn cũng không nhịn được lộ ra rõ ràng tán thưởng chi tình, thậm chí trống hai lần chưởng.
+Hắn cũng không phải bị Phương Dự chuyên nghiệp năng lực hù dọa, tại Mại Quốc nhiều năm, vô luận là ca lớn hay là Tân Đại hay là MIT, đều hội tụ trên thế giới này đứng đầu nhất Toán học thiên tài, 16 tuổi tiểu hài chuyên nghiệp năng lực treo lên đánh bác đạo cũng không phải một cái hai cái.
+Chân chính để hắn kinh ngạc chính là Phương Dự lại dám đối với học thuật chuyên nghiệp phương hướng phát triển làm ra một cái phương hướng minh xác dự đoán!
+Nếu như không phải là bởi vì Đồng Vĩnh Sơn chưa bao giờ đem chính mình chưa đề giao nghiên cứu đề án tiết lộ cho bất luận kẻ nào, hắn thậm chí sẽ hoài nghi Phương Dự đã nhìn lén nghiên cứu của hắn kế hoạch!
+Trình Phong loại nghiên cứu này sinh khả năng còn nghe không ra cái gì, nhưng Đồng Vĩnh Sơn nhưng khác biệt, vừa mới Phương Dự nói cuối cùng một đoạn văn, đơn giản để da đầu hắn run lên.
+Đúng vậy, vừa mới Phương Dự ở trong đó nói tới tương đương một bộ phận nội dung, đúng là hắn đã chuẩn bị gần ba tháng kế tiếp nghiên cứu phương hướng!
+Giống như Bá Nha gặp con kỳ, làm một tên thuần túy học giả, không có cái gì so gặp được tri âm càng khiến người ta kích động.
+“Phương Dự, ĐH năm 2 tài chính học ban 2, thật không nghĩ tới học viện chúng ta bên trong còn có học sinh như vậy. Tốt! Tốt! Tốt!” Đồng Vĩnh Sơn nhìn một chút Phương Dự tư liệu, gõ nhịp tán thưởng.
+Đồng Vĩnh Sơn từ nhỏ liền bất thiện ngôn từ, có thể đối với một một học sinh liên tiếp nói ra ba chữ tốt, hay là 10 năm trước hắn tại Tân Đại lúc tuyển nhận Lâm Phương Đông làm đệ tử thời điểm.
+Lâm Phương Đông hiện tại đã là kinh tế học giới chạm tay có thể bỏng siêu tân tinh, đã tiến nhập cao phát kỳ, năm ngoái một năm liên phát ba thiên đỉnh năm （ ngũ đại đỉnh san ） mắt thấy chính là học thuật vòng một cái khác đỉnh núi.
+“Lão sư, cà phê.” Vừa mới tên kia 90 phân phong tình 70 phân tướng mạo sư tỷ bưng cho Đồng Vĩnh Sơn một chén bốc hơi nóng cà phê, ánh mắt không đến thanh sắc tại Phương Dự trên thân dạo qua một vòng.
+“Nam Trăn, đến, gặp các ngươi một chút tiểu sư đệ Phương Dự, về sau các ngươi liền ở cùng nhau cộng sự.” Đồng Vĩnh Sơn cười ha ha, quay đầu đối phương dự đạo, “các ngươi đại sư tỷ Giang Nam Trăn, cũng là ta về nước lập hậu chiêu mới tiến sĩ, các ngươi về sau có thể nhiều giao lưu.”
+“Lão sư, người ta Phương Dự học đệ còn không có đồng ý tiến tổ đâu.” Được gọi là Nam Trăn nữ tử khẽ cười một tiếng, cười lên khóe mắt hơi nhếch lên.
+Đồng Vĩnh Sơn vỗ ót một cái, bất quá cũng không để ý quá nhiều.
+Hắn thấy, đừng nói một cái sinh viên năm thứ 2, coi như trong trường tiến sĩ, dù là đã tiến vào mặt khác tổ, đối mặt loại cơ hội này, đều khó có khả năng cự tuyệt.
+Phương Dự chần chờ một chút; “Viện trưởng, ta có thể hỏi một chút tổ chúng ta bên trong có chấm công yêu cầu sao?”
+Đồng Vĩnh Sơn khẽ giật mình, không nghĩ tới Phương Dự đề như thế một vấn đề.
+Giang Nam Trăn mắt sáng lên, cười yếu ớt nói “Phương Dự học đệ, lão sư trong tổ mặt, thời gian hay là rất tự do bất quá tổ sẽ trả là muốn đúng hạn tham gia nếu như bình thường có chuyện, có thể xin phép nghỉ, nhưng sự tình vẫn là phải làm tốt. Kỳ thật trong tổ lượng công việc rất lớn, dù là không có chấm công yêu cầu, khả năng thời gian nghỉ ngơi cũng sẽ không quá nhiều.”
+Phương Dự thở dài một hơi, nếu như nói chỉ là tham gia tổ sẽ, không có cụ thể chấm công yêu cầu, vậy thì dễ làm rồi.
+Về phần lượng công việc lớn?
+Đây không phải là có Dữu Tử sao.
+Vừa vặn cho quả cầu này tìm một chút việc để hoạt động.
+Cũng không biết vì cái gì, bây giờ thấy nó nhàn rỗi liền không thoải mái.
+“Đó không thành vấn đề, tạ ơn viện trưởng, ta tùy thời đều có thể tiến tổ.”
+Phương Dự vỗ vỗ bộ ngực, đâm đến cơ ngực bang bang vang.

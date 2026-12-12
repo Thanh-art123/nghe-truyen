@@ -1,0 +1,156 @@
+Chương 191. Cái này thật không phải kỳ hồn bên trong tình tiết sao? （4000 chữ ）
+
+Từ phòng tự học trở lại ký túc xá, Cao Ba liền hoàn toàn như trước đây mở ra kaggle, hắn muốn nhìn, mình tại kaggle bên trên tham dự ba cái thi đua bây giờ tại công khai trên bảng xếp hạng xếp hạng đến bao nhiêu.
+Kaggle là một cái online số liệu khoa học cùng máy móc học tập cộng đồng, cộng đồng này chủ yếu nhất công năng là kỳ sổ theo khoa học thi đua.
+Rất nhiều công ty cùng cơ cấu nghiên cứu sẽ ở Kaggle bên trên tuyên bố vấn đề thực tế và số liệu tập, người dự thi thông qua tạo dựng cùng ưu hóa mô hình đến giải quyết vấn đề, tranh đoạt xếp hạng cùng tiền thưởng.
+Kaggle bên trên đem những này thi đua dựa theo độ khó cùng loại hình tiến hành phân loại, sơ cấp thi đua phần lớn chỉ là dùng để luyện tập, không có bất kỳ cái gì tiền thưởng.
+Nhưng rất nhiều cơ cấu nghiên cứu cùng công ty lớn ban bố hạng mục, tiền thưởng hay là rất không tệ, có đôi khi mấy hàng ngắn ngủi dấu hiệu, liền có thể kiếm được tiền một hai vạn bước nguyên.
+Điều kiện tiên quyết là trình độ của ngươi đầy đủ cao.
+Làm Tư Thản Phúc nghiên cứu sinh, Cao Ba cùng hai cái hợp tác đã ở phía trên tham gia bảy cái thi đua, trong đó bốn cái đã đóng lại, hắn đều không có thu hoạch được tiền thưởng.
+Còn lại ba cái thi đua, còn tại mở ra kỳ, mỗi ngày đều có khác biệt đoàn đội báo danh tham gia, mỗi cái hạng mục dưới công khai trên bảng xếp hạng cũng tại thời gian thực đổi mới điểm số xếp hạng.
+Ba ngày trước, Cao Ba cùng mình hai vị bằng hữu tại một cái ưu hóa hậu cần phối đưa đường đi thi đua hạ sứ dùng động thái quy hoạch phép tính, cấu trúc một cái mô hình, hạng nhất tiền thưởng 25,000 bước nguyên, trước mắt bọn hắn điểm số tại hạng mục này công khai trên bảng xếp hạng xếp hạng thứ nhất.
+Đây là Cao Ba cái này ba người tiểu đoàn đội lần thứ nhất tại kaggle có tiền thưởng thi đua bên trong xếp hạng thứ nhất.
+Bất quá, đây chỉ là công khai bảng, chỉ ước định 30% khảo thí số liệu, khi hạng mục đóng lại sau, còn có một phần sở hữu tư nhân bảng xếp hạng, quyền trọng chiếm được 70% tại hạng mục đóng lại lúc, công khai trên bảng hàng thứ nhất tên bình thường sẽ trượt xuống mấy tên.
+Nhưng công khai trên bảng xếp hạng thứ nhất cũng là thứ nhất a, đôi này Cao Ba tiểu đoàn đội này tới nói, đã là một cái không tầm thường tiến bộ.
+“A...” Nhìn thấy bảng xếp hạng đổi mới, Cao Ba không tự chủ được phát ra một tiếng thất vọng thở dài.
+Quả nhiên, bị người khác lại vượt qua, hiện tại xếp hạng thứ nhất gọi... Juzi?
+Quả quýt?
+Cũng là người Hoa?
+Cao Ba lại mở ra bọn hắn tham gia một cái khác thi đua, đây là do người một nhà thọ công ty bảo hiểm ban bố, yêu cầu người dự thi khai phát một loại có thể đơn giản hoá hộ khách điền phiếu tự động hoá phong hiểm phân loại mô hình.
+Hạng mục này tiền thưởng không cao, hạng nhất chỉ có 15,000 bước nguyên.
+Loại này thi đua trên thực tế chính là thông báo tuyển dụng quảng cáo, ở phía trên đạt được tương đối cao, đều sẽ bị đối phương phát offer, hỏi thăm phải chăng cố ý nguyện gia nhập xí nghiệp này.
+Cao Ba mặc dù không muốn gia nhập, nhưng vẫn là muốn kiếm tiền thưởng.
+“A? Hay là cái này juzi?”
+Mở ra hạng mục công khai bảng Cao Ba một chút liền ngây ngẩn cả người, chính mình tham dự hai cái thi đua công khai bảng thứ nhất đều là cùng một cái đoàn đội, cái này có thể quá là hiếm thấy.
+Cao Ba mở ra bọn hắn tham gia cái cuối cùng không có đóng lại thi đua, cái này tên là giới thứ hai hàng năm số liệu khoa học bát thi đua là Bác Tư Ngải Luân Tư Tuân Công Ti phát ra bày một hạng thi đua, chủ đề là yêu cầu người dự thi sáng tạo một loại phép tính, tự động đo đạc trái tim MRI bên trong co vào thời kì cuối cùng thư giãn thời kì cuối dung tích.
+Hạng nhất tiền thưởng cao tới 125,000 bước nguyên, đã hấp dẫn vượt qua 100 chi đội ngũ cùng vượt qua 500 tên người dự thi đưa ra tính toán của chính mình kết quả.
+“Ổ cỏ! Hay là quả quýt này? Điểm số 0.00121? Cái này vẫn còn so sánh cái gì? Căn bản không cần dựng lên đi?”
+Thi đua này rõ ràng là dùng đối số tổn thất hoặc sai sót loại cho điểm tiêu chuẩn, điểm số càng thấp, thực tế xếp hạng liền càng cao.
+Cho đến trước mắt, công khai trên bảng người thứ hai điểm số là 0.0183.
+Chênh lệch một cấp độ.
+Cứ việc tham dự đoàn đội tại thời hạn cuối cùng trước, có thể sửa đổi không ngừng phép tính một lần nữa đưa ra lấy đề cao điểm số, nhưng chênh lệch lớn như vậy, người thứ hai cơ hồ đã không có khả năng đuổi theo kịp đến.
+Mà lại, đây là cái này juzi đoàn đội lần thứ nhất đưa ra, mà người thứ hai, đã đưa ra ba lần.
+Cao Ba lại mở ra mấy cái mặt khác thi đua, kết quả hắn kinh ngạc phát hiện, chỉ cần là liên quan đến mô hình phép tính loại thi đua, quả quýt này cơ hồ đều tham gia, mà lại xếp hạng đều là thứ nhất!
+Có người tại Kaggle bên trên đồ bảng!
+Đây là cái nào đoàn đội?
+Thực lực thật mạnh!
+——
+“Hô ~ các vị, giai đoạn thứ nhất khảo thí kết thúc! Quả quýt tại kaggle mở ra 12 cái thi đua bên trong, thu được tất cả thứ 1!”
+“Trên cơ bản, chúng ta có thể xác định, trên thế giới này cái thứ nhất chân chính thông dụng trí tuệ nhân tạo, đã ra đời!”
+Hoa Trạch Thành đã hưng phấn lại cảm khái nhìn một chút trên mặt đồng dạng mang theo hưng phấn các nghiên cứu viên.
+Thông dụng trí tuệ nhân tạo a.
+Ngay tại trên thế giới vô số công ty lớn cũng đều chú ý tại xác suất hình mô hình, máy tính thị giác, dẫn dắt thức tìm kiếm, di truyền phép tính loại hình chia nhỏ hướng gió thời điểm. Tại Đại Chu Hải Tây Quốc Lập Đại Học vắng vẻ một góc rách rưới hai tầng lầu trong phòng, trên thế giới cái thứ nhất thông dụng trí tuệ nhân tạo, đã lặng yên không tiếng động ra đời.
+Bọn hắn dùng quả quýt danh nghĩa, tham gia kaggle ngay tại mở ra 12 cái thi đua, cái này 12 cái thi đua phương hướng không giống nhau, tại không có bất luận cái gì phụ trợ giám sát tình huống dưới, chỉ do quả quýt lớn mô hình chính mình phân tích cùng phán đoán, căn cứ thi đua cung cấp số liệu tập cùng quy tắc yêu cầu, làm ra tương ứng phép tính cũng hình thành kết quả.
+Một cái vừa mới đản sinh trí tuệ nhân tạo, dù là chỉ là công khai trong bảng điểm số xếp tại trung du, cũng đã là không tầm thường kỳ tích!
+Mà quả quýt biểu hiện, lại thật lớn siêu việt tất cả mọi người mong muốn, nó nhằm vào mỗi cái thi đua yêu cầu biên chế phép tính, vô luận là hiệu suất hay là xác suất trúng, đều thật to siêu việt bình thường trình độ.
+Đây chính là so bên dưới thắng Cổ Kiệt còn muốn càng ghê gớm thành tựu!
+Bên dưới thắng Cổ Kiệt, chỉ có thể chứng minh DBAS phép tính cùng chiều sâu học tập tại trí tuệ nhân tạo phương diện tác dụng to lớn, mà bây giờ tại kaggle bên trên thi đua biểu hiện, mới nói rõ cái này lớn mô hình thực tế ứng dụng năng lực!
+Hoa Trạch Thành đã có thể nhìn thấy, một trận quét sạch thế giới trí tuệ nhân tạo cách mạng, sẽ phải kéo ra!
+Vô số người nhân sinh vận mệnh, khả năng đều sẽ theo trận này cách mạng sinh ra biến hóa!
+——
+Người khác không biết sẽ làm như thế nào biến hóa, nhưng Cổ Kiệt là cái thứ nhất bởi vì quả quýt lớn mô hình sinh ra biến hóa.
+Tại hôm qua, hắn chấp đen tại cái nút giai đoạn gian nan chiến thắng Lý Thế Thực, thắng Lý Thế Thực nửa mắt, hai người điểm số, một lần nữa về tới thế hoà không phân thắng bại.
+Hôm nay, thì là hắn tại Mộng Bách Hợp chén trong trận chung kết cuối cùng một bàn cờ, cũng là toàn bộ cúp thi đấu quyết thắng chi cục!
+Tại Cổ Kiệt xuất đạo trước đó, Lý Thế Thực xưng bá kỳ đàn hơn mười năm, cầm 14 lần vô địch thế giới, 18 cái quốc tế quán quân, không có chút nào tranh cãi đương đại thứ nhất.
+Mà Cổ Kiệt nhanh chóng quật khởi, lấy gần như tại quét ngang hết thảy trạng thái tại năm ngoái cướp đoạt tất cả tham gia trận đấu quán quân, Mộng Bách Hợp trước đối với Lý Thế Thực giữ vững đơn cuộn toàn thắng chiến tích, càng là đem Lý Thế Thực đã kéo xuống thế giới xếp hạng thứ nhất bảo tọa.
+Trận này Mộng Bách Hợp trận chung kết, có thể nói là mới cũ vương giả một lần quyết đấu đỉnh cao!
+Tại ban sơ tam bàn cờ trong quyết đấu, Lý Thế Thực có thể cảm giác được, dù là hắn lấy 21 điểm số tạm thời giành trước Cổ Kiệt, Cổ Kiệt cũng như cũ duy trì cường đại lòng tin.
+Trước mặt cái này vừa mới mười tám tuổi tròn trên người thiếu niên cái kia cỗ thẳng tiến không lùi nhuệ khí, tựa như hắn năm đó mới xuất đạo lúc một dạng.
+Mà đi Đại Chu kỳ viện dễ tái chiến sau, Lý Thế Thực bén nhạy phát hiện, Cổ Kiệt trên người nhuệ khí giống như biến mất không ít, mặc dù một ván trước hắn thắng chính mình, nhưng ở trong trận đấu thường xuyên sẽ không hiểu thấu lâm vào thường thi, phi thường không đủ quả quyết.
+Gia hỏa này trên thân xảy ra chuyện gì sao?
+Bất quá, bất kể như thế nào, ta cũng sẽ không lưu thủ!
+“Đùng!” Lý Thế Thực Tại trên bàn cờ hạ viên thứ nhất hắc tử.
+Cờ vây trong trận đấu, đầu vài tay đều là hình thái, dưới tốc độ hay là rất nhanh, chỉ có tiến vào trung bàn, bắt đầu chém giết sau, suy tính thời gian mới có thể nhiều một ít.
+Có thể ra hồ Lý Thế Thực dự kiến chính là, Cổ Kiệt trực tiếp liền lâm vào trường khảo.
+Hắn đang do dự cái gì?
+Lý Thế Thực nhíu mày, chẳng lẽ tiểu tử này không học tốt, muốn làm cờ vây Tắc Nhĩ Bỉ?
+Cho dù là hắn tiền bối thạch phật Lý Xương Hạo, đánh cờ cũng không phải dựa vào mài a.
+Trận chung kết mỗi phương chỉ có hết thảy ba giờ cân nhắc thời gian, chỉ là cái này trực tiếp, Cổ Kiệt ngay tại bàn cờ trước mặt trọn vẹn ngồi mười phút đồng hồ, mới rơi xuống con thứ nhất.
+“Đùng!”
+Rốt cục lạc tử Lý Thế Thực mặt không đổi sắc, dựa theo chính mình tiết tấu, tiếp tục chiếm sừng.
+“Đùng!”
+“Đùng!”
+“Đùng!”...
+Liên tục không ngừng mà lạc tử âm thanh truyền đến, đến bạch kỳ thứ mười tay, Cổ Kiệt chỉ là hơi chút do dự, “đùng!” Bạch tử rơi vào bàn cờ cạnh góc chỗ.
+Điểm tam tam?
+Lý Thế Thực ánh mắt ngưng tụ.
+Đây là cái gì sáo lộ?
+Đây chính là trận chung kết cuối cùng một bàn.
+Hắn không biết thua quán quân liền không có sao?
+Võ Cung Chính Thụ khai sáng điểm tam tam sau, đã bị vô số kỳ sĩ đều chứng minh, loại này bắt đầu hình thái, tỷ số thắng vô cùng vô cùng thấp.
+Liền ngay cả Cổ Kiệt chính mình, cũng chưa từng tại chính thức trong trận đấu sử dụng tới loại này hình thái.
+Chuyện gì xảy ra?
+“Đùng!”
+Lý Thế Thực móc ra một hạt hắc tử, dựa theo thông thường dài quá một tay.
+Cổ Kiệt sau đó một tay bò cũng rất truyền thống, Lý Thế Thực thứ 13 tay hắc kỳ liền tiếp tục lựa chọn dài một tay.
+Cổ Kiệt tiếp tục dựa theo truyền thống bò lên một chút, Lý Thế Thực tiếp tục dài.
+Sau đó liền muốn vịn dính đi, nhìn thấy Cổ Kiệt ngừng lại, Lý Thế Thực trong tay vuốt vuốt hai viên quân cờ.
+Nếu như vậy tiếp tục nữa, hôm nay ván cờ này khả năng so trong dự đoán muốn nhẹ nhõm một chút.
+“Đùng!” Ngay tại Lý Thế Thực đang suy nghĩ tiếp xuống bố cục thời điểm, Cổ Kiệt hạ xuất thứ 16 nước cờ, vững vàng bên dưới tại trong bàn cờ đường!
+Cái gì?
+Chia ra!? Không có vịn dính!?
+Đây là cái gì hạ pháp?
+Lý Thế Thực nhất thời có chút thấy không rõ lắm.
+“Đùng!” Lý Thế Thực suy tính vài phút, trực tiếp ở chính giữa đường bức một tay.
+Cổ Kiệt không có chút gì do dự, lập tức ở phổ thông bạch tử cùng phía dưới ở giữa bay một tay.!!!
+Lý Thế Thực không tự chủ được thân thể nghiêng về phía trước.
+Mới hình thái!?
+Chính mình nguyên bản đường này hắc kỳ, tại truyền thống quan niệm bên trong là tuyệt dày bạch kỳ chỉ có thể dùng vịn dính đến ứng đối, cứ như vậy, ít nhất phải tổn thất ba bốn mươi cái điểm vị, đối với đến tiếp sau thế cục cực kỳ bất lợi.
+Nhưng bây giờ Cổ Kiệt thế mà không có lựa chọn vịn dính, mà là trực tiếp lựa chọn cao vị chia ra tiếp bay một tay.
+Lập tức, chính mình mảnh này tuyệt dày hắc kỳ thế mà liền thành cô cờ!?
+Lý Thế Thực hít sâu một hơi, sờ lên túi, ra hiệu trọng tài chính mình muốn đi ra ngoài hút thuốc.
+“Tê ~” Lý Thế Thực đứng tại kỳ viện cửa ra vào, trùng điệp hít một hơi trong tay mềm Đại Chu, trọn vẹn toát xuống dưới một phần năm.
+Cổ Kiệt gia hỏa này, thế mà khai phát ra mới hình thái!
+Hơn nữa còn là một mực bị cho là tại bắt đầu giai đoạn hoàn toàn không thích hợp điểm tam tam!
+Lý Thế Thực trọn vẹn rút hai điếu thuốc, mới một lần nữa trở lại đối cục thất.
+Thoát trước!
+Lý Thế Thực quyết định không còn triền đấu, tiếp tục nữa, sẽ chỉ tổn thất càng nhiều.
+Đùng!
+Đùng!
+Quân cờ rơi vào trên bàn cờ đùng đùng âm thanh thỉnh thoảng truyền đến, có khi dày đặc, có khi thưa thớt.
+Mà theo thời gian trôi qua, Lý Thế Thực sắc mặt cũng càng ngày càng kém.
+Bởi vì hắn phát hiện, một ngày ngắn ngủi, Cổ Kiệt đường cờ tựa hồ liền đã có cải biến cực lớn!
+Hắn đây là cái gì hạ pháp!? Hắn làm sao dám?
+“Đùng!”
+Theo Cổ Kiệt tại thứ 169 tay lạc tử, Lý Thế Thực hít sâu một hơi, hướng bàn cờ dưới góc phải thả hai viên hắc tử.
+Cổ Kiệt thắng!
+Ở đây Đại Chu truyền thông tất cả đều hưng phấn lên, đèn flash đại tác.
+Lý Thế Thực đứng người lên, hướng Cổ Kiệt đưa tay phải ra; “Chúc mừng, ngươi thắng, dưới rất tuyệt! Nhất là ngươi bắt đầu hình thái, đây khả năng sẽ là cờ vây kỹ thuật một lần to lớn biến đổi, ta phải thật tốt suy nghĩ một chút làm như thế nào ứng đối.”
+Vượt quá Lý Thế Thực dự kiến chính là, Cổ Kiệt cũng không có giống trong tưởng tượng của hắn hưng phấn như vậy, đối mặt hắn chúc mừng cùng không ngừng lấp lóe đèn flash, cái này nguyên bản nhuệ khí mười phần 18 tuổi thiên tài thiếu niên trên mặt thế mà giống như mang theo một nụ cười khổ.
+Mà tại sau trận đấu đối mặt phóng viên phỏng vấn lúc, Cổ Kiệt càng là thái độ khác thường, không có bất kỳ cái gì phách lối biểu hiện.
+Phải biết, đây chính là tại trận chung kết trước, dám ở phóng viên trước mặt nói “Lý Thế Thực đoạt giải quán quân xác suất không đến 5% truyền kỳ là thời điểm kết thúc ” Cổ Kiệt a!
+Cơ hồ tất cả phóng viên đều đang chờ mong hắn lại nói điểm trúng hai phát biểu lúc, cái này 18 tuổi thiên tài thế mà lập tức trở nên già dặn?
+Làm sao có thể?
+“Cổ Kiệt! Cổ Kiệt! Lấy được Mộng Bách Hợp, đây đã là ngươi thế giới thứ hai quán quân, cái này có thể không thể nói rằng ngươi bây giờ đã ngồi vững đệ nhất thế giới vị trí?” Một tên phóng viên ống nói đều nhanh xử đến Cổ Kiệt trong miệng.
+Nếu như là dĩ vãng Cổ Kiệt tính cách, hoặc là nói khoác mà không biết ngượng nói nếu như ta không phải đệ nhất thế giới, ai là? Hoặc là hư giả khiêm tốn một chút, biểu thị khả năng mấy chục năm sau sẽ có vượt qua cuộc cờ của mình tay xuất hiện.
+Có thể ra hồ tất cả mọi người dự kiến chính là, đối mặt vấn đề này, Cổ Kiệt thế mà trầm mặc một chút, mới mở miệng nói; “Thế giới này rất lớn, ta chỉ là thu được cuộc thi đấu này quán quân.”??????
+Tình huống như thế nào?
+“Cổ Kiệt Cổ Kiệt, ngươi tại bắt đầu thời điểm, sử dụng phi thường không thường gặp điểm tam tam bắt đầu, lúc đó ngươi là thế nào suy tính? Ngươi đối vừa mới phát sóng trực tiếp lúc Viên lão sư nói cái này hình thái có thể là hai mươi năm bên trong cờ vây lớn nhất phát hiện lại thế nào nhìn? Ngươi là thế nào nghĩ đến cái này hình thái?”
+Đối mặt phóng viên vấn đề chuyên nghiệp, Cổ Kiệt lắc đầu; “Đây không phải ta nghĩ ra tới hình thái.”???
+Không phải ngươi nghĩ ra được hình thái? Đó là ai?
+Ngay cả Viên Kế Nghiệp đều nói trước đây chưa bao giờ thấy qua dưới người qua cái này hình thái a, phát sóng trực tiếp lúc khen ngươi nửa ngày, nói ngươi không hổ là đương đại người thứ nhất, cái này hình thái có thể sẽ là mang tính cách mạng tiến bộ đâu.
+Cờ vây cái vòng này nhỏ như vậy, không có khả năng đi ra một cái mới hình thái, chính mình không cần để cho người khác dùng đi?
+“Ta không biết phát minh cái này hình thái người là ai, nhưng trước mấy ngày ta cùng hắn tại trên mạng đánh cờ, ván đầu tiên thắng sau, thua liền hai bàn, đây là hắn ở trong đó một bàn cờ bên trong sở dụng hình thái.”
+“Không không không, ta không cảm thấy hắn là bất kỳ nghề nghiệp nào kỳ thủ, ta cũng muốn không ra ai cờ phong hòa hắn cùng loại, có thể là cái dân gian cao thủ đi.”
+Cổ Kiệt thản nhiên nói.
+Thua chính là thua, mặc dù cùng ngày là tư mật đối cục, nhưng Cổ Kiệt cũng không muốn mạo hiểm lĩnh phần công lao này.
+Nếu không loại chuyện này tuôn ra đến, kỳ thủ thanh danh coi như hủy.
+Cổ Kiệt tại trên mạng thua? Bàn cờ này dùng chính là trên mạng thần bí đối thủ chiêu thức?
+Thật hay giả?
+Cái này thật không phải kỳ hồn bên trong tình tiết sao?
+Một cái cao thủ thần bí, đột nhiên rời núi, tại trên mạng đem đương đại đệ nhất cao thủ đánh ào ào, còn sử dụng uy lực tuyệt đại tự sáng tạo võ công?
+Cổ Kiệt ngươi có muốn hay không nghe một chút chính ngươi nói là cái gì?
+Tiểu tử này chẳng lẽ xem Anime nhìn hồ đồ rồi?
+“Vậy cái này cao thủ thần bí kêu cái gì, có thể tiết lộ một chút sao?” Các phóng viên tò mò hỏi.
+“Quả quýt.” Cổ Kiệt lưu lại hai chữ, giơ cúp lung lay, quay người rời đi phỏng vấn khu.
+Quả quýt?
+Cùng mọi người nói một chút, hôm nay liền cái này một canh, 4000 chữ.
+Ta cần điều chỉnh một chút làm việc và nghỉ ngơi cùng đổi mới.
+Kỳ thật một tháng này ta đổi mới số lượng cũng không ít, bình quân mỗi ngày đã đạt đến tiếp cận 7000 chữ, càng có 6 trời đổi mới số lượng từ đều là gần vạn đổi mới, bao quát hôm qua cùng hôm trước, liên tục hai ngày, đều là càng 9,000 chữ.
+Cái này đổi mới số lượng, đã vượt qua đại đa số viết lách.
+Sở dĩ độc giả cảm thụ đổi mới chậm, chủ yếu vẫn là đổi mới tần suất cùng thời gian đổi mới vấn đề.
+Ta cập nhật gần đây càng kéo càng muộn, rất nhiều chương tiết đều là rạng sáng thậm chí trời đã nhanh sáng rồi mới phát, dạng này đối với thành tích ảnh hưởng đặc biệt không tốt, cho nên ta quyết định điều chỉnh một chút.
+Mà lại tiếp tục như vậy, thân thể cũng nên không chịu nổi, vì có thể bền bỉ tiếp tục viết, cho mọi người mang đến tốt hơn trạng thái, nhất định phải điều chỉnh.
+Hôm nay liền một chương này, nhưng hôm nay tổng thể đổi mới số lượng đồng dạng gần 7000.
+Tranh thủ ngày mai trở lại Canh 1 ở buổi tối sáu điểm, Canh 2 mười điểm trạng thái bình thường.
+Cảm ơn mọi người.

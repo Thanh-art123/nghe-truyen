@@ -1,0 +1,291 @@
+Chương 4: Ghost Merchant
+
+Chương 4; Ghost Merchant
+
+Không biết thời gian trôi qua bao lâu, cho tới khi ý thức của Đại Hãn hồi phục, hắn cảm giác như vừa trải qua một giấc ngủ trưa ngắn hạn.
+
+Cho tới khi nhận thức của Đại Hãn phục hồi hoàn toàn, hắn lập tức mở mắt ra. Trước mặt Đại Hãn là một tế đàn cổ xưa, hắn đang đứng nơi này để tạo nhân vật. Dõi mắt nhìn ra thật xa thì nơi Đại Hãn đứng là một thảo nguyên xanh ngát, có thể nhìn thấy nơi xa tít chân trời có những con rồng phương tây bay lượn trên thiên không, do quá xa mà trông chúng nhỏ như hạt đậu.
+
+Một khung cảnh tưởng chừng như chỉ có trong phim điện ảnh đang thực sự hiện ra trước mắt Đại Hãn, người đã sống gần nửa đời người với tiết trời ô nhiễm. Vừa lúc một cơn gió lộng thổi ngang thảo nguyên, Đại Hãn không nhịn được nhắm lại hít sâu một hơi tận hưởng.
+
+Đúng lúc này, có một tiểu tiên nhỏ bằng bàn tay xuất hiện, giọng cô bé trong trẻo như chuông gió
+
+“Hoan nghênh người chơi mới gia nhập Thần Lục, em là Lilia, người hướng dẫn sẽ đồng hành cùng chủ nhân. Trước tiên, để bắt đầu cuộc hành trình thì xin ngài hãy mệnh danh cho mình ở Thần Lục.”
+
+“Zed de Vincent.” Đại Hãn lập tức đáp.
+
+“Tên thông qua, chào mừng người chơi Zed de Vincent gia nhập Thần Lục. Bây giờ ngài hãy đợi hệ thống quét thông số thuộc tính cho ngài.”
+
+Tiểu tiên Lilia vừa nói xong, một luồng sáng xanh liền quét ngang cả người Zed. Ngay sau đó, trước mặt Zed xuất hiện một tấm bảng thông số màu xanh ngọc, bên trên khắc vô số chữ nổi.
+
+Lilia bay tới trước mặt Zed nói; “Đây là trò chơi bám sát thực tế, các chỉ số cực kì quan trọng với người chơi, ảnh hưởng trực tiếp đến tình trạng của nhân vật. Chủ nhân hãy đọc thật kỹ ghi chú lần đầu, sau này hệ thống sẽ tối giản các ghi chú lại cho ngài.”
+
+「Bảng Thuộc Tính Nhân Vật Zed de Vincent」
+
+Chức nghiệp; Chưa chọn
+
+Cấp độ; 1
+
+EXP; 0/1.000.
+
+「Thuộc Tính Cơ Bản」
+
+Sức Mạnh (STR); 5.
+
+Mỗi điểm STR sẽ
+
++2 điểm công vật lý.
+
++5 cân tải trọng.
+
++0.5% sát thương cận chiến.
+
+Thể Lực (VIT); 8.
+
+Mỗi điểm VIT sẽ
+
++10 HP mỗi VIT.
+
++0.5% kháng sát thương.
+
++0.2% tốc độ hồi phục máu tự nhiên/giờ.
+
+Nhanh Nhẹn (AGI); 6. 
+
+Mỗi điểm AGI sẽ
+
++2% tốc độ di chuyển.
+
++2% tốc độ đánh.
+
++1% tỉ lệ né tránh.
+
+Trí Tuệ (INT); 12. 
+
+Mỗi điểm INT sẽ
+
++10 MP mỗi INT.
+
++1% hiệu quả kỹ năng ma pháp.
+
++0.5% hiệu quả học nghề (rèn, chế dược…).
+
+Tinh thần (WIS); 10. 
+
+Mỗi điểm WIS sẽ
+
++0.5% kháng phép.
+
++1% tốc độ hồi MP.
+
++1% hiệu quả buff hỗ trợ.
+
+Mị Lực (CHA); 10. 
+
+Mỗi điểm CHA sẽ
+
++1% giá bán cho NPC.
+
+–1% giá mua từ NPC.
+
++0.5% hiệu quả chiêu mộ và thương lượng.
+
+「Thông Số Chi Tiết」
+
+HP (Sinh lực); 180
+
+Công thức; 100 HP tối thiểu của nhân vật. + (10 × VIT).
+
+MP (Năng lượng); 220
+
+Công thức; 50 MP cơ bản dành cho mọi nghề. + (10 × INT) + (5 × WIS).
+
+Stamina (Thể năng); 140
+
+Công thức; 100 Stamina cơ bản cho mọi nhân vật. + (5 × VIT) + (2 × STR).
+
+Carry Weight (Tải trọng); 75
+
+Công thức; 50 (Ai cũng mang được 50 cân cơ bản) + (5 × STR).
+
+ATK (Công vật lý); 16
+
+Công thức; (2 × STR) + (1 × AGI).
+
+Chú thích; Sức mạnh (STR) quyết định lực đánh chính (mỗi STR = 2 ATK). Nhanh nhẹn (AGI) cũng góp phần. (mỗi AGI = 1 ATK).
+
+MATK (Công phép); 34
+
+Công thức; (2 × INT) + (1 × WIS).
+
+Chú thích; Trí tuệ (INT) là gốc rễ sức mạnh ma pháp.
+
+Tinh thần (WIS) hỗ trợ điều khiển và ổn định năng lượng.
+
+DEF (Phòng thủ); 21
+
+Công thức; (2 × VIT) + (0.5 × STR).
+
+MDEF (Kháng phép); 26
+
+Công thức; (2 × WIS) + (0.5 × INT).
+
+SPD (Tốc độ); 15.5
+
+Công thức; (2 × AGI) + (0.5 × STR).
+
+Evasion (Né tránh); 24
+
+Công thức; (2 × AGI) + (CHA ÷ 2).
+
+Accuracy (Chuẩn xác); 27
+
+Công thức; (2 × INT) + (AGI ÷ 2).
+
+Luck (May mắn); 10
+
+Công thức; (WIS ÷ 2) + (CHA ÷ 2).
+
+Reputation (Uy tín); 30
+
+Công thức; (CHA × 2)
+
+「Thông Số Xã Hội & Tài Chính」
+
+Tài Sản; 50 Bạc, 0 Vàng.
+
+Ảnh Hưởng Thương Mại (Trade Influence); 1/100.
+
+Ghi chú; Đây là mức tín nhiệm với NPC Thương Nhân.
+
+Tín Nhiệm; F
+
+Ghi chú; Thông số này để người chơi vay tiền từ NPC.
+
+Quyền Lực Chính Trị; Không có tước vị.
+
+Mạng Lưới (Connections); Chưa có đồng minh.
+
+Nhân Lực; Chưa có Nô Lệ và Người Làm Công.
+
+Zed tập trung đọc từng dòng thông số nhân vật, nói thật thì nếu mà Zed là người đọc truyện võng du, khi mà đọc tới chỗ này hắn sẽ chửi cha cái thằng tác giả dám viết ra một đống thông số như thế, ai mà nhớ cho nổi, vô dụng. Nhưng đây là hành trình của chính hắn cho nên Zed không thể qua loa, hắn đọc kỹ từng dòng cho tới khi thuộc lào.
+
+Là một thương nhân, lợi ích đều xuất phát từ những con số nhỏ nhất.
+
+“50 Bạc khởi điểm. Một Bạc tương đương bao nhiêu tiền thực tế?” Đây là thứ Zed quan tâm.
+
+“1 Bạc là 1 USD thưa ngài, 1 đồng Vàng là 100 Bạc, nhưng giá trị của đồng Vàng đắt hơn, tương đương 200 USD ạ.”
+
+“1 Bạc là 1 USD, 1 Vàng là 200 USD. Chênh lệch khủng khiếp như vậy?” Zed giật mình, vậy xem ra vốn khởi điểm mà hệ thống tặng cho người chơi là 50 USD tương đương với 1 triệu VNĐ.
+
+“Có thể đổi từ Bạc trong Thần Lục sang thực tế không?”
+
+“Tất nhiên có thể thưa ngài, khi nhân vật của ngài đến cấp 20. Qũy Quy Đổi Trung Ương tại mỗi vương quốc sẽ cho phép người chơi quy đổi tiền USD thực tế sang Bạc và từ Bạc sang tiền USD. Đương nhiên còn phải đóng thuế giá trị gia tăng, thuế thu nhập cá nhân cho vương quốc.”
+
+Zed gật đầu; “Nếu vậy thì người chơi trong game chỉ cần kiếm được 20 Bạc 1 ngày thì có thể so với tiền lương làm công 2 ngày ở nhà máy thực tế rồi.”
+
+“Hèn chi người ta lại phấn khích như thế.”
+
+Lilia đậu lên vai Zed; “Vậy chúng ta hãy tới bước lựa chọn chức nghiệp tiếp theo nhé.”
+
+“Được.”
+
+Ngay lập tức, trước mặt Zed lại xuất hiện một bảng lựa chọn, bên trên có ghi lại thông tin của 10 chức nghiệp cơ bản
+
+Kiếm Sĩ, Sát Thủ, Hiệp Sĩ, Kị Sĩ, Xạ Thủ, Pháp Sư, Mục Sư, Hiền Giả, Nhẫn Giả, Thương Nhân.
+
+Mỗi nghề nghiệp đều có sức mạnh đặc trưng riêng, trang bị và kỹ năng riêng. Chỉ có Thương Nhân là không có sức chiến đấu. Sau mỗi 20 Level sẽ được tiến hóa chức nghiệp một lần.
+
+Kiếm Sĩ; Cân bằng giữa công và thủ, dễ thích nghi.
+
+Sát Thủ; Sát thương bùng nổ, di chuyển linh hoạt, nhưng phòng thủ yếu.
+
+Hiệp Sĩ; Thủ bền, bảo vệ đồng đội, tuy nhiên tốc độ và sát thương thấp.
+
+Kị Sĩ; Sức mạnh kỵ binh, tốc độ cao, phụ thuộc nhiều vào thú cưỡi. Nếu không có thú cưỡi thì sức mạnh sẽ giảm 60%.
+
+Xạ Thủ; Công xa chuẩn xác, duy trì sát thương ổn định, yếu khi cận chiến.
+
+Pháp Sư; Sát thương phép diện rộng, khống chế mạnh, thân thể mong manh.
+
+Mục Sư; Hồi phục và buff, giữ sinh lực cho cả đội, tấn công kém.
+
+Hiền Giả; Đa năng, phân tích và hỗ trợ, nhưng không chuyên biệt.
+
+Nhẫn Giả; Ẩn thân, bẫy độc, chiến thuật quỷ dị, sức bền và sát thương kém hơn Sát Thủ.
+
+Thương Nhân; Buôn bán các vật phẩm trong trò chơi, không có sức chiến đấu.
+
+Lilia giải thích; “Mỗi nghề nghiệp đều có một chuỗi kỹ năng, trang bị, và hướng phát triển hoàn toàn khác biệt. Đòi hỏi người chơi phải tìm những trang bị tăng chỉ số thích hợp để phát huy sức mạnh của mình.”
+
+Zed nắm được điểm chính trong đó, liền hỏi; “Vậy là số lượng trang bị trong Thần Lục rất nhiều?”
+
+“Vâng, có đã hàng tỉ trang bị đã xuất hiện và hàng tỉ những trang bị được cài trong BOSS và quái vật chưa từng rơi xuống.”
+
+“Tốt.” Zed nhếch miệng cười. Trong mắt thương gia như hắn thì mấy cái trang bị tăng chỉ số đa dạng đó chính là tiền.
+
+Lilia lại nói; “Trong tay chủ nhân đang giữ một quyển trục chuyển chức, ngài có muốn sử dụng nó không?”
+
+“Sử dụng.”
+
+Zed vừa dứt lời, có một luồng sáng đen tuyền từ trời cao phủ xuống người hắn. Ngay sau đó, giọng nói Lilia vang lên trong đầu hắn.
+
+“Chúc mừng ngài thành công chuyển thành chức nghiệp ẩn cực hiếm; Ghost Merchant. Một nhánh nghề siêu hiếm của chức nghiệp Thương Nhân. Ngài hãy kiểm tra lại bảng Kỹ Năng Nhân Vật của mình để xem chi tiết.”
+
+Zed thắc mắc; “Ta có thể biết ở Thần Lục này có bao nhiêu chức nghiệp Ghost Merchant như ta không?”
+
+“Ba người thưa ngài.”
+
+“Ba người?” Zed nheo mắt lại gật đầu.
+
+Rồi hắn mở bảng Kỹ Năng Nhật Vật lên xem. Với chức nghiệp ẩn Ghost Merchant, một nhánh siêu hiếm của Thương Nhân Merchant, Zed được cung cấp Kỹ Năng Nghề Đặc Biệt ở mỗi giai bậc và nâng cấp kỹ năng cơ bản chức nghiệp Merchant lên một tầng cao mới.
+
+「Kỹ Năng Nhân Vật 」
+
+「Kỹ Năng Nghề Đặc Biệt Ghost Merchant Cấp Bậc Tiểu Thương」
+
+Bóng Ma Thương Gia (Passive); Để kích hoạt kỹ năng Bị Động này, Zed de Vincent phải lựa chọn một Cửa Hàng Cá Nhân để khóa lại. Kể từ đó, Zed de Vincent sẽ không có sát thương công kích, trở nên vô hại với mọi quái vật và người chơi, nhưng gã lại trở nên miễn nhiễm với mọi khống chế, tác động và toàn bộ sát thương từ bên ngoài.
+
+Không ai có thể chạm được Zed de Vincent, cách để giết Zed de Vincent đó là đánh sập toàn bộ thương nghiệp được khóa lại của Cửa Hàng Cá Nhân của hắn. Nếu Cửa Hàng Cá Nhân của Zed de Vincent phá sản, người chơi sẽ bị ban vĩnh viễn khỏi Thần Lục.
+
+「Nâng Cấp Kỹ Năng Cở Bản Tiểu Thương」
+
+Mặc Cả (Passive); Giảm 5% giá mua từ NPC. Nâng cấp thành; Giảm 20% giá mua từ NPC.
+
+Định Giá (Active); Cho biết giá thật của vật phẩm. Nâng cấp thành; Cho biết mức giá có thể trả xuống thấp nhất có thể.
+
+Sổ Ghi Chép (Passive); Ghi lại 10 mặt hàng từng giao dịch, mở đầu cơ nhỏ. Nâng cấp thành; Ghi lại lịch sử toàn bộ mặt hàng từng giao dịch.
+
+Thuê Người (Active); Cho phép thuê 1 NPC phụ việc ở quầy hàng. Nâng cấp thành; Cho phép thuê 10 NPC phụ việc ở quầy hàng và 10 NPC phụ việc tự do.
+
+“Tốt một cái Ghost Merchant, nhờ có chức nghiệp này thì chuyện kinh doanh của ta có thể dễ thở hơn một chút rồi.” Zed không nhịn được bật cười.
+
+Từ giảm 5% giá mua từ NPC thành giảm 20% đó là một con số chênh lệch rất lớn, đối với dân kinh doanh thì 1% cũng là lời lớn rồi, chưa kể điểm Mị Lực của Zed là 10, có thể giảm 10% giá mua từ NPC nếu biết cách mặc cả. Tổng lại là giảm 30% đây có thể xem là bước khởi động rất ổn giành cho hắn.
+
+Nhưng điều khiến Zed càng phấn khích hơn chính là khả năng miễn nhiễm sát thương, đổi lại là hắn cũng không thể gây sát thương nào cho kẻ khác. Đây mới chính là thứ khiến Ghost Merchant trở nên đáng sợ, một bóng ma trên chiến trường.
+
+Zed không quan tâm việc hắn có thể tấn công người khác hay quái vật hay không, bởi vì hắn chỉ cần giữ mạng để kiếm tiền, và hắn có cách để biến đồng tiền thành sức mạnh.
+
+Sức mạnh mà đồng tiền mang tới, chính là quyền lực!
+
+Lilia bay tới trước mặt Zed, cô phẩy tay lên, một bản đồ rộng lớn xuất hiện trước mắt gã. Trên bản đồ này có năm khối lục địa lớn và rất nhiều khối lục địa nhỏ rải rác, Lilia liền chỉ tay vào một chấm đỏ trên lục địa lớn mang tên Đông Vũ Thần Châu.
+
+“Hệ thống sẽ căn cứ vào địa điểm xuất phát của ngài khi đăng nhập vào Thần Lục để chia server. Ngài hiện tại đang ở server Đông Vũ Thần Châu. Lục địa này có ba Đế chế cai trị, sáu Đế quốc và ba mươi Vương quốc cùng tồn tại.”
+
+“Lilia sẽ gửi ngài đến Vương quốc Elyria để bắt đầu cuộc hành trình khám phá Thần Lục. Địa điểm xuất phát sẽ là Thị Trấn Wind Land, thuộc quyền cai quản của Nam Tước Mason Baron, số người chơi mới có mặt tại đây là gần trăm triệu. Đây là số liệu mà hệ thống Thần Lục vừa cung cấp cho em biết.”
+
+“Một trăm triệu người dồn vào cái Thị Trấn?” Zed có chút giật mình. “Cái thị trấn Wind Land này có thể lớn tới mức nào?”
+
+“Đến đó ngài hãy tự tìm hiểu.” Lilia cười tinh nghịch.
+
+Zed nhếch miệng cười; “Không sao, vừa hợp ý ta, càng đông người càng có nhiều cơ hội kiếm tiền.”
+
+Lilia lại nhấn mạnh; “Trong Thần Lục không có nhiệm vụ chính tuyến cụ thể, mỗi nhiệm vụ đều mang tính độc lập. Và có những nhiệm vụ có thể thay đổi cả Vương quốc. Bởi vì đây là thế giới thật, ngài có thể làm mọi thứ mình thích. Tuy nhiên, ngài hãy cố gắng năng cấp sức mạnh của mình trước khi Hung Thần thông qua Cổng Dungeon giáng lâm Thần Lục. Ngoài ra, thế giới này chưa từng yên bình, các vương quốc luôn trong tình trạng chuẩn bị chiến tranh để nâng cao quốc lực, hãy chuẩn bị tinh thần cho việc chiến tranh ập tới bất cứ lúc nào.”
+
+“Hiểu rồi, cảm ơn em Lilia.”
+
+“Vâng, vậy bây giờ em sẽ tiến hành dịch chuyển chủ nhân đến Thị Trấn Wind Land để bắt đầu cuộc hành trình. Hãy gọi em khi cần, em sẽ xuất hiện ngay.”
+
+“Được.”
+
+Cả hai vừa dứt lời, một luồng sáng xuất hiện phủ lấy cả người Zed, ngay lập tức hắn biến mất tại chỗ.

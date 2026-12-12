@@ -1,0 +1,129 @@
+Chương 117: Giá Trị Thương Hiệu
+
+Chương 117; Giá Trị Thương Hiệu
+
+Nhị Cao nghiêng người, chỉ lên từng logo đang xoay trên màn hình.
+
+“Đầu tiên là Westland Constructors™ – Tổng thầu tái thiết, có cổ phần trong Hội Xây dựng của Merchant Guild, họ làm cả cảng lẫn cầu, chạy chương trình hỗ trợ doanh nghiệp sau chiến sự. Đây là nhà thầu đã xây dựng Zed Steelworks của chúng ta.”
+
+“Bọn hắn xây xong là gửi yêu cầu cung ứng cho chúng ta liền.” Nhị Cao cười nhạt.
+
+“Theo em tìm hiểu thì nhà thầu này có giá trị 27.000 vàng. Là một ông lớn thật sự.”
+
+Zed lắc đầu; “Liên quan tới Merchant Guild thì không cần tiếp nữa. Mà giá trị thương hiệu của Zed Steelworks của chúng ta bao nhiêu nhỉ?”
+
+Nhị Cao có chút buồn cười, hắn trưng BLID Zed Steelworks ra, mở lên một bảng điện tử.
+
+“Chúng ta có tài sản cố định tầm 400, 500 vàng đó là cửa hàng này, máy, vật liệu. Vốn lưu động hợp pháp hiện tại là 0, vì phần lớn là hàng lậu không ghi được vào Ledger. Tín nhiệm Ledger thì gần như bằng 0, Tier D. Giấy phép thì có Shop License, chưa có bảo hiểm thương mại chính thức vì còn nợ tiền bảo hiểm.”
+
+“Tổng hợp lại, CEF Ledger chỉ định giá thương hiệu Zed Steelworks chúng ta ở mức khoảng 600 vàng Elyria. Là doanh nghiệp Tier D thấp nhất hiện tại.”
+
+Zed nghe vậy cũng có chút buồn cười. Nhị Cao phất tay; “Nhưng nếu đại ca khéo vận hành, vừa hợp thức hóa lô 180 tấn hàng sắp tới, vừa duy trì luồng hàng ngầm. Thì em nghĩ chỉ sau một chu kỳ CEF Ledger kiểm toán đầu tiên, thương hiệu của Zed Steelworks sẽ đủ mạnh để chen chân vào bảng đấu thầu cấp C của chính quyền.”
+
+Ở thế giới thật, Giá trị Thương Hiệu (Brand Value) là giá trị tài chính ước tính của tên tuổi một doanh nghiệp, đo bằng số tiền mà người khác sẵn sàng trả để sở hữu hoặc sử dụng thương hiệu đó.
+
+Con số này không phản ánh tiền mặt trong két, mà thể hiện sức mạnh vô hình của niềm tin, uy tín và độ nhận diện trên thị trường.
+
+Các tổ chức như Interbrand, Forbes hay Kantar đều có hệ thống tính toán riêng, thường dựa trên ba trụ cột chính
+
+1. Hiệu quả tài chính; lợi nhuận và dòng tiền thật của doanh nghiệp.
+
+2. Ảnh hưởng thương hiệu; mức độ chi phối hành vi người tiêu dùng và thị trường.
+
+3. Sức mạnh cạnh tranh; khả năng duy trì giá trị trong tương lai.
+
+Khi được quy đổi thành con số, brand value trở thành “tài sản vô hình” có thể đem thế chấp, bán nhượng hoặc ghi vào báo cáo tài chính.
+
+Trong hệ thống thương nghiệp Elyria, Giá trị Thương Hiệu Brand Value không phải là số tiền nhà thầu đang có, mà là chỉ số uy tín và vốn hóa thương mại được Chính quyền Elyria công nhận.
+
+Nó phản ánh tổng sức mạnh tài chính, uy tín pháp lý và năng lực kỹ thuật của một doanh nghiệp xây dựng, càng cao thì càng dễ được phê duyệt hợp đồng, bảo lãnh vốn, và chống kiểm toán.
+
+Mỗi nhà thầu, tập đoàn hay thương hội đều có Rune Ledger Signature – Một chuỗi rune phản ánh tổng hợp tài sản hữu hình, doanh thu, cấp phép thương nghiệp và điểm tín nhiệm pháp lý. Khi hệ thống Thần Lục tiến hành đồng bộ Treasury Layer hàng tuần, các rune này được quy đổi thành giá trị chuẩn tính bằng Vàng Elyria.
+
+Vì vậy, con số giá trị thương hiệu 27.000 Vàng Elyria của Westland Constructors không đơn thuần là vốn lưu động, mà là mức tín nhiệm thực tế mà hệ thống Thần Lục công nhận, đồng thời là giới hạn bảo lãnh khi ký hợp đồng trên CEF Ledger.
+
+Thương nhân Elyria xem Brand Value như một thước đo tồn tại trong thế giới này, khi giá trị thương hiệu sụp về 0, doanh nghiệp đó sẽ bị hệ thống tự động đóng sổ, xóa toàn bộ dữ liệu tài chính và pháp nhân khỏi Treasury Layer.
+
+“Thứ hai là Arcenite Infrastructure Group (AIG) – Tập đoàn kỹ thuật năng lượng & công trình phép. Đây là nhà thầu độc quyền của nhà Alexander. Giá trị thương hiệu; 52.000 vàng Elyria.”
+
+Nhị Cao chép miệng; “Chưa biết nhà chồng chị Lưu giàu cỡ nào, nhưng chỉ riêng cái nhà thầu AIG này thôi thì giá trị thương hiệu đã hơn năm triệu bạc rồi. Chưa biết ngân sách lưu động, vốn chủ sở hữu là bao nhiêu nữa, có khi trăm nghìn vàng cũng nên.”
+
+“Khiếp thật.” Nhị Cao bật cười.
+
+Zed phẩy tay; “Của nhà Alexsander và Merchant Guild thì bỏ qua. Còn nhà thầu nào không thuộc bọn hắn không?”
+
+“Có, Royal Elyria Construction Authority (R.E.C.A.). Lĩnh vực của bọn hắn là xây dựng và bảo trì công trình hoàng quyền, tường thành, pháo đài, cung điện, tháp ấn, quảng trường nghi lễ. Ngoài ra còn kiểm định, cấp phép và phong ấn phép nền cho mọi công trình hành chính tại Wind Land.”
+
+Nhị Cao nhúng vai; “Mọi công trình do R.E.C.A. thực hiện đều mang ấn vàng Hoàng Triều Elyria, được bảo chứng bởi Royal Treasury. Có quyền đình chỉ hoặc trưng dụng bất kỳ công trình dân sự nào ảnh hưởng tới trật tự Hoàng quyền.”
+
+Nhị Cao mỉm cười tươi tắn; “Chủ quản là Nam Tước Mason Baron. Đảng Trung Dung Hoàng Gia Royalist, phe bảo thủ trung thành với Hoàng quyền Elyria. Giá trị thương hiệu là 127.000 vàng Elyria.”
+
+“Hiểu sao mà lão già Banjemin vẫn chưa thể làm gì Đảng Royalist rồi đó đại ca. Bọn hắn liên thủ với Oder, lại thêm kinh tế chống lưng vững chắc, Free Reform muốn lật đổ cũng khó khăn.”
+
+Zed buồn cười. “Chỉ một mảng nhà thầu xây dựng mà phía Nam Tước đã áp đảo nhà Alexsander rồi. Hoàng quyền vẫn là một cái gì đó khác biệt.”
+
+Nhị Cao gật đầu khẳng định; “Giờ thì em bái phục kẻ cầm đầu Đảng Cải Cách Tự Do ở Trung ương vương quốc rồi đó. Làm cách nào mà họ có thể áp đảo Đảng Royalist xuống một đầu vậy?”
+
+“Nhưng thôi. Tao chưa biết gì về Nam Tước Mason cả. Ai lại bán hàng lậu cho Hoàng quyền thế? Cái kế tiếp đi.”
+
+“Vậy thì chỉ còn nhà thầu này hợp lý thôi, Fluxwell.”
+
+Nhị Cao phóng to bảng Ledger lên cho Zed, hắn nói; “Đây là nhà thầu chi nhánh của Tập đoàn Fluxwell Systems & Enginnering ở thành phố Finlix. Đúng là cường long bất áp địa đầu xà, bọn hắn yếu thế trước Đảng Cải Cách và Merchant Guild tại Wind Land, ít đấu thầu được công trình lớn, nhưng mà luận về giá trị thương hiệu thì chỉ kém hơn R.E.C.A một bậc.”
+
+Nhị Cao nhìn Zed, nhấn mạnh; “Lĩnh vực hoạt động của Fluxwell là công trình năng lượng, trạm truyền năng lượng liên vùng, hệ thống ống dẫn mana. Thiết kế hạ tầng trạm biến đổi Essence Coin. Thi công công trình cơ giới kết hợp ma pháp như nhà máy, xưởng luyện, cầu ma thuật.”
+
+“Đặc biệt, họ là một trong những tập đoàn nắm giữ Công nghệ lõi Flux Convergence Engine (FCE) – Hệ thống chuyển hóa năng lượng Essence Coin thành dòng Mana công nghiệp ổn định, được bảo hộ bởi Hội đồng Kỹ sư Finlix. Dòng Mana này chính là nguồn năng lượng vận hành các cổ máy luyện kim, hệ thống ống dẫn mana, nhà máy, tháp phép, và cả CEF Ledger.”
+
+“Giá trị thương hiệu Fluxwell là 92.000 vàng Elyria. Chỉ xếp sau R.E.C.A. nhưng cao hơn mọi nhà thầu dân sự. Được chính quyền xem là nhà cung ứng năng lượng chiến lược của cả vùng Wind Land này.”
+
+Zed nheo mắt mà nghe, hắn nhếch miệng cười; “Hèn chi vẫn sống tốt dưới quyền hành của Banjemin và Nam tước, gốc của bọn hắn to tới tận thành phố Finlix. Lĩnh vực xây dựng của bọn hắn lại hoàn toàn khác biệt và cực kì quan trọng đối với hệ thống năng lượng Wind Land. Lại không thuộc phe cánh nào ở đây. Có thể hợp tác.”
+
+Ở Wind Land nói riêng, vương quốc Elyria nói chung. Nơi mà kinh tế gắn liền với quyền lực. Những nhà thầu xây dựng mà không có chỗ dựa vững chắc, không có gốc gác lớn tựa vào thì chắc chắn không tồn tại nổi. Fluxwell là kẻ có chỗ dựa từ xa, tới từ Tập đoàn mẹ ở thành phố Finlix, dù chi nhánh Wind Land của bọn hắn bị ép chuyện kinh doanh đấu thầu thì cũng không ai dám hạ bệ bọn hắn.
+
+Zed chợt nhận ra một chuyện; “Lĩnh vực của bọn hắn đều liên quan tới công trình ma pháp, vậy chắc chắn là cần rất nhiều vật liệu ma pháp rồi?”
+
+Nhị Cao liền gật đầu mở bảng trao đổi với Fluxwell lên. Chỉ thấy ở thông tin trao đổi, bên phía đại diện của Fluxwell có đề một tin nhắn
+
+“Các bạn có gom được Mana Cement Block – Gạch Nén Phép và Mana Glass Sheet – Tấm Kính Phép từ chiến trường không?”
+
+Thấy dòng chữ này, Zed hé miệng cười lạnh.
+
+Nhị Cao ngẩng đầu nhìn hắn; “Đại ca, Gạch Nén Phép thì thùng hàng nào cũng có, còn Tấm Kính Phép thì ngoài bãi chắc có đó, nhưng không biết mọi người có nhặt được nhiều không.”
+
+Zed lắc đầu; “Phản hồi tin tức này lại cho bọn hắn. Chúng ta có Mana Glass Sheet số lượng cực lớn, ngoài ra còn có Flux Crystal Dust nguyên chất hàng trăm tấn, dây dẫn mana Silver Flux Wire, mảnh lõi mana Arcane Core Fragment. Đều là hàng luyện kim. Giá rẻ không qua Merchant Guild. Nếu chấp nhận thanh khoản hợp đồng bằng bạc tươi thì đến Zed Steelworks gặp mặt thảo luận cụ thể. Chúng ta có thể giao hàng tận xưởng cho bọn hắn.”
+
+Nhị Cao gõ từng chữ theo lời Zed rồi gửi đi. Hắn có chút ngạc nhiên; “Black Ore Gang có những món này sao đại ca? Giá của những món luyện kim này cao gấp mấy lần vật liệu xây dựng đó!”
+
+“Xem đi.”
+
+Zed mở sổ tay vĩnh hằng lên cho hắn xem. Bên trên là những vật liệu luyện kim tại Black Ore Gang.
+
+“Black Ore Gang không chỉ đào mỏ, sản lượng quặng và vật liệu luyện kim của mỏ The Veins quá lớn nhưng không có chỗ xả hàng. Nên bọn hắn đã tự luyện kim ra những món này. Hàng nguyên chất, chất lượng cao. Số lượng hàng tỉ khối.”
+
+Nhị Cao lo lắng nhìn danh sách này; “Chỉ e rằng buôn hàng số lượng lớn dễ bị bắt thôi.”
+
+“Đừng lo. Xem bọn hắn phản hồi cái gì kìa.”
+
+Nhị Cao liền mở bảng Ledger lên xem. Chỉ thấy bên phía Fluxwell phản hồi bằng một dòng duy nhất
+
+“Tốt, ba giờ nữa sẽđại diện của Fluxwell sẽ có mặt tại Zed Steelworks. Nếu chất lượng chuẩn, có bao nhiêu lấy hết bấy nhiêu.”
+
+Đọc được tin này, Nhị Cao và Zed vỗ tay nhau, bật cười khẽ. Nhị Cao liếm mép miệng; “Đúng là thương hiệu giá trị gần trăm nghìn vàng phát biểu có khác, lực thật sự!”
+
+Tin nhắn của Zed rất rõ ràng, hàng không thông qua Merchant Guild là hàng lậu. Nhưng đối phương thì không quan tâm, có bao nhiêu lấy bấy nhiêu!
+
+Nhị Cao không nhịn được cười khẩy; “Em cảm thấy có đường đi hơn chút rồi đó sếp. Gặp được tập đoàn Fluxwell này đúng là số lớn, khó ở chỗ chúng ta làm sao chuyển hàng cho bọn hắn thôi, còn bọn hắn gốc to, căn bản không sợ Merchant Guild hay Đảng Cải Cách Wind Land kiểm tra!”
+
+Sổ Tay Zed Ngày thứ 30, tháng 6, năm 5.272, lịch Elyria.
+
+「Tài sản Zed Corp」
+
+Ngân Sách; 0 Vàng. 0 Bạc.
+
+Kho hàng; x75 thùng Heavy–Civil (Dân dụng nặng) x75 thùng Metalworks (Cơ khí & kết cấu). x75 thùng Hybrid (Đa năng) x75 thùng Arcane–Resist (Kháng phép & chịu nhiệt) x300 thùng Gạch Blackstone Brick.
+
+Nợ; 150 vàng Lưu Diệc Phi. 180 vàng Trade Insurance Writ, 500 vàng Quỹ An Toàn. 69.375 Bạc Black Ore Gang. Quỹ Phúc Lợi Lao Động 35.100 bạc.
+
+Ngân sách Zed Steelworks; 0 Vàng. 0 Bạc.
+
+Ngân sách Zed WarCorp; 0 bạc.

@@ -1,0 +1,70 @@
+Chương 739. Trận chiến đầu tiên
+
+Chương 739; Trận chiến đầu tiên
+Lần này đại tái, ba vị trí đầu cục vì tích phân đấu loại.
+Cái gì gọi là tích phân đấu loại?
+Đơn giản mà nói, chính là một cái tuyển thủ dự thi, cần phải tiến hành chí ít ba trận trận đấu. Cái này ba trận trận đấu, phân biệt áp dụng, thủy, cỏ, nham thạch, ba loại nơi sân, cũng phân biệt cùng ba vị tuyển thủ tiến hành đối chiến.
+Cái gọi là tích phân chế, chính là tổng cộng chín con Tinh Linh đối với kháng chiến, cửu tràng trận đấu, mỗi thắng lợi một hồi, huấn luyện gia có thể thu được một điểm tích phân.
+Nói cách khác, trận đầu, Diệp Huyền cùng đối thủ quyết đấu, bên ta một con Tinh Linh mất đi chiến đấu năng lực, đối phương ba con Tinh Linh mất đi chiến đấu năng lực, như vậy, Diệp Huyền thu được 3 điểm tích phân, đối phương thu được 1 điểm tích phân.
+Ba trận trận đấu so với hết, tối cao 9 phân, thấp nhất 0 phân.
+Tiến hành bài danh phía sau, lấy trước 128 danh tuyển thủ, tiến nhập một dạng nơi sân.
+Một dạng nơi sân bị xây dựng ở toàn quốc đại tái tổng hội tràng trong lòng đất, bên ngoài nơi sân cực kỳ mở mang, nhưng nơi này trận đấu, cũng không phải mỗi người bọn họ 1v 1 chiến đấu, mà là áp dụng đoàn thể chiến.
+Mặc dù, hết thảy thanh thiếu niên tổ, các đại trong trường học học sinh ưu tú, cộng thêm các nơi đạo quán danh sách đề cử, đại khái sẽ tụ tập vượt lên trước 5000 danh huấn luyện gia.
+Toàn quốc cuộc tranh tài tuyển thủ dự thi nhóm, cần phải tiến hành săn bắn, đem các loại huấn luyện gia đánh bại, cũng bằng cuối cùng thành tích tính toán tổng điểm, lấy trước 64 danh.
+"Là (vâng,đúng) như thế so sao?" 627
+Diệp Huyền cũng là lần đầu tiên bắt được lần so tài này quy tắc, bởi vì mỗi một giới đều ở đây biến, cho nên cũng không có tuyệt đối trận đấu nước chảy; "Cảm giác giống như là đột nhiên quyết định giống nhau, vì phòng ngừa ăn gian sao?"
+Ba vị trí đầu tràng tương đối đơn giản, đều là 3v 3, khảo nghiệm là tuyển thủ dự thi tại khác biệt trong sân kiến thức cơ bản, cùng với mỗi cái Tinh Linh thực lực tổng hợp.
+Trận thứ tư trận đấu, mỗi cái ngoạn gia có thể tuyển trạch sáu con Tinh Linh khai chiến, thế nhưng không trúng tuyển đường bổ sung, một ngày mất đi chiến đấu năng lực, sẽ tổn thất chiến lực.
+Khảo nghiệm là huấn luyện gia ở một đối nhiều tình tình huống bên dưới linh hoạt cùng đoàn thể chiến trình độ.
+"Ba vị trí đầu tràng, để thanh thiếu niên nhóm chứng kiến tiền bối Tinh Linh, phân tích cách đối phó, sau đó ở phía sau buổi diễn bên trong châm chích khiêu chiến. "
+Ở Diệp Huyền xem ra, có thể tham gia toàn quốc cuộc tranh tài tuyển thủ, Tinh Linh đẳng cấp chí ít ở 45 cấp ở trên, mà thanh thiếu niên, bình quân trình độ vì 30 cấp.
+128 người, có thể trước đây ba trận chiến đi tới, trên cơ bản đều là cao thủ, Tinh Linh bình quân đẳng cấp vượt lên trước 50 cấp, cũng chính là đạt tới chất biến trình độ.
+50 cấp trở lên Tinh Linh đánh 50 cấp trở xuống, quả thực liền cùng ba ba đánh nhi tử giống nhau, không có ba, bốn con, thậm chí nhiều hơn Tinh Linh đi đống, căn bản đánh không thắng.
+"Cho tuyển thủ thiêm phiền phức, có thể để trẻ tuổi trước giờ cảm thụ tiền bối thực lực, cái này toàn quốc đại tái quả thực dụng tâm lương khổ. "
+Dù sao cũng là bồi dưỡng mới một đời hoạt động, không có khả năng chỉ là vì thi đấu thể thao.
+"Quên đi, tới trước nhìn trận chiến đầu tiên đối thủ a !. "
+Diệp Huyền mở ra Tinh Linh Thủ Liên, khoảng cách trận đấu chỉ còn lại có nửa giờ, đối thủ của hắn tin tức khẳng định cũng đi ra, Diệp Huyền nhìn xuống; "Lưu Kim mây, ngạch.. "
+Chưa từng nghe qua tên này a, một chút ấn tượng cũng không có.
+"Nhìn chiến tích. "
+Diệp Huyền; "Chức nghiệp Tứ Đoạn, cảm giác còn có thể, nhưng vậy cũng chỉ là đại tái tam lưu tiêu chuẩn a !. "
+Tam lưu, mới vừa sở hữu toàn quốc đại tái tư cách dự thi tuyển thủ, mà giống như Giang Tiểu U như vậy, đã bảo nhất lưu, thuộc về tương đối ưu tú tồn tại, có thể trong trận đấu thu được tốt thứ tự.
+Còn như Caitlin, đó hoàn toàn là siêu nhất lưu nếu như không phải lần này quá kinh khủng, đoạt giải quán quân căn bản không có vấn đề.
+"Toàn quốc đại tái chính quy tái, cỏ chi nơi sân, trận thứ tư!"
+"Lam phương tuyển thủ dự thi, là đến từ về tay không thành phố Lưu Kim mây tuyển thủ. " ghế bình luận bên trên, lily Mogusa xem cùng với chính mình trong tay tuyển thủ danh sách, nóng bỏng hô; "Phe đỏ tuyển thủ, là đến từ Giang Nam thành phố Diệp Huyền tuyển thủ!"
+"Tới! Tới!"
+Nửa giờ sau, trên khán đài, Diệp Tâm vô cùng kích động nhìn chăm chú vào Diệp Huyền ra sân.
+'Diệp Huyền?'
+Ngồi ở lily Mogusa bên người là Milla, bởi vì chỉ là đấu loại, cho nên còn không cần xuất động Cổ Không cùng Cynthia như vậy đại sát khí, vẻn vẹn chỉ là hai người tri thức số lượng, đã là đủ ứng phó rồi.
+"Lily Abbott sĩ nhận thức vị này tuyển thủ sao?"
+"(AI a d ) có thể nói nhận thức a !. "
+Milla cũng đã gặp Diệp Huyền, dù sao cũng là Bạch Không Đàm đệ tử, một cái mạng lưới quan hệ người bên trong; "Diệp tiên sinh nhưng là phi thường lợi hại huấn luyện gia a. "
+"Milla tiểu thư cũng biết Diệp tiên sinh?"
+"Đã từng xem qua Diệp tiên sinh mấy trận trận đấu, nói thật, vô cùng kinh người. "
+Lily Mogusa cũng không có gặp qua Diệp Huyền chiến đấu, nàng chỉ biết Diệp Huyền là trong truyền thuyết Chưởng Môn Nhân, đồng thời cứu vớt quá mình và mẫu thân, nhưng Diệp Huyền rốt cuộc có bao nhiêu lợi hại, lily Mogusa kỳ thực trong lòng là không có chắc; "Vậy mỏi mắt mong chờ, Diệp tiên sinh sẽ vì chúng ta mang đến thế nào đặc sắc quyết đấu a !!"
+"a.. Đấy nha đấy. "
+Diệp Huyền đứng ở cỏ chi sân một mặt, cái này chính quy nơi sân, đích xác rất đại, so với đạo quán tái đều lớn chí ít một phần ba.
+"Ngươi chính là bọn họ nói Diệp tiên sinh?"
+"ừm?"
+Diệp Huyền Tinh Linh Thủ Liên bên trong truyền đến thanh âm, vì vậy, hắn đem đổi thành tai nghe hình thức, như vậy, có thể cùng đối phương dễ dàng hơn giao lưu; "Ngươi nhận thức ta?"
+"Chưa nghe nói qua!"
+Lưu Kim mây; "Nhưng hai cái mỹ nữ người chủ trì dường như rất xem trọng ngươi a. "
+Giải thích đài thanh âm, tuyển thủ dự thi là không nghe được, nhưng Lưu Kim mây hay là từ hai vị mỹ nữ giảng giải trong thái độ, phát hiện các nàng đối với Diệp Huyền thiên vị.
+"Ngươi lời nói nhảm, có điểm thật nhiều a. "
+Diệp Huyền không có sinh khí, mà là rất lạnh nhạt bày tỏ sự thật này, hắn lấy ra một viên Pokemon Ball; "Trận đấu đều có nhiều lời như vậy, ngươi là tới nơi này nói linh tinh sao?"
+Diệp Huyền không biết Lưu Kim mây là chuyện gì xảy ra, không rõ đối với mình ôm ác ý, chỉ thấy hắn nhìn về phía thính phòng, nhìn bọn họ lắc ở trong tay Hồng Kỳ, Diệp Huyền bỗng nhiên hiểu.
+Người này "Là bởi vì bị Diệp Huyền đoạt danh tiếng, cho nên khó chịu a.
+"Ngươi giống như một tiểu hài tử giống nhau a. "
+"Ghê tởm!"
+Lưu Kim mây chứng kiến trận đấu bắt đầu thanh âm, lập tức ném ra Pokemon Ball; "Cho ta hảo hảo dạy dỗ một chút hắn, Nidoking!"
+"Ni thêm! ! !"
+Lưu Kim mây Nidoking đầu vô cùng cự đại, so với phổ thông Nidoking lớn hơn hai thành, hiển nhiên bồi dục phi thường ưu tú.
+Milla; "Tốt ưu tú Nidoking!"
+"A, " lily Mogusa; "Vô luận là đầu, vẫn là khí lực, đều vô cùng hoàn mỹ, thoạt nhìn huấn luyện của nó gia ở bồi dưỡng bên trên phế đi không ít tâm huyết. "
+"Xôn xao! ! !"
+Tràng thượng, bởi vì bị hai vị giải thích mang theo Diệp Huyền gió, chuyển hướng về phía, vô số khán giả quơ múa lên màu xanh nhạt cờ xí, vì Lưu Kim mây cổ động.
+"Ha ha ha ha. "
+Lưu Kim mây; "Nhìn thấy không, ngươi nhận thức giải thích cũng không dùng, toàn quốc đại tái là dựa vào thực lực nói chuyện!"
+"Ô rống ~ "
+Nidoking cảm nhận được chủ nhân vui sướng, cũng theo gầm hét lên.
+"ngạch. . . "
+Diệp Huyền thật sự có chút hết chỗ nói rồi, hắn kỳ thực rất muốn hỏi một câu, người này lẽ nào cũng không nhìn đối thủ tin tức sao? .
