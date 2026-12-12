@@ -1,0 +1,69 @@
+Chương 518. Màu trắng mảng vôi hóa khối
+
+Chương 518; Màu trắng mảng vôi hóa khối
+Một bên, Trình mập mạp vội vàng hướng Lục Thần giải thích nói; "Đây là cái ngực đau một ngày bệnh nhân, trước đây có cao huyết áp, bệnh tiểu đường bệnh án, bệnh viện huyện không có tạo ảnh điều kiện, vừa lúc CTA máy móc hỏng, liền để người bệnh chuyển lên tới."
+Lục Thần khẽ gật đầu, theo Trình mập mạp trong tay nhận lấy người bệnh tại bệnh viện huyện bệnh án tư liệu.
+Người bệnh là một cái 60 tuổi nam tính quán tâm, nhiều năm cao huyết áp, bệnh tiểu đường, BMI 30 tả hữu.
+Bệnh viện huyện sở dĩ cổ động người bệnh chuyển lên đến, chủ yếu là bởi vì bọn họ cân nhắc lần này ngực đau nguyên nhân bệnh không giống bình thường.
+Lục Thần nhìn hướng sổ ghi bệnh, trên đó viết vài cái chữ to —— bóc tách động mạch chủ!
+Muốn chẩn đoán chính xác bóc tách động mạch chủ, liền cần CTA máy móc, thế nhưng bệnh viện máy móc vừa lúc hỏng!
+Lui một vạn bước nói, liền tính chẩn đoán ra tới bóc tách động mạch chủ, bệnh viện huyện đồng dạng đều là cũng có Tâm ngoại khoa, căn bản cũng không có điều kiện trị liệu "Bóc tách động mạch chủ" người bệnh.
+"Lục Thần, hiện tại người nhà bệnh nhân liền tại xoắn xuýt, nếu như là tường kép, bọn họ cũng chỉ biết rõ không có cách nào trị, liền kéo về nhà. Nếu như không phải tường kép, bọn họ liền muốn đi phòng bệnh bình thường." Trình mập mạp nhỏ giọng giải thích nói, "Phòng bệnh CCU ngày thứ nhất phí tổn liền phải bảy, tám ngàn khối tiền, người nhà bệnh nhân khả năng chịu không được. ."
+"Vì cái gì không trực tiếp tại khám bệnh làm một cái CTA động mạch chủ a?" Lục Thần nghi ngờ nói.
+"Còn không phải chê đắt a!" Trình mập mạp bất đắc dĩ nói, "Khám bệnh không thanh toán, cái này một cái kiểm tra, liền phải hơn ngàn khối!"
+Chuyện này có thể khó làm a!
+Lục Thần nhìn hướng giường bệnh người bệnh, hắn tình trạng mười phần uể oải, cả người xụi lơ nằm ở trên giường, nửa mở con mắt, trong miệng thỉnh thoảng toát ra vài câu tiếng rên rỉ thống khổ.
+Trọng yếu nhất chính là, người bệnh trên đầu HP là 35()!
+Loại trình độ này HP, đã đến tùy thời đột tử biên giới.
+Lúc này, một bên Chu Bân tiếp tục khuyên bảo; "Người bệnh loại tình huống này quá mức hung hiểm, cho dù là phòng bệnh bình thường, ngươi ngày thứ nhất tất cả phí tổn cũng cần ba bốn ngàn khối tiền!"
+Người nhà bệnh nhân là một người mặc áo khoác màu đen nam nhân, nhìn hắn ăn mặc, cũng là không giống như là chi không nổi cái này mấy ngàn đồng tiền người.
+"Ai, cái này có thể làm sao xử lý a!" Người nhà bệnh nhân thở dài nói, "Ta thúc không có con cái, bình thường ở nhà một mình bên trong, lại không có gì người thân, liền tính nằm viện cũng không có người chiếu cố a."
+Nguyên lai không phải trực hệ. . .
+Vấn đề này càng ngày càng phức tạp.
+Bất quá Lục Thần hiện tại càng sốt ruột, bởi vì hắn thấy rõ người bệnh trên đầu HP, cái này nếu là không tranh thủ thời gian nằm viện điều trị, nói không chắc một giây sau liền nguy hiểm a!
+Lục Thần liếc nhìn người bệnh chỉ có bệnh án tư liệu, đột nhiên nhìn thấy một câu, người bệnh tại bệnh viện huyện đã đi chụp CT ngực, kết quả biểu thị tính hạn chế dãn phế quản, động mạch chủ tăng rộng.
+Lục Thần vội vàng hướng người nhà bệnh nhân nói; "Các ngươi tại bệnh viện huyện thời điểm, có phải hay không làm qua CT ngực?"
+Người nhà bệnh nhân nhìn thấy một bên lại xuất hiện cái trẻ tuổi bác sĩ, tuy có chút nghi hoặc, nhưng vẫn là khẽ gật đầu, "Đúng a, bất quá chỉ là bình quét CT, các ngươi không phải nói muốn tăng cường CT sao?"
+Bóc tách động mạch chủ, đây là một loại mạch máu bệnh.
+Tại trên lâm sàng, chỉ cần là liên quan đến mạch máu bệnh, đều cần dùng tăng cường CT hoặc là tạo ảnh, mới có thể nhìn thấy mạch máu bệnh biến.
+Phổ thông bình quét CT, rất khó nhìn rõ ràng mạch máu bệnh biến.
+"Phim đang ở đâu?" Lục Thần hỏi, hắn liếc nhìn người nhà bệnh nhân tùy thân mang đồ vật, cũng không có nhìn thấy hình ảnh phim.
+"Tại ta trong xe, ta xe liền tại trong bệnh viện." Người nhà bệnh nhân nói, " ngươi muốn nhìn, ta có thể đi lấy tới."
+Phía trước bệnh viện huyện bác sĩ nói phổ thông CT không có vấn đề gì, cho nên hắn căn bản cũng không có đem phổ thông bình quét CT để ở trong lòng.
+"Ngươi không thể đi!" Lục Thần lắc đầu.
+Người bệnh bệnh tình nghiêm trọng như vậy, tại không có chẩn đoán chính xác vào ở CCU phía trước, khẳng định là không thể thoát ly người nhà.
+"Ta một người bạn trong xe, ta để hắn mang lên đi." Người nhà bệnh nhân nói.
+Lục Thần khẽ gật đầu" tốt!"
+. . .
+Hiện nay, người bệnh bị kẹt tại CCU cửa ra vào.
+Người nhà chậm chạp không làm được quyết định, còn tại liên hệ cái khác người nhà.
+"Lục Thần, ngươi nhìn bình quét CT làm gì? Cũng không có cái gì dùng đi!" Trình mập mạp ở một bên nhỏ giọng nói.
+"Hiện tại cũng không có biện pháp tốt khác." Lục Thần nhíu chặt lông mày, "Cũng chỉ có đem đã có kết quả kiểm tra lấy ra nghiên cứu một chút."
+Lục Thần hiện tại cũng giống là cái không đầu con ruồi tại tán loạn.
+Dù cho hắn có thể nhìn thấy người bệnh HP, cũng bất lực.
+Không đến mười phút đồng hồ.
+Một cái tuổi trẻ tiểu tử xách theo hình ảnh túi, hùng hùng hổ hổ chạy tới CCU cửa chính.
+Chu Bân vẫn tại cùng người nhà bệnh nhân câu thông bệnh tình, Lục Thần liền nhận lấy hình ảnh túi, từ đó móc ra CT viên.
+Trình mập mạp cùng Cốc Tân Duyệt lập tức đem đầu bu lại.
+Chụp CT ngực, kỳ thật rất đơn giản, liền tương đương với đem người coi như một cái hoành mặt cắt, cắt thành rất nhiều phần, có thể nhìn thấy mỗi một cái hoành mặt cắt hình ảnh.
+"Lục Thần, ngươi tại nhìn cái gì a?" Trình mập mạp nhìn qua phim CT, không có phát hiện bất cứ dị thường nào.
+"Nhìn mạch máu." Lục Thần cau mày nói, hắn ngay tại nhìn chằm chằm người bệnh động mạch chủ lên, động mạch chủ ngực, động mạch chủ bụng, mỗi cái phương diện theo thứ tự đến xem.
+"Ngươi dùng phổ thông CT ngực nhìn mạch máu?" Cốc Tân Duyệt cũng là sửng sốt, kinh ngạc liếc nhìn Lục Thần.
+Phổ thông CT làm sao nhìn mạch máu thành tượng a?
+Mọi người đều biết, mạch máu thành tượng cần tiêm vào thuốc cản quang sau đó, mới có thể hiện ra.
+Phổ thông CT, nhiều nhất nhìn mạch máu đường kính cùng với có hay không mạch máu vôi hóa, đến mức Lumen bên trong biến hóa, trên cơ bản là nhìn không thấy!
+"Ân." Lục Thần khẽ gật đầu, hoàn toàn liền không để ý tới bên cạnh hai người khiếp sợ.
+Lúc này, Lục Thần đã toàn tâm vùi đầu vào CT hình ảnh phân biệt bên trong.
+Từ khi hắn hối đoái qua "CT diễn giải" sách kỹ năng sau đó, cái này phán đồ năng lực, cũng có quá lớn biên độ tăng lên.
+Bất quá bình thường căn bản cũng không có cơ hội thi triển đi ra.
+Lúc này, Cốc Tân Duyệt cau mày nói; "Lục Thần, ta liền thấy người bệnh động mạch chủ ngực có chút mảng vôi hóa khối, sau đó đường kính so bình thường lớn một chút, cái khác liền không có vấn đề gì a!"
+Tại bình thường phổ thông trên CT, mạch máu điện ảnh đồng dạng đều là đen.
+Nếu như thành mạch máu xuất hiện màu trắng lốm đốm điện ảnh, vậy đã nói rõ mạch máu có vôi hóa.
+Mảng vôi hóa khối, cùng người cao mỡ máu, cao huyết áp chờ cơ sở bệnh có quan hệ.
+"Đúng, ta cũng nhìn thấy những này mảng vôi hóa khối." Trình mập mạp đồng dạng là gật gật đầu, "Người bệnh một mực đều có cao huyết áp, hẳn là cùng cái này có quan hệ."
+Cốc Tân Duyệt liếc nhìn Trình mập mạp, tiếp tục nói; "Cái này phổ thông CT có thể nhìn thấy, cũng chỉ có nhiều như vậy a?"
+Lúc này Lục Thần, mắt sáng như đuốc, không nói gì.
+Hắn chăm chú nhìn CT ngực, cẩn thận xem xét mỗi một cái tiết diện, không ngừng trước sau so sánh.
+Cốc Tân Duyệt nói đến không có sai, cái này bình quét CT, có thể nhìn ra được đồ vật, ngoại trừ mạch máu đường kính lớn một chút, cũng chỉ có mảng vôi hóa miếng.
+Thế nhưng, mảng vôi hóa khối thật chỉ đại biểu cao huyết áp hoặc là cao mỡ máu sao?
+Đột nhiên, Lục Thần giật mình, hắn nhìn hướng CT ngực mạch máu bên trên vôi hóa điểm, lộ ra bừng tỉnh đại ngộ thần sắc.

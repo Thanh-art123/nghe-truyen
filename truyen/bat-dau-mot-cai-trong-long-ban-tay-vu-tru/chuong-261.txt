@@ -1,0 +1,85 @@
+Chương 261. Thống nhất cô lập tinh vực
+
+Chương 261; Thống nhất cô lập tinh vực
+Sau ba tháng, Phương Ninh thu được đến từ quân viễn chinh chiến báo, từ Lý Uyển chỉ huy viễn chinh hạm đội thứ nhất trong biên chế hiệu PO6210 tinh hệ phụ cận chặn lại được đi ngang qua một chi Thôn Phệ Phong Quần thứ tư chủ mẫu suất lĩnh hạm đội, một phen kịch chiến, toàn diệt Thôn Phệ Phong Quần thứ tư chủ mẫu hạm đội, lại đánh chết Thôn Phệ Phong Quần thứ tư chủ mẫu, thi thể đã vận chuyển trở về.
+Phương Ninh tại thi thể đưa vào viện khoa học sinh vật viện nghiên cứu trước nhìn một chút, đích thật là một cái chủ mẫu.
+Cùng tháng hạ tuần, từ Tinh Trần H54821 suất lĩnh viễn chinh hạm đội thứ hai tại một cái khác tinh hệ đánh tan một chi Hải Tinh Nhân hạm đội, dẹp xong một cái Hải Tinh Nhân thực dân tinh.
+Tinh cầu thuận lợi cầm xuống, không có bị Hải Tinh Nhân nổ rớt, cũng không có bị tạc thành tĩnh mịch tinh cầu.
+Bộ đội trên đất liền đánh hạ tinh cầu về sau, đại bộ phận nguyện ý đầu hàng Hải Tinh Nhân NPC toàn bộ bị tập trung ở tinh cầu bên trên một phiến khu vực, không nguyện ý đầu hàng tự nhiên giết.
+Cái này bao hàm NPC, Hải Tinh Nhân người chơi toàn bộ đánh chết.
+Đây cũng là qua nhiều năm như vậy người chơi văn minh ở giữa ngầm thừa nhận quy tắc, NPC đầu hàng có đường sống, người chơi đầu hàng cũng không đường sống, rốt cuộc người chơi rất có thể gây sự, giữ lại quản lý phiền phức.
+Quân viễn chinh tại tháng thứ mười hai nhanh năm thứ hai thời điểm đánh tan Hải Tinh Nhân cuối cùng một chi liên quân, công phá cái cuối cùng thuộc địa, từ đó Hải Tinh Nhân đã không còn thuộc địa ủng hộ, còn lại còn sót lại người chơi tản mát ở các nơi bắt đầu du kích chiến, chuyên môn phá hư hạm đội hậu cần tuyến đường, tiến đánh một chút không hạm đội đóng giữ lấy quặng tinh hệ vân vân.
+Lúc này Thủy Nguyên lĩnh người chơi có đất dụng võ, đại lượng người chơi nhận lấy lãnh chúa phủ ban bố nhiệm vụ, chuyên môn ngăn chặn những này làm phá hư Hải Tinh Nhân người chơi.
+Không thể không nói người chơi còn phải người chơi tới đối phó, chiếm cứ tin tức ưu thế nhân loại người chơi rất dễ dàng rút ra thu hoạch được tình báo, khai thác ngồi chờ vòng vây phương thức chặn giết Hải Tinh Nhân người chơi, chiến quả khá lớn.
+Ở trong đó phát huy tác dụng cực lớn chính là lãnh địa bán ra cho người chơi một hệ liệt trang bị Thất Lạc cấp vũ khí cùng trang bị chiến hạm, từ tàu bảo vệ bắt đầu, Khu Trục Hạm, Tuần Dương Hạm, bao quát tàu Chiến Đấu, tất cả đều là mới nhất cấp sáu vũ khí trang bị, liền ngay cả loại hình đều so thông thường chiến hạm đều mạnh hơn.
+Liền ngay cả tàu bảo vệ lúc này đều đã đào thải trước đó Mãnh Cầm loại hình, đổi thành Thủy Nguyên đế quốc đã từng đào thải qua 'Stars' loại hình, một loại bất luận thuộc tính cơ sở vẫn là rãnh vị đều viễn siêu Mãnh Cầm loại hình tàu bảo vệ.
+Tàu bảo vệ (Stars A hình); Tuần tra, hộ tống, trinh sát, cảnh giới, đặt mìn, chi viện đăng ký cùng bảo hộ bộ đội trên đất liền đăng lục tinh cầu tác chiến chi hạm loại.
+Thuộc tính
+Cơ sở thân hạm; 3000.
+Cơ sở bọc thép; 2000.
+Cơ sở hộ thuẫn; 2500.
+Cơ sở tốc độ; 50000 cây số / giờ.
+Cơ sở né tránh; 60%.
+Sửa đổi
+Thân hạm tái sinh; 20.
+Bọc thép tái sinh; 20.
+Hộ thuẫn tái sinh; 20.
+Ngầm thừa nhận chiến thuật; Trạm canh gác giới chiến thuật.
+Chiến hạm rãnh vị lớn nhỏ; 1.
+Thuyền khu khối; Stars A hình hạch tâm.
+Bộ phận
+Nguồn năng lượng hạch tâm; Ám vật chất lò phản ứng (tàu bảo vệ).
+Vượt tốc độ ánh sáng thiết bị; Ám vật chất nhảy vọt động cơ.
+Tên lửa đẩy; Ám vật chất tên lửa đẩy.
+Máy thăm dò; Field máy truyền cảm.
+Tác chiến máy tính; Mô phỏng sinh vật tiếp lời.
+Stars A hình hạch tâm
+Vũ khí rãnh; M2, S4, P4.
+Thông dụng rãnh; M2, S6, A2.
+Lúc trước Mãnh Cầm tàu bảo vệ vũ khí rãnh là ba cái S cỡ nhỏ vũ khí rãnh vị, hai cái P hình điểm phòng rãnh vị, bốn cái S cỡ nhỏ thông dụng rãnh vị, một cái A hình công năng rãnh vị.
+Hiện tại cái này Stars mô bản tàu bảo vệ là hai cái M cỡ trung vũ khí rãnh vị, bốn cái S cỡ nhỏ vũ khí rãnh vị, còn có bốn cái P hình điểm phòng rãnh vị, hai cái M cỡ trung thông dụng rãnh vị, sáu cái S cỡ nhỏ rãnh vị, hai cái A hình công năng rãnh vị.
+Khỏi phải nói thuộc tính cơ sở chênh lệch, bản thân liền cực kỳ khoa trương, chỉ là cái này thêm ra đến không chỉ gấp hai rãnh chữ số lượng, liền đủ để chứng minh hai khoản tàu bảo vệ chi ở giữa chênh lệch.
+Có thể nói đầy phối đồng dạng vũ khí cùng trang bị tình huống dưới đối lột, một chiếc Stars loại hình tàu bảo vệ có thể đơn đấu mấy chiếc Mãnh Cầm loại hình tàu bảo vệ, nếu như là đánh phổ thông loại hình tàu bảo vệ, một chọi mười kia là rất nhẹ nhàng.
+Bất luận là tàu bảo vệ, vẫn là Tuần Dương Hạm, dù là tàu Chiến Đấu, Thủy Nguyên lĩnh từ một năm trước cũng đã bắt đầu toàn viên thay đổi trang phục, bán ra tất cả đều là cái này loại hình.
+Bằng vào chiến hạm tính năng cùng vũ khí toàn diện ưu thế, nhân loại người chơi cùng Hải Tinh Nhân người chơi ở giữa giao chiến cơ hồ là chiếm cứ nghiền ép thức ưu thế tuyệt đối, có đôi khi mới mười mấy chiếc thuyền nhìn thấy đối diện trên trăm đầu thuyền cũng dám chính diện chọc đi lên.
+Lúc đầu muốn đánh du kích chiến Hải Tinh Nhân người chơi chỉ giữ vững được chưa tới nửa năm liền triệt để tắt máy, không thuyền.
+Bọn hắn không có căn cứ liên tục không ngừng kiến tạo chiến hạm, tổn thất một chiếc liền thiếu đi một chiếc, dần dần, không thuyền.
+Mà lúc này vừa lúc quân viễn chinh đã đánh bại Lam Huyết Nhân còn lại liên quân chủ lực, đại lượng nếm đến ngon ngọt người chơi thành quần kết đội tiến vào Lam Huyết Nhân địa bàn, các loại chặn đường, cướp đoạt, ngẫu nhiên tụ tập số lượng nhất định người chơi cũng dám quang minh chính đại tiến đánh Lam Huyết Nhân trạm không gian, quả thực là gan to bằng trời.
+Đặc biệt là lãnh địa mấy lớn lệ thuộc trực tiếp công hội, so sánh người chơi bình thường mua sắm kiểu mới chiến hạm đều muốn xếp hàng, lãnh địa phụ thuộc công hội là trực tiếp hàng trăm hàng ngàn từng đám mua sắm.
+Lãnh địa bây giờ có được hơn ba vạn tạo thuyền dung lượng, một tháng liền là cao tới ba vạn năm ngàn hạm dung, trong đó cao tới một vạn là phân phối cho mấy lớn lệ thuộc trực tiếp công hội.
+Làm lãnh địa lệ thuộc trực tiếp công hội một trong vực sâu công hội gần nhất rốt cục xoay người, một năm xuống tới tiếp cận gần vạn chiếc Stars cấp tàu bảo vệ, nhẫn nhịn thật lâu hắn trực tiếp mang theo chi hạm đội này đầu nhập chiến trường, đi không tầm thường đường hắn đường vòng đi vào Lam Huyết Nhân hậu phương, một hơi ngay cả cướp bốn chi Lam Huyết Nhân vận chuyển vật liệu đội tàu.
+Đây là Lam Huyết Nhân cảm giác thế cục không ổn, mấy cái đại lãnh chúa đem trọng yếu vật chất sớm vận đến cô lập tinh vực biên giới, đoán chừng cũng là nghĩ đi Toản Thạch Vũ Lực cùng Vĩnh Hằng Hào Giác con đường.
+Đáng tiếc vận khí không tốt đụng tới hắn, liên tiếp cướp bốn tốp, một đợt thật mập.
+Bất quá những này đều làm lợi Phương Ninh, hắn trực tiếp cầm một chiếc Titan đem hắn cướp xuống tới tất cả vật chất toàn đổi trở về.
+Những này Titan đều là trước đó giành lại tới Thôn Phệ Phong Quần Titan, Phương Ninh hiện tại coi thường, vừa vặn có thể đem ra làm ban thưởng.
+Hắn hiện tại trong tay có hai mươi ba chiếc phổ thông Titan cùng một trăm mười chiếc phổ thông Dreadnought hạm, hai mươi vạn chiếc thông thường loại hình tàu Chiến Đấu, tại phổ cập cao hơn loại hình cùng khoa học kỹ thuật vũ khí tương lai, cái này chú định sẽ từ lãnh chúa trong vệ đội đào thải ra khỏi đi.
+Cùng nó tương lai báo hỏng, còn không bằng phế vật lợi dụng bán cái tốt giá cả.
+Huống hồ với hắn mà nói thuộc về đào thải phẩm, đối người chơi bình thường tới nói cái này nhưng là đồ tốt, đặc biệt là Dreadnought hạm cùng Titan, đây chính là có tiền đều khó mà mua được đồ tốt.
+Loại hình lại lạc hậu đó cũng là Titan siêu kỳ tốt a, lãnh chúa phủ tài đại khí thô chướng mắt, đối người chơi tới nói đây chính là có thể trấn áp một cái thế lực siêu cấp chiến hạm.
+Mà lãnh chúa phủ lại hợp thời đem tin tức này truyền đi, xuất ra cái này hai mươi ba chiếc Titan cùng một trăm mười chiếc Dreadnought hạm, cùng hai mươi vạn thông thường loại hình tàu Chiến Đấu dọn lên kệ hàng bất kỳ người nào chỉ cần lập xuống đầy đủ công huân, hoặc là tích lũy đầy đủ lãnh địa độ cống hiến, đều có thể hối đoái những chiến hạm này.
+Đương nhiên, là tại chủ yếu chiến sự kết thúc về sau, quân viễn chinh trở về sau mới thực hành hối đoái.
+Cụ thể số lượng cũng là cùng còn thừa lại nhiều ít có quan hệ, nếu có chiến tổn tự nhiên sẽ thiếu.
+Năm thứ hai sáu tháng cuối năm, quân viễn chinh hạm đội thứ hai đánh tan Lam Huyết Nhân sau cùng chống cự hạm đội, đến tận đây cô lập tinh vực lại không có lực phản kháng.
+Đáng nhắc tới chính là, Thôn Phệ Phong Quần hạm đội sớm đã rời đi cô lập tinh vực, Mẫu Hoàng trực tiếp từ bỏ bản bộ hạm đội nhảy vọt rời sân về sau, liền triệu tập phân tán bộ hạ, để Lý Uyển tiêu diệt thứ tư chủ mẫu bản tới là muốn cùng Mẫu Hoàng tụ hợp, kết quả vận khí không tốt tại trên đường bị phát hiện chặn đường.
+Hạm đội còn lại cùng Mẫu Hoàng tụ hợp sau liền rời đi cô lập tinh vực, đoán chừng là trực tiếp về nhà.
+Đây đều là Phương Ninh thông qua dấu vết để lại suy đoán mà đến, nhưng đại khái suất là như thế này.
+Không phải lúc này nhân loại người chơi trải rộng cô lập tinh vực, không có lý do không phát hiện được Mẫu Hoàng lớn như vậy một chi hạm đội.
+Chiến sự đến tận đây, trên cơ bản dựa vào một giai đoạn, toàn bộ cô lập tinh vực tất cả thực dân tinh đều đã bị Phương Ninh công xuống tới, bao quát Toản Thạch Vũ Lực cùng Vĩnh Hằng Hào Giác từ bỏ hai cái, Hải Tinh Nhân bốn cái, Lam Huyết Nhân năm cái, cùng mấy cái không thích hợp khai thác tinh cầu.
+Đến tận đây, Thủy Nguyên lĩnh trên cơ bản xem như thống nhất cô lập tinh vực.
+Tại đánh tan cuối cùng một chi Lam Huyết Nhân liên quân về sau, diễn đàn trên xuất hiện một cái đưa đỉnh thiệp, tên gọi —— cô lập tinh vực thống nhất, một cái siêu cấp bá chủ sinh ra!
+Thiệp từ từng cái góc độ giới thiệu Thủy Nguyên lĩnh tình huống hiện tại, cường điệu giới thiệu Thủy Nguyên lĩnh kia vô cùng to lớn hạm đội, cuối cùng tổng hợp liền một câu
+"Đây là một cái truyền kỳ quật khởi sử, phấn đấu sử!"
+"Truyền kỳ bá chủ! Cái này ta thích."
+Phương Ninh vểnh lên chân bắt chéo nhìn xem diễn đàn thiệp phía dưới các loại hồi phục, xuất hiện số lần nhiều nhất không phải 'Trâu thớt, xong rồi, Lục Lục Lục' loại hình, mà là một cái khác câu —— đại lão, ngài trên đùi còn thiếu hay không vật trang sức. . . . .
+Hắn cười tủm tỉm lật xem diễn đàn, trải nghiệm cái này khó được thanh nhàn thời gian.
+Đánh bại tất cả đối thủ, hắn rốt cục có thể rảnh rỗi.
+Sau đó, chính là lãnh địa đại phát triển.
+Phương diện này hắn chỉ cần chưởng cái đà là được, Triệu Kha các nàng sẽ xử lý rất khá.
+Sau đó hắn còn có thời gian tám năm chuẩn bị sẵn sàng, tám năm sau đúng giờ mở ra thông hướng Ngân Hà đế quốc siêu không gian tuyến đường.
+Cái này tức là hắn định tốt thời gian, cũng là cùng Vĩnh Hằng Hào Giác cùng Toản Thạch Vũ Lực, cùng khác bốn nhà đỉnh cấp Chiến Minh tại bên trong cái nào đó liên minh thời gian ước định.
+Vĩnh Hằng Hào Giác cùng Toản Thạch Vũ Lực từ bỏ cô lập bên trong tinh vực hết thảy rời đi, bao quát tất cả hai nhà lãnh địa người chơi, lại thêm đến từ hiện thực cùng trong trò chơi ủng hộ, đến thu hoạch được Phương Ninh tương lai mở ra đầu cuối xuất khẩu tinh hệ sau ưu tiên thông hành quyền.
+Phương Ninh thương lượng với Triệu Kha sau đồng ý điều kiện này.
+Ưu tiên thông hành quyền với hắn mà nói không tính là gì, nhưng có thể thu được sáu nhà đỉnh cấp Chiến Minh ủng hộ, với hắn mà nói cũng là chuyện tốt, có thể giảm mạnh đến từ các phe áp lực.
+Cơ hồ có thể đoán được, làm cô lập tinh vực kết nối Orion sprial arm, đầu cuối xuất khẩu làm trọng yếu như vậy giao thông trụ cột tay cầm, sinh ra lợi ích không biết bao nhiêu thế lực sẽ đỏ mắt, không chỉ là trò chơi, còn có đến từ trong hiện thực.
+Quả thật hiện tại Phương Ninh liền đã tại chuẩn bị, hắn chuẩn bị qua một thời gian ngắn trong hiện thực liền đi gặp một lần Tiểu Diệp Tử người nhà, lấy thu hoạch người nhà nàng ủng hộ.
+Thuận tiện đi một chuyến Địa Liên thủ phủ, gặp một lần Địa Liên quản ủy hội người phụ trách, chuẩn bị nhường ra một bộ phận lợi ích thu hoạch quản ủy hội ủng hộ.

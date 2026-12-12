@@ -1,0 +1,88 @@
+Chương 141. Max điểm hạng nhất
+
+Chương 141; Max điểm hạng nhất
+« quả nhiên, luận tiết kiệm tiền, còn phải nhìn ta Tô Thần a! Cái khác khách quý sợ là căn bản nghĩ không ra a. »
+« ngọa tào, vậy mà đi tìm biểu diễn đoàn thuê đồ vật, đây cũng quá lợi hại. »
+« cho tới bây giờ, ta mới nhớ lại, đó là cái tiết kiệm tiền tổng nghệ a, vừa rồi đều lâm vào Tô Thần biểu diễn trúng. »
+« chiếu như vậy đến xem, Tô Thần lại là hạng nhất a! »
+Phòng trực tiếp bên trong, đám dân mạng nhao nhao xoát màn hình.
+Trương Mưu thấy cái khác khách quý không có dị nghị, liền tiếp theo bắt đầu tuyên bố.
+"Căn cứ nhiệm vụ lần này tiêu phí bài danh, Tô Dương cùng Bạch Lộ đến 5 phút.
+Cát Hỉ cùng Lưu Song đến 4 phút, Lý Tinh Lượng cùng Mạch Lâm đến 3 phân, Hoàng Tiểu Minh cùng Diệp Khoa đến 2 phân, Dương Tư cùng Hoàng Thánh Y đến 1 phân.
+Hi vọng mọi người lần sau cũng có thể giống Tô Dương cùng Bạch Lộ một dạng, đa động động não, hợp lý lợi dụng tài nguyên."
+Cái khác khách quý nghe nói như thế, lập tức mặt mo đỏ ửng.
+Bọn hắn xác thực không nghĩ tới phương pháp này.
+"Tiếp đó, ta muốn tuyên bố là cuối cùng đạt được cùng bài danh."
+Trương Mưu nhìn về phía mấy người, tiếp tục tuyên bố.
+"Cuối cùng bài danh thứ ba là Cát Hỉ cùng Lưu Song, tổng cộng đến 6. 2 phân."
+Đám khách quý tại tuyên bố xong tiêu phí bài danh về sau, cũng đã tính ra mình điểm số.
+Lúc này nghe được Cát Hỉ cùng Lưu Song bài danh thứ ba thì, bọn hắn cũng không có cái gì ngoài ý muốn.
+Muốn nói hiện tại sân khấu lên mặt sắc khó coi nhất, không ai qua được Hoàng Thánh Y cùng Dương Tư.
+Hai người bọn họ biểu diễn mặc dù thu hoạch được điểm số không ít, nhưng tiêu phí lại là nhiều nhất cái kia.
+Cho tới, bọn hắn bài danh trực tiếp hạng chót.
+Trương Mưu tiếp lấy tuyên bố.
+"Bài danh thứ tư là Hoàng Tiểu Minh cùng Diệp Khoa, tổng cộng đến 6 phân."
+Hoàng Tiểu Minh cùng Diệp Khoa nghe được cái thành tích này, cứ việc trong lòng sớm đã có đoán trước, nhưng vẫn là nhịn không được có chút tức giận.
+Lúc này, Diệp Khoa đã ở trong lòng đem Dương Tư mắng cái cẩu huyết lâm đầu.
+"Đều do Dương Tư nhất định phải thuê thiết bị, bằng không chúng ta điểm số, làm sao khả năng so Cát Hỉ bọn hắn kém."
+Nàng ngược lại là không có nghĩ qua, nếu như không có thuê những thiết bị này nói, bọn hắn điểm số có thể sẽ thấp hơn.
+"Bài danh thứ hai là Lý Tinh Lượng cùng Mạch Lâm, tổng cộng đến 7. 4 phút."
+Trương Mưu tiếp tục thì thầm.
+Mạch Lâm lúc này tâm tình ngược lại là coi như không tệ, dù sao mình thu hoạch được tên thứ hai.
+Nhưng nghĩ đến lại bị Tô Dương đè ép một đầu, trong lòng lập tức có chút tức giận, nhưng nàng đối với cái này cũng không thể tránh được.
+Không phải mình không nỗ lực, thật sự là đối thủ quá mạnh a!
+Trương Mưu tiếp tục tuyên bố.
+"Bài danh thứ năm là Dương Tư cùng Hoàng Thánh Y, tổng cộng đến 5. 4 phút."
+Dương Tư cùng Hoàng Thánh Y liếc nhau, trên mặt đều lộ ra uể oải thần sắc.
+Lần này tiêu phí tài chính quả thật có chút nhiều lắm, cho tới biểu diễn điểm số cao như vậy, nhưng cuối cùng lại là một tên sau cùng.
+Hai người đều ở trong lòng nghĩ lại, lần sau nhất định phải tại từng cái phương diện đều chuẩn bị sẵn sàng.
+Rất nhanh, cái khác khách quý ánh mắt toàn đều tập trung ở Tô Dương cùng Bạch Lộ trên thân.
+Bọn hắn đã tính ra đến, Tô Dương cùng Bạch Lộ cuối cùng được phân là max điểm.
+Lúc này, Trương Mưu mỉm cười, khắp khuôn mặt là vui mừng.
+"Tô Dương cùng Bạch Lộ, tại tiêu phí bài danh trúng được 5 phút.
+Kết hợp trước đó biểu diễn 5 phút, bọn hắn lần này biểu diễn nhiệm vụ thành tích cuối cùng là.. Max điểm 10 phân!"
+Lời vừa nói ra, cái khác khách quý toàn đều một mặt hâm mộ, khắp khuôn mặt là tâm phục khẩu phục thần sắc.
+Bọn hắn không thể không thừa nhận, Tô Dương cùng Bạch Lộ đang biểu diễn cùng lợi dụng tài nguyên tiết kiệm tiền, hai phương diện này đều làm được phi thường xuất sắc, cái này max điểm thực chí danh quy.
+Tuyên bố xong bài danh tình huống về sau, Trương Mưu liền để công tác nhân viên cho đám khách quý cấp cho ban thưởng.
+Tô Dương cùng Bạch Lộ thu hoạch được 25 nguyên về sau, tài chính còn thừa 114 nguyên.
+Lý Tinh Lượng cùng Mạch Lâm thu hoạch được 20 nguyên về sau, tài chính còn thừa 90 nguyên.
+Cát Hỉ cùng Lưu Song thu hoạch được 15 nguyên về sau, tài chính còn thừa 55 nguyên.
+Hoàng Tiểu Minh cùng Diệp Khoa thu hoạch được 10 nguyên về sau, tài chính còn thừa 85 nguyên.
+Dương Tư cùng Hoàng Thánh Y thu hoạch được 5 nguyên về sau, tài chính còn thừa 85 nguyên.
+Đám khách quý nhìn mình còn thừa tài chính, trong lòng âm thầm tính toán lên.
+Tô Dương nhìn thấy mình tài chính lần nữa vượt qua 100 nguyên, trong lòng không khỏi Vi Vi nhổ nước bọt một tiếng.
+"Lại nói, đây tiết kiệm tiền tiết mục cũng quá đơn giản a?
+Mỗi lần tiền này đều là càng tỉnh càng nhiều."
+Bạch Lộ nhưng là ở bên cạnh mừng rỡ không thôi.
+Dương Tư cùng Hoàng Thánh Y hai người cứ việc lần này bài danh hạng chót, nhưng có phía trước ban thưởng chống đỡ.
+Hiện tại còn thừa tài chính vẫn như cũ rất nhiều.
+Cùng Hoàng Tiểu Minh phu phụ một dạng, xếp hạng thứ ba tên.
+Mà Mạch Lâm cùng Lý Tinh Lượng nhưng là thông qua lần này nhiệm vụ, thành công siêu việt bọn hắn, đi vào tên thứ hai.
+Cát Hỉ cùng Lưu Song cứ việc lần này bài danh thứ ba, nhưng tài chính vẫn như cũ hạng chót.
+Lãnh thưởng xong lệ, đám khách quý ai đi đường nấy.
+Thừa dịp hiện tại hội làng coi như náo nhiệt, liền trên đường tản bộ lên.
+"Lão công, ngươi cũng quá lợi hại đi? Ta đều không có nghĩ đến ngươi vậy mà có thể đẹp trai như vậy!"
+Bạch Lộ khắp khuôn mặt là vẻ hưng phấn, nhưng lập tức nghi hoặc dò hỏi.
+"Đúng, ngươi vừa rồi biểu diễn cái kia là pháo hoa kim loại sao? Tại sao ta cảm giác cùng trước đó nhìn thấy có chút không giống nhau?"
+Tô Dương nghe được Bạch Lộ hỏi thăm, cười giải thích lên.
+"Nghiêm chỉnh mà nói, vừa rồi biểu diễn xem như pháo hoa kim loại cùng võ thuật kết hợp.
+Ta trước đó tại đủ loại vũ khí bên trên đều quấn quanh miếng vải đen, những này miếng vải đen tựa như là tự nhiên nhiên liệu vật dẫn.
+Coi ta đem bọn nó nhóm lửa về sau, vung vẩy lên vũ khí, miếng vải đen bên trên hỏa diễm theo động tác bốn phía bay ra.
+Liền tản ra hỏa diễm hiệu quả, nhìn cùng pháo hoa kim loại giống nhau đến mấy phần."
+Nói đến, Tô Dương khoa tay mấy cái trước đó biểu diễn giờ động tác, tràn đầy phấn khởi tiếp tục nói.
+"Với lại loại phương thức này so với truyền thống pháo hoa kim loại muốn an toàn hơn một chút.
+Truyền thống pháo hoa kim loại là đem nhiệt độ cao nước thép đập nện đến không trung, văng khắp nơi nước thép nhiệt độ cực cao, hơi không cẩn thận liền có thể bị phỏng người xung quanh.
+Nhưng ta dùng là thiêu đốt miếng vải đen, nhiệt độ tương đối thấp rất nhiều, cũng sẽ không có loại kia nóng hổi nước thép vẩy ra."
+Bạch Lộ con mắt càng mở càng lớn, trong mắt tràn đầy kinh hỉ cùng sùng bái.
+Nàng không nháy mắt nhìn Tô Dương, giống như là tại nhận thức lại mình nam nhân đồng dạng.
+"Lão công, ngươi cũng quá thông minh!
+Nguyên bản ta còn tưởng rằng lần này biểu diễn chúng ta phải thua đâu, không nghĩ đến ngươi vậy mà có thể muốn ra xảo diệu như vậy ý tưởng.
+Lại có thể tiết kiệm tiền, còn có thể cam đoan biểu diễn hiệu quả cùng an toàn, ta thật quá bội phục ngươi."
+Hội làng sau khi kết thúc.
+Tô Dương cùng Bạch Lộ hai người tay nắm tay, chậm rãi trở về mình gian phòng.
+Trên đường đi, hai người còn tại trở về chỗ vừa rồi biểu diễn giờ đặc sắc trong nháy mắt, cùng khán giả nhiệt liệt phản ứng.
+Về đến phòng, hai người đơn giản rửa mặt một phen về sau, liền riêng phần mình nằm tại thoải mái trên giường nghỉ ngơi.
+« keng, chúc mừng kí chủ tiết kiệm tiền hành vi đối với người xung quanh sinh ra ảnh hưởng, thu hoạch được tiết kiệm tiền trị 1278 910, trước mắt tiết kiệm tiền trị tổng 3086 181. »
+Tô Dương nghe trong đầu hệ thống thanh âm nhắc nhở, nhếch miệng lên một vệt ý cười.
+"Tiết kiệm tiền trị lại tới 300 vạn, lại có 200 vạn ta liền có thể đến cái năm liên tiếp rút, giải tỏa thần cấp rút thưởng.
+Đến lúc đó cũng không biết có thể thu được ban thưởng gì đây?"

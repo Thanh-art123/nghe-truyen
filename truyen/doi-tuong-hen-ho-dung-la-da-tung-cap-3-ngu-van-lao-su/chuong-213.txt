@@ -1,0 +1,185 @@
+Chương 213: Bảo bảo
+
+Chương 213; Bảo bảo
+
+Hôm nay là chu thiên.
+
+Giáng Sinh không có tuyết rơi, nhưng đêm qua tuyết rơi, hạ một đêm phía sau chỉnh tòa thành thị đều hiện lên một tầng trắng thuần, bên ngoài có chút lạnh.
+
+Xuyên thấu qua cửa sổ, có thể nhìn thấy bên ngoài tung bay Tiểu Tuyết, yêu kiều rơi xuống, thế giới đều lộ ra ôn nhu chút.
+
+Buổi chiều, Chu Gia đang ngồi ở máy tính trước mặt sửa chữa code.
+
+Nhân vật kẹt lại nhưng thật ra là cái phổ biến vấn đề, rất nhiều trò chơi đều sẽ xuất hiện vấn đề như vậy, cái này chỉ cần đổi thành frame by frame va chạm kiểm tra đo lường liền tốt.
+
+Chu Gia rất nhanh sửa đổi xong cái này vấn đề nhỏ.
+
+Vô hạn xoát tiền là vấn đề gì?
+
+Chu Gia nhìn một chút, ân, không có đổi thành chỉ phát động một lần, tương đương với cái bảo rương có thể một mực mở, không cẩn thận sơ sót.
+
+Có đôi khi thật rất khó suy tính được rất toàn diện, Chu Gia từ đầu đến cuối có chút kinh nghiệm không đủ, đại khái liền là nghĩ đến nơi này thả cái bảo rương, hai hàng phát động code rất nhanh liền viết xong, sau đó hướng về hạ cái bản khối đi nghiên cứu.
+
+Bởi vì chính hắn đang thử chơi hoặc là điều chỉnh thử thời điểm, cũng không nhất định có thể nhớ tới đối với một cái bảo rương càng không ngừng kéo lông dê.
+
+Cái này cũng rất tốt đổi, chỉ cần đem bảo rương mở ra trạng thái xem như tiêu hủy, kim tệ sinh ra cùng tiêu hủy code ném cùng một chỗ, dạng này liền có thể giải quyết, hoặc là thêm một cái duy nhất một lần phát động tiêu chí.
+
+Có đôi khi cảm thấy có thể phát hiện bug người kỳ thật cũng tương đối lợi hại, có nhàn tâm, lại thích thăm dò.
+
+Chỉ bất quá sửa bug là kiện rất chuyện đau khổ, chủ yếu vấn đề không ở chỗ sửa, mà tại tại từ cái kia rậm rạp chằng chịt hàm số bản khối bên trong tìm tới chính mình cần đổi cái kia bộ phận, căn bản không biết vật này là bởi vì cái gì mà tạo thành.
+
+Mới vừa ăn cơm trưa, Trần Uyển Hân chuẩn bị nhỏ ngủ một hồi, ngồi tại bên giường, nhìn xem Chu Gia tại nơi đó mặt mày ủ rũ.
+
+Chu Gia lúc sầu mi khổ kiểm kỳ thật rất có ý tứ, một hồi xoa bóp hắn mặt mình, một hồi đem tóc của hắn chộp tới bắt đi.
+
+Hắn ngược lại là không có tiến vào cuồng bạo trạng thái, sẽ chỉ cau mày lông.
+
+Không nên a không nên a.
+
+Vấn đề thứ ba Chu Gia đã nhìn rất lâu rồi, không phải bộ nhớ tiết lộ, code cũng không có gì sai lầm, sẽ không tồn tại trở về giá trị làm xóa tình huống.
+
+Cái này chẳng biết tại sao hoán đổi kỹ năng thăng cấp, không hiểu.
+
+Thật giống như Apex cái này trò chơi chắc chắn sẽ có kỳ quái bug, cái gì Valkyrie cản thi nhân, Rampart tại Crypto máy bay không người lái lên khung súng máy biến thành máy bay trực thăng vũ trang quyết đấu, car súng tiểu liên hoán đổi nặng nhẹ loại hình viên đạn thời điểm có thể vô hạn tạo ra viên đạn.
+
+Cùng với, người nào cũng không nghĩ đến một cái Battle Royale trong trò chơi sẽ không nhìn thấy độc vòng, hơn nữa là bởi vì ở trong game đeo bảo vật gia truyền móng vuốt đao.
+
+Thần nhân EA cho ra biện pháp giải quyết là, không muốn tại thời điểm tranh tài đeo móng vuốt đao.
+
+Cũng là vô địch.
+
+Mặc dù không biết làm sao chữa trị bug, thế nhưng chỉ phải giải quyết sinh ra đầu nguồn liền tốt.
+
+Lần này minh bạch phương pháp này có bao nhiêu thuận tiện, giống LoL cũng là, tranh tài trực tiếp ngầm thừa nhận ban Silas hoặc là Viego, đã từng hai bug chi vương.
+
+Chu Gia hiện tại nghĩ trực tiếp xóa bỏ trong đó một cái kỹ năng, đem Kính Trảm như thế ảnh hưởng trò chơi cân bằng kỹ năng bỏ đi liền sẽ không sinh ra những vấn đề này.
+
+Chất vấn, lý giải, trở thành.
+
+Chu Gia chậm rãi điều chỉnh thử, làm hơn nửa giờ, phát hiện br EA k vị trí để sai.
+
+Chính mình cũng thật là một cái ngu xuẩn, làm sao sẽ còn phạm loại này sai lầm, cũng không phải là mới vừa học code lúc ấy.
+
+Kinh điển chương trình có vấn đề nhưng chính là có thể chạy, đồng thời chỉ ở một chút khó mà phát giác địa phương ảnh hưởng toàn cục.
+
+Chu Gia nhìn chằm chằm màu đen màn hình, màu trắng màu xanh code là hoa mắt, rốt cục là đem những vật này chữa trị tốt, cá ướp muối nằm ở cạnh ghế, phát ra thở dài một tiếng.
+
+“Ta không được……”
+
+Trần Uyển Hân ở phía sau một mực nhìn lấy Chu Gia, cười nhẹ.
+
+“Làm sao cái này lại không được?”
+
+Nhìn hắn cái dạng này cũng cảm thấy có ý tứ.
+
+Chu Gia chuyển tới.
+
+“Ta không được……”
+
+Thừa nhận chính mình thất bại.
+
+“Ta thế mà bởi vì làm một cái rất cấp thấp sai lầm mà lãng phí cả một cái buổi sáng thời gian, thật khó chịu.”
+
+Trực tiếp nói chương trình bên trong đồ vật lão sư là không biết rõ, Chu Gia vì vậy đổi một cái đơn giản dễ hiểu thuyết pháp.
+
+“Thật giống như làm khoai tây thịt kho tàu, không biết vì cái gì ăn không ngon, phát hiện là khoai tây để sai thời gian, không đối, là muối để sai thời gian.”
+
+Trần Uyển Hân như có điều suy nghĩ, nàng vỗ vỗ bắp đùi của mình.
+
+“Muốn đi qua nằm một cái sao?”
+
+Nàng hôm nay mặc chính là quần jean, phía trên bọc lấy một bộ màu trắng áo len, tóc đơn giản đâm thành đuôi ngựa rơi ở sau gáy, tựa hồ là tại nhà dạng này tương đối dễ dàng, một loại hiền lành thê tử cảm giác, nghiễm nhiên sau khi kết hôn.
+
+Chu Gia khiếp sợ động lên, con mắt ở trong nháy mắt đó mắt trần có thể thấy trợn to, không do dự, dời đến Trần Uyển Hân bên cạnh, ngồi xuống, sau đó không chút khách khí nằm ở Trần Uyển Hân trên đùi.
+
+Lão sư hỏi nếu không để ta muốn nằm.
+
+Trần Uyển Hân vươn tay ra sờ lấy Chu Gia cái trán.
+
+“Không có việc gì rồi, cố gắng cố gắng.”
+
+Cho hắn động viên.
+
+Trần Uyển Hân sờ một hồi, đột nhiên nói.
+
+“A, ta giúp ngươi móc lỗ tai a……”
+
+Chu Gia thân thể cứng đờ.
+
+“Không cần, lão sư, các loại, ta đi chuyến nhà vệ sinh.”
+
+Trần Uyển Hân tự nhiên minh bạch Chu Gia ý tứ.
+
+“Cũng không phải là cái gì không muốn nhìn người, ta lại không chê ngươi bẩn.”
+
+Chu Gia nhìn xem phía trước vách tường.
+
+“Thật sao? Luôn cảm thấy quái không tốt.”
+
+Trần Uyển Hân dùng ngón tay chọc Chu Gia mặt.
+
+“Ngươi để ta ngồi xổm xuống thời điểm ngươi làm sao không có cảm giác không được đâu? Thật là……”
+
+Trần Uyển Hân mỗi lần nói loại lời này đều là đả thương địch thủ năm mươi, tự tổn tám trăm, đỏ mặt, đem chính mình nói giận.
+
+“Ngươi bây giờ không biết xấu hổ nói loại lời này, ta nếu là thật ghét bỏ ngươi liền những địa phương này cùng một chỗ ghét bỏ, loại này sự tình không phải rất bình thường sao? Người đều là muốn ăn uống ngủ nghỉ.”
+
+Trần Uyển Hân không hiểu Chu Gia vì cái gì mà lại tại một chút địa phương khác khó chịu.
+
+Chu Gia nói.
+
+“Đây là một mã, cái kia là một cái khác mã.”
+
+Trần Uyển Hân vỗ Chu Gia bả vai.
+
+“Tốt, đi giúp ta cầm một cái bông ngoáy tai, ta nhớ kỹ tại trên bàn trà liền có, phía trước mua dự bị xoa thuốc.”
+
+Làm không rõ ràng, chiếu cố hắn hắn còn không vui.
+
+Chu Gia nói.
+
+“Lão sư ngươi có phải hay không hướng kỳ quái phương hướng phát triển, không phải ôn nhu đại tỷ tỷ, biến thành Mẹ kiểu bạn gái.”
+
+Đột nhiên nhớ tới gần nhất rất lưu hành câu đơn, kêu cũng kêu, ôm cũng ôm……
+
+Trần Uyển Hân nhẹ hừ một tiếng.
+
+“Ta có thể là biết cái từ này là có ý gì, ta cũng không có nói thầm ngươi, đúng, có muốn hay không ta dỗ dành ngươi, nhắc tới gần nhất rất lưu hành đâu.”
+
+Xem ra Trần Uyển Hân trong đầu Mẹ kiểu bạn gái cùng Chu Gia nghĩ không giống nhau lắm.
+
+Chu Gia nghi hoặc.
+
+“Làm sao dỗ dành?”
+
+Trần Uyển Hân suy tư một chút, tại trong đầu tiến hành cấu tạo từ.
+
+“Bảo bảo, ngươi vất vả, công tác mệt mỏi, nghỉ ngơi thật tốt a, ngươi rất tuyệt, đã rất cố gắng, ta tin tưởng ngươi, ngươi chính là tuyệt nhất, nhà ta bảo bảo lợi hại nhất……”
+
+Ôn nhu đại tỷ tỷ dùng đến thanh âm êm ái nói dạng này lời nói, Chu Gia bị dỗ đến đầu óc choáng váng.
+
+Bị dỗ dành thành tiểu hài.
+
+Trần Uyển Hân nhẹ cười nhẹ hỏi.
+
+“Cảm giác thế nào?”
+
+Chu Gia nói.
+
+“Luôn cảm thấy tiếp tục như vậy ta sẽ trở nên kỳ quái.”
+
+Trần Uyển Hân con mắt cong đến giống trăng non.
+
+Hiểu, đó chính là hữu dụng.
+
+Nàng ho nhẹ một tiếng, duy trì vừa vặn phương thức nói chuyện.
+
+“Nên nghỉ ngơi thời điểm liền nghỉ ngơi thật tốt một cái đi, đúng, bảo bảo, ngươi có thể giúp ta cầm xuống bông ngoáy tai sao? Còn có thùng rác cùng một cái không cần duy nhất một lần chén nước, tiếp điểm nước a, ta tin tưởng bảo bảo ngươi có thể làm đến đúng không?”
+
+Chu Gia tâm muốn hóa.
+
+Trách không được tâm lý nam nhân học bị phân loại là nhi đồng tâm lý học đâu, hai câu này xuống, đừng nói cái gì bông ngoáy tai, trên trời ngôi sao hắn đều có thể lấy xuống!
+
+Chu Gia đứng dậy, biến thành bị điều khiển con rối, đi phòng khách.
+
+Cái này người nào chịu nổi a?
