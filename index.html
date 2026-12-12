@@ -459,6 +459,39 @@ function show(id){
   window.scrollTo(0,0);
 }
 function allBooks(){ return LIB.concat(LOCAL); }
+/* Mục lục v2: books.json là manifest nhỏ {id,title,author,slug,n,toc,chapters:[]},
+   danh sách chương ở toc/<slug>.json nạp lười khi mở cuốn. Bản cũ
+   (chapters đầy đủ trong books.json) vẫn đọc được. */
+function chapCount(b){
+  if (!b) return 0;
+  if (typeof b.n === 'number') return b.n;
+  return (b.chapters || []).length;
+}
+function normalizeBook(b){
+  b.chapters = b.chapters || [];
+  if (typeof b.n !== 'number') b.n = b.chapters.length;
+  if (!b.toc || (b.n > 0 && b.chapters.length === b.n)) b._tocLoaded = true;
+  return b;
+}
+function ensureChapters(b){
+  if (!b || b._tocLoaded || !b.toc) return Promise.resolve(b);
+  if (b._tocPromise) return b._tocPromise;
+  function apply(j){
+    var titles = (j && j.titles) || [], nums = (j && j.nums) || null;
+    var slug = b.slug || b.id;
+    b.chapters = titles.map(function(t, i){
+      return { title: t, file: 'truyen/' + slug + '/chuong-' + (nums && nums[i] != null ? nums[i] : i + 1) + '.txt' };
+    });
+    b.n = b.chapters.length; b._tocLoaded = true;
+    return b;
+  }
+  function ok(r){ if (!r.ok) throw new Error('http ' + r.status); return r.json(); }
+  b._tocPromise = fetch(b.toc).then(ok)
+    .catch(function(){ return fetch(LIB_BASE + b.toc).then(ok); })
+    .then(apply)
+    .catch(function(e){ b._tocPromise = null; throw e; });
+  return b._tocPromise;
+}
 function renderBooks(){
   var wrap=$('bookList'); wrap.innerHTML='';
   var books = allBooks();
@@ -468,7 +501,7 @@ function renderBooks(){
     var info=document.createElement('div');
     var t=document.createElement('b'); t.textContent=b.title;
     var s=document.createElement('span');
-    s.textContent=b.chapters.length + ' chương' + (b.local ? ' · đã tải lên máy này' : (b.author ? ' · ' + b.author : ''));
+    s.textContent=chapCount(b) + ' chương' + (b.local ? ' · đã tải lên máy này' : (b.author ? ' · ' + b.author : ''));
     info.appendChild(t); info.appendChild(s); d.appendChild(info);
     var row=document.createElement('div'); row.className='btnrow';
     var btn=document.createElement('button'); btn.className='go'; btn.textContent='Mở ▸';
@@ -498,6 +531,13 @@ function renderChapters(b){
   $('bookList').classList.add('hidden'); $('chapWrap').classList.remove('hidden');
   $('bookTitle').textContent = b.title;
   var wrap=$('chapList'); wrap.innerHTML='';
+  if (b.toc && !b._tocLoaded){
+    wrap.innerHTML='<p class="note">Đang tải mục lục…</p>';
+    ensureChapters(b).then(function(){ renderChapters(b); })
+      .catch(function(){ wrap.innerHTML='<p class="note">Không tải được mục lục — kiểm tra mạng rồi thử lại.</p>'; });
+    window.scrollTo(0,0);
+    return;
+  }
   var pos = loadPos();
   b.chapters.forEach(function(ch,i){
     var d=document.createElement('div'); d.className='chap' + (pos && pos.book===b.id && pos.chap===i ? ' now':'');
@@ -539,7 +579,7 @@ var _libStamp = -1;
 function setLIB(books, stamp){
   if (stamp < _libStamp) return;
   _libStamp = stamp;
-  LIB = (books || []).filter(function(b){ return !isDeletedBook(b.id); });
+  LIB = (books || []).map(normalizeBook).filter(function(b){ return !isDeletedBook(b.id); });
   renderBooks();
 }
 fetch('books.json').then(function(r){ return r.json(); }).then(function(j){
