@@ -1,0 +1,66 @@
+Chương 609. 216 lần thiên phú tăng lên số lần
+
+Chương 609; 216 lần thiên phú tăng lên số lần
+"Sống đến 800 tuổi, thành tựu đại năng, thiên phú số lần +3."
+"Sống đến 1600 tuổi, tu đến Chân nhân, thiên phú số lần +3."
+"Sống đến 3200 tuổi, đứng hàng đỉnh phong, thiên phú số lần +4."
+"Sống đến 6400 tuổi, cả thế gian vô địch, thiên phú số lần +5."
+"Sống đến 10000 tuổi, hồng trần thành tiên, thiên phú số lần +6."
+"Đến Thiên Lộ bậc thứ 31, khắc lục Huyền cảnh Thiên Lộ pháp, thiên phú tăng lên số lần +4."
+"Đến Thiên Lộ tầng thứ 41, khắc lục Chân cảnh Thiên Lộ pháp, thiên phú tăng lên số lần +4."
+"Đến Thiên Lộ tầng thứ 49, toàn thiên lộ hoàn thành, thiên phú tăng lên số lần +4."
+"Tam pháp đạt đến Huyền cảnh viên mãn, thiên phú tăng lên số lần +12."
+"Tam pháp đạt đến Chân cảnh, thiên phú tăng lên số lần +6."
+"Tam pháp đạt đến Chân cảnh viên mãn, thiên phú tăng lên số lần +15."
+"Trở thành giai đoạn thứ năm (Chân cảnh) người tu hành, thiên phú tăng lên số lần +5."
+"Tam pháp đạt đến Tôn Vị, thiên phú tăng lên số lần +6."
+"Tam pháp đạt đến Tôn Vị viên mãn, thiên phú tăng lên số lần +18."
+"Trở thành giai đoạn thứ sáu (Tôn Vị) người tu hành, thiên phú tăng lên số lần +6."
+"Đạt đến Thánh Đạo cảnh giới, thiên phú tăng lên số lần +10."
+"Trở thành giai đoạn thứ bảy (thành đạo) người tu hành, thiên phú tăng lên số lần +7."
+"Mở ra Thiên Can động thiên, thiên phú tăng lên số lần +10."
+"Sửa chữa thế giới quy tắc, thiên phú tăng lên số lần +10."
+"Đạo khí lên cấp châu vực cấp, thiên phú tăng lên số lần +12."
+"Đạo khí lên cấp giới vực cấp, thiên phú tăng lên số lần +16."
+"Đạo khí lên cấp Thiên Miện cấp, thiên phú tăng lên số lần +20."
+"Hậu thiên luyện thành Địa cấp Linh thể, thiên phú tăng lên số lần +3."
+"Hậu thiên luyện thành Thiên cấp Linh thể, thiên phú tăng lên số lần +4."
+"Vô Lượng Đạo Điển, thiên phú tăng lên số lần +5."
+"Đăng nhập châu cấp Long Phượng bảng, thiên phú tăng lên số lần +3."
+"Đăng nhập đại châu Kỳ Lân bảng, thiên phú tăng lên số lần +4."
+"Đăng nhập đại châu Tuyệt Thế bảng, thiên phú tăng lên số lần +5."
+"Đăng nhập đại châu Long Phượng bảng, thiên phú tăng lên số lần +6."
+Tổng cộng 216 lần thiên phú tăng lên số lần.
+Cộng thêm đã có 89 lần.
+Tính toán 305 lần.
+"Mệnh cách, thể chất, thần thức, linh căn, ngộ tính, một hạng điểm đầy cần 63 cái điểm số, toàn bộ điểm đầy cần 315, lại vẫn kém 10 cái. . ."
+Hắn đã đi xong toàn bộ cảnh giới, nhưng còn kém mười cái tăng lên số lần mới có thể điểm đầy toàn thiên phú.
+Hẳn là cùng tăng lên trong phạm vi nhắc tới "Bảng danh sách" hữu quan, thiếu hụt "Hồng Thiên giới bảng danh sách" .
+Hơn nữa, nhất định phải là Tôn Vị bảng danh sách.
+Châu cấp đối ứng Linh cảnh, Pháp cảnh cùng Huyền cảnh, đại châu đối ứng Chân cảnh, Hồng Thiên đối ứng Tôn Vị, nếu như cấp độ không tới lời nói, mặc dù vào bảng cũng vô dụng.
+Vân Dạ chỉ vào Hồng Thiên giới chân vị Long Phượng bảng, không có vào Tôn Vị, mặc dù Hồng Thiên nhất thống vạn năm sau, Tôn Vị bảng cũng chưa từng xuất hiện, tựa hồ là nhân số quá ít, còn chưa đạt đến yêu cầu, hay hoặc là toàn thể thực lực không đủ, không có nghịch phạt hoàng giả yêu nghiệt xuất hiện.
+"Bắt đầu thêm điểm!"
+"Mệnh cách; E(gia đình bình thường)→D(Linh pháp thế gia)→D+(Pháp cảnh thế gia)→C(Huyền cảnh thế gia)→C+(Chân nhân thế gia)→B(Tam Thiên cấp thế lực thành viên hạch tâm)→B+(Tôn giả con trai trưởng)→A(Hoàng Đạo thế lực người thừa kế)→A+(thành đạo giả con trai trưởng)→S(Tiên tộc dòng dõi đích tôn)→S+(địa vị cao nhất khí vận, tâm tưởng sự thành chúc phúc)→EX(Tiên tộc Đạo Tử)."
+『 Tiên tộc Đạo Tử; Tiên tộc vạn năm khó gặp một lần Chân Tiên đồng vị thể, trời sinh cùng Đạo Điển phù hợp, có thể không trở ngại tu hành Đạo pháp, nắm giữ cao cấp nhất khí vận cùng vị cách, bất luận cái gì nỗ lực chấm mút giả, đều bị gặp phải Đạo Điển bài xích, bị vận mệnh chỗ phỉ nhổ. 』
+"? ? ?"
+Vân Dạ đầy mặt dấu chấm hỏi, Tiên tộc Đạo Tử là cái quỷ gì, Tiên tộc không đều bị hắn phong ấn sao, làm sao còn có tuyển hạng?
+Kỳ diệu nhất chính là, Vân Dạ còn có thể tự mình lựa chọn giáng sinh đến người nào Tiên tộc.
+Hắn suy nghĩ chốc lát, quả đoán làm ra lựa chọn.
+Sau đó.
+Thêm điểm thể chất thiên phú.
+"Thể chất; E(phổ thông thể chất)→D(Tiên tộc đăng giai huyết mạch)→D+(trời sinh Linh thể)→C(địa vị cao Linh thể)→B(địa phong Linh thể)→B+(địa phong thủy hỏa Linh thể)→ cấp A (bốn nguyên tố Linh thể)→A+ cấp (âm dương Linh thể)→ cấp S (âm dương bốn nguyên tố Linh thể)→S+(Âm Dương Thần Thể)→ cấp EX (âm dương bốn nguyên tố Thánh thể mô hình)."
+『 âm dương bốn nguyên tố Thánh thể mô hình (Hỗn Độn Thánh Thể mô hình); Địa phong thủy hỏa dựa vào âm dương lưỡng nghi, ẩn chứa khai thiên tích địa chi nội cảnh, có vô thượng uy năng, là thần là mệnh là linh, chính là tam pháp hợp nhất chi Thánh thể, này thể chất nên sinh đi mở mang động thiên, sinh mà thần thánh, nhưng mô hình tắc xa yếu, cần từ lúc đầu hình thái từng bước một chịu đựng, bằng không khó có thể chịu đựng, chỉ có thể bước đầu vận dụng khai thiên tích địa lực lượng, vô pháp chân chính khai thiên tích địa. 』
+Đây là Vân Dạ dùng Thiên Can vũ trụ gia tốc thời gian, không ngừng thôi diễn được kết quả, so với Thiên Can Thập Pháp tu hành càng đơn giản hơn, càng dễ dàng đến đại đạo.
+Thậm chí uy năng tới nói, cũng không kém chút nào Thiên Can Thập Pháp, vẻn vẹn chỉ là độ khả thi không bằng Thiên Can Thập Pháp đầu nguồn "Vô Hạn Viên Hoàn Toàn pháp" .
+Dựa theo Vân Dạ chính mình thôi diễn, loại thể chất này nếu như cùng linh căn phối hợp, vừa bắt đầu là có thể sử dụng khai thiên tích địa lực lượng hình thành độc thuộc về tự thân vô địch năng lực.
+Theo cảnh giới tiến bộ, thân thể cùng linh hồn cường độ tăng cao, tắc có thể ở Huyền cảnh khai thiên tích địa, lại mở động thiên.
+Rõ ràng, đây là tương đương vô địch huyết mạch, so với Thiên Can Thánh Thể mô hình còn mạnh hơn nhiều, là bởi vì Hồng Thiên giới thiên phú người cao nhất là Thập Không mới có thể sinh ra.
+Nếu như Thập Không lúc này xuất thế tu hành, trưởng thành đến cảnh giới cao hơn, bù đắp Thiên Can Thánh Thể, hắn thậm chí có thể vừa sinh ra liền thu được Hỗn Độn Thánh Thể.
+Cái này nhìn như rất tục, rất bình thường tên, kì thực ẩn chứa cao nhất chí lý.
+"Thần thức; E(phổ thông thiên phú)→D(tĩnh tâm an thần)→D+(trời sinh Thần pháp)→C(cao vị thần pháp)→B(báo trước Thần pháp)→B+(tương lai thần pháp mô hình)→ cấp A (hạ vị tương lai thần pháp)→A+ cấp (thượng vị tương lai thần pháp)→ cấp S (hoàn toàn tương lai thần pháp)→S+(Giai Tàng Thần Thiên thân thể)→ cấp EX (cổ kim tương lai thần pháp mô hình giai đoạn trưởng thành bản)."
+『 cổ kim tương lai thần pháp mô hình giai đoạn trưởng thành bản; Cổ kim tương lai tất cả pháp, Giai Tàng Thần Thiên, có thể tu hành tất cả Thần pháp giấu ở thần thiên (linh hồn) vô hạn chồng chất Thần pháp uy năng, trời sinh biết quá khứ hiểu tương lai, nhìn lần hiện tại, nhưng bởi thần thức thiên phú quá mức hiếm thấy, cổ kim tương lai thần pháp không chỉ chỉ là mô hình, liền ngay cả khai phá uy năng cũng là dựa theo giai đoạn trưởng thành, cần ngoại giới đại lượng tài nguyên, cùng với tự thân đối Thần pháp lý giải, đối thể chất tăng lên yêu cầu cũng cực cao. 』
+Thiên Can Thập Pháp diễn sinh tất cả, lại có Thiên Can vũ trụ nhiều hành tinh nghiên cứu các loại pháp môn, từ từ thu được thích hợp nhất trưởng thành sức mạnh.
+Bất luận là thể chất vẫn là thần thức, đối tự thân tiêu hao đều cực nhỏ, có thể tự chủ lựa chọn tiến hóa hay không, có thể nói tối thượng cấp thiên phú.
+Những kia vô pháp tự do khống chế mạnh mẽ thiên phú ngược lại nghiền ép kí chủ, Vân Dạ gặp quá nhiều rồi.
+Những thiên phú này sinh ra không phải là không có đạo lý, nhưng Vân Dạ không cần.
+Hắn có đầy đủ lực chưởng khống tự mình khống chế, gặp phải nguy hiểm một cách tự nhiên sẽ mở ra phong ấn, không cần thể chất cùng thiên phú tự chủ trương.
