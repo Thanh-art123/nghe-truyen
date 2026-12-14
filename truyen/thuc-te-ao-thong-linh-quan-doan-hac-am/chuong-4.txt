@@ -1,0 +1,181 @@
+Chương 4: Nhiệm vụ đầu tiên
+
+Chương 4; Nhiệm vụ đầu tiên
+
+"Ông nói 'hầu hết' Di Sản S đã bị phát hiện, nghĩa là vẫn còn đúng không?" Hoàng Lâm cười.
+
+"Đúng, nhưng tìm được bọn nó không dễ."
+
+Sau khi cảm ơn, Hoàng Lâm định bước vào cổng dịch chuyển thì Harold đột nhiên nói thêm
+
+"À quên, tôi là AI quản lý game. Nếu phát hiện bug, hay có câu hỏi quan trọng, cứ gọi tên tôi."
+
+"Chết cha! Quên hỏi xuất hiện ở đâu rồi!" Hoàng Lâm tự trách khi bước qua cổng. "Thôi kệ, mong đừng rớt vào ổ quái nào đó."
+
+Khi mở mắt ra, hắn thấy mình trong một thị trấn vắng tanh. 
+
+Trên người chỉ có quần len nâu, áo sơ mi trắng, đồ cơ bản nhất game.
+
+"Mở bảng trạng thái!"
+
+Cấp độ; 1
+
+Máu; 100
+
+Ma lực; Không có
+
+Thể lực; 100
+
+Phẫn nộ/Tập trung; Không có
+
+Thông minh; 10 Trí tuệ; 10
+
+Khéo léo; 10 Nhanh nhẹn; 10
+
+Sức sống; 1 Sức mạnh; 10
+
+Kháng phép; 0 Phòng thủ; 0
+
+Hồi máu; 0.1/giây Hồi ma lực; Không có
+
+Hồi thể lực; 10/giây Hồi phẫn nộ/Tập trung; [Không có]
+
+Danh hiệu
+
+"Cũng tạm được.. À, ‘Phẫn nộ’ với ‘Tập trung’ chắc liên quan tới lớp, phải mở khóa lớp mới dùng được."
+
+Nếu hắn nhớ không lộn thì… ‘Trí tuệ’ liên quan đến ma lực, còn ‘Thông minh’ thì ảnh hưởng đến sát thương ma thuật.
+
+Người nào có nhiều ‘Trí tuệ’ thì sẽ có nhiều ma lực hơn, còn người có ‘thông minh’ cao thì đòn phép sẽ mạnh hơn.
+
+‘Sức mạnh’ thì liên quan đến mức độ tấn công bằng vũ khí. Mỗi loại vũ khí đều có chỉ số sát thương cố định, nếu ‘Sức mạnh’ càng cao, thì sát thương có thể vượt giới hạn đó.
+
+‘Sức Sống’ liên quan đến thanh máu, mỗi 1 điểm Sức Sống sẽ tăng 10 HP.
+
+Còn ‘Thể lực’ thì gần như là chỉ số thiết yếu cho mọi lớp. 
+
+Nó ảnh hưởng đến khả năng di chuyển và tốc độ ra đòn.
+
+Dí dụ; Đạo tặc cần ‘Thể lực’ cao để tung combo tấn công liên tục, vì mỗi đòn đánh vật lý đều tiêu tốn một phần ‘Thể lực’. Nói cách khác, càng nhiều ‘thể lực’ thì càng đánh, chạy né được nhiều lần hơn.
+
+Tiếp đến là ‘Phòng thủ’ vật lý và ‘Kháng phép’ hai chỉ số giúp giảm phần trăm sát thương nhận phải.
+
+Nếu hắn nhớ không lộn thì; một đòn tấn công gây một ngàn sát thương, nếu trúng vào nhân vật có một trăm điểm phòng thủ, thì chỉ còn nhận chín trăm sát thương.
+
+Kháng phép cũng hoạt động tương tự với sát thương phép thuật.
+
+Thiệt ra thì… cũng khá đơn giản đấy chứ.
+
+Hồi thể lực, máu, phẫn nộ, tập trung, ma lực là các chỉ số phục hồi, liên quan đến tốc độ khôi phục của các chỉ số tương ứng.
+
+Người chơi nào có chỉ số hồi phục cao, thì sẽ hồi máu nhanh hơn sau khi bị thương. Thậm chí, khi đang chiến đấu, nhân vật vẫn có thể tự hồi thanh máu.
+
+Trang bị có chỉ số hồi phục cao có thể giúp kéo dài thời gian sống sót trong trận chiến.
+
+Hoàng Lâm quyết định; "Phải kiếm đồ mới được, mà muốn có đồ thì phải làm nhiệm vụ! Đi tìm nhiệm vụ tân thủ thôi!" 
+
+Hắn hăm hở tiến về phía NPC có dấu chấm than trên đầu, nhưng trước tiên phải xác định vị trí hiện tại đã.
+
+Hoàng Lâm bắt đầu quan sát kỹ hơn. 
+
+Thị trấn Hollowrest nơi hắn đứng, mang không khí u tối với kiến trúc trung cổ. 
+
+Giao diện game hiện lên ở góc mắt, chỉ cần tập trung là thấy đủ loại biểu tượng hiện ra. 
+
+Bản đồ.
+
+Điều đầu tiên khiến hắn tò mò, chính là mình đang ở đâu.
+
+Nhìn bản đồ từ góc nhìn thứ ba, Hoàng Lâm hiểu ra rằng mình đang ở vùng rìa của vương quốc phía Đông, nhưng không phải khu dân cư đông đúc.
+
+Thị trấn hoặc thành phố nhỏ nơi hắn đang đứng có tên là Hollowrest.
+
+Một thị trấn cổ và nhỏ bé, đến mức bản đồ còn hiển thị luôn cả dân số; khoảng 300 người, chưa tính người chơi.
+
+Dù vậy, điều kỳ lạ là không có bóng dáng người chơi nào khác xung quanh.
+
+Hoàng Lâm nghĩ rằng, có thể thị trấn này quá xa trung tâm, nên không có nhiều người muốn mạo hiểm đến đây, hoặc cũng có thể nơi này không có gì thú vị, nên mọi người đều bỏ qua
+
+Sau khi xác định vị trí, hắn phóng to bản đồ, tập trung quan sát kỹ khu vực thị trấn nơi mình đang đứng.
+
+"Lạ thiệt, sao không thấy người chơi nào vậy?" Hoàng Lâm nghĩ trong bụng. 
+
+Sau khi xem kỹ bản đồ, ba địa điểm nổi bật hiện ra; Cổng dịch chuyển, nhà thờ, trung tâm huấn luyện.
+
+Cổng dịch chuyển là nơi giúp người chơi dịch chuyển giữa các thành phố, để không mất thời gian di chuyển thủ công.
+
+Nhà thờ là nơi người chơi có thể, nhận lớp chức nghiệp cơ bản nhất và dễ lấy nhất; Hiệp sĩ.
+
+Còn trung tâm huấn luyện là nơi để rèn luyện kỹ năng cơ bản mà mọi lớp đều có.
+
+“Giờ mình bắt đầu bằng nhiệm vụ thu thập nguyên liệu, hay đến nhà thờ, để khởi động chuỗi nhiệm vụ hiệp sĩ?” Hoàng Lâm tự hỏi.
+
+“Thôi thì cứ bắt đầu ở trung tâm huấn luyện trước đã. Ít nhất mình cũng có thể, nhận vũ khí cơ bản và khiên, bắt đầu tập luyện.Nếu mình nhớ đúng thì, phải đạt cấp 10 mới có thể bắt đầu chuỗi nhiệm vụ cơ bản của Hiệp sĩ.”
+
+Hoàng Lâm bỏ qua NPC có dấu hỏi vàng, thẳng tiến đến đích.
+
+Khi đến nơi, hắn thấy nhiều NPC đang luyện tập các chiêu thức khác nhau, đánh vào bù nhìn.
+
+Một gã đàn ông cao lớn, cơ bắp cuồn cuộn, đang dựa người vào cây cột, ánh mắt dõi theo đám NPC.
+
+Trên đầu gã có dấu hỏi vàng, chắc chắn là huấn luyện viên.
+
+“Chào ông.” Hoàng Lâm lên tiếng.
+
+Gã đàn ông thô ráp liếc nhìn Hoàng Lâm, ánh mắt dò xét rồi nói
+
+“Ồ, ma mới hả? Cậu là một nhà mạo hiểm à? Tôi thấy nhiều người như cậu rồi. Nói thiệt thì tôi rất ghen tỵ với khả năng hồi sinh, sau khi chết của các cậu đó. Nhưng đừng có tưởng vậy là bất tử nhé. À mà..chắc cậu định đến đây, để học kỹ năng cơ bản và luyện tập phải không?”
+
+Hoàng Lâm hơi ngạc nhiên, không phải vì lời nói, mà là biểu cảm của người đàn ông này.
+
+Dù chỉ là một nhân vật ảo, nhưng ông ta thể hiện rõ sự tiếc nuối, ganh tị, thậm chí còn có sự từng trải khi đưa lời khuyên.
+
+Đây là lần đầu Hoàng Lâm thấy một nhân vật hư cấu, mà lại hiển lộ cảm xúc chân thực đến vậy.
+
+Có lẽ đó là lý do khiến mọi người mê mẩn trò chơi này.
+
+“À dạ, tôi muốn học một số kỹ năng cơ bản. Nhiều người nói là, nó sẽ rất hữu ích để luyện cấp sau này.
+
+Ông có thể giúp tôi chứ?”
+
+Gã đàn ông gật gù.
+
+"Được thôi, nhưng trước hết.." Gã NPC vỗ bụng đói; "Tôi canh lũ học trò mấy tiếng đồng hồ rồi. Cầm cái này qua tiệm bánh, vợ tôi làm ở đó. Mang phần cơm trưa quên mang theo tới đây."
+
+[Nhận nhiệm vụ; Mang đồ ăn cho huấn luyện viên | Thưởng; 200 điểm kinh nghiệm]
+
+Đi tới chỗ tiệm bánh, mang cơm trưa tới cho huấn luyện viên Theron.
+
+Mang bữa trưa cho huấn luyện viên Theron. Dễ ẹc, thằng ngu cũng làm được.
+
+Độ khó nhiệm vụ; Không
+
+Hoàng Lâm nheo mắt trước thông báo vô duyên của thông báo, nhưng hắn không nói gì.
+
+Hắn cầm lấy một con dấu nhỏ có khắc tên Theron, đi đến nơi cần đến. 
+
+Một địa điểm mới hiện lên trên bản đồ, hắn biết đó chính là tiệm bánh.
+
+Chỉ mất vài phút để đến nơi. 
+
+Khi tới nơi, có một người phụ nữ có dấu chấm than trên đầu, cô ta là chủ tiệm bánh.
+
+“Ông Theron nhờ tôi mang đồ ăn cho ổng,” Hoàng Lâm nói, lấy tờ giấy ra.
+
+“Ồ, ổng lại quên mang theo bữa trưa rồi… đây, cậu đưa tới cho ổng khi còn nóng nha.”
+
+Cập nhật nhiệm vụ.
+
+Mang thức ăn về cho huấn luyện viên Theron.
+
+Bạn có thời gian giới hạn 3 phút, nếu không thức ăn sẽ nguội, nhiệm vụ sẽ thất bại.
+
+Bạn định làm hư chuyện này hả?
+
+‘Lại nữa… mấy cái thông báo vô duyên này…’
+
+Hoàng Lâm nhận lấy phần thức ăn, nó ngay lập tức được bỏ vào kho đồ của hắn. 
+
+Đó là một cái túi nhỏ với dòng chữ; Đồ ăn nóng
+
+Ngắn gọn, đơn giản.

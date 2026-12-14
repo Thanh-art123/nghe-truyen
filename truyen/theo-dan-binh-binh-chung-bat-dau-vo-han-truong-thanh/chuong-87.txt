@@ -1,0 +1,74 @@
+Chương 87:: Chuyển sinh, theo nông dân bắt đầu. . .
+
+"Hệ thống nhắc nhở, đo lường đến "Dự bị kỵ binh thân phận bài" phải chăng đem ban đầu thân phận "Nông dân" thay thế thành "Dự bị kỵ binh" ?"
+"Không không không. . ." Vốn là không tốt làm ruộng, lại đem nông dân thân phận mất đi, kia liền thật trời sập bắt đầu!
+Mở mắt, chim hót hoa nở, một mảnh sinh cơ bừng bừng cảnh tượng, xem ra, đây chính là « nông trường trấn nhỏ ».
+Thần Ngọc Cực giật giật tay chân, liếc nhìn chung quanh, lúc này hắn đang đứng tại trong một cái viện, phía sau là một tòa đơn sơ phòng nhỏ, trước người, là một đầu đường nhỏ đem cỏ dại chia tả hữu hai bộ phận, vây vây, bị một vòng giản dị hàng rào gỗ vây lại, xem ra, đây chính là hắn tại cái này treo máy trụ sở.
+Thần Ngọc Cực lại hướng bên cạnh nhìn lại, tả hữu cách cái xa năm, sáu mét, đồng dạng là mang theo tiểu viện tử nhà gỗ nhỏ.
+Thần Ngọc Cực thô sơ giản lược nhìn xuống cảnh vật chung quanh, phát hiện chính mình không có gì nguy hiểm về sau, trầm xuống tâm, bắt đầu xem xét xuất hiện trong đầu tin tức.
+"Trồng trọt thực vật có thể đạt được kinh nghiệm."
+"Thu hoạch được ' "Trồng trọt giải thi đấu" quán quân' có thể đạt được thắng lợi cuối cùng nhất."
+"Cái khác tự động thăm dò."
+"Trước mắt người chơi; 4."
+Treo máy cho tin tức còn là như vậy đơn sơ, chung quanh phòng nhỏ hẳn là người chơi khác.
+Tiếp lấy, Thần Ngọc Cực lại xem xét lên nông dân thân phận cho một chút cơ sở trồng trọt tri thức.
+"Thực vật sinh trưởng chia làm; Chồi mầm, mầm non, trưởng thành, thành thục, khô héo."
+"Trồng trọt chỉ cần gieo hạt, tưới nước, bón phân, nhổ cỏ, bắt trùng, cuối cùng thu hoạch để vào giỏ. . ."
+Tin tức này cùng Thần Ngọc Cực nghĩ có chút không giống, cũng chưa từng xuất hiện làm ruộng cụ thể kinh nghiệm, chỉ là thô sơ giản lược giới thiệu xuống nên làm như thế nào.
+"Xem ra có thể hay không chuyện lặt vặt còn là phải dựa vào chính mình a ~" Thần Ngọc Cực lắc đầu, mở ra mới giao diện thuộc tính
+"【 tính danh 】; Thần Ngọc Cực
+【 tên 】; Nông dân
+【 đẳng cấp 】; Cấp 0 / cấp 10
+【 kinh nghiệm 】; 0/10
+【 trận doanh 】; Nông trường trấn nhỏ
+【 tinh lực 】; 100/100(mỗi 10 phút khôi phục 1 điểm)(mỗi cấp tăng lên 10 điểm)
+【 HP 】; 10/10(mỗi cấp tăng lên 4 điểm)
+【 tốc độ 】; 1(mỗi cấp tăng lên 1 điểm)
+【 trang bị 】; Phổ thông cuốc
+【 thiên phú 】; "Cấp 4 hồ kinh nghiệm" ; Đã tồn trữ 20/6000.
+"Phó bản chế tác "
+【 từ điều 】; Điểm Kim, cự lực, tầm bảo
+【 kỹ năng 】
+"Khai khẩn (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 10 tinh lực / cách, khai khẩn ruộng đồng, ảnh hưởng thổ địa độ phì cùng thực vật sinh trưởng trạng thái.
+"Gieo hạt (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 2 tinh lực / cách, gieo hạt hạt giống, ảnh hưởng hạt giống sinh trưởng tình trạng.
+"Tưới nước (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 5 tinh lực / cách, cho thổ địa tưới nước, giải trừ thổ địa khô hạn trạng thái, ảnh hưởng thổ địa khô hạn tỉ lệ.
+"Bón phân (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 5 tinh lực / cách, đề cao thổ địa độ phì, rút ngắn thực vật sinh trưởng thời gian, ảnh hưởng thực vật trưởng thành.
+"Nhổ cỏ (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 10 tinh lực / cách, trừ bỏ cỏ dại, ảnh hưởng thổ địa mọc cỏ tỉ lệ.
+"Bắt trùng (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 10 tinh lực / cách, giải quyết côn trùng có hại, ảnh hưởng sâu bệnh tỉ lệ.
+"Thu hoạch (cấp 1, độ thuần thục 0/100)" ; Tiêu hao 5 tinh lực / cách, thu hoạch thực vật, ảnh hưởng cuối cùng thu hoạch.
+【 nói rõ 】; Một tên sắp bước vào làm ruộng sự nghiệp vĩ đại mới tinh nông dân."
+Ngay tại Thần Ngọc Cực nghiêm túc tra xét thuộc tính thời điểm, nơi xa tiểu viện truyền đến người chơi khác tiếng cười to.
+"Ha ha, làm ruộng tranh tài? Ta theo nhỏ làm việc nhà nông làm đến lớn, đây không phải dễ dàng!"
+"Xảo, ta đại học vừa vặn học cái này, nhìn ta dùng hiện đại tri thức treo lên đánh những thổ dân này."
+"Anh anh anh, cầu hai vị tiểu ca ca mang mang!" Một cái khác người chơi nghe nói, vội vàng anh anh anh.
+Toàn thân run lên, Thần Ngọc Cực cảm giác chính mình nổi da gà tất cả đứng lên, không nghĩ tới vị cuối cùng còn là cái người chơi nữ.
+Ba người đều lên tiếng, hắn cũng không muốn làm cái trường hợp đặc biệt, tranh thủ thời gian đến câu
+"Đại lão NB!"
+"Ha ha ha, dễ nói dễ nói. . . Đúng rồi, tiểu tỷ tỷ là nơi nào người a?"
+. . .
+Hô xong, Thần Ngọc Cực cũng không thèm để ý bọn hắn đang nói chuyện gì, đem còn lại thuộc tính sau khi xem xong, hắn tạm thời không thăng cấp, chờ tinh lực hao hết sạch lại nói.
+Bất quá Thần Ngọc Cực có chút không nghĩ tới, cái này treo máy nông dân thế mà không có lực công kích thuộc tính này?
+Nghĩ mãi mà không rõ liền tạm thời ném đến một bên, Thần Ngọc Cực theo trong ba lô lấy ra cuốc, đi tới 2 khối đất đai hoang phế trước, hơi chọn xuống, tìm tới một mảnh xem ra hoang phế không có lâu như vậy khu vực, sau đó giơ lên cuốc, bắt đầu vung ra thế giới mới nông dân sinh hoạt đệ nhất cuốc.
+"Khai khẩn "
+Theo Thần Ngọc Cực cuốc rơi xuống, một tầng lục quang nhàn nhạt xuất hiện tại cuốc tiếp xúc trên mặt đất, tiếp lấy thần kỳ một màn phát sinh ở trước mắt Thần Ngọc Cực.
+Lục quang phảng phất có ý thức, bao trùm một khối 25×25 tả hữu khu vực, đem phía trên một ít cỏ dại sờ soạng.
+"Thần kỳ, không hổ là làm ruộng treo máy, chính là không giống!"
+Thần Ngọc Cực nói thầm một tiếng, tiếp lấy lần nữa giơ lên cuốc, hướng mảnh này thổ ô vuông đào đi, lục quang xuất hiện lần nữa, đem phương này hình khu vực bùn đất lật lên một tầng.
+Đè xuống thần trong lòng kỳ cảm giác, Thần Ngọc Cực không ngừng lại một cuốc, lần này, theo lục quang xuất hiện, mảnh này hình vuông thổ cách bùn đất lật lên càng sâu.
+Tiếp lấy, cái này cách 25×25 bùn đất liền xuất hiện một tầng bạch quang nhàn nhạt, sau đó hiện ra thuộc tính? !
+"Hệ thống nhắc nhở, tiêu hao 10 tinh lực, thành công khai khẩn ra 1 cách thổ địa, "Khai khẩn" độ thuần thục tăng lên 1 điểm."
+"Phổ thông thổ địa (1 cách); Độ phì; Phổ thông, có thể gieo trồng."
+Thần Ngọc Cực có chút hiếu kỳ ngồi xuống, vươn tay nhéo nhéo bùn đất, còn rất xốp.
+Cứ như vậy, Thần Ngọc Cực tốn chút thời gian, khai khẩn ra hai ô vuông tiêu chuẩn thổ địa.
+Nhìn thấy tinh lực không phải đủ số, Thần Ngọc Cực thở dài một hơi hạng này kém chút liền phế~
+Thổ địa có, Thần Ngọc Cực lại ở chung quanh cùng trong phòng tìm kiếm một phen, đáng tiếc không thấy một viên hạt giống.
+Không có hạt giống, Thần Ngọc Cực đành phải đem cuốc thu hồi, rời đi tiểu viện tử, suy nghĩ một chút, hắn đứng tại cửa sân, hướng đối với vị kia chuyên nghiệp đại ca hô nói
+"Đại lão đại lão, có hạt giống không, mượn điểm a."
+Chính chấn kinh tại cái này không khoa học khai khẩn phương thức trẻ tuổi sinh viên, nghe tới thanh âm lấy lại tinh thần, nâng đỡ không tồn tại kính mắt, có chút không xác định trả lời
+"Không biết, hẳn là có đi, ta nhìn chung quanh nơi này hoa cỏ hẳn là có a?"
+"Có a. . ." Thần Ngọc Cực gãi gãi đầu, có chút ngu ngơ quay đầu liếc nhìn trong viện hai khối trên đất hoang thực vật, liếc nhìn lại, biểu hiện tất cả đều là cỏ dại, mặc dù lúc trước hắn xem sớm qua.
+"Ngươi đây liền không hiểu, " chuyên nghiệp sinh viên thấy Thần Ngọc Cực phản ứng, vì hiển lộ rõ ràng chính mình tính chuyên nghiệp, tiếp tục mở miệng, "Cỏ dại cũng là tương đối, trồng trọt cỏ dại còn gọi cỏ dại a, liền xem như cỏ dại, trải qua bồi dưỡng, cũng là có thể tạo được tác dụng. . ."
+Nghe đối phương bắt đầu thao thao bất tuyệt lời nói, Thần Ngọc Cực vội vàng mở miệng
+"Đại lão NB! Đáng tiếc ta không có cái năng lực kia, còn là đi chung quanh đi dạo đi."
+Nói xong, Thần Ngọc Cực đem cửa sân đóng lại, thuận đường đất, hướng phương xa đi đến.
+Tốn hao một chút thời gian, Thần Ngọc Cực thuận con đường, vừa đi vừa nghỉ, đi tới trấn nhỏ cửa vào.

@@ -1,0 +1,189 @@
+Chương 28: Bài hình xác suất
+
+Chương 28; Bài hình xác suất
+
+Uông Dũng Tân hơi hơi dừng một chút, tiếp tục nói
+
+“Trong thế giới này, hộ chiếu thời gian chính là sinh mệnh.
+
+“Định lượng sinh mệnh giá trị đi kiếm hộ chiếu thời gian, chính là tại lấy mạng đổi mạng.
+
+“Đến mức loại này trao đổi đến cùng phải chăng có lời, còn phải cân nhắc cụ thể phong hiểm, ích lợi cùng xác suất.
+
+“Đương nhiên, nơi này lại muốn nâng lên trò chơi này khác một cái bẫy, cái kia chính là ‘thẻ đánh bạc hối đoái cơ’.
+
+“Người chơi ngay từ đầu liền bị ném tới cùng thẻ đánh bạc hối đoái cơ đánh cược bên trong, đồng thời quy tắc bên trong thanh thanh sở sở bàn giao, đây là một trận không công bằng đánh cược.
+
+“Thẻ đánh bạc hối đoái cơ có thể ngoài định mức sờ một trương bài, từ bốn tờ bài bên trong tuyển ra ba tấm tạo thành hàng hiệu nhất hình. Hơn nữa vĩnh viễn là nhà cái, vĩnh viễn trước thêm chú.
+
+“Nói chung, trước thêm chú sẽ khá bị động, nhưng bởi vì thẻ đánh bạc hối đoái cơ có thể nhiều sờ một trương bài, mặt bài thiên nhiên liền tương đối lớn, cái này ngược lại sẽ gia tăng chúng ta cùng chú mở bài chi phí. Phàm là mong muốn mở bài, liền phải tiếp nhận ngoài định mức 500 thẻ đánh bạc tổn thất.
+
+“Đa số người chơi vào tay chơi hai ván, trên cơ bản là toàn thua.
+
+“Hoặc là không dám cùng chú liền vứt bỏ bài, hoặc là cùng chú còn thua, tiếp nhận tổn thất lớn hơn.
+
+“Nghiêm trọng phụ phản hồi nhường đa số người chuyện đương nhiên cho rằng, cùng thẻ đánh bạc hối đoái cơ chơi không có bất kỳ cái gì phần thắng, thuần túy là đang lãng phí thẻ đánh bạc.
+
+“Đây mới là trong trò chơi lớn nhất tin tức hàng rào.
+
+“Cái này hàng rào, thậm chí đem Thái Chí Viễn cùng Tào cảnh quan thông minh như vậy người đều ngăn khuất bên ngoài.”
+
+Phó Thần trầm tư một lát gật đầu; “Đúng vậy, chúng ta bốn người người hết thảy cùng thẻ đánh bạc hối đoái cơ cược hai mươi bốn cục.
+
+“Vừa mới bắt đầu mấy cục, toàn thua.
+
+“Thẻ đánh bạc hối đoái cơ cơ hồ có một nửa xác suất đều có thể cầm tới từng cặp, cho dù lấy không được từng cặp, cũng tất nhiên cầm tới J trở lên không chính hiệu.
+
+“Về sau ta liền từ bỏ, không nhìn bài liền trực tiếp vứt bỏ, dù sao nhìn bài cũng còn phải lại hoa 500 thẻ đánh bạc.”
+
+Hắn nhìn một chút Thái Chí Viễn; “Bất quá, chúng ta lúc ấy cũng là thảo luận qua tương quan xác suất, Thái Chí Viễn còn thô sơ giản lược tính toán một chút.
+
+“Nhưng bất luận là tính toán ra xác suất, vẫn là trong trò chơi cảm nhận được xác suất, tỷ số thắng đều rất thấp.”
+
+Xem như lập trình viên, Thái Chí Viễn là tinh thông nhất xác suất.
+
+Mà tương tự loại này bài poker trò chơi, lại là cùng xác suất mạnh tương quan.
+
+Bởi vì mỗi một loại bài hình xác suất, đều có thể bị chính xác tính toán ra đến, mà hai loại bài hình ở giữa xác suất chênh lệch, tự nhiên cũng quyết định tỷ số thắng.
+
+Nguyên bản có không ít người coi là, Thái Chí Viễn khẳng định sẽ là am hiểu nhất cái này trò chơi.
+
+Lại không nghĩ rằng biểu hiện của hắn ngược lại cũng không phải là đặc biệt chói sáng.
+
+Uông Dũng Tân loại này cũng không hiểu gì xác suất lão bản, còn có Lâm Tư Chi cái này học sinh khối văn, cũng là trở thành thứ 17 cộng đồng duy hai phát hiện thẻ đánh bạc hối đoái cơ lỗ thủng người.
+
+Thái Chí Viễn yên lặng thở dài; “Ta ngược lại thật ra tính toán một cái tương quan xác suất.
+
+“Nhưng tính đi tính lại, ngược lại lừa dối chính mình.”
+
+Uông Dũng Tân đề nghị; “Không bằng nhân cơ hội này đem tương quan xác suất hoàn toàn tính toán rõ ràng a, mặc dù trò chơi đã kết thúc, nhưng ít ra nhường đại gia bất luận thắng thua, đều rõ ràng.”
+
+Thái Chí Viễn gật đầu; “Tốt.”
+
+Hắn cầm qua giấy bút, nhanh chóng tính toán.
+
+Ban đầu tính toán còn không tính quá phức tạp, nhưng ở tính toán bốn tuyển ba xác suất biến hóa vấn đề lúc, lượng tính toán đột nhiên tăng lên.
+
+Thái Chí Viễn mặc dù tính được rất nhanh, nhưng cũng thôi được rồi mấy trương giấy, mới cho ra cuối cùng đáp án.
+
+“Không sai biệt lắm hẳn là không sai.”
+
+Thái Chí Viễn đem tràn ngập con số giấy, đưa cho Uông Dũng Tân.
+
+Uông Dũng Tân từ đầu tới đuôi nhìn một lần, trên mặt thỉnh thoảng xuất hiện tương đối vẻ mặt kinh ngạc.
+
+Sau đó, hắn nhìn về phía đám người; “Cho ta trước tỏ vẻ bí hiểm chút, đại gia cảm thấy cái này trò chơi này bên trong, dạng gì mặt bài đã làm cho hạ trọng chú?”
+
+Đám người nhìn nhau, nhao nhao suy đoán.
+
+“Thuận Tử a? Thuận Tử xem như không lớn không nhỏ bài hình.”
+
+“Cũng không đến mức, Thuận Tử bản thân đã là rất thấp xác suất bài hình đi? Ta cảm thấy từng cặp liền có thể.”
+
+“Đối 10 trở lên? Hẳn là không sai biệt lắm.”
+
+“Chờ chút, trước làm rõ ràng cái gì gọi là ‘hạ trọng chú’? Nếu như đem còn thừa thẻ đánh bạc toàn áp lời nói, ngươi dám cược một cái từng cặp liền được toàn trường? Ta cảm thấy ít nhất phải cùng hoa.”
+
+Rất hiển nhiên, cho dù dưới loại tình huống này, đại gia cũng như cũ không cách nào đạt thành nhất trí ý kiến.
+
+Bởi vì mỗi cá nhân đối với nguy hiểm năng lực chịu đựng khác biệt, đối với các loại bài hình xác suất dự đoán khác biệt, hai cái nhân tố điệp gia lên, làm ra quyết định tự nhiên cũng là một trời một vực.
+
+Uông Dũng Tân đưa ra đáp án; “52 lá bài bên trong mặc cho lấy ba tấm, sắp xếp tổ hợp hết thảy có 22100 loại.
+
+“Trong đó báo có 52 loại, xác suất là 0.24%.
+
+“Cùng hoa thuận có 48 loại, xác suất là 0.22%.
+
+“Cùng hoa có 1096 loại, xác suất là 4.96%.
+
+“Thuận Tử có 720 loại, xác suất là 3.26%.
+
+“Từng cặp có 3744 loại, xác suất là 16.94%.
+
+“Không chính hiệu là 16440 loại, xác suất là 74.39%.”
+
+Lời vừa nói ra, tất cả mọi người vô cùng kinh ngạc.
+
+“A? Từng cặp xác suất chỉ có 17%?”
+
+“Cùng hoa thuận xác suất so báo thấp? Thuận Tử xác suất so cùng hoa thấp?”
+
+“Không chính hiệu xác suất là 74.39% a? Đây chẳng phải là nói, phàm là cầm tới một cái từng cặp, cho dù là nhỏ nhất từng cặp, đơn đấu lời nói cũng có gần 75% tỷ số thắng?”
+
+Rất hiển nhiên, cái này xác suất tới một mức độ nào đó hoàn toàn lật đổ thường quy nhận biết.
+
+Mỗi người đều biết không chính hiệu là nhỏ nhất, Thuận Tử tới báo là hàng hiệu, nhưng cụ thể tỷ số thắng là nhiều ít? Lại có rất ít người thật tính qua.
+
+Đa số người dự đoán, không chính hiệu tỷ số thắng khả năng cũng liền 50% tả hữu, thậm chí từng cặp tỷ số thắng đều không nhất định có thể tới 60%.
+
+Nhưng trên thực tế lại là, nhỏ nhất từng cặp tỷ số thắng cũng cao đến 75% mà từ Thuận Tử bắt đầu tỷ số thắng càng là cao đến 90% trở lên.
+
+Uông Dũng Tân tiếp tục nói; “Đại gia cảm thấy thẻ đánh bạc hối đoái cơ lại nhiều rút một trương bài, bốn tuyển ba tổ thành bài hình về sau, tỷ số thắng là nhiều ít?
+
+“Tính toán, ta liền không bán cái nút, nói thẳng kết quả a.
+
+“Báo xác suất là 1.02% tăng lên 325%.
+
+“Cùng hoa thuận xác suất là 0. 78% tăng lên 255%.
+
+“Cùng hoa xác suất là 9.84% tăng lên 98%.
+
+“Thuận Tử xác suất là 7. 15% tăng lên 119%.
+
+“Từng cặp xác suất là 27.61% tăng lên 63%.
+
+“Không chính hiệu xác suất là 53.60% thấp xuống 28%.
+
+“Nhiều rút một trương bài ưu thế xác thực rất lớn, cho dù song phương đều là không chính hiệu, thẻ đánh bạc hối đoái cơ cũng tỉ lệ lớn có thể ưu hóa ra một trương càng lớn không chính hiệu.
+
+“Cho nên tại thực tế cùng thẻ đánh bạc hối đoái cơ đánh cược quá trình bên trong, thua, đúng là tỉ lệ lớn sự kiện.”
+
+Thái Chí Viễn gật đầu; “Đúng vậy, ta ở trong game chỉ tính đến một bước này, liền không có lại đi cùng thẻ đánh bạc hối đoái cơ đánh cược.
+
+“Nhưng là, nếu như biết ‘thẻ đánh bạc hối đoái cơ’ sẽ không bỏ bài điểm này, sách lược liền thay đổi hoàn toàn.
+
+“Mặc dù tỷ số thắng nhìn rất thấp, nhưng ở đối cục bên trong, chúng ta một khi cầm tới tương đối lớn bài hình, liền có thể thông qua không ngừng thêm chú đến thu hoạch được gấp bội hồi báo.
+
+“Giả thiết chúng ta lấy được K lớn từng cặp, như vậy, đối đầu thẻ đánh bạc hối đoái cơ thời điểm, thực tế sẽ có bảy thành trở lên tỷ số thắng.
+
+“Giả thiết chúng ta cầm tới cùng hoa, càng là sẽ có 87% trở lên tỷ số thắng.”
+
+Giang Hà nhíu mày; “Nhưng là, loại này bài hình rất khó cầm được tới a?”
+
+Uông Dũng Tân gật đầu; “Là rất khó cầm tới, nhưng là thẻ đánh bạc hối đoái cơ trên thực tế cung cấp rất nhiều lần cơ hội.
+
+“Mỗi rút 100ML huyết dịch, có thể cùng thẻ đánh bạc hối đoái cơ đánh cược 1 tới 20 cục. Nếu như rút 600ML huyết dịch lời nói, nhiều nhất có thể đánh cược 120 cục.
+
+“Cục này số kỳ thật đầy đủ cầm tới rất nhiều lần hàng hiệu, chỉ cần gặp phải một lần, kế hoạch của ngươi liền có cơ hội gấp bội một lần.
+
+“Không chỉ có như thế, nếu như có thể sớm nghĩ rõ ràng cái này một chút, còn có thể cầm tới nhỏ bài lúc liền lập tức vứt bỏ bài, mức độ lớn nhất rút ngắn trò chơi thời gian.
+
+Giang Hà suy nghĩ một lát, cau mày nói; “Nhưng xác suất nhiều khi là không giảng đạo lý, xác suất nhỏ sự kiện cũng không phải hoàn toàn sẽ không phát sinh.
+
+“Vạn nhất gặp phải oan gia bài lời nói, không phải là sẽ mất cả chì lẫn chài sao?”
+
+Uông Dũng Tân xem thường lắc đầu; “Ngươi không thể nghĩ như vậy đi!
+
+“Nếu như vĩnh viễn lo lắng xác suất nhỏ sự kiện xảy ra, vậy thì cái gì bài đều vứt bỏ, còn thế nào kiếm tiền?
+
+“Ngoài ra, cùng thẻ đánh bạc hối đoái cơ đánh cược, còn có một chút chỗ tốt chính là chỉ cần ngươi lựa chọn cùng chú, liền tùy thời có thể mở bài. Không giống cùng người chơi đánh cược, nếu như hai người thay phiên thêm chú, liền vĩnh viễn không có cách nào mở bài.
+
+“Cho nên, chính mình thiết lập dừng tổn hại giới hạn, căn cứ tỷ số thắng thời gian thực điều chỉnh áp chú thẻ đánh bạc lượng.
+
+“Liền cùng làm ăn như thế, đây là đơn giản ‘phong hiểm khống chế’ vấn đề.”
+
+Đám người rơi vào trầm mặc, hiển nhiên, những tin tức này lượng cần thật tốt tiêu hóa một phen.
+
+Phó Thần nhìn xem trên màn hình lớn kỹ càng quy tắc, lần nữa cảm khái.
+
+Trò chơi này nhìn không tính quá phức tạp, nhưng cẩn thận phá giải dưới tình huống, lại có vượt quá tưởng tượng chi tiết lượng.
+
+“Tốt a, cho tới bây giờ, chúng ta nên tính là hoàn toàn đem trò chơi này cho phá giải rõ ràng a.
+
+“Như vậy….…. Đại gia cảm thấy trò chơi này thật đưa đến sàng chọn tác dụng sao? Nói một cách khác, đại gia cảm thấy loại này đối hộ chiếu thời gian phân phối phương thức, hợp lý sao? Công bằng sao?”
+
+Đinh Văn Cường như cũ mặt đen lên; “Không công bằng.”
+
+Những người khác thì là tiếp tục giữ yên lặng.
+
+Sau một lát, Lý Nhân Thục thận trọng nói; “Ta cho rằng, không công bằng, nhưng là hợp lý.”

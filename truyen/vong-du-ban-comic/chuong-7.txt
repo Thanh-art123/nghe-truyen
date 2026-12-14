@@ -1,0 +1,223 @@
+Chương 07: Ta muốn tạo Transformers
+
+Thời gian từng ngày trôi qua, hơn một tháng thời gian thoáng một cái đã qua.
+
+ 
+
+ Ròng rã hơn một tháng thời gian, Lý Tư cơ bản không có hạ tuyến qua, cơ bản duy trì lấy ba điểm trên một đường thẳng thời gian.
+
+ 
+
+ Phòng học —— thư viện —— trong nhà, ngày qua ngày chưa hề gián đoạn.
+
+ 
+
+ Nắm chọn môn học khóa phúc, nguyên bản bất mãn bốn tiết chương trình học đều được an bài tràn đầy, ngay cả thứ bảy chủ nhật đều là như thế, nhiệm vụ hàng ngày biến thành cố định mỗi ngày hai trăm điểm thông dụng kinh nghiệm.
+
+ 
+
+ Hai trăm điểm thông dụng kinh nghiệm mang tới là gần ba giờ rưỡi cường hóa thời gian học tập, những thời giờ này Lý Tư một chút cũng không có lãng phí, toàn bộ bên trong thành khoa học kỹ thuật cao trung trong Đồ Thư Quán hắn cảm thấy hứng thú thư tịch cơ bản bị học toàn bộ.
+
+ 
+
+ Như thế cố gắng học tập mang tới thành quả là phong phú.
+
+ 
+
+ —— —— học thức cột —— ——
+
+ 
+
+ Cơ giới học thức LV4(4780/10000)
+
+ 
+
+ Sinh hóa học thức LV2; (300/1000)
+
+ 
+
+ Mạng lưới học thức LV3; (180/5000)
+
+ 
+
+ Nguồn năng lượng động lực học thức LV2; (850/1000)
+
+ 
+
+ Vật lý học thức LV2(650/1000)
+
+ 
+
+ Vật liệu học thức LV1(470/500)
+
+ 
+
+ Ngữ ngôn học thức LV2; (380/1000)
+
+ 
+
+ Toán học học thức LV2; (530/1000)
+
+ 
+
+ —— —— —— —— —— ——
+
+ 
+
+ Thường gặp bát đại học thức toàn bộ mở ra.
+
+ 
+
+ Đọc thư tịch định hướng kinh nghiệm, tăng thêm gần nửa tháng tính gộp lại thông dụng kinh nghiệm cơ hồ đều thêm tại cơ giới học thức phía trên, trực tiếp để cơ giới học thức nhảy lên đến LV4, tăng phúc trở nên càng khủng bố hơn đồng thời cũng phụ trợ hắn tích lũy thâm hậu máy móc công trình tri thức.
+
+ 
+
+ Học thức của hắn cũng vẫn không có rơi xuống, thời gian nhàn hạ đọc tăng thêm chương trình học mang tới định hướng kinh nghiệm đem đại đa số học thức đều thúc đẩy đến LV2, bị hắn xếp tại thứ hai ưu tiên tầng cấp mạng lưới học thức tại bỏ ra chút ít thông dụng kinh nghiệm sau càng là đạt đến LV3.
+
+ 
+
+ Mặc dù so sánh chủ công cơ giới học thức, những này cấp một cấp hai học thức còn tính là không nhỏ nhược điểm, nhưng là giai đoạn trước tới nói đã hoàn toàn đầy đủ sử dụng.
+
+ 
+
+ Dùng một câu không chút nào khoa trương tới nói, lúc này Lý Tư chính là một cái di động thư viện, đặc biệt là máy móc cùng mạng lưới phương diện, đi ra ngoài làm cái học viện phái giáo sư đều dư xài.
+
+ 
+
+ Bất quá cùng việc học lấy được phong phú thành quả so sánh, tình cảm phương diện chính là hiện ra phát triển trái ngược khuynh hướng.
+
+ 
+
+ Hơn một tháng thời gian bởi vì trầm mê học tập không thể tự kềm chế, hắn cùng Gwen giao tình từ đầu đến cuối bồi hồi tại bằng hữu bình thường trình độ, cũng liền gặp mặt chào hỏi, thư viện gặp thuận tiện trò chuyện hai câu.
+
+ 
+
+ Về phần còn lại đồng học, kia tức thì bị vung ra Java nước đi, ngoại trừ cùng Peter Parker chung đụng coi như không tệ bên ngoài, còn lại một tháng đến nay tán gẫu qua đôi câu chỉ đếm được trên đầu ngón tay, đơn giản so Peter Parker còn muốn trong suốt, nếu không phải mỗi ngày đúng hạn lên lớp, chỉ sợ trong lớp đều quên có hắn người như vậy .
+
+ 
+
+ Mà lại loại tình huống này, chỉ sợ còn phải một mực tiếp tục kéo dài.
+
+ 
+
+ Bởi vì tự nhận nội tình đã tích lũy đến không sai biệt lắm Lý Tư đã chuẩn bị triển khai hắn cái thứ nhất nghiên cứu phát minh hạng mục —— tạo Gundam, trán không đúng, là tạo Transformers.
+
+ 
+
+ Cái này nghe vào có chút ý nghĩ hão huyền, nhưng trên thực tế Lý Tư là suy nghĩ tỉ mỉ qua khả thi , muốn hắn tạo Iron Man loại kia cao tinh độ Marco bọc thép hắn chế, nhưng là một cái đối linh phối kiện độ chính xác yêu cầu không cao cỡ lớn người máy tuyệt đối không có vấn đề chút nào.
+
+ 
+
+ Đối với không có mở ra Toàn Chân giả lập hình thức người chơi tới nói, không có thu hoạch được nhà khoa học mô bản tự mang nghiên cứu phát minh kỹ năng liền không khả năng dung hợp bản vẽ, nhưng là đối với hắn mà nói nghiên cứu phát minh kỹ năng cũng không phải là không thể thiếu .
+
+ 
+
+ Toàn Chân giả lập hình thức phía dưới nghiên cứu phát minh kỹ năng chỉ là để hắn tiến vào một cái càng chuyên chú lại càng dễ chỉnh hợp tự thân sở học trạng thái, coi như thiếu khuyết kỹ năng này cũng bất quá là phiền toái một chút, hiệu suất thấp một chút thôi.
+
+ 
+
+ Trên thực tế nghĩ muốn tạo ra một cái giống như Transformers người máy cũng không có khó như trong tưởng tượng vậy, chí ít đối với hắn mà nói là như thế này.
+
+ 
+
+ Khoa học kỹ thuật thời đại là một cái tài nguyên chỉnh hợp thời đại,
+
+ 
+
+ Nhìn chung trên thị trường khoa học kỹ thuật sản phẩm, có cái nào là mình phát minh chế tạo các loại linh bộ kiện .
+
+ 
+
+ Đơn cử nhất ví dụ rõ ràng, điện thoại.
+
+ 
+
+ Cơ hồ tất cả điện thoại nhà sản xuất đều không sinh sản linh kiện, thậm chí ngay cả điện thoại bản thân đều không sinh sản, bọn hắn cung cấp chỉ là một cái sáng ý, một cái ngoại hình thiết kế, còn có một cái đem linh kiện nhà sản xuất chỗ sinh linh kiện tổng hợp kết cấu bên trong, còn lại liền ngay cả sản xuất trình tự làm việc đều là giao cho nhận thầu thương.
+
+ 
+
+ Mà chế tạo một cái Transformers chỗ khó cũng cùng thiết kế điện thoại cùng loại, đơn giản chính là ngoại hình kết cấu thiết kế, cung cấp năng lượng trang bị, còn có tứ chi cánh tay máy cùng hạch tâm khống chế chương trình.
+
+ 
+
+ Những này khó a?
+
+ 
+
+ Không khó!
+
+ 
+
+ Cho dù là thế kỷ 21 Địa Cầu phổ thông dân kỹ thuật đều có thể chế tạo ra cái bộ dáng hàng đến, đơn giản chính là bay liên tục thời gian ngắn một điểm, hành động cứng nhắc một điểm, vật liệu kém một chút mà thôi, cánh tay máy không đủ linh hoạt mà thôi.
+
+ 
+
+ Mà lấy Lý Tư bây giờ tri thức tích lũy đã hoàn toàn đầy đủ giải quyết những này chỗ khó , mà lại thế giới Marvel nhiều như vậy công nghệ cao công ty, muốn cái gì linh phối kiện không có, vô luận là chất liệu vẫn là linh phối kiện các loại tư nguyên đều ưu việt không biết bao nhiêu.
+
+ 
+
+ "Chủ yếu là cánh tay máy, biến hình kết cấu, nguồn năng lượng, khống chế chương trình!"
+
+ 
+
+ Ngồi ở phòng học trên chỗ ngồi Lý Tư tiện tay tại laptop bên trên bày ra lấy mạch suy nghĩ, về phần trên giảng đài phong vận vẫn còn xã hội học lão sư thì là triệt để bị hắn làm như không thấy.
+
+ 
+
+ "Thế giới hiện thực người máy kỹ thuật cũng tương đối phát đạt, một chút kinh điển kết cấu án lệ hẳn là có thể cung cấp tham khảo.."
+
+ 
+
+ "Nguồn năng lượng kỹ thuật cũng có thể thông qua thế giới hiện thực thu hoạch, quân dụng hạch pin không yêu cầu xa vời, nhưng là cường hóa bản pin lithium kỹ thuật cùng Thạch Mặc ankin pin kỹ thuật hẳn là có thể thích ứng ngắn hạn nhu cầu, những này công cụ tìm kiếm bên trên đều có thể tìm thấy được.."
+
+ 
+
+ "Khống chế chương trình mạnh trí tuệ nhân tạo cũng không cần hi vọng xa vời, ngay cả Tony Stark Jarvis đều không đạt được loại trình độ kia, yếu trí tuệ nhân tạo có bằng không hoàn toàn không cần thiết.."
+
+ 
+
+ "Tạm định chỉ biên soạn cơ bản thao tác chương trình, trực tiếp tiến hành vật lý tính ngăn cách tính an toàn không có vấn đề.. Những này chính ta tốn hao chút thời gian đầy đủ hoàn thành.."
+
+ 
+
+ "Lớn nhất chỗ khó là tài chính.."
+
+ 
+
+ Viết đến nơi đây, Lý Tư bút trong tay dừng lại.
+
+ 
+
+ Cái này hơn một tháng hắn cũng không tất cả đều là tại học tập, cũng tương tự lợi dụng mình mạng lưới kỹ thuật tại ám võng trên chợ đen tiếp không ít tờ đơn, tích súc cũng có mười mấy vạn mỹ kim, nhưng là phải dùng đến chế tạo một cái người máy sợ là còn thiếu rất nhiều.
+
+ 
+
+ Hắn chế tạo cái người máy này là vì tham dự trước hết nhất mở ra SpiderMan nhiệm vụ phụ tuyến, đối đầu thằn lằn bác sĩ là tất nhiên, bởi vậy sử dụng chất liệu cùng cánh tay máy linh kiện tuyệt đối không thể quá kém.
+
+ 
+
+ Cho dù là phương diện khác từ bỏ một điểm cường độ, cái này mười mấy vạn chỉ sợ cũng không đủ đem người máy chế tạo ra, càng đừng đề cập hắn còn dự bị phân phối trang bị một chút hỏa lực nặng vũ khí, cái này đều là muốn xanh mơn mởn đô la a.
+
+ 
+
+ "Được rồi, cùng lắm thì mạo hiểm tiếp một chút xâm lấn tờ đơn."
+
+ 
+
+ Xoắn xuýt một chút, Lý Tư vẫn là tạm thời đem vấn đề này quên sạch sành sanh.
+
+ 
+
+ Trên thực tế hắn thật muốn thông suốt đi ra ngoài, lấy trước mắt hắn năng lực hoàn toàn có thể xâm lấn một chút ngân hàng hệ thống từ những cái kia chết sổ sách sổ nợ rối mù bên trong chuyển di ra không ít tài chính.
+
+ 
+
+ Nhưng là loại này liên quan đến kinh tế cử động thực sự quá nguy hiểm, một khi bị một ít vô khổng bất nhập bộ môn điều tra đến tuyệt đối không có kết quả gì tốt.
+
+ 
+
+ Dù sao Mỹ rất nhiều bộ môn đều cùng Stark công nghiệp loại hình khoa học kỹ thuật cự đầu có giao dịch, thậm chí như Bộ quốc phòng loại hình trọng yếu địa phương đều có trí tuệ nhân tạo phó bản, muốn phản truy tung thực sự quá đơn giản.
+
+ 
+
+ Càng đừng đề cập còn có S.H.I.E.L.D. Cùng Hydra loại hình , Marvel Địa Cầu nước thế nhưng là rất sâu, coi như trước mắt phiên bản còn không có xuất hiện siêu phàm cấp bậc chiến lực cũng không phải hắn hiện tại có thể ứng đối.

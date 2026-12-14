@@ -1,0 +1,179 @@
+Chương 2: Vong linh pháp sư
+
+Ngày 1 tháng 6 năm 20XX sau buổi trưa 3 giờ, 《 Tân Thế Giới 》 đúng giờ khai mở.
+
+Có lẽ là biết các học sinh lúc này cũng không có tâm học tập, Liễu Dịch chỗ học đại học rất thân thiết cho đại gia thả hai ngày nghỉ, liền lên cuối tuần, chính là bốn ngày ngày nghỉ.
+
+Liễu Dịch không có ở qua đêm bỏ, vẫn luôn ở tại trong nhà mình, bởi vì nhà hắn cách đại học rất gần.
+
+Liễu Dịch đã sớm mặc hảo trò chơi thiết bị, trò chơi khai mở sau, hắn liền ngừng lướt sóng, lựa chọn tiến vào cũng trò chơi.
+
+Trong nháy mắt, hắn đặt mình vào đám mây, lấy Thượng Đế góc nhìn, quan sát một đoạn CG.
+
+Khác biệt chủng tộc, khác biệt nghề nghiệp, phe phái khác nhau, tại cùng một mảnh trên chiến trường chiến đấu.
+
+Tiếng gầm, khí lưu, chấn động...
+
+CG thể hiện ra siêu cao kỹ thuật lực, tới nói cho người chơi, quảng cáo chỗ tuyên truyền 90% Độ mô phỏng thực tế cũng không phải là khoác lác.
+
+Liễu Dịch đã sớm cảm thụ qua rất nhiều lần, về sau trò chơi còn có mấy lần kỹ thuật đổi mới, độ mô phỏng thực tế càng ngày sẽ càng cao, để cho người ta không phân rõ thực tế cùng hư ảo.
+
+Hắn lựa chọn nhảy qua CG, trực tiếp bắt đầu sáng tạo nhân vật.
+
+—— Hệ thống nhắc nhở; Kiểm trắc đến ngài trong số tài khoản để dành liên động kích hoạt mã, kích hoạt mã đến từ Tô sư phó thịt kho tàu mì thịt bò, phải chăng sử dụng?
+
+Hỏi là một câu nói nhảm, đương nhiên sử dụng.
+
+—— Hệ thống nhắc nhở; Sử dụng thành công, ngài nhân vật trò chơi thu được chuyên chúc thiên phú “Mị lực chi tâm”.
+
+【 Mị lực chi tâm 】; Ngươi nắm giữ mị lực đặc thù, có thể tăng cường tự thân triệu hoán vật, sủng vật thuộc tính. Ngươi mỗi nắm giữ 1 điểm mị lực, ngươi triệu hoán ra vật, sủng vật thu được 2% Thuộc tính cường hóa.( Trước mắt cường hóa; 0)
+
+Đây chính là Liễu Dịch trước khi trùng sinh một mực tâm tâm niệm niệm thần cấp thiên phú.
+
+Hắn đem cái này kích hoạt mã đưa cho Tưởng Hân Dao sau, cái trò chơi đó thái điểu, không nhìn thẳng thiên phú, dựa theo ý nghĩ của mình, sáng lập một cái mục sư nghề nghiệp.
+
+Mục sư nhưng không có triệu hoán vật... Muốn phát huy thiên phú tác dụng, chỉ có thể dựa vào sủng vật, nhưng mà 《 Tân Thế Giới 》 bên trong, cường lực sủng vật thu hoạch cũng không dễ dàng.
+
+—— Hệ thống nhắc nhở; Bắt đầu sáng tạo nhân vật, xin vì ngài nhân vật mệnh danh, không cho phép chứa đặc thù ký tự, nhục mạ văn tự..
+
+Hệ thống nhắc nhở một đống lớn, Liễu Dịch dựa theo quá trình, rất nhanh liền hoàn thành nhân vật sáng tạo.
+
+ID; Tử thần #0061
+
+Server; Hoa Hạ
+
+Chủng tộc; Nhân loại
+
+Trận doanh; Quang minh nghị hội Nhân Loại Vương Quốc Aikali
+
+Nghề nghiệp; Vong linh pháp sư
+
+Đẳng cấp; 1
+
+Sức mạnh 5, thể chất 5, nhanh nhẹn 5, trí lực 8, tinh thần 8, tư duy 8
+
+May mắn; 10; Mị lực; 10
+
+Điểm sinh mệnh; 35
+
+Pháp lực trị; 96
+
+Năng lượng đặc thù khay; Chưa mở ra
+
+Lực công kích vật lý; 5 10
+
+Cường độ công kích; 0.5( Ảnh hưởng lực công kích vật lý thu hoạch, tại trong lực công kích vật lý đã kết toán )
+
+Ma pháp công kích lực; 10 20
+
+Pháp thuật cường độ; 1( Cùng cường độ công kích )
+
+Hộ giáp; 10
+
+Ma kháng; 16
+
+Tính bền dẻo; 0.2( Chống cự đánh lui, đánh bay, đâm mù, mê muội, tàn phế, chảy máu chờ khống chế hiệu quả, tăng cường hộ giáp hiệu quả )
+
+Ý chí; 0.32( Chống cự mị hoặc, sợ hãi, giam cầm, giảm tốc, trúng độc chờ khống chế hiệu quả, tăng cường ma kháng hiệu quả )
+
+Nhảy vọt; 0.3( Toàn lực, đầu gối không uốn lượn tình huống 30 centimet )
+
+Tốc độ di chuyển; 6+0.5( Tốc độ cao nhất 6.5 mét / giây, về sau xuất hiện tốc độ di chuyển, tất cả chỉ lớn nhất tốc độ di chuyển.)
+
+Tốc độ công kích; 0.6( Cùng tốc độ di chuyển )
+
+Phụ trọng; 55 cân (60% Sức chịu đựng phía dưới không ảnh hưởng chiến đấu )
+
+Cá nhân thiên phú; 【 Mị lực chi tâm 】
+
+Chủng tộc thiên phú; 【 Thông minh 】; +10% Kinh nghiệm chiến đấu thu hoạch, +10% Không phải kỹ năng chiến đấu kinh nghiệm thu hoạch, thăng cấp lúc, lại càng dễ thu được trí lực thuộc tính.
+
+Nghề nghiệp sở trường; 【 Táng ca 】; +5% Tinh thần. Ngươi tại sau khi chết, có thể tiếp tục thi pháp, duy trì 10 giây.( Nội trí CD; 120 giây )
+
+Kỹ năng; Không.
+
+Sủng vật; Không.
+
+Trang bị; Không.
+
+Thời trang; 【 Sẽ không hư hại tân thủ sáo trang 】
+
+Ba lô (12 cách ); Không.
+
+Tiền tài; 1 kim 0 ngân 0 đồng (1 kim =100 ngân, 1 ngân =100 đồng tệ )
+
+Tại 《 Tân Thế Giới 》 bên trong, chỉ cần lựa chọn giống nhau chủng tộc, nghề nghiệp, như vậy nhân vật cơ sở sáu chiều liền sẽ không có khác biệt.
+
+Lúc sáng tạo nhân vật, duy nhất có thể thể hiện khác biệt, chính là may mắn, mị lực, cùng với cá nhân thiên phú 3 cái tuyển hạng.
+
+May mắn cái này một thuộc tính, sẽ ảnh hưởng vật phẩm tỉ lệ rơi đồ, cao cấp nhiệm vụ ngẫu nhiên thu hoạch xác suất, mỗi cái nhân vật cũng là ngẫu nhiên thu hoạch trị số. Vận khí tốt, may mắn thuộc tính liền cao; Vận khí kém, may mắn thuộc tính liền thấp. Quan phương cái này vừa giải thích, hợp lý không thể tưởng tượng nổi.
+
+Một cái may mắn cao nhân vật, coi như sự tình gì đều không làm, đều có thể tại một chút đại công hội, nghề nghiệp chiến đội bên trong cầm tiền lương, tác dụng chính là làm linh vật.
+
+Liễu Dịch nhớ đến, hắn trước khi trùng sinh nhân vật, may mắn thuộc tính chỉ có 1 điểm, lần này lại là max trị số 10 điểm, để cho hắn vô cùng ngoài ý muốn.
+
+《 Tân Thế Giới 》 vận hành mười năm, đủ số may mắn nhân vật, một cái tay tính ra không quá được.
+
+“Ta sau khi sống lại, còn đổi vận?”
+
+Liễu Dịch cười cười.
+
+May mắn không giống nhau chuyện này, cũng nhắc nhở hắn, sau khi sống lại, chắc chắn không phải mọi chuyện đều giống như trước khi trùng sinh.
+
+Tiếp đó chính là mị lực thuộc tính.
+
+Cái thuộc tính này, ảnh hưởng danh vọng thu hoạch tốc độ, nhiệm vụ kết toán ban thưởng, NPC hảo cảm thu hoạch tốc độ các loại.
+
+Quan phương cũng giảng giải nói ngẫu nhiên, nhưng mà, cơ hồ không có người tin tưởng, bởi vì tại trong hiện thực, dáng dấp dễ nhìn đều không ngoại lệ mị lực thuộc tính đều cao, dáng dấp không dễ nhìn mị lực liền thấp.
+
+Hơn nữa, xóa nick sau, trùng kiến nhân vật, mị lực cũng sẽ không biến hóa.
+
+Đại gia xác định, mị lực thuộc tính, chính là căn cứ vào thực tế trang điểm cho trị số, đại khái là sợ bị nói kỳ thị, quan phương mới một mực chắc chắn, mị lực thuộc tính cũng là ngẫu nhiên.
+
+Liễu Dịch trước đây mị lực, cũng là max trị số, lần này vẫn là max trị số, cũng đã chứng minh quan phương đang nói láo...
+
+Cá nhân thiên phú liền không cần giảng giải nhiều lắm, quan phương cho đặc biệt nhân viên lưu cửa sau, bất quá tiến vào trò chơi sau, cũng có cơ hội thu hoạch.
+
+Sáng tạo hảo nhân vật, tràng cảnh biến hóa, cầm đầu gỗ pháp trượng Liễu Dịch, xuất hiện tại Tân Ngân Trấn là mạo hiểm gia công hội quảng trường, chung quanh kiến trúc, cũng là thời Trung cổ kỳ huyễn phong cách nhà ngói.
+
+Quảng trường, mặc tân thủ thời trang người chơi không ngừng xuất hiện.
+
+Bọn hắn trên cơ bản cũng là cùng Liễu Dịch một cái thành thị người chơi, trò chơi chính là như vậy tiến hành nhân viên phân phối, nó cổ vũ cùng người quen cùng nhau chơi đùa.
+
+300 chiều, là trong trò chơi sáng sớm 7 điểm, Thái Dương đã dâng lên, NPC đã bắt đầu việc làm, bọn hắn đi qua đường đi, có gan lớn người chơi đã tiến đến quấy rối, muốn thử một chút giả lập trò chơi NPC, cùng truyền thống trò chơi NPC đến cùng có cái gì khác biệt.
+
+Liễu Dịch sẽ không đi làm những thứ này việc ngốc.
+
+Người qua đường NPC chính là người qua đường NPC, không có gì nhiệm vụ, quá độ quấy rối, rất dễ dàng giảm xuống thành trấn danh vọng.
+
+—— Hệ thống nhắc nhở; Thỉnh đi mạo hiểm nhà công hội hoàn thành thân phận đăng ký, nhận lấy ngài bố cáo điểu, tiếp đó mở ra ngài lần thứ nhất mạo hiểm a.
+
+Khi nghe đến trò chơi dẫn đạo phía trước, Liễu Dịch liền đã hành động, tiến nhập nhà mạo hiểm công hội.
+
+Nhà mạo hiểm trong công hội bộ, đã có mấy trăm player , bọn hắn đều đứng xếp hàng, chờ đợi NPC tiến hành đăng ký.
+
+Chỉ có đăng ký trở thành nhà mạo hiểm, người chơi mới có thể tại mỗi trong thành trấn hành động, sử dụng truyền tống trận, tiến hành bày quầy bán hàng các hành vi, bằng không thì liền không phải là pháp thân phần, sẽ bị NPC bắt lại.
+
+Cũng coi như là một cái tăng thêm đại nhập cảm thiết lập.
+
+Quảng trường người chơi, rõ ràng không chỉ cái này mấy trăm tên, nhưng mà nhà mạo hiểm trong công hội bộ người chơi nhân số, lại vẫn luôn duy trì tại ổn định số lượng.
+
+Cũng không lộ ra chen chúc, cũng không lộ vẻ vắng vẻ, đây là bởi vì nhà mạo hiểm trong công hội bộ, trên thực tế là cái này đến cái khác vị diện khác, có thể dung nạp vô số player.
+
+NPC xử lý chuyện hiệu suất rất nhanh, Liễu Dịch rất nhanh liền hoàn thành đăng ký, thu được chính mình bố cáo điểu —— Một con quạ.
+
+Bố cáo điểu hình tượng, từ người chơi tự mình lựa chọn, bọn chúng tác dụng, chính là mỗi cách một đoạn thời gian, liền cho người chơi tuyên bố một cái nhiệm vụ, cho người chơi một cái trò chơi mục tiêu, giống như là thường ngày.
+
+Có thể lựa chọn làm, cũng có thể lựa chọn không làm.
+
+May mắn tác dụng, rất lớn một bộ phận, chính là thể hiện tại bên trên những nhiệm vụ ngẫu nhiên này.
+
+Liễu Dịch hoàn thành đăng ký, cũng không giống người chơi khác, tưởng tượng lấy cùng NPC nói chuyện phiếm, thu hoạch ẩn tàng nhiệm vụ, trực tiếp rời khỏi công hội.
+
+Vừa rời đi, một con quạ liền rơi xuống đầu vai của hắn.
+
+—— Hệ thống nhắc nhở; Ngài bố cáo điểu cho ngài ban bố nhiệm vụ, thỉnh tại nhiệm vụ giới diện xem xét.
+
+Liễu Dịch mở ra giao diện nhiệm vụ, nhíu mày.
+
+“Đây chính là... Đủ số may mắn tác dụng sao?”

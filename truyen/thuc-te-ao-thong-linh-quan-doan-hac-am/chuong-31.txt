@@ -1,0 +1,247 @@
+Chương 31: Đấu trường
+
+Chương 31; Đấu trường
+
+Loại; Nhẫn
+
+Tên; Nhẫn Của Thần Chết
+
+[Vật phẩm di sản cấp S]
+
+[Ràng buộc với Tử Kích]
+
+Yêu cầu; Cấp độ 0 Không thể tháo!
+
+Thuộc tính thưởng thêm
+
+Có khả năng thay đổi ngoại hình từ người sang undead
+
+Có thể chuyển lại thành người
+
+[Liếm Máu Tử Vong]
+
+[Đã phong ấn]
+
+[Đã phong ấn]
+
+[Đã phong ấn]
+
+Hệ số; Phụ kiện tỉ lệ
+
+Hạng; Thánh
+
+[Tiêu thụ một phần điềm kinh nghiệm của người chơi để lên cấp]
+
+Hiện tại; Nhẫn cấp 11
+
+Hoàng Lâm nhận ra, giờ hắn có thể chuyển lại thành dạng người. 
+
+Trước đó, hắn bị mắc kẹt ở dạng Undead. 
+
+Giờ thì hắn có thể trở lại hình dáng con người, dù hiện tại không có ích lắm, vì hắn không thể rời khỏi cõi chết. 
+
+Nhưng một khi ở nghĩa địa, hắn có thể biến hình để tránh sự chú ý của người chơi khác, nếu nhiệm vụ cho phép.
+
+"Bạn đã đủ điều kiện tham gia thử thách đầu tiên của nhiệm vụ di sản. Bạn có muốn bắt đầu?"
+
+Có/Không?
+
+Một thông báo hiện ra trước mặt Hoàng Lâm. 
+
+Đây là thử thách đầu tiên của nhiệm vụ di sản, thường là dễ nhất vì càng về sau càng khó.
+
+Vật phẩm di sản mở khóa một khả năng mỗi mười cấp. 
+
+Vì vậy khi nhẫn đạt cấp năm chục, hắn sẽ mở khóa toàn bộ. 
+
+Tuy nhiên, điều đó không có nghĩa là dễ dàng. 
+
+Nhiều người chơi cấp cao hơn Hoàng Lâm rất nhiều, vẫn chưa mở khóa được, khả năng cuối cùng của vật phẩm di sản.
+
+Với vật phẩm di sản cấp S, thử thách cuối cùng sẽ cực kỳ khó nhằn. 
+
+Nhưng đó là chuyện tương lai.
+
+Hoàng Lâm tiến đến chủ cửa hàng và mua hai món đồ
+
+Loại; Vũ khí
+
+Tên; Kiếm Cướp Biển Rỉ Sét
+
+Hạng; Vũ khí hiếm
+
+"Lưỡi kiếm cong này từng thuộc về một tên cướp biển dũng cảm. Nhưng đôi khi, lòng dũng cảm dẫn đến kết cục không mong muốn. Bằng không, lưỡi kiếm này đã không thuộc về Undead.."
+
+Sát thương; 150200
+
+Tiêu hao; 50 thể lực/đòn
+
+Yêu cầu; Cấp độ 25
+
+Chỉ số yêu cầu; 100 Sức mạnh, 100 Nhanh nhẹn
+
+Thuộc tính thưởng
+
+5% gây Chảy máu
+
+Mục tiêu mất 500 máu (cố định) trong 5 giây
+
+Có thể chồng tối đa 2 lần
+
+Hệ số
+
+E; Sức mạnh
+
+D; Khéo léo
+
+Hoàng Lâm ngạc nhiên trước sát thương cao của vũ khí, đặc biệt là hiệu ứng Chảy máu. 
+
+Dù chỉ có 5% tỷ lệ kích hoạt, nhưng nếu chồng được hai lần, sẽ gây mất máu cực lớn. 
+
+Đây là vũ khí tuyệt vời với sát thương cơ bản ổn định.
+
+Tính toán sát thương dựa trên chỉ số của Hoàng Lâm, 140 Sức mạnh, 100 Khéo léo, hắn có thể gây khoảng 675775 sát thương mỗi đòn, gần bằng một đòn chí mạng của vũ khí cũ!
+
+Tiếp theo, hắn chọn một chiếc khiên
+
+Danh mục; Khiên
+
+Tên; Khiên Diều Của Cựu Dòng Tu Chim Ưng
+
+Hạng; Khiên hiếm
+
+Tấm khiên từng thuộc về một dòng tu hưng thịnh. Nhưng niềm tin của họ bị bóp méo, sức mạnh suy yếu trước Undead. Giờ đây, hầu hết thuộc về chính thế lực mà họ từng căm thù..
+
+Yêu cầu; Cấp độ 25
+
+Chỉ số yêu cầu; 150 Sức mạnh
+
+Độ bền; 400
+
+Vô hiệu hóa sát thương; 500
+
+Hấp thụ phép; 250
+
+Miễn nhiễm; 3%
+
+Điểm thưởng
+
+Kỹ năng khiên cơ bản [Ngăn Chặn]
+
+Vô hiệu hóa đòn tấn công vật lý
+
+Thời gian hồi chiêu; 5 giây
+
+Hệ số; Không có
+
+Mọi khiên đều có kỹ năng cơ bản là [Ngăn Chặn] kỹ năng mà Hoàng Lâm thấy Kẻ Nghiền Sọ từng dùng, để chống chọi với Kỵ Sĩ Vực Thẳm.
+
+Rất ấn tượng.
+
+Giờ hắn có cơ hội dùng thử.
+
+Đáng tiếc, Hoàng Lâm không có lớp chức nghiệp, nên không thể hưởng lợi từ ưu thế các lớp đó. 
+
+Hầu hết lớp đều có kỹ năng cơ bản riêng, nhưng hiện tại hắn vẫn phải chờ cơ hội kiếm lớp. 
+
+Ban đầu hắn muốn trở thành hiệp sĩ, nhưng giờ điều đó là bất khả thi. 
+
+Hắn sẽ phải tìm lớp tương tự trong thế giới Undead này.
+
+Hoàng Lâm phải trả bốn trăm điểm cho chiếc khiên, bốn trăm điểm cho thanh kiếm. 
+
+Hắn bổ sung quân số Undead, chỉ còn lại hai trăm lẻ năm điểm.
+
+Hắn mua thêm hai lọ kinh nghiệm, nhưng không uống ngay, mà để dành trong túi đồ. 
+
+Tuy nhiên, Hoàng Lâm nhận ra điều kỳ lạ; hai lọ kinh nghiệm biến mất khỏi cửa hàng ngay khi hắn mua.
+
+"Này, không còn lọ nào nữa hả?" Hoàng Lâm hỏi.
+
+"Không, số lượng lọ kinh nghiệm có giới hạn. Mỗi người chỉ mua được ba lọ ở mỗi cấp. Muốn thêm thì phải mua loại cao cấp hơn." Ông già thây ma trong lều đáp.
+
+Hoàng Lâm thở dài, hiểu rằng đây là cách ngăn người chơi lạm dụng những lọ EXP này.
+
+Màn hình thử thách vẫn nhấp nháy trước mặt.
+
+"Chấp nhận!" Hoàng Lâm nói, một luồng ánh sáng chói lòa bao phủ hắn.
+
+Hắn bị dịch chuyển đến một địa điểm kỳ lạ, một đấu trường rộng lớn. 
+
+Nhìn vào thanh kỹ năng, Hoàng Lâm thấy [Ngăn Chặn] và [Đòn Đập Mạnh] đã bị vô hiệu hóa. 
+
+Có vẻ người chơi không thể dùng kỹ năng trong thử thách này. 
+
+Hoàng Lâm biết nhiều nhiệm vụ di sản có bước tương tự như này, buộc người chơi phải dựa vào bản thân, thay vì kỹ năng.
+
+Đấu trường hoang vắng, sàn đất đá cùng với những hàng ghế đá trống trơn. 
+
+Nhưng tiếng reo hò vẫn vang vọng khắp nơi.
+
+"Sứ giả của Thần Chết!" Một giọng nói vang dội vang lên.
+
+"Ngươi có xứng đáng nhận ân điển của thần linh?" Giọng nói đó mỉa mai hỏi, rồi chẳng đợi Hoàng Lâm trả lời; "Vậy thì chứng minh đi!"
+
+Mấy con chuột nhỏ cấp một xuất hiện. 
+
+Hoàng Lâm kết liễu từng con chỉ bằng một đòn.
+
+"Được đó," giọng nói vang lên "Ngươi không vô dụng như vẻ ngoài. Giờ xem ngươi xử lý sao với đám này!"
+
+Hơn chục con chuột xuất hiện. 
+
+Dù đông nhưng chúng chẳng thể làm Hoàng Lâm trầy da. 
+
+Hắn dễ dàng xử lý hết.
+
+Làn sóng tiếp theo là ba con sói, cũng bị Hoàng Lâm dễ dàng hạ gục. 
+
+Thử thách này quá nhàm chán, hắn tưởng sẽ khó khăn hơn nhiều.
+
+Nhưng mọi chuyện chỉ dễ dàng thêm vài vòng nữa. 
+
+Thực chất đây là bài kiểm tra sức mạnh của hệ thống, mỗi khi hoàn thành một đợt, đợt mạnh hơn sẽ xuất hiện. 
+
+Khi người chơi không thể tiếp tục hoặc chết, họ sẽ nhận điểm số.
+
+Lũ Kobold xuất hiện, rồi đến Goblin, rồi Orc. Chỉ đến lúc này Hoàng Lâm mới nhận đòn đầu tiên
+
+[30]
+
+Một con Orc cầm vũ khí hai tay, dùng búa chiến tấn công Hoàng Lâm. 
+
+Ban đầu hắn không lo, nhưng giờ đã bị mất máu, buộc hắn phải tập trung hơn.
+
+Lũ Orc nhanh chóng bị xử lý.
+
+Thử thách này có điểm chung với các nhiệm vụ khác; đa số người chơi sẽ thấy mệt mỏi khi chiến đấu liên tục vì một lý do.. Thể lực.
+
+Hầu hết người chơi phải vật lộn vì giới hạn Thể lực, tốn nhiều thời gian để tiêu diệt quái vật. 
+
+Ngay cả quái yếu cũng khiến họ kiệt sức khi vung vũ khí. 
+
+Nhưng Hoàng Lâm hiện là Undead, hắn không có giới hạn đó.
+
+Không gian đấu trường đột ngột biến đổi. 
+
+Ánh sáng mờ đi, những ngọn đuốc bùng cháy khắp nơi. Hoàng Lâm vẫn không ngừng tay, tiếp tục cuộc tàn sát không khoan nhượng.
+
+Một tiếng.. hai tiếng .. rồi ba tiếng đồng hồ trôi qua. 
+
+Nếu không phải đã nghỉ ngơi và ăn uống trước đó, có lẽ hắn đã gục ngã giữa trận thảm sát này.
+
+Từng con Orc lần lượt ngã xuống. 
+
+Những cái mũi heo xấu xí của bọn nó khịt khịt mỗi khi nhận sát thương, rồi gục hẳn sau ba đến bốn đòn chém từ vũ khí của Hoàng Lâm.
+
+Bầy Orc đã đạt cấp độ bốn chục, trong khi Hoàng Lâm mới chỉ cấp ba mươi ba. 
+
+Dù vậy, hắn vẫn nhận được, một ít điểm kinh nghiệm từ những sinh vật này.
+
+May mắn thay, mỗi khi lên cấp, Hoàng Lâm được hồi phục một phần thanh máu. 
+
+Nhưng hắn biết rõ nếu cứ tiếp tục như thế này, mình sẽ không thể trụ được lâu.
+
+Lũ quái vật ngày càng mạnh hơn, sát thương hắn gây ra sẽ bắt đầu giảm khi bọn nó vượt cấp độ năm mươi ba.
+
+Khi một đợt gồm mười con Orc cuối cùng gục ngã, Hoàng Lâm chỉ còn lại ba ngàn máu, tương đương 60 phần trăm tổng thanh máu của hắn.

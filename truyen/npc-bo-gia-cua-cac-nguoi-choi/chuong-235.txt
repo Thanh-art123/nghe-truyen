@@ -1,0 +1,59 @@
+Chương 234. Hướng kiếm thề
+
+Nếu như ở ngươi chơi trong mắt NPC có cấp bậc, chỉ biết lặp lại vài câu lời kịch NPC là cấp thấp nhất, mà có thể ban bố nhiệm vụ NPC chính là cao cấp nhất.
+Loại này NPC gánh vác giới thiệu thế giới quan, cho tài nguyên chờ một chút trọng yếu chức trách.
+Bởi vì có người chơi đặc biệt thích công kích một chút ban bố nhiệm vụ NPC, có lúc còn biết không cẩn thận đem NPC cho giết, dùng cái này kéo dài ra ba loại tình huống.
+Loại thứ nhất nhiệm vụ trực tiếp gián đoạn thất bại.
+Loại thứ hai, NPC chết rồi, ban bố nhiệm vụ chức trách căn cứ logic tính toán dời đi cho một cái khác NPC trên thân.
+Loại thứ ba, NPC là vô địch, hoặc là hoàn toàn không ăn tổn thương, hoặc là đánh như thế nào đều đánh không chết, một số thời khắc thậm chí có thể trực tiếp đem người chơi miểu sát.
+Suy xét đến thế giới quan hòa hợp lý tính, loai tình huống thứ ba bình thường là sẽ không xuất hiện tại 【 dũng giả a, mời cứu vớt chúng ta thôn, đánh bại sơn tặc 】 【 nguy cơ to lớn đã đến gần, thế giới hi vọng liền giao cho ngươi 】 loại này kịch bản.
+Không phải vậy đây chính là kịch bản thượng BUG, người chơi sẽ phàn nàn 【 ngươi đều mạnh như vậy, vì cái gì ngươi sẽ không đánh bại quái vật kia, còn muốn ta đi đánh 】.
+Đương nhiên, một hợp lý thế giới game bên trong cũng không có vô địch chân chính, chỉ là không có tìm tới phương pháp mà thôi.
+« Godlock » diễn đàn game bên trong vẫn lưu truyền một cái game thủ chuyên nghiệp khủng bố truyền thuyết, vị kia game thủ chuyên nghiệp đem gánh vác ban bố nhiệm vụ, cho ban thưởng, trợ chiến đồng đội ba cái thân phận NPC đánh bại, cũng thuận tiện đem cuối cùng Boss cho tiêu diệt.
+Bây giờ, xuất hiện tại Đại Lực Phi Chuyên trước mắt Chí Cao Vương Tử, hiển nhiên là loai tình huống thứ ba.
+Đánh như thế nào đều đánh không chết, hơn nữa nhìn tình huống tựa như lúc nào cũng có thể miểu sát người chơi.
+Mà Đại Lực Phi Chuyên phải vì cái này đoạn kịch bản vỗ tay, thế mà lấy 【 ta chứng kiến các ngươi giác ngộ, như vậy kẻ địch liền giao cho ngươi 】 loại này hợp lý phương thức, giải quyết 【 ngươi mạnh như vậy, vì cái gì ngươi không đi giải quyết 】 kịch bản BUG.
+Hiện tại liền đợi đến Chí Cao Vương Tử vạch trần Thánh Thập Tự giáo quốc tấm màn đen, sau đó nhìn tình huống muốn hay không mọi người người chơi cùng nhau tiến lên.
+Đúng lúc này, toàn bộ cũ thánh đô cũng bắt đầu chấn động lên.
+"Xảy ra chuyện gì rồi? !" Đại Lực Phi Chuyên lập tức bày ra tư thế chiến đấu, sau đó biểu lộ cứng đờ.
+Tìm địch kỹ năng nói cho hắn, chung quanh lít nha lít nhít tất cả đều là kẻ địch, đồng thời còn tại không ngừng tăng nhiều.
+"Là ta quân đoàn đi, chắc là vừa rồi chúng ta chân nam nhân gian va chạm, bắn ra hỏa hoa tỉnh lại bọn hắn." Chí Cao Vương Tử sờ lấy cằm của mình, giọng nói nhẹ nhàng.
+Đại Lực Phi Chuyên không được không vì cái này vô cùng lạc quan gia hỏa bổ sung thiết lập.
+"Ngươi quân đoàn đã tại mấy ngàn năm thời gian bên trong bị ma diệt linh hồn, hiện tại chiếm cứ thân thể, là đối ứng quái vật nhục thể vực sâu linh hồn."
+"Nói cách khác bọn hắn làm phản sao? Thật làm cho lòng người đau nhức."
+Chí Cao Vương Tử ngoài miệng nói lấy đau lòng, nhưng trên mặt lại tràn đầy nóng lòng muốn thử nụ cười, cái này khiến Đại Lực Phi Chuyên sinh ra dự cảm không tốt.
+"Ngươi sẽ không tính toán dùng nắm đấm cùng loại quái vật này lẫn nhau lý giải a?"
+"Làm sao lại thế? Ta ở đây liền có thể trực tiếp cảm nhận được bọn chúng tà ác linh hồn, chỉ vì giết chóc mà đản sinh linh hồn không có bất luận cái gì câu thông tất yếu."
+Đại Lực Phi Chuyên nhẹ nhàng thở ra, mà Chí Cao Vương Tử lại lộ ra nụ cười xán lạn.
+"Ta muốn toàn diệt bọn chúng."
+"Khụ khụ khụ —— "
+"Đây cũng là đương nhiên a, cái này đằng sau là hắn phòng cưới cùng công chúa của hắn, hắn làm sao có thể tùy ý vực sâu quái vật đến mạo phạm nơi này." Blazer thở dốc một hơi, dùng hồi máu đồ ăn đem trạng thái thân thể của mình khôi phục lại trạng thái tốt nhất.
+"Nói cũng đúng a." Đại Lực Phi Chuyên bất đắc dĩ cười một tiếng.
+Đây chính là một cái sẽ bởi vì đối phương bước vào chính mình phòng cưới, liền một bên thưởng đối phương ăn nắm đấm, một bên tại đối phương trong đầu cưỡng chế phát ra CG nam nhân a.
+"Ai, nghìn tính vạn tính không có tính tới, cái này phần cuối thế mà là trứng màu Vô Song Hoàn tiết."
+Cái gọi là Vô Song Hoàn tiết là, cố sự đã kết thúc, tại không quan hệ cố sự lưu trình trứng màu kịch bản bên trong đối mặt thiên quân vạn mã bật hết hỏa lực. Đến nỗi có thể hay không vô song, liền muốn nhìn bản lãnh của mình.
+Mặc dù có chút mèo khen mèo dài đuôi, nhưng Đại Lực Phi Chuyên cảm thấy mình bao nhiêu tính được là là đỉnh cấp người chơi. Độc chiếm nhiệm vụ hoàn thành mấy cái, thuận đi một thanh Boss vũ khí, nhiệm vụ đặc thù cũng hoàn thành không ít, tại chức nghiệp tổ hợp cùng kỹ năng phối hợp thượng cũng đi tại thời thượng tuyến đầu.
+Cho nên tại cuối cùng vô song một chút, hẳn là không có bất cứ vấn đề gì.
+Thẳng đến những cái kia vực sâu quái vật quân đoàn xuất hiện mới thôi, Đại Lực Phi Chuyên mười phần tự tin.
+【 Vực Sâu Long Ma Thú Lv101 】
+【 tiếp nhận long cao quý huyết dịch về sau, hóa thân mà thành cao quý long huyết Kỵ Sĩ. Nhưng là khi tiến vào vực sâu về sau, long cao quý cùng linh hồn cùng nhau biến mất, còn sót lại tà ác cùng thú tính đem nhục thể biến thành vì giết chóc mà sinh dã thú 】
+"Có phải hay không là quá đáng điểm?" Đại Lực Phi Chuyên lông mày nhảy một cái.
+Chịu chúc phúc người cái thân phận này đẳng cấp hạn mức cao nhất Lv99, mà quái vật đẳng cấp hạn mức cao nhất là Lv100. Vượt qua trăm cấp quái vật cường độ, dù là chỉ nhiều một cấp, chính là một cái khác thứ nguyên. Có phức tạp bối cảnh đồng thời, còn mạnh hơn không được.
+Mặc dù xuất hiện siêu trăm cấp Vực Sâu Long Ma Thú chỉ có một đầu, nhưng chỉ từ tìm địch kỹ năng đến xem, như vậy vẫn là có cái mười mấy đầu. Nếu như không phải cái này hướng đại thánh mẫu pho tượng cầu nguyện đại đường vô cùng to lớn, tác chiến không gian đầy đủ, hắn sẽ phải lùi bước.
+"Bọn hắn là đạt được công chúa của ta huyết chi chúc phúc Chiến Sĩ, không nghĩ tới ngược lại bởi vậy biến thành bộ dáng này." Chí Cao Vương Tử tiếc nuối lắc đầu, "Ta quân đoàn mặc dù không nói được là vô cùng vô tận, nhưng là mấy vạn người vẫn phải có, dựa vào chúng ta ba người là không có phần thắng."
+Kéo ra dây cung, cũng định hy sinh vì nghĩa Đọa Lạc Tinh Linh sửng sốt. nàng liều mạng vung vẩy cánh tay, hô to gọi nhỏ ý đồ gây nên chú ý, nhưng bởi vậy biến thành Vực Sâu Long Ma Thú mục tiêu công kích, thượng nhảy xuống xông lên.
+"Vì cái gì oa!"
+"Cái kia ai ai ai, không hổ là thủ hộ ta ngàn năm trung thành Chiến Sĩ, đã quyết định hy sinh vì nghĩa cho chúng ta kéo dài thời gian."
+Chí Cao Vương Tử chỉ hướng Blazer, tiếp lấy ngón trỏ cùng ngón tay cái đan xen tạo thành một vòng tròn. Chí Cao Vương Tử tựa như là đem cái vòng tròn này coi như kính lúp, theo dõi Blazer nội tâm.
+"Quả đấm của ngươi bên trong ẩn giấu đi không thuộc về ngươi căm hận, thống khổ, kháng cự, đồng thời cũng là giờ phút này chúng ta cần lực lượng."
+"Hắc Thú Kỵ Sĩ. . ." Blazer cho dù không quay đầu lại cũng biết, có một cái cùng hắn lớn lên như đúc dạng hắn dựa vào phía sau lưng của hắn mà đứng, tại nội tâm của hắn trong bóng tối lấy căm hận theo dõi toàn bộ thế giới.
+Liền như vậy trí nhớ xa xôi đều có thể nhìn thấy Chí Cao Vương Tử, không có lý do nhìn không thấy Hắc Thú Kỵ Sĩ.
+Giờ phút này Chí Cao Vương Tử lấy vô pháp né tránh, nóng rực như như mặt trời nụ cười hướng trong bóng tối ác thú đặt câu hỏi.
+"Giận dỗi tiểu tử, ngươi lựa chọn căm hận vẫn là sứ mệnh?"
+"Là nguyền rủa vẫn là lời thề?"
+"Những vấn đề này đáp án chỉ có một cái." Blazer giơ lên vặn vẹo đại kiếm, cùng lóe sáng trên thân kiếm phản chiếu chính mình đối mặt.
+Cặp mắt kia bên trong chỉ có căm hận, phẫn nộ, nhưng dù vậy cần cứu vớt người là vô tội, chịu đủ tra tấn linh hồn là vô tội.
+Cho dù lời thề bị bóp méo, cho dù sứ mệnh chỉ là ác thú vị tra tấn, cho dù chỗ đi qua đường là ô trọc thân thể vũng bùn, cái này cũng không có nghĩa là hắn sẽ ruồng bỏ ưng thuận lời thề, tiếp nhận sứ mệnh, hướng phía lý tưởng bước ra một bước kia chính mình.
+"Có người ngay tại thống khổ, ngay tại hướng chúng ta cầu cứu a!"
+【 Trấn Hồn Kỵ Sĩ Lv5 】
+【 kiếm này, giải phóng linh hồn A 】

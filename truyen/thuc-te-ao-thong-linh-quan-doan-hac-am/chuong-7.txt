@@ -1,0 +1,171 @@
+Chương 7: Công thức x Phòng thủ
+
+Chương 7; Công thức x Phòng thủ
+
+Tuần qua quả là thành công lớn với Hoàng Lâm. 
+
+Sau khi hoàn thành việc đọc sách, hắn quay lại tìm huấn luyện viên Theron. 
+
+Đã đến lúc học những kỹ năng cơ bản.
+
+Trên đường trở lại chỗ huấn luyện viên, Hoàng Lâm để ý thấy nhiều người NPC đang "sống" cuộc sống của họ, như thể đó là chuyện bình thường nhất trên đời.
+
+Điều này khiến hắn ngạc nhiên, thú vị và tươi mới. 
+
+Cách những nhân vật hư cấu "tồn tại" trong thế giới này, có lẽ vượt quá hiểu biết của Hoàng Lâm, nhưng hắn vẫn trân trọng công sức AI đã bỏ ra, để tạo nên những cuộc đời này. 
+
+Như một vị thần tạo ra thế giới đầy phép màu. 
+
+Dù chỉ là hư cấu, nhưng với Hoàng Lâm, điều đó vẫn đáng được tán dương.
+
+Hoàng Lâm còn cả tương lai dài phía trước, với bảy triệu còn lại trong tài khoản, hắn có thể dành thời gian xây dựng nền tảng nhân vật, trước khi tập trung kiếm tiền.
+
+Hắn đã liều, và phải thành công. 
+
+Nếu không, tương lai sẽ rất ảm đạm. 
+
+Là một thanh niên không có học vấn đầy đủ, lại mang thương tật, đây là con đường duy nhất để hắn xây dựng tương lai, ít nhất là con đường cuối cùng còn sót lại.
+
+Hoàng Lâm không phải kẻ ngu dốt. 
+
+Không hề. 
+
+Dù bỏ dở việc học, nhưng hắn luôn có quyển sách trong tay. 
+
+Năm 2069, đa số chỉ dùng máy tính bảng thông minh, hay thẻ 3D để đọc.
+
+Nhưng Hoàng Lâm luôn yêu cảm giác và mùi giấy sách, nhất là sách cũ. 
+
+Hắn hình thành thói quen đọc sách và nghiên cứu. Mỗi khi rảnh ở trạm xăng, luôn có quyển sách dưới quầy.
+
+Mỗi lần đổi việc, hắn đều mang theo chồng sách của mình, đặc biệt là sách giả tưởng. 
+
+Vì vậy, thế giới Chiến Phạt vừa là phước lành để hắn sống trong thế giới tưởng tượng, vừa là cơ hội kiếm sống bằng đam mê.
+
+Khác với người chơi bình thường, hay những người đầu tư thơi gian nghiêm túc, Hoàng Lâm đang đánh cược mạng sống mình. 
+
+Kẻ liều mạng chỉ có một khó khăn duy nhất, đó chính là thách thức bản thân trở nên tốt hơn. 
+
+Vì vậy, Hoàng Lâm tràn đầy tự hào, kiên trì và hy vọng, hy vọng làm nên điều gì đó từ hai bàn tay trắng.
+
+Khi đối mặt huấn luyện viên, hắn hỏi; "Tôi đã đạt chỉ số ‘Sức mạnh’ yêu cầu, giờ có thể dùng vũ khí và học kỹ năng chưa?"
+
+"Ồ, để tôi xem nào." Huấn luyện viên quét qua toàn thân avatar của Hoàng Lâm.
+
+"Ấn tượng thiệt đó! Cũng ra dáng rồi đó! Ha! Được đó! Cầm đi!" Gã đưa cho Hoàng Lâm một thanh kiếm ngắn bằng sắt.
+
+Loại; Vũ khí
+
+Tên; Kiếm ngắn sắt cơ bản
+
+Một thanh kiếm ngắn dùng để tập luyện, không phải vũ khí thực thụ, nhưng ít nhất cũng đủ bén để giết vài con gà.
+
+Sát thương; 1520
+
+Yêu cầu cấp độ; 1
+
+Yêu cầu chỉ số; 15 Sức mạnh, 10 Nhanh nhẹn
+
+Chỉ số cộng thêm; Không có
+
+Tỉ lệ
+
+Sức mạnh E
+
+Khéo léo E
+
+Hạng; Phổ Thông
+
+"Ồ, kiếm cơ bản. Cái 'tỉ lệ' này là gì vậy?" Hoàng Lâm hỏi.
+
+"Tỉ lệ vũ khí liên quan đến lượng sát thương, hoặc phòng thủ nó có thể đạt được. Có nhiều hạng mục tỉ lệ, từ E là thấp nhất đến SSS là tốt nhất. Vũ khí tỉ lệ E được tính toán dựa trên chỉ số của nó. Đây là biểu đồ tỉ lệ, cậu sẽ hiểu sau khi đọc."
+
+Tỉ lệ| Hệ số | Chỉ số | Sát thương vũ khí [Sát thương cuối cùng với 0 phòng thủ]
+
+E | 0.25 | 100 | 1525 [100 + 25 + 15 đến 25 = 140 đến 150]
+
+D | 0.5 | 100 | 1525 [100 + 50 + 15 đến 25 = 165 đến 175]
+
+C | 0.75 | 100 | 1525 [ 100 + 75 + 15 đến 25 = 190 đến 200]
+
+B | 1 | 100 | 1525 [100 + 100 + 15 đến 25 = 215 đến 225]
+
+A | 1.25 | 100 | 1525 [ 125 + 100 + 15 đến 25 = 240 đến 250]
+
+S | 1.5 | 100 | 1525 [ 150 + 100 + 15 đến 25 = 265 đến 275]
+
+SS | 2 | 100 | 1525 [ 200 + 100 + 15 đến 25 = 315 đến 325]
+
+"À, giờ thì rõ hơn rồi. Chỉ số tỉ lệ của vũ khí càng cao thì sát thương càng lớn. Nhìn vào thanh kiếm sắt cơ bản này, nó có hai chỉ số tỉ lệ. Chắc là sẽ tính dựa trên hai chỉ số đó."
+
+Hoàng Lâm nhìn vào biểu đồ, tính nhẩm và hiểu ra rằng với chỉ số hiện tại, hắn có thể gây từ 280 đến 300 ;ượng tổn thương bằng thanh kiếm cơ bản.
+
+Nhìn vào thanh máu ít ỏi một trăm HP của mình, con số sát thương này quá nực cười.
+
+Tuy nhiên, khi phát hiện một chi tiết thú vị trong biểu đồ, hắn không thể không hỏi; "Ở đây ghi 0 Phòng thủ. Vậy chỉ số phòng thủ ảnh hưởng thế nào đến sát thương?"
+
+"À, trước khi nói về điều đó, tôi cần giải thích về phòng thủ trước đã. Có ba loại kháng sát thương! Xem đi."
+
+Loại phòng thủ | Giá trị | Sát thương vũ khí | Kết quả sau giảm trừ
+
+Hấp thụ phép | 100% | 280300 | 180200
+
+Vô hiệu hóa sát thương | 100% | 280300 | 180200
+
+Miễn nhiễm | 40% | 280300 | 112120
+
+"Nhiều quá, ông có thể giải thích giùm được không? Tại sao có tới ba loại kháng sát thương?" Hoàng Lâm hỏi.
+
+"Nghe đây. Ba loại phòng thủ này liên quan đến nhau. Cậu có thể tìm khiên có một, hai, hoặc thậm chí cả ba loại. Miễn nhiễm là loại mạnh nhất trong ba. Và cũng là cái được tính đầu tiên khi cậu bị tấn công. Nhưng mà giới hạn tối đa của miễn nhiễm chỉ là 40% sát thương thôi. Giờ để tôi giải thích chi tiết hơn" Huấn luyện viên như một thầy giáo giảng giải.
+
+Hoàng Lâm hiểu ra rằng một Tanker giỏi, cần có cả ‘Hấp thụ phép’ lẫn ‘Vô hiệu hóa sát thương’. 
+
+Nhiều vũ khí gây cả sát thương vật lý lẫn phép thuật. 
+
+Nếu chỉ tập trung vào một mặt, hắn sẽ chết như chơi. 
+
+Nhưng việc đạt được 40% miễn nhiễm sẽ cực kỳ hữu ích.
+
+"Buổi học rất hay," Hoàng Lâm nói. "Tôi cần thời gian ngẫm nghĩ thêm. Cảm ơn thầy đã hướng dẫn. Giờ tôi có thể học vài kỹ năng cơ bản chứ?"
+
+"Được thôi. Cầm vũ khí lên, bắt chước động tác này." Huấn luyện viên cầm kiếm gỗ, chém một nhát thẳng xuống đất.
+
+Dù là kiếm gỗ, nhưng chỉ với một đòn, nó vẫn làm nứt mặt đất bê tông.
+
+Hoàng Lâm bắt chước, đạt được kết quả tương tự. Thật quái lạ, sao một thanh kiếm như cây củi, có thể gây hại nhiều đến thế?
+
+Chúc mừng!
+
+Bạn đã mở khóa thanh Phẫn nộ
+
+(Phẫn nộ cho phép sử dụng kỹ năng của các lớp chức nghiệp dùng kiếm)
+
+Chúc mừng!
+
+Bạn đã học kỹ năng mới; Đòn Đập Mạnh!
+
+Kỹ năng; Đòn Đập Mạnh
+
+Cấp độ; Nghiệp dư (1)
+
+Sát thương/Hiệu ứng
+
+50% sát thương vũ khí
+
+Choáng mục tiêu 1 giây
+
+Độ hiếm; Phổ thông (E)
+
+Tiêu hao; 50 Thể lực
+
+Hồi chiêu; 1 phút
+
+“Kỹ năng cơ bản mà tốn Ma lực dữ, thời gian hồi chiêu cũng lâu,” Hoàng Lâm nói.
+
+“Đúng rồi, nhưng đó là vì cậu mới bắt đầu thôi. Một khi cậu luyện kỹ năng này tới mức thành thạo, cậu sẽ có thể dùng nó thường xuyên hơn, tiêu hao ít hơn. Dù vậy, kỹ năng này là loại hiếm thấp, cho nên kể cả khi cậu luyện tới mức Đại sư, sát thương của nó cũng không thể, so với mấy kỹ năng bậc giai ‘Thần thoại’ được.”
+
+"Ông có thể nói cho tôi biết về các cấp bậc của kỹ năng, với các cấp độ tinh thông của một kỹ năng không?"
+
+"Ồ, mỗi kỹ năng đều có năm cấp độ tinh thông. Nó bắt đầu từ Nghiệp dư, đến Tập sự, Chuyên gia, Bậc thầy, và Đại sư. Người ta cần đạt mười cấp độ cho mỗi bậc để lên cấp độ tiếp theo của kỹ năng.” 
+
+“Dậy nên, để trở thành một Đại sư thiệt sự trong một kỹ năng, cậu sẽ cần luyện nó tới cấp năm chục, nhưng phải nhớ là, càng lên cao thì việc luyện càng khó hơn. Tuy nhiên, cái đó cũng được đền đáp bằng việc giúp giảm tiêu hao khi sử dụng kỹ năng, đôi khi còn gây ra sát thương cao hơn." Huấn luyện viên nói.
