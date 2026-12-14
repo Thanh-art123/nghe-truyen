@@ -1,0 +1,97 @@
+Chương 741: Ngô Tài mới tính toán
+
+Chương 741; Ngô Tài mới tính toán
+
+Ngô Tài đầy mặt hiếu kỳ, hỏi tới; “Chip vấn đề đều giải quyết, chẳng lẽ còn có mặt khác nan đề?”
+
+Lão Diệp khẽ thở dài một cái, trong thần sắc mang theo vài phần sầu lo; “Còn không phải tính toán lực vấn đề nha!
+
+Liền nói chúng ta GPU chế tạo, cùng Tinh Diệu so sánh, chênh lệch còn rất lớn.
+
+Ưng Vĩ Ba Huyễn Quang 100 Chip, nắm giữ 800 ức bóng bán dẫn, 80GB lộ ra tồn, băng thông cao tới 3TB/s, chuyên vì siêu số liệu lớn, siêu phức tạp tính toán nhiệm vụ thiết kế, giống AI huấn luyện, đại quy mô tính toán, khí hậu mô phỏng những này, nó đều có thể nhẹ nhõm ứng đối.
+
+Trái lại chúng ta quốc sản GPU, Minh Nguyệt Huy Quang 9 hệ liệt, tính năng đại khái chỉ cùng Ưng Vĩ Ba Huyễn Quang 1050 tương đối, Quất Tử Diệu Quang 910B tính toán lực miễn cưỡng có thể cùng Ưng Vĩ Ba Huyễn Ảnh 100 đọ sức một trận, có thể so với Huyễn Quang 100, nhất là tại lộ ra tồn cùng băng thông bên trên, chênh lệch cũng quá rõ ràng, Diệu Quang 910B băng thông chỉ có 56GB/s .
+
+Không những như vậy, Chip ở giữa hỗ liên kỹ thuật bên trên, Huyễn Quang 100 hỗ trợ hiệu suất cao nhiều GPU hợp tác, có thể để cho nhiều cái Chip đồng thời công tác, hiệu suất có thể tăng lên gấp mấy lần, quốc sản GPU ở phương diện này kỹ thuật kém xa, băng thông thấp, Chip ở giữa hợp tác năng lực không được, muốn làm hiệu suất cao song hành tính toán, khó như lên trời.”
+
+Ngô Tài như có điều suy nghĩ gật gật đầu, lại hỏi; “Ngươi nói là AI lĩnh vực sao?”
+
+Lão Diệp khẳng định gật đầu; “Không sai, chính là AI.
+
+Tuy nói tại công nghiệp sản suất cùng sử dụng lĩnh vực, quốc gia chúng ta AI kỹ thuật so Sơn Ưng quốc dẫn trước, giống quốc nội rất nhiều công xưởng dẫn vào AI thực hiện sinh sản quá trình tự động hóa, tăng lên hiệu suất sinh sản cùng sản phẩm chất lượng, bến cảng lợi dụng AI ưu hóa hàng hóa dỡ hàng cùng vận chuyển điều hành, đề cao vận doanh hiệu suất.
+
+Nhưng tại tạo ra thức AI phương diện, bởi vì tính toán lực không đủ, cùng Sơn Ưng quốc vẫn là có chênh lệch không nhỏ.
+
+Giống huấn luyện Sơn Ưng hiện nay tối cường loại kia siêu đại quy mô lời nói hình mẫu, cần đại lượng GPU tính toán lực hỗ trợ, mới có thể hoàn thành rộng lượng số liệu xử lý cùng phức tạp hình mẫu huấn luyện, từ đó thực hiện tự nhiên lời nói xử lý, văn bản tạo ra, đối thoại lẫn nhau chờ cường đại công năng.
+
+Chúng ta bởi vì tính toán lực nhận hạn chế, tại huấn luyện kích thước ngang hàng cùng phức tạp độ hình mẫu lúc, liền gặp phải hiệu suất thấp, chi phí cao, thậm chí khó mà thực hiện vấn đề, điều này dẫn đến tạo ra thức AI phát triển nhận đến chế ước.”
+
+Ngô Tài nhíu mày hỏi; “Tất nhiên chúng ta tính toán lực nhận hạn chế, vì cái gì không kiếm một ít GPU đắp đâu?”
+
+Lão Diệp lắc đầu bất đắc dĩ, nói; “Ngô Tài a, lời này của ngươi nhắc tới đơn giản, có thể thực tế thao tác, cái kia chi phí cao đến vượt quá tưởng tượng.
+
+Liền nói muốn vượt qua Sơn Ưng hiện nay cường đại nhất lời nói hình mẫu CGT a, chúng ta trước từ tính toán lực nhu cầu tới nói.”
+
+“CGT huấn luyện sử dụng tính toán lực là cực kỳ to lớn. Theo tính ra, nó huấn luyện một lần tính toán lực tiêu hao, đại khái cần mấy trăm vạn cái Ưng Vĩ Ba Huyễn Ảnh 100 vận hành mấy tuần thời gian. Chúng ta liền tính tìm tới tính năng tương đối quốc sản GPU đến thay thế, chi phí cũng thấp không được.
+
+Lấy Ưng Vĩ Ba Huyễn Ảnh 100 làm ví dụ, một viên giá thị trường đại khái tại 1 vạn đao tả hữu, cái này cũng chưa tính nguyên bộ server, giải nhiệt thiết bị chờ xung quanh phần cứng chi phí.”
+
+“Giả như chúng ta muốn xây dựng một cái tính toán lực tụ quần đuổi theo CGT huấn luyện trình độ, phỏng đoán cẩn thận cần 500 vạn cái GPU.
+
+Chỉ riêng GPU mua sắm chi phí liền phải 500 ức đao, đây vẫn chỉ là phần cứng cơ sở đầu nhập.”
+
+“Trừ phần cứng, còn có vận hành chi phí. Những này GPU cần 24 giờ không gián đoạn vận hành, điện lực tiêu hao chính là con số trên trời.
+
+Dựa theo một cái GPU một ngày tiêu hao 3 độ điện mà tính, 500 vạn cái GPU một ngày liền cần 1500 vạn độ điện. Lấy công nghiệp dùng điện mỗi độ 1 nguyên đến tính toán, một ngày tiền điện chính là 1500 vạn nguyên, một năm trôi qua tiền điện liền phải 54. 75 ức nguyên.
+
+Mà còn, số liệu trung tâm giữ gìn, quản lý, chuyên nghiệp nhân viên kỹ thuật tiền lương chờ, mỗi năm lại là một bút kếch xù chi tiêu, ít nhất mấy chục ức.”
+
+“Mặt khác, trong quá trình huấn luyện, vì cam đoan số liệu độ chuẩn xác cùng tính đa dạng, còn cần mua sắm cùng xử lý rộng lượng số liệu, số liệu thu thập, thanh tẩy, đánh dấu chờ phân đoạn, lại phải tiêu tốn rất nhiều tài chính, ít nhất mấy chục ức thậm chí hơn trăm ức đô la.
+
+Cứ tính toán như thế đến, từ phần cứng mua sắm đến vận hành giữ gìn, lại đến số liệu xử lý chờ một hệ liệt phân đoạn, nghĩ muốn đạt tới vượt qua CGT tính toán lực trình độ, tiền kỳ đầu nhập ít nhất phải 1000 ức đao trở lên, mỗi năm duy trì liên tục vận doanh chi phí cũng phải mấy trăm ức đao.”
+
+Ngô Tài nghe lấy Lão Diệp một phen tính toán, không khỏi âm thầm giật mình, khẽ nhếch miệng, trong lòng nghĩ; “Ta nghe nói qua đắp tính toán lực phí tiền, nhưng không biết phí nhiều tiền như thế, đây quả thực là cái con số trên trời!
+
+Khó trách quốc nội không có người nào làm cái này đâu, cái kia sợ sẽ là chính mình đến ném, cũng chỉ có thể lăn lộn cái tiền kỳ a.”
+
+Nhưng rất nhanh Ngô Tài kịp phản ứng, không đúng, cái đồ chơi này chính là có thể hợp lý đốt tiền a.
+
+Mà còn đốt đầy đủ nhanh!
+
+Ngô Tài nhịn không được hỏi; “Lão Diệp, ngươi cảm thấy ta đầu tư tổ kiến một cái tạo ra thức lớn lời nói hình mẫu công ty thế nào?”
+
+Lão Diệp nghe vậy sững sờ lập tức lắc đầu nói; “Ngô Tài a, ta biết ngươi bây giờ có rất nhiều tiền, nhưng nghe ta một lời khuyên, hiện nay khối này lĩnh vực, không phải dựa vào người lão bản não nóng lên liền có thể làm ra.
+
+Các lĩnh vực chuyên gia đều bày tỏ, cái này cần rộng lượng chi phí đầu nhập.
+
+Cho dù là ngươi, cũng là không chịu nổi, liền tính đem ngươi toàn bộ thân gia đập xuống, huấn luyện ra hình mẫu đoán chừng cũng liền miễn cưỡng có thể đuổi kịp CGT hiện nay trí năng trình độ.
+
+Đây là tại nó dậm chân tại chỗ dưới tình huống.
+
+Trường hợp này bên dưới, ngươi huấn luyện ra cái này hình mẫu, cũng sinh ra không có bao nhiêu lợi ích.”
+
+Ngô Tài cả người đều trở nên hưng phấn, chính mình có vẻ như tìm tới một cái có thể thuần đốt tiền BUG a.
+
+Hạ quyết tâm, chờ lần này cầm tới Phong Thần trọng bảo phía sau, chính mình nói cái gì đều muốn trở về ném Tư Sinh thành thức AI.
+
+Sơn Ưng, William lâu đài cổ.
+
+Tại cái này yên tĩnh mà ấm áp ban đêm, William chính khoan thai tự đắc ngồi tại trước bàn ăn, thỏa thích hưởng thụ lấy lãng mạn ánh nến bữa tối.
+
+Nhu hòa ánh nến khẽ đung đưa, đem cả phòng chiếu rọi đến ấm áp mà hài lòng. Trên bàn bày đầy tinh xảo thức ăn ngon cùng hương thuần rượu ngon, tất cả đều là tốt đẹp như vậy.
+
+Nhưng mà, liền tại tuyệt vời này thời khắc, một trận thình lình kịch liệt ho khan phá vỡ bình tĩnh.
+
+William không có chút nào phòng bị cúi người, thân thể không tự chủ được run rẩy, phảng phất muốn đem ngũ tạng lục phủ đều ho ra đến đồng dạng.
+
+Hắn tính toán đứng dậy, muốn nói cái gì, nhưng yết hầu lại như bị một cái bàn tay vô hình sít sao bóp chặt, chỉ có thể phát ra liên tiếp gấp rút mà khàn khàn tiếng ho khan.
+
+Theo ho khan càng thêm kịch liệt, William cũng không còn cách nào chịu đựng, hắn bỗng nhiên vươn tay cánh tay vung lên, chỉ nghe “soạt” một tiếng, nến cùng bộ đồ ăn nhộn nhịp bị quét rơi xuống đất, đồ sứ cùng mặt đất va chạm ra tiếng vang lanh lảnh.
+
+Cùng lúc đó, một bên nguyên bản yên tĩnh nằm sấp ở trong góc mèo đen bị biến cố bất thình lình dọa đến lông đứng thẳng, nó hoảng sợ nhảy dựng lên, đồng thời phát khoe khoang tài giỏi duệ tiếng rít chói tai âm thanh.
+
+Càng hỏng bét chính là, ngã xuống đất ánh nến cấp tốc lan tràn ra, nháy mắt đốt lên mềm dẻo thảm.
+
+Thế lửa càng đốt càng vượng, chỉ chốc lát sau liền tạo thành một mảnh hừng hực biển lửa, cuồn cuộn khói đặc bay lên.
+
+Nhưng khiến người kinh ngạc chính là, thân ở như vậy hiểm cảnh bên trong William, trên mặt vậy mà không có lộ ra mảy may hốt hoảng thần sắc.

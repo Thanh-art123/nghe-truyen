@@ -1,0 +1,191 @@
+Chương 38: Làm gấp rút đại giới
+
+Chương 38; Làm gấp rút đại giới
+
+Hứa Mộng chính mình không nghĩ ra, liền mang theo tài liệu chạy đi trình tự bộ môn tìm Bành Lâm Mộc cùng nhau nghiên cứu kỹ.
+
+Nhưng Bành Lâm Mộc cũng là đầu óc mơ hồ.
+
+Phiền toái hơn là
+
+Không chờ bọn hắn hiểu rõ cái này bug xuất hiện nguyên lý, Tống Trí Thành liền lại mang cái khác bug tìm tới, mặt đầy đều viết nóng nảy.
+
+Hứa Mộng nhận lấy trong tay hắn bình bản, cùng Bành Lâm Mộc cùng nhau kiểm tra.
+
+Rất nhanh, hai người bọn họ chân mày cũng nhíu lại.
+
+Lần này bug không giống trước mặt những thứ kia trực quan, cho nên tại trên mạng ảnh hưởng lực tạm thời còn không lớn.
+
+Nhưng những thứ này bug liên hệ đến trò chơi chiến đấu hệ thống, xử lý không có chút nào so với trước mặt những thứ kia đơn giản ——
+
+Thứ nhất bug là Đồng Tước đại chiêu tổn thương thất lạc vấn đề.
+
+Đồng Tước đại chiêu mặt ngoài phi thường hoa lệ, lại vừa là biến thân, lại vừa là thay đổi quần áo, lại vừa là cho súng ống cùng đạn gia đặc hiệu, nhìn qua thật phức tạp.
+
+Nhưng dứt bỏ ảnh động đặc hiệu, hiệu quả thực tế cũng không phức tạp
+
+Tăng cao trên diện rộng nhân vật phòng ngự cùng lượng máu, đồng thời là đạn phụ gia hỏa diễm phụ ma, mỗi viên đạn tại tạo thành vật lý tổn thương lúc thêm vào phụ gia một đạo hỏa diễm tổn thương.
+
+Mỗi đối với địch nhân tạo thành 8 lần hỏa diễm tổn thương, hội kích động nóng bỏng dị thường hiệu quả, đối với địch nhân tăng thêm một tầng dễ thương, cao nhất có thể chồng chất 3 tầng.
+
+Nhưng bây giờ, không biết lấy ở đâu người mạnh khảo nghiệm cái này đại chiêu, phát hiện Đồng Tước hỏa phụ ma tồn tại tổn thương thất lạc.
+
+Đến khi hắn như thế phát hiện
+
+Này lão ca đem Đồng Tước tại đại chiêu trong lúc xạ kích toàn bộ hành trình đều thu âm đi xuống, lại đem video dẫn nhập biên tập phần mềm chậm thả, kiểm tra họng súng bắn ra mỗi một phát đạn.
+
+—— là mỗi một phát!
+
+Vì vậy hắn liền phát hiện, trong đó có một ít lúc đạn ra khỏi nòng sau, cũng không có hỏa diễm đặc hiệu.
+
+Cụ thể một điểm nói, là đại chiêu 15 giây trong lúc đánh ra 120 phát đạn, trong đó có 6 phát không có hỏa diễm đặc hiệu.
+
+Chậm nữa đối đầu so với 6 phát đạn tổn thương, xác thực so với cái khác thấp hơn.
+
+Vì vậy hắn xác định không chỉ là ảnh động hiệu quả thất lạc, mà là toàn bộ hỏa diễm phụ ma thất lạc.
+
+Cái thứ 2 bug là Hòa Âm Phong Tường kỹ năng.
+
+Tại kỹ năng trong miêu tả, mặt này từ Phong tạo nên tường, có thể ngăn trở phe địch công kích tầm xa.
+
+Nghe vào chính là "Ngăn trở hết thảy đả kích" ý tứ, đúng không ?
+
+Nhưng trên thực tế hiệu quả, mặt này Phong Tường chỉ có thể ngăn trở thật thể bắn ra vật —— tỷ như đạn, tảng đá, dịch nhờn, giáp phiến, vật nổ loại hình đồ vật.
+
+Có thể 《 sương tuyết kế hoạch 》 bên trong quái vật chủng loại rất phong phú, có chút quái vật là sử dụng sóng âm cùng laser tiến hành đả kích.
+
+Tại loại này không có thật thể bắn ra vật đả kích trước mặt, Phong Tường hoàn toàn thành một cái bày biện.
+
+Núp ở Phong Tường hậu giác sắc, vẫn là như thường bị hành hung! 
+
+Cho tới cái cuối cùng bug—— Tiểu Ninh Hi kẹo đạn, sẽ cho sinh vật loại quái vật hồi huyết
+
+Hứa Mộng nhìn đến liền cười.
+
+Bởi vì này thật ra không phải bug, mà là một cái trứng màu.
+
+Một cái vì tăng cường Ninh Hi trí nhớ điểm, mà cố ý gia tăng nhân vật đặc tính. 
+
+Tống Trí Thành không biết cái này, nhìn đến lão bản lại còn cười được, càng gấp rồi; "Lão bản! Bây giờ không phải là buông lỏng thời điểm!"
+
+" Ừ, ta biết." Hứa Mộng cười gật đầu một cái.
+
+"Không, ngươi còn chưa ý thức được vấn đề nghiêm trọng tính!" Tống Trí Thành có chút lo âu.
+
+Hứa Mộng không quá rõ hắn lo âu, nhưng vẫn là thu hồi nụ cười, nghiêm túc hỏi; "Thế nào ?"
+
+Tống Trí Thành một mặt áp lực rất lớn vẻ mặt; "Chúng ta bây giờ đang đứng tại trên đầu gió đỉnh sóng, rất nhiều người đều tại nhìn chằm chằm chúng ta, không nhanh chóng giải quyết những vấn đề này mà nói, dư luận khả năng chẳng mấy chốc sẽ chuyển hướng đối với chúng ta bất lợi phương hướng."
+
+Hứa Mộng gật đầu một cái.
+
+Loại tình huống này hắn cũng có tâm lý dự trù.
+
+《 sương tuyết kế hoạch 》 có thể thu được như bây giờ kinh người thành tích, Internet lưu lượng đưa đến to lớn nâng lên tác dụng.
+
+Nhưng lưu lượng là một thanh kiếm hai lưỡi, dùng tốt uy lực vô tận, dùng không tốt sẽ thương tổn đến chính mình.
+
+Cân nhắc đến 《 sương tuyết kế hoạch 》 nhân vật chừng mực, tranh cãi nhất định sẽ không nhỏ.
+
+Mà này trồng không liên quan đến luật pháp tranh cãi, quyết định sau cùng kết quả, thường thường không phải ai đúng ai sai, mà là bên kia tiếng lượng lớn hơn.
+
+Hiện tại Tống Trí Thành như vậy lo âu, hơn nửa chỉ có một cái nguyên nhân ——
+
+"Hiện tại trên mạng, có rất nhiều 《 sương tuyết kế hoạch 》 mặt trái tin tức sao?"
+
+Hứa Mộng câu này có thể tính hỏi Tống Trí Thành trong lòng, chuỗi dài mà nói lúc này bật thốt lên
+
+"Rất nhiều!"
+
+"Truyền trực tiếp chúng ta trò chơi bị phong truyền trực tiếp giữa rất nhiều, vào lúc này đã lên nhiệt lục soát."
+
+"Bởi vì đều là 《 sương tuyết kế hoạch 》 chừng mực đại tạo thành phong cấm, đám bạn trên mạng đều nói đây là một hồi truyền trực tiếp giới ( tuyết tai )."
+
+" Ngoài ra, ánh sáng nhạt cùng hồng thư lên rất nhiều cực đoan nữ quyền thu được chủ tại mang tiết tấu, cổ động rất nhiều người một bên tại các bình đài tố cáo, một bên cho chúng ta trò chơi đánh thấp phân."
+
+"Chịu ảnh hưởng này, chúng ta tại rất nhiều con đường chấm điểm đã hạ xuống 3 phân, hơn nữa còn tại hạ xuống."
+
+" Ngoài ra, số ít đã từng nắm giữ nam nhân vật người sử dụng, bằng vào chúng ta chưa trải qua cho phép thay đổi đã bán hàng hóa làm lý do, yêu cầu chúng ta lui khoản." 
+
+"Ngoài ra ta còn phát hiện có đại lượng thủy quân xuất hiện, khắp nơi quét chúng ta [ kỹ thuật sai đưa đến trò chơi một nhóm bug] [ đạo đức tư chất thấp một công ty lưu manh ] [ loại trừ mềm mại sắc tình trò chơi buồn chán phải chết ] [ lãng phí tiền mua mảnh giấy người không bằng đi trên thực tế nắm chân ] "
+
+Nhìn Tống Trí Thành một bộ phải đem sở hữu thủy quân rác rưởi mà nói đều lặp lại một lần tư thế, Hứa Mộng vội vàng giơ tay lên ngăn trở; "Có thể có thể."
+
+"Ta biết ngươi rất gấp, nhưng thủy quân sự tình hay là trước để xuống một chút."
+
+"Bất kể chúng ta làm gì, bọn họ đều muốn lấy tiền làm việc."
+
+"Trước tiên đem tầm mắt tập trung ở người chơi nhu cầu lên, người chơi mới là chúng ta áo cơm cha mẹ, phục vụ tốt bọn họ mới là trọng yếu nhất."
+
+"Người chơi trước mắt lớn nhất nhu cầu là cái gì ?"
+
+"Ngạch cái này" Tống Trí Thành đột nhiên biến có chút ấp úng, thật giống như Hứa Mộng nâng lên gì đó không được vấn đề.
+
+"?" Hứa Mộng trên đầu chậm rãi toát ra một cái dấu hỏi.
+
+Cái vấn đề này rất khó sao?
+
+Tống Trí Thành cầm lấy bình bản, kiên trì đến cùng thao tác một hồi, đưa cho Hứa Mộng.
+
+Nhìn hắn này tấm động tác, Bành Lâm Mộc cũng tò mò mà lại gần, nhìn về phía màn ảnh.
+
+Chỉ thấy phía trên là Mộng Tân bên trong một cái thiệp ——
+
+[ mãnh liệt kháng nghị chỉ có Đồng Tước có quả thể thiết lập mô hình, mãnh liệt yêu cầu cho sở hữu nhân vật đều cộng thêm! ]
+
+Thiếp mời
+
+"Nếu như tất cả đều làm quá phiền toái, ít nhất cho Tiểu Ninh Hi làm được!
+
+Kính nhờ, đây là ta một đời thỉnh cầu!"
+
+"?" Hứa Mộng trên đầu dấu hỏi càng nhiều.
+
+"Khục khục ho khan!" Bành Lâm Mộc một bên ho khan một bên lúng túng dời đi ánh mắt.
+
+Vượt quá bình thường là, này thiếp mời điểm đáng khen lượng quả nhiên vượt qua 18 vạn!
+
+Hàng trước người chơi hồi phục, tất cả đều là cầu nguyện đem cái khác nhân vật quả thể thiết lập mô hình làm được, điểm đáng khen số lượng đều không thấp —— phổ biến tại 6 vạn đến 15 vạn ở giữa.
+
+Mộng Tân có thể không có gì giả nhiệt độ, người chơi cũng không thể lặp lại điểm đáng khen.
+
+Cho nên đây đều là người chơi chân thực tiếng lòng!
+
+Thế nhưng
+
+"Nhị thứ nguyên nhiều như vậy La Lỵ Khống sao?" 
+
+"Vẫn là biến thái La Lỵ Khống."
+
+Tống Trí Thành không biết rõ làm sao trả lời lão bản cái vấn đề này, dứt khoát lựa chọn nhảy qua
+
+"Còn không chỉ như vậy, cái này thiếp mời tại ánh sáng nhạt cùng P Trạm trên đều không hề thấp chú ý, nhiệt độ tương đối cao!"
+
+"Thần kinh!" Hứa Mộng không nói gì.
+
+Đồng Tước là tình huống đặc thù, vì làm một cái gương mẫu nhân vật đi ra.
+
+Thiết lập mô hình cùng ảnh động tổ vì làm được cực hạn, tại cấp bách thời hạn công trình bên trong nặn ra thời gian, làm ra đại lượng có thể nói nhũng dư làm việc —— đơn độc thân thể thiết lập mô hình, đơn độc trang phục thiết lập mô hình, chiến tổn tạo hình thiết lập mô hình, bình thường tạo hình thiết lập mô hình tất cả đều làm đi ra.
+
+Những công việc này, đều có không phải là vì dưới mắt làm việc, mà là vì làm kỹ thuật tìm tòi.
+
+( trí năng hợp tác mở mang công cụ ) hoàn toàn tiêu hóa này toàn bộ quá trình sau, cũng xác thực tăng lên thật nhiều phía sau cho cái khác nhân vật thiết lập mô hình thổi phồng hiệu suất.
+
+Có thể kỹ thuật tìm tòi đã hoàn thành, trí năng hợp tác công cụ đã đốt sáng lên cái này khoa kỹ điểm, kia tựu không khả năng lại cho cái khác nhân vật xứng sao một bộ.
+
+Chung quy cái này lại không thể cầm ra bán.
+
+—— dám bán liền phạm pháp!
+
+Hứa Mộng lắc đầu một cái, "Trừ cái này cái đây?"
+
+Nói xong lại lo lắng Tống Trí Thành lại lấy ra nghịch thiên đồ vật đến, còn cố ý bổ sung một câu; "Bình thường một chút!"
+
+"Có có có." Tống Trí Thành đưa tay qua đây, lay rồi một hồi Hứa Mộng trong tay bình bản.
+
+Vì vậy hình ảnh hoán đổi đến một cái ghi chép trang bìa, trên đó viết hai cái đơn giản nói nhu cầu
+
+( trò chơi Bug tu bổ )
+
+Cùng với ——
+
+( truyền trực tiếp hài hòa chức năng )

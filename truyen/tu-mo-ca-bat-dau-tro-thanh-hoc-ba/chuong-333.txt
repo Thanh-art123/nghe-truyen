@@ -1,0 +1,121 @@
+Chương 334. Cho giới số học tới một điểm rung động
+
+Chương 334; Cho giới số học tới một điểm rung động (12)
+Kỳ thực khi trước những nội dung kia, cũng không phải rất tối tăm khó hiểu, cũng là chút cơ bản Phương Trình thức tử, dù sao tại chỗ cũng là toán học chuyên gia, chỉ có điều thiếu khuyết một cái chỉnh thể dàn khung cũng chính là một cái khái niệm cơ bản lý luận, mà Trần Kiêu Hân bây giờ viết chính là cái này dàn khung lý luận.
+Theo Trần Kiêu Hân đem nghề này tư thế viết xong, tại chỗ rất nhiều chuyên gia các học giả nhao nhao mặt lộ vẻ kinh ngạc, cùng với bất ngờ không kịp đề phòng biểu lộ, vốn là đối với trước mặt nội dung vẫn là đủ loại mờ mịt, nhưng bây giờ. Nhìn thấy mới viết nghề này tư thế sau, cái kia tầng tầng mê vụ trực tiếp bị vén lên!
+Thì ra là thế!
+Cảm tình trước mặt cũng là định lý, chẳng thể trách nhìn có chút không hiểu đâu, bây giờ lý luận bị suy luận đi ra giờ này khắc này đại gia mới bừng tỉnh đại ngộ, quay đầu lại đi xem trước mặt nội dung, có một cỗ cảm giác thông thoáng sáng sủa.
+“Chính như đại gia nhìn thấy.” Trần Kiêu Hân xoay người, hướng về phía mọi người ở đây giảng nói; “Thông qua yếu bớt NS Phương Trình bên trong không phải tuyến tính chất bộ phận, hay là tăng cường tuyến tính chất bộ phận. Vả lại chính là thông qua đối không gian chừng mực tiến hành ly tán hóa hoặc đang thì hóa, tựa hồ có cơ hội lấy được NS Phương Trình chỉnh thể giải.”
+“Nhưng cuối cùng chỉ là có cơ hội.”
+Trần Kiêu Hân dừng lại, tiếp tục nói; “Mà ta làm chính là phóng khoán khái niệm, chỉnh thể giải cũng không phải là chứng minh NS Phương Trình mục đích cuối cùng nhất, còn có không gian giải cùng bóng loáng giải cần phải đi xử lý một bước này chính là cho phía sau hai vấn đề làm nền, vì có thể bảo đảm chỉnh thể giải không gian tính chất cùng bóng loáng tính chất, cần tại mạnh đập xuống thực hiện thu liễm!”
+Nói xong,
+Chỉ chỉ dòng cuối cùng tư thế.
+“Trên thực tế chừng mực biến hóa luận chứng trên cơ bản yêu cầu chúng ta tại trong giới hạn hoặc lần giới hạn topol (cấu trúc liên kết) thu được thu liễm, mà trước mắt có thể có được thu liễm loại hình giới hạn tại vô cùng lởm chởm. Topol (cấu trúc liên kết).” Trần Kiêu Hân mím môi một cái, tiếp tục nói; “Cuối cùng gặp phải vấn đề là. Tức khống chế tùy ý đại xích độ đơn vị chừng mực giải.”
+“Đến cái này.”
+“Chắc hẳn đại gia phải có cái chỉnh thể khái niệm.”
+“Không tệ. Cần tại thuần định tính dàn khung phía dưới, mà không phải không phải định lượng dàn khung phía dưới tiến hành nghiên cứu.” Trần Kiêu Hân nghiêm túc nói; “Như vậy kế tiếp chúng ta đem tiếp tục cuối cùng một cái vấn đề, đại gia chắc chắn thấy qua cái kia không phải nhiễu loạn công cụ, khống chế tính chắc chắn không thể tích hệ thống động lực toán học công cụ.”
+Vừa mới nói xong,
+Đi đến mới đề tấm phía trước, bá bá bá mà viết xuống cái kia toán học công cụ.
+“Đây là trong căn cứ vào ngẫu nhiên thiên vi phân Phương Trình mà tới đây dính tới ngẫu nhiên phân tích, Itou tích phân, hiện văn kiện phân tích cùng topol (cấu trúc liên kết) bất quá mời mọi người yên tâm ta sẽ cẩn thận giảng giải.” Trần Kiêu Hân ung dung địa nói; “Trước mắt ta biết duy nhất không phải nhiễu loạn tính chắc chắn giới hạn. Là phát hiện mới đơn điệu lượng, đi qua bọn chúng lúc nào cũng cùng bao nhiêu, vật lý cùng không phải tuyến tính chất bên trong bảo trì lấy liên quan.”
+“Mà tại Phương Trình tổ.”
+“Cơ hồ không có có thể dùng bao nhiêu kết cấu.” Trần Kiêu Hân lại tại trong đề tấm viết xuống mới nội dung.
+“Tốt.”
+“Chúng ta bắt đầu đi!”
+Trần Kiêu Hân không nói thêm gì nữa, chuyên tâm tại đề trên bảng viết chứng minh quá trình.
+Lớn như vậy trong hội trường yên tĩnh im lặng, chỉ có bút dạ cùng đề tấm ở giữa cái kia ầm ầm âm thanh. Tất cả mọi người đều chăm chú nhìn trước mặt cực lớn màn hình, nhìn xem phía trên cái kia từng hàng xuất hiện biểu thức số học quá trình, hai đầu lông mày kích động cùng phấn khởi.
+“Hắn thật nhanh!”
+Đến từ nước Mỹ Foryo giáo sư, đã là da đầu tê dại trình độ, mặc dù bộ phận này nội dung không giống phía trước như thế làm cho người khó mà suy xét, nhưng vẫn là cần cẩn thận đi phân tích, mới có thể hiểu sau lưng hàm nghĩa, nhưng có cái vấn đề chính là thường thường xem hiểu trong đó một nhóm biểu thức số học, Trần Kiêu Hân đã viết năm, sáu đi.
+Theo không kịp a! Tốc độ của hắn quá nhanh, đầu óc hoàn toàn theo không kịp hắn tiết tấu.
+Mỗi lần suy xét thấu một nhóm biểu thức số học sau lưng ý nghĩa, mà Trần Kiêu Hân dùng cái kia không thể tưởng tượng nổi tốc độ bá bá bá mà viết xuống mấy hàng liền giống như một người điên!
+Có thời gian Foryo giáo sư đang suy nghĩ đứng tại đề tấm phía trước Trần Kiêu Hân khi hắn viết xuống những nội dung này, đầu óc của hắn đến tột cùng có hay không đang vận hành? Vẫn là. Vẫn là nói hắn bây giờ hành vi, vẻn vẹn chỉ là một loại nào đó theo bản năng phản ứng, chỉ cần giơ tay lên chứng minh quá trình tự động liền đến?
+“Đích xác.”
+“Não ta có chút theo không kịp.” Bên người Anderson giáo sư mặt mũi tràn đầy khổ tâm, tự lẩm bẩm; “Đơn giản kinh khủng.”
+Một bên khác,
+Đồi lão tiên sinh đang nồng nhiệt mà nhìn xem trong màn hình nội dung, mặc dù hắn cũng gặp được vấn đề tương tự, nhưng mỗi lần tìm hiểu được trong một nhóm biểu thức số học nó tại trong toàn bộ chứng minh quá trình đóng vai lấy cái gì nhân vật sau, loại kia cảm giác vui sướng cảm giác để cho hắn có chút sâu đậm mê muội.
+“Khâu lão?”
+“Ngài có thể đuổi kịp hắn tiết tấu sao?” Bắc Đại toán học viện Trần viện trưởng cẩn thận từng li từng tí hỏi.
+Đồi lão tiên sinh lắc đầu, bất đắc dĩ hồi đáp; “Không thể. Hắn viết quá nhanh, ta xem hiểu một nhóm biểu thức số học, hắn có thể viết năm, sáu đi quá trình. Không thể không nói hắn toán học thiên phú thực sự là cường hãn đến làm ta xấu hổ trình độ.”
+“Ai”
+Trần viện trưởng thở dài, quay đầu nhìn về phía Trần Kiêu Hân bóng lưng, hai đầu lông mày tràn đầy u oán cùng khổ tâm, đã từng khoảng cách nhận được hắn là cỡ nào cỡ nào gần a! Bây giờ. Hắn đến một cái ngay cả toàn thế giới đều xa không với tới độ cao.
+Thời gian chậm rãi tan biến.
+Trong nháy mắt liền đi qua hơn nửa giờ, mà tại trong lúc này. Thậm chí ngay cả một cái đi nhà xí người cũng không có, lẳng lặng mà ngồi ở đó, vừa ý LED trong màn hình xuất hiện đủ loại phức tạp biểu thức số học, đương nhiên cũng không phải bởi vì bọn họ bàng quang hảo, mà là sợ chính mình bỏ lỡ đặc sắc khâu.
+Thể lưu tại vật lý vực bên trong vận động từ đủ loại thuộc tính khu động, tỉ như tốc độ, áp lực, nhiệt độ, mật độ cùng dính độ các loại thuộc tính, đồng thời còn muốn cân nhắc đến vật lý hiện tượng, tỷ như thiêu đốt, nhiều cùng nhau lưu, nước chảy xiết cùng chất lượng truyền lại, những thuộc tính này biến hóa cực lớn, có thể chia làm vận động học, truyền thâu, nhiệt lực học cùng khác hạng mục phụ thuộc tính.
+Có thể tưởng tượng được
+Giải quyết NS Phương Trình độ khó cao bao nhiêu.
+Cái này cũng là làm cho tất cả mọi người nghẹn nước tiểu lý do, bọn hắn tình nguyện chính mình bàng quang nổ, cũng không nguyện ý bỏ lỡ ở chỗ này mỗi một giây .
+Mà Trần Kiêu Hân tựa hồ cảm nhận được bọn hắn ý nghĩ, cho nên bây giờ. Khi hắn viết xong cái cuối cùng tính toán phù sau, yên lặng để cây viết trong tay xuống, lui về phía sau mấy bước đứng ở đó kiểm tra đề trên bảng nội dung.
+Trong lúc nhất thời,
+Tất cả mọi người tại chỗ cảm xúc cũng bị điều động, trong hai con ngươi tràn đầy ánh sáng nóng bỏng.
+“Liên quan tới không phải nhiễu loạn công cụ chứng minh.”
+“Đến nơi đây trên cơ bản kết thúc, phía dưới ta tới giảng một chút trong đó chỗ khó.” Trần Kiêu Hân mở miệng nói.
+Sau đó thời gian, Trần Kiêu Hân giảng thuật chính mình chứng minh quá trình, kỳ thực những nội dung này tại trong luận văn đều có, bất quá luận văn bên trong nội dung cũng là bản rút gọn, không giống bây giờ như vậy kỹ càng. Đương nhiên cũng không có quá kỹ càng, dù sao thì là có thể nghe hiểu liền nghe, nghe không hiểu liền cút đi.
+Lại qua nửa giờ
+Trần Kiêu Hân cầm lấy một bình nước lộc cộc lộc cộc uống hơn phân nửa chai, giảng nói; “Không sai biệt lắm. Liền đến ở đây kết thúc a, buổi chiều buổi chiều là biên giới vấn đề cùng ngụy ngẫu nhiên tính lý giải, hoan nghênh đại gia đến, chờ hai vấn đề này giải thích rõ ràng, liên quan tới NS Phương Trình giải tồn tại tính chất chứng minh, xem như đã qua một đoạn thời gian, ngoài ra ta sẽ tuyên bố một kiện chuyện trọng yếu phi thường.”
+Vừa mới nói xong,
+Hắn trực tiếp phủi mông một cái liền đi.
+“Hi hi hi”
+“Lão công ngươi thật tuyệt!”
+Thân là Trần Kiêu Hân tương lai thê tử, nào đó nhỏ nhắn xinh xắn mỹ thiếu phụ trước tiên xông lên, nhẹ nhàng kéo lại cánh tay của hắn, cười khanh khách nói; “Thật lợi hại. Yêu ngươi chết mất!”
+Trần Kiêu Hân thở dài, khổ cáp cáp hồi đáp; “Mệt chết ta. Buổi tối có thể hay không để cho ta nghỉ ngơi thật khỏe một chút? Đừng có lại tới giày vò ta.”
+“Vâng vâng vâng.”
+“Buổi tối ta ngủ nhà mình, dạng này cũng có thể đi?” Nghiêm Tiểu Hi trợn trắng mắt, tức giận nói; “Còn chưa kết hôn liền nghĩ chia phòng ngủ. Xem ra ta sớm muộn phải thủ hoạt quả!”
+Trần Kiêu Hân xấu hổ mà cười cười, bất đắc dĩ hồi đáp; “Điều này cũng không có thể hoàn toàn trách ta ngươi. Chính ngươi mỗi ngày liền như ăn không đủ no, chỉ ta cái này thân thể mềm mại làm sao có thể chịu đựng lấy ngươi huỷ hoại.”
+“Lăn!”
+Nghiêm Tiểu Hi hung tợn trừng mắt nhìn hắn, khí cấp bại phôi địa nói; “Ta vì cái gì ăn không đủ no? Ngươi có hay không nghĩ tới vấn đề này?”
+Coi như hai người cãi nhau, Phúc Đại Khoa Số học chủ nhiệm Vương, mặt mày hớn hở đi tới, hưng phấn mà nói; “Tiểu Trần a rất xuất sắc! Rất hoàn mỹ! Buổi chiều không ngừng cố gắng mấu chốt các lãnh đạo đều rất vui vẻ.”
+Lần này báo cáo sẽ ngoại trừ toán học lĩnh vực chuyên gia học giả, còn có Thân Hải mấy vị lãnh đạo tại chỗ, đây nếu là đổi lại trước đó. Nhất định sẽ các phương diện chỉ điểm một chút, nhưng hết lần này tới lần khác nhân vật chính của hôm nay là Trần Kiêu Hân Nghiêm thị trưởng tương lai con rể, cho 10 cái lòng can đảm cũng không dám chỉ điểm cái gì.
+“Đúng.”
+“Buổi tối có tiệc ăn mừng. Các ngươi vợ chồng trẻ nhất định phải tới!” Chủ nhiệm Vương giảng nói; “Có rất nhiều lãnh đạo tại.”
+Trần Kiêu Hân từ trước đến nay rất phản cảm những chuyện này, cùng đem tinh lực đặt ở những thứ này phía trên, không bằng đặt ở trong nghiên cứu nhưng nói đi thì nói lại không đi lại không quá đi, dù sao mình là Phục Đại giáo sư, hơn nữa còn là Nghiêm thị trưởng con rể có chút công trình mặt mũi phải làm đủ.
+“Ân”
+“Biết.”
+Trần Kiêu Hân gật gật đầu, cũng không nói gì nhiều.
+Đoạn thời gian sau Trần Kiêu Hân gặp được rất nhiều số học gia, bất quá bởi vì tới gần giờ cơm, đại gia chỉ là đơn giản hàn huyên phía dưới, liền riêng phần mình đi đến phòng ăn.
+Phục Đại cố ý gạt ra một cái nhà ăn, tiếp đó an bài tiệc buffet hình thức, tới chiêu đãi những thứ này trong ngoài nước nhà số học nhóm.
+Vì một ngày này đến Phục Đại mặc dù tiêu hết rất nhiều tiền, nhưng trường học danh tiếng xem như triệt để vang dội, không chỉ chỉ là ở trong nước, ở nước ngoài cũng là như thế chỉ cần nhấc lên NS Phương Trình vấn đề, tất cả mọi người sẽ nghĩ tới Trần Kiêu Hân tại trên Phục Đại báo cáo sẽ. Liên quan tới cái kia 4 cái vấn đề giảng giải.
+Thời gian từ từ đi tới buổi chiều, lúc này báo cáo sẽ lại ngồi đầy người, thậm chí so với buổi sáng người tựa hồ càng nhiều, đằng sau cơ hồ đứng đầy người.
+Tất cả mọi người lo lắng chờ đợi, chờ đợi buổi chiều học thuật báo cáo, cùng lúc đó Trần Kiêu Hân đang chờ tại hội trường cái nào đó trong phòng nhỏ, tại trên cuốn sổ tô tô vẽ vẽ.
+“Đồ đần.”
+“Buổi chiều lại tới thật nhiều người.”
+Nghiêm Tiểu Hi tìm được hắn, bất đắc dĩ nói; “Đằng sau cũng đứng chật kín người.”
+“A”
+Trần Kiêu Hân không cho là đúng ứng tiếng.
+“Đúng.”
+“Ngươi ngươi có phải hay không đã đem không gian giảng hoà bóng loáng giải cho. Cho chứng minh ra?” Nghiêm Tiểu Hi hỏi.
+Trần Kiêu Hân sửng sốt một chút, nhìn về phía bên người tiểu yêu tinh, tò mò nói; “Làm sao ngươi biết?”
+“Hừ.”
+“Ta mà là ngươi lão bà!”
+Nghiêm Tiểu Hi trợn trắng mắt, nhẹ giọng lời nói nhỏ nhẹ hồi đáp; “Chỉnh thể giải vấn đề nhận được chứng minh sau, phía sau không gian giảng hoà bóng loáng giải. Vẻn vẹn chỉ là về thời gian vấn đề, ta cảm thấy ngươi sẽ không đem trọng yếu như vậy thành quả, chắp tay nhường cho cho người khác”
+“Hơn nữa”
+“Hơn nữa hai ngày này ngươi có điểm là lạ.” Nghiêm Tiểu Hi xinh đẹp nhu địa nói; “Cho nên ta đoán. Ngươi đại khái tại giải quyết NS Phương Trình sau này hai cái chứng minh vấn đề.”
+“Chậc chậc chậc.”
+“Không hổ là ta bảo bối lão bà thế mà biết tất cả mọi chuyện.” Trần Kiêu Hân ngược lại cũng không giấu diếm, cười khanh khách giảng nói; “Ta đã đem NS Phương Trình cho triệt để đã chứng minh, hôm nay sẽ công bố.”
+Lúc này Nghiêm Tiểu Hi chỉ còn lại tràn đầy kiêu ngạo, đã từng nàng còn có thể ghen ghét một chút, bây giờ nàng đã tiếp nhận thực tế, mặc dù tại toán học cùng vật lý trong lĩnh vực không cách nào đánh bại hắn, nhưng mà nhưng mà buổi tối trong chăn, hắn đã không phải là đối thủ của mình.
+Trong nháy mắt.
+Trần Kiêu Hân liền xuất hiện ở trong hội trường, vốn là hò hét ầm ỉ báo cáo đại sảnh, lúc này vô cùng an tĩnh.
+“Chúng ta tiếp tục.”
+“Phía dưới chính là biên giới vấn đề giảng giải.”
+Trần Kiêu Hân cũng lười hàn huyên cái gì, trực tiếp cầm bút trong tay lên, tại đề trên bảng bá bá bá bắt đầu cuồng viết.
+Kỳ thực phía sau hai vấn đề thật đơn giản, chỉ cần tiến hành lời thuyết minh là được rồi, nhất là biên giới vấn đề rất nhiều nhà nghiên cứu thông qua đem biên giới vấn đề chuyển hóa làm Trừu Tượng Hình Thức, mặc dù có thể sáng tạo một loại nghĩa rộng giải trừu tượng đối tượng, nhưng đối với loại này nghĩa rộng giải đang thì tính chất tiến hành thực tế khống chế, liền sẽ gặp phải tất cả siêu biên giới vấn đề.
+Mà Trần Kiêu Hân trong vấn đề này. Dùng hoàn toàn mới thủ đoạn, hạn chế siêu biên giới tồn tại, ở đây thì không khỏi không xách hắn nghiên cứu ra được công cụ
+Cũng liền 5 phút,
+Trần Kiêu Hân hoàn thành đối với không phải nhiễu loạn công cụ bổ sung. Nói đúng hơn là đánh một cái miếng vá.
+“Tê ——”
+“Vẻn vẹn một cái bổ sung.”
+Đến từ Princeton râu quai nón giáo sư, nhìn thấy cái kia miếng vá lời thuyết minh sau, lập tức da đầu đều tê dại, khó có thể tưởng tượng để cho toàn thế giới nhà số học vì đó nhức đầu biên giới vấn đề, đến Trần Kiêu Hân trên tay, chính là một cái miếng vá sự tình.
+Mà Trần Kiêu Hân cũng không có dừng lại, đi tới hoàn toàn mới đề tấm phía trước đưa tay viết một vấn đề cuối cùng chứng minh.
+NS Phương Trình nắm giữ lấy không thể tưởng tượng nổi ngẫu nhiên tính, nhưng ở trong mô hình toán học muốn biểu đạt ra cái khái niệm này, kỳ thực là chuyện vô cùng khó khăn, Trần Kiêu Hân chỉ có thể thông qua ngụy ngẫu nhiên tính. Để diễn tả NS Phương Trình đặc điểm.
+Cái gọi là ngụy ngẫu nhiên. Bản chất là hẳn là ngẫu nhiên nhưng cũng không ngẫu nhiên kết quả.
+Đương nhiên,
+Một bộ phận này cũng không phải trọng điểm.
+Trần Kiêu Hân cũng chỉ là hơi đi sâu vào phía dưới, hoàn thành một cái xác không dàn khung thôi, bởi vì bộ phận này nội dung cũng không ảnh hưởng đến NS Phương Trình chứng minh, nó chính là dệt hoa trên gấm.
+Theo Trần Kiêu Hân hoàn thành sau cùng cái kia một nhóm nội dung.
+Theo trong tay bút dạ chậm rãi thả xuống, mang ý nghĩa NS Phương Trình giải tồn tại tính chất. Bị hắn cho chứng minh ra.
+Bây giờ,
+Trong hội trường mọi loại sợ tĩnh.
+Thậm chí có thể nghe được một cây châm rơi xuống đất âm thanh.
+Trần Kiêu Hân xoay người nhìn trước mặt ô ương ương một mảnh trong ngoài nước toán học các chuyên gia, hắn hắng giọng một cái. Tiếp đó chậm rãi mở miệng nói
+“Như vậy kế tiếp”
+“Ta sẽ chứng minh không gian giải cùng bóng loáng giải tồn tại tính chất!!”
+Ân!
+Vậy thì cho giới số học tới một điểm nho nhỏ rung động!
