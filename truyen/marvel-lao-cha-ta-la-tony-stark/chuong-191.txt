@@ -1,0 +1,97 @@
+Chương 189: Cuộc sống (7)
+
+Chương 189; Cuộc sống (7)
+
+Còn về phần cảnh tượng trong thế giới giả lập mà Anthony muốn xây dựng—thật ra cũng không tính là phức tạp. Chủ yếu là ở quá trình tiến hành thí nghiệm, cần điều động số liệu thực tế của vật liệu một cách chuẩn xác, để kết quả mô phỏng đạt được độ chính xác gần như tuyệt đối.
+
+Cho nên, dẫu cho tính năng server không phải đỉnh cấp, thì cũng vẫn đủ để Anthony sử dụng cho nhu cầu trước mắt. Cũng bởi vậy, hắn chỉ cần điều động một chiếc server trong tổ hợp server tụ quần là đủ.
+
+Dữ liệu Anthony có thể kiểm soát.
+
+Phần cứng Anthony có thể giải quyết.
+
+Vấn đề cuối cùng, đồng thời cũng là vấn đề nan giải nhất chính là nguồn phát dữ liệu cảm quan.
+
+Đơn giản dùng tín hiệu ký hiệu để nhập vào hệ thống? Ngươi có thể vẽ lại bề ngoài, thậm chí màu sắc và kết cấu của vật thể. Nhưng những thứ như xúc cảm, xu hướng cảm xúc, trọng lượng, mùi vị, hay nhiệt độ đều là cảm thụ chủ quan không thể biểu đạt đơn giản bằng tín hiệu ký hiệu.
+
+Nói cách khác, chính những dữ liệu cảm quan này mới là chướng ngại lớn nhất trong việc tái hiện thế giới hiện thực bên trong cảnh tượng giả lập.
+
+Bất quá, dù cho tín hiệu ký hiệu và chương trình không thể tái hiện hoàn toàn cảm giác của thế giới hiện thực, nhưng chúng vẫn có thể định lượng hóa những số liệu cảm quan đã thu thập được, từ đó diễn giải ra các thông tin tương ứng.
+
+Tỷ như Anthony hoàn toàn có thể thông qua thiết bị liên kết não bộ, đem toàn bộ ký ức bản thân từ nhỏ đến lớn sao lưu vào kho số liệu. Sau đó, chương trình sẽ tự động tiến hành phân loại, đem những xúc cảm và phản ứng mà Anthony từng có khi tiếp xúc với các loại vật phẩm trong đời sống biến thành các số liệu định lượng.
+
+Ví dụ, khi Anthony trong thế giới giả lập nhấc một vật thể nặng 10kg, hệ thống sẽ dựa theo ký ức thực tế về việc từng nâng 1kg, nhân lên 10 lần rồi phản hồi lại cho đại não, từ đó tái hiện một cách chính xác cảm giác nâng vật nặng đó.
+
+Cảm giác như vậy không chỉ áp dụng cho xúc giác, mà mùi vị cũng tương tự.
+
+Lấy ví dụ rượu đế mùi thơm của nó bao gồm hương gạo, mùi rượu và mùi men sau quá trình lên men. Nếu Anthony từng tiếp xúc qua ba yếu tố riêng lẻ này, thì hệ thống hoàn toàn có thể dựa trên tỉ lệ thích hợp, phối hợp số liệu lại với nhau để tái hiện lại hương vị rượu đế trong thế giới giả lập.
+
+Mà ý tưởng này không chỉ khả thi, mà còn vô cùng đáng giá khai thác.
+
+Dù ký ức của con người bị chia thành ngắn hạn và dài hạn, phần lớn sự việc trong cả cuộc đời, kỳ thực chúng ta chỉ có thể nhớ được một phần rất nhỏ.
+
+Thế nhưng những ký ức bị "quên lãng" đó thực ra vẫn luôn tồn tại trong đại não. Chỉ cần đại não không bị tổn thương hay bệnh biến, những ký ức này sẽ không bao giờ biến mất.
+
+Bởi tế bào não khác với tế bào cơ thể bình thường nó sẽ không tự đổi mới. Từ lúc chúng ta sinh ra đến khi chết đi, tế bào não vẫn là một bộ phận nguyên vẹn duy nhất, chỉ có thể tự chữa trị, không thể thay thế. Mà ký ức của chúng ta thì tồn tại dưới hình thức tệp tin trong các neuron thần kinh, nếu không "tìm thấy" thì cũng chỉ là do tệp tin bị dời đi chỗ khác, không phải là mất đi.
+
+Chính vì vậy, khi Anthony sử dụng kỹ thuật liên kết não bộ để tiến hành sao lưu toàn bộ ký ức, hệ thống máy móc sẽ không quan tâm nội dung cụ thể là gì, chỉ cần biết có tồn tại là được, có tồn tại thì có thể sao chép. Việc phân loại, sắp xếp, chỉnh lý—đều giao cho chương trình khác xử lý.
+
+Còn việc Anthony đang làm hiện tại chính là như vậy.
+
+Hắn vò đầu, ngửa mặt nhìn trần nhà, lẩm bẩm than thở
+
+“Chỉ là muốn làm một cái phòng thí nghiệm giả lập, sao càng làm càng phiền phức thế này? Giờ lại còn phải biên chế thêm một cái chương trình định lượng số liệu cảm quan nữa.. Haizz..”
+
+Hắn cúi đầu nhìn hàng ký hiệu đang nhảy múa trên màn hình, thở dài
+
+“Nhưng mà, đã đi đến bước này rồi.. Nếu bỏ cuộc, chẳng khác nào dã tràng xe cát..”
+
+“Hô…”
+
+Tại bàn thí nghiệm phía trước, Anthony đưa tay xoa xoa trán, mồ hôi vì quá mức chuyên chú mà không ngừng rịn ra, hắn thật dài thở phào một hơi, lẩm bẩm nói; “Tất cả mọi thứ đều đã chuẩn bị ổn thỏa, kế tiếp chính là tự mình thể nghiệm một lần. Chỉ có thực sự sử dụng, mới có thể thu thập đủ số liệu, từ đó phán đoán lần thí nghiệm này rốt cuộc là thành công… hay vẫn thất bại.”
+
+Trải qua vô số lần điều chỉnh và sửa chữa, Anthony cuối cùng cũng hoàn thành chương trình định lượng cảm thụ số liệu. Mà sớm từ một tuần trước, hắn đã đem toàn bộ ký ức trong đại não thông qua não cơ tiếp lời truyền thẳng vào server.
+
+Hiện giờ, bất kể là phần cứng, phần mềm hay cơ sở dữ liệu, tất cả đều đã chuẩn bị sẵn sàng. Anthony cũng đã chuẩn bị dùng chính mình làm vật thí nghiệm, một lần nữa bước vào thế giới giả lập cảnh thật mà chính hắn kiến tạo, kiểm nghiệm xem phòng thí nghiệm ảo mà hắn mơ ước từ lâu, rốt cuộc có thể đạt đến kỳ vọng hay không.
+
+Anthony cắm một sợi dây nối điện tử vào thiết bị tiếp lời bên ngoài khoang ngủ đông, đảm bảo liên thông trực tiếp với server, phục vụ cho việc trao đổi và lưu trữ dữ liệu thời gian thực. Sau đó, hắn cởi bỏ áo ngoài và quần ngoài, chỉ để lại một chiếc quần lót, rồi đeo thực tế ảo máy chủ, nằm vào trong khoang ngủ.
+
+Lần này khác với những lần trước, Anthony không chọn chế độ trị liệu phổ thông, mà trực tiếp lựa chọn kết nối chế độ giả lập. Hắn cắm dây điện nguồn và dữ liệu của thực tế ảo máy chủ vào khoang, rồi nhấn vào nút kết nối. Theo dòng sóng ý niệm từ não cơ tiếp lời truyền ra, âm thanh vang vọng bên tai.
+
+“Hoan nghênh sử dụng máy chủ hệ thống thí nghiệm giả lập thế hệ đầu tiên. Thân phận xác nhận; Người dùng có quyền hạn tối cao. Kết nối giả lập cảnh thật sẽ bắt đầu sau ba giây. Xin chuẩn bị kỹ lưỡng.”
+
+“Ba… Hai… Một… Link Start!”
+
+Một cơn cảm giác mất trọng lực ập tới. Dù rõ ràng đã nhắm chặt hai mắt, nhưng Anthony vẫn có thể cảm nhận được ánh sáng chói lọi xuyên qua mí mắt, tiến vào ánh nhìn của hắn.
+
+Chậm rãi mở mắt ra, hắn phát hiện xung quanh không còn là phòng thí nghiệm quen thuộc, càng không phải là khoang ngủ đông. Mà là một gian phòng hoàn toàn bị phong kín, vách tường trắng sáng như gương.
+
+Trong phòng trống rỗng, ngoài một màu trắng xóa ra không còn bất kỳ vật gì. Nhưng Anthony cũng không hề hoảng loạn, bởi vì hắn biết—hắn đã thành công tiến vào thế giới giả lập mà chính mình kiến thiết.
+
+Để rút ngắn thời gian xây dựng và giảm nhẹ dữ liệu tầng dưới cùng của hệ thống, Anthony đã cắt bỏ toàn bộ ngoại vật không cần thiết, chỉ giữ lại những tham số ẩn như trọng lực, khí áp, thành phần không khí… nhằm đảm bảo ảnh hưởng tối thiểu đến kết quả thí nghiệm.
+
+Phòng thí nghiệm tuy đơn sơ, nhưng với Anthony, chính là hoàn mỹ. Ít vật gây phân tâm, càng dễ tập trung. Sau này nếu cần nâng cấp, thêm vài tổ server là được, đâu có gì là chuyện lớn?
+
+Xác nhận bước đầu thành công, Anthony duỗi năm ngón tay ra, nhẹ nhàng điểm vào không khí. Giao diện thao tác nhanh chóng bật ra. Hắn trước tiên xác nhận một chút—phím “thoát ra” còn tồn tại hay không. Dù hắn là sáng thế chủ thế giới này, nhưng ám ảnh từ Sword Art Online khiến hắn không thể không cẩn thận.
+
+Phím thoát xác nhận vẫn còn, Anthony liền mở mục “Thiết bị thí nghiệm” trong menu. Giao diện hiện ra hàng loạt thiết bị, dụng cụ và dữ liệu dày đặc. Mục đầu tiên hắn chọn chính là—triệu hồi phụ tá riêng.
+
+Không sai, thông qua dây nối điện tử, Đại Bạch có thể tiến vào giả lập cảnh thật, hỗ trợ hắn.
+
+Thanh tiến độ chạy đến cuối, trong phòng vang lên thanh âm quen thuộc của Đại Bạch; “Chủ nhân, có gì phân phó?”
+
+“Giúp ta, dựa theo bố trí thiết bị trong phòng thí nghiệm hiện thực, triệu hồi toàn bộ thiết bị cần dùng.”
+
+“Đã nhận, chủ nhân! Xin chờ một chút, đang điều động.”
+
+Rất nhanh, căn phòng trống rỗng liền xảy ra biến hóa. Từng vật phẩm từ hư vô xuất hiện, đường nét từ mơ hồ đến rõ ràng, từng kiện từng kiện ghép lại thành thiết bị hoàn chỉnh—giống như thần bút Mã Lương tái thế, dùng kỹ thuật vẽ nên toàn bộ thế giới.
+
+Anthony đi tới trước một chiếc bàn thí nghiệm, cầm lên một chiếc bình thủy tinh ước lượng. Cảm giác từ thể tích đến trọng lượng, cơ hồ không khác gì hiện thực.
+
+Hắn lại thử một cái bình thể tích lớn hơn, cảm giác nặng hơn cũng rõ rệt. Xem ra chương trình định lượng cảm thụ đã thành công.
+
+Sờ lên bề mặt bình thủy tinh—lạnh buốt, nhẵn mịn. Chạm vào bàn thí nghiệm—ánh lên cảm giác đánh bóng khuynh hướng xúc cảm. Anthony dạo quanh một vòng, kiểm nghiệm toàn bộ thiết bị, xác định liệu có điểm nào khác biệt với hiện thực hay không.
+
+Nhưng… sự thật chứng minh, tác phẩm của hắn gần như hoàn mỹ. Dù là Anthony, người nổi danh khắt khe, cũng không tìm ra khuyết điểm.
+
+Hắn lại thử phá hủy thiết bị. Hai cái cốc chịu nhiệt giống nhau, đập xuống đất cùng lúc, vỡ vụn. Anthony ngồi xổm xuống, tỉ mỉ quan sát không có hai mảnh vỡ nào giống nhau. Đập bàn kiểm tra vết nứt cũng không có vết thương nào trùng lặp.

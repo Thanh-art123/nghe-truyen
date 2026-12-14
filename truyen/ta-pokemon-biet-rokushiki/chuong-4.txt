@@ -1,0 +1,113 @@
+Chương 0: Nhân vật chính hiện giai đoạn Pokemon số liệu
+
+Pokemon; Machamp
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 56
+
+ Đặc tính; Guts
+
+ Cơ sở kỹ năng; Leer, Focus Energy, Karate Chop, Foresight, Low Sweep, Seismic Toss, Revenge, Knock Off, Vital Throw, WakeUp Slap, Dual Chop, Machamp, Wide Guard, Low Kick, Submission, Bulk Up, Cross Chop, Scary Face
+
+ Truyền thụ kỹ năng; Mega Punch, Mega Kick, Protect, Substitute, Brick Break, Double Team, Ice Punch, Fire Punch, Thunder Punch, Superpower, Focus Punch, Stomping Tantrum, Focus Blast, Work Up
+
+ Di truyền kỹ năng; Meditate, Counter, Close Combat, Power Trick
+
+ Pokemon; Blaziken
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 52
+
+ Đặc tính; Speed Boost
+
+ Cơ sở kỹ năng; Scratch, Growl, Ember, Sand Attack, Peck, Fire Spin, Quick Attack, Flame Burst, Flame Charge, Bulk Up, Focus Energy, Slash, Flare Blitz, High Jump Kick, Fire Punch, Slash, Mirror Move, Brave Bird
+
+ Truyền thụ kỹ năng; Flamethrower, Fire Blast, Low Sweep, Aerial Ace, WillOWisp, Shadow Claw, Protect, Substitute, Thunder Punch, Superpower, Laser Focus, Swords Dance, quá nóng, Focus Blast, Focus Punch, Protect, Substitute
+
+ Di truyền kỹ năng; Counter, Reversal, Baton Pass, Agility
+
+ Pokemon; Gallade
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 48
+
+ Đặc tính; Trace
+
+ Cơ sở kỹ năng; Growl, Confusion, Double Team, Teleport, Disarming Voice, Lucky Chant, Magical Leaf, Heal Pulse, Stored Power, Close Combat, Leaf Blade, Night Slash, Leer, Quick Guard, Fury Cutter, Aerial Ace, Swords Dance, Psycho Cut, Helping Hand, Imprison, Future Sight, Helping Hand, Feint, False Swipe, Hypnosis
+
+ Truyền thụ kỹ năng; Protect, Substitute, Light Screen, Thunderbolt, Reflect, Shadow Ball, Low Sweep, Thunder Punch, Fire Punch, Ice Punch, Dazzling Gleam
+
+ Di truyền kỹ năng; Ally Switch, Destiny Bond, Disable, Synchronoise
+
+ Pokemon; Toxicroak
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 47
+
+ Đặc tính; Poison Touch
+
+ Cơ sở kỹ năng; Astonish, MudSlap, Poison Sting, Taunt, Pursuit, Feint Attack, Revenge, Swagger, Mud Bomb, Sucker Punch, Venoshock, Nasty Plot
+
+ Truyền thụ kỹ năng; Protect, Substitute, Sludge Wave, Sludge Bomb, Bulk Up, Toxic, Payback, Poison Jab, Thunder Punch, Ice Punch, Foul Play, Dual Chop, Low Kick, Bounce
+
+ Di truyền kỹ năng; Acupressure, Feint, Counter, Dynamic Punch
+
+ Pokemon; Urshifu
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 48
+
+ Đặc tính; Unseen Fist
+
+ Cơ sở kỹ năng; Rock Smash, Leer, Endure, Focus Energy, Aerial Ace, Scary Face, Headbutt, Brick Break, Detect, Bulk Up, Iron Head, Wicked Blow, Close Combat, Counter, Dynamic Punch,
+
+ Truyền thụ kỹ năng; Protect, Substitute, Mega Punch, Mega Kick, Fire Punch, Thunder Punch, Fire Punch, Swift, Beat Up, Drain Punch, Assurance, Snarl, Superpower, Work Up, Stone Edge
+
+ Di truyền kỹ năng; Coaching, Lash Out
+
+ Pokemon; Electabuzz
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 43
+
+ Đặc tính; Static
+
+ Cơ sở kỹ năng; Quick Attack, Leer, Thunder Shock, Low Kick, Swift, Shock Wave, Thunder Wave, Electro Ball, Light Screen, Thunder Punch, Discharge, Screech,
+
+ Truyền thụ kỹ năng; Thunderbolt, Brick Break, Double Team, Charge Beam, Protect, Substitute, Thunder, Facade, Wild Charge
+
+ Di truyền kỹ năng; Meditate, Dynamic Punch, Focus Punch, Hammer Arm
+
+ Pokemon; Mienfoo
+
+ Giới tính; Giống cái
+
+ Đẳng cấp; 27
+
+ Đặc tính; Regenerator
+
+ Cơ sở kỹ năng; Pound, Meditate, Detect, Fake Out, Double Slap, Swift, Calm Mind
+
+ Truyền thụ kỹ năng; Protect, Substitute, Double Team, Aerial Ace, Stone Edge, Dual Chop, Drain Punch
+
+ Di truyền kỹ năng; Endure, Feint, Low Kick, Ally Switch
+
+ Pokemon; Jangmoo
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 15
+
+ Đặc tính; Overcoat
+
+ Cơ sở kỹ năng; Va chạm, Leer, Bide, Protect
+
+ Truyền thụ kỹ năng; Không
+
+ Di truyền kỹ năng; Counter, Reversal, Dragon Breath

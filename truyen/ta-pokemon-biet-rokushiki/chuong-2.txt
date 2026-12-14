@@ -1,0 +1,69 @@
+Chương 0: Nhân vật chính Pokemon hiện giai đoạn số liệu
+
+Pokemon; Machoke
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 35
+
+ Đặc tính; Guts
+
+ Cơ sở kỹ năng; Leer, Focus Energy, Karate Chop, Foresight, Low Sweep, Seismic Toss, Revenge, Knock Off, Vital Throw, WakeUp Slap, Dual Chop
+
+ Truyền thụ kỹ năng; Mega Punch, Mega Kick, Protect, Substitute, Brick Break, Double Team, Ice Punch, Fire Punch, Thunder Punch
+
+ Di truyền kỹ năng; Meditate, Counter, Close Combat, Power Trick
+
+ Pokemon; Combusken
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 33
+
+ Đặc tính; Speed Boost
+
+ Cơ sở kỹ năng; Scratch, Growl, Ember, Sand Attack, Peck, Fire Spin, Quick Attack, Flame Burst, Focus Energy, Flame Charge, Bulk Up
+
+ Truyền thụ kỹ năng; Flamethrower, Fire Blast, Low Sweep, Aerial Ace, WillOWisp, Shadow Claw, Protect, Substitute
+
+ Di truyền kỹ năng; Counter, Reversal, Baton Pass, Agility
+
+ Pokemon; Ralts
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 19
+
+ Đặc tính; Trace
+
+ Cơ sở kỹ năng; Growl, Confusion, Double Team, Teleport, Disarming Voice, Lucky Chant, Magical Leaf, Heal Pulse
+
+ Truyền thụ kỹ năng; Protect
+
+ Di truyền kỹ năng; Ally Switch, Destiny Bond, Disable, Synchronoise
+
+ Pokemon; Croagunk
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 18
+
+ Đặc tính; Poison Touch
+
+ Cơ sở kỹ năng; Astonish, MudSlap, Poison Sting, Taunt, Pursuit, Feint Attack
+
+ Truyền thụ kỹ năng; Protect
+
+ Di truyền kỹ năng; Acupressure, Feint, Counter, Dynamic Punch
+
+ Pokemon; Kubfu
+
+ Giới tính; Hùng tính
+
+ Đẳng cấp; 16
+
+ Cơ sở kỹ năng; Rock Smash, Leer, Endure, Focus Energy, Aerial Ace, Scary Face
+
+ Truyền thụ kỹ năng; Protect
+
+ Di truyền kỹ năng; Coaching

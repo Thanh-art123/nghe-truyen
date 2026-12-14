@@ -1,0 +1,106 @@
+Chương 318: Con số mạch điện cùng Logic thiết kế (sương mù)
+
+Kasumigaoka Utaha sau khi đi, Kyou Yu lại cùng Eriri trao đổi một chút nhân vật thiết lập vấn đề, đồng thời dặn dò đối phương tăng tốc lập vẽ cùng bối cảnh vẽ đồng thời đạt được đối phương không nhịn được đáp lại về sau, cũng liền trở về.
+
+Thuận tiện nhấc lên, lúc ấy hắn trực tiếp liền làm cam đoan, nói xong trò chơi UI giao diện liền giao cho hắn. Hắn cũng không chuẩn bị trích dẫn nguyên tác, mà là dự định kết hợp hắn chơi qua những cái này Galgame, tiến hành một cái lấy thừa bù thiếu thao tác. Dù sao tất cả Galgame thao tác giao diện cũng không có cái gì lớn khác biệt, nhất định phải nói, kỳ thật ưu hóa bộ phận này, mới là trọng yếu nhất.
+
+Mặt khác. . . Tham khảo sự tình, sao có thể gọi đạo văn đâu?
+
+Tiến về Suimei trên đường, bởi vì lúc trước sớm nói với Shiina Mashiro tốt hôm nay hội muộn một chút đi đón nàng, căn dặn nàng trong phòng học chờ lấy hắn, Kyou Yu cũng không có gì có thể lo lắng. Đi ngang qua cửa hàng giá rẻ thời điểm, hắn còn thuận tiện mua hai cái Baumkuchen, cứ như vậy, coi như cô gái kia sẽ có cái gì lời oán giận, xem chừng cũng nói không ra a?
+
+Thăm dò rõ ràng vị kia thuần trắng thiếu nữ tính nết về sau, Kyou Yu cảm giác chiếu cố đối phương công việc lập tức biến thành thành thạo điêu luyện. . . Mới không có khả năng có loại chuyện tốt này phát sinh.
+
+Tương lai của ta nhất định rất biết chiếu cố đứa trẻ!
+
+Như vậy chắc chắn suy nghĩ, Kyou Yu đem Baumkuchen bỏ vào trong túi xách, tăng nhanh bộ pháp.
+
+Đến Suimei về sau, tại cửa ra vào bảo an trong đình tiến hành đăng ký, Kyou Yu mặc cùng người chung quanh Lưu khác biệt chế phục, tại một đám ánh mắt tò mò bên trong, thản nhiên đi vào.
+
+Sau đó, bệnh nghề nghiệp liền phạm vào.
+
+Nếu như muốn ở trong game thực hiện tình cảnh như vậy người lưu lượng khá nhiều tràng cảnh, nên áp dụng cái nào động cơ tương đối dễ dàng đâu? Quả nhiên vẫn là Unity3D a? Ta còn là đối với cái này tương đối sở trường.
+
+Bất quá. . . Nếu như muốn truy cầu phá hư tính, khẳng định chính là sương lạnh gì gì đó đi? Nhưng là trước thế giới thật nhiều đại tác đều là dùng hư ảo 3 làm a? Mặc dù nó không ủng hộ DX11. . .
+
+Chờ chút, ta trước đó một cái lấy ra du lịch, cân nhắc nhiều như vậy làm gì?
+
+Phát hiện suy nghĩ của mình đi chệch về sau, Kyou Yu vội vàng phanh lại, vừa vặn, hắn cũng tìm được Shiina Mashiro nói cho hắn biết phòng học.
+
+Gõ cửa một cái, không có đạt được đáp lại, Kyou Yu vừa nói "O jya ma shi ma su", một bên kéo cửa ra đi vào. 
+
+Mùa hạ sắc trời muốn Ám đến càng trễ một chút, dù là đã tại bình thường tan học thời gian chi lực sau một cái giờ hiện tại, mặt trời vẫn như cũ treo cao ở chân trời, chỉ là chiếu vào ánh nắng, hơi chênh chếch một điểm.
+
+Trong phòng học không có mở đèn, bởi vậy ngoại trừ kéo màn cửa sổ ra cái kia một khu vực nhỏ bên ngoài, còn lại nơi hẻo lánh đều lộ ra rất tối tăm. Kyou Yu vô tâm chú ý những vật này, tìm kiếm tầm mắt vừa mới khởi động, liền bị ngồi tại ánh nắng bên trong, nghiêm túc tại trước mặt thật to bàn vẽ vung lên phủ xuống bút Mặc Thiếu nữ hấp dẫn lấy tâm thần.
+
+Hắn chậm lại bước đi, chậm rãi đi tới, đứng tại thiếu nữ sau lưng, nhìn đối phương dưới ngòi bút dần dần thành hình họa tác. Thẳng đến thiếu nữ gác lại bút, hắn mới lên tiếng nói ra; "Về nhà nha, Shiina."
+
+Âm điệu là vượt qua tưởng tượng ôn nhu.
+
+Giống như là tại đối mặt một kiện phong hoa tuyệt đại lại dịch nát trân bảo.
+
+Tóc vàng thiếu nữ bả vai lắc một cái, sau đó yên lặng nhẹ gật đầu, bắt đầu thu thập lại đồ vật của mình. Trước khi đi, Kyou Yu dẫn theo thiếu nữ ba lô, nhịn không được quay đầu nhìn thoáng qua trong phòng học đã bị bịt kín bàn vẽ, hỏi; "Shiina, bức họa kia. . ."
+
+"Chỉ là luyện tập, cho nên không quan hệ."
+
+Vân nhanh cất bước đi tại phía trước Shiina Mashiro, cũng không quay đầu lại thấp giọng đáp lại nói.
+
+Kyou Yu lông mày giương lên, ám đạo loại trình độ kia vẽ thế mà chỉ là liên hệ sao? Quả nhiên hai ta ở giữa hội họa tiêu chuẩn chí ít kém ba cái Sawamura đồng học a. . . Về sau có cái gì khó giải quyết hội họa, có hay không có thể xin nhờ một chút nàng đâu?
+
+Lại nói, coi người khác là làm cái gì kỳ quái độ lượng đơn vị, có phải hay không quá phận rồi?
+
+. . .
+
+Ăn xong cơm tối cũng đem bát đũa thanh tẩy tốt về sau, Kyou Yu lấy xuống tạp dề, gõ gõ dặt dẹo bả vai, thói quen ôm một ly lúa mạch trà ngồi xuống phòng khách trên ghế salông, cùng Umaru cùng một chỗ nhìn xem nhiệt bá Anime.
+
+Mahouka Koukou no Rettousei?
+
+Kyou Yu cau mày chịu đựng nhả rãnh dục vọng nhìn mười phút đồng hồ, sau đó quả quyết bắt đầu bắt đầu chơi điện thoại.
+
+Hắn đối với bộ tác phẩm này có nhất định nghe thấy, nhưng là tận mắt nhìn thấy về sau. . . Ngươi cái này trang bức giả bộ không bằng SAO tự nhiên, huynh muội tình cảm phủ lên cũng không bằng Yosuga no Sora như vậy khắc sâu, thậm chí cái này một đống lớn kỳ kỳ quái quái thiết lập cũng không bằng Ma cấm, đến cùng là dựa vào cái gì lửa cháy tới?
+
+Cho nên kết luận là; Thế giới này ACG quả nhiên có vấn đề.
+
+Chính nhàm chán đến chuẩn bị xoát quét một cái Twitter thời điểm, Akasaka Ryuunosuke tin nhắn đột ngột mà tới. Biết đối phương tiếp xuống khẳng định là muốn thông qua Maidchan cùng hắn giao lưu, Kyou Yu trực tiếp đi vào gian phòng của mình, sau đó phát hiện. . . Máy tính đã tự động mở máy.
+
+Kyou Yu khóe miệng giật giật, ám đạo ngươi dạng này có phải hay không tính phạm tội a? Sau đó một mặt bất đắc dĩ ngồi xuống ghế, Maidchan cửa sổ hợp thời bật đi ra, vẫn như cũ là như vậy một người mặc trang phục hầu gái, nhưng lại có một cây USB tuyến coi như đuôi vi diệu hình tượng.
+
+"Nơi này là Maidchan desu! Tiếp xuống sẽ ở Kyou Yu đại nhân PC bên trên lắp đặt một cái nho nhỏ phần mềm chat, tự mình cùng Ryuunosuke đại nhân giao lưu, xin đừng nên kinh hoảng."
+
+Sau khi nói xong, Maidchan giao diện lóe lên một cái về sau trực tiếp đóng cửa, sau đó đại khái qua ba phút thời gian, một cái cùng loại với trước kia nói chuyện phiếm thất cửa sổ bắn ra ngoài.
+
+UI giao diện tựa hồ trải qua chăm chú thiết kế, muốn lấy vui không ít, màu lam nhạt khung, trắng như tuyết bối cảnh, còn hữu dụng hộ tiến vào cùng đăng xuất nhắc nhở. . . Ngươi đây là tỉnh mộng mười năm trước a p on G bạn.
+
+Nương theo lấy "Ryuunosuke đại nhân tiến vào nói chuyện phiếm thất" cùng "Kyou Yu tiến vào nói chuyện phiếm thất" tin tức thanh âm nhắc nhở, toàn bộ giao diện biến thành có thể thao tác.
+
+Bất quá. . . Vật này quả nhiên vẫn là dựa vào lấy Maidchan chương trình vận hành a?
+
+Kyou Yu hơi bĩu môi, bắt đầu đánh bàn phím.
+
+Akasaka Ryuunosuke; "Trước đó ngươi nói những cái kia yêu cầu, hầu như đều có thể làm được. Chẳng qua nếu như ngươi bắt đầu liền nói rõ muốn dựng một cái dễ dàng Load Mod hoàn cảnh, ta cũng liền không cần đặc biệt áp dụng cái gì mã hóa thủ đoạn đi viết dấu hiệu, hiện tại làm cho ta đổi lấy rất phiền phức."
+
+Kyou Yu; "Liên quan tới điểm ấy, là của ta sơ sẩy, thực sự rất xin lỗi. Dù sao ngay lúc đó tinh lực, kỳ thật đều tập trung ở cái kia trò chơi bên trên." 
+
+Akasaka Ryuunosuke; "Nha. . . Điểm này hai ta ngược lại là không sai biệt lắm. Cho nên, trò chơi mỹ thuật nhân viên đã tìm được chưa?"
+
+Kyou Yu; "Còn không có."
+
+Akasaka Ryuunosuke; "Dạng này a. . . Vẫn là nhanh lên đi, không phải vậy tinh lực của ta liền không cách nào trở lại cái trò chơi này lên."
+
+Kyou Yu; "Ý của ngươi là. . ."
+
+Akasaka Ryuunosuke; "Một cái khác trò chơi mới là khiêu chiến! Nếu như coi là thật muốn dựa theo lời ngươi nói tiến hành cấu tạo, cũng không phải dễ dàng có thể hoàn thành trình độ, huống chi trong đó còn thiết kế đến ta cũng không hiểu rõ mạch điện tri thức."
+
+Kyou Yu; "A. . . Liên quan tới điểm ấy, chúc ngươi học tập mạch điện vui sướng ☆~ ta tương đối đề cử 『 con số mạch điện cùng Logic thiết kế 』 quyển sách này ờ ~ "
+
+Trong nháy mắt, Kyou Yu nhớ lại đã từng bị cái từ khóa này chi phối hoảng sợ. Làm một tiếp xúc qua tương quan tri thức công khoa học sinh, hắn không khỏi bắt đầu cười trên nỗi đau của người khác. Bất quá nghĩ lại, vị này thế nhưng là có thể ở cấp ba liền độc lập viết ra AI thiên tài, đầu óc cần phải tốt hơn hắn dùng không ít, liền lại cảm thấy chính mình trước đó ý nghĩ, khả năng không cách nào dựa theo mong muốn phát triển.
+
+Akasaka Ryuunosuke; ". . . Dù sao chỉ là muốn ở trong game tái hiện hoàn chỉnh cận đại khoa học đúng không? May mắn về sau viết quá một cái cơ bản rập khuôn hiện thực vật lý pháp tắc động cơ, chỉ cần tại cái kia trên cơ sở tiến hành lại thêm công."
+
+Ngươi nhưng thật ra là từ quốc gia khoa nghiên bộ vụng trộm chạy đến quái vật a?
+
+ ==================== 
+
+Đây là bộ truyện thuộc thể loại ngự thú đỉnh cao từ sau thời đại của bộ mà 'ai cũng biết' đến giờ.
+Từ một tác đại thần về đồng nhân pokemon, chuyển sang thể loại ngự thú lưu, tác đã gặt hái nhiều thành tích bùng nổ về cho bản thân.
+Như là fan của ngự thú lưu, thì không thể bỏ qua Không Khoa Học Ngự Thú
+Hãy ghé đọc và cảm nhận. Truyện đã end đã end

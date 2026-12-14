@@ -1,0 +1,65 @@
+Chương 162: Cuộc sống (61)
+
+Chương 162; Cuộc sống (61)
+
+“Haizz, không ổn rồi! Nhìn chằm chằm vào phương trình hạt Pym cả ngày cũng chẳng nghĩ ra gì, đầu óc sắp đơ luôn rồi! Hay là quay lại làm tiếp phù du pháo với Transformer trước đã. Dự án Transformer Kế Hoạch này kéo dài cũng khá lâu rồi, Tony đã bắt đầu phát triển phiên bản Anthony IV, Anthony V, thậm chí là Anthony VI rồi, vậy mà ta còn chưa làm xong con Transformer đầu tiên, có hơi lạc hậu quá rồi đấy!”
+
+Nghĩ vậy, Anthony quyết định tạm gác lại nghiên cứu về hạt Pym, chuyển sang tiếp tục phát triển hệ thống vũ khí phù du pháo. Đây là một hạng mục hắn từng theo đuổi nhưng bị gián đoạn do vướng mắc ở một số điểm kỹ thuật. Trước đó, khi gặp phải nút thắt không thể giải quyết, hắn đã chuyển sang tối ưu hóa thiết kế biến hình cho Transformer. Sau đó, vì chuyện của Obadiah và công ty riêng, sự chú ý của hắn lại bị phân tán, khiến dự án này bị tạm hoãn.
+
+Trong phòng thí nghiệm, Anthony mở máy chủ, lấy lại bản thiết kế trước đây của hệ thống hoành pháo, đồng thời một lần nữa mở tập tài liệu về Transformer Kế Hoạch.
+
+Trọng điểm đầu tiên của hắn là cơ chế biến hình của hoành pháo. Vì muốn tạo ra một mô hình có thể chuyển đổi linh hoạt giữa hai trạng thái; xe thể thao và robot chiến đấu, đồng thời vẫn giữ được không gian chứa hành khách và các chức năng nguyên bản của xe, Anthony buộc phải tìm cách tối ưu hóa từng chút không gian bên trong.
+
+Hơn nữa, để hoành pháo hoạt động như một chiếc xe thể thao thực thụ – bao gồm hệ thống giảm xóc, chuyển hướng, gia tốc, phanh gấp – tất cả những cơ chế này phải được tích hợp vào hệ thống biến hình. Điều này đòi hỏi từng bộ phận phải được thiết kế chính xác và phối hợp nhuần nhuyễn với nhau, tránh gây ra độ trễ hoặc lỗi vận hành.
+
+Tuy nhiên, đối với Anthony, việc này chỉ là chuyện nhỏ. Xét cho cùng, thiết kế cơ cấu máy móc vốn là sở trường của hắn. So với nghiên cứu hạt Pym và phù du pháo, thiết kế một hệ thống biến hình đơn thuần chẳng khác nào một trò chơi thư giãn.
+
+Dù vậy, Anthony vẫn rất tập trung vào công việc. Nhờ tư duy thiết kế cực nhanh cùng với sự hỗ trợ của AI, hắn giải quyết từng cấu trúc phức tạp một cách trơn tru, thậm chí trong lúc cao hứng, còn sáng tạo thêm một vài cơ chế tinh xảo, khiến bản thân cũng phải phấn khích.
+
+Chỉ trong hai ngày, hệ thống biến hình của hoành pháo đã được hoàn thành. Trên mô hình toàn tức đang hiển thị trước mặt, từng bộ phận then chốt đều được lắp đặt chính xác, vừa có độ ổn định cao vừa đảm bảo tính thẩm mỹ. So với phiên bản trong phim ảnh, thiết kế này thậm chí còn vượt trội hơn hẳn. Nếu kết hợp thêm hệ thống tác chiến NT do hắn thiết kế, con Transformer này không chỉ đẹp hơn nguyên tác, mà sức chiến đấu cũng mạnh mẽ hơn gấp bội.
+
+Sau khi lưu trữ toàn bộ số liệu vào máy chủ cá nhân, Anthony dựa lưng ra sau, vươn vai một cái. Sau hơn mười mấy tiếng liên tục cắm đầu vào nghiên cứu, ngay cả một cơ thể trẻ tuổi như hắn cũng bắt đầu cảm thấy mệt mỏi.
+
+“Có vẻ ta nên nghiên cứu huyết thanh siêu chiến binh trước thì hơn… Dù sao thì, làm khoa học cũng cần có một cơ thể khỏe mạnh mới được.”
+
+Ngay lúc hắn định mở lại tài liệu về huyết thanh siêu chiến binh để tiếp tục công việc, hệ thống AI trong phòng thí nghiệm đột nhiên phát ra thông báo
+
+“Chủ nhân, thư ký của ngài đang chờ bên ngoài, có công việc cần báo cáo.”
+
+Anthony khẽ gật đầu; “Bảo cô ấy vào đi. Nói mới nhớ, từ sau buổi họp báo ra mắt sản phẩm, ta cũng không quan tâm đến tình hình công ty nữa. Cũng đến lúc xem thử mọi thứ thế nào rồi.”
+
+Cửa phòng thí nghiệm mở ra, một cô gái mặc bộ đồ công sở màu đen bước vào. Trên tay cô ôm một xấp tài liệu, vừa vào cửa đã khẽ gật đầu chào, giọng nói cung kính; “Xin lỗi lão bản, đã làm phiền ngài khi đang nghiên cứu.”
+
+Anthony khoát tay; “Không cần xin lỗi, đây là công việc của cô mà. Nói đúng ra, ta mới là lão bản vô trách nhiệm, lâu như vậy không thèm hỏi han tình hình công ty. Thế nào? Công ty có gặp khó khăn gì không?”
+
+Thư ký vội lắc đầu; “Không không không, lão bản, hôm nay tôi đến không phải vì có vấn đề gì, mà ngược lại, vì công ty đang phát triển quá tốt nên giám đốc yêu cầu tôi đến báo cáo tình hình, đồng thời hỏi ý kiến ngài về định hướng phát triển tiếp theo.”
+
+Anthony gật đầu; “Cứ nói đi, ta nghe.”
+
+“Vâng. Từ khi sản phẩm Trợ Thủ Sức Khỏe Cá Nhân của chúng ta ra mắt, doanh số luôn ở mức cực kỳ nóng. Chỉ trong tuần đầu tiên, toàn bộ các mẫu robot và mô hình da đều cháy hàng. Tính đến 8 giờ sáng nay, tổng doanh thu online và offline đã đạt 4,5 tỷ USD. Các tổ chức y tế và quân đội của nhiều quốc gia cũng đã liên hệ với chúng ta để thảo luận hợp tác. Theo dự báo, trong quý này, tổng doanh thu của công ty có thể vượt mốc 300 tỷ USD.
+
+Stark Industries cũng đang gấp rút mở rộng dây chuyền sản xuất để đáp ứng đơn hàng của chúng ta. Hiện tại, sản lượng đã cơ bản đủ để đáp ứng nhu cầu xuất kho mỗi ngày.”
+
+"Ừm, khoảng thời gian này mọi người đã vất vả rồi. Lượng hàng xuất ra lớn như vậy mà vẫn có thể sắp xếp gọn gàng trật tự, mọi người đều làm việc rất xuất sắc." Anthony gật đầu hài lòng. "Công ty chúng ta vừa mới thành lập đã có thể đạt thành tích rực rỡ như vậy, quả thật là một khởi đầu tốt. Giám đốc bên kia có kế hoạch thưởng cho nhân viên không?"
+
+Thư ký gật đầu, lấy ra một tập tài liệu từ xấp văn kiện dày trên tay, đặt lên bàn; "Đây cũng là một trong những nhiệm vụ hôm nay giám đốc giao cho ta. hắn đã đề ra vài phương án khen thưởng, nhưng cần ngài duyệt qua trước."
+
+Anthony cầm lên xem qua, khẽ gật đầu; "Được, ta sẽ nhanh chóng xem xét và phản hồi lại. Còn chuyện gì khác không?"
+
+"Giám đốc mong ngài tham gia cuộc họp cấp cao của công ty vào sáng mai. Tuy tình hình hiện tại của công ty rất tốt, nhưng sản phẩm vẫn còn quá đơn điệu. Hơn nữa, kế hoạch sản phẩm cho quý tiếp theo vẫn chưa có thông tin cụ thể từ ngài. Bộ phận kinh doanh hy vọng sớm có quyết định để kịp chuẩn bị kế hoạch quảng bá."
+
+"Được thôi, không ngờ mới mở họp báo sản phẩm hai tuần mà đã phải lo cho tháng tiếp theo rồi." Anthony nhếch môi cười nhẹ. "Liên quan đến vấn đề này, ta sẽ suy nghĩ kỹ. Sáng mai trước cuộc họp, ngươi nhớ đến nhắc ta một tiếng, tránh việc ta mải làm thí nghiệm mà quên mất thời gian."
+
+"Đã hiểu rồi, lão bản. Nếu không còn gì khác, ta xin phép lui trước, còn phải quay về báo cáo lại với giám đốc."
+
+Anthony gật đầu cho phép. Sau khi thư ký rời đi, hắn ngồi trầm tư suy nghĩ.
+
+Một công ty công nghệ lấy nghiên cứu khoa học làm trung tâm, toàn bộ hệ thống phát minh chỉ dựa vào một mình hắn – kiểu mô hình này trên thế giới gần như không có cái thứ hai. Ngay cả Stark Industries cũng có hẳn một bộ phận nghiên cứu chuyên biệt. Hơn nữa, những tập đoàn khổng lồ như vậy thường có nhiều lĩnh vực kinh doanh khác nhau để giảm thiểu rủi ro, không cần liên tục tung ra sản phẩm mới.
+
+Nhưng với Anthony, nếu cứ mỗi quý lại phải nghĩ ra một sản phẩm, chẳng phải sẽ chiếm dụng quá nhiều thời gian và tinh lực sao? Không phải phát minh nào của hắn cũng có thể đưa ra thị trường, ví dụ như hệ thống điều khiển người máy – một công nghệ phải được bảo mật tuyệt đối.
+
+"Nếu cứ như vậy, ta phải tìm ra một sản phẩm chủ lực cho tháng tiếp theo. Tốt nhất là một sản phẩm có thể liên tục nâng cấp mà không cần ta phải đích thân can thiệp." Anthony nhíu mày suy tư.
+
+Đột nhiên, một ý tưởng lóe lên trong đầu hắn.
+
+"Muốn người tiêu dùng cảm nhận được niềm vui sáng tạo từ công nghệ? Vậy tại sao không làm game chứ?"
