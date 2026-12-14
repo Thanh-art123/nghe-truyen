@@ -1,0 +1,107 @@
+Chương 896. Uranium U nguyên tố chung cực chiết xuất
+
+Chương 896; Uranium U nguyên tố chung cực chiết xuất (phổ cập khoa học chương tiết, không thích có thể nhảy đặt trước
+Sớm nói rõ; Tấu chương liên quan đến tương quan tri thức, đại bộ phận đến từ Trung Quốc công trình vật lý viện nghiên cứu Official Website, đối ngoại công khai tư liệu.
+..
+Richard đọc, ánh mắt tại trên trang sách di động.
+"Uranium U 235 chiết xuất loại phương pháp thứ nhất, là điện từ tách rời pháp, lợi dụng chất phổ dụng cụ nguyên lý tiến hành chất đồng vị tách rời.
+Trong đó chất phổ dụng cụ là phòng thí nghiệm dùng để phân tích có điện hạt chất lượng một loại dụng cụ, có thể làm cho chất lượng khác biệt mà có điện lượng giống nhau hạt, tiến vào từ trường phát sinh bị lệch bán kính khác biệt, từ đó tách rời.
+Giải thích cặn kẽ lời nói, cái kia chính là hạt lấy tốc độ v tiến vào từ trường, mang electron điện tích hạt vận động sinh ra từ trường đường từ lực xuôi theo vận động phương hướng bên trái hướng lên trên, bên phải hướng xuống. Cho nên vận động có điện hạt bên trái từ trường được tăng cường, bên phải từ trường bị yếu bớt, hình thành một cái từ trường bậc thang độ, sinh ra một cái từ trái phía bên phải đẩy từ áp lực.
+Cái này lực cùng tốc độ phương hướng thẳng đứng, mặc dù không có khả năng cải biến vận động có điện hạt tốc độ đáng giá lớn nhỏ, nhưng lại có thể thay đổi hạt vận động phương hướng, hình thành một cái lực hướng tâm.
+Lại bởi vì từ trường là đều đều, đối vận động có điện hạt sinh ra từ áp lực khắp nơi bằng nhau, cho nên dùng vận động có điện hạt tại từ trường bên trong làm tốc độ đều đặn chuyển động tròn.
+Dựa theo điện từ học công thức, có biết, từ trường tác dụng lực tương đương q Bv, hướng tâm tăng tốc độ tương đương v 2/R.
+Cho nên, có thể dẫn xuất; q Bv=Mv 2/R → q BR=Mv.
+Công thức bên trong, q là hạt lượng điện, v là hạt tốc độ vận động, M là hạt chất lượng, B là cường độ cảm ứng từ, R là hạt làm chuyển động tròn bị lệch bán kính.
+Lại bởi vì hạt lượng điện q, cường độ cảm ứng từ B đều là xác định, bởi vậy vận động hạt động lượng cùng bị lệch bán kính thành có quan hệ trực tiếp.
+Mang giống nhau điện tích q mà chất lượng bất đồng ion, thông qua giống nhau gia tốc điện áp U, lấy được điện thế có thể là bằng nhau, tạm chờ tại tiến vào từ trường lúc động năng là; qU=Mv 2.
+Phía trước đã biết hạt động lượng Mv=q BR, hai thức đánh tan v, tức được M=q B 2 R2/ 2U.
+Đối với chất lượng tương đương hạt, =q B 22/ 2U.
+Bởi vậy có thể ra DM/M= 2DR/R, tức chất lượng tương đối sai lầm, là bán kính tương đối sai lầm 2 lần.
+Bởi vì nhập bắn hạt chất lượng khác biệt, bọn chúng đi qua giống nhau điện áp gia tốc sau lấy được năng lượng bằng nhau, nhưng động lượng khác biệt. Tiến vào từ trường sau, động lượng lớn uốn lượn bán kính lớn, động lượng tiểu uốn lượn bán kính tiểu.
+Nếu như cùng một loại động lượng ion tiến vào từ trường góc độ tồn tại chênh chếch, dẫn đến bọn chúng cộng đồng tập trung tại D phạm vi. Như vậy D phạm vi cùng góc khúc xạ quan hệ, đi qua tính toán có như sau công thức; DR/R≈ 0.5q 2.
+Làm q nhỏ hơn 50 lúc, R tương đối sai sót là 4/ 1000, khả năng đưa tới chất lượng sai lầm là 8/ 1000. Mà Uranium U 235 cùng Uranium U 238 tương đối chất lượng kém tương đương 13/ 1000, từ đó để chất phổ tách rời pháp dùng cho thực tế.."
+Richard đọc xong, nhíu lông mày.
+Điều này hiển nhiên là một loại rất rõ ràng dễ hiểu phương pháp, nguyên lý chính là; Chất lượng khác biệt mà có điện lượng giống nhau hạt, đi qua giống nhau điện áp gia tốc sau động lượng khác biệt, từ đó làm cho tiến vào từ trường phát sinh bị lệch bán kính khác biệt.
+Lấy một thí dụ lời nói, liền giống như là trên quỹ đạo chạy xe lửa, tại một chỗ đường rẽ chỗ, tốc độ thích hợp xe lửa có thể bình thường thông qua. Mà tốc độ quá nhanh xe lửa, là bởi vì thụ lực không công bằng, sẽ mang thùng xe vọt thẳng vượt quá giới hạn nói, dẫn đến vượt quá giới hạn.
+Dùng loại phương pháp này, Uranium U 235 chính là tốc độ thích hợp xe lửa, Uranium U 238 thì là tốc độ quá nhanh xe lửa, để cả hai có thể tách rời, từ đó đạt được cao thuần độ Uranium U 235.
+Loại phương pháp này kỹ thuật hàm lượng là tương đối hơi thấp, bởi vậy trên Địa Cầu, 1938 năm Đức nhà hóa học Hahn cùng Staßmann phát hiện Phản ứng phân hạch Nuclear fusion, Meitner cùng Fremont thi đưa ra Phản ứng phân hạch Nuclear fusion lý luận giải thích. Vẻn vẹn qua hai năm, cũng chính là năm 1940 tháng 4, Minnesota đại học Neil, sẽ dùng chất phổ dụng cụ chế tạo ra lượng nhỏ áp súc Uranium U 235.
+Về sau năm 1942, trên Địa Cầu lần đầu chế tạo vũ khí hạt nhân Manhattan kế hoạch bắt đầu, Laurence đám người, bắt đầu lợi dụng điện từ hình chất đồng vị tách rời khí tiến hành chiết xuất Uranium U 235.
+Đây là một loại đi qua luận chứng phương pháp, là hoàn toàn có thể được.
+Bất quá, nó cũng có một cái vấn đề nho nhỏ.
+Cái kia chính là đầu nhập quá lớn.
+Tại trên địa cầu Manhattan trong kế hoạch, vì dùng loại phương pháp này chiết xuất Uranium U 235, cố ý tại cây Sồi lĩnh kiến tạo một tòa siêu cấp điện từ trang bị. Đầu nhập nhân lực gần 2 5000 người, tách rời khí vượt qua 1100 đài, chỉ là quấn chế cuộn dây dùng ngân liền có 15,000 tấn chi cự.
+15,000 tấn!
+Được đến kết quả, chỉ là mỗi ngày vẻn vẹn sinh sản mấy khắc Uranium U 235, dùng mấy năm thời gian, lấy được Uranium U 235 số lượng, mới vừa vặn có thể chế tạo một cái bom nguyên tử mà thôi.
+Richard hé miệng.
+Hắn hiện tại nhưng không có mấy vạn người thủ hạ, cũng không có một vạn năm ngàn tấn bạch ngân, thực sự muốn dùng phương pháp này sinh sản, hắn trước tiên cần phải giải quyết trước đưa điều kiện.
+Nếu như đây là duy nhất phương pháp, hắn có lẽ thật muốn cân nhắc sớm sáng tạo tư nhân thế lực, bất quá còn tốt, đó cũng không phải duy nhất phương pháp, hắn còn có lựa chọn khác.
+Tiếp tục nhìn xuống.
+"Uranium U 235 chiết xuất loại phương pháp thứ hai, là tức thể khuếch tán pháp.
+Tên như ý nghĩa, phương pháp này ứng dụng nguyên lý, là phổ biến được khí thể khuếch tán.
+Cử một cái ví dụ, tại phòng ngủ một góc vẩy một giọt nước hoa, nước hoa phần tử biết nhanh chóng khuếch tán, chỉ chốc lát cả phòng đều có thể ngửi được nước hoa được mùi.
+Mà đem một giọt nước hoa thay thế thành một giọt dấm, tại giống nhau dưới điều kiện, rơi tại phòng ngủ được cùng một nơi hẻo lánh, muốn cả phòng đều có thể ngửi được đố kị, cần thiết đến thời gian muốn dài hơn.
+Đây là bởi vì, dấm phần tử muốn so nước hoa phần tử trọng, bởi vậy khuếch tán tốc độ chậm.
+Tương ứng, ở một cái khí cầu bên trong chứa đầy khí Hydro cùng khí nitơ. Làm khí cầu thoát hơi lúc, khí Hydro muốn so khí nitơ tiết lộ được càng nhanh, bởi vì khí Hydro phần tử nhỏ, trọng lượng càng nhẹ.
+Đem khí thể khuếch tán pháp dùng cho Uranium U nguyên tố bên trong, liền có thể căn cứ giống nhau được rời xa đến phân cách Uranium U 235 cùng Uranium U 235 hai loại chất đồng vị.
+Thao tác cụ thể mà nói có thể như thế tiến hành; Đem sáu phất hóa Uranium U đưa vào 6 4.8℃ trở lên trong hoàn cảnh, sáu phất hóa Uranium U biết thăng hoa thành khí thể. Sau đó đem khí thể trạng thái sáu phất hóa Uranium U hướng về nhiều lỗ được màng mỏng ép đưa, căn cứ khí thể khuếch tán nguyên lý, chứa Uranium U 235 được sáu phất hóa Uranium U khí thể phần tử, thi đấu chứa Uranium U 238 được sáu phất hóa Uranium U khí thể phần tử càng nhanh chóng hơn thông qua màng mỏng, nó khuếch tán tốc độ sẽ cùng nó khí thể phân tử lượng căn bậc hai thành tương phản.
+Dạng này, đem nhiều lỗ màng khẩu độ thiết trí thành một cái khí thể phần tử cùng với những cái khác khí thể phần tử phát sinh hai lần va chạm ở giữa chỗ đi qua bình quân khoảng cách giờ, liền được khí thể khoách tán tốt nhất điều kiện. Để tách nhẹ tử tỉ trọng phần tử tốc độ nhanh, lại càng dễ thông qua màng lỗ.
+Thông qua số liệu thu thập có thể xác định, tại khí thể nạp liệu liên tục tiến hành trạng thái, đem nhiều lỗ màng khẩu độ khống chế tại 0. 0 2 bé nhỏ trở xuống, đem sáu phất hóa Uranium U duy trì tại 85℃. Dạng này khuếch tán thông qua màng khí thể, thi đấu nạp liệu khí thể bên trong Uranium U 235 áp súc ước chừng 0.2 % hàm lượng.."
+Đọc xong phương pháp thứ hai sau, Richard suy nghĩ.
+Cái này phương pháp thứ hai nguyên lý cũng rất Jane Đan Dịch hiểu, bất quá là khí thể khuếch tán liên quan đến phần tử di động tốc độ khác biệt mà thôi. Chỉ cần có thể bắt lấy điểm này, liền có thể để Uranium U 235 hàm lượng không ngừng tăng lên.
+Vấn đề duy nhất là dựa theo số liệu biểu hiện, mỗi một lần đi qua nhiều lỗ màng, Uranium U 235 nồng độ tăng lên trình độ, vẻn vẹn là 0.2% tả hữu.
+Dạng này muốn để Uranium U 235 hàm lượng tăng lên thành cao độ nhất định, tăng lên tới có thể chân chính chế tạo vũ khí hạt nhân trình độ, cần đem đông đảo tách rời cấp xỏ xâu.
+Hơn nữa vẻn vẹn cấp một, hai cấp xâu chuỗi, là không có bao nhiêu hiệu quả, cần mấy ngàn cấp xâu chuỗi mới được.
+Trên thực tế, trên Địa Cầu Manhattan trong kế hoạch, liền áp dụng qua loại phương pháp này. Vì thế, chuyên môn tại cây Sồi lĩnh kiến tạo vô cùng to lớn nhà máy, lắp ráp đạt đến mấy ngàn cấp tách rời thiết bị.
+Như vậy trải qua, quy mô hiển nhiên là to lớn, cùng phương pháp thứ nhất quy mô tương xứng, mặt khác vì cam đoan khuếch tán khí thể dọc theo cùng một phương hướng không ngừng khuếch tán xuống dưới, còn cần cường đại hơn động lực.
+Vì thế, toàn bộ quốc gia được điện lực đều muốn hướng về khí thể khuếch tán nhà máy nghiêng.
+Có thể nói như vậy, vô luận là phương pháp thứ nhất, vẫn là phương pháp thứ hai, thật muốn đầu nhập thực tế vận hành, đều cần một cái phi phàm hiện đại quốc gia đại bộ phận quốc lực ủng hộ.
+Chính vì nguyên nhân này, có thể tự hành nghiên cứu chế tạo, sinh sản vũ khí hạt nhân quốc gia, mới tính là trên Địa Cầu lực lượng cường đại nhất đại biểu, thực lực tuyệt đối biểu tượng. Chính vì nguyên nhân này, dạng này quốc gia mới có thể bị kính sợ, mới không cách nào bị xem nhẹ.
+Mà những cái này đối với bây giờ Richard mà nói, có chút khó mà làm đến.
+Mím môi một cái, tiếp tục hướng xuống nhìn.
+"Uranium U 235 chiết xuất loại thứ ba phương pháp, là ly tâm tách rời pháp.."
+"Uranium U 235 chiết xuất loại thứ tư phương pháp, là vòi phun tách rời pháp.."
+"Uranium U 235 chiết xuất loại thứ năm phương pháp, là.."
+"Uranium U 235.."
+Nhanh chóng xem qua phần lớn nội dung, Richard lắc đầu.
+Chiết xuất Uranium U 235 phương pháp hoàn toàn chính xác có không ít, hầu như đều là căn cứ Uranium U 235 cùng Uranium U 238 rất nhỏ chất lượng khác biệt làm văn chương. Những phương pháp này cùng loại thứ nhất, loại phương pháp thứ hai so sánh, đều là tương tự, đối với nhân lực, vật lực các phương diện yêu cầu cũng rất cao.
+Muốn dùng loại phương pháp này, hắn cần trước sáng tạo một cái khổng lồ tư nhân thế lực.
+Nhưng trong lòng hắn, hiện tại cũng không có đến sáng tạo tư nhân thế lực thời điểm.
+Chân mày hơi nhíu lại, Richard nhẫn nại tính tình tiếp tục hướng xuống đọc, cuối cùng tại sách một tờ dừng lại.
+"Chiết xuất Uranium U 235 loại thứ chín phương pháp, là kích quang tách rời pháp.
+Đây là một loại so sánh tân tiến phương pháp, nó nguyên lý điểm xuất phát làm quan trọng chất đồng vị bởi vì chất lượng khác biệt, khả năng cấp cũng khác biệt, dẫn đến từ năng lực kém cấp kích phát chí cao mức năng lượng lúc quang phổ hấp thu tồn tại nhất định khác biệt.
+Như vậy trải qua, lựa chọn khác biệt bước sóng kích quang, chỉ kích phát một loại trong đó chất đồng vị, liền có thể lợi dụng kích phát thái chất đồng vị cùng không kích phát thái chất đồng vị ở giữa tại vật lý, tính chất hoá học bên trên khác biệt, áp dụng thích hợp phương pháp đem tách rời.
+Uranium U 235 cùng Uranium U 238 nguyên tử cùng nó hoá chất phần tử, đi qua thí nghiệm đã trải qua xác định, là phù hợp loại phương pháp này. Thí nghiệm bên trong, dùng một đài máy phát lade kích phát ngậm Uranium U 235 sáu phất hóa Uranium U khí thể phần tử có thể tại không ảnh hưởng ngậm Uranium U 238 sáu phất hóa Uranium U phân tử trên cơ sở, để ngậm Uranium U 235 phần tử biến hóa. Về sau sử dụng đệ nhị đài máy phát lade, phân giải đã kích phát phần tử tạo ra năm phất hóa Uranium U, tiếp lấy để nó lấy bột màu trắng hình thức thu về..
+Trên thực tế, áp dụng nguyên tử hơi nước kích quang chất đồng vị tách rời công nghệ, cũng có thể trực tiếp thao tác Uranium U kim loại. Tình huống cụ thể là, dùng tập trung tia điện tử tại chân không trong hoàn cảnh đem Uranium U thỏi kim loại cục bộ làm nóng đến 3000℃ dùng Uranium U kim loại khí hoá thành Uranium U 238 cùng Uranium U 235 nguyên tử trạng thái.
+Về sau tuyển dụng máy phát lade, để Uranium U trong hơi nước Uranium 235 nguyên tử bị kích quang điện ly, Uranium U 238 nguyên tử là không bị ảnh hưởng. Điện tử về sau, dùng điện từ pháp thu thập Uranium U 235, có thể tăng lên trên diện rộng độ tinh khiết.."
+Đọc xong phương pháp này, Richard con mắt hơi sáng lên.
+Hắn có thể nhìn ra, kích quang tách rời pháp cùng trước đó phương pháp so sánh, là có đột xuất ưu điểm.
+Đầu tiên điểm thứ nhất, chính là tách rời hệ số lớn, phương pháp giản tiện.
+Điểm thứ hai thì là hao tổn điện ít dựa theo phương pháp bên trong một chút số liệu suy tính, kích quang tách rời pháp cần lượng điện, khả năng không đủ khuếch tán pháp một phần mười.
+Phải biết lúc trước trên Địa Cầu, Manhattan kế hoạch vì áp dụng khí thể khuếch tán pháp, không sai biệt lắm tiêu hao 1700 điềm báo ngói lượng điện, độ khó quá lớn. Hạ thấp một phần mười, còn có thể miễn cưỡng cân nhắc.
+Điểm thứ ba thì là trang trí thể tích tương đối nhỏ, đầu nhập nhân lực vật lực cũng không cần quá nhiều. Lúc trước Manhattan kế hoạch áp dụng khí thể khuếch tán pháp, tách rời cấp đạt tới mấy ngàn, nhà máy chiếm diện tích 2 40000 mét vuông. Mà kích quang tách rời pháp, chỉ cần đơn giản cấp một là đủ rồi, thiết bị cần có diện tích cũng thật to lớn giảm nhỏ.
+Tổng hợp đến giảng, kích quang tách rời pháp, là trước mắt lựa chọn tốt nhất.
+Bất quá Richard chưa từng có sớm có kết luận, lần nữa đọc xuống, một mực đọc xong cả quyển sách, mới gật đầu tự nhủ; "Vẫn là kích quang tách rời pháp tương đối dễ dàng áp dụng a, như vậy. Liền thử xem đi."
+Nói xong, Richard cầm sách đứng dậy, hướng về bên ngoài gian phòng đi đến.
+Bị Richard đang ngồi rùa đen tượng đá, lúc này khôi phục sinh mệnh. Bò sát lấy, đi theo Richard một khối, xuyên qua mấy đạo cây cao su môn, chỗ cũ, một chút xíu đứng vững.
+Richard cầm sách vỡ đang muốn đi ra thư viện đại môn, nghiêng đầu nhìn về phía rùa đen tượng đá, khi thấy rùa đen tượng đá cũng nhìn qua.
+Richard nháy mắt một cái, nói; "Suma, ta gặp phải vấn đề đã giải quyết, hiện tại ta muốn rời đi."
+"Rất cao hứng nghe được ngươi nói như vậy, ta người sáng tạo." Rùa đen tượng đá nôn âm thanh, đầu khẽ nhúc nhích, "Đồng thời, ta đang mong đợi lần tiếp theo nhìn thấy ngươi."
+"Sẽ." Richard mỉm cười, cầm sách vỡ đi ra thư viện.
+Trong tiệm sách, rùa đen tượng đá khẽ nhúc nhích đầu dừng lại, toàn bộ thân thể cứng đờ, khôi phục nguyên lai không nhúc nhích trạng thái, biến thành chân chính tượng đá.
+Thư viện bên ngoài, Richard đi ở phủ lên đá xanh trên đường nhỏ, thưởng thức phong cảnh. Đi một hồi, nhẹ nhàng điểm một cái mặt đất, toàn bộ người cao tốc bay lên, xông thẳng tới chân trời.
+Rất nhanh, Richard chạy ra khỏi đại khí, rời đi tinh cầu, đi tới không có vật gì ngoài không gian.
+Nhìn khắp bốn phía, Richard giống như là duyệt binh một dạng, xem kĩ lấy từng viên sao trời, tiến hành một chút điều chỉnh.
+Nhìn thấy có nhiều chỗ sao trời quá dày đặc, phất tay khống chế sao trời phân tán, nhìn thấy có nhiều chỗ sao trời quá thưa thớt, vẫy tay để cho địa phương còn lại sao trời di động đi qua.
+Về sau Richard nhìn thấy phụ cận có nhất tinh Thần ảm đạm vô quang, chỉnh thể hiện ra xích hồng sắc, thể tích đang không ngừng mở rộng, chuẩn bị thôn phệ vờn quanh nó mấy viên hành tinh. Dấu hiệu này viên này hằng tinh tuổi thọ sắp hao hết, đã trải qua thoát ly chủ tự tinh hàng ngũ, hướng về hồng cự tinh chuyển biến.
+Ánh mắt đầu nhập đi qua, rất nhanh Richard liền hiểu được viên này hằng tinh tinh hệ, ghi chép đều là một chút có có tác dụng trong thời gian hạn định tính tin tức. Đối với hắn mà nói, đã hoàn toàn không có ý nghĩa, thuộc về muốn bị thanh lý, cho hơn tri thức đằng không giữa tồn tại.
+Không do dự, Richard vung tay lên liền đem toàn bộ tinh hệ vò thành một đoàn, tiếp lấy ném về phía xa xa lỗ đen —— nơi đó tương đương với ký ức trong cung điện vựa ve chai.
+Nhìn lấy tinh hệ bị hắc động thôn phệ, bộc phát ra mãnh liệt phóng xạ, Richard quay đầu lại đối địa phương còn lại bắt đầu điều chỉnh.
+Cuối cùng xác định toàn bộ ký ức vũ trụ không có vấn đề gì lớn, có thể bảo trì thời gian rất lâu di động, Richard hài lòng gật gật đầu, mang theo quyển sách trên tay rời khỏi nơi này.
+"Sụp đổ!"
+Richard lên tiếng nói, toàn bộ vũ trụ bỗng nhiên hướng về hắn co vào đến, đè ép thành một cái kỳ điểm, tiếp lấy ầm vang bạo tạc, phóng xuất ra loá mắt vô cùng quang.
+Cái kia ánh sáng, là trong thực tế chiếu sáng.
+Thế giới hiện thực, vườn địa đàng chủ phòng thí nghiệm trên giường nhỏ, Richard chậm rãi mở mắt ra.
+Lúc này trong tay hắn không có vật gì, cũng không có mang ra bất luận cái gì thư tịch, nhưng tương quan tri thức lại là đã trải qua chuyển tới đầu óc của hắn tầng thấp ký ức.
+"Kích quang tách rời pháp sao, bắt đầu đi."
+Richard nói, con mắt chớp chớp, đứng dậy đi ra ngoài.
+..

@@ -1,0 +1,64 @@
+Chương 1511. Cứu rỗi mười quan
+
+Chương 1511; Cứu rỗi mười quan
+Rất nhanh, Richard đã biết tiếp xuống nhiều cái nan đề nội dung.
+Trừ vĩnh viễn không bao giờ suôn sẻ lông vũ, vĩnh viễn ngủ đông mầm móng bên ngoài, Richard theo thứ tự chiếm được không sửa được hộp gỗ, rỉ nước cái chén, phá lỗ cái túi. . Các loại một hệ liệt vật.
+Chờ Richard nhìn thấy cái cuối cùng nan đề sau, trên mặt rốt cục nhịn không được lộ ra ý cười, đã trải qua rất xác định Chân Thần mục đích đến cùng là cái gì.
+Liền thấy, ở một cái bờ sông, đứng thẳng ba cây cao hơn một thước dài nhỏ bạc trụ, bên phải cùng ở giữa bạc trụ bên trên không có thứ gì, bên trái bạc trụ bên trên thì là chồng chất lên rậm rạp chằng chịt mang lỗ chậu vàng. Từ dưới lên trên, chậu vàng theo thứ tự thu nhỏ, phía dưới cùng chậu vàng đường kính đạt nửa mét, phía trên nhất chậu vàng là chỉ có một bàn tay lớn nhỏ.
+Yêu cầu là cái gì đây ?
+Vô cùng đơn giản, cái kia chính là đem bên trái bạc trụ bên trên mang lỗ chậu vàng dời được bên phải bạc trụ bên trên.
+Bất quá, ở trong quá trình này, có ba cái hạn chế
+Đệ nhất, không cho phép dùng siêu phàm lực lượng, nhất định phải tự mình lấy tay di động;
+Đệ nhị, mỗi lần chỉ có thể di động một cái mâm tròn;
+Thứ ba, mâm lớn không thể thả tại tiểu trên bàn.
+Richard nhìn thoáng qua, liền đã xác định, điều này hiển nhiên liền là trên địa cầu Hanno tháp trò chơi, cơ hồ không có bất luận cái gì biến động.
+Hanno tháp trò chơi là trên Địa Cầu thế kỷ mười chín một cái tên là Edward Lucas Pháp quốc nhà số học phát minh, giải quyết rất đơn giản, cho dù là một đứa bé con, đều có thể biết rõ ràng đến cùng làm thế nào.
+Bất quá, trong này tồn tại một cái bẫy, cái kia chính là bạc trụ bên trên chậu vàng có bao nhiêu.
+Bởi vì, chậu vàng số lượng, cùng hoàn thành cần bước số có quan hệ rất lớn, dùng một cái công thức để miêu tả lời nói, cái kia chính là s=(2^n)1.
+Trong đó, s là bước số, n là chậu vàng số lượng.
+Hoàn thành bước số, biết theo chậu vàng số lượng gia tăng mà hiện lên chỉ số gia tăng, ngay từ đầu không đáng chú ý, nhưng đợi đến chậu vàng đạt tới số lượng nhất định sau, cũng làm người ta cảm thấy tuyệt vọng.
+Lấy một thí dụ, nếu như chậu vàng chỉ có một cái, đưa vào công thức, bước mấy cái có 1, đem chậu vàng từ bên trái trực tiếp dời được bên phải là được.
+Mà nếu như chậu vàng có hai cái, đưa vào công thức, bước số chính là 3, cần trước tiên đem phía trên tiểu Kim bàn phóng tới ở giữa bạc trụ bên trên, sau đó đem phía dưới lớn chậu vàng phóng tới bên phải bạc trụ bên trên, cuối cùng đem tiểu Kim bàn phóng tới bên phải bạc trụ bên trên hoàn thành.
+Nếu như chậu vàng có mười cái đâu? Đó chính là (2^10)1= 1023 bước.
+Hai mươi cái đâu? (2^ 20)1= 1048 575 bước.
+Ba mươi đâu? (2^30)1= 107374 1823 bước.
+Tại địa cầu nguyên vấn đề bên trong, chậu vàng số lượng là 64 cái, cũng chính là cần phải tiến hành (2^64)1 bước. Con số này người bình thường rất khó cảm nhận được cụ thể lớn bao nhiêu, bất quá đổi một cái, liền hiểu —— một giây di động một bước, tiến hành xong thành (2^64)1 bước, cần gần 6000 ức năm thời gian.
+6000 ức năm!
+Như vậy Chân Thần cho ra bạc trụ bên trên, chậu vàng có bao nhiêu đâu? Richard nhìn lướt qua, rất nhanh đến mức đến rồi đáp án, không nhiều không ít, ròng rã một trăm cái.
+Một trăm cái.
+A!
+Chân Thần mục đích, không có ngoài ý muốn, chính là muốn dùng một hệ liệt vấn đề như vậy đến kìm chân hắn, vì phòng ngừa phía trước chín cái khả năng thực sự biết bị hắn giải quyết, cái thứ mười trực tiếp lấy ra trên lý luận không có khả năng hoàn thành Hanno tháp.
+Nếu như là người khác, không chừng biết chìm hãm vào, nhưng hắn là Richard.
+Biết có lớn như vậy bẫy rập, còn đi nhảy, vậy hắn có thể thay đổi tên.
+Như vậy..
+Richard nhìn về phía Kim Sắc Anh Vũ, nghĩ nghĩ, có chút cảm thán đánh giá; "Mười cái nan đề đều rất có ý tứ sao."
+"Có ý tứ ? Có ý tứ liền tốt." Kim Sắc Anh Vũ đáp lại, thúc giục nói, "Như vậy ngươi bây giờ có thể động thủ giải quyết bọn họ, không cần cân nhắc trình tự, nhưng nhất định phải đều hoàn thành, hoàn thành mới có thể có tư cách nhìn thấy Chân Thần."
+"Dạng này sao." Richard mặt không đổi sắc nói, "Vậy ta đã trải qua đều hoàn thành, có thể đi thấy Chân Thần."
+"Đều hoàn thành rồi? Hả? Nào có ?" Kim Sắc Anh Vũ kỳ quái hỏi.
+"Ngươi nhìn." Richard vung tay lên, đặt ở trước mặt bên trên vĩnh viễn không bao giờ suôn sẻ lông vũ, vĩnh viễn ngủ đông mầm móng, không sửa được hộp gỗ, rỉ nước cái chén, phá lỗ cái túi chờ một đống đồ vật, mặt ngoài trong nháy mắt dâng lên hỏa diễm, hỏa diễm hiện ra diêm dúa màu đỏ tím, chỉ là chốc lát liền đem đồ vật đốt thành bột phấn.
+Hanno tháp bạc gốc, chậu vàng cũng không thể may mắn thoát khỏi, mặt ngoài một dạng sinh ra tím ngọn lửa màu đỏ, trong nháy mắt liền nóng chảy thành chất lỏng, không còn tồn tại.
+"Ngươi!" Kim Sắc Anh Vũ đầu tiên là giật mình, tiếp lấy kêu to lên, tức giận nói, "Ngươi đây là khinh nhờn, ngươi đây là triệt triệt để để khinh nhờn Chân Thần cho thiện ý của ngươi. Ngươi đem Chân Thần tỉ mỉ cho ngươi bày khảo nghiệm nan đề đều hủy, ngươi sẽ vĩnh viễn mất đi nhìn thấy Chân Thần tư cách, ngươi sẽ vĩnh viễn không gặp được Chân Thần."
+"Thật sao ?" Richard hướng về phía Kim Sắc Anh Vũ nói, "Không phải còn có ngươi sao? Có ngươi cái này truyền đạt Chân Thần ý tưởng sủng vật cùng sứ giả, ta còn tìm không thấy Chân Thần ở nơi nào không ?"
+Dứt lời, Richard hướng về phía Kim Sắc Anh Vũ cách không một nhiếp, Kim Sắc Anh Vũ trong nháy mắt bị lực lượng vô hình chộp tới, rơi xuống Richard trong tay.
+Kim Sắc Anh Vũ kịch liệt giãy dụa, nhưng không có bao nhiêu e ngại, ngược lại có chút giễu cợt nói; "Tính toán của ngươi, không phải liền là đọc đến trí nhớ của ta sao? Hừ, ta biết ngươi có năng lực có thể phá giải Chân Thần lực lượng đối với trí nhớ bảo hộ, cũng chính vì vậy, có thể đi vào Thiên quốc. Nhưng ta cho ngươi biết, hết thảy dừng ở đây rồi, Chân Thần đã cho Thiên quốc bên trong hết thảy tồn tại, đều bày mới bảo hộ, hoặc có lẽ là trớ chú.
+Làm ngươi thử lấy phá giải thời điểm, trớ chú sẽ không ngăn cản ngươi, nhưng là biết trong nháy mắt đem ký ức trống rỗng. Cho nên, ngươi không có khả năng dựa dẫm vào ta được cái gì, ngươi tất cả ý nghĩ, đều ở Chân Thần trong dự liệu!"
+"Thật sao ?" Richard nghe, biểu lộ biến đều không biến, nhìn một cái Kim Sắc Anh Vũ thản nhiên nói, "Nhưng ta vì cái gì, đã trải qua đã trải qua từ ngươi nơi này đạt được ký ức rồi?"
+"Ừm ?"
+"Thực sự. Ngay tại ta cùng ngươi lúc nói chuyện, ta đã trải qua đọc đến xong trí nhớ của ngươi, biết Chân Thần ở đâu." Richard nói.
+"Không, không có khả năng, ngươi ở đây nói dối!" Kim Sắc Anh Vũ giọng the thé nói.
+"Ta đang nói láo sao? Có lẽ a . Bất quá, đợi đến ta bắt lấy phía sau ngươi vị kia Chân Thần, ngươi liền biết là thật hay giả, hi vọng đến lúc đó ngươi có thể ở trận." Richard nói xong, nhẹ nhàng cười một tiếng, "Như vậy có cơ hội.. Gặp lại đi!"
+Dứt lời, Richard buông tay ra, để Kim Sắc Anh Vũ thoát đi trói buộc, toàn bộ thân thể người thì là cấp tốc làm nhạt, biến mất không thấy gì nữa.
+Tại chỗ chỉ để lại Kim Sắc Anh Vũ một con chim, để Kim Sắc Anh Vũ không khỏi có chút bối rối, đập cánh, ở giữa không trung xoay quanh tầm vài vòng, giọng the thé nói; "Kẻ độc thần, ngươi ở đâu ? Ngươi đi ra cho ta!"
+Không có bất kỳ cái gì đáp lại.
+Kim Sắc Anh Vũ trở nên càng bối rối; "Kẻ độc thần, ngươi.. Đến cùng đi nơi nào ? Ngươi.. Ngươi không thể nào biết Chân Thần vị trí, không có khả năng! Trên người ta trớ chú không có phát động, ngươi không có khả năng từ trong ký ức của ta đạt được bất cứ tin tức gì, không có khả năng! Ngươi nhất định là gạt ta, nhất định là nói dối!"
+Nhưng vẫn như cũ không có bất kỳ cái gì đáp lại.
+Từ từ, Kim Sắc Anh Vũ tiếng kêu càng ngày càng nhỏ, trở nên hoang mang lo sợ, xoay quanh mấy phút đồng hồ sau, rốt cục nhịn không được "Hưu " một tiếng bay cao, toàn bộ thân thể hóa thành một vệt kim quang, hướng về tây nam phương hướng cấp tốc bay đi.
+Kết quả chỉ bay ra mấy trăm mét, liền "Ầm " một tiếng đâm vào một đoàn sền sệch trong không khí, tiếp theo bị bao vây lại.
+Sau một khắc, Richard ở bên cạnh giữa không trung hiển thân ảnh hiện ra.
+Kim Sắc Anh Vũ nhìn, còn tại kiên trì trước đó quan điểm, giọng the thé nói; "Ngươi nhất định không biết Chân Thần vị trí, ngươi nhất định đang gạt ta.."
+"Ta trước đó hoàn toàn chính xác không biết Chân Thần vị trí." Richard gật gật đầu, nhìn qua nơi xa đối với Kim Sắc Anh Vũ chậm rãi nói, "Bất quá bây giờ sao.. Lại khác biệt, ngươi đã trải qua dùng hành động thực tế nói cho ta biết."
+"Chi.." Kim Sắc Anh Vũ tiếng kêu im bặt mà dừng, rốt cuộc hiểu rõ cái gì.
+Richard nhẹ nhàng cười một tiếng, không có dông dài cái gì, vung tay lên trực tiếp đem mất đi sức phản kháng lượng Kim Sắc Anh Vũ thu đến không gian tùy thân đạo cụ bên trong, thân thể lại biến mất, cấp tốc xuyên toa không gian, đi về phía trước.
+Nguyên lai là tây nam phương hướng sao.. Mặc dù dùng ra thể phương thức sớm muộn có thể tìm tới, bất quá dạng này chung quy là giảm bớt tiêu tốn thời gian.. Vậy thì nhìn một chút, phía trước đến cùng có cái gì đi..
+Xuyên toa bên trong, Richard thầm nghĩ như thế.
+..
