@@ -1,0 +1,487 @@
+Chương 232: Thu hoạch được mới hệ thống nhiệm vụ, khai phát mới máy tính hệ điều hành,
+
+Chương 232; Thu hoạch được mới hệ thống nhiệm vụ, khai phát mới máy tính hệ điều hành,
+
+“Các ngươi muốn ăn cái gì?” Giáo sư Lý Bình hỏi.
+
+“Giống như không có gì đặc biệt muốn ăn. Ngươi xem lấy an bài đi.” Tô Hiểu Lệ trả lời.
+
+Lúc này, từ nơi không xa đến một vị phong độ nhẹ nhàng nam tử trung niên.
+
+“Đường Phong, Hiểu Lệ, ta đến giới thiệu cho các ngươi một chút! Đây là lão công của ta Quách Hàn Dương! Hắn là trường học của chúng ta hệ ngoại ngữ lão sư.”
+
+“Quách lão sư tốt!” Đường Phong cùng Tô Hiểu Lệ nhao nhao chào hỏi.
+
+“Nhà ta lão Lý thường xuyên nhấc lên các ngươi! Nhất là Chủ nhiệm Đường! Trẻ tuổi nhẹ nhàng liền lên làm Khoa Toán hệ chủ nhiệm, tiền đồ vô lượng!” Quách Hàn Dương khen không dứt miệng!
+
+“Quách lão sư, nơi này cũng không có người ngoài! Ngươi trực tiếp hô tên của ta là được!” Đường Phong đề nghị.
+
+“Đi! Nghe ngươi!” Quách Hàn Dương phi thường thống khoái đáp ứng xuống.
+
+Tiếp lấy, bọn hắn đi tới phụ cận một nhà Nhà hàng.
+
+Phục vụ viên đem bọn hắn đưa đến phòng.
+
+Quách Hàn Dương chào hỏi mọi người ngồi xuống.
+
+“Đường Phong, ngươi uống chút gì không?” Quách Hàn Dương hỏi.
+
+“Ta buổi tối hôm nay không thể uống rượu.” Đường Phong trả lời.
+
+“A? Đây là vì cái gì?” Quách Hàn Dương cảm thấy hết sức kinh ngạc!
+
+“Đợi đến cơm nước xong xuôi, ta trở về còn phải làm việc! Nếu như uống rượu, khẳng định sẽ ảnh hưởng làm việc hiệu suất.” Đường Phong giải thích một chút.
+
+“Ta không nghe lầm chứ? Ngươi khuya về nhà cũng phải làm việc? Cái này.” Quách Hàn Dương trong lúc nhất thời, không biết nên nói cái gì.
+
+“Quách lão sư, nhắc tới cũng là thật không trùng hợp. Ta xế chiều hôm nay đi một chuyến trường học của chúng ta Khoa Máy tính, chuẩn bị cùng bên kia tiến hành hợp tác. Ai biết hợp tác không có thỏa đàm, cho nên buổi tối hôm nay ta liền muốn bắt đầu làm hạng mục này. Tranh thủ trong thời gian ngắn nhất, hoàn thành hạng mục này.” Đường Phong nói.
+
+“Đã như vậy, ta cũng liền không miễn cưỡng! Ngươi uống nước trà có thể chứ?” Quách Hàn Dương hỏi.
+
+“Cái này có thể!” Đường Phong nhẹ gật đầu.
+
+“Đường Phong, ngươi đây là chuẩn bị làm cái gì mới hạng mục? Đương nhiên, nếu như dính đến cơ mật, ngươi có thể không nói.” Giáo sư Lý Bình nhiều hứng thú mà hỏi.
+
+“Cái này không có gì tốt giữ bí mật. Ta chuẩn bị tổ chức đoàn đội, khai phát mới máy tính hệ điều hành.” Đường Phong trả lời.
+
+“Chúng ta bây giờ dùng máy tính hệ điều hành, không phải Công ty Microsoft khai phát sao? Ngươi đây là chuẩn bị cùng Công ty Microsoft triển khai cạnh tranh sao?” Giáo sư Lý Bình nhiều hứng thú mà hỏi.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Hiện tại máy tính tỉ lệ phổ cập càng ngày càng cao, máy tính hệ điều hành lợi nhuận, vẫn là vô cùng khả quan. Mặt khác, ta sở dĩ làm như vậy, cũng là vì an toàn.”
+
+“Bất quá bây giờ trên thị trường tuyệt đại đa số máy tính áp dụng đều là Công ty Microsoft cung cấp máy tính hệ điều hành. Liền xem như ngươi khai phát bước phát triển mới máy tính hệ điều hành, cũng chưa chắc sẽ có công ty máy vi tính nguyện ý áp dụng. Ngươi nhất định phải thận trọng cân nhắc vấn đề này.” Giáo sư Lý Bình phát ra thiện ý nhắc nhở.
+
+“Ta biết. Đợi đến mới máy tính hệ điều hành khai phát ra, ta sẽ gắn sẵn ở trên Máy tính Hoa Hưng . Những người tiêu thụ đang thử dùng máy tính thời điểm, tự nhiên liền sẽ biết mới máy tính hệ điều hành tốt bao nhiêu dùng.” Đường Phong lộ ra lòng tin mười phần.
+
+“Máy tính Hoa Hưng hiện tại tiêu thụ tình huống như thế nào?” Giáo sư Lý Bình hỏi tiếp.
+
+“Còn có thể! Chẳng qua bởi vì là sản phẩm mới bài, muốn để người tiêu dùng tiếp nhận, còn phải cần một khoảng thời gian.” Đường Phong trả lời.
+
+“Cùng đồng loại cạnh phẩm tướng so, Máy tính Hoa Hưng giá bán vẫn là rất thấp. Nếu như một mực tiếp tục kéo dài, tiêu thụ gia tăng là chuyện sớm hay muộn.” Giáo sư Lý Bình nói.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Bất quá chờ đến máy tính màn hình hoàn thành hàng nội địa hóa, giá bán sẽ tương ứng được đến đề cao.”
+
+“Hàng nội địa hóa máy tính màn hình, chẳng lẽ còn so nước ngoài quý sao? Như vậy, sức cạnh tranh ở nơi nào?” Quách hãn dương cảm thấy có chút không thể lý giải.
+
+“Quý có quý đạo lý. Hàng nội địa màn hình, áp dụng chính là trên thế giới tiên tiến nhất bảng. Giá cả khẳng định phải cao một chút.” Đường Phong trả lời.
+
+“Trên thế giới tiên tiến nhất? Chẳng lẽ so nước ngoài những máy vi tính kia màn hình còn tân tiến hơn?” Giáo sư Lý Bình lập tức hai mắt tỏa sáng!
+
+“Đương nhiên! Nước ngoài bảng dây chuyền sản xuất, tiên tiến nhất chính là 7. 5 thay mặt! Ta thiết kế ra được bảng dây chuyền sản xuất là 8 thay mặt!” Đường Phong trả lời.
+
+“Đường Phong, ngươi không phải đang nói đùa chứ?” Giáo sư Lý Bình thật là có chút không dám tin tưởng.
+
+“Không phải.” Đường Phong lắc đầu, nói; “Ta làm sao lại đối với chuyện như thế này nói đùa. Chỉ bất quá dây chuyền sản xuất linh phối kiện đang tiến hành sản xuất, có chút không có cách nào sản xuất, còn cần ta đi hỗ trợ giải quyết kỹ thuật phương diện vấn đề! Đợi đến tất cả linh bộ kiện đúng chỗ, như vậy liền có thể tiến hành dây chuyền sản xuất lắp ráp.”
+
+“Quá trình này có phải là cần thời gian rất lâu?” Giáo sư Lý Bình hỏi.
+
+“Nhìn tình huống! Dựa theo kế hoạch của ta, ta chuẩn bị tại một tháng bên trong, hoàn thành dây chuyền sản xuất lắp ráp.” Đường Phong trả lời.
+
+“Một tháng? Trả lời nếu như những lời này là từ trong miệng của người khác lời nói ra, dù là chính là đánh chết ta, ta cũng sẽ không tin tưởng. Thế nhưng là từ trong miệng ngươi nói ra, ta hoặc nhiều hoặc ít vẫn còn có chút tin tưởng.” Giáo sư Lý Bình cười nói.
+
+“Chủ yếu là thời gian cấp bách! Ta còn có rất nhiều chuyện chờ lấy đi làm. Hiện tại luôn cảm giác thời gian không đủ dùng.” Đường Phong nói đến đây, thở dài một hơi.
+
+“Ngươi còn trẻ, không cần đến cho mình áp lực quá lớn. Nếu như ngươi một mực bảo trì khẩn trương cao độ trạng thái, đối với ngươi khỏe mạnh là phi thường bất lợi.” Giáo sư Lý Bình nhắc nhở đối phương.
+
+“Ta biết. Không có việc gì.” Đường Phong mỉm cười, nói.
+
+Lúc này, món ăn lần lượt đưa đi lên.
+
+Giáo sư Lý Bình chào hỏi mọi người động đũa tử.
+
+Đợi đến cơm nước xong xuôi, Lý Bình hai vợ chồng cùng Đường Phong hai vợ chồng phân biệt!
+
+Sau đó Tô Hiểu Lệ kéo Đường Phong cánh tay, cười cười nói nói trở về nhà.
+
+“Phong ca! Ngươi thật còn muốn tiếp tục công việc?” Tô Hiểu Lệ một mặt quan tâm mà hỏi.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Ta muốn nắm chặt thời gian khai phát bước phát triển mới máy tính hệ điều hành. Xế chiều hôm nay, ta từ Khoa Máy tính mới ra đến thời điểm, tâm tình quả thực là hỏng bét cực độ!”
+
+“Vì cái gì?” Tô Hiểu Lệ lập tức trở nên khẩn trương lên!
+
+“Lúc đầu ta muốn cùng Viện Máy tính Viện Khoa học Trung Quốc còn có chúng ta trường học Khoa Máy tính hợp tác, cùng một chỗ khai phát mới máy tính hệ điều hành. Ai biết tất cả mọi người đối với hạng mục này không có lòng tin. Cuối cùng cũng không có đàm thành lần này hợp tác.” Đường Phong trả lời.
+
+“Không hợp tác với ngươi, tuyệt đối là tổn thất của bọn họ! Phong ca, ta tin tưởng ngươi nhất định có thể khai phát ra tốt hơn máy tính hệ điều hành.” Tô Hiểu Lệ trong lời nói, tràn ngập lòng tin.
+
+“Ta đối với mình cũng là rất có lòng tin. Đã mọi người cũng không coi trọng hạng mục này, như vậy ta liền trong thời gian ngắn nhất hoàn thành! Ta muốn để tham gia hạng mục này người được đến phong phú hồi báo!” Đường Phong nói lời nói này thời điểm, cảm xúc trở nên phi thường kích động.
+
+“Chủ yếu ta không hiểu máy tính, bằng không có thể cho ngươi hỗ trợ.” Tô Hiểu Lệ thở dài một hơi.
+
+“Ngươi làm tốt chính mình sự tình là tốt rồi. Chuyện của chính ta, chính ta sẽ giải quyết.” Đường Phong cười nói.
+
+“Vậy ngươi nhanh đi mau lên! Ta một hồi chuẩn bị cho ngươi một chút hoa quả cùng điểm tâm. Nếu như ngươi cảm thấy đói, ngươi liền nhiều ít ăn một chút.” Tô Hiểu Lệ nói.
+
+“Không dùng phiền toái như vậy! Ngươi đi ngủ sớm một chút!” Đường Phong nói vừa xong, đi thư phòng!
+
+Hắn bật máy tính lên, chuẩn bị đầu nhập làm việc.
+
+Tô Hiểu Lệ đưa tới cho hắn hoa quả cùng điểm tâm, sau đó ở trên trán của hắn hôn một cái, lui ra ngoài.
+
+Đường Phong bắt đầu bận rộn.
+
+Thời gian từng giây từng phút trôi qua.
+
+Cũng không biết trôi qua bao lâu, hắn không sai biệt lắm hoàn thành một phần ba.
+
+Sau đó hắn đóng lại máy tính, về mình Căn phòng.
+
+Ngay tại hắn vừa nằm xuống không có một phút đồng hồ, bên tai của hắn truyền đến hệ thống thanh âm.
+
+“Chúc mừng túc chủ thu hoạch được nhiệm vụ mới! Chỉ cần trong vòng ba ngày, hoàn thành máy tính hệ điều hành khai phát, có thể thu hoạch được mới quang khắc cơ kỹ thuật! Mới quang khắc cơ kỹ thuật, có thể chế tạo ra 16nm chip!”
+
+Nghe xong hệ thống nói lời, Đường Phong kém chút trực tiếp nhảy dựng lên!
+
+Phải biết, lúc trước hắn chế tạo ra quang khắc cơ, chỉ có thể sản xuất 64nm chip! Nếu như có thể đem chip từ 64nm tăng lên tới 16nm, tính năng ròng rã có thể tăng lên bốn lần!
+
+Xem ra Sau đó mấy ngày nay, hắn nhất định phải toàn lực ứng phó mới được!
+
+Dù sao, mới quang khắc cơ kỹ thuật, với hắn mà nói, thực tế là quá trọng yếu!
+
+Nếu như có thể chế tạo ra tân tiến hơn máy tính chip, như vậy hoàn toàn có thể chiếm trước máy tính ngành nghề cấp cao thị trường!
+
+Hắn quả thực là càng nghĩ càng hạnh phúc!
+
+Đáng tiếc Tô Hiểu Lệ không có tại bên cạnh hắn, bằng không hắn không phải ôm đối phương, hung hăng đích thân lên một phen!
+
+Hắn muốn để đối phương cùng hắn cùng một chỗ chia sẻ phần này vui sướng!
+
+Bất tri bất giác, hắn ngủ thiếp đi!
+
+Đợi đến buổi sáng lúc tỉnh lại, hắn nhìn thấy Tô Hiểu Lệ đã ngồi bên cạnh hắn.
+
+“Ngươi chừng nào thì đến?” Đường Phong hỏi.
+
+“Đến không sai biệt lắm một tiếng đồng hồ.” Tô Hiểu Lệ trả lời.
+
+“Không phải đâu! Ngươi đến thời gian dài như vậy, vì cái gì không gọi tỉnh ta?” Đường Phong cảm thấy có chút giật mình.
+
+“Ta xem ngươi đang ngủ say, nơi nào bỏ được để ngươi. Ngươi đêm qua mấy điểm ngủ?” Tô Hiểu Lệ hỏi.
+
+“Ta cũng không biết thời gian cụ thể. Hẳn là rạng sáng hai ba điểm chuông.” Đường Phong trả lời.
+
+“Ngươi làm sao ngủ muộn như vậy? Ngươi thức đêm, đối với thân thể không tốt!” Tô Hiểu Lệ trong giọng nói mang theo một tia trách cứ.
+
+“Ta đảm bảo buổi tối hôm nay khẳng định đi ngủ sớm một chút.” Đường Phong cười hắc hắc.
+
+“Công việc của ngươi hoàn thành sao?” Tô Hiểu Lệ hỏi.
+
+“Còn không có!” Đường Phong lắc đầu, nói; “Hoàn thành không sai biệt lắm một phần ba.”
+
+“Một phần ba, cũng đã không ít. Ngươi cũng đừng quá mức gấp gáp. Chờ một lát cơm nước xong xuôi, ngươi hơi nghỉ ngơi một chút, lại làm việc cũng không muộn.” Tô Hiểu Lệ nói.
+
+“Ta tranh thủ hôm nay hoàn thành! Ngày mai bắt đầu nghiệm chứng! Nếu như nghiệm chứng không có có vấn đề, như vậy liền có thể giao cho đoàn đội người khác, để bọn hắn lại nghiệm chứng một lần!” Đường Phong nói.
+
+“Nghe ngươi kiểu nói này, đoàn đội thành viên khác, chẳng phải là ngồi mát ăn bát vàng?” Tô Hiểu Lệ hỏi.
+
+“Cũng không thể nói như vậy. Đằng sau rất nhiều làm việc, cần bọn hắn để hoàn thành! Lại nói, bọn hắn vì tham dự hạng mục này, thậm chí từ chức! Dù là chính là bọn hắn không làm gì, khai phát mới máy tính hệ điều hành chuyện này, cũng có công lao của bọn hắn.” Đường Phong nói lời nói này thời điểm, trên mặt biểu lộ lộ ra phi thường ngưng trọng!
+
+“Đây cũng là!” Tô Hiểu Lệ nhẹ gật đầu, nói; “Từ Đại học Kinh Thành từ chức, xác thực cần dũng khí!”
+
+“Trong tim ta rất rõ ràng, bọn hắn những cái kia các đồng nghiệp, khẳng định đều sẽ chờ lấy nhìn chuyện cười của bọn họ! Cho nên, vô luận như thế nào, ta cũng không có thể để cho bọn hắn thua! Ta muốn để bọn hắn thu hoạch được gấp mười, thậm chí gấp trăm lần hồi báo mới được!” Đường Phong cảm xúc bao nhiêu có vẻ hơi kích động.
+
+“Ngươi có muốn hay không lại ngủ một hồi?” Tô Hiểu Lệ cùng đối phương thương lượng.
+
+“Mấy giờ rồi?” Đường Phong hỏi.
+
+“Chín giờ.”
+
+“Không ngủ!” Đường Phong vừa nói vừa ngồi dậy.
+
+“Vậy ngươi trước đi rửa mặt một chút! Ta đi nấu cơm!” Tô Hiểu Lệ nói vừa xong, rời đi Căn phòng.
+
+Đường Phong cũng tranh thủ thời gian thay đổi y phục, sau đó đi toilet.
+
+Rất nhanh, Tô Hiểu Lệ làm tốt điểm tâm.
+
+Đường Phong tại trước bàn ăn ngồi xuống.
+
+Hắn bắt đầu vùi đầu giải quyết trước mắt bữa sáng.
+
+“Ngươi ăn từ từ! Không ai đoạt ngươi!” Tô Hiểu Lệ cười nói.
+
+“Ngươi làm sao không ăn?” Đường Phong hỏi.
+
+“Ta vừa rồi đã ăn hơi có chút, cảm giác không đói bụng.” Tô Hiểu Lệ trả lời.
+
+“Không đói bụng cũng ăn chút.” Đường Phong nói.
+
+Tô Hiểu Lệ nhẹ gật đầu.
+
+Đợi đến ăn điểm tâm xong, Đường Phong đi thư phòng.
+
+Lại là một trận bận rộn.
+
+Thời gian đối với hắn mà nói, thực tế là quá quý giá.
+
+Cũng không biết quá khứ bao lâu thời gian, hắn rốt cục cũng ngừng lại, duỗi lưng một cái.
+
+Hắn cảm giác cơ bắp của mình có chút căng cứng.
+
+Không thể không nói, hắn vừa rồi vẫn luôn đắm chìm trong làm việc trạng thái, hết sức chuyên chú, không có bất kỳ cái gì tạp niệm.
+
+Hắn biết mình đây là tiến vào tâm lưu trạng thái.
+
+“Trước khi trùng sinh, nếu như ta có cố gắng như vậy, thì tốt biết bao! Cũng không đến nỗi đem cuộc sống của mình qua thành cái dạng kia! Nói không chừng cũng có thể tìm được một phần không sai làm việc!” Đường Phong lẩm bẩm nói.
+
+Đợi đến hắn làm xong, từ trong thư phòng ra, nhìn thấy Tô Hiểu Lệ đang ngồi ở ghế sofa phòng khách xem trên sách.
+
+Hắn đi xuống lầu, đi tới mặt của đối phương trước.
+
+“Ngươi làm xong?” Tô Hiểu Lệ nghe tới tiếng bước chân, để tay xuống bên trong sách.
+
+“Còn thừa lại một phần tư. Cảm giác bụng có chút đói. Ta nghĩ ăn trước chút đồ vật, sau đó tiếp tục làm việc.” Đường Phong trả lời.
+
+“Ta vừa rồi đã làm tốt cơm! Lúc đầu ta muốn đi thư phòng gọi ngươi, nhưng là ta lại lo lắng quấy rầy ý nghĩ của ngươi. Cho nên ngay ở chỗ này đọc sách chờ ngươi. Ngươi đi rửa tay, ta đi chuẩn bị đồ ăn.” Tô Hiểu Lệ đứng dậy đứng lên.
+
+Đường Phong lập tức làm theo!
+
+Chờ hắn từ toilet ra, Tô Hiểu Lệ đã đem món ăn bưng đến bàn ăn bên trên.
+
+“Lần tiếp theo, ngươi không cần chờ ta ăn cơm, ăn trước là được.” Đường Phong một bên nói một bên tại trước bàn ăn ngồi xuống.
+
+“Ngươi không bồi ta ăn cơm, ta một người ăn cũng không có ý gì.” Tô Hiểu Lệ đáp lại.
+
+“Ngươi nha!” Đường Phong nhìn nàng một cái, nhịn không được lắc đầu.
+
+“Ta làm sao? Ta đã thành thói quen có cuộc sống của ngươi! Chính ta ăn cơm, nào có cái gì tư vị.” Tô Hiểu Lệ nói.
+
+“Nói cũng đúng. Đến, chúng ta cùng một chỗ ăn!” Đường Phong chào hỏi.
+
+Tô Hiểu Lệ nhìn thấy hắn như vậy bộ dáng, không tự chủ được nở nụ cười.
+
+Đợi đến cơm nước xong xuôi, Đường Phong tiếp tục về thư phòng.
+
+Lần này, hắn nhất cổ tác khí đem còn lại hoàn thành công tác!
+
+Chờ hắn từ trong thư phòng đi tới thời điểm, mặt trời đã lặn.
+
+“Phong ca, thế nào? Lần này hoàn thành sao?” Tô Hiểu Lệ không kịp chờ đợi mà hỏi.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Ngày mai bắt đầu nghiệm chứng! Ta đoán chừng nhiều hơn còn có một chút tiểu nhân vấn đề cần uốn nắn.”
+
+“Cái này rất bình thường! Ngươi dùng không sai biệt lắm cũng chính là thời gian một ngày, liền khai phát ra mới máy tính hệ điều hành! Tốc độ nhanh như vậy, muốn cam đoan trăm phần trăm chính xác suất, vẫn rất có độ khó.” Tô Hiểu Lệ cười nói.
+
+“Còn chưa làm cơm đi?” Đường Phong hỏi.
+
+“Không có.” Tô Hiểu Lệ lắc đầu, nói; “Chúng ta ăn cơm trưa thời điểm, đã là hai giờ chiều. Hiện tại vẫn chưa tới sáu điểm, ta suy nghĩ chốc lát nữa lại làm!”
+
+“Ta đã hoàn thành làm việc! Cơm tối vẫn là để ta làm đi!” Đường Phong chủ động xách ra!
+
+“Ngươi bận bịu cả ngày, cũng rất mệt mỏi, vẫn là ta tới đi.” Tô Hiểu Lệ nói.
+
+“Ta cảm thấy vẫn được! Ngươi đang ở nơi này ngồi một hồi, rất nhanh liền sẽ làm tốt!” Đường Phong nói vừa xong, đi Nhà bếp.
+
+“Vẫn là ta đến giúp ngươi đi!” Tô Hiểu Lệ đi vào theo.
+
+Hai vợ chồng cười cười nói nói bận rộn.
+
+Đợi đến cơm nước xong xuôi, Đường Phong cùng Tô Hiểu Lệ đến trong viện đi dạo một vòng.
+
+Kết quả ngay lúc này, điện thoại di động của hắn vang lên.
+
+Hắn liếc mắt nhìn điện báo biểu hiện, cấp tốc nhấn hạ nút trả lời.
+
+“Chủ nhiệm Đường! Ta là máy tính chỗ Ngô Bằng! Ta cùng Chu Vũ quyết định từ chức, cùng ngươi cùng một chỗ khai phát mới máy tính hệ điều hành! Chẳng qua làm từ chức thủ tục cần hai ba ngày. Chờ chúng ta bên này làm tốt, lập tức điện thoại cho ngươi.”
+
+“Tốt! Đến lúc đó liên hệ!” Đường Phong nhẹ gật đầu.
+
+Cúp điện thoại, Đường Phong tâm tình lộ ra rất cao hưng!
+
+“Phong ca, có phải là máy tính chỗ người đáp ứng gia nhập đoàn đội của ngươi?” Tô Hiểu Lệ suy đoán.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Đợi đến bọn hắn làm tốt từ chức thủ tục, liền sẽ tới tìm ta.”
+
+“Đây thật là một tin tức tốt! Ngươi có phải hay không hẳn là đăng kí một công ty. Bằng không, chờ bọn họ chạy tới tìm ngươi thời điểm, cũng không có chỗ an trí.” Tô Hiểu Lệ đề nghị.
+
+“Đăng kí công ty ngược lại là đơn giản. Ai tới đảm nhiệm công ty giám đốc, đây là cái cần cân nhắc vấn đề.” Đường Phong đáp lại.
+
+“Từ mấy người bọn hắn bên trong chọn một không được sao?” Tô Hiểu Lệ cùng đối phương thương lượng.
+
+“Khẳng định không được.” Đường Phong lắc đầu, nói; “Bọn hắn đều là lão sư, nghiên cứu viên, chủ yếu vẫn là phụ trách kỹ thuật. Nếu như để bọn hắn làm tổng quản lý, đến lúc đó bọn hắn nơi nào còn có tâm tư tăng lên trình độ kỹ thuật.”
+
+“Đây cũng là. Tổng quản lý, tốt nhất vẫn là hiểu quản lý.” Tô Hiểu Lệ nói.
+
+“Ta nghĩ đến một cái không sai nhân tuyển.” Đường Phong trong đầu thoáng hiện qua một cái tên.
+
+“Ai?” Tô Hiểu Lệ hỏi.
+
+“Công ty Microsoft Hoa Quốc khu tổng giám đốc Đường Quân.” Đường Phong trả lời.
+
+“Ta nghe nói qua người này! Có thể tại Công ty Microsoft làm được cao như vậy chức vị, năng lực xác thực rất mạnh! Chẳng qua, hắn chưa hẳn nguyện ý gia nhập một nhà vừa thành lập công ty.” Tô Hiểu Lệ có chút bận tâm.
+
+“Bất kể như thế nào, thử một lần. Ta một hồi gọi điện thoại cho Quách Vĩ xem hắn có biết hay không người này. Nếu như nhận biết, tự nhiên tốt nhất! Không biết, chúng ta lại mặt khác nghĩ biện pháp.” Đường Phong nói.
+
+Tô Hiểu Lệ nhẹ gật đầu.
+
+Đợi đến trong sân tản bộ không sai biệt lắm, Đường Phong trở lại phòng khách, gọi điện thoại cho Quách Vĩ .
+
+“Quách tổng! Có chuyện muốn nhờ ngươi hỗ trợ.”
+
+“Ngươi nói.”
+
+“Ta muốn hỏi một chút, ngươi biết Công ty Microsoft Hoa Quốc khu tổng giám đốc Đường Quân sao?”
+
+“Nhận biết! Đương nhiên nhận biết! Ta biết hắn thời điểm, hắn còn ở Công ty Microsoft tổng bộ làm việc! Ta đi Nước Mỹ tham gia hội nghị thời điểm, bằng hữu đem hắn dẫn tiến cho ta! Về sau ăn xong mấy lần cơm.” Quách Vĩ trả lời.
+
+“Có đúng không? Vậy nhưng thực tế là quá tốt lắm! Ta nghĩ xin ngươi giúp một tay liên lạc một chút, ta muốn cùng hắn gặp mặt.” Đường Phong lập tức có chút mừng rỡ.
+
+“Ngươi cùng hắn gặp mặt làm cái gì? Ngươi cũng không phải là muốn đào hắn đi?” Quách Vĩ suy đoán.
+
+“Đúng vậy.” Đường Phong nhẹ gật đầu, nói; “Ta chuẩn bị thành lập một nhà mới công ty, muốn mời hắn đảm nhiệm công ty giám đốc.”
+
+“Ta cảm thấy hắn chưa chắc sẽ đồng ý. Dù sao, hắn hiện tại đã làm được Công ty Microsoft Hoa Quốc khu tổng giám đốc! Có thể được xưng là phong quang vô hạn!” Quách Vĩ có chút bận tâm.
+
+“Ta tin tưởng dạng người như hắn, chắc chắn sẽ không thỏa mãn hiện tại lấy được thành tựu cùng địa vị. Mà lại, Công ty Microsoft Hoa Quốc khu tổng giám đốc, đã là hắn có thể đảm nhiệm tối cao chức vị. Đương nhiên, có thể hay không chân chính thuyết phục hắn, chỉ sợ còn phải gặp mặt mới có thể biết.” Đường Phong nói.
+
+“Đã như vậy, ta gọi điện thoại cho hắn, nhìn xem cùng hắn hẹn thời gian. Ngươi gần nhất khoảng thời gian này đều có không sao?” Quách Vĩ hỏi.
+
+“Không sai biệt lắm! Chờ ngươi cùng hắn hẹn xong thời gian gặp mặt, nói cho ta một tiếng là được.” Đường Phong đáp lại.
+
+“Tốt! Vậy ngươi chờ ta điện thoại!”
+
+Trò chuyện kết thúc.
+
+Đường Phong đưa điện thoại di động thu vào.
+
+“Quách tổng nhận biết Đường Quân. Hắn đã đáp ứng hỗ trợ cùng đối phương liên lạc một chút. Chờ hắn cùng đối phương hẹn xong về sau, gọi điện thoại cho ta.” Đường Phong cười nói.
+
+“Nếu như hắn thật nguyện ý gia nhập công ty của ngươi, ngươi chuẩn bị cho hắn cái dạng gì đãi ngộ?” Tô Hiểu Lệ hỏi.
+
+“Lương một năm không tính là cái gì. Chủ yếu vẫn là cổ quyền. Ta chuẩn bị cho hắn mười phần trăm cổ phần.” Đường Phong trả lời.
+
+“Mười phần trăm cổ phần, nghe không ít. Chẳng qua cùng hắn hiện tại thu nhập so sánh, chênh lệch có lẽ còn là rất lớn.” Tô Hiểu Lệ nói.
+
+“Cái này chủ yếu vẫn là nhìn tương lai. Nếu như công ty kinh doanh tốt, thu nhập cao lời nói, như vậy hắn tự nhiên có thể thu hoạch được tốt hơn thu nhập. Đương nhiên, tiền cũng không phải là toàn bộ. Nếu như có thể đánh bại Công ty Microsoft, trở thành máy tính hệ điều hành tân bá chủ. Ta cảm thấy cái này tựa hồ cũng có lực hấp dẫn.” Đường Phong nói.
+
+“Không biết Công ty Microsoft chủ tịch Bill nghe điều đó tin tức, sẽ là dạng gì phản ứng.” Tô Hiểu Lệ nói.
+
+“Đối với Công ty Microsoft mà nói Đường Quân cũng không phải là không thể thay thế. Thậm chí Công ty Microsoft nội bộ, còn có người sẽ ước gì Đường Quân mau chóng rời đi. Như vậy, vừa vặn có thể đem chức vị để trống.” Đường Phong nói.
+
+“Đây cũng là.” Tô Hiểu Lệ nhẹ gật đầu.
+
+“Ngươi ban đêm chuẩn bị làm những gì?” Đường Phong hỏi.
+
+“Ta nghĩ đọc sách một hồi. Hôm nay nhìn không sai biệt lắm một nửa, ta muốn đem còn lại xem hết.” Tô Hiểu Lệ trả lời.
+
+“Cái gì sách?” Đường Phong nhiều hứng thú mà hỏi.
+
+“⟨Còn sống⟩.” Tô Hiểu Lệ trả lời.
+
+“Đây là một bản không sai sách. Bất quá chỉ là nhân vật chính vận mệnh có chút quá bi thảm.” Đường Phong nói.
+
+“Đúng vậy a! Ta vừa nhìn thấy một nửa, cảm giác trái tim đã có chút chịu không được.” Tô Hiểu Lệ nhẹ gật đầu.
+
+“Ta xem qua quyển sách này, hơn nữa còn nhìn rất nhiều lượt. Nói như thế nào đây. Nhân vật chính trên thân phát sinh những sự tình kia, càng giống là nghênh hợp thời đại biến thiên. Nếu như ngươi nhìn kỹ, mỗi một lần phát sinh thời điểm, đều là bởi vì thời đại biến hóa mang đến. Nếu như ngươi dùng dạng này ánh mắt nhìn quyển sách này, ngươi liền sẽ không quá thương tâm.” Đường Phong thản nhiên nói.
+
+“Nghe giống như có chút đạo lý. Chờ ta thử một lần.” Tô Hiểu Lệ đáp ứng xuống.
+
+“Thời đại biến hóa, đối với người bình thường đến nói, là cải biến vận mệnh tốt nhất con đường. Có ít người bắt lấy thời đại mạch đập, thuận gió mà lên, trở thành lộng triều nhi! Một số người không cùng bên trên thời đại tiết tấu, chỉ có thể là ân hận chung thân. Cho nên, nhất định phải theo sát thời đại bộ pháp. Chỉ có dạng này, mới có thể làm cho mình cùng người nhà vượt qua cuộc sống tốt hơn.” Đường Phong lời nói thấm thía nói.
+
+Tô Hiểu Lệ nhẹ gật đầu.
+
+“Đã ngươi đọc sách, như vậy ta cũng đừng nhàn rỗi. Ta cũng tìm quyển sách nhìn một hồi.” Đường Phong chủ động nói ra.
+
+“Tốt!”
+
+Hai người cùng đi thư phòng.
+
+Lúc này, Quách Vĩ cũng đã bấm số điện thoại của Đường Quân .
+
+Tại gọi cú điện thoại này trước đó, Quách Vĩ đã ở trong lòng ấp ủ thời gian rất lâu!
+
+“Tổng Đường, không có quấy rầy đến ngươi nghỉ ngơi đi?” Quách Vĩ hỏi.
+
+“Không có.” Đường Quân lắc đầu, nói; “Ta mới từ công ty tăng ca trở về.”
+
+“Tổng Đường, ta điện thoại cho ngươi, là muốn hỏi một chút, ngươi gần nhất có thời gian hay không? Có vị bằng hữu muốn cùng ngươi gặp một lần.” Quách Vĩ nói rõ ý đồ đến.
+
+“Thấy ta làm cái gì? Có phải là muốn cùng ta hợp tác?” Đường Quân suy đoán.
+
+“Nói đúng ra, là muốn mời ngươi gia nhập hắn thành lập công ty.” Quách Vĩ trả lời.
+
+Trong lòng của hắn rất rõ ràng, tại Đường Quân thông minh như vậy người trước mặt, hoàn toàn không cần đến vòng quanh.
+
+Bằng không, lẫn nhau chỉ có thể là lãng phí thời gian.
+
+Hữu hiệu câu thông mới là chân lý.
+
+“Ta không nghe lầm chứ? Quách tổng, mạo muội hỏi một câu, vị bằng hữu kia của ngươi mở chính là một nhà công ty gì?” Đường Quân ngược lại là không có lập tức cự tuyệt.
+
+“Một nhà khai phát máy tính hệ điều hành công ty.” Quách Vĩ trả lời.
+
+“Ngươi nói cái gì?” Đường Quân âm điệu lập tức tăng lên.
+
+Dù sao, Công ty Microsoft chủ doanh nghiệp vụ chính là WWW máy tính hệ điều hành.
+
+“Tổng Đường, ngươi không cần đến kinh ngạc như thế. Vị bằng hữu kia của ta, ngay tại khai phát mới máy tính hệ điều hành, chuẩn bị cùng Công ty Microsoft triển khai cạnh tranh.” Quách Vĩ nói.
+
+“Quách tổng, ngươi cũng là xử lí máy tính ngành nghề. Ngươi biết hiện tại máy tính hệ điều hành thị trường là cái gì tình huống sao? Công ty Microsoft đã chiếm cứ tuyệt đại đa số thị trường số định mức. Người cạnh tranh, căn bản không tồn tại.” Đường Quân thật là có chút không quá tin tưởng.
+
+“Ta đương nhiên biết. Vị bằng hữu kia của ta cũng biết. Bất quá hắn đối với tự mình khai phát ra bộ này máy tính hệ điều hành vô cùng tin tưởng. Hắn cảm thấy ngươi làm việc ở Công ty Microsoft lâu như vậy, đối với cái này một khối nghiệp vụ cũng là hết sức quen thuộc, cho nên hắn muốn mời ngươi gia nhập.” Quách Vĩ nói.
+
+“Quách tổng, vị bằng hữu kia của ngươi tên gọi là gì? Cái nào trường học tốt nghiệp? Nói không chừng ta cũng nhận biết.” Đường Quân nhiều hứng thú mà hỏi.
+
+“Hắn gọi Đường Phong. Ngươi hẳn nghe nói qua cái tên này. Trước đó không lâu thành công phát xạ Vệ tinh dẫn đường Beidou, chính là hắn gánh Nhậm Tổng nhà thiết kế.” Quách Vĩ trả lời.
+
+“Cái gì? Ngươi nói là người trẻ tuổi kia? Ta đối với hắn thực tế là quá có ấn tượng! Còn trẻ như vậy tổng nhà thiết kế, ta bình sinh còn là lần đầu tiên nhìn thấy!” Đường Quân cảm thấy khiếp sợ không gì sánh nổi.
+
+“Hắn tại máy tính phương diện, cũng là rất thiên phú. Phần mềm trò chuyện UU, Trang web Nhặt Báu, đều là hắn mở vọng lại. Hắn cũng là hai nhà này công ty đại cổ đông. Trừ cái đó ra, hắn còn tổ chức đoàn đội đem máy tính chip cùng máy tính tồn trữ khí thực hiện hàng nội địa hóa.” Quách Vĩ đem Đường Phong lấy được một hệ liệt thành tích nói cho đối phương biết.
+
+Đường Quân thời gian rất lâu không nói gì!
+
+“Tổng Đường! Ngươi không sao chứ!” Quách Vĩ hỏi.
+
+“Ta không sao!” Đường Quân lắc đầu, nói; “Thật sự là không nghĩ tới, vị bằng hữu kia của ngươi vậy mà như thế lợi hại! Xem ra ta còn thực sự đến cùng hắn gặp mặt một lần mới được.”
+
+“Ngươi chừng nào thì có rảnh?” Quách Vĩ hỏi.
+
+“Vị bằng hữu kia của ngươi bây giờ ở nơi nào?” Đường Quân hỏi lại.
+
+“Hắn bây giờ tại Kinh thành.” Quách Vĩ trả lời.
+
+“Vừa vặn ngày mai ta muốn đi Kinh thành triển khai cuộc họp! Nếu không chúng ta liền hẹn ở buổi tối gặp mặt?” Đường Quân cùng đối phương thương lượng.
+
+“Có thể! Không có vấn đề!” Quách Vĩ phi thường thống khoái đáp ứng xuống.
+
+“Đã như vậy, hôm nay liền đến nơi này! Đợi ngày mai gặp mặt lại nói!” Đường Quân nói.
+
+“Tốt!” Quách Vĩ nhẹ gật đầu.
+
+Trò chuyện kết thúc.
+
+Quách Vĩ gọi điện thoại cho Đường Phong báo cáo một chút.
+
+Đường Phong tiếp lấy gọi điện thoại cho Trần Dương để hắn để dành một cái gian phòng ra.
+
+Đợi đến làm xong những này, Đường Phong hỏi Tô Hiểu Lệ; “Ngươi trời tối ngày mai muốn hay không cùng ta cùng đi?”
+
+“Các ngươi đều là nam? Ta đi, có phải là không tiện lắm?” Tô Hiểu Lệ có chút bận tâm.
+
+“Cái này nhìn ngươi chính mình ý tứ. Nếu như ngươi muốn đi, chúng ta liền cùng đi! Nếu như ngươi không muốn đi, như vậy ta cũng không miễn cưỡng.” Đường Phong cười nói.
+
+“Đã như vậy, ta hay là không đi đi! Như vậy, các ngươi cũng có thể buông ra trò chuyện.” Tô Hiểu Lệ cấp tốc làm ra quyết định.
+
+“Nhìn ngươi nói! Thật giống như hai chúng ta muốn trò chuyện cái gì không thích hợp trẻ em chủ đề.” Đường Phong trong lời nói, mang theo một tia bất đắc dĩ.
+
+“Ta cũng không có nói như vậy. Đây là tự ngươi nói.” Tô Hiểu Lệ cười nói.
+
+“Trời tối ngày mai ta không ở nhà ăn cơm, ngươi làm sao làm?” Đường Phong hỏi.
+
+“Ngươi không cần phải để ý đến ta. Ta đã cùng Ninh Hiểu các nàng hẹn xong, ngày mai đi công ty thảo luận mấy cái hạng mục. Không có gì bất ngờ xảy ra, ban đêm ta liền cùng với các nàng cùng một chỗ ăn.” Tô Hiểu Lệ trả lời.
+
+“Ở nhà ăn vẫn là ra ngoài ăn?” Đường Phong hỏi tiếp.
+
+“Bình thường là ở nhà ăn. Như vậy, cơm nước xong xuôi còn có thể nhiều trò chuyện một hồi.”
+
+“Đi! Vậy ta tranh thủ tại các nàng trước khi đi trở về.”
+
+“Ngươi không dùng gấp gáp như vậy. Nói chuyện chính sự quan trọng.” Tô Hiểu Lệ nói.
+
+“Cùng ngươi chính là chính sự.” Đường Phong cười nói.
+
+“Ngươi nha!” Tô Hiểu Lệ lườm hắn một cái.
+
+Đường Phong thuận thế đưa nàng kéo vào trong ngực của mình.
+
+Hai người vuốt ve an ủi một hồi lâu.
+
+Đợi đến chênh lệch thời gian không nhiều, hai người nói chuyện ngủ ngon, riêng phần mình trở về phòng nghỉ ngơi.

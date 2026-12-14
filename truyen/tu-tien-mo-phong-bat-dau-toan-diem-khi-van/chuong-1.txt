@@ -1,0 +1,169 @@
+Chương 01: Tu tiên máy mô phỏng
+
+"Cái này cằn cỗi trò chơi có tốt như vậy chơi?"
+Trương Tần mở ra trên điện thoại di động hảo hữu mãnh liệt đề cử cho mình cái này gọi là 【 tu tiên máy mô phỏng 】 trò chơi.
+Nói là trở lại như cũ tu tiên chân thực.
+Nhân vật chính đại khái suất đều là bình thường cả đời, cực nhỏ xác suất phát động tu tiên đường tắt.
+Sau đó liền có thể bắt đầu tu tiên.
+Nghe nói rất nhiều người vì phát động "Tu tiên" đường tắt, trong đêm lá gan, máy chơi game chế rất đơn giản, nhưng là cực kỳ cấp trên.
+Mở ra trò chơi sau bước đầu tiên; Thiên phú rút thẻ.
+Bắt đầu từ phía dưới mười cái thiên phú bên trong lựa chọn ba cái thiên phú.
+【 đèn chiếu; Ngươi đối chung quanh người đồng lứa rất có lực hấp dẫn 】
+【 hồng nhan bạc mệnh; Nhan trị +2, tư chất 2 】
+【 màu trắng bao con nhộng; Ngươi 10 tuổi lúc vô sự phát sinh 】
+【 đủ lượng; Thân cao không thấp 】
+【 hồi hương gió nhẹ; Ngươi sinh ra ở nông thôn 】
+【 sủng vật đại sư; Sủng vật của ngươi sẽ không ngoài ý tử vong 】
+【 thành thục nam nhân; 30 tuổi lúc nhan trị +3 】
+【 chiến công; Ngươi xuất ngũ sau có nơi đến tốt đẹp 】
+【 người nhiều mưu trí; Ngộ tính +2 】
+【 càng già càng dẻo dai ( màu lam); 60 tuổi lúc tư chất +2 】
+Cái cuối cùng là vì một cái có nhan sắc, xem ra là tương đối hi hữu thiên phú.
+Trương Tần đầu tiên lựa chọn 【 càng già càng dẻo dai 】 thiên phú.
+Sau đó lại phân biệt lựa chọn 【 người nhiều mưu trí 】 cùng 【 thành thục nam nhân 】
+Bước thứ hai; Thêm điểm.
+【 tính danh; Trương Tần 】
+【 có thể dùng điểm thuộc tính; 20 】
+【 ngộ tính; 0 】
+【 tư chất; 0 】
+【 khí vận; 0 】
+【 nhan trị; 0 】
+Trầm ngâm một lát sau, Trương Tần lựa chọn cùng hưởng ân huệ, lần thứ nhất coi như thích ứng trò chơi.
+【 tính danh; Trương Tần 】
+【 có thể dùng điểm thuộc tính; 0 】
+【 ngộ tính; 5 】
+【 tư chất; 5 】
+【 khí vận; 5 】
+【 nhan trị; 5 】
+【 thuộc tính phân phối xong xuôi, phải chăng bắt đầu trò chơi 】
+Bước thứ ba; Bắt đầu trò chơi.
+"Bắt đầu!"
+Trời vừa rạng sáng.
+Lập tức liền muốn thi đại học Trương Tần bắt đầu trò chơi.
+【0 tuổi; Ngươi ra đời, là cái nam hài ( "Người nhiều mưu trí" thiên phú phát động; Ngộ tính +2) 】
+【1 tuổi; Ngươi từ nhỏ sống ở thành thị 】
+【2 tuổi; Cha mẹ của ngươi đối ngươi xem như trân bảo, che chở đầy đủ 】 
+【3 tuổi; Ngươi lên một cái bình thường tư thục 】
+【4 tuổi; Ngươi thường xuyên trên giấy vẽ vũ khí đồ phổ 】
+【5 tuổi; Ngươi hội họa thiên phú tốt giống không tệ 】
+【6 tuổi; Ngươi bị thổ phỉ cướp đi, nhưng bị nha môn quan sai cứu được trở về 】
+【7 tuổi; Ngươi hướng tới giang hồ thế giới 】
+【8 tuổi; Ngươi bị đi ngang qua đạo sĩ truyền thụ ba đường kiếm pháp, ngươi như nhặt được chí bảo 】
+【9 tuổi; Ngươi cho phụ mẫu khoe khoang tự mình vụng về kiếm pháp, bị phụ mẫu tán dương 】
+【 10 tuổi; Luyện kiếm 】
+【11 tuổi; Luyện kiếm 】
+【 12 tuổi; Ngươi nhà hàng xóm hài tử thông qua thi viện trở thành tú tài, được mọi người tán thưởng là thần đồng, cha mẹ ngươi tịch thu ngươi kiếm gỗ, để ngươi đi học cho giỏi 】
+【 13 tuổi; Đọc sách, vụng trộm luyện kiếm 】
+【 14 tuổi; Đọc sách, vụng trộm luyện kiếm 】
+【 15 tuổi; Đọc sách, vụng trộm luyện kiếm 】
+. . .
+【 19 tuổi; Đọc sách, vụng trộm luyện kiếm 】
+【20 tuổi; Cưới phụ thân hảo hữu cái kia không tính xinh đẹp nhưng cũng không tính xấu nữ nhi 】
+【 21 tuổi; Hài tử xuất sinh, không luyện kiếm, bắt đầu quyết chí tự cường 】
+【 22 tuổi; Thi đậu tú tài 】
+【 23 tuổi; Hài tử sinh bệnh, ngươi táng gia bại sản cứu sống hài tử 】
+【 24 tuổi; Ngươi mang theo vợ con dời xa thành thị đi nông thôn, trên đường gặp được một cỗ cường đạo, ngươi dùng trước đây lão đạo sĩ truyền cho ngươi ba đường kiếm pháp đánh cho bọn cường đạo chạy trối chết 】
+【 25 tuổi; Trồng trọt, luyện kiếm 】
+【 26 tuổi; Trồng trọt, luyện kiếm 】
+【 27 tuổi; Hài tử 6 tuổi, ngươi để hài tử đi học cho giỏi 】
+【28 tuổi; Tại một cái dông tố đan xen ban đêm, nương theo lấy một tiếng lôi minh, ngươi từ trong mộng bừng tỉnh, đi vào sân nhỏ bên trong múa kiếm, dẫn tới linh khí quán thể, ngươi thành công trở thành Luyện Khí tầng một tu tiên giả 】
+【 29 tuổi; Ngươi trở thành trong thôn giáo đầu, phụ trách dạy bảo trong thôn người trẻ tuổi thô thiển công phu quyền cước, phòng bị nạn trộm cướp 】
+【 30 tuổi; Ba đường kiếm pháp ngươi luyện tập nhiều năm, đã lô hỏa thuần thanh, ngươi cần càng nhiều kiếm pháp đến đề thăng tự mình ( "Thành thục nam nhân" thiên phú phát động; Nhan trị +3) 】
+【31 tuổi; Ngươi trở thành Luyện Khí tầng hai tu tiên giả 】
+【 32 tuổi; Ngươi bắt đầu tự mình tìm tòi kiếm pháp 】
+【 33 tuổi; Ngươi bắt đầu tự mình tìm tòi kiếm pháp 】
+【 34 tuổi; Ngươi thường xuyên đem tự mình một người nhốt ở trong phòng, một đợi chính là tốt mấy ngày 】
+【 35 tuổi; Ngươi không chỉ một lần đói xong chóng mặt trong phòng 】
+【 36 tuổi; Ngươi thê tử cảm thấy ngươi điên rồi, không thể nói lý, mang theo 15 tuổi hài tử trở về thành thị nhà mẹ đẻ 】
+【37 tuổi; Ngươi thường xuyên đem tự mình một người nhốt ở trong phòng, một đợi chính là tốt mấy ngày, toàn bộ nhờ thôn dân tiếp tế 】
+【 38 tuổi; Ngươi thường xuyên đem tự mình một người nhốt ở trong phòng, một đợi chính là tốt mấy ngày, toàn bộ nhờ thôn dân tiếp tế 】
+【39 tuổi; Ngươi thường xuyên đem tự mình một người nhốt ở trong phòng, một đợi chính là tốt mấy ngày, toàn bộ nhờ thôn dân tiếp tế 】
+【40 tuổi; Ngươi cưỡng ép tu luyện, tâm ma xâm lấn, ngươi chết 】
+"Chết rồi?"
+Trương Tần nhìn xem kết cục, cũng không nhụt chí.
+Thậm chí còn cảm thấy có chút ý tứ.
+Ván này chết nguyên nhân là ngộ tính quá thấp.
+Lão đạo sĩ cho ba đường kiếm pháp đủ để cho tự mình trở thành tu tiên giả.
+Nhưng ngộ tính của mình quá thấp, cho nên tự mình lại thế nào luyện tập, từ đầu đến cuối đều không cách nào tiến thêm một bước.
+【 tính danh; Trương Tần 】
+【 có thể dùng điểm thuộc tính; 0 】
+【 ngộ tính; 17 】
+【 tư chất; 1 】
+【 khí vận; 1 】
+【 nhan trị; 1 】
+【 thuộc tính phân phối xong xuôi, phải chăng mở ra 】
+"Bắt đầu!"
+【0 tuổi; Ngươi mẫu thân là tiểu thư khuê các, bị sơn tặc xâm phạm, trở về từ cõi chết, biết được có ngươi tồn tại về sau, ngươi mẫu thân nửa đêm từ Lý đại phu chỗ cầu được vong tể QQ đường, ngươi chết 】
+Trương Tần; ? ? ?
+Mẹ nó, còn có loại này thao tác?
+Vong tể QQ đường?
+Có sao nói vậy, cái này trò chơi bên sản xuất thật đúng là có tài.
+Tiếp tục.
+Thế là Trương Tần rất nhanh bắt đầu ván thứ ba.
+【0 tuổi; Ngươi sinh ra ở nông thôn, là cái nam hài, ngươi ra đời thời điểm phát sinh nhật thực, mọi người đưa ngươi coi là chẳng lành 】
+【1 tuổi; Trong thôn đại hạn, không thu hoạch được một hạt nào 】
+【2 tuổi; Đầy mình ý nghĩ xấu thôn trưởng vụng trộm đưa ngươi ném đến núi sâu, ngươi bị sói ăn, ngươi chết 】
+"Thảo! Đồ ngốc thôn trưởng!"
+Trương Tần nổi giận; "Ván kế tiếp!"
+【0 tuổi; Ngươi ra đời, là cái nam hài, ngươi xuất sinh ngày, có cái đạo sĩ trải qua, nhìn xem hài nhi ngươi nhẹ gật đầu, đạo sĩ nói cho ngươi phụ mẫu, nếu là ngươi có thể sống quá 18 tuổi, hắn liền sẽ lần nữa tới cửa thu ngươi làm đồ, cũng khuyên bảo cha mẹ của ngươi, tuyệt đối không nên để ngươi 18 tuổi đi xa nhà 】
+Nhìn thấy tự mình 0 tuổi trải qua, Trương Tần hưng phấn lên.
+Nhân vật chính mô bản!
+Thỏa thỏa nhân vật chính mô bản!
+【1 tuổi; Ngươi sinh một lần bệnh nặng, sống qua tới 】
+【2 tuổi; Ngươi rơi vào giếng nước, nhưng là được cứu đi lên 】
+【3 tuổi; Ngươi lăn tiến hố phân, bị vớt ra thời điểm ngươi một bên cười một bên đánh ợ một cái 】
+【4 tuổi; Ngươi bắt đầu trên tư thục, tiên sinh dạy học đối ngươi phụ mẫu giảng ngươi là thần đồng 】
+【5 tuổi; Ngươi đã có thể nhận biết một ngàn cái chữ 】
+【6 tuổi; Ngươi bắt đầu học tập thơ Đường 】
+【7 tuổi; Năm tuổi biết ngàn chữ, bảy tuổi lưng thơ Đường nói chính là ngươi 】
+【8 tuổi; Ngươi rất nổi danh, Huyện thái gia đều biết rõ ngươi 】
+【9 tuổi; Ngươi bắt đầu nhìn Tứ Thư Ngũ Kinh, thơ từ ca phú 】
+【 10 tuổi; Ngươi bắt đầu chuẩn bị thi viện, ngươi nghĩ tiên khảo cái tú tài, ngươi về sau muốn làm Trạng Nguyên 】
+【11 tuổi; Ngươi tham gia thi viện thông qua, trở thành tú tài 】
+【 12 tuổi; Đọc sách 】
+【 13 tuổi; Đọc sách 】
+. . .
+【 17 tuổi; Ngươi bắt đầu là sang năm thi Hương làm chuẩn bị, ngươi, cha mẹ của ngươi, ngươi phụ lão hương thân, ngươi Huyện thái gia, đều cảm thấy ngươi có thể thi đậu 】
+【18 tuổi; Cha mẹ của ngươi quên đi đạo sĩ khuyên bảo, ngươi tại liền nhau nhóm vui vẻ đưa tiễn hạ xuất phát tham gia thi Hương, nửa đường gặp được thổ phỉ, ngươi chết 】
+Trương Tần; ". . ."
+"Ta dnmlgbd! ! !" 
+"Rác rưởi trò chơi! Phí ta thời gian!"
+"Lại chơi mà ta cũng không phải là người!"
+"Lại đến một ván!"
+"Cuối cùng một ván!"
+"Thật là cuối cùng một ván."
+"Tuyệt đối cuối cùng một ván."
+Trời đã sáng.
+Trương Tần nhìn ngoài cửa sổ ánh sáng, trong lòng trầm xuống; Xong đời, còn phải đi học đây.
+Lại nhìn một chút trong tay trò chơi.
+"Ta TM còn cũng không tin!"
+Trương Tần cắn răng một cái, mở ra trình duyệt lục soát "Tu tiên máy mô phỏng phá giải bản" .
+Ba phút sau.
+Nhìn xem 【 phá giải bản tu tiên máy mô phỏng 】 số liệu.
+Trương Tần lộ ra si hán tiếu dung.
+【 tính danh; Trương Tần 】
+【 có thể dùng điểm thuộc tính; 99999999 】
+【 ngộ tính; 0 】
+【 tư chất; 0 】
+【 khí vận; 0 】
+【 nhan trị; 0 】
+"Ngươi cái cằn cỗi trò chơi, lãng phí lão tử một trận tiêu thời gian, ta còn trị không được ngươi?"
+Một bên tự lẩm bẩm, Trương Tần một bên liền bắt đầu phân phối điểm thuộc tính.
+【 tính danh; Trương Tần 】
+【 có thể dùng điểm thuộc tính; 99999999 】
+【 ngộ tính; 1 】
+【 tư chất; 1 】
+【 khí vận; 99999987 】
+【 nhan trị; 10 】
+Tu tiên trọng yếu nhất chính là cái gì?
+Đương nhiên là khí vận!
+Khí vận thật tốt, lại phế vật ngu muội người đều có thể thành cao thủ tuyệt thế.
+Khí vận không tốt, coi như ngươi có tài năng kinh thiên động địa, cũng phải bị vùi dập giữa chợ.
+Lão tử lúc này điểm đầy khí vận.
+Cái này tiên ta Trương mỗ nhân tu định!
+Jesus đều ngăn không được.
+【 thuộc tính phân phối xong xuôi, phải chăng bắt đầu trò chơi 】
+"Bắt đầu!"
+Theo ngón tay tiếp xúc màn hình, Trương Tần trong nháy mắt biến mất tại trên giường, trong cả căn phòng chỉ tới kịp lưu lại Trương Tần bởi vì kinh hãi mà phát ra một tiếng "Ta giao" .
+"Tự do! sao có thể dựa vào kẽ địch ban phát! tự do chính bản thân mình giành lấy"
+" Tự Do nào mà không cần phải trả giá Thái Bình nào không nhuốm mùi máu tanh ?"
