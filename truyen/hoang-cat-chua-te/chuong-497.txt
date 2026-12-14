@@ -1,0 +1,179 @@
+Chương 464: Dò xét (1)
+
+Chương 464; Dò xét (1)
+
+Định Tâm Tinh Xá tam phòng kèm theo độc lập đình viện, bức họa bình phong không khỏi là đại gia tinh phẩm, tự nhiên là nhất đẳng che xa xỉ chỗ ở.
+
+Nhưng một ngày ba mươi hai hai ngân, dù là Hồng Phạm đến hoa đều cảm thấy phỏng tay.
+
+Mùng mười tháng bảy, hắn sáng sớm liền đuổi Thẩm Hồng mấy người đi ra ngoài tìm cò mồi nhìn phòng, chưa lâu lại từ Long Hồn Thụ chỗ cảm ứng được có Tinh Quân giá lâm khách sạn.
+
+Người đến đúng là Hồ Trang.
+
+Hắn là đưa dinh thự phòng khế đất tới.
+
+Thủy Tâm Thành từ biệt, Hồ Trang cuối tháng sáu đến Thần Kinh, sau đó mỗi ngày lấy người lưu ý Chưởng Võ Viện động tĩnh, tìm hiểu nguồn gốc liền tìm được Hồng Phạm nơi đặt chân.
+
+Đây hết thảy tự nhiên là tuân theo Tiêu Sở an bài —— như thế cẩn thận chu đáo, lại để cho Hồng Phạm sinh ra chút nhìn gương tự chiếu cảm giác.
+
+Hai người dùng qua cơm trưa, cùng nhau đi xem phòng ở.
+
+Ba tiến mang chuồng ngựa cùng một cái tiểu hoa viên, vị trí tại Nam Thành, không tính quá trung tâm, mặc dù thua xa Triều Nhật phủ, nhưng giá thị trường cũng quá ngàn hai.
+
+Có Cảnh Hoán Hành hợp tác, Hồng Phạm cùng Tiêu Sở đã có không nhỏ lợi ích khóa lại, điểm này phân lượng lễ vật không tính là gì.
+
+Thế là hắn vui vẻ vui vẻ nhận, chỉ cự tuyệt theo trạch dâng tặng mấy vị hầu gái nô bộc.
+
+Trung tuần tháng bảy, một đoàn người vội vàng bố trí nhà mới, quen thuộc quê nhà, thuê người tay, vừa thỏa đáng chút liền tuần tự bị Hàn Lâm viện học sĩ cùng Đông Cung thiếu chiêm sự tìm tới cửa.
+
+Hiển nhiên ở trên đầu xem ra, Hồng Phạm tại Thắng Châu một phen công huân viễn siêu ngày xưa Hồng Kiên thủ vệ Kim Hải, đến mức triều đình cùng hoàng thất đều có phong thưởng.
+
+Cái trước tuyên đọc thánh chỉ, phong hắn làm “võ đức tướng quân”. Đây là chính ngũ phẩm Võ Tán Quan Vị, bổng lộc ba ngàn thạch, không có chức vụ cụ thể.
+
+Cái sau mang đến Thái tử tư nhân ban thưởng vàng bạc tơ lụa, tương đương qua ba vạn lượng ngân, còn có một phong Tạ Văn lưu loát, hạch tâm tư tưởng là “toàn bộ nhờ tiểu tử ngươi ra sức ta già muội mới không có bị Loạn Giới tai họa tàn phế”.
+
+Theo như cái này thì, Thái tử cùng trưởng công chúa tư nhân quan hệ không tệ.
+
+Tháng bảy hai mươi, Hồng Phạm bái kiến thường trú Thần Kinh Khí Tác Giám Thuật Thánh Hàn An Lan.
+
+Cái sau tu vi chỉ Thiên Nhân giao cảm, lúc năm tám mươi bảy, chủ yếu học thuật thành tích đều tại toán học phân tích phương diện, đắc ý nhất thành quả là phát hiện “êm đềm công thức” —— e^(ix)= cos x+ is in x —— cái này công thức thành lập hàm số lượng giác cùng chỉ số hàm số quan hệ, tại toán học phân tích cùng hàm phức bàn luận bên trong đều chiếm hữu vô cùng trọng yếu địa vị.
+
+Tại một cái thế giới khác, nó được xưng là Euler công thức.
+
+Lấy Hồng Phạm năng lực, muốn chinh phục toán học lão thực sự quá mức dễ dàng.
+
+Tại vạn chúng nhìn trừng trừng hạ, hắn căn cứ vào êm đềm công thức tại chỗ viết ba cái suy luận.
+
+Một, đem x=(α+β)
+
+Đưa vào e^(ix)= cos x+ is in x,
+
+Triển khai đạt được
+
+E i(α+β)=e^(iα)e^(iβ)=(cos α+ is inα)(cos β+ is inβ)
+
+Lại triển khai sau tách rời thực bộ cùng hư bộ, trực tiếp đạt được hàm số lượng giác cùng sừng công thức.
+
+Cos (α+β)= cos α cos βsinαsinβ,
+
+Sin(α+β)=sinα cos β+ cos αsinβ.
+
+Hai, liên quan tới thường vi phân phương trình y’’+y=0
+
+Thiết hiểu là y=e^(kx)
+
+Thay vào phương trình đến đặc thù phương trình
+
+K^2+1=0, căn là k=±i,
+
+Lợi dụng Euler công thức, đạt được thông hiểu
+
+Y=C1e^(ix)+C2e^(ix)=A cos x+Bsinx.
+
+Ba, đem π đưa vào e^(ix)= cos x+ is in x,
+
+Đạt được e^(iπ)+1=0 —— một cái liên quan năm cái cơ bản toán học hằng số, rất có mỹ cảm cùng tính nghệ thuật hằng đẳng thức.
+
+Những này tất nhiên đều không phải là rất lớn thành quả, nhưng đã rung động thật sâu ở đây mấy vị Khí Tác Giám học giả, càng làm cho Hồng Phạm bị Hàn An Lan dẫn là tri kỷ.
+
+Tháng bảy hai mươi ba, Tiêu Sở hoàn thành cuối cùng hai tháng quyên tiền lữ trình, trở lại Thần Kinh.
+
+Hồng Phạm trước tiên đưa thiếp mời, sau ba ngày đến nhà bái phỏng.
+
+Tiên đức (Tiêu Sở phong hào) công chúa phủ ở vào Bắc Thành tới gần hoàng cung quyền quý khu vực, ngoài cửa thủ vệ thân mang màu đỏ Thần cầm áo khoác, hiển nhiên là Thắng Ngộ Quân sở thuộc.
+
+Có thể ở Thần Kinh bên trong sử dụng tư quân không hề nghi ngờ là quyền thế thể hiện, mà phần lớn chưa lập gia đình Đại Hoa công chúa liền độc lập phủ đệ cũng sẽ không có.
+
+Láng giềng một ao nước xanh, Hồng Phạm xa xa ngắm thấy cùng lúc trước khác biệt Tiêu Sở.
+
+Chưa đeo trọng giáp cũng không đến võ phục, bên trong hệ một đầu màu xanh váy dài, bên ngoài khoác một cái mỏng có thể thông sáng vàng sáng tay áo cân vạt sa quần áo, ngoại trừ một chi điểm Thúy Phượng đầu trâm bên ngoài không có mang khác đồ trang sức, chỉ lấy một đầu tím nhạt làm bí vòng qua phần cổ buông xuống trước người, xem như chỉ có trang trí.
+
+Thị nữ dừng ở liền hành lang bên ngoài.
+
+Hồng Phạm đi vào tứ phía mẫu đơn tạ, thấy Tiêu Sở dựa vào lan can ngồi dựa vào, mũi chân chọn chỉ dây đỏ Mộc Kịch, đang vui nhanh cho cá ăn.
+
+“Điện Hạ trên mặt vui mừng, chắc hẳn quyên tư thuận lợi?”
+
+Hắn cười nói.
+
+“Thắng Ngộ Quân bạc cũng không phải hoa cho ta một người, có thể có nhiều khó tìm.”
+
+Tiêu Sở ngoái nhìn thoáng nhìn, đắc ý nói.
+
+“Thế gia quận vọng thấy bản công chúa đến nhà, dù sao cũng phải móc mấy tháng tiêu xài đi ra. Ta lúc này đi tam châu chi địa góp ít thành nhiều, đã cho Thắng Châu bên kia góp đủ tám thành.”
+
+Nàng nói vẩy ra một mảng lớn cá ăn.
+
+“Chỉ có điều ta hôm qua đi tìm hoàng huynh làm tiền, vốn định lấp bên trên sau cùng lỗ hổng, hắn lại nói đầu tháng vừa cho Hạ Châu Bắc Cương gửi tới một nhóm quân tiền, lại ngoài định mức rút một khoản cho ngươi, lại không có dư thừa lưu cho ta.”
+
+Lời này mang theo trò đùa giống như oán trách.
+
+“Ta nghe nói Trấn Bắc Vệ xưa nay làm theo ý mình, triều đình còn cho bọn hắn phát lương sao?”
+
+Hồng Phạm chủ động không để ý đến nửa câu sau.
+
+“Phát a, thế nào cũng là Đại Hoa cương vực, còn có thể mặc kệ?”
+
+Tiêu Sở lườm hắn một cái.
+
+“Bên ngoài triều đình hàng năm đều có thể thu được Khoái Diệp sơn mạch phía bắc thuế ngân, đương nhiên số lượng không lớn, kém xa trích cấp đi qua lương bổng. Mà Trấn Bắc Vệ cũng thừa nhận trung ương điều động lưu quan, đơn giản không có bọn hắn gật đầu, những quan viên này cái gì đều không làm được mà thôi.”
+
+“Cục diện làm sao đến mức này đâu?”
+
+Hồng Phạm đỉnh lấy Tiêu Sở hư nhãn tại thủy tạ khác một bên cột bên cạnh ngồi xuống.
+
+“Trên địa lý cách xa nhau, văn hóa bên trên khác lạ. Nhưng suy cho cùng vẫn là theo Thập Tam Vương Chi Loạn bắt đầu.”
+
+Tiêu Sở không e dè.
+
+“Một phen nội loạn về sau, Thần Kinh mặc dù bảo toàn, Trung Châu lại toàn bộ chịu đủ trọng thương. Từ đó về sau mấy chục năm triều đình tài chính cùng quân uy đều rất không đủ, đối Hạ Châu Khoái Diệp Sơn phía bắc đã không thể giúp cũng không xen vào. Trấn Bắc Vệ tại Cự Linh uy hiếp hạ tự mưu đường ra, không phải được thành bây giờ cái dạng này.”
+
+“Mấy ngày nay tại Thần Kinh như thế nào, ta đưa ngươi sân nhỏ còn phải dùng sao?”
+
+Nàng chuyển đổi đề tài.
+
+“Rất tốt, chỉ là ta mới tới Thần Kinh, thí dụ như nước cạn chi cá đột ngột nhập đại dương mênh mông, ít nhiều có chút lạ lẫm sợ hãi.”
+
+Hồng Phạm trả lời.
+
+“Giả vờ giả vịt. Ngươi cũng dám ở đương triều công chúa trước mặt không mời tự ngồi, còn biết cái gì sợ hãi?”
+
+Tiêu Sở mỉm cười nói, bắn ra một quả cá ăn, đánh vào một đuôi phá lệ cường tráng liều mạng tranh ăn bạch cõng cá chép ách đỉnh.
+
+Bầy cá chấn kinh bỗng nhiên lộn xộn tán, như hoa màu chi tàn lụi.
+
+“Ngươi đã có lòng đến xem ta, ta liền cố mà làm cùng ngươi sờ sờ Thần Kinh nước sâu.”
+
+Tiêu Sở vỗ vỗ tay, BA~ một tiếng đem Mộc Kịch đạp về bàn chân, đứng dậy dạo bước.
+
+Thủy tạ bên trong lên làn gió thơm, che lại nước mùi tanh.
+
+Nàng cái đầu qua 1m75, mạnh mẽ cân xứng, dù là mặc quần trang cũng có bừng bừng phấn chấn chi tư.
+
+Hồng Phạm chú ý tới Tiêu Sở bọc ngực, nhưng không có khỏa thật chặt, đến mức có phần phân thần.
+
+“Thần Kinh không tốt đắc tội không ít người, ngoại trừ tôn thất, không tốt nhất sống chung khẳng định là ngươi bây giờ người lãnh đạo trực tiếp.”
+
+Tiêu Sở đi đến thủy tạ bên kia, chống đỡ lan can, đứng tại buổi chiều dịu dàng ánh nắng bên trong.
+
+“Ngươi hẳn là cũng nghe được một chút liên quan tới sơn trưởng sự tình —— vội vàng xao động, tính bướng bỉnh, chán ghét đạo lí đối nhân xử thế, không thương cảm thuộc hạ, việc đã làm dù là xem như Võ Thánh cũng ít nhiều lộ ra cuồng ngạo……”
+
+Nàng muốn nói lại thôi.
+
+“Những đánh giá này đều không giả, bất quá khó ở chung là hắn, có đảm đương cũng là hắn, toàn bộ Thần Kinh có thể nhất khiêng sự tình chỉ sợ không phải ta cao tổ cha, hay là hắn.”
+
+Tiêu Sở nói đến đây, không thể không giọng mang khâm phục.
+
+“Phía đông trấn trụ hai đại phong quốc, phía tây thu hồi Hoài Dương Tam Quận, mặt phía bắc đè ép Trấn Bắc Vệ —— bảy năm trước là sơn trưởng tự mình Bắc thượng cùng Khấu Phi gặp mặt nói chuyện, khả năng tại cái này bảy năm hướng Khoái Diệp sơn mạch phía bắc mỗi tòa thành trì đều nhét vào Võ Giám.”
+
+“Bây giờ dựa vào những cơ sở này, triều đình tại Trấn Bắc Vệ ảnh hưởng mở rộng không ít, ngẫu nhiên mượn trích cấp thuế ruộng còn có thể xếp vào chút trung tầng quân tướng. Tóm lại đối mặt sơn trưởng phụ hoàng ta cũng phải bồi tiếp cẩn thận, toàn Thần Kinh dám ở trước mặt hắn tùy ý chút cũng chỉ ta cao tổ cha a.”
+
+Nói xong Quan Kỳ Mại, Tiêu Sở vòng chuyển trở về, trong tay tùy ý vung lấy khăn quàng vai một mặt.
+
+“Khí Tác Giám thể số lượng nhiều liên lụy rộng, cùng ta hoàng huynh liên hệ chặt chẽ. Bất quá ta nghe nói ngươi tại năm vị Thuật Thánh nơi nào cũng có lão đại mặt mũi, không cần đến người ngoài xen vào.”
+
+“Trong triều tám bộ bên ngoài còn có Giám Sát viện, cái này một bộ quả thực thần bí, ta cũng nói không rõ bọn hắn thường ngày đều làm những gì. Giám Sát viện viện tôn tính xem húy thiên kiếm, ta gặp qua mấy lần, nhớ kỹ khi còn bé hắn liền tại vị, rất cho ta phụ hoàng cùng hoàng huynh kính trọng.
+
+Ân, nói như vậy, Tam Bảng vơ vét thiên hạ cao thủ, tôn ti không tránh, nhưng người trong thiên hạ không biết chỉ có Giám Sát viện võ giả không tại trong bảng. Khác, phàm là Thực Tâm Vô Thường cùng Tử Vô Thường có việc, đều là Giám Sát viện tự mình xử lý.”
+
+Hồng Phạm trong lòng hiểu rõ.

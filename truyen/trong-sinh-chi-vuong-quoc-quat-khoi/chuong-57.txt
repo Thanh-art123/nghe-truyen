@@ -1,0 +1,53 @@
+Chương 57: Trước khi đi sắp xếp
+
+Bất quá Tần Chính cũng không muốn hoàn toàn ỷ lại tập đoàn KS làm sản phẩm mở rộng, nếu không hắn bỏ ra lớn như vậy giá cao đào tới Egg còn có ý nghĩa gì.
+"Trừ tập đoàn KS, Cisco có còn bắt được liên lạc với khách hàng nó hay không?"
+Egg cái này CEO dĩ nhiên không phải tới Cisco làm bài trí, hắn sắp xếp ý nghĩ một chút nói, "Có, trước mắt ta đã xây dựng nổi công ty chi thứ nhất tiêu thụ đội ngũ, chủ yếu nhằm vào đại học trường học cùng với nắm giữ mạng nội bộ cỡ lớn xí nghiệp tiến hành mở rộng.
+Bây giờ đối với Cisco Router là thấy hứng thú nhất chính là Utah châu lập đại học cùng công ty HP, công ty đã cùng bọn họ hoàn thành bước đầu tiếp xúc rồi."
+"Ồ, công ty HP cũng cảm thấy hứng thú?" Tần Chính hiếu kỳ hỏi.
+Egg cười một tiếng, giải thích, "Không sai, HP an bài Router AGS mục đích là muốn đem phân bố tại California Paro phòng thí nghiệm của Arthaud cùng California Khố Bá thứ dạ phòng làm việc HP nối liền cùng một chỗ.
+Từ tại chúng ta AGS đường từ phần mềm vô cùng tân tiến, phòng thí nghiệm nhân viên kỹ thuật chỉ cần đem Router AGS cắm vào chuỗi được đường dây, AGS liền có thể tự động hoàn thành Internet phối trí, như vậy thứ nhất phòng làm việc HP bên này không chỉ có thể thời gian thực về phía phòng thí nghiệm gửi đi tin tức, còn có thể tầm xa quản lý Router, đến lúc đó hiệu suất công tác của HP liền sẽ tăng cao cực lớn.
+Chỉ cần lần đầu tiên an bài Router AGS có thể làm cho HP hài lòng, ta cảm thấy công ty Cisco trong tương lai một đoạn thời gian thậm chí đều có thể không cách nào thỏa mãn HP khách hàng lớn này đối với Router số lượng nhu cầu."
+Nói xong lời cuối cùng Egg trong lúc nhất thời lại không biết nên cao hứng hay là nên phiền não.
+Tần Chính đến không cảm thấy có cái gì thật phiền não, sản năng không đủ, vậy thì khuếch trương sinh sản chứ, bất quá hắn rất nhanh liền phản ứng lại, công ty Cisco hiện tại trong trương mục tài chính thật là ít ỏi, hoàn toàn không đủ chống đỡ Cisco phát triển kế tiếp.
+Hắn liếc nhìn bên cạnh biểu tình ra vẻ quấn quít Egg, cảm tình đây là tại muốn tiền a.
+"Được rồi, chờ sau khi qua mấy ngày công ty đầu tư Cảng Tránh Gió sẽ chuyển 10 triệu USD qua tới, coi như là cấp cho công ty Cisco, tài chính đến vội vàng kiếm một cái chính quy sinh sản phân xưởng mở rộng sản năng."
+Egg sau khi nghe nhất thời cao hứng bảo đảm nói, "Yên tâm, lão bản, chỉ cần có cái khoản tiền này, đơn đặt hàng nhiều hơn nữa ta cũng dám tiếp đó, chắc chắn sẽ không trễ nãi công ty phát triển."
+Tần Chính lắc đầu một cái, không có phản ứng đến hắn, ngược lại hỏi, "Mr. Lauschied hiện tại ở đâu?" 
+"Hắn tại lầu hai trung tâm nghiên cứu, ta mang ngươi đi lên."
+Kerr gramLauschied là công ty Cisco thủ tịch kỹ sư, vốn là đại học Stamford điện tử hệ công trình giáo sư, đồng thời cũng là lúc trước cùng vợ chồng Bosack cùng nhau thiết kế nhiều hiệp nghị Router mấy cái Stamford đồng nghiệp.
+Công ty Cisco đệ nhất khoản sản phẩm cao cấp lưới đóng Server (AGS) nhưng thật ra là đoàn đội hợp tác thành quả, mà Rauchide chủ yếu phụ trách Router hệ điều hành phần mềm khai phá công tác.
+Có thể nói hắn khai phá "Internet hệ điều hành" (tức I OS) phần mềm chính là Router trung khu thần kinh, để cho AGS có một loại mang tính cách mạng năng lực——xử lý nhiều loại Internet trong lúc đó số liệu thông tin, từ đó mới để cho nó trở thành toàn cầu đệ nhất khoản nhiều hiệp nghị Router.
+Cho nên Rauchide giống như vợ chồng Bosack, đều là nhân tài kỹ thuật đứng đầu, vợ chồng Bosack từ lúc Stamford từ chức, hắn cũng đồng thời đi theo từ chức chính thức gia nhập công ty Cisco, đồng thời cũng là thành viên của sở nghiên cứu Noah.
+Bởi vì công ty mới vừa khởi bước, điều kiện trung tâm nghiên cứu vẫn còn tương đối đơn sơ, nhân viên phối trí cũng không nhiều, bao gồm Rauchide ở bên trong tổng cộng mới tám vị kỹ sư, chủ yếu phụ trách sản phẩm thăng cấp cùng với nhằm vào khách hàng nhu cầu nghiên cứu sản phẩm mới.
+Lúc này Rauchide đang tại phòng thí nghiệm đối với đời thứ nhất AGS sản phẩm tiến hành sửa đổi, thứ nhất là muốn để cho Router thoạt nhìn không cồng kềnh như vậy, thứ hai cũng là muốn để cho Router ủng hộ tốc độ cao hơn tiếp lời.
+Bất quá dường như tiến triển cũng không thuận lợi, lúc Tần Chính đi vào đã nhìn thấy Rauchide đang cau mày khổ tư minh tưởng.
+"Rauchide tiên sinh, đã lâu không gặp."
+Rauchide bị người đột nhiên lên tiếng đánh gãy ý nghĩ, chính muốn nổi giận đây, nhìn thấy là Tần Chính sau lại lập tức lộ ra nụ cười, "Arthur, ngươi đã đến."
+Hắn chính là đã biết một mặt thiên tài của Tần Chính, đối đãi thiên tài đương nhiên không có khả năng giống như như đối đãi người bình thường rồi.
+Trên thực tế, hiện tại sau khi Router AGS bên trong hệ điều hành phần mềm Ci s co I OS chính là trải qua Tần Chính hoàn thiện, mới khiến cho Router tính năng càng thêm ổn định, để cho Egg càng có lòng tin hướng thị trường mở rộng Cisco sản phẩm.
+Tần Chính đi lên trước nhìn xem trước mặt Rauchide những linh kiện này, không khỏi hỏi, "AGS đời thứ 2 tiến triển nghiên cứu không thuận lợi sao?"
+Rauchide nhún nhún vai, có chút bất đắc dĩ nói, "Trước mắt vẫn là không có biện pháp thay đổi Router vận hành chậm rãi vấn đề."
+Trên thực tế, đời thứ nhất AGS áp dụng chính là Motorola 10 MHz 68000 coi như nó trung ương bộ xử lý (CPU), dung lượng bộ nhớ vì 1 MB, mỗi giây có thể xử lý 200 cái chia nhóm, hơn nữa ủng hộ Ethernet, tốc độ thấp chuỗi được đường dây cùng AR PANE T kết nối.
+Mà Router nhiều tổng tuyến tủ máy có chín cái cái hộc, bên trong một cái cái hộc là vì bộ xử lý thẻ cất giữ, hiện tại dùng chính là Sun 1 thẻ coi như đường từ bộ xử lý.
+Nếu như lấy niên đại này tiêu chuẩn để phán đoán lời, như vậy Router AGS tuyệt đối là một cái sáng tạo tính chất phát minh, bởi vì nó có thể kết nối sử dụng bất đồng thông tin hiệp nghị Internet.
+Nhưng nếu như dùng đời sau tiêu chuẩn để cân nhắc lời, mỗi giây chỉ có thể xử lý 200 cái chia nhóm, bộ nhớ chỉ là 1 MB Router AGS, tốc độ như vậy cùng dung lượng cùng hậu thế mấy ngàn triệu vị nhiều phục vụ Router so sánh, quả thật là chính là cầm xe trâu cùng đường sắt cao tốc so với.
+Tần Chính thấy được bản thân quá nóng lòng, đời thứ nhất sản phẩm cũng còn không có bày ra đây, liền muốn vội vàng làm ra đời thứ hai sản phẩm, cũng không xem xét một chút trước mặt kỹ thuật hoàn cảnh có thể thực hiện hay không.
+"Tiến triển không thuận lợi vậy thì tạm thời gác lại đi, hiện tại chủ yếu vấn đề là đem đời thứ nhất Router AGS mở rộng đi ra ngoài, các ngươi trung tâm nghiên cứu vẫn là lấy khách hàng nhu cầu làm chủ, lại từng bước thăng cấp tính năng sản phẩm đi."
+"Cũng chỉ có thể như thế rồi."
+Khảo sát xong công ty Cisco, Tần Chính toàn thể coi như hài lòng, có Egg cùng Rauchide hai vị Đại tướng tại, một cái phụ trách công ty hoạt động tiêu thụ, một cái phụ trách công ty sản phẩm nghiên cứu, lại cộng thêm có mình tại sau lưng ủng hộ, tin tưởng công ty Cisco đường nhất định có thể so với kiếp trước đi càng thuận một chút, có lẽ còn có thể vượt qua xa kiếp trước 5000 ức USD đỉnh phong giá trị thị trường đây.
+Mà cùng chủ yếu kinh doanh Router, tổng đài điện thoại chờ Internet thiết bị công ty Cisco bất đồng, công ty vi hệ thống SUN vừa mới bắt đầu nhưng là lấy trạm công tác, máy chủ chờ sản phẩm làm chủ, chờ phát triển đến phía sau còn có thể liên quan đến hệ điều hành, kho số liệu chờ nghiệp vụ, đương nhiên hậu thế là lưu hành nhất lập trình ngôn ngữ một trong J av a cũng là xuất từ công ty này.
+"Joseph, ngươi cùng công ty Sun tiếp xúc như thế nào? Có nguyện ý tiếp nhận chúng ta đầu tư bỏ vốn hay không?"
+"Hiện tại công ty Sun đã đi lên quỹ đạo chính rồi, trạm công tác bán được rất náo nhiệt, lượng tiêu thụ năm năm ngoái sắp tới có 2 trăm triệu USD. 
+Nhất là năm nay bọn họ nghiên cứu ra chính mình SPARC rút gọn chỉ thị tập (RISC) bộ xử lý, lại đem trạm công tác tính năng đề cao một mảng lớn, lực cạnh tranh thị trường tăng nhiều, cho nên rất nhiều Phong Đầu công ty đều nhìn trúng tiềm lực của nó, không quá thiếu đầu tư.
+Bất quá sau khi công ty Sun người sáng lập biết gần đây thanh danh vang dội khoa học kỹ thuật Noah là từ chúng ta đầu tư, thái độ hòa hoãn rất nhiều, cộng thêm dựa theo ý của ngươi, nhập cổ sau có thể không can thiệp công ty hoạt động, cuối cùng công ty Sun đồng ý tiếp nhận chúng ta đầu tư bỏ vốn."
+"Ồ? Vậy bọn họ chịu bán ra bao nhiêu cổ phần?" Tần Chính không nghĩ tới thật đúng là có thể đuổi tại trước khi công ty Sun đưa ra thị trường trộn lẫn một cước.
+"Nhiều nhất 18% cổ phần, muốn giá 15 triệu USD."
+Tần Chính sau khi nghe bĩu môi, mới như vậy điểm cổ phần, bất quá được rồi, coi như trước thời hạn chiếm cái hố vị đi.
+"Được rồi, đến lúc đó ngươi đi cùng bọn hắn ký hợp đồng là được rồi."
+Thật ra thì Tần Chính đầu tư công ty Sun thật chỉ là vì kiếm chút nhanh tiền, tương lai nếu như công ty Sun tiến vào hệ điều hành lĩnh vực, vậy coi như cùng khoa học kỹ thuật Noah là đối thủ cạnh tranh, đến lúc đó rất có thể muốn trước thời hạn bán tháo cổ phần đây.
+Dù sao một cái là con ruột, một cái khác liền con nuôi cũng không tính, hai người đánh nhau, lựa chọn giúp ai đó là liếc qua hiểu ngay.
+An bài xong chuyện công ty Cisco cùng công ty Sun sau, Tần Chính cũng liền có thể yên tâm cùng lão gia tử trở về New York rồi.
+Đương nhiên, bởi vì khoa học kỹ thuật Noah bên kia chính đang nghiên cứu hệ điều hành, hắn sau đó nhất định phải thường xuyên qua tới kiểm tra một chút, bằng không nghiên cứu tiến độ liền không đạt tới mục tiêu dự trù của hắn rồi.
+Truyện được dịch bởi; Meteor Fantaysy tại Mê Truyện Chữ
+Động đất à? Không!!! Đây là địa chấn của tháng này!!! Đây là siêu phẩm của tháng!!!

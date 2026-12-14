@@ -1,0 +1,89 @@
+Chương 16. Chức năng hệ thống mở khóa
+
+Nghỉ ngơi một hồi, đến hơn mười một giờ, uống rượu khách nhân cũng đi hết.
+Toriko tên khốn kiếp này còn tại một mực đang ăn đồ ăn.
+"Người đều đi hết sạch a, lão bản, ngươi nơi này lửa như vậy, không tìm điểm trợ thủ sao?"
+Toriko nói xong cầm ly rượu lên uống xong rượu, tiếp tục ăn trên bàn món phụ.
+"Ta vẫn ưa thích bản thân một người kinh doanh thoải mái hơn một chút."
+Suyu nhìn Toriko một cái nói, dù sao hắn phải cân nhắc một chút chuyện khác.
+"Tính tiền đi."
+Toriko gật đầu ăn xong sau cùng món phụ, đứng lên lấy ra thẻ đen đưa cho Suyu.
+"Được, xin chờ một chút."
+Suyu mỉm cười nhận lấy thẻ về sau, kết tính một chút hoá đơn.
+Sau đó lại trả thẻ lại cho Toriko; "Khách nhân, hoan nghênh lần sau quang lâm."
+"Ồ, biết món ăn ở đây mùi vị không thay đổi, ta sẽ trở lại."
+Toriko phất phất tay sau khi nói xong liền đi ra ngoài.
+"Tốt, nên dẹp quầy."
+Sau khi đưa Toriko đi, Suyu vỗ tay một cái đi tới bên ngoài trước tiên đem cửa chính tắt.
+【Hôm nay kinh doanh đánh giá S, đạt được 500 điểm số kinh doanh, một lần cơ hội rút thưởng.】
+【Kí chủ đã hoàn thành kinh doanh ba ngày, hệ thống sau này chức năng kích hoạt, kiến trúc chức năng mở khóa, điểm số kinh doanh rút thưởng chức năng mở khóa, năng lực chức năng cường hóa mở khóa.】
+"Ừm? Mở khóa chức năng mới rồi?"
+Suyu đi tới sửng sốt một chút, bất quá, hơi hơi dừng lại liền khôi phục lại.
+Hay là chờ trước thu thập xong, lại từ từ tra nhìn kỹ.
+Nay ngày thế mà cũng là S đánh giá, Toriko cống hiến không ít, chỉ là Toriko ăn đồ vật giá cả đều so với cái khác toàn bộ khả năng tiêu phí tổng số còn nhiều hơn.
+Có thể nói là cống hiến không ít doanh thu, không biết hệ thống đánh giá tính thế nào.
+Phỏng chừng cùng Toriko ít nhiều có điểm nguyên nhân.
+Dù sao hắn ngày thứ nhất, có thể không có đánh giá cao như vậy.
+Trong lòng suy tính nguyên nhân, đem bàn ăn thu thập một chút.
+Dọn dẹp xong, Suyu liền đi đến đi tới phòng tắm vọt vào tắm, sau đó về tới căn phòng ngồi xuống.
+Lại mở ra kiến trúc chức năng trước kiểm tra một chút.
+Xuất hiện trước mặt một cái tiệm cơm bản vẽ mặt phẳng.
+Cấp bậc tiệm cơm; 1 【 (cấp bậc tiệm cơm quyết định cấp bậc tối đa.) thăng cấp cần phải tiêu hao 2000 điểm số kinh doanh.】
+Cấp bậc phòng bếp; 1 【 (cấp bậc phòng bếp quyết định tốc độ làm gia tốc đồ ăn, thức ăn mỹ vị Buff.) đã đạt được cấp bậc tối đa】
+Tổng cộng liền hai cái kiến trúc, Suyu nhìn thoáng qua sau gãi đầu một cái, những thứ khác một chút kiến trúc đều có một cái ổ khóa.
+Yêu cầu cấp bậc tiệm cơm tăng lên sau mới mở khóa.
+"Xem ra trước phải thăng cấp cấp bậc tiệm cơm mới có thể mở ra chức năng mới rồi."
+Nhìn thoáng qua chức năng này về sau, Suyu lại mở ra phía sau rút thưởng chức năng.
+Phổ thông rút thưởng; Mỗi lần rút thưởng tiêu hao 1000 điểm số kinh doanh, rút ra đem ngẫu nhiên lấy được đến một người bình thường năng lực hoặc là vật phẩm.
+Tinh anh rút thưởng; Mỗi lần rút thưởng tiêu hao 5000 điểm số kinh doanh, rút ra đem ngẫu nhiên lấy được được một cái năng lực cao cấp hoặc là vật phẩm.
+Đỉnh cấp rút thưởng; Mỗi lần rút thưởng tiêu hao 20000 điểm số kinh doanh, rút ra đem ngẫu nhiên lấy được được một cái đỉnh cấp năng lực hoặc là vật phẩm.
+"Rút thưởng này chức năng có ba cấp bậc a, đưa cho ta cơ hội rút thưởng, là vào bậc nào a."
+Suyu gãi đầu một cái, cảm giác hệ thống đưa rút thưởng đẳng cấp phỏng chừng không cao.
+Nếu không rút ra năng lực đều là thế giới này phổ biến năng lực.
+Tế Bào Gourmet ở cái thế giới này tới nói coi như là rất thông thường năng lực rồi, về phần thái đao phục sinh, lại không giống như là năng lực thông thường.
+Cái này tuyệt chiêu quá Bug rồi, quả thật là chính là đầu bếp thần kỹ, chế tạo vô hạn nguyên liệu nấu ăn.
+Cũng không biết rút thưởng này cơ hội định tại vào bậc nào.
+Sau khi xem xong, Suyu gãi đầu một cái, rút thưởng chức năng tạm thời không cần dùng.
+Năng lực thông thường hắn lại không muốn, đỉnh cấp năng lực lại rút không nổi.
+Hay là trước thăng cấp tiệm cơm nói sau đi, cấp bậc tiệm cơm tăng lên tới cấp 2 có thể mở khóa một cái mới kiến trúc.
+Đến lúc đó xem một chút là cái gì kiến trúc mới lại nói.
+Tắt đi rút thưởng chức năng, Suyu nhìn về phía năng lực chức năng cường hóa.
+Mở ra chức năng này xuất hiện trước mặt hắn nắm giữ năng lực.
+Danh sách năng lực
+Thần cấp kỹ thuật nấu nướng; Kỹ thuật nấu nướng cảnh giới tối cao, đối với bất kỳ nguyên liệu nấu ăn nào đều có thể món ăn hơn nữa đem tất cả nguyên liệu nấu ăn làm được hoàn mỹ món ăn. (nên năng lực đã đạt cao cấp nhất, không cách nào thăng cấp.)
+Thái đao phục sinh 【Sơ Cấp】; Mượn dùng thái đao mang theo tái sinh tế bào sử dụng được năng lực đặc thù, có thể dùng với tái sinh nguyên liệu nấu ăn, cũng có thể dùng với điều trị sinh vật thương thế. (thăng cấp cần phải tiêu hao 1000 điểm số kinh doanh.)
+Tế Bào Gourmet 【Sơ Cấp】; Nắm giữ cắn nuốt thức ăn khiến cho bản thân trở nên mạnh mẽ thần kỳ tế bào, hoạt tính hóa càng cao hấp thu thức ăn năng lượng hiệu suất lại càng cao. (thăng cấp cần phải tiêu hao 1000 điểm số kinh doanh.)
+"Rút thưởng hai cái kỹ năng đều là sơ cấp a."
+Suyu nhìn xem hai cái năng lực hiệu quả gãi đầu một cái, xem ra thăng cấp về sau, năng lực sẽ tiếp tục tăng lên.
+Mà Thần cấp kỹ thuật nấu nướng lại là Max cấp năng lực.
+"Thần cấp kỹ thuật nấu nướng quả nhiên trâu bò a, chờ có điểm số kinh doanh nhất định phải đem năng lực khác tăng lên."
+Suyu híp mắt suy tư một chút.
+"Tốt, tiếp theo đem rút thưởng này cơ hội cho dùng hết tốt, hệ thống bắt đầu rút thưởng."
+【Có sử dụng cơ hội rút thưởng hay không.】
+Nhìn xem nhắc nhở hiện lên, Suyu điểm xác nhận về sau.
+【Bắt đầu tiến hành rút thưởng, đạt được năng lực; Siêu năng lực.】
+Siêu năng lực 【Sơ Cấp】; Cường đại niệm lực có thể để cho ngươi làm được chuyện khó mà tin nổi, mở khóa cấp bậc càng cao có thể sử dụng siêu năng lực càng nhiều. (thăng cấp cần phải tiêu hao 1000 điểm số kinh doanh.)
+"Lại là cái năng lực này?"
+Suyu tiếp thu được siêu năng lực tin tức liên quan, cặp mắt sáng lên.
+Siêu năng lực này thật giống như thế giới Pokemon siêu năng lực.
+Giai đoạn hiện tại hắn có thể sử dụng chỉ có niệm lực, nhưng phỏng chừng tiếp tục thăng cấp sẽ xuất hiện cái khác năng lực rất mạnh.
+"Thú vị, ra Tế Bào Gourmet về sau, lại tới một cái siêu năng lực, hai cái năng lực này tăng lên, ta cũng coi là có năng lực chiến đấu rồi."
+Suyu hài lòng gật đầu, mặc dù hắn không có kinh nghiệm chiến đấu gì.
+Nhưng thực lực đủ đủ mạnh là được.
+Tra xét xong siêu năng lực chức năng về sau, Suyu nhìn về phía trên bàn để ly vung tay lên.
+Ly trực tiếp trôi dạt đến trong tay.
+"Sử dụng cũng rất nhẹ nhàng, hệ thống cấp cho năng lực quả thật nghịch thiên."
+Suyu nhìn xem bay đến cái ly trước mặt, hắn lần đầu tiên sử dụng năng lực như vậy liền có thể thuần thục như vậy.
+Còn nhờ vào chức năng hệ thống rồi.
+Tra xét xong niệm lực việc có thể làm về sau, Suyu duỗi người đi tới bên cạnh giường lớn nằm xuống nghỉ ngơi.
+Bận làm việc một ngày ngủ nữa, ngày mai còn muốn đi nhập hàng một chút vật sống mới được.
+Sau đó mua một chút phối hợp thức ăn cùng nguyên liệu nấu ăn, làm một chút mới ẩm thực Trung Hoa.
+Nghỉ ngơi một đêm, ngày thứ hai vừa rạng sáng, đi tới phòng bếp lấy điểm cơm chiên còn có thịt ngỗng tới ăn.
+Đi tới bên ngoài ngồi xuống, Suyu hiếu kỳ quan sát một cái xung quanh.
+Cảm giác đối với hết thảy xung quanh quan sát càng thêm cẩn thận rồi, có chút cảm giác rất đặc biệt.
+Não cũng so với trước đó càng rõ ràng, cái này chắc cũng là siêu năng lực mang tới hiệu quả đi.
+Liền như mới vừa đạt được Tế Bào Gourmet mang đến sức mạnh cùng thể lực tăng lên.
+Siêu năng lực này mang tới là phương diện tinh thần năng lực tăng lên, liền hắn sức quan sát cùng cảm giác cũng tăng lên.
+"Thật là năng lực rất đặc biệt, mong đợi năng lực này thăng cấp đến đỉnh cấp sẽ có dạng sức mạnh gì."
+Thầm nghĩ chậm rãi hưởng thụ bữa sáng phong phú.
+Truyện được dịch bởi; Mèo Sao Băng tại Mê Truyện Chữ

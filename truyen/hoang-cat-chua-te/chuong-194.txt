@@ -1,0 +1,213 @@
+Chương 193: Như bẻ cành khô
+
+Chương 193; Như bẻ cành khô
+
+Đang lúc Hồng Phạm dự định cáo từ thời điểm, hắn nghe được góc phòng truyền đến cái bàn xê dịch thanh âm.
+
+Lại là trước đó Văn Trung Quan đề cập tới vị kia Trình học sĩ nhanh chân tới.
+
+“Trang Công, nhưng có không?”
+
+Hắn hỏi, rõ ràng là không quá cố kỵ đối phương có rãnh hay không ngữ khí.
+
+“Ngươi nói.”
+
+Trang Lập Nhân trả lời.
+
+“Đề mục chúng ta hiểu hiện ra, nên là bày tuyến.”
+
+Trình học sĩ nói rằng, đem một trương một lần nữa sao chép qua trang giấy bày tại trên bàn.
+
+Trang Lập Nhân nhìn kỹ một lần, lại nhíu lông mày.
+
+“Ý nghĩ của các ngươi giống như ta, kết luận hẳn là cũng không có vấn đề.”
+
+“Nhưng quá trình này không nghiêm mật.”
+
+Hắn tiếp nhận Trình học sĩ trong tay bút than, trên giấy dấu chấm.
+
+“Lấy Mai Thừa Tuyết tính tình, thư này lại là đồng thời phát cho năm châu Đại Giám Tạo, hắn tất nhiên đã có hoàn mỹ chứng minh pháp.”
+
+“Chúng ta bây giờ phần này đồ vật đưa đi Hạ Châu, không thể thiếu bị hắn chế nhạo.”
+
+Mai Thừa Tuyết cái tên này, Hồng Phạm nghe nói qua, là Hạ Châu Khí Tác Giám Đại Giám Tạo.
+
+Trình học sĩ nghe vậy, theo trong lỗ mũi phun ra cỗ khí.
+
+“Trang Công, cười liền cười a, cũng sẽ không thiếu khối thịt.”
+
+“Chúng ta những người này suy nghĩ hai ngày, cũng chỉ có hiện tại kết quả này, không có cách nào khác.”
+
+Hắn tức giận nói.
+
+Trang Lập Nhân không phát tác được, nhất thời khí muộn.
+
+Lúc này, Hồng Phạm xem thời cơ mở miệng.
+
+“Có thể để cho ta xem một chút không?”
+
+Hắn vừa mới liếc mắt trên giấy vẽ lấy đồ hình cùng chịu lực phân tích, cảm thấy quen thuộc cực kỳ.
+
+Trình học sĩ từ trên cao nhìn xuống liếc mắt nhìn.
+
+“Không hiểu người, nhìn cũng vô dụng.”
+
+Hắn bĩu môi nói.
+
+“Đây là Hạ Châu Mai công gửi tới đề mục, ngươi xem một chút a.”
+
+Trang Lập Nhân nghĩ nghĩ, chuyển qua trang giấy.
+
+“Hắn là Kim Hải Hồng Phạm, viết 《Thái Lặc》 《Tất Đạt》 《Lãng Nhật》 tam thiên hùng văn vị kia.”
+
+Mơ hồ nghe thấy “Hồng Phạm” cái tên này, vẫn ngồi ở góc phòng nhỏ giọng thảo luận ba vị học sĩ lập tức hướng bên này dò xét.
+
+Trình học sĩ thì lấy làm kinh hãi, trịnh trọng chắp tay.
+
+“Tây Kinh Trình Mậu Đức, vừa rồi thất lễ.”
+
+Hồng Phạm đáp lễ lại, cẩn thận đọc đề mục.
+
+Đây là một đạo ứng dụng đề.
+
+【 kho lúa bên trong chất đầy lương thực.
+
+Hiện tại lương thực quan giáp muốn thiết kế một cái thang trượt, làm lương thực theo thang trượt đỉnh rơi xuống.
+
+Giả thiết lương thực tại vận động quá trình bên trong chỉ chịu Nguyên Từ tác dụng, sơ tốc độ là không.
+
+Muốn làm lương thực tại thời gian ngắn nhất đến mặt đất, như thế nào thiết kế thang trượt? 】
+
+Hồng Phạm đọc xong một lần, phát hiện đây chính là kiếp trước học hiện văn kiện phân tích lúc đã làm một đạo bài tập —— cầu nhất nhanh hàng tuyến.
+
+【 thiết A cùng B là đường thẳng đứng trên mặt phẳng không tại cùng một đường thẳng đứng tuyến bên trên hai điểm, tại tất cả kết nối A cùng B mặt phẳng đường cong bên trong, cầu ra một đầu đường cong, làm vẻn vẹn chịu trọng lực tác dụng lại sơ tốc độ là không chất theo A điểm đến B điểm xuôi theo đầu này đường cong vận động lúc cần thiết thời gian ngắn nhất. 】
+
+Đáp án như Trình Mậu Đức cùng Trang Lập Nhân thuật, chính là bày tuyến (x=r*(tsint) y=r*(1 cos t)).
+
+(Đại Hoa đương nhiên không có chữ số Ả rập cùng kiểu chữ tiếng Anh, nhưng vì thuyết minh thuận tiện, quyển sách liên quan đến ký hiệu hệ thống bộ phận thuyết minh một mực cùng hiện thực nhất trí, các vị coi như ta phiên dịch qua.)
+
+Cái gọi là bày tuyến, là một cái vòng tròn xuôi theo một đường thẳng vận động lúc, tròn biên giới bên trên nào đó nhất định điểm hình thành quỹ tích.
+
+Hồng Phạm kiếp trước có đông đảo nhà số học bị đặc thù tính chất hấp dẫn, bởi vậy cái này một khúc tuyến còn có cá biệt tên, được xưng “hình học bên trong Helen” (The Helen of Geometers).
+
+Hồng Phạm tiếp tục nhìn xuống bốn vị Lý Học Sĩ hiểu.
+
+Phía trên nhất là một cái đơn giản chất chịu lực phân tích đồ.
+
+Phía dưới cầu giải quá trình có chút chút phức tạp, khái quát to lớn ý, là đem đường cong cắt ngang là vô hạn tầng, làm mỗi một tầng vô hạn mỏng, thì chất tại mỗi cái tức thì vận động quỹ tích, có thể cho rằng là đường cong vị trí chỗ ở tiếp tuyến.
+
+Bởi vậy, có thể suy luận ra nhất nhanh hàng tuyến một cái tầm quan trọng chất —— tùy ý trên một điểm tiếp tuyến cùng dây dọi tạo thành góc độ sin cùng nên điểm rơi xuống độ cao căn bậc hai so là hằng số.
+
+Có loại này tính chất đường cong chính là bày tuyến.
+
+Từ sau thế ánh mắt đến xem, cái này giải đáp có lý bàn luận bên trên xác thực không tính chặt chẽ cẩn thận, cũng khó trách Trang Lập Nhân bất mãn.
+
+“Cái này giải pháp là đúng, nhưng hơi có chút suy luận ý tứ.”
+
+Hồng Phạm đọc xong một lần, nói rằng.
+
+“Ngươi có biện pháp tốt hơn?”
+
+Trình học sĩ trực tiếp hỏi, ngữ khí có phần xông. hắn ngược lại không hoài nghi Hồng Phạm năng lực, chẳng qua là cảm thấy người này dù sao tuổi trẻ, lại qua loa nhìn một lần tựu hạ định bàn luận, quá mức cuồng vọng.
+
+“Có thể thử một lần.”
+
+Hồng Phạm đối với hắn cười một tiếng, nhặt lên trên bàn bút chì, tại trống không chỗ bắt đầu viết.
+
+Thế năng cùng động năng định lý đều là có sẵn, cho nên có cái thứ nhất đẳng thức.
+
+【 v= (2gy) ^0. 5 】
+
+Sau đó theo chất vận động quan hệ dễ kiếm cái thứ hai đẳng thức.
+
+【 v=ds/dt=(1+y’^2)^0. 5*dx/(2gy)^0. 5 】
+
+Cả hai liên lập, đối dt điểm tích lũy, tự nhiên có cái thứ ba đẳng thức.
+
+【 t= (1+y’^2)^0. 5*dx/(2gy)^0. 5 】
+
+(Công thức Editor không phát ra được, đánh không ra điểm tích lũy dấu mũ)
+
+Dạng này, lương thực chất toàn bộ vận động thời gian t chính là y (x) hàm số, vấn đề hiểu chính là hài lòng biên giới điều kiện
+
+Y(0)=0, y(p)=q
+
+Tất cả liên tục hàm số y (x) bên trong, khiến cho kể trên hiện văn kiện thức lấy nhỏ nhất đáng giá hàm số y.
+
+Hồng Phạm viết xong kể trên câu nói, ngồi thẳng lên.
+
+Lúc này, tất cả bốn vị học sĩ đều đã vây quanh ở bên cạnh bàn.
+
+“Vấn đề như vậy liền rõ ràng.”
+
+Hồng Phạm nói rằng, mặt mũi tràn đầy nhẹ nhõm.
+
+Trình Mậu Đức nhíu lông mày.
+
+“Hồng Phạm công tử, ngươi mấy người này tư thế chúng ta cũng đã sớm nhóm hiện ra.”
+
+Hắn rõ ràng thất vọng.
+
+“Nhưng là thứ này không có cách nào cầu giải.”
+
+Trang Lập Nhân giống nhau lắc đầu.
+
+“Hồng công tử, ngươi quá trình liệt kê xác thực tinh tường xinh đẹp, nhưng yêu cầu ra cái này cực trị hàm số, chúng ta còn chưa có tiện tay công cụ.”
+
+Đây là Khí Tác Giám bên trong thường thường gặp phải tình trạng —— theo điển hình vật lý hiện tượng đạt được vấn đề, nếm thử tìm kiếm toán học giải quyết, lại không có thích hợp toán học công cụ.
+
+Bất quá Hồng Phạm lại không có để bút xuống.
+
+“Các vị, đã không có công cụ, vậy liền sáng tạo công cụ.”
+
+Lời này là như thế cuồng vọng, đến mức Trang Lập Nhân cùng Trình Mậu Đức đều nghe được sửng sốt.
+
+Bút chì tại trên tờ giấy trắng lưu lại vô số một lần là xong ký tự, thông thuận đến tựa như vẽ tranh.
+
+【 đối với hiện văn kiện
+
+S= L(f(x) f’(x) x)dx
+
+Cố định hai cái điểm cuối, tại hiện văn kiện S vào tay cực trị lúc hàm số nhớ làm g(x)
+
+Định nghĩa cùng cái này hàm số “tới gần” một cái hàm số…… 】
+
+Tĩnh mịch trong thư phòng, nhất thời chỉ có viết tiếng xào xạc.
+
+Hồng Phạm một bên lắng nghe, một bên suy luận.
+
+Dường như những cái kia xa xưa tới pha tạp phai màu ký ức, lại tại trong linh hồn chảy xuôi.
+
+Sau một lúc lâu, hắn hoàn thành toàn bộ quá trình, tại mới định lý phía trên viết xuống danh tự.
+
+【 Euler phương trình. 】
+
+Phương Trình EulerLagrange (EulerLagrange equation) tên gọi tắt EL phương trình, tại cơ học bên trong thì thường thường được xưng là Lagrangian phương trình, là biến phương pháp phân loại mấu chốt định lý.
+
+“Hiện tại, chúng ta có công cụ.”
+
+Hồng Phạm kiểm tra trên giấy định lý, trong lòng hơi có chút xấu hổ.
+
+Nhưng hắn rất nhanh đè xuống tạp niệm, dùng EL phương trình bắt đầu hiểu nhất nhanh hàng tuyến hiện văn kiện.
+
+Kết quả bị dễ dàng ra.
+
+【 x=r*(tsint) y=r*(1 cos t) 】
+
+Chính là bày tuyến.
+
+Thẳng đến Hồng Phạm nhẹ nhàng buông xuống bút chì, trong phòng vẫn không có ai nói chuyện.
+
+Thời gian đã vụng trộm chạy đi.
+
+Nhưng này loại sức mạnh như bẻ cành khô cảm giác, vẫn quanh quẩn tại Trang Lập Nhân trong lòng.
+
+Thí dụ như rái cá thấy, chắn ngang tại trong khe nước, mưa gió khó phá vỡ thạch đập, bị Giao Long nghiền một cái mà qua.
+
+Thí dụ như con sóc chỗ dừng, đứng vững tại trong rừng rậm, vĩnh hằng không xấu đại thụ, bị cự tượng va chạm mà mở.
+
+Trang Lập Nhân không nghĩ tới.
+
+Khi tiến vào Khí Tác Giám mấy chục năm sau, tại cái này một cái không có chút nào dự liệu buổi trưa, hắn lại đã lâu cảm thụ tới sinh mà làm người nhỏ bé.
+
+PS; Bởi vì tiến vào hiện viết hiện phát hình thức, về sau không cách nào cam đoan cố định thời gian đổi mới, từng cái thời đoạn cũng có khả năng, xin các vị thứ lỗi.

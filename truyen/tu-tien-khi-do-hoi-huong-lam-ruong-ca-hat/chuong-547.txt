@@ -1,0 +1,189 @@
+Chương 543: 539. Họa phong đột biến
+
+Chương 543; 539. Họa phong đột biến
+
+Tấm hình này phối văn án là.
+
+【 trước tiên đưa tin, tiểu Trương cảnh sát bọn hắn muốn đi. Bọn hắn một nhóm chín người, bao quát rừng rậm công an, rừng rậm phòng cháy, hộ lâm viên, tại bốn ngày trước tiến vào Tần Lĩnh vùng núi tiến hành thông lệ tuần sát, nhiệm vụ chủ yếu là mùa đông rừng rậm phòng cháy cùng vì động vật hoang dã đưa lên qua mùa đông đồ ăn. 】
+
+【 mười giờ sáng nay tả hữu mang theo ngựa bé ngoan rời núi, nghỉ dưỡng sức sau một tiếng rưỡi, hiện tại muốn đuổi phó hạ một cái nhiệm vụ nha. 】
+
+【 bất quá mời mọi người yên tâm, tiểu Trương cảnh sát bọn hắn ăn no mây mẩy chín người ăn hai mươi lăm bát mì, hai mươi cái trứng gà, nước nóng ngâm chân, tắm rửa, đổi sạch sẽ bít tất nội y cùng giày, quần áo bẩn đều ném vào máy giặt chính chuyển đâu. 】
+
+【 bọn hắn mang trang bị đều kiểm tra qua, tất cả pin đều đầy điện, tiêu hao phẩm cũng đều bổ sung chỉnh tề a, trong túi còn thăm dò thật nhiều kẹo que, các ngươi cứ yên tâm đi ~~ 】
+
+Thiếp này vừa ra.
+
+Kia nhiệt độ, là sưu sưu sưu xông đi lên a.
+
+Cản đều ngăn không được loại kia.
+
+Vô số dân mạng tới so tâm.
+
+Khen rừng rậm cảnh, nhân viên chữa cháy, hộ lâm viên đều là tốt.
+
+Nào có cái gì tuế nguyệt tĩnh tốt bất quá là có người thay ngươi phụ trọng tiến lên.
+
+Tiểu Trương cảnh sát các ngươi phải ăn nhiều, có thể ăn là phúc.
+
+Lớn trời lạnh ăn bát nóng mì sợi thoải mái nhất bọn hắn giữa mùa đông trong núi chạy bốn ngày a.
+
+Xuống núi liền có thể ngâm chân, đơn giản quá hạnh phúc.
+
+Trong túi còn cất kẹo que, lập tức liền nổi bật lên vẻ dễ thương .
+
+Một đám đáng yêu lớn nam sinh.
+
+Đủ loại kiểu dáng cảm động, vui vẻ, tự hào, cảm kích tình chân ý thiết, chân thành tha thiết tình cảm, bày khắp bình luận khu, cũng bị đại lượng phát.
+
+Về sau còn đưa tới rừng rậm công an cùng rừng rậm phòng cháy chính thức tài khoản, cùng một chỗ đến Miêu Miêu đầu bản này thiếp mời phía dưới gửi tới lời cảm ơn.
+
+Cảm tạ Miêu Miêu đầu trong hai năm qua vì Tần Lĩnh địa khu rừng rậm phòng hộ công việc tiến hành ủng hộ.
+
+Sau đó, bọn hắn lại chuyên môn phát bài viết, giới thiệu rừng rậm cảnh, rừng rậm phòng cháy, hộ lâm viên các loại công việc thường ngày, thủ hộ rừng rậm tài nguyên, dự phòng cùng tiêu diệt sơn lâm hoả hoạn, bảo hộ hoang dại động thực vật, đả kích săn trộm trộm hái, hiệp trợ khoa học nghiên cứu vân vân.
+
+Cùng Miêu Miêu đầu làm trạm tiếp tế, đến cùng là cái gì.
+
+【 thông thường rừng rậm tuần sát là rất vất vả rất khô khan một kiện công việc, bình quân nửa tháng đến một tháng liền muốn lên núi một lần, mỗi lần ngắn thì ba năm ngày, nhiều thì bảy tám ngày. Tại núi rừng bên trong thường xuyên không cách nào làm nóng đồ ăn, chỉ có thể ăn lương khô, uống nước lạnh. Mà lại mùa đông lạnh, mùa hè nóng. 】
+
+【 thanh âm nông nghiệp vị trí, vừa lúc ở vào Tần Lĩnh khu vực vào núi tuần tra lộ tuyến phụ cận, từ công ty thành lập lên, thanh âm nông nghiệp liền thiết lập điểm tiếp tế. Chuyên môn đóng một căn phòng cung cấp đội ngũ tuần tra cất giữ tiếp tế phẩm. Mùa hè cung cấp khối băng, mùa đông cung cấp nước nóng hỏa lô, cùng nạp điện thiết bị. 】
+
+【 sau lại tăng thêm tắm rửa công trình cùng tủ lạnh máy giặt chờ đồ điện. 】
+
+【 chúng ta rừng rậm cảnh, rừng rậm phòng cháy, hộ lâm viên nhóm, có thể đem người quần áo, đồ ăn, đồ rửa mặt, dự bị thiết bị pin chờ tạm tồn ở nơi đó. 】
+
+【 mỗi lần tuần tra kết thúc, không cần trở về căn cứ, trực tiếp tại thanh âm nông nghiệp điểm tiếp tế, liền có thể ăn được nóng hổi cơm, tắm nước nóng, phao phao cước, thay đổi quần áo sạch, chỉnh đốn giải lao tẩy đi một thân mỏi mệt. 】
+
+【 vạn nhất thiết bị hư hao, tại nơi đó còn có dự bị, sẽ không chậm trễ nhiệm vụ. 】
+
+【 cảnh dân hỗ trợ hoàn mỹ thể hiện. 】
+
+Bản này giới thiệu vừa ra.
+
+Ai nha ai nha, thật nhiều thật nhiều người nhao nhao biểu thị, nguyên lai còn có thể dạng này a, chúng ta cũng có thể a, thôn chúng ta / nhà máy / công ty / đơn vị, cũng tại tuần sát lộ tuyến phụ cận.
+
+Một căn phòng, nước nóng bếp nấu cắm tuyến tấm, chúng ta cũng có thể cung cấp a, chúng ta còn có nhà ăn có thể nấu cơm, chúng ta đầu bếp tay nghề khá tốt.
+
+Có thể để cho đội tuần tra sớm một phút ăn được cơm nóng cũng là tốt a.
+
+Mùa hè chúng ta cái này còn sinh trái dưa hấu, rời núi trước đó đến điện thoại, sớm cho băng tốt, tới về sau một đao cắt ra, lại cát vừa giòn vừa ngọt xuyên tim, đặc biệt thống khoái.
+
+Đối rồi.
+
+Viết nhiều như vậy cảm tạ, muốn chính là cái này hiệu quả.
+
+Hai nhà rất nhanh dán ra tới các tỉnh điện thoại liên lạc, hoan nghênh cảnh dân chung xây, cảnh dân một nhà thân.
+
+Một phái vui vẻ hòa thuận a.
+
+——
+
+Mà những cái kia không có ở tuần sát lộ tuyến phụ cận cũng cảm động a.
+
+Không cách nào biểu đạt làm sao bây giờ đâu?
+
+Liền đều tràn vào Miêu Miêu đầu quan hào, khen khen một cái chứ sao.
+
+Kết quả tiến đến xem xét.. Đây là đang làm gì a!
+
+Cảm động nước mắt vèo một cái liền thu trở về.
+
+Miêu Miêu đầu bên này làm sao cùng cỡ lớn cầu nguyện hiện trường, tất cả đều tại bái bai a?
+
+【 Cầu Cầu, thi nghiên cứu lên bờ! 】
+
+【 Cầu Cầu, tìm được công việc tốt! 】
+
+【 Cầu Cầu nhân duyên 】
+
+【 Cầu Cầu, cuối năm mở Ferrari 】
+
+【 Cầu Cầu, .. 】
+
+Cầu nguyện rất bình thường, từ xưa đến nay mọi người liền rất yêu cầu nguyện, trên đại thụ tơ hồng mang, cầu nguyện trong ao tiền xu, trên cầu khóa, đều là như thế.
+
+Internet bên trên các loại cầu nguyện càng nhiều, phát cá chép, siêu cấp mặt trăng, ngay cả trong video thả cái pháo hoa đều có thể xoát đầy bình phong cầu nguyện lên bờ.
+
+Nhưng vấn đề là, các ngươi tại sao muốn hướng về phía hầu tử trứng trứng tại bái a?
+
+Đây là.. Nơi đó phong tục sao?
+
+Tiểu Triệu biểu thị, nàng cũng rất mộng bức a, đây là vì cái gì a?
+
+Nàng tự giác lấy trên mạng lướt sóng xông nhưng trượt, một mực là thời đại internet lộng triều nhân, internet nha, điều động cảm xúc nha, tay cầm đem bóp, bình trôi.
+
+Cái này trời.. Làm sao.. Đột nhiên liền lạc hậu sao?
+
+Tại ban đầu, Tiểu Triệu chỉ là phát ngựa bé ngoan đẹp chiếu, La Thiếu An đập những cái kia.
+
+Đám fan hâm mộ rất nể tình.
+
+Đối màu hồng phấn xe xích lô lớn thêm tán dương, ngoại trừ bặc bặc bặc vẫn là bặc bặc bặc.
+
+Nhan sắc xinh đẹp dài vẻ đẹp, vẽ đồ án cũng đẹp mắt, phấn nộn phấn nộn thật mới lạ.
+
+Còn có muốn lên kết nối .
+
+Lúc này tại thao tác quan hào Tiểu Triệu liền đã rất bó tay rồi.
+
+Ngựa bé ngoan ài, xuyên khỉ lông vàng ài, lưới bạo núi Nga Mi người anh em ngoan hầu tử ài.
+
+Dài xinh đẹp như vậy, lại nhu thuận lại hiểu chuyện, bây giờ lại học được bày tư thế đập mỹ mỹ đẹp trai soi.
+
+Làm sao lại không ai nhìn đâu?
+
+Một cái phá ba lượt có cái gì.. Là thật đẹp mắt ha.
+
+Tiểu Triệu nhìn lâu cũng có chút tâm động, muốn, muốn có, nghĩ muốn làm sao thu mua Trang Khánh Sinh..
+
+"Phi phi phi, ngựa bé ngoan, ngựa bé ngoan, không muốn đi thần." Tiểu Triệu vỗ vỗ mình mặt.
+
+Lại phát ra ngoài một tổ ảnh chụp.
+
+Lúc này là không có màu hồng xe xích lô .
+
+Bất quá không có xe xích lô ảnh chụp ít, Tiểu Triệu cũng không có cẩn thận chọn.
+
+Liền không có quá để ý hài tử lớn, cho hài tử che lên điểm a.
+
+Mà ngựa bé ngoan đâu, nó là một con khỉ a, không mặc quần áo .
+
+Ảnh chụp phát sau khi ra ngoài, lập tức liền bị vô lương (lưu manh) dân mạng phát hiện manh điểm.
+
+Răng rắc một chút cắt một trương ngửa mặt nhìn lên bầu trời đồ, cũng phối văn 【 hừ, không muốn để ý đến ngươi, cũng dựng lên cái tâm. 】 làm thành biểu lộ bao.
+
+Sau đó có người buồn bực, 【 nào có so tâm? 】
+
+Một vị khác "Lưu manh" nhắc nhở, 【 đại ca ngẩng đầu, nhị đệ so tâm 】
+
+Lập tức giây hiểu a.
+
+【 ha ha ha ha, núi trúc be be 】
+
+【 háo sắc a 】
+
+(nhìn, thật chỉ so với tâm. Cầu ước nguyện a ~~)
+
+Các ngươi còn biết sắc a, từng cái cười vui vẻ như vậy.
+
+Lại sau đó, một đống người liền đối ngựa bé ngoan núi trúc bắt đầu cầu nguyện .
+
+Vì sao a? Liền bởi vì người ta núi trúc lại so với tâm be be..
+
+——
+
+Tốt a, bất luận là Tiểu Triệu, vẫn là từ địa phương khác chạy tới dân mạng, đều bị Miêu Miêu đầu bên này "Người địa phương" rung động một thanh.
+
+Chuyện này nói cho bọn hắn, đừng tưởng rằng cái gì đều nhìn qua nhìn thấu, không mới mẻ .
+
+Lấy là tất cả tất cả đều nằm trong lòng bàn tay .
+
+Không có sự tình.
+
+Đám dân mạng não động, ngươi căn bản không tưởng tượng nổi.
+
+Cũng may Lạc Nhất Hàng phát ảnh chụp về sau liền không có lại quan tâm việc này, tránh khỏi tam quan gặp xung kích.
+
+Lạc Nhất Hàng đưa tiễn tiểu Trương cảnh sát bọn hắn, lại rảnh rỗi không sao.
+
+Dứt khoát quay đầu đi tìm Mã Chí Đào, tiếp tục hắn "Nhân sự" ..

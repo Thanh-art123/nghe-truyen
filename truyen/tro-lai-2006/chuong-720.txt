@@ -1,0 +1,123 @@
+Chương 725. Thiết lập
+
+Chương 725; Thiết lập
+Cố sự đề tài sau khi quyết định, Tôn Toàn liền bắt đầu thử ở văn bản bên trong, viết nhân vật thiết lập.
+Vú em văn mà, có mấy nhân vật, là hoàn toàn có thể trước thời hạn thiết định.
+Tỷ như vú em (vai nam chính) cái nhân vật này làm sao thiết lập?
+Tôn Toàn ngồi trước máy vi tính, trong đầu thoáng qua rất nhiều ý nghĩ, có quan hệ với vai nam chính tên họ, tuổi tác, cùng với bối cảnh gia đình, lớn lên quỹ tích, cùng với hài tử là thế nào tới.
+Hắn lúc trước có thấy vú em văn trong hài tử, thật ra thì không phải là vai nam chính ruột, chẳng qua là nhặt được.
+Nhưng hắn không muốn viết như vậy ngụy vú em văn.
+Nếu muốn viết vú em văn, liền viết một cái ruột hài tử.
+Cho nên, cái này thì liên quan đến vai nam chính kia đoạn thất bại hôn nhân, kia đoạn hôn nhân là thế nào bắt đầu? Lại là thế nào kết thúc? Tính cách như thế nào? Cùng vai nam chính hôn nhân trong lúc, hai vợ chồng cảm tình như thế nào?
+Là bởi vì treo, cho nên chỉ còn lại vai nam chính cùng hài tử?
+Còn là bởi vì nguyên nhân gì, quăng vai nam chính cùng hài tử?
+Chờ chút.
+Một đống lớn vấn đề cần phải cân nhắc.
+Mà đây chính là mở sách mới rườm rà chỗ, mỗi một chi tiết nhỏ đều phải cân nhắc đến, nếu không ở viết chính văn thời điểm, cũng rất dễ dàng xuất hiện từng cái Bug.
+Rất nhiều lúc, một ít ở trong chính văn căn bản không cơ hội ra sân nhân vật, ở viết dàn ý thời điểm, đều cần thiết lập đi ra.
+Bởi vì này khả năng liên quan đến trong sách một cái nhân vật đối với khác một vai là một loại gì dạng thái độ, hoặc là cái gì khác.
+Trước máy vi tính, ngồi trơ đã lâu, Tôn Toàn tạm thời viết xuống như vậy nhất đoạn thiết lập
+"Hoàng Sơn nam, 26 tuổi, 4 năm trước kết hôn, từ nhỏ gia cảnh thượng khả, cha Hoàng Dũng Chí là một giết heo tượng, lão tới tử, sinh hắn, ở trước hắn, hắn còn có ba người tỷ tỷ, nhưng bởi vì Hoàng Dũng Chí trọng nam khinh nữ tư tưởng nghiêm trọng, đưa đến ba cô con gái cùng Hoàng Dũng Chí đều thật sớm trở mặt rồi, liền cũng cùng Hoàng Sơn không có lui tới gì.
+Bốn năm trước, Hoàng Sơn vừa tới kết hôn tuổi tác, đã sớm muốn ôm cháu trai Hoàng Dũng Chí, cho vừa mới tốt nghiệp đại học Hoàng Sơn nói một môn thân, không nhìn Hoàng Sơn ý nguyện của mình, cưỡng ép khiến Hoàng Sơn kết hôn, không lĩnh giấy hôn thú, bởi vì đàng gái chưa tới kết hôn tuổi tác, 18 tuổi nữ hài sở dĩ gả cho hắn, là bởi vì nàng cha ruột đã sớm đã qua đời, mà mẹ nàng còn trẻ, hơn nữa tái giá, tái giá sau, còn mọc ra một đôi con trai sinh đôi, cô bé này bố dượng và mẹ ruột đã cảm thấy dưỡng ba đứa hài tử quá cố hết sức, sẽ để cho vừa mới đọc được lớp mười hai nữ hài thôi học, thay nữ hài làm chủ, đáp ứng Hoàng Sơn cha Hoàng Dũng Chí cầu hôn, sau khi tựu lấy 18 tuổi, cùng vừa mới tốt nghiệp đại học, tuổi gần 22 tuổi Hoàng Sơn kết hôn.
+Hai vợ chồng này từ kết hôn ngày đó trở đi, cũng chưa có cảm tình.
+Nữ hài hướng hướng thế giới bên ngoài, hướng tới cuộc sống tự do.
+Hoàng Sơn đâu là bởi vì bị cha cưỡng ép an bài ra mắt, kết hôn, mà sầu não uất ức, hắn không thích cuộc sống như thế, hắn đại học vừa tốt nghiệp, còn muốn làm một phen sự nghiệp, nhưng phụ thân cưỡng ép an bài, khiến hắn đối với nhân sinh thất lạc rồi ước ao và ý chí chiến đấu, hắn bắt đầu qua loa cho xong chuyện, đối với công tác cũng là có thể qua loa lấy lệ liền qua loa lấy lệ.
+Nhưng ở hai người bọn họ sau khi kết hôn năm thứ hai, nữ hài lại mang thai, hơn chín tháng sau, sinh một cái "
+Thiết lập viết tới đây, Tôn Toàn cau mày.
+Bởi vì hắn còn chưa nghĩ ra trong quyển sách này đáng yêu oa rốt cuộc là viết Nam Hài hay là con gái.
+Hắn lúc trước thấy qua khởi điểm vú em văn, trong sách đáng yêu oa, đa số đều là nữ hài.
+Hắn cũng biết vú em văn trong hài tử viết trưởng thành cô bé chỗ tốt.
+Tỷ như nữ hài tương đối khả ái, dễ dàng được người ta yêu thích, đối với vai nam chính sau khi tìm đối tượng độ khó cũng sẽ tiểu không ít chờ một chút.
+Tóm lại rất nhiều chỗ tốt.
+Nhưng hắn vẫn muốn cho mình gia tăng điểm độ khó.
+Nếu như nắm trong quyển sách này hài tử viết trưởng thành Nam Hài vai nam chính sau khi tìm đối tượng độ khó hẳn sẽ lớn không ít chứ?
+Đây là không lợi một mặt.
+Nhưng hắn vẫn luôn cho là bất cứ chuyện gì đều có chính lật hai mặt ảnh hưởng, có bất lợi ảnh hưởng, tự nhiên cũng sẽ có có lợi này mặt ảnh hưởng.
+Tỷ như nếu như lựa chọn đem con viết trưởng thành Nam Hài, sau khi vai nam chính cùng vai nữ chính tiến tới với nhau trong quá trình, hí kịch mâu thuẫn là có thể kịch liệt hơn một ít, tỷ như vai nữ chính cha mẹ thích khuyên can, tỷ như Nam Hài tương đối nghịch ngợm tự do phóng khoáng, mới bắt đầu cũng phản đối mảnh liệt cha cho hắn tìm tân mẫu thân vân vân.
+Mà kịch liệt hơn nội dung cốt truyện mâu thuẫn, nếu như xử lý tốt, thường thường có thể chế tạo ra biến đổi cảm nhân nội dung cốt truyện.
+Vẫn còn so sánh như là cậu con trai lời nói, hai cha con cảm tình viết đủ tế nị lời nói, cũng sẽ rất động lòng người, mà khởi điểm nam tần độc giả đa số đều là nam nhân, đối với tình phụ tử, là có thể tốt hơn đại nhập đi vào.
+Chờ chút.
+Trong chốc lát, Tôn Toàn trong đầu liền muốn ra nắm trong quyển sách này hài tử viết trưởng thành cậu con trai nhiều cái chỗ tốt.
+Hắn không gấp đưa cái này thiết lập viết mới vừa rồi trong thiết lập.
+Mà là quay đầu nhìn kỹ chính mình vừa mới viết xuống kia đoạn thiết lập.
+Mới vừa rồi những thứ này thiết lập, hắn không phải là viết linh tinh, mỗi một đoạn đều có dụng ý của hắn.
+Tỷ như tên vai nam chính lấy làm "Hoàng Sơn" danh tự này chợt nhìn, tựa hồ rất tùy ý lấy ra, rất dễ dàng khiến nhân hoài nghi danh tự này có phải hay không sung mãn tiền điện thoại thời điểm đưa.
+Thật ra thì không phải là!
+Hắn không phải là không lấy ra dễ nghe hơn nhân vật nam chính tên họ.
+Hắn là cố ý.
+"Hoàng Sơn" danh tự này, đơn giản dễ nhớ, Tôn Toàn mới vừa rồi trong đầu thoáng qua danh tự này, cũng mang danh tự này ghi vào văn bản trong thời điểm, trong đầu tránh qua một cái ý niệm danh tự này, thuận lợi ở quyển sách này sau văn trung, dẫn dắt ra một ít tương quan nội dung cốt truyện.
+Tỷ như bởi vì "Hoàng Sơn" cái này đơn giản dễ nhớ tên, nhân vật nam chính từ nhỏ đến lớn đồng học, bằng hữu, đã cách nhiều năm, vẫn rõ ràng nhớ tên của hắn.
+Trong đó có vài người ở tại bọn hắn thời còn học sinh, thường xuyên nắm Hoàng Sơn danh tự này, giễu cợt qua nhân vật nam chính.
+Nhiều năm sau đó mới cách nhìn, nhìn thấy chán nãn nhân vật nam chính, lần nữa tiến lên trò cười nhân vật nam chính, đây là rất thuận lợi kéo cừu hận, cũng thuận lợi là nhân vật nam chính tạo nên mấy cái không được cấp bậc đối thủ.
+Còn nữa, bởi vì "Hoàng Sơn" danh tự này, nhân vật nam chính thời còn học sinh đích nhân duyên thật ra thì rất tốt, bởi vì rất nhiều bạn học đều thích bắt hắn danh tự này trêu ghẹo, đây là lợi cho vai nam chính thời còn học sinh nơi hảo đồng học quan hệ.
+Vì vậy, cũng có thể thuận lý thành chương cho nhân vật nam chính thiết lập mấy cái quan hệ không tệ đồng học.
+Thậm chí, còn có thể như vậy mà thiết lập ra một hai thầm mến hắn nữ đồng học.
+Đương nhiên, Tôn Toàn cho nhân vật nam chính gọi là "Hoàng Sơn" còn có cân nhắc khác.
+Tỷ như Hoàng Sơn danh tự này, phản ứng vai nam chính cha Hoàng Dũng Chí cái này giết heo tượng trình độ văn hóa, đồng thời danh tự này, cũng ký thác Hoàng Dũng Chí đối với Hoàng Sơn đứa con trai này kỳ vọng, hy vọng đứa con trai này có thể giống như núi kiên cường cùng ngạnh khí.
+Trừ lần đó ra, Tôn Toàn ở mới vừa trong thiết lập, cho nhân vật nam chính Hoàng Sơn dự tính ba người tỷ tỷ, cũng là có dụng ý.
+Thứ nhất, ba người tỷ tỷ tồn tại, có thể rất tốt giải thích Hoàng Dũng Chí lão tới chết nguyên nhân.
+Hoàng Dũng Chí bởi vì là giết heo tượng, lúc còn trẻ, thu nhập sẽ không thấp, trong nhà cơm nước cũng tốt, mà Hoàng Dũng Chí bản thân cũng là vóc người cao lớn, tướng mạo không xấu xí, cho nên, Hoàng Dũng Chí kết hôn tuổi tác dưới tình huống bình thường, không sẽ rất trễ.
+Nhưng Tôn Toàn muốn cho nam chủ thân phân, thêm một cái lão tới chết thiết lập.
+Cho nên, hắn được cho một lý do thích hợp giải thích Hoàng Dũng Chí tại sao lại lão tới tử.
+Đương nhiên, muốn giải thích hợp lý Hoàng Dũng Chí vì sao lão tới tử, thật ra thì có rất nhiều biện pháp.
+Tỷ như Hoàng Dũng Chí mặc dù cao to lực lưỡng, giết heo thu nhập không thấp, kết hôn không muộn, nhưng bởi vì sau khi kết hôn liên tiếp N năm không có thể làm cho con dâu mang thai, cho đến N năm sau, tài sinh Hoàng Sơn.
+Lý do này là hoàn toàn có thể.
+Cái này thiết lập, mới vừa rồi cũng ở đây Tôn Toàn trong đầu thoáng qua, nhưng hắn vô dụng.
+Bởi vì hắn cảm thấy cho vai nam chính Hoàng Sơn tăng thêm ba cái lời của tỷ tỷ, quyển sách này phía sau nội dung cốt truyện trong, không chỉ có thể đầy đặn Hoàng Dũng Chí cái nhân vật này hình tượng, cũng có thể thông qua Hoàng Sơn ba người tỷ tỷ đối với hắn chẳng quan tâm, thậm chí căm thù, đến thể hiện thói đời nóng lạnh, cùng với lòng người phức tạp.
+Thông qua miêu tả Hoàng Dũng Chí đối với ba cô con gái khinh thị, có thể tạo nên Hoàng Dũng Chí người này phi thường truyền thống trọng nam khinh nữ tư tưởng, đồng thời cũng có thể thể hiện hắn đối với Hoàng Sơn đứa con trai này coi trọng, tiến tới liền có thể hợp lý địa giải thích Hoàng Dũng Chí vì sao lại nghĩ như vậy khống chế con trai Hoàng Sơn nhân sinh.
+Cũng bởi vì hắn đối với con trai quá coi trọng, cũng là bởi vì Hoàng Dũng Chí đối với truyền thống tiếp đại chấp niệm, cho nên ở hắn tuổi đã lớn, cơ thể càng ngày càng kém thời điểm, cấp thiết muốn nhượng nhi tử Hoàng Sơn sớm một chút kết hôn, sau đó tại hắn sinh thời ôm đến cháu của mình.
+Về phần, mới vừa rồi trong thiết lập, vì sao mang nhân vật nam chính vợ trước cùng nhân vật nam chính kết hôn lúc tuổi tác, thiết lập là 18 tuổi?
+Tôn Toàn cũng có nhiều phương diện cân nhắc.
+Chính sở vị thanh xuân vô địch.
+Tôn Toàn cho là mang nhân vật nam chính vợ trước cùng hắn kết hôn lúc tuổi tác thiết lập là 18 tuổi, chỗ tốt là rõ ràng, 18 tuổi nữ hài, da trắng mạo mỹ, thanh xuân vô địch, cho nên thì cho nhân vật nam chính Hoàng Sơn một loại rất phức tạp tâm lý cảm thụ.
+Một mặt, vừa mới tốt nghiệp đại học Hoàng Sơn, trong xương phi thường không ưa cha an bài cho hắn cửa hôn sự này.
+Hắn đại học thời kỳ, có của mình thích nữ hài, cô bé kia đối với hắn cũng có chút hảo cảm, hắn ở trước khi kết hôn, lấy dũng khí cho cái đó nữ đồng học gọi điện thoại.
+Trong điện thoại, hắn thổ lộ, còn nữ kia đồng học cũng đồng ý có thể thử lui tới với hắn.
+Nhưng bi kịch địa phương cũng ở nơi đây.
+Kia nữ đồng học chỉ đồng ý cùng hắn thử lui tới.
+Nhưng phụ thân của Hoàng Sơn lại cấp thiết muốn khiến hắn vội vàng kết hôn, vội vàng sinh con.
+Cha hắn Hoàng Dũng Chí trên đầu môi cũng cho hắn lựa chọn hoặc là chính hắn mang một nữ nhân về nhà kết hôn, hoặc là liền cùng hắn an bài cái đó 18 tuổi nữ hài kết hôn.
+Vừa mới tốt nghiệp đại học Hoàng Sơn, không cãi được cha khiến hắn kết hôn ý chí.
+Hắn chỉ có thể lựa chọn ở vị nữ bạn học kia vừa mới đồng ý có thể cùng hắn thử lui tới sau một khắc, cùng với nàng ở trong điện thoại cầu hôn.
+Hiển nhiên, như vậy cầu hôn tỷ lệ thành công nhất định là cực nhỏ.
+Hoàng Sơn không ngoài dự liệu thất bại.
+Vị nữ bạn học kia cảm thấy hắn là người bị bệnh thần kinh, không thể nói lý, mặc dù có chút quấn quít, nhưng vẫn là rất kiên định cự tuyệt hắn.
+Hoàng Sơn chỉ có thể mang theo uất ức tâm tình, thuận theo cha Hoàng Dũng Chí an bài, cùng vị kia 18 tuổi thôi học nữ hài kết hôn.
+Vì vậy, cưới sau, hắn một mặt cảm giác mình con dâu này rất đẹp, hắn thích cùng với nàng ngủ, nhưng trong lòng của hắn rồi hướng đại học vị nữ bạn học kia nhớ không quên, trong lòng từ đầu đến cuối tồn sâu đậm tiếc nuối.
+Khối này cho hắn đoạn hôn nhân này từ vừa mới bắt đầu liền chôn xuống tai họa ngầm.
+Mà cùng hắn kết hôn 18 tuổi nữ hài, ở cao tam năm này thôi học lập gia đình, vốn là thành tích học tập thật ưu tú nàng, trong lòng không cam lòng là khẳng định.
+Trong nội tâm nàng đối với vận mệnh của mình là có rất sâu oán khí.
+Nàng thấy được vận mệnh của mình vốn không nên là như vậy.
+Trong nội tâm nàng có rất nhiều nếu như.
+Tỷ như
+"Nếu như ta ba không có sớm như vậy qua đời "
+"Nếu như ta tham gia thi vào trường cao đẳng "
+"Nếu như ta thi lên đại học, cũng thuận lợi nắm đại học học xong rồi "
+"Nếu như kết hôn trước, ta lựa chọn đào hôn "
+"Nếu như ta hiện đang chạy trốn tới một cái không người nhận biết ta thành phố đi "
+Bởi vì tâm lý từ đầu đến cuối tồn tại nhiều như vậy nếu như, cho nên hắn lòng của là một mực không an phận, nàng không thích cuộc sống bây giờ, không thích cái đó không tình cảm gì, cũng không có gì chung nhau đề tài đàn ông, càng không thích mỗi ngày giặt quần áo nấu cơm mang oa
+Cho nên, rốt cuộc ở tại bọn hắn sau khi kết hôn thứ 4 năm, một cái Nguyệt Hắc Phong Cao ban đêm, nàng thu dọn đồ đạc, lặng lẽ trốn.
+Trốn cái nhà này, bỏ chạy một tòa không biết thành phố, lưu lại cái nhà này ba nam nhân Hoàng Dũng Chí, Hoàng Sơn, cùng với nàng và Hoàng Sơn con trai.
+Như thế thiết lập, ở suy luận tính lên, Tôn Toàn cảm thấy là ok.
+Có thể nói tới thông.
+Không chỉ có thể nói xuôi được, còn có thể khiến độc giả đối với nhân vật nam chính Hoàng Sơn cùng hắn vợ trước, sinh ra một loại phức tạp tâm tình.
+Vừa có đối với Hoàng Sơn kết hôn lúc, khuất phục tại phụ thân ý chí, không dám chống lại rốt cuộc hận họ không cạnh tranh.
+Cũng có đối với Hoàng Sơn vị kia vợ trước muốn hận, lại không hận nổi loại cảm giác đó.
+Đương nhiên.
+Tôn Toàn không có ý định đem những này thiết lập ở quyển sách này khai thiên, liền toàn bộ ném đi ra.
+Hắn dự định ở quyển sách này giai đoạn trước giai đoạn, không muốn giải thích cặn kẽ Hoàng Sơn vợ trước ném phu vứt đi nguyên nhân, có thể để cho độc giả tạm thời khiển trách cùng ghét Hoàng Sơn vị này vợ trước.
+Như thế, cũng thuận lợi ở quyển sách này giai đoạn trước, Hoàng Sơn chán nản thê thảm thời điểm, lấy được các độc giả đồng tình.
+Chờ nội dung cốt truyện từ từ đẩy tới, Hoàng Sơn sinh hoạt dần dần cải thiện sau khi, sẽ chậm chậm thả ra hắn vợ trước ném phu vứt đi nguyên nhân thực sự, mới có thể khiến rất nhiều độc giả đối với Hoàng Sơn vị này vợ trước thay đổi một ít ấn tượng.
+Mà lúc này, nhân vật nam chính Hoàng Sơn cùng nữ nhân vật chính cảm tình đã có một ít cơ sở, vẫn còn không vững như vậy cố.
+Vào lúc này, nắm Hoàng Sơn vợ trước kéo ra ngoài, thêm chút nội dung cốt truyện.
+Liền có thể cho nhân vật nam chính cùng vai chính ái tình gia tăng một ít huyền niệm, hội còn có xem chút, gia tăng độc giả đối với đến tiếp sau này nội dung cốt truyện đuổi theo đọc hứng thú.
+Thật ra thì, còn không gần như thế.
+Vừa mới kia đoạn trong thiết lập, thật ra thì còn có thể thuận lý thành chương dẫn nhập một vị vai nữ chính —— nhân vật nam chính Hoàng Sơn cái vị kia đại học nữ đồng học.
+Hoàng Sơn trước khi kết hôn, gọi điện thoại cho nàng, nàng đồng ý lui tới, nhưng bởi vì không đồng ý cùng hắn kết hôn, mà tiếc nuối bỏ qua cái này nữ đồng học, không thể nghi ngờ là Hoàng Sơn trong lòng một cái khó mà cỡi ra mụn nhọt.
+Bị vợ trước vứt bỏ trong đoạn thời gian đó.
+Hoàng Sơn không thể tránh khỏi thường thường lâm vào tâm tình chán chường bên trong, nhất là lúc đêm khuya vắng người, hắn không thể tránh khỏi hội lặp đi lặp lại suy nghĩ trước khi kết hôn, trong điện thoại đồng ý cùng hắn thử lui tới vị nữ bạn học kia, hắn đại học lúc thầm mến thật lâu cái đó nữ đồng học.
+Nỗi tiếc nuối này, cho dù chờ đến đệ nhất vai chính xuất hiện sau khi, cũng một mực tồn tại ở hắn sâu trong đáy lòng.
+Giống một vết sẹo, mỗi một lần nhớ lại, đều tựa như tự tay xé ra đáy lòng vết sẹo kia.
+Ba cái vai nữ chính.
+Có thể phong phú quyển sách này cảm tình tuyến, đang để cho nhân vật nam chính cùng vai chính cảm tình tràn đầy huyền niệm đồng thời, cũng là nhân vật nam chính Hoàng Sơn một cái Minh Tâm Kiến Tính quá trình.
+Có thể để cho hắn lớn lên.

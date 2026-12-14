@@ -1,0 +1,225 @@
+Chương 97: Tịnh Thổ 0. 20 phiên bản đổi mới thông cáo
+
+[ Tịnh Thổ 0. 20 phiên bản ngày mùng 7 tháng 11 đổi mới thông cáo ]
+
+[ chú thích: Lần này đổi mới làm trọng yếu đổi mới, "hot update" hoàn thành về sau, trò chơi phiên bản đem từ 0.13 tăng lên đến 0. 20 ]
+
+[ 1. Chữa trị bộ phận player ID y nguyên vô pháp bình thường biểu hiện BUG. ]
+
+[ 2. Chữa trị bộ phận công hội BUFF sẽ ở thông quan cho điểm vì Ω lúc mất đi hiệu lực BUG. ]
+
+[ 3. Giản hóa bộ phận năng lực đặc thù tài nguyên bổ sung phương thức, hiện tại có thể đại lượng tuyển lựa tài liệu, hoặc tại thiết trí bên trong tiến hành dự thiết, tự động bổ sung. ]
+
+[ 4. Hạ xuống "Bạn tốt" công năng cởi mở đẳng cấp, từ 2 giảm xuống đến 1. ]
+
+[ 5. Sơ sơ đề cao cấp S phó bản nhiệm vụ độ khó, thông quan ban thưởng bảo trì không thay đổi. ]
+
+[ 6. Mới tăng 96 cái cấp S cùng 51 cái cấp A phó bản, tại lần này đổi mới sau gia nhập điều động hình thức. ]
+
+[ 7. Mới tăng thương phẩm: "Tăng cao Coca" "Thuốc hối hận tề" "Chong chóng tre (Huyễn Thải bản)" "Nội y khóa" "Mềm mại cục bùi nhùi thép" tuần này bên trong thời gian giới hạn 8 gãy, hoan nghênh player tiến về chọn mua. ]
+
+[ 8. Ưu hóa phiên bản tiến độ tính toán Logic, hiện tại thông qua phi thường quy con đường thu hoạch phẩm chất siêu việt truyền kỳ vật phẩm vậy đem đưa vào tiến độ bên trong, cũng sửa đổi trước mắt phiên bản tiến độ vì 9 ∕ 12(nguyên 8 ∕ 12). ]
+
+[ 9. Lễ tròn năm thêm nhiệt —— ]
+
+[ 1: Lần này đổi mới về sau, player thông quan phó bản lúc có thể bổ sung thu hoạch được "Tịnh Thổ 8 tròn năm bằng chứng" *1, có thể tại lễ tròn năm điển lúc từ hoạt động cửa hàng hối đoái các loại vật phẩm, không thu hoạch hạn mức cao nhất. ]
+
+[ 2: Lần này đổi mới về sau, player thông quan phó bản thường có xác suất thu hoạch được "Tịnh Thổ 8 tròn năm kinh hỉ phúc túi ∕ lễ hộp" *1, không thu hoạch hạn mức cao nhất. ]
+
+[ 3: Thời gian giới hạn cởi mở cấp SS (ác mộng) phó bản « bụi bặm chuông tang » nên phó bản không gia nhập điều động cùng trò chơi kho, chỉ có thể thông qua "Thiên Đường cùng Thâm Uyên chìa khóa" lựa chọn tiến vào nhiệm vụ sau khi thất bại không giáng lâm trừng phạt. ]
+
+[ 4: Sở hữu player tham dự điều động lúc xứng đôi đến cấp S phó bản xác suất tăng lên. ]
+
+[ 5: Phó bản thông quan lúc thu hoạch được hi hữu trở lên phẩm chất vật phẩm xác suất tăng lên. ]
+
+[ Tịnh Thổ 8 lễ tròn năm điển sẽ ở 4 400 năm ngày mùng 1 tháng 1 00:00 chính thức mở ra, kính thỉnh chờ mong ]
+
+Lần này đổi mới nội dung rất nhiều, văn tự đều nhanh muốn tràn ra màn hình, trực tiếp để kênh thế giới sôi trào.
+
+—— —— —— ——
+
+Bạo nước đao pháp: "Thiên thọ a, một lần đổi mới 96 cái S vốn, độ khó tăng lên, xứng đôi xác suất tăng lên, t·ử v·ong của ta suất vậy đường thẳng tiêu thăng!"
+
+Cửu châu đệ nhất tiểu bạch kiểm: " ∕ nhe răng, ta thẻ điểm sắp xếp vốn, một tháng một lần."
+
+Giang Điểu: "Không hiểu liền hỏi, S vốn ban thưởng phong phú, dễ dàng xếp tới không phải chuyện tốt sao?"
+
+Bạo nước đao pháp: "Thật xin lỗi, ta là gà mờ!"
+
+Cửu châu đệ nhất tiểu bạch kiểm: "Thật xin lỗi, ta cũng là."
+
+Giang Điểu: "..."
+
+Nặc danh A: "Hai ngươi mỗi ngày cường độ cao thủy thế giới, ngay cả cái trọng điểm đều không làm rõ ràng được đúng không?"
+
+Nặc danh B: "Mở to hai mắt nhìn xem phiên bản tiến độ, thảo."
+
+Lần trước đổi mới là ngày 18 tháng 10, hôm nay là ngày mùng 7 tháng 11, dứt bỏ nhảy vọt 4 ngày không nói, lúc này mới qua nửa tháng, phiên bản tiến độ lại tăng một ô.
+
+Mấu chốt lần này còn không phải truyền kỳ, mà là so truyền kỳ cao cấp hơn đồ vật.
+
+Đổi tên lấy cải mệnh: "Ý là chúng ta còn không có tốt nghiệp, nhân gia đã bắt đầu vượt qua phiên bản rồi?"
+
+Phật hệ player: "Không! Ta không thể tiếp nhận!"
+
+Bén nhạy góc vuông: "Người này sẽ không phải cùng lần trước cầm tới truyền kỳ cái kia là cùng một người a?"
+
+Nặc danh C: "Chớ nói, lại nói gỡ trò chơi."
+
+Ta không quân: "Ta bệnh đau mắt không nhìn nổi những này, tố cáo ∕ phẫn nộ phẫn nộ!"
+
+—— —— —— ——
+
+Cố Trì: "..."
+
+Cứng rắn câu đúng không?
+
+Hắn dòm tiếp cận mười phút bình phong, tắm đều nhanh tẩy xong, một bang player còn tại trò chuyện việc này.
+
+Các ngươi chú ý điểm là không phải có chút lệch?
+
+Lễ tròn năm a!
+
+Cấp SS phó bản a!
+
+Chẳng lẽ không hẳn là trò chuyện hai cái này chủ đề mới đúng không?
+
+Cố Trì còn muốn nhìn xem có thể hay không nhòm ngó một chút tin tức hữu dụng, kết quả dòm nửa ngày một mực tại dòm chính mình.
+
+... Được rồi, hay là hỏi Hạ Linh đi.
+
+Cố Trì cầm lấy vòi hoa sen lại xông một lần thân thể, thoải mái lẩm bẩm hai tiếng, liền đóng lại nước, lau khô thân thể, thay đổi áo ngủ đi ra phòng tắm.
+
+Giờ phút này Hạ Linh chính nằm lỳ ở trên giường chơi điện thoại di động, tịch ngày diễm tinh đặt ở trên gối đầu, hai đầu đôi chân dài lên lên xuống xuống, lúc ẩn lúc hiện, thấy Cố Trì ra tới, Hạ Linh nghiêng đầu nhìn về phía hắn: "Ta đoán ngươi muốn hỏi ta cấp SS phó bản sự."
+
+Cố Trì cầm lấy trên tủ đầu giường nước khoáng, nhìn ngày, một bên vặn lấy nắp bình vừa nói: "Nữ hài tử quá thông minh không tốt.
+
+"
+
+Hạ Linh nháy mắt mấy cái: "Không tốt ngươi cũng không thích sao?"
+
+Cố Trì uống một hớp nói: "Không tốt ta tại sao phải thích?"
+
+Hạ Linh: "?"
+
+Có ý tứ gì?
+
+Cố Trì lại ôn nhu nói: "Nhưng ngươi là ngoại lệ."
+
+Hạ Linh: "..."
+
+A, hắn đất tốt.
+
+.
+
+Ta rất thích!
+
+Hạ Linh mặt mày hớn hở, nói: "Cấp SS phó bản ngươi cũng đừng nghĩ, không ai cùng ngươi đánh."
+
+Cố Trì nghi hoặc: "Vì cái gì? Đạo cụ không đủ?"
+
+"Cùng đạo cụ không quan hệ." Hạ Linh nhảy xuống giường, cầm qua trong tay hắn nước khoáng —— trong phòng còn có mới, nhưng nàng không nghĩ thông, nho nhỏ uống một ngụm, Hạ Linh nói tiếp: "Cái này vốn hàng năm lễ tròn năm thời điểm đều sẽ mở, tính đến lần này, là lần thứ tám rồi."
+
+Cố Trì giống như nghe hiểu thiếu nữ ý tứ: "Đánh không lại?"
+
+"Ừm." Hạ Linh gật đầu, lại bổ sung: "Hoàn toàn đánh không lại."
+
+Đối với chân chính đại lão mà nói, ra trận đạo cụ vĩnh viễn sẽ không thiếu, dù cho bản thân không có, khác player cũng sẽ cho bọn hắn đưa.
+
+Có thể đánh không lại chính là đánh không lại, đánh bảy năm cũng vẫn là đánh không lại.
+
+Cố Trì cảm thấy ngoài ý muốn: "Có khó như vậy?"
+
+Hạ Linh suy tư nói: "Làm sao nói với ngươi đâu... Nó không phải có khó không vấn đề, nó là rất đặc biệt cái chủng loại kia."
+
+Cố Trì: "..."
+
+Loại nào?
+
+"Giống như thần phó bản, tăng thêm đồng đội như heo." Gấp đôi độ khó, Hạ Linh có thể tính tìm tới một cái thích hợp hình dung phương thức, nàng đem nước khoáng nhét về Cố Trì trong tay, nói: "Ngươi có thể thử sắp xếp sắp xếp nhìn, dù sao không tiến vốn cũng không sẽ tiêu hao đạo cụ."
+
+Cố Trì nửa tin nửa ngờ, mở ra ba lô, sử dụng "Thiên Đường cùng Thâm Uyên chìa khóa" .
+
+[ mời lựa chọn kỳ vọng của ngươi độ khó: C, B, A, S, SS(thời gian giới hạn) ]
+
+[ ngươi đã chọn chọn SS(thời gian giới hạn) ]
+
+[ nên độ khó trước mắt hiếm hoi còn sót lại có một phó bản (hoạt động) cần ít nhất 100 người mở ra, như xứng đôi thành công, trận này trò chơi đem thay thế ngươi lần tiếp theo điều động ]
+
+[ trong đội ngũ... (1 ∕ 100) ]
+
+Cố Trì: "..."
+
+Không sao rồi.
+
+×
+
+Cố Trì tại chỗ hủy bỏ.
+
+Cấp SS phó bản tạm thời bên dưới không thành, hắn nhìn chằm chằm Hạ Linh nhìn một hồi, nhớ lại mới lên khung "Tăng cao Coca" .
+
+Hạ Lãnh Hạ Linh hai tỷ muội đều là đôi chân dài, chỉ so với hắn thấp hơn nửa đầu, hắn cái này thân cao đủ là đủ, nhưng nam nhân kia không hi vọng bản thân càng dài một điểm đâu?
+
+—— làm Cố Trì nhìn thấy Coca giá bán lúc, hắn cũng không nghĩ rồi.
+
+[ tăng cao Coca: Ốc tinh công ty điều phối sản xuất, khối lượng tịnh 300ml, có thể chút ít tăng trưởng thân cao cùng thể chất, mỗi ngày một bình hiệu quả càng tốt. Thời gian giới hạn chiết khấu giá: 3728 lão ngạnh tệ ∕ bình ]
+
+Cái đồ chơi này thế mà còn là cấp cao thực phẩm.
+
+Thấy Cố Trì một bộ muốn nhả rãnh dáng vẻ, Hạ Linh con ngươi sâu kín thở dài: "Vẫn là Hạ Lãnh hiểu rõ ngươi."
+
+Cố Trì: "Ừm?"
+
+Hạ Linh đưa di động đưa cho hắn.
+
+Trong màn hình đúng lúc là hai tỷ muội đang tán gẫu.
+
+Phía trên hắn đều không có chú ý, chỉ thấy cuối cùng hai câu.
+
+[ Hạ Lãnh: Ta cho ngươi bưu một cái Coca, ngươi đưa cho Cố Trì. ]
+
+[ Hạ Lãnh: Thuận tiện nói cho hắn biết, ngắn một chút cũng không còn quan hệ. ]
+
+Cố Trì: "..."
+
+Nàng thật sự...
+
+Tâm hồ hơi tràn, Cố Trì lại một lần nữa cảm nhận được bị phú bà yêu mến cảm giác.
+
+"Hạ Lãnh không phải đang đánh vốn sao?" Cố Trì hỏi.
+
+"Nàng một mực nhanh như vậy." Hạ Linh bắt về điện thoại di động đạo, khẽ hừ một tiếng, "Tin nhắn ta đã chuyển cho ngươi, chính ngươi vào trò chơi thu đi."
+
+Cố Trì nháy mắt mấy cái: "Làm gì, ngươi còn ăn dấm a?"
+
+Hạ Linh: "Không thể a?"
+
+Nàng không chỉ có ăn dấm, cái này dấm thành phần còn rất phức tạp.
+
+Đã có Hạ Lãnh đối Cố Trì tốt như vậy, cũng có Hạ Lãnh so với nàng còn hiểu rõ Cố Trì.
+
+Cố Trì nín cười, lấy ra hai bình Coca: "Đến, phân ngươi một bình."
+
+"Cái này còn tạm được." Hạ Linh mới không khách khí.
+
+Cố Trì trong hộp thư không chỉ một phong tin nhắn.
+
+Trừ Hạ Lãnh Coca tin, còn có một phong đến từ hệ thống BUG đền bù ——300 lão ngạnh tệ, cùng với chính Hạ Linh phát một phong, nội dung là một cái liên tiếp.
+
+Cố Trì hỏi: "Đây là cái gì?"
+
+"Liên quan tới ngươi cầu." Hạ Linh nói, " ta vừa tra xét một lần, diệt thế tẫn hẳn là thần ủng tinh cổ đại ma pháp, tương quan nghi thức cùng chú ngữ đều nắm giữ ở diên vĩ giáo hội trong tay, cái kia thiệp bên trong có một ít liên quan tới diên vĩ giáo hội giới thiệu, ngươi rỗng có thể nhìn xem."
+
+Đây là giúp mình đem tư liệu đều tìm tốt sao?
+
+Cố Trì không nhịn được thở dài: "Có vợ như thế, còn cầu mong gì."
+
+"Vợ?" Hạ Linh cái cằm khẽ nâng, "Kia Hạ Lãnh tính là gì?"
+
+Cố Trì nghĩ nghĩ, bây giờ là dỗ dành muội muội, liền nói: "Nhường nàng làm một lần nhỏ."
+
+"Đây chính là ngươi nói." Hạ Linh bỗng nhiên thay đổi chua xót buồn bực, cười hì hì lộ ra điện thoại di động, màn hình còn dừng lại tại cùng Hạ Lãnh nói chuyện trời đất giao diện, nàng buông ra giọng nói nút bấm, gửi đi!
+
+Cố Trì: "? ? ?"
+
+Bạn vừa hoàn thành chương 97 của Truyện  tại TruyenTV – một bộ truyện hấp dẫn thuộc thể loại . Truyện sẽ tiếp tục được cập nhật ngay khi có chương mới, đừng quên nhấn theo dõi để không bỏ lỡ các diễn biến tiếp theo. Chúc bạn có những trải nghiệm đọc truyện thú vị và trọn vẹn!
