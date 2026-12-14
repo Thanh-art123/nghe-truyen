@@ -1,0 +1,109 @@
+Chương 470: Làm sao thiết kế khiến người ta yêu thích Roguelike hướng về game
+
+Chương 470; Làm sao thiết kế khiến người ta yêu thích Roguelike hướng về game Tiểu Thuyết; Du Hí Khai Phát Cự Đầu Tác Giả; Yên Vũ Liêu Tiễu
+
+ PS; Xem ( Du Hí Khai Phát Cự Đầu ) sau lưng độc nhất cố sự, nghe các ngươi đối với Tiểu Thuyết càng nhiều kiến nghị, quan tâm Công Chúng số (vi tin tức tăng thêm bằng hữu tăng thêm Công Chúng số đưa vào dd liền có thể), lặng lẽ nói cho ta đi!
+
+ Jester ở trò chơi này mặt trên, chuyện cần làm vẫn là rất nhiều.
+
+ Hắn nhớ lúc trước ( Runestone Kepper ) khai phá đoàn đội, ở khai phá trò chơi này thời điểm, cũng không phải rất dễ dàng, cũng không phải một lần là xong, bởi vì hướng về game một cái đặc điểm chính là phức tạp, phiền phức, mà ở trong một khoản trò chơi mặt, này nhưng là tối kỵ.
+
+ Lúc trước ( Runestone Kepper ) nghiên cứu phát minh trải qua hai cái giai đoạn, ở giai đoạn thứ nhất sau khi hoàn thành, bọn họ tiến hành rồi một lần kiểm tra, kết quả được tặng lại cũng không lý tưởng.
+
+ Bởi vì game quá phức tạp.
+
+ Sau đó, khai phá tổ người rút kinh nghiệm xương máu, hầu như có thể dùng đẩy ngã tổ chức lại để hình dung bọn họ hai lần nghiên cứu phát minh.
+
+ Kỳ thực không chỉ là ( Runestone Kepper ), rất nhiều loại này game Chế Tác Giả, ở chế tác loại trò chơi này thời điểm, đều sẽ đến ra rất nhiều kinh nghiệm, Jester xem qua rất nhiều phương diện này Văn Chương hoặc là thăm hỏi, vì lẽ đó, hắn đối với loại này loại hình game, hiểu rõ vẫn tương đối sâu sắc.
+
+ Jester ngồi vào hắn chỗ ngồi, một lần nữa rút ra một tờ giấy trắng, lại như là hắn trước đây đang suy tư làm sao thiết kế một trò chơi thì làm như thế, hắn sẽ đem hắn nghĩ tới liên quan với trò chơi này đồ vật tất cả đều viết xuống đến, sau đó căn cứ hắn viết đồ vật, mới lo lắng làm sao đi chế tác.
+
+ Phương thức này, Jester sử dụng rất nhiều năm, hắn thu được kết luận là, tốt lắm lắm.
+
+ Hắn cầm bút lên, tùy tiện trên giấy tìm một thoáng, thử một chút cảm giác, sau đó thoáng suy nghĩ một hồi, liền bắt đầu rồi hắn đối với loại này game hồi ức.
+
+ Đầu tiên.
+
+ "Truyền thống game đều khuyết thiếu một cái sáng tỏ điểm cuối, tuy rằng có RPG nhân tố. Nhưng đại đa số game chính là không ngừng nghỉ tiếp tục đánh, hoặc là thu thập được một cái tính chất tượng trưng item tỷ như bên trong 'amuletof', hoặc là bên trong 'orbof' cùng ( Dwarf Fortress ) loại này đơn thuần giữ gìn, khuyết thiếu mục tiêu cảm giác dẫn đến rất nhiều lúc Người chơi sẽ ở game Hậu Kỳ tiến vào một loại mệt mỏi trạng thái.
+
+ "
+
+ "Mà cố sự tính khuyết thiếu dẫn đến loại mệt mỏi này trạng thái cực dễ ở liên tục thất bại sau khi từ bỏ game. Rất nhiều mới game đều thử nghiệm gia nhập cố sự cùng kết cục làm game điểm cuối cùng mục tiêu, cung cấp cho Người chơi lấy Động Lực, như ftl còn cung cấp lượng lớn tùy cơ sự kiện kho, bảo đảm game ở khác trên một sợi dây vẫn có đồ vật có thể chơi, có thể truy tìm."
+
+ Jester viết tới đây dừng lại bút, đây là hắn tái thiết kế loại trò chơi này thời điểm, đầu tiên phải chú ý vấn đề, nhất định không thể để loại này kiểu cũ game đặc điểm hoặc là nói là đặc điểm. Đem chính mình dẫn vào đến ngõ cụt ở trong.
+
+ Sau đó, hắn lại tiếp tục ở trên tờ giấy trắng viết tiếp.
+
+ "Phổ biến có bắt đầu khó khăn vấn đề, này bắt nguồn từ với lâu năm game cũng không phải nghiêm ngặt về mặt ý nghĩa 'Sản phẩm' —— hắn càng như là rất nhiều người ở giữ gìn 'Tác Phẩm', loại này 'Nửa đông người bao' Hình Thức quyết định cuối cùng biểu hiện Hình Thức càng thiên hướng nhiều ۰ duy, hơn nữa phức tạp độ theo thời gian tăng cường mà tăng cường, Người chơi bắt đầu độ khó cũng không ngừng tăng cường, mới Người chơi rất khó gia nhập vào trong game."
+
+ "Mà không hoan nghênh mới Người chơi game, bất luận ở loại hình gì game, hoặc là thời đại nào trong game. Đều là không có tiền đồ."
+
+ Viết tới đây, Jester lại một lần nữa đem so với thả một bên, hắn vừa xoa trán, vừa bắt đầu suy nghĩ.
+
+ Có hay không cái gì biện pháp giải quyết đây?
+
+ Vô số ý nghĩ từ trong đầu của hắn từng cái lóe qua. Hắn trước đây chơi đùa rất nhiều hướng về game, hắn một trò chơi một trò chơi tiến hành so với, một trò chơi một trò chơi tiến hành Phân Tích.
+
+ Suy nghĩ thời gian không phải rất nhiều, khoảng chừng chỉ có mười mấy phút.
+
+ Jester thật sự nghĩ đến một trò chơi. Nói chuẩn xác, là từ một trò chơi mặt trên nghĩ đến hướng về game một cái biến chủng, cái này biến chủng gọi là hướng về game.
+
+ Này một kiểu Jester nghĩ đến game. Gọi là ( ).
+
+ "( ) từ đem bán tới nay liền tự xưng là một kiểu game, cái gì gọi là game đây? Rất đơn giản, ý tứ chính là cường độ thấp."
+
+ "Từ game bày ra mới đến xem, ( ) chọn dùng động tác hướng về mà thoát khỏi truyền thống hiệp chế giả thiết mới, lợi dụng game độ cao nặng chơi tính, phối hợp động tác game cực dễ thu được cảm giác thỏa mãn, ( ) ban đầu mục tiêu là sáng tạo một kiểu 2d bản (dark ), chính là hắc hồn."
+
+ "Đồng thời mặt hướng càng cường độ thấp người sử dụng, Thiết Kế Sư ở vừa bắt đầu game nguyện vọng cảnh bên trong tức nhắc tới 'maked EAth phủn' như vậy mục tiêu rõ rệt, đem mỗi lần tử vong đều Tích Lũy nhất định Kim Tiền, đồng thời có thể dùng Kim Tiền đến Thăng Cấp Người chơi một ít thuộc tính, game Thiết Kế Sư rõ ràng điểm này là rất có tranh luận, nhưng đối với hắn phục vụ Người chơi tới nói, điểm này nhưng là không thể thiếu."
+
+ Jester lại một lần nữa dừng lại bút.
+
+ Hắn nghĩ tới những này chỉ là một ít liên quan với loại này game hồi ức, đến cùng có biết dùng hay không ở hắn muốn chế tác game ở trong, vậy chỉ có thể là không thể biết được, hắn hiện tại chế tác game Lý Niệm đã không phải mới vừa tới đến phía trên thế giới này chỉ biết sao chép.
+
+ Trên thực tế, hắn hiện tại chủ chuyện cần làm, chính là đưa ra game cơ bản dàn giáo cùng phương hướng, sau đó càng thêm chi tiết nhỏ đồ vật, tự nhiên có dưới tay hắn trên thế giới tốt nhất game khai phá đoàn đội tiến hành hoàn thành.
+
+ Vì lẽ đó, hắn chế tác những này game.
+
+ Muốn so với cùng thời đại, những này nguyên bản Khai Phát Giả đi chế tác, làm còn muốn nhiều xuất sắc.
+
+ Sau đó Jester đưa tay ra mời lại eo, ngay khi hắn dừng lại bút thời điểm, hắn lại một lần nghĩ đến một kiểu game.
+
+ Trò chơi này gọi là (theof ), ở loại này game ham muốn người trong miệng thông thường sẽ tên gọi tắt trò chơi này gọi là ( Isaac ), đây là một kiểu Tham Khảo Zelda cùng Hệ Thống game, ở mức độ rất lớn mặt Tham Khảo ( ) thiết kế dòng suy nghĩ.
+
+ Bất quá cùng ( ) không giống chính là, ( Isaac ) cũng không có như ( ) như thế sáng tỏ sử dụng Kim Tệ làm vật dẫn, bọn họ chọn dùng chính là một loại cung cấp lượng lớn giải tỏa làm mãi mãi Thăng Cấp yếu tố, để Người chơi không ngừng chìm đắm trong đó, thử nghiệm mới game chơi cách.
+
+ Jester nhớ. Trò chơi này Thiết Kế Sư, MacMillan đang nói tới hướng về ở trò chơi này bên trong tác dụng thời điểm, đặc biệt nhắc tới, lượng lớn tùy cơ tính duy trì Người chơi lặp lại chơi dỡ xuống lạc thú, khi (làm) Người chơi mỗi một lần chơi đến nội dung đều không giống nhau thời điểm.
+
+ Như vậy, lạc thú một cách tự nhiên liền sản sinh.
+
+ Dựa vào cái này mà phát, rất nhiều game đều lợi dụng tùy cơ tính mang đến kéo dài game tính, mượn mà đem loại này tùy cơ cùng nguyên tố khác tổ hợp lại thành mới game, mặt khác, rất nhiều game Khai Phát Giả cũng nhìn thấy thuận theo "Berlin Định Nghĩa" mà mang đến sự hạn chế, tỷ như hiệp chế. Phương Cách chế các loại, mới Chế Tác Giả phổ biến đối với này duy trì lảng tránh thái độ.
+
+ Berlin Định Nghĩa là lẻ tám năm chỉ định, mà ( Isaac ) khoảng chừng là từng cái năm đem bán game, chỉ là xa rời 'Berlin Định Nghĩa' vẻn vẹn 3 năm không tới, khả năng liền cần nặng định nghĩa mới.
+
+ "Berlin Định Nghĩa."
+
+ Jester một lần nữa cầm bút lên, trên giấy viết xuống mấy chữ này, sau đó sẽ một lần rơi vào trầm tư.
+
+ Berlin Định Nghĩa nội dung rất nhiều, trong khoảng thời gian ngắn Jester cũng nói không rõ, trên thực tế. Hắn cũng không thể hoàn chỉnh đem Berlin Định Nghĩa nội dung hoàn toàn đen đến đi ra, bất quá, tự nhiên sẽ có người đi tổng kết Berlin Định Nghĩa nội dung chủ yếu, Jester đối với Berlin Định Nghĩa nội dung chủ yếu vẫn là nhớ rất rõ ràng.
+
+ Trên căn bản. Chính là sáu cái loại này game đặc điểm.
+
+ Jester lại một lần nữa cầm viết lên, một lần nữa trên giấy viết lên.
+
+ "Đầu tiên, chính là phía trước nhắc tới rất nhiều lần, cũng là loại này game. Quan trọng nhất chính là một cái Đặc Tính, vậy thì là sinh thành tùy cơ tính, đây là cực kì trọng yếu. Cũng là hạch tâm nhất. Mỗi một lần mới mở cục game đều sẽ tùy cơ sinh thành Du Hí Tràng cảnh, Địch Nhân, Bảo Vật các loại (chờ) không đồng sự vật. Mà Người chơi mỗi một lần Mạo Hiểm lịch trình cũng đều chính là Độc Nhất Vô Nhị, không thể Phục Chế. Thậm chí, chỉ cần Người chơi đồng ý, có thể để cho Người chơi liền đóng vai nhân vật đều thiết trí thành tùy cơ sinh thành. Tỷ như Địch Nhân, Vũ Khí, thậm chí chỉ là một vai da dẻ hoặc là cảnh tượng bên trong dòng sông các loại."
+
+ Viết xong điểm thứ nhất sau khi, Jester trầm tư một chút, kỳ thực cái này đặc điểm cũng không chỉ chỉ là loại này trong game, rất nhiều loại game, sinh thành tùy cơ tính đều là cực kì trọng yếu thuộc tính.
+
+ Vì lẽ đó, rất nhiều thâm niên game Khai Phát Giả, sẽ đem có sinh thành tùy cơ tính, đồng thời đem cho rằng game Hạch Tâm game, xưng là Diễn Sinh game, khả năng Hậu Thế trứ danh nhất, lấy tùy cơ tính làm điểm bán game, chính là ( Diablo ) series.
+
+ Chỉ là thoáng dừng lại một hồi, Jester liền bắt đầu viết nổi lên Berlin Định Nghĩa thứ hai đặc điểm.
+
+ "Thứ yếu, chính là tiến vào chính là tiến trình đơn hướng tính."
+
+ "Khi (làm) Người chơi đang đùa một trò chơi thì, lưu trữ công năng tác dụng duy nhất chính là ghi chép ngươi trước mặt game tiến độ, mỗi khi lưu trữ bị chọn đọc thì, đối ứng tiến độ sẽ bị thanh không, mãi đến tận ngươi tiến hành lần sau lưu trữ. Loại này lưu trữ cơ chế bảo đảm Người chơi không cách nào lợi dụng 's/l lớn ۰ cách' đến hạ thấp game độ khó —— càng thậm chí hơn ở ngươi chơi vòng bên trong, tay động dành trước lưu trữ sẽ bị cho rằng một loại dối trá hành vi chịu đến khinh bỉ."
+
+ "Trên thực tế, ở ( Runestone Kepper ) trò chơi này bên trong, người thiết kế trực tiếp đem s/l lớn ۰ cách độ khả thi trực tiếp bài trừ rơi mất."
+
+ Viết tới đây, Jester lại một lần nữa dừng lại. (trên trời đi đĩa bánh thật hoạt động, huyễn khốc điện thoại di động chờ ngươi nắm! Chú ý tới ~ điểm / Công Chúng số (vi tin tức tăng thêm bằng hữu tăng thêm Công Chúng số đưa vào dd liền có thể), lập tức tham kiến! Người người có thưởng, hiện tại lập tức quan tâm dd vi tin tức Công Chúng số! )(chưa xong còn tiếp. . )
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

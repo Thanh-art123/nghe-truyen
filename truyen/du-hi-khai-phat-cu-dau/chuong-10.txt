@@ -1,0 +1,169 @@
+Chương 10: Thủ công chế tác
+
+Kế hoạch cản không nổi biến hóa.
+
+ Jester phụ thân liên lạc nhà kia nguyên bản đáp ứng làm thay Atari Arcade nhà xưởng tạm thời cần đại tu, ước chừng cần ba ngày tầm đó thời gian.
+
+ Lần té này cứ làm rối loạn Jester trọn bộ kế hoạch.
+
+ Jester biết rõ tin tức này về sau chỉ có thể là hung hăng tức giận mắng hai tiếng, nhưng hắn cũng không có mặt khác càng tốt cách nào.
+
+ Chỉ là thời gian hắn có thể trì hoãn không dậy nổi, hiện tại trì hoãn ba ngày, tương lai trì hoãn nữa năm ngày, vậy hắn đâu còn có thời gian làm việc?
+
+ Hiện tại thời gian của hắn quá cấp bách, hiện tại đã là tám bốn năm trung tuần tháng sáu rồi, một năm về sau Nintendo FC cứ muốn xâm lấn Mỹ Quốc, nếu như lúc trước nhà của mình dùng cơ không thể nghiên cứu phát minh thành công, không thể làm ra số lượng đủ nhiều, mà chất lượng đầy đủ tốt trò chơi lời nói, căn bản là không cách nào chống cự Nintendo tiến công.
+
+ Vừa nghĩ tới Nintendo cùng dưới trướng hắn sáu cự đầu khổng lồ kia trò chơi số lượng cùng đáng sợ nghiên cứu phát minh đoàn đội, Jester lập tức thì có một loại không rét mà run cảm giác.
+
+ Hắn biết rõ chính mình phải đối mặt là một như thế nào đối thủ đáng sợ.
+
+ Nhưng càng là hiểu rõ đối thủ, Jester lại càng thấy là đối thủ không thể chiến thắng.
+
+ Muốn muốn đối kháng như vậy đối thủ cường đại, hết thảy đều rất cần tiền, số lớn tiền tài, tuyển nhận Tín nhiệm trò chơi nhân viên thiết kế rất cần tiền, tuyển nhận Tín nhiệm phần cứng nghiên cứu phát minh nhân viên rất cần tiền, nghiên cứu phát minh trò chơi rất cần tiền, tương lai sở hữu tất cả đều cần tiền.
+
+ Mà chính mình hiện tại vấn đề lớn nhất nếu không có tiền.
+
+ đúng là chỉ biết hạ quả trứng màu vàng gà mái, nhưng là muốn cái này con gà mái đem trứng hạ đi ra mới được ah.
+
+ Jester biết rõ, mình không thể làm các loại xuống dưới, nếu như nắm chặt hết thảy thời gian, ba ngày, đầy đủ chính mình cùng phụ thân thủ công chế tạo ra ít nhất mười đài Arcade rồi.
+
+ Dựa theo mỗi tòa thành thị Ngũ Đài để tính, mười đài Arcade có thể để đặt tại lưỡng tòa thành thị rồi.
+
+ Toàn bộ California Jester ý định tiến công chiếm đóng đại hình thành thị bao nhiêu? Tính toán đâu ra đấy mới mười hai mà thôi.
+
+ Hai cái, chính là một phần sáu!
+
+ Khi Jester đem tính toán của mình nói cho phụ thân thời điểm, phụ thân cũng là hoàn toàn đồng ý, hơn nữa đúng lúc Mark Cerny đã ở, hắn cũng tự nguyện gia nhập Jester thủ công chế tác Arcade kế hoạch trong đó, nhất là nghe xong Jester chính là cái kia marketing kế hoạch thời điểm, cũng là bội phục không ngớt lời tán thưởng.
+
+ Trực tiếp xưng hô Jester là thiên tài.
+
+ Đoạn thời gian này Jester gia trong siêu thị cái kia mấy đài vẫn như cũ tiếp tục nóng nảy, mặc dù không có đầu vài ngày cái loại này xếp hàng hơn 10m đồ sộ cảnh tượng, nhưng muốn chơi vẫn còn cần xếp hàng đấy, cơ hồ nói lên được là tùy thời tùy khắc, đều có người ở chơi trò chơi này.
+
+ Mỗi ngày ổn định mỗi đài 1200 đôla Mỹ đến 1500 đôla Mỹ thu nhập, những ngày này cũng để dành đến mấy vạn đôla Mỹ, cho nên mua sắm tài liệu phương diện là hoàn toàn không có vấn đề.
+
+ Chế tác một máy Arcade, không cân nhắc nhân công lời nói, chỉ là tài liệu giá cả cũng chẳng qua hơn 300 Đôla Mỹ.
+
+ Cái này Arcade cơ bản cũng chỉ là Jester phụ thân vì đặc biệt chế luyện, phối trí khá thấp, ngoại trừ một cái CPU cùng mấy khối bộ nhớ mảnh, đưa vào phát ra lấy cớ bên ngoài, không có chuyên môn bên ngoài sơ đồ mạch điện giống máy xử lý (PPU ), không có chuyên môn sóng âm máy xử lý, cũng không có tiếng ồn máy xử lý, chỉ có một PCM con số thanh âm máy phát.
+
+ Thật sự là đơn sơ tới cực điểm.
+
+ Chẳng qua vì áp súc thành phẩm, cũng là có chút bất đắc dĩ.
+
+ Hơn nữa không làm như vậy, muốn trong thời gian cực ngắn làm ra một cái ưu tú dùng 6800 hoặc là Z80 loại này 16 vị trí máy xử lý làm hạch tâm thông dụng hình cơ bản cũng là phi thường khó khăn, chỉ là cơ bản mạch điện cơ cấu phương diện cũng đủ để cho nhóm lớn phần cứng kỹ sư thí nghiệm thời gian mấy tháng.
+
+ Có lẽ tại Jester tương lai chỗ ở cái kia niên đại, còn có thể lấy tay công mối hàn mạch điện hợp thành bản có lẽ là dân kỹ thuật gọi thay, nhưng ở những năm tám mươi, cái này kỹ thuật chẳng những là trong nước phần cứng kỹ sư, cũng là toàn bộ thế giới sở hữu tất cả làm phần cứng nghiên cứu kỹ sư, chỗ phải có đủ năng lực một trong.
+
+ Mà Jester phụ thân có lẽ là kế thừa người Trung Quốc khéo tay đặc tính, thủ công mối hàn điện lộ bản phi thường ưu tú, coi như là tại nơi này thủ công hàn điện lộ bản tại kỹ sư ở bên trong xem như kiến thức cơ bản niên đại ở bên trong, thủ công của hắn hàn kỹ thuật, cũng là số một cường hãn.
+
+ Kỳ thật nhìn về phía trên Arcade hình thể khổng lồ , có vẻ như tiên tiến, kỳ thật bên trong cấu tạo là rất đơn giản.
+
+ Chỉ là một phóng đại gia dụng máy chơi game mà thôi.
+
+ Trên cơ bản mà nói bây giờ Arcade đều là chia làm Tam bộ phân, mà Tam bộ phân, đã ở Arcade vừa mới xuất hiện thời điểm liền xác định ra tiêu chuẩn, nhiều năm như vậy cơ hồ không có thay đổi chút nào.
+
+ Hơn nữa Jester biết rõ, coi như là tại tương lai, cái này Arcade ba yếu tố cũng sẽ không phát sinh thay đổi quá lớn.
+
+ Cái này Tam bộ phân, chính là khung thể, cơ bản cùng biểu hiện thiết bị.
+
+ Biểu hiện thiết bị danh như ý nghĩa rồi, Atari trước kia Arcade nhà xưởng nguyên bản là sinh sản (sản xuất) đứng thẳng hoặc là nghiêng lập Arcade chuyên dụng màn hình, bây giờ còn có lấy số lớn hàng tồn tồn tại trong kho hàng, Jester phụ thân vô cùng giá tiền thấp cứ lấy được không ít.
+
+ Mà khung thể cũng rất cho lý giải, chính là một máy Arcade phía ngoài bức kia khung xương, phát ra nổi chèo chống cùng bảo vệ tác dụng, tuyệt đại bộ phận khung thể đều là nhựa plastic chế tác, cũng có một số nhỏ chính là tinh khiết mộc đả tạo.
+
+ Khung thể tạo thành cũng không cần tử nói tỉ mỉ, phàm là chơi đùa cũng đều biết nhất thanh nhị sở, bỏ tiền lỗ, giải nhiệt lỗ, trục quay những..này phụ thuộc vật đều thuộc về khung thể một bộ phận.
+
+ Chở khách Arcade khung thể trước khi Jester phụ thân tìm người làm theo yêu cầu năm, mà ngày hôm qua Jester kế hoạch làm ra về sau, phụ thân của hắn lại gọi điện thoại định rồi một trăm, cái này nhựa plastic chế phẩm tại có khuôn đúc dưới tình huống chế tác là phi thường nhanh chóng, chế tác cái này một trăm trên cơ bản không dùng được nửa ngày.
+
+ Kế tiếp chính là cơ bản.
+
+ Chuẩn xác mà nói, hẳn là cơ bản, mạch điện cơ bản.
+
+ Cái gì gọi là mạch điện cơ bản? Danh như ý nghĩa, chính là chở khách mạch điện một khối điện lộ bản.
+
+ Lấy một thí dụ, ví dụ như chúng ta Computer, bên trong chở khách tất cả phần cứng bo mạch chủ chính là mạch điện cơ bản.
+
+ Trong máy vi tính chúng ta gọi bo mạch chủ, tại Arcade ở bên trong tựu kêu là cơ bản.
+
+ Đây là một máy Arcade hạch tâm, trung ương máy xử lý, đồ hình máy xử lý, thanh âm máy xử lý, bộ nhớ, lộ ra tồn, con số thanh âm máy phát, đưa vào phát ra bật miệng, thậm chí bao gồm trò chơi vân..vân hết thảy tất cả, đều ở đây cùng nhau xem bắt đầu cũng không thu hút điện lộ bản lên.
+
+ Mà đem cái này ba loại liều chứa vào, cứ hợp thành một máy Arcade.
+
+ Cho dù có tất cả phân công, nhưng Jester, Mark Cerny cùng với Jester phụ thân ba người nhiệm vụ còn là nặng nhẹ không đồng nhất đấy.
+
+ Nặng nhất nhiệm vụ nhất định là Jester phụ thân, hắn ngoại trừ muốn hết sức chuyên chú lấy tay công mối hàn trọn bộ điện lộ bản, nhưng lại muốn cùng một chỗ lắp ráp Arcade khung thể.
+
+ Đương nhiên, chủ phải chịu trách nhiệm lắp ráp công tác Jester cùng Mark Cerny nhiệm vụ cũng không dễ dàng, Arcade khung thể thuộc loại rất nhiều, hơn nữa cũng đều rất lớn, mặc dù là nhựa plastic đấy, cũng không nhẹ.
+
+ Nói thí dụ như khung đầu, đây chính là chúng ta thấy những cái..kia Arcade cao nhất cái kia bộ phận, thượng diện ghi rõ lấy trò chơi danh tự, biểu hiện thiết bị cũng phóng tới bên trong, đương nhiên cũng có loa phát thanh, chỉ là cái này một bộ phận, thì có nặng mười mấy cân.
+
+ Lại nói thí dụ như khung bụng, cái này có thể nói là toàn bộ Arcade bên trong ngoại trừ cơ bản bên ngoài kỹ thuật hàm lượng cao nhất một bộ phận, bởi vì một máy Arcade để mà kiếm tiền bỏ tiền khí cứ lắp đặt ở trên mặt này, cái này một bộ phận, có trọn vẹn hai ba mươi cân.
+
+ Tương tự khung thể tạo thành bộ phận, tại một máy Arcade trên có bảy tám chủng (trồng), toàn bộ cộng lại nặng hơn 200 cân.
+
+ Nặng như vậy linh kiện tổ chứa vào, tự nhiên cũng sẽ không nhẹ nhõm.
+
+ Phía trước nói đến bỏ tiền khí, có lẽ sẽ có người hiếu kỳ bỏ tiền khí là thế nào công tác? Mà vì cái gì địa phương khác tiền trò chơi tại cái trò chơi này sảnh trên máy móc không thể dùng?
+
+ Kỳ thật nguyên lý là rất đơn giản.
+
+ Tại Arcade điện lộ bản bên cạnh có một tổng thể khối, cái này tổng thể khối chính là phụ trách phán định bỏ tiền thành công hay không đấy, tại thời điểm mới bắt đầu cái này tổng thể khối cùng điện lộ bản là không liên kết đấy.
+
+ Cũng liền nói đây là một chặn đường cướp của.
+
+ Mà bỏ tiền khí người phát minh xếp đặt thiết kế xảo diệu cứ xảo diệu tại nơi này tổng thể khối kết nối lấy một cây thanh sắt mỏng, làm của ngươi tệ theo đạo quỹ đầu nhập bỏ tiền khí thời điểm, tiền trò chơi sẽ đụng phải căn này dây kẽm, sau đó cứ kích hoạt lên mạch điện, sinh ra một cái điện tín số, vậy thì cho thấy một cái tệ rồi.
+
+ Về phần như thế nào phân biệt tiền trò chơi, kỳ thật đơn giản hơn, chủ yếu là hai chủng, một loại là tiên tiến một chút, tại bỏ tiền khí lên có một [lỗ khảm], thượng diện có thể để đặt mẫu tệ, khi ngươi bỏ tiền thời điểm sẽ tiến hành kiểm tra đo lường , còn kiểm tra đo lường cái gì đâu này? Tệ sức nặng, thông qua cắt kim loại từ trường kiểm tra đo lường tệ chất liệu vân..vân những thứ này.
+
+ Nếu như cùng mẫu tệ giống nhau, như vậy thì thông qua, tiến vào đạo quỹ xúc động dây kẽm, kích hoạt mạch điện, nếu như thông chẳng qua kiểm tra đo lường, vậy ngươi quăng đi vào tệ cũng sẽ bị lui biết, loại này gọi so sánh thức bỏ tiền khí.
+
+ Chẳng qua phương pháp này tại về sau dùng nhiều lắm, cứ hiện tại mà nói, Jester tự mình biết ở Mỹ Quốc cũng không phải là không có, mà là loại này bỏ tiền khí hơi đắt, cần lại nội đưa một khối CPU, bình thường cũng chỉ có Sega Graph khoảng không những ngày này hệ nhà máy hiệu buôn mới có thể dùng, đẹp hệ nhà máy hiệu buôn, nói thí dụ như Atari, hay là dùng cơ giới thức bỏ tiền khí tương đối nhiều.
+
+ Cơ giới thức bỏ tiền khí nhiều lần (so so) so sánh thức bỏ tiền khí tiện nghi rất nhiều, nhưng tương đối, nó kiểm tra đo lường trình độ cũng thấp hơn nhiều.
+
+ Chỉ có thể thông qua tệ dày độ, lớn nhỏ, sức nặng, bằng sắt hoặc là không phải là sắt chất phán đoán thông qua còn chưa phải thông qua, cho nên có ít người dùng một ít không xê xích bao nhiêu độ dày miếng sắt cũng có thể biểu hiện bỏ tiền thành công.
+
+ Đã có cơ bản cùng khung thể, Jester ba người hay là lắp ráp so sánh nhanh đến, bất quá là thông qua cơ bản đi tuyến, sau đó dùng ốc vít đem khung thể tổ chứa vào mà thôi.
+
+ Jester ba người bọn họ chỉ là đại nửa ngày thời gian, cứ tổ chứa vào bảy máy, còn dư lại Tam Đài, cơm tối trước khi cũng khẳng định có thể lắp ráp hoàn tất.
+
+ Ba người hào hứng cũng tương đối cao, giúp nhau tầm đó cũng thỉnh thoảng nói mấy câu nói đùa.
+
+ Có thể là linh quang khẽ động, dán tại Arcade lên tuyên truyền tranh dán tường lên ngoại trừ có cái kia thất chủng đồ án bên ngoài, Jester còn suy nghĩ khác người hôn lên 'Cái trò chơi này đến từ Hỏa Tinh' chữ, còn đùa giỡn nói, chúng ta về sau mở công ty lời nói, hay dùng Hỏa Tinh giải trí cái tên này, đương nhiên, tại khung trên hạ thể lưu lại điện thoại liên lạc cũng là chuyện khẳng định.
+
+ Cái này tự nhiên dẫn tới phụ thân của hắn cùng Mark Cerny cười ha ha.
+
+ Vốn Jester ý định là muốn theo thường đi chơi những người thanh niên kia bên trong tìm mấy cái xem có rảnh rỗi hay không thời gian, chiêu mộ mấy cái tạm thời nhân viên chào hàng, sau đó để cho bọn họ hỗ trợ đem những này Arcade tùng đài tất cả tòa thành thị đi.
+
+ Sau đó hướng bọn hắn cam đoan, đem những này Arcade không ràng buộc cho những cái..kia Arcade chơi trò chơi sảnh, có thể cho bọn hắn miễn phí dùng thử ba ngày, nếu như cảm thấy không sai mới trao đổi mua sự tình.
+
+ Về phần ba ngày này do máy này Arcade sinh ra tiền lời, để mỗi người chính mình cùng chính mình liên lạc Arcade sảnh đàm, đây chính là bọn họ thù lao, Jester bọn họ là không lấy một xu đấy.
+
+ Tại Jester có lẽ, khi nhìn đến những..này Arcade hồng như vậy lửa dưới tình huống, tìm người khẳng định rất dễ dàng, bởi vì ngốc tử cũng biết, Ngũ Đài Arcade, ba ngày cho dù là một nửa lợi nhuận, đều có gần một vạn đôla Mỹ, như vậy phong phú thù lao, ai không muốn ai là người ngu.
+
+ Trên thực tế cũng là như thế, chỉ là người tới nhiều quá rồi đấy, rất xa vượt quá Jester đoán trước.
+
+ Bố cáo vừa kề sát đi ra ngoài, đến nhận lời mời người cứ sắp xếp nổi lên hàng dài, kết quả đến bây giờ còn chưa có xác định ra người chọn lựa.
+
+ Jester ý của phụ thân là muốn để cho hắn đợi lát nữa hai ngày, đem người tuyển sau khi đi ra lại đi chào hàng cũng không muộn.
+
+ Cho dù không người nào có thể dùng, nhưng thời gian đối với hắn mà nói bây giờ thái quá mức gấp gáp, mà hắn lại không thể nói quá kỹ càng.
+
+ Cho nên Jester quyết định còn là mình tự mình đi một chuyến Los Angeles, dù sao hắn ở đây cái kia đọc sách, đi chỗ đó cũng quen thuộc một điểm, hơn nữa hắn cũng muốn nhìn một chút mình cái phương án này đến cùng có thể hay không được.
+
+ Mặc dù hắn đã tại trong đáy lòng nghiệm chứng suy tư vô số lần, cái phương án này nhất định là có thể thực hiện.
+
+ Mà Mark Cerny cũng xung phong nhận việc mà nói hắn có thể thay đi San Francisco, còn cười xưng thù lao hãy cùng Jester dán đích bố cáo ở bên trong viết đồng dạng cứ có thể, còn nói nhưng thật ra là chính mình chiếm được đại tiện nghi, dù sao 1 vạn đôla Mỹ tiện nghi có thể không thế nào thông thường.
+
+ Tại ngày hôm sau Jester đang chuẩn bị khi xuất phát, hắn cố ý hỏi Mark Cerny một câu; "Đợi trở về có hứng thú hay không gia nhập của ta công ty game?"
+
+ Jester tuy nhiên bây giờ còn chưa có công ty, nhưng hắn đã quyết định, hắn theo Los Angeles sau khi trở về trước hết đăng kí một nhà công ty của mình, dù sao không có công ty của mình làm lên sự tình tới cũng cảm giác danh bất chính, ngôn bất thuận , còn công ty danh tự cũng là trước kia hắn hay nói giỡn nói Hỏa Tinh giải trí.
+
+ Cái tên này ở trong mắt hắn xem ra còn là rất không tệ.
+
+ Mark Cerny nghe xong chỉ là nhếch môi cười cười, có chút oán trách nói một câu.
+
+ "Ta chờ ngươi những lời này cũng chờ nhanh một tuần, ta đều muốn, nếu ngươi nếu không tìm ta..ta liền định đi Silicon Valley nhìn xem có cái gì thích hợp công tác của ta."
+
+ Cuối cùng, Mark Cerny còn có chút thần bí hề hề đối với Jester nói ra; "Đợi trở về, ta sẽ cho ngươi một phần kinh hỉ."
+
+ Về phần là cái gì kinh hỉ, cái này Mark Cerny sẽ không nói.
+
+ Jester cũng chỉ có thể là mang theo nghi hoặc lên đường. ; Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

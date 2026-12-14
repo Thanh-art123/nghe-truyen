@@ -1,0 +1,113 @@
+Chương 472: Carmack mới động cơ
+
+Chương 472; Carmack mới động cơ Tiểu Thuyết; Du Hí Khai Phát Cự Đầu Tác Giả; Yên Vũ Liêu Tiễu
+
+ PS; Xem ( Du Hí Khai Phát Cự Đầu ) sau lưng độc nhất cố sự, nghe các ngươi đối với Tiểu Thuyết càng nhiều kiến nghị, chú ý tới điểm Công Chúng số (vi tin tức tăng thêm bằng hữu tăng thêm Công Chúng số đưa vào liền có thể), lặng lẽ nói cho ta đi!
+
+ ( Clash Of Empires ) ở lễ Giáng Sinh chính thức đem bán, lượng tiêu thụ lại một lần nữa đột phá game ghi chép.
+
+ Nguyên bản bao quát Jester cùng với Mars Entertainment ở bên trong, dự tính có thể ở trong vòng một năm bán ra ba triệu bộ cũng đã là rất tốt Số Tự.
+
+ Thế nhưng, hiển nhiên, bọn họ sai lầm dự đoán các người chơi nhiệt tình.
+
+ Ở đem bán ngày thứ nhất, chỉ là ở Bắc Mỹ liền bán ra hơn 80 vạn bộ, làm một trò chơi, lúc trước, ngoại trừ ( Quake ) ở ngoài, còn chưa từng có như thế đệ nhị trò chơi có thể đạt đến như vậy lượng tiêu thụ.
+
+ Tỷ như như là đem Sid. Meire đụng với Thần Đàn ( Civilized ).
+
+ Này kiểu nội hàm cực kỳ phong phú game, đem bán nhanh thời gian hai năm, tích lũy lượng tiêu thụ cũng bất quá vừa mới vượt quá một triệu.
+
+ Hơn nữa, ở ngày thứ hai Âu Châu đem bán ở trong.
+
+ ( Clash Of Empires ) lượng tiêu thụ lại tăng thêm sáu mươi vạn, phải biết, tuy rằng Âu Châu nhân khẩu muốn so với Mỹ Quốc nhiều, thế nhưng ở game tiêu phí mặt trên, bọn họ dựa theo trước đây kinh nghiệm, cũng chính là có Mỹ Quốc giống như vậy, thế nhưng rất khó tin tưởng, bọn họ dĩ nhiên ở ( Clash Of Empires ) trò chơi này mặt trên, bùng nổ ra khó có thể tưởng tượng mua nhiệt tình.
+
+ Thậm chí ở âu ※, ww●w. Châu địa phương, có rất nhiều truyền thông báo đáp nói này một cái rầm rộ.
+
+ Bởi vì Mars Entertainment ( Clash Of Empires ) đem bán, ở rất nhiều nơi tạo thành lễ Giáng Sinh Giao Thông bế tắc, bởi vì lễ Giáng Sinh vốn là Giao Thông bận rộn, hơn nữa đến Cửa Hàng hoặc là game chuyên bán tiệm xếp hàng mua người một nhiều, Giao Thông bế tắc một cách tự nhiên liền xuất hiện.
+
+ Lúc đó một vị Ký Giả Phỏng Vấn một vị từ đêm Giáng sinh liền bắt đầu xếp hàng chừng hai mươi tuổi người trẻ tuổi, vị trẻ tuổi này là Exeter Đại Học học sinh, là sớm một ngày ngồi Xe Lửa đi tới London, chuyên môn xếp hàng, hy vọng có thể ngay đầu tiên liền đem ( Clash Of Empires ) vào tay ; bắt đầu.
+
+ "Xin hỏi vị tiên sinh này. Ngài tại sao muốn tới mua trò chơi này đây?"
+
+ "Ta là một vị Lịch Sử Học học sinh, đối với cổ đại sử phi thường cảm thấy hứng thú, ta trước chính là ( Civilized ) series fans, sau khi ta nghe nói trò chơi này, là ( Civilized ) khai phá đoàn đội khai phá, hơn nữa Thủ Tịch Người Chế Tác vẫn là Jester. Lý, ngươi khả năng không chơi không biết hắn, hắn là trên thế giới tốt nhất game Thiết Kế Sư, hơn nữa trước những kia đưa tin nói ( Clash Of Empires ) đều sẽ là một kiểu chân thực mô phỏng trong lịch sử những Đế Quốc đó Chinh Chiến game, vì lẽ đó ta liền không nhẫn nại được nội tâm kích động. Muốn trước tiên chơi đến, vì lẽ đó, ta liền đến xếp hàng rồi!"
+
+ Rất nhiều người đều có như vậy như vậy nguyên nhân, thế nhưng ta đều không ngoại lệ, bọn họ đều là bị ( Clash Of Empires ) trò chơi này hấp dẫn đến.
+
+ Chờ đến cuối tháng mười hai thời điểm, ( Clash Of Empires ) Toàn Cầu tổng lượng tiêu thụ, liền đột phá ba triệu phần, ép thẳng tới ( Quake ) 440 vạn phần tổng lượng tiêu thụ game ghi chép.
+
+ Jester lúc đó chính đang Hàn Quốc, hắn là Hàn Quốc biết tin tức này.
+
+ Bất quá ( Clash Of Empires ) vừa bắt đầu cũng không có Hàn Quốc bản. Cũng không có Nhật Bản bản, Nhật Bản phiên bản sẽ duyên sau thời gian một tháng.
+
+ Sau đó Nhật Bản bản ( Clash Of Empires ) lên giá, cuối cùng lượng tiêu thụ không tính quá tốt, một tuần chỉ bán ra không tới mười vạn phần. Đương nhiên, làm một trò chơi, như vậy lượng tiêu thụ ở nhật vốn đã là vô cùng tốt.
+
+ Chờ Jester trở lại Mỹ Quốc, xem Tiêu Thụ ghi chép cùng Thống Kế thời điểm. ( Clash Of Empires ) nóng tiêu kỳ đã qua, tổng lượng tiêu thụ đứng ở 350 vạn tròng lên mặt, hiện tại Tiêu Thụ tốc độ đã rất chậm. Dựa theo trước đây game Tiêu Thụ phương diện kinh nghiệm, cùng trước những kia đường cong.
+
+ Cơ bản trên có thể xác định, ở trong vòng hai năm, ( Clash Of Empires ) có có thể đột phá đến bốn trăm vạn, thế nhưng đánh vỡ ( Quake ) ghi chép, hy vọng cũng không lớn.
+
+ Hơn nữa, ở gần đây game tiến trình báo cáo mặt trên, John. Carmack ( Quake 2 ) nghiên cứu phát minh đã tiến vào gia tốc khí, mới 3d động cơ phi thường mạnh mẽ, Jester ở đến trước tiên, liền đến xem qua Carmack mới động cơ, tuy rằng so với Hậu Thế, dù cho là so với Carmack ở vốn là trong lịch sử, ở thập kỷ chín mươi Trung Kỳ khai phá ( Quake ) thời điểm thiết kế ra động cơ phải kém nhiều lắm.
+
+ Dù sao cũng là có thời đại chênh lệch, dù sao ít đi bốn đến thời gian năm năm.
+
+ Rất nhiều ở phần mềm trên đã không là vấn đề đồ vật, ở phần cứng trên, vẫn là không cách nào làm việc.
+
+ Thế nhưng so với nguyên bản cùng một thời đại () động cơ, đã mạnh hơn rất nhiều, trên thực tế, phía trên thế giới này, ( Quake ) Đệ Nhất làm thời điểm, động cơ cũng đã so với nguyên bản trong lịch sử chân chính Đệ Nhất kiểu ngôi thứ nhất bắn game, cũng là Carmack Tác Phẩm ( Ám Sát hi rất kéo ) muốn xuất sắc không ít đi vẻn vẹn là so với () thoáng thua kém.
+
+ Mà đến đệ nhị làm thời điểm, nguyên bản (), cũng đã hoàn toàn không có cách nào đánh đồng với nhau.
+
+ Lại có thêm đầy đủ thời gian cùng khai phá tổ tiền vốn, dù sao ba dịch bản thảo Quyết Tâm sau khi, Carmack đối với 3d động cơ lý giải nâng cao một bước, chế ra, phía trên thế giới này, chí ít trên ở hai đến trong vòng ba năm, căn bản là không thể có người có thể mô phỏng theo tuyệt vời hoàn toàn mới 3d động cơ.
+
+ Nguyên bản Jester còn muốn muốn kéo dài Hư Huyễn series tên gọi.
+
+ Bất quá John. Carmack nhưng đưa ra không giống ý kiến, hắn cảm thấy lần này động cơ khai phá, đối với chính hắn cũng là một loại hiếm thấy rèn luyện cùng Thăng Hoa, lại như là rút đi da nhộng như thế, vì lẽ đó hắn muốn đổi một cái tên.
+
+ Bất quá hắn khuyết thiếu đặt tên tài hoa, tự mình nghĩ mấy cái đều không phải rất hài lòng.
+
+ Jester sau khi nghe tự nhiên là miệng đầy đồng ý.
+
+ Đặt tên chuyện như vậy hắn tự nhiên là am hiểu nhất bất quá, căn bản không cần chính hắn lấy, chỉ cần từ trí nhớ của hắn ở trong, tìm ra mấy cái tốt hơn Tên, làm cho đối phương chọn xong.
+
+ "Frostbite, ngươi xem danh tự này như thế nào."
+
+ Frostbite là Jester trong trí nhớ một kiểu động cơ Tên, là EA chuyên môn vì là Chiến Địa mở phát ra, phi thường thích hợp FPS game khai phá cùng chế tác.
+
+ Đương nhiên, Carmack này kiểu hoàn toàn mới động cơ, cùng mấy chục năm sau khi, EA Frostbite động cơ cũng không có nửa phần tiền quan hệ.
+
+ Nghe được Jester nói cái này mới động cơ Tên, Carmack cau mày mất giá nghĩ đến một hồi, tuy rằng so với vừa bắt đầu Hư Huyễn động cơ ngụ ý sâu sắc, thế nhưng cũng vẫn tính là một cái rất tên không tệ, quan trọng hơn chính là, ông chủ của chính mình thuận miệng nói ra danh tự này, dĩ nhiên so với trước hắn nghĩ tới những kia, thân thiết nghe rất nhiều.
+
+ Cuối cùng, Carmack vẫn gật đầu một cái; "Được rồi, liền gọi Frostbite."
+
+ "Đúng rồi, ( Quake 2 ), khoảng chừng lúc nào chế tác hoàn thành?" Jester ở động cơ Tên xác định sau khi, tiếp tục ở game trên sự tình tuân hỏi tiếp, tuy rằng Jester còn tham dự ( Quake 2 ) một phần nhỏ thiết kế, thế nhưng trò chơi này Đệ Nhất Người Chế Tác, đã là John. Carmack.
+
+ "Rất nhanh, ở ta khai phá động cơ thời điểm, ta đoàn đội kỳ thực liền nhằm vào trong game cần kiến mô bắt đầu rồi chế tác, bằng vào chúng ta Trình Tự Hóa tiến hành không phải thường nhanh, hiện tại đã sắp phải hoàn thành bình thường, đại khái ở bốn tháng phần, hoặc là vào tháng năm, liền có thể cầm được ra Alpha phiên bản."
+
+ John. Carmack nói rất tin tưởng.
+
+ "Ta là nghĩ như vậy, trước liên quan với mạng lưới chiến đấu Giả Thiết vấn đề ngươi có biết hay không đây?" "Jester suy nghĩ một hồi, trầm ngâm hỏi một vấn đề.
+
+ "Biết, tựa hồ là cho ( Clash Of Empires ) phạm vi lớn liên kết máy chuẩn bị? Bất quá ta lúc đó nghe được cái kế hoạch này thời điểm, cảm thấy vật này quả thực cực kỳ thích hợp ( Quake ) Sân Thi Đấu hình thức, suy nghĩ một chút đi, có thể cùng toàn bộ Mỹ Quốc các người chơi đồng thời đối chiến! Một cái Los Angeles Chủy Pháo có thể cùng một cái New York Thương Thần đánh nhau, đến cùng ai so với ai khác lợi hại, cũng không cần từng người ở trên diễn đàn khoác lác, trực tiếp làm trên một hồi liền biết rồi. . ."
+
+ Nghe được Jester cái vấn đề này, John. Carmack ánh mắt sáng lên, hắn cực kỳ hưng phấn nói, hiển nhiên, hắn cũng từ Jester mạng lưới chiến đấu dựng mặt trên, nhìn thấy liên quan với ( Quake ) quan trọng nhất chơi cách.
+
+ "Ha ha."
+
+ Jester đối mặt John. Carmack rõ ràng hưng phấn không tìm giới hạn đoạn văn này không tỏ rõ ý kiến, chỉ là cười cợt; "Ngươi có chút cả nghĩ quá rồi, hiện tại mạng lưới chiến đấu còn ở dựng ở trong, muốn dựng xong mạng lưới chiến đấu, ta phỏng đoán phải chờ tới Lục Nguyệt phần, vừa bắt đầu kiểm tra kế hoạch chỉ có ( Clash Of Empires ) hai ngàn đến ba ngàn cái khoảng chừng tiêu chuẩn , còn ( Quake ). . . Chỉ có thể nói, ngôi thứ nhất bắn game đối với mạng lưới điều kiện yêu cầu, so với RTS game, lớn hơn nhiều."
+
+ Hơi hơi dừng một chút, Jester nhìn thấy John. Carmack trên mặt biểu tình thất vọng, nhưng hắn vẫn là người liền tiếp tục nói; "Vì lẽ đó, ở trong thời gian ngắn bên trong, chí ít là một năm rưỡi bên trong, ta sẽ không lo lắng cái gì đem ( Quake ) gia nhập vào mạng lưới chiến đấu ở trong ý nghĩ."
+
+ "Hơn nữa. . ."
+
+ Nói, Jester đứng lên đưa tay ra mời lại eo.
+
+ "Mạng lưới chiến đấu dựng cùng với kiểm tra, đều sẽ là một cái phi thường quá trình dài dằng dặc, ta cũng không nghĩ muốn lập tức liền thấy cái gì có thể từ Trung Mưu thuận lợi địa phương, bởi vì ta biết, đây chính là tương lai game phương hướng phát triển, trong tương lai, hắn nhất định sẽ vì ta mang đến đếm mãi không hết lợi nhuận."
+
+ Nói, Jester một lần nữa cho Carmack miêu tả lên, khi (làm) đem một cái mạng lưới chiến đấu mở rộng thành một cái game sân khấu thời điểm, hắn đều sẽ cường đại cỡ nào.
+
+ "John, ngươi có thể tưởng tượng một chút, Giả Thiết, mười năm, hoặc là mười lăm năm, thậm chí là hai mươi năm sau khi, chúng ta đều sẽ có như vậy một cái sân khấu, hắn là trên thế giới khổng lồ nhất, kỹ thuật nhất là bước vào trước game sân khấu, hắn đem có thể cho hết thảy đồng ý ở cái này trên bình đài Tiêu Thụ đồng thời game công ty cung cấp một cơ hội như vậy."
+
+ "Ở cái này trên bình đài, cũng không chỉ chỉ là chúng ta công ty của chính mình game."
+
+ "Mà là rất nhiều công ty game, chúng ta chỉ là cung cấp như vậy một cái sân khấu, làm cho tất cả mọi người, có thể thông qua chúng ta cái này sân khấu, tiến hành liên kết máy đối chiến, đến vào lúc ấy, khi (làm) Người chơi thói quen cho chúng ta sân khấu thời điểm, ngươi nói chúng ta có thể có được cái gì đây?" (trên trời đi đĩa bánh thật hoạt động, huyễn khốc điện thoại di động chờ ngươi nắm! Chú ý tới ~ điểm / Công Chúng số (vi tin tức tăng thêm bằng hữu tăng thêm Công Chúng số đưa vào liền có thể), lập tức tham kiến! Người người có thưởng, hiện tại lập tức quan tâm vi tin tức Công Chúng số! )
+
+ . . . ()
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

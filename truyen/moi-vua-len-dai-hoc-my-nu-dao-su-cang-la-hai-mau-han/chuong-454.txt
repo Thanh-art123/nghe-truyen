@@ -1,0 +1,117 @@
+Chương 454. Cắm rễ Dương thành
+
+Ăn xong cơm tối.
+Triệu lão sư hỏi Tứ Bảo chuyển thể dục Học Hiệu sự tình.
+Tứ Bảo mới bảy tuổi, lão sư lo lắng hắn quá nhỏ, hội không thích ứng bên kia hoàn cảnh.
+Tứ Bảo nói, “như trước kia Học Hiệu không sai biệt lắm, ngữ văn, toán học, mỹ thuật, âm nhạc đều có học!”
+“Bất quá, chúng ta muốn học các loại thể dục có liên quan tri thức, tỉ như bơi lội, chúng ta thỉnh thoảng sẽ có bơi lội khóa, đá banh gì gì đó.”
+“Chúng ta một ngày sẽ có một tiết chuyên môn bơi lội khóa.”
+Lâm Phong từ ái sờ lên Tứ Bảo đỉnh đầu, “Kiều lão sư bọn hắn bên kia, cũng sẽ không nhường Tứ Bảo bọn hắn quá sớm tiếp nhận huấn luyện.”
+“Tiểu học chương trình học tiếp tục bên trên, chỉ là mỗi ngày buổi sáng hoặc là buổi chiều, nguyên bản khóa thể dục, liền biến thành hoạt động khóa.”
+“So với ngữ văn toán học khảo thí, bọn hắn còn muốn bài thi thể dục tương quan tri thức chờ một chút.”
+Tứ Bảo vẻ mặt chờ mong nói, “lão sư nói, sẽ còn mang bọn ta đi cưỡi ngựa đâu!”
+Triệu lão sư nghe xong gật gật đầu, “vậy ta an tâm, chủ yếu là lo lắng hài tử quá nhỏ, bị thương.”
+Lâm Phong cảm tạ Triệu lão sư quan tâm, “Tứ Bảo trở về ta cũng hỏi qua hắn, không có áp lực huấn luyện, chơi nhưng thật ra vô cùng vui vẻ.”
+Tứ Bảo gật gật đầu, “đúng nha đúng nha, chơi cũng vui đâu!”
+Đưa tiễn Triệu lão sư, nhường bọn nhỏ rửa mặt đi ngủ đi.
+Thời gian, cứ như vậy từng ngày trôi qua.
+Ban đêm, Tứ Bảo hội cùng bọn hắn nói, Học Hiệu hôm nay lại chơi cái gì.
+Lớp học nam hài tử nhiều, lên tiết thể dục thời điểm, rất náo nhiệt.
+Lâm Phong đối bọn nhỏ thân thể càng thêm quan tâm, mỗi ngày biến đổi hoa văn cho các bảo bảo làm ăn ngon.
+Đều nói buổi sáng ăn được, giữa trưa ăn no, ban đêm ăn thiếu.
+Hiện tại, Lâm Phong lên so trước kia còn phải sớm hơn, cho hài tử làm dinh dưỡng phong phú bữa sáng.
+Bất tri bất giác, năm thứ hai trên nửa kỳ kết thúc.
+Bọn nhỏ thi cuối kỳ thành tích cũng hiện ra.
+Tứ Bảo ngữ văn 92 điểm, toán học 98 điểm.
+Ngữ văn viết văn đề mục là viết chính mình nhận biết tiểu động vật.
+Tứ Bảo viết là trong nhà Đại Bạch.
+Bắt đầu rất tốt, miêu tả đều rất tốt, những cái kia khó tả lời viết ra.
+Cũng không hề dùng ghép vần thay thế.
+Nói hắn cùng Đại Bạch là bạn tốt, viết thích nhất làm trò chơi.
+Ngô, bịt mắt trốn tìm.
+Theo khẽ đếm tới hai mươi, sau đó, Tứ Bảo viết 1, 2, 3, 4, 5, 6, 7……
+Lâm Phong cảm thấy đây là nhi tử tại góp số lượng từ, có thể lại không chứng cứ.
+Sau đó, chứng cứ tới.
+Bọn hắn chơi ba lần, viết sáu mươi số!
+Cuối cùng tổng kết, ta nhất yêu thích chúng ta nhà Đại Bạch!
+Lâm Phong, “……”
+Trương Vũ Hi thấy Lâm Phong nhìn bài thi vẻ mặt không đúng, tới hỏi, “thế nào? Ta xem một chút!”
+Trương Vũ Hi là lão sư, có lão sư bệnh chung.
+Con trai mình dạng này sáng tác văn.
+Nàng có thể mặc kệ?
+Nhìn xem Tứ Bảo vui vẻ chơi, Trương Vũ Hi nâng trán, “tính toán, cứ như vậy đi, đến lúc đó nhường Tứ Bảo nhiều đọc đọc khóa ngoại sách.”
+Đại Bảo cùng Tam Bảo thành tích cuộc thi cũng không tệ.
+Trừ điểm đề mục, đều là nhìn đồ viết tiểu viết văn, Đại Bảo chụp một phần, Tam Bảo chụp 0.5 điểm.
+Nhị Bảo viết là một đoạn chính mình cha cùng mụ mụ một cái tiểu cố sự.
+Liên quan tới mụ mụ, viết là Trương Vũ Hi kém chút đưa bọn hắn đến trễ lần kia.
+Liên quan tới cha, viết là cho Lâm Phong mua châu báu lễ vật lần kia.
+Bởi vậy đạt được max điểm.
+Ban đêm, Lâm Phong nâng lên Tứ Bảo viết viết văn, nghĩ đến tại trên internet nhìn thấy một cái video.
+“Ngươi về sau có phải hay không viết thời tiết, trực tiếp tới, cái kia gió hô a, hô hô, hô hô hô thổi?”
+Tứ Bảo tiểu cơ linh quỷ, “ai nha, cha ngươi quá lợi hại, cái này có thể có.”
+Lâm Phong, “……”
+Nhi tử, ngươi nhìn không ra cha tại giễu cợt ngươi sao?
+Lần này, ngoại trừ Nhị Bảo cùng Tam Bảo, bọn hắn đều có nghỉ đông làm việc.
+……
+Tại bọn nhỏ lên tiểu học năm thứ ba thời điểm, Lâm Gia Tuấn tại Dương thành đã ổn định lại.
+Mua một bộ 120 mét vuông secondhand phòng.
+Thêm chút sửa chữa lại sau, liền mang theo vợ con ở vào.
+Bởi vì cửa hàng nguyên nhân, Lâm Gia Tuấn kỳ vọng nhà ở không cần cách cửa hàng quá xa.
+Có thể phụ cận giá phòng nương theo lấy đại học thành sử dụng, mới tòa nhà đã tăng tới năm vạn một mét vuông.
+Vừa mới qua đi một năm, mới tòa nhà muốn lên trời tiết tấu a.
+Ngay cả xung quanh phòng ở cũ, đều đã hai vạn tới ba vạn.
+Cái này tất cả đều là người xào đi ra, nhất là muốn tu đồ thư quán, còn muốn tu các loại công trình.
+Đem cái này một khối, chế tạo thành Dương thành một mảnh nổi danh khu.
+Lâm Gia Tuấn hiện tại ở bộ phòng này, vẫn là Lâm Phong trước đó mua phòng ở, dựa theo người mua bán cho hắn.
+Lâm Gia Tuấn, một chút tiết kiệm mấy trăm vạn, đối Lâm Phong không không cảm kích.
+Người một nhà thu thập dàn xếp lại, Vương Lộ đối phòng ở vẫn là rất hài lòng.
+Khu vực tốt, lấy ánh sáng tốt, diện tích lớn.
+Lúc trước, biết được giá phòng nơi này xào lên trời, nàng rất lo lắng cho mình cùng nhi tử có thể tới hay không Dương thành.
+Vương Lộ cười nói, “thành phố lớn chính là không giống a!”
+Lâm Gia Tuấn cười nói, “phòng này trước ở, quay đầu có tiền lại mua một bộ, cho Tiểu Văn làm phòng cưới.”
+Vương Lộ cười nói, “ngươi còn có tiểu nhân đâu.”
+Lâm gia tuấn gật đầu, “đúng vậy a, ta có hai đứa con trai……”
+Nhiều năm như vậy, hắn mong muốn nữ nhi ý nghĩ, càng ngày càng mãnh liệt.
+Tiểu Văn năm ngoái đã tốt nghiệp tiểu học, đến Dương thành muốn đọc lần đầu tiên.
+Kề bên này liền có cái không tệ trung học, bọn hắn mua phòng ở cũng đúng lúc là học khu phòng, đến trường cũng không thành vấn đề.
+Về phần tiểu học, lái xe đoán chừng muốn hai mươi phút, cùng Tiểu Văn là phương hướng ngược nhau.
+Thế là Phu Thê hai người thương lượng.
+Buổi sáng Lâm Gia Tuấn đưa tiểu nhi tử lên tiểu học, Tiểu Văn liền để chính hắn đi học.
+Cuối tháng tám, Lâm Phong cho bọn nhỏ báo danh, bọn hắn bên trên năm thứ ba.
+Lâm Gia Tuấn bên này cũng chạy hài tử đi học sự tình, bởi vì là học sinh chuyển trường, hộ khẩu còn không có dời tới, có chút phiền phức.
+Giày vò một phen về sau, rốt cục đi học.
+Đến trường trước, Lâm Gia Tuấn tới Lâm Phong nhà đi làm khách, mang không ít lễ vật.
+Về sau, Lâm Gia Tuấn ngay ở chỗ này an cư lạc nghiệp.
+Tiểu Văn muốn lên sơ trung, lúc này hài tử có chút ít phản nghịch, không thế nào thích nói chuyện.
+Lâm Phong cùng Trương Vũ Hi cũng không để ý, nhiệt tình chào hỏi bọn hắn.
+Chờ Tiểu Văn ăn xong, chính mình ngồi một bên chơi điện thoại đi.
+Cũng là bọn hắn tiểu nhi tử Tiểu Thành, vây quanh ở Tứ Bảo nhóm đằng sau đảo quanh lưỡi.
+Tứ Bảo nhóm thích nhất tiểu đệ đệ tiểu muội muội, mang theo Tiểu Thành chơi đùa cỗ, chơi game.
+Tiểu Văn một bộ đối đệ đệ muội muội không thế nào để ý tới, phối hợp chơi điện thoại di động, xem bộ dáng là tại chơi game.
+Tứ Bảo cùng Đại Bảo lại gần, “ca ca, ngươi đang chơi cái gì?”
+Tiểu Văn một bên chơi game một bên không quan tâm nói, “các ngươi quá nhỏ, nói cũng không hiểu.”
+Đại Bảo cùng Tứ Bảo liền góp ở bên cạnh nhìn, chỉ chốc lát Nhị Bảo cũng vây quanh.
+Lâm Gia Tuấn khẽ quát một tiếng, “đừng đùa, đệ đệ ngươi muội muội đều còn nhỏ!”
+Tiểu Văn cất giọng nói, “lập tức ván này liền kết thúc!”
+Lâm Gia Tuấn quay đầu nhả rãnh đại nhi tử.
+Nói lên trung học liền các loại không nghe lời, đã bắt đầu học được cùng chính mình đối nghịch.
+Lâm Phong cười nói, “bình thường, nam hài tử đi, chúng ta lên trung học vậy sẽ, không phải cũng cùng Tiểu Văn không sai biệt lắm?”
+Một câu, đem Lâm Gia Tuấn chắn đến không phản đối.
+Lúc trước hai người gia đình điều kiện là tốt nhất, bình thường không ít chơi.
+Trốn học đánh nhau, cùng phụ mẫu đối nghịch sự tình làm không ít.
+Nhất là Lâm Phong, còn bị người mở miệng một tiếng Phong ca kêu, thủ hạ còn có không ít huynh đệ đâu.
+Thẳng đến nhà bên trong phá sản, Lâm Phong mới nghiêm chỉnh lại.
+Hiện tại, riêng phần mình thành gia lập nghiệp, tính cách cũng đều thành thục ổn trọng.
+Lâm Phong khuyên hắn, “hài tử lúc này, chậm rãi dẫn đạo, chúng ta thân làm người từng trải, phải học được lý giải.”
+Lâm Gia Tuấn đập đi miệng, ngoài miệng không nói chuyện, ý là tán đồng.
+Tiểu Văn quả nhiên chơi một ván liền không chơi, cùng Đại Bảo cùng Tứ Bảo nói chuyện phiếm.
+Lâm Gia Tuấn nhìn nhi tử rất giữ uy tín, khóe miệng không thể nín được cười cười.
+Đừng nhìn Tiểu Văn so Tứ Bảo bọn hắn đại, niên cấp cao, nhưng là thấy biết xa kém xa Tứ Bảo nhóm.
+Bọn nhỏ cũng là thấy qua việc đời, quanh năm suốt tháng đi theo Lâm Phong chạy khắp nơi.
+Ngoại trừ học tập bên ngoài, nghiệp dư hoạt động rất nhiều, tăng thêm đều có các tài nghệ.
+Lẫn nhau cũng đều cùng một chỗ học hỏi lẫn nhau, bọn hắn kiến thức cùng thành thục, viễn siêu người đồng lứa.
+Ngay tại năm nay nghỉ hè, Lâm Phong mang theo bọn nhỏ lại đi Đông Hải Đạo.
+Bọn hắn học xong trượt băng, học xong trượt tuyết.
+An Lam cũng đi theo nhẹ nhàng vui vẻ trượt một lần!
+Trừ cái đó ra, bọn hắn đi mỹ thuật giương, đi nhà bảo tàng chờ một chút.
+Tự mình kinh nghiệm đi học tập, so trên sách học học nhanh hơn.

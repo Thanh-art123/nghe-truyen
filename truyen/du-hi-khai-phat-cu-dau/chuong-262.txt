@@ -1,0 +1,71 @@
+Chương 263: Đệ 1 nhân xưng bắn
+
+Chương 263; Đệ 1 nhân xưng bắn Tiểu Thuyết; Du Hí Khai Phát Cự Đầu Tác Giả; Yên Vũ Liêu Tiễu
+
+ Carmack cũng là không nghĩ tới Jester cho mình khai phá Đoàn Đội giả thiết chính là như vậy một loại khai phá hình thức, với hắn hiểu rõ qua còn lại công ty game dứt khoát không giống.
+
+ Bất quá hắn sau đó phải nói trọng điểm cũng không ở nơi này, vì lẽ đó hắn ở thoáng thành ý một thoáng áy náy sau khi, nói tiếp; "Thế nhưng ta đang suy nghĩ vài ngày sau, cảm thấy ở chế tác game 3d thời điểm, nhất định phải ở khai phá trước liền muốn có một cái Thành Hình động cơ, mà không phải ở chế tác trong quá trình lại đi chế tác động cơ, mà ta đang suy nghĩ làm sao hoàn thành 3d động cơ cơ bản nhất năng lực, chính là 3d đồ họa trôi chảy vận hành thời điểm, ta lúc đó ngay khi muốn nếu như Truyền Thống phương pháp không cách nào hoàn thành là bởi vì phải họa vật mặt ngoài thân thể quá nhiều, như vậy ta có thể hay không đổi một cái Tư Duy, liền là không phải có thể để Máy Vi Tính mỗi lần thiếu họa chút mặt ngoài, lại như cho con ngựa mang theo cái trùm mắt, thí dụ như, ở vẽ đi ra thì, tỉnh lược đi sàn nhà cùng trần nhà, chỉ họa ra hai bên vách tường, sử dụng Thấu Thị cách, chúng nó chính là hai cái đơn giản hình thang."
+
+ Nói tới chỗ này, Carmack ánh mắt cũng sáng lên.
+
+ Mà Jester con mắt cũng là sáng ngời, sau đó rồi lại ảm đi, hắn biết Carmack ý nghĩ này tốt vô cùng, trước hắn cũng nghe thuộc hạ của hắn đang suy nghĩ làm sao ở phía trên hoàn thành trôi chảy nhanh nhịp điệu 3d hình vẽ thời điểm như vậy đưa ra qua, bất quá muốn làm như thế cần biên tập trình độ khó thực sự là quá to lớn, kết quả cuối cùng cũng là sống chết mặc bay.
+
+ "Ngươi giải quyết?" Jester có chút không dám tin tưởng như thế hỏi một câu.
+
+ Mà Carmack nhưng chỉ là cười cợt, sử dụng rất bình thản ngữ khí nói rằng; "Chỉ có thể nói nghĩ đến phương pháp, thế nhưng nói giải quyết, chỉ là hoàn thành một nửa, bất quá ta có thể xác định chính là, căn cứ ta cái này tư tưởng, tuyệt đối có thể hoàn thành ở trên bình đài, trôi chảy vận hành 3d hình vẽ."
+
+ Nghe được Carmack vừa nói như thế, Jester trong nháy mắt lộ ra sắc mặt vui mừng. Tin tức này đối với hắn mà nói cũng là phi thường bất ngờ, hắn biết Carmack tài hoa, hắn là hắn vẫn là không thể tin được, một cái mười tám tuổi vẫn chưa tới, chỉ có thể nói là một người thiếu niên người, dĩ nhiên hoàn thành vô số thủ tục Kỹ Sư chăm chú suy nghĩ đều không thể giải quyết vấn đề.
+
+ "Ngươi là một cái nghĩ đến?" Jester trong giọng nói đầy rẫy căn bản là không cách nào che giấu kinh dị.
+
+ Carmack gật gật đầu; "Đúng, chính ta."
+
+ Jester do dự một chút, thế nhưng hắn vẫn là có chút không yên lòng mở miệng dò hỏi; "Có thể nói hay không một thoáng ngươi là làm thế nào đây?" Phải biết, hiện tại Carmack vẫn không có gia nhập Mars Entertainment, mà Jester liền hỏi như vậy ra cái vấn đề này. Hiển nhiên là không thế nào thích hợp, bất quá Jester là một người game Thiết Kế Sư tới nói, thực sự là quá muốn biết, Carmack đến cùng là làm sao giải quyết cái vấn đề khó khăn này.
+
+ Mà Jester nghe được Jester trưng cầu ý kiến sau khi ngược lại không để ý lắm, thần sắc hắn cũng không có thay đổi một thoáng, trực tiếp nói; "Ta đi ngang qua mấy cái cuối tuần nghiên cứu bên dưới, tự mở ra một con đường sử dụng một loại chính ta Phát Minh, đồng thời gọi là "Xạ Tuyến Truy Tung" phép tính, chính là ở loại bỏ đi Người chơi Thị Giác nước ngoài vật thể sau. Như vậy CPU tính toán phụ tải đều sẽ phi thường thấp kém, mà game tốc độ được tăng cao cực nhiều, vào lúc này, cũng chỉ còn sót lại cái cuối cùng Khiêu Chiến chính là làm sao khắp nơi 3D trong thế giới gia nhập Nhân Vật."
+
+ Jester nghe được Carmack giải thích lên. Hắn cũng nghe được rất chăm chú, vừa nghe, không khỏi vừa vì là Jester cảm thán, hơn nữa hắn nghe được Jester nói loại này Xạ Tuyến Truy Tung phép tính thời điểm. Càng là lòng ngứa ngáy khó nhịn, hận không thể lập tức muốn Carmack cho hắn cẩn thận mà giải thích một chút, đến cùng cái này Xạ Tuyến Truy Tung phép tính ngược lại là làm sao tiến hành.
+
+ Bất quá khi Carmack nói tới làm sao ở 3d trong thế giới gia nhập Nhân Vật này một cái chỗ khó thời điểm. Càng là cẩn thận tưởng thật rồi lên.
+
+ Phải biết, một cái hoàn chỉnh Tam Duy Thế Giới, không chỉ kiến trúc cùng vật thể là cần 3d Mô Hình, Nhân Vật cũng là cần 3d Mô Hình, mặc dù là ở mười mấy năm sau khi, Jester đều biết rất nhiều tự xưng là 3d Quốc Sản game 3d, rất nhiều kiến trúc đều dựa vào 2d thiếp đồ hoàn thành.
+
+ "Biện pháp giải quyết là đơn giản vẽ ra biểu hiện những nhân vật này hình vẽ cùng động họa, kỳ thực Gared rất ở Weizhen chế tác cái kia kiểu ( Wing Commander ) cũng đã có thể căn cứ Người chơi cùng mục tiêu trong lúc đó khoảng cách xa gần đến động thái súc thả hình vẽ to nhỏ, về điểm này mặc dù có chút độ khó, nhưng đối với ta mà nói cũng không tính là gì quá khó vấn đề, ta ở tổng hợp cắt giảm hình đa giác, Xạ Tuyến Truy Tung, động thái súc thả những này kỹ thuật sau, cũng đã đã có thể làm ra một cái hoàn chỉnh trôi chảy Tam Duy Thế Giới."
+
+ Carmack cười nói xong, chờ đợi Jester trưng cầu ý kiến.
+
+ Mà đang nghe xong Jester giải thích sau khi, Jester ngược lại có chút khó có thể lựa chọn lên, hắn đã từ vừa nãy Carmack nói những này bên trong, biết rồi trước mắt hắn cái này mang một bộ con mắt, xem ra ngại ngùng, thế nhưng cực kỳ Tự Phụ người trẻ tuổi với hắn trí nhớ ở trong cái kia Lập Trình Viên đó vương giống nhau như đúc, phải biết, chính là một người như vậy, dựa vào sức mạnh của một người, liền hoàn thành toàn bộ động cơ chế tác, năng lực như vậy, Jester quả thực chính là chưa từng nghe thấy.
+
+ Thế nhưng, chính thức bởi vì này, hắn nhưng có chút khó có thể cho Carmack một cái chuẩn xác có thể làm cho hắn Hoàn Mỹ phát huy ra tài hoa cương vị.
+
+ Carmack là một cái Vô Câu Vô Thúc người, mà Mars Entertainment dù sao cũng là một mặt chính thức công ty, cứ việc Jester cho trong công ty công nhân chính sách phi thường thả lỏng, nhưng dù sao vẫn có quy tắc, sau đó Carmack bị người giựt giây Từ Chức đi mở công ty, cũng là bởi vì hắn cảm thấy ở trong công ty công tác cũng không Tự Do, kỳ thực lúc đó ( phần mềm ) tạp chí xã đã cho Carmack rất cao độ tự do.
+
+ Thậm chí Carmack đang hoàn thành Quyển Trục trơn nhẵn cuốn lấy biên tập trình sau khi, bị ông chủ của hắn nhìn thấy, ông chủ của hắn lập tức thành ý hắn hẳn là đem hắn cái này sáng tạo tính phần mềm đăng kí độc quyền, sau đó Carmack lập tức nộ văng ông chủ của hắn một trận, mà ông chủ của hắn cũng chỉ có thể mặt mày xám xịt rời đi, bởi vì ông chủ của hắn, biết, Carmack đến cùng lợi hại bao nhiêu.
+
+ Chính là ở loại này tức giận mắng ông chủ đều không có bất kỳ xử phạt nào độ tự do dỡ xuống, Carmack đều ở cuối cùng Từ Chức, có thể thấy được, bản tính của hắn chính là một cái không thích thu được ràng buộc người.
+
+ Mặc dù mình có thể dựa vào năm đó ở Carmack vẫn là Tiểu Hài Tử thời điểm, ở trong lòng của hắn lưu lại ấn tượng, để hắn ở công ty của chính mình công tác, thế nhưng này cũng không phải kế hoạch lâu dài, suy nghĩ hồi lâu Jester mới quyết định, cùng với như vậy, còn không bằng để hắn trực tiếp thành lập một cái hắn phòng làm việc của mình, bất quá chính mình như thế làm cũng có thể ở trong công ty rước lấy chê trách, dù sao, Carmack một cái mới mười bảy tuổi hài tử, không có vì là công ty làm ra dù cho một chút xíu Cống Hiến, liền có thể thành lập phòng làm việc của mình, chúng ta những này vì là công ty lập xuống qua vô số công lao, tại sao không thể?
+
+ Tự mình biết John. Carmack là trên thế giới tốt nhất game Lập Trình Viên, là một người liền có thể chế ra không người có thể so sánh 3d động cơ Khoáng Thế Kỳ Tài, thế nhưng người khác không biết a.
+
+ Vì lẽ đó, Jester ở luôn mãi châm chước sau khi, mở miệng trưng cầu ý kiến; "Nếu như ta an bài cho ngươi nhân thủ, khiến người ta cùng ngươi làm việc với nhau.."
+
+ Bất quá còn không chờ Jester đem câu nói này nói xong, Carmack liền đơn giản trực tiếp nói rằng; "Ta không cần Trợ Thủ, nếu như Trợ Thủ trình độ không đủ, khả năng còn có thể liên lụy ta tiến độ, chính ta hoàn thành trước ta ý tưởng, khoảng chừng cần bốn phía, dài nhất sẽ không vượt quá sáu tuần, là có thể hoàn thành một cái ngôi thứ nhất Thị Giác 3d động cơ."
+
+ Carmack câu nói này nói tới như chặt đinh chém sắt, căn bản là không cho Jester cãi lại.
+
+ Bất quá Jester vẫn là muốn ở thử một chút, hắn tiếp tục tận tình khuyên nhủ nói rằng; "Công ty chúng ta bên trong có mấy cái Thủ Tịch Lập Trình Viên trình độ phi thường cao, nói không chắc có thể đạt đến ngươi muốn trình độ đây?"
+
+ Lần này Carmack nghe được Jester sau khi, thoáng do dự một chút, mới cố hết sức nói; "Vậy cũng tốt, bất quá cần ta tự mình phỏng vấn, nếu như đạt đến yêu cầu của ta, mới có thể theo ta làm việc với nhau." Nghe được Carmack thỏa hiệp, Jester cũng coi như là thở phào nhẹ nhõm, kỳ thực ở hắn trong trí nhớ Carmack mặc dù đối với chính mình kỹ thuật cực kỳ Tự Phụ cùng kiêu ngạo, nhưng cũng không phải một cái không tốt giao du người, hắn id, cũng là vô số game giới Nhân Sĩ, tha thiết ước mơ gia nhập liên minh.
+
+ Jester cười cợt, hắn nói rằng.
+
+ "Ngươi vừa nãy liên quan với 3d động cơ dòng suy nghĩ đúng là đánh động ta, ta cũng đối với sử dụng ngươi chế tác được này kiểu động cơ chế tác một kiểu trước nay chưa từng có game rất có hứng thú, nếu ngươi nói hiện nay cơ năng chỉ có thể chế tác ngôi thứ nhất 3d động cơ, như vậy ta liền dự định chế tác một kiểu ngôi thứ nhất bắn game, ngươi thấy thế nào?" Jester sau khi nói xong, cẩn thận nhìn Carmack, hy vọng có thể từ trên mặt của đối phương nhìn ra chút gì, bất quá, hiển nhiên, Carmack để hắn thất vọng rồi.
+
+ Carmack chỉ là không đáng kể cười cợt, sau đó hắn sử dụng thật bất ngờ ánh mắt nhìn Jester, nói rằng; "Kỳ thực ta ở chế tác động cơ thời điểm, liền đang nghĩ, như vậy một kiểu động cơ có thể đi chế làm cái gì dạng game, cuối cùng ta thu được kết luận, chính là chế tác một kiểu hoàn toàn mới loại hình, thuận theo Người chơi đến khống chế, ngôi thứ nhất game, bất quá bắn game ý nghĩ ta ngược lại thật ra không có suy nghĩ nhiều."
+
+ Jester biết, Carmack ngoại trừ là một vị xuất sắc Lập Trình Viên ở ngoài, còn là một vị không sai game Thiết Kế Sư, vì lẽ đó hắn liền chủ động trưng cầu ý kiến, hắn đối với loại này chưa từng có ở trên thị trường từng xuất hiện, ngôi thứ nhất game, có cái gì tốt kiến nghị, đương nhiên, quen thuộc Hậu Thế game Jester dĩ nhiên đối với ngôi thứ nhất loại game, đặc biệt là bắn game lại vì giải bất quá, có thể nói, hắn đối với loại này game hiểu rõ, là cái thời đại này những người khác, căn bản là không cách nào với tới.
+
+ Carmack cũng rất muốn cùng Jester vị này hắn kính nể nhất game Thiết Kế Sư đàm luận một thoáng hắn đối với thiết kế một trò chơi tư tưởng, tuy rằng trước hắn cũng chỉ làm qua mấy trò chơi, nhưng đại thể đều là một ít ở trong tạp chí đăng số hiệu, đều là một ít trò chơi nhỏ, mà hiện tại có thể ở trên thế giới xuất sắc nhất game thiết kế trước mặt đàm luận chính hắn game, loại này vinh hạnh, đối với tự chi tiền Carmack tới nói, cũng là thụ sủng nhược kinh. (chưa xong còn tiếp. . ) ()
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

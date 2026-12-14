@@ -1,0 +1,81 @@
+Chương 262: Carmack 3D động cơ tư tưởng
+
+Chương 262; Carmack 3D động cơ tư tưởng Tiểu Thuyết; Du Hí Khai Phát Cự Đầu Tác Giả; Yên Vũ Liêu Tiễu
+
+ "John. Carmack."
+
+ Jester cúp điện thoại, hắn để này một vị tuổi trẻ thí sinh đến phòng làm việc của hắn thời điểm, hắn cũng ở lặp lại vừa hắn vừa nãy ở trong điện thoại nghe được danh tự này.
+
+ Sau đó, hắn tâm tư không khỏi bay đến mấy năm trước, hắn ở Los Angeles cái kia Arcade phòng bên trong gặp mặt cái kia mười mấy tuổi Tiểu Hài Tử tình cảnh.
+
+ Lúc đó hắn từ chối cái kia gọi là Carmack Tiểu Hài Tử nói muốn đến hắn cái kia vẫn không có chính thức thành lập công ty công tác yêu cầu, bất quá Jester vẫn là nói cho hắn, nếu như ngươi thật sự muốn trở thành một tên game Thiết Kế Sư, ngay khi sau khi trưởng thành tìm đến ta.
+
+ Jester là biết John. Carmack ở game trong lịch sử địa vị siêu phàm, trên thế giới xuất sắc nhất Lập Trình Viên, vì lẽ đó, ở đưa Carmack sau khi về nhà, cũng tìm đối phương chế tác mấy lần trò chơi nhỏ, không qua đi đến theo sự tình tăng nhanh, chuyện này liền từ từ lãng quên, thậm chí hắn đều sắp quên trên thế giới còn có như thế số một người tồn tại, không nghĩ tới, đối phương thật sự tìm tới cửa.
+
+ Khi (làm) John. Carmack đi tới Jester văn phòng thời điểm, Jester chủ động đứng lên, nghênh tiếp.
+
+ Mang theo một cặp kính mắt, vẻ mặt còn hơi hơi ngại ngùng Carmack nhìn Jester, hắn ngược lại không một chút nào xa lạ, chủ động hướng về Jester chào hỏi; "Này, ta nói ta nhất định sẽ đến.
+
+ "
+
+ Jester không tỏ rõ ý kiến cười cợt, hắn đưa tay để Carmack ngồi xuống, mang theo một tia chuyện cười ngữ khí hỏi; "Lúc đó ta đã nói với ngươi, ngươi chỉ có đạt đến ta mướn người tiêu chuẩn, ta mới sẽ mướn người ngươi, ngươi cảm thấy ngươi hiện tại có năng lực này sao?"
+
+ Carmack nghe xong xem thường cười cợt, chính hắn cầm lấy một cái cái chén đến nước uống cơ hội bên cạnh rót một chén nước, khả năng trước có chút khát, uống hết mấy ngụm nước thắm giọng Yết Hầu sau khi mới bĩu môi một cái nói; "Năm đó ta đã nói, ta lúc mười hai tuổi trình độ nếu so với ngươi muốn cao, ta không biết ngươi mấy năm gần đây có hay không tự mình tham dự biên tập trình công tác, bất quá ta giải mã qua các ngươi game, so với ở chế tác ( United States Khối lập phương ) thời điểm mạnh rất nhiều. Nhưng cũng là chỉ đến thế mà thôi."
+
+ "Ha ha."
+
+ Jester cười cười, hắn trầm ngâm một chút, nói rằng; "Mạnh miệng nhưng là người người sẽ nói, nhưng nói là một chuyện, có thể hay không làm chính là một chuyện khác."
+
+ Không nghĩ tới Carmack chỉ là không đáng kể nhún nhún vai, nói khoác không biết ngượng nói; "Bất luận vấn đề gì, chỉ cần là công ty của ngươi bên trong có người có thể giải quyết, ta đều có thể giải quyết, nếu như ta không làm được, ta.."
+
+ Thế nhưng nói xong lời cuối cùng thời điểm. Carmack đột nhiên phát hiện mình không có cái gì tốt nói, cũng không thể nói mình không làm được lập tức vỗ mông rời đi chứ?
+
+ "Kỳ thực chúng ta nơi này đối với tuyển mộ không có cửa gì cột yêu cầu, không giống như là công ty của hắn, nhất định phải là danh giáo Tốt Nghiệp, chỉ nếu là có bản lãnh thật sự, Bằng Cấp ở trong mắt ta đều không quan trọng, dù sao, chính ta cũng không phải cái gì Đại Học Sinh, chỉ là một cái đuổi học sinh mà thôi. Ta vừa nhìn một chút ngươi tư liệu, tựa hồ là vừa tốt nghiệp trung học?"
+
+ Jester nói như vậy, gặp mặt Carmack sau khi gật đầu hắn tiếp tục nói; "Ngươi trình độ ta kỳ thực lúc trước hợp tác với ngươi chế tác cái kia mấy kiểu trò chơi nhỏ thời điểm liền hiểu một, hai, coi như là khi đó ngươi trình độ. Đều đầy đủ đến sao Entertainment công tác, bất quá nói thật, nếu như ngươi đồng ý vừa tiến đến liền từ tầng thấp nhất Lập Trình Viên bắt đầu làm, ta là không có ý kiến. Ngươi trực tiếp cũng có thể đi hr nơi nào điền vào chức thủ tục, bất quá ta có thể đơn độc cho ngươi một cơ hội, nếu như ngươi có cái gì Hạng Mục có thể đánh động ta. Ta thậm chí có thể cho một mình ngươi không sai vị trí, nói thí dụ như, làm ta Phó Thủ, đến hoàn chỉnh một kiểu làm người thán phục game."
+
+ Carmack nghe được Jester sau khi, mím mím môi, hiển nhiên là đang suy tư cái gì.
+
+ Qua có ba, năm giây loại sau khi, hắn mới mở miệng nói rằng; "Ta xác thực lúc trước có một cái ý nghĩ, bất quá còn chưa kịp nghiên cứu triệt để, là chính ta đơn độc cho một ít phần mềm viết game thủ tục số hiệu thời điểm có, ta vốn là là muốn đang nghiên cứu làm sao ở trong máy vi tính mới có thể hoàn thành Quyển Trục di động, bất quá ở ta vẫn không có chính thức công bố sau khi liền phát hiện các ngươi đã làm việc, ta lúc đó ta căn cứ các ngươi ( Balotelli Dị Giới Đại Mạo Hiểm ) chế tác Đệ Nhất Quan, vốn là đều chuẩn bị cho ngươi ký đến, cho ngươi một niềm vui bất ngờ, không nghĩ tới vẫn là chậm một bước, sau đó ta ngay khi muốn có thể hay không càng thêm tiến một bước, ở trong máy vi tính hoàn thành bản đồ ba chiều như hiệu quả đây?"
+
+ Jester nghe được Carmack nói như vậy sau khi, trên mặt lập tức lộ ra vẻ giật mình.
+
+ Hắn biết, ở trí nhớ của hắn ở trong, trước hết ở trong máy vi tính hoàn thành 3d mô phỏng chính là Carmack bản thân, hơn nữa còn là ở máy tính cơ năng rất yếu thời điểm, bất quá hắn nhớ lúc đó là Carmack bởi vì cho người khác công tác mà cảm thấy đần độn vô vị, ở John. Romero giựt giây dỡ xuống, hắn mới cùng đối phương thành lập id phần mềm, sau đó triển khai bọn họ truyền kỳ lữ trình.
+
+ Bất quá đó là khoảng chừng ở 90 đầu năm, hiện tại mới tám tám năm, trong lúc đó kém hai năm, tuy rằng chủ lưu trong máy vi tính, cơ năng cách biệt không có mấy, thế nhưng ở hiện tại liền muốn nghiên cứu ra làm sao mới có thể ở trong máy vi tính tiến hành 3D thành như, này đã với hắn biết đến Lịch Sử rất không tương xứng.
+
+ Bất quá nghĩ đến nơi này thời điểm, Jester đột nhiên nhớ tới cùng Carmack thành lập id một cái khác John, hắn không biết hai người này John có phải là cùng trong lịch sử như vậy có ngộ đến cùng một chỗ, từ hắn mấy năm qua trải qua đến xem, Lịch Sử Quán Tính vẫn là rất lớn, nếu như không phải là mình chủ động đi ảnh hưởng, như vậy nó còn có thể dọc theo Quán Tính Quỹ Đạo chậm rãi về phía trước, mãi đến tận chịu đến những phương hướng khác trên ảnh hưởng.
+
+ Mà Jester ở Mỹ Quốc bốn năm, đã đối với quốc gia này mọi phương diện sản sinh Mạc Đại ảnh hưởng, vì lẽ đó, rất có thể, tương lai Lịch Sử, đều sẽ với hắn biết rõ thế giới kia, không có có mảy may tương tự chỗ.
+
+ "Ngươi ý nghĩ này, ta cũng nghe một người khác nói về, bất quá hắn cũng không có đánh động ta.." Jester mở miệng, sau đó trên mặt lộ ra vẻ trầm tư, tựa hồ là đang suy tư hắn nói người này là ai, sau đó hắn mới nói nói, "Há, ta nhớ lại đến rồi, người kia cùng ngươi không chênh lệch nhiều, gọi là John. Romero, không biết ngươi có chưa từng nghe nói."
+
+ Nghe được Jester trong miệng nói ra danh tự này, đặc biệt là nghe được cái này John. Romero sau khi, Carmack trên mặt lộ ra vẻ mặt nghi hoặc, hiển nhiên, hắn là chưa từng nghe qua danh tự này.
+
+ Gặp mặt Carmack này tấm vẻ mặt sau khi, Jester cũng biết hắn muốn biết kết quả, vì lẽ đó hắn gật gật đầu, ra hiệu Carmack tiếp tục nói, liên quan với hắn nói, thế nào mới có thể ở máy tính buổi tối bản đồ ba chiều như hiệu quả.
+
+ "Ừm." Carmack gật gật đầu, tiếp tục nói; "Kỳ thực ở Arcade trên liền có rất nhiều xưởng thương nghiệp bất kể là các ngươi vẫn là Nhật Bản một ít, đều lợi dụng một ít đặc biệt kiến mô mới chỉ làm qua giả 3d game, nhưng này đều không phải chân chính về mặt ý nghĩa 3d, chỉ có thể nói chỉ có một nửa mới là 3d, ta lúc đó nghĩ tới, chính là có thể hay không đầu tiên ở trong máy vi tính trước tiên hoàn thành loại này với Ngụy Trang 3d, bởi vì đây chính là một loại tiến bộ."
+
+ "Bất quá, ta phát hiện, sử dụng Truyền Thống phương pháp, ta vô dụng." Nói Carmack nở nụ cười, sau đó lắc lắc đầu, "Ta ở sử dụng Truyền Thống phương pháp không thể thực hiện được sau khi, ta liền lập tức thay đổi một loại mới dòng suy nghĩ, lúc đó ta là muốn như vậy, Lão Phương cách không được là bởi vì cơ năng vấn đề, phải biết 3d đồ họa muốn so với 2d hình vẽ nhiều phức tạp, một bộ đồng dạng hình ảnh, bọn họ cần trong nháy mắt miêu tả hình ảnh muốn so với ở hai duy thời điểm không biết phức tạp nhiều thiếu lần, ta lúc đó lật tung rồi hết thảy tạp chí cùng Tập San, vẫn không có tìm tới tốt biện pháp giải quyết."
+
+ Jester tuy nhưng đã thời gian rất lâu không có tham dự cụ thể Trình Tự Hóa công tác, thế nhưng không có nghĩa là hắn đối với trước mặt chủ lưu máy móc cơ năng không có một cách đại khái hiểu rõ, căn cơ hắn biết, chí ít là hắn công ty của chính mình Đoàn Đội, còn không ai có thể ở bên dưới bình đài hoàn thành 3d chế tác, bất quá ngược lại ở Đại Hình Arcade mặt trên, giả 3d làm được ngược lại không tệ.
+
+ Bất quá Đại Hình Arcade cơ năng có thể muốn so với hiện tại chủ lưu máy tính mạnh hơn nhiều.
+
+ Vì lẽ đó, hắn nghe được Carmack nói đến hắn ở làm sao ở trong máy vi tính làm sao mới có thể làm đến 3d hình vẽ trôi chảy vận hành thời điểm, hắn cũng là tràn ngập hứng thú, bởi vì hắn biết, trò chơi điện tử trong lịch sử 3d biến cách, chính là từ game trên bắt đầu.
+
+ Mà Carmack hiển nhiên sau khi nói đến đây, trên mặt của hắn lộ ra một tia thần sắc kiêu ngạo, hiển nhiên là một người kỹ thuật phi thường xuất sắc Lập Trình Viên, hắn đối với nghiên cứu của hắn là phi thường có tự tin.
+
+ "Ngài là biết đến, làm một trò chơi đầu tiên muốn xác định động cơ, trước game đều khá là đơn giản, động cơ đều là ở game từ Văn Hóa cùng Sách Lược hướng về chính thức Trình Tự Hóa trong quá trình thuận tiện hoàn thành, nói cách khác, trước chế tác những kia game, căn cơ ta hiểu rõ, trên căn bản là sẽ không đang hoàn thành trước, chuyên môn vì thế thiết kế một cái chuyên dụng động cơ thủ tục.."
+
+ Carmack vừa chậm rãi mà nói tới nơi này, liền bị Jester lên tiếng ngắt lời.
+
+ "John, ngươi nói sẽ không ở trước đó căn cứ game yêu cầu trước tiên chế tác động cơ lời giải thích ở chúng ta Mars Entertainment là không tồn tại, ở chúng ta nơi này, đều là đầu tiên muốn Sách Lược nâng lên ra bản thân cần công năng, sau đó thủ tục liền phải căn cứ Sách Lược yêu cầu trước tiên hoàn thành động cơ, chỉ có trò chơi này động cơ sau khi hoàn thành, chúng ta chân chính về mặt ý nghĩa game khai phá mới sẽ căn cứ động cơ bắt đầu, mà chúng ta thủ tục cũng là phi thường xuất sắc, chúng ta Sách Lược đưa ra yêu cầu, bọn họ đều có thể rất xuất sắc hoàn thành."
+
+ Jester nói đối với Carmack giải thích, hắn vẫn là dựa theo loại này Hậu Thế khai phá game tiêu chuẩn đến để hắn khai phá Đoàn Đội khai phá, Sách Lược đưa ra tư tưởng, thủ tục hoàn thành động cơ, ở động cơ sau khi hoàn thành, mới sẽ chính thức căn cứ động cơ có công năng, đến làm hết sức đào móc ra này kiểu động cơ Tiềm Năng, hơn nữa ở khai phá một kiểu động cơ thời điểm, được một ít kỹ thuật, còn có thể gia nhập vào công ty kỹ thuật Kho dự trữ ở trong.
+
+ Bao quát ở Nhật Bản khai phá tổ ở gặp phải kỹ thuật thời điểm khó khăn, cũng có thể xem thêm kỹ thuật Kho dự trữ bên trong kỹ thuật tiến hành giải quyết, nếu như này đều giải quyết không được, thậm chí còn có thể xin Tổng Bộ kỹ thuật hiệp trợ.
+
+ Vì lẽ đó, Mars Entertainment khai phá năng lực, mới sẽ ở hết thảy game khai phá trong công ty, Hạc Lập Kê Quần. (chưa xong còn tiếp. . ) ()
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

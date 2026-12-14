@@ -1,0 +1,69 @@
+Chương 968. Đầu tư bỏ vốn
+
+Chương 968; Đầu tư bỏ vốn
+AB cỗ hình thức.
+Sắp cổ phiếu chia làm A, B hai cái hệ liệt, đối ngoại bộ phận người đầu tư phát hành A hệ liệt phổ thông cỗ có 1 phiếu quyền bỏ phiếu, mà tầng quản lý nắm giữ B hệ liệt, mỗi cỗ thì có N phiếu (bình thường vì 10 phiếu) quyền bỏ phiếu.
+Thiên Độ đúng trong nước thủ nhà sử dụng AB cỗ chế độ đưa ra thị trường công ty, người sáng lập cổ phần vì B loại cổ phiếu, quyền bỏ phiếu vì mỗi 1 cỗ vì 10 phiếu, Lý Hoành mặc dù chỉ có được 15. 9% cổ quyền, lại có được 53.5% quyền bỏ phiếu, vững vàng nắm giữ Thiên Độ Công Ti quyền khống chế.
+Nếu như áp dụng AB cổ phần hình thức, Vương Chấn Vũ, Kiều Kiến Phi, Triệu Á Lệ ba vị người sáng lập, dù là chỉ có được mười phần trăm cổ phần, cũng có thể một mực khống chế lại công ty, mà Chu Cường dù là có được chín mươi phần trăm A loại cổ phần, tại quyền bỏ phiếu phương diện, vẫn là không sánh bằng ba người.
+Nhìn thấy Chu Cường nhíu mày không nói.
+Phương Văn Tú mở miệng nói; "Vương đổng, điều kiện này có chút hà khắc, công ty của chúng ta rất khó tiếp nhận."
+"Cái này có cái gì hà khắc, quý công ty lấy tiền đầu tư, chúng ta phụ trách quản lý, có tiền mọi người cùng nhau kiếm, AB cỗ hình thức cũng sẽ không ảnh hưởng chia hoa hồng." Triệu Lệ Á nói.
+"Vậy ta xin hỏi, quý công ty có thành thục sản phẩm sao?" Phương Văn Tú nói.
+"Phương trợ lý, ta vừa rồi đã nói qua, sản phẩm còn tại khảo thí giai đoạn, kỹ thuật phương diện không có vấn đề." Triệu Lệ Á nói.
+"Chỉ cần sản phẩm còn không có kiểm trắc hoàn thành, phương diện này ai cũng không dám cam đoan." Phương Văn Tú nghiêm mặt nói
+"Quý công ty muốn tiến quân Phi Châu thị trường, đây là một cái hoàn toàn mới lĩnh vực, lại không bỏ ra nổi thành thục sản phẩm, đầu tư phong hiểm là rất cao, công ty của chúng ta lúc này tiến đến, không phải ngồi mát ăn bát vàng, dệt hoa trên gấm, mà là làm xong cùng một chỗ gánh chịu nguy hiểm chuẩn bị."
+"Ba người chúng ta mới là Ma Âm công ty người sáng lập, công ty muốn lớn mạnh, khẳng định phải pha loãng cổ phần, một khi chúng ta không cách nào chưởng khống công ty, rất có thể bị nhà tư sản đoạt quyền, sẽ cho công ty quản lý tạo thành hỗn loạn, ảnh hưởng đến công ty lợi ích, đối với ngài cũng là không có chỗ tốt." Triệu Lệ Á nói.
+"Điểm này các ngươi không cần lo lắng, ta tận lực không can thiệp công ty quản lý." Chu Cường nói.
+Vương Chấn Vũ cùng Triệu Lệ Á liếc nhau, đều có chút trầm mặc.
+"Chu Đổng, trước đó cũng có mấy nhà công ty, muốn đầu tư chúng ta Ma Âm địa sản, sở dĩ không có đàm thành, cũng là bởi vì điểm này." Vương Chấn Vũ lộ ra một vòng cười khổ.
+"Nghe nói quý công ty trước kia gọi Quất Tử công ty, vừa mới đổi tên không lâu." Chu Cường nói.
+"Đúng vậy, cũng là bởi vì muốn tiến quân Phi Châu thị trường, cho nên mới sẽ đổi tên." Vương Chấn Vũ nói.
+"Đã đổi tên, liền là một nhà mới công ty, ta lần này đầu tư cũng là bốc lên rất nhiều nguy hiểm, không bằng đem ta cũng gia nhập người sáng lập hàng ngũ, một vòng này đầu tư, ta giống như các ngươi nắm giữ B loại nguyên thủy cổ phần." Chu Cường nói.
+"Chu Đổng, cái này khác nhau ở chỗ nào sao?" Vương Chấn Vũ hỏi.
+"Đương nhiên là có khác biệt, Ma Âm công ty muốn phát triển lớn mạnh, khẳng định không có khả năng chỉ có một vòng đầu tư bỏ vốn, nếu như về sau tiếp tục đầu tư, có thể thực hành AB cỗ hình thức, ta coi như lại đầu tư, cũng là lấy công ty danh nghĩa đầu tư, đến lúc đó, nắm giữ sẽ là A loại cổ phần." Chu Cường nói.
+"Ngài đề nghị này không tệ, bất quá, công ty là ba người chúng ta người, trở về còn phải lại thương lượng một chút." Vương Chấn Vũ nói.
+"Có thể." Chu Cường gật gật đầu, tiếp tục nói; "Lần này, quý công ty muốn đầu tư bỏ vốn bao nhiêu tiền?"
+"Ba ức."
+"Thị trường giá trị nhiều ít?" Chu Cường hỏi.
+"Dự đoán thị trường giá trị ba mươi ức." Vương Chấn Vũ nói.
+"Cái này thị trường giá trị, thế nhưng là không thấp nha." Chu Cường nói.
+"Năm ngoái, công ty của chúng ta chỉ là buôn bán ngạch, liền có mấy cái ức." Triệu Lệ Á nói.
+"Nhưng các ngươi cũng không có lợi nhuận, còn hao tổn không ít." Phương Văn Tú nói.
+"Công ty lập nghiệp sơ kỳ, hao tổn đúng rất bình thường, nếu quả như thật đến lợi nhuận kỳ, mà lại lợi nhuận rất cao, chúng ta cũng không có đầu tư bỏ vốn cần thiết." Triệu Lệ Á nói.
+"Trước đó, quý công ty đi nói năm tổng lượng tiêu thụ đúng mấy chục vạn đài, thế nhưng là theo ta được biết, nơi này không nhỏ trình độ, rất nhiều đều là hạ giá bán ra." Phương Văn Tú nói.
+"Phương trợ lý, ngài khả năng không hiểu rõ lắm điện thoại ngành nghề, một đời mới sản phẩm đưa ra thị trường, đời trước cần thanh lý tồn kho, hạ giá đúng rất bình thường." Vương Chấn Vũ nói.
+"Quý công ty hiện tại, còn khất nợ lấy không ít nhân viên tiền lương, cái này cũng bình thường sao?" Phương Văn Tú truy vấn.
+Triệu Lệ Á sắc mặt, biến có chút khó coi, qua loa nói; "Hệ thống ngân hàng xảy ra vấn đề, qua mấy ngày tái phát."
+Phương Văn Tú cười không nói, lưu lại một tuyến chỗ trống, không có tiếp tục ép hỏi.
+Vương Chấn Vũ lộ ra một vòng đắng chát; "Chu Đổng, ngài cảm thấy, nhiều ít thị trường giá trị phù hợp?"
+"Hai tỷ." Chu Cường nói.
+"Quá thấp." Vương Chấn Vũ lắc đầu nói.
+"Vương đổng cảm thấy nhiều ít phù hợp?"
+"2,5 tỷ."
+"Thị trường giá trị phương diện, không phải cái vấn đề lớn gì, cái này đánh giá giá trị ta có thể tiếp nhận." Chu Cường giang tay ra, nói; "Bất quá, đầu tư bỏ vốn kim ngạch, ta hi vọng có thể cải biến biến đổi."
+"Chu Đổng nghĩ đầu tư bỏ vốn nhiều ít?" Vương Chấn Vũ nói.
+"Chu Đổng nếu như cảm thấy ba trăm triệu quá nhiều, có thể thích hợp giảm xuống đầu tư bỏ vốn hạn mức?" Triệu Lệ Á nói.
+Chu Cường lắc đầu; "Không phải nhiều, mà là đầu tư bỏ vốn hạn mức quá ít, điểm ấy đầu tư, với ta mà nói không có ý gì, Bách Xuyên công ty Vương tổng, liền có thể trực tiếp quyết định."
+"Chu Đổng, vậy ngài nghĩ đầu tư nhiều ít?" Vương Chấn Vũ hỏi.
+"Một tỷ." Chu Cường nói.
+Vương Chấn Vũ sắc mặt có chút phức tạp, cùng Triệu Lệ Á trao đổi một ánh mắt; "Chu Đổng, nhiều lắm, chúng ta vòng thứ nhất, không có ý định muốn nhiều như vậy đầu tư bỏ vốn."
+Tài chính nhiều đúng chuyện tốt, nhưng bọn hắn cổ phần cũng sẽ bị pha loãng, nếu như Chu Cường nhập cổ phần một tỷ, liền sẽ chiếm được công ty bốn mươi phần trăm cổ phần, trở thành công ty thứ nhất đại cổ đông.
+"Ta muốn làm, không chỉ là tiến quân Phi Châu thị trường, mà là độc bá Phi Châu thị trường, không có sung túc tài chính, tuyên truyền, kỹ thuật, sản lượng đều làm không được vị, lớn như vậy một khối bánh gatô, chúng ta phân không có bao nhiêu." Chu Cường nói.
+"Có thể từng bước một đến, giai đoạn hiện nay, xác thực không dùng đến nhiều tiền như vậy, thật muốn thiếu tiền, còn có thể tiến hành vòng thứ hai đầu tư bỏ vốn." Vương Chấn Vũ nói.
+"Vương đổng, quý công ty còn không có thành thục sản phẩm, thật muốn làm được một nửa thiếu tiền, lại không nhìn thấy thành thục sản phẩm cùng lợi nhuận hồi báo, không ai chịu đầu tư bỏ vốn tiến đến, đến lúc đó, bị hao tổn vẫn là Ma Âm công ty." Phương Văn Tú nói.
+"Đây không phải còn có Chu Đổng vị này thần tài sao? Công ty của ngài, chắc là không thiếu tiền." Triệu Lệ Á nói.
+"Sói nhiều thịt ít." Chu Cường lộ ra một vòng cười khổ, nửa thật nửa giả nói
+"Ta dưới cờ có ít nhà công ty, trong tay của ta có cái tiền nhàn rỗi, bọn hắn liền cùng sói đói, hận không thể cùng một chỗ nhào lên, cái này một tỷ nếu như không đầu tư tại quý công ty, không được bao lâu thời gian, liền sẽ bị bọn hắn chia cắt."
+"Vương đổng, tổng giám đốc Triệu, Chu Đổng cũng không phải là nói chuyện giật gân, Bách Xuyên đầu tư công ty liền là làm cái này, thật muốn để mắt tới cái khác có tiềm lực công ty, khẳng định sẽ nghĩ tất cả biện pháp, từ Chu Đổng trong tay móc tiền, đi đầu tư cái khác công ty, Ma Âm công ty thật đến dùng tiền thời điểm, Chu Đổng trong tay chưa hẳn liền đã có sẵn tài chính." Phương Văn Tú nói.
+"Không nghĩ tới, công ty nhiều còn có cái này phiền não." Vương Chấn Vũ nói.
+"Ta đúng rất xem trọng truyền âm công ty, cũng hi vọng công ty chúng ta, có thể nhanh chóng phát triển, cho nên ta đề nghị, các ngươi tiếp nhận ta đầu tư bỏ vốn hạn mức." Chu Cường nói.
+"Chu Đổng, ngài là công ty ông chủ, coi như kỳ hạ mấy nhà công ty đòi tiền, ngài còn ép không được bọn hắn?" Triệu Lệ Á hỏi ngược lại.
+"Ta đúng làm địa sản lập nghiệp, nếu như địa sản công ty dùng tiền, ta khẳng định phải cho, nghề cũ không thể ném nha; ta một đoạn thời gian trước, đầu tư chuổi rạp chiếu phim công ty, ta đúng trên thế giới lớn nhất chuổi rạp chiếu phim thương, chuổi rạp chiếu phim rất cần tiền, ta cũng phải cho; trước đó không lâu, ta mở một nhà kim cương công ty, chủ tịch là bạn gái của ta, nàng đòi tiền, ta có thể cự tuyệt sao?" Chu Cường nói.
+"Nhưng một tỷ, đối với công ty trước mắt mà nói, đúng là hơi nhiều." Vương Chấn Vũ nói.
+"Vậy liền tám ức." Chu Cường nói.
+Vương Chấn Vũ do dự một chút; "Chúng ta trở về thương lượng một chút đi."
+Tiền là cái thứ tốt, bọn hắn cũng muốn.
+Nhưng thiên hạ không có cơm trưa miễn phí, cầm Chu Cường tám ức, Chu Cường liền có thể chiếm được 32%, lập tức biến thành công ty thứ nhất đại cổ đông.
+Đây là vòng thứ nhất đầu tư bỏ vốn, về sau khẳng định còn cần tiếp tục đầu tư bỏ vốn, nếu như đầu tư bỏ vốn kim ngạch quá nhiều, bọn hắn có thể sẽ mất đi đối công ty quyền khống chế.
+"Ta sẽ không can thiệp công ty quản lý, Ma Âm công ty vẫn là các ngươi định đoạt." Chu Cường trấn an nói.
+Vương Chấn Vũ thở dài một hơi, kỳ thật, từ bắt đầu lập nghiệp ngày ấy, bọn hắn liền nghĩ đến, sẽ có cái ngày này.

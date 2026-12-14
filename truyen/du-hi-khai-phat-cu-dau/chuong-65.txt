@@ -1,0 +1,117 @@
+Chương 66: &amp;ltGAME &amp;gt
+
+Nhìn thấy ba người thần sắc lên biến hóa, Jester cũng biết rằng bọn hắn đã minh bạch chính mình câu nói mới vừa rồi kia ý nghĩ.
+
+ Chẳng qua Jester vẫn là có ý định đem trọn cái Carmack quyển trục phép tính tư tưởng nói xong.
+
+ Vì vậy, hắn lời nói không ngừng tiếp tục nói.
+
+ "Giả thiết, tại nơi này trên màn hình có một bức trời xanh cùng mây trắng tạo thành bối cảnh." Jester một bên cạnh nói qua một bên chỉ về phía bên người bộ kia cá nhân Computer.
+
+ Ba ánh mắt của người cũng theo Jester ngón tay của dời tới.
+
+ "Người chơi khống chế nhân vật chạy hướng màn hình bên phải, nếu như nó chạy trốn đủ xa, những cái..kia đám mây sẽ bị nó dần dần ném tại sau lưng, thẳng đến theo trên màn hình biến mất, cho dù thay đổi chỉ là một mảnh mây trắng, đại bộ phận màu xanh nhạt khu vực không có biến hóa, nhưng máy vi tính không biết những chi tiết này, nó không biết kỳ thật có càng cấp tốc hơn cách nào, nó chỉ biết vụng về nặng vẽ từng cái tạo thành lam thiên pixel, theo màn hình trái phía trên bắt đầu, một người giống tố một người giống tố địa hướng phải, lại từng hàng xuống, thẳng đến hoàn thành cả cái màn ảnh."
+
+ Nói qua, Jester nở nụ cười, "Nói thật, phương pháp này đúng là có chút đần."
+
+ Mark Cerny ba người, nhất là khác hai vị THEKING hai vị kia chủ trình tự, đều bị Jester câu này trêu chọc như vậy có chút xấu hổ, bọn hắn tại bên trong chính là làm như vậy, mặc kệ bọn hắn làm trò gì nếu so với Jester nói xử lý muốn thông minh một điểm, nhưng thuộc về vẫn là như thế.
+
+ Jester cũng lơ đễnh, hắn thu hồi dáng tươi cười, tiếp tục nói ra; "Chúng ta có thể hay không ghi một đoạn như vậy dấu hiệu, tác dụng của nó cứ là dùng để lừa gạt máy vi tính —— khiến nó cảm thấy thí dụ như trái mấy khối thứ bảy đồ tố nhưng thật ra là trên màn hình khối thứ nhất, nói như vậy, chúng ta cứ có thể cho máy vi tính tại chúng ta chỉ định địa phương bắt đầu vẽ hình vẽ, máy vi tính cứ có thể trực tiếp vẽ mây trắng, mà không cần phải nữa một người giống tố một người giống tố địa bỏ thêm vào bầu trời màu lam."
+
+ Nghe đến đó, Mark Cerny ba người cũng không tự chủ được nhẹ gật đầu, dùng hắn chúng ta đối với lập trình chuyên nghiệp tính, cũng đều nghe được Jester nói loại phương pháp này khả thi.
+
+ Chẳng qua Ralis tựa hồ là nghĩ tới điều gì, hắn nhíu nhíu mày cọng lông, chăm chú nghĩ một lát Jester nói phương pháp này, sau đó, hắn có chút không dám xác định nói ra.
+
+ "BOSS, nếu như vậy, cũng rất có thể sẽ để cho người chơi đang di động thời điểm cảm thấy không đủ trơn nhẵn." Nói qua, trên mặt của hắn cũng lộ ra một tia ngượng ngùng dáng tươi cười, "Kỳ thật chúng ta hiện tại đang tại chế luyện cũng có phương diện này nan đề, tại cần hội chế hình vẽ vô cùng phức tạp thời điểm, sẽ có trong nháy mắt xuất hiện chẳng phải trơn nhẵn trệ sáp cảm giác, tuy nhiên rất ngắn, nhưng nếu như chăm chú nhận thức, còn là có thể cảm nhận được đấy."
+
+ Mark Cerny cùng Brian cũng đều nhẹ gật đầu, Ralis nói tình huống này xác thực tồn tại, cũng là bọn hắn tại gần đây vừa mới gặp phải, còn không có nghĩ ra cái gì tốt giải quyết cách nào.
+
+ "Ha ha."
+
+ Sau khi nghe, Jester như trước chỉ là không thèm để ý cười cười, lúc trước Carmack đang hoàn thành Carmack quyển trục thời điểm cũng gặp phải loại tình huống này, chẳng qua Carmack dùng một cái phi thường xảo diệu phương thức giải quyết, vừa mới phương pháp này Jester cũng biết rằng.
+
+ Vì vậy, Jester cười, đơn giản đối với Mark Cerny ba người giải thích nói; "Kỳ thật rất dễ xử lý, ta buổi tối hôm qua cũng nghĩ đến khả năng sẽ xuất hiện loại tình huống này, chúng ta có thể dự đoán tại lộ ra tồn bên trong vẽ một bộ phận bầu trời, đây thật ra là ở vào màn hình ngoại trừ, cho nên khi nó mới vừa gia nhập màn hình thời điểm, nó là không cần một lần nữa vẽ, mà là trực tiếp theo lộ ra tồn bên trong chiếu rọi, như vậy cứ cho CPU đầy đủ đến tiếp sau hội chế thời gian, cái kia trệ sáp cảm (giác) cũng sẽ không tồn tại, toàn bộ bối cảnh cuốn lên anime cũng sẽ lộ ra phải vô cùng trơn nhẵn rồi."
+
+ "Ta bắt nó gọi là đồ tố tự động đổi mới (respawn)." Jester nhìn xem Mark Cerny ba người trợn mắt hốc mồm biểu lộ, cười bổ sung một câu, đây cũng là lúc ấy Carmack đối với phương pháp này lấy danh tự.
+
+ Mark Cerny sau khi nghe xong, lập tức sa vào đến không thể tự kềm chế khiếp sợ trong đó, lúc trước hắn chỉ cho là Jester tại xếp đặt thiết kế trò chơi phương diện có vượt xa người thường thiên phú, tổng là có thể nghĩ ra một ít ngoài dự đoán mọi người lại vô cùng có có thể chơi tính điểm quan trọng, nhưng hắn không nghĩ tới chính là, Jester lại đang lập trình phương diện cũng như vậy có ngày phú.
+
+ Ba người bọn họ vắt hết óc đều nghĩ không ra phương pháp giải quyết như thế nào cá nhân trên máy vi tính hoàn thành quyển trục hiệu quả, đều phải triệt để buông tha thời điểm, hắn vậy mà chỉ là nữa đêm lên liền nghĩ đến?
+
+ Điều này làm cho Mark Cerny không tự chủ được nghĩ tới cái kia Gauss cả đêm giải quyết khốn nhiễu toàn bộ thế giới nhà số học nhóm 1700 năm như thế nào xích quy tác đồ chính 17 bên cạnh hình nan đề câu chuyện, Jester trong mắt hắn hình ảnh tựa hồ với hắn từng tại sách giáo khoa lên thấy xem ra Gauss tranh chân dung hợp hai làm một.
+
+ Bình thường cũng không thấy được hắn ở đây lập trình phương diện hiển lộ qua cái gì tài hoa ah.
+
+ Đây cũng là để cho Mark Cerny trăm mối vẫn không có cách giải địa phương, bất quá hắn cũng chỉ có thể như vậy an ủi chính mình, trên cái thế giới này, đúng là tồn tại một loại thiên tài, bọn hắn tổng là có thể ở những người khác đều nói không thể nào về sau, dễ dàng hoàn thành.
+
+ Jester tại ba vị này lập trình phương diện rất có tài hoa chính là thủ hạ sùng kính, rung động trong ánh mắt có chút ngượng ngùng, cái này dù sao cũng là hắn trực tiếp máy móc ở nói Carmack nghiên cứu phát minh loại này quyển trục phép tính quá trình, cũng không là chính bản thân hắn sáng tạo, điều này cũng không có gì đáng giá kiêu ngạo, hơn nữa Jester cũng không muốn muốn đem phần này công lao độc chiếm, vì vậy hắn cứ đối với Mark Cerny ba người nói ra.
+
+ "Các ngươi tựu lấy này ghi một cái chương trình, mô phỏng thoáng một phát đến cùng cái này phép tính có thể hay không hoàn mỹ tiến hành quyển trục trơn nhẵn cuốn lên, nếu như nếu có thể, cứ cho ATI trở lại một cái thư, nói chúng ta sẽ chuyên môn vì bọn họ mảnh 16 bit hình vẽ tạp chế tác một cái Computer trò chơi."
+
+ Đợi cho ba người ly khai, vừa mới đang tự hỏi Carmack tư chất liệu thời điểm Jester đột nhiên phát hiện hạng nhất chính mình một mực sao lãng địa phương.
+
+ Hắn vậy mà cho tới bây giờ còn không có sáng lập một nhà chuyên môn trò chơi truyền thông.
+
+ Hắn cũng là muốn đến Carmack từng tại một nhà trò chơi tạp chí thời điểm mới đột nhiên tỉnh ngộ ra điểm này, đến từ đời sau Jester tự nhiên biết rõ một nhà chuyên môn trò chơi truyền thông đối với một trò chơi mà nói sẽ trọng yếu bao nhiêu.
+
+ Có đủ nhất đại biểu tính đúng là Nhật Bản cái kia gọi là tạp chí.
+
+ Phàm là bị đưa cho cao phân đánh giá trò chơi, có rất ít không phải cực kỳ dễ bán đấy, đương nhiên cho dù theo thời gian trôi qua, nhất là đưa cho max điểm về sau quyền uy tính nhận lấy trình độ nhất định nghi vấn, nhưng cũng sớm đã nuôi thành thói quen các người chơi còn là thói quen tin tưởng cho điểm.
+
+ "Nếu quả như thật muốn sáng tạo một nhà trò chơi tạp chí xã lời nói, phải chú ý mấy thứ gì đó đâu này?" Jester một tay nhéo càm, cau mày cọng lông cẩn thận nghĩ đến.
+
+ Hắn từ một bên một đại điệp giấy viết bản thảo ở bên trong rút ra một trương, trải tại trên mặt bàn, sau đó bắt đầu viết xuống chính mình chú ý địa phương.
+
+ Đầu tiên, cứ là không thể để cho nhà này tạp chí xã cùng trò chơi công ty nhấc lên liên hệ.
+
+ Không có gì người chơi sẽ tin tưởng một nhà trò chơi công ty hoàn toàn cổ phần khống chế tạp chí đối với các loại trò chơi đánh giá, bởi vì vì tất cả mọi người đối với đã khi vận động viên lại khi người trọng tài hành vi cảm thấy chán ghét.
+
+ Cũng tốt nhất không nên cùng chính mình liên hệ với, tất lại thanh danh của mình quá vang dội, ít nhất là tại ngoài sáng lên không thể cùng chính mình sinh ra cái gì liên hệ, bị trò chơi nghiệp nội người biết cũng không trọng yếu, quan trọng là .. Không thể bị tương lai quảng đại các độc giả biết.
+
+ Điểm này cũng dễ giải quyết, tùy tiện thành lập một gia công ty, sau đó dùng cái này gia công ty danh nghĩa đến thành lập nhà này tạp chí xã cứ có thể , còn người chọn lựa cũng dễ giải quyết, tìm săn đầu công ty là được rồi, chỉ cần mình ra tiền đầy đủ, như vậy cái này đều không là vấn đề.
+
+ Hơn nữa bây giờ trò chơi tạp chí mặc dù có không ít, nhưng phần lớn đều là về Computer trò chơi, quy mô cũng không lớn, lượng tiêu thụ tối đa mỗi bản năng có một vạn phần cũng đã rất giỏi rồi.
+
+ Chẳng qua Jester biết rõ, theo trò chơi điện tử trong tương lai một lần nữa quật khởi, tương lai dễ bán chuyên nghiệp trò chơi tạp chí lượng tiêu thụ sẽ đạt tới vài chục vạn phần, ảnh hưởng đến người chơi đến ít mấy trăm vạn đến hơn ngàn vạn.
+
+ Chẳng qua phải làm cho tốt như vậy một phần trò chơi tạp chí cũng không dễ dàng. Là tối trọng yếu nhất hay là tại sơ kỳ nhất định phải khách quan hơn nữa công chính, có thể làm cho các người chơi tin tưởng ngươi đánh giá hoặc là đánh giá là chuyên nghiệp, không thể một vị người chơi hắn chơi một trò chơi rõ ràng cảm thấy quá bình thường, kết quả tạp chí biên tập cũng tại trong tạp chí đối với trò chơi này tiến hành rồi tốt một trận tán thưởng.
+
+ Cái này trên cơ bản tựu sẽ khiến vị này người chơi sinh ra như vậy một cái ý nghĩ, nhà này trò chơi tạp chí trình độ thật kém, sau đó đối với nhà này tạp chí bỏ đi như giày rách.
+
+ Nhất là đang xây lập danh tiếng thời điểm, các loại về sau danh tiếng thành lập, lượng tiêu thụ tăng nhiều, lực ảnh hưởng mở rộng, nhóm độc giả thể ổn định, hơn nữa đại lượng nhóm độc giả cũng nguyện ý tin tưởng nhà này tạp chí thời điểm, như vậy có thể thao tác địa phương cũng rất nhiều.
+
+ Không có gì hơn là xuân thu bút pháp, một chữ khen chê.
+
+ Tương lai những trò chơi kia các truyền thông, mà ngay cả gần đây tự cho là thanh cao đối với cái này cũng không thể ngoại lệ, lại càng không cần phải nói đã sớm thành lấy tiền nói chuyện IGN rồi.
+
+ Chẳng qua loại chuyện này không thể làm quá mức, như là trong nước cái kia chút ít truyền thông nhắm mắt lại chấm điểm hành vi là tuyệt đối không thể làm đấy, nguyên gốc cái 8 phần đích trò chơi, ngươi đánh 8 .5 phần có nội độc giả cũng sẽ không trách ngươi, cũng đều cho rằng có thể tiếp nhận, nhưng nếu như ngươi cho 9 .5 phân, vậy cũng đừng trách độc giả vứt bỏ ngươi.
+
+ Jester muốn làm tạp chí khẳng định không thể nào là muốn làm một nhà thực chính thức chính khách quan tạp chí, hắn chuẩn bị phải làm nhà này tạp chí mục đích đúng là vì dẫn dắt đường hướng của dư luận, hắn khắc sâu biết rõ, tương lai về một trò chơi đánh giá, không phải cái nào người chơi có thể nói được rồi, nói như vậy, tại các người chơi đối với cái này tranh chấp không dưới thời điểm, đều đi tìm một ít quyền uy truyền thông cho điểm.
+
+ , GS, hoặc là IGN.
+
+ Nếu như là cao phân, bọn hắn tự nhiên sẽ sinh ra đi mua một phần chơi đùa nghĩ cách, nhưng nếu như là thấp phân, cái kia rất nhiều người cũng liền buông tha loại ý nghĩ này rồi.
+
+ Đương nhiên, là tối trọng yếu nhất hay là muốn mình trò chơi xác thực tiêu chuẩn vượt qua thử thách, nói cách khác, chính là không đỡ nổi a Đấu, như thế nào thổi cũng sẽ không có hiệu quả đấy.
+
+ Về phần đường dây tiêu thụ, Jester cũng không thế nào lo lắng, Clemente bài công ty lưu lại đường dây tiêu thụ hoàn toàn có thể lợi dụng, hơn nữa như vậy cũng có thể giải quyết hắn một mực còn có chút do dự một cái quyết định.
+
+ Chính là Clemente công ty cấp dưới xưởng in ấn bên trong những cái..kia người Hoa công nhân làm sao bây giờ.
+
+ Đối với những người da trắng kia người da đen Jester có thể làm được không thèm quan tâm, nhưng đối với người Hoa không được, dù sao mình tại Mỹ Quốc căn cơ, chính là những..này người Hoa, hơn nữa, hay là tại lương tâm lên, Jester cũng là rất khó tiếp nhận đối với những..này người Hoa công nhân bỏ mặc.
+
+ Hắn dù sao không là thuần túy nhà tư bản, làm không được lãnh huyết vô tình.
+
+ Chính mình ý định muốn đem biển hiệu ấn chế chuyển dời đến trong nước, nhưng nhiều như vậy người Hoa công nhân không có khả năng tiếp nhận trong nước trình độ rẻ tiền tiền lương, còn lần này chuyển hình in ấn tạp chí, lại có thể giải quyết vấn đề này.
+
+ Dù sao tạp chí chính mình cũng không thể tại đại lục in xong vận đến Mỹ Quốc ra bán đi.
+
+ Cho nên tại Mỹ Quốc in ấn là chuyện tất nhiên.
+
+ Sau đó chỉ còn lại cuối cùng một vấn đề rồi, như thế nào ngay từ đầu để người chơi đi mua sắm như vậy một quyển cho tới bây giờ chưa từng nghe nói trò chơi tạp chí?
+
+ Jester cau mày nghĩ nghĩ, mấy phút đồng hồ sau lông mày cứ buông lỏng ra, khuôn mặt lộ ra một cái hơi có vẻ thần sắc nhẹ nhõm, hắn quả thật có điểm về này nghĩ cách.
+
+ Sau đó hắn cử bút trên giấy viết xuống hắn chuẩn bị khai sáng quyển này trò chơi tạp chí danh tự, rất đơn giản một cái từ đơn.
+
+ . Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,221 @@
+Chương 31: Carmack quét mìn
+
+Vừa mới về đến nhà, suốt ba mười giờ không có chợp mắt, ngủ qua ngủ ngon Jester vừa định muốn nằm ở trên giường mỹ mỹ ngủ một giấc, mẹ của hắn cứ nói cho hắn biết, trong công ty vừa lấy được một phong thơ, thư là gửi cho hắn.
+
+ Khi Jester hỏi rõ thư là từ đâu gửi đến thời điểm, buồn ngủ của hắn cũng trong nháy mắt cứ tiêu mất hơn phân nửa.
+
+ Thư đến từ Kansas châu, gửi thư người gọi John Carmack.
+
+ Jester nhớ tới hắn đoạn thời gian trước tại Los Angeles trong lúc vô tình gặp phải cái kia tiểu nam hài, biết rõ hắn chính là ngày sau danh tiếng không hai siêu cấp trâu bò John Carmack sau vô tâm trồng liễu bố trí nhiệm vụ kia.
+
+ Để cho hắn xếp đặt thiết kế một cái trong lịch sử phi thường nổi danh PC trò chơi nhỏ —— quét mìn.
+
+ Rồi sau đó, Jester lập tức thanh tỉnh, cũng không thế nào muốn buồn ngủ, cũng không còn làm cho đem thư tặng về đến trong nhà, mà là tự mình lái xe chạy tới công ty.
+
+ Chờ hắn cầm được Carmack gửi cho hắn thư thời điểm, hắn đã có chút ngoài ý muốn, bên trong không phải hắn nghĩ như vậy chỉ là thật mỏng một trang giấy tăng thêm một trương nhuyễn bàn, mà là dày đặc một đại điệp.
+
+ Jester có chút tò mò xé phong thơ ra, xuất ra bên trong giấy viết bản thảo, dày đặc hơn mười trang thượng diện rậm rạp chằng chịt viết đầy một chuyến một chuyến dấu hiệu.
+
+ Cho dù Carmack chữ viết không được khá xem, nhưng dấu hiệu còn là nhất bút nhất hoạ viết cực vì tinh tế, toàn bộ dấu hiệu chia làm ba phần, bị Carmack cẩn thận dùng đính sách châm tách ra, nhất phân là APPLE đấy, nhất phân là IBM PC cùng với bọn họ kiêm dung trên máy đấy, còn có một phần chính là Commodore 64 đấy, đây là trước mắt là lưu hành nhất ba khoản cá nhân Computer.
+
+ Đúng lúc này Jester mới phản ứng được, John Carmack không phải là thật coi là cho tạp chí xã đóng góp, đem dấu hiệu cho mình trực tiếp gửi đã tới chứ?
+
+ Lập tức cái này để cho hắn có chút dở khóc dở cười.
+
+ Jester vẫn còn có chút gấp không thể chờ trở lại văn phòng, hắn thập phần muốn nhìn một chút John Carmack đến cùng làm ra mấy thứ gì đó.
+
+ Đi vào gian phòng của mình, mở ra mình Computer, dùng vẽ Software đơn giản vẽ ra quét mìn cần có mấy cái pixel đồ, sau đó Jester mới cẩn thận lật xem nảy sinh Carmack viết xong về hắn giới thiệu qua 'Quét mìn' chương trình dấu hiệu.
+
+ Từ đầu tới đuôi Jester không ngừng lật xem vài lần, một bên xem một bên không ngừng gật đầu, trong mắt còn bất chợt hiện lên sợ hãi lẫn vui mừng, sau khi xem xong, Jester không khỏi không thở dài, Carmack trong biên chế trình phương diện, so với chính mình thật sự là mạnh nhiều lắm.
+
+ Jester đoạn thời gian này cũng có cảm giác ngộ, nguyên bản chính hắn chủ nhân của cái thân thể này, vẫn tính là một vị tốt lập trình cao thủ, nhưng hiện tại hắn phát hiện không cần phải nói cùng Carmack loại này lập trình viên ở bên trong nhân vật truyền kỳ so, coi như là so với hắn vừa mới chiêu tiến trong công ty cái kia chút ít chuyên môn nghiên cứu lập trình người so, cũng kém khá xa.
+
+ Trên thực tế, Jester trước khi cũng cân nhắc qua như thế nào biên soạn cái này đơn giản trò chơi nhỏ, nhưng là mình lúc trước thiết tưởng chương trình dấu hiệu nếu so với Carmack phiền phức rất nhiều.
+
+ Muốn thực hiện đồng dạng một cái mục đích chương trình, xem dấu hiệu trình độ phức tạp có thể phân biệt ra một cái lập trình viên cao thấp.
+
+ Tốt lập trình viên hoàn thành một cái Logic, tiếng nói của hắn là đơn giản nói đấy.
+
+ Carmack dấu hiệu, đơn giản, rõ ràng, cực hợp Logic, cơ hồ tìm không thấy chút nào dư thừa bộ phận, quả thực giống như là sách giáo khoa đồng dạng kinh điển.
+
+ Tại đây phần chương trình dấu hiệu cuối cùng, còn có kèm theo Carmack viết một đoạn ngắn gọn giới thiệu, ngôn ngữ rất có Carmack cái loại này mình cảm giác vô địch thiên hạ trong Nhị thiếu gia năm phong cách.
+
+ "Ta tương lai lão bản, Jester Lý tiên sinh, ngài cho phần thứ nhất nhiệm vụ đã hoàn thành, nói thật, công việc hạng này quá mức đơn giản, ta cơ hồ không cần tốn nhiều sức, thậm chí ta ngay cả dùng Computer đem hắn chương trình hóa hứng thú đều không có, chẳng qua cho dù ta chỉ là tiến hành rồi mặt giấy lập trình, nhưng ta cho là ta viết dấu hiệu nhất định là đơn giản nhất, hiệu suất cao nhất, cũng sẽ không có bất luận cái gì con rệp đấy, ta. . ."
+
+ Cứ như vậy BLABLABLA nói một tràng khích lệ lời của mình, cuối cùng tại thư tín cuối cùng, Carmack cố ý dùng quý danh (cỡ lớn) kiểu chữ viết; "Đúng rồi, đừng quên ngươi đáp ứng ta Laptop Apple!"
+
+ Sau khi xem xong, Jester không thể nín được cười lên.
+
+ Hắn là thật không nghĩ tới giống Carmack thiên tài như vậy lập trình viên vậy mà sẽ đối với quả táo thứ ngốc này Computer cảm thấy hứng thú, không phải nói bây giờ những cái..kia lập trình viên đều đối với Laptop Apple chẳng thèm ngó tới sao?
+
+ Trên thực tế, Jester đang nhìn thời điểm cứ vì thế cảm thấy kỳ quái, Carmack, la mai la những thiên tài này đều là từ quả táo cơ bắt đầu nhập môn đấy, mặc kệ bọn hắn làm trò gì về sau đều đi vào đối với PC lập trình đích nghiên cứu, chẳng qua đó là quả táo bởi vì phong bế mà suy yếu chuyện sau đó rồi.
+
+ Hắn đối chiếu Carmack gửi cho hắn dấu hiệu, khi hắn văn phòng cái kia đài Macintosh trên máy vi tính đối với quét mìn trò chơi này tiến hành chương trình hóa, kỳ thật đây là rất sự tình đơn giản, chỉ cần trích dẫn Carmack dấu hiệu là được rồi, cần hắn chính thức động thủ làm một chuyện cũng bất quá là lúc trước hắn đã đã làm —— mấy cái đơn giản pixel ô biểu tượng mà thôi.
+
+ Về phần Jester tại sao phải dùng một mực phun chỉ có đồ ngốc mới dùng Laptop Apple, kỳ thật đây là một rất đơn giản vấn đề, ngươi như thế nào để cho một cái thói quen tương lai thao tác phương thức người, mỗi ngày dùng DOS đến thao tác? Nào có trực tiếp dùng Macintosh con chuột điểm tới phương tiện.
+
+ Mặc dù so với mười năm sau WIN95 vẫn là kém rất xa, nhưng tạm thời nhịn một chút đi.
+
+ Đem 'Quét mìn' chương trình hóa làm xong sau, Jester ấn mở trò chơi tại trên máy vi tính chơi tiếp, nói thật, trò chơi này có thể chơi tính vẫn là vô cùng lớn, quy tắc cũng rất đơn giản, chỉ chẳng qua Jester đối với cái này không thế nào am hiểu, hắn cũng liền có thể chơi đùa 40 khỏa lôi độ khó, coi như là như vậy hắn còn thường xuyên tìm nhầm, cao cấp nhất hắn là không chút nghĩ ngợi, quá hao tổn tốn thời gian ở giữa cùng trí nhớ rồi.
+
+ Chẳng qua quét mìn loại này ích trí trò chơi lực hấp dẫn ngay tại ở sau khi hoàn thành cái chủng loại kia chỉ số thông minh đạt thành tựu cao cảm giác, dù là chỉ là hoàn thành cấp thấp nhất loại kia.
+
+ Jester ở kiếp trước cũng rất ưa thích chơi quét mìn, có đôi khi hắn nhàm chán thời điểm thậm chí có thể mặc kệ cái khác, trực tiếp chơi một trận tiêu.
+
+ Mặc dù đang trước kia đã chơi đùa vô số lần, nhưng Jester cái này vẫn là lần đầu tiên chơi chính mình tự tay làm được , cái này cùng về sau WIN3 .1 phiên bản vô cùng giống, trên thực tế mình làm sơ tựa như dựa theo WIN3 .1 cái này chính mình quen thuộc nhất phiên bản đối với Carmack tiến hành miêu tả đấy.
+
+ Có tính theo thời gian hệ thống, khó khăn lựa chọn, là tự nhiên định nghĩa, có cái kia khuôn mặt tươi cười cùng khóc mặt, còn có Anh Hùng bảng.
+
+ Đang lúc Jester chơi cái thế giới này quét mìn đùa có chút vui đến quên cả trời đất, liền mình đã nhanh bốn mười giờ không ngủ đều quên, thậm chí ngay cả tiếng đập cửa cũng không có chú ý đến thời điểm, Mark Cerny đẩy cửa đi đến.
+
+ Hắn nhìn thấy Jester tại trước máy vi tính cau mày cọng lông, minh tư khổ tưởng, tựa hồ tại làm chuyện gì.
+
+ Hắn tại là có chút tò mò đi ra phía trước, thăm dò nhìn Jester màn hình liếc, trên màn hình là một hình chữ nhật, chia làm rất nhiều ô vuông, ô vuông rất nhỏ, bên trong còn dùng bất đồng nhan sắc nhãn hiệu viết 1,2,3,4 các loại Ảrập con số chữ, mà Jester chỉ tại không ngừng click những..này ô vuông, đôi khi thỉnh thoảng đánh thoáng một phát bàn phím, ngay tại ô vuông lên cắm lên một cái tiểu kỳ.
+
+ Đang lúc Mark Cerny nghi hoặc đối phương đang làm gì đó thời điểm, Jester tại nghĩ sâu tính kỹ về sau rốt cục ở một cái ô vuông lên lần nữa cắm lên một cái tiểu kỳ, sau đó liền khống chế được con chuột điểm hướng còn lại những cái..kia không ô vuông điểm tới, khi hắn chọn mấy cái về sau, đột nhiên một cái ô vuông ấn mở về sau xuất hiện một cái màu đen đốm, tựa hồ là địa lôi còn là vật gì, sau đó, cứ nhìn trên màn ảnh xuất hiện GAMEOVER chữ.
+
+ Jester cũng tại cái đó màu đen tựa hồ là địa lôi đồ vật xuất hiện trong nháy mắt, lộ ra áo não thần sắc, trong miệng hung hăng mắng một câu, cùng một thời gian, hắn một bàn tay nặng nề vỗ vào trên mặt bàn.
+
+ "Đây là cái gì?" Mark Cerny mang trên mặt hiếu kỳ.
+
+ Đúng lúc này Jester mới phát hiện có người đi tới bên cạnh của hắn, vừa mới trò chơi thất bại cũng làm cho Jester thời gian dài không ngủ buồn ngủ dâng lên, hắn có chút vô tinh đả thải ngáp một cái, đối với Mark Cerny giải thích nói; "Ta vừa làm cho thiết kế một cái tại trên máy vi tính dùng con chuột đùa trò chơi nhỏ, gọi , hay là tại một ít cố định củ trong trận tùy cơ hội phân bố một ít địa lôi, sau đó để cho người chơi đi đem những này lôi tìm ra."
+
+ Sau đó, Jester liền muốn lấy Mark Cerny cẩn thận nói hạ quét mìn quy tắc, ví dụ như, trò chơi chia làm mười khối lôi, bốn mươi khỏa lôi, 100 khỏa lôi ba loại độ khó, những cái..kia con số cứ đại biểu 'Cái này có chứa con số ô vuông chung quanh dù sao nghiêng địa phương cách bên trong có nước cờ chữ đánh dấu cái đo đếm địa lôi " sau đó con chuột liền chút hai cái chính là đem cái này ô vuông mở ra, điểm thoáng một phát chọn trúng về sau lại ấn vào trở lại xe chính là chen vào đánh dấu đây là địa lôi hồng kỳ.
+
+ Bây giờ con chuột còn không có lưỡng khóa thiết trí, chỉ có một chỉ một ấn phím, hơn nữa cũng không có đời sau cái chủng loại kia căn cứ bàn tay cầm hình ngoại hình, chỉ là một rất khó coi ngu si cuboid cái hộp nhỏ, cho nên Jester không có có cách nào, chỉ có thể tạm thời trước hết để cho trở lại xe để thay thế nguyên bản con chuột lên một cái ấn phím tới chơi cái trò chơi này.
+
+ Mark Cerny sau khi nghe, mắt sáng rực lên, hắn ở đây trong đầu cẩn thận suy nghĩ một chút cái này cách chơi, đột nhiên phát hiện vậy mà rất thú vị, rất khảo nghiệm một người Logic năng lực.
+
+ Hắn chính là muốn hỏi Jester là như thế nào nghĩ ra thời điểm, lại chứng kiến Jester đã ngáp đi về hướng phòng của hắn hơi nghiêng phòng nghỉ.
+
+ Gian phòng này phòng nghỉ cũng là Jester làm cho cố ý cách ly đi ra ngoài, hắn biết rõ, làm trò chơi khai phát, tăng ca đến đêm khuya là chuyện thường ngày, cho nên hắn cố ý cài đặt một gian phòng nghỉ, khi tăng ca quá muộn thời điểm liền trực tiếp trong phòng làm việc ngủ.
+
+ "Ngươi trước chính mình chơi đùa xem đi, không có gì đại sự trước đừng có gọi tỉnh ta, ta thật sự không kiên trì nổi." Tại đóng lại phòng nghỉ cái kia phiến cửa gỗ đồng thời, Jester thanh âm của cũng theo trong phòng nghỉ truyền ra, đón lấy, chỉ là vài giây đồng hồ về sau, liền đã nghe được Jester tiến vào ngủ mơ tiếng ngáy.
+
+ Mark Cerny cũng chỉ có thể là bất đắc dĩ lắc đầu, sau đó liền ngồi ở Jester trên chỗ ngồi, tò mò bắt đầu chơi cái này gọi là trò chơi.
+
+ Sau đó. . .
+
+ Jester ngáp giãy dụa lấy từ trên giường bò lên, trong phòng một mảnh đen nhánh, hắn cẩn thận chuyển dời đi tới bên tường, mở đèn, Jester cúi đầu nhìn nhìn tay mình trên cổ tay tay của bề ngoài, 320.
+
+ "Ta ngủ thời gian dài như vậy?" Jester mình cũng sợ hãi kêu lên một cái, hắn nhớ được bản thân ngủ thời điểm còn chưa tới giữa trưa.
+
+ Phòng ngoài truyền tới một trận thanh âm rất nhỏ.
+
+ Nghe được thanh âm Jester sợ đến sợ run cả người, không phải là bị tặc đi à nha, vừa nghĩ, Jester một bên đi lặng lẽ hướng cửa phòng, lặng lẽ mở ra một cánh cửa khe hở.
+
+ Hắn trong phòng làm việc đèn lớn giam giữ, nhưng trên bàn đèn bàn mở lấy, bộ kia Macintosh máy vi tính màn hình cũng lóe lên quang, mượn ánh sáng nhạt, Jester có thể thấy rõ ràng, một cái nam tử tóc vàng chính ngồi tại trước máy vi tính con mắt không nháy một cái chằm chằm vào màn hình.
+
+ Jester nhìn kỹ, nam tử tóc vàng kia đúng là Mark Cerny.
+
+ Đúng lúc này, Jester mới nhớ tới, hắn trước khi ngủ vừa vặn Mark Cerny tìm đến hắn, hắn bởi vì quá mệt mỏi chỉ muốn ngủ, đem hắn vừa mới làm xong cho hắn, để cho hắn chơi trước chơi xem.
+
+ "Hắn không phải là thật sự một chơi đùa đến hiện tại chứ?"
+
+ Jester cũng không phải hoài nghi trò chơi này mị lực, trò chơi này từ khi Microsoft hai vị kỹ sư tại 92 năm chế tác lắp đặt đến WIN3 .1 lên về sau cứ thịnh hành thế giới, không biết có bao nhiêu người vì cái này nho nhỏ ích trí trò chơi lo lắng hết lòng, nho nhỏ quy tắc bên trong phảng phất cùng cất giấu vô số huyền bí.
+
+ Mặc dù là tại lúc trước hắn tại chính là cái kia giải trí sản phẩm tầng tầng lớp lớp thời đại, quét mìn cũng không từng quá hạn, không biết bao nhiêu người nhàn rỗi nhàm chán thời điểm mở ra WIN trong hệ thống kèm theo quét mìn, một chơi có thể chơi đến cơm nước không vào, không đem tất cả địa lôi tìm ra quyết không bỏ qua.
+
+ Cái này không giống với ngốc nghếch xe thương cầu trò chơi mang tới cái loại này chỉ là phát tiết thức khoái cảm, loại này ích trí tiết lộ loại trò chơi sau khi hoàn thành mang tới cái loại này cảm giác thành tựu là khó có thể nói nên lời, hơn nữa vĩnh viễn không lỗi thời đấy.
+
+ Jester đi tới Mark Cerny bên người, vừa vặn Mark Cerny đã xong một ván, hắn ở đây đùa là độ khó khăn nhất 100 khỏa lôi cái chủng loại kia.
+
+ Hắn cũng nhìn thấy Jester, hắn tự đáy lòng bội phục nhìn xem Jester, vươn một cái ngón tay cái, chân thành nói ra; "Ngươi quả thực chính là một thiên tài, đơn giản như vậy, nhưng như vậy hảo ngoạn trò chơi ngươi là thế nào nghĩ ra hay sao?"
+
+ Jester cười cười không có trả lời, chỉ nói là nói; "Trò chơi này cũng không tệ lắm phải không."
+
+ "Nào chỉ là cũng không tệ lắm! Quả thực chính là hoàn mỹ vô khuyết, ngay từ đầu thượng thủ cứ hoàn toàn dừng lại không được a, ta theo ngươi bắt đầu ngủ mà bắt đầu chơi, một thẳng đến hiện tại." Mark Cerny tuy nhiên chơi suốt một ngày, nhưng hiển nhiên hắn bây giờ còn ở vào một loại phấn khởi trạng thái.
+
+ Đang khi nói chuyện, hắn liền lại bắt đầu mới đích một ván, vẫn là độ khó khăn nhất 100 khỏa lôi.
+
+ Không thể không nói, Mark Cerny học tương đương nhanh, hơn nữa quy tắc cùng cách chơi cũng tương đối đơn giản dễ hiểu, Jester nhìn đối phương không ngừng tại hình chữ nhật hàng ngũ ở bên trong tìm kiếm lấy địa lôi, mà Mark Cerny quét mìn tốc độ đã rất xa so với chính hắn một chơi hơn mười năm thực sự nhanh hơn nhiều rồi. . .
+
+ Jester có chút tò mò hỏi; "Mark, ngươi chơi cái này độ khó khăn nhất nhanh nhất bao nhanh?"
+
+ Mark Cerny một giọng nói chờ một chốc, ấn mở chương trình kèm theo quét lôi Anh Hùng bảng, nhìn nhìn phía trên ghi chép, nói; "Ba phần lẻ sáu giây."
+
+ Jester sau khi nghe cảm thán một câu, người mới học có thể nhanh như vậy đã rất hiếm thấy, nhất là đang không có quét mìn hình thái, toàn bộ dựa vào chính mình suy luận thời điểm.
+
+ Thuần kháo suy luận, loại tốc độ này là rất hiếm thấy đấy, đương nhiên, Jester biết rõ quét mìn kỷ lục thế giới bảo trì người là Ba Lan người Camyl Sharansky, hắn ở đây năm 2012 đã lấy được Guinness kỷ lục thế giới về quét mìn ghi chép chứng thực, một người độc tài quét mìn tất cả mười hạng ghi chép, trong đó, hắn độ khó khăn nhất 99 khỏa lôi tốc độ là ba mươi giây nhiều một chút, mà trung cấp độ khó bốn mươi khỏa lôi tốc độ cũng chỉ có 8 giây.
+
+ Chẳng qua Jester lúc trước cũng không còn ghi tội hình thái, hắn cũng không thể có thể có loại tốc độ này, cho dù là Mark Cerny loại này hắn đều rất xa không bằng, hắn cảm thấy trò chơi này nhớ kỹ hình thái lại đi chơi sẽ không có cái loại này niềm vui thú, thuần túy trở thành tốc độ tiện tay nhanh chóng so đấu rồi.
+
+ Chơi trò chơi chính là vì khoái hoạt, điểm này đối với Jester mà nói, vô luận là ở kiếp trước, còn là ở kiếp này đều là chủ yếu nhất.
+
+ Nếu như không sung sướng rồi, chính mình lại làm gì vậy đi chơi đâu này?
+
+ Cái này không liền nói lẫn lộn đầu đuôi rồi hả?
+
+ Nhìn xem Mark Cerny vừa nhanh Game Over ván này, Jester mở miệng nói; "Ngươi trước ta cái kia phòng nghỉ ngủ một hồi đi, các loại buổi sáng ngày mai ta thương lượng với ngươi thoáng một phát trò chơi này mở rộng vấn đề, trong mắt của ta thích hợp nhất vận hành nền tảng chính là Computer, trên thực tế, cái này là một cái ta chuyên môn vì con chuột mà thiết kế trò chơi."
+
+ Mark Cerny nghe xong nhẹ gật đầu biểu thị đồng ý, hắn trải qua Jester vừa nói như vậy cũng xác thực cảm thấy có chút mệt mỏi, liền lên tiếng chào hỏi, hướng về Jester chính là cái kia phòng nghỉ đi đến.
+
+ Chờ Mark Cerny đóng lại cửa phòng nghỉ ngơi, Jester cũng ngồi xuống, hắn đang suy nghĩ cái gì như thế nào đem mở rộng đi ra ngoài.
+
+ Trực tiếp làm thành nhuyễn bàn bán tự nhiên là có thể, nhưng thời đại này PC game lượng tiêu thụ một mực không cao, hơn nữa như vậy cũng rất khó mức độ lớn nhất mở rộng, phương pháp tốt nhất chính là học tập năm đó Microsoft, đem trò chơi này chở khách tại hệ thống máy tính bên trong, làm toàn diện mở rộng.
+
+ Vấn đề là, chính mình không làm Computer ah.
+
+ Jester tự hỏi, đi IBM khẳng định không được, hiện tại IBM gia đại nghiệp đại, PC nghiệp vụ cũng là phát triển không ngừng, cứ coi như bọn họ nhìn trúng mình trò chơi, tất nhiên cũng chỉ làm cho một cái bố thí tính giá cả.
+
+ Mà quả táo. . .
+
+ Jester lần nữa lắc đầu, cái này đơn thuần là nguyên nhân cá nhân, hắn không thích quả táo, ở kiếp trước hắn bị những cái..kia cao lớn lên nước phấn nhóm phun ra đủ sặc, cho nên đối với quả táo cái này cái xí nghiệp có chứa bản năng phản cảm, đã đều sống lại, tự nhiên là như thế nào khoái hoạt làm sao tới, nào có sống lại còn vì chính mình tự tìm phiền phức đấy, nhưng không thể phủ nhận, bây giờ quả táo, tại cá nhân Computer lĩnh vực, đúng là danh tiếng không hai đấy.
+
+ Steve là thuộc loại trâu bò không tệ, nhưng thì tính sao, trên thế giới thuộc loại trâu bò nhiều người đi, nhưng Jester chán ghét quả táo nước tiểu tính chắc là sẽ không thay đổi.
+
+ Cái kia cũng chỉ còn lại có IBM kiêm dung cơ, Jester biết rõ, trong tương lai cái kia tràng cá nhân Computer đại chiến ở bên trong, người thắng sau cùng không phải là hiện tại tài đại khí thô, có khí thôn sơn hà ý chí, muốn lũng đoạn cả thị tràng màu xanh da trời cự nhân IBM, cũng không phải hiện tại danh tiếng chính kiện, tựa hồ đang nhanh chóng quật khởi quả táo, mà là những cái..kia bây giờ còn không bị tất cả mọi người coi được, chỉ là dựa vào chính mình lắp ráp kiêm dung IBM PC DOC hệ thống Computer mà sống những cái..kia xưởng nhỏ đám thương gia.
+
+ Nói thí dụ như bây giờ còn chỉ là một ga ra xí nghiệp đấy, Dell.
+
+ Chính là chỗ này những người này, tương hội tại IBM lộ ra bọn hắn muốn chiếm đoạt cả thị tràng tham lam nanh vuốt thời điểm, mọi người đồng tâm hiệp lực, sức mạnh như thành đồng hợp thành kiêm dung cơ liên minh, chẳng những đem màu xanh da trời cự nhân IBM đánh chính là sinh hoạt không thể tự gánh vác, còn nghĩ không chịu buông ra chính mình phong bế hoàn cảnh quả táo cho đánh vào Thâm Uyên, không phải Steve Jobs lần nữa rời núi, chỉ sợ quả táo cũng chỉ có thể trở thành một lịch sử ký hiệu, chỉ có thể theo những cái..kia bách khoa toàn thư ở bên trong thấy được.
+
+ Jester biết rõ đoạn lịch sử này, hắn cảm thấy hắn có lẽ đi nắm chặt, cho dù tương lai P C thành phố tràng lợi nhuận rất thấp, bởi vì linh kiện giá cả đều thấu minh hóa rồi, những gian thương này nhóm cũng đã không thể làm thịt người, nhưng hiện tại có thể bộ dáng không phải vậy đấy, bây giờ P C thành phố tràng chính là người ngốc nhiều tiền mau tới.
+
+ Đúng lúc này, chính là người đó có thể lớn mật đánh giá thấp người Mỹ chỉ số thông minh, ai có thể kiếm nhiều tiền thời đại.
+
+ Ví dụ như tựa như Dell nói đến hắn gây dựng sự nghiệp con đường trải qua thời điểm, hắn gọn gàng dứt khoát mà nói, hắn lúc ấy ở một tòa tầng cao nhất thuê một gian phòng, sau đó dán ra miếng quảng cáo, hắn chỉ cần vì từng cái người tới nơi này an lắp một cái ổ cứng HDD, có thể đạt được 100 Đôla Mỹ, kiếm tiền quả thực hãy cùng nhặt đồng dạng, không ra một tháng, hắn buôn bán ngạch thì có hơn năm vạn đôla Mỹ, thuần lợi nhuận cứ vượt qua 2 vạn Đôla Mỹ, chỉ dựa vào một mình hắn.
+
+ Cho nên, Michael Dell liền phát hiện, hắn cho dù đến trường tốt nghiệp về sau làm công việc nghiêm túc, cũng sẽ không có hắn hiện tại lợi nhuận hơn nhiều.
+
+ Cho nên hắn cứ nghĩa vô phản cố thôi học.
+
+ Chính mình nhớ rõ giống như Dell là ở năm 86 thời điểm mức tiêu thụ hàng năm vượt qua 6000 vạn đôla Mỹ, do đó bị Mỹ Quốc học viện xí nghiệp gia hiệp hội bình chọn vì 1986 niên kỉ độ thanh niên xí nghiệp gia, do đó thanh danh vang dội đấy.
+
+ Muốn đến bây giờ còn đang Bang Texas trong gara phấn đấu, ảo tưởng tương lai Michael Dell, hắn chắc có lẽ không cự tuyệt đầu tư của mình chứ?
+
+ Đương nhiên sẽ không cự tuyệt, nên biết Dell thành danh về sau làm chuyện thứ nhất chính là đầu tư bỏ vốn.
+
+ Jester nghĩ như thế lấy.
+
+ Sau đó Jester lại bắt đầu buồn rầu mà bắt đầu.., lúc trước hắn nghĩ muốn thu mua ảo giác Studio do đó đạt được bản quyền sự tình còn không có thời gian đi làm, hiện tại lại có muốn đầu tư Dell nghĩ cách, nhưng tự mình một người thật sự là phân thân thiếu phương pháp a, vâng(là) không phải có lẽ thành lập một cái phong hiểm đầu tư quỹ ngân sách, đến chuyên môn làm chuyện này?
+
+ Hơn nữa trong đầu hắn còn có vô số muốn việc cần phải làm, nhưng hắn dù sao một người tinh lực có hạn, không thể đi từng cái thi hành.
+
+ Thấy vậy cái đầu tư quỹ ngân sách là nhất định phải đi làm được rồi.
+
+ Jester tại trên bàn trên giấy đem ý nghĩ này ghi xuống, hắn gần đây bận việc hôn thiên ám địa, luôn lơ đãng sẽ đem rất nhiều chuyện trọng yếu quên mất.
+
+ Rút giấy thời điểm hắn cũng nhìn thấy ngày đó hắn không để yên công cửa thứ nhất cửa khẩu sơ đồ phác thảo xếp đặt thiết kế, thượng diện ngoại trừ lơ lửng tại giữa không trung bất đồng loại hình tấm gạch, tất cả Bẫy Độc Noxus cùng quái vật, các loại giải thích nói rõ bên ngoài, còn có Mario cái kia mũi to, mang theo mũ đỏ, ăn mặc màu đỏ lam quần yếm, treo râu quai nón mang tính tiêu chí biểu trưng hình tượng.
+
+ Jester đột nhiên phát hiện lúc trước hắn một mực không có chú ý tới một vấn đề, cái kia chính là, hắn lại đang trên bản vẽ vẽ đi ra ngoài còn là Mario!
+
+ Nhưng vấn đề là cái này hình tượng sớm đã bị Nintendo Shigeru Miyamoto tại tám mốt năm thời điểm thiết lập rồi, hơn nữa đã tại ba khoản trong trò chơi sử dụng nhân vật này rồi, hai bộ Donkey Kong, thậm chí còn có một bộ chuyên môn vì Mario chế luyện trò chơi, đã tại Nhật Bản đại bán 160 vạn bộ đồ.
+
+ Nghĩ tới chỗ này, Jester lập tức tức giận đem nguyên bản vẽ xong thiết lập đồ siết thành một đoàn ném tới trong thùng rác, thầm mắng chính mình một tiếng.
+
+ Jester hạ bút muốn một lần nữa xếp đặt thiết kế một góc sắc, nhưng là trong đầu của hắn đầy não đều là Mario hình tượng, mà Shigeru Miyamoto tại xếp đặt thiết kế nhân vật này mới bắt đầu nghĩ cách không hoàn toàn hồi tưởng tại trong đầu của hắn chính giữa —— giống ký hiệu bình thường làm cho vừa xem hiểu ngay bên ngoài, cùng với dễ dàng biểu hiện động tác phối màu, nhưng vấn đề là Mario hình tượng tại trong óc của hắn thật sự là quá mức khắc sâu, vô luận hắn nghĩ như thế nào, trong óc của hắn cũng chỉ có Mario đồng nhất cái hình tượng phù hợp Shigeru Miyamoto cái kia câu thiết lập.
+
+ Vì vậy, Jester dứt khoát vứt bỏ Shigeru Miyamoto cái kia câu thiết lập, muốn chính mình đi sáng tạo một cái hình tượng hòa ái dễ gần, lại để cho người rất dễ dàng phân biệt ra được nhân vật, nhưng Jester liên tiếp tại giấy viết bản thảo lên vẽ lên nhiều cái, thậm chí bao gồm đời sau một ít kinh điển trò chơi, cũng hoặc là kinh điển Manga chính là nhân vật hình tượng, tuấn mỹ đấy, mại manh đấy, hung lệ vân..vân đều có, nhưng đều không có Mario vốn là hình tượng càng thêm hợp lại thời đại này đặc tính.
+
+ Có lẽ hay là bởi vì Mario hình tượng quá mức thời khắc đi, dù sao mình theo mình lúc nhỏ bắt đầu, cái này hình tượng nương theo chính mình suốt hai mươi năm, cái này là tuyệt đối khó có thể phai mờ một đoạn ký ức.
+
+ Jester chỉ có thể nghĩ như vậy.
+
+ Tuy nhiên Jester biết rõ, Mario có thể thành công là vì trò chơi này cách chơi, nó điện định một cái ưu tú trò chơi ứng với nên làm như thế nào, chỉ đạo vô số vẫn còn mê mang lấy nhà thiết kế nhóm, càng làm cho vô số hài tử sinh ra 'Ta hắn sao hoa hơn năm mươi USD sẽ đem một máy siêu cấp Arcade chuyển trở về nhà! Quả thực quá khen!' nghĩ cách, mà cũng không phải nhân vật này cỡ nào kinh điển, nhân vật này kinh điển là xây dựng ở trò chơi này thành công lên đấy.
+
+ Nhưng ở Jester trong mắt của, trò chơi này sử thượng tuyệt đối không thể bị di vong trò chơi, chính là một cái hoàn mỹ vô khuyết tác phẩm, hắn bất kỳ một cái nào phương diện đều là hoàn mỹ vô khuyết đấy, hắn đã muốn đi làm trò chơi này, hắn cứ tuyệt đối không thể cho phép chính mình so nguyên bản làm chênh lệch, thân thể hắn làm một cái nhiệt tình yêu trò chơi điện tử, muốn chấn hưng cái nghề này người, hắn cũng tuyệt đối sẽ không cho phép chính mình đi khinh nhờn trò chơi này sử thượng chân chính bất cứ ý nghĩa gì lên thần tác.
+
+ Chính mình phải đi siêu việt nó!
+
+ Jester hít và một hơi, chỉ có thể bất đắc dĩ đem trong tay mình đã sắp sử dụng hết hội họa bút ném tới một lượt, xuyên thấu qua cửa sổ nhìn xem đã bắt đầu trở nên trắng bầu trời phương xa, Kim Hoàng Sắc mặt trời chính đang chậm rãi bay lên; "Còn là đợi lát nữa tìm chuyên nghiệp, những cái..kia không có đã bị qua Mario cái này hình tượng ảnh hưởng họa sĩ đi vẽ đi." Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

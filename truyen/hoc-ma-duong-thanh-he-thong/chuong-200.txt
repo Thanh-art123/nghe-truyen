@@ -1,0 +1,167 @@
+Chương 200. Ta đã hiểu, Lý Tranh
+
+Chương 200; Ta đã hiểu, Lý Tranh (cảm tạ minh chủ che cái chậu sữa chua, tăng thêm trước kéo dài một chút..)
+Năm 2019, mở năm ngày đầu tiên.
+Lý Tranh cả ngày đều đang cố gắng trở thành chân chính lão lập trình viên.
+Khoảng cách tin tức thi đua còn có non nửa năm, ấn lý thuyết không nên sớm như vậy liền làm cái này.
+Nhưng học ma phần mềm thăng cấp, lửa sém lông mày.
+Lập tức một tháng ngọn nguồn liền muốn toàn khu liên thi, coi như Lý Tranh không cần phần mềm này, Mộng Khê lão sư cùng khuyển đồ Trương Tiểu Khả cũng là cần.
+Cho lúc trước chuyên hạng đề kho các nàng sớm đã xoát xong, hiện tại chính là vòng thứ hai tra thiếu bổ để lọt, khiêu chiến thứ tự thời điểm.
+Vì thế, Lý Tranh không tiếc bỏ ra gần hai mươi phút, thô thiển nghiên cứu cơ sở phép tính, số liệu kết cấu cùng kho số liệu phương diện nội dung.
+Về sau lại dùng chừng mười phút đồng hồ, dùng C++ mạch suy nghĩ viết lại học ma dưỡng thành hệ thống 0,1 phiên bản.
+Lại xưng, cá tính hóa động thái đề kho bản.
+Nếu như không có BUG, chỉ cần ghi vào trước đó xoát đề kết quả, học ma hệ thống liền có thể một lần nữa đánh giá người sử dụng mỗi ngành học, mỗi cái tri thức điểm trình độ, cũng cho ra vòng thứ hai đề kho.
+Tương đối xuẩn chính là, hiện giai đoạn chỉ có thể thủ công ghi vào xoát đề kết quả, lại thủ công tuyển đề.
+Muốn thật thực hiện hiệu suất cao học tập phản hồi, một phương diện cần to lớn đề kho, một phương diện khác còn cần khai phát ra”Biết đề” hoặc”Online xoát đề” công năng, để AI phán đoán cũng viết nhập kết quả, lại căn cứ kết quả, từ tổng đề trong kho tuyển lựa tính nhắm vào đề mục thực hiện chuyển vận.
+Cái này không chỉ là lập trình vấn đề, còn liên quan đến đại lượng số liệu cùng phép tính, còn lâu mới là hiện giai đoạn Lý Tranh có thể giải quyết.
+Hắn có thể làm, cũng chỉ là đem tuyển ra đề mục, thủ công ghi vào kho số liệu, cũng căn cứ độ khó cùng đối ứng tri thức điểm tiến hành mã hóa cùng phân tổ, mặc dù hiệu suất cực thấp, hạt cát trong sa mạc, nhưng cuối cùng là phóng ra bước thứ nhất.
+Mặt khác, nếu như loại này cá tính hóa học tập hệ thống thật có thể thực hiện..
+Khóa ngoại phụ đạo ban lão sư, sợ là muốn thất nghiệp.
+Làm không tốt, danh hiệu phía trước, còn muốn thêm một cái phụ đạo ban Terminator?
+Ngày mùng 2 tháng 1, năm mới khai giảng ngày đầu tiên, vật cạnh đề cao ban mở doanh một ngày trước.
+Lý Tranh tiến trường học chuyện thứ nhất, chính là”Bàn giao hậu sự”.
+Lớp 12A1, đám người đối với Lý Tranh đến đã không cảm thấy kinh ngạc.
+Từ Mộng Khê cũng tiếp nhận hiện thực, triệt để từ bỏ oanh lấy hắn ra ngoài nói chuyện ý nghĩ.
+Lý Tranh tay trái nắm vuốt một trang giấy, tay phải mang theo mấy cân đề, từng bước một đi tới trước bàn, đem giấy trình lên.
+“Mộng Khê lão sư, đây là ngươi số liệu biến hóa, tiến bộ rất rõ ràng.”
+“A..” Từ Mộng Khê nhìn xem số liệu biểu, cái cằm chậm rãi kéo dài, kinh ngạc bên ngoài, càng nhiều hơn chính là hoài nghi.
+【 toán học; 66→73 】
+【 chỉ số hàm số cùng mịch tính toán; Lương → ưu 】
+【 lồi hình đa diện quan hệ trong đó cùng tính toán; Chênh lệch → Trung + 】
+【 vật lý; 78→82 】
+【 mạch điện khép kín bên trong công suất; Trung → lương 】
+“Cái này.. Cái này.. Đây quả thật là phần mềm tính ra sao?” Từ Mộng Khê có chút không đành lòng, nhưng vẫn là cắn môi nói ra,”Tất cả đều là chính ngươi một chút xíu tính ra a?”
+Lý Tranh nhướng mày, rất không hài lòng”Nói đùa cái gì, ngươi là đang vũ nhục một vị lão lập trình viên, ta chỉ là phụ trách ghi vào cùng in ấn mà thôi.”
+“Ta.. Ta không tin..”
+“Quay lại biên dịch ra ổn định Windows phiên bản phát ngươi một phần chính là.” Lý Tranh nói, tay phải mang theo dây thừng chất dẻo vừa nhấc.
+Bành!
+Tám cân bài tập đập vào trên bàn.
+“Những này là căn cứ ngươi tình huống bây giờ, phản hồi ra tính nhắm vào đề mục, hẳn là đủ ngươi làm được thi cuối kỳ.” Lý Tranh nhìn xem non nửa thước cao đề mục nói,”Có khó khăn địa phương đừng quên lật sách, hỏi ta cũng có thể.”
+Từ Mộng Khê càng thêm đau lòng.
+Rõ ràng nhanh thi cuối kỳ, còn muốn chuẩn bị vật lý thi đua.
+Lý Tranh lại bỏ ra nhiều như vậy tinh lực trên người ta..
+Đừng nói báo đáp, ngay cả cảm tạ đều không đủ dùng.
+“Van ngươi.. Đừng có lại dạng này.. Ai nha ta cũng không biết nên nói như thế nào..” Từ Mộng Khê gấp đến độ loạn khoa tay một trận, đột nhiên lại nhớ ra cái gì đó, trở lại lật lên túi sách,”Đúng rồi, kim bài cũng nên trả lại cho ngươi..”
+Nhưng nàng thật vất vả tìm ra kim bài, lại ngẩng đầu.
+Lý Tranh đã trượt lên bước mà trôi đi ra phòng học.
+“!!” Từ Mộng Khê tức giận đến nguyên địa loạn quyền đánh lên không khí,”Mỗi lần đều là dạng này, không chào hỏi, ném liền đi.”
+Sau lưng, Kiều Bích Hà giống như mẹ già đồng dạng nhìn xem nàng, mặt lộ vẻ từ cười.
+“Tốt, căn cứ ta đối tiểu tử này lý giải, hắn nhưng thật ra là tại thuận tay học tập, trước ngươi không phải nói hắn chuẩn bị ngũ đại thi đua toàn làm một lần a, còn vụng trộm oán trách hắn không một lòng..”
+Từ Mộng Khê giống ăn thuốc nổ đồng dạng, quay người một thanh đặt tại Kiều Bích Hà ngoài miệng”Tốt, đừng nói nữa!”
+“Ha ha ha!” Kiều Bích Hà tuy bị án lấy, nhưng cũng có thể bật cười,”Không nghĩ tới sao —— miệng ta ngươi so tay lớn, ta chỉ nói là hắn học tập không một lòng, ngươi kích động cái gì.”
+“Cái gì?” Hàng phía trước người nào đó kinh ngạc quay đầu,”Lý Tranh không một lòng?”
+Một người khác”Lý Tranh hoa tâm?”
+“Lý Tranh chân đứng hai thuyền?”
+“Lý Tranh cặn bã nam?”
+“Lý Tranh quá mức!”
+Giờ phút này, Từ Mộng Khê khắc sâu cảm nhận được, cái gì gọi là cây muốn lặng mà gió chẳng ngừng.
+Lớp 11A4, cũng tới diễn cùng loại tràng diện.
+Chỉ bất quá khẩu vị càng nặng một chút.
+Dù sao cũng là Trương Tiểu Khả, không dễ dàng như vậy cho ăn no.
+“12 cân đề, không đủ lại nói.” Lý Tranh ôm bài tập chồng chất tại Trương Tiểu Khả bàn học bên cạnh, bẹp lấy miệng nói,”Toán lý hóa sinh tổng cộng đề cao hơn 30, không hổ là đồ đệ của ta.”
+Nhìn xem cái này một lớn đống đề, tuy là Trương Tiểu Khả cũng nuốt nước bọt.
+“Sư phụ, chỉ riêng tiền giấy liền phải hơn mấy trăm đi?”
+“Cái này ngươi đừng nghĩ, cùng ta học, đề bao no.” Lý Tranh nói, phủi tay, về bàn ngồi xuống,”Xông tinh bắc, đề là nhất định phải luận cân làm.”
+“Chúng ta sư môn, khẩu vị chính là nặng a..” Trương Tiểu Khả vuốt ve nặng nề đề đập, nhìn xem thành tích của mình biểu thở dài,”Đã đều như vậy, cảm tạ cũng không cần thiết nói, ta làm, ta toàn làm.”
+“Có chí khí.” Lý Tranh ma tâm khẽ động, cười to không ngừng,”Cuối kỳ toàn khu liên thi, làm không tốt ngươi lúc đầu đồng học, cũng có thể nhìn thấy ngươi xếp hạng, ngươi cũng là thời điểm làm người.”
+“!!!”
+Lý Tranh cười to nói”Đến lúc đó, ngươi thoải mái đối bị ngươi vượt qua đồng học nói, cố lên cố gắng kiên cường liền tốt.”
+“Sư phụ..” Trương Tiểu Khả hai mắt đẫm lệ Hề Hề nhìn xem Lý Tranh,”Ta đến cùng hẳn là báo đáp thế nào ngươi? Nếu không.. Cho ngươi bổ xuống xiên a? Ta luyện qua vũ đạo.”
+“Ai muốn nhìn cái này.”
+“Ngô?”
+Thanh âm quen thuộc truyền đến, Lâm Du Tĩnh mang theo ấm nước đứng tại hai người đằng sau”Muốn nhìn giạng thẳng chân.”
+“Không cho ngươi bổ.” Trương Tiểu Khả lông mày sắc vừa thu lại, cảnh giác nhìn lại,”Hiện tại bắt đầu, ta hoàn toàn cùng sư phụ một đầu, ngươi phải cẩn thận.”
+“Hứ ~” Lâm Du Tĩnh quay thân điên mà hướng chỗ ngồi,”Sư phụ ngươi đều Đọa Lạc đến tham gia lớp huấn luyện.”
+“Là đề cao ban.” Lý Tranh xa xa mắng,” không đi là tổn thất của ngươi, chờ xem, một tuần về sau chúng ta chính là người của hai thế giới.”
+“A.” Lâm Du Tĩnh quay đầu miệt cười nói,”Lúc nào từng tới một cái thế giới rồi?”
+“Làm.” Lý Tranh tức giận đến hung ác đập một cái cái bàn.
+Xác thực.. Vẫn luôn chưa từng tới một cái trình độ..
+Nhưng lần này thật không đồng dạng, vật lý thi đua tuyệt không có khả năng thất bại.
+Mẹ nó, tại sao phải đợi đến tháng tư..
+Quá lâu, nhịn không được.
+Cầm thi cuối kỳ khi sát uy bổng tốt.
+Đang nói, Lưu Tân xông vào phòng học, không có thả túi sách liền chạy tới Lý Tranh bên cạnh lộ ra ngay điện thoại”Có cái bức đem diễn xuất video phát Bilibili lên, Lý ca ngươi đây là muốn nổi danh a!”
+Lý Tranh lông mày sắc xiết chặt, nhìn về phía màn hình.
+【 thành phố Nhất Trung X Anh Hồ trung học X vượt năm diễn xuất kinh hiện toàn nhạc khí tinh thông đại lão 】
+Lúc này phát ra chính là thổi Conan Saxophone kia một đoạn, rõ ràng độ rất thấp, lại run run nghiêm trọng, xem bộ dáng là dùng di động đập.
+Mưa đạn cũng theo đó từng đầu bay ra.
+【 hiện tại học sinh trung học lợi hại như vậy? 】
+【 Anh Hồ là học viện âm nhạc sao? 】
+【 người này vẫn là cả nước hóa học thi đua quán quân.. 】
+【 thấy không rõ muội tử a! Có rõ ràng bản sao? 】
+【 ha ha, trường học của chúng ta Lý Tranh là thật đại lão! 】
+Lại nhìn xuống, video điểm kích lượng mặc dù chỉ có mấy ngàn, nhắn lại lại không ít, có rất nhiều thành phố vừa cùng Anh Hồ người phát biểu bình luận giới thiệu bối cảnh.
+Nhìn một chút, một cái hồng quang đầy mặt Giang Thanh Hoa bu lại, thân mật nhắc nhở”Nhanh lên khóa, không sai biệt lắm a.”
+Đối với cái này chính năng lượng ngữ điệu cùng tràn đầy sức sống âm sắc, tất cả mọi người có chút lạ lẫm.
+Nhưng quay đầu nhìn lại, cũng đúng là Giang Thanh Hoa.
+“Hỏng bét!” Trương Tiểu Khả cả kinh kêu lên,”Là yêu đương hôi chua vị.”
+“A? Ai!” Giang Thanh Hoa cười khoát tay áo, ngồi trở lại chỗ ngồi, sửa sang lại mình âu yếm túi sách, thán được bách chuyển thiên hồi,”Nói mò gì đâu, liền cùng một chỗ nhìn cái phim ăn một bữa cơm, không nghĩ tới nhiều năm như vậy về sau, sẽ tại rạp chiếu phim nhìn « Long Miêu ».”
+“Má ơi!” Trương Tiểu Khả ôm đầu nói,” chém giết lâu như vậy, vậy mà để ngươi vượt lên trước thoát đơn.”
+“Chuyện ra sao?!” Lưu Tân cả kinh thu hồi điện thoại ngồi trở lại chỗ ngồi,”Ai vậy? Nói một chút a.”
+Giang Thanh Hoa chỉ mỉm cười khoát tay”Đánh dự bị chuông, để nói sau.”
+Lý Tranh thấy ván đã đóng thuyền, cũng không tốt lại khuyến học.
+Đỗ Thi Đồng dù sao cũng là thành phố Nhất Trung, nghĩ đến thành tích nhất định sẽ không quá kém.
+Cùng dạng này người kết giao, cũng là không nhất định ảnh hưởng Giang Thanh Hoa học tập.
+Nhưng vạn nhất, là trước kia Trương Tiểu Khả một loại tồn tại, vậy thì khó mà nói.
+Giang Thanh Hoa dù sao cũng là người một nhà, Lý Tranh vẫn là vô ý thức giúp hắn dự định.
+“Nàng học tập thế nào?”
+“Không chút trò chuyện.. Tựa như là xếp hạng trung đẳng đi..” Giang Thanh Hoa ấp úng nói,”Bất quá thành phố Nhất Trung trung đẳng, khẳng định tốt hơn ta nhiều.”
+Lý Tranh không khỏi truy vấn”Cụ thể đâu? Ngữ văn tốt vẫn là toán học tốt? Tham gia qua cái gì thi đua?”
+“Ngươi hỏi cái này chút làm gì..”
+“Cha ta luôn nói muốn môn đăng hộ đối, ta cái này không giúp ngươi dự định thế này.” Lý Tranh khoa tay nói,” các khoa thành tích đều cân nhắc một chút, xứng với mới tốt tiếp tục phát triển a, ngươi phải kém người ta quá nhiều, không bao lâu liền sẽ có rất nhiều mâu thuẫn.”
+Giang Thanh Hoa nuốt nước bọt”Không phải Lý Tranh.. Môn đăng hộ đối không phải ý tứ này.”
+“Chúng ta vẫn là học sinh trung học, không sai biệt lắm chính là ý tứ này.” Lý Tranh song chưởng vỗ,”Đến lúc đó người ta thi cái 985, ngươi ngay cả 211 đều không phải, ở chung cùng một chỗ, chính ngươi trong lòng qua đi a?”
+“.. Cái này.. Cũng là..” Giang Thanh Hoa lúc đầu hỉ khí dương dương mặt, không tự giác lại trầm xuống, bịt kín một tầng nhàn nhạt sương lạnh,”Dù sao.. Người ta là thành phố Nhất Trung a.. Coi như chỉ là trung du.. 985 cũng là không có vấn đề quá lớn.. Ta giống như.. Đúng là không xứng với nàng..”
+“Uy uy..” Trương Tiểu Khả có chút nhìn không được, lay lấy Lý Tranh bả vai nói,”Sư phụ ngươi.. Ngươi không muốn như vậy a, Thanh Hoa thật vất vả cao hứng hai ngày.. Ngươi cũng thật là không có nhân tính rồi..”
+“Không không không.” Giang Thanh Hoa hung hăng bắt lấy mái tóc,”Lý Tranh là đang vì ta cân nhắc, ta xác nên nhận rõ chính mình..”
+“Ngươi cũng không cần quá bi quan, ông trời đền bù cho người cần cù, chúng ta có cố gắng không gian.” Lý Tranh nhẹ nhàng vỗ vỗ Giang Thanh Hoa rũ xuống trên bàn tay,”Ta chỗ này có một cái học ma dưỡng thành hệ thống, có thể đối với mình người mở ra khảo thí, trí năng ra đề mục, ngươi sai người ta lại nhiều, làm nó cái mấy chục cân bài thi, cũng liền trèo cao nổi, có muốn thử một chút hay không?”
+Giang Thanh Hoa nhãn tình sáng lên”Ồ? Chính là cho Trương Tiểu Khả, Từ Mộng Khê làm cái kia?”
+Phấn chấn phía dưới hắn, cũng không nhìn thấy Trương Tiểu Khả cùng Lưu Tân điên cuồng lắc đầu.
+“Đúng.” Lý Tranh đáp.
+“Ta cũng có thể a?” Giang Thanh Hoa lại hỏi.
+“Đương nhiên.”
+“Vậy coi như ta một cái.” Giang Thanh Hoa bỗng nhiên gật đầu, sau đó lại bỗng nhiên có chút sầu lo,”Chỉ là.. Ngươi vừa mới nói là cái gì, cân?”
+“Không cần để ý những chi tiết này.” Lý Tranh xoa xoa tay nói,”Tan học tới nhà của ta, mang lên ngươi học kỳ này làm qua toàn bộ bài thi, ta bảo đảm ngươi năm cân đề đặt cơ sở.”
+“Có thể hay không.. Đừng nói cân, ta sợ hãi..”
+Lý Tranh hào phóng cười một tiếng”Ài, làm lấy làm lấy liền không sợ, không tin ngươi hỏi một chút tiểu khả.”
+“A.. Cái này..” Trương Tiểu Khả thấy Giang Thanh Hoa vẫn là bị cuốn vào, đành phải thở dài,”Người với người là không giống.. Ta chỉ có thể nói, cố lên, cố gắng, mời kiên cường.”
+Đêm đó, Giang Thanh Hoa mười giờ rưỡi mới từ Lý Tranh nhà ra.
+Nắm trong tay lấy một trương giá trị năm cân đề USB.
+Đăng đăng.
+Điện thoại di động kêu lên.
+Giang Thanh Hoa cúi đầu xem xét, khó được bật cười.
+【 Thi Đồng; Viết xong làm việc a, đi ngủ. 】
+【 Giang Thanh Hoa; Ta còn một chữ không hề động.. 】
+【 Thi Đồng; Bận bịu lớp trưởng làm việc sao? Vất vả nha. 】
+【 Giang Thanh Hoa; Ý của ta là, ta một ngày vừa mới bắt đầu, đêm nay 100% muốn suốt đêm. 】
+【 Thi Đồng; Đừng như vậy đi.. Thức đêm hiệu suất rất thấp, mà lại.. Ngươi mép tóc tuyến vốn là so người đồng lứa cao hơn nhiều.. Đề nghị ngươi cố gắng bảo dưỡng tốt. 】
+Giang Thanh Hoa xoa nhẹ lấy mái tóc, một trận ngạt thở.
+Cái này.. Bây giờ liền bắt đầu ghét bỏ ta rồi?
+【 Giang Thanh Hoa; Nhưng ta.. Trường học chênh lệch ngươi nhiều lắm, không cố gắng.. 】
+【 Thi Đồng; A? Ngươi nghĩ cái này làm cái gì? Ta cũng không có rất tốt.. Hiện tại điểm số nhiều lắm là trước trung hạ du 985 mà thôi.. 】
+Giang Thanh Hoa lại là một trận ngạt thở.
+985 thế nhưng là mình không dám nghĩ mục tiêu.
+Nhưng ở Đỗ Thi Đồng nơi đó.
+Cũng chỉ là mà thôi..
+Mà thôi..
+Quả nhiên, học tập khác biệt, đã đưa đến tam quan khác biệt.
+Đối mặt cùng một sự kiện, kiến giải cùng tầm mắt, đều sẽ một trời một vực.
+Loại thời điểm này, chính mình nói 985 rất lợi hại, mình nghĩ cũng không dám nghĩ..
+Sẽ chỉ bị khinh bỉ, tiếp theo chính là mất đi cộng đồng chủ đề, sau đó bởi vì tính cách không hợp tách ra..
+Lý Tranh lại đúng rồi, nguyên lai thật sự có học tập bên trên môn đăng hộ đối.
+【 Giang Thanh Hoa; Không có việc gì, ngươi đừng suy nghĩ nhiều, ta chẳng qua là cảm thấy có khả năng, muốn tận lực cùng ngươi thi được cùng một trường đại học. 】
+【 Thi Đồng; (đỏ mặt) (đỏ mặt) (đỏ mặt) 】
+【 Thi Đồng; Như thế có phải là liền có thể ngẫu nhiên trong trường học hợp tấu (đỏ mặt) 】
+【 Giang Thanh Hoa; Đương nhiên! 】
+【 Thi Đồng; Ta đã hiểu, vậy ngươi cố lên a! Chí ít ngủ hai đến ba giờ thời gian. 】
+【 Giang Thanh Hoa; Tuân mệnh! 】
+【 Thi Đồng; Cuối kỳ liên thi chúng ta cũng riêng phần mình nỗ lực a, căn cứ toàn khu xếp hạng không sai biệt lắm có thể đẩy ra thi đại học xếp hạng, đến lúc đó lại thương lượng trường học.. (đỏ mặt) 】
+【 Giang Thanh Hoa; Rất tốt! 】
+Lý Tranh thuyết pháp lần nữa ứng nghiệm.
+Nhìn thành tích học tập, Thi Đồng bên trong ý tứ rất rõ ràng.
+Nếu như thành tích học tập không thể đạt tới cùng nàng giống nhau cấp bậc..
+Căn bản cũng không khả năng có tương lai!
+Trong đêm tối, Giang Thanh Hoa ra sức trừng lên xe đạp, mặc cho tóc dài phiêu diêu.
+Ta đã hiểu, Lý Tranh.
+Học tập mới là trọng yếu nhất.
+Mép tóc tuyến được cho cái gì?
