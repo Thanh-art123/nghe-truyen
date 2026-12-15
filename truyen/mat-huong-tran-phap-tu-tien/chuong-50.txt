@@ -1,0 +1,113 @@
+Chương 50: Tiếp quản trận pháp
+
+XSS công kích, tức kịch bản chéo trang công kích, là thường thấy nhất Web ứng dụng an toàn lỗ thủng.
+
+Nếu là trang web không có đối với người sử dụng đưa vào nội dung tiến hành xử lý lời nói, rất dễ dàng bị người công kích, đem ác ý số hiệu lún vào đến chính mình mặt giấy bên trong, ở phỏng vấn mặt giấy thời điểm, sẽ dẫn đến lún vào số hiệu công kích.
+
+Làm một ví dụ, tỷ như thường thấy nhất diễn đàn.
+
+Giả như diễn đàn đối với mở topic tiêu đề cùng nội dung không có làm bất kỳ loại bỏ cùng xử lý lời nói, người công kích là có thể ở đưa vào lan bên trong đưa vào một đoạn gian thương số hiệu, ở bên trong dùng for tuần hoàn lần lịch một vạn lần "Trạm trưởng là ngớ ngẩn" cửa sổ popup.
+
+Như vậy bình thường phỏng vấn người ở phỏng vấn có cái này thiếp mời mặt giấy thời điểm, trang web gặp dựa theo xử lý văn bản hình thức biểu diễn này chuỗi số hiệu, thế nhưng trình duyệt nhưng gặp dựa theo gian thương phương thức để giải thích này chuỗi số hiệu, sau đó sẽ bắn ra "Trạm trưởng là ngớ ngẩn" cái này cửa sổ popup một vạn lần.
+
+Cùng loại phương thức công kích này tương tự còn có sql truyền vào, cũng là không có đối với số hiệu tiến hành lự cùng xử lý, chỉ có điều hai người khác nhau ở chỗ, một cái nhằm vào đối tượng là phía trước mặt giấy, một cái khác nhưng là kho số liệu.
+
+Mà La Trận hiện tại việc làm, kỳ thực cùng XSS công kích gần như.
+
+Hắn ở trong cơ thể chính mình mới xây một cái trận pháp, sau đó thông qua kinh mạch của chính mình cùng ngoại giới liên thông lên, cứ như vậy, hắn liền đem mình "Số hiệu" truyền vào đối phương "Số hiệu" bên trong.
+
+Trong cơ thể hắn trận pháp tác dụng cũng rất đơn giản, một là mạnh mẽ tiếp quản trận pháp này, hoặc là nói ở Điền Hưng trước liền cắt đứt trận pháp này, đem trận pháp quyền chủ đạo đoạt lại.
+
+Hai chính là ở bên ngoài trận pháp cơ sở trên, hắn lại viết lại một cái trận pháp, cũng đồng dạng nhận được cái này hấp tinh trên trận pháp, mạnh mẽ để trận pháp nghịch chuyển, hấp thu Điền Hưng pháp lực.
+
+Mặt khác hắn còn thuận tiện tối ưu hóa một hồi trận pháp, để trận pháp sức hút lại gia tăng rồi mấy phần mười.
+
+Cho nên nói, người không tới tuyệt cảnh thực sự là không biết chính mình tiềm lực lớn bao nhiêu, ở trong thời gian ngắn như vậy, La Trận mạnh mẽ địa trí tuệ toàn mở, nhất tâm tứ dụng, mạnh mẽ địa đem trận pháp này thiết kế đi ra.
+
+Đối phương dù sao cũng là cái Luyện khí tầng mười tu sĩ, mặc dù là như vậy, có thể hay không dựa vào trận pháp này đem đối phương quyết định, trong lòng hắn vẫn như cũ không chắc chắn.
+
+Điền Hưng ở nhận biết được pháp lực của chính mình cuồng tiết mà ra sau khi, vẻn vẹn sửng sốt trong nháy mắt, liền mau mau dừng lại trận pháp, chỉ có điều mặc kệ hắn làm sao thôi thúc, trận pháp nhưng là không phản ứng chút nào, liền một chút xíu dừng lại ý tứ đều không có.
+
+"Sao có thể có chuyện đó! Ngươi là làm thế nào đến!" 
+
+La Trận mới không rảnh trả lời vấn đề của hắn, hắn hiện ở chính diện lâm một cái nguy cơ rất lớn, tự lo không xong, nào có ở không phản ứng hắn.
+
+Ở trận pháp nghịch chuyển trong nháy mắt, Điền Hưng bên người trận văn bên trong liền đột nhiên phun trào khỏi một đám lớn đỏ như màu máu giống như thật sương mù, những sương mù này mới vừa xuất hiện, liền thật nhanh tụ tập đến La Trận bên người, như là nghe thấy được mùi máu tanh cá mập bình thường, tranh nhau chen lấn địa tiến vào trong kinh mạch của hắn.
+
+17 cái Luyện khí tầng năm, một cái Luyện khí tầng bốn, một cái Luyện khí tầng ba, tổng cộng 19 tên tu sĩ pháp lực hơn nữa tinh huyết, số lượng ấy biết bao khủng bố, lại há lại là hắn chỉ là một cái Luyện khí tầng ba tu sĩ có khả năng chịu đựng được.
+
+Chỉ là trong nháy mắt, La Trận kinh mạch liền bị những pháp lực này cùng tinh huyết rót đầy, không, không chỉ là rót đầy, quả thực lại như là sắp thổi bạo khí cầu bình thường, bất cứ lúc nào cũng có thể nổ tung!
+
+La Trận vốn là chỉ là muốn nghịch chuyển trận pháp, đem trên người mình sức hút chuyển đến trên người đối phương, ai biết lại còn có cái này biến cố!
+
+Trận pháp này quá mức phức tạp, thời gian ngắn như vậy, hắn cũng không thể hoàn toàn hiểu rõ, một ít chi tiết vấn đề hắn căn bản cũng không có đi cẩn thận suy nghĩ, cũng không có thời gian cẩn thận suy nghĩ, tự nhiên không nhìn ra nghịch chuyển trận pháp sau khi lại còn có cái này hậu quả.
+
+Trên thực tế, nghịch chuyển trận pháp có thể một lần thành công, hắn cũng đã phi thường vui mừng .
+
+Không được, hiện tại cũng không phải lúc nghĩ những thứ này, trước tiên cần phải đem những pháp lực này cùng tinh huyết tiêu hao mất mới được!
+
+La Trận cố nén kinh mạch đau nhức cùng lúc nào cũng có thể sẽ bạo thể mà chết khủng bố, phân ra một đạo ý thức,
+
+Tiến vào trận pháp không gian bên trong.
+
+Treo máy trận pháp, mã lực toàn mở!
+
+Cửu Tiêu Thanh Lôi trận, mã lực toàn mở!
+
+Hấp Tinh đại trận, mã lực toàn mở!
+
+Thanh Vân trận, mã lực toàn mở!
+
+Bốn cái phức tạp nhất cũng là tiêu hao to lớn nhất trận pháp trực tiếp toàn lực vận chuyển, bốn tuyến vận chuyển, đồng thời tiêu hao rót vào tiến vào hắn trong kinh mạch pháp lực cùng tinh huyết!
+
+Chỉ có điều ngoại giới những pháp lực này cùng tinh huyết là ở là quá nhiều rồi, trước một giây mới vừa đem trong kinh mạch pháp lực cùng tinh huyết tiêu hao tổn nữa một ít, một giây sau những người pháp lực cùng tinh huyết lại lần nữa bổ sung vào.
+
+Vì lẽ đó, kinh mạch của hắn liền như thế hơi phồng lên xẹp xuống, lúc nào cũng đứng bên bờ vực tan vỡ.
+
+Chỉ có điều, toàn lực vận chuyển trận pháp La Trận không có phát giác, tại đây loại cực kỳ cao cường độ pháp lực giội rửa dưới, tại đây loại kề bên cực hạn trạng thái, hắn trong kinh mạch tạp chất chính đang dần dần giảm thiểu, đồng thời kinh mạch cường độ cũng ở một chút tăng cường, tăng cao.
+
+Không riêng là trong cơ thể hắn đang phát sinh biến đổi lớn, liền ngay cả ngoại giới cũng đang phát sinh một ít làm người trợn mắt ngoác mồm biến hóa.
+
+Bên cạnh hắn đoàn kia nùng còn như thực chất giống như sương máu bỗng nhiên lấy hắn làm trung tâm nhanh chóng xoay tròn lên, hơn nữa đang không ngừng hướng về hắn thân thể bên trong rót vào đi vào, hắn thân thể chu vi càng là xuất hiện một tầng còn như thực chất giống như màu xanh tấm chắn, đem hắn vững vàng bảo vệ ở bên trong.
+
+Không riêng như vậy, bên trong phòng càng là bỗng nhiên xuất hiện từng mảng từng mảng hắc chìm mây đen, đem nóc nhà triệt để che lại, phát sinh từng trận ầm ầm ầm âm thanh.
+
+Điền Hưng xem một mặt choáng váng, hoàn toàn không làm rõ được sự tình làm sao sẽ biến thành như vậy.
+
+Rõ ràng là chính mình bày xuống trận pháp đem bọn họ nắm lấy, làm sao ngược lại biến thành đối phương đem mình khốn lên ?
+
+Hơn nữa trên trời những này lôi vân là xảy ra chuyện gì, thanh thế hạo đại như vậy, đúng là này chỉ là một cái Luyện khí tầng ba tiểu tu sĩ có thể làm ra đến sao?
+
+Lôi vân càng để lâu càng nhiều, càng để lâu càng dày, hơn nữa màu sắc cũng dần dần trở nên càng thêm đen kịt, phảng phất liền tia sáng đều sẽ bị hấp thu đi vào như thế.
+
+Trong mây tiếng sấm càng là phảng phất có một con hồng hoang cự thú ở trong đó ngủ say bình thường, làm người ta kinh ngạc run rẩy.
+
+Thấy tình cảnh này, Điền Hưng nơi nào còn dám tiếp tục ở trong trận pháp đợi, mau mau đứng dậy liền muốn rời khỏi.
+
+Mới vừa vừa đứng lên đến, hắn liền cảm giác phảng phất có một ngọn núi lớn đột nhiên ép đến trên người mình, ép hắn trực tiếp bát ngã trên mặt đất, ép hắn một ngụm máu phun ra ngoài, trực tiếp phun ra thật xa mấy mét. 
+
+Điều này cũng không có thể chỉ trách hắn, chủ trì lâu như vậy trận pháp, pháp lực của hắn tiêu hao chỉ còn dư lại hai, ba phần mười mà thôi, thực lực bây giờ cũng thì tương đương với một cái luyện khí sáu, bảy tầng tu sĩ.
+
+Một cái luyện khí sáu, bảy tầng tu sĩ đối kháng dùng mười mấy cái Luyện khí tầng năm tu sĩ pháp lực cùng tinh huyết phát động trận pháp, kết cục cũng chỉ có một từ có thể hình dung .
+
+Ngã sấp mặt.
+
+Hơn nữa hắn lần này đứng dậy xúc động trận pháp phản kích, hơn nữa La Trận còn rất xa không ngừng đem pháp lực cùng tinh huyết rót vào tiến vào trong trận pháp, để trên người hắn ngọn núi lớn kia càng ngày càng nặng, nếu không là hắn liều mạng dùng trong cơ thể pháp lực chống đối phần này áp lực nặng nề, hiện tại hắn sớm đã bị ép thành bánh thịt .
+
+Hắn ở chỗ này bị trận pháp ép gần chết, liền đầu ngón tay đều động không được, La Trận cũng bị này lượng lớn pháp lực cùng tinh huyết dằn vặt dục tiên dục tử.
+
+Kinh mạch nằm ở tan vỡ biên giới, nói ra cũng chỉ là một câu nói mà thôi, thế nhưng đối với người trong cuộc mà nói, quả thực lại như là trong cơ thể có vô số lưỡi dao sắc đang nhanh chóng xoay tròn bình thường, sao một cái đau đến không muốn sống tuyệt vời.
+
+Bị đau nhức dằn vặt hầu như muốn mất đi lý trí La Trận cũng không có phát hiện, không riêng kinh mạch của hắn đang bị cường hóa, thực lực của hắn cũng đang nhanh chóng tăng cao.
+
+Luyện khí tầng ba sơ kỳ, trung kỳ, hậu kỳ, đột phá!
+
+Luyện khí tầng bốn sơ kỳ, trung kỳ, hậu kỳ, lại đột phá!
+
+Luyện khí tầng năm sơ kỳ, trung kỳ, hậu kỳ, tiếp tục đột phá!
+
+Vẫn vọt tới Luyện khí tầng sáu viên mãn, hắn nhanh chóng tăng tiến tu vi mới coi như ngừng lại, bên ngoài pháp lực cùng tinh huyết cũng bị tiêu hao hầu như không còn.
+
+Tất nhiên là không bị hắn tiêu hao hầu như không còn, mà là bị mặt khác ba cái trận pháp, hắn hấp thu lấy nhiều nhất không tới vừa thành ; một thành mà thôi, cái khác hơn chín phần mười đều rót vào tiến vào mặt khác ba cái trận pháp.
+
+Trong đó đặc biệt Cửu Tiêu Thanh Lôi trận cùng Hấp Tinh đại trận vì sao.
