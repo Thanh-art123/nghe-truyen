@@ -1,0 +1,50 @@
+Chương 264. Khế ước hợp thành thạch!
+
+Chương 264; Khế ước hợp thành thạch!
+"Tên họ; Lâm Du."
+"Chủ chức nghiệp; Triệu Hoán Sư."
+"Phó Chức Nghiệp; Đoán Tạo Sư, Luyện Dược Sư."
+"Đẳng cấp; 20 cấp."
+"Sinh mệnh; 191200."
+"Năng lượng; 171200."
+"Công kích; 2270. ( 'Tuyệt đối công kích' chưa mở ra. ) "
+"Phòng ngự; 3070. ( 'Tuyệt Đối Phòng Ngự' chưa mở ra. ) "
+"Tốc độ; 12670. ( 'Tuyệt đối tốc độ' chưa mở ra. ) "
+"Pháp tắc; 1070. ( 'Tuyệt đối pháp tắc' chưa mở ra. ) "
+"May mắn; 40."
+"Từ từ thuộc tính điểm; 0."
+"Trạng thái; Chịu đựng phổ thông công kích cùng pháp tắc công kích tổn thương vĩnh cửu giảm bớt 20% cương thi sinh vật tạo thành giảm tổn thương 90% 10% tỷ lệ tạo thành gấp đôi tổn thương."
+"Kỹ năng; Đạo Pháp ngàn vạn, 1 cấp (15/ 1100 vạn) x cấp kỹ năng, trước mắt chỉ có thể phát huy ra 30% uy lực. Sử dụng sau lựa chọn lấy được một loại kỹ năng, kéo dài trong lúc đó mỗi giây tiêu hao 10000 điểm năng lượng."
+"Triệu hoán thuật, 5 cấp (9874/ 10 vạn) chức nghiệp kỹ năng, triệu hoán 1 cái sinh vật triệu hồi phụ trợ chiến đấu, kéo dài trong lúc đó mỗi giây tiêu hao 10 1000 điểm năng lượng, trước mắt sinh vật triệu hồi nhiều nhất tồn tại 5 cái."
+"Thiên Nhãn Thuật, 1 cấp (3847/ 1 vạn) A cấp kỹ năng, mở ra Thiên Nhãn, quan sát chung quanh hết thảy tình huống, có thể kiểm trắc đến hết thảy ẩn tàng bẫy rập, sinh vật hoặc là đủ loại phong ấn, huyễn cảnh các loại (chờ) các loại, đồng thời có thể quan sát người chơi khác cùng sinh vật tin tức, mỗi giây tiêu hao 10 năng lượng."
+"Trung cấp đào quáng thuật, 1 cấp (1642/ 10 vạn) S cấp kỹ năng, có thể thông qua đào quáng công cụ đào lấy đủ loại Khoáng Thạch, tỷ lệ thành công tăng lên 20% xuất hiện cao cấp Khoáng Thạch tỷ lệ tăng lên 2%."
+"Trung cấp hái thuốc thuật, 1 cấp (1325/ 10 vạn) S cấp kỹ năng, có thể thông qua công nhân hái thuốc có được thu thập đủ loại dược liệu, tỷ lệ thành công tăng lên 20% xuất hiện cao cấp dược liệu tỷ lệ tăng lên 2%."
+"Trung cấp Rèn thuật, 1 cấp (3 vạn / 10 vạn) S cấp kỹ năng, có thể lợi dụng Khoáng Thạch rèn Tạo Thần khí, tỷ lệ thành công tăng lên 20% xuất hiện cao cấp Thần Khí tỷ lệ tăng lên 2%. "
+"Trung cấp Luyện Dược Thuật, 1 cấp (0/ 10 vạn) A cấp kỹ năng, có thể lợi dụng dược liệu luyện chế ra dược thủy, tỷ lệ thành công tăng lên 20% xuất hiện cao cấp dược thủy tỷ lệ tăng lên 2%."
+"Không gian định vị; Max cấp, C cấp kỹ năng, có thể tại bất luận cái gì điểm nhiều nhất thiết trí 10 cái Không Gian Tọa Tiêu, tùy thời có thể thay thế, tiêu hao 100 điểm năng lượng có thể tại bất luận cái gì điểm truyền đến Không Gian Tọa Tiêu dự tính chỗ, trước mắt Không Gian Tọa Tiêu 0/ 10."
+"Tham lam; Max cấp, A cấp kỹ năng, đánh giết quái vật có tỷ lệ lấy được ngạch ngoại vật phẩm."
+"Khế ước; Max cấp, A cấp kỹ năng, có thể cùng những sinh vật khác thành lập khế ước, khiến hắn trở thành ngươi đồng bạn."
+"Trang bị; Cương Thi Huyết lưỡi đao, d cấp Thần Khí, công kích +500, 10% tỷ lệ tạo thành gấp đôi tổn thương."
+"Cương thi đứng đầu; d cấp Thần Khí, phòng ngự +300, sinh mệnh +500, năng lượng +500, cương thi sinh vật tạo thành giảm tổn thương 10%."
+"Cương thi tay; d cấp Thần Khí, công kích + 200, phòng ngự + 200, tốc độ + 100, cương thi sinh vật tạo thành giảm tổn thương 10%."
+"Cương thi thân; d cấp Thần Khí, phòng ngự +500, cương thi sinh vật tạo thành giảm tổn thương 10%."
+"Cương thi chân; d cấp Thần Khí, phòng ngự +300, tốc độ + 200, cương thi sinh vật tạo thành giảm tổn thương 10%."
+"Cương thi chân; d cấp Thần Khí, phòng ngự + 200, tốc độ +300, cương thi sinh vật tạo thành giảm tổn thương 10%."
+"Cương thi sáo trang (6/6); Công kích +500, phòng ngự +500, cương thi sinh vật tạo thành giảm tổn thương 20%."
+"Manh Manh thỏ dây chuyền; d cấp Thần Khí, tốc độ + 1 vạn. Cường hóa + 1, tốc độ + 1000. Kỹ năng, thỏ chết thẳng cẳng, tốc độ tăng phúc 5 lần, kéo dài trong lúc đó mỗi giây tiêu hao 500 năng lượng."
+"Huyết Thạch giới chỉ; e cấp Thần Khí, phòng ngự +50, cương thi sinh vật tạo thành giảm tổn thương 5%."
+"Huyết Thạch giới chỉ; e cấp Thần Khí, phòng ngự +50, cương thi sinh vật tạo thành giảm tổn thương 5%."
+"Huyết Thạch giới chỉ; e cấp Thần Khí, phòng ngự +50, cương thi sinh vật tạo thành giảm tổn thương 5%."
+"Huyết Thạch giới chỉ; e cấp Thần Khí, phòng ngự +50, cương thi sinh vật tạo thành giảm tổn thương 5%."
+"Thi Vương giới chỉ; B cấp Thần Khí, sinh mệnh + 10 vạn, năng lượng + 10 vạn, Sinh Mệnh năng lượng tốc độ khôi phục tăng lên 5 lần, tiền trò chơi rơi mất tăng lên 5 lần. Cường hóa +3, sinh mệnh + 6 vạn, năng lượng + 6 vạn, Sinh Mệnh năng lượng tốc độ khôi phục tăng lên 3 lần, tiền trò chơi rơi mất tăng lên 3 lần."
+"balô; Sinh mệnh dược thủy (tiểu) một đống, năng lượng dược thủy (tiểu) một đống, sinh mệnh dược thủy (lớn)* 2, năng lượng dược thủy (lớn)* 2, thỏ rừng núi, cường hóa Hạnh Vận Thạch * 2, Hoàng giả chiến giáp, Long Tượng thần thuẫn, cái khác e cấp Thần Khí một đống."
+"Tiền trò chơi; 100 ức 2000 vạn."
+Bởi vì có cương thi sáo trang nguyên nhân, cho nên món kia Hoàng giả chiến giáp Lâm Du đánh liền tính hòa những cái kia e cấp Thần Khí cùng một chỗ bán đi.
+Đem tứ nữ triệu hoán trở về, lợi dụng không gian định vị tại Thông Thiên Tháp một tầng thiết trí một tọa độ sau, Lâm Du liền là trực tiếp trở về Tử Lôi trong thành phố, đem tất cả Thần Khí toàn bộ đặt tới trong thành phố Thần Khí cửa hàng sau, Lâm Du liền lần nữa về tới bản thân trong nhà, thiết trí một cái Không Gian Tọa Tiêu sau, liền là truyền đến Thông Thiên Tháp một tầng.
+"Tiếp xuống tới, có thể đi Đệ Nhị Tầng rồi." Lâm Du vừa nói, liền là tiện tay giết chết vừa mới đổi mới đi ra hoàng nhãn cương thi, trực tiếp tiến nhập Thông Thiên Tháp Đệ Nhị Tầng rồi.
+Đệ Nhị Tầng bên trong, vẫn như cũ có không ít mắt xanh cương thi, mặt khác còn có cái này đã thuộc về tiểu Boss hoàng nhãn cương thi, đối phó những cái này gia hỏa, Lâm Du cũng không cần triệu hoán mới muội tử, trực tiếp nhượng Hancock đám người một đường ngược sát, rất nhanh liền là anh dẫn ra một cái cao cấp hơn quái vật, cái này quái vật đồng dạng là hoàng nhãn cương thi, bất quá đẳng cấp đi đến 28 cấp, toàn bộ thuộc tính cao nhất công kích đi đến 1000, phòng ngự thì là 800, cái khác tốc độ cùng pháp tắc liền tương đối thấp, mặc dù so với trước đó quái vật mạnh hơn rất nhiều, nhưng là vẫn như cũ không ngăn được Hancock đám người mấy chiêu.
+Hancock Nhất Cấp Điềm Điềm Cam Phong đánh liền mất cái này hoàng nhãn cương thi 1800 sinh mệnh, đồng thời khiến hắn lâm vào hóa đá trạng thái, hơn nữa bởi vì Hancock pháp tắc thuộc tính cao hơn cái này gia hỏa gấp ba bốn lần, cho nên trực tiếp hóa đá ba bốn giây thời gian, mà thừa dịp cái này điểm thời gian, có trực tiếp mấy đao liền sẽ hắn chém chết rồi, dù sao hiện tại Lâm Du công kích đạt đến 2000 nhiều, một đao cũng có thể chặt ra 1000 nhiều tổn thương, ba bốn giây thời gian, đủ để đem cái này gia hỏa chặt chết.
+Cái này hoàng nhãn cương thi chết rồi, Lâm Du đẳng cấp cũng là lần nữa thăng một cấp, đồng thời mặt đất cũng là phát nổ ra không ít đồ tốt, trong đó cũng là có hai kiện d cấp Thần Khí, bất quá lần này lại là có chức nghiệp yêu cầu, Lâm Du Triệu Hoán Sư chức nghiệp căn bản không cách nào trang bị, bất quá cũng may còn có một cái không sai đạo cụ.
+"Cấp thấp khế ước hợp thành thạch; d cấp đạo cụ, có thể đem hai loại bất đồng khế ước sinh vật hợp trở thành tân sinh vật, hợp thành tỷ lệ khá thấp, mời cẩn thận sử dụng."
+"Khế ước sinh vật ? Khế ước ?" Lâm Du tựa hồ minh bạch, nhìn đến khế ước này sinh vật hẳn là thông qua khế ước kỹ năng này khế ước sinh vật, bất quá không phải liền là sủng vật, tọa kỵ loại này sao ? Đổi cái tên chẳng lẽ ta liền không biết hay sao?
+Lâm Du chửi bậy một câu, liền là đem đồ vật ném vào balô, sau đó trực tiếp tiến nhập Thông Thiên Tháp tầng thứ 3.

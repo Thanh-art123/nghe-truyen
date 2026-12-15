@@ -1,0 +1,487 @@
+Chương 32: Ta quá khó khăn!
+
+Cuồng Đao tam đại công hội quyết liệt, Vân Phong tất nhiên là không biết, hắn hiện tại, đã mỹ tư tư kiểm tra nổi lên một lần này thu hoạch
+
+ 
+
+ 【 người chơi; Vân Đỉnh Chi Dực 】
+
+ 
+
+ Đẳng cấp; Lv 8
+
+ 
+
+ Điểm kinh nghiệm; 2000/ 50000
+
+ 
+
+ Chủng tộc; Nhân Tộc
+
+ 
+
+ Chức nghiệp; Hỏa hệ Pháp Sư
+
+ 
+
+ Chức nghiệp tiềm lực độ; Tam tinh
+
+ 
+
+ Sinh mệnh; 100(+)
+
+ 
+
+ Ma lực; 900(+)
+
+ 
+
+ Ma pháp; 45(+)
+
+ 
+
+ Mẫn tiệp; 20(+)
+
+ 
+
+ Điểm kỹ năng; 0
+
+ 
+
+ Điểm thuộc tính; 15
+
+ 
+
+ May mắn trị; 5
+
+ 
+
+ Danh vọng giá trị; 11000
+
+ 
+
+ Thi pháp phạm vi; 100
+
+ 
+
+ Tài phú; 130 ngân tệ 192 đồng tệ
+
+ 
+
+ Thiên phú
+
+ 
+
+ 【 Kỹ Năng Tông Sư 】
+
+ 
+
+ Thiên phú đẳng cấp; SSS
+
+ 
+
+ Thuộc tính; Đẳng cấp mỗi đề thăng thập cấp, chỉ định một cái kỹ năng, có thể đem bên ngoàiCD vĩnh cửu cố hóa vì 1s, MP tiêu hao vĩnh cửu cố hóa vì 1!
+
+ 
+
+ Trước mặt sở hữu cố hóa số lần; 0
+
+ 
+
+ Kỹ năng
+
+ 
+
+ 【 Quyền Trượng Linh Hồn 】
+
+ 
+
+ Đẳng cấp; 
+
+ 
+
+ Thuộc tính; + 50% phạm vi công kích, nếu như địch quân đơn vị chết bởi Quyền Trượng Linh Hồn, thì vĩnh cửu tăng Quyền Trượng Linh Hồn thương tổn 3(không có giới hạn). Cái này thêm được sẽ ở đối phó người chơi, tinh anh dã quái cùngBOSS dã quái lúc gấp bội.
+
+ 
+
+ Trước mặt damage increase; 348
+
+ 
+
+ Kỹ năngCD; 1s(cố hóa)
+
+ 
+
+ MP tiêu hao; 1(cố hóa)
+
+ 
+
+ 【 Kinh Tài Tuyệt Cảnh 】
+
+ 
+
+ Đẳng cấp; Lv 1(thăng cấp kinh nghiệm; 4 2.500/ 10000, thăng cấp điểm kỹ năng; 0/ 10)
+
+ 
+
+ Thuộc tính; Phóng xuất một đạo sóng xung kích tới đẩy lùi địch nhân cũng ở trúng mục tiêu tường thể lúc bạo tạc, ngất xỉu phụ cận địch nhân một giây, cũng đối với những địch nhân này tạo thành tương đương với bọn họ 100(+ 0. 2AP)+ 10% lớn nhất hp pháp thuật thương tổn. Sóng xung kích đồ kinh bất luận cái gì sông, núi đá, bụi cỏ cũng sẽ ở ngắn lùi lại phía sau bạo tạc, tạo thành tương đồng thương tổn cùng ngất xỉu hiệu quả.
+
+ 
+
+ (chú; Này kỹ năng tỉ lệ phần trăm thương tổn trong khoảng thời gian ngắn đối với đồng nhất mục tiêu không cách nào lặp lại có hiệu lực)
+
+ 
+
+ Kỹ năngCD; 10min
+
+ 
+
+ MP tiêu hao; 400
+
+ 
+
+ 【 Hỏa Cầu Thuật 】
+
+ 
+
+ Đẳng cấp; Lv 4(150/ 2000)
+
+ 
+
+ Thuộc tính; + 20% Ma Pháp công kích.
+
+ 
+
+ Kỹ năngCD; 3s
+
+ 
+
+ MP tiêu hao; 20
+
+ 
+
+ Trang bị
+
+ 
+
+ 【 tân thủ pháp trượng 】
+
+ 
+
+ Đẳng cấp; Lv 1
+
+ 
+
+ Thuộc tính; + 10 pháp thương.
+
+ 
+
+ 【 tân thủ pháp bào 】
+
+ 
+
+ Đẳng cấp; Lv 1
+
+ 
+
+ Thuộc tính; + 10 ma lực
+
+ 
+
+ 【 lừa gạt mặt nạ 】
+
+ 
+
+ Trang bị phẩm chất; Bạch Ngân
+
+ 
+
+ Trang bị định vị; Đồ trang sức (mặt nạ)
+
+ 
+
+ Trang bị đẳng cấp; Lv 10
+
+ 
+
+ Chức nghiệp nhu cầu; Không
+
+ 
+
+ Trang bị thuộc tính; Đeo phía sau, tăng 30% tốc độ di chuyển.
+
+ 
+
+ Active skill 1(mai danh ẩn tích); Mở ra mai danh ẩn tích, ngoạn gia trạng thái cùng xưng hô sẽ bị triệt để che đậy, chỉ cần đẳng cấp không cao hơn người chơi 10 cấp, người chơi đem sẽ không bị bất luận cái gì tra xét kỹ năng kiểm tra với bản thân tin tức.
+
+ 
+
+ Active skill 2(lừa đời lấy tiếng); Chỉ định một cấp bậc không cao với tự thân 10 cấp người chơi, đối với nên người chơi tin tức tiến hành sao chép, sao chép sau khi chấm dứt, người chơi sẽ sở hữu cùng chỉ định người chơi đồng dạng thuộc tính mô bản cùng tên gọi, bề ngoài, trang bị, thời gian kéo dài 60min, CD; 24h.
+
+ 
+
+ Chú; Sao chép thuộc tính là lừa gạt trạng thái, không cách nào sao chép mục tiêu trang bị cùng kỹ năng thuộc tính.
+
+ 
+
+ Skill bị động (lừa gạt); Lừa gạt lực ngụy trang phía dưới, lừa gạt mặt nạ trang bị đẳng cấp nhu cầu 10.
+
+ 
+
+ 【 Nham Thạch Tinh Tụy 】
+
+ 
+
+ Trang bị phẩm cấp; Thanh Đồng
+
+ 
+
+ Trang bị định vị; Đồ trang sức (hạng liên)
+
+ 
+
+ Trang bị đẳng cấp; Lv 8
+
+ 
+
+ Trang bị thuộc tính; Ma lực giá trị + 200, phòng ngự vật lý + 50, ma lực khôi phục mỗi giây + 10,
+
+ 
+
+ Bị động; Đeo phía sau, người chơi sẽ được Đại Địa Chi Lực gia trì, ma lực tốc độ khôi phục + 10%!
+
+ 
+
+ Sở hữu vật phẩm; Thủ sát gói quà lớn (Bạch Ngân)× 1, bị phong ấn dòng máu, Tinh Không Kỵ Sĩ chuyển chức quyển trục, mang máu phong thư, không gian đoán tạo thạch × 10, Đại Địa Chi Kiếm (Bạch Ngân trang bị)× 1, Đại Địa Khải Giáp (Bạch Ngân trang bị)× 1, Đại Địa Chiến Ngoa (Bạch Ngân trang bị)× 1, sách kỹ năng × 1, . . .
+
+ 
+
+ Một lần Bạch Ngânboss thủ sát, Vân Phong trực tiếp thăng liền 3 cấp!
+
+ 
+
+ Từ 5 cấp trong nháy mắt đề thăng tới bát cấp!
+
+ 
+
+ Liền mang liềnLOL kỹ năng Kinh Tài Tuyệt Cảnh điểm kinh nghiệm, đều tăng lên tới hơn bốn vạn!
+
+ 
+
+ Như không phải là không có điểm kỹ năng, Vân Phong cũng có thể trực tiếp đem Kinh Tài Tuyệt Cảnh thăng cấp!
+
+ 
+
+ Điểm danh vọng cũng tăng lên tới mười một ngàn, cái này tầng thứ đủ để cho đại đa sốNPC đối với hắn có ấn tượng tốt.
+
+ 
+
+ Lên tới bát cấp về sau, Nham Thạch Tinh Tụy cũng đã có thể trang bị, cái này khiến hắn thì tương đương với tùy thân dẫn theo một cái di động Ma Tuyền!
+
+ 
+
+ Tài phú cũng bạo tăng 130 ngân tệ, tương đương liên minh tệ chí ít một trăm ba mươi vạn!
+
+ 
+
+ Tài sản bạo tăng!
+
+ 
+
+ Quả nhiên là sát nhân đoạt quái đai lưng vàng, tiền nhân không lấn được ta!
+
+ 
+
+ Trừ những thứ này ra bên ngoài, còn có ba cái Bạch Ngân trang bị 
+
+ 
+
+ 【 Đại Địa Chi Kiếm 】
+
+ 
+
+ Trang bị phẩm cấp; Bạch Ngân
+
+ 
+
+ Trang bị đẳng cấp; Lv 15
+
+ 
+
+ Trang bị chức nghiệp; Chiến Sĩ, Kỵ Sĩ
+
+ 
+
+ Trang bị thuộc tính; Lực lượng + 150, lớn nhất hp + 800, vật lý công kích + 30%,
+
+ 
+
+ Bị động; Mỗi nhiều tăng nhất kiện đại địa sáo trang, lớn nhất hp + 10%, sinh mệnh tốc độ khôi phục + 10%!
+
+ 
+
+ 【 Đại Địa Khải Giáp 】
+
+ 
+
+ Trang bị phẩm cấp; Bạch Ngân
+
+ 
+
+ Trang bị đẳng cấp; Lv 15
+
+ 
+
+ Trang bị chức nghiệp; Chiến Sĩ, Kỵ Sĩ
+
+ 
+
+ Trang bị thuộc tính; Phòng ngự vật lý + 200, lớn nhất hp + 1300, sinh mệnh tốc độ khôi phục + 30%,
+
+ 
+
+ Bị động; Mỗi nhiều tăng nhất kiện đại địa sáo trang, lớn nhất hp + 10%, sinh mệnh tốc độ khôi phục + 10%!
+
+ 
+
+ 【 Đại Địa Chiến Ngoa 】
+
+ 
+
+ Trang bị phẩm cấp; Bạch Ngân
+
+ 
+
+ Trang bị đẳng cấp; Lv 15
+
+ 
+
+ Trang bị chức nghiệp; Chiến Sĩ, Kỵ Sĩ
+
+ 
+
+ Trang bị thuộc tính; Phòng ngự vật lý + 100, mẫn tiệp + 10, tốc độ di động + 30%,
+
+ 
+
+ Bị động; Mỗi nhiều tăng nhất kiện đại địa sáo trang, lớn nhất hp + 10%, sinh mệnh tốc độ khôi phục + 10%!
+
+ 
+
+ Ba cái Bạch Ngân sáo trang, ba cái điệp gia, lớn nhất hp gia tăng rồi 2100 điểm, sinh mệnh tốc độ khôi phục tăng lên 60%, phòng ngự vật lý tăng lên 300 điểm, vật lý thương tổn tăng lên 30%, lực lượng tăng lên 150, mẫn tiệp tăng lên 10 điểm, tốc độ di chuyển tăng lên 30%!
+
+ 
+
+ Có thể nói hoa lệ thuộc tính, thấy Vân Phong chảy nước miếng chảy ròng.
+
+ 
+
+ Nhìn lại mình một chút trên tay hai kiện tân thủ trang bị, Vân Phong quả thực có loại muốn hỏng việc xung động.
+
+ 
+
+ 【 tân thủ pháp trượng 】
+
+ 
+
+ Đẳng cấp; Lv 1
+
+ 
+
+ Thuộc tính; + 10 pháp thương.
+
+ 
+
+ 【 tân thủ pháp bào 】
+
+ 
+
+ Đẳng cấp; Lv 1
+
+ 
+
+ Thuộc tính; + 10 ma lực
+
+ 
+
+ Không so không biết, vừa so sánh với. . .
+
+ 
+
+ "Ta thật là quá khó khăn "
+
+ 
+
+ Vân Phong lệ nhãn, không nói ngưng ế.
+
+ 
+
+ Hắn một cái Pháp Sư, thủ sát Bạch NgânBoss, tuôn ra một đống Chiến Sĩ trang bị.
+
+ 
+
+ Hắn là thực sự quá khó khăn nha. . .
+
+ 
+
+ Chỉ là không biết, nếu để cho Cuồng Đao tam đại công hội biết ý nghĩ của hắn, có thể hay không tại chỗ giơ đao tới chém chết hắn. . .
+
+ 
+
+ Mắt không thấy tâm không phiền, Vân Phong quả đoán đem ba cái trang bị thu hồi, nhìn về phía đồ còn dư lại.
+
+ 
+
+ 【 không gian đoán tạo thạch 】× 10
+
+ 
+
+ Miêu tả; Ẩn chứa không gian chi lực đặc thù khoáng thạch, có thể dùng để đề thăng ba lô không gian, mỗi cái không gian đoán tạo thạch có thể tăng lên ba lô 10 cách.
+
+ 
+
+ "Thứ tốt "
+
+ 
+
+ Một cái có thể đề thăng mười cách, mười cái đoán tạo thạch có thể đề thăng trọn 100 cách!
+
+ 
+
+ Người chơi ban đầu ba lô 50 cách, tương đương với lập tức đem không gian đề thăng tới nguyên bản gấp ba!
+
+ 
+
+ Không gian tăng lên chỗ tốt rõ ràng.
+
+ 
+
+ Không gian càng lớn, hắn có thể đủ mang theo trang bị càng nhiều, như vậy thì không cần mỗi lần đều muốn không chứa nổi trang bị ném xuống, hoặc là trực tiếp giá rẻ bán ra cho hệ thống thương thành.
+
+ 
+
+ Hệ thống thương thành tuy là có thể bán ra trang bị, thế nhưng kỳ xuất giá cách liền trang bị bản thân một phần ba cũng chưa tới!
+
+ 
+
+ Quả thực hắc đến xương tủy!
+
+ 
+
+ Ba lô mở rộng, là hắn có thể đủ thu hoạch càng nhiều.
+
+ 
+
+ Quả thực mỹ tư tư.
+
+ 
+
+ "Trở về về sau liền tìm Luyện Khí Sư mở rộng ba lô "
+
+ 
+
+ Hài lòng thu hồi không gian đoán tạo thạch, Vân Phong cầm lấy cuối cùng nhất kiệnboss rơi xuống
+
+ 
+
+ 【 Thiên Hỏa Liệu Nguyên 】

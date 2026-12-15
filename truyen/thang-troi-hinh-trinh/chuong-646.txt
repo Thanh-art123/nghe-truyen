@@ -1,0 +1,65 @@
+Chương 647: Điện tử sổ sách
+
+Chương 647; Điện tử sổ sách
+
+Campuchia viền vàng bóng đêm, giống một khối ngâm nước miếng vải đen, trĩu nặng đặt ở kim cương cao ốc trên không. 1507 gian phòng đèn vẫn sáng, lạnh màu trắng chỉ riêng xuyên thấu qua cửa chớp, tại hành lang mặt đất bỏ ra nhỏ vụn quầng sáng.
+
+Bồng khoác quỳ đang phục vụ khí tủ máy trước, "Lại kiểm tra một lần đường liên kết, đừng đánh tráo ." Norah địch đứng sau lưng hắn, trong tay nắm chặt cái màu đen laptop, phía trên nhớ kỹ mỗi đài Server số hiệu cùng IP. Ban ngày khô nóng vẫn chưa hoàn toàn tán đi, hắn áo lót chống đạn dán trên lưng, mồ hôi ướt một mảnh.
+
+Bồng khoác gật gật đầu, mở ra trận liệt quản lý giao diện, trên màn hình nhảy ra "Đã kết nối thiết bị; 3 đài Dell R740" nhắc nhở. Hắn hít sâu một hơi, điểm kích "Bắt đầu Kính Tượng" —— thanh tiến độ trong nháy mắt nhảy đến 5% màu đỏ số lượng mỗi giây đều đang tăng trưởng, bên cạnh "Còn thừa thời gian" biểu hiện "11 giờ 58 phân" . "Đầu lĩnh, số liệu lượng quá lớn, 12TB, đến truyền cả đêm." Hắn ngẩng đầu nhìn về phía Norah địch, giọng nói mang vẻ điểm mỏi mệt, từ hai giờ chiều đến bây giờ, hắn đã tại tủ máy trước ngồi xổm sáu giờ, đầu gối đã sớm tê.
+
+Norah địch đi đến bên cửa sổ, đẩy ra một đường nhỏ, phía ngoài chợ đêm vừa náo nhiệt lên, bán bún xào quầy hàng tung bay khói dầu, xe gắn máy án lấy loa xuyên thẳng qua. Hắn móc ra mã hóa bộ đàm ấn xuống nút call; "Trần Khải, chúng ta bắt đầu copy hạch tâm số liệu, 12TB, dự tính buổi sáng ngày mai hoàn thành, ở giữa sẽ không ngắt mạng, các ngươi bên kia có thể viễn trình giám sát sao?"
+
+Bộ đàm bên trong truyền đến Trần Khải thanh âm, mang theo dòng điện tạp âm, lại dị thường rõ ràng; "Có thể! Chúng ta bên này đã tiếp vào trận liệt giám sát cảng, thời gian thực nhìn truyền thâu tiến độ. Chú ý thứ ba đài Server (IP; 10 3.247. XX. 189) ổ D, bên trong có B ITLocker mã hóa phân khu, mật mã khả năng tại nhân viên kỹ thuật trong điện thoại di động, các ngươi trước đó thu điện thoại có hay không giải tỏa?"
+
+Bồng khoác lập tức nhớ tới kia bảy bộ màu đen điện thoại, đều đặt ở vật chứng trong túi, đống ở bên cạnh trên mặt bàn. Hắn đứng dậy cầm qua vật chứng túi, móc ra nhất tới gần Server kia cái điện thoại (ghi chú "Kỹ thuật chủ quản" ) ấn xuống nguồn điện khóa —— màn hình lóe lên, cần mật mã."Khóa lại bốn chữ số chữ mật mã, thử 1234, 0000 đều không đúng." Hắn ngẩng đầu nhìn về phía ngồi xổm ở góc tường kỹ thuật chủ quản, đối phương đem đầu chôn ở đầu gối bên trong, không chịu nói.
+
+"Đừng cứng rắn thử, dễ dàng phát động khóa cơ." Trần Khải thanh âm truyền đến, "Dùng Cellebr ITeUFED, chúng ta đem phá giải bao gửi tới, có thể vòng qua mật mã rút ra số liệu, bên trong khả năng có thừa mật phân khu mật chìa văn kiện, gọi '' ."
+
+Bồng khoác mau từ thiết bị trong rương xuất ra Cellebr ITeUFED, đây là chuyên môn điện thoại lấy chứng thiết bị, trên màn hình có thể nhìn thấy các loại nhãn hiệu phá giải phương án. Hắn đưa điện thoại di động thông qua số liệu sợi dây gắn kết tiếp, đạo nhập Trần Khải gửi tới phá giải bao, điểm kích "Bắt đầu rút ra" —— thiết bị quạt bắt đầu cao tốc vận chuyển, trên màn hình thanh tiến độ leo rất chậm, 10% 20%.. Nửa giờ sau, rốt cục biểu hiện "Rút ra thành công" cặp văn kiện bên trong quả nhiên có cái "" bên trong là một chuỗi 64 vị ký tự.
+
+"Tìm được! Mật chìa là 64 vị ký tự!" Bồng khoác hưng phấn hô, lập tức đem mật chìa đưa vào Server mã hóa phân khu giải tỏa giao diện. Màn hình lóe lên một cái, ổ D thành công mở ra, bên trong là ba cái cặp văn kiện —— chính là Trần Khải nói hạch tâm kho số liệu.
+
+Hoa Hạ Sở Tỉnh trung tâm chỉ huy, Trần Khải nhìn chằm chằm trên màn hình viễn trình hình ảnh theo dõi, ngón tay tại trên bàn phím nhanh chóng đánh. Trước mặt hắn bày biện ba đài màn hình, bên trái là viền vàng 1507 gian phòng thời gian thực hình tượng, ở giữa là số liệu truyền thâu tiến độ, bên phải là vừa rút ra kho số liệu kết cấu."Lục tổng đội, ổ D giải tỏa! u Ser_db bên trong có 200 vạn đầu đăng kí ghi chép, tran Saction_log từ năm 2021 tháng 3 đến bây giờ, ròng rã ba năm giao dịch đều ở bên trong!"
+
+Lục Dã bước nhanh đi đến bên cạnh hắn, ánh mắt rơi ở bên phải trên màn hình —— "u Ser_db" cặp văn kiện bên trong, mỗi đầu ghi chép đều bao hàm người sử dụng tên, số điện thoại di động, đăng kí thời gian, nạp tiền tổng ngạch, "Biển cả" ID xếp tại nạp tiền bảng thứ ba, tổng ngạch 180 vạn; "tran Saction_log" bên trong, mỗi đầu giao dịch đều có nước chảy hào, kim ngạch, thời gian, đại diện ID, nước chảy hào biên mã quy tắc cùng trước đó giải mã nhất trí, đối ứng kim ngạch chính là 20 vạn, đại diện ID là "ZW001" —— chính là Trương Vĩ số hiệu.
+
+"Hạch tính một chút tổng nước chảy." Lục Dã thanh âm có chút căng lên, hắn lấy điện thoại cầm tay ra, chuẩn bị ghi chép. Trần Khải mở ra Excel, điểm kích "Cầu hoà" —— trên màn hình nhảy ra một cái màu đỏ số lượng; "402,587,369. 21" .
+
+"40 ức!" Trần Khải thanh âm mang theo chấn kinh, "So với chúng ta trước đó tính ra hơn 20 ức còn nhiều gấp đôi! Trong này còn không tính offline tiền mặt giao dịch, thực tế nước chảy khả năng cao hơn!"
+
+Trong trung tâm chỉ huy hoàn toàn yên tĩnh, chỉ có bàn phím tiếng đánh còn tại vang. Chu Hồng Bân góp sang xem mắt màn hình, nhịn không được mắng; "Đám hỗn đản kia, hút nhiều như vậy máu! Trước đó bắt Trương Vĩ, chỉ riêng trích phần trăm cầm 500 vạn, vẫn chỉ là trung cấp đại diện!"
+
+Lục Dã ngón tay ở trên bàn nhẹ nhàng đánh, trong đầu nhanh chóng tính toán; 40 ức nước chảy ấn 10% rút thành, bình đài thuần lợi nhuận liền có 4 ức, số tiền này thông qua dưới mặt đất tiền trang chuyển tới ngoại cảnh, lại chia cho "Khôn gia" kỹ thuật đoàn đội, các cấp đại diện, tạo thành hoàn chỉnh màu đen lợi ích liên. Hắn cầm lấy mã hóa điện thoại, bấm Trương Mãnh dãy số; "Vân Nam bên kia, Trương Vĩ tài khoản đông kết sao? Căn cứ kho số liệu bên trong đại diện ID 'ZW001' hắn trích phần trăm có 500 vạn, tra hắn tất cả thẻ ngân hàng, bao quát thân thuộc đừng để hắn chuyển di tài sản!"
+
+Trương Mãnh thanh âm từ trong ống nghe truyền đến, bối cảnh có xe cảnh sát tiếng còi; "Lục tổng đội, vừa đông kết hắn danh nghĩa 3 tấm thẻ, có 120 vạn, lão bà hắn thẻ còn có 80 vạn, ngay tại tra con của hắn tài khoản! Mặt khác, căn cứ kho số liệu bên trong đại diện danh sách, chúng ta tại thụy lệ lại khóa chặt 5 cái tầng dưới chót đại diện, đều là Trương Vĩ phát triển, ngay tại vải khống!"
+
+Viền vàng 1507 gian phòng, bồng khoác còn đang ngó chừng số liệu truyền thâu thanh tiến độ —— đã đến 60% trận liệt đèn chỉ thị từ màu đỏ biến thành màu vàng, nói rõ truyền thâu ổn định. Norah địch đi đến bên cạnh hắn, đưa qua một bình nước khoáng; "Nghỉ một lát, đổi ta nhìn chằm chằm, ngươi ngồi xổm lâu như vậy, đầu gối nên không chịu nổi."
+
+Bồng khoác tiếp nhận nước, vặn ra uống một ngụm, lạnh buốt nước lướt qua yết hầu, hóa giải một chút mỏi mệt; "Đầu lĩnh, vừa mới nhìn admin_m Sg cặp văn kiện, bên trong có 'Khôn gia' chỉ lệnh, tỉ như 'Tháng 7 cho Trương Vĩ đánh 5% trích phần trăm' 'Kỹ thuật đoàn đội mỗi nhân viên làm theo tháng 10 vạn' còn có 'Quả cảm nhà kho Server nên dành trước ' —— hẳn là chỉ Miến Điện dự bị Server."
+
+Norah địch lập tức móc ra laptop, đem những tin tức này nhớ kỹ; "Ngày mai số liệu truyền xong, đem admin_m Sg nội dung phát cho bên trong phương, để bọn hắn liên hệ Miến Điện cảnh sát, tra quả cảm nhà kho. Đúng, a hi giá trị kiểm tra làm sao? Bảo đảm số liệu không có bị xuyên tạc."
+
+"Làm! Mỗi truyền xong một cái phân khu liền làm MD5 kiểm tra, cùng Server nguyên thủy a hi giá trị nhất trí, không có vấn đề." Bồng khoác ấn mở kiểm tra báo cáo, biểu hiện trên màn ảnh "Xứng đôi thành công" .
+
+Ba giờ sáng, số liệu truyền thâu rốt cục hoàn thành. Bồng khoác nhổ di động tồn trữ trận liệt, sau đó bỏ vào phòng tĩnh điện túi, giả bộ tiến mang khóa rương kim loại —— đây là bên trong phương yêu cầu song trọng bảo hộ, phòng ngừa số liệu tại vận chuyển quá trình bên trong tiết lộ.
+
+Norah địch nhìn xem rương kim loại bị khóa bên trên, trong lòng an tâm nhiều. Hắn móc ra mã hóa điện thoại, cho lý Tát Lợi cục trưởng phát cái tin; "1507 số liệu rút ra hoàn thành, 12TB, đã phong tồn, sáng sớm ngày mai thông qua ngoại giao bao đựng bưu kiện đưa về Hoa Hạ Sở Tỉnh."
+
+Lý Tát Lợi hồi phục rất nhanh; "Làm tốt! Bên trong phương liên lạc quan đã dưới lầu đợi, số liệu đưa qua về sau, các ngươi lưu hai người trông coi Server, đừng để bất luận kẻ nào đụng chờ Hoa Hạ nhân viên kỹ thuật tới phá giải."
+
+Hoa Hạ Sở Tỉnh trung tâm chỉ huy, trời đã tảng sáng. Trần Khải xoa đỏ lên con mắt, đem vừa chỉnh lý tốt "Điện tử sổ sách" báo cáo in ra, đưa cho Lục Dã; "Lục tổng đội, báo cáo làm xong, bên trong hữu dụng hộ thống kê, nước chảy hạch toán, đại diện danh sách, chỉ lệnh ghi chép, mỗi một bộ phận đều phụ Screenshots cùng a hi giá trị, bảo đảm chứng cứ vô cùng xác thực."
+
+Lục Dã tiếp nhận báo cáo, lật đến "Đại diện danh sách" tờ kia, Trương Vĩ danh tự dùng đỏ bút vòng ra, bên cạnh đánh dấu "Trích phần trăm 500 vạn, phát triển tầng dưới chót đại diện 5 người" ; "Khôn gia" danh tự tại đỉnh cao nhất, ghi chú "Thực tế khống chế người, chỉ lệnh đến từ Miến Điện quả cảm" . Hắn đi đến bên cửa sổ, đẩy ra một đường nhỏ, gió buổi sáng mang theo ý lạnh thổi tới, xa xa Sở Tỉnh cao ốc dần dần sáng lên.
+
+"Thông tri tất cả đơn vị, " Lục Dã xoay người, ánh mắt đảo qua trung tâm chỉ huy tất cả mọi người, "Căn cứ 'Điện tử sổ sách' chứng cứ, sáng hôm nay 10 điểm, đối cảnh nội tất cả đại diện, lớn trán đổ khách, dưới mặt đất tiền trang tiết điểm, đồng bộ thu lưới! Mặt khác, liên hệ cảnh sát hình sự quốc tế, cho Miến Điện quả cảm cảnh sát phát hiệp tra văn kiện, mục tiêu 'Khôn gia' dính líu vượt cảnh đánh bạc, có liên quan vụ án kim ngạch 40 ức!"
+
+Trong trung tâm chỉ huy lập tức công việc lu bù lên, tiếng điện thoại, bàn phím tiếng đánh, chỉ lệnh truyền đạt âm thanh đan vào một chỗ. Trần Khải nhìn chằm chằm trên màn hình "Điện tử sổ sách" trong lòng rõ ràng, những này số liệu không chỉ có là bằng chứng, càng là vô số cái vỡ vụn gia đình hi vọng —— có những này, là có thể đem cái này đánh bạc tập đoàn nhổ tận gốc, cho người bị hại một cái công đạo.
+
+Viền vàng 1507 gian phòng, Norah địch nhìn xem bên trong phương liên lạc quan đem rương kim loại cất vào ngoại giao bao đựng bưu kiện, giấy niêm phong dán lên trong nháy mắt, hắn nhẹ nhàng thở ra. Ngoài cửa sổ trời đã sáng sông Mekong hơi nước bay vào đến, mang theo điểm tươi mát hương vị. Hắn lấy điện thoại cầm tay ra, cho Trần Khải phát cái tin; "Số liệu đã đưa, chúc các ngươi thu lưới thuận lợi."
+
+Trần Khải hồi phục rất nhanh; "Hợp tác vui vẻ chờ bản án phá, chúng ta cùng uống khánh công rượu."
+
+Lục Dã nhìn điện thoại di động bên trên tin tức, lại nhìn mắt trên bàn "Điện tử sổ sách" báo cáo, biết trận này vượt qua quốc cảnh chiến đấu, cuối cùng đã tới giai đoạn sau cùng.
+
+40 ức nước chảy phía sau, là vô số cái bị hủy diệt gia đình, mà bây giờ, bọn hắn có chứng cứ xác thực nhất, có thể khiến cái này tội phạm nỗ lực vốn có đại giới.

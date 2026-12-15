@@ -1,0 +1,183 @@
+Chương 754: Ổ cứng mật mã cùng sổ sách mê cung
+
+Chương 754; Ổ cứng mật mã cùng sổ sách mê cung
+
+Ngoài cửa sổ, liên miên mưa thu gõ lấy pha lê, phát ra tinh mịn mà dồn dập tiếng vang. Bàn Cổ trong văn phòng, ánh đèn sáng choang, cùng ngoài cửa sổ tối tăm mờ mịt bầu trời hình thành so sánh rõ ràng. Ngắn ngủi chỉnh đốn về sau, hạch tâm các thành viên lần nữa tề tụ, trên mặt mỗi người đều mang một tia mỏi mệt, nhưng ánh mắt bên trong lại lóe ra kiên định quang mang.
+
+Mục tiêu của hôm nay minh xác —— phá giải từ C tỉnh tịch thu được mã hóa ổ cứng và giải thích kia mấy bản thiên thư giấy chất sổ sách.
+
+"Cái thời tiết mắc toi này, cùng tâm tình của chúng ta ngược lại là thật xứng." Trần Khải một bên đánh bàn phím, một vừa nhìn ngoài cửa sổ màn mưa nói lầm bầm. Hắn trên màn ảnh máy vi tính, phá giải thanh tiến độ lấy làm người tuyệt vọng tốc độ chậm chạp tiến lên.
+
+Lục Dã bưng tới mấy chén cà phê nóng, đặt lên bàn; "Thế nào, có tiến triển sao?"
+
+Trần Khải cười khổ một tiếng, chỉ vào trên màn hình dự tính hoàn thành thời gian; "720 giờ, ròng rã một tháng! Nhóm người này dùng mã hóa thủ đoạn quá biến thái phần cứng mã hóa khóa không tìm được, phần mềm phép tính lại phức tạp đến muốn mạng. Ta thử mấy loại thông thường phương pháp phá giải, toàn đều không công mà lui."
+
+Chu Đình mới từ phòng thẩm vấn trở về, mang theo một thân khí ẩm cùng chén nước bên trong toát ra nhiệt khí; " 'Lão Đao' bên kia vẫn là như cũ, thừa nhận ổ cứng trọng yếu, nhưng khăng khăng chỉ có 'Cá chạch' cùng cái kia 'Lão sư' biết mật mã.'Cá chạch' tuyệt hơn, hỏi gì cũng không biết, miệng so két sắt còn chặt chẽ."
+
+Trong văn phòng lâm vào ngắn ngủi trầm mặc, chỉ có tiếng mưa rơi cùng bàn phím tiếng đánh đan vào một chỗ.
+
+Lâm Uyển ngồi một mình ở nơi hẻo lánh, trước mặt bày ra mấy quyển sổ sách sao chụp bản. Ngón tay nhỏ bé của nàng nhẹ nhàng xẹt qua mặt giấy, lông mày cau lại, phảng phất tại những cái kia lít nha lít nhít số lượng cùng ký hiệu bên trong tìm kiếm lấy cái gì.
+
+"Có lẽ.. Chúng ta có thể thay cái mạch suy nghĩ." Lâm Uyển đột nhiên mở miệng, thanh âm không lớn, lại đủ để hấp dẫn chú ý của mọi người.
+
+Lục Dã kéo qua một cái ghế tại nàng đối diện ngồi xuống; "Có phát hiện gì?"
+
+Lâm Uyển đem sổ sách đẩy hướng cái bàn trung ương, chỉ vào phía trên ghi chép; "Các ngươi nhìn, những này sổ sách dùng không phải thông thường ghi chép phương thức. Thời gian không phải công lịch, mà là âm lịch tiết khí hỗn hợp tự biên danh hiệu; kim ngạch số đuôi luôn luôn '7' hoặc là '3' ; còn có cái này, 'Lão sư' danh hiệu bên cạnh trải qua thường xuất hiện ký hiệu, nhìn giống π, lại giống là hai cái '7' chồng lên nhau."
+
+Trần Khải lại gần, lập trình viên bản năng để hắn đối con số hình thức dị thường mẫn cảm; "Ngươi nói là, mật mã khả năng không phải ngẫu nhiên mà là cơ tại nội bộ bọn họ một loại nào đó quy tắc?"
+
+"Không sai." Lâm Uyển gật đầu, "Đã phần cứng mã hóa chúng ta không cách nào vòng qua, vậy liền từ phần mềm mật mã vào tay. Chỉ cần là 'Người' thiết trí mật mã, liền có thể có 'Người' tư duy quán tính cùng lỗ thủng."
+
+Lục Dã nhãn tình sáng lên; "Có đạo lý! Những này sổ sách chính là bọn hắn tư duy hình thức trực tiếp thể hiện. Nếu như chúng ta có thể phá giải bọn hắn 'Nội bộ ngôn ngữ' có lẽ liền có thể tìm tới mật mã manh mối."
+
+Chu Đình lại cầm thái độ hoài nghi; "Cái này đáng tin cậy sao? Phần tử phạm tội thiết trí mật mã lúc, rất không có khả năng trực tiếp dùng sổ sách bên trong quy tắc a?"
+
+"Nhưng đây là chúng ta bây giờ duy nhất đột phá khẩu." Lục Dã đứng người lên, đảo mắt đám người, "Trần Khải, ngươi cùng Lâm Uyển chủ công sổ sách, tìm kiếm số lượng quy luật cùng hình thức. Chu Đình, ngươi tiếp tục theo vào thẩm vấn, nhìn xem có thể hay không tìm tới cùng sổ sách bên trong ký hiệu đối ứng manh mối. Ta đến cân đối tài nguyên, dùng hệ thống phụ trợ phân tích."
+
+Nhiệm vụ phân phối hoàn tất, đoàn đội lần nữa vận chuyển lại. Trần Khải chuyển đến khác một cái ghế, ngồi tại Lâm Uyển bên cạnh, hai người đầu cơ hồ dựa chung một chỗ, cẩn thận nghiên cứu những cái kia tối nghĩa ghi chép.
+
+"Cái này 'Tiết Mang chủng sau ba' là có ý gì?" Trần Khải chỉ vào một chỗ thời gian tiêu ký hỏi.
+
+Lâm Uyển xuất ra laptop; "Ta thống kê qua, bọn hắn dùng 'Tiết khí sau X trời' phương thức ghi chép thời gian. Tỉ như 'Tiết Mang chủng sau ba' chính là tiết Mang chủng tiết khí sau ngày thứ ba. Kim ngạch phương diện, số đuôi xác thực thiên vị 3 cùng 7, xuất hiện tần suất cao tới 68%."
+
+Lục Dã mở ra hệ thống 【 hình thức phân biệt 】 công năng, đem sổ sách nội dung quét hình ghi vào."Hệ thống ngay tại phân tích tất cả số lượng, ký hiệu cùng danh hiệu phân bố quy luật, cần một chút thời gian."
+
+Thời gian tại khô khan phân tích trung trôi đi. Ngoài cửa sổ mưa dần dần nhỏ, nhưng trong văn phòng bầu không khí lại càng ngưng trọng thêm. Mấy giờ trôi qua, bọn hắn mặc dù chỉnh lý ra đại lượng số liệu, lại như cũ tìm không thấy minh xác mật mã manh mối.
+
+"Tiếp tục như vậy không phải biện pháp." Trần Khải có chút bực bội nắm tóc, "Coi như tìm được quy luật, chúng ta lại thế nào xác định tổ nào số lượng là mật mã đâu?"
+
+Lâm Uyển không có trả lời, ánh mắt của nàng y nguyên khóa chặt tại sổ sách bên trên, ngón tay vô ý thức gõ nhẹ mặt bàn. Đây là nàng suy nghĩ lúc thói quen động tác.
+
+Lục Dã đi tới, đưa cho mỗi người một chén mới pha trà; "Nghỉ ngơi một chút, thay đổi đầu óc."
+
+Ngay tại Lâm Uyển đưa tay tiếp trà trong nháy mắt, ánh mắt của nàng trong lúc vô tình đảo qua sổ sách nào đó một tờ nơi hẻo lánh. Nơi đó ghi chép một bút không lớn tài chính vãng lai, bên cạnh dùng rất nhỏ chữ tiêu chú một cái địa danh —— "Thất tinh cương vị" . Mà tại đầu này ghi chép phía trên, vừa lúc là "Lão sư" danh hiệu cùng cái kia cùng loại "Song 7" ký hiệu.
+
+"Chờ một chút!" Lâm Uyển đột nhiên đặt chén trà xuống, ngón tay chăm chú đè lại kia một hàng chữ nhỏ, "Thất tinh cương vị. . . Song 7. . . Đây chẳng lẽ là trùng hợp?"
+
+Lục Dã lập tức xích lại gần xem xét; "Tình huống như thế nào?"
+
+Lâm Uyển kích động chỉ vào đầu kia ghi chép; "Các ngươi nhìn, cái này bút số tiền giao dịch là 77. 3 vạn, bên cạnh viết 'Thất tinh cương vị' phía trên là 'Lão sư' danh hiệu cùng song 7 ký hiệu. Số lượng 7 tại nhóm người này trong ghi chép xuất hiện tần suất cực cao, mà 'Thất tinh cương vị' cái tên này cũng chứa 'Bảy' chữ. . ."
+
+Trần Khải lập tức kịp phản ứng; "Ý của ngươi là, mật mã khả năng cùng cái này 'Thất tinh cương vị' có quan hệ?"
+
+"Tra một chút 'Cá chạch' hoặc 'Lão Đao' quê quán, nhìn xem có hay không gọi 'Thất tinh cương vị' địa phương!" Lục Dã ra lệnh, thanh âm bên trong mang theo khó được vội vàng.
+
+Trần Khải cấp tốc tại nội bộ kho số liệu bên trong tiến hành kiểm tra, bàn phím gõ đến đôm đốp rung động. Mấy phút sau, hắn hưng phấn vỗ bàn một cái; "Tìm được!'Cá chạch' quê quán tại C tỉnh thất tinh trấn, thị trấn bên cạnh có cái sườn núi nhỏ liền gọi 'Thất tinh cương vị' ! Tư liệu biểu hiện, 'Cá chạch' tuổi thơ chính là ở nơi đó vượt qua đối với hắn trưởng thành có ý nghĩa đặc thù."
+
+Trong văn phòng lập tức sinh động, trước đó mỏi mệt cùng uể oải quét sạch sành sanh.
+
+"Quê quán địa, có đặc thù người ký ức địa phương. . ." Lục Dã tự lẩm bẩm, trong mắt lóe ra suy nghĩ quang mang, "Cái này hoàn toàn phù hợp mật mã tâm lý học —— mọi người có khuynh hướng lựa chọn đối với mình có ý nghĩa đặc thù số lượng làm mật mã."
+
+Lâm Uyển nói bổ sung; "Mà lại 'Thất tinh cương vị' cái tên này bản thân liền đã bao hàm bọn hắn đặc biệt thích số lượng '7' cùng sổ sách trung tần phồn xuất hiện 'Song 7' ký hiệu không mưu mà hợp."
+
+Trần Khải đã điều ra giải mã password giao diện; "Như vậy, chúng ta thử nhìn một chút? Nếu như 'Thất tinh cương vị' là manh mối, mật mã có thể là nó ghép vần biến hình? Hoặc là kinh độ và vĩ độ tọa độ? Vẫn là cùng 'Cá chạch' sinh nhật tổ hợp?"
+
+"Cũng có thể." Lục Dã hai tay chống ở trên bàn, thân thể nghiêng về phía trước, "Hệ thống, căn cứ 'Thất tinh cương vị' cái này một đầu mối, kết hợp đã phân tích sổ sách số lượng quy luật, tạo ra khả năng mật mã tổ hợp."
+
+【 chỉ lệnh đã tiếp thu, ngay tại tạo ra mật mã giả thiết. . . 】 hệ thống điện tử âm ở trong phòng vang lên.
+
+Ngoài cửa sổ mưa đã hoàn toàn ngừng, một sợi ánh nắng xuyên thấu qua tầng mây khe hở chiếu vào văn phòng, vừa vặn rơi vào những cái kia mở ra sổ sách bên trên. Một mực bối rối bọn hắn những con số kia cùng ký hiệu, dưới ánh mặt trời tựa hồ đột nhiên có sự sống, chờ đợi sau cùng giải đọc.
+
+Chu Đình từ phòng thẩm vấn trở về, nhìn thấy đám người phấn chấn biểu lộ, nghi hoặc hỏi; "Xảy ra chuyện gì rồi?"
+
+"Chúng ta nhưng có thể tìm tới đột phá khẩu." Lục Dã giản yếu giải thích "Thất tinh cương vị" phát hiện.
+
+Chu Đình như có điều suy nghĩ; "Cần ta nhằm vào điểm này tái thẩm tin tức 'Lão Đao' sao? Có lẽ hắn có thể cung cấp càng nhiều liên quan tới 'Thất tinh cương vị' đối 'Cá chạch' ý nghĩa."
+
+"Tạm thời không muốn." Lục Dã lắc đầu, "Chờ chúng ta có phương hướng rõ ràng hơn lại tính nhắm vào thẩm vấn, để tránh đánh cỏ động rắn."
+
+【 mật mã giả thiết tạo ra hoàn tất, chung 17 loại khả năng tổ hợp ấn xác suất sắp xếp biểu hiện bên trong. . . 】 hệ thống thanh âm nhắc nhở vang lên lần nữa.
+
+Tất cả mọi người lập tức vây đến trước máy vi tính, trên màn hình liệt ra một hệ liệt khả năng mật mã tổ hợp, xếp tại thủ vị chính là "7XG7703" —— "Thất tinh cương vị" ghép vần thủ chữ cái tăng thêm 'Cá chạch' sinh nhật bên trong tháng cùng ngày.
+
+Trần Khải hít sâu một hơi, ngón tay treo tại nút Enter phía trên; "Muốn thử sao?"
+
+Lục Dã cùng Lâm Uyển liếc nhau, cái sau nhẹ nhàng gật đầu.
+
+"Thử!" Lục Dã chém đinh chặt sắt.
+
+Trần Khải đưa vào này chuỗi ký tự ấn xuống về xe. Trên màn hình thanh tiến độ đột nhiên đình chỉ, sau đó bắn ra một cái nhắc nhở khung ——
+
+【 mật mã sai lầm, còn thừa nếm thử số lần; 2 】
+
+Trong văn phòng vừa mới dâng lên hi vọng trong nháy mắt lạnh một nửa.
+
+"Đáng chết!" Trần Khải ảo não đập một cái cái bàn, "Chỉ còn hai lần cơ hội, lại sai hai lần ổ cứng có thể sẽ tự động khóa kín hoặc thanh không số liệu."
+
+Lâm Uyển cắn chặt môi dưới, nhìn chằm chằm đầu kia "Thất tinh cương vị" ghi chép, bỗng nhiên nói ra; "Chúng ta khả năng nghĩ đến quá phức tạp đi. Đã bọn hắn quen thuộc dùng âm lịch cùng ẩn ngữ, mật mã có thể hay không càng trực tiếp một chút? Tỉ như chính là 'Thất tinh cương vị' bút họa số? Hoặc là. . ."
+
+Nàng cầm bút lên, trên giấy viết xuống "Thất tinh cương vị" ba chữ, cẩn thận đếm lấy bút họa; "Bảy là 2 họa, tinh là 9 họa, cương vị là 7 họa. . . 297? Vẫn là nối liền là 2977?"
+
+Trần Khải cấp tốc thử "297" cùng "2977" kết quả vẫn là ——
+
+【 mật mã sai lầm, còn thừa nếm thử số lần; 1 】
+
+Không khí khẩn trương trong nháy mắt bao phủ toàn bộ văn phòng. Chỉ còn lại một cơ hội cuối cùng!
+
+"Tỉnh táo, mọi người tỉnh táo." Lục Dã hít sâu một hơi, "Chúng ta nhất định đã bỏ sót cái gì mấu chốt tin tức."
+
+Lâm Uyển thái dương chảy ra mồ hôi mịn, ánh mắt của nàng tại sổ sách bên trên lo lắng liếc nhìn, cuối cùng dừng lại tại cái kia cùng loại "Song 7" ký hiệu bên trên.
+
+"Nếu như cái ký hiệu này không phải π, cũng không phải đơn giản hai cái 7, mà là 'Thất tinh' hai chữ biến thể đâu?" Nàng đột nhiên nói nói, " 'Thất tinh' tại tiếng Trung bên trong thường chỉ Bắc Đẩu Thất Tinh, mà 'Thất tinh cương vị' danh tự cũng bắt nguồn ở đây. Tại truyền thống văn hóa bên trong, Bắc Đẩu Thất Tinh thường bị đơn giản hoá vì bảy viên điểm đồ án. . ."
+
+Nàng cầm bút lên, trên giấy vẽ lên bảy cái điểm, bắt chước Bắc Đẩu Thất Tinh sắp xếp; "Nếu như đem cái ký hiệu này coi như là Bắc Đẩu Thất Tinh đơn giản hoá biểu thị. . . Như vậy mật mã khả năng cùng 'Bảy' có quan hệ, nhưng không nhất định là số lượng 7. . ."
+
+Lục Dã bỗng nhiên ngẩng đầu; "Tại ASCII mã bên trong, thất tinh hoặc Bắc Đẩu có hay không đặc thù biểu thị?"
+
+Trần Khải lắc đầu; "Không có tiêu chuẩn biểu thị."
+
+Lại là một trận trầm mặc. Lâm Uyển đầu ngón tay vô ý thức tại "Thất tinh cương vị" đầu kia ghi chép bên trên vạch lên, đột nhiên chú ý tới tại "Thất tinh cương vị" ba chữ phía dưới, có một cái cơ hồ nhìn không thấy điểm đen, giống như là ngòi bút ở đây dừng lại qua.
+
+"Vân vân. . ." Nàng cầm lấy kính lúp, tử quan sát kỹ cái kia điểm đen, phát hiện nó trên thực tế là một cái cực nhỏ ký hiệu, bởi vì sao chép không rõ rệt, cơ hồ bị không để ý đến.
+
+"Đây là cái gì?" Nàng nhẹ giọng tự nói, điều chỉnh kính lúp góc độ. Tại cường quang dưới, cái kia ký hiệu dần dần rõ ràng —— là một cái từ bảy cái điểm nhỏ tạo thành đồ án, cùng Bắc Đẩu Thất Tinh sắp xếp giống nhau như đúc!
+
+"Ta tìm được!" Lâm Uyển cơ hồ kêu thành tiếng, "Nhìn cái này, tại 'Thất tinh cương vị' phía dưới cái này cực nhỏ Bắc Đẩu Thất Tinh đồ án! Đây không phải tình cờ điểm đen, là cố ý tiêu ký !"
+
+Tất cả mọi người tim đều nhảy đến cổ rồi.
+
+"Bắc Đẩu Thất Tinh. . ." Lục Dã nhanh chóng suy nghĩ, "Tại lập trình bên trong, có khi sẽ dùng lưới tọa độ biểu thị đồ hình. . . Trần Khải, Bắc Đẩu Thất Tinh tọa độ có tiêu chuẩn biểu thị pháp sao?"
+
+Trần Khải nhãn tình sáng lên; "Tại thiên văn học cùng lập trình bên trong, thường dùng một tổ hai chiều tọa độ biểu thị chòm sao! Ta tra một chút. . ."
+
+Hắn nhanh chóng lục soát kho số liệu, tìm được Bắc Đẩu Thất Tinh chuẩn hoá tọa độ biểu thị pháp; "Bình thường dùng bảy tổ số lượng biểu thị, tỉ như (1, 2) (2, 5) dạng này hình thức. . ."
+
+"Thử nhìn một chút!" Chu Đình nhịn không được thúc giục, "Nhưng tọa độ số lượng quá nhiều, không có khả năng tất cả đều là mật mã."
+
+Lâm Uyển nhìn chằm chằm cái kia ký hiệu, chợt phát hiện sổ sách bên trên vẽ Bắc Đẩu Thất Tinh cùng tiêu chuẩn đồ án hơi có khác biệt —— bảy viên tinh vị trí bị vi diệu điều chỉnh, càng giống là một loại nào đó tự định nghĩa sắp xếp.
+
+"Không, không phải tiêu chuẩn tọa độ." Nàng khẳng định nói, "Là chính bọn hắn định nghĩa thất tinh sắp xếp. Nhìn, cái này bảy viên tinh vị trí bị tận lực điều chỉnh qua, tạo thành một cái đặc thù đồ án. . ."
+
+Lục Dã dùng hệ thống 【 hình ảnh phân tích 】 công năng quét nhìn cái kia ký hiệu; "Hệ thống ngay tại phân tích cái giờ này trận sắp xếp quy luật. . . Kiểm trắc đến giờ trận phù hợp một loại nào đó toán học danh sách. . ."
+
+Vài giây đồng hồ về sau, hệ thống cấp ra kết quả phân tích; 【 lưới vị trí phù hợp phỉ sóng kia khế dãy số trước 7 số lượng chữ; 0, 1, 1, 2, 3, 5, 8 biến hình sắp xếp 】
+
+Trần Khải cơ hồ không dám tin vào hai mắt của mình; "Phỉ sóng kia khế dãy số? Nhóm người này vẫn rất có ít học phẩm vị a!"
+
+"Thử một chút 0!" Chu Đình thốt ra.
+
+Trần Khải đưa vào chuỗi chữ số này, ngón tay bởi vì khẩn trương mà có chút phát run.
+
+Đè xuống nút Enter một khắc này, tất cả mọi người nín thở.
+
+Trên màn hình, màu đỏ sai lầm nhắc nhở chưa từng xuất hiện, thay vào đó là ổ cứng giải tỏa thanh âm nhắc nhở và văn kiện kẹp liệt biểu triển khai!
+
+"Thành công!" Trần Khải từ trên ghế nhảy dựng lên, kích động cùng bên cạnh Lục Dã vỗ tay.
+
+Chu Đình thở một hơi dài nhẹ nhõm, trên mặt lộ ra vui vẻ như trút được gánh nặng cho.
+
+Lâm Uyển lẳng lặng mà nhìn xem reo hò các đồng nghiệp, khóe miệng có chút giương lên, trong mắt lóe ra vui mừng quang mang. Nàng giả thiết được chứng thực —— phần tử phạm tội tư duy hình thức xác thực giấu ở những cái kia nhìn như tạp nhạp trong ghi chép.
+
+Lục Dã phủi tay, đem sự chú ý của mọi người hấp dẫn tới; "Làm tốt lắm, các vị! Nhưng chúng ta chỉ là mở ra cánh cửa thứ nhất, ổ cứng bên trong còn có cái gì đang chờ chúng ta, vẫn là ẩn số."
+
+Tiếng hoan hô dần dần lắng lại, nhưng trong văn phòng bầu không khí đã hoàn toàn khác biệt. Ánh mặt trời ngoài cửa sổ càng thêm sáng tỏ, xua tán đi mấy ngày liền vẻ lo lắng, cũng xua tán đi chiếm cứ tại mọi người trong lòng mê vụ.
+
+Trần Khải ngồi trở lại trước máy vi tính, bắt đầu xem ổ cứng nội dung; Chu Đình chuẩn bị lần nữa thẩm vấn "Lão Đao" nhằm vào phát hiện mới thu hoạch càng nhiều tin tức; Lâm Uyển thì tiếp tục nghiên cứu sổ sách, tìm kiếm khả năng cùng cái khác mật mã tương quan manh mối.
+
+Lục Dã đứng tại phía trước cửa sổ, nhìn qua ngoài cửa sổ dần dần tạnh bầu trời, nhưng trong lòng rõ ràng —— phong bạo vừa mới bắt đầu. Giải tỏa ổ cứng chỉ là dài dằng dặc hành trình bên trong một bước nhỏ, giấu ở số liệu phía sau chân tướng, khả năng so với bọn hắn tưởng tượng càng thêm hắc ám.
+
+Nhưng giờ phút này, tại cái này ngắn ngủi thắng lợi thời khắc, hắn cho phép mình cùng tiểu tổ các thành viên hưởng thụ phần này kiếm không dễ vui sướng. Dù sao tại phía trước chờ đợi bọn hắn chính là càng thêm gian khổ khiêu chiến cùng nguy hiểm không biết.
+
+"Tới đi, để chúng ta nhìn xem trong này đến cùng ẩn giấu bí mật gì." Lục Dã nhẹ giọng tự nói, quay người gia nhập đối ổ cứng số liệu phân tích trong công việc.
+
+Ánh nắng vừa vặn, chiếu vào những cái kia vừa mới bị giải mã trên văn kiện, cũng chiếu vào tổ chuyên án các thành viên kiên định mà chuyên chú trên mặt. Tại trận này cùng phạm tội đội trí lực đọ sức bên trong, bọn hắn vừa mới thắng được mấu chốt một ván, nhưng tất cả mọi người minh bạch, chân chính đọ sức, hiện tại mới chính thức bắt đầu.

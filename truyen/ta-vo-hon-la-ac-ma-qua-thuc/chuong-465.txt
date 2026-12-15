@@ -1,0 +1,49 @@
+Chương 269. Đấu giá!
+
+Chương 269; Đấu giá!
+"Thần Khí; Cương Thi Huyết kiếm, d cấp Thần Khí, công kích + 800, 15% tỷ lệ tạo thành gấp đôi tổn thương."
+"Cương thi đứng đầu; d cấp Thần Khí, phòng ngự + 600, sinh mệnh + 1000, năng lượng + 1000, cương thi sinh vật tạo thành giảm tổn thương 12%."
+"Cương thi tay; d cấp Thần Khí, công kích + 400, phòng ngự + 400, tốc độ + 200, cương thi sinh vật tạo thành giảm tổn thương 12%."
+"Cương thi thân; d cấp Thần Khí, phòng ngự + 800, cương thi sinh vật tạo thành giảm tổn thương 12%."
+"Cương thi chân; d cấp Thần Khí, phòng ngự +500, tốc độ +300, cương thi sinh vật tạo thành giảm tổn thương 12%."
+"Cương thi chân; d cấp Thần Khí, phòng ngự +300, tốc độ +500, cương thi sinh vật tạo thành giảm tổn thương 12%."
+"Cương thi sáo trang (6/6); Công kích + 1000, phòng ngự + 1000, cương thi sinh vật tạo thành giảm tổn thương 30%."
+"Manh Manh thỏ dây chuyền; B cấp Thần Khí, tốc độ + 1 vạn. Cường hóa + 1, tốc độ + 1000. Kỹ năng, thỏ chết thẳng cẳng, tốc độ tăng phúc 5 lần, kéo dài trong lúc đó mỗi giây tiêu hao 500 năng lượng."
+"Thi Vương giới chỉ; B cấp Thần Khí, sinh mệnh + 10 vạn, năng lượng + 10 vạn, Sinh Mệnh năng lượng tốc độ khôi phục tăng lên 5 lần, tiền trò chơi rơi mất tăng lên 5 lần. Cường hóa +3, sinh mệnh + 6 vạn, năng lượng + 6 vạn, Sinh Mệnh năng lượng tốc độ khôi phục tăng lên 3 lần, tiền trò chơi rơi mất tăng lên 3 lần."
+"Huyết Ảnh áo choàng; B cấp Thần Khí, phòng ngự + 5 vạn, tốc độ + 20000, 10% tỷ lệ miễn dịch tùy ý công kích cũng triệu hoán Huyết Ảnh phản kích đối thủ. Kỹ năng, máu hóa, thân thể hóa thành huyết dịch di động, tốc độ tăng lên 5 lần, trong lúc đó miễn dịch phổ thông công kích, mỗi giây tiêu hao 1 vạn năng lượng. Ảnh thân, thân thể hóa thành cái bóng giấu vào bóng mờ bên trong, là mục tiêu khác không cách nào phát hiện tự thân, phát động công kích hoặc nhận công kích sẽ bị cắt ngang nên trạng thái, trong lúc đó mỗi giây tiêu hao 1 vạn năng lượng."
+"Bị phong ấn thần bí giới chỉ; B cấp Thần Khí, toàn bộ thuộc tính + 100, may mắn +5. Đại bộ phận năng lực bị phong ấn, giải phong điều kiện không biết, mời tự động thăm dò."
+"Phong Thần Chi Nhãn; A cấp Thần Khí. May mắn tăng lên 5 điểm, đẳng cấp mỗi tăng lên Nhất Cấp thêm vào lấy được 1 vạn điểm từ từ thuộc tính điểm, 1 ức tiền trò chơi, không cần trang bị, đặt ở balô liền có thể có hiệu lực."
+"Long Tượng thần thuẫn; A cấp Thần Khí, phòng ngự + 50 vạn, tất cả công kích giảm miễn 60% 30% tỷ lệ triệt tiêu sắp đến tổn thương. Kỹ năng, Long Tượng hộ thân, tiêu hao 30 vạn năng lượng, triệu hoán Long Tượng hư ảnh che lại tự thân cùng chung quanh 100 mét vuông bên trong tất cả phe bạn mục tiêu, khiến hắn phòng ngự tăng lên 30 vạn, tất cả giảm tổn thương 30% sinh mệnh tốc độ khôi phục tăng phúc 10 lần, kéo dài 5 phút. Long Tượng Thần Quang che lên, tiêu hao 80 vạn năng lượng, đem Long Tượng thần thuẫn hóa thành to lớn quang tráo bao lại tự thân cùng chung quanh 1000 mét vuông bên trong tất cả phe bạn mục tiêu, khiến hắn nhận tất cả giảm tổn thương 80% kéo dài 1 phút, mỗi ngày hạn định sử dụng ba lần."
+"Khế ước sinh vật; Thánh Quang Tử Lôi Hoàng (SS)."
+"Danh xưng; Tiểu Hoàng."
+"Đẳng cấp; 15 cấp."
+"Sinh mệnh; 48800."
+"Năng lượng; 48800."
+"Công kích; 4880."
+"Phòng ngự; 4880."
+"Tốc độ; 4880."
+"Pháp tắc; 4880."
+"Kỹ năng; Tử Lôi Thiểm, tiêu hao 1000 năng lượng, bắn ra một đạo Tử Lôi công kích địch nhân. Thánh Quang mũi tên, tiêu hao 2000 năng lượng bắn ra một cái Thánh Quang mũi tên công kích địch nhân. Thánh Quang Tử Lôi ngục, tiêu hao 5000 năng lượng, chế tạo ra một mảnh tràn ngập Thánh Quang mũi tên cùng Tử Lôi khu vực phạm vi công kích bên trong tất cả địch nhân. Pháp tắc chống cự, chịu đựng đến pháp tắc giảm tổn thương 20%."
+"Nói rõ; Người chơi Lâm Du khế ước sinh vật."
+"balô; Sinh mệnh dược thủy (lớn)*50, năng lượng dược thủy (lớn)*50, thỏ rừng núi, cường hóa Hạnh Vận Thạch * 2, cương thi Chân Thần Huyết Thạch, bí cảnh địa đồ."
+"Tiền trò chơi; 101 ức 8000 vạn."
+(nơi này nói rõ một cái, trở lên tại sao phải phân là 'Tự thân 'Ầm' kỹ năng 'Ầm' Thần Khí' ba loại, là bởi vì dính đến công kích tạo thành tổn thương, đầu tiên, nhận tổn thương lúc, nếu như lợi dụng Thần Khí tiến hành cản trở, như vậy sẽ ưu tiên tính tính Thần Khí thuộc tính, tỉ như Long Tượng thần thuẫn, nếu như chiến đấu thời điểm vô dụng nó chặn lại công kích, như vậy tự nhiên là sẽ không tính tính bổ sung thêm phòng ngự, mặt khác tại tổn thương trải qua Thần Khí giảm đi sau, mới có thể tác dụng đến tự thân, lúc này sẽ trước tính tính tự thân phòng ngự tiến hành cuối cùng tổn thương tính được rồi, sau đó nếu như tự thân nắm giữ giảm miễn tổn thương kỹ năng, như vậy liền sẽ ưu tiên tính tính kỹ năng, cuối cùng mới đến phiên tự thân phòng ngự cùng tự thân chỗ nắm giữ giảm tổn thương, tỉ như thuộc tính bên trong ba cái tất cả giảm tổn thương, giả thiết tại đột phá Thần Khí cùng tự thân phòng ngự sau nhận tổn thương là 1 vạn điểm, như vậy sẽ ưu tiên tính tính Thần Khí giảm miễn, cũng liền là 60% sau đó tổn thương chỉ còn lại 4000 điểm, tiếp tính tính kỹ năng giảm tổn thương, cũng liền là 70% tổn thương còn thừa 1,200, cuối cùng mới là tự thân 20% giảm tổn thương, cuối cùng tổn thương chỉ còn lại 960 điểm, đương nhiên, tất cả những thứ này giảm miễn đều là dùng địch nhân tạo thành công kích lớn hơn tự thân phòng ngự tình huống dưới tiến hành, nếu như ngay cả phòng ngự đều phá không, tự nhiên là sẽ không nhận tổn thương. )
+(mặt khác, liên quan tới sinh mệnh cùng năng lượng sửa đổi một cái, Thần Khí nếu như chỉ là đơn thuần kèm theo phòng ngự hoặc là pháp tắc nói, là sẽ không đối (đúng) sinh mệnh cùng năng lượng tiến hành tăng thêm, ân, bắt đầu không có cân nhắc qua loại này tình huống, sửa đổi một cái. )
+Xem xong thuộc tính sau, Lâm Du liền trực tiếp chạy về phía trong thành phố Tử Lôi phòng đấu giá.
+"Lão bản có đây không ?" Lâm Du trở ra liền là trực tiếp hỏi.
+"Tại." Một cái lão giả đi ra nói; "Vị này người chơi là có cái gì tốt đồ vật đấu giá sao ?"
+Mặc dù là nói như vậy, nhưng là lão giả lại là không có ôm hy vọng gì, dù sao hắn thực lực mặc dù không cao, nhưng cũng có 50 nhiều cấp, mặt khác cũng có quan sát người chơi khác kỹ năng, mặc dù không có Lâm Du Thiên Nhãn Thuật cường lực như vậy, nhưng là vẫn có thể nhìn ra Lâm Du chỉ có 30 cấp.
+"Một cái vật nhỏ, ta cảm thấy được hẳn là có thể bán chút tiền, cho nên liền tới, ngươi nhìn xem." Lâm Du nói đem kiến thành lệnh đã đánh qua.
+Lão giả nghe lời này, cũng là tùy ý tiếp tới, sau đó nhìn một chút sau, sắc mặt lại là lập tức đại biến, hai tay cũng là khẽ run lên.
+"Cái này đây là kiến thành lệnh ? !" Lão giả kinh ngạc nói.
+"Đúng vậy a, có thể bán không ?" Lâm Du hỏi.
+"Đương nhiên có thể! Vật này hiếm có rất a, từ thế giới đại biến đến nay, mới chỉ xuất hiện một khối mà thôi." Lão giả nói ra.
+"Nga ? Ít ỏi như thế, này lần trước khối kia bán bao nhiêu tiền trò chơi ?" Lâm Du hỏi.
+"300 ức!" Lão giả dựng lên ba cái ngón tay nói; "Bất quá ta đoán chừng khối này giá cả sẽ cao hơn, dù sao trước đó vị kia vỗ xuống kiến thành lệnh người chơi bây giờ đã là đẳng cấp trước mười người chơi, hơn nữa nội thành tất cả người chơi đánh giết quái vật đều sẽ có một phần vạn kinh nghiệm phân đến hắn trên thân, cũng liền là nói, xem như một thành đứng đầu, liền tính cả ngày ngồi hưởng thụ, thực lực cũng có thể không ngừng tăng lên."
+"Khó trách." Lâm Du gật gật đầu nói, bất quá dạng này đoán chừng không lấy được cái gì đồ tốt đi, dù sao chỉ có đẳng cấp không có hảo kỹ năng kỹ năng hoặc Thần Khí cũng là không được, bất quá này gia hỏa đoán chừng rất có tiền, hẳn là mua không ít sách kỹ năng cùng Thần Khí, lúc này mới có thể trở thành Thần Giới trước mười đi.
+"Lần nữa xác nhận một lần, ngươi thật chuẩn bị đấu giá mai này kiến thành lệnh ?" Lão giả hỏi một câu.
+"Ân, bán." Lâm Du gật gật đầu nói, hắn sớm muộn là muốn ly khai đây bên trong, xây cái thành làm gì, hiện tại Phong Thần Vực bên kia Lôi Vực hắn đều lười nhác quản, cái nào còn có lòng dạ thanh thản xây thành trì đi quản lý a.
+"Vậy thì tốt, lần này ta cũng cùng ngươi hảo hảo tuyên truyền một cái, tranh thủ bán cái giá tốt." Lão giả cũng là cười nói, dù sao cái này cũng tính là biến tướng tăng lên hắn phòng đấu giá thanh danh.
+"Ân, phiền toái." Lâm Du cũng là cười nói.
+"Vừa vặn phòng đấu giá trước đó cũng trả (còn) trù tập không ít đồ tốt, lần này cũng vừa vặn cùng một chỗ cử hành một cái đấu giá hội, ân, thời gian liền ổn định ở liền ổn định ở ngày mai đi, đến lúc đó nhớ kỹ tới." Lão giả lần nữa hướng về phía Lâm Du nói ra.
+"Ân, biết rõ." Lâm Du gật gật đầu, liền là tố cáo khác (đừng) lão giả, rời đi phòng đấu giá, hướng Nhiệm Vụ Đại Sảnh đi, hiện tại hắn đã 30 cấp, có thể nhận nhiệm vụ hẳn là cũng nhiều một chút.
