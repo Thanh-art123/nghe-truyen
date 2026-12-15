@@ -1,0 +1,55 @@
+Chương 698. Phòng bán vé đệ nhất
+
+Chương 698; Phòng bán vé đệ nhất
+Mấy ngày kế tiếp, vẫn là thuộc về kim cương hiệp cùng đông du thần ký.
+Ở kim cương hiệp cùng đông du thần ký rối rít sáng chế ra hơn một ức phòng bán vé sau đó, một ít không thế nào xem phim bằng hữu cũng đi theo tiến vào rạp chiếu phim. Ở sau đó trong một tuần lễ, kim cương hiệp lấy phá 10 Ức phòng bán vé, thành vi quốc nội nhanh nhất đột phá 10 Ức phòng bán vé điện ảnh. Mà đông du thần ký cũng lấy phá 7 ức phòng bán vé, xếp hạng kim cương hiệp sau đó.
+Hai bộ đại hí, có thể nói là nhấc lên quốc nội điện ảnh cao triều.
+Đối mặt đến hai bộ vượt qua phòng bán vé điện ảnh, một đám truyền thông giới nhân sĩ rối rít phát ra báo chí; "Kim cương hiệp không hổ là kim cương hiệp, lấy làm tuần phá 10 Ức phòng bán vé tình huống đến xem, tương lai dự trù kim cương hiệp phòng bán vé có thể đi đến 20 ức, kiếm chỉ quốc nội phòng bán vé hạng nhất."
+"Đông du thần ký triển hiện quốc sản điện ảnh cường đại, kia sợ sẽ là đối mặt Hollywood kim cương hiệp cũng không úy kỵ. Làm tuần phá 7 ức phòng bán vé chẳng những phá vỡ quốc sản vé xem phim phòng nhất Cao Ký lục, tương lai dự trù phòng bán vé thậm chí có thể đi đến 15 ức."
+"Bất quá, còn lại cùng thời kỳ chiếu phim điện ảnh là trở thành theo đóng vai quần chúng, trước mắt mới chỉ chỉ có một bộ phim điện ảnh ngày đó có thể được 10 triệu phòng bán vé, mà còn lại cũng chỉ có 100 tới vạn, thảm nhất thậm chí chỉ có 7 vạn."
+Bất quá, đối với cái này dạng số liệu, các đại điện ảnh công ty nhưng là không có cùng cái nhìn. Kim cương hiệp cùng đông du thần ký đại bán, các đại điện ảnh công ty sớm có dự liệu. Nhưng là, một bộ khác đầu tư nhỏ điện ảnh, lại là hoàn toàn vượt ra khỏi bọn họ ngoài ý muốn.
+"Tiểu Lý, Mạnh Khương Nữ 0 điểm tràng số liệu thống kê ra rồi không, ngồi trên suất có bao nhiêu?"
+Nhìn Mạnh Khương Nữ tài liệu quảng cáo, nam phương điện ảnh công ty Tổng giám đốc "Lục Lâm sâm" hướng về phía trợ lý nói.
+"Mạnh Khương Nữ ngày đầu tiên 0 điểm trên trận tọa suất cũng không cao, chỉ có 30% nhiều. Nhưng là, sau đó Mạnh Khương Nữ ngồi trên suất nhưng là một lần so với một lần cao, hết hạn đến tối ngày hôm qua 0 điểm, Mạnh Khương Nữ ngồi trên suất đã đi đến 82%."
+"82%.."
+Lục Lâm sâm lấy làm kinh hãi; "0 điểm tràng cũng có thể đi đến 82% ngồi trên suất?"
+Muốn biết rõ, một cái rạp chiếu phim truyền bá chiếu phim thời điểm, không thể nào buổi diễn đầy ấp. Ở rất nhiều không phải hoàng kim thời gian ngừng thời điểm, có thể có 40% ngồi trên suất cũng đã rất tốt. Đặc biệt là đối với buổi sáng cùng với buổi tối 0 điểm tràng, đừng nói là 40% ngồi trên suất, có lúc 10% cũng không đạt tới. Rất nhiều lúc này một ít không phải là hoàng kim thời gian ngừng chiếu phim điện ảnh, toàn bộ trong rạp chiếu bóng chỉ có một lượng nhân, thậm chí, có lúc chỉ có một người.. Dùng câu đùa giỡn mà nói, buổi sáng đi xem phim, ngươi rất có thể là ở đặt bao trước cả rạp.
+Cái này cũng không kỳ quái, dù sao đại chúng sinh hoạt cũng tương đối thói quen, không thể nào buổi sáng sáng sớm chạy đi xem phim, cũng không khả năng đến tối 0 điểm còn canh giữ ở rạp chiếu phim. Nhưng là, lúc này nghe tới Mạnh Khương Nữ ở 0 điểm trên trận tọa suất đã đi đến 85% thời điểm, cho dù là thân là điện ảnh công ty Tổng giám đốc Lục Lâm sâm cũng đều bị rung động đến.
+Nếu như hết thảy các thứ này không có ngoài ý muốn lời nói, như vậy, Mạnh Khương Nữ tuyệt đối là một thất hắc mã.
+Đúng lúc ấy chúng ta thống kê ra số này theo thời điểm cũng cảm thấy kỳ quái, thậm chí cho là viết sai lầm rồi, đem 28% viết thành 82% nhưng là, tối ngày hôm qua ta tự mình đi gặp một cái hạ Mạnh Khương Nữ. Không có bất cứ vấn đề gì, lúc ấy Mạnh Khương Nữ ngồi trên suất chính là chỗ này sao cao. Hơn nữa, chúng ta cũng điều tra một ít xem qua Mạnh Khương Nữ Fan phim ảnh, bọn họ cũng biểu thị bộ phim này dễ nhìn vô cùng. Bọn họ đều là thông qua bằng hữu truyền miệng bên dưới, mới đến nhìn bộ phim này."
+"Sợ sợ không phải dễ nhìn vô cùng đơn giản như vậy."
+Lục con mắt của Lâm Sâm bên trong lóe con ngươi quang, lập tức lập tức đối trợ lý nói; "Phân phó, đề cao Mạnh Khương Nữ xếp hàng phiến suất."
+" Ừ."
+Ra lệnh một tiếng, vốn là chỉ có 0. 8% xếp hàng phiến suất Mạnh Khương Nữ, ở nam Phương Ảnh thành ủng hộ bên dưới, xếp hàng phiến suất đạt tới 1. 6%. Hơn nữa, phát ra thời gian ngừng cũng do thì ra 0 điểm tràng, đổi đến buổi tối 22 điểm.
+Chớ xem thường xếp hàng phiến suất vẻn vẹn chỉ là tăng cao một chút nhỏ.
+Cũng chớ xem thường phát ra thời gian ngừng chỉ là nhắc tới 2 giờ trước.
+Chính là như vậy nhìn nhỏ nhặt không đáng kể thiết trí, mộng Khương nữ lần hai nhật biểu hiện nhưng là đủ đã đưa tới trong nghề nhân sĩ chú ý.
+Phòng bán vé; 27 triệu.
+Vâng.
+Đây là Mạnh Khương Nữ ngày đó phòng bán vé.
+Con bà nó các vị, mọi người chú ý một chút Mạnh Khương Nữ."
+Điện ảnh công ty trong nghề nói chuyện phiếm trong bầy, Bắc Phương Ảnh Thành CEO ở trong bầy nói một câu nói.
+"Tôn tổng, có thấy, phòng bán vé không ngã ngược lại phồng, đi đến 27 triệu, lợi hại."
+"Ta cũng có thấy, cái này Mạnh Khương Nữ trước đây phòng bán vé một mực cứng ở 1000 tới vạn, lúc ấy ta còn tưởng rằng bộ này kịch sớm muộn sẽ ở kim cương hiệp cùng đông du thần ký giáp công bên dưới, phòng bán vé tháo chạy. Thật không nghĩ đến Mạnh Khương Nữ lại kiên trì hơn một tuần lễ, thậm chí ở ngày hôm qua phòng bán vé còn nghịch thành phố tăng mạnh."
+Đúng chiếu phim một tuần sau bất kể là kim cương hiệp hay lại là đông du thần ký, bọn họ phòng bán vé cũng tương ứng càng ngày càng thấp, kim cương hiệp ngày hôm qua phòng bán vé đã chưa đủ 1 ức, đông du thần ký thậm chí té hơn 70 triệu. Cái này Mạnh Khương Nữ, coi là thật không đơn giản."
+"Ha ha, hay lại là nam Phương Ảnh thành Lục tổng ánh mắt sắc bén, nhanh như vậy liền phát hiện một cái hắc mã."
+"Các vị quá đề cao rồi, chúng ta chỉ là cảm giác cái này phiến tạm được, hơi chút đối với hắn tăng cao một chút xếp hàng phiến suất mà thôi."
+"Lục tổng đều đã làm như vậy rồi, nhìn như vậy đến, chúng ta Bắc Phương Ảnh Thành không thể nào có làm ăn không làm đạo lý."
+"Tính ta một người, chúng ta Bắc Hải mặc dù Ảnh Thành tiểu, nhưng không một ít thời gian đoạn cho Mạnh Khương Nữ vẫn là có thể."
+"Ngày hôm qua vợ của ta nói này bộ phim chụp quá tốt, ta một mực không có thời gian nhìn. Một hồi ta đi an bài một chút, để cho Mạnh Khương Nữ điều chỉnh đến 8 chút thời gian đoạn, ngược lại ta muốn tự thân nhìn một chút này bộ phim chụp thật lợi hại."
+Mặc dù các công ty lớn cùng một chúng điện ảnh công ty có hợp tác, sẽ đối với các đại điện ảnh công ty điện ảnh làm ra thích hợp xếp hàng phiến. Mà một loại không có danh tiếng gì, không có quan hệ gì công ty điện ảnh, xếp hàng phiến suất tựu không được đến coi trọng. Bất quá, nếu như đối mặt là một cái siêu cấp Đại Hắc Mã đâu rồi, vậy thì một chuyện khác.
+Cho dù là lại không có quan hệ, lại không có bối cảnh, này một ít điện ảnh công ty cũng sẽ không có tiền không kiếm.
+Không có dùng bất kỳ tài nguyên, cũng không có đi chào hỏi gì, ở Mạnh Khương Nữ phòng bán vé đột phá 27 triệu sau đó, các đại điện ảnh công ty đã rối rít tăng cao Mạnh Khương Nữ xếp hàng phiến suất.
+Lại vừa là một ngày đi tới.
+Mạnh Khương Nữ không phụ sự mong đợi của mọi người, hoặc có lẽ là, Mạnh Khương Nữ biểu hiện lại lần nữa vượt ra khỏi một đám điện ảnh công ty mong đợi.
+70 triệu.
+Đây là Mạnh Khương Nữ ngày thứ 9 phòng bán vé con số.
+Này một con số, vẻn vẹn chỉ xếp hạng kim cương hiệp, đông du thần ký bên dưới, đứng hàng thứ ba. Hơn nữa, thứ ba cùng hạng nhì khoảng cách đã gần vô cùng gần vô cùng rồi.
+Nhưng cái này cũng không kết thúc.
+Mạnh Khương Nữ siêu cường biểu hiện một lần nữa kích thích một đám điện ảnh công ty, rối rít một lần nữa tăng lên Mạnh Khương Nữ xếp hàng phiến ngạch độ.
+Ngày thứ 10 phòng bán vé; 90 triệu.
+Ngày này phòng bán vé vượt qua đông du thần ký, chỉ ở kim cương hiệp bên dưới.
+Thứ 1 1 ngày, Mạnh Khương Nữ phòng bán vé 1 ức, trở thành ngày đó phòng bán vé đệ nhất.
+Làm cái này số liệu rơi sạch sẽ sau đó, rốt cuộc không còn là trong nghề, phổ thông truyền thông cũng đưa mắt nhìn Mạnh Khương Nữ này một bộ phim điện ảnh trên.
+Trong nháy mắt, phô thiên cái địa tin tức tập cuốn tới.
+============================== 714============================

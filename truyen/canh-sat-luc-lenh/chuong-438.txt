@@ -1,0 +1,160 @@
+Chương 440. Một cái đơn giản trò chơi
+
+Chương 440; Một cái đơn giản trò chơi (4k)
+Phạm tội, cũng có thể được trừng phạt sao? Dĩ nhiên là không thể. Lục Lệnh cũng biết rõ, Hướng Bân đám người phạm tội, cuối cùng cũng chỉ có thể xử lý một bộ phận, hắn có thể làm là được làm hết sức. Bất quá, có một việc là không vòng qua được đi, đó chính là nhất định tu biết rõ vũ ngọc cường là thế nào hy sinh.
+"Lục Lệnh, " Hướng Bân không ngừng kêu rồi Lục Lệnh tên.
+"Ngươi nói." Lục Lệnh cũng không có phản bác Hướng Bân gọi, làm hợp cách đối thủ, Hướng Bân có tư cách này.
+"Không bằng, chúng ta làm một cái trò chơi." Hướng Bân nói.
+"Ngươi thua, sẽ nói cho ta biết cái vấn đề này câu trả lời, thật sao?"
+"Nếu không cần gì phải làm trò chơi đây?" Hướng Bân nói, "Thọ hưởng ngàn năm, cuối cùng cũng có vừa chết, huống chi ta đây loại người bình thường đây? Nhưng là, ta vẫn cảm thấy, ta cả đời này, có thể nói rất đặc sắc."
+" Được, ngươi nói, trò chơi gì."
+"Đầu tiên nói trước, ngươi thua, trừng phạt là cái gì." Ánh mắt của Hướng Bân thâm thúy, nhìn Lục Lệnh.
+"Người thắng ăn sạch, ngươi có thể trừng phạt ta cái gì?" Lục Lệnh hơi nghi hoặc một chút.
+"Dĩ nhiên có thể." Hướng Bân nói.
+"Vậy không trở ngại nói một chút." Lục Lệnh cũng nhìn Hướng Bân, hơi hơi nghi hoặc một chút.
+"Nếu như ngươi thua, ngươi đi gặp một mặt hiểu hàm, chính miệng nói cho nàng biết, nàng không sai." Hướng Bân nói.
+"Nói cho con gái của ngươi nàng không sai?"
+" Đúng. Dĩ nhiên ngươi có thể ăn nói, nhưng là ta tin tưởng loại này hứa hẹn ngươi sẽ tuân thủ. Hơn nữa, ngươi cũng không phải quan tòa, ngươi nói một câu nàng không sai, đối với nàng xử quyết không có bất kỳ ảnh hưởng." Hướng Bân nói.
+"Ta đây cũng không thể như vậy nói với nàng a, này không tuân theo quy định."
+"Vậy ngươi nói với nàng, là ta cho ngươi cho nàng mang câu, liền nói, ta nói cho nàng biết, nàng không sai." Hướng Bân nói.
+"Xem ra, ngươi rất có lòng tin thắng." Lục Lệnh gật đầu, " Được, ta lợi nhuận cũng khá lớn, trò chơi này, ta đồng ý."
+"Như vậy, ta tới công bố quy tắc trò chơi." Hướng Bân nói, "Có thể cho ta giấy và bút sao?"
+"Có thể." Lục Lệnh cho Hướng Bân một tấm A4 giấy cùng một cây viết.
+"Nơi này có 12 cái con số, " Hướng Bân vẽ một vòng tròn, bắt đầu nói quy tắc trò chơi.
+Trò chơi này, nếu như Lục Lệnh không đoán sai, đây là Hướng Bân tự nghĩ ra trò chơi.
+Thanh minh trước, cái trò chơi này lý giải sẽ có nhiều chút khó khăn.
+Họa một vòng, là một giờ biểu.
+1 2 3 4 5 6 7 8 9 10 11 12
+Tổng cộng có 12 cái đo đếm tự.
+Từ 1 đến 12, con số càng ngày càng lớn.
+Nhưng là, 12 vị kế tiếp, là 1.
+Này rất dễ hiểu, qua mười hai giờ trưa, là buổi chiều 1 điểm.
+Cho nên, cái trò chơi này bên trong, 1 so với 12 đại.
+Cái này nhìn như rất vượt quá bình thường, nếu như 1 so với 12 đại, kia 2 cùng 12 ai lớn?
+Quy tắc là như vậy.
+Tùy chọn đồng hồ bên trên hai cái con số, đem 12 cái đo đếm tranh chữ một cái tròn trịa viên, dọc theo hai cái này con số, đem viên tách ra.
+Có tam trường hợp.
+Loại thứ nhất, hai cái con số giống nhau như đúc, nói thí dụ như đều là 1, như vậy loại chính là huề.
+Loại tình huống thứ hai, hai cái con số đối ứng, nói thí dụ như một cái 6, một cái 12, vừa vặn đem viên chia đều, loại này cũng là huề.
+Loai tình huống thứ ba thường thấy nhất, hai cái con số không giống nhau cũng không đúng ứng, dưới tình huống này, sẽ đem viên cắt thành một lớn một nhỏ hai cái tuyến.
+Ở loai tình huống thứ ba phát sinh thời điểm, đường ngắn đoạn kia một cái, dựa theo thuận kim chỉ giờ tính toán, cuối cùng con số, đại.
+Quy tắc này bên trong, 1 cùng 7 lớn bằng.
+2, 3, 4, 5, 6 so với 1 đại, 7 cùng 1 lớn bằng, còn lại 8 12, so với 1 tiểu.
+Đồng lý, 3 cùng 9 lớn bằng, 3 cùng 9 trung gian số, so với 3 đại, 10, 11, 12, 1, 2 so với 3 tiểu.
+Đây là tiền đề.
+Cách chơi giống vô cùng oẳn tù tì, chỉ bất quá có 12 cái đo đếm tự tới chọn.
+Cụ thể cách chơi là, hai người, mỗi người viết người kế tiếp số.
+Sau đó có thể hỏi đối phương một cái liên quan tới lần đầu tiên viết xuống trò chơi con số vấn đề, đối phương phải trả lời chân thực câu trả lời.
+Song phương cũng sau khi hỏi xong, mỗi người viết nữa hạ con số thứ hai.
+Trò chơi thắng thua, chính là nhìn con số thứ hai, ai viết con số lớn hơn.
+Trò chơi này nghe rất phức tạp, trên thực tế vô cùng đơn giản.
+Hỏi vấn đề thậm chí có thể là; "Ngươi viết hạ là mấy?"
+Đối phương phải trả lời chân thực câu trả lời. (một ván sau trận đấu muốn kiểm tra tờ giấy thứ nhất)
+So với là lần thứ hai viết xuống con số lớn nhỏ, cho nên ván đầu tiên biết cũng không sao.
+"Có thể, một ván phân thắng thua?" Lục Lệnh gật đầu một cái.
+"Ba ván thắng hai thì thắng chế." Hướng Bân không có suy tư, lập tức nói.
+"Được." Lục Lệnh nhìn một chút Hướng Bân, đây là túng a.
+Hiển nhiên, Hướng Bân ngay từ đầu liền định ba ván thắng hai thì thắng chế, dù sao cái trò chơi này hắn đã từng nghiên cứu qua, nhiều mấy cục ổn thỏa hơn.
+Mà Lục Lệnh không thèm để ý, hắn bằng phẳng, nói thẳng một ván phân thắng thua, từ vừa mới bắt đầu, cũng đã áp chế Hướng Bân khí thế.
+Hai người phân biệt viết xuống một con số.
+Con số thứ nhất là có thể tùy tiện viết, Lục Lệnh cũng không suy nghĩ nhiều, trực tiếp viết một "1".
+"Ngươi trước hỏi đi, " Hướng Bân nói.
+Ở cái trò chơi này bên trong, nói như vậy, sau hỏi nhân càng chiếm cứ ưu thế.
+"Ngươi con số, so với 1 đại hay lại là so với 1 tiểu?" Lục Lệnh hỏi.
+"So với 1 đại." Hướng Bân lập tức nói.
+Lục Lệnh gật đầu một cái, này có nghĩa là Hướng Bân con số là 2 6 giữa.
+Nhìn như cái này không như "Ngươi con số là mấy" trực tiếp, nhưng trên thực tế, cái vấn đề này, tương đương với nói cho đối phương biết một cái đáp án. Đó chính là, ta Lục Lệnh con số, không phải 1, chính là 7.
+Chỉ có chính mình con số là 1 hoặc là 7 thời điểm, hỏi cái vấn đề này mới có giá trị.
+Dưới tình huống này, chủ động nói cho đối phương biết chính mình tin tức, ngược lại thì làm khó đối phương.
+Ngươi làm như thế nào hỏi đây?
+Hướng Bân vốn là chuẩn bị xong vấn đề, không có cách nào hỏi.
+Hỏi liền lộ khiếp.
+Một khi hèn nhát, liền khoảng cách thua không xa.
+"Nếu như ta lựa chọn thứ hai con số, là 6 11 giữa số, bao gồm 6 cùng 11, ngươi sẽ chọn mấy tới cùng ta đánh cờ?" Hướng Bân suy nghĩ một chút, không thể hỏi con số là mấy, chỉ có thể thăm dò một chút Lục Lệnh đáy.
+Loại này liên quan tới con số thứ hai vấn đề, là có thể nói càn, bởi vì con số thứ hai còn chưa có bắt đầu viết.
+"Đạo lý bên trên nhất định là lựa chọn 12, đứng ở thế bất bại." Lục Lệnh nói, "Nhưng là ta đại khái suất vẫn sẽ lựa chọn 6, bởi vì ta không tin tưởng ngươi lời nói."
+"Được rồi, bắt đầu viết." Hướng Bân suy tư mấy giây, nói, "Viết xong so lớn nhỏ."
+"Được." Lục Lệnh gật đầu một cái.
+Nơi này liền bắt đầu rồi đánh cờ.
+Lục Lệnh là viết 6 hay lại là viết 12 đây? Cũng hoặc là viết 3, viết 9?
+Đối phương rốt cuộc là sẽ đoán được Lục Lệnh tuân thủ ước định, còn chưa tuân thủ?
+Mỗi bộ một tầng phân tích, con số thì phải thay đổi một lần.
+Ngươi nghĩ ta suy nghĩ, ta muốn đến ngươi nghĩ ta suy nghĩ, ngươi muốn đến ta muốn đến ngươi nghĩ ta suy nghĩ. Vô hạn Búp bê Matryoshka.
+Hai người nhìn nhau đối phương, cũng không gấp hạ bút.
+Bây giờ hạ bút, đơn thuần với đánh bạc. Phân tích ra đối phương chiều hướng, mới là hạ bút mấu chốt.
+Cái trò chơi này thú vị sao? Không tốt đẹp gì chơi đùa. Nói xác thực, cái trò chơi này yêu cầu ngưỡng cửa quá cao, cũng không đủ tâm lý học, đánh cờ học cơ sở, căn bản là đổ vận tức.
+Thậm chí với chơi đùa cây kéo bọc quần áo chuy không có khác nhau chút nào.
+Chúng ta liền cầm kéo bọc quần áo chuy mà nói, có người rất giỏi cái trò chơi này. Thường thường có thể thấy, ván đầu tiên sau đó, một phương nào thắng liên tiếp, loại này thắng liên tiếp chính là hoàn toàn gây khó dễ bên kia trong lòng.
+Hướng Bân nói cái này, nhìn như không giống trò chơi, nhưng nếu như đối với chính mình ánh mắt, tâm lý học phân tích, đối với đối phương hiểu, đánh cờ cũng rất có lòng tin, như vậy liền xong rồi trò chơi.
+Loại thời điểm này, phân tích đối phương tính cách cũng lộ ra không có giá trị, bởi vì đối phương có thể có thể biết rõ ngươi sẽ phân tích hắn tính cách, từ đó phương pháp trái ngược. Cũng có thể đoán được ngươi cảm thấy hắn phương pháp trái ngược, từ đó liền tuân thủ nguyên kế hoạch.
+Ở một bên Khấu Vũ Dương trên căn bản thuộc về há hốc mồm trạng thái.
+Hắn thấy, đây không phải là rút bài so lớn nhỏ?
+Hướng Bân nói sẽ viết xuống 6 11 giữa con số, vậy hắn có thể hay không đây?
+Nếu như Lục Lệnh viết xuống 12, có thể hay không thắng đây?
+Nếu như phân tích Hướng Bân chính xác, có thể hay không bị đối phương phương pháp trái ngược đây?
+Lục Lệnh khẽ mỉm cười, xoay người, cầm bút lên, viết xuống "6."
+Nói như vậy, viết 6 là nhất bút, nhưng Lục Lệnh viết 2 bút.
+Nếu như Hướng Bân thính lực đủ được, là có thể nghe được Lục Lệnh xúc bút hai lần.
+Lục Lệnh đã có thể chắc chắn, Hướng Bân sẽ tin tưởng hắn trực giác cùng khả năng tồn tại bén nhạy thính giác.
+Hoài nghi chủ nghĩa bộ đến cuối, chỉ sẽ không ngừng Búp bê Matryoshka mà tạo thành nghịch biện, Hướng Bân cuối cùng sẽ tin tưởng chính mình thính lực, tin tưởng Lục Lệnh là một cái thản nhiên nhân.
+1 12 những chữ số này bên trong, yêu cầu viết hai bút con số, chỉ có năm cái, 4, 5, 10, 11, 12.
+Bởi vì hai bút họa có ngũ loại khả năng, cho nên không có bất kỳ một con số có thể bảo đảm thắng.
+Nếu như Hướng Bân viết 1, 2, 3, như vậy tỷ số thắng 60% bại suất 40%
+Nếu như Hướng Bân viết 4, 5, tỷ số thắng 40% bình suất 40% bại suất 20%
+Nếu như Hướng Bân viết 6 hoặc là 12, như vậy tỷ số thắng 40% bình suất 20% bại suất 40%
+Nếu như Hướng Bân viết 7 9, như vậy tỷ số thắng 40% bại suất 60%
+Nếu như Hướng Bân viết 10, 11, như vậy tỷ số thắng 20% bình suất 40% bại suất 40%
+Hiển nhiên, viết 1, 2, 3, 4, 5 là tốt nhất, 1, 2, 3 tỷ số thắng cao, 4 cùng 5 tương đối ổn, này hai tổ giá trị kỳ vọng là như thế.
+Dưới tình huống này, Hướng Bân coi như là chiếm được tiên cơ, vậy hắn đại khái suất sẽ ở ván đầu tiên cầu thắng. Đối với Hướng Bân mà nói, cơ hội như vậy không thể nào không bắt được.
+Cầu thắng lời nói, 1, 2, 3 đều có thể.
+Hướng Bân xem ra, Lục Lệnh lần đầu tiên viết con số, không phải 1 chính là 7, đại khái suất chính là 1, bởi vì Lục Lệnh hỏi luôn là so với 1 đại hay lại là so với 1 tiểu.
+Vậy dạng này lời nói, hắn lần thứ hai cũng viết cái 1, tỷ số thắng cao đồng thời, còn có thể đả kích đối thủ, không thể nghi ngờ là sự chọn lựa tốt nhất.
+Lục Lệnh viết một 6, dĩ nhiên là rất ổn. Hắn cũng biết rõ, nếu như hắn viết hai bút con số, như vậy Hướng Bân lựa chọn 1 5 tỷ số thắng lớn nhất, vậy hắn lựa chọn 6, thông sát.
+Có người nói, Hướng Bân cứ như vậy tin tưởng Lục Lệnh là thản nhiên?
+Cái này không cần quấn quít, bởi vì thật sẽ vô hạn tuần hoàn, từ tầng thứ nhất cân nhắc đến Đệ Nhị Tầng, thi tiếp lo đến tầng thứ ba, Đệ Tứ Tầng, Đệ Ngũ Tầng vân vân, nếu như ngươi không nên nói, Hướng Bân không nên tin tưởng Lục Lệnh là thản nhiên, vậy ngươi thuyết pháp này, có hay không cũng tuyệt đối? Hay không còn yêu cầu xuống chút nữa phân tích một tầng?
+Lục Lệnh nhìn Hướng Bân, biết rõ Hướng Bân ván này sẽ chọn tin tưởng chính mình, sẽ chọn viết xuống 1, thắng đẹp đẽ!
+Muốn biết rõ, Lục Lệnh vòng thứ nhất liền hỏi là Hướng Bân con số so với 1 đại hay lại là so với 1 tiểu, bây giờ Hướng Bân lại dùng 1 thắng, không thể nghi ngờ là cực kỳ hào quang.
+Ván đầu tiên, ai nếu như chiếm trước cơ hội, phía sau tỷ số thắng đem gia tăng thật lớn.
+"Xong chưa?" Lục Lệnh hỏi.
+"Được rồi."
+"Ừm." Lục Lệnh nhìn một chút Hướng Bân giấy, "Nếu không như vậy, ta đoán được ngươi con số là bao nhiêu, trực tiếp coi như ta thắng."
+"Cái gì?" Hướng Bân kinh ngạc một chút.
+Đoán lớn nhỏ, là 1/ 2 tỷ số thắng.
+Đoán con số, là 1/ 12 tỷ số thắng!
+"Kia nếu như ngươi không đoán ra được đây?" Hướng Bân hỏi.
+"Coi như ta ván đầu tiên thua, như thế nào?" Lục Lệnh nói.
+"Hiển nhiên đối với ta có lợi, ta đáp ứng." Hướng Bân gật đầu một cái, hắn cũng không tin Lục Lệnh có mạnh như vậy năng lực.
+Hướng Bân ván đầu tiên vốn là chỉ có 60% tỷ số thắng, bây giờ có thể trực tiếp tiêu thăng đến 9%!
+Cho dù thua giá rất lớn, nhưng từ xác suất học góc độ đi lên nói, đây là đáng giá.
+Lục Lệnh đầu tiên là lật ra chính mình con số cho Hướng Bân nhìn một chút.
+6.
+Hướng Bân thấy Lục Lệnh viết 6, trong nháy mắt cũng có chút thần sắc biến hóa.
+6, có thể không phải hai họa!
+6, có thể thông sát 1 5!
+Hắn lại nhìn một chút, phát hiện Lục Lệnh viết 6, là viết hai bút, tự nhiên biết mình đã bị Lục Lệnh đùa bỡn.
+Là hắn không nghĩ tới Lục Lệnh sẽ trêu đùa hắn sao? Hắn dĩ nhiên muốn đến, nhưng vẫn là câu nói kia, vật này chính là không ngừng tuần hoàn vòng, liền muốn nhìn mình ở đâu dừng lại.
+Hắn lựa chọn tín nhiệm Lục Lệnh, lại không nghĩ rằng bị đè chết chết.
+Nhưng mà, giờ khắc này hắn lại có chút kinh hỉ.
+6, là có thể thắng dễ dàng 1 5 những chữ số này, cho nên, nếu như nói so lớn nhỏ, hắn Hướng Bân ván này vô luận như thế nào cũng thua.
+Ở Lục Lệnh có lớn như vậy ưu thế dưới tình huống, lựa chọn dị chủng cách chơi, hắn thấy, là Lục Lệnh không sáng suốt rồi.
+Hướng Bân những vẻ mặt này biến đổi phi thường phi thường rất nhỏ, nhưng là Lục Lệnh toàn bộ nhìn ở trong mắt.
+Hắn chủ động công khai "6" cũng phải cần để cho Hướng Bân có một ít phản ứng.
+Bây giờ, Hướng Bân sở hữu phản ứng cũng thu hết vào mắt, Lục Lệnh rất bình tĩnh nói; "Ngươi con số là cái này."
+Vừa nói, Lục Lệnh đem mình tờ giấy thứ nhất vén lên.
+1.
+Tờ giấy thứ nhất, Lục Lệnh viết một 1, chuyện này Hướng Bân cũng đoán được.
+Nhưng là, lúc này, lấy loại phương thức này giải mật cái này 1, Hướng Bân toàn bộ cả người đều ngu.
+Đây chính là, đem hắn đoán gắt gao!
+Lục Lệnh viết 6, cố ý viết hai bút tới hãm hại hắn, hắn là có thể hiểu được. Hắn ở nặng hơn đánh cờ sau đó, hoặc nhiều hơn một trọng, hoặc thiếu một trọng, tóm lại, hắn nhận.
+Nhưng là, Lục Lệnh dựa vào cái gì có thể đoán được là 1?
+Rõ ràng 1, 2, 3 đều là giống nhau, rõ ràng 4 cùng 5 cũng là phi thường ổn!
+Chẳng lẽ, Lục Lệnh hoàn toàn đoán được hắn muốn áp chế Lục Lệnh một đem tâm tư?
+Nếu như, là Hướng Bân dùng 1 thắng Lục Lệnh lời nói, Hướng Bân vén lên chính mình "1" là phi thường đả kích Lục Lệnh.
+Mà lúc này, là Lục Lệnh suy đoán Hướng Bân con số, như vậy vén lên con số, bị đả kích liền dĩ nhiên là Hướng Bân rồi.
+Hắn có chút mộng, hoàn toàn không hiểu được, một lát sau, hắn mới phản ứng được, Lục Lệnh đây là nghịch hắn suy nghĩ viết 1, nói cách khác, Lục Lệnh cùng với hoàn toàn đem hắn nhìn thấu.
+Đây cũng quá ngưu bức
+Hướng Bân nhìn Lục Lệnh, cũng không biết rõ nói cái gì.
+"Là cảm thấy, ngươi suy nghĩ nhiều một tầng, cho nên thua, vì vậy sẽ không tâm phục khẩu phục, đúng không?" Lục Lệnh hỏi.
+"Thua chính là thua, nguyện thua cuộc." Hướng Bân khoát tay một cái, "Ngươi nói những thứ này với ta mà nói không có ý nghĩa."
+"Có ý nghĩa. Ngươi hiện ở trong lòng nghĩ là, ta tất nhiên là so với ngươi thiếu suy nghĩ một tầng, cảm thấy ta là bởi vì ngây thơ cùng muốn quá ít mới thắng, đúng không?" Lục Lệnh cười nói.
+Lục Lệnh lại lấy ra hắn sở trường trò hay.
