@@ -1,0 +1,39 @@
+Chương 543. Zombie Bảo Bảo
+
+Chương 543; Zombie Bảo Bảo
+Cuối cùng là sủng vật kỹ năng, sủng vật mỗi lần thăng cấp đều có tỷ lệ nhất định lĩnh ngộ kỹ năng, cũng là xem sủng vật phẩm chất mà định ra, phẩm chất càng cao, thăng cấp lĩnh ngộ kỹ năng tỷ lệ càng lớn, có thể lĩnh ngộ đến cực phẩm kỹ năng tỷ lệ cũng càng cao, kỹ năng cường độ cũng càng lớn.
+Ngoại trừ có thể thông qua thăng cấp lĩnh ngộ kỹ năng bên ngoài, người chơi cũng có thể cho sủng vật trang bị sủng vật kỹ năng tạp, liền cùng người chơi kỹ năng hệ thống đồng dạng.
+Sủng vật so sánh người chơi muốn đói nhanh hơn, xuất chiến trạng thái hạ mỗi tiếng đồng hồ giảm xuống 10% đói bụng độ, nghỉ ngơi trạng thái hạ mỗi tiếng đồng hồ giảm xuống 5% đói bụng độ, cùng người chơi đói bụng độ không đồng nhất, người chơi đói bụng độ hạ thấp đến 0 thì sẽ không tử vong, chỉ là thuộc tính hội giảm xuống 50% mà sủng vật đói bụng độ hạ thấp 0% lời sẽ trực tiếp tử vong.
+Có thể thông qua cho sủng vật cho ăn tới khôi phục đói bụng của nó độ, sủng vật đồ ăn có thể ở trong Thương Thành mua sắm.
+Sủng vật tử vong có thể tại khu vực an toàn phục sinh tuyền trong hoa kim tệ phục sinh, mỗi lần tử vong hội mất 1 cấp, mặt khác độ trung thành cũng sẽ hạ thấp 10% độ trung thành không sẽ tự nhiên khôi phục, chỉ có thể dùng rất khó thu hoạch đến đặc thù đạo cụ tiến hành khôi phục, đương sủng vật độ trung thành hạ thấp đến 0% liền sẽ tự động cùng người chơi rõ ràng buộc, đồng thời vĩnh cửu tiêu thất.
+Kết quả là, thấy được Nhu Tuyết sở bày ra này 32 tư chất D phẩm chất Zombie Bảo Bảo, Lâm Mặc trầm mặc hồi lâu, hời hợt nói một câu; "Ngươi bắt hẳn là có thể cũng coi là, cái trò chơi này trong rác rưởi nhất sủng vật, không có nhất.."
+Vừa dứt lời, Nhu Tuyết lúc này vẻ mặt ghét bỏ nhìn về phía Bạch Dương; "Cho ngươi cho ngươi, cho ngươi dùng, cũng không cần ngươi trực tiếp ăn bay liệng.."
+"Thật sự a!" Nghe nói, vừa mới trả lại vẻ mặt xoắn xuýt Bạch Dương, nhất thời mặt mũi tràn đầy kinh hỉ, tâm sự gật đầu; "Cho ta cho ta, ta muốn!"
+Nói qua, Nhu Tuyết quả thật mở ra sủng vật ba lô, đang muốn đem không khóa lại trạng thái ở dưới Zombie Bảo Bảo giao dịch cho Bạch Dương, lại như là chợt nhớ tới cái gì, cân nhắc nói; "Bất quá ta cảm thấy, sủng vật dường như càng thêm thích hợp Lâm Mặc sử dụng."
+"Đúng, bởi vì nó có cái tấn công mạnh thiên phú, cái thiên phú này thả ở trên thân thể của ta, tựa hồ không nhiều lắm tác dụng, thế nhưng đặt ở Lâm huynh trên người của ngươi, tác dụng có thể to lắm đi rồi!" Nghe được Nhu Tuyết theo như lời, đại công vô tư Bạch Dương, cũng là bỉnh lấy cùng Nhu Tuyết ý kiến giống nhau; "Liệp Hồn Sư vốn chính là coi trọng phát ra, tấn công mạnh có thể cho ngươi mang đến rất lớn tổn thương tăng thêm a!"
+Nghe nói, Lâm Mặc lại là lắc đầu; "Sinh mệnh lực của ngươi là đủ cao, cũng phải thích hợp đề thăng một chút phát ra năng lực, bằng không thì đánh cái gì cũng không phá phòng thủ, "
+Ngôn trong tiếng nói, Bạch Dương không khỏi vẻ mặt xấu hổ; "Hảo ba, dường như tổn thương của ta.. Đúng là thấp điểm."
+Dừng một chút, Bạch Dương nói tiếp; "Vậy đi. Nói như vậy, ta liền không khách khí, này Zombie Bảo Bảo, ta nhận!"
+Nói qua, Bạch Dương liền tiếp nhận Nhu Tuyết giao dịch, nhận Zombie Bảo Bảo.
+Đánh tiếp khai mở sủng vật ba lô, lựa chọn "Xuất chiến" sau một khắc, một đạo bạch quang tại Bạch Dương bên chân sáng lên, chỉ đợi bạch quang tản đi thời điểm, chỉ thấy có một cái lớn khái chỉ có còn nhỏ con mèo nhỏ lớn như vậy tiểu Zombie, xuất chiến tại Bạch Dương bên chân.
+Phóng tầm mắt nhìn lại, chỉ thấy có kia tiểu Zombie trên ót, đang đánh dấu lấy một nhóm giống như người chơi đồng dạng bạch sắc ID――Lv 1 Zombie Bảo Bảo (sủng vật, thuộc sở hữu người ・ Bạch Dương)!
+Cùng với "Ngao ngao" một hồi hoàn toàn bất đồng với Zombie gầm rú, ngược lại càng thêm gần sát tại trẻ nhỏ kêu khóc thanh âm, kia tiểu Zombie hai tay hai chân ôm chặt tại Bạch Dương bắp chân trái, chết sống không chịu hạ xuống.
+Thấy thế, Bạch Dương nhất thời có chút dở khóc dở cười, đừng nói, này tiểu Zombie hoàn toàn không có Nhu Tuyết lúc trước trong tưởng tượng ác tâm như vậy, nhìn lên, rõ ràng còn thật đáng yêu đấy!
+Ngồi xổm người xuống nhìn kỹ lại, có thể thấy được này tiểu Zombie một đôi hiện ra lục quang ánh mắt, toàn thân không mặc gì cả, toàn thân cũng là ủ rũ cụp không ít thịt nát, thậm chí có thể thấy được một ít khỏa thân lộ ở bên ngoài xương trắng, nhưng mà có thể là bởi vì hình thể loại nhỏ nguyên nhân, như vậy nhìn kỹ, trả lại là sẽ không cảm thấy như thấy được đại Zombie như vậy buồn nôn.
+Cũng không biết trưởng thành hội là cái dạng gì nữa.
+Mặc dù là D phẩm chất, hơn nữa tư chất chỉ vẹn vẹn có 32 điểm sủng vật, bất quá tốt xấu là mấy người bỏ ra cả đêm thời gian, thật vất vả mới bị bắt được con thứ nhất sủng vật! Có chút ít còn hơn không.
+Theo Bạch Dương xuất chiến này Zombie Bảo Bảo, Zombie Bảo Bảo đã cùng Bạch Dương tiến hành thân phận khóa lại.
+Vì vậy, nhìn xem này thuộc về sủng vật của mình Zombie Bảo Bảo, Bạch Dương ngồi xổm xuống, đưa tay nhẹ nhẹ gật gật kia bới ra tại chính mình trên bàn chân Zombie Bảo Bảo đầu, cười hắc hắc nói; "Đừng sợ, về sau đi theo ta lăn lộn, có ta một cái bánh bao thịt ăn, liền không thể thiếu ngươi một cái bánh bao!"
+Có thể nhìn ra được, tại đạt được này sủng vật về sau, Bạch Dương vẫn là rất cao hứng.
+Nhìn xem Zombie Bảo Bảo đẳng cấp chỉ có 1 cấp, hơn nữa không có có một cái trang bị che chở dưới tình huống, hiện tại sinh mệnh giá trị mới chỉ có 40, sợ là một cái 1 cấp con gà con đều đánh không lại, Lâm Mặc liền cảm thán nói; "Đem nó đẳng cấp lên cao, sau đó mặc vào vài món trang bị, lại phóng xuất tác chiến a, cái dạng này xuất ra chính là bị giây."
+"Ừ." Bạch Dương gật gật đầu, nhưng là vừa không thể đem Zombie Bảo Bảo thu hồi sủng vật ba lô, bởi vì thu hồi ba lô hệ thống liền sẽ tự động xem làm sủng vật vì nghỉ ngơi trạng thái, loại trạng thái này hạ sủng vật là vô pháp thu hoạch kinh nghiệm chiến đấu.
+Vì vậy, Bạch Dương chuyển mặt nhìn về phía Hứa Liên Nhi; "Liên nhi muội muội, giúp đỡ ta nhìn Bảo Bảo của ta được không, đừng làm cho nó càn rỡ đi bộ!"
+"Bảo Bảo của ngươi?" Nghe được Bạch Dương những lời này, tựa như thất sủng Nhu Tuyết, không khỏi nổi giận đùng đùng nhìn xem Bạch Dương.
+Không đợi Nhu Tuyết bạo phát, Bạch Dương vội vàng bổ sung; "Giả Bảo Bảo, ngươi mới là trong nội tâm của ta thật sự cái kia Bảo Bảo, ừ đúng, chính là như vậy.."
+"Này trả lại không sai biệt lắm ~"
+Vừa dứt lời, một bên trầm mặc không nói Hứa Liên Nhi cũng nhịn không được thiếu chút cười ra tiếng; "Bạch Dương Ca Ca muốn sống dục vọng mạnh thật à!"
+Nghe nói, Bạch Dương thật sâu thở dài; "Không có biện pháp, ta còn muốn sống thêm vài năm, trả lại trông cậy vào vợ của ta đem đến cho ta sinh con trai, để cho con của ta tử mang cái Liệp Hồn Sư chức nghiệp phối hợp ta đánh phát ra đó!"
+"Có Zombie Bảo Bảo không là đủ rồi mà, trả lại muốn cái gì nhi tử!"
+Nhìn xem Bạch Dương vẻ mặt xoắn xuýt bộ dáng, Nhu Tuyết cũng là nhịn không được cười khúc khích; "Nhìn ngươi kia ngu ngốc bộ dáng, hảo hảo không đùa giỡn ngươi rồi, chúng ta nhanh đón lấy làm nhiệm vụ a."
+Nói qua, Bạch Dương thật vất vả cầm kia Zombie Bảo Bảo từ bắp chân thượng bới ra hạ xuống, nhìn xem hai tay hai chân bày tới bày đi Zombie Bảo Bảo, cưng chiều nói câu nói; "Thành thật một chút, nghe thấy không có, bằng không thì chết đói ngươi, không cho ngươi ăn!"
+Vừa dứt lời, tựa như nghe hiểu được tiếng người tựa như, kia Zombie Bảo Bảo quả nhiên thoáng cái liền an phận hạ xuống, một đôi lục sắc ánh mắt trực lăng lăng nhìn chằm chằm Bạch Dương, quả thật để cho Bạch Dương dường như thể nghiệm được một lần đương ba ba cảm giác.

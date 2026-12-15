@@ -1,0 +1,82 @@
+Chương 7. Chuẩn bị chiến
+
+Chương 7; Chuẩn bị chiến
+Tại cơ bản nhất kiếm, búa, súng trường cùng trường cung những vũ khí này trang bị trong, Lâm Mặc dứt khoát lựa chọn một bả máy móc đen nhánh trường cung ――
+( Ky Giới Trường Cung )(vũ khí ・ nhất tinh trang bị)
+Trang bị thiên phú; Không khảm nạm
+Vật lý tổn thương; 3
+Tốc độ công kích; 0. 5
+Độ bền; 1 0 \ 10
+Chức nghiệp hạn chế; Không
+Đẳng cấp hạn chế; 1
+Giới thiệu; Chuyên vì người sống sót mà chuẩn bị phòng thân vũ khí, giá cả lợi ích thực tế, bảo đảm chất lượng..
+Trang bị phía dưới đánh dấu giá tiền là 30 kim tệ, vũ khí loại trang bị đều tương đối đắt đỏ.
+Lâm Mặc đầu tiên là tháo xuống ở trong nhà khách đạt được cái thanh kia thiết chuy, bán ra cho cửa hàng đạt được 10 kim tệ, đón lấy mua trường cung.
+Đồng dạng là viễn trình vũ khí, tại thương cùng cung giữa, rất nhiều người đều chọn phía trước, bởi vì thương tổn thương không thấp, tốc độ đánh cực nhanh, đồng dạng 1 cấp nhất tinh súng trường, kèm theo 2 điểm vật lý tổn thương, tốc độ công kích lại là chỉ có ngắn ngủn 0. 1 giây! Một người duy nhất trí mạng, chính là viên đạn đánh xong cần một cái 3 giây lắp đạn thời gian.
+Chỉ bất quá ở trong đo đạc thời điểm, Lâm Mặc về sau chơi là săn hồn sư chức nghiệp, đối với cung loại vũ khí sử dụng tương đối thành thạo.
+Thêm với cung loại trang bị tuy tốc độ công kích chậm, hơn nữa tỉ lệ chính xác thấp, thế nhưng tổn thương cực cao, còn có thể sử dụng vượt mức gia tăng tổn thương mũi tên!
+Cho nên hiện tại, Lâm Mặc còn là không chút do dự lựa chọn trường cung.
+Phổ thông mũi tên không cần mua sắm, bỏ ra 10 kim tệ, Lâm Mặc mua 100 chi vượt mức kèm theo 1 điểm thương tổn giá trị mũi tên, tính như vậy, sử dụng đặc thù tăng tổn thương mũi tên, vũ khí cho Lâm Mặc mang đến tổn thương giá trị liền đạt đến 4 điểm!
+Đạt tới súng trường gấp hai tổn thương!
+Kiếm loại vũ khí tổn thương cùng tốc độ đánh tương đối cân đối, mà búa loại thì là thiên về tổn thương, tốc độ công kích thấp hơn rất nhiều.
+Một chuôi tân thủ búa, kèm theo vật lý tổn thương giá trị đạt tới 5 điểm! Mà tốc độ công kích lại là dài đến 1. 0 giây.
+Vũ khí phía trên tiêu hết 30 kim tệ, đón lấy, Lâm Mặc lại phân biệt hoa 20 kim tệ mua nhất phó hắc sắc tỏa giáp, 15 kim tệ mua một mảnh Hộ Thối, cùng với 10 kim tệ mua một đôi ống dài giày chiến ――
+( Sinh Mệnh Chi Giáp )(y phục ・ tỏa giáp ・ nhất tinh trang bị)
+Trang bị thiên phú; Không khảm nạm
+Sinh mệnh giá trị; 20
+Độ bền; 1 0 \ 10
+..
+( Sinh Mệnh Hộ Thối )(Hộ Thối ・ nhất tinh trang bị)
+Trang bị thiên phú; Không khảm nạm
+Hộ giáp giá trị; 1
+Ma chống đỡ giá trị; 1
+Độ bền; 1 0 \ 10
+..
+( Cực Tốc Chiến Ngoa )(giày ・ nhất tinh trang bị)
+Trang bị thiên phú; Không khảm nạm
+Tốc độ di chuyển; + 1 mét \ giây
+Độ bền; 1 0 \ 10
+..
+Trừ đó ra, cái khác bộ vị đều là không có thuộc tính kèm theo người mới thường phục.
+Thay đổi bốn món trang bị về sau, Lâm Mặc lần nữa mở ra trạng thái lan nhìn nhìn ――
+ID; Lâm Mặc
+Đẳng cấp; 1
+Chức nghiệp; Người sống sót (không chuyển chức)
+Tốc độ công kích; 1. 5
+Tốc độ di chuyển; 7
+Vật lý tổn thương; 4
+Hộ giáp giá trị; 1
+Ma chống đỡ giá trị; 1
+Sinh mệnh giá trị; 70
+Năng lượng; 100
+Điểm kinh nghiệm EXP; 9 0 \ 100
+Tiền tài; 32
+..
+Cầm lên còn lại 32 kim tệ, Lâm Mặc rời đi trang bị điếm, quay người tiến vào bên cạnh tiệm thuốc, hoa 30 kim tệ mua 15 bình duy nhất một lần khôi phục 50 điểm khí huyết, thời gian cooldown 30 giây lọ HP.
+Cuối cùng, thối lại còn sót lại 2 kim tệ, tại đạo cụ điếm mua hai tờ dùng để phân biệt quái vật thuộc tính thẻ giám định, rơi cái người không có đồng nào từ đạo cụ điếm đi ra.
+Thành thạo hoàn thành những cái này công tác chuẩn bị, đương những người khác đều vẫn còn ở trang bị điếm hoặc là tiệm thuốc chọn mua thương phẩm, khoác lên hắc sắc tỏa giáp Lâm Mặc, đã đạp trên hắc sắc giày chiến, dẫm nát tựa như phế tích thành thị trên đường phố, hướng về đường đi một đầu chỗ sâu trong đi đến.
+Dựa vào ấn tượng, một đường tốc hành đường đi phần cuối, tại một cái cái hẻm nhỏ miệng, Lâm Mặc ngừng lại, quay người đi vào cái hẻm nhỏ.
+Bốn phía một mảnh an tĩnh, ngẫu nhiên truyền đến vài tiếng thê lương mèo kêu.
+Dọc theo cái hẻm nhỏ chỗ sâu trong đi một đoạn, bên tai dần dần truyền đến một hồi hơi yếu tiếng kêu rên, tiếp tục đi về phía trước vài bước, rốt cục tới tại một cái rác rưởi thùng phía sau, thấy được một người trung niên nam tử.
+Nam tử nghiêng dựa vào thùng rác bên cạnh, nhìn lên hơn ba mươi tuổi, một thân che kín bụi bặm áo khoác trắng, dơ bẩn không thôi, chân xem ra giống như là chịu trọng thương, vết máu loang lổ.
+Lúc này nam tử cũng là vẻ mặt vẻ bi thống, một cái lực than thở.
+Mà ở đỉnh đầu của nam tử, thì là rõ ràng đánh dấu lấy một nhóm lam sắc ID; A Lực.
+Không nói hai lời, Lâm Mặc lúc này tại nam tử bên cạnh ngồi xổm xuống, mở miệng nói; "Xin chào, xin hỏi có cái gì ta có thể đến giúp à của ngươi?"
+Đột nhiên xuất hiện tiếng nói chuyện, khiến cho trung niên nam tử A Lực phản ứng đầu tiên có chút kinh hãi, chuyển mặt thấy được Lâm Mặc, nam tử không khỏi lại mặt mũi tràn đầy mừng rỡ mở miệng nói; "Không nghĩ tới có còn hay không rời đi đơn Dương thành phố người sống sót! Thật tốt quá!"
+Bởi vì nhiệm vụ hạn chế nhận lấy số lần, cho nên lúc ban đầu Closed Beta thời điểm Lâm Mặc cũng không thể cướp được nhận lấy nhiệm vụ này cơ hội, chỉ là về sau từ người chơi khác trong miệng biết được nơi này có cái có thể nhận lấy nhiệm vụ NPC tin tức.
+Vì vậy lần này, làm là đệ nhất cái tiếp xúc đến NPC nam tử A Lực người, Lâm Mặc mở miệng nhân tiện nói; "Phát sinh cái gì?"
+Nói xong, trung niên nam tử A Lực thật sâu thở dài, tiến nhập nội dung cốt truyện hình thức, ai oán nói; "Ta vốn là này phụ cận một nhà hàng lão bản, một tháng trước tận thế nguy cơ bạo phát mãi cho đến hai ngày trước, ta đều cùng mấy cái nhân viên cửa hàng trốn ở trong tiệm cũng là không dám đi, thế nhưng là hai ngày trước, bỗng nhiên không biết từ chỗ nào chạy tới một đoàn đáng sợ Thực Nhân Trùng, thật giống như biết chúng ta trốn ở bên trong đồng dạng, chúng xông vào trong tiệm cắn chết tất cả mọi người, chỉ có ta một người may mắn trốn thoát."
+"Những trời đánh đó côn trùng!" Dừng một chút, A Lực đáy mắt hiện lên một chút tức giận, đón lấy ngẩng đầu nhìn Lâm Mặc nói; "Người trẻ tuổi, nhìn trên người của ngươi trang bị không sai, dường như bất đồng thường nhân, ngươi có thể đi trong tiệm giúp ta giết đi những côn trùng đó sao?"
+Vừa dứt lời, trước mặt Lâm Mặc lập tức bắn ra một mặt đối thoại khung ――
+"Thỉnh lựa chọn, có tiếp nhận hay không nhiệm vụ ( Liệp Sát Thực Nhân Trùng )(nhiệm vụ độ khó 1 sao, tổng hợp ngươi trước mắt thực lực đánh giá nguy hiểm hệ số cực thấp, hệ thống đề cử ngươi nhận lấy nhiệm vụ)?"
+Tại đối thoại khung phía dưới "Tiếp nhận" cùng "Cự tuyệt" hai cái tuyển hạng trung tuyển chọn phía trước, sau một khắc, liền có một đạo hệ thống thanh âm nhắc nhở từ giữa không trung truyền rơi bên tai ――
+"Đinh ~ ngươi nhận lấy nhiệm vụ ( Liệp Sát Thực Nhân Trùng ) thỉnh mở ra nhiệm vụ liệt biểu List xem xét nhiệm vụ tình hình cụ thể và tỉ mỉ!"
+Lập tức mở ra nhiệm vụ liệt biểu List nhìn nhìn ――
+( Liệp Sát Thực Nhân Trùng )
+Nhiệm vụ nói rõ; Thỉnh đi đến Dương Minh đường đi hạnh phúc nhà hàng, cũng giết chết cư trú ở bên trong nhà hàng Thực Nhân Trùng.
+Nhiệm vụ tiến độ; 0 \ 10
+Nhiệm vụ độ khó; 1 sao
+Nhiệm vụ còn thừa thời gian; 3 thì 59 phân
+Nhiệm vụ cơ sở ban thưởng; Điểm kinh nghiệm EXP +200, kim tệ +50, tiền của trò chơi + 1, tùy cơ 1―2 sao trang bị + 1, tùy cơ 1 sao thiên phú bảo thạch + 1. (với tư cách là trò chơi mở ra người, ngươi sẽ đạt được vượt mức ban thưởng; Hối đoái điểm + 1. )
+Nhiệm vụ thất bại trừng phạt; Không
+Đứng dậy cáo biệt A Lực, Lâm Mặc liền rời đi cái hẻm nhỏ, mở ra trò chơi địa đồ, tùy ý nhìn xuống trên bản đồ điểm đỏ nhanh chóng vị trí, liền đóng lại địa đồ.

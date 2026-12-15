@@ -1,0 +1,189 @@
+Chương 7: Diễn đàn phong vân
+
+Hiện tại, Dương Thiên rốt cục có thời gian hảo hảo nhìn xem chính mình hôm nay sở hữu tiến triển.
+
+ Tính danh; Lý Tráng 
+
+ Tư chất; s
+
+ Chức nghiệp; Cao cấp tạo thuyền sư danh vọng; 0
+
+ Thân phận; Bạch Vân thôn thôn dân công huân; 0
+
+ Trung thành; 80
+
+ Đẳng cấp; 0 cấp 100/200 
+
+ Thống soái; 2 vũ lực; 5 trí lực; 9 chính trị; 6
+
+ Năng khiếu; Không 
+
+ Kỹ năng; Cao cấp tạo thuyền thuật 
+
+ Dương Thiên lần nữa cảm thán bạch kim Kiến Thôn lệnh cường đại cùng chính mình vận may vào đầu, s cấp NPC lại để cho chính mình chiêu mộ một vị.s cấp cùng a cấp ở giữa chênh lệch quả thực khó nói lên lời. Nói đơn giản đến, phát triển đến một cấp hương trấn, trên cơ bản đều có thể có được a cấp tư chất NPC, nhưng muốn nghĩ có được một gã s cấp NPC, đại khái muốn phát triển đến một cấp trọng thành mới có thể làm được.
+
+ Trước mắt, bình thường NPC phát triển còn là do người chơi chính mình quyết định.
+
+ Đem làm thôn dân trở thành chiến sĩ, như vậy hắn thuộc tính thêm điểm tựu cam chịu (*mặc định) vì vũ lực trội hơn trí lực, không biết thêm chỉ huy hoặc là chính trị, dư thừa điểm thuộc tính tự động giữ lại. Nhưng nếu như một cái thôn dân là sinh hoạt loại NPC, hắn thuộc tính thêm điểm tựu cam chịu (*mặc định) vì trí lực, cực nhỏ thuộc tính thêm đến vũ lực thượng, không biết thêm chỉ huy hoặc chính trị. Võ tướng loại NPC chia làm chỉ huy hình cùng vũ lực hình, tất cả có khuynh hướng chỉ huy, vũ lực, phụ tiến hành trí lực, không thêm chính trị. Hành chính loại NPC cam chịu (*mặc định) vì chính trị trội hơn trí lực, không biết thêm chỉ huy cùng vũ lực. Đương nhiên những điều này đều là cam chịu (*mặc định), người chơi có thể chính mình sửa đổi. Nếu có một điểm không thể cải biến, cái kia chính là NPC trước mắt làm hoạt động làm cho hắn đem tự do điểm thuộc tính thêm đến cùng nên hoạt động có quan hệ thuộc tính thượng, thẳng đến hạn mức cao nhất.
+
+ Võ tướng cùng hành chính loại NPC cũng có thể đến đặc biệt nơi tiến hành chức nghiệp tiến giai mà học tập đến kỹ năng. Mà sĩ tốt cùng sinh hoạt loại NPC lại phải dựa vào chính mình lĩnh ngộ hoặc là sử dụng kỹ năng sách các loại thứ đồ vật đạt được kỹ năng, do đó tăng lên giai vị.
+
+ Theo chính thức cho ra tin tức đến xem, sinh hoạt loại NPC chỉ cần đối với hạng nhất thuộc tính tiến hành thêm điểm, phát triển nếu so với sĩ tốt nhanh nhiều lắm. Kỳ thật không phải có chuyện như vậy, bởi vì sinh hoạt loại NPC kinh nghiệm đạt được là dựa vào bình thường làm việc tay chân, hắn thăng cấp tốc độ cùng cường độ lao động có rất lớn quan hệ, nhưng đều xa chậm tại sĩ tốt thăng cấp.
+
+ s cấp tư chất NPC lĩnh ngộ kỹ năng xác suất thành công phi thường độ cao, Vương cấp kỹ năng cũng có thể 100% lĩnh ngộ, coi như là Đế cấp kỹ năng lĩnh ngộ xác suất thành công đều là cực cao.
+
+ Những thôn dân khác tư liệu Dương Thiên chỉ liếc một cái, cao nhất cũng chỉ có một cái b cấp, chính là vị gọi Triệu Tiền thương nhân, 12 cái là c cấp, 9 cái là d cấp, một cái e cấp.
+
+ Hiện tại Dương Thiên ánh mắt cũng dưỡng ngậm trong mồm rồi, b cấp trở xuống không nhìn thẳng, tùy tiện lại để cho Vương lão an bài đi.
+
+ Lại nhìn hướng Bạch Vân thôn thuộc tính; 
+
+ Thôn tên; Bạch Vân thôn thiên hạ thứ hai thôn; Thiên hạ đều biết thôn xóm, gia tăng đối lưu dân lực hấp dẫn 
+
+ Đẳng cấp; Một cấp 
+
+ Hiện hữu cư dân; 27/100
+
+ Dân tâm; 70 trị an; 85
+
+ Thuế suất; 5%
+
+ Đặc thù thuộc tính; Lãnh địa chiêu mộ NPC tư chất tăng lên một cấp. Xuất hiện đặc thù NPC tỷ lệ đề cao 5%.
+
+ Hiện hữu tài nguyên; Lương thực 476 đơn vị, vật liệu đá 180 đơn vị, vật liệu gỗ 50 đơn vị, tiền 670 tiền đồng.
+
+ Thăng cấp cần thiết tài nguyên; Lương thực 400 đơn vị, vật liệu đá 400 đơn vị, vật liệu gỗ 400 đơn vị, tiền 2000 tiền đồng.
+
+ Thôn trang diện tích; 1 kilômét vuông 
+
+ Lãnh địa diện tích; 160 kilômét vuông thông thường lãnh địa vì 10 kilômét vuông 
+
+ Hiện hữu kiến trúc / thăng cấp cần thiết kiến trúc; 6/8
+
+ Trung cấp ụ tàu; Cao cấp tạo thuyền sư Lý Tráng chỉ đạo tu kiến ụ tàu, do Lý Tráng phụ trách thuyền chế tạo. Nhưng chế tạo chiến thuyền cùng trung cấp thuyền đánh cá. chiến thuyền; Chiến đấu thuyền bé, đi tốc độ cực nhanh, có thể tái 20 sĩ tốt. Chế tạo điều kiện; Vật liệu gỗ 100 đơn vị, tiền 100 tiền đồng. Trung cấp thuyền đánh cá; Thôn dân bắt cá dụng cụ, so sơ cấp thuyền đánh cá tăng lên hiệu suất 50%, có thể cưỡi một người. Chế tạo điều kiện; Vật liệu gỗ 50 đơn vị, tiền 20 tiền đồng 
+
+ Cả buổi biến hóa không thể bảo là không lớn, nhưng lớn nhất biến hóa còn là vốn rất nhiều tài nguyên, hiện tại hoa được không sai biệt lắm, vốn coi như là đem sở hữu kiến trúc xây tốt, cũng không thể có thể tốn nhiều như vậy tài nguyên, nhưng ai bảo Dương Thiên thành lập một cái trung cấp ụ tàu đâu này? trung cấp ụ tàu kiến thiết cần thiết tài nguyên thế nhưng mà sơ cấp ụ tàu gấp năm lần, nhưng Dương Thiên lại không có hậu hối hận.
+
+ Tài nguyên quá ít a! Đặc biệt là vật liệu gỗ, chỉ đủ kiến thiết 5 tòa nhà dân. Ngày mai được an bài thôn dân đốn củi đi, vật liệu đá cũng phải mau chóng nghĩ biện pháp giải quyết. Hiện tại hàng đầu giải quyết hẳn là tiền vấn đề.
+
+ Bạch Vân thôn ngăn cách, nếu như tiền chỉ ở Bạch Vân thôn cái này cái vòng nhỏ hẹp nội tuần hoàn, Dương Thiên trăm phần trăm khẳng định, sở hữu tiền đồng đều tuần hoàn đến thôn dân trong túi eo đi. Muốn nghĩ đạt được tiền, chỉ có thành lập thị trường, thông qua bán ra vật tư đổi lấy tiền đồng.
+
+ Mà đổi thành một cái biến hóa tựu là miệng người gia tăng lên 24, cái số này tựa hồ quá cao, một cấp thôn trang tuyệt đối không có khả năng một ngày đổi mới 24 cái. Bằng không thì ở trên một đời người khẩu tựu không khả năng trở thành lãnh địa thăng cấp lớn nhất chướng ngại. Dương Thiên tính ra thoáng một phát, dùng Bạch Vân thôn các hạng tăng thêm, bình quân mỗi ngày đại khái có thể đổi mới 1315 cái lưu dân, cái này nhiều ra đến bộ phận đoán chừng là thiên hạ thứ hai thôn che dấu ban thưởng. Về phần đến cùng là đúng hay không như thế, ngày mai sẽ đã biết.
+
+ Dương Thiên tả hữu vô sự, liền mở ra diễn đàn game nhìn lại mũ bảo hiểm có liên tiếp diễn đàn game công năng, gia nhập diễn đàn tựu tương đương với thối lui ra khỏi trò chơi 
+
+ Coi như là trải qua lần thứ nhất Dương Thiên còn là bị diễn đàn nóng nảy tình huống lộng mắt choáng váng.
+
+ bị đưa đỉnh điều thứ nhất là chính thức tuyên bố; thiên hạ Open Server tình huống nóng nảy, ngày đó đăng kí người chơi vượt qua 200 triệu.
+
+ Ấn mở cái này tắc thì tin tức, bắn ra đến chính là hơn mười trương trò chơi Screenshots. Một trương là hệ thống thành thị trung tâm quảng trường đứng thẳng rậm rạp chằng chịt người chơi, còn có rất nhiều bạch quang thoáng hiện, đoán chừng là tại dã ngoại bị giết trở về rồi. dù sao sơ kỳ người chơi là rất khó tại dã ngoại sinh tồn.
+
+ Một cái khác chút ít Screenshots đều là hệ thống trong thành thị bận rộn, phồn vinh tràng diện. Ngẫm lại chính mình trong thôn quạnh quẽ tràng cảnh, Dương Thiên cũng chỉ có nhìn xem chút ít Screenshots qua xem qua nghiện rồi.
+
+ Không có gì mới lạ, Dương Thiên tiếp tục xem mặt khác tin tức.
+
+ “Ô ô ô...! Ta rõ ràng bị đáng yêu con cừu nhỏ dê đâm chết rồi!”
+
+ “Hệ thống cửa hàng đồ vật quá mắc a! Một thanh thiết kiếm muốn 2000 đồng, một khỏa trị thương kim sang dược muốn 200 đồng, còn muốn hay không người sống a!”
+
+ “Truyền tống phí quá mắc, lại để cho một kim 1 kim 100 ngân 10000 đồng! Ăn cướp a!
+
+ Lầu một; ghế sô pha/bóc tem!lz rớt lại phía sau rồi, truyền tống thế nhưng mà so phi thuyền vũ trụ còn cao cấp ý tứ, thu ngươi một kim tính toán tiện nghi ngươi rồi.
+
+ Lầu hai; Băng ghế! Đồng ý trên lầu quan điểm.lz có thể lựa chọn tại trạm dịch thuê dịch trạm mã, cái này muốn tiện nghi nhiều lắm.”
+
+ “Vị kia đại ca đại tỷ xin thương xót! Cho ta một khối Kiến Thôn lệnh a, tiểu đệ yêu cầu không cao, chỉ cần bình thường là được rồi!
+
+ Lầu một; Cút!
+
+ Lầu hai; Vị nào mặc đồ trắng áo dài đại nương không có đem ngươi khách hàng xem tốt?
+
+ Lầu ba; Trên lầu ngươi nói cũng không đúng như vậy, sao có thể như vậy vũ nhục y tá MM đâu! Phải nói là nhà ai vườn bách thú canh cổng mọi người sơ sót!
+
+ ...”
+
+ “Ai biết sinh hoạt kỹ năng ở nơi nào học a! Chỉ điểm một chút a!
+
+ Lầu một; Không biết.
+
+ Lầu hai; Giống như trên.
+
+ Lầu ba; Ta tại đây học, học phí 100 kim.
+
+ ...”
+
+ Dương Thiên còn phát hiện một cái về chính mình thiếp mời; 
+
+ “Ngưu a!‘Thiên hạ thứ hai thôn’ là Trung Quốc. Trung Quốc người chơi! Hùng lên...
+
+ Lầu một; Ôn hòa ghế sô pha/bóc tem! Dương Quang lão đại ngươi ở nơi nào a! Tiểu đệ muốn nghĩ chiêm ngưỡng hạ ngươi dung nhan...
+
+ Lầu hai; Dương Quang lão đại, ta đối với ngươi kính nể tình cảm như Hoàng Hà chi thủy tràn lan, một phát mà không thể vãn hồi. Ngươi tựu thu hạ ta cái này đồ đệ a!
+
+ Lầu ba; Dương Quang quốc quốc, ngẫu là mỹ nữ a! Ngẫu làm lão bà ngươi được không...
+
+ Lầu bốn; Không phải là như hoa a!
+
+ Tầng năm; Trên lầu đi chết! Ngẫu thật sự mỹ nữ!
+
+ Lầu sáu; Dương Quang lão đại đem Bạch Vân thôn xây tại Hỏa Tinh thượng, các ngươi cũng đừng có tìm 
+
+ ...”
+
+ “Bán ra cầm máu thảo! Đọng ở Thủy Trữ huyện thành trên thị trường đều một ngày, mới 2 đồng một gốc cây, sẽ không người có muốn không?
+
+ Lầu một; Hiện tại cũng không có một cái học được sinh hoạt kỹ năng, muốn ngươi cái kia cầm máu thảo có gì dùng a!”
+
+ Lầu hai; Ta còn treo một đống lớn quặng sắt đâu! Đồng dạng không ai muốn.
+
+ Lầu ba; Trên lầu quặng sắt thạch làm sao tới hay sao? có đào quáng công cụ? Ngưu Nhân a!
+
+ Lầu bốn; Mao! Lão tử tay (đào) bào. Bới một ngày mới làm hai đơn vị quặng sắt.
+
+ Tầng năm; Hệ thống cửa hàng quá ti tiện! Đem nguyên vật liệu giá thu mua cách/ô vuông ép tới tặc thấp! Làm cho người ta sống thế nào a!
+
+ Lầu sáu; Cùng xuất hiện rất nhiều thôn trang về sau, nguyên vật liệu tuyệt đối là hàng bán chạy! Mọi người nhanh trữ hàng a!
+
+ Lầu 7; Đồng ý trên lầu quan điểm, nếu không tiểu đệ đem nguyên vật liệu toàn bộ bán cho ngươi? Cho ngươi phát tài đi!
+
+ Lầu tám; Trên lầu ngươi quá không có nhân đạo a! Thật vất vả xuất hiện lầu bốn tên thiên tài này, ngươi lại đem người khác dọa chạy!
+
+ ...”
+
+ Vừa ý mặt cái tin tức này, Dương Thiên cười cười, vị kia người chơi cho rằng nên trữ hàng nguyên vật liệu xác thực có đạo lý, nhưng giai đoạn trước ai không muốn phát triển à? sớm ngày lấy tới một thanh thiết chế vũ khí thế nhưng mà rất chiếm ưu thế.
+
+ Tân thủ không có tiễn đưa vũ khí, hệ thống có thể nói là so sánh gian rồi, nhưng là đưa 1000 tiền đồng, làm cũng không tính quá phận.
+
+ Để cho nhất người phiền muộn chính là NPC trí tuệ nhân tạo trình độ rất cao, rõ ràng biết rõ người chơi tình huống, đem cấp thấp nhất vũ khí thiết kiếm giá cả điều đã đến 2000. Dương Thiên biết rằng kỳ thật hệ thống thiết lập thiết kiếm giá cả chỉ là 200 tiền đồng. bỗng chốc tử tăng vọt 10 lần, thật là độc ác.
+
+ Ngươi không có vũ khí? Được rồi! Ta bán cho ngươi, 2000 tiền đồng một thanh!... Cái gì? Quá mắc? Vậy ngươi có thể không mua a!... Không đủ tiền? Cái đó đi trước đánh nguyên vật liệu để đổi a! Ah? Ngươi có nguyên vật liệu a! Cái kia tốt, 1 tiền đồng một đơn vị!... Ngại tiện nghi a! Vậy ngươi giữ đi!
+
+ Dương Thiên thế nhưng mà tinh tường biết rõ cao trí tuệ NPC yd trình độ.
+
+ “Toàn bộ phục đệ nhất đem thiết thương!” Dương Thiên chứng kiến cái này tiêu đề, đã biết rõ nội dung bên trong là cái gì, đó là một đoạn chiến đấu video. Lục rất đúng chân trời xa xăm công hội 200 nhiều tinh anh thành viên giết một cái lạc đàn cường đạo tràng cảnh.
+
+ Hình người quái vốn cũng không phải là hiện tại người chơi có thể trêu chọc, cấp bậc của bọn hắn thấp nhất cũng là 30 cấp. Trí tuệ rất cao, hơn nữa trên cơ bản đều là tập thể hành động.
+
+ 30 cấp hình người quái đại đa số vũ lực đều đạt đến 50, người chơi cái kia 10 điểm hơn vũ lực tới so sánh với căn bản chính là tiểu hài tử cùng trưởng thành chênh lệch.
+
+ Nhưng lợi ích sức hấp dẫn là vô cùng, ai bảo cái này lạc đàn trong tay của cường đạo còn cầm một chi thiết thương đâu! Tại vũ khí cực đoan đắt đỏ dưới tình huống, thiết thương xem như cao đoan vũ khí rồi, hệ thống trong cửa hàng bán đi giá tiền là 5000 đồng 
+
+ Vì vậy tại tụ tập 200 nhiều tay cầm thiết kiếm công hội thành viên về sau, chiến đấu tựu khai hỏa rồi.
+
+ Kết quả...
+
+ Vô cùng thê thảm.
+
+ 200 nhiều tinh anh thành viên bị cái này bình thường cường đạo tru diệt hơn phân nửa, cơ hồ là một thương một cái. Nhưng cuối cùng nhất cường đạo còn là bị giết chết rồi, dù sao người chơi trong tay cầm chính là thiết kiếm, không phải côn gỗ.
+
+ Thiết thương là lấy đã đến, nhưng mà có hơn 100 cái thành viên giảm một cấp, trong đó được cùng mất khó có thể nói rõ. Nhưng may mắn không có thương tổn viên, xem như trong bất hạnh vạn hạnh, bằng không thì coi như chỉ mua kim sang dược tựu đầy đủ lần này hành động trở thành một cái đàm tiếu.
+
+ Mặt khác còn có rất nhiều thu tiền đồng thiếp mời, đại khái là 1 tiền đồng 1rmb. Nhưng ai nguyện ý bán à? một cái mũ trò chơi tựu là hơn vạn nguyên, ai ham ngươi cái kia một ngàn người dân tệ a, phát cái này thiếp mời thuần túy là tìm mắng.
+
+ Dương Thiên không có phát hiện cái gì mới có vật giá trị, cũng liền từ mới tiến vào trò chơi, bắt đầu tu luyện nội công tâm pháp, rất nhanh hãy tiến vào vật ngã lưỡng vong cảnh giới...
+
+ Trong hiện thực Dương Thiên chân khí trong cơ thể bắt đầu đồng bộ vận hành...
+
+ 
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

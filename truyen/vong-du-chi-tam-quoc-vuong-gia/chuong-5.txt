@@ -1,0 +1,177 @@
+Chương 5: Thôn trang thuộc tính
+
+Dương Thiên mang theo Đại Ngưu dọc theo dòng sông tiếp tục hướng thượng đi, hắn ý định thuận tiện lại hướng lên dò xét thoáng một phát tình huống. Trên đường, Dương Thiên rốt cục có rảnh xem xét chính mình hai người thủ hạ cùng Bạch Vân thôn thuộc tính rồi.
+
+ Tính danh; Vương Liễu Sinh 
+
+ Tư chất; ss
+
+ Chức nghiệp; Im ắng nhìn qua; 75
+
+ Thân phận; Bạch Vân thôn phó thôn trưởng công huân; 0
+
+ Trung thành; 85
+
+ Đẳng cấp; 0 cấp 20/200 
+
+ Thống soái; 3 vũ lực; 2 trí lực; 9 chính trị; 10
+
+ Năng khiếu; Lãnh địa quản lý 
+
+ Kỹ năng; Không 
+
+ Trang bị; Không 
+
+ Tính danh; Vương Đại Ngưu 
+
+ Tư chất; sss
+
+ Chức nghiệp; Im ắng nhìn qua; 0
+
+ Thân phận; Bạch Vân thôn thôn dân công huân; 0
+
+ Trung thành; 83
+
+ Đẳng cấp; 0 cấp 0/200 
+
+ Thống soái; 8 vũ lực; 10 trí lực • chính trị; 2
+
+ Năng khiếu; Không 
+
+ Kỹ năng; Không 
+
+ Trang bị; Không 
+
+ Chứng kiến chính mình hai nguyên Đại tướng thuộc tính, Dương Thiên cảm giác đầu tiên tựu là con mắt bỏ ra, như thế nào tư chất đều ngạnh sinh sinh tăng lên một cấp? Chẳng lẽ là hệ thống bug? Không có khả năng a! Ở kiếp trước Open Server đều một năm đều không có nghe nói ai phát hiện bug, không có khả năng tựu lại để cho chính mình vận may gặp a? Bởi vì Long Đằng công ty hứa hẹn thiên hạ là không bug, hết thảy trò chơi đoạt được đều là hợp pháp.
+
+ Dương Thiên làm không rõ ràng lắm tình huống, đành phải tiếp tục nhìn xuống đi; 
+
+ Thôn tên; Bạch Vân thôn thiên hạ thứ hai thôn; Thiên hạ đều biết thôn xóm, gia tăng đối lưu dân lực hấp dẫn 
+
+ Đẳng cấp; Một cấp 
+
+ Hiện hữu cư dân; 3/100
+
+ Dân tâm; 70 trị an; 90
+
+ Thuế suất; 5% cái này thuế suất đối với người chơi trưng thu, người chơi tại trong lãnh địa đánh quái, đoạt được tiền lời 5% đem cưỡng chế nộp lên cho lãnh chúa 
+
+ Đặc thù thuộc tính; Lãnh địa chiêu mộ NPC tư chất tăng lên một cấp. Xuất hiện đặc thù NPC tỷ lệ đề cao 5%.
+
+ Hiện hữu tài nguyên; Lương thực 500 đơn vị, vật liệu đá 500 đơn vị, vật liệu gỗ 500 đơn vị, tiền 2000 tiền đồng tiền của mình tệ toàn bộ tiến vào thôn trang trương mục, khác thôn trang xây tốt về sau, đưa tặng có 1000 tiền đồng.
+
+ Thăng cấp cần thiết tài nguyên; Lương thực 400 đơn vị, vật liệu đá 400 đơn vị, vật liệu gỗ 400 đơn vị, tiền 2000 đơn vị.
+
+ Thôn trang diện tích; 1 kilômét vuông 
+
+ Lãnh địa diện tích; 160 kilômét vuông thông thường lãnh địa vì 10 kilômét vuông 
+
+ Hiện hữu kiến trúc; 2/8 thăng cấp cần thiết kiến trúc 
+
+ Thôn trưởng văn phòng; Thôn trưởng văn phòng nơi, có thể tuyên bố thông cáo, bổ nhiệm chức vụ cùng. Bền; 500
+
+ Nhà dân; Thôn dân trụ sở.
+
+ Có thể xây kiến trúc; 
+
+ Nhà dân; Có thể cung cấp thôn dân ở lại. Kiến trúc điều kiện; Vật liệu đá 10, vật liệu gỗ 10.
+
+ Sơ cấp tiệm tạp hóa; Kinh doanh các loại ngày tạp đồ dùng. Kiến trúc điều kiện; Sơ cấp thương nhân, vật liệu đá 40, vật liệu gỗ; 20 tiền; 100 tiền đồng 
+
+ Sơ cấp thợ may phố; Có thể chế tác quần áo, đồ phòng ngự. Chế tác đồ phòng ngự thuộc tính cùng hiệu suất cùng thợ may cùng thợ may phố đẳng cấp có quan hệ, kiến trúc điều kiện; Sơ cấp thợ may, vật liệu đá 30, vật liệu gỗ 50, tiền; 100 tiền đồng.
+
+ Sơ cấp tiệm thợ rèn; Chế tạo cùng bán ra thiết chế vũ khí, nông cụ nơi. Chế tạo vũ khí, nông cụ thuộc tính cùng chế tạo hiệu suất cùng thợ rèn cùng tiệm thợ rèn đẳng cấp có quan hệ, kiến trúc điều kiện; Sơ cấp thợ rèn, vật liệu đá 50, vật liệu gỗ; 20, tiền; 100 tiền đồng.
+
+ Sơ cấp nghề mộc phòng; Chế tạo cùng bán ra cung tiễn, đồ dùng trong nhà nơi. Chế tạo cung tiễn thuộc tính cùng chế tạo hiệu suất cùng thợ mộc cùng nghề mộc phòng đẳng cấp có quan hệ, kiến trúc điều kiện; Sơ cấp thợ mộc, vật liệu đá 30, vật liệu gỗ 40, tiền 100 tiền đồng 
+
+ Sơ cấp y quán; Nghiên cứu cùng bán ra đan dược, trị liệu người bệnh, có thể biên độ nhỏ gia tăng dân tâm. Nghiên cứu tốc độ cùng đan dược thuộc tính cùng y sư cùng y quán đẳng cấp có quan hệ. Kiến trúc điều kiện; Sơ cấp y sư, vật liệu đá 40, vật liệu gỗ 20, tiền; 100 tiền đồng.
+
+ Sơ cấp quân doanh; Chiêu mộ cùng huấn luyện binh sĩ nơi. Thỏa mãn điều kiện binh sĩ có thể lúc này chuyển chức là sơ cấp võ tướng. Kiến trúc điều kiện; Vật liệu đá 100, vật liệu gỗ 80, tiền 200 tiền đồng.
+
+ Sơ cấp ụ tàu; Nghiên cứu cùng chế tạo thuyền. Nghiên cứu cùng chế tạo hiệu suất cùng ụ tàu cùng nghề mộc đẳng cấp có quan hệ. Kiến trúc điều kiện; Sơ cấp tạo thuyền sư, vật liệu đá 20, vật liệu gỗ 50, tiền 200 tiền đồng.
+
+ Sơ cấp thị trường; Thôn dân cùng người chơi lẫn nhau giao dịch vật tư nơi, đồng thời cũng là người chơi khu vực giao dịch, có thể thực hiện vượt qua giao dịch, sơ cấp thị trường cho phép trong huyện giao dịch. Kiến trúc điều kiện; Vật liệu đá 200, vật liệu gỗ 200, tiền 500 tiền đồng.
+
+ 1 đơn vị lương thực là 1 kg, 1 đơn vị vật liệu đá cùng vật liệu gỗ là một mét vuông thể tích 
+
+ Tại có thể xây kiến trúc nội dung thượng, Dương Thiên chỉ thô sơ giản lược nhìn một chút, dù sao hắn đối với mấy cái này thế nhưng mà nghe nhiều nên thuộc.
+
+ Nhưng chứng kiến Bạch Vân thôn đặc thù thuộc tính, Dương Thiên còn là cả kinh há to miệng!
+
+ Cường! Bạo cường! Siêu cấp cường!
+
+ Đây là Dương Thiên hiện tại trong lòng duy nhất nghĩ cách.
+
+ Bạch kim Kiến Thôn lệnh a, quả nhiên là một cái làm cho người nhìn lên tồn tại, cơ hồ xem như một cái trò chơi cân đối phá hư khí rồi. nếu như trì hoãn đến một hai năm về sau, khả năng giá trị của nó không có như vậy rõ ràng. Dù sao đến một năm về sau mới bắt đầu xây thôn, xác thực rớt lại phía sau không nhỏ, người khác miệng người số đếm có thể so sánh ngươi lớn, ở giữa chênh lệch cũng tựu trên cơ bản bị lấp đầy rồi.
+
+ Nhưng thứ này dùng tại trò chơi bắt đầu, hoặc là nói cái này thuộc tính dùng tại trò chơi bắt đầu quả thực thì có điểm nghịch thiên.
+
+ Xa không nói, tựu xem hiện tại chính mình chỉ vẹn vẹn có hai cái NPC sẽ biết.
+
+ ss cấp nội chính nhân tài, coi như là tại lịch sử nhân vật trong cũng là không nhiều lắm. Dù sao Tam quốc là một cái chư hầu hỗn chiến thời đại, cường đại vũ lực mới là dừng chân chi bổn, chính thức lưu danh sử sách nội chính nhân tài có thể nói là rải rác không có mấy.
+
+ sss cấp Vương Đại Ngưu thì càng đừng bảo là, bồi dưỡng tốt rồi, cái kia chính là có thể so sánh siêu cấp lịch sử võ tướng nhân vật. Dương Thiên hiện tại đã tại YY Vương Đại Ngưu vs Lữ Bố tràng cảnh.
+
+ Trừ ra những này, tựa hồ... Bề ngoài giống như... Thương gia khẩu là một cái món lợi kếch sù ngành sản xuất!
+
+ Đương nhiên, Dương Thiên cũng chỉ là cảm tưởng muốn nghĩ mà thôi, hắn cũng không muốn bị NPC đuổi xuống đài đến, vậy cũng quá đánh chết mặt mũi.
+
+ So sánh với đến, xuất hiện đặc thù NPC tỷ lệ đề cao 5% chỗ tốt cũng không phải là như vậy rõ ràng rồi. dù sao từng cái thôn xóm chiêu mộ thôn dân đều có gần 5% tỷ lệ có đặc thù thuộc tính, mà cái gọi là đặc thù thuộc tính, cũng không quá đáng là nông phu, thợ săn, thợ rèn các loại NPC. Nhưng tăng lên gấp đôi ưu thế còn là rất rõ ràng. Dương Thiên bây giờ là có chút đàn ông no không biết đàn ông chết đói.
+
+ “Chúa công, ngươi muốn đụng vào trên cây rồi!” Bên cạnh một thanh âm yếu ớt mà nói.
+
+ “A!... Ai ôi!!!! Cái này cây là như thế nào lớn lên, rõ ràng sinh trưởng ở trên đường!” Dương Thiên rất tức giận, hậu quả rất nghiêm trọng! Nhưng xem vòng eo chí ít có 2m đại thụ, Dương Thiên Cảm cảm giác có chút không có đường nào.
+
+ “Chúa công! Tại đây vốn sẽ không có lộ!” Vương Đại Ngưu thay cái này đáng thương đại thúc minh bất bình.
+
+ Dương Thiên ngượng ngùng cười cười, nói; “Đương nhiên, hiện tại nơi này là không có đường. nhưng cổ nhân nói được tốt; Trên đời vốn không có đường, đi nhiều người, cũng đã thành lộ! Cho nên, đã chúng ta bây giờ đi tại đây, như vậy tại đây sẽ có đường.”
+
+ “Đây là đâu vị cổ nhân nói hay sao? ta như thế nào chưa nghe nói qua” Vương Đại Ngưu mờ mịt nhìn qua Dương Thiên.
+
+ “Ngạch!... Đây là dã sử trong ghi lại, ta cũng là ngẫu nhiên chứng kiến, ngươi không biết rất bình thường.” Dương Thiên mặt mo ửng đỏ, đầy đủ phát huy hắn lừa dối người bản lĩnh.
+
+ Chứng kiến Vương Đại Ngưu còn có tiếp tục truy vấn vấn đề xu thế, Dương Thiên thiếu chút nữa tựu ngửa mặt lên trời thở dài; Vương lão đầu ngươi này nhi tử danh tự lấy được rất có trình độ, thật sự bướng bỉnh giống như đầu ngưu.
+
+ “Coi chừng, phía trước có một đám chó hoang!” Rốt cục, trước mắt quái vật cho Dương Thiên giải vây.
+
+ Dương Thiên trong tay không có vũ khí, Vương Đại Ngưu trong tay càng là không có cái gì. Vì rất tốt chiến đấu, Dương Thiên tìm hai cây rắn chắc côn gỗ, đem một cây nhét vào Vương Đại Ngưu trong tay, nói; “Đại Ngưu, ngươi tạm thời tựu dùng cái này làm vũ khí a, cùng tiệm thợ rèn tạo ra, cho ngươi thêm chế tạo nhất bả sấn thủ vũ khí.”
+
+ Vương Đại Ngưu đương nhiên không biết ghét bỏ, dù sao chúa công trong tay cũng còn cầm một cái côn gỗ đâu rồi, chính mình có cái gì tốt bắt bẻ hay sao?
+
+ 20 cấp chó hoang đối với vũ lực giá trị chỉ có 10 điểm, đẳng cấp càng là 0 cấp Vương Đại Ngưu mà nói, xác thực xem như một cái khủng bố tồn tại. Huống chi Đại Ngưu bây giờ còn chỉ là thôn dân, thực lực chỉ có thể phát huy ra 30%.
+
+ Dương Thiên cũng không có ý định lại để cho Đại Ngưu đi lên solo/một mình đấu, bởi vì chó hoang đối với chính mình mà nói, cũng không tính cái uy hiếp gì, không ngại trong tay mình chỉ lấy lấy một cây côn gỗ.
+
+ Đây là một đám chó hoang, lẫn nhau trong lúc đó khoảng cách còn là rất xa. Dương Thiên cũng không muốn lại để cho chính mình bị chó hoang vây mà diệt chi, cho nên cũng chỉ phải từng bước từng bước dẫn tới.
+
+ Chó hoang là chủ động công kích dã thú, một con chó hoang nhìn thấy Dương Thiên hai người, tựu lập tức đánh tới.
+
+ Dương Thiên nhếch miệng cười cười; Chịu chết đến rồi! húc đầu tựu là một côn, chó hoang trốn tránh không kịp, ở giữa đầu, ô ô rớt xuống đất, không có hai cái tựu tắt thở rồi.
+
+ thiên hạ ở bên trong, không có tính mạng giá trị cái thuyết pháp này, chỉ cần trúng mục tiêu chỗ hiểm, tạo thành đầy đủ tổn thương, coi như là thần tiên cũng có thể một kích bị mất mạng.
+
+ Như thế giết sáu bảy chỉ chó hoang, Dương Thiên rốt cục nghe được Đại Ngưu trên người bạch quang có chút lóe lên.
+
+ “Chúa công! Năng lực của ta tăng lên!” Vương Đại Ngưu vui vẻ mà nói.
+
+ NPC cũng là biết rõ thăng cấp cái này ký hiệu công việc, cho nên Dương Thiên cũng không có cảm thấy bất ngờ, nói; “Ngươi về sau tựu lấy vũ lực vì phát triển chủ yếu phát triển phương hướng, tiếp theo là thống soái, cuối cùng chiếu cố trí tuệ.”
+
+ “Ta hiểu được, chúa công!” Vương Đại Ngưu rất nghiêm túc nói.
+
+ Nhìn xem Đại Ngưu vũ lực giá trị lập tức do 10 điểm biến thành 28 điểm, mà đẳng cấp lại cũng chỉ có 1 cấp, Dương Thiên thầm mắng một tiếng; Biến thái. Nhưng trong nội tâm vui cười a lắm!
+
+ thiên hạ bên trong vũ lực giá trị là một cái không rõ ràng khái niệm, nó đã bao hàm lực lượng, nhanh nhẹn, thể lực cùng nhiều phương diện nhân tố. Bởi vậy Đại Ngưu vũ lực theo 10 điểm lên tới 28 điểm về sau, chỉnh thể thực lực đã có thật lớn tăng lên.
+
+ Đến trưa thời gian, Dương Thiên nhưng vẫn là tại 18 cấp bồi hồi, cái này cũng tại Dương Thiên trong dự liệu. Coi như là điên cuồng đi luyện cấp người chơi, hiện tại tối đa cũng ngay tại sáu thất cấp. Dù sao không có sắc bén thiết chế vũ khí, vũ lực giá trị cao nhất cũng tựu 10 điểm, coi như là đánh đẳng cấp chỉ có một cấp con thỏ, dùng côn gỗ cũng phải mấy cây gậy mới có thể đánh chết, chớ đừng nói chi là 5 cấp tả hữu cừu non rồi.
+
+ Mà Đại Ngưu đến trưa thời gian lên tới 5 cấp, hiện tại hắn vũ lực giá trị biến thành 50 điểm, những thứ khác thuộc tính cũng không có biến hóa. Mặt khác còn có 50 điểm tự do điểm thuộc tính cũng không có thêm.
+
+ Dương Thiên tại đại thán thế đạo bất công lúc, đã ở làm một chuyện buồn rầu, bởi vì Đại Ngưu còn lại điểm thuộc tính nhiều lắm.
+
+ Đến tột cùng đi đến nơi nào vì Đại Ngưu chuyển chức đâu này? cái này nếu tại hệ thống thành thị thật tốt a! Chỉ cần mình có tiền, có thể lập tức nhiều ra một gã đặc cấp võ tướng. vũ lực giá trị 5160 là sơ cấp võ tướng, 6170 là trung cấp võ tướng, 7180 là cao cấp võ tướng, 8190 vì đặc cấp võ tướng, 9195 vì Vương cấp võ tướng, 9599 vì Đế cấp võ tướng, 100 vì Thánh cấp võ tướng 
+
+ Nhưng bây giờ đang ở chính mình trong thôn nhỏ, xây tốt sơ cấp quân doanh cũng gần kề chỉ có thể chuyển chức là sơ cấp võ tướng, còn thừa lại một bó to tự do điểm thuộc tính đâu!
+
+ 
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

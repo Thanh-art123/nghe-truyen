@@ -1,0 +1,113 @@
+Chương 193: Diễn giảng kết thúc
+
+George Boolean người thế nào? 
+ 
+Nếu như không phải là nặng tên, Boolean đại số người sáng lập chính là vị này, đối với máy tính môn học hơi có rõ ràng liền tất nhiên nghe qua hắn tên chữ. 
+ 
+Bất quá hiển nhiên, Boolean tiên sinh lúc này còn không có lấy được lớn như vậy thành tựu, xuất hiện ở nơi này lại là lộ vẻ được khá là loại khác, dẫu sao hắn là cái số học gia, hơn nữa thân phận có chút nghiệp dư, gần đây mới ở học thuật vòng lộ ra chút đầu giác. 
+ 
+Ở đại học Cambridge gặp phải học ra thuật danh nhân cũng không phải là đáng bất ngờ chuyện, và mở ngươi văn, Jun chuyện trò vui vẻ sau một khoảng thời gian, Mã Tiếu đối với lần này lại là sớm đã có nơi thích ứng. 
+ 
+Nhưng Boolean tình huống nhưng có chút đặc biệt, bởi vì nhắc tới, vị này lớn số học gia thành quả nghiên cứu và entropy có mấy phần liên lạc, hoặc là nói cho Shannon có chút quan hệ. 
+ 
+Tương lai Shannon ngày đó lừng lẫy xưa nay thạc sĩ luận văn, liền thành lập ở Boolean đại số cơ sở bên trên. 
+ 
+"Mời nói, Boolean tiên sinh." Mã Tiếu nói. 
+ 
+George Boolean; "Đây là một cái vĩ đại phát hiện, nhưng ta có một nghi vấn, nếu như dựa theo sau đó điều này công thức định nghĩa, entropy gia tăng tựa hồ cũng không phải là tất nhiên chuyện kiện?" 
+ 
+"Trên lý thuyết quả thật như vậy." Mã Tiếu gật đầu, sau đó đưa tay khoa tay múa chân một tý,"Nhưng chỉ cần tính toán một tý cũng biết, cho dù chỉ là ta trong lòng bàn tay không khí phân tử —— có thể có mười mười mấy lần phương cái, hắn entropy giảm xác suất vậy thấp đến khó có thể tưởng tượng bước, gần như không thể nào." 
+ 
+"Chúng ta có thể thiết lập một cái xác suất, kêu nó N, chỉ mắt thường có thể thấy được tự phát entropy giảm phát sinh xác suất." 
+ 
+Mã Tiếu ở trên bảng đen viết xuống một chữ mẫu N, tiếp theo sau đó cầm phấn viết nói; "Cái này N sẽ có hơn nhỏ đâu? Ta đoán, cầm phấn viết từ bên này ném tới bên kia, để cho nó vừa vặn ở trên bảng đen viết ra một câu Ohakespeare thơ, chuyện này xác suất có thể chính là N."
+
+Boolean khẽ nhíu mày, tựa hổ là còn có chút nghi ngờ, nhưng lại không biết nên nói như thế nào.
+
+Mã Tiếu cười một tiếng; "Ta đại khái có thể đoán được ngươi ý tưởng, Boolean tiên sinh, trên thực tế ở nơi này đạo công thức sinh ra trước sau, ta nội tâm cũng không ngừng xông ra tất cả loại nghi ngờ, ta đem ở giữa rất nhiều cũng ghi xuống, không lâu sau ta sẽ đem chúng truyền rao."
+
+Tiếp theo, lại có người đặt câu hỏi nói; "Tại sao không thể đem entropy định nghĩa là 'Năng lượng có thể đối thành trình độ, mà không phải là ngược lại?”
+
+Mã Tiếu; "Ngươi có như vậy nghỉ vấn, đại khái là bởi vì ngươi còn không để ý tới rõ ràng ta đối với entropy tiến một bước giải thích. Nếu như chỉ là thành tựu nghiên cứu máy chạy bằng hơi nước một hạng số liệu, cầm entropy ngược lại định nghĩa cũng không sao, nhưng hiến nhiên, entropy sẽ không giới hạn ở máy chạy bằng hơi nước lãnh vực, thậm chí sẽ không giới hạn ở nhiệt lực học, vật lý học bên trong. .”
+
+Dưới đài trên trăm người giơ tay, vấn đề còn có rất nhiều.
+
+Bất quá Mã Tiếu không có như thế nhiều thời gian.
+
+Trên thực tế hắn đã quá mức chiếm dụng hội nghị hàng loạt thời gian, kế tiếp mấy vị diễn giảng người đã ở xếp hàng.
+
+Đội ngũ ngược lại là cũng không có tiếp tục kéo dài, bởi vì lộ ra thấy 15õ, lại xếp đi xuống liền phải chờ tới trời tối.
+
+"Một vấn đề cuối cùng." Mã Tiếu tùy tiện chỉ một người. 
+ 
+"Entropy khái niệm có chút tối tăm, nhưng không thể không nói, ngài là một vị kiệt xuất giảng sư, ta muốn ta đã hiểu cái từ này hàm nghĩa." Đặt câu hỏi người cẩn thận nói. 
+ 
+Dừng lại một tý, hắn tiếp tục nói; "Entropy định luật, hoặc là kêu 'Nhiệt lực học thứ hai định luật' . . . Nó tựa hồ yết kỳ một loại hủy diệt kết cục —— chúng ta thế giới đem cuối cùng diễn hóa tới entropy lớn nhất, hỗn loạn nhất trạng thái, đi về phía mất đi?" 
+ 
+Mọi người rối rít hưởng ứng cái này đặt câu hỏi. 
+ 
+"Đúng vậy, đây cũng là ta muốn nói vấn đề, điều này định luật quá đáng sợ!" 
+ 
+"Ta tình nguyện tin tưởng điều này định luật là giả." 
+ 
+"À, hỗn loạn, đây chính là vũ trụ kết cục sao. . ." Mọi người bi quan trước. 
+ 
+Mã Tiếu khẽ mỉm cười; "Các vị còn nhớ ta nói qua, 'Entropy' cái từ này ở Apache trong lời nói hàm nghĩa sao —— nguyên kiếp?" 
+ 
+"Chúng ta phải thừa nhận, điều này định luật yết kỳ một ít bất hạnh, làm người ta bi quan chân tướng." Hắn ở trên bục giảng đi, chậm rãi nói,"Thứ nhất định luật nói cho chúng ta, ngươi vĩnh viễn không thắng được vũ trụ, mà thứ hai định luật thì tựa hồ nói cho chúng ta, ngươi thậm chí không thể đánh ngang tay." 
+ 
+"Nhưng sự việc cũng không như vậy tuyệt đối, dẫu sao ta cũng đã nói, entropy giảm ở trên lý thuyết cũng có có thể phát sinh, thậm chí toàn bộ vũ trụ nghịch chuyển cũng không chút nào không khả năng." 
+ 
+"Vũ trụ. . . Nghịch chuyển?" 
+ 
+Mã Tiếu; "Đúng vậy, ta cho rằng 'Nghịch chuyến' cái từ này rất thích hợp, bởi vì entropy tựa hồ vậy chỉ rõ thời gian phương hướng, nó giống như là thời gian đầu mũi tên, chiêu kỳ không thể nghịch thứ tự."
+
+"Trên thực tế, ta nghiêm túc cân nhắc qua vũ trụ nghịch chuyển hoặc là nói gây dựng lại, trở về, hơn nữa lấy được một ít số học lên kết quả. Bất quá nếu như mở ra nói, hội nghị cái khác diễn giảng người chỉ sợ cũng không có thời gian.”
+
+Những người nghe nhiệt nghị không dứt.
+
+Entropy tựa hồ có thể vạch ra toàn bộ vũ trụ vận mệnh, hơn nữa đã có số học kết quả?
+
+Không nghĩi ngờ chút nào, bây giờ không có ai muốn nghe những người khác diễn giảng, mọi người thậm chí cảm thấy Mã Tiếu diễn giảng mới vừa mới bắt đầu.
+
+Mã Tiếu nhưng không có tiếp tục nói hết; "Xin lỗi các vị, ta muốn ta đã chiếm dụng quá nhiều hội nghị thời gian. Nếu như người nào còn có vấn đề cùng ta tham khảo, chúng ta có thể ở hội nghị ra tiên hành."
+
+Hắn nhìn về phía George Boolean, cho một cái ám thị ánh mắt.
+
+Boolean thành tựu thế kỷ 19 trọng yếu nhất số học gia một trong, dĩ nhiên là đáng đánh một phen qua lại.
+
+"Hoặc là chờ ta sách xuất bản, tất cả ta có thể giải đáp vấn đề đều đưa ở trong sách trình bày." Mã Tiếu cuối cùng nói,"Cảm on mọi người nghe xong ta nhũng dài diễn giảng."
+
+“Bóch bóch bóch — —” hai giây sau đó, chưa thỏa mãn những người nghe đưa tới một hồi tiếng vô tay. 
+ 
+Mã Tiếu thở phào nhẹ nhõm, ngồi về đến mở ngươi văn hóa Jun bên người, thuận miệng hỏi; "Các ngươi cảm giác thế nào?" 
+ 
+"Thật tốt!" Thomson cười nói,"Ngươi đơn giản là trời sanh giảng sư và diễn thuyết gia." 
+ 
+Jun cũng nói; "Không sai, ta tin tưởng nơi này tất cả mọi người đều bị ngươi thuyết phục." 
+ 
+Mã Tiếu cười một tiếng, không nói gì. 
+ 
+Sau đó, Thomson và Jun nụ cười nhưng thu liễm, bầu không khí đột nhiên trở nên có chút an tĩnh và lúng túng. 
+ 
+Mã Tiếu vậy cảm nhận được liền cái loại này lúng túng, vẫn uống nước. 
+ 
+Cho đến đại khái nửa phút sau đó, Thomson mới phá vỡ cái loại này lúng túng, mở miệng nói; "Tất cả những thứ này đều là ngươi đã sớm giải quyết vấn đề, bao gồm và chúng ta thảo luận những cái kia. . . Đúng không?" 
+ 
+Mã Tiếu làm một tương lai vật lý lão sư, đang cùng Thomson, Jun lui tới trong quá trình, khó tránh khỏi muốn giả bộ hồ đồ, làm bộ thảo luận một ít hắn biết rõ câu trả lời vấn đề. 
+ 
+Ngụy trang luôn sẽ có sơ hở, thỉnh thoảng nói lỡ miệng ở khó tránh khỏi. 
+ 
+Chỉ là cho tới nay, Thomson và Jun cũng chưa từng có hơn chú ý, cũng không có ý thức được Mã Tiếu đang giả bộ hồ đồ. 
+ 
+Cho đến tràng này diễn giảng, theo Mã Tiếu không ngừng ném ra nặng ký nội dung, ngay trước mọi người biểu diễn một phen khai thiên ích địa tuyệt hoạt, hai vị bén nhạy nhà khoa học rốt cuộc hổồi tưởng lại Mã Tiếu trước những cái kia giả bộ hồ đổ cử động, ý thức được không đúng.
+
+Cái này đường xa tới người Anhđiêng, đã sớm bằng vào sức một mình, tác phẩm xây lên một tòa gần như hoàn thiện nhiệt lực học cao ốc.
+
+Mã Tiếu trầm mặc hai giây, quyết định nói một ít nói thật; "Đích xác, có chút vấn để là ta đã giải quyết. . . Thẳng thắn nói, ta cần các ngươi trợ giúp, nếu không các ngươi có thể tưởng tượng, Anh quốc tập san sẽ không tiếp nhận một cái người man rợ gởi bản thảo.”
+
+"Nhiệt lực học thang đo nhiệt độ luận văn nhưng thật ra là ngươi đã sớm viết xong?" Thomson hít sâu một hơi, lại hỏi.
+
+Mã Tiếu; "Ừ. . Kém không nhiều."
+
+Converter Dzung Kiểu cầu ủng hộ bộ Dưới Hắc Vụ

@@ -1,0 +1,74 @@
+Chương 352. 30 cấp mang theo item hoàng kim thuộc tính
+
+Chương 352; 30 cấp mang theo item hoàng kim thuộc tính
+Mang theo trang bị phía trước, xem trước một cái Phàn Nam nguyên thủy thuộc tính
+Người chơi Lưu Manh A Nam, chức nghiệp; Đao Khách đẳng cấp; 30 cấp.
+Thể lực; 10+ 145= 155, lượng máu; 1550. (mỗi lần thăng một cấp hệ thống tự động phân phối 5 chút thể lực, một điểm bằng 10 {điểm HP} [nguyên thủy thuộc tính, sẽ không nhân với tâm pháp cùng đao pháp thêm được])
+Lực lượng; 5+ 58= 63, công kích; 315. (mỗi lần thăng một cấp hệ thống phân phối 2 điểm lực lượng, một điểm lực lượng bằng 5 điểm lực công kích.)
+Trí lực; 2+ 29= 31. Lượng MP; 310. (mỗi lần thăng một cấp hệ thống phân phối một điểm trí lực, một điểm trí lực bằng 10 điểm MP pháp giá trị)
+Ma lực; 2+ 29= 31, Ma Pháp công kích lực; 155. (mỗi lần thăng một cấp hệ thống phân phối 1 điểm MP, một điểm ma lực bằng 5 điểm Ma Pháp công kích.)
+Mẫn tiệp; 10+ 29= 39, tốc độ; 78. (mỗi lần thăng một cấp hệ thống phân phối 1 điểm mẫn tiệp, một điểm mẫn tiệp bằng hai 2 tốc độ.
+Phàn Nam đem thăng 30 cấp phân phối điểm số đều thêm ở mẫn tiệp bên trên, tin chắc duy mau bất phá đạo lý)
+Vật phòng; 15+ 145= 160. (mỗi lần thăng một cấp hệ thống phân phối 5 điểm phòng ngự)
+Ma phòng; 15+ 145= 160. (mỗi lần thăng một cấp hệ thống phân phối 5 điểm phòng ngự)
+May mắn; 1.
+[đè nguyên thủy lượng máu, công kích, phòng ngự tính toán, nếu như là Phàn Nam chính mình chém chính mình, (315 chém 160) có thể tính ra một đao chém hơn một trăm lượng trăm không tới huyết, 1550 huyết, cũng chính là 10 tới đao sự tình, tương đương bình thường lại vô cùng hợp lý một con số]
+Năng lượng; năng lượng giá trị 545. (chơi đến bây giờ, 520 tăng đến 545, đối với bản thân thoạt nhìn chỉ nhiều một chút, nhưng so với còn lại người chơi, đó chính là một rộng lượng.)
+Dị năng???
+Phân phối điểm số; 0 điểm, (chú thích; Phân phối tăng point ở dị năng, năng lượng, may mắn bên trên vô hiệu, thêm ở phòng ngự bên trên 1 điểm bằng tăng 5 điểm phòng ngự, thêm về mặt sức mạnh 1 điểm bằng 2 điểm công kích, thêm ở mẫn tiệp bên trên 1 điểm bằng 2 điểm tốc độ.)
+Danh vọng; 188.
+Chú thích; Tâm pháp đã tới ba cấp, lần trước thăng 30 cấp lúc quên nói.
+Trang bị Nham tinh đao; Công kích + 125, lực lượng + 7, tốc độ công kích + 3, công kích thương tổn + 6,
+Trang bị can đảm chiến giáp [nam]; Phòng ngự + 120, thể lực + 20, lượng máu đề thăng 7% hấp thu thương tổn 2%.
+Trang bị can đảm mũ giáp; Phòng ngự + 32, công kích + 15, tránh né thương tổn + 5, hấp thu thương tổn 1%
+Trang bị can đảm hạng liên; Công kích + 48, lực lượng + 8, chính xác + 5, hấp thu thương tổn 1%
+Trang bị can đảm thủ trạc; Công kích + 35, lực lượng + 6, chính xác + 2, hấp thu thương tổn 1%
+Trang bị can đảm thủ trạc; Công kích + 35, lực lượng + 6, chính xác + 2, hấp thu thương tổn 1%
+Trang bị can đảm giới tử; Công kích + 28, lực lượng + 5, tốc độ công kích + 3, hấp thu thương tổn 1%
+Trang bị can đảm giới tử; Công kích + 28, lực lượng + 5, tốc độ công kích + 3, hấp thu thương tổn 1%
+Trang bị xanh Bằng áo choàng; Phòng ngự + 35, thể lực + 21, mẫn tiệp + 7, quên công kích thương tổn 2%
+Trang bị xanh Bằng đai lưng; Phòng ngự + 25, thể lực + 18, tăng chứa đựng không gian 20 lan,
+Trang bị xanh Bằng giày lính; Phòng ngự + 38, tốc độ + 10, linh động + 3, quên công kích thương tổn trăm phần chi 1,
+Trang bị Nộ chi bao cổ tay [đôi]; Phòng ngự + 15, công kích + 35, lực lượng + 7, tốc độ công kích + 2,
+Trang bị Nộ chi cái bao đầu gối [đôi]; Phòng ngự + 35, tránh né thương tổn + 5,
+Trang bị phong cách kính râm; May mắn + 1,
+Trang bị Dũng giả huân chương; Thể lực + 10, lực lượng thêm + 10, trí lực + 10, phòng ngự vật lý thêm + 30, phòng ngự ma pháp + 30, mẫn tiệp + 5, may mắn + 1, hết thảy thuộc tính đề thăng lần.
+Mang theo trang bị sau cơ bản thuộc tính
+Thể lực; 155+ trang bị 69= 224, lượng máu = 2240. [nguyên thủy lượng máu gắn thêm bị phía sau biến thành cơ bản lượng máu]
+Ba cấp lần tâm pháp thêm được, lại thêm y phục phụ gia trăm phần chi 7 [] lượng máu thêm được, lại thêm huân chương lần thuộc tính thêm được.
+Ba loại phụ gia lượng máu là; 2016+ 157+ 448= 2620. Hơn nữa hắn cơ bản lượng máu 2240= 4860.
+Đây chính là tâm pháp chỗ kinh khủng bất kỳ cái gì Đao Khách ở 5 cấp tâm pháp một dạng dưới tình huống đều giống nhau, chỉ nhìn người nào tâm pháp luyện cao, bội phục bạch ngân trang bị lúc ta đại khái tính một chút là 4000 nhiều một chút, item hoàng kim tăng thêm ba bốn trăm điểm, cái kia mấy trăm điểm trải qua phụ gia về sau, thì có nhiều như vậy.
+Công kích; 1680. [mang theo tốt trang bị sau công kích là 934+ ba cấp tâm pháp gấp đôi thành + huân chương lần]
+ tốc độ công kích; 11, công kích chính xác; 9, công kích thương tổn; 6. [nhân vật bản thân tốc độ công kích giá trị, cùng đao pháp chính xác giá trị ẩn dấu]
+Lượng MP; 410
+Ma lực; 205.
+Tốc độ; 198. [nguyên thủy tốc độ 78+ trang bị 34 điểm + lần tâm pháp + lần huân chương, 20 cấp lúc coi là sai rồi, không có đem tâm pháp cùng huân chương trích phần trăm coi là đi vào.]
+100 điểm tốc độ là một cái đẳng cấp.
+Vật phòng; Cơ bản 160+ y phục 120+ mũ giáp 32+ áo choàng 35+ đai lưng 25+ giày 38+ bao cổ tay 15+ cái bao đầu gối 35+ huân chương 30= 490.
+490+ ba cấp tâm pháp lần phòng ngự + lần huân chương đề thăng = 1030
+Ma phòng; 1030.
+Đôi phòng thương tổn hấp thu 8, quên công kích thương tổn 3.
+Đai lưng tăng Trữ Vật Không Gian 20 lan.
+May mắn; 1+ kính râm 1+ huân chương 1= 3.
+Năng lượng; 545.
+Dị năng???
+Danh vọng; 188.
+[Vô Úy Sáo Trang] phối tề phụ gia thể lực 28, phòng ngự 56, lực lượng 9.
+[xanh Bằng sáo trang] phối tề phụ gia phòng ngự 26, tốc độ 10.
+[Nộ chi sáo trang] phối tề phụ gia phụ gia phòng ngự 18, lực lượng 4.
+Chú thích; Sáo trang phụ gia thuộc tính, không bị tâm pháp cùng huân chương đề thăng bội số, 'Phụ gia' hai chữ mọi người hẳn là hiểu.
+Cuối cùng cho ra tổng thuộc tính là
+Lượng máu; 5140.
+Công kích; 1745. Tốc độ công kích; 11, công kích chính xác; 9, công kích thương tổn; 6.
+Lượng MP; 410
+Ma lực; 205.
+Tốc độ; 208. Nhân vật bản thân tốc độ giá trị ẩn dấu
+Đôi phòng; 1130. Đôi phòng thương tổn hấp thu 8, quên công kích thương tổn 3.
+May mắn; 3.
+Dị năng; Không biết.
+Danh vọng; 188.
+Lên 200 tốc độ, so với mới vừa vào trò chơi lúc, Phàn Nam cảm thấy nhanh hai cái thứ bậc, nếu như khác người chơi tốc độ không cao hơn 100, hắn liền muốn so với người ta nhanh 2 cấp bậc, chỉ là mọi người bao nhiêu đối với tốc độ đều có truy cầu, tự do thuộc tính phân phối, trang bị thêm được bình thường người chơi cũng có thể lên 100 nhiều tốc độ, nếu như là đạo tặc, cùng Phàn Nam giống nhau đem tự do phân phối điểm toàn bộ tăng tốc độ, đạo tặc mỗi cấp lần tâm pháp tốc độ thêm được, Phàn Nam nếu không có item hoàng kim tốc độ thuộc tính thêm được, khả năng vẫn còn so sánh không hơn nhân gia,
+Đương nhiên, đây là hệ thống số liệu, không bao gồm nhân vật năng lượng giá trị ảnh hưởng số liệu, cho dù có siêu cấp đạo tặc đem tự do thuộc tính toàn bộ phân phối đến phương diện tốc độ, cùng Phàn Nam so với vẫn còn có chút chênh lệch,
+Chỉ là theo càng nhiều thần bí thế lực tiến vào chiếm giữ, rất nhiều siêu cấp nhân vật vào trò chơi, Phàn Nam Thần cấp tâm pháp không thêm nhanh thăng cấp, năng lượng đáng giá ảnh hưởng hiệu quả cũng sẽ không rất rõ ràng hoa hạ thủy sâu đậm không cần ta nói, Ngưu bế nhân vật nhiều rõ ràng, cho nên nói năng lượng của bọn họ giá trị tuyệt đối không thấp.
+Cho độc giả nói
+Một chương này 6 canh giờ tính ra, mọi người xem cũng không cháng váng đầu, rất rõ ràng lại không phức tạp, kế hoạch thời điểm lặp lại thẩm tra đối chiếu mới đau đầu

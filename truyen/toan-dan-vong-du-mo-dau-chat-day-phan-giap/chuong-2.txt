@@ -1,0 +1,113 @@
+Chương 2. Sinh mệnh sáo trang, bắt đầu chồng phản giáp tổn thương
+
+Chương 2; Sinh mệnh sáo trang, bắt đầu chồng phản giáp tổn thương
+Cái thiên phú này thật để cho hắn mừng rỡ vô cùng,
+Đồng thời,
+Hắn tùy thân bảng bên trên bắn ra nhắc nhở,
+(có hay không quan ngài thiên phú công bố ở 'Thiên phú' trên bảng xếp hạng, có thể lấy được nhất định bảng xếp hạng khen thưởng.)
+Đây là cái gì?
+Ngô Nham, hắn mở ra vừa mới kích hoạt thiên phú bảng xếp hạng,
+Kết quả chỉ có một nổi bật A cấp thiên phú, tốc độ đánh + 100% xếp hàng ở phía trên nhất.
+Xếp hàng ở thiên phú bảng xếp hạng đệ nhất khen thưởng là 5% kinh nghiệm thêm được,
+Chỉ có thể coi là có còn hơn không đi, luyện cấp tốc độ sẽ càng nhanh một chút.
+Ngô Nham dĩ nhiên sẽ không như thế ngu xuẩn đem chính mình thiên phú công bố đến trên bảng xếp hạng đi, Lam Tinh nhiều người như vậy, kết quả chỉ có mấy ngàn người công bố chính mình thiên phú thuộc tính.
+Tất cả mọi người không ngốc,
+Vì một tí tẹo như thế kinh nghiệm thêm được, bại lộ chính mình lá bài tẩy là tương đối không có lợi lắm.
+Ở cự tuyệt công bố thiên phú sau này,
+Ngô Nham bắt đầu chính nhi bát kinh tra nhìn mình cá nhân thuộc tính,
+
+(player; 'Ngô Nham' (có thể tuyển chọn Id))
+(nghề; Pháp sư (không lên cấp))
+(cấp bậc; lv 1)
+(điểm kinh nghiệm; 0/ 100)
+(HP; 100, lượng MP; 100)
+(thuộc tính; Thể chất 10, trí lực 10, lực lượng 3, bén nhạy 3.)
+(kỹ năng; Tiểu Hỏa Cầu thuật lv 1, Tiểu Trị liệu thuật lv 1)
+(thiên phú; Thuộc tính cướp đoạt (siêu thần cấp, SSS+ duy nhất, có thể phát triển!))
+
+Đúng là bình thường không có gì lạ một cái pháp sư thuộc tính giá trị, chính là thể chất 10 để cho hắn cảm thấy có chút kỳ quái,
+Một loại thể chất 10 cũng là thịt lá chắn hình chiến sĩ thuộc tính,
+Hắn một cái pháp sư tại sao có thể có cao như vậy thể chất.
+Ngô Nham dứt khoát cũng lười quản nhiều như vậy,
+Chỉ cần thấy được cái kia mạo hiểm chỉ, siêu thần cấp thiên phú, hắn cũng cảm giác được động lực tràn đầy.
+Làm một bình dân cấp học sinh, rốt cuộc có cơ hội phiên bàn, để cho hắn kích động không thôi.
+Một đạo bạch quang thoáng qua,
+Hắn lựa chọn tiến vào trò chơi,
+Kèm theo tiếng nhạc thanh âm, cùng với « Thần Giới Hàng Lâm » kèm theo trò chơi nói rõ, Ngô Nham tới nơi này cái bình thường không có gì lạ thôn.
+Cái này thôn làng có Dị Thế Giới bộ dáng, càng giống như là một cái Ma Huyễn thế giới.
+Tùy ý có thể thấy trang bị tiệm,
+Lò rèn,
+Thời trang,
+Tiệm tạp hóa,
+Hiệu thuốc,
+Quyển trục điểm,
+Có chút cảnh tượng cổ xưa, thậm chí giống như là hắn tiểu học chơi qua một cái gọi là « truyền kỳ » trò chơi.
+Lại có một loại không khỏi cảm giác quen thuộc,
+Đi tới trò chơi sau này,
+Ngô Nham cảm thấy toàn thân đều tràn đầy động lực.
+Một loại tiến vào trò chơi thời điểm, đều có thể nhận một bộ đồ tân thủ bị,
+Đồ tân thủ bị là ít có không hạn chế nghề,
+Ngô Nham đi tới một cái tương tự với tân thủ chỉ dẫn sư trước mặt,
+Nàng là một cái tóc vàng, trường đuôi ngựa, có tịnh lệ chanh sắc hai con ngươi một người nữ sinh, chỉ có thể nói cái này NPC làm cũng tương đối giống như thật.
+Thậm chí để cho người hoài nghi, là chân nhân đóng vai.
+Tân thủ chỉ dẫn sư, dùng nàng nhu và thanh âm, tuần hỏi, "Dũng sĩ, mời lựa chọn ngươi thích đồ tân thủ bị?"
+"Có cái gì có thể đề cử sao?" Ngô Nham tùy ý hỏi, mình mở mới xem nổi lên những thứ này đồ tân thủ bị.
+Tân thủ chỉ dẫn sư, 'Ồ' một cái câu, nàng ánh mắt lóe lên vẻ kinh dị, sau đó nói, "Lựa chọn yếu ớt pháp sư nghề, tận lực giữ được chính mình HP tương đối trọng yếu."
+Có ý gì?
+Ngô Nham quả thật thấy được một cái tên là 'Sinh mệnh sáo trang' trang bị, cái này trang bị tương đương với còn lại trang bị thật có nhiều chút gân gà.
+Hắn kiểm tra một hồi thuộc tính,
+..
+(trang bị danh xưng; Sinh mệnh sáo trang)
+(cấp bậc; Đồ tân thủ bị)
+(giới thiệu; Này là tới từ ở tân thủ chỉ dẫn sư kia đồ tân thủ bị, có thể cung cấp player trải qua tân thủ thời kỳ.)
+(thuộc tính; HP + 100, lượng MP + 100.)
+...
+Này quả thật có chút gân gà a,
+Ngô Nham hồ nghi lại nhìn một cái tân thủ chỉ dẫn sư, đối phương đã không có bất kỳ biểu lộ gì màu sắc rồi, vừa mới cái đó coi như là nhắc nhở sao?
+Hắn do dự bất quyết sau, quyết định đánh cuộc một lần,
+"Liền chọn cái này! Sinh mệnh sáo trang."
+(chúc mừng player 'Ngô Nham' lựa chọn thứ nhất rồi sinh mệnh sáo trang, kích hoạt sinh mệnh sáo trang thuộc tính đặc biệt.)
+(thuộc tính đặc biệt như sau; HP thêm được + 10% lượng MP thêm được + 10% vật lý phản giáp tổn thương + 10%)
+Tất cả đều là tỉ lệ phần trăm thêm được!
+Ngô Nham vui vẻ,
+Theo hắn tự thân thuộc tính thêm được, cố định thuộc tính đại khái tỷ số không bằng tỉ lệ phần trăm thêm được thuộc tính khủng bố hơn.
+Còn có vật lý phản giáp tổn thương là chuyện gì xảy ra?
+Còn lại quái vật tổn thương sẽ bắn ngược trở về sao?
+Ở thôn trang này trong, có tùy ý có thể thấy quái vật đánh tới, ngoại trừ NPC tới gần khu vực, những quái vật này đều là nghênh ngang vọt vào thôn.
+Ngô Nham không có một người chú ý,
+Hắn liền bị một cái toàn thân trường mãn đâm giáp 'Nhím trùng' công kích.
+(ngài HP 10, 'Nhím trùng' HP bị ngươi vật lý phản giáp hiệu quả, HP 1).
+Này,
+Bắn ngược tổn thương, không nhìn đủ loại Hộ Giáp, trực tiếp chính là thật bị thương.
+Ngô Nham trực tiếp vui vẻ,
+Ở cái thế giới này hắn còn không nhìn thấy có người nói lên thật bị thương khái niệm, nhưng là hắn là biết thật bị thương là kinh khủng dường nào.
+Tân thủ chỉ dẫn sư có chút quái dị nhìn cái này vui không ngừng người tuổi trẻ,
+Thực vậy,
+Nàng vừa mới quả thật có lòng trắc ẩn, lặng lẽ tiết lộ cái này 'Sinh mệnh sáo trang' vẫn chưa có người nào dẫn qua sự tình,
+Lần đầu tiên nhận sáo trang là có đặc thù thêm được, đó là nhằm vào thuộc tính đặc biệt.
+Tỷ như Ngô Nham này cái thể chất 10, trí lực 10, chính là cái này sinh mệnh sáo trang hoàn mỹ thiết hợp.
+Đây là một cái ẩn núp chức năng, có rất ít người đụng phải.
+Nhưng là người này, một mực bị 'Nhím trùng' công kích, không hoàn thủ lại là ý gì?
+Thanh tân thủ chỉ dẫn sư cũng nhìn mặt đầy mộng, muốn không phải là không có đến nàng tấn công phạm vi, nàng trực tiếp liền một cước giết chết cái này sâu trùng.
+Ngô Nham cho mình quét một cái 'Tiểu Trị liệu thuật ". Có thể trở về 30 chút máu, thời gian colddown yêu cầu 10 giây.
+Theo như cứ như vậy tính toán,
+Hoàn toàn không có vấn đề,
+Hắn dò xét xuống cái này 'Nhím trùng' cụ thể tin tức, hẳn là cấp bậc chênh lệch không Đại Duyên cố, 'Nhím trùng' tin tức trực tiếp biểu diễn ở trước mặt hắn.
+
+(quái vật danh xưng; 'Nhím trùng')
+(cấp bậc; lv 2)
+(HP; 10)
+(phòng ngự; 20)
+(lực công kích; 13)
+
+Ngô Nham nghĩ tới, thật giống như ở trong diễn đàn có đặc biệt đề cập tới cái quái vật, cái này 'Nhím trùng' được gọi là tân thủ chỉ số thông minh thuế,
+Ý tứ chính là cái này quái vật tính giới bỉ quá thấp.
+Mặc dù HP không cao, nhưng là lực phòng ngự quá cao, rất khó phá vỡ, tốn thời gian quét cái quái vật này là phi thường không sáng suốt.
+Ngô Nham chỉ là cho mình mấy cái trị liệu thuật,
+'Nhím trùng' ở liên tục công kích hắn 10 lần sau này, tự rót đất rồi.
+
+(player 'Ngô Nham' giết chết nhất chỉ nhím trùng, mời lựa chọn giết chết nên quái vật thuộc tính cướp đoạt.)
+(có thể chọn thuộc tính 1; Phòng ngự + 1 điểm)
+(có thể chọn thuộc tính 2; Sinh mệnh + 1 điểm)
+(có thể chọn thuộc tính 3; Phản giáp tổn thương + 1%)
+Ngô Nham hưng phấn, cái thiên phú này quả nhiên không hổ là siêu thần cấp thiên phú, hắn quả quyết lựa chọn phản giáp tổn thương + 1%!!!

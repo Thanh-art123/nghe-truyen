@@ -1,0 +1,100 @@
+Chương 8. HP thuộc tính tăng vọt!
+
+Chương 8; HP thuộc tính tăng vọt!
+Ngô Nham hơi do dự một chút có muốn hay không trả lời 'Hình Thiên'.
+Nhưng là 'Hình Thiên' thật là đối với hắn tương đối tốt, còn đã phổ cập khoa học tốt lắm ở tại bọn hắn này một nhóm thứ nhất lên tới level 10 chỗ tốt!
+Ở cùng miệng lưỡi công kích player trong, thứ nhất lên tới level 10, có thể đạt được 5% vĩnh cửu thuộc tính thêm được điểm, hơn nữa còn là Toàn Thuộc Tính!
+Cái này thì ý nghĩa,
+Ở giống vậy cấp bậc xuống, không có còn lại trang bị Gia Trì, hắn đơn thuần tính liền chiếm bên trên ưu thế.
+Bất quá Ngô Nham trong đầu, tất cả đều là hắn HP lại thêm nhiều chút.
+Hắn hiện tại đang cho hắn hoạch định giai đoạn thứ nhất đường đi, hay lại là dựa vào phản giáp tổn thương luyện cấp.
+Hắn kiểm tra một hồi hắn bây giờ thuộc tính
+
+(player; 'Ngô Nham' (Id; "Phiêu Linh"))
+(nghề; Pháp sư (không lên cấp))
+(cấp bậc; lv 10)
+(điểm kinh nghiệm; 0/ 1000)
+(HP; 1200 (+ 35%= 1620) lượng MP; 1200 (+ 35%= 1620)
+(thuộc tính; Thể chất 30, trí lực 30, lực lượng 13, bén nhạy 13. (Toàn Thuộc Tính + 5%))
+(kỹ năng; Tiểu Hỏa Cầu thuật lv 1, Tiểu Trị liệu thuật lv 2)
+(thiên phú; Thuộc tính cướp đoạt (siêu thần cấp, SSS+ duy nhất, có thể phát triển!))
+(trước mặt đã cướp đoạt thuộc tính 1 loại; Phản giáp tổn thương + 100% (trang bị quá mức thêm được 30%))
+(trước mặt đã phát triển phản giáp tổn thương bắn tung tóe + 50%)
+
+Tân thủ thôn thăng cấp đơn giản chính là ở chỗ, mỗi lần thăng một cấp chỉ cần có 100 cái điểm kinh nghiệm,
+Bất quá,
+Làm cấp bậc cao thời điểm, quái vật có thể cho kinh nghiệm cũng tương đối thiếu đi.
+Tỷ như 1 cấp thời điểm, giết 1 cái lv 1 Slime có thể đạt được 2 cái kinh nghiệm, nhưng là cấp 2 thời điểm, khả năng chỉ đạt được một cái 1 cái điểm kinh nghiệm.
+Lên tới cấp 3 thời điểm, giết lv 1 Slime cũng chưa có kinh nghiệm.
+Hơn nữa thoát khỏi tân thủ thôn sau này,
+Đẳng cấp liền hoàn toàn khác nhau, mỗi lần thăng một cấp độ khó thì trở nên tương đối lớn.
+lv 10 thăng cấp đến lv 11, yêu cầu 1000 chút kinh nghiệm, lại thăng cấp đến lv 12 thời điểm yêu cầu 2000 chút kinh nghiệm.
+Cứ thế mà suy ra.
+Hiện tại ở nơi này cả cái trò chơi cấp bậc đứng đầu Cao Ngoạn nhà cũng liền level 20,
+Là bởi vì có một cái siêu cấp khó khăn chuyển chức trước trước đưa nhiệm vụ chắn trước mặt.
+Quan phương nói là có thể trước thời hạn hoàn thành,
+Chẳng qua là độ khó sẽ hơi lớn,
+Hoặc là thì nhất định phải các loại trò chơi khai phục 1 tháng sau, tự động giải trừ trước đưa nhiệm vụ.
+Cái này cũng là 'Hình Thiên' phổ cập khoa học, hắn thật giống như chính là lần trước đã lên tới level 20 rồi.
+Kết quả hắn lựa chọn cùng 'Ẩn Sát' lần nữa xuống đến 1 level làm lại lần nữa.
+Sự thật chứng minh,
+Này mấy ngày trôi qua rồi,
+Vẫn là không có 1 người có thể hoàn thành trước đưa nhiệm vụ, đột phá level 20 đại quan.
+Tựa hồ là chính mình vào trò chơi bắt đầu từ ngày đó, ở vừa mới xuất hiện nhóm đầu tiên level 20 player.
+Nói như vậy,
+'Hình Thiên Chiến Thần' cùng 'Ẩn Sát' coi là là đứng đầu nhóm kia player, này cũng sẽ bị hắn gặp phải.
+Thật ra thì Ngô Nham không biết là,
+Không chỉ là 'Hình Thiên Chiến Thần' cùng 'Ẩn Sát ". Còn có giống vậy đi theo bọn họ này một nhóm cao thủ cũng lựa chọn làm lại lần nữa.
+Bởi vì ở cả đường đi trong, là có rất nhiều đặc thù nhiệm vụ muốn kích động, hơn nữa qua thôn này cũng chưa có cái tiệm này.
+Cũng tỷ như tân thủ thôn 100 quái vật trảm, 1000 quái vật trảm đều có thuộc tính thêm được.
+Chẳng qua là Ngô Nham còn không có đi nhận cái này độc chúc với tân thủ thôn thành tựu.
+100 quái vật trảm có thể thu được Toàn Thuộc Tính + 1%
+Mà 1000 quái vật trảm có thể thu được Toàn Thuộc Tính thêm 4%.
+Những thứ này Ngô Nham đã sớm hoàn thành,
+Hắn không chỉ là hoàn thành 1000 quái vật trảm, quái vật số lượng xa xa đến hơn 2000.
+Bất quá trong diễn đàn có phổ cập khoa học qua,
+Xa hoa nhất vị chính là 1000 quái vật trảm.
+Bởi vì có player thật làm được liên tục chém 10 ngày Slime, hơn nữa mượn cũng là đồng bạn trang bị.
+Chém giết kia một chút kinh nghiệm cũng không có Slime, tươi sống chém 10000 chỉ.
+Cho nên, có người cho ra này cái trò chơi thì sẽ không như vậy vượt quá bình thường, sẽ ở ngươi trong phạm vi năng lực, cho ra tương ứng nhiệm vụ cùng khen thưởng.
+Không ít người,
+Thì ra là vì vậy 5% thuộc tính thêm được, lựa chọn làm lại.
+Phản đang chờ cũng là chờ, bọn họ liền đánh cược không có ai sẽ hoàn thành trước trước đưa nhiệm vụ,
+Bởi vì trước đưa nhiệm vụ thật sự là quá bất hợp lí rồi, căn bản cũng không phải là level 20 player có thể hoàn thành nhiệm vụ.
+Đương nhiên bọn họ cũng có người muốn hướng 5% thuộc tính thêm được, cũng chính là cùng một nhóm tiến vào game thủ này trong thứ nhất lên tới level 10.
+Hoạt động này, chỉ kéo dài 30 ngày.
+Chờ chuyển chức nhiệm vụ toàn diện mở ra sau, liền sẽ không còn có tưởng thưởng đặc biệt rồi,
+Nói cách khác,
+Nhiều nhất, chỉ có 30 người mới có thể nắm giữ cùng miệng lưỡi công kích bảng xếp hạng Đẳng Cấp no. 1 5% thuộc tính thêm được.
+
+Ngô Nham nhìn xong chính mình thuộc tính sau, quan 100 quái vật trảm, 1000 quái vật chém thành liền điểm dẫn xong.
+Hắn thuộc tính quá mức là được đã đến 10% rồi.
+Ngô Nham thứ nhất chú ý tới liền là HP, hắn HP lại có biên độ nhỏ đề cao.
+Đương nhiên hắn cũng chú ý chính mình lượng MP tăng trưởng,
+Chỉ bất quá hắn lượng MP phần lớn cũng chưa dùng hết, đặc biệt là hắn trí lực thuộc tính cũng rất cao, hắn lượng MP khôi phục cũng đặc biệt nhanh.
+Hắn dùng một cái Tiểu Trị liệu thuật công phu, các loại một cái thời gian colddown, hắn lượng MP cũng đã khôi phục tốt lắm.
+Đương nhiên,
+Đại bộ Phân Pháp sư hay lại là lượng MP sẽ không đủ dùng,
+Ở cái này pháp sư gần người liền trên căn bản tuyên cáo Tử Vong nhất cái trò chơi hoàn cảnh, đại bộ Phân Pháp sư liều mạng chất chính mình [sức đánh]
+Đề cao mình kỹ năng có thể tổn thương.
+Nên biết Đạo Kỹ có thể thăng cấp cấp số càng cao lời nói, tiêu hao lượng MP cũng là sẽ càng nhiều.
+Giống như Ngô Nham như vậy loại khác pháp sư, căn bản không tồn tại, bởi vì hắn thiên phú cũng là duy nhất.
+Lúc trước những thứ kia pháp sư, đều là theo đến [sức đánh] thêm được cứ vui vẻ a vui a, không nghĩ tới đến cuối cùng sẽ đủ loại mất sức.
+Chủ yếu vẫn là vì vậy trò chơi cũng quá nhằm vào pháp sư rồi,
+So sánh với quái vật độ bén nhạy, pháp sư bén nhạy thật sự là quá thấp.
+Ngô Nham nhìn hắn một cái này đáng thương 13 điểm bén nhạy, sợ là cả đời cũng không thể kích động miss loại tự dạng.
+Đang nhìn hoàn chính mình thuộc tính sau khi,
+Ngô Nham bị truyền đến nguyên lai hang động ra, cửa huyệt động đã một mực 'Nhím trùng' cũng không có.
+Nói cách khác,
+Hắn đem điều này 'Nhím trùng' cái này chủng loại đã giết sạch rồi!
+Sau này player, lại cũng không gặp được 'Nhím trùng' cái quái vật này rồi,
+Đương nhiên,
+Hiện tại ở này cái sự tình còn không có lên men, đại đa số người cũng còn không ý thức được một điểm này.
+Ngô Nham phân tích hoàn hắn thuộc tính cùng hắn trước có kỹ năng,
+Hiện tại hắn khuyết điểm là đối mặt [sức đánh] Ảo thuật, loại còn không có cách nào, mặc dù hắn lượng máu nhiều.
+Nhưng nếu là nhiều cái pháp sư mài từ từ cho chết hắn lời nói, hắn cũng không có biện pháp gì tốt.
+Bởi vì hắn Tiểu Hỏa Cầu bây giờ còn là đáng thương lv 1.
+Trị liệu thuật đảo là có thăng lv 3 hy vọng,
+Có thể là bởi vì ở đánh chết Boss cấp quái vật thời điểm, sử dụng kỹ năng này nhiều nhất, cũng là hiệu quả tốt nhất, thu được đối ứng với nhau cao chấm điểm, sẽ có quá mức kỹ năng kinh nghiệm Gia Trì.
+Mà hắn ưu điểm ở chỗ,
+Hắn bây giờ đối mặt một cái, thậm chí 2 cái, 3 cái đồng cấp bậc cận chiến, cũng Hứa Đô có thể pk thắng.

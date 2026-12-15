@@ -1,0 +1,120 @@
+Chương 2. Trò chơi mở server
+
+Chương 2; Trò chơi mở server
+Hàn Hiên minh bạch, cái này là bởi vì chính mình không cách nào sử dụng chức nghiệp trang bị, cho nên cho phương pháp giải quyết.
+Hàn Hiên trong lòng kích động không thôi, làm hắn vừa nhìn thấy cái này sáo trang bị lúc giới thiệu, hắn trong lòng thì ẩn ẩn có một cái ý nghĩ.
+Đem tất cả trang bị đều mặc vào sau Hàn Hiên ấn mở 【 tự thích ứng vũ khí 】 lập tức tự thích ứng vũ khí bắn ra 8 cái chức nghiệp 6 loại vũ khí; Pháp trượng, trường thương..
+Hàn Hiên tìm tới cung tiễn, lựa chọn chuyển đổi, 【 tự thích ứng vũ khí 】 biến thành 【 tự thích ứng vũ khí cung 】 biểu tượng cũng từ dấu chấm hỏi biến thành cung đồ án.
+_ _ _ _ _ _ _ _ _
+【 tự thích ứng vũ khí mộc cung 】
+Loại hình; Vũ khí
+Công kích lực; 2
+Một thanh tân thủ thường dùng mộc cung
+Không cách nào hư hao, không thể giao dịch, không thể rơi xuống.
+_ _ _ _ _ _ _ _ _
+Tiếp lấy hắn đem phó thủ lựa chọn thành 【 tự thích ứng phó thủ thuẫn bài 】 kiểm tra một hồi thuộc tính
+_ _ _ _ _ _ _ _ _
+【 tự thích ứng phó thủ thuẫn bài 】
+Loại hình; Phó thủ
+Sinh mệnh giá trị; 10
+Phòng ngự vật lý; 1
+Thực tập kỵ sĩ chế thức tân thủ thuẫn bài
+Không cách nào hư hao, không thể giao dịch, không thể rơi xuống.
+_ _ _ _ _ _ _ _ _
+"Còn thật có thể! Đến đón lấy nhìn xem hiệu quả."
+Hàn Hiên nhìn về phía cách đó không xa người giả, thế mà, rất nhanh hắn phát hiện mình chỉ có hai cánh tay, không thể nào làm được một tay cầm thuẫn bài một tay bắn tên.
+"Không hổ là 99% độ chân thật trò chơi a."
+Mỗi cái chức nghiệp đều có chính mình đặc tính, Hàn Hiên vốn là muốn đem chủ phó tay đều đổi thành thuộc tính mạnh hơn chức nghiệp trang bị, lại không để ý đến trò chơi chân thực độ.
+Hàn Hiên lại nếm thử đem vũ khí đổi thành kiếm gỗ, một tay cầm thuẫn một tay cầm kiếm là không thành vấn đề.
+"Đã cầm vũ khí cận chiến, ta vì cái gì không cầm kỵ sĩ vốn là có trường thương, mà chính là cầm kiếm?" Hàn Hiên chợt phát hiện vấn đề.
+"Không đúng, nếu như ta cầm thương không phải tương đương với không có chức nghiệp thiên phú và kỹ năng kỵ sĩ rồi? Ta muốn là viễn trình công kích cùng cao hơn phòng ngự mà thôi."
+Cuối cùng Hàn Hiên thành thành thật thật đem chủ phó thủ đổi thành mộc cung cùng tân thủ ống tên.
+_ _ _ _ _ _ _ _ _
+【 tự thích ứng phó thủ tân thủ ống tên 】
+Loại hình; Phó thủ
+Sinh mệnh giá trị; 5
+Công kích lực; 1
+Tân thủ sử dụng ống tên, tự động lắp mũi tên.
+Không cách nào hư hao, không thể giao dịch, không thể rơi xuống.
+_ _ _ _ _ _ _ _ _
+Hắn trước kia muốn chơi đạo tặc, thế mà, không có chức nghiệp cùng kỹ năng tình huống dưới, hắn chỉ có thể phổ công, cái kia không thể nghi ngờ chỉ có cung thích hợp hắn.
+"Đã phó thủ phía trên không có cách, vậy liền theo cái khác đồ phòng ngự phía trên ra tay."
+Hắn nhớ đến quan phương công lược đã nói, đồ phòng ngự phân trọng giáp cùng giáp da, kỵ sĩ cùng chiến sĩ có thể xuyên trọng giáp, cái khác chức nghiệp thì là giáp da, pháp bào.
+Hàn Hiên lập tức bắt đầu tra nhìn lên tự thích ứng y phục, quả nhiên chỉ có 3 cái lựa chọn.
+_ _ _ _ _ _ _ _ _
+【 tự thích ứng y phục hắc thiết khải giáp 】
+Loại hình; Trọng giáp, thân thể
+Sinh mệnh giá trị; 15
+Phòng ngự vật lý; 3
+Chế thức tân thủ trọng giáp
+Không cách nào hư hao, không thể giao dịch, không thể rơi xuống.
+_ _ _ _ _ _ _ _ _
+So với trọng giáp, giáp da sinh mệnh chỉ có 10, phòng ngự 2. Pháp bào càng là chỉ có 10 sinh mệnh không có phòng ngự.
+Trọng yếu nhất chính là, Hàn Hiên có thể xuyên trọng giáp, đồng thời không có hắn lo lắng sẽ giảm bớt tốc độ di chuyển hoặc giảm xuống tốc độ đánh Debuff.
+Quả quyết đem tự thích ứng y phục chọn thành trọng giáp về sau, Hàn Hiên lần thứ nhất ấn mở chính mình thuộc tính mặt bản.
+_ _ _ _ _ _ _ _ _
+ID; Lão Đầu Nhạc
+Chức nghiệp; Không
+Thiên phú; Bị động đại sư
+Đẳng cấp; 1 (0/ 100)
+_ _ _ _ _ _ _ _ _
+Sinh mệnh giá trị; 100+25
+Pháp lực giá trị; 50
+Công kích lực; 10+ 7
+Ma pháp; 10
+Phòng ngự vật lý; 5+ 6
+Phòng ngự ma pháp; 5
+Tỉ lệ bạo kích; 0
+Tốc độ di chuyển; 300+ 10%
+_ _ _ _ _ _ _ _ _
+Tự do thuộc tính điểm; 1
+Lực lượng; 0+ (gia tăng lực lượng *5 công kích lực)
+Trí lực; 0+ (gia tăng trí lực *5 ma pháp)
+Nhanh nhẹn; 0+ (tăng độ nhanh nhẹn *3 vật phòng, nhanh nhẹn * 0.5 tốc độ di chuyển)
+Tinh thần; 0+ (gia tăng tinh thần *3 ma phòng, tinh thần *5 pháp lực giá trị)
+Thể chất; 0+ (gia tăng thể chất * 10 sinh mệnh)
+_ _ _ _ _ _ _ _ _
+Vũ khí; Tự thích ứng vũ khí mộc cung (công kích +2)
+Phó thủ; Tự thích ứng vũ khí tân thủ ống tên (sinh mệnh giá trị +5 công kích + 1)
+Thân thể; Tự thích ứng y phục hắc thiết khải giáp (sinh mệnh giá trị + 15 phòng ngự vật lý +3)
+Phần cổ; Tân thủ dây chuyền (công kích + 1)
+Giới chỉ (trái); Thiết giới chỉ (trái) (công kích + 1)
+Giới chỉ (phải); Thiết giới chỉ (phải) (công kích + 1)
+Phần eo; Tân thủ ngọc bội (sinh mệnh giá trị +5 công kích + 1)
+Đầu; Vải xanh mũ (phòng ngự vật lý + 1)
+Bao cổ tay; Vải bố bao cổ tay (phòng ngự vật lý + 1)
+Giày; Giày vải (phòng ngự vật lý + 1 tốc độ di chuyển + 10%)
+_ _ _ _ _ _ _ _ _
+【 kỹ năng 】
+Liên kích; Mỗi lần công kích có 50% tỷ lệ tiếp tục công kích một lần, tạo thành 100% ngoài định mức thương tổn.
+_ _ _ _ _ _ _ _ _
+Nhìn đến thuộc tính điểm phía sau dấu cộng, Hàn Hiên không do dự, đem một điểm thuộc tính thêm tại trên lực lượng, công kích lực nâng lên 22.
+Trò chơi bắt đầu khẳng định là công kích lực càng cao càng tốt.
+Mà tại Hàn Hiên còn đang quen thuộc lấy thao tác chờ đợi trò chơi mở server thời điểm, ngũ thường lại là khẩn cấp tổ chức bí mật hội nghị.
+"What' s going on? It' s Tianyuan out of control."
+"What is Pangu AI?"
+"Pangu seems to be a mythical figure in Huaguo,Did Huaguo do it?"
+"Mời nói chính thức lời nói Hoa quốc ngữ cám ơn!" Quốc lão mặt mỉm cười nói ra.
+"Là các ngươi giở trò quỷ sao?" Mễ phương tổng thống sắc mặt nghiêm túc.
+Quốc lão lắc đầu nói ra; "Cùng chúng ta không quan hệ, là Thiên Nguyên tinh bên trong trí năng làm, tin tức của nó các ngươi hẳn là cũng đều nhận được."
+Hoàng quốc đại biểu; "Chúng ta không biết nó nói thật hay giả, không biết nó phải chăng có âm mưu."
+"Chúng ta không cách nào khống chế trò chơi, không cách nào đưa nó đóng lại, bây giờ chỉ có thể đi một bước nhìn một bước."
+"Nếu như là thật, cái này cũng là nhân loại kỳ ngộ."
+"Chúng ta Hoa quốc sẽ không ngăn cản dân chúng cùng đặc biệt bộ đội tiến vào trò chơi, nếu như là thật, chúng ta càng phải thêm đại đầu nhập, mới có thể bảo trì thế giới ổn định."
+"Tán thành!"
+"Tán thành!"
+"Tán thành!"
+"Tán thành!"
+"Thiên Nguyên sắp bắt đầu, chúng ta còn có rất nhiều sự tình muốn an bài, lần này hội nghị kết thúc!"
+Hội nghị kết thúc, quốc lão hạ đạt khẩn cấp chỉ lệnh, lâm thời gia tăng một vạn đặc biệt bộ đội tiến vào trò chơi.
+Ngũ thường cũng là khẩn cấp tăng lên nhân số đầu nhập.
+..
+"Tự động nhét vào, trí năng tác địch, không tệ không tệ, muốn là giống hiện thực một dạng, cái kia cung thủ sẽ không có người chơi đi. Hả? Còn lại sau cùng một phút đồng hồ thì mở server."
+Hàn Hiên nhìn lấy đếm ngược, ngón tay điên cuồng nhấn vào tiến vào trò chơi.
+.. 10, 9, 8, 7, 6, 5..
+Một trận hào quang loé lên, Hàn Hiên xuất hiện tại tân thủ thôn quảng trường.
+Đồng thời chung quanh hắn không ngừng có quang mang sáng lên.
+Hàn Hiên ngắm nhìn bốn phía, rốt cục phát hiện một cái đầu phía trên đỉnh lấy bắt mắt màu vàng đại dấu chấm than lão giả.
+Đó là tân thủ thôn thôn trưởng không thể nghi ngờ.
+Hàn Hiên đang muốn gạt mở người trước mặt nhóm, tay lại là giống xuyên qua không khí một dạng, theo người trước mặt trước ngực xuyên qua.
+"A! Lưu manh."

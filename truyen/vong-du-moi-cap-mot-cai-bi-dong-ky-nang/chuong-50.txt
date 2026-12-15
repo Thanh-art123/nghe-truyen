@@ -1,0 +1,119 @@
+Chương 50. Bảng xếp hạng đẳng cấp
+
+Chương 50; Bảng xếp hạng đẳng cấp
+Đã không cách nào tiếp tục mở bảo rương, Hàn Hiên thì bắt đầu rõ ràng đốt lên chính mình thu hoạch lần này, tổng cộng 7 cao cấp thuộc tính đơn, nhìn hậu tố có ba cái công, hai cái thể, hai cái mẫn, còn có hai bản kỹ năng sách, 10 cái tùy cơ truyền tống quyển trục, mặt khác 10 cái bảo rương tổng cộng cho 8. 8 ngân.
+_ _ _
+【 cao cấp thuộc tính đơn (công) 】
+Loại hình; Tiêu hao phẩm, đã trói chặt
+Sử dụng sau thu hoạch được vĩnh cửu 5 điểm lực lượng cùng trí lực thuộc tính.
+_ _ _
+【 cao cấp thuộc tính đơn (thể) 】
+Loại hình; Tiêu hao phẩm, đã trói chặt
+Sử dụng sau thu hoạch được vĩnh cửu 5 điểm thể chất thuộc tính
+_ _ _
+【 cao cấp thuộc tính đơn (mẫn) 】
+Loại hình; Tiêu hao phẩm, đã trói chặt
+Sử dụng sau thu hoạch được vĩnh cửu 5 điểm nhanh nhẹn thuộc tính
+_ _ _
+【 kỹ năng sách thuấn di 】
+Loại hình; Thông dụng kỹ năng sách
+Sử dụng đẳng cấp; 12
+Thuấn di; Thuấn di đến mục tiêu địa điểm, lớn nhất khoảng cách 20 m, thời gian colddown 300 giây.
+_ _ _
+【 kỹ năng sách bất động như núi 】
+Loại hình; Kỹ năng sách, chiến sĩ
+Sử dụng đẳng cấp; 10
+Bất động như núi; 8 giây bên trong bị thương tổn giảm bớt 50% thời gian colddown 120 giây.
+_ _ _
+【 tùy cơ truyền tống quyển trục 】
+Loại hình; Tiêu hao phẩm
+Sử dụng sau lập tức tùy cơ truyền tống đến bản đồ phía trên tùy ý vị trí.
+_ _ _
+Cao cấp thuộc tính đơn đều là trói chặt, rất rõ ràng là không cho người chơi giao dịch, miễn cho người chơi đại lượng thu mua thuộc tính đơn, trực tiếp vô địch.
+Tướng so cao cấp thuộc tính đơn, nhất làm cho Hàn Hiên để ý, cũng là kỹ năng sách thuấn di, bởi vì hắn thấy được trước đó đều chưa từng gặp qua loại hình, thông dụng kỹ năng sách, hắn nhớ đến chính mình không cách nào học tập chức nghiệp kỹ năng, nhưng là thông dụng kỹ năng cũng không phải chức nghiệp kỹ năng.
+Hàn Hiên khẩn trương xuất ra kỹ năng sách thuấn di, lựa chọn sử dụng.
+{tiêu hao kỹ năng sách thuấn di * 1, thu hoạch được kỹ năng; Thuấn di}
+"Neith!"
+Hàn Hiên kích động nhảy dựng lên, những ngày này hắn chỉ có thể liên miên bất tận phổ công, trời mới biết hắn là làm sao kiên trì nổi.
+_ _ _
+【 thuấn di 】
+Kỹ năng đẳng cấp; 1
+Thuấn di đến mục tiêu địa điểm, lớn nhất khoảng cách 20 m, thời gian colddown 300 giây.
+_ _ _
+Hàn Hiên nhìn về phía nóc nhà, sử dụng thuấn di, sau một khắc, hắn xuất hiện tại nóc nhà, đem cảnh sắc chung quanh vừa xem trong mắt.
+"Cảnh cáo! Bên trong thành không cho phép phía trên nóc nhà, mời lập tức rời đi, thành vệ đem tại 15 giây sau đuổi tới."
+Hàn Hiên vội vàng móc ra quyển trục về thành, điểm kích sử dụng, cao như vậy hắn cũng không muốn nhảy đi xuống, vạn nhất trực tiếp ngã chết đây.
+8 giây sau, Hàn Hiên về tới trong sân nhỏ.
+"Hilna, ta trở về." Hàn Hiên hướng trong phòng hô, bất quá một hồi lâu, Hilna còn chưa có đi ra.
+"Nàng không có ở nhà không?"
+Hàn Hiên lại cho Hilna phát đầu nói chuyện riêng, sau đó ấn mở bao khỏa, đem 7 cao cấp thuộc tính đơn đều sử dụng mất.
+{tiêu hao cao cấp thuộc tính đơn (công)*3, lực lượng + 15 trí lực + 15}
+{tiêu hao cao cấp thuộc tính đơn (thể)*2, thể chất + 10}
+{tiêu hao cao cấp thuộc tính đơn (mẫn)*2, nhanh nhẹn + 10}
+..
+Theo cao cấp thuộc tính đơn sử dụng, hắn thuộc tính cũng đã nhận được tăng lên không nhỏ.
+_ _ _
+ID; Lão Đầu Nhạc xưng hào; Tiên khu giả
+Chức nghiệp; Không
+Thiên phú; Bị động chi vương
+Đẳng cấp; 15 (2552/ 450000)
+_ _ _
+Sinh mệnh giá trị; 24749
+Pháp lực giá trị; 205
+Công kích lực; 2744
+Ma pháp; 172
+Phòng ngự vật lý; 36 1
+Phòng ngự ma pháp; 169
+Tỉ lệ bạo kích; 25%
+Tốc độ di chuyển; 410
+_ _ _
+Tự do thuộc tính điểm; 0
+Lực lượng; 98
+Trí lực; 15
+Nhanh nhẹn; 10
+Tinh thần; 3
+Thể chất; 33
+_ _ _
+【 kỹ năng 】
+Thuấn di, không nhìn phòng ngự (thần) liên kích, mau lẹ, hồ quang điện, chiến đấu chi tâm, Ma Vương, pháp lực hấp thụ, Boss diệt sát giả, nhanh chóng đả kích, lão binh thương ngân, thủ nhất, thuần gia môn, lực lượng tăng phúc, tiền tài cũng là lực lượng, càng đánh càng hăng, phân liệt xạ kích
+_ _ _
+"Đúng rồi, lần này đổi mới còn mở ra xếp hạng bảng."
+Hàn Hiên lúc này mở ra hệ thống biểu tượng, tìm tới xếp hạng bảng, trong đó xích viêm xếp hạng bảng, sủng vật xếp hạng bảng cùng tọa kỵ xếp hạng bảng tạm thời đều là khóa lại, đoán chừng là bởi vì tạm thời không có người lên bảng.
+Công hội xếp hạng bảng không có cái gì tham khảo tính, hiện tại đã có hơn 30 cái công hội, tất cả mọi người là 1 cấp 100 người, đoán chừng là bởi vì hắn cái thứ nhất sáng tạo công hội, cho nên hắn Thiên Đình công hội tạm thời xếp tại đệ nhất.
+Hàn Hiên mở ra đẳng cấp xếp hạng bảng
+_ _ _
+1; Ám Dạ quân vương (16 cấp 8%)
+2; Đại Hán Hán Vương (16 cấp 3%)
+3; Sở Hồn Hoang (15 cấp 80%)
+4; Chiến Vương Chekhov (15 cấp 79%)
+5; Ám Dạ Tiểu Sửu (15 cấp 50%)
+6; Ám Dạ Richard (15 cấp 50%)
+7; Ám Dạ Matrix (15 cấp 50%)
+8; Đại Hán Hoắc Khứ Bệnh (15 cấp 45%)
+9; Ám Dạ Jayme (15 cấp 10%)
+10; Ám Dạ Toms (15 cấp 8%)
+11; Lão Đầu Nhạc (15 cấp 1%)
+..
+_ _ _
+Hàn Hiên phát hiện, hắn lại là thứ 11 tên, nếu như suy đoán của hắn không có sai, hắn hẳn là cái thứ tám đến 15 cấp, chỉ là hắn đến 15 cấp sau rất nhanh liền trở về thành, mà Ám Dạ công hội 6 người vẫn còn tiếp tục thăng cấp, hoặc là bọn hắn tiếp đoàn thể nhiệm vụ phó bản loại hình, sau đó đem Hàn Hiên đá ra đẳng cấp bảng mười vị trí đầu.
+Hàn Hiên ngược lại hy vọng là bởi vì nhiệm vụ cùng phó bản, bằng không những người này cũng quá cuốn, đỉnh lấy quái vật cuồng bạo thăng cấp.
+Theo tất cả mọi người nở đầy 10 cái tết xuân bảo rương, bọn hắn lực chú ý cũng đặt ở trên bảng xếp hạng, hiện tại trời còn chưa sáng, quái vật cuồng bạo còn không có kết thúc, cũng không thể đi thăng cấp.
+"Trời ạ, Ám Dạ công hội cũng quá lợi hại đi, trước 10 độc chiếm 6 chỗ ngồi."
+"Lão Đầu Nhạc đâu? Tại sao không có thấy Lão Đầu Nhạc."
+"Hắn tại trang thứ hai, 11 tên."
+"Đây chính là trong truyền thuyết Âu Mỹ vơ vét bức sao? Nhìn qua tuyệt không vơ vét a."
+"Ta liền nói Ám Dạ lại là tối cường, lúc này không ai phản bác a?"
+"Đại Hán cũng không yếu tốt a, có hai đội đều tiếp cận 15 cấp, kỳ thật kém không nhiều."
+"Thừa nhận chính mình không bằng người khác có khó như vậy sao?"
+"Không phải nói, căn bản không có kém bao nhiêu, mà lại mạnh không mạnh còn phải đánh qua mới biết được."
+"Không sai đẳng cấp cái gì đều là hư, Lão Đầu Nhạc mạnh như vậy cũng không vào mười vị trí đầu, mười vị trí đầu cái nào dám nói có thể đánh bại Lão Đầu Nhạc?"
+"Ha ha, Ám Dạ quân vương biểu thị; Lão Đầu Nhạc cũng là một chuyện cười."
+"Ta một mực chú ý Ám Dạ quân vương, hắn cũng không có đã nói như vậy, ngươi không cần loạn dẫn chiến."
+"Đây không phải sự thật sao?"
+..
+Hoa quốc người chơi vẫn tin tưởng Lão Đầu Nhạc thực lực, dù sao trò chơi mở server đến bây giờ cũng liền Lão Đầu Nhạc từng có một người chọn một cái công hội hành động vĩ đại, bất quá một cái công hội độc chiếm đẳng cấp xếp hạng bảng 6 cái danh ngạch vẫn là quá mức rung động, cũng Hứa lão đầu vui đơn đấu không sợ Ám Dạ quân vương, nhưng là bọn hắn có thể khẳng định Thiên Đình công hội nhất định là đánh không lại Ám Dạ công hội.
+Hàn Hiên bản thân ngược lại là không hề quan tâm quá nhiều Ám Dạ công hội, dù sao đều không tại một quốc gia, ngắn hạn là không gặp mặt, Đại Hán cùng sở hồn thì rõ ràng nhất Hoa quốc công biết, một mực rất điệu thấp, chí ít tại Hàn Hiên xem ra là điệu thấp, bởi vì hắn chưa nghe nói qua hai cái này công hội bất cứ chuyện gì dấu vết, chỉ là biết bọn hắn cũng là nhóm đầu tiên sáng lập công hội.
+Tuy nhiên bọn hắn điệu thấp, nhưng rõ ràng nhất thực lực không thể khinh thường, nói không chừng cái gì thời điểm thì sẽ đụng phải, ngược lại so Ám Dạ công hội càng có uy hiếp.
+Bất quá, Hàn Hiên hiện tại để ý nhất chính là xếp hạng bảng khen thưởng, mỗi tuần kết toán một lần, đệ nhất tên một tổ cao cấp thuộc tính đơn, hai ba tên một tổ trung cấp thuộc tính đơn, thứ tư đến cái thứ mười chỉ có một tổ sơ cấp thuộc tính đơn, một tổ thuộc tính đơn từ (công) (thể) (mẫn) (tinh)4 viên thuộc tính đơn tạo thành.
+Hắn trung cao cấp thuộc tính đơn thêm 5 điểm thuộc tính, trung cấp 2 điểm, sơ cấp chỉ có 1 điểm.
+Hôm nay đã là thứ bảy, hai ngày liền muốn kết toán phần thưởng, Hàn Hiên đối đứng đầu bảng cao cấp thuộc tính đơn thế nhưng là thèm vô cùng, góp gió thành bão, nếu như có thể một mực chiếm lấy đứng đầu bảng, cái kia lấy được thuộc tính cùng nhau cũng là rất khủng bố.

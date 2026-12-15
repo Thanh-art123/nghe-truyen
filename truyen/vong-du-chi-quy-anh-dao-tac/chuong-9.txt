@@ -1,0 +1,153 @@
+Chương 9: Tham Lang Phá Quân
+
+Nhiệm vụ tên; thanh trừ lang hoạn!
+
+ Nhiệm vụ khó khăn; bình thường!
+
+ Nhiệm vụ nội dung; trợ giúp thôn trưởng giết chết 30 chỉ hôi lang!
+
+ Nhiệm vụ ban thưởng; kinh nghiệm năm nghìn!
+
+ Nhiệm vụ tên; thanh lý Slime(dịch quái)!
+
+ Nhiệm vụ khó khăn; bình thường!
+
+ Nhiệm vụ nội dung; thay thôn trưởng tinh tường 100 chỉ Slime(dịch quái)!
+
+ Nhiệm vụ ban thưởng; kinh nghiệm ba nghìn!
+
+ Tra nhìn một chút hai nhiệm vụ nội dung giới thiệu, chẳng qua là bình thường nhiệm vụ, bất quá giết quái cũng là luyện cấp. Có thể giết quái sau còn có nhiệm vụ ban thưởng, thập phần không sai. Hiện tại Sở Duệ là lục cấp, lên tới thất cấp cần kinh nghiệm một vạn hai ngàn. Giết một cái hôi lang tài ba trăm điểm, có nhiệm vụ như vậy mấy ngàn mấy ngàn ban thưởng, đó là tương đương cho lực. Như vậy thì thật to rút ngắn lên tới thập cấp thời gian, sớm một chút lên tới thập cấp, sớm một chút ra Tân Thủ thôn tiến vào thành thị có thể nhanh một chút chiếm lĩnh tiên cơ.
+
+ Đóng cửa nhiệm vụ lan, Sở Duệ nhìn thoáng qua chính mình thuộc tính!
+
+ ID; Quỷ Thủ!
+
+ Đẳng cấp; 6 cấp!
+
+ Chức nghiệp; đạo tặc!
+
+ Phó chức; không!
+
+ Bang phái; không!
+
+ Phối ngẫu; không!
+
+ Sinh mệnh; 200 200
+
+ Ma pháp; 180 180
+
+ Vật lý công kích; 4047(32+(815))
+
+ Ma pháp công kích; 18
+
+ Vật lý phòng ngự; 29(4+25)
+
+ Ma pháp phòng ngự; 3
+
+ Sinh mệnh khôi phục tốc độ; 2 điểm giây
+
+ Ma pháp khôi phục tốc độ; 1 điểm giây
+
+ Tốc độ; 4(3+1)
+
+ Kiên nhẫn; 10
+
+ Lực lượng; 32
+
+ Thể chất; 20
+
+ Nhanh nhẹn; 30
+
+ Tinh thần; 18
+
+ May mắn; 8
+
+ Kỹ năng
+
+ Linh động làn gió; duy nhất kỹ năng, LV1, 0 10000, chỉ có thiên phú nhanh nhẹn 20 điểm mãn điểm ngoạn gia mới có thể đạt được kỹ năng, có duy nhất tính, người khác không thể dù có được. Tốc độ lưu vương giả có đủ đặc thù kỹ năng, có thể thăng cấp! Hiệu quả; tiêu hao 20 điểm MP, kích hoạt sau có thể đạt được cố định tốc độ ( đẳng cấp * trước mặt tốc độ ), duy trì liên tục thời gian 1 phút, làm lạnh thời gian 1 tiếng đồng hồ!
+
+ Tinh thần được miễn; duy nhất kỹ năng, LV1, 0 10000, chỉ có thiên phú kiên nhẫn 10 điểm mãn điểm ngoạn gia mới có thể đạt được kỹ năng, có duy nhất tính, người khác không thể dù có được. Có thể thăng cấp! Hiệu quả; tiêu hao 50 điểm MP, khởi động sau, có thể miễn dịch hết thảy tinh thần loại ảnh hưởng, không đếm xỉa tất cả tinh thần loại công kích, duy trì liên tục thời gian 30 giây, làm lạnh thời gian 5 tiếng đồng hồ!
+
+ Trang bị
+
+ Lang Nha chủy thủ; lục sắc trang bị, công kích 815! Cần đẳng cấp 5! Bền bỉ độ 13 20!
+
+ 【 bị động hiệu quả 】 xé rách; có một chút tỷ lệ cho địch nhân tạo thành duy trì liên tục đổ máu thương tổn!
+
+ Hôi lang giày; bình thường trang bị, phòng ngự 3, tốc độ +1! Cần đẳng cấp 3! Bền bỉ độ 8 10!
+
+ Hôi lang bì giáp; lục sắc trang bị, phòng ngự 20, cần đẳng cấp 5! Bền bỉ 15 15!
+
+ Slime(dịch quái) bao cổ tay; bình thường trang bị, lực phòng ngự 2, gia tăng bạo kích tỷ lệ 1%, cần đẳng cấp 3 cấp, bền bỉ 5 5!
+
+ Rất cho lực!
+
+ Công kích, phòng ngự cùng tốc độ, đều thập phần thuộc loại trâu bò! Còn có hai cái kỹ năng tồn tại, hoàn toàn nhìn không ra này gần kề chỉ là một chỉ có điều lục cấp tân thủ(lính mới) ngoạn gia hẳn là có được!
+
+ Đóng cửa thuộc tính lan cùng trang bị lan, Sở Duệ mở ra chân mà bắt đầu điên chạy, ở đằng kia bầy nhiệt tình đến không được tân thủ(lính mới) ngoạn gia chen chúc hạ(dưới), mồ hôi lạnh đầm đìa rất nhanh chạy ra.
+
+ "Lão Đại, có một con mồi hướng phía hôi lang khu vực chạy tới.. . Yên tâm, hắn lời nói, ngươi nhất định sẽ có hứng thú."
+
+ Tại Sở Duệ chạy đi sau, một cái sắc mặt âm trầm nam tử xác định hắn chỗ chạy phương hướng, cầm lên máy bộ đàm nói ra.
+
+ .. ..
+
+ Một đường nhanh chạy, đi ngang qua gà rừng khu vực, rất nhanh chạy đến hôi lang khu vực. Giờ phút này hôi lang khu vực, ngoạn gia rõ ràng so với trước nhiều rất nhiều. Đã có không ít ngoạn gia không chỉ là tại biên giới du đãng, bắt đầu hướng phía bên trong xâm nhập.
+
+ "Phía trước bằng hữu xin chờ một chút."
+
+ Coi như Sở Duệ chuẩn bị lại lần nữa đi tới về sau, một thanh âm làm cho hắn lập tức dừng bước.
+
+ Nhìn lại, chỉ thấy một cái âm nhu nam tử mang theo năm cái ngoạn gia chính hướng phía chính mình chậm rãi mà đến. Đỉnh đầu của bọn hắn thượng(trên) đều muốn hắn ID biểu hiện ra ——
+
+ Tham Lang!
+
+ Này, hẳn là là một cái đoàn đội, phòng làm việc, có lẽ là một gia tộc. Toàn bộ đều là dùng Tham Lang mở đầu. Cầm đầu cái kia âm nhu nam tử là ——
+
+ Tham Lang Phá Quân!
+
+ "Có việc?"
+
+ Sở Duệ nhẹ nhàng nheo lại hai mắt, nhàn nhạt hỏi.
+
+ "Ngươi.."
+
+ Nghe được Sở Duệ lãnh đạm như vậy phảng phất không đếm xỉa lời nói, Tham Lang Phá Quân bên người một cái thấp vóc dáng chiến sĩ lập tức có chút tức giận, mở miệng tựu chuẩn bị quát mắng.
+
+ "Vị bằng hữu kia, tại hạ Tham Lang Phá Quân, là Tham Lang gia tộc đương gia. Chứng kiến bằng hữu thân thủ bất phàm, muốn mời ngươi gia nhập gia tộc bọn ta.. . Đối với Tham Lang gia tộc a, ta cũng đừng nói, ngươi đến chúng ta tại đây tự nhiên biết giải. Xem bằng hữu thân thủ, ta có thể cho ngươi mỗi tháng một vạn RMB đãi ngộ, nếu là biểu hiện được rất tốt, tự nhiên cũng tìm được càng nhiều."
+
+ Thân thủ ngăn trở thấp vóc dáng chiến sĩ sắp nhổ ra khẩu quát mắng, Tham Lang Phá Quân vừa cười vừa nói.
+
+ "Đa tạ hảo ý, bất quá bản thân luôn luôn là độc lai độc vãng quen, chỉ sợ làm cho Phá Quân tộc trưởng thất vọng rồi."
+
+ Sở Duệ cười nhạt một tiếng, tại tất cả mọi người kinh ngạc thần sắc hạ(dưới) cự tuyệt Tham Lang Phá Quân. Đối với ở đây tuyệt đại bộ phân người mà nói, tiền lương một vạn, nhưng lại có thập phần rộng lớn phát triển không gian, quan trọng nhất là tìm được rồi một gia tộc, bất kể là đánh quái, hoạt động, luyện cấp còn là cái khác cái gì, đều cũng có thật to chỗ tốt. Không nghĩ tới Sở Duệ lại là không hề nghĩ ngợi cự tuyệt. Điều này thật sự là làm cho bọn họ này một ít muốn cầu đều không chiếm được không người nào ngữ đến cực điểm.
+
+ "Nói như vậy, bằng hữu là muốn cự tuyệt ta?" Tham Lang Phá Quân nụ cười trên mặt không thấy. Bên người năm cái ngoạn gia cũng chậm rãi đem Sở Duệ vây lại.
+
+ Lai giả bất thiện a!
+
+ Chứng kiến một đám Tham Lang thành viên động tác, Sở Duệ khóe miệng lộ ra một vòng cười lạnh.
+
+ "Con người của ta, lớn như vậy, còn không biết bị cự tuyệt tư vị! Bằng hữu, không cần lo lắng thoáng cái sao?"
+
+ Tham Lang Phá Quân vuốt ve cái trán, xem phía trước Sở Duệ trong ánh mắt hàn quang lẫm lẫm.
+
+ "Kia ngươi hôm nay nên biết!"
+
+ Đối với Tham Lang Phá Quân uy hiếp, Sở Duệ điềm nhiên như không nhún vai.
+
+ "Hỗn đản! .." Chứng kiến đã thành là dao thớt thượng(trên) thịt thật không ngờ kiêu ngạo, một đám chó săn giận tím mặt, nhắc tới binh khí tựu muốn đấu võ.
+
+ "Ha ha ha.." Trong giây lát, Tham Lang Phá Quân lại là phá lên cười, làm cho bọn họ lập tức dừng lại xuống.
+
+ "Thú vị, làm thật thú vị!" Tham Lang Phá Quân nhiều hứng thú đánh giá thoáng cái Sở Duệ, xem phía trước hắn một thân trang bị, lập tức lộ ra thần sắc tham lam; "Đã bằng hữu chí không tại này, như vậy ta cũng không tiện cưỡng cầu. Chỉ có điều bằng hữu thân thượng(trên) trang bị giống như không sai, hẳn là.. Có thể bỏ những thứ yêu thích a?"
+
+ Sát khí nghiêm nghị âm trầm thanh âm làm cho người chung quanh cũng không khỏi được rời xa tại đây vài bước. Rất rõ ràng chính là, cái này Tham Lang Phá Quân chính là muốn ép mua ép bán, thậm chí là dựa vào phía trước nhiều người cướp bóc. Chính là, này lại có biện pháp nào ni? Người ta quyền đầu lớn, ở cái thế giới này là được được thông. Nơi này là hôi lang khu vực, đã không phải là khu vực an toàn, hệ thống là cho phép PK(đồ sát) tồn tại. Bị người giết chết cái khác tựu rơi một bậc, này loại tổn thất, thật sự là chịu không được. Dưới loại tình huống này, tất cả mọi người tin tưởng cái kia cầm có sắc chủy thủ trang bị ngoạn gia hội đem trang bị thông minh giao ra đi, dù sao trang bị không có có thể tại tìm, chính là đẳng cấp không có, kia đã có thể bi kịch. Huống hồ, bị giết chết lời nói, thân thượng(trên) trang bị còn là có rất lớn tỷ lệ hội rơi xuống.
+
+ Xem Tham Lang Phá Quân này đoàn người tựu không là vật gì tốt, nếu là còn muốn tại này Tân Thủ thôn hỗn xuống dưới lời nói, tựu không thể không chịu nhục.
+
+ Bo bo giữ mình! Lúc này mới hẳn là là tối lựa chọn chính xác!
+
+ "Không có ý tứ, này một ít trang bị đối với tại hạ mà nói rất trọng yếu, có lẽ không thể bỏ những thứ yêu thích, muốn cho Phá Quân tộc trưởng lại thất vọng rồi!"
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

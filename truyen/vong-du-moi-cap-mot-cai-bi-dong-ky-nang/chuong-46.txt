@@ -1,0 +1,114 @@
+Chương 46. Phân liệt xạ kích
+
+Chương 46; Phân liệt xạ kích
+Đi qua Hilna như thế quấy rầy một cái, Hàn Hiên ngược lại là theo nhàm chán trong tâm tình của đi ra, Hilna cũng là thỉnh thoảng thì cho Hàn Hiên đàn tấu một cái cổ cầm bản hiện đại ca khúc, tra tấn tra tấn Hàn Hiên lỗ tai.
+ 611
+{đánh giết Cự Giáp Quy (15 cấp) lấy được kinh nghiệm 209}
+"Đinh, chúc mừng người chơi đạt tới 15 cấp, tùy cơ thu hoạch được bị động kỹ năng 【 phân liệt xạ kích; Mỗi lần công kích đều có 45% xác suất đối mục tiêu chung quanh khác một mục tiêu tạo thành 75% công kích lực thương tổn, phân liệt xạ kích thương tổn coi là đòn công kích bình thường 】 thu hoạch được 2 điểm thuộc tính, thu hoạch được 1 điểm ngoài định mức thuộc tính điểm."
+"Oa!" Hàn Hiên không khỏi kêu lên tiếng.
+"Thế nào?" Hilna nghe vậy nhìn lại
+"Thăng cái cấp đem ngươi cao hứng."
+Hàn Hiên đem phân liệt xạ kích tin tức phát cho Hilna.
+Hilna cẩn thận nghĩ nghĩ, nói ra
+"Ngươi tốc độ đánh nhanh như vậy, giống như kỹ năng này quả thật có chút mạnh."
+Thế này sao lại là có một chút mạnh a, hắn phổ công thương tổn chỉ có 50% phân liệt thương tổn Bipu công thương tổn còn cao, mà lại phân liệt thương tổn coi là phổ công thương tổn, nói đúng là có thể bình thường phát động phụ gia thương tổn, bạo kích cùng thần thánh một kích, thậm chí còn có thể phân liệt xạ kích phát động liên kích cùng hồ quang điện loại hình bị động kỹ năng.
+Hàn Hiên kích động khảo nghiệm một phen về sau, thất vọng phát hiện cũng không thể thẻ BUG, phân liệt thương tổn chỉ là có thể phát động phụ gia thương tổn bạo kích cùng thần thánh một kích, cũng không thể lần nữa phát động liên kích loại hình bị động kỹ năng, chỉ có chiến đấu chi tâm hồi máu có thể ngoài định mức phát động, tương đồng pháp lực hấp thụ hẳn là cũng có thể phát động, bất quá Cự Giáp Quy không có có pháp lực giá trị, hắn không thử ra, chỉ có thể chờ đợi về sau PK thời điểm nghiệm chứng.
+Thí nghiệm một phen về sau, Hàn Hiên đem thuộc tính điểm theo thường lệ thêm về mặt sức mạnh, đồng thời đem ngọ dạ ống tên trang bị bên trên, thuộc tính thu được to lớn tăng lên
+ID; Lão Đầu Nhạc xưng hào; Tiên khu giả
+Chức nghiệp; Không
+Thiên phú; Bị động chi vương
+Đẳng cấp; 15 (2 552/ 450000)
+_ _ _
+Sinh mệnh giá trị; 2 4623
+Pháp lực giá trị; 205
+Công kích lực; 2581
+Ma pháp; 89
+Phòng ngự vật lý; 324
+Phòng ngự ma pháp; 169
+Tỉ lệ bạo kích; 25%
+Tốc độ di chuyển; 405
+_ _ _
+Tự do thuộc tính điểm; 0
+Lực lượng; 83
+Trí lực; 0
+Nhanh nhẹn; 0
+Tinh thần; 3
+Thể chất; 23
+_ _ _
+Áo choàng; Tiên phong áo choàng (5000 sinh mệnh 15% bạo kích 15% tốc độ di chuyển 3% thần thánh một kích)
+Vũ khí; Tự thích ứng vũ khí Tử Thần
+Phó thủ; Tự thích ứng vũ khí ngọ dạ ống tên
+..
+【 kỹ năng 】
+Không nhìn phòng ngự (thần) liên kích, mau lẹ, hồ quang điện, chiến đấu chi tâm, Ma Vương, pháp lực hấp thụ, Boss diệt sát giả, nhanh chóng đả kích, lão binh thương ngân, thủ nhất, thuần gia môn, lực lượng tăng phúc, tiền tài cũng là lực lượng, càng đánh càng hăng, phân liệt xạ kích
+_ _ _
+"Kỳ quái, ta HP làm sao tăng lên nhiều như vậy?" Hàn Hiên phát hiện hắn hiện tại HP so trước đó nhiều tốt mấy ngàn.
+Xem xét phía dưới, mới phát hiện tiên phong áo choàng cũng lên tới 15 cấp.
+_ _ _
+【 tiên phong áo choàng 】
+Loại hình; Đặc thù, áo choàng
+Trang bị đẳng cấp; 15
+Sinh mệnh giá trị; 5000
+Tỉ lệ bạo kích; 15%
+Tốc độ di chuyển; 15%
+Thần thánh một kích; 3%
+Hộ chủ; Bị trí mạng lúc công kích, miễn dịch công kích cùng khống chế hiệu quả 3 giây, khôi phục 30% lớn nhất đại sinh mệnh giá trị, cd; 24 giờ
+Tiên khu giả áo choàng, cùng cùng chủ nhân cùng một chỗ trưởng thành
+Không thể giao dịch, không thể vứt bỏ, không thể hư hao
+_ _ _
+Tiên phong áo choàng trước đó ngược lại là bị Hàn Hiên không để ý đến, bằng không hắn thăng cấp nhiệt tình khẳng định sẽ càng đầy.
+Tiên phong áo choàng tất cả thuộc tính đều vô cùng thực dụng, vô luận bạo kích tốc độ di chuyển vẫn là thần thánh một kích, đều là rất hi hữu lại rất khó tăng lên thuộc tính, những thứ này tăng lên đối Hàn Hiên tới nói có thể nói là niềm vui ngoài ý muốn.
+"Sắc trời đã tối xuống dưới, dã quái thuộc tính tăng vọt, chúng ta về đi ăn cơm đi."
+"Tốt, ta còn muốn đi Hồng Phúc tửu lâu."
+Đối với Hilna thỉnh cầu, Hàn Hiên tự nhiên là đáp ứng, tuy nhiên Hồng Phúc tửu lâu quý, nhưng là nhân gia vị đạo xác thực không thể nói, đi vào Lam Tinh khổ lâu như vậy, liền không thể hưởng thụ một chút à.
+Đi vào Hồng Phúc tửu lâu về sau, Hàn Hiên vừa định cùng giữa trưa một dạng trước điểm cái thức ăn ngoài, Triệu Xuất Kỳ tin tức liền đến.
+"Hiên ca, ta để thiên ngoại thiên đưa bữa tối tới, đại khái 1 giờ sau đến."
+Hàn Hiên tự nhiên là biết nghe lời phải có thể ăn tiệc, ai nguyện ý ăn thức ăn ngoài đây.
+Cùng Hilna ăn cơm tối xong, Hàn Hiên lại tại Hilna mãnh liệt yêu cầu dưới, theo nàng đi dạo lên đường phố.
+Nghĩ đến tiệc còn chưa tới, Hàn Hiên cũng thì đáp ứng xuống.
+Ban đêm Đan Dương trấn so với ban ngày còn muốn náo nhiệt, ban ngày đại đa số người chơi đều bận rộn luyện cấp, buổi tối quái vật bạo tẩu, người chơi cơ bản đều tụ tại trong trấn.
+Trên đường các loại quà vặt, đồ chơi đầy đủ mọi thứ, thậm chí còn có tạp kỹ biểu diễn cùng khất cái.
+"Ừm? Khất cái?"
+Hàn Hiên chăm chú nhìn lại, chỉ thấy một cái tên là "Vịnh Xuân Biệt Vấn" quần áo tả tơi người chơi cầm lấy một cây côn gỗ cùng một cái chén bể, chính lôi kéo một cái người chơi góc áo.
+Hàn Hiên dụi dụi con mắt, lại điểm kích ảnh chân dung của hắn, xác định đây là một cái chân chính người chơi.
+"Đại gia, bố thí điểm đồng tệ đi."
+"Cút!" Bị lôi kéo người chơi một tay lấy Vịnh Xuân Biệt Vấn đẩy ra.
+Vịnh Xuân Biệt Vấn té ngã trên đất, thuận tay thì ôm lấy bên người một cái người chơi nữ bắp đùi
+"Cô nương, bố thí một cái đồng tệ đi."
+Người chơi nữ bị giật nảy mình, thấy là một cái bẩn thỉu khất cái, cuống quít dùng chân đi đạp hắn.
+"Cho một đồng tệ đi." Vịnh Xuân Biệt Vấn ôm lấy người chơi nữ chân không thả.
+Sau một khắc, một đạo thiểm điện bổ xuống, trực tiếp đưa Vịnh Xuân Biệt Vấn trở về phục sinh điểm, đây là phát động phòng quấy rối tình dục cơ chế.
+Hàn Hiên đi vào phục sinh điểm, hắn rất ngạc nhiên người chơi này rốt cuộc muốn làm gì.
+Trò chơi này phục trang là không thể hư hao, trên người hắn quần áo rách nát không phải đạo cụ cũng là nguyên bản thì rách rưới bộ dáng trang bị, đây đều là Hàn Hiên chưa từng nhìn thấy.
+Chờ Hàn Hiên cùng Hilna đến phục sinh điểm, Vịnh Xuân Biệt Vấn cũng vừa tốt đi tới, hắn muốn một hồi lâu mới phát hiện bên trong đều là treo máy người chơi.
+Vừa thấy được Hàn Hiên, Vịnh Xuân Biệt Vấn ánh mắt sáng lên, vội vàng nói
+"Đại gia, bố thí một cái đồng tệ đi."
+Nói liền nghĩ qua đến kéo Hàn Hiên y phục.
+Hàn Hiên vội vàng móc ra một cái đồng tệ ném đến Vịnh Xuân Biệt Vấn trong chén bể, cái này chén bể trước đó ngã hai lần không có phá, Vịnh Xuân Biệt Vấn bị thiên lôi kích sát còn có thể một lần nữa trở lại trên tay hắn, cũng là đặc thù đạo cụ không thể nghi ngờ.
+"Cám ơn đại gia, đại gia vạn phúc." Vịnh Xuân Biệt Vấn ngạc nhiên nói ra, đồng thời ánh mắt lại liếc về phía Hilna.
+Hàn Hiên vội vàng móc ra một cái ngân tệ, hỏi
+"Ngươi nói một chút tại sao muốn ăn xin, trò chơi này bên trong cày quái bạo đồng tệ cũng không ít đi, không so ngươi ăn xin nhiều, mũ giáp đều muốn 3 vạn Hoa Hạ tệ, ngươi tiến trò chơi liền vì ăn xin, chẳng lẽ ngươi có cái gì đặc thù đam mê?"
+Vịnh Xuân Biệt Vấn lại là không có nhìn trên tay hắn ngân tệ, mà chính là đối Hilna nói ra
+"Nữ thần, bố thí một cái đồng tệ đi."
+Hàn Hiên đáy lòng ngược lại là có suy đoán, nói ra
+"Có lẽ ta có thể giúp ngươi, ngươi bây giờ không thể trả lời vấn đề là a? Ta hỏi vấn đề ngươi không cần trả lời, nếu như đáp án là khẳng định, thì hỏi Hilna muốn đồng tệ, phủ định liền không nói lời nói."
+Vịnh Xuân Biệt Vấn nghe vậy vội vàng nói
+"Nữ thần, bố thí một cái đồng tệ đi."
+"Ngươi có phải hay không có đặc thù đam mê, ưa thích ăn xin?"
+Vịnh Xuân Biệt Vấn; ".."
+"Cho nên ăn xin là không thể không hoàn thành nhiệm vụ?"
+Vịnh Xuân Biệt Vấn; "Nữ thần, bố thí một cái đồng tệ đi."
+"Ngươi không cách nào thông qua nói chuyện riêng, thậm chí là hiện thực nói cho người khác biết nhiệm vụ của ngươi, đến tìm kiếm giúp đỡ?"
+Vịnh Xuân Biệt Vấn kích động nói; "Nữ thần, bố thí một cái đồng tệ đi."
+"Nhiệm vụ không yêu cầu số tiền, yêu cầu bố thí nhân số?"
+Vịnh Xuân Biệt Vấn; "Nữ thần, bố thí một cái đồng tệ đi."
+"Hoàn thành nhiệm vụ ngươi sẽ thu hoạch được ẩn tàng chức nghiệp?"
+Vịnh Xuân Biệt Vấn; "Nữ thần, bố thí một cái đồng tệ đi."
+"Cần 1000 cái bố thí?"
+Vịnh Xuân Biệt Vấn; ".."
+"1000 cái trong vòng?"
+Vịnh Xuân Biệt Vấn; "Nữ thần, bố thí một cái đồng tệ đi."
+"100 cái trong vòng?"
+Vịnh Xuân Biệt Vấn; ".."
+"100 cái?"
+Vịnh Xuân Biệt Vấn kích động nói; "Nữ thần, bố thí một cái đồng tệ đi."

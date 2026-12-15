@@ -1,0 +1,90 @@
+Chương 36. Đinh! Player
+
+Chương 36; Đinh! Player (Phiêu Linh) ở đúc trong có chút cảm ngộ
+Ngô Nham nhanh chóng trở lại chính mình công phu vị,
+Sau đó nhìn một cái chính mình công phu vị bên trên thời gian, lại giảm bớt, nguyên lai hắn mới vừa đi ra đi thời gian như vậy cũng coi như.
+Lần này liền làm hắn có chút không biết làm sao rồi,
+Trên lý thuyết mà nói, người chơi khác chắc cũng là biết cái này cơ chế đi, chẳng lẽ cho dù mệt mỏi, cũng vẫn là phải hoàn thành bảo đảm không thấp hơn huấn luyện sao?
+Đại khái, đây chính là thân là một cái player dày công tu dưỡng đi.
+Chẳng qua là Ngô Nham bắt đầu có chút đau lòng, vốn đến lúc tổng cộng liền 2 giờ, vừa mới còn bị lãng phí mấy phút.
+Không nói nhiều nói, hắn cầm thiết chuy lên chính là ngừng cuồng gõ, không thể không nói, cái này gõ thành hình tốc độ so với trên thực tế chân thực đúc luyện vẫn là phải nhanh nhiều.
+(đinh!)
+Dễ nghe âm thanh âm vang lên,
+(player "Phiêu Linh" ở đúc trong có chút cảm ngộ, khen thưởng HP 20 điểm! Khen thưởng lực lượng 0. 1 điểm.)
+Ngô Nham cầm trong tay làm xong (Thanh Đồng Ma Trượng) căn bản không tâm tư nhìn cái này thuộc tính.
+Hắn lập tức đánh nhìn chính mình bảng, thẩm tra có phải là thật hay không nhiều này 20 điểm HP.
+
+(player; 'Ngô Nham' (Id; "Phiêu Linh"))
+(nghề; Pháp sư (không lên cấp))
+(sinh hoạt nghề; Thợ rèn học nghề (không xuất sư))
+(cấp bậc; lv 12)
+(điểm kinh nghiệm; 151/ 3000)
+(HP; 1360 (+ 40%= 1904, quá mức HP + 20= 1924) lượng MP; 1360 (+ 40%= 1904)
+(thuộc tính; Thể chất 34, trí lực 34, lực lượng 15. 1 (ngậm quá mức lực lượng thêm được) bén nhạy 15. (Toàn Thuộc Tính + 5%))
+(kỹ năng; Tiểu Hỏa Cầu thuật lv 2, tiểu trị liệu thuật lv 3, ma pháp bình chướng lv 2)
+(thiên phú; Thuộc tính cướp đoạt (siêu thần cấp, SSS+ duy nhất, có thể phát triển!))
+(trước mặt đã cướp đoạt thuộc tính 2 loại)
+1, phản giáp tổn thương + 100% (trang bị quá mức thêm được 30%)) (trước mặt đã phát triển phản giáp tổn thương bắn tung tóe + 50%)
+2, thuộc tính đặc biệt; Nảy lên + 100%)
+
+Nhìn xong chính mình thuộc tính, Ngô Nham bỗng nhiên liền tràn đầy cảm giác thành tựu,
+Trước kia buồn chán vung thiết chuy sự tình, đột nhiên thì trở nên có ý tứ dậy rồi.
+Nguyên lai, rèn sắt cũng không phải như vậy khô khan chứ sao.
+Hắn thể chất cơ sở thuộc tính không có thêm, là trực tiếp thêm ở HP bên trên.
+Nhưng là lực lượng nhưng là thực tế tăng thêm ở cơ sở thuộc tính.
+Lấy bây giờ Ngô Nham đối với Du Hí tìm tòi,
+Mới bắt đầu thuộc tính tầm quan trọng > cơ sở thuộc tính > cơ sở thuộc tính tính toán qua sau phổ thông thuộc tính.
+Trò chơi này từ căn nguyên bên trên, phảng phất cũng ở đây thừa nhận đến thiên phú tầm quan trọng.
+Ngô Nham không còn kịp suy tư nữa quá nhiều,
+Hắn ở mấy cái chuẩn bị đã kết thúc công việc thợ rèn học nghề trước mặt, hết sức phấn khởi đi tới.
+Hắn từ thương khố cầm đi một tí tài liệu, lại bắt đầu chế tạo Thanh Đồng cấp vũ khí.
+Dựa theo thợ rèn hạng phát sáng cách nói, cũng không có hạn chế player trước từ đâu vũ khí bắt đầu đúc,
+Nếu như có thể mà nói, player trực tiếp đúc Thần Khí đều có thể, có thể tài liệu chỉ quy định nhiều tài liệu như vậy.
+Ở này trong thời gian ngắn ngủi, Ngô Nham cũng bù lại liên quan tới đúc một ít kiến thức.
+Ở phía trước Ngô Nham vào Du Hí đám kia player, đúc thời điểm cũng có nhiều chút tâm đắc.
+Bình thường,
+Thợ rèn sư phó cho tài liệu, bạch ngân cấp bậc vũ khí là có thể chế tạo được.
+Nhưng không đề nghị vừa lên tay liền chế tạo bạch ngân cấp bậc vũ khí, mỗi người ở bái sư sau này, chính mình thuộc tính lan lúc đó nhiều hạng nhất đúc cấp bậc.
+Đúc cấp bậc mới bắt đầu là 0 tình huống, cơ hồ đúc luyện không ra bạch ngân trang bị.
+Mà đoán tạo ước chừng 10 cái Thanh Đồng vũ khí, nếu như đều thành công lời nói, có thể mang đúc cấp bậc lên tới cấp 2.
+Lúc này, liền có thể khiêu chiến bạch ngân cấp bậc vũ khí,
+Đương nhiên, phương pháp tốt nhất, là mời thợ rèn sư phó trực tiếp chế tạo, chẳng qua là giá cả sẽ tương đối đắt.
+Còn có một loại phương pháp, tự rèn luyện lời nói, có thể đi mua một quyển « thợ rèn Sơ Cấp tâm đắc »
+Quyển sách này bắt được sau này, sẽ trực tiếp biến mất, sau đó hiệu quả sẽ trực tiếp thêm được đến player trên người.
+Ẩn hình tăng cao player đúc tỷ lệ thành công, những thứ này đều là đã có qua sinh hoạt game thủ chuyên nghiệp kinh nghiệm.
+Ngô Nham cũng đè xuống cái phương pháp này, từng bước từng bước đúc đến.
+Đáng tiếc 2 giờ, chỉ đủ đúc 6 thanh vũ khí, thời gian liền kết thúc.
+Nguyên trước khi tới lĩnh ngộ cái đó thuộc tính điểm, cũng không phải là mỗi đúc thành một cái Thanh Đồng vũ khí liền có thể kích động.
+Hắn này 6 thanh vũ khí, cũng liền một lần cuối cùng đúc thành công thời điểm, lại kích phát một lần.
+Nhưng, cái này cũng không chống đỡ được Ngô Nham nhiệt tình,
+Đừng xem cái này thuộc tính thêm chậm, liền mỗi lần thăng một cấp tự do thuộc tính phân cho điểm, cũng là thể chất 2, trí lực 2, lực lượng 1, bén nhạy 1 gia tăng.
+Nếu như có thể kích động 10 lần, có thể thì tương đương với thăng 1 level lấy được đến lực lượng thuộc tính.
+Ngô Nham lưu luyến từ công phu vị bên trên đi ra,
+Hắn đi ra thời điểm còn chứng kiến muốn nói lại thôi thợ rèn hạng phát sáng,
+Thợ rèn hạng phát sáng tâm lý thật cảm giác khó chịu, này mấy chục học nghề hôm nay chỉ có mấy người là đạt tới 2 giờ max trị số thời gian,
+Một người trong đó liền bao gồm Ngô Nham,
+Chẳng lẽ hắn là nóng quá thích đánh thiết sao?
+Thợ rèn hạng phát sáng đối pháp sư cái nhìn hơi có điểm đổi cái nhìn, nhưng hắn muốn nói chuyện hay lại là không có nói ra.
+Ngô Nham nhìn xuống chính mình tinh lực, đã khôi phục lại có thể ra khỏi thành đánh quái an toàn tinh lực.
+Hắn thuận đường trở về một chuyến siêu thần công hội, chuẩn bị hỏi thăm (Đồ Tứ Phương) còn muốn tiếp tục hay không thăng cấp.
+Không thể không nói,
+(Đồ Tứ Phương) công kích một lời khó nói hết, kỹ thuật cũng liền so với bình thường player hơi khá một chút,
+Hắn cũng không có minh bạch (Đồ Tứ Phương) rốt cuộc là thế nào chọn vào siêu Thần Học viện.
+Bước từ từ ở người chủ thành này, những thứ này hoàng hôn Ma Pháp Đăng dần dần tắt, không trung cũng nổi lên cái bụng bạch.
+Trời sáng mau quá,
+Ngô Nham cảm giác nguyên lai mệt mỏi thân thể cũng bắt đầu ở từ từ khôi phục, tinh thần cũng bắt đầu ở chuyển tốt.
+Lại, thật không cần ngủ!
+Ngô Nham cũng cảm thấy có chút thần kỳ, có thể thời gian dài ở trong game chơi tiếp, vẫn còn sẽ không mệt mỏi, vẫn luôn là hắn mơ mộng.
+Không nghĩ tới, thật thực hiện.
+Hắn với (Đồ Tứ Phương) gửi tin nhắn đi qua, đối phương trở về rất nhanh, nói ở trong công hội chờ hắn.
+Ngô Nham trải qua mấy cái [điểm truyền tống] mới về đến công hội, nguyên nhân là bởi vì định hướng truyền tống giá cả nếu so với dựa theo trước đường đi truyền tống giá cả đắt hơn 10 lần.
+Hắn tinh tế tính toán, hắn như vậy truyền tống ít nhất tiện nghi hơn một nửa.
+Trở lại công hội thời điểm, Ngô Nham luôn cảm thấy có cái gì không đúng.
+Siêu thần công hội chọn địa điểm tương đối xa hoa, Ly chính giữa chủ thành vùng cũng bất quá mấy ngàn mét khoảng cách,
+Hơn nữa hắn công hội diện tích xây tương đối lớn,
+Ngô Nham đi ở bên trong giống như là đi dạo một cái cung điện khổng lồ một dạng
+Có thể theo hắn đi về phía trước càng nhiều, càng ngày càng nhiều người đối với hắn chỉ chỉ trỏ trỏ, cho đến Ngô Nham không tin tưởng đụng phải đã từng có một lần một mình đấu (Huyết Chi Đồng).
+(Huyết Chi Đồng) lần nữa gặp phải Ngô Nham thời điểm, không giống là lần đầu tiên như vậy thịnh khí lăng nhân.
+Hắn biểu tình có chút quấn quít, sau đó hay lại là quả quyết nói, "Lần sau một mình đấu thời chiến sau khi, ta sẽ đường đường chính chính đánh bại ngươi!"
+"Về phần ngươi thiên phú là pháp bạo nổ sự tình, ta đã biết rồi, lần sau một mình đấu thời điểm, ta Tự Nhiên cũng sẽ đem ta thiên phú tiết lộ điểm cho ngươi!"
+Nói xong, (Huyết Chi Đồng) nghênh ngang mà đi, để lại liên tiếp quái dị Ngô Nham.
