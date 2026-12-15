@@ -1,0 +1,193 @@
+Chương 42: Nâng Cấp Hệ Thống Giám Sát (tái bản ngày 23/10/2025)
+
+Chương 42; Nâng Cấp Hệ Thống Giám Sát (tái bản ngày 23/10/2025)
+
+Bệnh xá của Hogwarts, sau cơn bão, giống như một ốc đảo của sự im lặng giả tạo. Bên ngoài, màn mưa không ngớt vẫn quất vào những ô cửa sổ kính màu, biến ánh sáng xám xịt của buổi chiều thành một thứ chất lỏng mờ đục, chảy tràn trên sàn đá. Không khí bên trong đặc quánh mùi thuốc sát trùng hăng hắc, mùi thảo dược khô, và một cách kỳ lạ, là mùi hương ngọt ngào của sôcôla đang tan chảy. Đó là một sự kết hợp của khủng hoảng và sự an ủi, một không gian nơi nỗi sợ hãi vừa mới đi qua, để lại những dấu vết mệt mỏi.
+
+Harry Potter đã ngồi dậy trên giường, đôi má hồng hào hơn một chút sau khi bị bà Pomfrey và Lương y Lobosca ép dùng gần hết một thanh sôcôla lớn. Nhưng đôi mắt xanh của cậu, ẩn sau cặp kính tròn, vẫn còn mang một vẻ mờ mịt, xa xăm, như thể một phần tâm trí cậu vẫn còn lơ lửng ở độ cao năm mươi mét trên sân Quidditch.
+
+Tristan Prewett ngồi trên chiếc ghế cứng bên cạnh giường, tư thế hoàn toàn bất động. Cậu không đung đưa chân, không bồn chồn. Cậu đang ở trong trạng thái "Giám sát Chủ động" và sự tĩnh lặng của cậu còn đáng chú ý hơn cả sự huyên náo của những người khác.
+
+[HỆ THỐNG; Đang xử lý dữ liệu hậu sự cố (Sự cố 41A; Tấn công Giám ngục).
+
+Tài sản (Harry Potter); Trạng thái vật lý ổn định.
+
+ Trạng thái tâm lý; Bất ổn. Đánh giá hiệu suất (Chỉ thị 1 Bảo vệ Potter)
+
+ Thất bại. Lý do; Giám sát thụ động (từ khán đài) không đủ để ngăn chặn mối đe dọa Cấp 5 (Giám ngục). 
+
+Kết luận; Hệ thống phòng thủ hiện tại không đạt yêu cầu. Cần nâng cấp. ]
+
+Bà Pomfrey lướt qua, tay cầm một lọ thuốc màu xanh lục, dáng vẻ như một vị tướng vừa thua một trận chiến mà bà không lường trước được. Giọng bà vang lên, sắc sảo nhưng không giấu được sự lo lắng cố hữu.
+
+"Trò Potter, ăn thêm một miếng sôcôla nữa! Tôi nói rồi, Giám ngục không phải thứ để xem thường. Chúng hút cạn niềm vui của con người, và trò thì vừa tiếp xúc quá gần!"
+
+Bà liếc sang Tristan, Ron Weasley, và Hermione Granger, những người đang tụ tập quanh giường Harry, phớt lờ mọi quy tắc về giờ thăm bệnh. Giọng bà cứng hơn
+
+"Và các trò, đừng làm phiền trò Potter nữa. Cậu ấy cần nghỉ ngơi tuyệt đối."
+
+Hermione, mái tóc vẫn còn rối bù sau cơn mưa, lắc đầu, giọng cô đầy kiên định, như thể đang trả lời một câu hỏi trong lớp học.
+
+"Thưa bà, tụi con chỉ muốn chắc chắn Harry ổn. Cậu ấy vừa suýt.. suýt.." Giọng cô vỡ ra. "Từ một độ cao khủng khiếp."
+
+Cô quay sang Harry, ánh mắt dịu đi rõ rệt. "Cậu thấy khá hơn chút nào chưa, Harry?"
+
+Harry gật đầu, cố gắng nhai miếng sôcôla. Giọng cậu khàn đặc. "Ừ, mình ổn. Nhưng.. mình lại nghe thấy. Khi bọn Giám ngục đến gần.. mình nghe thấy mẹ mình hét lên."
+
+Cậu cúi đầu, và không khí trong phòng bệnh dường như nặng trĩu xuống, như bị chính sự tuyệt vọng mà Harry vừa trải qua siết chặt.
+
+Ron siết chặt nắm đấm, mặt đỏ bừng. "Thật không thể tin được! Sao chúng lại có thể vào sân?"
+
+[HỆ THỐNG; Ghi nhận Dữ liệu Báo cáo (Potter).
+
+Trạng thái; Ảo giác thính giác (Tái diễn Ký ức bị kìm nén). 
+
+Nguồn gốc; Tiếp xúc Giám ngục (Khớp với dữ liệu Sự cố 41A). 
+
+Phân tích; Đây là một triệu chứng tâm lý nghiêm trọng. Tài sản (Potter) cực kỳ nhạy cảm với các thực thể này.
+
+KÍCH HOẠT LUỒNG DỮ LIỆU LIÊN QUAN (LUỒNG 2); Tệp (Chó/Hươu/Chuột) đang truy cập.. Lỗi; Dữ liệu bị hỏng. 
+
+Giả thuyết ; Sự cố (Giám ngục) và (Potter/Hươu) có liên kết không xác định với (Black/Chó). 
+
+Ưu tiên; Tạm dừng Luồng 2. Tập trung giải quyết Chỉ thị 1. ]
+
+Tristan không phân tích thêm. Cậu chỉ đơn giản là vươn tay và đặt lên vai Harry. Đó không phải là một hành động an ủi; đó là một cử chỉ vật lý được hệ thống lựa chọn từ một thư viện "hành vi xã hội phù hợp". Nó giống như việc đặt một cái kẹp cố định lên một thiết bị đang rung lắc.
+
+"Cậu sẽ ổn," Tristan nói, giọng đều đều, không một chút cảm xúc. Cậu không hứa hẹn, không trấn an. Cậu chỉ phát biểu một dự đoán dựa trên dữ kiện; Harry còn sống, nhịp tim ổn định, không có dấu hiệu nguy hiểm tức thời.
+
+Ron khoanh tay, đi đi lại lại. "Tụi Giám ngục đó đúng là lũ quái vật! Sao Bộ Pháp thuật không nhốt chúng lại ở Azkaban? Cứ để chúng lảng vảng quanh trường thế này, Harry làm sao mà yên được?"
+
+Chiara Lobosca, người đang sắp xếp lại một vài lọ thuốc trên khay của bà Pomfrey, quay lại. Cô đã thay bộ áo chùng Lương y khô ráo, mái tóc bạch kim của cô dường như tự phát sáng trong ánh sáng mờ của bệnh xá.
+
+"Giám ngục không dễ kiểm soát như vậy đâu, Ron," cô nói, giọng dịu dàng nhưng có một sự mệt mỏi cố hữu. "Chúng không tuân theo mệnh lệnh của con người, chúng chỉ tuân theo bản năng.. đi về nơi có nhiều nỗi sợ hãi và tuyệt vọng nhất."
+
+Cô nhìn Tristan, và ánh mắt xanh lam của cô nán lại, thoáng một tia dò xét, như thể cô đang cố gắng đọc một ngôn ngữ lập trình mà cô không hiểu rõ. "Tristan, em ở lại với Harry thêm một lát nhé? Chị cần kiểm tra lại kho Thuốc Bả Sói với bà Pomfrey và thầy Lupin. Đợt này.. có vẻ hao hụt hơn dự kiến."
+
+[GHI NHẬN; (Chiara) đề cập đến (Thuốc Bả Sói). 
+
+Phân tích; Xác nhận liên kết trực tiếp (Chiara/Lupin).(Chiara) có thể đang giám sát việc cung cấp thuốc cho (Lupin) từ St. Mungo, hoặc bổ sung nguồn cung của (Snape). 
+
+Hành vi; (Chiara) cố ý tách (Tristan) ra khỏi các giáo viên. Mục đích; Không rõ. Cần theo dõi thêm. ]
+
+Tristan gật đầu, không biểu cảm. "Vâng, chị Chiara."
+
+Khi Chiara và bà Pomfrey biến mất vào văn phòng, Tristan quay sang Ron và Hermione. Giọng cậu thấp và rõ ràng, không mang sắc thái kịch tính, mà giống như một kỹ sư đang trình bày một vấn đề kỹ thuật.
+
+"Hệ thống giám sát hiện tại đã thất bại. Chúng ta cần đảm bảo Harry an toàn 24/7. Các Giám ngục có thể quay lại."
+
+Cậu dừng lại, không phải để nhấn mạnh, mà để hệ thống của mình xử lý bước logic tiếp theo. "Tôi đã xác định được một giải pháp tiềm năng."
+
+Hermione nhướng mày, vẻ mặt đầy hoài nghi. "Một giải pháp? Tristan, cậu đang nói gì vậy? Chẳng lẽ cậu định nhờ Ngài Cadogan canh gác Harry à? Ông ta sẽ làm mọi chuyện rối tung lên."
+
+"Không," Tristan đáp. "Phân tích của tôi cho thấy cần một công cụ giám sát chủ động, bao quát toàn bộ lâu đài theo thời gian thực. Tôi biết ai có thể sở hữu một công cụ như vậy."
+
+Ron chớp mắt. "Ý cậu là sao.. toàn bộ lâu đài? Ai cơ?"
+
+"Fred và George Weasley," Tristan nói. "Dữ liệu hành vi của họ cho thấy họ sở hữu các vật phẩm ma thuật không tiêu chuẩn, có khả năng vi phạm các quy tắc an ninh cơ bản. Xác suất họ sở hữu một công cụ giám sát là 48%."
+
+Ron trợn mắt, rồi gật đầu lia lịa. "Một ý hay. Nhưng phải tuyệt đối kín đáo. Nếu Percy mà biết tụi mình dùng đồ của họ.. tụi mình tiêu chắc."
+
+Buổi tối hôm đó, phòng sinh hoạt chung của nhà Gryffindor là một thế giới hoàn toàn tương phản với cái lạnh lẽo bên ngoài. Ngọn lửa trong lò sưởi khổng lồ cháy tí tách, nhảy múa vui vẻ, hắt ánh sáng màu cam ấm áp lên những tấm thảm đỏ và những chiếc ghế bành êm ái. Hầu hết học sinh đang tụ tập, làm bài tập hoặc chơi cờ phù thủy, âm thanh rộn rã át đi tiếng gió rít gào bên ngoài cửa sổ.
+
+Tristan đợi. Cậu ngồi trong một góc tối, quan sát Percy Weasley, người đang nghiêm túc chấm một bài luận với cây bút lông vũ đỏ, và Oliver Wood, đang vò đầu bứt tai bên một sa bàn Quidditch thu nhỏ, lẩm bẩm về "thời tiết" và "tầm nhìn".
+
+Khi Percy đứng dậy để đi tuần tra, Tristan kích hoạt. Cậu di chuyển nhanh, không một tiếng động, chặn đường Fred và George khi họ vừa định lẻn ra ngoài qua lỗ chân dung.
+
+"Gì thế, em trai?" Fred nhướng mày, nụ cười tinh quái thường trực.
+
+"Trông cậu nghiêm trọng quá đấy," George thêm vào, khoanh tay. "Định báo cáo tụi anh với Percy à?"
+
+Tristan lắc đầu. Cậu đi thẳng vào vấn đề, giọng nói đều đều và không một chút hài hước. "Tôi cần một công cụ. Một hệ thống cho phép giám sát vị trí của mọi cá nhân bên trong Hogwarts, theo thời gian thực."
+
+Fred và George nhìn nhau, nụ cười tắt ngấm.
+
+"Đó là một yêu cầu khá.. cụ thể đấy, Tristan," Fred nói, giọng thấp xuống. "Cậu định làm gì? Theo dõi Snape à?"
+
+"Hay là theo dõi mấy cô bé nhà Ravenclaw?" George nháy mắt.
+
+"Mục tiêu; Bảo vệ Harry Potter," Tristan đáp, phớt lờ hoàn toàn lời trêu chọc. "Hệ thống giám sát hiện tại (con người) không hiệu quả. Tôi cần dữ liệu."
+
+Fred và George lại nhìn nhau. Lần này, ánh mắt họ có một sự tính toán khác.
+
+"Tụi anh không biết cậu đang nói gì.." Fred bắt đầu.
+
+"Bỏ đi, Fred," George ngắt lời. "Cậu nhóc này không đùa." Cậu ta nhìn Tristan. "Tụi anh có thể có một thứ như vậy. Nhưng nó là một bí mật lớn. Cực kỳ lớn."
+
+"Và tại sao tụi anh phải đưa nó cho em?" Fred hỏi, khoanh tay.
+
+"Vì Chỉ thị 1 (Bảo vệ Potter) là ưu tiên hàng đầu. Và vì tôi sẽ không hỏi lại lần thứ hai." Giọng nói của Tristan không hề đe dọa, nó chỉ đơn thuần là một thông báo về sự thật.
+
+Có một sự im lặng kéo dài. Cuối cùng, Fred thở dài, rút từ trong túi áo chùng ra một tấm da dê cũ kỹ, trông hoàn toàn vô hại.
+
+"Trời ạ," Fred lẩm bẩm. "Được rồi. Nhưng nếu em làm mất nó, hoặc để ai đó phát hiện ra.."
+
+"Đây là Tấm Bản Đồ Đạo Tặc," George nói, giọng đầy tự hào. "Nó cho thấy mọi người, ở đâu, và đang làm gì. Từng giây một."
+
+"Tụi anh sẽ không đưa nó cho em," Fred nói. "Tụi anh cho em mượn. Với một điều kiện. Em phải thề là giữ bí mật tuyệt đối."
+
+Tristan nhìn tấm da dê. Linh giác Thần Bí Giả của cậu rung lên nhè nhẹ.
+
+[HỆ THỐNG; Đang quét vật phẩm mới.. Phát hiện; Ma thuật ẩn giấu Cấp 7 (Phức tạp). 
+
+Chức năng (Ước tính); Bản đồ giám sát thời gian thực. Tên mã; 'Bản Đồ Đạo Tặc'.
+
+Đánh giá; Công cụ này sẽ nâng cấp khả năng giám sát lên 95%. Chấp nhận điều kiện. ]
+
+"Tôi xác nhận cam kết bảo mật," Tristan nói.
+
+Fred giải thích cách kích hoạt và xóa tấm bản đồ. Tristan lắng nghe, ghi nhớ từng từ.
+
+"Cảm ơn," cậu nói khi nhận lấy tấm bản đồ, và nhét nó vào túi áo trong. Không một lời cảm ơn hoa mỹ, chỉ là một sự xác nhận giao dịch.
+
+"Và này," George gọi với theo khi Tristan quay đi, "Nếu cậu cần vài trò chơi khăm.. thì cứ gọi tụi anh."
+
+Tristan quay trở lại góc lò sưởi, nơi Harry, Ron và Hermione đang ngồi. Harry đang cố gắng kể lại chuyện gì đó mà Oliver Wood đã nói, giọng pha chút hài hước mệt mỏi.
+
+"..Ông ấy nói, 'Harry, cậu ngã có năm mươi mét thôi, nhưng ít nhất cũng phải tóm được quả Snitch chứ!' Mình thà gặp lại Giám ngục còn hơn là nghe ông ấy cằn nhằn."
+
+Ron cười lớn. "Mình cá là Oliver sẽ thách Giám ngục chơi một trận Quidditch nếu điều đó giúp chúng ta thắng Cúp."
+
+Hermione lắc đầu, rồi cô quay sang nhìn Tristan. "Tristan, cậu ổn không vậy? Cậu.. cứ như không ở đây ấy. Từ lúc ở bệnh xá rồi."
+
+Tristan nhìn cô.
+
+[GHI NHẬN; (Granger, H.) phát hiện hành vi bất thường (Trạng thái Giám sát). Cần điều chỉnh giao diện xã hội. ]
+
+"Tôi ổn," cậu đáp. "Chỉ đang xử lý dữ liệu."
+
+Harry mỉm cười ấm áp, dù vẫn còn mệt. "Cậu đúng là một người bạn tốt, Tristan. Lúc nào cũng lo lắng. Nhưng.. để mình tự lo một chút được không? Cậu cứ đi theo mình suốt làm mình thấy hơi.. ngột ngạt."
+
+[HỆ THỐNG; GHI NHẬN; (Potter) yêu cầu giảm mức độ giám sát chủ động (cận kề). 
+
+ĐÁNH GIÁ; Yêu cầu này mâu thuẫn trực tiếp với Chỉ thị 1 (Bảo vệ Potter). 
+
+GIẢI PHÁP TỐI ƯU; Chấp nhận yêu cầu của (Potter) để duy trì sự hợp tác. Đồng thời, chuyển sang Giám sát Thụ động Nâng cao (sử dụng 'Bản Đồ Đạo Tặc') từ xa. Can thiệp khi phát hiện mối đe dọa. ]
+
+Tristan gật đầu, một động tác máy móc. "Đã ghi nhận. Tôi sẽ điều chỉnh hành vi."
+
+Đêm đó, rất lâu sau khi Ron và Harry đã ngủ say, Tristan nằm trên giường, mắt mở thao láo nhìn lên tán màn đỏ. Cậu không ngủ. Dưới lớp chăn, Tấm Bản Đồ Đạo Tặc đang mở ra, phát ra ánh sáng mờ nhạt.
+
+Cậu không "nắm chặt" nó. Cậu đang học nó.
+
+[HỆ THỐNG; Đang lập bản đồ lâu đài. Ghi nhận 7 lối đi bí mật. Đang theo dõi 452 thực thể sống.
+
+Đang lọc mục tiêu; (Potter, H.) Vị trí; Ký túc xá Gryffindor (An toàn). 
+
+Đang lọc mục tiêu; (Lupin, R.) Vị trí; Văn phòng (An toàn).
+
+Đang lọc mục tiêu; (Snape, S.) Vị trí; Tầng hầm (An toàn).
+
+Đang lọc mục tiêu; (Dumbledore, A.) Vị trí; Văn phòng (An toàn). 
+
+Đang quét tìm (Black, Sirius).. Kết quả; Không tìm thấy. ..
+
+Đang quét tìm (Scabbers).. Kết quả; Phát hiện (Scabbers) Vị trí; Ký túc xá Gryffindor (Trong túi của Weasley, R.). .. 
+
+[CẢNH BÁO; Phát hiện sự trùng khớp tiềm năng.] Đối tượng; (Scabbers). Tham chiếu chéo; Luồng 2 (Dữ liệu hỏng 'Chuột'). Phân tích; 'Scabbers' là một 'Chuột'. Xác suất (Scabbers) là (Biểu tượng 'Chuột') trong Luồng 2; 65% (Cần thêm dữ liệu).
+
+Hành động; Nâng mức độ ưu tiên giám sát đối tượng (Scabbers) lên Cấp 3. ..
+
+Hệ thống giám sát mới; Trực tuyến. Ưu tiên; Duy trì giám sát (Potter, Lupin, Scabbers). ]
+
+Qua ô cửa sổ, sương mù vẫn cuộn trào, như một bức màn khổng lồ giấu đi vô số bí mật. Nhưng bây giờ, Tristan đã có một công cụ để nhìn xuyên qua nó.

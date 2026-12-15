@@ -1,0 +1,233 @@
+Chương 183: Thâm nhập Tinker's, đúc kiếm thành nghiện
+
+Chương 183; Thâm nhập Tinker's, đúc kiếm thành nghiện
+
+Theo Phương Mặc.
+
+Tinker's là cái dùng rất tốt Mod.
+
+Mặc kệ là tính cân bằng vẫn là tính bao dung đều phi thường ưu tú.
+
+Thế nhưng nguyên nhân chính là như thế, nó các loại phát triển cùng Addon cũng tầng tầng lớp lớp.
+
+Nguyên bản Tinker's là một cái cường độ cùng độ khó đều tương đối vừa phải Mod, song vật này thêm Addon càng nhiều, nó cường độ cùng độ khó thì càng thẳng tắp tăng lên.
+
+Phương Mặc ở Nidavellir mở khoá ròng rã một bộ Tinker's Bucket Meal.
+
+Trải qua một loạt kiên nhẫn nghiên cứu về sau, Phương Mặc phát hiện bản thân Tinkers Construct Mod đã có chút nghịch đại thiên.
+
+Mọi người đều biết.
+
+Tinkers' Tool là có Modifier Slots.
+
+Redstone Dust gia tăng Speed, Lapis Lazuli gia tăng Fortune, Nether Quartz gia tăng Sharpness, mà Reinforcement thì có thể khiến công cụ vĩnh viễn không tổn hại, trừ cái đó ra, còn có tương tự Lifesteal, Floating, Vorpal, Fire Aspect, Soulbound các loại hiệu quả.
+
+Những thuộc tính cường hóa này rất hấp dẫn người.
+
+Nhưng vấn đề nằm ở, nguyên bản Tinkers' Tool số lần cường hóa là hữu hạn.
+
+Phương Mặc trước đó chế tạo Tinkers' Tool, tối đa cũng chỉ có ba cái Modifier Slots mà thôi, đương nhiên nếu như dùng 『 Paper 』 làm tài liệu, thì có thể đạt được một cái thuộc tính Writable, ngoài định mức gia tăng một cái số lần cường hóa.
+
+Nhưng cho dù như vậy.
+
+Số lần cường hóa vẫn là quá ít.
+
+Thế là 『 Tinkers' Tool Leveling 』 Mod liền xuất hiện.
+
+Cái Mod này khiến Tinkers' Tool có một cái điểm kinh nghiệm, theo lấy người chơi không ngừng sử dụng công cụ, cái công cụ này liền sẽ chậm rãi thăng cấp.
+
+Mỗi thăng cấp một lần, liền có thể gia tăng một cái ngoài định mức Modifier Slots, từ vừa bắt đầu Clumsy, chậm rãi quá độ đến Adept, Expert, Master, Grand master, thậm chí là cuối cùng Awesome.
+
+Đương nhiên.
+
+Nếu như ngươi ngại thăng cấp chậm mà nói.
+
+Còn có một cái khác Creative Modifier Mod có thể sử dụng.
+
+Ở Tinker's cái Mod này bên trong, có một cái đạo cụ có thể vô hạn vì vũ khí gia tăng ngoài định mức Modifier Slots, gọi là CraftableCreativeModifier, nhưng nghe thấy tên liền biết, cái đồ chơi này là Creative Mode mới có đặc quyền.
+
+Nhưng có một vị lão đại vì ở hình thức sinh tồn sử dụng nó.
+
+Cho nó tăng thêm một cái công thức Crafting.
+
+Một cái Reinforcement, bốn cái Block of Gold, bốn cái Nether Star, liền có thể Crafting ra cái đạo cụ này.
+
+Có lẽ đối với newbie đến nói, cái điều kiện này quả thật có chút hà khắc.
+
+Nhưng Phương Mặc căn bản cũng không phải là nghĩ như thế.
+
+Nói đùa. . .
+
+Vật này siêu tiện nghi được không?
+
+Bản thân hiện tại có Zombie Pigman Tower, mặc dù ngẫu nhiên có quái vật khác quấy rối, hiệu suất không có kéo đầy, nhưng vàng vật này hắn là thật không thiếu.
+
+Reinforcement mà nói.
+
+Obsidian bản thân có thể đi The End đào Pillar, hoặc là dùng SpaUnit đi The Nether làm lạnh Lava, cũng rất tốt giải quyết.
+
+Còn như cuối cùng nhất Nether Star.
+
+Vật này làm lên tới ngược lại là có một điểm phiền phức.
+
+Wither rất dễ giết, nhưng đầu của Wither Skeleton tương đối khó làm.
+
+Bất quá Phương Mặc cũng không sợ cái này, hắn trước đó ở server bên trong làm người công cụ thời điểm, cùng bản thân cộng tác 『 Xiaoyao 』 học trộm một tay chân chính tuyệt chiêu.
+
+Metallurgy Mod vì The Nether của MC tăng thêm một loại khoáng vật mới, gọi là Midasium.
+
+Mà Midasium cùng Tinker's liên động về sau, giao cho Tinkers' Tool hai cái đặc tính đặc thù, theo thứ tự là Writable cùng Copier.
+
+Trong này, Writable có thể gia tăng một cái ngoài định mức Modifier Slots, trước đó đã đề cập tới, mà người sau Copier, thì là có xác suất Copier Drops của ngươi.
+
+Nói cách khác đã có thể tăng gia sản xuất, lại có thể đạt được ngoài định mức Modifier Slots.
+
+Tinkers Alloying Addon bên trong, đồng dạng vì MC The Nether tăng thêm một cái khoáng vật mới, gọi là Valyrium.
+
+Valyrium đặc tính gọi là Opportunist, miêu tả là 『 đối với mục tiêu đã nhận biết tổn thương gấp bội 』 mà cái đặc tính này hiệu quả thực tế thì là. . . Ngươi dùng một thanh vũ khí mới giết chết quái vật thứ nhất, sẽ bị thanh vũ khí này nhằm vào, sau này công kích loại quái vật này liền sẽ tạo thành gấp đôi tổn thương.
+
+Trên lý luận cầm kiếm Valyrium giết chết một con Wither Skeleton, lần sau tiếp tục công kích Wither Skeleton liền có thể tạo thành gấp đôi tổn thương.
+
+Trừ cái đó ra.
+
+Tinkers Alloying Addon bên trong.
+
+Còn có một cái tên là 『 Terrax 』 hợp kim.
+
+Nó đặc tính là Butcher, song cách nói này chẳng biết tại sao, rất nhiều người đều không có hiểu rõ, nhưng nguyên lý code của nó thật ra là 『 vứt bỏ kinh nghiệm, cũng gia tăng Drops của quái vật 』.
+
+Butcher phối hợp thêm Copier đặc tính.
+
+Hai cái code này chạm đến cùng một chỗ về sau, sẽ đạt tới hiệu quả quỷ dị tương tự 『 Gojō Kibaku Fuda 』.
+
+Phương Mặc tận mắt nhìn đến, bản thân cộng tác 『 Xiaoyao 』 dùng cây đao này giết chết một con Wither, cẩu vật kia vậy mà trực tiếp bạo bảy viên Nether Star!
+
+Vật này thậm chí có thể bài trừ quái vật 『 chỉ rơi xuống một cái Drops 』 cơ chế.
+
+Mutant Creatures Mutated Zombie King cũng là đồng lý, bị một đao đâm chết về sau rơi trọn vẹn sáu cái Hulk Hammer.
+
+Cái này mẹ nó càn chính là người làm! ?
+
+Nói thật, Phương Mặc nhìn thấy một màn kia về sau tại chỗ liền quỳ.
+
+Bởi vì quá mức chấn động, cho nên Phương Mặc ngược lại là khó có được nhớ kỹ cây đao này công thức.
+
+Đầu tiên liền là Valyrium Large Plate, Midasium Handle, Terrax Handle, Silver Large Sword Blade, lại dùng ba loại Slime Crystal cùng Block of Gold, đem một cái Gold Handle dung hợp vào cây đao này bên trong đi.
+
+Midasium Handle cùng Gold Handle, riêng phần mình sẽ vì cây đao này gia tăng một cái Modifier Slots.
+
+Enchanted Golden Apple cùng Block of Diamond lại có thể gia tăng một cái Modifier Slots.
+
+Cứ như vậy.
+
+Cây đao này liền có sáu cái Modifier Slots.
+
+Phải biết, Cleaver bản thân liền tự mang thuộc tính Beheading II.
+
+Chỉ cần đem cái này sáu cái Modifier Slots đều cường hóa lên Beheading, thanh này Cleaver trực tiếp liền có thể lắc mình biến thành Beheading VIII đại sát khí, tỷ lệ mất đầu tám mươi phần trăm.
+
+Bởi vì có Valyrium nhằm vào hiệu quả.
+
+Cùng Silver Large Sword Blade hiệu quả thần thánh chuyên môn khắc chế vong linh.
+
+Thanh này Cleaver sẽ một đao một cái Wither Skeleton, thậm chí có đôi khi giết chết một con Skeleton sẽ rơi xuống ba cái đầu.
+
+Phương Mặc một bên ngâm nga bài hát, một bên nhẹ nhõm làm ra thanh này đại sát khí, đồng thời còn phong tao đem nó mệnh danh là 『 Wither Skeleton phải chết 』 cũng coi như là thuyết minh cây đao này chân chính ý nghĩa.
+
+Tóm lại dựa vào lấy cây đao này.
+
+Phương Mặc rất nhanh liền thu thập đến lượng lớn Wither Skeleton Skull.
+
+Sau đó dùng phương pháp tương tự, Phương Mặc lại làm một thanh chuyên môn giết Wither 『 Wither phải chết 』 Greatblade, thế là cũng không lâu lắm, hắn Nether Star cũng tích lũy một đống lớn.
+
+Có sung túc Nether Star sau.
+
+Phương Mặc bắt đầu hứng thú bừng bừng chế tạo lên trang bị mới.
+
+Cũng tỷ như trước đó Laevatein, đơn thuần Enderium Ingot cùng Molten Alumite rõ ràng không cách nào phát huy ra toàn lực của nó.
+
+Huống chi Broadsword dùng tài liệu rất ít, rõ ràng ăn bớt ăn xén nguyên vật liệu cảm giác, chỉ sợ Surtur ở bên trong ngốc cũng không thoải mái, thế là Phương Mặc rõ ràng đem nó đổi thành Greatblade.
+
+Greatblade cần hai cái Large Sword Blade, một cái Core, một cái Tough Rod.
+
+Phương Mặc lật ròng rã bảy ngày Tinker's sổ tay, hầu như đều muốn đem đồ vật bên trong lật nát, lúc này mới triệt để quyết định thanh kiếm này tài liệu.
+
+Phương diện Sword Blade, lựa chọn dùng tới từ The Twilight Forest Fiery, cùng chôn giấu ở sa mạc chỗ sâu quần thể sinh vật Stellarium Ore.
+
+Tài liệu hạch tâm sử dụng tên là Ignitz.
+
+Handle thì lựa chọn dùng Sun Stone.
+
+Cuối cùng nhất lại dùng ba loại Slime cùng Block of Gold, đem Enderium Ingot cộng hưởng chi lực dung nhập trong kiếm.
+
+Cứ như vậy, thanh kiếm này liền cùng thì có Radiance, Twilight, Autosmelt, Overheating, Flammable, Power of Sun, Melting, Honest Gentleman, Brown Magic, Enderference rất nhiều đặc tính.
+
+Chỉ là nghe tên của những đặc tính này.
+
+Liền biết đây tuyệt đối là một thanh kiếm sẽ khiến Surtur rất vui vẻ.
+
+Nhưng cứ như vậy vẫn chưa xong.
+
+Bởi vì Phương Mặc còn làm một đống lớn Creative Modifier.
+
+Chuyện này ý nghĩa là hắn có thể thích làm gì thì làm ở trên thanh kiếm này đánh thuộc tính cường hóa.
+
+Đầu tiên liền là đại biểu tốc độ đánh Redstone Dust, trực tiếp kéo đầy, đồng lý, đại biểu Sharpness Nether Quartz cũng trực tiếp kéo đầy.
+
+Đại biểu Fortune cùng Pillage Lapis Lazuli ở thế giới hiện thực cũng không biết có cái gì dùng, tóm lại trước tăng thêm, Diamond có thể gia tăng lực công kích, Emerald gia tăng Unbreaking, lại phối hợp thêm Reinforcement cấp năm, dù sao có thể thêm đều thêm vào, Beheading cũng trực tiếp thêm đến cấp mười.
+
+Blaze Powder có thể bám vào một cái hiệu quả của 『 Fiery 』 cũng liền là Fire Aspect, đây chính là thanh kiếm này thuộc tính linh hồn, nhất định phải kéo đầy.
+
+Lifesteal của Necrotic Bone cũng kéo đầy.
+
+Còn có Nether Star Soulbound, Glowstone Dust Glowing, Spider Silk Binding. . . Dù sao liền là có tiền, liền là phóng túng, có thể đánh lên đều hướng lên.
+
+Mà đợi đến Tinker's bên này có thể cường hóa đều cường hóa về sau.
+
+Phương Mặc lại nhìn chằm chằm vào nguyên bản Enchanting.
+
+Kỳ thật bởi vì Tinker's hệ thống vũ khí cùng nguyên bản bất đồng, cho nên nó là không kiêm dung nguyên bản vũ khí Enchanting.
+
+Nhưng Phương Mặc có một cái gọi The Disenchanter Mod, cái Mod này không chỉ có thể Unchanting, còn có thể cho Tinker's vũ khí đánh lên nguyên bản Enchanting, khiến cả hai cưỡng ép kiêm dung.
+
+Vật này thậm chí có thể cho vũ khí đánh lên không thuộc về nó Enchanting.
+
+Thế là Phương Mặc đắc ý lại hướng lên đánh Fire Protection, Sharpness, Smite, Bane of Arthropods, Fire Aspect, Looting, Sweeping Edge, Unbreaking, Leeching, Capacity, Soulbound, Endless Swords, Beheading, Impact, Loyalty, Strength, Flame, Infinity, Efficiency, Smelting, Mending.
+
+Vẫn quy củ cũ, có thể kéo đầy đồ vật toàn bộ kéo đầy.
+
+Đến đây.
+
+Thần kiếm của Phương Mặc cuối cùng đúc tốt.
+
+Đây mới thực sự là trên ý nghĩa thiêu tẫn Cửu Giới Demonic Sword of Fire.
+
+"Thì ra là thế."
+
+Nhìn lấy Steve trong tay Laevatein, Phương Mặc trên mặt toát ra một tia biểu tình hưng phấn; "Đây chính là phạm tội ác chỗ mang đến sung sướng sao? Nhìn tới ta quả nhiên thích hợp trở thành một tên chú kiếm sư a."
+
+Thể hội được loại này vui vẻ về sau.
+
+Phương Mặc trong lúc nhất thời cũng có chút không dừng được.
+
+Thế là hắn lại dựa theo nguyên lý này, làm ra mặt khác hai thanh vũ khí.
+
+Trong đó một thanh là Total Tinkers Battleaxe, có Uru cùng Tritonite Axe Head, Tourmaline Accessory, Fulgurite Handle, lại dung hợp vào thuộc tính của Peridot.
+
+Thanh Axe này đồng thời có, Wind Assault, Whirlwind, Shocking, Inductance, Pyroelectric, Thunder Waves cái này mấy cái đặc tính, lại phối hợp lên Haste, Sharpness, Fortune, Beheading, Unbreaking, Diamond, Emerald, Soulbound, Binding các loại hiệu quả cường hóa, lại tăng thêm lượng lớn nguyên bản Enchanting.
+
+Hảo gia hỏa, quả thực so Stormbreaker còn dọa người.
+
+Mà đến nỗi cuối cùng nhất một thanh.
+
+Cái này nhưng lợi hại.
+
+Phương Mặc thậm chí dùng lên Cosmic Neutronium.
+
+Cái này đồng dạng là đem Greatblade, nhưng Sword Blade lại là Cosmic Neutronium cùng Tonium đúc thành, Core áp dụng Eezo, Handle dùng Solarium, sau đó lại đem thuộc tính của Broken Bedrock dung nhập thân kiếm.
+
+Kỳ thật đều không cần giới thiệu tỉ mỉ, chỉ là nghe tên của những tài liệu này liền biết.
+
+Đây là một thanh đơn giản mà giản dị tự nhiên. . .
+
+Degenerate Heavy Sword.

@@ -1,0 +1,62 @@
+Chương 138: Lão bản đến cùng lai lịch gì
+
+"Khụ, lão bản tốt, ta gọi Albert Pearson, ta công tác là hình vẽ lẫn nhau giới thiết kế, này một khối công tác kỹ thuật độ khó không cao, nhưng thiết kế độ khó nhưng không nhỏ, có rất nhiều thiết kế chúng ta còn cần cân nhắc đến thiết bị phần cứng ủng hộ độ. . ."
+"Các loại, nêu ví dụ nói một chút." Murphy nói.
+Albert sửng sốt một chút, "Tốt, tỷ như hình vẽ giới quan trọng nhất kết cấu chính là các loại khung thể, làm người sử dụng kéo lấy khung thể hoặc là phóng to, thu nhỏ lại thời điểm, chúng ta muốn thiết kế ra càng thêm trôi chảy Anime, nhưng trôi chảy liền mang ý nghĩa cao đổi mới tỉ lệ, mà quá cao đổi mới tỉ lệ đối với máy vi tính phần cứng yêu cầu liền sẽ khá cao, bởi vậy chúng ta vẫn ở ba mươi bức cùng sáu mươi bức Anime bên trong đung đưa. . ."
+"Làm sáu mươi bức." Murphy nói, "Loại này vấn đề đều dựa theo hiệu quả tốt nhất đi xử lý, các ngươi không cần lo lắng quá mức máy vi tính phần cứng vấn đề. Chúng ta khai phá một loại chuyên môn hình vẽ xử lý Chip, dùng cho xử lý hình vẽ hình vẽ tin tức, bởi vậy, chỉ để ý dùng ngươi cho là sẽ nhường người thư thích nhất thiết kế."
+"Còn cóvấn đề nào khác không?"
+"Không, không có." Albert tựa hồ đối với Murphy không chút do dự thái độ kinh đến. 
+"Tốt, vị kế tiếp, công năng cơ cấu tổ, An Kiệt rừng tiên sinh?"
+"Lão bản, ngài tốt. Chúng ta công tác chủ yếu là vì là mặt bàn hệ thống thiết kế càng nhiều dễ dùng công năng, tỷ như cuốn sổ, vẽ công cụ các loại. . . Hiện nay, chúng ta gặp phải vấn đề là, những công cụ này quá nhiều, quá nhỏ, nếu như đều đặt ở trên mặt bàn, sẽ có vẻ phi thường ngổn ngang, nhưng nếu như phóng tới thiết lập, công năng các loại cấp hai giới bên trong, thì lại rất dễ dàng bị lơ là. . ."
+Murphy suy nghĩ một chút, rõ ràng, giờ khắc này windows hệ thống còn không phải tương lai dáng dấp, bởi vậy bọn họ đại khái còn đều không thấy qua cái kia ở win95 lên mới xuất hiện cách tân hóa thiết kế.
+"Làm vừa mới bắt đầu thực đơn."
+Murphy nói.
+"Nó là trên mặt bàn bắt mắt nhất thường dùng nhất nút bấm, đặt ở màn hình trái phía dưới vị trí, đem hết thảy cơ sở công năng, như tắt máy, chờ thời các loại đặt ở bắn ra đến cấp một giới bên trong, sau đó đem ngươi nói những kia tiểu công năng, đều đặt ở cấp hai giới bên trong, máy vi tính bên trong hết thảy công năng, đều nên có thể ở bắt đầu thực đơn bên trong tìm tới."
+"Biểu tượng dùng Umbrella logo hình thức là có thể, nó sẽ là người sử dụng nhất có ký ức điểm một cái nút bấm."
+"Cái kế tiếp. Mạng lưới thỏa thuận tổ, Asheim Mcpherson."
+"Lão bản, chúng ta gặp phải là cái vấn đề kỹ thuật." Asheim lần này thậm chí ngay cả giới thiệu chính mình công tác đều không giới thiệu, hắn đã nhìn ra rồi, vị lão bản này chính là đến đánh nhịp định phương hướng, hắn là đến giải quyết vấn đề, mà không phải nghe mọi người nói khoác chính mình công trạng, đã như vậy, hắn cũng là trực tiếp tiến vào đề tài chính.
+"Nói đơn giản chính là, chúng ta dự định sử dụng TCP/IP thỏa thuận cùng trên internet cái khác máy chủ thông tin, nhưng ở có lâm thời máy chủ xin IP cũng tuyến dưới tình huống, bởi nó sẽ chiếm dùng cái này IP địa chỉ, có thể sẽ dẫn đến mạng lưới bên trong mới tăng người sử dụng không có địa chỉ có thể dùng. . ."
+Murphy nhíu nhíu mày, lập tức rõ ràng, "IP phân phối thỏa thuận là BOOTP?"
+"Đúng thế."
+Vào lúc này DHCP(động thái máy chủ bố trí thỏa thuận) còn chưa có xuất hiện, thông qua BOOTP thỏa thuận vì là trong lưới máy chủ phân phối địa chỉ đều là mãi mãi địa chỉ, bởi vậy mới sẽ xuất hiện lâm thời người sử dụng tuyến dưới sau như cũ chiếm dụng IP tình huống.
+"Đem IP phân phối quy tắc đổi thành thuê là có thể, bất kỳ tự động phân phối địa chỉ đều là lâm thời địa chỉ, mà thu được địa chỉ thời điểm từ còn lại địa chỉ trong ao động thái hoãn lại."
+"BOOTP thỏa thuận không thích hợp rộng rãi Area Network lạc, một lần nữa lấy ta mạch suy nghĩ đổi mới một hồi.' 
+"Tốt, cái kế tiếp. . ."
+. . .
+Hội nghị ròng rã kéo dài một ngày, tan họp sau khi, hầu như trên mặt tất cả mọi người đều có một loại mê man cùng không thể tin tưởng vẻ mặt.
+"Lão bản của chúng ta, đến cùng là cái gì lai lịch?"
+Hiểu người sử dụng, hiểu quản lý, hiểu thiết kế liền không nói, hắn lại vẫn hiểu kỹ thuật, từ hệ thống cơ cấu đến siêu văn bản thỏa thuận, hầu như liền không hắn không hiểu đồ vật, hơn nữa không chỉ hiểu, thậm chí còn phi thường sở trường về.
+Những kia quấy nhiễu bọn họ hồi lâu vấn đề khó, thường thường lão bản chỉ cần ngắn ngủi suy nghĩ là có thể nắm lấy hạt nhân chỗ khó, sau đó đưa ra một cái tính khả thi giải quyết mạch suy nghĩ, thậm chí khả năng trực tiếp lấy ra phương án giải quyết.
+Đây là cái gì thần tiên cự lão!
+"Lão bản, ta trước nói cái hệ thống này là vì là tương lai thiết bị làm thiết kế, là ta quá mức vô tri. Nguyên lai ngài kỳ thực đối với phần lớn vấn đề khó sớm đã có phương án giải quyết."
+Bob Henderson nửa là xấu hổ nửa là sùng bái nhìn Murphy, "Nếu như do ngài tự mình chủ trì khai phá, có lẽ, hiện tại hệ thống đã hoàn thành."
+Dựa vào siêu mạnh đại não, lúc này Murphy không cần "Toàn diện hồi ức" cũng có thể sắp xếp trí nhớ của chính mình, những kia đến từ tương lai tiên tiến lý niệm thêm vào hắn gần nhất bù lại các loại kiến thức căn bản, ở siêu mạnh trí tuệ thúc đẩy dưới, liền đối với vào giờ phút này những này cao cấp kỹ sư nhóm đối mặt vấn đề hình thành hàng duy đả kích.
+"Ta xác thực thiện dài một ít chuyện, tương lai khả năng am hiểu sẽ càng nhiều, " Murphy cười, "Nhưng, ta cũng không thể tự mình đi làm xong hết thảy công tác."
+Murphy nói, vỗ vỗ bả vai của Bob, đối phương nguyên bản theo chính mình gần như cao, hiện tại hắn cao lớn lên hai centimet, cảm giác động tác này bắt tay vào làm cũng khá là tự nhiên.
+"Không có các ngươi tiền kỳ thăm dò, ta cũng không có cách nào bỗng dưng suy đoán khả năng gặp phải vấn đề cũng giải quyết chúng nó. Không muốn tự ti, cố lên làm đi, cuối năm trước, ta hy vọng có thể nhìn thấy thành phẩm."
+. . .
+Tháng mười một, Pickett thứ hai bộ phim hoạt hình ( thần đèn kỳ duyên ) chiếu phim, Disney một vị người chế tác xem trong tay chuẩn bị muốn tìm cao tầng phê duyệt ( Aladin ) hạng mục nguyên án như bị sét đánh, trong lúc nhất thời bắt đầu hoài nghi thế giới tính chân thực.
+Rõ ràng là ta đến trước!
+Cùng tháng, Murphy cầm dày đặc một xấp kịch bản gốc nguyên án ném cho Pickett cao tầng, "Nơi này có mười bộ kịch bản, ta đã an bài xong chế tác trình tự, tương lai trong ba năm những hạng mục này chính là các ngươi công việc chủ yếu, cụ thể chế tác quá trình ta sẽ không tham dự quá nhiều, nhưng ta hi vọng mọi người không muốn lãng phí những này ưu tú cố sự."
+Ảnh sử phòng bán vé năm mươi vị trí đầu bên trong bây giờ có thể làm được đi ra đồ vật, hiện tại đều giao cho các ngươi, này nếu như còn làm không được. . .
+Ân. . . Nếu như uy đến trong miệng cơm đều sẽ không ăn, vậy còn muốn các ngươi tác dụng gì, không hết thảy đá giữ lại qua năm sao?
+. . .
+Tháng mười hai đầu, rửa ảnh dược thủy lẫn lộn keo quang khắc kỹ thuật nghiên cứu phát minh thành công, không chỉ giải quyết Chip lượng sản cái cuối cùng bình cảnh, còn đem chế trình công nghệ đẩy mạnh đến 0. 2 micron.
+Mà IC thiết kế bộ ngành cũng được sự giúp đỡ của Murphy gia tốc hoàn thành nhiều loại Chip thiết kế, trung tuần Chip lưu mảnh sau khi thành công, Umbrella dưới trướng mấy nhà xưởng Chip cấp tốc dành ra đương kỳ, bắt đầu toàn lực sinh sản tự nghiên cứu Chip.
+Cùng lúc đó, mặt bàn hệ thống cũng khai phá xong xuôi, chính thức tiến vào đánh bóng ưu hóa giai đoạn.
+Trước lễ giáng sinh, một đài dạng máy bị bắt được Murphy cùng Patrick trước mặt.
+Trắng bạc ách quang kim loại thân máy bay, màu đen máy tính bảng bàn phím, phối hợp 21 tấc LCD, phảng phất cùng giờ khắc này dẫn dắt toàn cầu điện tử ngành nghề thiết kế thuỷ triều (trào lưu) quả táo hình thức nhất mạch kế thừa, nhưng lại nhiều thay đổi mười năm như thế, nó cho người cảm giác đã bình dị gần gũi ấm áp thoải mái, lại khoa học kỹ thuật cảm giác mười phần, phảng phất đến từ tương lai.
+Patrick ấn xuống hình tròn nút mở máy (power button), sau đó màu xanh lam LED bầu không khí đèn lập tức thắp sáng, 300M SSD trạng thái rắn phần cứng bảo đảm máy móc ở hai giây bên trong tiến vào thao tác giao diện.
+Nhìn cái kia chỉ có ba ngón tay dày thuần hòa màn hình tinh thể lỏng lên biểu hiện ngắn gọn nhưng phảng phất lại bao quát hết thảy công năng nguyên tố mặt biên, Patrick hưng phấn cả người run rẩy.
+Hắn mở ra mấy cái trình tự, thao tác một kiểm lúc, một hồi lâu sau, hắn kích động một phát bắt được Murphy, "Nói cho ta này không phải đang nằm mơ! Đây thật sự là chúng ta làm được sao? Như vậy máy móc. . . Như vậy máy vi tính vượt qua ta đối với máy vi tính cá nhân hết thảy tưởng tượng! !"
+"Chuyện này quả thật. . . Chuyện này quả thật là khoa huyễn tác phẩm bên trong đồ vật, là ma pháp! Ta dĩ nhiên ở trên thực tế nhìn thấy!"
+"Khó mà tin nổi! Khó có thể tưởng tượng! Ta đã có thể nhìn thấy cái thế giới này sẽ vì nó sôi trào!"
+Hắn như lần thứ nhất nhìn thấy Dittany tinh dầu thời điểm như thế hưng phấn, hắn lại lần nữa phát hiện cái kia có thể thay đổi thế giới vĩ đại sản phẩm.
+"Thích không?" Murphy cười hỏi, "Thích, làm cái hội tuyên bố đi, ngươi tự mình đi đem nó mang cho thế giới."
+Patrick sững sờ, tiếp theo trong lồng ngực tuôn ra một cỗ cảm động, "Tiểu tử ngươi. . ."
+Murphy biết hắn thần tượng là Kiều bang chủ, đây là đang giúp hắn giải mộng.
+"Đây chính là sẽ bị lịch sử ghi khắc thời khắc, ngươi xác định không chính mình đi làm?"
+"Chuyện ta muốn làm đã hoàn thành."
+"Sáng tạo ra thay đổi thế giới sản phẩm là của ta nhiệm vụ, nhưng đem nó mang cho toàn thế giới người sử dụng, nhưng là sứ mạng của ngươi."
+"Đèn pha dưới vị trí cũng không thích hợp ta, đây là thuộc về ngươi vinh quang, bằng hữu của ta."
+(tấu chương xong)

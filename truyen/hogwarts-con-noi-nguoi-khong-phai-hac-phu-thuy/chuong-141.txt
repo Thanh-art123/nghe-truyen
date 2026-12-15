@@ -1,0 +1,60 @@
+Chương 141: Hành hung bạn thương
+
+"Vì khai phá nền tảng hệ thống, chúng ta giải quyết gần hơn một ngàn hạng kỹ thuật vấn đề khó, xin 1,500 cái kỹ thuật độc quyền, nền tảng hệ thống nguyên số hiệu đạt đến kinh người một ngàn vạn hành, to nhỏ cho dù trải qua mấy lần ưu hóa, cũng có 200M chi lớn."
+"Cái này số liệu lượng, vượt xa hiện nay máy vi tính cá nhân lĩnh vực lớn nhất phần cứng chứa đựng lượng, mặc dù là ở server lĩnh vực, cũng hầu như không thể chuyên chở dưới nó một mình phần cứng."
+"Nó sở dĩ như thế to lớn lý do, ta vừa đã giải thích qua, là vì thỏa mãn chúng ta đối với tốt nhất mặt bàn hệ thống yêu cầu."
+"Nhưng chúng ta sở dĩ dám đem hệ thống làm thành lớn như vậy lý do, cũng chỉ có một cái; Là, chúng ta đã nắm giữ có thể trôi chảy đem vận hành lên phần cứng."
+"Chúng ta Anime giải toán tài nguyên phân chia như thế nào? Đáp án là, toàn bộ phân phối cho card màn hình."
+"Chúng ta ý thức được hình vẽ giải toán logic cùng thông dụng máy xử lý cũng không giống nhau, dùng CPU đến chấp hành hình vẽ giải toán, kỳ thực là một loại lãng phí."
+"Liền chúng ta khai phá độc lập hình vẽ xử lý đơn nguyên —— card màn hình, đem máy tính hết thảy biểu hiện liên quan giải toán đều giao cho card màn hình, tránh khỏi giải toán tài nguyên lãng phí."
+"Lam Long card màn hình, nắm giữ 200 triệu (trăm tỉ) Hz chủ tần, 30M độc lập bộ nhớ. Trừ có thể trợ giúp ngươi máy vi tính hoàn thành một ít nho nhỏ Anime đặc hiệu ở ngoài, còn có thể nhường ngươi trôi chảy chơi đùa một ít càng thêm cần hình vẽ xử lý trò chơi."
+"Vì biểu diễn một lượt Lam Long card màn hình tính năng, chúng ta làm một trò chơi demo."
+Nói, Patrick mở ra trên mặt bàn một cái biểu tượng.
+Đó là một cái đơn giản M16 súng trường cắt hình, rất nhanh một cái thực đơn rào cản xuất hiện ở trên màn ảnh, Patrick tùy ý lựa chọn trong đó mấy hạng, click bắt đầu.
+Hình ảnh chuyển đổi, liền thấy một cái toàn 3D kiến trúc xuất hiện ở hình ảnh bên trong, mà Patrick đóng vai nhưng là một tên đặc công, cùng mình đội hữu hướng vào một căn kiến trúc, cùng đông đảo giặc cướp tiến hành bắn nhau.
+Là, đây là CS bản cắt xén, chỉ có một tờ bản đồ, cùng với rất ít hai, ba đem có thể lựa chọn vũ khí, cũng không có liên máy đối chiến công năng, chỉ có thể cùng máy vi tính đóng vai kẻ địch chiến đấu.
+Cái kia góc cạnh rõ ràng nhân vật xây dựng mô hình, hồ đến không được thiếp đồ, cứng ngắc cứng nhắc động tác, ở Murphy xuyên qua trước thời đại, không ai sẽ nhìn nhiều.
+Nhưng lúc này vẫn là năm 1990, trò chơi điện tử ngành nghề vẫn bị phố máy chiếm lĩnh niên đại, hầu như hết thảy chơi vui máy vi tính mang trò chơi, đều là phố máy trò chơi cấy ghép bản, hơn nữa phần lớn đều là 2D ngang bản trò chơi.
+Một cái có thể toàn phương hướng về toàn thị góc (sừng) di động 3D máy vi tính trò chơi, đừng nói mọi người chưa từng thấy, chính là nghĩ đều không dám nghĩ tới.
+Là trò chơi người khai phá nhóm không muốn làm một khoản hình ảnh càng thêm tả thực, càng có nhập vai cảm giác trò chơi sao?
+Đương nhiên không phải, chỉ có điều dựa vào này thời điểm phần cứng trình độ, vẻn vẹn là vận hành một ít đẹp đẽ 2D thiếp đồ Anime, đều sắp muốn đem tính năng ép khô.
+3D, bắn nhau? Đó là trong mộng đồ vật.
+Nhưng hiện tại, liền có người đem trong mộng đồ vật làm được.
+Patrick vì biểu thị hiệu quả, tựa hồ luyện tập qua trò chơi này, chỉ chốc lát sau liền đánh gục hai tên phần tử khủng bố, sau đó bị một trái lựu đạn nổ chết.
+Nhưng hình ảnh vẫn cứ đang tiếp tục, máy vi tính đóng vai đội hữu cùng kẻ địch còn đang giao chiến.
+"Thương pháp của ta không phải rất chuẩn, " Patrick tự giễu cười, "Thông thường ta sẽ ở tiến vào nhà kho trước liền bị đánh chết."
+Nhưng hiện tại, nhưng không có người quan tâm Patrick trò chơi kỹ thuật, một tên đến từ Nintendo Nhật kiều thanh niên đứng lên, "Xin hỏi, này khoản card màn hình, vận dụng là cái gì Chip? Các ngươi dự định bán ra loại này Chip sao?"
+"Card màn hình hiện sử dụng là Lam Long GPU, GPU ý tứ chính là hình vẽ máy xử lý, 200 triệu (trăm tỉ) Hz chủ tần, chọn dùng 0. 3 micron công nghệ, nắm giữ 300 vạn cái bóng bán dẫn, tính lực tính năng vượt qua hiện hữu hết thảy thương dùng Chip, mà chúng ta đối với hắn tiến hành chuyên môn thiết kế, khiến cho càng thích ở hình vẽ hình vẽ xử lý."
+"Này khoản Chip chúng ta đương nhiên chuẩn bị bán ra, nhưng bởi sản năng nhân tố, hiện nay chỉ có thể ưu tiên cung cho chính chúng ta sản phẩm. Có điều, chúng ta khoảng chừng sẽ qua sang năm hướng về thị trường đẩy ra này khoản Chip."
+Sang năm. . .
+Nói cách khác cái này có tuyệt đối kỹ thuật lực thống trị Chip sẽ bị máy vi tính mang sản phẩm —— hoặc là nói sẽ bị Blue Queen máy vi tính chiếm lấy ròng rã một năm.
+Chí ít tương lai trong vòng một năm, Blue Queen máy vi tính đều chính là xuất sắc nhất, cao cấp nhất trò chơi nền tảng.
+Tên kia Nhật kiều thanh niên lập tức cầm điện thoại lên, hắn nhất định phải lập tức hướng về tổng bộ báo cáo chuyện này.
+Lại một tên thanh niên đứng lên, hỏi cũng không phải Lam Long card màn hình, mà là chứa đựng phần cứng, "Ngài vừa nhắc tới cái này nền tảng hệ thống có cao đến (Gundam) 200M dung lượng, nhưng ngài trước nói, nó là chuyên chở ở SSD trạng thái rắn phần cứng lên, này đúng hay không nói công ty Umbrella đã khai phát ra 200M trở lên trạng thái rắn phần cứng?"
+"Xin hỏi các ngươi dùng bao nhiêu chứa đựng hạt tròn? Nó giá bán khoảng chừng là bao nhiêu?"
+Patrick nhìn một chút vị trí của đối phương, nha, IBM.
+"Trên thực tế, " Patrick nói, "Chúng ta trạng thái rắn phần cứng dung lượng đã làm đến 500M. Cho tới nó chứa đựng hạt tròn, là 25 cái. Giá bán một vạn bảng Anh."
+Nói cách khác, mỗi cái chứa đựng Chip dung lượng cao đến 20M.
+Bình quân mỗi M chứa đựng dung lượng, giá trị 20 bảng Anh.
+Này nghe tới là cái cực kỳ đắt giá giá cả, nhưng muốn biết năm ngoái IBM đẩy ra toàn cầu đệ nhất khoản trạng thái rắn phần cứng, chỉ có 1M dung lượng, mà giá bán cao đến 3500 đôla Mỹ! Mà tính năng thậm chí còn không bằng phổ thông phần cứng.
+Nhưng công ty Umbrella trạng thái rắn phần cứng hưởng ứng tốc độ đã vượt xa phổ thông cơ giới phần cứng, vượt qua IBM không biết bao nhiêu lần.
+Gần gấp trăm lần chênh lệch giá cả, tính năng nhưng còn muốn càng ưu.
+Có thể suy ra, tương lai chớp tồn thị trường chắc chắn bị công ty Umbrella chúa tể.
+Cho tới đĩa mềm loại hình, quên chúng nó đi, có như vậy tiện nghi chớp tồn, ai còn dùng cái kia vô bổ đồ chơi?
+IBM chứa đựng Chip con đường, bị triệt để phá hỏng. 
+Tiếp đó, Patrick lại giới thiệu máy vi tính bên trong cao tới 100G, đọc viết tốc độ 3200 chuyển cơ giới phần cứng, cùng với 50M lượng lớn bộ nhớ —— Manna.
+So với lúc này phổ biến 1G tả hữu phần cứng dung lượng, 1M tả hữu bộ nhớ dung lượng, này lại là hai cái đủ để đem bạn thương diệt thành cặn bả cặn bom nặng cân.
+Đón lấy là LCD.
+Lúc này máy vi tính, TV biểu hiện thiết bị, phổ biến còn đều là CRT điện tử hiện ra như quản màn hình, chúng nó to lớn cồng kềnh, mà bởi điện tử hiện ra như quản lệch khỏi phạm vi hạn chế, phổ biến lựa chọn 4; 3 biểu hiện tỉ lệ.
+Mặc dù là quả táo máy vi tính ở trên các đồng hồ đo làm ra một ít vẻ ngoài thiết kế, khiến cho xem ra càng thêm hiện đại, có đặc biệt thiết kế vẻ đẹp, nhưng ở có thể làm ra 16; 9 rộng tranh vẽ, siêu mỏng nhẹ nhàng trước mặt của LCD, nhưng đều chỉ có thể hiện ra đến cổ xưa lạc đơn vị.
+Đặc biệt là đem tinh thể lỏng biểu hiện bảng ưu thế lấy siêu màn ảnh lớn tường loại rung động này phương thức bày ra sau khi, Patrick một câu "Tinh thể lỏng, tức là biểu hiện thị trường tương lai." Liền triệt để ở trong lòng mọi người phát mầm.
+Cuối cùng, nhưng là Chip. 
+Này một phần trái lại là đơn giản nhất.
+Không cần biểu diễn cái gì thiết kế tính, nhân văn quan tâm, Patrick chỉ là đem ngân long số một trị số đánh vào trên màn ảnh.
+0. 2 micron công nghệ chế trình, một ngàn vạn cái bóng bán dẫn, 1G hách chủ tần.
+Đây là tương đương với tương lai 2000 năm tả hữu sản phẩm, muốn biết, lúc này tiên tiến nhất 486 máy xử lý, cũng chỉ có 120 vạn cái bóng bán dẫn, chủ tần mới vừa vượt qua 100 triệu (trăm tỉ) hách, đối mặt một cái tính năng đầy đủ là chính mình gấp mười lần quái vật, liền dường như thử ngăn cản giọt nước quá không quân, bị trong nháy mắt bạo giết thành cặn bả, chính là kết cục duy nhất.
+Giờ khắc này, hết thảy cùng sẽ mỗi cái điện tử ngành nghề bá chủ, IBM, Intel, Microsoft. . . Toàn đều hiểu Patrick mới bắt đầu câu nói kia.
+Hi vọng sẽ sau, các ngươi không muốn quá hận ta. . .
+Cảm tạ ngày rằm đôn nhi khen thưởng ~ cám ơn đã ủng hộ ~
+Dưới chương bắt đầu, nội dung vở kịch muốn bão táp đột tiến rồi ~ các vị xem quan, ngồi vững vàng đỡ lấy ~
+(tấu chương xong)

@@ -1,0 +1,139 @@
+Chương 183: Kiến Trúc Sư Của Cơn Bão (tái bản ngày 18/11/2025)
+
+Chương 183; Kiến Trúc Sư Của Cơn Bão (tái bản ngày 18/11/2025)
+
+Sáng thứ Hai đầu tiên sau sự kiện “Thảm họa Quidditch” lâu đài Hogwarts thức giấc không phải trong ánh bình minh rạng rỡ của mùa đông, mà trong một màu xám chì nặng nề, như thể chính những viên đá cổ kính cũng đang nín thở trước áp lực vô hình đang đè nặng lên chúng. Tuyết đã ngừng rơi, nhưng cái lạnh thì cắt da cắt thịt hơn bao giờ hết, len lỏi qua những khe cửa sổ đóng kín, trườn vào từng ngóc ngách của Đại Sảnh Đường.
+
+Nhưng cái lạnh của thời tiết chẳng thấm vào đâu so với sự băng giá toát ra từ Bàn Giáo Viên.
+
+Dolores Umbridge ngồi đó, ngay giữa trung tâm, vị trí mà lẽ ra thuộc về Hiệu trưởng Dumbledore. Bà ta mặc một bộ váy len màu hồng phấn chói mắt, đối lập hoàn toàn với không khí tang tóc của cả trường. Trên ngực áo, tấm huy hiệu Thanh tra Cấp cao – Đặc Quyền Tối Thượng sáng loáng, to gấp đôi cái cũ, phản chiếu ánh nến một cách đầy đe dọa.
+
+Dưới sự chỉ đạo của bà ta, Filch đang đứng trên một cái thang cao, đóng đinh một tấm bảng cáo thị mới lên bức tường đá vốn đã chi chít những luật lệ. Tiếng búa gõ cốp, cốp, cốp vang vọng đều đều trong sự im lặng chết chóc của bữa sáng, như tiếng đóng đinh vào quan tài của sự tự do.
+
+SẮC LỆNH GIÁO DỤC SỐ 26; “Mọi thư từ, bưu phẩm gửi đến và đi khỏi Hogwarts đều phải qua sự kiểm duyệt của Thanh tra Cấp cao. Bất kỳ học sinh nào bị phát hiện tàng trữ văn hóa phẩm đồi trụy, tài liệu kích động, hoặc thư từ phàn nàn về quy định của Bộ sẽ bị đuổi học ngay lập tức.”
+
+Một làn sóng xì xào phẫn nộ bùng lên từ bốn dãy bàn, nhưng nhanh chóng bị dập tắt khi Umbridge khẽ gõ chiếc thìa bạc vào ly nước. Âm thanh trong trẻo nhưng sắc lẹm, đủ để khiến tất cả im bặt.
+
+“Để đảm bảo an ninh và sự thật,” Umbridge nói, giọng ngọt ngào giả tạo được khuếch đại vang khắp sảnh, “Bộ Pháp Thuật đã quyết định rằng những lời dối trá đang đầu độc tâm trí các trò cần phải được ngăn chặn từ gốc rễ. Ta biết, có rất nhiều phụ huynh đã viết thư… phàn nàn. Thật đáng tiếc khi họ bị lừa gạt bởi những kẻ gây rối.”
+
+Bà ta phất tay. Filch, với nụ cười móm mém độc địa, khệ nệ bê vào hai bao tải lớn chứa đầy thư từ buổi sáng. Trước con mắt kinh hoàng của hàng trăm học sinh, Umbridge rút đũa phép.
+
+“Incendio.”
+
+Ngọn lửa bùng lên. Hàng trăm lá thư – những lời hỏi thăm từ gia đình, những gói quà bánh, những tờ Nhật báo Tiên tri – quằn quại trong ngọn lửa ma thuật rồi hóa thành tro bụi. Mùi giấy cháy khét lẹt xộc vào mũi mọi người, gây ra cảm giác buồn nôn.
+
+“Không!” Một cô bé năm nhất nhà Hufflepuff bật khóc nức nở. “Mẹ em gửi thuốc cảm cho em! Bà ấy hứa gửi sáng nay!”
+
+“Trừ Hufflepuff mười điểm vì làm gián đoạn bữa sáng,” Umbridge nói ráo hoảnh, không thèm nhìn cô bé lấy một lần. “Và cấm túc một tuần vì thái độ vô lễ.”
+
+Tại bàn giáo viên, Giáo sư McGonagall siết chặt chiếc nĩa trong tay đến mức nó cong lại. Giáo sư Flitwick, người vốn nhỏ bé, dường như càng thu mình lại trên ghế, đôi mắt chứa đựng sự bất lực đau đớn. Ngay cả Snape, người thường ngày lạnh lùng, cũng nhìn đống tro tàn với ánh mắt đen thẳm khó đoán, khuôn mặt co giật nhẹ.
+
+Sự bất mãn không chỉ dừng lại ở học sinh. Tin tức về việc Harry Potter và anh em nhà Weasley bị cấm thi đấu vĩnh viễn, cộng với việc Umbridge kiểm soát thư từ, đã châm ngòi cho một cơn giận dữ ngầm trong giới phụ huynh và các giáo sư. Nhưng với tấm khiên “Đặc Quyền Tối Thượng” từ Bộ trưởng Fudge, Umbridge giống như một con quái vật không thể chạm tới. Bà ta dùng quyền lực để đàn áp mọi tiếng nói, biến Hogwarts thành một nhà tù được bọc trong nhung lụa màu hồng.
+
+Ở cuối dãy bàn Gryffindor, Tristan Prewett quan sát cảnh tượng đốt thư với vẻ mặt vô cảm thường thấy. Cậu không ăn. Trước mặt cậu chỉ là một tách trà đen đã nguội lạnh.
+
+Mercury, con Niffler lông bạc, đang trốn trong túi áo chùng rộng thùng thình của cậu, run rẩy vì giận dữ chứ không phải vì sợ.
+
+“Bà ta đốt giấy!” Mercury rít lên trong đầu Tristan, giọng nói đầy sự phẫn nộ của một sinh vật yêu thích những thứ lấp lánh và giá trị. “Trong đống đó có thể có Galleon! Có thể có đồ trang sức! Bà ta là kẻ thù của kho báu! Papa, để con ra cắn nát cái huy hiệu bóng loáng kia đi!”
+
+“Im lặng, Mercury,” Tristan thì thầm, không mấp máy môi, giọng nói vang lên trực tiếp trong tâm trí con thú. “Đừng để sự tham lam làm mờ mắt. Nhìn đi.”
+
+Cậu khẽ liếc mắt về phía dãy bàn Ravenclaw và Hufflepuff. Những khuôn mặt từng sợ hãi giờ đây đang chuyển sang màu đỏ của sự căm hờn. Những bàn tay nắm chặt dưới gầm bàn. Những ánh mắt trao nhau đầy ẩn ý.
+
+“Bà ta đang tự cô lập mình,” Tristan phân tích lạnh lùng. “Bà ta nghĩ quyền lực là con đập ngăn nước. Nhưng bà ta quên rằng nếu nước dâng quá cao, con đập sẽ vỡ. Và khi nó vỡ, nó sẽ cuốn trôi tất cả.”
+
+Cậu đứng dậy, chỉnh lại áo chùng. Không khí trong Đại Sảnh Đường quá ô nhiễm bởi sự ngu dốt và tàn độc. Cậu cần không gian để làm việc.
+
+“Đi thôi,” cậu nói nhỏ với Cedric Diggory, người đang đi ngang qua bàn Gryffindor với vẻ mặt trầm trọng. “Đến lúc chúng ta không thể chỉ đứng nhìn nữa rồi.”
+
+Phòng ngủ riêng của Tristan trên tháp Gryffindor giờ đây giống như một trung tâm chỉ huy chiến dịch hơn là nơi nghỉ ngơi.
+
+Rèm cửa được kéo kín, chỉ để lại ánh sáng tù mù từ những ngọn nến sáp ong tỏa mùi hương thảo mộc an thần. Trên bàn làm việc bằng gỗ sồi đen, hàng chục tờ giấy da, bản đồ Hogwarts, và các mẩu tin cắt từ báo nằm la liệt. Ở giữa bàn, con lắc pha lê đen tuyền của Grindelwald đang treo lơ lửng trên một giá đỡ bạc, xoay tròn chậm rãi, vẽ nên những vòng tròn vô hình của định mệnh.
+
+Tristan ngồi trên ghế tựa, đôi chân vắt chéo, tay mân mê một chiếc bút lông ngỗng màu đen tuyền. Cedric Diggory đứng dựa vào lò sưởi, khuôn mặt điển trai thường ngày giờ đây hằn lên những nét lo âu và quyết tâm.
+
+“Tình hình tồi tệ hơn chúng ta nghĩ,” Cedric lên tiếng, phá vỡ sự im lặng. “Các thành viên Đội Quân Dumbledore đang hoảng loạn. Việc Harry bị cấm túc và tịch thu chổi đã giáng một đòn mạnh vào tinh thần họ. Nhiều người muốn bỏ cuộc. Họ sợ bị đuổi học.”
+
+“Sợ hãi là phản ứng tự nhiên,” Tristan đáp, giọng bình thản. “Nhưng sợ hãi cũng là nhiên liệu tốt nhất cho sự nổi loạn, nếu biết cách châm ngòi.”
+
+“Nhưng làm sao?” Cedric hỏi. “Umbridge kiểm soát tất cả. Bà ta có Filch, có Đội Điều Tra của Malfoy, và giờ là quyền kiểm duyệt thư từ. Chúng ta không thể liên lạc với bên ngoài, cũng không thể tụ tập công khai.”
+
+Mercury nhảy phốc lên bàn, hất văng một lọ mực rỗng. “Chúng ta có thể đào hầm! Hoặc con có thể lẻn vào phòng bà ta và trộm hết đũa phép! Một Kẻ Lừa Đảo vĩ đại như con không sợ mụ cóc già đó!”
+
+Tristan mỉm cười nhạt, vuốt ve bộ lông mượt mà của con thú. “Cách của con rất thú vị, Mercury, nhưng nó chỉ giải quyết được phần ngọn. Chúng ta cần một đòn tấn công vào tận gốc rễ quyền lực của bà ta; Tính Chính Danh.”
+
+Cậu đứng dậy, bước đến bên cửa sổ, nhìn ra sân trường vắng lặng.
+
+“Umbridge cai trị bằng nỗi sợ và sự thiếu thông tin. Bà ta bịt mắt mọi người, khiến họ nghĩ rằng bà ta là đại diện duy nhất của pháp luật. Để đánh bại bà ta, chúng ta không cần dùng bùa chú. Chúng ta cần dùng Sự Thật. Và một chút… kịch tính.”
+
+Tristan quay lại, ánh mắt nâu sau cặp kính lóe lên một tia sáng lạnh lẽo, sắc bén như lưỡi dao của một nhà phẫu thuật đang chuẩn bị cắt bỏ khối u.
+
+“Anh còn nhớ tờ báo mà tôi, Regulus và Lupin đang vận hành không? Tiếng Vang Hẻm Phố?”
+
+Cedric gật đầu. “Tất nhiên. Nhưng làm sao đưa nó vào trường khi bà ta kiểm duyệt bưu phẩm?”
+
+“Chúng ta không gửi nó qua đường bưu điện,” Tristan nói, khóe môi nhếch lên. “Chúng ta sẽ in nó ngay tại đây. Hoặc chính xác hơn, chúng ta sẽ biến nó thành một thứ virus lan truyền mà bà ta không thể dập tắt.”
+
+Cậu ngồi xuống bàn, nhúng ngòi bút vào lọ mực đỏ thẫm – màu của máu, màu của cảnh báo.
+
+“Tôi sẽ viết một bài xã luận. Không phải dưới tư cách Tristan Prewett. Mà dưới một cái tên mới. Một cái tên sẽ trở thành cơn ác mộng của Umbridge.”
+
+Tristan đặt bút xuống giấy da. Nét chữ của cậu thay đổi, trở nên sắc sảo, góc cạnh, đầy tính công kích nhưng vẫn giữ được sự sang trọng cổ điển.
+
+BÚT DANH; CLARK MORIARTY
+
+“Clark,” Tristan lẩm bẩm, “người đàn ông thép với sức mạnh công lý. Và Moriarty,” cậu cười khẩy, “kẻ chủ mưu tội phạm vĩ đại nhất, người luôn đi trước pháp luật một bước. Một sự kết hợp hoàn hảo giữa ánh sáng và bóng tối.”
+
+Cậu bắt đầu viết. Không gian xung quanh cậu dường như biến đổi. Linh tính của một Người Chiến Thắng (Winner) cuộn trào, thấm vào từng con chữ. Đây không chỉ là văn bản; đây là một lời nguyền tâm lý, một sự thao túng xác suất trên trang giấy. Cậu viết không phải để kể lể, mà để khơi dậy những cảm xúc sâu kín nhất; sự bất công, lòng tự trọng bị tổn thương, và khát vọng trả thù.
+
+Tiêu đề bài báo hiện lên, đỏ rực như lửa
+
+“HOÀNG HẬU HỒNG VÀ CÁI CHẾT CỦA HOGWARTS; KHI GIÁO DỤC TRỞ THÀNH SỰ CAI TRỊ CỦA BẠO CHÚA”
+
+“Hỡi những cư dân của lâu đài cổ kính, hãy nhìn xung quanh các bạn. Những bức tường đá đang khóc than, và những bức chân dung đang cúi đầu xấu hổ. Tại sao? Vì một đám mây hồng độc hại đã bao phủ lấy ngôi nhà của chúng ta.
+
+Dolores Umbridge không phải là một giáo sư. Bà ta là một cai ngục khoác áo len. Bà ta nói về 'trật tự' nhưng trật tự của bà ta là sự im lặng của nghĩa địa. Bà ta nói về 'tiến bộ' nhưng tiến bộ của bà ta là sự thụt lùi về thời kỳ đen tối nhất của tư duy.
+
+Bà ta cấm chúng ta bay, nhưng bà ta không thể cấm chúng ta mơ ước. Bà ta đốt thư của chúng ta, nhưng bà ta không thể đốt cháy sự thật. Bà ta nghĩ rằng với tấm huy hiệu bạc to tướng trên ngực, bà ta là luật pháp. Nhưng hãy nhớ rằng, một con cóc ngồi đáy giếng nhìn lên bầu trời và nghĩ mình là mặt trời, thì vẫn chỉ là một con cóc.
+
+Bà ta đã gieo gió, bằng sự bất công, bằng sự đàn áp, bằng việc chà đạp lên danh dự của những nhà vô địch. Và giờ đây, bà ta sẽ gặt bão. Không phải là cơn bão của tự nhiên, mà là cơn bão của lòng người. Một cơn bão do chúng ta điều khiển, âm thầm, bền bỉ và không thể ngăn cản.
+
+Hãy giữ vững cây đũa phép của các bạn. Không phải để tấn công, mà để thắp sáng. Bóng tối chỉ đáng sợ khi chúng ta nhắm mắt lại.
+
+– Clark Moriarty –”
+
+Tristan đặt bút xuống. Tờ giấy da dường như rung lên nhẹ nhàng, tỏa ra một luồng khí thế áp đảo.
+
+Cedric cầm tờ giấy lên đọc, đôi mắt xám mở to kinh ngạc. “Tristan… cái này… lời văn của cậu… nó có sức nặng khủng khiếp. Đọc nó, tôi cảm thấy muốn lao ra ngoài và lật đổ bà ta ngay lập tức.”
+
+“Đó là tác dụng của Ngôn Từ Kích Động kết hợp với một chút thao túng tâm lý,” Tristan giải thích, lau mực trên ngón tay. “Bài báo này sẽ không chỉ tấn công bà ta. Nó sẽ biến bà ta thành một trò hề. Một kẻ độc tài đáng sợ thì người ta sẽ cúi đầu. Nhưng một kẻ độc tài lố bịch thì người ta sẽ cười nhạo. Và tiếng cười là vũ khí sát thương nhất đối với kẻ khao khát sự kính trọng như Umbridge.”
+
+“Nhưng làm sao phân phát?” Cedric hỏi lại, vấn đề thực tế của một Kẻ Đào Mộ luôn cẩn trọng.
+
+Tristan quay sang Mercury. Con Niffler đang ngồi trên đống tiền xu Galleon (giả) của Đội Quân Dumbledore, mắt sáng rực chờ đợi mệnh lệnh.
+
+“Mercury,” Tristan nói, giọng trầm và uy nghiêm. “Đến lúc con thể hiện tài năng của một Kẻ Lừa Đảo rồi. Ta cần con nhân bản bài báo này. Không phải bằng phép thuật Geminio bình thường sẽ bay màu sau vài giờ. Ta cần con dùng khả năng Trộm Cắp khái niệm.”
+
+“Trộm cái gì cơ, papa?” Mercury nghiêng đầu, tai vểnh lên.
+
+“Con hãy ‘trộm’ lấy sự chú ý của mọi người,” Tristan cười bí hiểm. “Ta muốn bài báo này xuất hiện ở những nơi bà ta không ngờ tới nhất. Trong túi áo của học sinh. Kẹp giữa những trang sách giáo khoa Biến hình. Dán dưới gầm bàn ăn Đại Sảnh Đường. Thậm chí… bên trong những con mèo trang trí trên tường văn phòng bà ta.”
+
+“Và quan trọng nhất,” Tristan quay sang Cedric, đưa cho anh một đồng Galleon đã được ếm bùa Protean. “Thông qua mạng lưới đồng xu, hãy báo cho Harry và Hermione. Nói với họ rằng; ‘Kháng chiến không chết. Nó chỉ vừa mới bắt đầu dưới một cái tên mới’.”
+
+Cedric nắm chặt đồng xu, cảm nhận hơi ấm từ biểu tượng Đầu Lâu Lông Vũ. Anh nhìn Tristan, chàng trai năm tư với vẻ ngoài thư sinh nhưng bên trong là một bộ óc chiến lược đáng sợ.
+
+“Cậu không sợ bị phát hiện sao, Clark Moriarty?” Cedric hỏi, một nụ cười hiếm hoi nở trên môi.
+
+“Phát hiện?” Tristan nhún vai, đeo lại cặp kính gọng bạc, che đi ánh mắt sắc sảo. “Tôi chỉ là Tristan Prewett, một học sinh Ravenclaw chuyển sang Gryffindor, thích sưu tầm đồ cổ và nuôi Niffler. Clark Moriarty là một bóng ma. Và làm sao người ta có thể bắt giữ một bóng ma?”
+
+Cậu bước tới lò sưởi, ném một nhúm bột Floo vào lửa. Ngọn lửa chuyển sang màu xanh lục bảo.
+
+“Tôi cần gửi bản thảo này cho Regulus và Lupin ngay lập tức. Tiếng Vang Hẻm Phố số đặc biệt sẽ được phát hành vào sáng mai. Không chỉ trong trường, mà cả Hẻm Xéo. Chúng ta sẽ tấn công bà ta từ hai phía; dư luận bên trong và áp lực bên ngoài.”
+
+Tristan nhìn vào ngọn lửa, hình ảnh khuôn mặt đầy tự mãn của Umbridge hiện lên trong tâm trí cậu.
+
+“Bà ta muốn chơi trò quyền lực tối thượng?” Cậu thì thầm. “Được thôi. Tôi sẽ cho bà ta thấy thế nào là quyền lực của một Người Chiến Thắng.”
+
+Trong đêm tối của Hogwarts, khi những cơn gió rít gào bên ngoài tháp canh, một kế hoạch lật đổ tỉ mỉ đã được kích hoạt. Umbridge có thể đã chiếm được Đại Sảnh Đường, nhưng bà ta đã đánh mất những góc khuất, những hành lang tối tăm, và quan trọng nhất, tâm trí của những người trẻ tuổi.
+
+Và ở trung tâm của mạng lưới đó, Tristan Prewett – hay Clark Moriarty – bắt đầu giật những sợi dây rối đầu tiên. Cơn bão đã bắt đầu hình thành, và nó mang màu mực đen trên nền giấy da cũ.
