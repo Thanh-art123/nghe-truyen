@@ -1,0 +1,229 @@
+Chương 1063: Mở cửa mật mã
+
+Chương 1063; Mở cửa mật mã
+
+Không đợi Thần Bắc hướng xuống hỏi, Phong chi cực liền chủ động nói rõ nói 
+
+"Bên trái có 45 cái chấm tròn, 9 cái là tổ 1, mỗi một tổ có một cái chấm tròn là đen, cho nên có thể suy đoán ra là cửu cung cách."
+
+"Thì ra là thế, nhưng hẳn là không đơn giản như vậy a? Nếu không các ngươi cũng sẽ không đứng ở chỗ này giương mắt nhìn." Thần Bắc nói.
+
+"Ân, chúng ta quả thật bị kẹt ở chỗ này, vừa rồi thử hai loại số lượng tổ hợp, toàn đều không đúng. Sở dĩ là hai loại tổ hợp, là bởi vì cửu cung cách có hai loại phương thức sắp xếp."
+
+"Loại thứ nhất, góc trên bên trái số lượng là 1. Một loại khác nhưng là máy kế toán phương thức sắp xếp, góc trên bên trái mở đầu số lượng là 7."
+
+Thần Bắc nghe đến đó, đã hiểu.
+
+Hai loại cửu cung cách phương thức sắp xếp.
+
+123
+
+456
+
+789
+
+——
+
+789
+
+456
+
+123
+
+——
+
+Lại nhìn trên cửa tổ thứ nhất cửu cung cách, như đồ chỗ bày ra.
+
+○ ○ ○
+
+○ ○ ○
+
+● ○ ○
+
+Góc dưới bên trái chấm tròn là đen.
+
+Dựa theo cửu cung cách hai loại phương thức sắp xếp, vậy cái này số lượng hoặc là 7, hoặc là 1.
+
+Cứ thế mà suy ra nhìn xuống.
+
+Đằng sau 4 cái số lượng cũng đều vừa xem hiểu ngay.
+
+Cuối cùng tính ra hai cái năm chữ số.
+
+74825
+
+14285
+
+Mà hai cái này số lượng, Phong chi cực bọn hắn toàn đều thử qua, không có một cái nào là đúng.
+
+Nói cách khác, tại cái này hợp với mặt ngoài mật mã phía dưới, còn giấu giếm khác huyền cơ.
+
+Thần Bắc không khỏi nghĩ đến Tuyết Kiến cùng Chòm Sư Tử.
+
+Nếu như bọn hắn hai cái tại nói, hẳn là rất nhanh liền có thể được đến câu trả lời chính xác a.
+
+Ở đây mấy người mắt lớn trừng mắt nhỏ, phảng phất tại cùng môn xem tướng.
+
+Đột nhiên, phía sau cửa truyền ra một tiếng rùng mình kêu to.
+
+"Mau thả ta ra ngoài!"
+
+Âm thanh thê lương quỷ dị, đâm thẳng màng nhĩ.
+
+Thần Bắc lý trí thuộc tính rơi mất mấy giờ, nhíu mày.
+
+Công tác miêu tả nói, có cái tiểu nữ hài bị vây ở bên trong.
+
+Vừa rồi đây tê tâm liệt phế rống lên một tiếng, cũng không phải tiểu nữ hài có thể phát ra.
+
+"Bên trong gia hỏa, thỉnh thoảng liền sẽ rống 1 cuống họng. Nếu như đưa vào sai lầm giải tỏa mật mã, còn biết phát động nghiêm trọng hơn trừng phạt, dẫn đến sinh mệnh trị cùng lý trí đều bị đả kích." Phong chi cực nói.
+
+"Cho nên các ngươi không dám loạn thử mật mã." Thần Bắc nói.
+
+"Ân."
+
+"74825. . . 14285. . . 14285. . . 14285. . . Làm sao cảm giác có chút quen thuộc đâu."
+
+"Quen thuộc?"
+
+"Giống như ở đâu nhìn thấy qua."
+
+"Là ở trong game sao?"
+
+"Không, không phải ở trong game. . . Ta ngẫm lại."
+
+Nghe được Thần Bắc nói quen thuộc, ở đây mấy người ánh mắt đều nhìn về hắn.
+
+Thần Bắc hơi cau mày, cố gắng nghĩ lại, tựa như là tại ký ức cặp văn kiện bên trong tìm kiếm.
+
+Hắn đột nhiên hai mắt tỏa sáng, nghĩ đến một cái càng thêm hoàn chỉnh số lượng, bước nhanh về phía trước, tại mật mã khóa lại thâu nhập sáu cái số lượng, nhấn xuống xác nhận khóa.
+
+Trên cửa chỉ có thể đạt được năm chữ số 14285.
+
+Nếu như ở phía sau thêm một chữ số tự 7, liền sẽ đạt được 142857.
+
+Đó là cái rất nổi danh "Đèn cù đếm" !
+
+142857 mang theo tuần hoàn tính chất.
+
+Đem cái số này, nhân với 2, đạt được là 285714, nhân với 3, đạt được là 428571, nhân với 4, đạt được là 571428. . . Cứ thế mà suy ra, cho đến nhân với 6.
+
+285714
+
+428571
+
+571428
+
+Đáp án thủy chung là cố định mấy cái số lượng, chỉ là trình tự phát sinh biến hóa, đây chính là đèn cù đếm chỗ kỳ diệu.
+
+Thần Bắc điền mật mã vào, trong lòng chờ mong, tự nhận là chính xác khả năng rất lớn.
+
+"A a a! ! !"
+
+Không có nghĩ rằng, phía sau cửa truyền ra càng thêm thê lương tiếng kêu thảm thiết.
+
+Đồng thời có một đạo âm dày đặc chùm sáng, từ bên trên đánh rơi, trong số mệnh Thần Bắc, không cho bất kỳ kháng cự nào hoặc là trốn tránh cơ hội, thuộc về cưỡng chế trong số mệnh.
+
+Sinh mệnh trị 300
+
+Lý trí 80
+
+Thần Bắc nhận lấy song trọng trừng phạt, thân thể lung lay 3 lắc.
+
+"Vậy mà không đúng. . ." Thần Bắc buồn bực nói.
+
+"Ngươi vừa rồi đưa vào số lượng là sáu chữ số 142857. . . A, minh bạch, nguyên lai là chuyện như vậy. Đây là đèn cù đếm một trong." Phong chi cực bừng tỉnh đại ngộ.
+
+"Nhưng mà cũng không đối với."
+
+"Không nên a. . . Cái này suy luận đi ra số lượng, hẳn là đúng."
+
+"Thử lại lần nữa một cái khác phiên bản?"
+
+"Ngươi nói là 7482 51?"
+
+"Ân, ai đi thử một chút a. Ta vừa bị trừng phạt qua, không muốn thử."
+
+Thật là có dũng sĩ ở đây.
+
+Có một tên người chơi, thâu nhập 7482 51, mặc dù hắn cũng không quá hiểu thành cái gì muốn đưa vào cái số này.
+
+Lại một đường chùm sáng đánh rơi, đánh vào tên này đưa vào sai lầm mật mã người chơi trên thân.
+
+Lại là sai!
+
+Hoặc là người chơi nghĩ sai phương hướng, hoặc là nắm giữ tin tức không đủ.
+
+Thần Bắc vẫn là như cũ, lại bắt đầu liếc trộm nhóm quản lý.
+
+Các nhân viên quản lý lực chú ý vừa vặn đều ở chỗ này, đang trò chuyện đâu.
+
+[ bọn hắn chỉ bù đắp đèn cù đếm, nhưng không có chú ý đến trên khung cửa ẩn tàng nhắc nhở. ]
+
+[ nhắc nhở giấu ở như vậy âm phủ địa phương, không nhìn thấy cũng bình thường. ]
+
+[ xem bọn hắn ở trước cửa ngốc đứng đấy, cũng thật có ý tứ. ]
+
+——
+
+Thần Bắc sắc mặt nhiều hơn mấy phần âm trầm.
+
+Quả nhiên là tin tức không đủ vấn đề!
+
+Không có nắm giữ đầy đủ tin tức, nhớ nhiều hơn nữa cũng vô ích.
+
+"Lại kiểm tra một chút môn cùng vách tường a. Không chừng có cái gì manh mối còn không có chú ý đến." Thần Bắc cố ý đề nghị.
+
+Ở đây đám người chơi đã sớm kiểm tra qua, hiện tại lại kiểm tra một lần.
+
+Thần Bắc gần sát khung cửa nhìn kỹ, hai bên đều không có phát hiện gì.
+
+Chẳng lẽ lại ở phía trên?
+
+Thần Bắc lợi dụng thiên thủ phi phong, đem mình đẩy cao, dạng này liền có thể thấy rõ ràng trên khung cửa mặt.
+
+Tại khung cửa hướng lên trên vị trí, vậy mà cất giấu một nhóm không đáng chú ý chữ nhỏ.
+
+"Đảo ngược đèn cù "
+
+Bình thường thị giác, trên khung cửa phương vị trí, thuộc về tầm mắt điểm mù!
+
+Khó trách trước đó ở chỗ này người chơi toàn cũng không thấy.
+
+"Đảo ngược đèn cù. . . Ý là đem ta vừa rồi đạt được đèn cù đếm trái lại đưa vào?"
+
+Thần Bắc hạ xuống đi, một lần nữa thâu nhập một con số, đem 142857 biến thành 758241.
+
+Một đoạn nhạc vi tính vang lên, trên cửa sáng lên đèn xanh, tiếp lấy tự động mở ra.
+
+Mật mã cuối cùng đúng!
+
+Mọi người tại đây hai mắt tỏa sáng, đồng loạt nhìn về phía mở ra cửa phòng.
+
+Cửa mở ra tốc độ rất chậm.
+
+Từ mở ra bộ phận nhìn qua, trong phòng đen kịt một màu.
+
+Tiếp theo từ bên trong vang lên quỷ dị tiếng cười.
+
+"Ha ha ha. . . Môn cuối cùng mở. Đem cửa mở ra người, mời ngươi nâng ta ra ngoài đi. Đây cũng là nội dung công việc một bộ phận."
+
+Thanh âm này nhạc dạo là nữ hài, chỉ là so người bình thường âm thanh càng quỷ dị hơn âm trầm.
+
+Thì ra như vậy ánh sáng mở cửa còn chưa đủ, còn có ngoài định mức yêu cầu.
+
+Đám người đều nhìn về mở cửa ra Thần Bắc.
+
+"Thế nào, dám vào đi a?" Lão A trong giọng nói có mấy phần khiêu khích ý vị.
+
+Thần Bắc mở ra huyết đồng thị giác đi đến nhìn, kết quả nhìn thấy vẫn là một mảnh đen kịt.
+
+Cũng không biết bóng tối này bên trong, đến cùng cất giấu nguy hiểm gì.
+
+Không chừng mở cửa chỉ là thức nhắm, khó đều ở phía sau!
+
+Có thể việc đã đến nước này, cũng không thể nửa đường bỏ cuộc.
+
+Thần Bắc kích thích một tầng băng giáp bọc lấy toàn thân, lại dùng Bàn Hủy văn cuốn lấy cánh tay, còn đem Kim Tiền kiếm nắm tại trên tay.
+
+Làm những này công tác chuẩn bị, mới cất bước đi vào, xâm nhập không biết hắc ám.

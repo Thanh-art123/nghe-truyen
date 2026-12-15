@@ -1,0 +1,102 @@
+Chương 38: Trò chơi bug! ? Chiếm hết tiên cơ
+
+Bởi vì tại hoàng đế này trong trò chơi.
+Player có thể tại trò chơi thương thành hệ thống, hoặc là Giao Dịch Hệ Thống bên trong, mua được rất nhiều vật trân quý!
+Trò chơi trong Thương Thành thương phẩm, có thể dùng Hoàng Đế tệ mua sắm.
+Mà Giao Dịch Hệ Thống, chính là player đối với player ở giữa giao dịch.
+Có thể dùng Hoàng Đế tệ mua sắm người chơi khác vật phẩm, cũng có thể lấy vật đổi vật.
+Tại xem lướt qua Hóa Tệ Hệ Thống cùng Giao Dịch Hệ Thống về sau.
+Lý Diệp ánh mắt, đặt vào trò chơi trong Thương Thành.
+Tại bày la liệt trong Thương Thành, trong đó đồ vật chủ yếu chia làm Danh Thần, danh tướng, danh phi, trân bảo, quân đội, còn có sách thẻ!
+Trong đó, Danh Thần, danh tướng, danh phi, trân bảo giá cả mấy cái đều không khác mấy.
+Màu trắng cấp bậc giá cả tại 10 99 Hoàng Đế tệ ở giữa.
+Lục sắc cấp bậc cần 100 999 Hoàng Đế tệ.
+Lam sắc 1000 9999 Hoàng Đế tệ.
+Tử sắc 10000 99999 Hoàng Đế tệ.
+Mà cấp bậc cao nhất kim sắc, chính là ít nhất 100000 Hoàng Đế tệ, trên không nóc!
+Mà quân đội cùng sách thẻ giá cả, chính là ở phía trước bốn loại đồ vật bên trên, cao hơn một cái cấp bậc.
+Màu trắng quân đội hoặc là sách thẻ liền cần 100 999 Hoàng Đế tệ, mà cấp bậc cao nhất kim sắc, chính là cần ít nhất 1000000 Hoàng Đế tệ!
+Lý Diệp đại khái tính toán một hồi.
+Cho dù là một mực chiếm cứ mỗ loại thứ nhất, cũng cần ước chừng ba năm, có thể mua lên được một trương kim sắc cấp bậc quân đội hoặc là sách thẻ.
+Đương nhiên, nếu như có thể cùng lúc chiếm cứ mấy cái mà nói, như vậy tốc độ liền sẽ thật to tăng nhanh.
+Nhưng mà, hoàng đế này trò chơi chính là khoảng chừng toàn bộ Lam Tinh ước chừng mấy tỉ người tham gia!
+Con số như thế rất nhiều dưới tình huống, muốn chiếm cứ một cái thứ nhất, biết bao khó khăn, chớ nói chi là là mấy cái.
+Lúc này, nhìn đến trong Thương Thành bày la liệt tuyệt phẩm, Lý Diệp đều có chút thoáng qua mắt không mở.
+Danh Thần Gia Cát Lượng, Trương Lương, Tiêu Hà. . .
+Danh tướng Nhạc Phi, Hàn Tín, Hoắc Khứ Bệnh, Hạng Vũ, Vệ Thanh. . .
+Danh phi Trưởng Tôn Vô Cấu, Mã Tú Anh, Vệ Tử Phu. . .
+Trân bảo Cửu Châu Đỉnh, ngọc tỷ truyền quốc, Bản Thảo Cương Mục. . . 
+Quân đội Bạch Mã Nghĩa Tòng, Thiết Ưng Duệ Sĩ, Bối Ngôi Quân, Huyền Giáp Quân, Thần Cơ Doanh. . .
+Thứ tốt, thật sự là rất nhiều.
+Thấy Lý Diệp đều là một trận nhãn nóng.
+Nhưng bất đắc dĩ, Lý Diệp tra xét chính mình màn hình.
+Chính mình nắm giữ Hoàng Đế tệ, tử vong độ khó khăn sống sót 3 ngày thu được 96 cái Hoàng Đế tệ.
+Thu phục Vu Khiêm thu được 100000 Hoàng Đế tệ.
+Cho nên, Lý Diệp bây giờ có được Hoàng Đế tệ tổng cộng có. . . 3 10096 cái! ?
+Trong nháy mắt, Lý Diệp chính là trợn to hai mắt.
+Cái này, làm sao có chút không đúng đây! ?
+Theo lý mà nói, mình bây giờ nắm giữ Hoàng Đế tệ, hẳn đúng là tại 100096 cái mới là! ?
+Vì sao trước mắt, bỗng dưng nhiều hơn 2 cái! ?
+Lý Diệp suy tư chốc lát, đột nhiên là muốn đến một loại khả năng.
+Chẳng lẽ, thôi diễn hệ thống nơi khen thưởng cho đồ của mình, cũng bị Hoàng Đế trò chơi tính toán vào trong đó! ?
+Có lẽ, mình là phát hiện một cái bug?
+Trong nháy mắt, Lý Diệp thần sắc, chính là cực kỳ trịnh trọng lên, khóe miệng mang theo một nụ cười châm biếm.
+Trong tâm có một tia suy nghĩ!
+Nếu quả thật là lời như vậy!
+Cưỡng ép áp xuống hưng phấn trong lòng, Lý Diệp bày ra chính mình bảng thuộc tính.
+« player; Lý Diệp
+Quốc gia; Đại Hạ
+Niên hào; Thiên khải
+Quốc lực; Không biết ( bước đầu chưởng khống triều đình sau đó mở ra )
+Danh Thần; Vu Khiêm ( kim sắc ), Lục Bỉnh ( kim sắc ), Trầm Luyện ( tử sắc ).
+Danh tướng; Không có
+Danh phi; Không có
+Chưởng khống thế lực; Cẩm Y Vệ
+Trân bảo; Ngọc tỷ truyền quốc ( kim sắc )
+Quân đội; Không có
+Sách thẻ; Không có »
+Trong nháy mắt, Lý Diệp trên mặt nụ cười chính là càng thêm rõ ràng.
+Quả nhiên, cùng hắn tưởng tượng bên trong một dạng.
+Lúc trước.
+Lý Diệp thông qua thôi diễn hệ thống, thu được Cẩm Y Vệ, bao gồm Lục Bỉnh cùng Trầm Luyện hai cái Danh Thần.
+Còn thu được ngọc tỷ truyền quốc.
+Nói cách khác, những này thông qua hệ thống thu được đồ vật, vậy mà cũng là được tính ở trong đó!
+Phát, cái này một lần là thật phát!
+Tại thông qua thôi diễn hệ thống thôi diễn nhiều như vậy lần sau đó, đối với tử vong độ khó khăn xuống Hoàng Đế trò chơi trình độ khó khăn, Lý Diệp là có chút lĩnh giáo.
+Tuy nhiên tuyệt đại đa số thôi diễn quá trình tử vong, đều là Lý Diệp vì là thu được manh mối mà cố ý tạo nên.
+Nhưng mà có chút giai đoạn, là thật bị ép vào tuyệt cảnh, mấy cái ở không có lật ngược thế cục khả năng.
+Nguyên nhân cuối cùng, tại cái này chết vong độ khó khăn xuống, mỗi một cái chi tiết, không chỉ cần phải Lý Diệp như đi trên miếng băng mỏng, cực kỳ thận trọng.
+Hay là bởi vì, trước mắt Lý Diệp trong tay mấy cái ở không nắm chắc bài nhưng đánh.
+Nhưng mà tại phát hiện thôi diễn hệ thống ở trong game bug về sau.
+Lý Diệp tin chắc, mình có thể bằng vào này, chiếm cứ toàn bộ trò chơi, còn có dựa vào thôi diễn bên trong chi tiết, thu phục đại lượng Danh Thần danh tướng danh phi trân bảo, thu được Hoàng Đế tệ!
+Đã như thế, Lý Diệp trong tay át chủ bài, coi như nhiều lên.
+Cho dù là tử vong độ khó khăn Hoàng Đế trò chơi, Lý Diệp cũng có lòng tin tuyệt đối, đối mặt hết thảy khốn cảnh, thậm chí còn là tuyệt cảnh!
+Một hồi thu được nhiều như vậy Hoàng Đế tệ, để cho Lý Diệp nguyên bản nhìn đến trong Thương Thành giá cả lên trời Danh Thần danh tướng, tâm tư cũng là sinh động.
+Cẩn thận suy tính chính mình trước mắt tình cảnh.
+Hiện tại chính mình vấn đề, chính là tại xử lý xong Từ Hi cùng Lý Trấn Đoạt Môn Chi Biến.
+Đối mặt giống như mây vần 1 dạng các nơi phản loạn, không có bất kỳ phản chế thủ đoạn.
+Trước mắt, bản thân đã nắm giữ Cẩm Y Vệ, có thể theo dõi thiên hạ hướng đi. 
+Lại thêm thu phục Vu Khiêm, kết minh Lữ Trĩ, còn có tiếp xuống dưới sắp kết minh Tào Tháo, Tư Mã Ý.
+Nội chính phương diện, tạm thời là không cần cân nhắc.
+Cho nên, Danh Thần cái này một hạng, có thể trực tiếp pass.
+Hiện tại Lý Diệp cần, là tuyệt đối quân sự lực lượng!
+Cho nên, ưu tiên lựa chọn, hẳn đúng là danh tướng hoặc là quân đội.
+Tâm niệm nhất động giữa.
+Lý Diệp chính là mở ra trong Thương Thành danh tướng cùng quân đội khối.
+Đập vào mi mắt, chính là trên lịch sử tiếng tăm lừng lẫy danh tướng cùng quân đội.
+Tôn Vũ, Bạch Khởi, Hoắc Khứ Bệnh, Vệ Thanh, Hàn Tín, Hạng Vũ, Lữ Bố, Nhạc Phi. . .
+Triệu Quốc kỵ binh, Ngụy Võ Tốt, Thiết Ưng vệ sĩ, Giang Đông kỵ binh, Bạch Mã Nghĩa Tòng, Bối Ngôi Quân. . .
+Một mực để cho Lý Diệp thêu hoa mắt.
+Nhưng để cho Lý Diệp cảm thấy có chút nghi hoặc là, tại cái này trong Thương Thành, chỉ có danh tướng hoặc là quân đội hình cái đầu cùng tên, còn lại nhưng đều là trống rỗng.
+Cũng tốt tại Lý Diệp kiếp trước đến từ Địa Cầu, hiểu rõ những này Danh Thần cùng quân đội thực lực chân chính.
+Nếu để cho người chơi khác đến, nhất định là hai mắt một trảo đui mù, mua cái gì chỉ có thể toàn bộ dựa vào vận khí.
+Nhưng mà sơ lược xem lướt qua một vòng sau đó.
+Lý Diệp phát hiện một cái vấn đề nghiêm trọng.
+Đó chính là những này tiếng tăm lừng lẫy quân đội hoặc là danh tướng, từng cái từng cái giá cả đều là đắt vô cùng!
+Quân đội cũng đừng nghĩ, kim sắc cấp bậc quân đội cất bước chính là 100 vạn Hoàng Đế tệ.
+Mà danh tướng mà nói, đừng xem cất bước chẳng qua chỉ là 10 vạn Hoàng Đế tệ.
+Nhưng mà kim sắc danh tướng cùng kim sắc danh tướng giữa, cũng có chênh lệch.
+Lý Diệp nghe nhiều nên quen Hàn Tín, Hoắc Khứ Bệnh, Bạch Khởi những này đỉnh phong danh tướng, cần thiết giá cả, mỗi một người đều cao đến mấy trăm vạn Hoàng Đế tệ!
+Liền một câu nói, bọn hắn bây giờ.
+Lý Diệp mua không nổi. . .
+============================ ==38==============================

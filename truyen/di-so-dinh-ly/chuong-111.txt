@@ -1,0 +1,355 @@
+Chương 111: Bayes chủ nghĩa
+
+Thomas Bayes, Anh quốc nhà số học. Ước chừng năm 1702 sinh ra ở Luân Đôn. Cùng thời đại kia tuyệt đại đa số người châu Âu, hắn là một cái thành kính giáo đồ. 
+
+ 
+
+ Đương nhiên, theo một ý nghĩa nào đó, loại người này liền xem như tin giáo cũng muốn tin điểm không giống đồ vật. Tỉ như nói, Isaac Newton tước sĩ mặc dù tin chín sáu giáo, thậm chí đối Thánh kinh văn bản khảo chứng rất có nghiên cứu, nhưng là, Newton tước sĩ nhưng cũng bởi vậy cự tuyệt thừa nhận tam vị nhất thể, cũng nhận định Thánh kinh bên trong tồn tại đến tiếp sau niên đại lẫn vào làm giả, chúa Giêxu Christ cũng không phải trong truyền thuyết”Messiah”. Cứ việc tước gia nói chưa hề nói đầy, nhưng là hắn lưu lại bản thảo bên trong, trong câu chữ xác thực ẩn có”Ta ngưu bức như vậy, ta có khả năng mới là trong truyền thuyết Messiah” khuynh hướng. 
+
+ 
+
+ Đương nhiên, một bộ này cũng không phải cái gì đặc biệt hiếm thấy bản thân nhận biết sai lầm. Dù sao, cùng tông giáo này đồng tông đồng nguyên sát vách, tự xưng”Dũng giả Mahdi” —— ở thế giới cuối cùng ngày cứu rỗi nhân loại”Bị thần dẫn đạo người” đến phát động phản loạn đã là chuyện thường xảy ra. Bên kia đã ra khỏi mấy trăm cái”Dũng giả Mahdi”, thậm chí còn có cực đoan chính phủ tuyên bố mình là tạm thay”Dũng giả Mahdi” nắm giữ thế tục quyền hành. 
+
+ 
+
+ So sánh dưới, bên này tái xuất một hai cái tự xưng Messiah người, cũng không phải rất khác thường nha! 
+
+ 
+
+ Đương nhiên, loại này tương đối tự cao tự đại thảo luận, Bayes lão huynh nhưng thật ra là không thích. Hắn nhận định, toán học có thể biểu hiện”Vận mệnh”, biểu hiện”Thần linh vận hành với thế giới quỹ tích”, cho nên hắn dùng toán học, nhất là xác suất luận đến tìm kiếm Thượng Đế tồn tại. 
+
+ 
+
+ Đương nhiên, liên quan tới Bayes tiên sinh Tín Ngưỡng vấn đề, nơi này liền không làm thảo luận. Dù sao đi, rất nhiều người tại chuyện này bên trên kỳ thật không có gì lựa chọn. Mà có lúc, một loại không có trải qua suy nghĩ”Tiên nghiệm” tình cảm khuynh hướng, cũng sẽ không tạo thành quá mức nghiêm trọng hậu quả. 
+
+ 
+
+ Bayes phương pháp hạch tâm, ở chỗ hắn đề ra”Nghịch xác suất”. 
+
+ 
+
+ Tại hiểu rõ”Nghịch xác suất” trước đó, trước muốn giới thiệu sơ lược một chút”Chính xác suất”.”Từ trong túi xuất ra cầu” đề mục, là học sinh cấp hai sẽ đi học. Tại cá biệt quốc gia cá biệt thời kì, nó thậm chí là học sinh tiểu học sách giáo khoa bên trong vấn đề. 
+
+ 
+
+ Tức”Giả thiết trong túi có N cái bi trắng, M cái hắc cầu, ngươi ngẫu nhiên lấy ra một cái cầu, lấy ra hắc cầu xác suất là bao lớn”. 
+
+ 
+
+ Mà nghịch xác suất, thì là một cái trái lại vấn đề. 
+
+ 
+
+ “ nếu như chúng ta trước đó cũng không biết cái túi cụ thể có bao nhiêu cầu, đen trắng cầu ở giữa tỉ lệ như thế nào, mà là nhắm mắt lại lấy ra một cái (hoặc mấy cái) cầu, quan sát những này lấy ra cầu nhan sắc về sau, như vậy chúng ta có thể như vậy đối trong túi đen trắng cầu tỉ lệ làm ra dạng gì phỏng đoán?”
+
+ 
+
+ Đương nhiên, chúng ta cũng có thể dùng một cái càng thêm thông tục phương thức giải thích”Nghịch xác suất”. 
+
+ 
+
+ Chúng ta mới vừa quen một người, không biết hắn là người tốt hay là người xấu. Mà lúc này đây, chúng ta trông thấy hắn làm một chuyện tốt, như vậy, hắn là người tốt xác suất liền tăng lên. Nhưng là, dù sao biết người biết mặt không biết lòng, nơi này như cũ tồn tại hắn là người xấu khả năng. 
+
+ 
+
+ —— đây chính là Bayes học phái. 
+
+ 
+
+ Đối với rộng rãi vật lý thế giới tới nói,”Nghịch xác suất” tình huống, kỳ thật so”Chính xác suất” càng thêm phổ biến. Đối với nhân loại tới nói, thế giới vật chất quá mức phức tạp. Nhân loại thường thường không cách nào nắm chắc một cái hiện tượng bên trong toàn bộ điều kiện. Mà liền xem như làm thống kê,”Toàn diện điều tra” tình hình kỳ thật cũng rất ít rất ít. 
+
+ 
+
+ Nhà khoa học nhất thường đối mặt, nhưng thật ra là”Lấy mẫu điều tra kết quả”. 
+
+ 
+
+ Cũng chính là”Đối mặt một cái không biết bên trong đến cùng có bao nhiêu cầu cái túi, ngẫu nhiên lấy ra những cái kia cầu”. 
+
+ 
+
+ Bayes xác suất đối với thế giới có khó có thể tưởng tượng khắc sâu ảnh hưởng. 
+
+ 
+
+ Cùng Bayes tương đối xác suất luận, được xưng là”Tần suất học phái”. Tần suất học phái càng tiếp cận đại chúng trực quan nhận biết hạ”Xác suất”. Tần suất học phái cho rằng lấy mẫu là vô hạn. Tại vô hạn lần lấy mẫu bên trong, đối với quyết sách quy tắc có thể rất chính xác, mà tại một cái quy tắc phía dưới tiến hành vô hạn lấy mẫu về sau, cuối cùng đạt được kết quả, liền sẽ đến gần vô hạn chân thực”Xác suất”. 
+
+ 
+
+ Thật giống như”Tiền xu chỉ cần không hạn chế đạn xuống dưới, xuất hiện chính diện cùng xuất hiện mặt trái số lần nhất định sẽ đến gần vô hạn 1; 1”. 
+
+ 
+
+ Cái này rất gần một người thiên nhiên trực giác. 
+
+ 
+
+ Tần suất học phái cùng Bayes học phái ở giữa khác biệt, có thể đơn giản quy kết làm”Cho rằng xác suất là’ Chuyện gì kiện phát sinh khả năng trình độ’” vẫn là”Cho rằng xác suất là’ Đối chuyện gì kiện khả năng phát sinh tin tưởng trình độ’”. 
+
+ 
+
+ Bayes xác suất tồn tại một cái tiên nghiệm mô hình, sau đó căn cứ số liệu không ngừng sửa đổi cái này tiên nghiệm, làm cho gần sát hiện thực. 
+
+ 
+
+ Mà tần suất xác suất thì là trước sáng tạo rất nhiều vô hiệu mô hình, sau đó căn cứ tham số quyết định cái nào mô hình càng thêm dán vào hiện thực. 
+
+ 
+
+ Nhà khoa học sẽ chán ghét”Tiên nghiệm” đồ vật. Bình thường tới nói, nếu như hai cái mô hình không sai biệt lắm Nghiêm Cẩn, mà một cái mô hình đối”Tiên nghiệm” yêu cầu cao hơn, một cái khác thì thấp hơn, như vậy thấp hơn cái kia hẳn là”Tốt hơn”. 
+
+ 
+
+ Siêu huyền cái đồ chơi này, cũng bởi vì tiên nghiệm yêu cầu quá nhiều đồ vật, cho nên có độ tin cậy tự nhiên là muốn hạ xuống. 
+
+ 
+
+ Nhưng đối với Bayes xác suất.. Các học giả thái độ liền lấy bóp không chừng. 
+
+ 
+
+ Không có người thích cái gọi là”Tiên nghiệm”. Nhưng Bayes cũng đúng là rất tiếp cận nhân loại nhận biết tình trạng —— nhân loại không có khả năng nắm chắc quá nhiều đồ vật. 
+
+ 
+
+ Bayes tiên sinh đem một cái chủ quan khái niệm dẫn vào toán học bên trong. Ngay lúc đó nhà số học, không có người tán thành hắn. 
+
+ 
+
+ Mà chuyện nghịch chuyển, thì đến máy tính phát minh. 
+
+ 
+
+ Khổng lồ số liệu xử lý, để Bayes học phái đột nhiên bạo phát. 
+
+ 
+
+ Tại tương đối dài một đoạn thời kì bên trong, giới giáo dục đều duy trì một loại”Miệng ta bên trên tán đồng tần suất học phái, nhưng trên tay vẫn là rất thành thật dùng Bayes học phái phương pháp” tình trạng. 
+
+ 
+
+ Thậm chí, tần suất học phái cùng Bayes học phái còn không phải xác suất luận toàn bộ. Cổ điển học phái, tự nhiên học phái mặc dù lực ảnh hưởng ít hơn, nhưng cũng xác thực tồn tại. 
+
+ 
+
+ Đây cũng là thánh trục cũng không cho rằng các thần linh cái kia”Thái Dương Hệ bên trong xác suất luận mất đi hiệu lực” kết luận chính xác nguyên nhân —— nhân loại còn biết mấy loại khác biệt xác suất, thánh trục dài dằng dặc trong lịch sử, đối với vấn đề này tranh luận cùng phát hiện càng nhiều. 
+
+ 
+
+ Mà thần linh bất quá là học tập một chút xíu nhân loại toán học, liền dám hạ kết luận —— cái này sao mà buồn cười đâu? 
+
+ 
+
+ Xác suất có lẽ tại bình thường vũ trụ cũng đồng dạng không tồn tại, tồn tại cũng chỉ có”Nhân loại đối thế giới nhận biết”. 
+
+ 
+
+ Thánh trục đến nay không có đối kỳ tích vũ trụ đạt thành bất luận cái gì chính thức định nghĩa. 
+
+ 
+
+ Giới giáo dục trường kỳ sử dụng Bayes học phái công cụ, cũng nhận Bayes xác suất tư tưởng ảnh hưởng. 
+
+ 
+
+ Mãi cho đến thế kỷ hai mươi mốt, một trận khoa học phạm thức cách mạng cũng xác thực lặng yên phát sinh. 
+
+ 
+
+ Sau đó liền bị kỳ tích vũ trụ giáng lâm cắt đứt. 
+
+ 
+
+ Bất quá, ở thời kỳ đó ở giữa, Bayes học phái tư tưởng đã lưu truyền rộng rãi. 
+
+ 
+
+ Mà Bayes chủ nghĩa, cũng là bây giờ ma pháp hạch tâm lý luận một trong. Không nguyện ý truy đến cùng ma pháp bản chất pháp sư đối với cái này ngậm miệng không nói, mà vì đó si mê pháp sư thì đem coi là tự kỷ tín điều. 
+
+ 
+
+ Đương nhiên, cái này cũng ảnh hưởng tới mọi người đối lý luận nhận biết. 
+
+ 
+
+ Dưới tình huống bình thường, khoa học phát triển phần lớn là tuân theo”Cái này mô hình giải quyết vấn đề” ——”Phát hiện cái này mô hình không giải quyết được vấn đề” ——”Đổi một cái có thể giải quyết mô hình” dạng này. 
+
+ 
+
+ Mà lấy Bayes chủ nghĩa đến xem, cái này trên thực tế là”Mới kinh nghiệm đối mô hình sinh ra ảnh hưởng” quá trình. 
+
+ 
+
+ Một cái hoàn toàn mới lý luận, tất nhiên có thể cùng kinh nghiệm tương ấn chứng, mà không cần bị kinh nghiệm chứng ngụy —— nói một cách khác, một cái hoàn toàn mới mô hình, tất nhiên là càng đủ bao hàm quá khứ tất cả lý luận, đồng thời giải quyết vấn đề mới. 
+
+ 
+
+ Một cái chứng ngụy thí nghiệm, sẽ giảm xuống một cái lý luận có độ tin cậy. Mà một cái chứng minh thí nghiệm, thì sẽ gia tăng lý luận có độ tin cậy. 
+
+ 
+
+ Tại cái này Logic dưới,”Đầu đề” không còn giống như là”Thiên nga đen” như thế, có thể dùng một ví dụ toàn bộ phủ định, chỉ tồn tại”Là hoặc không”, mà là tồn tại một cái”Có độ tin cậy”. 
+
+ 
+
+ “Aether nói” phá sản, thấp xuống Newton cơ học có độ tin cậy. 
+
+ 
+
+ Nhưng cái này cũng không hề mang ý nghĩa Newton cơ học chính là sai. 
+
+ 
+
+ Tất cả ủng hộ Newton cơ học chứng cứ, đều có thể ủng hộ thuyết tương đối hẹp thành lập. Mà thuyết tương đối hẹp thì có so Newton cơ học càng nhiều ủng hộ. 
+
+ 
+
+ Cho nên thuyết tương đối hẹp có độ tin cậy so Newton cơ học cao hơn. 
+
+ 
+
+ Về sau thuyết tương đối rộng, thì có được thuyết tương đối hẹp càng nhiều chứng cứ, càng ít tiên nghiệm. 
+
+ 
+
+ Mà dùng cái này Logic đến phân tích”Hạ Ngô là nhân vật chính” điểm này.. 
+
+ 
+
+ “A, tốt a, hoàn toàn không có đầu mối.” Mễ Khinh Lâm thở dài. 
+
+ 
+
+ Xác thực, trước mắt đã tồn tại vô số chứng cứ chứng minh,”Hạ Ngô thật là một cái chuyện xưa nhân vật chính”. 
+
+ 
+
+ Nhưng là những chứng cớ này cũng có thể chỉ hướng một cái ngang hàng kết luận ——”‘ Ta là nhân vật chính’ tín niệm tạo thành một cái đặc thù xác suất ma pháp”. 
+
+ 
+
+ Cả hai có độ tin cậy nhưng thật ra là đồng dạng. Tất cả có thể duy trì”Hạ Ngô thật là nhân vật chính” chứng cứ, đều có thể dùng để ủng hộ”‘ Nhân vật chính thuộc tính’ cái này xác suất ma pháp chân thực tồn tại”. 
+
+ 
+
+ Cả hai có hoàn toàn tương tự có độ tin cậy. 
+
+ 
+
+ Nếu như hoàn toàn y theo bình thường vũ trụ Logic 【 tạm thời xem nhẹ”Chỉ có bình thường vũ trụ vì sao lại tồn tại ma pháp” vấn đề 】, lúc này nên mời ra”Ockham dao cạo”. 
+
+ 
+
+ “Hạ Ngô là một cái nhân vật chính” lý luận, dính tới một cái cao hơn chiều không gian, chí ít cần tăng thêm một cái”Tác giả”, cùng chèo chống cái này”Tác giả” tồn tại”Xã hội”. Cái này lý luận dư thừa rườm rà càng nhiều. 
+
+ 
+
+ Đương nhiên, trừ ra một cái đặc thù cá thể bên ngoài, tất cả có thể nhìn thấy lời bộc bạch sinh vật có trí khôn đều hiểu, bọn hắn làm”Độc giả” cũng không thuộc về quen”Dư thừa rườm rà”. 
+
+ 
+
+ Mà kỳ tích vũ trụ liền không hiểu thấu tuân theo”Dạng này” Logic. 
+
+ 
+
+ Có thể hỏi đề ngay ở chỗ này. 
+
+ 
+
+ Hai cái giả thiết có độ tin cậy, từ đầu đến cuối đều là”Chờ giá”. 
+
+ 
+
+ Mà Hạ Ngô chỗ xoắn xuýt vấn đề, kỳ thật cũng là dạng này. 
+
+ 
+
+ Bất kỳ một cái nào ủng hộ”Hạ Ngô có tự do ý chí” chứng cứ, đều có thể chỉ hướng”Hạ Ngô thật chính là cứu cực công cụ người, chưa từng có bản thân”. Hắn”Truy cầu có lợi cho kịch bản phát triển hành vi, từ trạm không gian trốn đi”, có thể giải thích thành”Tác giả chi linh cần hắn làm như vậy”, cũng có thể giải thích thành”Chính Hạ Ngô muốn làm như vậy”. 
+
+ 
+
+ Ngươi không có bất kỳ biện pháp nào đi thiết kế một cái thí nghiệm, đến khác nhau giữa hai cái này tồn tại —— bất cứ chứng cớ gì Logic bên trên liền cùng lúc chèo chống hai cái này. 
+
+ 
+
+ Dù là Hạ Ngô thật làm ra nhân vật chính mất quy cách lowB hành vi, cũng hoàn toàn có thể giải thích thành”Tác giả trình độ phế vật” hoặc là”Tác giả không muốn viết đi xuống”. 
+
+ 
+
+ —— cái này rúc vào sừng trâu là không có chút ý nghĩa nào. 
+
+ 
+
+ 【 ta cuối cùng là minh bạch, tiểu quỷ.. 】 Mễ Khinh Lâm tuyệt vọng tựa ở tường ánh sáng bên trên; 【 giống ngươi cái tuổi này tiểu hài thật không nên nghĩ nhiều như vậy a. 】
+
+ 
+
+ 【 ta thông minh như vậy là lỗi của ta lạc? 】
+
+ 
+
+ 【 không, không phải lỗi của ngươi. 】 Mễ Khinh Lâm đè lại mặt mình; 【 ngươi nói không sai.. Ta căn bản không có cách nào khuyên ngươi tỉnh lại. Ngươi nhất định là biết cái gì chúng ta không thể nào hiểu được đồ vật, đưa đến tại ngươi trong nhận thức biết,”Ta là nhân vật chính” có độ tin cậy xa xa cao hơn cái khác. Ta không thể lý giải thái độ của ngươi.. Ngươi chỉ sợ cũng đã quên đi chúng ta loại này’ Phàm nhân’ là thế nào suy nghĩ. 】
+
+ 
+
+ Đây chính là”Tri thức nguyền rủa”. 
+
+ 
+
+ Một khi một người biết cái nào đó tri thức, hắn liền không thể nào hiểu được”Không biết cái này tri thức người” đang suy nghĩ gì. 
+
+ 
+
+ Một cái chưa bao giờ nghe nói qua biển cả người nhìn thấy biển cả về sau, liền sẽ không thể nào hiểu được những cái kia không biết cái gì là”Biển” người nghĩ như thế nào tượng biển. 
+
+ 
+
+ Cũng chính bởi vì vậy, một ít trí tuệ cao tuyệt người, là không cách nào trở thành ưu tú giáo sư. Những cái kia cường giả chân chính sẽ cảm thấy”Ừm, đây là kiến thức căn bản, cũng không cần giảng”, mà học sinh của hắn thì sẽ phát điên”Vì cái gì nơi này cũng không nói một chút a”. 
+
+ 
+
+ 【 là thế này phải không? 】 Hạ Ngô nhẹ gật đầu. 
+
+ 
+
+ 【 ầy, tựa như ngươi dạng này. Ngươi không có cách nào lý giải”Vì cái gì người bình thường ngay cả đạo lý đơn giản như vậy cũng đều không hiểu”.. 】 Mễ Khinh Lâm ôm đầu; 【 trên người ngươi xa cách cảm giác, chính là ngươi lớn nhất mao bệnh a! Ta dám đánh cược ngươi dị hoá hệ ma pháp tuyệt đối rất mạnh! 】
+
+ 
+
+ “Xa cách” cùng”Dị hoá” tại triết học ngữ cảnh bên trong, nhưng thật ra là một cái từ. 
+
+ 
+
+ Đem cá thể từ trong xã hội rút ra, đem cá tính từ ý thức phía trên bong ra từng màng. 
+
+ 
+
+ Cuối cùng, nguyên bản mềm mại như nước, giàu có sinh cơ tinh thần, liền biến thành tinh chuẩn công cụ. 
+
+ 
+
+ Quá trình này cũng là dị hoá hệ ma pháp tác dụng quá trình. 
+
+ 
+
+ Hạ Ngô hậu tri hậu giác nhẹ gật đầu; 【 còn giống như thật là. Georg tên kia quả thật làm cho ta nhảy qua hiện lên hệ học tập dị hoá hệ.. 】
+
+ 
+
+ 【 ta có người bằng hữu, ngươi cũng nhận biết. 】 Mễ Khinh Lâm thở dài, Hạ Ngô liền lập tức ngắt lời nói; 【 ngươi nói người bạn này có phải hay không liền là chính ngươi? 】
+
+ 
+
+ Mễ Khinh Lâm dùng bàn tay bao trùm ở ánh mắt của mình; 【 đều cái này tinh thần trạng thái ngươi thế mà còn tại kiên trì khôi hài.. Tiểu quỷ, ta hiện tại là thật không cười được. Hãy nghe ta nói hết.. Ta có một người bạn, nàng thật phi thường, phi thường chán ghét mình ra đời địa phương, chán ghét mình vốn có nhân sinh quỹ tích. Cho nên, nàng bỏ ra hơn hai mươi năm thời gian, chậm rãi để cho mình quỹ tích chệch hướng mình sở thuộc gia đình. Nhưng là, người này từ đầu đến cuối cho rằng, nàng không thể triệt để thoát khỏi quá khứ. Cũng chính là bởi vì như thế, nàng cảm thấy, mỗi người đều là văn hóa tạo thành, cá thể này mỗi một cái suy nghĩ, đều là từ văn hóa quyết định —— nàng còn nhỏ chịu giáo dục, đến nay đều trói buộc nàng. Vậy ngươi cảm thấy, cuộc đời của người này thế nào? 】
+
+ 
+
+ Hạ Ngô suy nghĩ; 【 dựa theo sự miêu tả của ngươi, nơi này phải nói”Loại người này sinh trên bản chất rất bi thảm”, nhưng dựa theo kịch bản Logic, đáp án hẳn là”Vui vẻ đến một thớt”? 】
+
+ 
+
+ 【 ân, vui vẻ đến một thớt —— lại nói ngươi không phải dùng như thế cổ tu từ thủ pháp sao? 】 Mễ Khinh Lâm lắc đầu; 【 ngay tại đầu tuần, chúng ta nhưng vẫn là tại cái nào đó trò chơi a chơi cái suốt đêm, sau đó mới bị Huxley tên kia đá lên tới đâu? 】
+
+ 
+
+ 【 tiểu quỷ, nhân sinh không phải chỉ có ngươi”Chân lý” a! Loại kia tính cách vặn vẹo lão bà đều có thể đều một đống bằng hữu, đúng không, ngươi dạng này quái gở, thật.. Hẳn là sửa lại. 】

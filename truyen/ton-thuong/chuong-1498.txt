@@ -1,0 +1,55 @@
+Chương 1502. Đoạt kim tỷ lệ
+
+Chương 1502; Đoạt kim tỷ lệ
+Tuy nói Đoạt Kim Tháp mỗi một tầng tiền thưởng đều sẽ tăng gấp đôi tăng cường, thế nhưng tỷ lệ cũng tương tự là tăng gấp đôi tăng cường.
+Như Đoạt Kim Tháp tầng thứ nhất lúc mới bắt đầu, sẽ diễn biến ra hai đạo Truyền Tống Trận, trong đó một đạo có thể truyền tới tầng thứ hai, mặt khác một quy tắc là từ Đoạt Kim Tháp tầng thứ nhất truyền tống đi ra ngoài.
+Nếu là vận may không được, ở tầng thứ nhất liền bị Truyền Tống Trận truyền tống đi ra ngoài, như vậy giao nộp 10 ngàn Tiên thạch cũng là trôi theo nước.
+Nếu là số may, truyền tống đến tầng thứ hai, có thể được 20 ngàn Tiên thạch tiền thưởng, đương nhiên, ngươi nếu như muốn tiếp tục hướng lên trên xông, nhất định phải từ bỏ tầng thứ hai tiền thưởng.
+Chỉ có điều tầng thứ hai lúc mới bắt đầu xuất hiện liền không chỉ là hai đạo Truyền Tống Trận, mà là 3 đạo, trong đó hai đạo là truyền tống đi ra ngoài, chỉ có một đạo là đi về tầng thứ ba.
+Trúng thưởng tỷ lệ cũng sẽ từ một phần hai, biến thành một phần ba.
+Đến tầng thứ ba, sẽ xuất hiện bốn đạo Truyền Tống Trận, tỷ lệ cũng chính là một phần tư.
+Tầng thứ tư nhưng là năm đạo Truyền Tống Trận, tỷ lệ một phần năm.
+Tầng thứ chín là mười đạo trận pháp, tỷ lệ nhưng là một phần mười.
+Mỗi trên một tầng, Truyền Tống Trận chính là tăng lên gấp bội, tỷ lệ tự nhiên cũng là tăng lên mấy lần.
+Tiền thưởng phương diện, tầng thứ nhất đến tầng thứ chín là 10 ngàn 10 ngàn tăng lên, bất quá đến tầng thứ chín nhưng là 100 ngàn 100 ngàn tăng lên, đến tầng mười tám chính là trăm vạn trăm vạn tăng lên.
+Tỷ lệ cũng giống như vậy.
+Lên tới tầng thứ chín sắp tới là 100 ngàn, nhưng tỷ lệ là một phần mười.
+Tầng mười tám tiền thưởng là trăm vạn, tỷ lệ là một phần trăm.
+27 tầng tiền thưởng là ngàn vạn, tỷ lệ nhưng là một phần ngàn.
+Nói cách khác, tầng thứ hai mươi bảy sẽ xuất hiện 1 ngàn cái trận pháp, mà trong đó chỉ có một cái trận pháp là đi về đệ tầng hai mươi tám.
+Có thể tưởng tượng tỷ lệ là cỡ nào chi thấp.
+"Linh Dao tỷ tỷ, ngươi ở Đoạt Kim Tháp nhiều nhất trải qua tầng thứ mấy?"
+"Ta à? Chơi nhiều năm như vậy Đoạt Kim Tháp, trải qua cao nhất cũng là tầng thứ chín đi."
+Thiên Điểu ước ao nói ra; "Oa! Tầng thứ chín tiền thưởng là 100 ngàn Tiên thạch ai, ngươi chẳng phải là dùng 10 ngàn Tiên thạch thắng 100 ngàn Tiên thạch?"
+"Thí lý, vốn là lần đó có thể thắng 100 ngàn Tiên thạch, kết quả ta từ bỏ, chuẩn bị trên tầng thứ mười đi thắng này 20 vạn, kết quả vận may không được, lên tầng thứ mười liền bị truyền đi."
+"À! Thực sự quá đáng tiếc."
+"Vì lẽ đó à, làm người không thể quá tham lam, phải hiểu được thấy đủ, lần này nếu như ta còn có thể lên tới tầng thứ chín, nhất định sẽ không trở lên tầng thứ mười."
+Lúc này, bên cạnh vẫn trầm mặc Hoa Điệp tiên tử nói ra; "Dao nhi, nếu như ta nhớ không lầm, mỗi lần đi Đoạt Kim Tháp trước, ngươi đều sẽ nói câu nói này đi."
+"Chán ghét!" Mộc Linh Dao lật một cái liếc mắt, nói; "Lần này ta nhưng là thật lòng."
+"Ngươi lần nào lại không phải thật lòng, kết quả đi tới nhiều năm như vậy Đoạt Kim Tháp, chưa từng có lĩnh quá khen kim, dù cho một lần cũng không có chứ?"
+"Ai nói không có? Lại một lần ta lên tầng thứ bảy, nghe xong ngươi, không phải lĩnh một hồi tiền thưởng sao?"
+Hoa Điệp tiên tử bất đắc dĩ nói ra; "Lần đó ngươi thật sự cầm tầng thứ bảy tiền thưởng lĩnh, có thể mới từ Đoạt Kim Tháp đi ra.. ngươi không cam lòng, lại bắt đầu xông tháp, kết quả mỗi một lần cuối cùng bị truyền đi mới bằng lòng bỏ qua, thắng đến 70 ngàn tiền thưởng, cũng chỉ đủ ngươi xông bảy lần Đoạt Kim Tháp, có thể một ngày kia ngươi tiền tiền hậu hậu đầy đủ đi xông hơn 100 thứ."
+Thiên Điểu kinh ngạc nói; "À! Một ngày liền xông hơn 100 thứ, xông một lần cần giao nộp 10 ngàn Tiên thạch, này Linh Dao tỷ tỷ, ngươi một ngày kia chẳng phải là xông Đoạt Kim Tháp liền bỏ ra hơn một triệu?"
+Mộc Linh Dao nhìn Thiên Điểu lúng túng cười cợt, lại xông lên Hoa Điệp tiên tử nói ra; "Ta tốt tỷ tỷ, ở Thiên Điểu em gái trước mặt liền không thể chừa chút cho ta mặt mũi sao?"
+"Muốn mặt mũi, sau đó liền không muốn lại đi chơi Đoạt Kim Tháp, coi như muốn chơi, tình cờ đi một lần là được, có ai giống như ngươi, mỗi khi gặp Đoạt Kim Tháp mở ra tất nhiên quang lâm, mỗi một lần chậm thì xông mấy lần, nhiều thì xông mấy chục lần, có lúc chơi còn có thể mất đi lý trí sẽ xông trăm lần."
+"Ta này không phải là muốn cầm tiền vốn mò trở về mà."
+"Ngươi mò không trở lại."
+"Ai nói cho ngươi ta mò không trở lại!"
+Nghe nói Mộc Linh Dao mỗi lần đều sẽ xông mấy chục lần Đoạt Kim Tháp, Thiên Điểu nội tâm rất là kinh ngạc, hỏi; "Linh Dao tỷ tỷ, những năm này ngươi xông Đoạt Kim Tháp tổng cộng tiêu tốn bao nhiêu Tiên thạch?"
+"Cũng không bao nhiêu rồi, mấy chục triệu đi."
+"Cái gì? Mấy chục triệu? Trời ạ!"
+"Đâu chỉ mấy chục triệu, ta cảm thấy ngươi những năm này xông Đoạt Kim Tháp chí ít bỏ ra có mấy trăm triệu Tiên thạch."
+Thiên Điểu trừng mắt Hoa Điệp tiên tử, quát lên; "Nào có nhiều như vậy!"
+"Trí nhớ của ta vẫn luôn rất tốt, cần ta cho ngươi một bút một bút cẩn thận tính tính sao? Huống hồ, này còn chỉ là ta sau khi biết ngươi, ta trước khi biết ngươi, ngươi cũng không ít đi, nếu là từ nhỏ đến lớn toàn bộ tính được.. E sợ 1 tỉ Tiên thạch đều có."
+Nghe nói những năm này Mộc Linh Dao chỉ là xông Đoạt Kim Tháp liền bỏ ra 1 tỉ nhiều Tiên thạch, đừng nói Thiên Điểu cảm thấy khó có thể tin, chính là Thiên Lăng cũng đều khiếp sợ không thôi.
+"Mọi người không nên tin, nếu là từ nhỏ đến lớn tính ra, khả năng thật sự tốn không ít, nhưng tuyệt đối không có 1 tỉ, tuyệt đối không có!"
+Cứ việc Mộc Linh Dao cực lực giải thích, cũng mặc kệ là Thiên Lăng vẫn là Thiên Điểu, vẫn là Tiểu La bí cảnh những người khác từ Mộc Linh Dao chột dạ vẻ mặt đều có thể nhìn ra, e sợ Mộc Linh Dao những này vì xông Đoạt Kim Tháp tiêu tốn 1 tỉ còn chưa hết.
+Này không thể không gọi người cảm thán, Mộc Linh Dao thực sự quá có tiền, chỉ là xông Đoạt Kim Tháp liền bỏ ra 1 tỉ, này nàng rèn luyện pháp bảo tạo hóa tiêu tốn Tiên thạch lại nên kinh khủng đến mức nào.
+Bất quá cẩn thận ngẫm lại, cũng chẳng có gì lạ.
+1 tỉ Tiên thạch, đối với gia thế phổ thông phàm tiên tới nói hay là một cái riêng là nghe được đều đủ để để bọn họ cảm thấy nghẹt thở con số.
+Thế nhưng đối với Mộc Linh Dao như vậy gia thế tới nói, 1 tỉ Tiên thạch sợ là bất quá như muối bỏ bể, dù sao các nàng Mộc gia là chính là Trưởng Lão Hội gia tộc một trong, mà Trưởng Lão Hội lại chấp chưởng toàn bộ Phong Nguyệt tiểu thế giới, có thể nói muốn nhiều giàu có thì có nhiều giàu có.
+"Đừng xem ta những năm này vì xông Đoạt Kim Tháp bỏ ra nhiều như vậy, Hừ! Bổn tiểu thư cuối cùng cũng có một ngày sẽ toàn bộ thắng trở về! Không phải là 1 tỉ Tiên thạch mà! Chỉ cần bổn tiểu thư xông vào Đoạt Kim Tháp 45 tầng một cái liền toàn bộ mò trở về rồi!"
+"Ngươi nói nhẹ."
+Hoa Điệp tiên tử nói ra; "Những năm này ngươi thấy có ai xông vào quá thứ bốn mươi lăm tầng? Đừng nói 45 tầng, chính là tầng ba mươi sáu lại có mấy người xông vào quá?"
+"Hoa Điệp tỷ, ngươi không cần đả kích sự tự tin của ta tâm tính thiện lương không được, gần trăm năm tuy rằng không có ai xông vào quá 45 tầng, cũng không có nghĩa là ta không được, nói không chắc lần này ta liền xông vào 45 tầng cơ chứ?"
+"Ngươi cho rằng chỉ là dùng miệng nói một chút đơn giản như vậy sao? Xông vào tầng thứ chín tỷ lệ là một phần mười, tầng thứ 18 tỷ lệ là một phần trăm, tầng thứ hai mươi bảy tỷ lệ là một phần ngàn, thứ ba mươi sáu tầng tỷ lệ là một phần vạn, mà xông vào thứ bốn mươi lăm tầng tỷ lệ thì lại muốn một phần một trăm ngàn, ngươi biết cái tỷ lệ này ý vị như thế nào sao?"

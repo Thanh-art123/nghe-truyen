@@ -1,0 +1,149 @@
+Chương 119: Hệ thống ra BUG
+
+Chương 119; Hệ thống ra BUG
+
+Trần Mặc quay đầu nhìn Trương Lan một chút, nhàn nhạt mở miệng nói.
+
+"Là hai bình rượu đỏ."
+
+Trương Lan nghe vậy một trán hắc tuyến.
+
+Đi vào lầu ký túc xá, cùng túc quản lão sư chào hỏi một tiếng.
+
+Liền trực tiếp đem Thẩm Nhu đưa đến trong túc xá.
+
+Đem Thẩm Nhu phóng tới trên giường về sau, Trần Mặc đứng dậy nhìn về phía Trương Lan.
+
+"Nơi này liền làm phiền ngươi, bắt đầu từ ngày mai đến, ngươi cùng nàng nói một chút, nếu là không dễ chịu cũng không cần tới làm, cho nàng thả một ngày nghỉ."
+
+"Ta đã biết, cám ơn ngươi."
+
+Trương Lan lên tiếng nói cám ơn.
+
+Mặc dù Thẩm Nhu là ở công ty liên hoan lúc uống nhiều quá, nhưng một cái công ty lão bản tự mình đem Thẩm Nhu lưng đến ký túc xá, đã là vô cùng khó được.
+
+. . . .
+
+Sáng sớm hôm sau,
+
+Trần Mặc nhìn xem Thương Tuyết trò chơi cho hắn phát tới Thiên Long hậu trường thời gian thực số liệu, cả người đều không tốt.
+
+Tối hôm qua hắn nghe được Phương Thường nói Thiên Long doanh thu 30 vạn, đem bia đổi thành rượu đỏ, mới hoa bảy tám phần, vốn cho rằng hôm nay tại thông qua cho tham dự Thiên Long cải cách nhân viên phát một chút ban thưởng, liền có thể đem sau cùng hệ thống tài chính nhất cử tiêu hết.
+
+Cho nên sáng nay hắn liền mệnh lệnh Thương Tuyết trò chơi bên kia đem Thiên Long thời gian thực số liệu cho hắn, hắn phải căn cứ Thiên Long từ hôm qua cho tới hôm nay thu nhập, tính toán cấp cho ban thưởng kim ngạch.
+
+Thế nhưng là để hắn không có nghĩ tới là, lúc này Thiên Long tài khoản tài chính vậy mà cao tới hơn 90 vạn.
+
+Nếu là tính cả hôm qua tiêu hết cái kia 30 vạn, cái này Thiên Long ngắn ngủi một ngày nhiều thời giờ, vậy mà thu nhập1 hơn 20 vạn.
+
+Cái này còn không phải mấu chốt nhất,
+
+Hắn phát hiện một cái càng thêm vô giải vấn đề, đó chính là Thiên Long doanh thu còn đang tăng thêm.
+
+Theo tốc độ này phát triển, coi như mình đem hiện tại cái này hơn 90 Vạn Hoa ánh sáng, cái kia tùy thời đang gia tăng doanh thu, cũng đủ làm cho hắn kết toán thất bại.
+
+Cho nên khi trước tình huống này chính là, vô luận hắn như thế nào dùng tiền, cuối cùng cũng không thể kết toán thành công, cầm tới cái kia 800 vạn hệ thống tài chính.
+
+Nghĩ tới đây,
+
+Trần Mặc ý thức nhìn về phía trong đầu hệ thống bảng.
+
+"Hệ thống, ngươi cái hệ thống này ra BUG dựa theo ngươi bây giờ kết toán quy tắc, cùng ta hiện ở công ty doanh thu, ta căn bản cũng không khả năng kết toán thành công, cầm tới toàn ngạch hệ thống ban thưởng."
+
+"Ta cần một lời giải thích!"
+
+【 hệ thống ngay tại kiểm trắc túc chủ trước mắt doanh thu, xin chờ một chút! 】
+
+【 kiểm trắc hoàn tất, túc chủ trước mắt xí nghiệp doanh thu, nếu như dựa theo trước mắt chuyển hóa quy tắc, hoàn toàn chính xác đã không cách nào toàn ngạch chuyển hóa hệ thống tài sản, vì thể hiện hệ thống công bằng công chính, hệ thống ngay tại đổi mới. 】
+
+【 hệ thống đổi mới hoàn tất, mời túc chủ xem xét trước mắt hệ thống kết toán quy tắc. 】
+
+Kết toán một; Còn thừa hệ thống tài chính thấp hơn tổng hệ thống tiền bạc một phần trăm, toàn ngạch chuyển hóa hệ thống tài chính.
+
+Kết toán hai, còn thừa hệ thống tài chính thấp hơn tổng hệ thống tiền bạc năm mươi phần trăm, có thể chuyển hóa tiêu hao hệ thống tiền bạc một phần trăm.
+
+Kết toán ba; Còn thừa hệ thống tài chính tại tổng hệ tài chính một nhiều hơn phân nửa, có thể chuyển hóa tiêu hao hệ thống tiền bạc một phần ngàn.
+
+( nêu ví dụ; 800 vạn hệ thống tài chính.
+
+Kết toán một; Còn thừa hệ thống tài chính tại 8 vạn trở xuống, toàn ngạch chuyển hóa.
+
+Kết toán hai; Còn thừa hệ thống tài chính tại 400 vạn trở xuống, như; Thừa 200 vạn, vậy liền sẽ chuyển hóa 【800200=600 】 vạn một phần trăm, cũng chính là sáu vạn khối tiền.
+
+Kết toán ba; Còn thừa hệ thống tài chính tại 400 vạn trở lên, như; Thừa 600 vạn, vậy liền sẽ chuyển hóa 【800600=200 】 vạn một phần ngàn, cũng chính là 2000 khối tiền.
+
+Trần Mặc nhìn xem mới nhất chuyển hóa quy tắc, phát hiện lần này hắn muốn toàn ngạch chuyển hóa hệ thống tài chính, chỉ cần đem hệ thống tài chính tiêu đến 8 vạn trở xuống là được rồi.
+
+Đích thật là so trước đó tám ngàn muốn dễ dàng một chút.
+
+Nhìn thấy dạng này chuyển hóa quy tắc, Trần Mặc trong nháy mắt liền lại tới động lực.
+
+Nghĩ tới đây,
+
+Trần Mặc tranh thủ thời gian gọi điện thoại cho Phương Thường, tuân hỏi một chút trước đó tham dự Thiên Long cải cách người có bao nhiêu, đều tại chức vị gì.
+
+"Trần tổng, ngươi hỏi thăm tham gia Thiên Long cải cách nhân viên làm cái gì?"
+
+Phương Thường có chút nghi ngờ hỏi.
+
+"Thiên Long cải cách rất thành công, cố gắng của mọi người không thể bỏ qua công lao, ta chuẩn bị cấp cho hạng mục tiền thưởng."
+
+Trần Mặc nhanh chóng mở miệng nói ra, hắn phải nhanh một chút thống kê nhân số, sau đó ban phát hạng mục tiền thưởng.
+
+Bất quá tại hắn nghĩ đến cái này hạng mục tiền thưởng lúc, hệ thống cấp ra nhắc nhở.
+
+Có thể cấp cho hạng mục tiền thưởng, nhưng tiền thưởng không thể vượt qua trước mắt hạng mục lợi nhuận kim ngạch ba thành, mà lại từng cái nhân viên chức vị tiền thưởng cũng muốn hợp lý phân phối.
+
+Về phần không thể vượt qua hạng này mắt trước mắt lợi nhuận tiền bạc ba thành, bây giờ Thiên Long trong khoảng thời gian này đến nay lợi nhuận, không sai biệt lắm đã có 300 vạn, nói cách khác hắn có thể cấp cho 90 vạn hạng mục tiền thưởng.
+
+Trần Mặc nhìn một chút bây giờ hệ thống tài chính là hơn 94 vạn một điểm, hạng mục tiền thưởng có thể tiêu hết 90 vạn, như vậy thì còn thừa lại hơn bốn vạn hệ thống tài chính.
+
+Hơn bốn vạn đầy đủ hắn toàn ngạch chuyển hóa hệ thống tiền bạc.
+
+Nhưng khoảng cách 12 điểm kết toán còn có 3 giờ, cái này thời gian ba tiếng, Thiên Long trò chơi lợi nhuận còn đang tăng trưởng.
+
+Nếu là cái này ba giờ Thiên Long doanh thu vượt qua bốn vạn, hắn kết toán cũng coi như là thất bại.
+
+Bất quá Trần Mặc đối với cái này cũng không có biện pháp gì tốt, dù sao hắn còn muốn tính toán mỗi người tiền thưởng phân phối, sau đó còn muốn thông tri tài vụ bên kia mau chóng cho nhân viên đánh khoản.
+
+Cái này đã đầy đủ hắn bận rộn, căn bản cũng không có thời gian dư thừa nghĩ cái này của nó.
+
+Rất nhanh hắn liền nhận được Phương Thường phát tới tham dự Thiên Long cải cách nhân viên đồng hồ.
+
+Hết thảy 43 người, trong đó bao quát Ngụy Nham, Phương Thường, Triệu Bác Văn ba cái chủ quản trở lên cấp bậc, sau đó còn có bốn tiểu tổ dài cùng 36 cái tổ viên.
+
+Trần Mặc đơn giản phân phối một chút, ba cái chủ quản trở lên cấp bậc liền cấp cho 10 vạn hạng mục tiền thưởng, bốn tiểu tổ dài liền cấp cho 5 vạn hạng mục tiền thưởng.
+
+Cứ như vậy liền thiếu đi 50 vạn, như vậy thì còn lại 40 vạn, liền cần 36 cái tổ viên chia đều.
+
+Trần Mặc cầm máy kế toán tính toán một cái, phát hiện 40 chia cho 36 trừ không ra, máy kế toán biểu hiện chính là 1111,11. . . .
+
+Bất quá hắn cũng lười suy nghĩ tốt hơn phân phối phương thức, đã trừ không ra, vậy liền ít phát một điểm đi.
+
+111 1.11 nguyên cũng không tệ.
+
+Nghĩ tới đây,
+
+Trần Mặc trực tiếp cầm điện thoại lên cho tài vụ bên kia đánh qua, vì tiết tiết kiệm thời gian, hắn cũng không để cho Thẩm Nhu đi làm.
+
+Hiện tại có thể là sinh tử vận tốc, nếu là tài vụ bên kia chuyển khoản chậm một chút, tại hệ thống kết toán trước không có chuyển ra ngoài, vậy hắn có thể coi như mất toi công.
+
+Đợi đến điện thoại kết nối,
+
+Nhanh chóng đem yêu cầu của mình toàn bộ nói cho tài vụ, cũng thông tri tại 12 điểm trước cần phải đem những cái kia hạng mục tiền thưởng đánh tới nhân viên tài khoản ở trong.
+
+Làm xong một loạt sự tình về sau, Trần Mặc rốt cục thở dài một hơi, cả người trực tiếp ngồi phịch ở trên ghế ngồi.
+
+Cái này thời gian ngắn ngủi hao phí hắn quá nhiều tinh lực, hắn lần thứ nhất cảm giác được, nguyên lai dùng tiền cũng là rất mệt mỏi người.
+
+Cũng không lâu lắm,
+
+Trần Mặc cũng cảm giác văn phòng khí tức có chút không đúng, quay đầu liền thấy Thẩm Nhu chính một mặt u oán nhìn xem hắn.
+
+"Trần tổng, ta thật không có chuyện gì, hôm qua chính là rượu đỏ hậu kình có chút lớn, buổi sáng liền không sao. Cho nên những thứ này thông tri tài vụ loại hình sống, giao cho ta làm không có vấn đề."
+
+Thẩm Nhu nhìn xem Trần tổng nhỏ giọng nói, Trần tổng lo lắng thân thể của nàng, cái này mới vừa buổi sáng đều mệt mỏi thành dạng này, cũng không cho nàng an bài công việc.
+
+"Nha! Sau đó có sự tình liền an bài ngươi làm."
+
+Trần Mặc có chút mất tự nhiên trả lời một câu, sau đó liền đem ý thức ném đến trong đầu hệ thống bảng bên trên, hắn muốn thường xuyên chú ý hệ thống tiền bạc biến hóa.
