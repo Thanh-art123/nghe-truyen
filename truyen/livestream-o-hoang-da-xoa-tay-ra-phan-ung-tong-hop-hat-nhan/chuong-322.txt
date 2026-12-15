@@ -1,0 +1,309 @@
+Chương 321:: Tầng dưới chót vào chế sửa đổi
+
+Nhìn mãn bình đạn mạc, Hàn Nguyên cười một tiếng, cũng không không quá để ý.
+ 
+ Đối với người xem lời muốn nói những thứ này, không có ai so với hắn càng rõ ràng.
+ 
+ Tiếng Hán lập trình ở làm tiền nhân loại trong xã hội cũng không phải không có, nếu như phải làm, nhưng thật ra là làm được.
+ 
+ Bởi vì vô luận là tiếng Hán lập trình cũng tốt, hay lại là Anh Văn biến thành cũng tốt, thực ra biến thành phát biểu định nghĩa chữ mấu chốt cùng mấu chốt từ số lượng cũng không tính rất nhiều.
+ 
+ Giống như Anh Văn lập trình trung if, else, đợi mấu chốt từ như thế, tiếng Hán có thể định nghĩa đi ra không?
+ 
+ Hoàn toàn là có thể, chỉ nói là, không làm được trong đầu hắn loại trình độ này mà thôi.
+ 
+ Ở ban đầu lấy được đến tiếng Hán trí năng lập trình phát biểu thời điểm, hắn liền an bài quá Nguyên Sơ phòng thí nghiệm gom quá có liên quan tiếng Hán lập trình tin tức liên quan.
+ 
+ Lập trình phát biểu thực ra nói trắng ra là chính là một bộ phù hiệu hệ thống, không có Anh Văn lập trình, cũng không có cái gọi là tiếng Trung lập trình.
+ 
+ Bởi vì vô luận là dùng tiếng Trung viết mật mã hay là dùng Anh Văn viết mật mã ở nhân loại hiện tại trong xã hội, thực ra cũng không cao sẽ hạ xuống cách tính cùng suy luận phức tạp độ.
+ 
+ Người bình thường cho là lập trình sẽ là cái bộ dáng này
+ 
+ "Giúp ta đi dưa hấu than mua cái dưa hấu, nếu như đi ngang qua quầy bán đồ lặt vặt, mua nữa một chai Hải Thiên nước tương."
+ 
+ Nhưng thực tế lập trình
+ 
+ 【 định nghĩa dưa hấu 】
+ 
+ 【 định nghĩa dưa hấu than 】
+ 
+ 【 định nghĩa Hải Thiên nước tương 】
+ 
+ 【 định nghĩa quầy bán đồ lặt vặt 】
+ 
+ 【 hàm số mua đồ (điều dùng cái gì, địa điểm ) 】
+ 
+ 【 trở lại 【 trạng thái, đồ kinh 】
+ 
+ 【 hàm số vận hành (suy luận kết cấu ) 】
+ 
+ 【 mua dưa = mua đồ (dưa hấu, dưa hấu than ) 】
+ 
+ 【 mua Hải Thiên nước tương = « thất bại » 】
+ 
+ 【 nếu như mua dưa hấu 【 một 】 bao hàm quầy bán đồ lặt vặt 】
+ 
+ 【 mua Hải Thiên nước tương = mua đồ (còn Hải Thiên nước tương, quầy bán đồ lặt vặt ) 】
+ 
+ 【 trở lại 【 mua dưa hấu 【 Linh 】, mua còn Hải Thiên nước tương 【 Linh 】 】
+ 
+ 【 vận hành (định nghĩa ) 】
+ 
+ .. .
+ 
+ Không sai, kể trên những thứ này, mới là một cái mua dưa hấu, mua Hải Thiên nước tương toàn bộ quá trình.
+ 
+ Nhưng mà này còn là vô cùng giản hóa, trên thực tế lập trình, thực ra so với cái này còn phức tạp hơn.
+ 
+ Bởi vì vô luận tiếng Trung lập trình hay lại là Anh Văn lập trình, cuối cùng máy tính chỉ có thể phân biệt khai hòa quan tạo thành Số nhị phân.
+ 
+ Nhân loại cao cấp trong lời nói bổ sung thêm ngữ pháp cùng phát biểu, nếu như không có ở đây trình tự trung viết rõ ràng, liền hoàn toàn không cách nào hiểu.
+ 
+ Giống như mua dưa hấu loại chuyện này như thế.
+ 
+ Một cái lập trình viên trong biên chế viết loại này mật mã thời điểm, thậm chí yêu cầu đem người máy trước nhấc chân trái hay là trước nhấc chân phải viết vào.
+ 
+ Nếu không người máy căn bản cũng sẽ không đi ra ngoài.
+ 
+ Đây cũng là bây giờ sở hữu cao cấp lập trình phát biểu một cái khuyết điểm, mật mã rộng lượng, ở tái hiện lúc làm việc, tái hiện lượng công việc càng lớn, yêu cầu mật mã số lượng cũng chính là càng khổng lồ.
+ 
+ Liền lấy nhân loại hiện tại trong xã hội sử dụng nhiều nhất windows mặt bàn hệ thống mà nói.
+ 
+ Tỷ như windows 7, nó ước chừng có vượt qua 50, 000, 000(50 triệu ) đi mật mã.
+ 
+ Nếu như cộng thêm đồng bộ phần mềm, chung quy mật mã đi số kích thước sẽ vượt qua 100, 000, 000(100 triệu ) được.
+ 
+ Nếu như hơn nữa một cái hoàn chỉnh phần mềm sinh thái hệ thống, như vậy chung quy kích thước sẽ không thấp hơn 1, 000, 000, 000(một tỷ ) được.
+ 
+ Rất nhiều người cho là cùng cảm giác tiếng Hán lập trình, nếu như chỉ là đơn giản dùng Hán Tự thay thế Anh Văn, mà như cũ tuân theo cơ giới ngữ pháp kết cấu, dấu móc nhọn, rúc vào loại ngữ pháp hoặc cách thức.
+ 
+ Như vậy này thực ra hoàn toàn không cần như thế.
+ 
+ Nhưng nếu như tiếng Hán lập trình có thể giống như sử dụng tiếng mẹ đẻ như thế làm được để cho trình tự như tiếng Hán bản thân như thế hạng cân nhẹ phát biểu, mà không phải là cứng ngắc cách thức biến hóa, đây chính là ngưu bức.
+ 
+ Đáng tiếc trước mắt nghiên cứu tiếng Hán lập trình căn bản liền không làm được đến mức này, hơn nữa Anh Văn lập trình chiếm cứ sở hữu thị trường, dĩ nhiên là không người đi nghiên cứu và phổ biến rộng rãi.
+ 
+ Mà Hàn Nguyên trong đầu, hệ thống cung cấp loại này tiếng Hán trí năng lập trình phát biểu, cuối cùng là có thể làm được hạng cân nhẹ lập trình phát biểu.
+ 
+ Đương nhiên, đây cũng là từng nhóm lần tới tiến hành xử lý.
+ 
+ Tiếng Hán trí năng lập trình phát biểu nghiên cứu ra được thời điểm, thực ra cũng là loại cực kỳ kịch cợm phát biểu.
+ 
+ Là phía sau, một chút xíu ưu hóa cũng cải tiến sau, mới xưng là hệ thống truyền tới tiếng Hán trí năng lập trình.
+ 
+ Hàn Nguyên cũng không chuẩn bị duy nhất liền đem đem toàn bộ ném đi ra.
+ 
+ Bởi vì chung cực tiếng Hán trí năng lập trình phát biểu làm được thay đổi quá nhiều.
+ 
+ Tỷ như máy tính cơ sở phát biểu là Số nhị phân, sử dụng cái gọi là 0 cùng 1 tiến hành biểu đạt, là đối với suy luận điện bình khống chế, cũng chính là thấp điện ôn hòa cao điện bình.
+ 
+ Thực ra cao / thấp điện bình chỉ là suy luận điện yên ổn cái cường độ, cũng không nhất định phải dùng 0 cùng 1 để diễn tả.
+ 
+ Sử dụng còn lại phù hiệu tới tiến hành biểu thị cũng là có thể.
+ 
+ Tỷ như rất nhiều trong tấm chip, nó cao điện bình cường độ nhưng thật ra là v, thấp điện bình là 0v, hoặc có lẽ là, cao điện bình là 4. 5v, thấp điện bình là 0. 25v hoặc là 0v.
+ 
+ Chỉ là mọi người như cũ bắt bọn nó xưng là 1 cùng 0 mà thôi.
+ 
+ Sở dĩ nói hệ thống truyền tới tiếng Hán trí năng lập trình phát biểu đối với cơ sở vào chế phát biểu có rất lớn sửa đổi.
+ 
+ Là bởi vì nó không sử dụng nữa 0, 1, 1, 2 loại này chữ số Ả rập tiến hành biểu thị, mà là sử dụng tiếng Hán trung ký tự.
+ 
+ Dù sao vô luận là chữ số Ả rập hay lại là tiếng Hán ký tự, đối với máy mà nói về thật chính là công tắc điều khiển, ngươi tùy tiện đổi thành cái dạng gì, đều có thể phân biệt.
+ 
+ Chỉ là yêu cầu lần nữa thiết kế cùng biên soạn đồng bộ vào chế mật mã cùng tấm chip mạch điện mà thôi.
+ 
+ Trừ lần đó ra, hệ thống truyền tới tiếng Hán trí năng lập trình phát biểu, còn cần đặc biệt biên soạn khí, trình biên dịch, đặc biệt máy tính phần cứng, tấm chip các thứ tới tiến hành phối hợp.
+ 
+ Mà những thứ này, trước mắt Hàn Nguyên là không có có.
+ 
+ Đặc biệt là vì nhằm vào tiếng Hán trí năng lập trình phát biểu thật sự mới tăng thêm ngữ pháp khố cùng định nghĩa khố, hai thứ này mới là mấu chốt.
+ 
+ Chỉ có có hai cái này trình tự khố, mới có thể cuối cùng thực hiện hạng cân nhẹ phát biểu lập trình phương thức.
+ 
+ Cho nên lần này, Hàn Nguyên cũng không có chuẩn bị trực tiếp đem hệ thống truyền đưa cho hắn tiếng Hán trí năng lập trình phát biểu toàn diện ném đi ra.
+ 
+ Lần này, hắn áp dụng tầng dưới chót cơ sở vào chế mật mã vẫn là chữ số Ả rập.
+ 
+ Tinh thần phục hồi lại, ho khan một chút hắng giọng một cái, Hàn Nguyên tiếp lấy bổ sung nói; "Lần này sử dụng Tiếng Hán trí năng lập trình phát biểu ". Nó là ở tiếng Trung trên căn bản tiến hành nghiên cứu thiết kế."
+ 
+ "Từ tầng dưới chót Số nhị phân mật mã, đến hợp ngữ lại tới cao cấp lập trình phát biểu, nó đều tạo thành một bộ chính mình hoàn thiện hệ thống."
+ 
+ "So sánh lúc đầu sử dụng Anh Văn lập trình mà nói, tiếng Hán trí năng lập trình phát biểu phát triển tới trình độ nhất định sau, có thể cực lớn giản hóa trình tự."
+ 
+ "Bất quá đây cũng là tương đối mà nói."
+ 
+ "Từ hôm nay bắt đầu, ít nhất hai đến tam tháng, ta đều sẽ ngồi ở chỗ nầy, từ tầng dưới chót vào chế mật mã từng điểm từng điểm biên soạn ra tới trung ương máy tính tổng số khống trang bị khống chế trình tự."
+ 
+ "Đang hoàn thành trung ương máy tính tổng số khống trang bị khống chế trình tự thiết kế sau, ta mới có thể bắt tay mở ra công nghiệp dụng cụ thăng cấp."
+ 
+ "Đây là một cái rất khô khan vô vị quá trình, cần ta nhấc lên 12 phân Tinh Thần Lực."
+ 
+ Nói xong, Hàn Nguyên nhìn một cái phù ở trước mắt mình màn ảnh giả tưởng cùng quay chụp quả cầu, không để ý tới nữa live stream lúc đó người xem, ngược lại mở ra tổng thể tấm chip máy tính.
+ 
+ Nguồn điện lưu thông, hoa râm màn hình lóe sáng, phía trên cũng không có bất kỳ vật gì, giống như một máy linux hệ thống sau khi mở máy, chỉ có màu trắng màn hình như thế.
+ 
+ Máy tính mở máy, Hàn Nguyên cũng không có trễ nãi thời gian, quen thuộc như thường ngày chơi game như thế, bài rồi bài ngón tay, phát ra liên tiếp thanh thúy tiếng vang sau, ngón tay bỏ vào chế tác riêng truyền vào trên thiết bị.
+ 
+ "110 11010 1 001 1010 "
+ 
+ "1 001 001 1 0010 1 001 "
+ 
+ ".. .. . . ."
+ 
+ Theo Hàn Nguyên không ngừng gõ truyền vào dụng cụ, tổng thể tấm chip máy tính trên các đồng hồ đo, liên tiếp đủ loại do con số tạo thành phù hiệu không ngừng ở biểu hiện cùng biến mất.
+ 
+ Có lúc số liệu lượng khổng lồ, nhìn sẽ cho nhân một loại The Matrix trung không ngừng phớt qua Số nhị phân mật mã như thế, để cho người ta hoa cả mắt.
+ 
+ Phức tạp trị số tạo thành mật mã, đổi mới tần số tốc độ nhanh, để cho live stream lúc đó người xem thán phục.
+ 
+ 【 này cái gì a đây là, đây là cái gì a. 】
+ 
+ 【 Số nhị phân? 】
+ 
+ 【 streamer đây là đang viết Số nhị phân mật mã sao? 】
+ 
+ 【 không phải nói tiếng Hán trí năng lập trình sao? Mấy cái này 101 đều là những thứ gì à? 】
+ 
+ 【 tầng dưới chót mật mã, ngôn ngữ máy tính! 】
+ 
+ 【 tại sao ta sẽ ở trong đêm khuya đột nhiên nghĩ tới học Số nhị phân đâu rồi, hết thảy các thứ này hết thảy muốn từ một con dơi nói đến.. 】
+ 
+ 【 chỉ số IQ có chút bắt gấp a nhìn hồi lâu cảm giác tỉnh tỉnh mê mê, cái gì cũng xem không hiểu. 】
+ 
+ 【 mãn bình màn con số, đây cũng tính là tiếng Hán lập trình sao? 】
+ 
+ 【 lập trình không đơn giản như vậy, streamer bây giờ không có thứ gì, nhất định phải trước xây dựng tầng dưới chót mật mã, có tầng dưới chót mật mã, mới có thể biên soạn biên soạn khí, sau đó mới có thể biên soạn tiếng Hán trình tự. 】
+ 
+ 【 ngôn ngữ máy tính hợp ngữ cao cấp lập trình phát biểu. 】
+ 
+ 【 có hay không có thể xem hiểu a, streamer rốt cuộc viết một cái gì? 】
+ 
+ 【 xem không hiểu! 】
+ 
+ 【 xem không hiểu + 1. 】
+ 
+ 【+ 1. 】
+ 
+ 【+ 2. 】
+ 
+ 【+ 10086. 】
+ 
+ 【 bây giờ sẽ tầng dưới chót Số nhị phân mật mã rất ít người đi? 】
+ 
+ 【 Số nhị phân mật mã, không phải 0 cùng 1 sao? Ta thật giống như vừa mới thấy streamer viết 1 rồi hả? Là ta hoa mắt sao? 】
+ 
+ 【 ta thật giống như cũng nhìn thấy. 】
+ 
+ 【 nếu như có 1 lời nói, đó chính là tam vào chế rồi. 】
+ 
+ Live stream trong phòng, người xem nghị luận ầm ỉ, bạn trên mạng đối Hàn Nguyên biên soạn tầng dưới chót mật mã cảm thấy rất hứng thú.
+ 
+ Dù sao đây là phần lớn nhân lần đầu tiên chính diện tiếp chạm được tầng dưới chót ngôn ngữ máy tính.
+ 
+ Bất quá xem hiểu nhân, cơ hồ không có.
+ 
+ Cho nên đối với tên này streamer rốt cuộc viết những gì đồ vật, căn bản liền không sờ tới đầu não.
+ 
+ Mà ngồi thủ ở live stream trong phòng các nước chuyên gia lại bất đồng.
+ 
+ .. .
+ 
+ Bân quốc, kinh thành.
+ 
+ Trước khảo sát msc bát trục lục liên động số khống gia công dụng cụ trụ sở trong lòng đất, như cũ vẫn còn bận rộn trong đám người, có lập trình viên ở thưởng thức live stream.
+ 
+ Khi thấy Hàn Nguyên bắt đầu biên soạn tầng dưới chót máy mật mã thời điểm, thưởng thức live stream đỉnh cấp lập trình viên sắc mặt rối rít hoặc ngưng trọng, hoặc thừ ra đứng lên.
+ 
+ Có một tên đầu trọc cấp tiền bối ở Hàn Nguyên bắt đầu biên soạn vào chế mật mã thời điểm liền nhìn chằm chằm không chớp mắt live stream hình ảnh, nhíu rồi chân mày.
+ 
+ Một lúc sau, tên này lập trình viên tiền bối cau mày tựa hồ nghĩ tới điều gì, đồng tử phóng đại, Thần Du chân trời, trong miệng còn không tự chủ ở nỉ non cái gì, tựa hồ đang tính toán.
+ 
+ Nửa ngày sau, tên này đỉnh cấp lập trình viên tiền bối mới phục hồi tinh thần lại, đột nhiên đứng lên, kinh hô thành tiếng!
+ 
+ "Là như vậy!"
+ 
+ "Nguyên lai là như vậy!"
+ 
+ "Ta tìm được msc bát trục lục liên động số khống gia công dụng cụ trung thanh kia khóa rốt cuộc là cái gì."
+ 
+ Nghe vậy, trong phòng điều khiển người sở hữu nhất thời đều đem ánh mắt đầu đi qua, nhìn tên này lập trình viên lóe sáng đầu.
+ 
+ Phía trên kia, tựa hồ tràn đầy Trí tuệ ánh sáng mang.
+ 
+ Bọn họ nghiên cứu msc bát trục lục liên động số khống gia công dụng cụ đã hai tháng, vẫn không có tìm đến bất kỳ tin tức hữu dụng.
+ 
+ Bây giờ tựa hồ là có kết quả?
+ 
+ Bị người sở hữu nhìn chằm chằm, tên này đầu trọc lập trình viên hít một hơi thật sâu sau, mang theo run rẩy giọng
+ 
+ "Vào chế!"
+ 
+ "Là vào chế!"
+ 
+ "Chúng ta cũng biết rõ Số nhị phân là bây giờ máy tính sử dụng tầng dưới chót mật mã, nó do 0 cùng 1 tạo thành."
+ 
+ "Nhưng cái này streamer sửa đổi có liên quan máy tính tầng dưới chót mật mã vào chế, hắn áp dụng vào chế mật mã cũng không phải là Số nhị phân, mà là tam vào chế."
+ 
+ "Hắn trong biên chế viết những thứ này tầng dưới chót mật mã thời điểm, sử dụng 1, 0, 1 này ba cái con số."
+ 
+ "Này có nghĩa là, vô luận là hắn sử dụng trung ương máy tính cũng tốt, hay lại là msc bát trục lục liên động số khống gia công dụng cụ ". Đều đưa sử dụng tam vào chế mật mã biên dịch đi ra máy phát biểu."
+ 
+ "Mặc dù ta không biết rõ tên này rốt cuộc là làm thế nào đến để cho bộ kia msc bát trục lục liên động số khống gia công dụng cụ phân biệt bất đồng vào chế tầng dưới chót mật mã."
+ 
+ "Nhưng đây chính là chúng ta cho tới nay không cách nào tìm tới phá dịch khóa tin tức có liên quan nguyên nhân."
+ 
+ Nghe vậy, toàn bộ bên trong phòng điều khiển người sở hữu nhất thời cũng trừng lớn con mắt, mặt đầy đoán mò lăng cùng nghi ngờ không hiểu.
+ 
+ Một lúc sau, bên trong phòng điều khiển mới có nhân tinh thần phục hồi lại.
+ 
+ Phụ trách msc bát trục lục liên động số khống gia công dụng cụ phần cứng phương diện chuyên gia hướng lên trước mắt đầu trọc lập trình viên nghi ngờ đưa ra chính mình vấn đề.
+ 
+ "Số nhị phân cùng tam vào chế, ứng dụng đến trên máy tính, khác nhau rất lớn sao?"
+ 
+ Phần cứng cùng phần mềm, là hai cái hoàn toàn bất đồng lĩnh vực, gần đó là mỗi người phương diện đỉnh cấp chuyên gia, đối với những thứ này cũng chỉ là biết rõ, xem qua cũng không sâu.
+ 
+ Tên này phần cứng chuyên gia muốn hỏi, thực ra cũng không phải là giữa hai người khác nhau, mà là hai người ứng dụng đến máy sau cần phải cải biến địa phương.
+ 
+ Bởi vì xác nhận cần phải cải biến địa phương, bọn họ liền có thể tìm được thanh kia khóa rốt cuộc ở nơi nào.
+ 
+ "Nói đại cũng lớn, nói không lớn cũng không lớn."
+ 
+ Đầu trọc lập trình viên không trả lời, trong phòng điều khiển, một gã khác chuyên gia lên tiếng.
+ 
+ "Bình thường mà nói, Số nhị phân cùng tam vào chế ứng dụng đến máy tính hoặc là trên máy móc, đơn giản chính là cao thấp điện bình trung tăng thêm một người khác trung điện bình."
+ 
+ "Tăng thêm một cái trung điện bình đơn giản, nhưng nghiệm chứng cái này trung điện bình, yêu cầu đối máy tính cùng máy tấm chip dụng cụ tiến hành nhất định sửa đổi."
+ 
+ "Tam vào chế máy tính cũng không phải là không thể thực hiện, thực ra này cũng không phải…gì đó mới mẻ khái niệm, Tinh Thành bên kia quốc fang họ đại bên kia thì có tam vào chế máy tính."
+ 
+ "So với Số nhị phân mà nói, tam vào chế càng gần gũi e vào chế."
+ 
+ "Mà ở trên lý thuyết mà nói, e vào chế là trên lý thuyết Tồn trữ hiệu suất cao nhất vào chế, này ở một trình độ nào đó, có nghĩa là tam vào chế so với Số nhị phân ưu tú hơn."
+ 
+ "Trên lý thuyết mà nói, chỉ cần chỉ thị tập đều là Đồ Linh hoàn bị, Số nhị phân có thể tính tam vào chế cũng có thể đoán, ngược lại cũng vậy."
+ 
+ "Hiện đại hóa máy tính, sở dĩ sử dụng là Số nhị phân, là bởi vì hai trạng thái điện bình là tốt nhất khống chế."
+ 
+ "Máy tính tấm chip vận hành cơ sở là cao điện ôn hòa thấp điện bình."
+ 
+ "Cao điện bình nhưng là v, cũng có thể là 4. 5v, thậm chí có thể là 5v, mà thấp điện yên ổn như vậy đều là 0v."
+ 
+ "Ở trước đây thâm niên sau khi, tấm chip chế tạo kỹ thuật cùng Bóng bán dẫn chế tạo kỹ thuật cũng không phải rất thành thục, bởi vì đối với truyền vào điện bình phán đoạn cùng khống chế không làm được hoàn mỹ."
+ 
+ "Mà sử dụng Số nhị phân có thể có hiệu giải quyết cái vấn đề này, gần đó là ngươi thua vào điện bình sóng đông kém rất lớn, chỉ cần đem thấp điện bình khống chế tạo 0v là được rồi."
+ 
+ "Cứ như vậy, gần đó là truyền vào tấm chip điện bình, ở một mức độ nào đó có sóng chấn động, tấm chip cũng là có thể tiến hành nghĩ rằng, đề cao thật lớn nghĩ rằng tỷ số chính xác, thấp xuống sai lầm."
+ 
+ "Số nhị phân cứ như vậy ngầm thừa nhận xưng là máy tính tấm chip cơ sở vào chế, . . hơn nữa một mực lan tràn đến bây giờ."
+ 
+ "Mặc dù theo kỹ thuật tiến bộ, ống chân không cùng Bóng bán dẫn đợi truyền thống máy tính nguyên khí kiện dần dần bị loại bỏ, cướp lấy là tốc độ nhanh hơn, tín nhiệm tính tốt hơn thiết dưỡng thể từ tâm cùng chất bán dẫn bóng hai cực."
+ 
+ "Những thứ này điện tử nguyên khí kiện hợp thành một cái rất tốt khả khống dòng điện máy biến thế, này vì tam vào chế suy luận mạch điện thực hiện cung cấp khả năng."
+ 
+ "Chỉ là vào lúc này, Số nhị phân máy tính đã khắp toàn cầu rồi, muốn sửa đổi lời nói, liên quan đến đồ vật thật sự quá nhiều, có thể nói là một món khó như lên trời sự tình."
+ 
+ "Cho nên trước mắt mà nói, giống như tam vào chế máy tính, bốn nhà chế máy tính trước mắt cũng vẫn tồn tại với các nước bên trong phòng thí nghiệm, chỉ cung cấp nghiên cứu, cũng không rộng rãi quảng bá."
+ 
+ .. .

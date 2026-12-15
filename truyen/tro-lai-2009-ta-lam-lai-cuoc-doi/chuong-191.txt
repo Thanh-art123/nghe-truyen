@@ -1,0 +1,6 @@
+Chương 191: Dự án này không dễ nhai một chút nào cả!
+
+" Kế hoạch dự kiến ban đầu của em! Chính là thành lập một trang web mạng xã hội mà người dùng có thể tạo bài viết chế ảnh, meme vui nhộn. Và bất kỳ ai chỉ cần đăng nhập tài khoản là có thể đăng ảnh và bình luận! Và đương nhiên những bài viết này phải thông qua kiểm duyệt của biên tập viên!" Phạm Long nói ra ý tưởng của mình.
+" Còn các tính năng khác như chat trực tuyến, đăng video ngắn hay trò chơi trực offline vẫn để một đoạn thời gian sau khi trang web trở nên ổn định thì chúng ta mới tiếp tục phát triển!"
+" Hơn nữa lúc này chúng ta cũng không đủ nhân lực để làm chuyện đó!"
+Phạm Long cũng nói ra tình hình thực tế lúc này.

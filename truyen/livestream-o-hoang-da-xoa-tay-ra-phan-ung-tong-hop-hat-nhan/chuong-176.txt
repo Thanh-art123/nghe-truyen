@@ -1,0 +1,251 @@
+Chương 174:: Bóng bán dẫn máy tính
+
+Nghĩ một lát, Hàn Nguyên cũng không hiểu rõ cái này hệ thống nghĩ rằng tiêu chuẩn, hỏi hệ thống cũng không có được câu trả lời, hắn dứt khoát liền không nữa quản.
+
+ 
+
+ Ít nhất sơ cấp thương thành thăng cấp đến trung cấp thương trường đối với hắn mà nói vẫn là rất không tệ.
+
+ 
+
+ Sau này hắn có thể không cần lại đem thời gian lãng phí đến những cơ sở này linh kiện chế tạo bên trên.
+
+ 
+
+ Giống như ổ trục bi, Ethanol absolute những thứ này chế tạo thực ra cũng thật hao tổn mất thì giờ, nhưng chỗ dùng lại không nhỏ.
+
+ 
+
+ Lục lọi một hồi thương thành sau, Hàn Nguyên lần nữa mở ra nhiệm vụ tin tức bảng.
+
+ 
+
+ Nhị Cấp nhiệm vụ mở ra đếm ngược một giây một giây khiêu động lên.
+
+ 
+
+ Còn có không tới hai ngày, hắn liền muốn một lần nữa mở ra nhiệm vụ mới.
+
+ 
+
+ Mặc dù hắn lần trước nhất cấp trong nhiệm vụ làm nặng hơn chuẩn bị, nhưng đối với lần này Nhị Cấp nhiệm vụ, Hàn Nguyên trong lòng vẫn là rất thấp thỏm.
+
+ 
+
+ Mặc dù đối với với hiện đại hóa trong máy vi tính có cái gì cơ phận Hàn Nguyên rõ ràng.
+
+ 
+
+ CPU, Graphics Card, Motherboard, nội tồn, nguồn điện các loại linh kiện hắn có thể thuộc như lòng bàn tay.
+
+ 
+
+ Biết làm như thế nào phối hợp, thế nào lắp ráp. Thậm chí là chính mình biên soạn đơn giản một chút trình tự cùng mật mã những thứ này hắn cũng có thể làm.
+
+ 
+
+ Nhưng này dù sao cũng là xây dựng ở hiện đại hóa xã hội trên căn bản, hắn có thể thông qua các loại phương thức lấy được những cơ sở này linh kiện.
+
+ 
+
+ Nhưng muốn từ đầu tới cuối, từ nguyên liệu đến gia công trở về 0 cái thành hình đến hàn đến lắp ráp, toàn bộ quá trình tất cả đều muốn hắn một cái chuẩn bị, này độ khó, không thua kém một chút nào chân trái giẫm đạp trên chân phải thiên.
+
+ 
+
+ Những thứ không nói, trong máy vi tính tam đại cơ phận nồng cốt CPU, nội bộ tồn trữ khí, truyền vào / phát ra dụng cụ là có thể làm khó chết hắn.
+
+ 
+
+ Hơn nữa càng mấu chốt là Nhị Cấp nhiệm vụ đồng dạng là có thời gian hạn chế, kỳ hạn một năm.
+
+ 
+
+ Cứ việc hệ thống nói rõ có thể trước thời hạn hoàn thành, nhưng Hàn Nguyên lo lắng nhất lại là mình thời gian không đủ.
+
+ 
+
+ Ngồi dậy, Hàn Nguyên cầm con chuột bắt đầu lại một ít có quan máy tính tài liệu và máy tính lịch sử phát triển.
+
+ 
+
+ Lấy bây giờ hắn cơ sở công nghiệp dụng cụ, muốn muốn chế tạo ra hiện đại hóa máy tính đơn giản là ở lời nói vớ vẫn, hoàn toàn không thể nào.
+
+ 
+
+ Chỉ là CPU loại này cần dùng đến Động cơ bước linh kiện hắn liền chuẩn bị không ra.
+
+ 
+
+ Ở sau khi suy tính, Hàn Nguyên đem chủ ý đánh tới Nguyên Thủy trên người máy tính.
+
+ 
+
+ Nhị Cấp nhiệm vụ yêu cầu là ở 365 ngày trong thời gian nghiên cứu ra khả dùng ở tốc độ cao tính toán điện tử máy tính cũng ghi chép tài liệu tương quan, hơn nữa yêu cầu mỗi giây tính toán tốc độ không thua kém triệu lần.
+
+ 
+
+ Mỗi giây triệu lần tính toán đối với hiện đại máy tính mà nói không đáng kể chút nào.
+
+ 
+
+ Gần đó là thông thường nhất đồ xài trong nhà máy tính, đem hạch tâm CPU, tỷ như i 5 6600, bốn cái hạch tâm kế đoán có thể lực lớn khái ở 20gflops.
+
+ 
+
+ Đổi thành phù điểm tính toán, đem tính toán tốc độ có thể nhẹ nhàng thoái mái đi đến mỗi giây hai mươi tỉ lần.
+
+ 
+
+ Nếu như tính luôn SIMD loại kỹ thuật, ở có thể một lần tính toán nhiều số liệu, ở phần mềm ưu hóa thích hợp dưới tình huống, Kỳ Phong giá trị có thể dễ dàng đi đến 100+gflops, cũng chính là lại nói, phù điểm tính toán mỗi giây có thể hơn ngàn trăm triệu lần.
+
+ 
+
+ Nghe mặc dù rất khoa trương, nhưng này xác thực không coi vào đâu.
+
+ 
+
+ Càng mấu chốt là, đây vẫn chỉ là nhà bình thường dùng máy tính.
+
+ 
+
+ Hiện đại hóa siêu cấp máy tính tính toán tốc độ liền khoa trương hơn rồi.
+
+ 
+
+ Liền lấy Bân quốc siêu cấp máy tính 'Thần Uy cấp độ E siêu cấp máy tính' mà nói, đem tính toán tốc độ đã đột phá 10 tỷ trăm triệu lần mỗi giây, giá lên tối cao tính toán tốc độ có thể đi đến mỗi giây một trăm 2 tỷ 5 trăm triệu lần.
+
+ 
+
+ Nhưng vật này đối với Hàn Nguyên mà nói cọng lông ý nghĩa cũng không có.
+
+ 
+
+ Hiện đại hóa CPU là sử dụng mạch điện hợp thành công nghệ chế tạo ra, với hắn mà nói, đây là nói không thể vượt qua cái hào rộng.
+
+ 
+
+ Hắn có thể lấy ra Nguyên Thủy tính toán cũng đã rất tốt.
+
+ 
+
+ Nắm con chuột, Hàn Nguyên liếc nhìn đi ra một ít tin tức.
+
+ 
+
+ 1945 năm tháng hai, nhân loại lịch sử phát triển bên trên bộ thứ nhất điện tử máy tính 'ENIAC' ở USA Pennsylvania đại học sinh ra.
+
+ 
+
+ Cái này bóng điện tử máy tính dùng 1.8 vạn con bóng điện tử, chiếm diện tích vượt qua một trăm bảy mươi thước vuông, sức nặng càng là đạt tới 30 tấn.
+
+ 
+
+ Quy tắc này tin tức để cho Hàn Nguyên toả sáng hai mắt.
+
+ 
+
+ Lần trước nhất cấp trong nhiệm vụ chế tạo bóng điện tử yêu cầu cùng điều kiện hắn đều đã thỏa mãn.
+
+ 
+
+ Chỉ cần hao phí một hai ngày, là hắn có thể đem điện tử quản chế tạo ra.
+
+ 
+
+ Nhưng sau đó tin tức lại để cho Hàn Nguyên đem bóng điện tử máy tính này một tuyển hạng trực tiếp loại bỏ.
+
+ 
+
+ Bóng điện tử máy tính có thể tích lớn, hao tổn điện lượng đại, tuổi thọ ngắn, tín nhiệm tính thấp, thành phẩm cao đẳng khuyết điểm, bất quá những thứ này đối với hắn mà nói cũng không coi vào đâu.
+
+ 
+
+ Nhưng bóng điện tử máy tính tính toán tốc độ, gần như không đạt tới Nhị Cấp nhiệm vụ mỗi giây một triệu thứ yếu yêu cầu.
+
+ 
+
+ Dựa theo nhân loại chế tạo bộ thứ nhất điện tử máy tính 'ENIAC' sử dụng mười tám ngàn chỉ bóng điện tử, tốc độ vận hành là mỗi giây năm ngàn lần tình huống tới tính toán.
+
+ 
+
+ Nếu như muốn đi đến mỗi giây một triệu thứ yếu yêu cầu, chỉ sợ hắn được lấy ra năm triệu chỉ bóng điện tử.
+
+ 
+
+ Trừ lần đó ra, còn có chốt mở điện, điện trở, điện dung (capacitor) những thứ này liên quan cơ phận số cũng ở đây bách vạn trở lên.
+
+ 
+
+ Này một con số, để cho Hàn Nguyên trực tiếp liền buông tha rồi chế tạo bóng điện tử ý tưởng của máy tính.
+
+ 
+
+ Không nói cung ứng nhiều như vậy linh kiện yêu cầu rất cao điện thế rồi, chỉ là đem năm triệu chỉ bóng điện tử xỏ xâu, cho hắn thời gian mười năm đều làm không được đến.
+
+ 
+
+ Mấy con số này, thật sự quá khoa trương.
+
+ 
+
+ Buông tha xuống chế tạo bóng điện tử ý tưởng của máy tính sau, Hàn Nguyên đưa mắt về phía đời thứ hai máy tính.
+
+ 
+
+ "Bóng bán dẫn máy tính."
+
+ 
+
+ Đây là đang thế kỷ 20 50 niên đại mạt đến thập niên 60 máy tính.
+
+ 
+
+ Bởi vì bóng điện tử thực sự quá khổng lồ, hơn nữa tính toán hiệu suất thật sự quá thấp.
+
+ 
+
+ Ở thế kỷ 20 mạt, USA Bear phòng thí nghiệm thành công nghiên chế ra được một loại điểm tiếp xúc hình giả bóng bán dẫn.
+
+ 
+
+ Bóng bán dẫn ra đời, là thế kỷ 20 hạng nhất trọng đại phát minh, là bao gồm máy tính ở bên trong các hạng đồ điện vi hình hóa chủ yếu điều kiện, người phát minh cũng vì vậy thu được Giải Nobel.
+
+ 
+
+ Ở bóng bán dẫn sau khi xuất hiện, mọi người là có thể dùng bóng bán dẫn loại này xinh xắn, tiêu hao công suất thấp, công dụng rộng rãi điện tử linh kiện chủ chốt để thay thế thể tích lớn, công suất tiêu hao đại bóng điện tử rồi.
+
+ 
+
+ Từ nay bóng điện tử gần như liền bị ném bỏ rồi, . . ngoại trừ ở một ít đặc định trường hợp còn biết sử dụng ngoại, gần như không thấy được bóng điện tử rồi.
+
+ 
+
+ Mà đời thứ hai máy tính 'Bóng bán dẫn máy tính' chính là áp dụng chất bán dẫn bóng bán dẫn làm làm trụ cột máy tính cái.
+
+ 
+
+ Bên trong tồn trữ khí số lớn sử dụng từ tính tài liệu chế thành từ tâm, ngoại tồn trữ khí áp dụng từ bàn, lại dựa vào truyền vào phát ra dụng cụ làm trụ cột Đệ nhị máy tính.
+
+ 
+
+ Bởi vì áp dụng thể tích nhỏ bé bóng bán dẫn thay thế thể tích khổng lồ bóng điện tử, cho nên bóng bán dẫn máy tính rất nhẹ, hơn nữa tính toán tốc độ nhanh hơn.
+
+ 
+
+ Chờ đến thế kỷ 20 thập niên 60 thời điểm, bóng bán dẫn máy tính tính toán tốc độ đã đạt đến mỗi giây hơn ba triệu lần.
+
+ 
+
+ Này một con số, đã hoàn mỹ phù hợp Nhị Cấp nhiệm vụ yêu cầu.
+
+ 
+
+ Hơn nữa so với đệ tam đại 'Trung, tiểu quy mô mạch điện hợp thành máy tính ". Đệ nhị mới bắt đầu bóng bán dẫn máy tính như cũ có thể sử dụng thủng Card phương thức tới tiến hành tổng thể.
+
+ 
+
+ Không cần tổng thể điện bản, đây đối với trước mắt hắn mà nói, là một cái lớn vô cùng ưu thế, đại biểu ở thiết kế về độ khó đơn giản hơn rất nhiều.
+
+ 
+
+ .. . . . .

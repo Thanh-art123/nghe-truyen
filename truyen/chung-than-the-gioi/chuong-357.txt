@@ -1,0 +1,64 @@
+Chương 357. Logic
+
+Chương 357; Logic
+"Euclid lão sư, ngài sau đó phải làm cái gì?" Valhein hỏi.
+"Sparta ma pháp thị trường quá nhỏ, cũng không có tinh thông hình học ma pháp sư, ta chỉ muốn lưu tại nơi này, xem sách, chờ Athens đặc sứ xác định tin tức về sau, ngày mai lên đường." Euclid nói.
+"Ngươi sẽ không đem Sparta tất cả lão bằng hữu đều quên đi?" Valhein có chút ghé mắt nhìn về phía Euclid.
+Euclid nghiêm túc muốn hồi lâu, nói; "Ta nghĩ không nổi tại Sparta có cái gì bằng hữu."
+"Ngươi thắng . Bất quá, ta vừa vặn cũng không có việc gì, không bằng chúng ta tâm sự liên quan tới hình học sự tình?" Valhein hỏi.
+"Ngươi thật hiểu hình học?" Euclid dùng hoài nghi mục tiêu nhìn xem Valhein.
+Valhein rất muốn nói hiện tại so ngươi hiểu, về sau nói không chính xác.
+"Chính là không hiểu, mới thỉnh giáo với ngài. Ta tin tưởng, ngươi nhất định nghe nói qua Ferman kỹ xảo, hiện tại chính là ngươi sử dụng Ferman kỹ xảo thời điểm tốt." Valhein nói.
+Euclid do dự một hồi, nói; "Tốt a, ta không quá ưa thích lãng phí thời gian, nhưng ngươi khác biệt, ta vẫn là so sánh tin tưởng cái kia ai ánh mắt."
+"Aristotle." Valhein nói.
+"Đúng, chính là hắn."
+Sau đó, hai người bắt đầu thảo luận liên quan đến hình học tri thức.
+Valhein phát hiện, Euclid hình học tri thức hoàn toàn dừng lại tại Pitago học phái hình học bên trên, thế nhưng, cùng Pitago học phái đệ tử khác biệt, Euclid luôn cảm thấy cái này học phái hình học có một loại nào đó thiếu hụt, thế nhưng hắn lại không tìm ra được.
+Lúc này, Euclid vừa không biết Âu Đa Khắc Tư tỉ lệ luận, cũng chưa nghe nói qua Aristotle tam đoạn luận, tự nhiên cũng sẽ không thể tại hai cái này cơ sở bên trên sáng tạo ra hậu thế khoa học căn cơ, mệnh đề hóa.
+Valhein một mực tại do dự muốn hay không nói thẳng ra, nhưng luôn cảm thấy nếu như mình muốn nói mệnh đề hóa, liền muốn nói tam đoạn luận, hơn nữa còn muốn nói tỉ lệ luận, nhưng cái này ba loại tri thức quá hùng vĩ.
+So lý luận đền bù Pitago học phái hình học thiếu hụt, tam đoạn luận thì là logic học cơ sở, mệnh đề hóa càng là vạn thế không đổi khoa học căn cơ bất kỳ cái gì một điểm lấy ra, đều có thể oanh động thế giới, mặc dù trong khoảng thời gian ngắn thậm chí đại đa số người tại trong khoảng thời gian khá dài đều không rõ ràng những kiến thức này chân chính giá trị.
+Cuối cùng, Valhein khắc chế biểu đạt, chỉ ở hiện hữu hình học dàn khung bên trong thảo luận, từ đầu đến cuối không đề cập tới định lý hoặc công lý, cũng không đề cập tới rất căn cơ mệnh đề hóa.
+Trừ đàm luận hình học, hai người ngẫu nhiên đàm luận sự tình khác, ngay từ đầu Euclid còn có chút ghét bỏ, rõ ràng cảm thấy Valhein chậm trễ thời gian của mình, bởi vì hắn muốn kiên định không thay đổi truy tìm thế giới cuối cùng chân lý, là xem ở cái kia mười vạn kim hùng ưng mặt mũi ứng phó Valhein.
+Nhưng theo thảo luận xâm nhập, Euclid hoàn toàn quên dự tính ban đầu, bắt đầu theo Valhein nghiêm túc giao lưu toán học, hình học, triết học, ma pháp, lịch sử, văn hóa, văn minh chờ một chút các mặt.
+Valhein đang tán gẫu quá trình bên trong, ngẫu nhiên tại sách ma pháp bên trên tô tô vẽ vẽ.
+"Không muốn nhớ quá nhiều tri thức điểm, nhất định phải nhớ rất căn cơ đồ vật. Một khi chúng ta quá độ ỷ lại nông cạn tri thức điểm, tất nhiên sẽ coi nhẹ chân chính nguyên lý." Euclid thiện ý nhắc nhở.
+"Siêu phàm như ngài, chỉ cần ghi nhớ căn cơ đồ vật là được, nhưng bình thường như ta, chẳng những phải nhớ căn cơ đồ vật, cũng muốn nhớ trọng yếu tri thức điểm, thông qua tri thức điểm ở giữa liên hệ, đến tìm tòi nghiên cứu toàn bộ thế giới . Bất quá, ta vừa rồi ghi chép nhiều nhất, không phải tri thức điểm." Valhein nói.
+"Đó là cái gì?"
+"Ngài cách tự hỏi, ngài suy nghĩ vấn đề lộ tuyến, hoặc là nói một loại logic tuyến."
+"Logic?" Euclid hai mắt tỏa ánh sáng.
+Valhein ý thức được chính mình phạm một cái sai lầm nho nhỏ, logic là Aristotle chính thức xác lập, hiện tại Aristotle hẳn là còn chưa nói. Thế nhưng, tại loại này giao lưu bên trong, thực sự không có cách nào không đề cập tới cái này cơ sở nhất từ ngữ.
+"Logic, là từ Hỏa chi vương Heraclitus đại sư sáng tạo logos (logos) cái từ ngữ này diễn sinh ra đến." Valhein đành phải giải thích.
+Euclid đột nhiên duỗi ra hai tay bắt lấy Valhein hai cổ tay, hai mắt tựa như đói bị điên độc lang nhìn thấy thơm ngào ngạt thịt bò nướng.
+Valhein dọa đến kém chút một cước đá đi.
+Euclid hưng phấn lớn tiếng nói; "Ta thích nhất logos! Logos chính là ma pháp bản nguyên, logos chính là thế giới cơ sở, mặc dù bây giờ ma pháp giới đối lửa chi vương logos luận có khác nhau, nhưng tiếp nhận người càng đến càng nhiều. Có thể nói cho ta cái gì là logic sao? Ta có một loại cảm giác, cái từ ngữ này bên trong, nhất định ẩn giấu đi sức mạnh vĩ đại."
+Valhein trầm mặc không nói.
+Logos tại triết học trung hòa ma pháp học bên trong, tương đương với "Đại đạo" vừa có thể nói là ma pháp quy luật, cũng có thể nói là ma pháp bản nguyên, nhưng tại hiện tại, đại biểu cái sau nhiều một ít.
+Valhein trầm tư thật lâu, nói; "Ta thường xuyên chạy đi cảng Lion, đối biển cả suy nghĩ vấn đề. Trên thực tế, ta rất hổ thẹn lung tung sửa đổi đại sư từ ngữ, thế nhưng, ta luôn cảm thấy, logos cái từ ngữ này quá lớn, nó vẫn là chỉ ma pháp bản nguyên càng tốt hơn. Mà từ logos kéo dài xuất lực lượng, ví dụ như, ma pháp hoặc sự vật ở giữa bản chất nhất liên hệ, tồn tại một loại cố định quan hệ hoặc quy luật, có thể gọi là logic."
+"Đương nhiên, ta đối cái từ ngữ này lý giải còn rất nông cạn, nhưng ta có loại cảm giác, logic là một cái ánh sáng hậu thế từ ngữ." Valhein hàm hàm hồ hồ nói.
+"Không sai! Một điểm không sai! Thế giới bản nguyên là logos, thế giới ở giữa căn bản nhất liên hệ chính là logic! Quá mỹ diệu, quá mỹ diệu. . ."
+Euclid đột nhiên thả ra Valhein, đứng dậy trong phòng khách đi tới đi lui, sắc mặt ửng đỏ, hưng phấn đến toàn thân run rẩy.
+"Logos, logic. . . Đúng, logic cái từ ngữ này quá mỹ diệu! Ta luôn cảm thấy Pitago học phái hình học thiếu khuyết thứ gì, đúng, chính là logic, chính là logic! Trời ạ, Valhein, ngươi thật sự là thiên tài, thật xin lỗi, ta xem thường ngươi! Từ hôm nay trở đi, Plato học viện theo tứ kiệt biến hóa thành năm kiệt. Nếu như nhất định muốn bảo trì tứ kiệt xưng hô, vậy liền đem cái kia dã man nhân chiến sĩ Alexander đá ra đi! Hắn chỉ muốn trở thành nhân gian vương, mà chúng ta muốn trở thành triết học vương, ma pháp vương! Hắn không xứng cùng chúng ta bốn cái người cũng liệt! Hắn tối cao địa vị cũng bất quá là tại trên sử sách chiếm cứ đáng thương vài trang, mà chân chính Plato, muốn chiếm cứ tại nhân loại trong ý nghĩ, vạn thế vạn năm, vĩnh hằng bất biến!"
+Valhein ngơ ngác nhìn khoa tay múa chân Euclid, hắn nói kỳ thật một chút cũng không sai, mặc dù Euclid chờ đại sư tại sách sử chiếm đoạt độ dài không bằng Alexander, thế nhưng, tư tưởng của bọn hắn quả thật chiếm cứ lấy hậu thế mỗi người đại não.
+Bất quá, không nghĩ tới Plato học viện còn có loại này khinh bỉ liên.
+"Logic, logic. . . Quá mỹ diệu! Quá mỹ diệu! Đây tuyệt đối là gần với logos chí thiện mỹ vật. . . Không không không, đây là cùng logos cùng cấp chí thiện mỹ vật. Thân yêu Valhein, ngươi chính là đèn sáng! Ngươi chính là thần linh! Ngươi chính là triết học vương! Tiêu diệt Aristotle, ngươi mới là Plato chân chính đệ tử! Aristotle tên ngu ngốc kia, hắn so ra kém ngươi, ngươi sáng tạo logic có thể nghiền ép hắn tất cả thành tựu, hắn ở trước mặt ngươi, chỉ là một con kiến, ha ha ha ha. . . Ta đột nhiên minh bạch hắn vì cái gì mỗi ngày nhìn con kiến, nguyên lai là tại quan sát chính mình. . . Lời này ngươi không muốn nói với hắn, hắn ra tay ngoan độc." Euclid nói xong lời cuối cùng, ánh mắt bên trong cuồng nhiệt nhạt như vậy một chút điểm.
+Valhein dở khóc dở cười, xem ra Euclid không ít cùng Aristotle thảo luận thâm ảo ma pháp nguyên lý, hơn nữa nhìn bộ dáng hai người có khác nhau, bất quá, chỉ là lý niệm bên trên khác nhau.
+"Khụ khụ, ta cũng là vài ngày trước theo Aristotle lão sư tán gẫu về sau, chịu đến dẫn dắt, tăng thêm cảng Lion kinh lịch, mới phát hiện logic cái từ ngữ này." Valhein vội nói.
+"Không không không, là ta, là ta. Trừ ngươi ở ngoài, ta là cái thứ nhất biết rõ logic người, Aristotle tối đa chỉ là cái thứ hai. . . Ân, ngươi trước không muốn nói với hắn, ta muốn chính miệng nói cho hắn cái gì là logic, hắn nhất định sẽ trợn mắt hốc mồm, nhất định sẽ vô cùng kính nể nhìn qua ta, không dám lại chế giễu ta chỉ là cái nho nhỏ hoàng kim ma pháp sư, ha ha ha ha. . ."
+Euclid vừa nói, một bên giống cái giương nanh múa vuốt nhỏ con cua đồng dạng tại trong phòng tiếp khách đi tới đi lui.
+Valhein cười một tiếng, những đại sư này thật một cái so một cái thú vị.
+Euclid hưng phấn một hồi lâu, nói; "Ta mặc kệ ngươi, ta muốn đi nghiên cứu cái này logic, thật sự là quá mỹ diệu, ta thậm chí không muốn đi Marathon bình nguyên. . Bất quá, liền tính đến nơi nào, ta cũng sẽ không rời khỏi đại doanh, ta sẽ một mực nghiên cứu cái này logic, ta cảm giác, cái này logic tồn tại một loại đồ vật đặc biệt, một loại chân lý, có thể giúp ta truy tìm thế giới chung cực chân lý. Quá mỹ diệu, quá mỹ diệu. . ."
+Euclid vung vẩy hai tay đi ra phòng khách.
+Cửa ra vào thị vệ trợn mắt hốc mồm, Julius một bộ phong khinh vân đạm bộ dáng.
+"Thế nào, hắn không có hù đến ngươi đi? Quen thuộc liền tốt." Julius lạnh nhạt nói.
+"Vẫn được, cùng ta tưởng tượng bên trong không sai biệt lắm." Valhein mỉm cười nói.
+"Học viện tứ kiệt ta đều biết, ngoại trừ ngươi cùng Alexander, cái khác ba cái đều là tên điên." Julius nói.
+"Alexander. . . Hắn không có chiến thắng Commodus sao?" Valhein hỏi.
+Julius nói; "Hai người bọn hắn bình thường luận bàn qua, không có phân ra thắng bại. Hắn chỉ ở Đệ nhất học viện dừng lại chưa tới nửa năm, không có vượt qua Giác đấu vương giải thi đấu . Bất quá, Commodus ngược lại là nói qua, một đối một, hắn có lòng tin chiến thắng Alexander, một trăm đối một trăm, hắn hai bên có thể ngang tay. Thế nhưng, nếu như hai bên dẫn đầu vạn quân tác chiến, Commodus cảm thấy mình sẽ liền mảnh xương vụn đều không thừa."
+"Không sai, Alexander thiên phú không tại chiến kỹ bên trên, mà tại chiến lược bên trên. Ngươi cùng Alexander quan hệ hẳn là rất khá a?" Valhein nói.
+"Vẫn được, hắn có chút trầm mặc kiệm lời, còn ngất máu, ta không nhìn trúng hắn." Julius nói.
+Valhein kém chút mắt trợn trắng, nói; "Ta thu hồi phía trước tất cả nói ngươi có ánh mắt, tối đa mười năm, ngươi sẽ hối hận lựa chọn của ngươi. Ngươi không nên dùng bình phán dũng sĩ giác đấu ánh mắt, đi cân nhắc một vị quân vương."
+"Ta xxx, ngươi nói cái gì?" Julius quá sợ hãi.
+"Không nói cái này, tiền đủ chưa?" Valhein hỏi.
+Julius mang theo tiếng khóc nức nở nói; "Valhein, Alexander đến cùng cái gì xuất thân a? Ta thật không biết a, ta chỉ cảm thấy hắn là một cái cổ quái có thiên phú chiến sĩ, hắn đối với chúng ta dũng sĩ giác đấu không có hứng thú, ta ngay từ đầu nịnh bợ thật lâu, hắn xa cách, ta liền mặc kệ hắn, ta sẽ không đắc tội hắn đi?"
+Valhein suy nghĩ một hồi lâu, nói; "Nếu có một ngày hắn suất quân đến Sparta, nhớ kỹ sớm quy hàng."
+"Ngươi đừng dọa ta. . ." Julius thật muốn khóc.

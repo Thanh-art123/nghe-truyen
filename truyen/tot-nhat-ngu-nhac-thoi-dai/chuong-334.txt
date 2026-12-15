@@ -1,0 +1,72 @@
+Chương 334. Website tối ưu hóa
+
+Chương 334; Website tối ưu hóa
+Năm 2002 bắt đầu, Ronan tạm thời chờ ở thành phố San Jose, quen thuộc hiểu rõ Netflix kinh doanh, cùng Netflix tầng quản lý đồng thời giải quyết hiện nay đối mặt các loại vấn đề.
+Nhưng hắn không có tùy tiện nhúng tay Netflix hằng ngày nghiệp vụ.
+Ronan ưu thế ở chỗ công ty tương lai phương hướng phát triển cùng chiến lược quyết sách.
+Netflix tầng quản lý năng lực không sai, Marc Randolph trừ bỏ duy trì Netflix ổn định bên ngoài, kính xin trở về bị Reed Hastings bài xích mấy vị kỹ thuật nhân viên quản lý, cũng là bọn họ một tay dựng lên Netflix Website dàn giáo, bản thân năng lực không là vấn đề, lúc trước gặp phải sa thải, càng nhiều chính là bởi vì Reed Hastings làm vì sau đó giả, cần toàn diện khống chế công ty.
+Trải qua một quãng thời gian tự mình lĩnh hội, Ronan ở Netflix nhìn thấy càng nhiều tương tự với Marc Randolph cùng Jim Cook vậy người, bọn họ đầy cõi lòng lập nghiệp nhiệt tình, đối công ty công tác nghiêm túc phụ trách, thậm chí đối với hiện nay làm ngành nghề có loại cuồng nhiệt, không đạt mục tiêu thề không bỏ qua.
+Đây chính là Silicon Valley, một cái lập nghiệp Thiên đường, người nơi này có truyền thống ngành nghề rất khó nhìn thấy gần như điên cuồng vậy nhiệt tình, quá nhiều lập trình viên cùng nhà thiết kế, đem công tác dùng máy tính xem là bọn họ bầu bạn.
+Ở Hollywood, rất khó cảm nhận được Silicon Valley công ty loại này bầu không khí.
+Có lẽ, cái này cũng là Silicon Valley không ngừng sinh ra kỳ tích một trong những nguyên nhân.
+Ronan đã từng cân nhắc có muốn hay không đem Netflix chuyển tới Los Angeles, để càng thêm tới gần Hollywood, nhưng thực tế quan sát sau, cảm thấy tối thiểu hiện tại mấy năm qua, Silicon Valley toàn thể bầu không khí, so với Hollywood càng thêm thích hợp Netflix.
+Những năm này, Ronan tuyệt đối thuộc về Hollywood cố gắng nhất một nhóm người, nhưng đi tới San Francisco sau, hắn phát hiện nơi này nỗ lực phấn đấu quá nhiều người rồi.
+Sáng tinh mơ trời vừa sáng, vừa đi vào Netflix, Ronan liền nhìn thấy Marc Randolph bưng cà phê ngồi ở trong đại sảnh, mười mấy vị Website kỹ thuật viên đã sớm bắt đầu bận rộn.
+"Sớm như vậy, Marc." Ronan đi tới cà phê cơ trước, cũng vì chính mình nhận một ly cà phê.
+Marc Randolph nói rằng; "Website tối ưu hóa cũng sắp hoàn thành rồi, tranh thủ ngày hôm nay có thể làm xong."
+Thiết kế bộ người phụ trách, bị Marc Randolph xưng là thiên tài lập trình viên Eric Maier ngồi ở bên cạnh máy tính trước, đầu cũng không có nhấc, nói rằng; "Hai vị lão đại, ngày hôm nay nhất định có thể hoàn thành."
+Ronan không hiểu máy tính lập trình, nói rằng; "Đừng quên tối ưu hóa kiểm tra công năng."
+Marc Randolph lúc này nói rằng; "Người sử dụng nhắc nhở công năng, ngày hôm nay cũng có thể thiết kế hoàn thành."
+Ronan gật gật đầu, đây là hắn đưa ra một cái thiết kế yêu cầu, xuất thân từ trí nhớ của kiếp trước.
+Đương nhiên, kiếp trước Netflix Website ở chọn mảnh các phương diện, có càng nhiều cường đại hơn công năng, nhưng Ronan hiểu rõ quá công ty tình huống sau, đại đa số đều chỉ là đặt ở trong kế hoạch tương lai, mà không phải hiện tại liền thực hiện.
+Một mặt là căn cứ vào bây giờ mạng lưới người sử dụng tiếp thu trình độ, mặt khác là căn cứ vào phần cứng cùng Internet phát triển.
+Internet sản nghiệp từ khi thị trường chứng khoán vỡ bàn tới nay, hai năm qua phát triển đối lập chầm chậm, phần cứng cùng dải thông là Website thiết kế nhất định phải cân nhắc vấn đề, quá nhiều Website load trình tự, không nói sẽ tăng thêm Client gánh vác, đối Netflix Server cũng là thử thách to lớn.
+Netflix chỉ là rất nhiều Internet sản nghiệp một phần nhỏ, hiện nay đối khắp cả sản nghiệp ảnh hưởng quá nhỏ, cũng không thể kéo động máy tính sản nghiệp xuất hiện phần cứng biến cách.
+Nhưng ở có thể chịu đựng trong phạm vi, Website sẽ làm được tốt nhất.
+Nửa lúc xế chiều, Ronan cùng Marc Randolph lại cùng nhau đi đến kỹ thuật bộ, Eric Maier kỹ thuật đoàn đội tạm dừng trong tay công tác, tựa hồ tối ưu hóa thiết kế đã đến đoạn kết rồi.
+"Boss!" Eric Maier đem Ronan cùng Marc Randolph mời đến màn hình lớn nhất trước máy vi tính mặt, nói rằng; "Tối ưu hóa hoàn thành công tác rồi."
+Marc Randolph nhưng không có nhìn màn hình máy vi tính, trái lại nói với Ronan; "Bước đi này chúng ta sớm liền muốn đi, không có ngươi chống đỡ.."
+Ronan vỗ nhẹ hắn một hồi, nói rằng; "Đây là sự nghiệp của chúng ta."
+Marc Randolph nhẹ nhàng gật đầu, trong lòng càng thêm rõ ràng tài chính đối với một nhà lập nghiệp công ty tầm quan trọng.
+Netflix Website tối ưu hóa, cũng không phải thiếu nhân công, nhưng cần Oracle mới nhất thiết kế phần mềm, trước Netflix tình trạng tài chính, chỉ có thể nỗ lực duy trì công ty vận doanh, căn bản là không có cách hoàn thành công việc này.
+Làm Netflix thực tế người khai sáng cùng vận doanh quan, không có người so với Marc Randolph càng thêm rõ ràng, Netflix rất nhiều vấn đề một là hoàn cảnh lớn tạo thành, hai là tài chính không đủ mang đến.
+Có Thuyết Tương Đối giải trí bơm tiền, hắn tin tưởng rất nhiều vấn đề đều sẽ giải quyết dễ dàng.
+Eric Maier lúc này nói rằng; "Chúng ta dựa theo dự định kế hoạch, lợi dụng phần mềm cường đại công năng, một lần nữa tự định nghĩa Website trình tự, từ tuần sau bắt đầu, Netflix Website có thể ứng đối mỗi ngày cao tới 10 triệu người sử dụng tìm tòi cùng đi ước thao tác, có thể trong cùng một lúc xử lý 30 vạn phần đơn đặt hàng."
+Bởi trước tài chính hạn chế, bọn họ vẫn không thể đối Website hơn nữa hoàn thiện.
+Ronan hài lòng nói; "Làm tốt lắm."
+Eric Maier lại nói; "Chúng ta còn đem công ty có quan hệ người sử dụng giao diện các loại ý nghĩ, tồn kho quản lý, vận tải thậm chí thẻ tín dụng sử dụng tiến một bước tối ưu hóa là người sử dụng hữu hảo hình giao diện."
+Marc Randolph vỗ vỗ Eric Maier vai; "Cực khổ rồi."
+"Không khổ cực, này một tối ưu hóa quá trình thật là làm cho người ta thỏa mãn rồi!" Eric Maier có điển hình Silicon Valley người công tác nhiệt tình; "Đối với chúng ta tới nói, mã hóa công tác chính là một hồi chơi vui trò chơi, có thể làm cho marketing ở kỹ thuật phối hợp dưới uyển chuyển nhảy múa."
+Ronan cùng Marc Randolph ở Eric Maier thao tác dưới, lại nhìn thấy thiết kế đoàn đội đối với Website giao diện cùng công năng càng nhiều tối ưu hóa.
+Ở người sử dụng giao diện, bọn họ tối ưu hóa một cái tên là "Đội ngũ" công năng, dùng xử lý trình tự có nhất định "Trí năng tính" do đó cho phép khách hàng ở cá nhân tài khoản bên trong, tiến hành mục lục phân loại cùng tối ưu hóa xử lý.
+Đồng dạng vị trí, có mới nhắc nhở công năng, icon tương đương bắt mắt —— dựng thẳng lên ngón trỏ, phía trên còn đánh nơ con bướm.
+Lấy này để khách hàng đánh dấu bọn họ cảm thấy hứng thú phim nhựa.
+Mặt khác, Eric Maier hi vọng thành lập một con số mua sắm trợ thủ, dựa theo hắn nói lý tưởng trạng thái, con số mua sắm trợ lý sẽ là một cái có chứa ảnh chân dung giả lập nhân vật, có thể trợ giúp khách hàng ở Netflix tương lai mênh mông trong kho phim tìm tới bọn họ yêu thích phim nhựa.
+Đây chỉ là một loại thiết tưởng, trong ngắn hạn không thể thực hiện.
+Giới thiệu hết sau, Ronan ngồi trước máy vi tính mặt, thực tế trải nghiệm Website các loại công năng, so với trước, chọn phim nhựa xác thực càng thêm thuận tiện cấp tốc rồi.
+Đặc biệt là Website xử lý đính một phương diện, tốc độ rõ ràng biến nhanh.
+Nhưng Ronan tìm tòi một hồi, đột nhiên phát hiện một vấn đề vị trí, mở ra một bộ phim nhựa liên tiếp, phát hiện nằm ở khuyết hàng trạng thái, phía sau lại có mấy bộ phim nhựa là tình huống tương tự.
+"Marc." Ronan chỉ vào màn hình máy vi tính, hỏi; "Đây là.."
+Ngồi ở khác một máy vi tính trước Marc Randolph đưa qua đầu đến, nói rằng; "Chúng ta không có thu được những phim nhựa này trao quyền."
+Eric Maier nói tiếp; "Đây là Hastings tiên sinh quyết định, bởi kho phim phim nhựa số lượng quá ít, Hastings tiên sinh cho rằng tăng cường Website phim nhựa số lượng, càng có lợi với hấp dẫn khách hàng."
+Ronan nghĩ một hồi, nói rằng; "Không có trao quyền phim nhựa, toàn bộ từ Website lui lại đến."
+Chỉ là mượn dùng phim nhựa tên, cũng không liên quan đến bản quyền vấn đề, nhưng hắn vẫn là nói rằng; "Chúng ta vĩnh viễn không muốn giống Blockbuster như vậy, dùng ở trên kệ hàng mặt đặt băng ghi hình hộp không phương pháp, đi treo các khách hàng khẩu vị."
+Marc Randolph nói tiếp; "Blockbuster một ít cách làm, xác thực đáng giá chúng ta nghĩ lại."
+Eric Maier nói rằng; "Ta này cũng làm người ta đi làm."
+Ronan có cái ý nghĩ, nói rằng; "Chúng ta tương lai có thể sẽ đối mặt tồn kho không đủ vấn đề. Eric, có thể hay không thiết kế một loại lập trình, dẫn dắt khách hàng thăm tồn kho điện ảnh, mà không phải hướng bọn họ biểu diễn hết thảy có thể cung cấp nguồn phim."
+Eric Maier suy nghĩ một chút, nói rằng; "Cái này tối ưu hóa trình tự không khó, ta lập tức khiến người ta thiết kế."
+Sau đó, Ronan cùng Marc Randolph đồng thời vào văn phòng.
+"Có tài chính chống đỡ, chúng ta đang ở một lần nữa tiến hành thị trường điều tra." Marc Randolph nói rằng; "Hai năm qua, quá nhiều công tác bởi vì vấn đề tiền bạc chỉ có thể mắc cạn."
+Hắn lại nói; "Netflix hiện nay khách hàng lấy học sinh, kỹ thuật di dân cùng California tới gần khu vực làm chủ, thị trường điều tra có thể vì chúng ta mở rộng cung cấp càng nhiều số liệu chống đỡ."
+Ronan nói rằng; "Kỹ thuật di dân khách hàng chiếm tỉ lệ khá nặng, có lợi cho chúng ta đưa vào nước ngoài phim nhựa trao quyền."
+Marc Randolph nói rằng; "Ronan, ngươi làm được chúng ta trước vẫn muốn làm nhưng không cách nào đi làm sự, Hàn Quốc cùng Nhật Bản phim nhựa trao quyền đàm phán rất thuận lợi, chúng ta lấy rất nhỏ đánh đổi, liền bắt mấy nhà công ty điện ảnh trao quyền, hơn nữa tin tức sau khi truyền đi, này hai nước lại có những công ty khác chủ động liên hệ chúng ta."
+Những hải ngoại này phim nhựa trao quyền phí dụng rất thấp, Ronan nói rằng; "Dùng hết khả năng đi nói chuyện, trong ngắn hạn tài chính sẽ không là vấn đề."
+Hắn suy nghĩ một chút, lại nói; "California khu vực kỹ thuật di dân, Ấn Độ duệ chiếm tương đương lớn tỉ trọng, ta sẽ liên hệ người Ấn Độ, ngươi phái người đi cùng Bollywood tiếp xúc."
+Marc Randolph quan tâm hỏi; "Ngươi ở Ấn Độ có quan hệ."
+"Ấn Độ một nhà quy mô rất lớn điện ảnh quỹ đầu tư." Ronan nói đơn giản nói; "Bọn họ cùng Bollywood liên hệ mật thiết, do bọn họ làm trung gian người tiến cử, sẽ rất thuận tiện."
+Nghe được Ronan lời nói, Marc Randolph sâu sắc cảm nhận được, Hollywood nghiệp nội đại lão đối Netflix loại này điện ảnh tương quan nghiệp vụ công ty phát triển xúc tiến, căn bản không phải Reed Hastings có thể so sánh.
+Lại như cùng Hàn Quốc cùng Nhật Bản những công ty kia điện ảnh trao quyền đàm phán, rất nhiều Netflix bắt tay vào làm cực kỳ khó khăn công tác, ở đối phương dưới tay, rất dễ dàng liền có thể đạt thành.
+Marc Randolph bỗng nhiên sản sinh một loại cảm giác, năm đó sáng tạo Netflix thời điểm, nếu như không chấp nhận Reed Hastings thiên sứ đầu tư, mà là đi Hollywood tìm tài chính lời nói, Netflix khả năng không phải hiện tại dáng vẻ ấy.
+California San Francisco cùng với phụ cận khu vực, là bây giờ Netflix khách hàng chủ yếu khởi nguồn, nơi này kỹ thuật di dân, Đông Á cùng với Ấn Độ duệ chiếm cứ phần lớn, có thể bắt Nhật Bản, Hàn Quốc cùng Ấn Độ chờ rất nhiều điện ảnh trao quyền, sẽ càng thêm hấp dẫn bộ phận này khách hàng.
+Ronan còn có một cái rất trọng yếu sự, muốn cùng Marc Randolph thương nghị.
+Liên quan với Netflix trên trang web mịt mờ phim nghệ thuật.

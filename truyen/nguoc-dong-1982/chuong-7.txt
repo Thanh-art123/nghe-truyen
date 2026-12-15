@@ -1,0 +1,94 @@
+Chương 7 : Huynh muội liên thủ
+
+Đồ vật đều mua được sau, Đoàn Vân ngồi giao thông công cộng về tới khu xưởng. 
+
+Trong nhà không ai, Đoàn Vân đem cái kia một bao nguyên kiện phóng tới dưới giường sau, xuất ra vừa mua được máy VOM cùng dây điện chuẩn bị cải tiến nhà dưới bên trong bộ kia radio. 
+
+Cải tiến loại này “nguyên thủy” radio đối với Đoàn Vân tới nói đơn giản chính là một bữa ăn sáng. 
+
+Từ muội muội bên giường tìm tới một cái đã dùng qua phế bản, Đoàn Vân dùng bút chì ở phía trên y theo máy này radio nguyên kiện vẽ lên một tấm sơ đồ mạch điện. 
+
+Nói đến Đoàn Vân kiếp trước từ khi đại học sau, cơ bản đều dùng chính là CAD phần mềm, nhưng vẽ tay sơ đồ mạch điện kỹ thuật lại một chút cũng không rơi xuống. 
+
+Sửa chữa cải tiến radio sóng ngắn tiếp thu độ nhạy không tính là cao bao nhiêu kỹ thuật, bất quá Đoàn Vân lại có mặt khác mạch suy nghĩ. 
+
+Đối với bình thường thợ điện mà nói, muốn đề cao radio sóng ngắn độ nhạy có hai cái biện pháp; 
+Một là tăng lớn đổi tần số quản làm việc dòng điện. Nhưng tăng lớn làm việc dòng điện rất có hạn độ, pháp này không chỉ có không có khả năng đề cao mang tính lựa chọn, còn có thể làm đổi tần số quản tạp âm biến lớn. 
+
+Hai là tại sóng ngắn đoạn chấn động cuộn dây ăn hoa hồng cùng đất ở giữa quan hệ song song 465KHz xâu chuỗi chỉnh sóng nguyên kiện. Pháp này mặc dù có thể đề cao radio mang tính lựa chọn, nhưng là mạch in PCB phía trên thường thường không có sau Canadian dollar kiện vị trí. 
+
+Mà cái này hai loại cách làm đối với radio độ nhạy đề cao có hạn, không hiệu quả rõ rệt. 
+
+Đoàn Vân chỉ là suy tư một lát sau, liền nghĩ đến một cái có thể được cải tiến phương án. 
+
+Hắn trước đem radio bên trên ba cái trung tần máy biến thế phá hủy xuống tới, mở ra xác ngoài sau, lộ ra quấn lấy dây điện kết cấu bên trong. 
+
+Đoàn Vân nhanh chóng tính toán ra thay đổi dây điện cần có vòng số sau, liền đem lúc đầu 0.8 tuyến kính dây điện đổi lại vừa mua 1.0 tuyến kính dây điện. 
+
+Đó là cái tinh tế sống, nhưng cũng may Đoàn Vân là cái động thủ năng lực cực mạnh người, ban đầu ở đại học lần thứ nhất tiếp xúc vô tuyến điện phương diện thực tập lúc, hắn chính là trong lớp nhân tài kiệt xuất. 
+
+Dùng trọn vẹn thời gian nửa tiếng, Đoàn Vân mới đưa máy biến thế cuộn dây một lần nữa quấn tốt, mặt khác dựa theo ý nghĩ của mình lại cho máy này radio đưa vào chuyển vận trên đường về dùng bàn ủi điện tăng thêm mấy cái điện dung cùng điện trở. 
+
+Đoàn Vân mua những cái kia hàng rời điện trở không có biểu thị, chỉ có thể từng cái từng cái khảo thí, sau đó lấy ra có thể sử dụng nguyên kiện. 
+
+Lại qua hơn mười phút, Đoàn Vân cải tiến máy này radio rốt cục đại công cáo thành. 
+
+So sánh đầu năm nay bình thường có thể cải trang radio thợ điện, Đoàn Vân trình độ hiển nhiên cao hơn nhiều, bình thường thợ điện chỉ có thể thông qua tăng lớn đổi tần số khí làm việc dòng điện phóng đại sóng ngắn tín hiệu, nhưng tương tự cũng sẽ tăng lớn tiếng ồn, dẫn đến nghe đài hiệu quả vẫn như cũ rất kém cỏi, mà Đoàn Vân cải tiến radio không ngắn lắm đợt tiếp thu độ nhạy hết sức đề cao, mang tính lựa chọn cũng hết sức đề cao, đồng thời có một đầu rõ ràng ưu điểm, tức không điện đài chỗ không tiếng ồn, cái này cải tiến là Đoàn Vân sở dụng quan hệ song song điện trở nhỏ bé nguyên nhân. Tuyển đài cũng thuận tiện , nguyên lai nhỏ yếu trôi nổi không chừng điện đài tín hiệu trở nên dễ dàng tiếp thu, lăn lộn đài hiện tượng rất là cải thiện. 
+
+Đơn giản khảo nghiệm một chút sau, Đoàn Vân đối với mình cải tiến kết quả phi thường hài lòng, lập tức đem máy VOM cùng bàn ủi điện thu thập xong, thả lại dưới giường. 
+
+“Ca, ngươi hôm nay không có đi làm a?”
+
+Đang lúc Đoàn Vân chuẩn bị khép lại radio sau đóng thời điểm, theo một tiếng Ca Ca khóa cửa tiếng vang, muội muội Đoàn Phương đã vác lấy túi sách xuất hiện ở cửa ra vào. 
+
+“Hôm nay xưởng không có sống.” Đoàn Vân thuận miệng qua loa tắc trách một câu, lập tức cười đối với Đoàn Phương nói ra; “Tới thật đúng lúc, radio ta cho ngươi đã sửa xong, ngươi thử một chút tín hiệu như thế nào?”
+
+“Ngươi thật đúng là sẽ tu radio a?” Đoàn Phương nghe vậy bán tín bán nghi, nhưng vẫn là từ ca ca trong tay nhận lấy radio. 
+
+“Xoạch.” Đoàn Phương vừa xoay mở radio thời điểm, không có nghe được quen thuộc tạp âm, lông mày lập tức nhíu lại. 
+
+Nhưng rất nhanh, làm nàng kinh ngạc chuyện xuất hiện. 
+
+Radio sóng trung tín hiệu rõ ràng so trước kia rõ ràng rất nhiều, tìm kiếm kênh quá trình không có tạp âm, hơn nữa còn thu lục soát trước kia căn bản là không có nghe đài qua kênh. 
+
+Nhất làm cho Đoàn Phương cảm giác vui mừng chính là, nàng lần thứ nhất tại lúc ban ngày dùng sóng ngắn rõ ràng nghe đài đến rất nhiều ngoại ngữ kênh, tín hiệu rõ ràng trình độ không để cho nàng cấm tắc lưỡi! 
+
+Đoàn Phương trong đám bạn học không thiếu trong nhà phi thường có tiền vợ chồng công nhân viên con cái, bọn hắn dùng nhỏ radio đều là trên thị trường mới ra , nhưng lại không có một cái nào có thể tại ban ngày thu đến nhiều như vậy cùng rõ ràng như thế nước ngoài phát thanh tín hiệu ! 
+“Như thế nào?” Đoàn Vân mỉm cười hỏi. 
+
+“Ca, ngươi thế nào làm được?” Đoàn Phương trên khuôn mặt nhỏ nhắn tràn đầy vẻ vui thích, đem cái kia nhỏ radio yêu thích không buông tay ôm vào trong ngực, đối với Đoàn Vân nói ra; “Ngươi hôm nay đi lên vào thành đi sửa ?”
+
+“Đều nói rồi là ca của ngươi chính ta cải tiến.” Đoàn Vân bĩu môi, nói tiếp; “Nhớ kỹ trước ngươi nói với ta nói, thứ bảy ngày đi trường luyện thi thời điểm mang lên radio, giúp ta cùng bạn học của ngươi làm một chút quảng cáo, cải tiến một máy năm khối tiền, sinh ý tốt, mua cho ngươi ăn ngon!”
+
+“Năm khối tiền!” Đoàn Phương nghe vậy lấy làm kinh hãi, lập tức nói ra; “Cái này... Cái này có chút quá mắc đi?”
+
+“Không quý, cải tiến vật liệu tiền cũng không ít đâu?” Đoàn Vân cười cười, nói tiếp; “Ngươi coi nhà khác đều cùng chúng ta một dạng nghèo đâu, bọn hắn có thể hoa hơn một trăm mua trên thị trường tốt nhất radio, tại dùng nhiều cái năm khối tiền căn bản cũng không tính chuyện gì, tốt như vậy, ngươi mỗi cho ta kéo đến một đơn sinh ý, ta liền phân ngươi một khối tiền như thế nào? Đào đi vật liệu tiền, ca của ngươi ta kỳ thật kiếm lời không được mấy khối ...”
+
+Đoàn Vân biết mình cô muội muội này trời sinh nhanh mồm nhanh miệng, biết ăn nói, chỉ cần nha đầu này thật chịu ở trường học ra sức tuyên truyền, sinh ý khẳng định sẽ có , cho nên dứt khoát liền dùng chia hoa hồng đến “thu mua” nàng, dù sao đây cũng không phải là đầu cơ trục lợi phạm tội sự tình, sẽ không ảnh hưởng đến nàng học tập sinh hoạt. 
+
+“Một máy liền một khối tiền?” Đoàn Phương nghe vậy trước mắt lập tức sáng lên. 
+
+Đoàn Phương từ nhỏ đến lớn lấy được lớn nhất một bút tiền tiêu vặt hay là lúc trước lên tiểu học qua sáu một tổ chức chơi xuân thời điểm, lúc đó nàng nhớ rõ mẫu thân cho nàng hai khối tiền, ở trong đó hay là bao quát một trận cơm trưa tiền. 
+
+Bây giờ kéo đến một đơn sinh ý liền có một khối tiền, đây tuyệt đối là cái để Đoàn Phương nghĩ cũng không dám nghĩ phong phú thu nhập! 
+“Ca của ngươi ta nói chuyện cho tới bây giờ đều là chắc chắn !” Đoàn Vân lông mày nhíu lại. 
+
+“Thành!” Đoàn Phương rất thẳng thắn nhận lời đạo. 
+
+“Về sau kiếm tiền, chúng ta mỗi ngày ăn thịt!”
+
+“Còn mỗi ngày ăn thịt, khoác lác đi ngươi! Chúng ta nhà máy, xưởng trưởng nhà cũng không dám nói hắn mỗi ngày có thịt ăn.” Đoàn Phương ngoài miệng nói như vậy lấy, trong lòng cũng rất cao hứng, nói ra; “Ta đi trước nấu cơm đi, ca ngươi chờ a.”
+
+Nói xong, Đoàn Phương vung lấy hai cái tiểu ma hoa biện chuẩn bị rửa rau nấu cơm. 
+
+Mẫu thân giữa trưa tại may xã tăng ca không trở lại, cơm trưa chỉ có huynh muội hai người. 
+
+Muội muội trù nghệ đàm luận không tốt, sẽ làm đồ ăn không nhiều, trên thực tế trong nhà không có nhiều đồ ăn có thể làm. 
+
+Cái niên đại này rất nhiều nữ hài trên cơ bản rất sớm đã học được nấu cơm, đây cũng là xuất giá trước môn bắt buộc. 
+
+Nhìn xem trên cơ bản không có gì váng dầu đồ ăn, để kiếp trước một mực bị vị hôn thê tiểu táo phục vụ khẩu vị cực kén ăn Đoàn Vân có chút khó mà nuốt xuống, nhưng bây giờ trong nhà liền điều kiện này, liền mẫu thân một cái người điểm này tiền lương, có thể duy trì cái ấm no đã coi như là không sai. 
+
+Điều này cũng làm cho Đoàn Vân âm thầm hạ quyết tâm mau sớm kiếm được tiền, mà lại là kiếm nhiều tiền! 
+
+(Tấu chương xong)

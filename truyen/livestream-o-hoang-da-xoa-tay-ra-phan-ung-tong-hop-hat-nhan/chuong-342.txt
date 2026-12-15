@@ -1,0 +1,268 @@
+Chương 341:: Trở về 0 hào tàu con thoi
+
+; hôm sau, thiên tờ mờ sáng, Hàn Nguyên cũng đã đã tỉnh.
+ 
+ Số 0 tàu con thoi phải đến mười hai giờ trưa mới trở về địa điểm xuất phát, mà rơi xuống đất thời gian đang tính toán trung là buổi chiều 3 điểm khoảng đó.
+ 
+ Sau khi rời giường, Hàn Nguyên trước lấy cái bữa ăn sáng, sau đó đi phòng điều khiển kiểm tra một chút số liệu tin tức cùng với tàu con thoi phát trả lại hình, nhìn một chút có không có khác thường tình huống.
+ 
+ "Trước mặt độ cao; 162. 73km."
+ 
+ "Trước mặt công việc chất còn thừa lại; 23. 76%."
+ 
+ "Trước mặt điện năng dự trữ; 98. 72%."
+ 
+ "Trước mặt năng lượng mặt trời phát điện bản nhiệt độ; 279. 2℃."
+ 
+ "Trước mặt Phi Thuyền mặt ngoài nhiệt độ cao nhất độ; 279. 2℃."
+ 
+ "Trước mặt mệnh lệnh chấp hành nhánh số; 172 nhánh; còn thừa lại không chấp hành nhánh số; 104 nhánh, tính tổng cộng mệnh lệnh chấp hành sai lầm nhánh số; 7 nhánh (đã thống kê )."
+ 
+ ".. . ."
+ 
+ Trong phòng điều khiển, Hàn Nguyên tử quan sát kỹ đến mỗi một nhánh số liệu, những số liệu này có thể phản hồi ra số 0 tàu con thoi trạng thái.
+ 
+ Đặc biệt là kia thất nhánh mệnh lệnh chấp hành ra số liệu, nhìn càng là rất là cẩn thận, không chỉ là điều tra sai lầm mệnh lệnh, còn có đối ứng nhật ký đồng thời kiểm tra.
+ 
+ "Dự bị mệnh lệnh 63 chấp hành."
+ 
+ "Sai lầm, kiểm tra độ cao không đạt đến chỉ định chỉ tiêu, tạm hoãn số 63 mệnh lệnh chấp hành."
+ 
+ "Số liệu kiểm tra hoàn thành, độ cao đi đến chỉ định chỉ tiêu, dự bị mệnh lệnh 63 1 8 chấp hành."
+ 
+ .. . .
+ 
+ "Dự bị mệnh lệnh 79 chấp hành."
+ 
+ "Sai lầm, kiểm tra đến nguồn điện chỉ số thấp hơn 90%, tạm hoãn chấp hành."
+ 
+ "Số liệu kiểm tra hoàn thành, nguồn điện đi đến chỉ định chỉ tiêu 95% trở lên, dự bị mệnh lệnh 79 9 1 chấp hành "
+ 
+ .. . .
+ 
+ "Dự bị mệnh lệnh 84 chấp hành."
+ 
+ "Sai lầm, kiểm tra độ cao không đạt đến chỉ định chỉ tiêu, tạm hoãn chấp hành."
+ 
+ "Số liệu kiểm tra hoàn thành, độ cao đi đến chỉ định chỉ tiêu, dự bị mệnh lệnh 84 34 chấp hành "
+ 
+ 
+ Bảy cái sai lầm chỉ thị, đều là loại hình này số liệu.
+ 
+ Có chút là độ cao đưa đến, có chút là lí lưu pin điện năng dự trữ lượng đưa đến.
+ 
+ Bởi vì ở dự bị chấp hành mệnh lệnh thời điểm, số 0 tàu con thoi bên trên chức năng tấm chip sẽ điều dụng so sánh trước mặt số liệu cùng dự bị thiết lập số liệu, ở phát hiện số liệu có sai biệt thời điểm, tạm hoãn rồi chấp hành.
+ 
+ Loại sai lầm này mệnh lệnh chấp hành đối với cả bộ chương trình mà nói cũng không có gì ảnh hưởng quá lớn, thoáng trì hoãn một chút mỗ một giai đoạn bay lên không chương trình.
+ 
+ Tại hạ một giai đoạn thời điểm, đoán trước thiết trí rất nhiều trọng mệnh lệnh sẽ bị chọn, gần gũi nhất một cái chỉ thị sẽ bị chấp hành.
+ 
+ Tỷ như "Dự bị mệnh lệnh 63", nó không thể chấp hành nguyên nhân là số 0 tàu con thoi độ cao không thể đi đến chỉ thị chấp hành dự thiết giá trị.
+ 
+ Từ nhật ký văn kiện đến xem, ở dự bị mệnh lệnh 63 chấp hành thời điểm, độ cao còn kém 3. 7 cây số.
+ 
+ Đối với tên lửa hoặc là tàu con thoi mà nói, đây chẳng qua là một giây đồng hồ phi hành khoảng cách, nhưng một giây đồng hồ chênh lệch, tiếp theo đưa đến vệ tinh không cách nào bình thường vào quỹ, cho nên phải tiến hành điều chỉnh.
+ 
+ Mà điều chỉnh phương thức rất đơn giản, đó chính là thông qua tự động so sánh phân tích, chọn lựa ra thích hợp nhất cái kia dự bị mệnh lệnh tiến hành khởi động đền bù là được rồi.
+ 
+ Đến tiếp sau này những thứ này dự bị mệnh lệnh, đều là Hàn Nguyên dự thiết, hắn đã sớm cân nhắc đến tàu con thoi đang phi hành trên đường có thể sẽ xuất hiện một ít tình huống ngoài ý muốn.
+ 
+ Bao gồm ở chỉ định thời gian không thể đi đến chỉ định độ cao, lí lưu pin điện năng lượng bộ nhớ không đủ, tàu con thoi mặt ngoài / nội bộ nhiệt độ quá cao vân vân.
+ 
+ Số 0 tàu con thoi bay lên không là có giai đoạn thức, ở leo lên vượt qua mười km khoảng cách sau, trắc cự nghi ngay cả tiếp theo ba lần đối địa mặt phát sinh tín hiệu sóng, tinh chuẩn nghĩ rằng cách xa mặt đất độ cao.
+ 
+ Độ cao đoán được sau, sẽ đem trị số cùng đoán trước trị số tiến hành so sánh, nếu như chênh lệch không may 0. 5 cây số, như vậy chức năng tấm chip là sẽ vứt bỏ đoán trước mệnh lệnh, từ dự bị trong mệnh lệnh đi tìm một cái xứng đôi tiến hành khởi động.
+ 
+ Tiến tới tại hạ một giai đoạn đem độ cao kéo đến dự thiết trị số bên trên.
+ 
+ Nghĩ rằng độ cao đồng thời sẽ đối với điện năng tồn trữ số lượng, tàu con thoi trong ngoài nhiệt độ vân vân trị số cũng tiến hành nghĩ rằng.
+ 
+ Thông qua không ngừng tiến hành giai đoạn thức so sánh cùng sửa đổi, số 0 tàu con thoi mới có thể dựa theo đặt trước mục tiêu vào quỹ.
+ 
+ Nghe rất đơn giản, thực tế làm cũng không khó khăn.
+ 
+ Nhưng kỹ thuật mới là mấu chốt.
+ 
+ Nếu như không có cực thấp có thể hao tổn điện đẩy tới Không có động cơ chất lỏng hoạt động, không có hiệu suất cao quang điện chuyển đổi lan hóa gia silicon năng lượng mặt trời phát điện bản, không có cao trữ năng lí lưu pin, căn bản là không làm được loại trình độ này.
+ 
+ Thả vào nhân loại trong xã hội, không có quá mức kỹ thuật quấy nhiễu lời nói, sợ rằng ít nhất còn cần một trăm năm trở lên thời gian mới có thể làm đến bước này.
+ 
+ Thậm chí một trăm năm cũng không nhất định có thể làm được.
+ 
+ Có thể hay không thực hiện loại trình độ này hàng không phi hành, mấu chốt ở chỗ khả khống Phản ứng nhiệt hạch kỹ thuật có thể hay không ở nơi này trong một trăm năm bị nghiên cứu ra tới.
+ 
+ Hơn nữa nghiên cứu ra tới còn không được, còn cần thực hiện làm nhỏ xuống, có thể chứa tàu con thoi cái loại này.
+ 
+ Nếu không chỉ dựa vào bây giờ các nước sử dụng khinh dưỡng nhiên liệu hoặc là mêtan đợi hóa đá nhiên liệu gần như không thể nào làm được loại trình độ này.
+ 
+ Hóa đá nhiên liệu hiệu suất quá thấp, nếu như dựa theo loại phương thức này tới đẩy tới, hàng Thiên Khí muốn mang theo hóa đá nhiên liệu là một cái thiên văn sổ tự.
+ 
+ Mà hóa đá nhiên liệu bản thân sức nặng cũng rất lớn, mang theo quá nhiều, tàu con thoi cũng không bay nổi.
+ 
+ .. . . .
+ 
+ kiểm tra xong bảy cái sai lầm chỉ thị, Hàn Nguyên biết một chút Số 0 quỹ tích vận hành, xác nhận không có vấn đề sau lại kiểm tra một chút những số liệu khác.
+ 
+ Bao gồm Số 0 ở trong quá trình bay quay chụp một ít hình, Hàn Nguyên cũng kiểm tra một chút, ở xác nhận mỗi một hạng số liệu cũng không có vấn đề gì sau, liền rời đi phòng điều khiển.
+ 
+ Số 0 tàu con thoi trở lại rơi xuống đất, còn có hơn bảy giờ đến gần tám giờ.
+ 
+ Thất bát cái tiểu thời điểm không ngắn, hắn không thể nào lãng phí hết, đi đem ngày hôm qua không chế tạo hoàn thành vệ tinh làm xong là chuyện tốt nhất.
+ 
+ Truyền tin vệ tinh linh kiện hắn tối ngày hôm qua đã chế tạo ra một phần ba.
+ 
+ Còn lại linh kiện cùng lắp ráp không dùng được quá lâu thời gian.
+ 
+ Thể chất cường đại chỗ tốt ở nơi này, văn bản trị số vượt xa với người thường hắn có thể dễ dàng gánh lên lúc trước không cách nào di động đồ vật.
+ 
+ Hơn nữa nhất tâm đa dụng năng lực, cùng với treo quỹ, ròng rọc đợi công cụ cùng một ít Áp Hắc Tinh Tinh phối hợp, có thể để cho hắn nhanh chóng hoàn thành đủ loại máy móc dụng cụ lắp ráp.
+ 
+ Trước siết lạc tam giác phi hành khí cùng số 0 tàu con thoi cũng có thể ráp lại, chớ đừng nhắc tới thể tích nhỏ vô số lần, kết cấu càng giản Đan Vệ tinh.
+ 
+ Hắn thiết kế vệ tinh, ngoại trừ dùng cho thu gởi tín hiệu dây anten tổ lớn một chút ngoại, những vật khác cũng không lớn, hơn nữa sử dụng tài liệu đều là cái loại này so với kim loại nhẹ.
+ 
+ Như titan hợp kim, nhôm hợp kim loại.
+ 
+ Tổng trọng lượng gần đó là coi là công việc chất không có gì cả vượt qua hai trăm kg, một mình hắn là có thể nhẹ nhàng thoái mái mang lên tới.
+ 
+ .. .
+ 
+ Bận rộn thời gian đi qua rất nhanh.
+ 
+ Lúc xế chiều, Hàn Nguyên chính đem CNC Machine Tools xe chế ra linh kiện chuyên chở đến lắp ráp trong phòng, trên tay mang theo hò hét máy Tích tích tích tích kêu lên.
+ 
+ Hàn Nguyên quét mắt hò hét máy, phía trên biểu hiện thời gian Buổi chiều 3 điểm ". Nhất thời liền biết số 0 hàng không Phi Thuyền còn có nửa giờ liền rơi xuống đất.
+ 
+ Đây là hắn đoán trước thiết trí trình tự, ngoại trừ gặp phải vấn đề sẽ hò hét ngoại, ở tàu con thoi trở lại thời điểm cũng sẽ hò hét hắn một lần.
+ 
+ Đem vệ tinh linh kiện tăng thêm tốc độ vận chuyển về lắp ráp phòng sau, Hàn Nguyên nhanh chóng chạy tới sân kiểm tra địa.
+ 
+ Trong veo xanh thẳm trên bầu trời, đã có một cái Tiểu Tiểu điểm đen hiện lên Hàn Nguyên cùng live stream lúc đó người xem trong mắt.
+ 
+ Tất cả mọi người đều biết rõ, đó chính là trở về địa điểm xuất phát đang ở hạ xuống số 0.
+ 
+ 【 trở lại, trở lại! 】
+ 
+ 【 lại trở lại? 】
+ 
+ 【 ngọa tào, lúc nào bắn tàu con thoi đơn giản như vậy? Khấu cái nút ấn là được rồi? 】
+ 
+ 【 có thể đưa lên bỏ tới không dễ dàng, lại còn có thể trở về, trở lại thì coi như xong đi, lại toàn bộ hành trình không người thao túng? Này cái gì hắc khoa kỹ a! ! ! 】
+ 
+ 【 đơn giản? Streamer trước làm nhiều như vậy công việc đều bị ngươi ăn chưa? Huống chi nhân gia kỹ thuật vốn là cao. 】
+ 
+ 【 streamer nói đồ chơi này đi quá hết rồi, các ngươi liền tin tưởng? Bên trên vũ trụ có thể không dễ dàng như vậy, trên mặt đất không người trí tuệ dưới tình huống bên trên vũ trụ, thật là hãy cùng tán gẫu như thế, nói không chừng chỉ là trời cao vòng vo một vòng trở về. 】
+ 
+ 【 đồ chơi này có thể thành công trở lại, có phải hay không là liền có thể chở người hàng không rồi hả? 】
+ 
+ 【 nói không chừng không dùng được vài chục năm, đi vũ trụ, đi Mặt Trăng lữ hành hãy cùng ăn cơm uống nước đơn giản như thế. 】
+ 
+ 【 ta nhớ được tàu con thoi bắn tỷ số thất bại thật giống như rất cao dáng vẻ? 】
+ 
+ 【 không, USA tàu con thoi thi hành 135 lần bắn nhiệm vụ, thành công 133 lần, đối với hàng Thiên Khí mà nói thành công này suất đã tương đối cao rồi. 】
+ 
+ 【 tỷ lệ thành công thật cao, nhưng là một khi xảy ra chuyện, đó chính là đoàn diệt, thật thảm. 】
+ 
+ 【 không rủi ro mới lạ, người khiêu chiến hào ở bắn trước bộ kỹ thuật môn lặp đi lặp lại nhấn mạnh nói dán kín vòng ở nhiệt độ thấp hạ không dễ xài, giới hạn nâng lên còn phải kiểm tra loại, nhưng chính quyền nguyện ý, gắng phải thật cái mặt mũi, sống chết liền muốn đuổi cái này bắn cửa sổ. 】
+ 
+ 【 bộ kỹ thuật nhân vốn tưởng rằng một chút hỏa liền muốn boom , sau đó lên ngày, thật ăn mừng đến, kết quả 73 giây thời điểm trong nháy mắt đánh mặt rồi, trực tiếp thả yên hoa, đáng thương phía trên vài tên phi hành gia. 】
+ 
+ 【 khi đó chiến tranh lạnh a, không chịu thua, lấy được ở Lão đại ca trước mặt bắn. 】
+ 
+ 【 người khiêu chiến hào bạo tạc tính chất chất cùng cắt như Bear nhà máy năng lượng nguyên tử tính chất là như thế, đều là chiến tranh lạnh thời kỳ cực đoan sản vật, kỹ thuật không tới nơi tới chốn liền mạnh mẽ dùng rồi. 】
+ 
+ 【 này giời ạ muốn là chúng ta Quốc gia ra loại sự tình này, không phải phiên thiên? Liên quan quan chức cũng phải bị chém. 】
+ 
+ 【 không phải nói tàu con thoi không có lợi lắm sao? Thật sự bằng vào chúng ta mới không làm tới, vốn là có thể sờ Ưng Tướng qua sông. 】
+ 
+ 【 không có lợi lắm là một mặt, một mặt khác là kỹ thuật không tới nơi tới chốn. 】
+ 
+ .. .
+ 
+ Trên bầu trời, số 0 tàu con thoi bóng người đang nhanh chóng trở nên lớn, live stream lúc đó người xem có chút hưng phấn, có kinh ngạc, có ở cùng những người khác trò chuyện lúc nào bọn họ cũng có thể bên trên vũ trụ.
+ 
+ Bộ phận người xem không tin tưởng đơn giản như vậy là có thể đem tàu con thoi đưa lên vũ trụ, cho là đồ chơi này nhiều lắm là chính là ở trên trời sau khi vòng vo một vòng trở về.
+ 
+ Bất quá phần lớn người xem hay lại là tin tưởng cái này live stream, dù sao live stream đã nhiều năm như vậy, cái này streamer cho tới bây giờ cũng không có lắc lư hơn người.
+ 
+ Nói ra lời nói cũng làm được.
+ 
+ Về phần các nước chuyên gia, đối với số 0 tàu con thoi đi trước một lần vũ trụ cũng không có quá nhiều hoài nghi.
+ 
+ Cái này streamer chế tạo ra tàu con thoi mặc dù coi như rất đơn sơ, hơn nữa đang khống chế phương diện nhìn với đùa nghịch chơi đùa tựa như.
+ 
+ Nhưng bên trong ứng dụng đủ loại kỹ thuật tương đối cao, làm được bay lên vũ trụ cũng không phải là không thể sự tình.
+ 
+ Lực đẩy giải quyết vấn đề, coi như là cục gạch, cũng có thể khiến nó ổn định bay lên vũ trụ.
+ 
+ Giống như cái này streamer như vậy, duy nhất tiêu hao hết mấy tấn thể lỏng tiên, liền vì mặt đất không người chỉ huy dưới tình huống đem tàu con thoi đưa lên thiên, ở các nước chuyên gia trong mắt tựa như thần hào.
+ 
+ Chỉ có thể hâm mộ biểu thị, mức tiêu hao này, bọn họ hao không nổi.
+ 
+ Bất quá cái này cũng ấn chứng đối phương khoa học kỹ thuật vượt xa nhân loại địa cầu, ở nhân loại trong tay giá trị cực cao thể lỏng tiên, ở trong tay đối phương chẳng qua là có thể tùy ý tiêu hao phổ thông vật liệu.
+ 
+ Hãy cùng dầu mỏ than đá như thế, tùy tiện đốt.
+ 
+ .. . .
+ 
+ Hơn mười phút sau, phần đáy phun ra nâu đỏ sắc đuôi lửa số 0 tàu con thoi đã có thể rõ ràng thấy toàn cảnh.
+ 
+ Rớt xuống địa điểm như cũ thật sự sân kiểm tra, chỉ bất quá cùng bắn điểm thoáng có chút chênh lệch, giữa hai người cách hơn mười mét khoảng cách.
+ 
+ Khoảng cách này đối với Hàn Nguyên mà nói ở trong phạm vi có thể tiếp thụ.
+ 
+ Tàu con thoi rơi xuống đất, mãnh liệt đuôi lửa khí lưu đem sân kiểm tra trên đất một ít bụi trần đá vụn thổi bay đầy trời.
+ 
+ Chờ đợi khí lưu hơi chậm, Hàn Nguyên phẩy phẩy trước mắt trọc khí, tiến lên kiểm tra tàu con thoi tình huống.
+ 
+ Mặt ngoài nhìn qua cũng không có gì thay đổi.
+ 
+ Dùng cho bảo vệ tầng thứ nhất hy hình dưỡng hóa nhôm giấy gấp tầng tài liệu trước mắt thấy kiểm tra một chút, đập vào mắt một ít ô dù mặt ngoài liền vết trầy cũng không có, ngược lại là tro bụi có một ít.
+ 
+ Bất quá cái này là vừa mới lúc hạ xuống sau khi bổ xung đi.
+ 
+ Kiểm tra xong một bộ phận mặt ngoài tài liệu, Hàn Nguyên khẽ gật đầu.
+ 
+ Đối với hy hình dưỡng hóa nhôm tài liệu biểu hiện, hắn vẫn là thật hài lòng.
+ 
+ Bất quá như đã nói qua cũng vậy, hy hình dưỡng hóa nhôm tài liệu Thang độ cứng Mohs cao đến 8. 4, có thể so với Bảo Thạch.
+ 
+ Muốn biết rõ Cương Ngọc, cũng chính là Hồng Lam Bảo Thạch độ cứng cũng liền 9. 0, có chút phẩm chất kém còn không đạt tới.
+ 
+ Cái này độ cứng, chính là dùng Tiểu Đao ở phía trên phủi đi, cũng sẽ không lưu lại dấu vết gì.
+ 
+ Đang phi hành thời điểm, chỉ cần không đụng vào loài chim vẫn thạch cái gì, cũng sẽ không có cái gì tổn thương quá lớn.
+ 
+ Tiến vào số 0 tàu con thoi nội bộ, Hàn Nguyên trước cẩn thận từng li từng tí đem thiết bị chứa đựng phá hủy đi ra.
+ 
+ Số 0 mặc dù là một trận không người mắc tàu con thoi, nhưng bên trong hay lại là lưu lại bởi vì thao túng lái phòng điều khiển.
+ 
+ Cái điểm này cơ bản cũng là rập theo trước siết lạc tam giác phi hành khí, chỉ có một chút dị thường đơn giản chức năng.
+ 
+ Đến khi hắn hủy đi thiết bị chứa đựng, là bởi vì có thể mang về phân tích hàng không nhật ký số liệu.
+ 
+ Mặc dù có thể thông qua vô tuyến phương thức đem bên trong số liệu dẫn xuất đến, nhưng cái kia hiệu suất thật sự quá chậm, hắn không nhịn được.
+ 
+ Nhật ký quá to lớn, trực tiếp tháo ra thông qua có giây phương thức liên tiếp đến trung ương máy tính tiến hành đọc đến phân tích là nhanh nhất phương thức.
+ 
+ Tồn trữ ở bịt kín kim loại trong thùng Lưu trữ từ tính dụng cụ bị Hàn Nguyên thuần thục mổ ra đi xuống, trước chở về máy tính phòng.
+ 
+ Không quá phận tích số liệu còn phải lại đợi một hai ngày.
+ 
+ Bây giờ hắn trước phải đối số 0 tàu con thoi toàn thể phần cứng làm một cái tỉ mỉ kiểm tra.
+ 
+ Hai loại không đồng loại hình động cơ, lí lưu pin hệ thống, chức năng tính tấm chip, tàu con thoi kim loại khung xương, năng lượng mặt trời phát điện bản vân vân. . . 
+ 
+ Những thứ này đều là cần đi qua máy móc kiểm tra.
+ 
+ Bao gồm liếc mắt coi tra không có vấn đề gì hy hình dưỡng hóa nhôm tài liệu, giống vậy cần đi qua chuyên nghiệp máy móc tiến hành phân tích.
+ 
+ Nhằm vào tàu con thoi kiểm tra, là tàu con thoi sau khi hạ xuống cần trước tiên phải làm đồ vật.
+ 
+ Giống như máy bay sau khi hạ xuống, mặt đất bảo dưỡng nhân viên sẽ trước tiên tiến hành bảo dưỡng kiểm tra như thế.
+ 
+ Nguyên nhân ở chỗ có chút chỗ thiếu hụt vấn đề nó là có lúc hiệu tính.
+ 
+ Khả năng ở lúc rơi xuống đất kiểm tra có thể phát hiện, nhưng khi quá một ngày hoặc là hai ngày sau lại đi kiểm tra thời điểm sẽ không tìm được rồi.
+ 
+ Về phần hàng không nhật ký số liệu đọc đến phân tích, cùng với vệ tinh chế tạo, những thứ đó đều có thể lui về phía sau kéo dài một chút không có vấn đề gì.

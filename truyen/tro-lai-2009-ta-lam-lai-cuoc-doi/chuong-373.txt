@@ -1,0 +1,6 @@
+Chương 5: Kế hoạch phát triển trong tương lai của Haivl
+
+" Haivl lúc này có thể nói đang trong giai đoạn phát triển cực kỳ mạnh mẽ, nhưng đồng thời kéo theo bên trong vẫn còn nhiều vấn đề bất cập!"
+" Thứ nhất đó chính vì chính sách Quy đổi lượt view thành tiền! Tuy biết mục đích ban đầu của chính sách này chính là muốn tăng số lượng người dùng và thành viên một cách nhanh nhất. phương pháp này quả nhiên cực kỳ hiệu quả! Nhưng với tốc độ phát triển vượt bậc từ lượt truy cập cho đến thành viên. Và đặc biệt là lưu lượng nội dung, bài viết chất lượng đạt điều kiện để quy đổi cũng gia tăng theo cấp số nhân. Nếu tiếp tục theo đà phát triển này thì rất có khả năng doanh thu từ quảng của cũng không đủ chúng ta chi trả cho số lượng người dùng khổng lồ này!"
+" Thứ hai đó chính là tình trạng hack cheat lượt view. Tính tới thời điểm hiện tại đã xuất hiện 38 trường hợp người dùng có dấu hiệu sử dụng hack cheat để tăng vượt view. Những người này chỉ bị phát hiện khi hệ thống xác nhận những bài viết này gia tăng lượt view một cách bất thường nhưng lại không có lượt bình luận và chia sẻ. !"
+" Từ việc này ta có thể thấy chỉ cần không tăng lượt view một cách bất bình thường, không quá nổi bật so với phần đông khác thì chúng sẽ cực kỳ khó phát hiện ra những người dùng gian lận này!" Nguyễn Thái Học thái độ trở nên vô cùng nghiêm túc khi nói ra những việc này.

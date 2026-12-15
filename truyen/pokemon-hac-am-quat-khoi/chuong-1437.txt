@@ -1,0 +1,213 @@
+Chương Danh Sách Pokemon
+
+Danh Sách Pokemon
+Pokemon; Honchkrow (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 85 cấp
+Thuộc tính; hệ Dark + hệ Flying
+Đặc tính; Moxie
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Trừng phạt, Feint Attack, Roost
+Cơ sở kỹ năng; Mổ, kinh hãi, đuổi đánh(*Pursuit) Wing Attack, Night Shade, ác ý truy kích(*Assurance) khiêu khích, Night Slash, tập kích, phô trương thanh thế (*Swagger) quỷ kế, lừa gạt, trì hoãn, Dark Pulse
+Truyền thụ kỹ năng; Gust, cướp đoạt, thuận gió, Sky Attack, Icy Wind, ngáy, gió nóng, ồn ào, oán hận, man lực, lừa gạt, Defog
+Kỹ năng học tập khí; Dark Pulse, bảo vệ, Substitute, chói tai âm thanh, Hidden Power điện, khiêu khích, Double Team, Shadow Ball, Aerial Ace, Sleep Talk
+Pokemon; Shiny Slowking (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 86 cấp
+Thuộc tính; hệ Water + hệ Psychic
+Đặc tính; Own Tempo
+Mang theo đạo cụ; Thủ lĩnh khí thế, Mew chi huyết
+Di truyền kỹ năng; Đi ngủ, Rain Dance, Teleport
+Cơ sở kỹ năng; Nguyền rủa, ngáp, va chạm, tiếng kêu, Water Gun, niệm lực, Disable, đầu chuy, Water Pulse, Zen Headbutt, lười biếng, Heal Pulse, Power Gem, quỷ kế, phô trương thanh thế (*Swagger) Psychic, vương bài, bản thân ám chỉ,
+Truyền thụ kỹ năng; Minh tưởng, Psyshock, Miracle Eye (Shiny) Psychic (Shiny) Skill Swap, ảo thuật, Drain Punch, Ice Punch, After You, Focus Punch, Signal Beam, Aqua Tail, Iron Tail, Icy Wind, ý niệm dời vật, Wonder Room, Ally Switch
+Kỹ năng học tập khí; Bảo vệ, Hidden Power lửa, dậm, Flamethrower, địa chấn, Surf, Trick Room, Safeguard
+Pokemon; Gengar (màu lam đậm)
+Giới tính; Giống đực
+Đẳng cấp; 89 cấp
+Thuộc tính; hệ Ghost + hệ Poison
+Đặc tính; Cursed Body
+Mang theo đạo cụ; Gengar Mega Stone
+Di truyền kỹ năng; Fire Punch, mặt quỷ, hắc vụ
+Cơ sở kỹ năng; Shadow Punch, Hypnosis, Lick, oán hận, Mean Look, nguyền rủa, Night Shade, Confuse Ray, tập kích, ăn miếng trả miếng, Shadow Ball, Dream Eater, Dark Pulse, đồng mệnh, họa vô đơn chí(*Hex) ác mộng
+Truyền thụ kỹ năng; Đi ngủ, Shadow Ball, Psychic, Skill Swap, ngáy, Perish Song, Ice Punch, Thunderpunch, đóng vai, Icy Wind, cướp đoạt, Ally Switch
+Kỹ năng học tập khí; Bảo vệ, Hidden Power cỏ, Sleep Talk, kịch độc, khiêu khích, Poison Jab, Venoshock, Thunderbolt
+Pokemon; Drapion (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 84 cấp
+Thuộc tính; hệ Poison + hệ Dark
+Đặc tính; Sniper
+Mang theo đạo cụ; Toxic Orb
+Di truyền kỹ năng; Chói tai âm thanh Agility, Poison Tail, đuổi đánh(*Pursuit)
+Cơ sở kỹ năng; Cắn, Poison Sting, Leer, đập xuống, Pin Missile, điểm huyệt, đuổi đánh(*Pursuit) Bug Bite, Poison Fang, Venoshock, Hone Claws, Toxic Spikes, Night Slash, Thunder Fang, Ice Fang, Fire Fang, mặt quỷ, cắn nát, Fell Stinger, Cross Poison
+Truyền thụ kỹ năng; Đập xuống, ngáy, dậm chân, Iron Tail, Aqua Tail, Throat Chop, Bug Bite
+Kỹ năng học tập khí; Bảo vệ, Hidden Power nham thạch, khiêu khích, Shadow Ball, Poison Jab, kịch độc, địa chấn, Double Team, Sludge Bomb, Aerial Ace, Brutal Swing, Swords Dance, XScissor, Substitute, Dark Pulse
+Pokemon; Weavile (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 84 cấp
+Thuộc tính; hệ Dark + hệ Ice
+Đặc tính; Pressure
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Cắn, Ice Punch, Ice Shard, Icicle Crash
+Cơ sở kỹ năng; Bắt, Leer, khiêu khích, Quick Attack, Feint Attack, Icy Wind, nắm,bắt loạn Agility, Metal Claw, Hone Claws, vây công, niêm phong, trả thù, ác ý truy kích(*Assurance) quỷ kế, ném mạnh, chói tai âm thanh, Night Slash, cướp đoạt, trừng phạt, Dark Pulse
+Truyền thụ kỹ năng; Đập xuống, cướp đoạt, đá ngã, ma luyện, Iron Tail, Throat Chop, Focus Punch, lừa gạt, ngáy
+Kỹ năng học tập khí; Bảo vệ, Hidden Power phi hành, Low Sweep, Dark Pulse, Ice Beam, Shadow Ball Blizzard, mưa đá, Brick Break, Aerial Ace
+Pokemon; Florges (màu lam nhạt)
+Giới tính; Giống cái
+Đẳng cấp; 85 cấp
+Thuộc tính; hệ Fairy
+Đặc tính; Flower Veil
+Mang theo đạo cụ; Miracle Seed
+Di truyền kỹ năng; Mô phỏng, dụ hoặc, Camouflage
+Cơ sở kỹ năng; Va chạm, Vine Whip, Fairy Wind, Lucky Chant, Razor Leaf, cầu nguyện, Magical Leaf, Grassy Terrain, Petal Blizzard, Aromatherapy, mị hoặc thanh âm, Flower Shield, Grass Knot, Misty Terrain, Moonblast, Petal Dance
+Truyền thụ kỹ năng; Magic Coat, ngáy, Worry Seed, trợ giúp, Synthesis, Ally Switch, Heal Bell, After You, Seed Bomb, Giga Drain, Defog
+Kỹ năng học tập khí; Bảo vệ, năng lượng cầu, Grass Knot, Safeguard, Psychic, minh tưởng, Solar Beam, mê người, mật ngữ
+Pokemon; Swampert (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 83 cấp
+Thuộc tính; hệ Water + hệ Ground
+Đặc tính; Torrent
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Ancient Power, cắn, băng cầu, Refresh
+Cơ sở kỹ năng; Mud Shot, va chạm, tiếng kêu, Water Gun, ném bùn, nhìn thấu, nhẫn nại Mud Bomb, Rock Slide, bảo vệ, Muddy Water, Take Down, địa chấn, làm bừa, Hammer Arm
+Truyền thụ kỹ năng; Water Pulse, Aqua Tail, Icy Wind, Earth Power, Hydro Cannon, ngáy, Stealth Rock, Focus Punch, dậm chân
+Kỹ năng học tập khí; Bảo vệ, địa chấn, nước nóng, Surf, Waterfall, Ice Beam, Brick Break, Double Team, nước nóng, Stone Edge, dậm,
+Pokemon; Aggron (màu lam đậm)
+Giới tính; Giống đực
+Đẳng cấp; 86 cấp
+Thuộc tính; hệ Steel + hệ Rock
+Đặc tính; Rock Head
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Dragon Rush, Head Smash, Stealth Rock, chói tai âm thanh, Body Slam
+Cơ sở kỹ năng; Va chạm, trở thành cứng ngắc, ném bùn, đầu chuy, Metal Claw, Rock Tomb, bảo vệ, gầm rú, đầu sắt, Rock Slide, Take Down, Metal Sound, Iron Tail, tường sắt, DoubleEdge, Autotomize, Heavy Slam, Metal Burst
+Truyền thụ kỹ năng; Đầu sắt, Earth Power, Iron Tail, ngáy, Magnet Rise, đá ngã, làm bừa, Water Pulse, Icy Wind, Ice Punch, Fire Punch.
+Kỹ năng học tập khí; Bảo vệ, long trảo, địa chấn, Brick Break, Shadow Claw, Stone Edge, Flamethrower, Rock Tomb
+Pokemon; Politoed (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 83 cấp
+Thuộc tính; hệ Water
+Đặc tính; Mưa xuống
+Mang theo đạo cụ; Thủ lĩnh khí thế
+Di truyền kỹ năng; Water Pulse, Refresh, Bubblebeam
+Cơ sở kỹ năng; Chơi nước, Water Gun, Hypnosis, bọt biển, Double Slap, Rain Dance, Body Slam, Bubblebeam, Mud Shot, Belly Drum, Perish Song, phô trương thanh thế (*Swagger) bật lên, âm thanh lớn
+Truyền thụ kỹ năng; Ngáy, Ice Punch, Icy Wind, Focus Punch, bật lên, làm bừa, Ice Punch, trợ giúp
+Kỹ năng học tập khí; Bảo vệ, Double Team, nước nóng, địa chấn, Ice Beam, Double Team, hát đuổi, tiếng vang, Substitute, Surf, Waterfall
+Pokemon; Blaziken (màu lam đậm)
+Giới tính; Giống đực
+Đẳng cấp; 87 cấp
+Thuộc tính; hệ Fire + hệ Fighting
+Đặc tính; Speed Boost
+Mang theo đạo cụ; Blaziken Mega Stone
+Di truyền kỹ năng; Flame Burst Agility, trân tàng, Feint
+Cơ sở kỹ năng; Blaze Kick, Double Kick, Flare Blitz, Fire Punch, High Jump Kick, bắt, tiếng kêu, hỏa hoa, Sand Attack Peck, Flame Charge, Quick Attack, Bulk Up, Focus Energy, bổ ra, Brave Bird, Sky Uppercut
+Truyền thụ kỹ năng; Blast Burn, gió nóng, đá ngã, ma luyện, Thunderpunch, man lực, ngáy, đá ngã, bật lên, Focus Punch, đập xuống, Defog, trân tàng, đóng vai, đá ngã, Dual Chop
+Kỹ năng học tập khí; Bảo vệ, địa chấn, Flamethrower, Aerial Ace, Low Sweep, Stone Edge, Swords Dance, Double Team, Rock Tomb, WillOWisp
+Pokemon; Tyranitar (màu tím)
+Giới tính; Giống đực
+Đẳng cấp; 90 cấp
+Thuộc tính; hệ Rock + hệ Dark (hệ Ground + hệ Fire + Dragon hệ)
+Đặc tính; Sand Attack
+Mang theo đạo cụ; Smooth Rock, Tyranitar Mega Stone, Tư Cách Khí Tức
+Di truyền kỹ năng; Dragon Dance, vảy ngược, Ancient Power, Stealth Rock
+Cơ sở kỹ năng; Thunder Fang, Ice Fang, Fire Fang, cắn, Leer, bão cát, chói tai âm thanh, Chip Away, Rock Slide, mặt quỷ, đại náo một lần(*Thrash) Dark Pulse, ăn miếng trả miếng, cắn nát, địa chấn, Stone Edge, Hyper Beam, Giga Impact
+Truyền thụ kỹ năng; Iron Tail, Dragon Pulse, Thunderpunch, tường sắt, Aqua Tail, Ice Punch, Fire Punch, ngáy, Earth Power, Precipice Blades (bảy thành) dậm chân
+Kỹ năng học tập khí; Bảo vệ, địa chấn, Thunder, Brick Break, Flamethrower, Shadow Claw, Rock Polish, Stone Edge, long trảo, khiêu khích, Aerial Ace, Dragon Tail, Substitute
+Pokemon; Salamence (màu tím)
+Giới tính; Giống đực
+Đẳng cấp; 84 cấp
+Thuộc tính; hệ Dragon + hệ Flying
+Đặc tính; Intimidate
+Mang theo đạo cụ; Sky Plate khối vụn, Salamence Mega Stone
+Di truyền kỹ năng; Hydro Pump, Dragon Dance, Fire Fang, Dragon Rush
+Cơ sở kỹ năng; Bay lượn, bảo vệ, Dragon Tail, Fire Fang, Thunder Fang, phẫn nộ, hỏa hoa, Leer, cắn, Dragon Breath, đầu chuy, Focus Energy, cắn nát, long trảo, Zen Headbutt, mặt quỷ, Flamethrower, DoubleEdge
+Truyền thụ kỹ năng; Draco Meteor, gió nóng, Dragon Pulse, Iron Tail, ngáy, vảy ngược, Aqua Tail, âm thanh lớn, Defog, Zen Headbutt, thuận gió
+Kỹ năng học tập khí; Bảo vệ, Roost, địa chấn, Brick Break, Aerial Ace, Steel Wing, Shadow Claw, Stone Edge, Double Team, Dragon Tail
+Pokemon; Kingdra (màu lam nhạt)
+Giới tính; Giống cái
+Đẳng cấp; 82 cấp
+Thuộc tính; hệ Water + Dragon hệ
+Đặc tính; Swift Swim
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Dragon Rage, Dragon Breath, Water Pulse, Clear Smog
+Cơ sở kỹ năng; Hydro Pump, bọt biển Smoke, Leer, Water Gun, vòi rồng, Bubblebeam, Focus Energy, Brine Agility, Dragon Pulse, Dragon Dance, Hydro Pump
+Truyền thụ kỹ năng; Icy Wind, bật lên, Dragon Pulse, ngáy, Water Pulse, Draco Meteor, ma luyện, đầu sắt, vảy ngược, Icy Wind,
+Kỹ năng học tập khí; Bảo vệ, kịch độc, Ice Beam Blizzard, Rain Dance, Double Team, nước nóng, Sleep Talk, Substitute, Surf, Waterfall
+Pokemon; Gardevoir (màu tím nhạt)
+Giới tính; Giống cái
+Đẳng cấp; 82 cấp
+Thuộc tính; hệ Psychic + hệ Fairy
+Đặc tính; Trace
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Memento, đồng mệnh, Misty Terrain, Ally Switch
+Cơ sở kỹ năng; Moonblast, Stored Power, Misty Terrain, Healing Wish, tiếng kêu, niệm lực, Double Team, Teleport, mị hoặc thanh âm, Lucky Chant, Magical Leaf, Heal Pulse, Draining Kiss, minh tưởng, Psychic, phong ấn, Future Sight, dụ hoặc, Hypnosis, Dream Eater,
+Truyền thụ kỹ năng; Icy Wind, Skill Swap, ý niệm dời vật, Ally Switch, Zen Headbutt, Pain Split, Magic Coat, âm thanh lớn, trợ giúp
+Kỹ năng học tập khí; Psyshock, minh tưởng, bảo vệ, Safeguard, Thunderbolt, báo ân, Shadow Ball, Double Team, mê người, năng lượng cầu, Dream Eater, Grass Knot, Substitute, Trick Room
+Pokemon; Mismagius (màu lam nhạt)
+Giới tính; Giống cái
+Đẳng cấp; 83 cấp
+Thuộc tính; Ghost
+Đặc tính; Levitate
+Mang theo đạo cụ; Dusk Stone, Soothe Bell
+Di truyền kỹ năng; Đồng mệnh, phong ấn, Wonder Room, nguyền rủa, Skill Swap
+Cơ sở kỹ năng; Tiếng kêu, Psywave, oán hận, kinh hãi, Confuse Ray, Mean Look, họa vô đơn chí(*Hex) Psybeam, Pain Split, ăn miếng trả miếng, Shadow Ball, Perish Song, oán hận, Power Gem, Mystical Fire, Phantom Force, Lucky Chant, Magical Leaf
+Truyền thụ kỹ năng; Ồn ào, Magic Room, ngáy, cướp đoạt, ý niệm dời vật, Skill Swap, ma luyện, Heal Bell, Ally Switch, Icy Wind, Thunder Wave, ảo thuật, lừa gạt, oán hận
+Kỹ năng học tập khí; Bảo vệ, minh tưởng, Psychic, Shadow Ball, Aerial Ace, WillOWisp, Sleep Talk, Psychic, đi ngủ, năng lượng cầu, Dream Eater
+Pokemon; Diancie (màu tím nhạt)
+Giới tính; Không giới tính
+Đẳng cấp; 81 cấp
+Thuộc tính; hệ Rock + hệ Fairy
+Đặc tính; Clear Body
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Không
+Cơ sở kỹ năng; Va chạm, trở thành cứng ngắc, đá rơi, Sharpen, đánh rơi, Reflect, Stealth Rock, Guard Split, Ancient Power, Flail, Skill Swap, Power Gem, Trick Room, Stone Edge, Moonblast, Diamond Storm, tường ánh sáng(*Light Screen) Safeguard
+Truyền thụ kỹ năng; Trọng lực, trợ giúp, Stealth Rock, Heal Bell, Earth Power, tường sắt, ý niệm dời vật, Magnet Rise, Skill Swap, Wonder Room
+Kỹ năng học tập khí; Psyshock, minh tưởng, tường ánh sáng(*Light Screen) bảo vệ, bão cát, Rock Tomb, Rock Polish, Stone Edge, Gyro Ball, Substitute, mật ngữ
+Pokemon; Magearna (màu tím)
+Giới tính; Không giới tính
+Đẳng cấp; 85 cấp
+Thuộc tính; hệ Steel + hệ Fairy
+Đặc tính; SoulHeart (hai lần thức tỉnh)
+Mang theo đạo cụ; SoulHeart, máy móc chi hồn
+Di truyền kỹ năng; Không
+Cơ sở kỹ năng; Crafty Shield, Gear Up, hộp số, đầu sắt, trợ giúp, âm bạo, biến tròn, Psybeam, Lucky Chant, Aurora Beam, Mirror Shot, Mind Reader, Flash Cannon, Fleur Cannon, tường sắt, Pain Split, Synchronoise, Aura Sphere
+Truyền thụ kỹ năng; Magnet Rise, trân tàng, Pain Split, Shock Wave, Heal Bell, After You, tường sắt, Zen Headbutt
+Kỹ năng học tập khí; Bảo vệ, Ice Beam, Thunderbolt, Shadow Ball, Double Team, năng lượng cầu, mật ngữ
+Pokemon; Lucario (màu lam đậm)
+Giới tính; Giống đực
+Đẳng cấp; 82 cấp
+Thuộc tính; hệ Fighting + hệ Steel
+Đặc tính; Inner Focus
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Cross Chop, High Jump Kick, Blaze Kick, Meteor Mash
+Cơ sở kỹ năng; Aura Sphere, ma luyện, nhìn thấu, Quick Attack, xem thấu, Metal Claw, trả lại gấp đôi(*Counter) Feint, PowerUp Punch, Swords Dance, Metal Sound, Bone Rush, nhanh chóng phòng thủ, đoạt trước một bước, bản thân khích lệ, minh tưởng, Heal Pulse, cận chiến, Dragon Pulse, Extreme Speed
+Truyền thụ kỹ năng; Thunderpunch, Magnet Rise, Ice Punch, Water Pulse, Iron Tail, đóng vai, đá ngã, Dragon Pulse
+Kỹ năng học tập khí; Bảo vệ, địa chấn, Psychic, Shadow Ball, Brick Break, báo ân, Double Team, Rock Tomb, Low Sweep, Shadow Claw, Substitute
+Pokemon; Shiny Venusaur (màu lam đậm)
+Giới tính; Giống cái
+Đẳng cấp; 80 cấp
+Thuộc tính; hệ Grass + hệ Poison
+Đặc tính; Chlorophyll
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Nũng nịu, Petal Dance, Power Whip, Grassy Terrain
+Cơ sở kỹ năng; Petal Dance, va chạm, tiếng kêu, Leech Seed, Vine Whip, độc phấn, Sleep Powder, Take Down, Razor Leaf, Sweet Scent, sinh trưởng, DoubleEdge, Worry Seed, Synthesis, Petal Blizzard, Solar Beam
+Truyền thụ kỹ năng; Grass Pledge, Worry Seed, ngáy, Synthesis, Seed Bomb, buộc chặt, Giga Drain, dậm chân, chặn đường
+Kỹ năng học tập khí; Bảo vệ, kịch độc, Venoshock, địa chấn, Sludge Bomb, năng lượng cầu, Substitute, Grass Knot, Safeguard, Double Team, mật ngữ
+Pokemon; Slaking (màu lam nhạt)
+Giới tính; Giống đực
+Đẳng cấp; 85 cấp
+Thuộc tính; hệ Normal
+Đặc tính; Truant
+Mang theo đạo cụ; Choice Band
+Di truyền kỹ năng; Crush Claw, Hammer Arm, Night Slash, gãi ngứa
+Cơ sở kỹ năng; Phô trương thanh thế (*Swagger) Hammer Arm, trừng phạt, ném mạnh, khởi tử hồi sinh, bắt, Focus Energy, một lần nữa, ồn ào, nắm,bắt loạn, chịu đựng, bổ ra, Chip Away, trả lại gấp đôi(*Counter) Focus Punch, Amnesia, khát vọng, Flail, ném mạnh, trừng phạt, Hammer Arm
+Truyền thụ kỹ năng; Đá ngã, After You, Thunderpunch, Gunk Shot, Ice Punch, Water Pulse, Icy Wind, Fire Punch, Shock Wave, ngáy
+Kỹ năng học tập khí; Bảo vệ, bản thân khích lệ, Bulk Up, địa chấn, báo ân, Brick Break, Aerial Ace, Low Sweep, Shadow Claw, dậm, Rock Slide
+Pokemon; Darkrai (màu tím) bị ăn mòn trạng thái
+Giới tính; Giống đực
+Đẳng cấp; 91 cấp
+Thuộc tính; hệ Dark
+Đặc tính; Bad Dream
+Mang theo đạo cụ; Không
+Di truyền kỹ năng; Không
+Cơ sở kỹ năng; Ominous Wind, Disable, Quick Attack, Hypnosis, Feint Attack, ác mộng, Double Team Haze, hắc ám động, quỷ kế, Dream Eater, Dark Pulse
+Truyền thụ kỹ năng; Lừa gạt, cướp đoạt, oán hận, Wonder Room, đập xuống, ngáy, Drain Punch, ảo thuật, trân tàng, Focus Punch, Throat Chop, Shock Wave, Icy Wind
+Kỹ năng học tập khí; Minh tưởng, khiêu khích, Ice Beam, bảo vệ, Thunderbolt, Psychic, Shadow Ball, Rock Tomb, Aerial Ace, WillOWisp, lớn tiếng hét lên(*Snarl) mật ngữ

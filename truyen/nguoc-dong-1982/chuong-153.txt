@@ -1,0 +1,48 @@
+Chương 153: tổng thể Chip
+
+555 đúng giờ khí là một loại mạch điện hợp thành Chip, thường bị dùng cho đúng giờ khí, mạch xung sinh ra khí cùng chấn động mạch điện. 555 nhưng bị làm mạch điện bên trong thời gian dài linh kiện chủ chốt, phát động khí hoặc lên chấn nguyên kiện.
+555 đúng giờ khí tại 1971 năm từ Tây Cách Ni Đế Khắc Công Ti đẩy ra, bởi vì nó dễ dùng tính, rẻ tiền giá cả cùng tốt đẹp độ tin cậy, cho đến hậu thế vẫn bị rộng khắp ứng dụng tại điện tử mạch điện thiết kế bên trong. Rất nhiều xưởng đều sản xuất 555 Chip, bao quát áp dụng song cực hình bóng bán dẫn kiểu truyền thống hào cùng áp dụng CMOS thiết kế phiên bản.
+Những năm tám mươi trong nước cơ bản không nhìn thấy bao nhiêu Chip, bởi vì ngoại tệ quý giá, nhập khẩu một chút Chip cũng đều ưu tiên mũi nhọn quân công bộ môn , phổ thông xí nghiệp nhà nước đều lấy không được, lại càng không cần phải nói ở trong nước bán .
+Đoàn Vân kiếp trước tại đại học phòng thí nghiệm liền nhiều lần dùng đến qua loại này Chip, đặc điểm là chỉ cần đơn giản điện trở khí, tụ điện, liền có thể hoàn thành đặc biệt chấn động thời gian dài tác dụng, nó thời gian dài phạm vi cực lớn, nhưng từ vài giây đến mấy giờ đồng hồ lâu.
+555 Chip ứng dụng phạm vi cùng với rộng khắp, thường làm đúng giờ khí ứng dụng tại dụng cụ dáng vẻ, đồ điện gia dụng, điện tử đo đạc cùng điều khiển tự động các phương diện.
+Có loại này Chip, Đoàn Vân liền có thể thiết kế ra càng thêm phức tạp đồ điện thiết bị, với lại có thể tăng lên trên diện rộng rất nhiều đồ điện thiết bị tính năng cùng độ chính xác.
+Cũng chính vì vậy, cho nên khi Đoàn Vân nhìn thấy mảnh này Chip sau, nội tâm mới có thể như vậy kích động.
+“Huynh đệ, ngươi cái này mạch điện bán bao nhiêu tiền?” Đoàn Vân hỏi.
+“Một trăm.” Cái kia người cao lông mày nhíu lại, nói ra; “Thiếu một phân không bán.”
+“Một trăm?” Đoàn Vân nghe vậy bĩu môi, hỏi; “Có thể tiện nghi một chút a?”
+Đoàn Vân trong trí nhớ loại này Chip cũng không quý, hậu thế cũng liền hai ba đồng tiền bộ dáng, cân nhắc đến loại này Chip ở niên đại này còn xem như công nghệ cao sản phẩm, giá cả đoán chừng cũng liền một đôla tả hữu, chuyển đổi trưởng thành dân tệ năm sáu khối bộ dáng, tiểu tử này trực tiếp ra giá một trăm, hiển nhiên là công phu sư tử ngoạm . 
+“Ngươi suy nghĩ nhiều ít mua?”
+“Hai mươi khối, bán ta liền muốn .” Cân nhắc đến khối này Chip ở trong nước rất khó được, Đoàn Vân lại đem giá cả hướng nâng cao nhấc. 
+“Nằm mơ đâu? Phía trên này còn mang theo một khối Chip đâu, ngươi biết cái gì gọi Chip a? Nghiêm chỉnh sản phẩm công nghệ cao, ở nước ngoài tối thiểu muốn tốt mấy trăm đôla đâu!” Người cao lớn tiếng nói. 
+“Ha ha ha.” Đoàn Vân nghe vậy cười ha hả, nói ra; “Ta cho ngươi thêm nhiều mười đồng tiền, nhưng ngươi nhất định phải nói cho ta biết ngươi khối này đánh gậy là từ đâu làm được, có thể làm lời nói liền thành giao.”
+“Không bán!” Người cao một mặt không kiên nhẫn nói ra. 
+“Gặp lại!” Đoàn Vân nghe vậy quay đầu rời đi. 
+Mặc dù hắn xác thực muốn cái kia NE555 Chip, nhưng cũng tuyệt đối sẽ không làm oan đại đầu, hắn thấy, đối phương mở một trăm khối thuần túy liền là đem cái đồ chơi này làm bảo bối , đơn giản liền là chưa thấy qua tiền một dạng. 
+Ly khai cái này cái sạp hàng sau, Đoàn Vân có thuận ngõ nhỏ đi một vòng. 
+Nơi này quả nhiên là cái món thập cẩm, bán cái gì hai tay điện tử nguyên kiện đều có, chí ít tuyệt đại bộ phận đối Đoàn Vân mà nói không có tác dụng gì, nhưng cũng làm cho Đoàn Vân đối đầu năm nay dân gian kỹ thuật điện tử có một cái bước đầu hiểu rõ. 
+Nghiệp dư dù sao liền là nghiệp dư , rất nhiều người chỉ là đơn thuần từ trên tạp chí học được một chút đơn giản mạch điện thiết kế cùng kiến thức căn bản, liền làm ra các loại kỳ kỳ quái quái đồ chơi nhỏ, không có nhiều giá trị thực dụng có thể nói.
+Có lẽ đối với những người này mà nói, bọn hắn như thế mưu cầu danh lợi chế tác bày ra loại này đồ chơi nhỏ, kỳ thật cũng không có trông cậy vào có thể bán ra đi, có lẽ chỉ là muốn đơn thuần cùng với những cái khác kẻ yêu thích trao đổi lẫn nhau cùng thu hoạch được một chút tán mỹ mà thôi, đây cũng là một loại không sai thú vui cuộc sống.
+Ngoài ra còn có một số người là chân chính dựa vào kỹ thuật có thể kiếm tiền, Đoàn Vân nhìn thấy trong đó một chút tới đây khách hàng tìm cao thủ sửa chữa cải tiến đồ điện, thỏa đàm liền lưu lại tính danh địa chỉ thuận tiện tới cửa, về phần một chút có tiền thanh niên thì đến nơi này mua chút thú vị đồ chơi, hai tay ampli, đèn xe, cùng các loại loè loẹt đơn giản điện tử âm thanh ánh sáng vật phẩm cũng thành giao không ít, đúng là cái có điểm đặc sắc điện tử sản phẩm chợ giao dịch chỗ.
+Đoàn Vân trước đó kế hoạch làm ra giọng thấp pháo sau, thông qua mình con đường tiến hành tới cửa chào hàng, hôm nay ở chỗ này dạo qua một vòng sau, hắn phát hiện nơi này cũng rất thích hợp chào hàng mình sản phẩm mới.
+“Đồng chí, chờ một chút!” 
+Chính đáng Đoàn Vân dự định cưỡi xe rời đi thời điểm, có người sau lưng lại đột nhiên hô hắn một tiếng.
+Quay đầu nhìn lại, Đoàn Vân phát hiện gọi hắn người chính là vừa rồi bán NE555 người cao thanh niên.
+“Sự tình gì?” Đoàn Vân hỏi.
+“Ba mươi khối, lấy đi!” Cái kia người cao thanh niên cầm khối kia mạch điện tại Đoàn Vân trước mặt lung lay.
+Rất rõ ràng, người thanh niên kia nửa ngày cũng không có bán đi khối kia đánh gậy.
+Đây cũng là chuyện rất bình thường, mặc dù đầu năm nay tổng thể Chip ở trong nước vô cùng ít thấy, cũng xác thực hấp dẫn rất nhiều người vây xem, nhưng đối bọn hắn loại này nghiệp dư kẻ yêu thích mà nói, người biết nhìn hàng ít, tuyệt đại đa số kẻ yêu thích không biết loại này Chip nguyên lý, càng không có thiết kế sử dụng loại này Chip mạch điện kỹ thuật, tăng thêm cao không hợp thói thường giá cả, tự nhiên cũng liền không bán ra được. 
+“Vậy ngươi và ta nói một chút, ngươi cái này mạch điện ở đâu ra?” Đoàn Vân mỉm cười hỏi. 
+“Ta từ phương nam một cái trong thôn nhỏ mang tới .” Người cao nói ra. 
+Rất rõ ràng, người cao cũng không muốn nói cho Đoàn Vân khối này mạch điện lai lịch cụ thể. 
+“Dạng này a.” Đoàn Vân nghe vậy gật gật đầu. 
+Kỳ thật không cần người cao nói, Đoàn Vân cũng có thể đoán ra hắn khối này mạch điện là làm sao tới . 
+Cải cách mở ra tiến vào những năm tám mươi, mở ra biên giới sau, ngoại trừ nhập khẩu đại lượng cần thiết sản phẩm công nghệ cao cùng thương phẩm, đồng thời cũng dẫn vào đại lượng “dương rác rưởi”. 
+Sở dĩ làm như vậy, là bởi vì làm như vậy có thể đền bù nước ta có chút sản xuất nguyên liệu chưa đủ vấn đề. Đương nhiên những này dương rác rưởi nhập khẩu cũng không phải là chúng ta trong tưởng tượng như thế ô uế không chịu nổi sinh hoạt rác rưởi, mà là đã bao hàm các loại quốc gia phát đạt đào thải xuống điện tử sản phẩm, quần áo, giấy lộn, cao su các phương diện rác rưởi. 
+90 niên đại lúc, trên thị trường rất nhiều nước ngoài nhãn hiệu cũ kỹ đồ điện chính là thông qua loại này rác rưởi nhập khẩu phương thức tuôn hướng Trung Quốc. 
+Bất quá ban sơ thời điểm, dẫn vào trong nước chủ yếu lấy quần áo, nhựa plastic, giấy lộn cao su làm chủ, về phần vứt bỏ đồ điện thiết bị thì rất ít gặp, cơ bản đều là từ Hong Kong bên kia tới, Hong Kong bản địa địa phương nhỏ, không cách nào xử lý những này chứa kim loại nặng có độc vật chất điện tử sản phẩm, ngược lại thông qua một chút con đường đưa đến nội địa. 
+Mà khối này mang theo Chip mạch điện, hơn phân nửa cũng chính là từ những cái kia báo phế điện tử dương rác rưởi bên trong chọn lựa ra .
+“Ba mươi...” Người cao lại nhắc nhở Đoàn Vân một câu, hắn hiện tại cũng là rất muốn mau chóng tuột tay khối này mạch điện.
+“Lần sau có loại này Chip giữ cho ta, hai mươi khối một khối, có bao nhiêu ta muốn bao nhiêu, mặt khác cái khác có thể sử dụng phẩm tướng tốt Chip ta cũng muốn.” Đoàn Vân móc ra ba tấm đại đoàn kết đưa cho người cao rồi nói ra.
+“Thành!” Người cao tiếp nhận tiền rồi nói ra.
+Sau đó, hai người riêng phần mình lưu lại tính danh cùng phương thức liên lạc, Đoàn Vân mang theo khối này mạch điện cưỡi xe rời đi.
+(Tấu chương xong)

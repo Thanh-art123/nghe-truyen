@@ -1,0 +1,6 @@
+Chương 62: Quyết định thành lập văn phòng Studio
+
+Khi nhắc đến thủ thuật công nghệ để giải quyết đối thủ thì rất có lẽ nhiều người nghe qua phương án hàng đầu sẽ dùng các thủ thuật hacker như trong mấy phim hành động của Mỹ. nhưng cái đó là chúa tể của sự lừa đảo Hacker cũng không pro đến mức đó đó.
+Một số thủ thuật để có thể đánh sập máy chủ của đối phương, đặc biệt là các dạng máy chủ trên nền tảng web có thể nhắc đến đầu là Ddos.
+Ddos (Distributed Denial of Service Attack) là một loại tấn công mạng mà hacker sẽ dùng một mạng botnet để gửi lượng lớn yêu cầu ảo đến một máy chủ cụ thể, làm cho hệ thống bị quá tải. Mục tiêu của tấn công DDoS là làm cho dịch vụ trực tuyến hoặc website không khả dụng, gây ảnh hưởng đến hoạt động của các doanh nghiệp.
+Thứ hai là Cross Site Scripting (XSS) đây là một dạng thủ đoạn sử dụng một đoạn mã độc, để khái thác một lỗ hổng XSS, hacker sẽ chèn mã độc thông qua các đoạn script để thực thi chúng ở phía Client.

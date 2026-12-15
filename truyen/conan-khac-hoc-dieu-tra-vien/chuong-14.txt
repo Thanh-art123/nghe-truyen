@@ -1,0 +1,167 @@
+Chương 14 hệ thống thương thành cùng rút thăm trúng thưởng
+
+Đối mặt Hata Tomohiro nói, Conan lúc ấy liền ngây ngẩn cả người.
+
+Theo sau, Hata Tomohiro lại dùng nói giỡn miệng lưỡi nói; “Trừ phi ngươi chính là nó chân chính chủ nhân?”
+
+Đối với điểm này, Conan tự nhiên là cực lực phủ nhận, vội vàng đem đã cất vào trong túi khăn tay lại “Còn” cho Hata Tomohiro.
+
+Ran vẻ mặt ngốc mà nhìn biểu tình cổ quái hai người, vừa muốn há mồm dò hỏi khăn tay là chuyện như thế nào thời điểm, Conan lại lần nữa phát động làm nũng kỹ năng, nhanh hơn rời đi hiện trường tiến độ.
+
+Này dọc theo đường đi, Conan đều tại nội tâm cầu nguyện một sự kiện.
+
+Đó chính là về sau đừng lại đụng vào thấy Hata Tomohiro.
+
+Ngồi xe trở lại Beika trấn, đói đến trước tâm dán phía sau lưng Hata Tomohiro trước tiên ở phụ cận cửa hàng tiện lợi mua hai túi mì ăn liền.
+
+Làm nhân viên cửa hàng nấu hảo, ở cửa hàng tiện lợi ăn xong sau, Hata Tomohiro lại đến tiệm thuốc mua hai phó thuốc dán, mới trở lại văn phòng.
+
+Ngồi ở lão bản ghế, Hata Tomohiro vén tay áo, cánh tay thượng bị Ran đá trúng vị trí đã sưng đi lên.
+
+Bất quá lần này bị thương vẫn là đáng giá, trừ bỏ phú thương nam hứa hẹn tạ ơn ở ngoài, quan trọng nhất chính là lần này ra ngoài một hơi hoàn thành hai nhiệm vụ.
+
+Nhiệm vụ chi nhánh khen thưởng là 300 thông dụng thuần thục độ cùng 100 xã hội tín dụng.
+
+Lần này nhiệm vụ chi nhánh kết toán bình xét cấp bậc như cũ là C++, nhưng thêm vào đạt được 80 thông dụng thuần thục độ bình xét cấp bậc khen thưởng.
+
+Hata Tomohiro xã hội tín dụng cũng thuận thế tăng tới 1400.
+
+Mà nhiệm vụ chủ tuyến khen thưởng là 1000 thông dụng thuần thục độ cùng kỹ năng huấn luyện gia tốc tạp ( 3 thiên ), rút thăm trúng thưởng số lần +1, thương thành quyền hạn.
+
+Hơn nữa nhiệm vụ chủ tuyến không có nhiệm vụ bình xét cấp bậc khen thưởng.
+
+【 thương thành đã mở ra, thỉnh tự hành xem xét 】
+
+Theo Hata Tomohiro một ý niệm, một mảnh quầng sáng ở Hata Tomohiro tầm nhìn trung ương triển khai.
+
+Thương thành giao diện ngắn gọn sáng tỏ, chủ yếu chia làm 【 thương thành mua sắm 】, 【 thương thành rút thăm trúng thưởng 】, 【 đã có được 】, 【 ngạch trống 】 bốn cái mô khối.
+
+Trong đó ngạch trống là hảo lý giải, mặt trên biểu hiện con số là 1450, đối ứng trước mắt Hata Tomohiro sở có được thông dụng thuần thục độ.
+
+Nói cách khác, thương thành là đem thông dụng kỹ năng thuần thục độ làm tiền.
+
+【 đã có được 】 chính là hệ thống gửi đạo cụ địa phương, trước mắt bên trong chỉ có kỹ năng huấn luyện gia tốc tạp ( 3 thiên ).
+
+【 thương thành rút thăm trúng thưởng 】 chia làm hai cái thưởng trì, một cái là đạo cụ rút thăm trúng thưởng trì, một cái khác là nhân vật kỹ năng rút thăm trúng thưởng trì.
+
+Hai cái rút thăm trúng thưởng trì đều là 500 thuần thục độ / thứ, mười liền trừu không có ưu đãi.
+
+Hơn nữa theo đạo cụ cùng với nhân vật kỹ năng kiềm giữ số lượng tăng nhiều, rút thăm trúng thưởng phí dụng sẽ dần dần đề cao.
+
+Cuối cùng là 【 thương thành mua sắm 】, bên trong là Hata Tomohiro có thể trực tiếp mua sắm đồ vật, trong đó nội dung mỗi tuần đều sẽ đổi mới một lần.
+
+Mà trước mặt thương thành có thể trực tiếp mua sắm đồ vật này đây hạ mấy thứ.
+
+【 ngày tệ 10000 yên; 100 thông dụng thuần thục độ 】
+
+【 thấu thị mắt kính ( CD mỗi ngày /10 giây ); 10000 thông dụng thuần thục độ 】
+
+【 lưới bắt giữ giấc mơ ( chúc quân mộng đẹp ); 3000 thông dụng thuần thục độ 】
+
+【 linh quang vừa hiện thương ( CD mỗi ngày / thứ ); 5000 thông dụng thuần thục độ 】
+
+【 hướng dẫn nghi ( trong óc điện tử bản đồ ); 1000 thông dụng thuần thục độ 】
+
+【 nhân vật kỹ năng ( trọng hình máy móc thao tác ( máy xúc đất ); 1000 thông dụng thuần thục độ 】
+
+Này sáu dạng đồ vật trung ngày tệ quả thực là tới góp đủ số, nếu đổi thành là 10000 đôla đảo còn có thể suy xét.
+
+Mà mặt khác mấy thứ đồ vật trung, thấu thị mắt kính là cho LSP dùng, Hata Tomohiro xem như Masato quân tử?
+
+Nói nữa, 10 giây ngươi nhìn ai không dậy nổi đâu?
+
+Hơn nữa quan trọng nhất, một vòng thời gian cũng khẳng định tích cóp không đồng đều này 1 vạn thuần thục độ.
+
+Lưới bắt giữ giấc mơ, là cùng loại búp bê cầu nắng giống nhau đồ vật, chẳng qua thứ này là khẩn cầu đem ác mộng vây buộc chặt, mỗi ngày buổi tối đều có thể làm tốt mộng đạo cụ.
+
+Nhưng mỗ quyền uy bộ môn khoa học nghiên cứu cho thấy, vô luận là mộng đẹp vẫn là hư mộng, chỉ cần nằm mơ đã nói lên giấc ngủ chất lượng không được, đại não không có tiến vào đầy đủ giấc ngủ trạng thái.
+
+Thứ này Hata Tomohiro không cần.
+
+Nhân vật kỹ năng ( trọng hình máy móc thao tác ( máy xúc đất ) càng là ly đại phổ, trực tiếp làm Hata Tomohiro nhớ tới câu kia ở Hoa Hạ đại địa thượng lưu truyền đã lâu quảng cáo ngữ.
+
+Máy xúc đất kỹ thuật nhà ai cường?
+
+Bất quá đổi cái ý nghĩ, chính cái gọi là kỹ nhiều không áp thân.
+
+Trước mắt tới xem, trinh thám văn phòng sinh ý cũng không thịnh vượng, nếu kiêm chức đi khai cái máy xúc đất kiếm điểm nhi khoản thu nhập thêm chẳng phải mỹ thay?
+
+Hố cha đâu ~ đây là! gif 
+
+Trong đầu nhớ tới người mang hệ thống chính mình ở công trường thượng điều khiển máy xúc đất hình ảnh, Hata Tomohiro lập tức đem cái này ý tưởng pass rớt.
+
+Thương thành này sáu dạng đồ vật, chỉ có hướng dẫn nghi cùng linh quang vừa hiện thương là Hata Tomohiro tương đối cảm thấy hứng thú.
+
+Hướng dẫn nghi công năng chính như giới thiệu giống nhau, chính là đặt ở trong óc điện tử hướng dẫn.
+
+Có cái này, trời xa đất lạ Hata Tomohiro cũng không sợ lạc đường.
+
+Tâm niệm vừa động, Hata Tomohiro đem hướng dẫn nghi mua sắm xuống dưới.
+
+【 chúc mừng ngươi đạt được hướng dẫn nghi! 】
+
+【 hướng dẫn nghi; Một vị ưu tú điều tra viên yêu cầu đem điều tra địa điểm phụ cận bản đồ nhớ kỹ trong lòng, nhưng hướng dẫn nghi tồn tại có thể làm ngươi tỉnh lược này một bước đi 】
+
+Thu hoạch hướng dẫn nghi, Hata Tomohiro trong tầm nhìn lại nhiều một cái tùy thời có thể phóng đại tới xem xét nửa trong suốt bản đồ.
+
+Bản đồ còn tính tường tận mà đánh dấu ra phụ cận kiến trúc, mà trong đó quang điểm chính là chính mình trước mắt nơi vị trí.
+
+Cũng không tệ lắm.
+
+Hata Tomohiro thực vừa lòng cái này thương phẩm, lại ngược lại xem xét khởi một khác kiện chính mình để ý thương phẩm.
+
+Linh quang vừa hiện thương, đây là có thể đem chính mình đại não trung nào đó ý niệm giống viên đạn giống nhau truyền đạt cấp người nào đó đạo cụ.
+
+Tuy rằng giống như dùng ngôn ngữ câu thông cũng là giống nhau, nhưng linh quang vừa hiện thương tư duy truyền lại là cưỡng chế tính.
+
+Tỷ như hai cái cao thủ chi gian so chiêu, “Xem! Đĩa bay!” Như vậy xiếc khẳng định sẽ không hiệu quả.
+
+Nhưng linh quang vừa hiện thương có thể đem “Bầu trời có đĩa bay” ý niệm cưỡng chế truyền lại cấp đối phương, làm đối phương thân thể không tự chủ được mà ngẩng đầu vọng liếc mắt một cái bầu trời, nhìn xem rốt cuộc có hay không đĩa bay.
+
+Cái này đạo cụ nói cường cũng không cường, nhưng Hata Tomohiro tổng cảm giác sẽ có một ít sáng tạo khác người cách dùng chờ đợi khai phá.
+
+Nhưng hiện tại Hata Tomohiro còn sót lại 450 thông dụng thuần thục độ, hoàn toàn không đủ mua nó.
+
+Đơn giản một lần mua sắm sau, Hata Tomohiro còn có một phát hoàn thành nhiệm vụ chủ tuyến cấp rút thăm trúng thưởng cơ hội.
+
+Bởi vì sợ hãi kỹ năng rút thăm trúng thưởng trong ao rút ra lại là điều khiển máy xúc đất loại này nhàm chán kỹ năng, vì thế Hata Tomohiro lựa chọn đạo cụ rút thăm trúng thưởng trì.
+
+【 tiêu hao rút thăm trúng thưởng số lần 1 thứ 】
+
+【 rút thăm trúng thưởng trung 】
+
+【 chúc mừng ngươi đạt được năng lượng hạt nhân bật lửa! 】
+
+【 năng lượng hạt nhân bật lửa; Có được vĩnh cửu thiêu đốt năng lực bật lửa, thông khí nhưng không đề phòng thủy, thời gian dài thiêu đốt sẽ tạo thành thân máy mặt ngoài độ ấm lên cao, ngươi nắm chắc không được. 】
+
+Ước lượng một chút xuất hiện ở trên tay màu đồng cổ hình vuông bật lửa, Hata Tomohiro đối cái này rút thăm trúng thưởng kết quả còn tính vừa lòng.
+
+Tuy rằng Hata Tomohiro chính mình không hút thuốc lá, nhưng ở cái này di động vô pháp cung cấp chiếu sáng niên đại, bật lửa đã là nhưng tùy thân mang theo lý tưởng chiếu sáng thiết bị.
+
+Tiếp được ba ngày, Hata Tomohiro mỗi ngày đều sẽ đi Beika thư viện.
+
+Đi thư viện mục đích rất đơn giản, chính là tăng lên chính mình ngôn ngữ kỹ năng trình độ.
+
+Hoặc là càng trực tiếp một chút, Hata Tomohiro là vì học tiếng Pháp mà đi.
+
+Phía trước ở Sowa trạch trung điều tra 《 Thi Thực Giáo điển nghi 》 làm Hata Tomohiro có chút để ý.
+
+Hata Tomohiro vừa không minh bạch này bổn điển nghi đại biểu cái gì, cũng không biết từ quyển sách này diễn sinh ra tới quỷ bí thần thoại tri thức kỹ năng là có ý tứ gì.
+
+Cho nên Hata Tomohiro lại lần nữa trở lại Sowa trạch, hướng Matsumoto Ryōhei tác muốn kia bổn 《 Thi Thực Giáo điển nghi 》.
+
+Rốt cuộc Hata Tomohiro nhéo Matsumoto Ryōhei khuyết điểm, Matsumoto Ryōhei không dám không cho.
+
+Đối với quyển sách này, Matsumoto Ryōhei kỳ thật cũng là ngây thơ mờ mịt, chỉ biết là ký lục thực thi phích khởi nguyên thư tịch, này nguyên bản đã sớm biến mất ở lịch sử sông dài trúng.
+
+Mặt khác, Matsumoto Ryōhei cũng muốn rời đi Sowa trạch.
+
+Sowa Takeshi lão gia tội lỗi không nhỏ, ở các phương diện vận tác hạ tuy rằng sẽ không phán tử hình, nhưng ở tù chung thân hẳn là không hoãn.
+
+Sowa phu nhân bởi vì thương tâm quá độ, chuẩn bị bán của cải lấy tiền mặt bất động sản sau xuất ngoại cùng nhi tử cùng nhau trụ.
+
+Bởi vậy, Sowa trạch ban đầu sở hữu quản gia cùng người hầu đều tao phân phát.
+
+Bất quá Hata Tomohiro cũng không vì Matsumoto Ryōhei lo lắng, rốt cuộc Matsumoto Ryōhei như vậy nhiều kỹ năng, thật đúng là không cần sầu tìm công tác.
+
+( tấu chương xong )

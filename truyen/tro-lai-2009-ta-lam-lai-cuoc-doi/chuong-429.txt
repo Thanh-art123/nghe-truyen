@@ -1,0 +1,6 @@
+Chương 61: Đại thắng
+
+Ba ngày sau cũng là ngày 10/01/2010 nhằm ngày 27 tết âm lịch vào lúc 8h30 sáng, game Ngọa Long được chính thức khởi động Open Beta.
+Trong ngày đầu tiên mở server, để có thể đáp ứng được nhu cầu chơi game của người chơi, nên bản quản lý và điều hành game, quyết định mở ra 30 sever. Mỗi server có sức chứa tối đa 20. 000 tài khoản. nhưng để có thể duy trì tình trạng vận hành game tốt nhất, tránh giật, lag khi chơi game thì mỗi server chỉ cho phép tối đa 15. 000 tài khoản. nhưng tài khoản nào đăng nhập quá mức giới hạn 15. 000 sẽ vào hàng chờ ngồi đợi.
+Game Ngọa Long là game chiến thuật dàn trận, người chơi chơi ban đầu chủ yếu chỉ hoạt động trên hai khu vực là thành chính cùng đánh phó bản. cho nên các hoạt ảnh animation những người chơi khác không hề xuất hiện. thuộc về dạng webgame dạng nhẹ, yêu cầu về cấu hình máy tính không cao.
+Chỉ cần một cái máy tính có kết nối mạng và một cái chương trình duyệt web là có thể chơi game. Nhưng để có thể trải nghiệm tối đa khi chơi game thì theo nhà phát hành Haivl khuyến cáo nên chơi game trên nền tảng, ứng dụng Haivl trên Client.
