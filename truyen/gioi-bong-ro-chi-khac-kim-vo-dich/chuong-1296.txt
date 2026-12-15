@@ -1,0 +1,83 @@
+Chương 1337. Quen thuộc tính phân
+
+Chương 1337; Quen thuộc tính phân
+Nghỉ ngơi hai ngày sau, đấu bán kết nghênh đón một vòng cuối cùng thi đấu.
+Cùng trước như thế, này vòng đấu phân hai ngày tiến hành, I tổ cùng J tổ thi đấu sẽ suất bắt đầu trước.
+Trung Quốc đội cũng sẽ ở buổi tối 7 điểm nghênh đón cùng Camerun thi đấu.
+Camerun sở hữu Embiid cùng Siakam, tuyến trong thực lực đang tiến hành World Cup mạnh nhất, đến nay chưa nếm một lần thất bại.
+Trung Quốc trong đội tuyến lại là mắt trần có thể thấy nhược.
+Đối với Trung Quốc đội tới nói, điều này cũng sẽ là World Cup đấu đến hiện ở tại bọn hắn gặp phải khó nhất đánh thi đấu.
+Hơn nữa thi đấu đánh tới một vòng cuối cùng, làm sao mới có thể tiểu tổ ra biên, cũng đã trở thành ngoại giới quan tâm nhất vấn đề.
+Trung Quốc đội hiện nay tích 9 điểm xếp hạng tiểu tổ thứ 3, cuối cùng có thể hay không tiến vào bát cường còn muốn buổi chiều Hy Lạp đội cùng Argentina đội thi đấu tình huống.
+Nơi này sẽ ra biên nhiều loại giả thiết tình huống.
+Tình huống một, Hy Lạp đội thắng Argentina đội, Trung Quốc đội thua Camerun đội.
+Dưới tình huống này, Camerun đội 6 thắng 0 thua tích 12 điểm ra biên, Hy Lạp đội, Argentina đội, Trung Quốc đội chiến tích đều là 4 thắng 2 thua, liền muốn xem tịnh thắng phân.
+Cái này cũng là Trung Quốc fan bóng đá nhóm quen thuộc nhất tính phân phân đoạn.
+Cái gọi là tịnh thắng phân, cũng chính là một nhánh đội bóng cùng cái khác hai chi đội bóng thua điểm chi cùng.
+Nắm Trung Quốc đội tới nói, bọn họ trước bại bởi Argentina 15 điểm, sau đó lại thắng Hy Lạp đội 2 5 điểm, cái kia tịnh thắng phân chính là +1 0 điểm.
+Như vậy căn cứ vào cái này lúc trước sự thực, Hy Lạp đội trước thua điểm là 25, bọn họ muốn thắng Argentina đội 3 6 điểm mới có thể được +11 tịnh thắng phân thăng cấp.
+Còn đối với Argentina tới nói, bọn họ trước thua điểm là +15, bọn họ nhất định phải đem thua điểm khống chế ở 4 điểm mới có thể được +11 tịnh thắng phân thăng cấp.
+Tình huống hai, Hy Lạp đội thua Argentina đội, Trung Quốc đội thua Camerun đội.
+Dưới tình huống này, Camerun đội vẫn là tích 12 điểm tiểu tổ thứ nhất ra biên.
+Hy Lạp đội thì lại 3 thắng 3 thua tích 9 điểm trực tiếp out.
+Còn lại Argentina đội cùng Trung Quốc đội đều tích 1 0 điểm, nhưng bởi vì Argentina đội trước thắng Trung Quốc đội, vì lẽ đó Argentina đội thăng cấp, Trung Quốc đội đào thải.
+Tình huống ba, Hy Lạp đội thắng Argentina đội, Trung Quốc đội thắng Camerun đội.
+Trung Quốc đội cùng Camerun đội 5 thắng 1 thua, tích 1 1 điểm dắt tay ra biên, Trung Quốc đội tiểu tổ số một, Camerun đội tiểu tổ thứ hai.
+Hy Lạp đội cùng Argentina đội 4 thắng 2 thua, tích 1 0 điểm song song bị đào thải.
+Tình huống bốn, Hy Lạp đội thua Argentina đội, Trung Quốc đội thắng Camerun đội.
+Cái này cũng là tình huống phức tạp nhất một trường hợp.
+Đầu tiên Hy Lạp đội 3 thắng 3 thua bị trực tiếp đào thải out, đồng thời cuộc tranh tài này thua điểm cũng sẽ không ảnh hưởng đến sau khi tính phân phân đoạn.
+Trung Quốc đội, Camerun đội, Argentina đội chiến tích đều là 5 thắng 1 thua, cùng tình huống hai như thế có thể coi là phân.
+Trung Quốc đội hiện nay tích? 15, Camerun đội +5, Argentina đội +10.
+Trung Quốc đội là ba chi đội bóng tình huống nhất bất lợi.
+Bọn họ ít nhất phải thắng Camerun 1 0 điểm trở lên mới có thể thăng cấp, muốn thắng chí ít 2 5 điểm mới có thể trở thành là I tổ thứ nhất.
+Bốn trường hợp, đối với Trung Quốc đội mà nói, khái quát lên chính là.
+Nếu như Trung Quốc đội bại bởi Camerun đội hoặc là thắng điểm ít hơn 1 0 điểm, như vậy muốn xem đối thủ sắc mặt;
+Nếu như thắng Camerun đội 1 0 điểm trở lên, như vậy khẳng định thăng cấp.
+Đường Thiên vắng chỗ, dẫn đến Trung Quốc đội lúc trước bại bởi Argentina đội 15 điểm, này một cái tiểu phân vẫn mang tới cuối cùng cuộc chiến sinh tử.
+Điều này cũng cho Trung Quốc đội áp lực cực lớn cùng khiêu chiến.
+Có điều buổi sáng huấn luyện khóa thời điểm, từ huấn luyện viên tổ đến Đường Thiên lại tới Trung Quốc đội hết thảy đội viên, đều thể hiện ra đầy đủ tự tin.
+Trung Quốc hiệp hội bóng rổ chủ tịch Yao Ming cũng xuất hiện ở đội bóng sân huấn luyện.
+Hắn cũng tiếp nhận rồi bên sân phóng viên phỏng vấn.
+"Ngươi rõ ràng Trung Quốc đội muốn tính thế nào phân mới có thể thắng sao?"
+Hiện tại trên diễn đàn các loại tính phân thiếp mời, Weibo lên cũng là các loại đề tài, vấn đề này cũng rất tự nhiên bị phóng viên vứt cho hắn.
+"Ta toán học không được, thế nhưng ta biết thắng được thi đấu thì có quyền chủ động."
+Yao Ming lắc đầu một cái.
+"Vậy ngươi cảm thấy Trung Quốc đội có thể thắng sao?"
+Phóng viên hỏi tới.
+"Đương nhiên."
+Yao Ming trả lời cũng vô cùng đơn giản.
+Ở Trung Quốc đội sau khi huấn luyện kết thúc, Camerun bóng rổ nam cũng chân sau đi tới sân bãi.
+Hai chi đội bóng gặp gỡ, Đường Thiên dừng lại cùng Siakam giao lưu một lúc.
+Các ký giả cũng vây xem Camerun bóng rổ nam huấn luyện.
+Bọn họ trên căn bản chính là tuyến trong tiến công cùng ngoại tuyến ném rổ, điều này cũng cùng bọn họ trước thi đấu phong cách nhất trí.
+Sau khi huấn luyện kết thúc, Embiid ở đây một bên tiếp nhận rồi phóng viên phỏng vấn.
+Phóng viên cũng đem vấn đề giống như vậy vứt cho Embiid.
+"Ngươi biết tính tiểu phân, nếu như Camerun đội buổi tối bại bởi Trung Quốc đội 1 0 điểm trở lên sẽ thăng cấp sao?"
+Phóng viên mở miệng hỏi.
+"Không, ta không biết, chúng ta không coi là nhỏ phân, chúng ta chỉ xem lớn phân."
+Embiid cũng là tương đương tự tin.
+Camerun bị đào thải khả năng duy nhất chính là bại bởi Trung Quốc đội 1 0 điểm trở lên, nếu như bọn họ thắng trận, bọn họ nhất định thăng cấp, cái này cũng là hắn nói xem lớn phân nguyên nhân.
+"Vậy ngươi cảm thấy Camerun đội ưu thế là cái gì?"
+Phóng viên hỏi tiếp.
+"Tuyến trong, ta cùng Pascal ở đối vị lên đều có ưu thế, chúng ta sẽ rất tốt lợi dụng điểm ấy."
+Embiid cũng hào không bảo lưu, trên thực tế điều này cũng không có gì hay bảo lưu.
+World Cup mạnh nhất tuyến trong đội bóng đối đầu yếu nhất một trong, cái này ưu thế là cá nhân cũng nhìn ra được.
+Xế chiều hôm đó, Hy Lạp đội cùng Argentina đội thi đấu trước tiên tại buổi chiều đấu.
+Đối với này hai chi đội bóng tới nói, này cũng tương tự là song phương cuộc chiến sinh tử.
+Hy Lạp đội thắng còn có một chút hi vọng sống, mà Argentina đội chỉ cần thắng liền tiến vào bát cường.
+Trung Quốc đội cùng Camerun đội đều không có đến hiện trường, bởi vì sau khi cơ bản không thể sẽ lại giao thủ, lúc trước bọn họ càng nhiều chính là ở làm trên tâm tính điều chỉnh.
+Có điều tuyến hồng ngoại lên, Trung Quốc fan bóng đối với cuộc tranh tài này nhưng chưa từng có quan tâm.
+Rất đơn giản, nếu như Hy Lạp đội có thể thắng Argentina đội, đồng thời thắng điểm số ở 5~3 5 điểm trong lúc đó, như vậy Trung Quốc đội trực tiếp nằm tiến vào 8 cường.
+Thi đấu đấu sau khi, tuyến hồng ngoại lên Hy Lạp fan bóng tăng vọt.
+Thi đấu cũng đánh dị thường sốt ruột.
+Argentina đội vẫn đánh bọn họ thoải mái bóng rổ, tiến công thủy ngân cuồn cuộn trên mặt đất.
+Thế nhưng Hy Lạp đội phảng phất từ lên tràng sau cuộc tranh tài liền tìm trở về ngoại tuyến cảm giác, tuyến trong kết hợp đấu pháp cũng không rơi xuống hạ phong.
+Hai đội vẫn kích đấu đến hiệp 4 thời khắc cuối cùng.
+Khoảng cách thi đấu kết thúc còn còn lại 1 điểm chung thời điểm, Hy Lạp đội thậm chí đem điểm số truy thành 86 bằng nhau.
+Có điều thời khắc quan trọng nhất, Argentina đội 39 tuổi lão tướng Scola phát uy, hắn trước sau đẩy Bourousis cùng The Alphabet ném hai lần 3 điểm.
+Này hai cái 3 điểm cũng làm cho Argentina đội cuối cùng lấy 92 so với 88 đánh bại Hy Lạp đội, sớm thăng cấp bát cường.
+Thi đấu sau khi kết thúc, bên sân đến quan chiến Ginóbili hưng phấn chạy lên tràng cùng Scola ôm ấp, Scola cũng kích động đưa tay mò Ginóbili đầu.
+Đã từng Argentina thời đại hoàng kim chỉ còn dư lại Argentina còn ở chinh chiến, thế nhưng hắn thành công đem này chi Argentina đội mang vào World Cup bát cường.
+Tuyến hồng ngoại lên fan bóng thì lại cực kỳ tiếc nuối.
+Hy Lạp huynh đệ không dựa dẫm được, hiện tại chỉ có thể dựa vào Trung Quốc đội chính mình.
