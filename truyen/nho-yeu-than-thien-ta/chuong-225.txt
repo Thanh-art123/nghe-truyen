@@ -1,0 +1,255 @@
+Chương 222: Mới mở nguyên hạng mục, OIFU
+
+Chương 222; Mới mở nguyên hạng mục, OIFU
+
+Một khi bắt đầu viết code, Đường Nhất Bình liền sẽ đắm chìm vào, ngoại giới tất cả, đều sẽ bị bóc ra. 
+
+Hiện tại Đường Nhất Bình chính là như thế. 
+
+Hắn ngay tại lốp bốp gõ bàn phím, cũng không có ý thức được, phía sau mình, đã lặng yên đứng mấy người. 
+
+Stalker “ô chít chít” kêu vài tiếng, nhìn xem Đường Nhất Bình, nhìn lại một chút ba người, dứt khoát ghé vào bên cạnh. 
+
+Giờ này phút này, Đường Nhất Bình đã trên cơ bản hoàn thành tất cả code. 
+
+Đây là một cái phi thường nhỏ tiểu công cụ, công năng vô cùng đơn nhất, hơn nữa lúc trước hắn đã hoàn thành giai đoạn trước đa số code, hiện tại chỉ là đem nó hoàn thiện, sau đó đóng gói. 
+
+Cảm tạ trước đó chăm chú nghe hạng mục, nhường Đường Nhất Bình tiếp xúc đến Flutter, mặc dù hắn không năng lực đem sản phẩm cấp bậc [chăm chú nghe] làm tốt, đóng gói thành một cái APP, nhưng là chỉ là viết cái chỉ có một cái giao diện, xấu không xấu cũng không đáng kể mở ra nguyên hạng mục, hắn vẫn có thể làm được. 
+
+Với hắn mà nói, lớn nhất khó khăn, là….… Đem chính mình code bên trong [Điệp trùng] đuổi đi ra. 
+
+Bởi vì [Điệp trùng] gia trì code, là [0xT1P] đặc biệt nhất phong cách, loại này nhận ra độ thật sự là quá cao. 
+
+Một chữ cũng không thể đổi code, trên thế giới này chỉ có một người. 
+
+Đường Nhất Bình nếu như không đem [Điệp trùng] đều đuổi đi, vậy thì quay ngựa. 
+
+Tuyệt đối sẽ quay ngựa. 
+
+Cái này buộc hắn làm một cái chính mình trước đó cũng chưa hề đã làm chuyện. 
+
+Tiêu diệt đi chính mình chương trình bên trong tất cả BUG. 
+
+Có thể đây cũng quá khó khăn! 
+
+Khó tới Đường Nhất Bình muốn khóc. 
+
+Hắn viết a viết a viết a, viết ra một cái BUG, sau đó liền thấy [Điệp trùng] nhóm tranh nhau chen lấn cao hứng bừng bừng xách hành lý vọt vào, trước chiếm là kính. Một cái BUG bên trong, thậm chí ở ba cái [Điệp trùng]. 
+
+Sau đó….… 
+
+Đường Nhất Bình hì hục hì hục ấp úng dừng lại đổi, đem nguyên là BUG từ bỏ. 
+
+Lúc đầu [Điệp trùng] hùng hùng hổ hổ ly biệt quê hương, hoặc là nguyên địa quải điệu lấy đó kháng nghị. 
+
+Kết quả, lúc đầu BUG là từ bỏ, kết quả đổi đi ra càng nhiều BUG. 
+
+Vậy làm sao bây giờ? 
+
+Đối mặt càng nhiều cao hứng bừng bừng [Điệp trùng] Đường Nhất Bình chỉ có thể nhẫn tâm tiếp tục đổi. 
+
+Ngay từ đầu BUG là càng đổi càng nhiều, nhưng chầm chậm, BUG càng đổi càng ít, thẳng đến cái cuối cùng [Điệp trùng] hùng hùng hổ hổ đâm chết tại Đường Nhất Bình code bên trên. 
+
+“Thật xin lỗi thật xin lỗi!” Đường Nhất Bình nói thầm lấy, hắn cảm thấy mình quả thực chính là một cái đồ tể, “ba ba thương các ngươi, ngoan ngoãn! Nhưng là lần này không được, lần này không được a….…” 
+
+Phía sau hắn, ba nam nhân ngươi nhìn ta ta nhìn ngươi. 
+
+Bọn hắn hoàn toàn không biết rõ Đường Nhất Bình đang làm gì, vì cái gì bỗng nhiên bắt đầu viết code, nhưng nhìn Đường Nhất Bình nghiêm túc như vậy, cũng không dám quấy nhiễu. 
+
+Mà bây giờ, bọn hắn cũng không biết Đường Nhất Bình thế nào bỗng nhiên lầm bầm lên rồi, làm sao lại ba ba yêu ngươi nữa nha? 
+
+Không hiểu, khó nhảy, không thể nào hiểu được. 
+
+Nhưng cái cuối cùng [BUG] đổi xong, Đường Nhất Bình nghiêm túc nhìn thoáng qua tác phẩm của mình. 
+
+Sau đó….… 
+
+Đường Nhất Bình sinh ra một loại khó tả cảm giác thành tựu. 
+
+Đây là lần thứ nhất hắn, chính mình độc lập hoàn thành một cái đóng gói hoàn thành APP! 
+
+FOEW vừa hoàn thành thời điểm chỉ là một cái bán thành phẩm, đến tiếp sau cũng chỉ là module hóa đóng gói, đem cái khác tất cả công năng, đều giao cho cái khác mở ra nguyên developer. 
+
+FORK, FOCU khai nguyên thời điểm cũng là như thế. 
+
+FOCU cuối cùng biến thành [chăm chú nghe] thế nhưng không phải Đường Nhất Bình công lao, hoàn toàn là Cẩu Tử làm. 
+
+Thế nhưng là cái chương trình này không phải. 
+
+Cái chương trình này hoàn toàn là chính hắn viết, là chính hắn đóng gói, chính hắn sửa chữa, thậm chí….… Hắn đều không có sử dụng loại kia độc thuộc về hắn đặc biệt ngôn ngữ. 
+
+Đây là một cái không thể bình thường hơn được, lại so với bình thường còn bình thường hơn, từ một cái bình thường lập trình viên viết ra, hoàn chỉnh, có thể vận hành tại bất luận cái gì chủ lưu phiên bản trên điện thoại di động chương trình. 
+
+“A, ta tốt ngưu bức!” Đường Nhất Bình nắm tay! 
+
+Đằng sau, Lý Thiết Cường nghe được Đường Nhất Bình nói như vậy, lập tức đối cái chương trình này nổi lòng tôn kính. 
+
+Cái gì? Liền Đường Nhất Bình đều nói mình tốt ngưu bức? 
+
+Kia cái chương trình này nhất định là kinh thiên địa khiếp quỷ thần a! 
+
+Lý Thiết Cường vô ý thức nhìn về phía ngoài cửa sổ. 
+
+Loại này chương trình xuất thế, kia không được trời giáng kinh lôi, sấm sét giữa trời quang a. 
+
+Kết quả cái gì cũng không có. 
+
+Liền khối đám mây đều không có. 
+
+Lý Thiết Cường cảm thấy cái này lão thiên có chút không hiểu chuyện. 
+
+Từ khi biết được, Đường Nhất Bình chính là cái kia [0xT1P] đại lão về sau, nói thật, Lý Thiết Cường là….… Không cách nào nhìn thẳng Đường Nhất Bình. 
+
+Trước kia chỉ coi Đường Nhất Bình là cái thiếu niên thông thường, nhiều lắm thì cái Triệu Tân Dịch trong miệng “Tiên Thiên hình sự trinh sát Thánh thể”. 
+
+Về sau đối Đường Nhất Bình hiểu rõ nhiều, cảm thấy thiếu niên này rất không bình thường. 
+
+Lại về sau phát hiện, Đường Nhất Bình vậy mà tại một mình đối kháng một thế giới khác người, kia càng là nổi lòng tôn kính. 
+
+Lại về sau, vậy thì không phải là bình thường nổi lòng tôn kính, còn vui thấy kỳ thành nhường Cao Minh đem Đường Nhất Bình coi như “Long Tổ người sáng lập” loại hình. 
+
+Chính hắn cũng đem Đường Nhất Bình coi như Long Tổ lão đại. 
+
+Nhưng….… 
+
+Hắn vẫn là không cách nào tưởng tượng. 
+
+Đường Nhất Bình có thể là trên thế giới này mạnh nhất lập trình viên một trong. 
+
+Thế nào nhìn cũng không giống a! 
+
+Cái này sao có thể a! 
+
+Nghe được Đường Nhất Bình nói chuyện, đại gia biết hắn viết xong, Cao Minh hỏi hắn nói; “Ngươi viết xong? Ngươi đây là đang viết gì?” 
+
+Đường Nhất Bình nghe được thanh âm quay đầu nhìn thấy ba người, ngược lại là cũng không ngoài ý muốn. 
+
+Hắn giải thích nói; “A, đây là một cái có thể từ dưới lầu những cái kia sự tiếp xúc lẫn nhau liên máy bán hàng tự động bên trong miễn phí cầm qua kỳ thực phẩm chương trình.” 
+
+“A?” Cao Minh đều sửng sốt, liền cái này? 
+
+“Có phải hay không là ngươi hôm nay ở phía dưới dùng cái kia?” Thẩm Hồng hỏi, hắn nhìn giám sát, biết Đường Nhất Bình có thể dùng di động thao túng máy bán hàng tự động. “Đúng, ta dự định khai nguyên một chút.” Đường Nhất Bình nói. 
+
+“Vì sao?” Thẩm Hồng có chút mộng, “hiện tại trọng điểm, không phải tìm tới mất tích Ngụy Tùng sao? Cùng….… Phá giải sự tiếp xúc lẫn nhau liên những bí mật kia.” 
+
+Cùng Đường Nhất Bình nói chuyện, Thẩm Hồng bỗng nhiên liền phát hiện, rất nhiều ký ức, bắt đầu phát ra đến. 
+
+Lần thứ nhất, Cao Minh đem báo cáo đặt ở trên bàn của mình, chính mình kinh ngạc, gọi điện thoại. 
+
+Lần thứ hai, lần thứ ba, lần thứ tư….… Tựa như là thật lâu không có hồi ức lên hồi ức, bỗng nhiên nổi lên, sau đó kích động rất nhiều gợn sóng, trong lúc nhất thời, nhường Thẩm Hồng đại não, như là bị đụng chuông đồng dạng ông ông trực hưởng. 
+
+Sau đó trên đường đi tiếp thu, lại bị lãng quên tin tức, tại trong đại não quanh quẩn, phóng đại, quanh quẩn. 
+
+Âm entropy, giám sát, thế giới khác, Long Tổ, Đường đồng học….… 
+
+Kỳ quái….… Vậy mà thật nhớ ra rồi. 
+
+Cao Minh suy đoán không sai! 
+
+Thiếu niên này….… Hắn chuyện gì xảy ra? 
+
+Dạng này một thiếu niên, tại sao phải ở thời điểm này, đi viết một cái chương trình? 
+
+Cái này cùng lãng quên, mất tích loại hình có quan hệ gì? 
+
+“Cưỡng ép trích dẫn.” Đường Nhất Bình nói. 
+
+“A?” 
+
+“Ta cho rằng, [sự tiếp xúc lẫn nhau liên] sở dĩ bị lãng quên, là bởi vì nó thành một cái huyền không đối tượng, tất cả cùng nó có liên quan đồ vật, đều sẽ bị cưỡng chế thanh trừ bộ nhớ.” Đường Nhất Bình nói. 
+
+Lý Thiết Cường, Cao Minh, Thẩm Hồng; “???” 
+
+Không phải, ngươi có thể hay không nói tiếng người? 
+
+Bất quá, bọn hắn miễn cưỡng cũng nghe hiểu. 
+
+“Cho nên, cùng bọn hắn tương quan tất cả manh mối, đều sẽ từng bước biến mất, ký ức, ghi chép, thậm chí….… Trước đó Ngụy Tùng màn hình giám sát đều biến mất.” 
+
+“Màn hình giám sát cũng đã biến mất sao?” Đường Nhất Bình kinh hãi. 
+
+“Màn hình giám sát bên trong chỉ có ngươi, còn có ngươi cho hắn bình nước trên không trung, nói thật rất quỷ dị.” Thẩm Hồng giải thích nói. 
+
+Nhưng là….… Phàm là cùng thiếu niên này có liên quan đồ vật, dường như….… Cũng sẽ không biến mất, cùng thiếu niên này có liên quan người, cũng sẽ không lãng quên? 
+
+Đây là vì sao? 
+
+“Loại này biến mất, là có cực hạn, tin tức phương diện bên trên sẽ bị xóa đi ghi chép, nhưng là vật thật sẽ không bị xóa đi, nhưng là sẽ bị đa số người xem nhẹ, hoặc là….… Dùng phương thức của hắn, bản thân phong bế.” Đường Nhất Bình nói, “nếu như ta không có đoán sai, sự tiếp xúc lẫn nhau liên làm việc nơi chốn ngay tại chúng ta dưới chân 41 lâu, Ngụy Tùng hẳn là cũng tại, nhưng là cái không gian kia hiện tại là cùng thế giới này ngăn cách ra, là một cái [huyền không đối tượng] là không có bị trích dẫn.” 
+
+“Ta đang nghĩ biện pháp nhường càng nhiều người ‘trích dẫn’ nó, đem nó kéo trở về.” 
+
+“Đây chính là….… Thế giới mạnh nhất lập trình viên giải quyết vấn đề phương thức sao?” Thẩm Hồng sợ hãi thán phục. 
+
+Hắn nhớ lại, chính mình tại biết Đường đồng học tồn tại về sau, là điều tra một chút Đường Nhất Bình tư liệu. 
+
+Mặc dù tư liệu nhìn qua liền quên, nhưng đúng là điều tra qua. 
+
+Không giống người nào đó….… Dường như đến bây giờ còn không có ý thức được Đường đồng học thân phận chân chính. 
+
+Sách, liền xem như mình bị thanh tẩy ký ức quá nhiều lần quải điệu hoặc là điên rồi, cũng không thể đem vị trí nhường cho hắn a. 
+
+Quá non! 
+
+Còn phải luyện! 
+
+Thẩm Hồng nhìn thoáng qua ở bên cạnh nghe một mặt mộng bức Cao Minh, khẽ lắc đầu. 
+
+“Ta không biết rõ được hay không, nhưng là ta dự định thử một chút.” Đường Nhất Bình không dám tiếp lời nói cái gì thế giới mạnh nhất lập trình viên, chỉ có thể nói sang chuyện khác, “nếu như không được, cũng chỉ có thể lại nghĩ biện pháp khác.” 
+
+Ngọa tào, ta có tài đức gì, bị xem như đệ nhất thế giới lập trình viên? 
+
+Suy nghĩ nhiều suy nghĩ nhiều! 
+
+Hắn có một loại xúc động, nhường bọn gia hỏa này nhanh đi ra, không nên nhìn chính mình tuyên bố chương trình. 
+
+Quá mất mặt. 
+
+Một vị nào đó vừa mới viết một cái bình thường đến cực điểm chương trình thiếu niên, hiện tại chỉ cảm thấy xã tử. 
+
+“Các ngươi có thể hay không đừng nhìn a!” Đường Nhất Bình đối mặt mũi tràn đầy hiếu kỳ ba người nói, “các ngươi như thế chăm chú nhìn, ta sẽ ngượng ngùng.” 
+
+Hắn xoay một vòng, để cho mình đưa lưng về phía vách tường, mở ra trình duyệt, đăng lục chính mình tại nào đó hub trên bình đài tiểu hào, bắt đầu chuẩn bị thượng truyền chính mình mở ra nguyên hạng mục. 
+
+Ngẩng đầu một cái, ba người còn đang ánh mắt sáng ngời mà nhìn chằm chằm vào hắn. 
+
+Vẻ mặt khác nhau. 
+
+Ai, thật đáng ghét a, luôn có một loại khảo thí làm bài bị nhìn chằm chằm cảm giác. 
+
+Hơn nữa….… 
+
+“Vấn đề thứ nhất….… Ta cái này khai nguyên hạng mục, ứng nên gọi tên gì đâu?” 
+
+Đường Nhất Bình bị làm khó. 
+
+Phần mềm này, chỉ có một cái đơn giản công năng, chính là thẩm tra tồn kho, vòng qua trả tiền đem những cái kia đồ ăn cùng đồ uống bắn ra đến, phần mềm bản thân cũng là Đường Nhất Bình vì chính mình viết. 
+
+Nói thật, trừ phi đem những này máy bán hàng tự động bán, nếu không giá trị của bọn nó cũng chính là những cái kia đã quá hạn thực phẩm. 
+
+Trên thế giới này, ai còn ăn qua kỳ thực phẩm a, ngoại trừ hắn cái này bị [thực hủ] ô nhiễm, đối thực phẩm an toàn không hề để tâm gia hỏa. 
+
+Hắn kỳ thật rất thấp thỏm, chính mình cái này hạng mục tuyên bố ra ngoài, có hiệu quả hay không. 
+
+Hắn đã chuẩn bị kỹ càng, thật sự là không được, liền mở đại hào đi cho mình tiểu hào cống hiến một chút code. 
+
+[0xT1P] lần thứ nhất vì những thứ khác khai nguyên hạng mục cống hiến code, cũng coi là một cái mánh lới a, nói không chừng có thể dẫn tới chú ý? 
+
+Nhưng là….… Như thế thật có thể được không? Có thể sinh ra liên hệ chặt chẽ sao? Có thể “cưỡng ép trích dẫn” cùng “mở ra không gian” sao? 
+
+Liền trong khoảnh khắc đó, Đường Nhất Bình trong đầu, bỗng nhiên hiện lên đêm hôm đó, hắn cùng Stalker cùng nhau về nhà lúc, cái kia liều mạng đưa tay hướng máy bán hàng tự động bên trong, lại không bỏ ra nổi đến mì tôm thân ảnh. 
+
+Không biết rõ hắn hiện tại thế nào, mấy ngày nay chính mình không tiếp tục nhìn thấy hắn, hắn mỗi ngày có thể ăn được cơm sao? 
+
+Nếu như nhìn thấy hạng mục này, mời xuống chở a. 
+
+Vì ngươi, cũng vì chúng ta. 
+
+Ta giúp ngươi mở ra máy bán hàng, cũng xin ngươi giúp ta….… Mở ra cái kia không gian bịt kín a. 
+
+Ý nghĩ này bốc lên sau khi đi ra, Đường Nhất Bình bỗng nhiên biết, cái chương trình này nên gọi tên gì. 
+
+Hắn đưa tay tại trên bàn phím đặt xuống bốn chữ mẫu. 
+
+OIFU. 
+
+Open It For Us, Open It For U.

@@ -1,0 +1,113 @@
+Chương 232. Pháo điện từ hệ thống
+
+Chương 232; Pháo điện từ hệ thống
+Đem đạn tín hiệu phát xạ hệ thống click install tại hàng không mẫu hạm đuôi chiến hạm vị trí,
+Dạng này có thể cho hệ thống khác càng nhiều bố trí không gian,
+Phần đuôi phát xạ, cũng càng tốt trào phúng đối thủ.
+Sau đó chính là gần phòng hệ thống vũ khí,
+Liền Lâm Phong nghiên cứu phát minh cái này hàng không mẫu hạm tính cơ động,
+Vốn là không cần thiết lắp đặt gần phòng hệ thống vũ khí,
+Một viên 4 quản chủ pháo uy lực, đã đầy đủ đối nhanh chóng đến gần địa phương ca nô,
+Tiến hành hỏa lực áp chế.
+Nhưng là gần nhất Lâm Phong mới nhìn tin tức, lão Mỹ hạm đội tại Địa Trung Hải phụ cận, chịu đủ máy bay không người lái quấy nhiễu,
+Những thứ này máy bay không người lái liền không nghĩ tới tinh chuẩn đả kích, có thể đụng một khung tính một khung,
+Tiểu quỷ khó chơi,
+Lâm Phong bắt đầu ở trong ba lô kho vũ khí bên trong bắt đầu tìm kiếm thích hợp vũ khí trang bị,
+Dùng để làm kiểu mới hàng không mẫu hạm gần phòng hệ thống vũ khí.
+"Pháo điện từ? ? ? ?"
+Trước đó Hoa Hạ liền tại bí mật nghiên cứu phát minh pháo điện từ, nhưng là một mực không có liệt trang,
+Không nghĩ tới Tiền Tư lệnh thế mà đem cái này bán thành phẩm vũ khí trang bị đều cho đưa tới,
+Truyền thống gần phòng hệ thống vũ khí, đã sớm không vào được Lâm Phong pháp nhãn,
+Mặc kệ là lão Mỹ "Phalanx CIWS" vẫn là lão Mao Tử "Thẻ thập thản" series gần chống đạn pháo,
+Nói cho cùng chính là xạ tốc nhanh, hỏa lực mãnh, dựa vào hỏa lực dày đặc,
+Hình thành một trương to lớn lưới hỏa lực, đối với địch phương máy bay không người lái, cận trình đạn đạo tiến hành chặn đường,
+Chặn đường suất mặc dù cao, nhưng là to lớn đạn dược tiêu hao, kinh tế chi phí to lớn,
+Thứ hai, sẽ còn chiếm dụng hàng không mẫu hạm bên trên đại lượng đạn dược không gian,
+Đã không vừa lòng Lâm Phong nhất một đời mới hàng không mẫu hạm thiết kế yêu cầu.
+Lâm Phong mở ra thăng cấp phương án,
+"Liền 2 cái thăng cấp phương án? ? ?"
+Trước đó Lâm Phong đang tiến hành những vũ khí khác trang bị thăng cấp thời điểm, nhiều thậm chí có 5 đến 8 cái thăng cấp phương án,
+Pháo điện từ cái gọi là hàng không mẫu hạm chủ lực gây sát thương, Lâm Phong đương nhiên phải thật tốt chọn lựa.
+"Túc chủ, ngươi cái này một bán thành phẩm, hai cái phương án không tệ!"
+"Được được được! ! ! Vậy liền thăng cấp hai cái này!"
+Hai cái phương án theo thứ tự là đơn quản pháo điện từ, cùng pháo điện từ cơ sở lưới hệ thống,
+Lâm Phong đem pháo điện từ bày tại hàng không mẫu hạm hai bên,
+Có thể bảo đảm hàng không mẫu hạm hai bên trái phải tuyệt đối an toàn,
+Pháo điện từ cơ sở lưới hệ thống bố trí tại hàng không mẫu hạm chính bên trong vị trí, có thể tối đại hóa lợi dụng pháo điện từ cơ sở lưới hệ thống phạm vi bao trùm!
+"Bố trí hoàn thành!"
+Lâm Phong đi vào pháo điện từ phía trước, điểm kích tra xét pháo điện từ tham số,
+Loại hình; Lôi đình 1 pháo điện từ hệ thống
+Đường kính; 150 li
+Phát xạ phương thức; Điện từ phát xạ
+Lớn nhất tầm bắn; 500 cây số
+Sơ tốc; 7 Mach (hẹn 8, 500 cây số / giờ)
+Xạ kích độ chính xác; CEP(tròn xác suất sai sót) nhỏ hơn 10 m
+Phát xạ tốc độ; Cao nhất có thể đạt mỗi phút 10 phát.
+"Danh tự lên rất bá khí, cái này tham số cũng không quá được a!"
+Lâm Phong sờ lên pháo điện từ họng pháo,
+Cái này 150 li, ngay cả nhà mình bình gas đều thả không đi vào, hỏa lực này xa xa không có đạt tới Lâm Phong yêu cầu,
+Lớn nhất tầm bắn cũng chỉ có 500 cây số,
+Hiện tại tùy tiện một cái phản hạm đạn đạo hoặc là cận trình chỉ đạo đạo đạn tầm bắn đều là 2000 cây số khoảng chừng,
+Tầm bắn càng gần, tại chân thực hải chiến bên trong, hàng không mẫu hạm nhận uy hiếp lại càng lớn.
+Độ chính xác 10 m, vẫn là cái hình tròn,
+Căn cứ tròn diện tích tính toán công thức, xạ kích độ chính xác cũng chỉ có 31 4.16 mét vuông, cái này đều hơn nửa sân bóng rổ khoảng cách,
+Sai sót vẫn là quá lớn.
+"Điểm kích thu về! ! !"
+Lâm Phong trực tiếp đem vừa mới thăng cấp xong bố trí tại hàng không mẫu hạm bên trên lôi đình 1 pháo điện từ hệ thống để vào đến không gian ảo trong ba lô,
+Sau đó lại lần điểm kích thăng cấp,
+Quả nhiên lại xuất hiện mới thăng cấp phương án,
+Lôi đình X pháo điện từ hệ thống! ! ! !
+"Túc chủ, ngươi đặt thẻ này BUG? ? ? ?"
+"Ngươi liền nói có thể hay không thăng cấp a?"
+. . . . .
+"Có thể! ! ! Hệ thống ngay tại khởi động miếng vá hệ thống!"
+Lâm Phong đột nhiên cảm giác đầu óc một cỗ dòng điện đau từng cơn,
+"Ngọa tào, còn có thể tuyến vá víu? ? ?"
+Hệ thống giao diện bên trên cũng cho thấy có mới miếng vá có thể lắp đặt,
+Ngay tại lắp đặt bên trong,
+Còn có không đến 15 giây, liền muốn lắp đặt hoàn thành,
+Lâm Phong nhẫn thụ lấy kịch liệt đau nhức, lập tức tại ba lô bên trong điểm kích thăng cấp,
+"Lôi đình X pháo điện từ hệ thống thăng cấp hoàn thành!"
+15 giây sau, hệ thống khôi phục hết thảy bình thường,
+Lâm Phong lần nữa chọn trúng lôi đình X pháo điện từ hệ thống, xem xét thăng cấp phương án,
+Phía trên thăng cấp cái nút trực tiếp biến thành màu xám. . .
+"Cũng may ta tay mắt lanh lẹ! ! !"
+"BUG đã online chữa trị!"
+Dù sao là bạch kiếm, hiện tại vũ khí đều thăng cấp hoàn thành, ngươi bằng cái gì nói ta thẻ BUG.
+Lâm Phong mở ra lôi đình X pháo điện từ hệ thống tham số tiến hành xem xét,
+Tính năng quả nhiên tăng lên trên diện rộng! ! !
+Loại hình; Lôi đình X pháo điện từ hệ thống
+Đường kính; 400 li
+Phát xạ phương thức; Nhiều mục tiêu quỹ đạo phát xạ
+Lớn nhất tầm bắn; 2500 cây số
+Sơ tốc; 10 Mach (hẹn 8, 500 cây số / giờ)
+Xạ kích độ chính xác; CEP(tròn xác suất sai sót) nhỏ hơn 3 mét
+Phát xạ tốc độ; Cao nhất có thể đạt mỗi phút 20 phát.
+"666! ! !"
+Mặc kệ là hỏa lực vẫn là độ chính xác, tầm bắn, đều lật ra gấp bội,
+Có cái này mai pháo điện từ, 2500 cây số bên ngoài khoảng cách liền có thể đối với địch phương căn cứ quân sự,
+Cùng hàng không mẫu hạm chiến đấu bầy, phát động tinh chuẩn đả kích.
+Lâm Phong sở dĩ nhất định phải thăng cấp pháo điện từ, còn có một nguyên nhân,
+Chính là chiếc này hàng không mẫu hạm hạch hệ thống động lực thật sự là quá mức mạnh mẽ,
+Vừa vặn có thể vì pháo điện từ cung cấp liên tục không ngừng động lực,
+Tiết kiệm đại lượng thực thể đạn dược không gian!
+Lâm Phong đi vào hàng không mẫu hạm ở giữa pháo điện từ cơ sở lưới hệ thống,
+Từ vẻ ngoài bên trên nhìn, liền giống như kình thiên một trụ, dựng nên tại hàng không mẫu hạm chính giữa,
+Tại Trụ Tử phía trên, có đại lượng điện từ họng súng,
+Điểm kích xem xét tư liệu.
+Pháo điện từ cơ sở lưới hệ thống
+Bố trí phạm vi; 20 cây số vuông hải vực,
+Phát xạ phương thức, điện từ mạch xung
+Họng súng; 50
+Phát xạ tốc độ; Mỗi phút 600 mai pháo xung điện từ,
+Rađa cùng số liệu liên; Mới nhất EX6 số liệu truyền thâu hệ thống, có thể phối hợp rađa đối 300 di động mục tiêu tiến hành khóa chặt!
+Đồng thời có 360 độ có thể di động xoay tròn bình đài, căn cứ thời gian thực tình hình chiến đấu, đối hàng không mẫu hạm tùy ý phương hướng,
+Thành lập pháo điện từ cơ sở lưới.
+Sau đó chính là trọng đầu hí,
+Hàng không mẫu hạm làm trên biển trung tâm chỉ huy, đồng thời cũng là một chi hàng không mẫu hạm chiến đấu bầy hỏa lực lớn nhất gây sát thương điểm,
+Tàu mẹ đạn đạo hệ thống mới là hàng không mẫu hạm đòn sát thủ!
+Có trước đó kiểu mới khu trục hạm phát xạ đơn nguyên,
+Lâm Phong quyết định đối vốn có phát xạ hệ thống, tiến hành lần nữa thăng cấp,
+Đem khu trục hạm bên trên hủy đi cởi xuống phát xạ đơn nguyên, lôi vào không gian ảo trong ba lô,
+Điểm kích xem xét thăng cấp phương án. . .
+"Đầu đạn hạt nhân? ? ? Cái này TM là muốn đánh S3 trận đấu mùa giải? ? ? ? ?"

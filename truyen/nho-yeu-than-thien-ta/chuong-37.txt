@@ -1,0 +1,229 @@
+Chương 37: Bốn sợ BUG chồng chất BUG còn có thể vận hành
+
+Chương 37; Bốn sợ BUG chồng chất BUG còn có thể vận hành
+
+Thần Xu khoa kỹ trí năng phép tính bộ. 
+
+Toàn bộ phép tính bộ bên trong, lúc này bàn phím tiếng đánh lốp bốp vang lên, có một loại thật lâu chưa từng có nhiệt liệt không khí. 
+
+Nhưng….…. Nếu như nhìn kỹ đi lời nói, một cái làm chính sự đều không có. 
+
+Tất cả cho “đại lão” viết code. 
+
+Bộ môn lão đại Vương Hi Cường kỳ thật hẳn là quản quản, nhưng là….…. 
+
+Hắn cũng tại viết, cái này thì khó rồi. 
+
+Đại gia thậm chí tạo thành một loại nào đó quan hệ cạnh tranh, bộ môn nhóm bên trong, đã bắt đầu đánh cược do ai viết code có thể bị Đường Nhất Bình sát nhập tiến vào. 
+
+Trong lúc nhất thời, toàn bộ bộ môn linh cảm khuấy động, hỏa hoa văng khắp nơi. 
+
+“Ta đưa ra!” 
+
+“Ta cũng đưa ra!” 
+
+“Ha ha ha ha, ta tương đối nhanh!” 
+
+Trương Hiểu Phong cũng không có cách nào; “Uy uy uy, ta để các ngươi giúp ta vừa phối khảo thí a! Các ngươi chạy tới cho đại lão viết code làm gì?” 
+
+“Chờ chút, liền đến!” 
+
+“Chờ ta viết xong cái này.” 
+
+“Tất cả mọi người viết ta không viết, đây chẳng phải là quá không hợp nhóm?” 
+
+“Chờ đại lão sát nhập xong chúng ta code, chúng ta lại vừa phối khảo thí không phải tốt hơn? Bớt đi đằng sau phiền toái.” 
+
+Tốt a….…. Cũng có đạo lý. 
+
+Trương Hiểu Phong chỉ có thể thừa nhận, dù sao đại lão code, emmm, một lời khó nói hết. 
+
+Khả năng Đồng Đồng đều có thể so với hắn viết tốt. 
+
+Không không không, không thể nghĩ như vậy, đại lão code, chỉ là oldfashioned. Trương Hiểu Phong đang nghĩ như vậy, liền nghe tới lại có người nói; “A? Đại lão phát bản mới!” 
+
+Phát bản mới? 
+
+Trương Hiểu Phong sững sờ, mau lên hạng mục nhà kho nhìn thoáng qua, quả nhiên phát bản mới. 
+
+Ưu hóa giao diện, tăng lên hiệu suất sao? 
+
+Trương Hiểu Phong hưng phấn không thôi, hiện tại hiệu suất đã cao như vậy, còn có thể tăng lên hiệu suất? Nhanh xuống tới thử một chút, nếu như hiệu suất thật cao, liền cho Đồng Đồng đổi mới một cái. 
+
+Trương Hiểu Phong hiện tại đã xây dựng một cái mô phỏng khảo thí hoàn cảnh. 
+
+Chính như lúc trước hắn đã từng nghĩ tới, giúp Đồng Đồng làm một cái phiên dịch khí, cho nên hắn có đại lượng Đồng Đồng thu hình lại số liệu, dùng để huấn luyện đại mô hình dùng. 
+
+Chỉ là, tất cả cố gắng đều thất bại. 
+
+Phân biệt suất vô cùng thê thảm. 
+
+Hiện tại, những này số liệu liền có thể đem ra giả lập khảo nghiệm. 
+
+Hắn đang bận rộn lấy khảo thí, bên kia bỗng nhiên có người nở nụ cười; 
+
+“Phốc, không phải đâu….…. Vị này đại lão, không có phát hiện chính mình code bên trong có rất nhiều BUG sao?” 
+
+“Đúng, BUG nhiều đáng sợ, ta như thế quét mấy hàng, đã phát hiện hai BUG.” 
+
+“Thật sao? Sẽ khoa trương như vậy sao? Ta xem một chút!” 
+
+“Thật, ta tại ‘phát hiện BUG liền thua’ khiêu chiến bên trong chỉ giữ vững được 0.1 giây, các ngươi cũng tới thử một chút a.” 
+
+“Vị này đại lão viết BUG thật là tùy tâm sở dục sáng ý mười phần.” 
+
+“Vậy chúng ta cho đại lão đưa ra BUG báo cáo a.” 
+
+“Tốt!” 
+
+“Rất muốn nhìn đại lão tiếp xuống biểu lộ!” 
+
+“Hi vọng đại lão không nên vội vã sát nhập chúng ta chi nhánh, tốt nhất khi nhìn đến chúng ta đề giao BUG báo cáo về sau lại sát nhập….…. Dạng này kịch bản phát triển mới tương đối đặc sắc….….” 
+
+Không phải, các ngươi đủ, không muốn ức hiếp đại lão a! 
+
+Chờ một chút, phát hiện BUG? Rất nhiều BUG? 
+
+Trương Hiểu Phong có chút buồn bực. 
+
+Cái này không đúng. 
+
+Hắn đã bắt đầu khảo nghiệm. 
+
+Mặc dù là mô phỏng cảm ứng hoàn cảnh khảo thí, nhưng là khảo nghiệm kết quả hẳn là sẽ không sai. 
+
+Cái này phiên bản giao diện mặc dù như cũ một lời khó nói hết, lạc hậu thời đại mười năm tám năm tiêu chuẩn, nhưng là….…. 
+
+Hiệu suất tặc cao! 
+
+Cao tới không thể tưởng tượng nổi! 
+
+Lúc đầu cái này ứng dụng chỉnh hợp quá nhiều mô hình, lẫn nhau tin tức truyền lại, chuyển đổi liền rất hao thời hao lực, bị giới hạn bản địa tính năng không sai, còn không thể cùng tiến bước đi, cần chờ chờ quá trình. 
+
+Cần trước phân biệt, lại phiên dịch, lại chuyển đổi, lại trau chuốt, lại chuyển đổi giọng nói….…. 
+
+Nhưng lần này, Trương Hiểu Phong phát hiện, cái này phiên bản mới tốc độ, tựa như tia chớp nhanh, cơ hồ có thể làm được đồng bộ tiến hành. 
+
+Tựa như là có một loại nào đó không biết cơ chế, hoàn toàn đánh xuyên tin tức truyền lại hàng rào, tạo thành một loại nào đó không thể nào hiểu được truyền thâu phương thức, nhảy qua truyền thống quá trình cùng tuyến ống, làm được song hành xử lý. 
+
+Hơn nữa, vô cùng đáng tin! 
+
+Cái này tuyệt không khoa học. 
+
+Nhưng là….…. Đại lão làm chuyện, vốn là không khoa học a! 
+
+Bộ môn nhóm bên trong, đại gia đã đem đại lão BUG làm khảo thí nhiệm vụ. 
+
+Thậm chí lại bắt đầu tranh tài, xem ai đề giao BUG nhiều. 
+
+Nhìn đại gia khí thế ngất trời, Trương Hiểu Phong có chút không đành lòng giội đại gia nước lạnh. 
+
+Nhưng ngẫm lại đồng sự một trận, làm người hay là không nên quá phận. 
+
+Hắn buồn bã nói; “Vội vàng đưa ra BUG các vị, các ngươi chẳng lẽ không có làm một chút cơ bản khảo thí sao? Chính mình tự mình vận hành một chút thử một chút?” 
+
+“Ừm?” 
+
+“Cái này còn cần khảo thí sao?” 
+
+“Nhiều như vậy BUG, kia không được từng bước báo sai, khắp nơi sụp đổ a.” 
+
+“Thử một chút a.” Trương Hiểu Phong nói, “chứa một cái trên điện thoại di động, không có rất khó khăn, ta cho các ngươi phát cái khảo thí tập, phát ra là được.” 
+
+10 phút sau, toàn bộ trí năng phép tính bộ lâm vào tĩnh mịch. 
+
+“Không phải, Lão Trương, ngươi giúp đại lão sửa đổi code đi.” Vương Hi Cường hỏi Trương Hiểu Phong. 
+
+“Chính mình unpack nhìn xem liền biết a, chính là vận hành đại lão 0.1.1 phiên bản.” 
+
+“Có thể nhiều như vậy BUG đâu?” 
+
+Đúng vậy a, nhiều như vậy BUG đâu? Đi đâu? 
+
+Vì cái gì nhiều như vậy BUG còn có thể vận hành? 
+
+Chẳng lẽ đang vận hành thời điểm, BUG thần kỳ biến mất? 
+
+Cái này không khoa học a! Cái này thật không khoa học a! 
+
+“Không phải đâu? Chẳng lẽ chúng ta tưởng rằng BUG địa phương, căn bản cũng không phải là BUG, là cơ chế?” 
+
+“Loại sự tình này, ngẫu nhiên xảy ra một lần còn có thể, nhưng là hắn code bên trong nhiều như vậy BUG….….” 
+
+“Khả năng đây chính là hắn lập trình phương thức?” 
+
+Ngay từ đầu, đại gia nhao nhao xưng hô Đường Nhất Bình đại lão, nhưng thật ra là mang một ít ý trào phúng. 
+
+Mặc dù bọn hắn xem không hiểu Đường Nhất Bình hạch tâm code, nhưng là bọn hắn có thể xem hiểu Đường Nhất Bình cái khác code a. 
+
+Nát chính là nát, không có gì có thể nói, thế nào trào phúng đều là nát. 
+
+Loại thời điểm này xưng hô đối phương đại lão, liền lộ ra không có gì gánh nặng trong lòng. 
+
+Hiện tại đi….…. 
+
+“Đại lão” xưng hô chầm chậm biến mất. 
+
+Tất cả mọi người dùng “hắn” đến xưng hô Đường Nhất Bình. 
+
+Loại tâm lý này kỳ thật rất kỳ diệu, cũng không phải là không tôn trọng, mà là đối một loại nào đó không thể nào hiểu được đồ vật, theo bản năng sợ hãi cùng né tránh. 
+
+Chính như Harry Potter bên trong, đối chỗ mai phục ma giữ kín như bưng như thế. 
+
+Nâng lên danh tự, đều sẽ gây nên sợ hãi. 
+
+Đường Nhất Bình hạch tâm code, là hoàn toàn khác biệt lĩnh vực, xem không hiểu không có gì. 
+
+Dù sao trên thế giới này ít lưu ý ít thấy ngôn ngữ nhiều như vậy, xem không hiểu bình thường. 
+
+Mà Đường Nhất Bình hiện tại viết code, bọn hắn đều có thể xem hiểu. 
+
+Chính vì vậy, mới càng lộ ra Cthulhu. 
+
+Bởi vì không thể nào hiểu được, cho nên không thể diễn tả. 
+
+“Mẹ nó, Cường ca, hắn tại trong diễn đàn về ngươi thiếp mời, khen ngươi, nói muốn đem ngươi chi nhánh sát nhập đi vào!” 
+
+“Đừng a!” Vương Hi Cường kêu thảm một tiếng, liền chạy đi bổ cứu đi. 
+
+Tại Vương Hi Cường liều mạng bổ cứu thời điểm, trong diễn đàn, vừa rồi sinh viên cũng hồi phục Đường Nhất Bình; “Đại lão, ta giống như phát hiện một cái BUG, ngài nhìn xem có phải hay không là BUG a….….” 
+
+Hắn vừa trở về tin tức này, phía dưới liền có một đám người ùa lên. 
+
+“Đừng nói!” 
+
+“Im ngay!” 
+
+“Kia mới không phải BUG!” 
+
+“Không hiểu thì không nên nói lung tung a!” 
+
+Sinh viên đều ngây người. 
+
+Không phải cũng không phải là a, các ngươi hung cái gì a! Vì cái gì nhiều người như vậy phun ta! 
+
+Đường Nhất Bình lúc này trên mặt như thiêu như đốt. 
+
+Đúng vậy, không sai, đây là một cái BUG. 
+
+Hơn nữa, một khi phát hiện cái này BUG, Đường Nhất Bình liền lại phát hiện mấy cái cái khác BUG. 
+
+Lại thêm Đường Nhất Bình vừa rồi chăm chú nhìn vị kia đại lão đề giao code, nhãn lực có chỗ tăng lên, càng nhiều BUG cũng nổi lên mặt nước. 
+
+Chính mình là thế nào đem những này BUG viết ra, hơn nữa còn phát ra ngoài? 
+
+Ta xong đời, ta xã tử, ta không muốn sống. 
+
+Đường Nhất Bình chỉ cảm thấy mình da mặt đã bị giận dữ xấu hổ chi tâm nướng cháy, cháy đen cháy đen. 
+
+Nhưng vào lúc này, Đường Nhất Bình trước mắt, lóe lên một cái nhắc nhở; 
+
+—— “kẻ yếu” [Điệp trùng] bị ngài [thân thiện tín tiêu] hấp dẫn, trải qua thời gian dài quan sát về sau, hi vọng có thể cùng ngài ký kết minh ước, cũng bằng lòng tiếp nhận ngài nô dịch 
+
+—— [Điệp trùng]; “BUG! Càng nhiều BUG!” Điệp trùng lai lịch bí ẩn, đã từng bị cho rằng là BUG kho tạm, ưa thích lấy tin tức sai lầm tuyến ống làm thức ăn, cũng thành lập toàn tin tức mới tuyến ống, rộng khắp tồn tại tại tin tức trong biển, làm rất nhiều đời mã có thể tại BUG bên trên vận hành đồng thời sinh ra mới cơ chế 
+
+—— Điệp trùng ưa thích ngài viết code, hi vọng ngài có thể cho phép bọn hắn trường kỳ ký sinh tại ngài code bên trong, giúp ngài viết ra càng nhiều BUG. 
+
+Đường Nhất Bình; “???” 
+
+Những lời này là không phải không đúng chỗ nào?

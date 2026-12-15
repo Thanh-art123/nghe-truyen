@@ -1,0 +1,179 @@
+Chương 139: Phép tính lớn mô hình
+
+Chương 139; Phép tính lớn mô hình
+
+Đây chính là một phần nhất khu sci luận văn mang tới chỗ tốt ư? ?
+
+Mã Hâm cùng Lý Minh hâm mộ nhìn xem Quách Hạo.
+
+Tất nhiên, bọn hắn cũng minh bạch, nếu là một dạng nhất khu sci luận văn, còn thật mang không đến nhiều như vậy chỗ tốt, hoàn toàn chính xác sẽ có không ít chỗ tốt, nhưng tuyệt không có khả năng sẽ có nhiều như vậy chỗ tốt.
+
+Nguyên nhân chủ yếu vẫn là, Quách Hạo phát chính là một phần thuần toán học lĩnh vực sci nhất khu, toán học lĩnh vực sci vốn là khó phát, hiếm có độ cao.
+
+Tiếp đó, lại thêm Quách Hạo là sinh viên đại học năm nhất.
+
+Vẫn là độc lập thứ nhất tác giả.
+
+Nguyên cớ, Quách Hạo bản này luận văn hàm kim lượng mới sẽ như thế cao, đổi một cái thạc sĩ phát biểu dạng này một phần luận văn, tuy là đồng dạng là được coi trọng, nhưng mà muốn để viện sĩ dạng này xem trọng, đích thân đào đến chính mình khóa đề tổ đi, vẫn còn có chút không có khả năng lắm.
+
+Mã Hâm cùng Lý Minh có hâm mộ chút ghen ghét.
+
+Nhìn xem một bên Quách Hạo.
+
+"Móa! Hạo ca! Mặc dù biết ngươi sớm muộn muốn phát triển, nhưng mà ngươi nhanh như vậy liền phát đạt, ta vẫn là có chút khó chịu a! Viện sĩ khóa đề tổ a! Có khả năng thêm vào, cái nào không phải nhân trung long phượng? Thèm muốn!"
+
+Mã Hâm hướng về Quách Hạo nói.
+
+Quách Hạo cười cười.
+
+"Các ngươi cũng muốn cố gắng a! Tìm tới phương hướng của mình, cố gắng, so cái gì đều trọng yếu a."
+
+"Thôi đi."
+
+Lý Minh hơi có chút bất đắc dĩ.
+
+"Ta cũng muốn cố gắng a! Đáng tiếc chuyên ngành khóa đều không học minh bạch."
+
+Quách Hạo cười cười không có nói chuyện, tại trong lúc học đại học, chú định có không ít người sẽ dần dần thoát khỏi đại bộ phận đội ngũ, thể hiện ra càng ưu dị năng lực học tập, phần lớn người, chỉ có thể nói miễn cưỡng học minh bạch chuyên ngành khóa.
+
+Nhưng mà tiến hơn một bước, đó chính là người si nói mộng.
+
+"Có lẽ không phải chuyên ngành khóa, mọi người kỳ thực đều có thiên phú, chỉ là thiên phú của mỗi người cũng không giống nhau, đừng có gấp a."
+
+"Móa, ngươi cái tên này, thật là đứng đấy nói chuyện không đau eo!"
+
+Mã Hâm hướng về Quách Hạo lật một cái xem thường.
+
+"Được rồi đi, không quấy rầy ngươi, chúng ta lên lớp đi, lại nói buổi sáng nghĩ chính khóa, ngươi có đi hay không?"
+
+"Ta liền không đi."
+
+Quách Hạo hướng về Mã Hâm nói đến.
+
+Mã Hâm hâm mộ nhìn xem Quách Hạo.
+
+"Móa nó, thật thèm muốn tiểu tử ngươi, đạo viên đích thân nói qua, ngươi có thể không cần đi những cái này khoá trình, chó hoang, học giỏi còn có đặc quyền!"
+
+"Ha ha."
+
+Quách Hạo cười cười.
+
+Ba cái bạn cùng phòng nói xong, cũng không có quấy rầy nữa Quách Hạo tính toán.
+
+Nhanh chóng đem đồ vật thu thập xong, sau đó rời đi ký túc xá.
+
+Rất nhanh, trong ký túc xá chỉ còn lại có Quách Hạo một người.
+
+Quách Hạo tiếp tục bắt đầu tính toán.
+
+Trong này dính đến lượng tính toán không nhỏ, nhưng mấu chốt nhất không phải lượng tính toán, mà là mô hình toán học, như thế nào xây dựng một cái mô hình toán học.
+
+Tại nơi này, Quách Hạo nghĩ đến không ít trồng biện pháp.
+
+Kế toán tài liệu học lý thường dùng phương pháp tính toán bao gồm thứ nhất tính nguyên lý từ đầu tính toán pháp, phần tử động lực học phương pháp, Monte Carlo phương pháp, tế bào Automat phương pháp, phương pháp Phase field, hình học tôpô mô hình phương pháp, có hạn nguyên phân tích các loại.
+
+Quách Hạo trước mắt áp dụng biện pháp, chủ yếu là phương pháp Phase field cùng hình học tôpô mô hình phương pháp.
+
+Nhiều như vậy số liệu, xây dựng mô hình toán học, tinh luyện hữu hiệu số liệu.
+
+Vẫn là cực kỳ phiền toái.
+
+Quách Hạo một mực làm đến giữa trưa mười một giờ.
+
+Một cái đại khái mô hình toán học mới xem như thành lập.
+
+Quả nhiên!
+
+Cùng Quách Hạo tối hôm qua nhìn thấy tình huống là nhất trí, cái thí nghiệm này số liệu, là có vấn đề, chủ yếu tập trung ở trong đó ba bốn lần thí nghiệm bên trong.
+
+Có tạp chất ư? Vẫn là?
+
+Quách Hạo nhìn trước mắt số liệu mô hình, trong ánh mắt lộ ra một tia nghi hoặc.
+
+Trên lý luận, Giang viện sĩ phòng thí nghiệm, làm thí nghiệm mỗi cái phân đoạn, đều nghiêm khắc vô cùng, bình thường tới nói, sẽ không xuất hiện thí nghiệm số liệu vấn đề mới phải.
+
+Trầm ngâm một chút, Quách Hạo vẫn là quyết định đi nhìn một chút.
+
+Cùng Giang Lôi viện sĩ hoặc là Triệu Dương sư ca hỏi một chút.
+
+Cùng lắm thì nhìn tình huống, lần nữa thiết kế một thoáng thí nghiệm.
+
+Một lần nữa nhìn một thoáng.
+
+Nghĩ được như vậy, Quách Hạo đem chính mình tính toán lâu như vậy kết quả, sao chép đến một cái ổ cứng di động bên trên.
+
+Đóng lại máy tính phía sau, rời đi ký túc xá.
+
+Rất nhanh, đi tới phòng thí nghiệm.
+
+"Ngươi nói là, chúng ta thí nghiệm số liệu có vấn đề? ?"
+
+Triệu Dương cau mày nhìn xem một bên Quách Hạo.
+
+"Điều đó không có khả năng, chúng ta thí nghiệm quá trình, ngươi cũng nhìn qua, tất cả thí nghiệm tài liệu, chúng ta đều sẽ làm xong xử lý, không phải làm cái gì thí nghiệm a."
+
+"Ta cũng là nghĩ như vậy, nhưng mà thật đáng tiếc, số liệu liền là số liệu, số liệu này là ta hôm qua theo Giang viện sĩ chỗ ấy lấy được các ngươi tất cả thí nghiệm số liệu phía sau.
+
+Ta tối hôm qua tính toán một đêm, hôm nay năm điểm lên tiếp tục tính toán, một mực tính tới hiện tại, trong này có mấy cái dị thường trị số, không cách nào giải thích.
+
+Hoặc là tài liệu bản thân vấn đề, hoặc liền là thí nghiệm bản thân vấn đề."
+
+Quách Hạo nhìn xem Triệu Dương nói đến.
+
+Hắn nhìn ra trong ánh mắt của Triệu Dương nghi hoặc cùng chần chờ.
+
+"Triệu Dương sư ca, đây là tính toán của ta quá trình còn có kết quả."
+
+Quách Hạo cười cười, theo trên mình lấy ra ổ cứng di động, đưa cho một bên Triệu Dương sư ca.
+
+Triệu Dương sơ sơ chần chờ một chút, theo trong tay Quách Hạo nhận lấy ổ cứng.
+
+Lấy được phòng thí nghiệm trước mặt máy tính, đem ổ cứng kết nối vào máy tính.
+
+Rất nhanh, đem số liệu cùng tính toán quá trình điều tra đi ra.
+
+"Kế toán tài liệu học?"
+
+Triệu Dương bất ngờ nhìn xem một bên Quách Hạo.
+
+"Đúng vậy a!"
+
+Quách Hạo cười cười.
+
+"Lợi hại a! Phép tính này, đủ phức tạp!"
+
+Triệu Dương đẩy một cái mắt kính, xem như tài liệu chuyên ngành bác tam học sinh, Triệu Dương đương nhiên là biết một chút kế toán tài liệu học, xem như tài liệu chuyên ngành học sinh, không biết toán học, cũng khẳng định là không có khả năng.
+
+Nhưng chỉ là nhìn một hồi, Triệu Dương sắc mặt biến đến càng ngày càng nghiêm túc.
+
+Ước chừng nhìn nửa giờ.
+
+Triệu Dương đại khái đem Quách Hạo xây dựng mô hình toán học còn có kết quả nhìn xong, hắn biểu tình cực kỳ nghiêm túc.
+
+"Ngươi tính toán mô hình cùng kết quả, ta xem xong, không có quá xem hiểu, nguyên cớ tạm thời còn không có cách nào cho ngươi một cái chính xác phục hồi, dạng này, cũng gần như giữa trưa, ăn cơm trước đi! Vừa ăn cơm một bên trò chuyện."
+
+Triệu Dương cũng không che giấu chính mình không quá xem hiểu chuyện này.
+
+"Đúng vậy a, chúng ta trước đi ăn thôi!"
+
+Một bên Yến Nhã Đình, cũng liền vội nói đến.
+
+Mấy người rời khỏi phòng thí nghiệm.
+
+Đi hướng nhà ăn trên đường, Triệu Dương hướng về Quách Hạo hỏi thăm một chút phép tính sự tình, thuận tiện hỏi một chút liên quan tới Quách Hạo cái kia mô hình toán học bên trong một vài vấn đề.
+
+Quách Hạo từng cái trả lời.
+
+Năng lực phân tích của Triệu Dương không tệ, chỉ cần Quách Hạo dăm ba câu, Triệu Dương liền chủ yếu giật mình minh bạch.
+
+Mãi cho đến nhà ăn mang thức ăn lên, ăn cơm ăn vào một nửa thời điểm.
+
+Triệu Dương chủ yếu minh bạch Quách Hạo cái này phép tính một chút điểm đáng ngờ cùng chỗ khó.
+
+"Lợi hại! Thật là lợi hại!"
+
+Triệu Dương kính nể nhìn xem một bên Quách Hạo.
+
+"Ta xem như chịu phục, ngươi cái này, đặt ở tài liệu nghiên cứu lĩnh vực, tính thực dụng là thật rất mạnh, thông qua đối quá trình nghiên cứu tiến hành chỉnh thể quy nạp, toàn cục căn cứ xây dựng mô hình, từ đó tới sàng lọc ra vật liệu tốt nhất, cùng có khả năng nhất tiếp một trồng tài liệu.
+
+Cực kỳ lợi hại, thật cực kỳ lợi hại!"

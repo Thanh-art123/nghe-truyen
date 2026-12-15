@@ -1,0 +1,175 @@
+Chương 91: Kỳ Dịch Thiên
+
+Mặc Lạc Bạch
+ 
+ Chức nghiệp; Kỳ Dịch Thiên
+ 
+ Chức nghiệp độ phù hợp; Lv. 7 ( đại sư chi cảnh )
+ 
+ Đẳng cấp; Lv. 42
+ 
+ Lượng máu trị; 590 (0. 58/ S )
+ 
+ Ma lực trị; 4350 (4. 35/ S )
+ 
+ Lực lượng; 43 (+7 )
+ 
+ Trí lực; 428 (+7 )
+ 
+ Nhanh nhẹn; 36 (+7 )
+ 
+ Sức chịu đựng; 52 (+7 )
+ 
+ Ngoài định mức điểm thuộc tính; 0
+ 
+ Ngoài định mức kỹ năng điểm số; 8
+ 
+ « ấn vào phát động kỹ năng bảng »
+ 
+ "Âm Dương Ô Lộ" kỹ năng chủ động; Mở ra hậu chế tạo 361 cái ma lực quân cờ, mỗi sử dụng một con cờ gia tăng 14 điểm trí lực, duy trì liên tục 7 giây, mỗi lần tiêu hao quân cờ đều đem đổi mới thời gian kéo dài, thời gian delay 116 S (Lv. 7 )
+ 
+ "Huyền Tố" kỹ năng chủ động; Tiêu hao 7 con cờ bắn ra pháp thuật đàn, ma pháp đàn tạo thành trị số trí lực *0. 7 tổn thương, ngẫu nhiên kích động đóng băng, bùng cháy, hóa đá, đánh lui, {đâm mù}, choáng váng chờ nguyên tố trạng thái, thời gian delay 1 S, (Lv. 7 )
+ 
+ "Văn bình điểm binh" kỹ năng chủ động; Tiêu hao 2 cái ma lực quân cờ, triệu hoán 1 tên trường qua hình nộm bằng gốm, có thể trữ vật 7 con trường qua hình nộm bằng gốm điểm số, trường qua hình nộm bằng gốm thời gian kéo dài 210 S, hình nộm bằng gốm điểm số trữ vật thời gian delay 6 S. (Lv. 7 )
+ 
+ Trường qua hình nộm bằng gốm ( Bộ Chiến )
+ 
+ Lượng máu trị; 600
+ 
+ Ma lực trị; 0
+ 
+ Tốc độ công kích; Chầm chậm
+ 
+ Lực công kích; Tạo thành triệu hoán giả trí lực điểm số vô thuộc tính ma pháp tổn thương.
+ 
+ "Văn bình điểm tướng" kỹ năng chủ động; Khi triệu hoán giả đồng thời nắm giữ 1 4 con hình nộm bằng gốm thì, tiêu hao 14 con cờ, có thể triệu hoán 1 tên Phiêu Kỵ hình nộm bằng gốm, hình nộm bằng gốm thời gian kéo dài 600 S, Phiêu Kỵ hình nộm bằng gốm chỉ cho phép tồn tại một tên. (Lv. 7 )
+ 
+ Phiêu Kỵ hình nộm bằng gốm ( ngồi cỡi )
+ 
+ Lượng máu trị; 8400
+ 
+ Ma lực trị; 0
+ 
+ Tốc độ công kích; Phổ thông
+ 
+ Lực công kích; Triệu hoán giả trí lực điểm số *7 vô thuộc tính ma pháp tổn thương
+ 
+ "Tinh trận" kỹ năng bị động; Mỗi tiêu hao một con cờ, gia tăng 0. 7% ma pháp tổn thương, duy trì liên tục 30 giây, có thể chồng chất 361 tầng, mỗi lần sử dụng quân cờ đều đem đổi mới thời gian kéo dài. (Lv. 7 )
+ 
+ "Vong Ưu" kỹ năng bị động; Đình chỉ di động, mỗi 7 giây thu được một tầng Vong Ưu ". Mỗi tầng Vong Ưu đề thăng 7% kỹ năng delay giảm bớt, có thể chồng chất 6 tầng, Vong Ưu trạng thái gỡ ra thì, mỗi tầng Vong Ưu gia tăng 14% tốc độ di động gia tăng, thời gian kéo dài 21 giây. (Lv. 7 )
+ 
+ "Tuyệt sát" kỹ năng chủ động; (Lv. 7 )
+ 
+ Rơi xuống xương chi bút; Quân cờ cân nhắc 300 cái trở xuống, tiêu hao tất cả quân cờ sau đó có thể thả ra
+ 
+ Vẽ long chi bút; Quân cờ cân nhắc 200 cái trở xuống, tiêu hao tất cả quân cờ sau đó có thể thả ra
+ 
+ Điểm mắt chi bút; Quân cờ cân nhắc 100 cái trở xuống, tiêu hao tất cả quân cờ sau đó có thể thả ra
+ 
+ Long Tướng chi bút; Quân cờ cân nhắc 10 cái trở xuống, tiêu hao tất cả quân cờ sau đó có thể thả ra
+ 
+ Âu Hoa nhìn đến Mặc Lạc Bạch cộng hưởng cho mình bảng thuộc tính, và cực kỳ tráng lệ kỹ năng tổ.
+ 
+ Chỉ cần cho hắn đầy đủ thời gian, hắn có thể đem trị số trí lực chồng chất đến mấy vạn điểm, thậm chí mấy chục vạn điểm trị số trí lực!
+ 
+ Thả ra xong một vòng quân cờ sau đó, còn có thể gia tăng 252. 7 % ma pháp tổn thương!
+ 
+ Mỗi lần thả ra ma pháp đều là bạo kích tổn thương?
+ 
+ Hơn nữa, hắn chỉ cần bất di động, liền có thể chồng chất kỹ năng cấp tốc hiệu quả! Cao nhất 42 % kỹ năng delay giảm bớt?
+ 
+ Là hắn bộ này có thể dùng khủng bố để hình dung kỹ năng tổ, cũng không trách hắn tại Thanh Vân bảng lúc đối chiến có thể miểu rơi mình!
+ 
+ Loại này đứng cọc gỗ phát ra năng lực ta liền thừa nhận! Ta bản thân nhìn thấy qua chuyển chức người bên trong không có người so sánh ngươi lợi hại hơn! Ta Âu Hoa nguyện xưng ngươi là tối cường!
+ 
+ Lúc này Âu Hoa cũng không nhịn được hướng về Mặc Lạc Bạch giơ ngón tay cái lên, cùng sử dụng tràn đầy bội phục ánh mắt, nói tiếng lòng của mình.
+ 
+ Bất quá, "Kỳ Dịch Thiên" cái này ẩn tàng chức nghiệp chính là dùng năng lực tự vệ đổi lấy uy lực pháp thuật.
+ 
+ Mạnh tắc mạnh vậy, nhưng là một môn vừa đụng liền vỡ, không thể đi đến tiền tuyến Lưu Ly đại pháo.
+ 
+ Tuy rằng "Vong Ưu" kỹ năng có thể cho hắn đề thăng cao nhất 98% dời nhanh gia tăng.
+ 
+ Chính là tốc độ di động vốn là thật chậm hắn, cho dù tăng lên 98% dời nhanh, cũng là tốc độ như rùa.
+ 
+ Hắn những cái kia hình nộm bằng gốm tuy rằng công kích rất cao, nhưng lại là vừa đụng liền vỡ, không có bất kỳ bảo mệnh kỹ năng hắn, một khi không có người đến khi thịt của hắn thuẫn để che đao, đó chính là một mục tiêu sống.
+ 
+ Có thể nói, chỉ cần có khóa huyết kỹ có thể hoặc ma miễn kỹ năng, hắn chính là khối thịt trên thớt, muốn thế nào mâm hắn, liền làm sao mâm hắn.
+ 
+ Rồi sau đó. . .
+ 
+ "Ngọa tào! Ngọa tào! Ngọa tào! ! !"
+ 
+ Mặc Lạc Bạch đang nhìn Âu Hoa cộng hưởng cho hắn thuộc tính trị cùng kỹ năng tổ, hai mắt trợn trừng, mặt đầy không dám tin.
+ 
+ Luôn luôn tự cho mình thanh cao, đối với bất cứ chuyện gì đều kiêu ngạo khinh thường hắn rốt cuộc liên tiếp ba cái ngọa tào để diễn tả mình chấn kinh.
+ 
+ Lúc này hắn kia IQ cao trong đầu, ngoại trừ Ngọa tào bên ngoài, lại cũng không nghĩ ra có thể biểu đạt hắn lúc này nội tâm từ ngữ.
+ 
+ Hắn ngày thường sở thích thơ cổ cổ từ, trong tâm kia thiên ngôn vạn ngữ tu từ tất cả đều hóa thành Ngọa tào hai chữ.
+ 
+ "Thế gian kỹ năng cường độ bất quá 1 thạch, âu huynh đệ độc chiếm 8 đấu, ta được 1 đấu, thiên hạ tổng cộng chia làm 1 đấu, bội phục, bội phục. . ."
+ 
+ Bị Âu Hoa kia Lv. 50 đẳng cấp, tất cả kỹ năng tất cả đều Lv. 10, và Liên kích, thật bị thương thêm trảm sát "Huyết Ma Khải Tu" dọa sợ Mặc Lạc Bạch, hướng phía Âu Hoa giơ ngón tay cái lên, chân thành cảm thán.
+ 
+ Mình kỹ năng đã đủ biến thái! Không nghĩ đến còn có một cái so với chính mình càng thêm biến thái? !
+ 
+ Một cái kỹ năng liền có ba bốn loại hiệu quả khác nhau? !
+ 
+ Hơn nữa mỗi cái kỹ năng đều Lv. 10 hoàn thành kỹ năng biến đổi về chất? !
+ 
+ Còn có! Huyết Ma là thứ quỷ gì? Chẳng lẽ là ba hắn a? Chiếu cố như vậy hắn? !
+ 
+ "Mặc huynh đệ nói quá lời, ta tối đa ngũ đấu, ngươi ít nhất 4 đấu."
+ 
+ Khiêm tốn cộng thêm vuốt mông ngựa, loại sự tình này Âu Hoa tuy rằng rất ít làm, chính là không có nghĩa là hắn không thuần thục, thương nghiệp lẫn nhau thổi nha, ai cũng biết.
+ 
+ Hơn nữa hắn cũng không tính là nói bậy, dứt bỏ năng lực sinh tồn không nói, Mặc Lạc Bạch phát ra năng lực đích xác có thể dùng khủng bố để hình dung.
+ 
+ Thật muốn liều mạng trong nháy mắt bạo phát, xếp chồng vòng trước kỹ năng hắn hoàn toàn có thể làm được nghiền ép chính mình.
+ 
+ Tại một hồi chào hỏi sau đó, Mặc Lạc Bạch bị lúc này đẳng cấp đã Lv. 50 Âu Hoa kích thích.
+ 
+ Lòng tự tin bị nhục hắn, tại gia nhập vào đội ngũ về sau, hắn bắt đầu cực kỳ ra sức huấn luyện.
+ 
+ Tại Lục Tư Khanh trước mặt tư thế thả phải nhiều có bao nhiêu thấp, để cho hắn làm cái gì đều nhẫn nhục chịu khó, tuyệt không có một chút xíu công tử ca cổ quái nóng nảy.
+ 
+ Hiển nhiên là lầm tưởng Âu Hoa lúc này Lv. 50 là Lục Tư Khanh công lao.
+ 
+ Đây nếu là để cho hắn lúc trước Ma Đô đội đồng đội cùng hiệu trưởng nhìn thấy, chỉ sợ là cho rằng mình xuyên việt đến thế giới song song.
+ 
+ Âu Hoa tự nhiên phát giác Mặc Lạc Bạch tại Lục Tư Khanh trước mặt vì sao tư thái thấp như vậy nguyên nhân.
+ 
+ Bất quá hắn cũng không có đi cùng Mặc Lạc Bạch giải thích cái này mỹ diệu hiểu lầm.
+ 
+ Cái tiểu đội này tại có Mặc Lạc Bạch cùng giống Thi Kỳ gia nhập sau đó, luyện cấp hiệu suất có thể nói là cao vọt lên.
+ 
+ Mặc Lạc Bạch triệu hoán hình nộm bằng gốm ổn định trận tuyến, Phùng Tiếu Tiếu cùng Dương Lãng hai người đi dẫn quái, lại giao cho Mặc Lạc Bạch, Triệu Tiểu Xuyên cùng Kha Diệu Yên dùng quần công kỹ năng sắp thành đống quái vật giết chết.
+ 
+ Chức nghiệp là "Quang dũ sư" giống Thi Kỳ chính là an an tâm tâm đánh nước tương kiếm kinh nghiệm, thỉnh thoảng ném một quả cầu ánh sáng đi sữa dẫn quái Phùng Tiếu Tiếu cùng Dương Lãng.
+ 
+ Kỹ năng của nàng đích xác rất mạnh, chức nghiệp độ phù hợp cũng có Lv. 5.
+ 
+ Chính là kỹ năng của nàng tuy rằng cường đại, chính là mỗi cái kỹ năng thời gian delay lớn lên vượt quá bình thường.
+ 
+ Đều là mở ra sau đó nhất định phải lập tức phân ra thắng bại, nếu không thì phải đợi mấy phút thời gian delay quyết chiến kỹ.
+ 
+ Những này quyết chiến kỹ dùng đến đánh tiểu quái thật sự là quá lãng phí!
+ 
+ Lại làm sao cũng muốn gặp phải tinh anh quái đàn, hoặc là đi đánh BOSS thời điểm mới dùng.
+ 
+ Lúc này, nhìn đến đội ngũ cường độ trong nháy mắt đề cao nhiều cái cấp bậc Lục Tư Khanh, cũng có dẫn đội đi "Vân Hải thứ hai hải vực" Nguyệt Nha đảo đi lên công lược Siren nữ hoàng tính toán.
+ 
+ Mạnh như vậy đội ngũ, mỗi ngày đều chỉ là xoát tiểu quái nói, thật sự là có một ít quá lãng phí thời gian.
+ 
+ Chính là không biết rõ Siren nữ hoàng đổi mới không có, được thuê mướn cái thám tử đi trước Nguyệt Nha đảo nhìn lên nhìn tình huống.
+ 
+ Nếu mà đổi mới nói, ngày mai là có thể dẫn đội đi xoát Siren nữ hoàng!
+ 
+ Dù sao với tư cách "Quang dũ sư" giống Thi Kỳ có giải khống chế kỹ năng.
+ 
+ Hơn nữa nàng còn có tên là "Thánh Vực" đỉnh cấp trị liệu kỹ năng.
+ 
+ "Thú biên cương đao phủ thủ" Dương Lãng cùng hắn triệu hoán hắc giáp đại đao binh cũng có 30 % dị thường trạng thái kháng tính, hoàn toàn có thể kháng trụ những cái kia Siren nữ hoàng cùng nhân ngư cấm vệ những cái kia dị thường trạng thái.
+ 
+ Mình hoàn toàn có thể mang theo tiểu đội đánh cho càng thêm cấp tiến một chút!.

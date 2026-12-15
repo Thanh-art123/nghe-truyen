@@ -1,0 +1,161 @@
+Chương 214: Phương trình phi tuyến dạng hyperbolic Cauchy vấn đề nhẵn bóng tính tồn tại
+
+Chương 214; Phương trình phi tuyến dạng hyperbolic Cauchy vấn đề nhẵn bóng tính tồn tại
+
+Lý thuyết sàng. . .
+
+Quách Hạo đột nhiên nghĩ đến cái gì, từ biết lưới bên trong lật ra Trần lão liên quan tới Goldbach phỏng đoán thiên kia trứ danh luận văn.
+
+Tỉ mỉ kiểm tra một hồi.
+
+Lý thuyết sàng có lẽ thật có thể sử dụng tại nghiên cứu bài toán Waring bên trên.
+
+Nhưng mà liền trước mắt phương pháp, hẳn là không rất có thể trực tiếp dung hợp, thậm chí cải thiện cũng không có dễ dàng như vậy.
+
+Quách Hạo trong đầu khổ sở suy nghĩ lấy cải thiện biện pháp.
+
+Cải thiện một cái toán học phương pháp, bản thân liền không dễ dàng.
+
+Bởi vì bản thân những cái này toán học phương pháp, vốn là nhiều đời số học gia, ngưng tụ sự thông minh của bọn họ tài trí, tại đủ loại thế giới nan đề giải đáp phía sau, đã tại không ngừng cải tiến.
+
+Tới một mức độ nào đó, hiện hành những cái này toán học phương pháp, kỳ thực đã là đổi không thể sửa lại.
+
+Ngươi có thể nghĩ tới sự tình, nhiều đời số học gia, chẳng lẽ sẽ nghĩ không ra?
+
+Tuy là trí thông minh của Quách Hạo cực cao, nhưng thế giới là vật chất.
+
+Những cái kia đỉnh tiêm số học gia một cái có lẽ cùng Quách Hạo trí lực có chút khoảng cách, nhưng mà hai cái đây? Ba cái đây?
+
+Rất khó nói.
+
+Ngay tại Quách Hạo khổ sở suy nghĩ nan đề thời điểm.
+
+Lúc này trên mạng đã ầm ĩ đến loạn xị bát nháo.
+
+Tại Quách Hạo phát cái kia Weibo phát ra đi phía sau, không chỉ là Weibo, cái khác Long quốc xã giao bình đài, lúc này cũng đều là cùng điên rồi đồng dạng, nhiệt độ điên cuồng tăng vọt.
+
+"Không phải, cái Quách Hạo này cũng nói là cái nhà khoa học, thế nào tố chất kém như vậy?"
+
+"Đúng đấy, chúng ta chỉ là suy đoán, rõ ràng liền biến thành bịa đặt?"
+
+"Ha ha! Suy đoán? Toàn net điên cuồng phun, cái này gọi suy đoán? Ta cảm thấy Hạo Thần làm một điểm sai đều không có, các ngươi những người này liền là dao côn!"
+
+"Không sai! Một nhóm dao côn, rõ ràng còn không biết xấu hổ tại nơi này kêu oan, cảm thấy Hạo Thần nói sai đồng dạng, thật đem ta cho làm cười!"
+
+"Hạo Thần ngưu bức!"
+
+"Ha ha ha, làm một cái học giả, không dốc lòng nghiên cứu học thuật vấn đề, còn tại Weibo cùng dân mạng cãi nhau, thật có ý tứ, đây chính là Long quốc nhà khoa học ư? Thật có đủ chọc cười!"
+
+"Liền là đúng đấy!"
+
+"Ha ha ha ha! Những cái này Sỏa Cẩu rõ ràng có ý tốt phun Hạo Thần? Không phải các ngươi nhục mạ Hạo Thần, bịa đặt Hạo Thần bị khống chế lên, Hạo Thần sẽ ra ngoài phát ra tiếng? Còn có liền phát một đầu Weibo, rõ ràng liền biến thành cùng dân mạng cãi nhau, thật là chọc cười đây! Có ý tứ! Ha ha ha!"
+
+"Liền là đúng đấy! Lại nói, Hạo Thần năm nay vừa mới bên trên đại nhị nha! Nhân gia vẫn là một tên đại nhị học sinh đây! Thế nào? Không thể lên lưới? Nhà khoa học liền không cho phép lên nết? Cái gì uy quyền chủ kiến, thật đem ta làm vui vẻ!"
+
+..
+
+Dân mạng đều tại đấu võ mồm, dư luận náo đến cực kỳ hung.
+
+Bất quá những cái này đều không đến mức truyền đến đại lãnh đạo trong tai.
+
+Khoa kỹ bộ lãnh đạo Vương Hưng, nhận được bọn thủ hạ báo cáo.
+
+"Để người của quốc an chú ý phân biệt trong đó phải chăng có gián điệp tồn tại, nếu như không có, coi như, bất quá là cãi nhau mà thôi, Quách Hạo đồng học còn trẻ nha, nghe được một chút loại thanh âm này, cũng là bình thường, đây cũng là một lần lịch luyện."
+
+Vương Hưng cười cười, hướng về dưới tay người nói đến.
+
+Dưới tay người minh bạch.
+
+Nguyên cớ, lần này dư luận náo đến rất lớn, nhưng lại không có người đứng ra lắng lại dư luận.
+
+Quách Hạo thanh thản ổn định tại thư viện bồi Thẩm Lạc Nhạn học tập.
+
+". . . Cái này biểu thức số học tại phương trình phi tuyến dạng hyperbolic Cauchy vấn đề nhẵn bóng tính tồn tại một loại chỉ có thể là cục bộ. Nó hiểu tại có hạn thời gian bên trong sẽ xuất hiện hiếm thấy tính, chúng ta có lẽ. . ."
+
+Quách Hạo hướng về bên cạnh Thẩm Lạc Nhạn hồi đáp.
+
+Không khí động lực học lý mặt, phương trình vi phân riêng phần hyperbolic ý nghĩa trọng đại, nhất là liên quan tới nghiệm trơn của bài toán Cauchy, bản thân liền là kinh điển thảo luận vấn đề.
+
+Bởi vì thuỷ động học đặc tính nào đó, trước mắt nhân loại vẫn không có giải quyết nộp duy này Tox phương trình hiểu tính tồn tại cùng tính trơn truột vấn đề.
+
+Nguyên cớ, chỉ có thể cầu cục bộ hiểu.
+
+Tất nhiên, cái độ khó này cũng rất lớn, chỉ là trước mắt Thẩm Lạc Nhạn cũng đại khái tiếp xúc đến lĩnh vực này.
+
+Nghe xong Quách Hạo giảng giải, Thẩm Lạc Nhạn như có điều suy nghĩ gật đầu một cái.
+
+"Minh bạch."
+
+Nói chuyện, Thẩm Lạc Nhạn tiếp tục trở về.
+
+Phi hành khí động lực công trình chuyên ngành, bản thân liền là mỗi ngày tại cùng nước chảy xiết giao tiếp.
+
+Nếu như có thể giải quyết nước chảy xiết lời nói, cái kia cả nhân loại phi hành khí hình thái, liền đều muốn phát sinh một cái biến hóa cực lớn, sự biến hóa này, cơ hồ có thể nói là muốn thay đổi cả nhân loại.
+
+Buổi tối lúc ăn cơm.
+
+Quách Hạo thuận tiện nhìn một chút điện thoại.
+
+Tin riêng, bình luận, like, số fan, tất cả đều biến thành 99+.
+
+Quách Hạo nhìn một chút, cười cười.
+
+Không nghĩ tới, chính mình trọng sinh trở về, im lặng học, rõ ràng ngược lại trở thành võng hồng.
+
+Ngẫm lại kiếp trước, những người kia làm thành võng hồng, cơ hồ mỗi một cái đều là đem hết tất cả vốn liếng, thậm chí đủ loại thể dục minh tinh, diễn viên, cả đám đều nghĩ biện pháp để chính mình trên mạng đạt được càng nhiều độ quan tâm.
+
+Có chút người da trắng thậm chí làm lửa, không tiếc trực tiếp ăn tạ đặc, cơ hồ là bằng mọi cách.
+
+Nhưng mà chính mình chỉ bằng mượn một phần luận văn, liền trực tiếp bạo hỏa.
+
+Nhìn tới vẫn là mọi loại đều hạ phẩm duy có học cao a!
+
+Nghĩ được như vậy, Quách Hạo cười cười.
+
+"Thế nào?"
+
+Một bên ngay tại yên tĩnh ăn cơm Thẩm Lạc Nhạn phát giác được Quách Hạo tại cười, nàng có chút hiếu kỳ ngẩng đầu, nhìn xem bên cạnh Quách Hạo hỏi.
+
+Quách Hạo tiện tay đem điện thoại di động đưa cho bên cạnh Thẩm Lạc Nhạn.
+
+Nhìn một chút Quách Hạo Weibo, Thẩm Lạc Nhạn có chút kinh ngạc nhìn hướng Quách Hạo, mở ra Quách Hạo phát cái kia Weibo.
+
+"Ngươi không phải nói, mặc kệ trên mạng những bình luận kia ư?"
+
+Thẩm Lạc Nhạn chăm chú nhìn Quách Hạo hỏi.
+
+"Ta nói là, ta có thể không để ý mạng lưới bình luận, nhưng mà a, ta luôn không khả năng đánh không hoàn thủ, mắng không nói lại a! Đây cũng không phải là phong cách của ta, nên trở về hận liền hận trở về."
+
+Nghe được Quách Hạo lời nói, Thẩm Lạc Nhạn gật đầu một cái, cũng không có tại vấn đề này tiếp tục rầu rỉ.
+
+Chỉ cần xác định Quách Hạo sẽ không nhận thương tổn, Thẩm Lạc Nhạn liền sẽ không can thiệp.
+
+Tuy là nàng hiện tại cùng Quách Hạo là tình lữ, hai người cũng là lẫn nhau ở giữa phi thường ái mộ, nhưng Thẩm Lạc Nhạn là một cái phi thường có biên giới cảm giác người, dù cho là tình lữ, Thẩm Lạc Nhạn cũng cảm thấy, có lẽ bảo lưu một chút tự do quyền lợi.
+
+Nhìn mấy lần Quách Hạo Weibo khu bình luận phía sau, Thẩm Lạc Nhạn đem điện thoại di động đưa trả lại cho Quách Hạo.
+
+"Chỉ cần ngươi không muốn quá tức giận liền tốt."
+
+"Yên tâm đi!"
+
+Quách Hạo cười cười.
+
+Thẩm Lạc Nhạn gật đầu một cái, tiếp tục bắt đầu ăn cơm.
+
+Quách Hạo nhìn xem bình luận của mình khu.
+
+Lúc này, chính mình thiên kia Weibo, bình luận nhân số đã mười mấy vạn, like hai ba mươi vạn, phát cũng nắm chắc vạn, nhiệt độ cực cao.
+
+Liếc nhìn khu bình luận bình luận, có người phun, cũng có người cảm thấy chính mình làm cho gọn gàng vào.
+
+Đủ loại bình luận không phải là ít.
+
+Sơ sơ nhìn một chút, Quách Hạo khóe miệng hơi hơi nhếch lên.
+
+Thỉnh thoảng đùa chó dắt nhìn cũng thật có ý tứ.
+
+Không chần chờ, Quách Hạo lại phát một đầu Weibo.
+
+"Một ít chó hoang, đừng kêu, ta ủng hộ một chuyện nào đó, nhất định là bởi vì việc này lợi quốc lợi dân, những công kích kia ta người, với nước với dân, không có chút nào có ích, chỉ biết mù kêu to!"
+
+Biên tập, tiếp đó điểm kích gửi đi!

@@ -1,0 +1,143 @@
+Chương 139: Đại lão dự định khiêu chiến thế giới khó khăn nhất câu đố?
+
+Chương 139; Đại lão dự định khiêu chiến thế giới khó khăn nhất câu đố?
+
+Tại cầm tới La Hàn cái số này túi tiền trước đó, Đường Nhất Bình đối mã hóa tiền tệ nhất khiếu bất thông. 
+
+Cho nên lúc ban đầu hắn còn muốn hỏi Ban ca “Crypto” là cái gì, mới biết được thứ này là mã hóa tiền tệ. 
+
+Nhưng là mấy ngày nay, vì đạt được cái ví tiền này tiền bên trong, Đường Nhất Bình cũng không có thiếu tra tư liệu. 
+
+Mong muốn phá giải cái ví tiền này, trên lý luận có hai loại phương thức. 
+
+Một loại là phá giải túi tiền mật mã. 
+
+Đây cũng là trong hiện thực có thành công án lệ phương thức, dù sao ngươi ngăn không được trên thế giới này luôn luôn có người ưa thích dùng yếu khẩu lệnh, cho dù là mã hóa tiền tệ loại này không sai biệt lắm tương đương vàng ròng bạc trắng đồ vật cũng là như thế. 
+
+Lại thế nào cấp bậc cao mã hóa, ngươi dùng cái 123456 làm mật mã, cũng là dễ dàng sụp đổ. 
+
+Nhưng là, cái ví tiền này chủ nhân là La Hàn, một cái hàng thật giá thật phép tính đại lão, hắn thiết kế mật mã làm sao có thể là yếu khẩu lệnh? 
+
+Một loại khác, là từ công chìa đẩy ngược mang chìa. 
+
+Nắm giữ túi tiền văn kiện, cũng chính là cái này LuoHan_Crypto.Dat văn kiện, có thể xem xét còn lại ách, địa chỉ, cũng có thể dẫn xuất công chìa. 
+
+Nhưng là công chìa cùng mang chìa ở giữa, sử dụng thị phi đối xứng phép tính, cũng chính là từ mang chìa có thể suy luận tới công chìa, về công chìa không cách nào suy luận đi ra mang chìa. 
+
+Cụ thể tới nói, loại này không đối với xưng phép tính căn cứ vào “hình bầu dục đường cong ly tán đối số vấn đề (ECDLP)” gọi là “ECC (Elliptic Curve Cryptography) hình bầu dục đường cong mã hóa” là tại một cái đặc biệt hình bầu dục bên trên, lấy một cái điểm, chuyển đổi thành một cái 256 vị số nhị phân số nguyên, sau đó đem nó chuyển đổi thành 16 tiến chế tồn trữ (cho nên nhóm này số lượng sẽ không thật có 256 vị dài như vậy, mà là 64 vị, bên trong còn có rất nhiều 16 tiến chế ký tự, nhìn càng giống là một tổ hỗn hợp chữ cái số lượng) đây chính là một cái mang chìa. 
+
+Nếu như cái này mật chìa chuyển đổi thành 10 tiến chế, chính là 78 chữ số, cái số này lớn đến đáng sợ, bởi vì [Kẻ yếu sinh tồn hướng dẫn] người sử dụng số, mới là 21 chữ số. 
+
+Sau đó thông qua phép tính, đem cái này mang chìa áp súc thành một cái ngắn hơn số lượng, cái này chính là công chìa. 
+
+Cái này thuật toán nén cơ hồ là không thể nghịch, cho nên từ mang chìa luôn có thể suy luận ra công chìa, từ công chìa lại không cách nào suy luận ra mang chìa. 
+
+Hai cái này, từ tính toán độ khó đi lên nói, khẳng định là suy luận mang chìa càng khó, bởi vì đây là tại trước mắt tính lực dưới tình huống, trên lý luận vũ trụ khởi động lại vô số lần, nhân loại đều nhiệm vụ không thể hoàn thành. 
+
+Nhưng khó nhiều ít, cũng rất khó nói. 
+
+Dù sao, La Hàn loại này phép tính đại lão thiết kế mật mã, thật đúng là không nhất định so đẩy ngược 256 vị mang chìa đơn giản nhiều ít. 
+
+Hai cái này, đại khái chính là tính toán tới vũ trụ hủy diệt, vẫn là tính toán tới vũ trụ hủy diệt một trăm lần ở giữa khác biệt. Đối Đường Nhất Bình tới nói, đều không có khác biệt. 
+
+Nhưng….…. 
+
+Đường sư phụ nói “lượng tử tính toán” lập tức nhường Đường Nhất Bình mở ra mạch suy nghĩ. 
+
+A, “lượng tử” thứ này, bên cạnh mình liền có một cái a. 
+
+Cái kia không biết lượng tử Bit….…. Sẽ có hay không có điểm tác dụng? 
+
+Lấy Đường Nhất Bình cằn cỗi, thuộc về lớn một chút học tăng tri thức, đối “lượng tử tính toán” hiểu rõ, giới hạn trong mạng lưới tuyên truyền. 
+
+Cái gì một nháy mắt liền có thể cầu giải trước đó cần mấy trăm vạn năm khả năng kế tính ra vấn đề rồi loại hình. 
+
+Đường Nhất Bình lập tức liền bắt đầu huyễn tưởng, chính mình “BA~” một chút, liền giải khai mã hóa túi tiền mật mã, sau đó đem tiền bên trong lấy ra hình tượng. 
+
+Ngẫm lại đều cảm thấy hưng phấn a! 
+
+Nhưng là, thứ này nên làm như thế nào đâu? 
+
+Đường sư phụ khẳng định là không hiểu, cũng may Đường Nhất Bình còn có những người khác có thể hỏi. 
+
+Đường Nhất Bình lập tức chạy tới hỏi Trạch ca; “Trạch ca Trạch ca, ngươi hiểu lượng tử tính toán sao?” 
+
+Trạch ca; “?????” 
+
+“Chúng ta có cái lượng tử Bit, ngươi còn nhớ rõ sao?” Đường Nhất Bình hỏi. 
+
+Trạch ca làm sao có thể quên, thứ này giày vò bọn hắn dục tiên dục tử, nếu như không phải Đường Nhất Bình viết một cái trò chơi, đem nó nhốt ở bên trong, chỉ sợ nó hiện tại còn sống nhờ tại Đường Nhất Bình công ty bọn họ phần mềm bên trong, chế tạo các loại không thể tưởng tượng BUG đâu. 
+
+“Ta nhặt được một cái Bitcoin túi tiền, bên trong thật nhiều tiền đâu, ngươi nói có thể hay không dùng cái kia lượng tử Bit phá giải cái ví tiền này mang chìa, đem tiền bên trong lấy ra?” 
+
+Trạch ca; “?????” 
+
+Trạch ca biểu lộ, giống như Đường Nhất Bình hỏi là; “Trạch ca, ngươi có thể hay không duỗi tay hái sao trời a.”“Trạch ca, nhanh dạy một chút ta nhanh dạy một chút ta!” 
+
+Trạch ca đưa thay sờ sờ Đường Nhất Bình đầu. 
+
+“Bình tử, ngươi mới vừa rồi là không phải ngã sấp xuống thời điểm quẳng choáng váng?” 
+
+“Không nói trước lượng tử tính toán thứ này, ta hoàn toàn không hiểu….….” Trạch ca bất đắc dĩ nói, “chỉ nói có thể phá giải loại cấp bậc này mật mã máy tính lượng tử, căn bản liền không có sinh ra. Nói không chừng tương lai trong vòng mấy chục năm đều sinh ra không được. Ngay cả có thể phá giải loại cấp bậc này mật mã phép tính, trước mắt cũng còn không tồn tại đâu.” 
+
+“A?” Đường Nhất Bình có chút mộng bức. 
+
+Đây ý là, phần cứng cũng không tồn tại, phần mềm cũng không tồn tại? 
+
+Hơn nữa….…. 
+
+“Liền Trạch ca cũng không hiểu a….….” Đường Nhất Bình thất vọng. 
+
+Trạch ca dở khóc dở cười; “Bình tử, đa tạ ngươi để mắt ta, nhưng là xin ngươi đừng như vậy nâng giết ta có được hay không! Thứ này, toàn thế giới liền không có người hiểu!” 
+
+Tông môn khán bản nương dở khóc dở cười, ta mới Nguyên Anh kỳ, ngươi không nên hỏi ta thánh nhân vấn đề a! 
+
+Nói thật, trong khoảng thời gian này, Trạch ca cũng đang chăm chú lượng tử tính toán. 
+
+Ai mẹ nó tại nhà mình công ty code bên trong, phát hiện một cái kỳ quái “lượng tử Bit” cũng sẽ đi chú ý lượng tử tính toán. 
+
+Sau đó, Trạch ca liền mê mang. 
+
+Thứ này đến cùng là cái gì a? 
+
+Hiện tại toàn thế giới máy tính lượng tử, đều là tại các loại siêu cấp khắc nghiệt dưới tình huống, khả năng chế tạo ra chút ít logic lượng tử Bit. 
+
+Thứ này cần bảo trì tại điệp gia thái, mới có thể tiến hành song hành tính toán, cần dây dưa thái khả năng lẫn nhau liên quan cùng gia tốc tính toán, cần tên đầy đủ bảo trì tương quan tính cùng thấp tiếng ồn, nếu không tính toán liền sẽ thất bại. 
+
+Bình thường tới nói, thứ này đều cần bảo trì đang đến gần độ không tuyệt đối, điện từ che đậy điều kiện hà khắc hạ, khả năng vận chuyển. 
+
+Hơn nữa động một chút lại lui tương quan cho ngươi xem. 
+
+Nhà mình cái này kỳ quái lượng tử Bit ngược lại tốt. 
+
+Nó yêu đi chỗ nào liền đi chỗ đó, yêu làm gì liền làm gì. 
+
+Kỳ thật Trạch ca cảm thấy, nó không nên gọi lượng tử Bit, dù sao nó cùng nhân loại nhận biết bên trong lượng tử Bit, một chút quan hệ cũng không có, chỉ là Đường Nhất Bình gọi như vậy nó, mà nó cũng bày ra bộ phận tương quan đặc thù, nàng mới có thể gọi như vậy. 
+
+“Cho nên….…. Phương pháp này kỳ thật không thể được?” 
+
+“Không thể được.” 
+
+“Ta còn cảm thấy chúng ta cái kia lượng tử Bit thật lợi hại.” Đường Nhất Bình nói. 
+
+“Nếu như ngươi không tin, có thể đi trên mạng điều tra thêm hoặc là hỏi một chút, nói không chừng có người có càng nhiều hiểu.” Trạch ca nói. 
+
+Nàng kỳ thật chỉ là thuận miệng đề nghị, Đường Nhất Bình tưởng thật. 
+
+“Ta đi hỏi một chút nhìn xem!” 
+
+Đường Nhất Bình cảm thấy, trong diễn đàn ngọa hổ tàng long, nói không chừng liền có người biết làm như thế nào dùng lượng tử Bit phá giải mã hóa tiền tệ túi tiền mang chìa đâu. 
+
+Hắn mở ra diễn đàn, phát một vấn đề; “Đại gia ai hiểu lượng tử tính toán sao? Có biện pháp gì hay không từ công chìa suy luận mang chìa?” 
+
+Sau đó phía dưới liền lập tức xuất hiện hồi phục; 
+
+“Đại lão là đang hỏi chúng ta sao?” 
+
+“Không phải….…. Đại lão quá để mắt chúng ta a.” 
+
+“A, kích động! Đại lão dự định khiêu chiến thế giới khó khăn nhất câu đố sao? Ta đã sớm nhìn mã hóa tiền tệ không vừa mắt! Ta đều không có lên xe liền trướng nhanh như vậy! Khẩn cầu đại lão xử lý mã hóa tiền tệ!” 
+
+Trần Nhạn Hành hiện tại cường độ cao chú ý Đường Nhất Bình động tĩnh, thấy được cái này thiếp mời, ở phía dưới hồi phục một đầu; “Rửa mắt mà đợi.” 
+
+Sau đó phi tốc chạy tới thanh không chính mình mã hóa tiền tệ tài khoản.

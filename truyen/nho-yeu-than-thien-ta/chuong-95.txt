@@ -1,0 +1,183 @@
+Chương 95: Giao phó hoàn thành, vận mệnh BUG? (Cầu thủ đặt trước, cầu nguyệt phiếu)
+
+Chương 95; Giao phó hoàn thành, vận mệnh BUG? (Cầu thủ đặt trước, cầu nguyệt phiếu)
+
+Thứ năm buổi chiều, Lăng Hải khoa kỹ. 
+
+Trạch ca tại chính mình công vị bên trên, chạy một lần cuối cùng khảo thí số liệu. 
+
+Trước mắt [hậu cần điều hành module] cơ hồ không có chút nào trì hoãn, hệ thống đưa ra tốt nhất điều hành lộ tuyến. 
+
+Cho dù là một cái khổng lồ như thế số liệu tập, hệ thống cho ra số liệu, quả thực tựa như là không có trải qua mảy may tính toán đồng dạng, trực tiếp liền đem kết quả phun ra. 
+
+Có thể Trạch ca tự mình biết, những kiểm tra này số liệu, đều là trải qua nàng nghiệm chứng, chuyển vận kết quả, hoàn toàn chính xác ꔷ bởi vì chuyển vận kết quả, nàng còn chuyên môn dùng cái khác cùng loại phần mềm tiến hành nghiệm chứng. 
+
+Giống nhau số liệu tập, nghiệm chứng cũng không hoa thời gian quá dài, cũng chính là hì hục hì hục chạy đại khái nửa giờ đi. 
+
+Cùng cái khác đồng loại hình phần mềm so sánh, trước mắt cái này [hậu cần điều hành module] hiệu suất cao hơn hai cái số lượng cấp. 
+
+“Đây là.. Là được rồi?” Bảo ca đứng ở sau lưng nàng, hỏi. 
+
+“Xong rồi.” Trạch ca ô thở một hơi. 
+
+Không, không chỉ là thành, là mẹ hắn nổ! 
+
+Toàn thế giới tất cả tương tự phần mềm, tại Đường Nhất Bình đưa ra cho nàng cái này module trước mặt, đều chỉ có thể quỳ xuống đất gọi gia gia. 
+
+Không sai, nàng hiện tại ngay tại khảo nghiệm, chính là Đường Nhất Bình vừa mới đưa ra cho nàng dựng lại hậu cần hệ thống quản lý hậu cần điều hành module. 
+
+“Viết thật tốt a..” Bên cạnh, Cao Vũ Tường cũng tại giúp Trạch ca nghiệm chứng Đường Nhất Bình bộ phận code, hắn là đang phụ trách trạng thái tĩnh khảo nghiệm bộ phận. 
+
+Hắn cảm khái nói“Kỹ thuật của hắn tiến bộ thật nhanh, hai ngày trước ta nhìn hắn viết code thời điểm, còn xấu ghê gớm đâu.. Bây giờ nhìn hắn code, đã có chút lại tiết mục cũ viên cảm giác.. Chính là, hắn này code là từ đâu học a! Luôn cảm giác đi sai lệch.” 
+
+Trạch ca đối với cái này vô cùng tán đồng. 
+
+Không sai, Đường Nhất Bình code vô cùng lại tiết mục cũ viên, trong đó còn có rất nhiều nơi, tràn ngập một chút lại tiết mục cũ viên thói quen xấu. 
+
+Mù lên lượng biến đổi tên, toàn cục lượng biến đổi khắp nơi đều là, chú thích viết không minh bạch, rất nhiều nơi một đoàn loạn.. 
+
+Hơn nữa, hoàn toàn nhìn không ra mảy may giãy dụa cùng hi vọng cải biến vết tích, có một loại chưa già đã yếu cảm giác, vô cùng thiếu khuyết người trẻ tuổi viết code tinh thần phấn chấn. 
+
+Không, tinh thần phấn chấn cũng là có. Cái này trái một cái BUG, phải một cái BUG, hết lần này tới lần khác chính là không băng, hơn nữa hiệu suất tặc cao. 
+
+Cái này cũng không phải cái gì lập trình viên đều có thể viết ra. 
+
+Đây là cái gì cách viết a! 
+
+Loại này thiên mã hành không, hoàn toàn siêu thoát hiện đại lập trình quy phạm cách viết, nói thật, đừng nói Cao Vũ Tường, ngay cả Trạch ca cũng đều không hiểu. 
+
+Nhưng là chính như lúc trước Cao Vũ Tường đối Trạch ca nói tới. 
+
+“Ta đều có thể xem hiểu, nhưng rất là rung động.” 
+
+Trạch ca dù sao kỹ thuật lực cao một chút điểm, nàng thử nghiệm hoàn toàn phân tích cùng truy lùng một cái BUG, bỏ ra đại khái thời gian hai tiếng, mới tìm được nguyên nhân ꔷ cái này BUG xuyên thấu chỉnh thể logic, hoàn thành một lần tài năng như thần [giả lập bay tuyến] trực tiếp đem hai cái lúc đầu lẫn nhau ở giữa cần đa trọng chuyển dịch công năng nối liền với nhau, kết quả chính là chỉnh thể trì hoãn, thấp xuống một cấp độ. 
+
+Đây là cái gì BUG? 
+
+Cái này gọi máy mới chế a! 
+
+Trạch ca cảm thấy, loại này BUG một người cả một đời chỉ sợ cũng chỉ có thể viết ra một cái, là có thể khai sáng lưu phái thậm chí ghi tên sử sách hoàn toàn mới cơ chế, là có thể viết nhập nên loại hình lập trình sách giáo khoa, thêm ra một cái phương án giải quyết loại kia. 
+
+Có thể dạng này BUG, tại Đường Nhất Bình code bên trong lại chỗ nào cũng có. 
+
+Cái này chính là thiên tài lập trình viên tùy hứng sao? 
+
+Cái này chính là thiên phú sao? 
+
+“Hiện tại có thể tiến hành tổng thể khảo nghiệm.” Trạch ca đối Bảo ca nói, “tổng thể đã kiểm tra xong về sau, chúng ta lần này dựng lại..” 
+
+Liền xem như không sai biệt lắm hoàn thành. 
+
+Đương nhiên, còn có thật nhiều công năng cần hoàn thiện, nhưng đã có thể chạy. 
+
+Có thể làm một cái hệ thống, giao phó cho hộ khách, sau đó vừa dùng bên cạnh sửa lại. 
+
+“Nhanh như vậy?!” Bảo ca trừng lớn mắt. 
+
+“Chủ yếu là Bình tử cái này hậu cần điều hành module viết quá nhanh, đây là trong đó phức tạp nhất bộ phận.” Trạch ca nói. 
+
+Kỳ thật chính nàng gánh chịu bộ phận cũng rất phức tạp, phức tạp độ không thua Đường Nhất Bình phụ trách bộ phận, nhưng là tại Trạch ca chính mình xem ra, nàng cái này module độ hoàn thành, hoàn toàn không bằng Đường Nhất Bình. 
+
+Nàng chỉ là viết một cái tứ bình bát ổn module, không có xảy ra vấn đề mà thôi. 
+
+Đường Nhất Bình cái này module, lại có thể xưng là toàn bộ hệ thống hạch tâm sức cạnh tranh. 
+
+“Hiệu suất quá cao.” Cao Vũ Tường cảm khái. 
+
+Xem như công ty hiệu suất chi vương, Cao Vũ Tường cảm thấy mình bị kinh tới. 
+
+Dựng lại hết thảy hưởng không đến hai tuần thời gian, cái này hai tuần thời gian bên trong, Đường Nhất Bình rõ ràng còn ba ngày đánh cá hai ngày phơ lưới, nghe nói cuối tuần còn chạy tới bệnh viện ngây người vài ngày? 
+
+“Nghe Ban ca nói, hắn còn viết một cái cái khác cái gì chương trình, công trình của mình loại kia.” 
+
+Cao Vũ Tường hỏi Bảo ca“Bảo ca, chúng ta có thể đem Bình tử lưu lại sao? Ngươi cho hắn nhiều mở chút tiền lương a! Hoặc là hợp tác lâu dài cũng được a, cũng đừng thả hắn đi..” 
+
+Bảo ca cười khổ nói“Ta cũng nghĩ giữ hắn lại a! Ta nói chuyện với hắn một chút.. Bất quá chúng ta loại này phá công ty.. Có thể lưu lại người ta một cái nghỉ hè cũng không tệ rồi.” 
+
+“Đúng a, chúng ta lưu lại người ta, không phải hại người ta đi!” Cao Vũ Tường lắc đầu,“khẳng định chỉ có đỉnh cấp đại hán, khả năng mời được loại này lập trình viên.” 
+
+Ngươi nói như vậy, ta cũng có chút không vui được không? 
+
+Chúng ta Lăng Hải khoa kỹ chênh lệch ở nơi nào? 
+
+Bất quá hắn hiện tại quan tâm nhất lại không phải cái này. 
+
+“Nếu như tổng thể khảo thí thông qua lời nói, chúng ta lần này nguy cơ..” 
+
+“Liền xem như bình an vượt qua.” Trạch ca nói. 
+
+Quá tốt rồi! 
+
+Bảo ca thở dài thở ra một hơi, tựa vào sau lưng công vị bên trên. 
+
+Thời gian dài như vậy, hắn đến cùng đều qua ngày gì a! 
+
+“Đến, nhanh lên tổng thể khảo thí đi, bọn hắn code đều đưa ra đến đây.” Cao Vũ Tường đối Trạch ca nói, hắn xoa tay bôi chưởng, hưng phấn không thôi. 
+
+Một bên khác, Đường Nhất Bình cũng đang quan sát bên này tình trạng. 
+
+Hắn rất muốn đi tới nhìn xem, nhưng lại cảm thấy không thích hợp, dù sao hiện tại thuộc về đối với hắn thành quả lao động giám định cùng khảo hạch, hắn cần tránh một chút. 
+
+Một lát sau, hắn nhìn thấy bên kia Trạch ca cùng Bảo ca bọn người nở nụ cười, hiển nhiên kết quả không sai. 
+
+Bảo ca còn hướng hắn nhìn bên này một cái, mỉm cười nhẹ gật đầu, ý kia là hắn module hiệu quả phi thường tốt? 
+
+Là ý tứ này a? 
+
+Nhưng một lát sau, hắn nhìn thấy bên kia khí áp đột nhiên lại thấp lên, Trạch ca trên mặt đã mất đi nụ cười, Bảo ca sắc mặt bỗng nhiên biến tái nhợt. 
+
+Hắn cuối cùng vẫn là cảm thấy lo lắng, nhịn không được thao túng xe lăn chạy tới, hỏi; “Trạch ca, Bảo ca, Tường ca, xảy ra chuyện gì rồi?” 
+
+“Bình tử, ngươi module viết hay vô cùng, ta đã nghiệm chứng thông qua được.” Trạch ca đối với hắn nói. 
+
+“Thế nhưng là các ngươi thế nào cái biểu tình này?” Đường Nhất Bình hỏi. 
+
+“Cái kia BUG, lại tới.” Trạch ca nói. 
+
+Đường Nhất Bình“??? Chúng ta không phải dựng lại sao?” 
+
+“Đúng thế.” 
+
+“Vẫn là có BUG?” 
+
+“Đúng thế.” 
+
+“Vô luận như thế nào cũng tìm không thấy nguyên nhân?” 
+
+“Đúng thế.” 
+
+“Có thể để cho ta xem một chút không?” Đường Nhất Bình hỏi. 
+
+Trạch ca tránh ra vị trí của mình, nhường Đường Nhất Bình xe lăn lái qua. 
+
+Mấy người đều tràn ngập ánh mắt mong chờ nhìn xem hắn. 
+
+“Vừa rồi vận hành phạm sai lầm, trên lý luận hẳn là đoạn này code nguyên nhân, nhưng là vô luận như thế nào ta đều không tìm được vấn đề..” Trạch ca nói. 
+
+“Ta xem một chút..” Đường Nhất Bình quét tới, liếc mắt liền thấy được vấn đề. 
+
+Iforder. Status ==“De live red. 
+
+“{ 
+
+Đường Nhất Bình chỉ vào một đoạn code“Nơi này De live red. Có phải hay không nhiều một cái điểm?” 
+
+Trạch ca đột nhiên trừng lớn mắt“Thật! Nơi này thế nào nhiều một cái điểm? Ta vừa rồi kiểm tra nhiều lần, thế nào cũng không phát hiện?” 
+
+“Ta cũng không nhìn thấy a!” 
+
+“Là nguyên nhân này sao?” Đường Nhất Bình quay đầu nhìn Trạch ca một cái, sau đó lại quay đầu nhìn về phía màn hình. 
+
+Biểu hiện trên màn ảnhIforder. Status ==“De live red“{ 
+
+Cái điểm kia không thấy. 
+
+“Này sao lại thế này?” Đường Nhất Bình ánh mắt một chuyển, đột nhiên lại nhìn thấy mặt khác một nhóm code bên trong nhiều một cái điểm. 
+
+Biểu hiện trên màn ảnhOrder.De live ryDate=time.Now.Add (2*time.H.Our).. 
+
+Thần mẹ nó [time.H.Our].. 
+
+Không hiểu, Đường Nhất Bình bỗng nhiên cảm giác,H bên cạnh hai cái “..” tựa như là hai cái to bằng hạt đậu ánh mắt, đang lặng lẽ dòm ngó chính mình. 
+
+Hắn lông tơ lập tức liền dựng lên.

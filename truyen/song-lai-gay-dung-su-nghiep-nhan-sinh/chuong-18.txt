@@ -1,0 +1,315 @@
+Chương 18: Game login
+
+Sau đó, Trần Bình lại cho hai cái trang trí em gái chỉ đạo vẽ mấy bức Mỹ Thuật mô hình, cuối cùng cũng coi như là để hai cái em gái biết rồi toàn thể họa phong.
+
+ 
+
+ Có thể nhìn như vậy họa phong, Lô Đông Vũ do dự nói rằng; "Trần tổng, điều này có thể được không? Như vậy họa phong, thật sự sẽ có người đồng ý chơi sao?"
+
+ 
+
+ Trần Bình cười cợt; "Vậy ngươi cảm thấy, ra sao game sẽ có người đồng ý chơi?"
+
+ 
+
+ Lô Đông Vũ suy nghĩ một chút nói rằng; "Tương tự với Tiên Kiếm trò chơi như vậy, cố sự tình tiết "dẫn nhân nhập thắng" (làm người say mê), họa phong duy mỹ thư thái, như vậy game mới sẽ có người đồng ý chơi chứ?"
+
+ 
+
+ Trần Bình cười lắc lắc đầu; "Ngươi sai rồi, đây là hai loại không giống game! Tiên Kiếm xác thực là game offline kinh điển, thế nhưng, trò chơi như vậy, ngươi có thể xem là một bộ kịch truyền hình, hoặc là một bộ tới chơi, nó có thể mang theo ngươi trải qua những kia "dẫn nhân nhập thắng" (làm người say mê) cố sự tình tiết, thế nhưng, loại trò chơi này, khá là lao tâm! Làm trò chơi này, nội dung đơn giản, quy tắc đơn giản, họa phong đơn giản, hết thảy đều rất đơn giản, player có thể cảm nhận được, chính là đơn giản lạc thú, thuần túy chính là một khoản dùng để giết thời gian game mà thôi! Loại trò chơi này, tuy rằng cũng cần nhất định trí tuệ, nhưng nhưng sẽ không khiến người ta cảm thấy uể oải, tin tưởng ta, chờ toàn bộ game làm sau khi đi ra, chính các ngươi thí chơi một hồi liền biết rồi, tuyệt đối sẽ làm cho các ngươi muốn ngừng mà không được!"
+
+ 
+
+ Lô Đông Vũ chần chờ gật gật đầu.
+
+ 
+
+ Hắn không biết Trần Bình nói đến cùng có đúng hay không, chỉ bất quá hắn cho tới bây giờ chưa từng thấy đơn giản như vậy game có thể đại hỏa lên!
+
+ 
+
+ Kỳ thực giống như vậy game có không ít, chế tác như vậy game cũng không phức tạp, Internet có rất nhiều trò chơi nhỏ, thậm chí liền ngay cả hiện tại bên trong cũng có một chút di động đoan đẩy đưa ra đến trả tiền trò chơi nhỏ, có thể như vậy game người sử dụng thực sự không nhiều, thêm vào còn muốn tiền, chơi người đã ít lại càng ít.
+
+ 
+
+ Như vậy game, thật có thể hỏa lên sao?
+
+ 
+
+ Lô Đông Vũ suy nghĩ hồi lâu, cuối cùng vẫn là không nhịn được hỏi; "Trần tổng, chúng ta này khoản trò chơi nhỏ, thụ giới làm sao định?"
+
+ 
+
+ Trần Bình sửng sốt một chút, kỳ quái hỏi; "Cái gì thụ giới?"
+
+ 
+
+ Lô Đông Vũ cũng sửng sốt.
+
+ 
+
+ Game offline, duy nhất kiếm tiền phương thức, hoặc là chính là bán cho trò chơi nhỏ nền tảng, hoặc là chính là du lịch hí đĩa CD tiền lời, khẳng định đều là có thụ giới a!
+
+ 
+
+ Trần Bình sau đó cũng phản ứng lại, sau đó cười cợt; "Chúng ta trò chơi này, không lấy tiền! Chỉ cần cùng mấy nhà Website hợp tác, có thể để cho người sử dụng miễn phí download!"
+
+ 
+
+ Tất cả mọi người đều há hốc mồm .
+
+ 
+
+ Miễn phí download game?
+
+ 
+
+ Như vậy game không phải là không có, nhưng vấn đề là, làm sao kiếm tiền?
+
+ 
+
+ Bình thường như vậy game offline, đều là một ít Lập Trình Viên nhàn rỗi không chuyện gì làm tùy tiện làm được chơi, căn bản không hi vọng có thể kiếm tiền, coi như hỏa bạo lên , cũng chính là bán cái bản quyền phí, thậm chí rất nhiều liền bản quyền phí đều không lấy được liền bị người phá giải .
+
+ 
+
+ Nếu như game không thu phí, trò chơi này coi như lại hỏa bạo, cũng căn bản là không có cách bảo đảm có thể kiếm được tiền a!
+
+ 
+
+ Trong lúc nhất thời, Lô Đông Vũ chờ trong lòng người tràn ngập nghi hoặc.
+
+ 
+
+ Trần Bình cũng biết bọn họ ở lo lắng cái gì, chỉ là nụ cười nhạt nhòa cười; "Yên tâm đi, các ngươi liền an tâm đem game làm được là tốt rồi, ta tự có biện pháp dùng trò chơi này đến kiếm tiền!"
+
+ 
+
+ Lô Đông Vũ chờ người hai mặt nhìn nhau, cuối cùng cũng chỉ có thể gật đầu bất đắc dĩ.
+
+ 
+
+ Game họa phong, hình thức game cũng đã xác định, tiếp hạ xuống sự tình kỳ thực liền đơn giản rất hơn nhiều.
+
+ 
+
+ Trò chơi này cũng không phức tạp, một toàn bộ đoàn đội toàn bộ khởi động sau khi thức dậy, nếu không một tuần liền có thể chế tác được, thêm vào hậu kỳ kiểm tra, cùng với Trần Bình tự mình xét duyệt cùng cải biến, nhiều nhất chính là thời gian nửa tháng.
+
+ 
+
+ Trong nửa tháng này, Trần Bình ngoại trừ cần mỗi ngày nhìn một chút tiến độ, nhìn có hay không lệch khỏi hắn trong ấn tượng trò chơi này nguyên bản dáng vẻ ở ngoài, liền không hắn chuyện gì .
+
+ 
+
+ Trần Bình cũng vui vẻ đến thanh nhàn, an an Tĩnh Tĩnh chờ đợi thi đại học đến.
+
+ 
+
+ Trong lúc này, Lâm Vũ Vi cũng tới tìm Trần Bình hai lần, nhưng căn bản không đề đoàn mua sự tình, trái lại là đối với quang vũ công ty chính đang khai phá game cảm thấy rất hứng thú.
+
+ 
+
+ Chỉ có điều đây là quang vũ công ty hiện nay to lớn nhất cơ mật, coi như là Lô Đông Vũ cũng không có đối với Lâm Vũ Vi tiết lộ mảy may, khiến cho Lâm Vũ Vi càng ngày càng hiếu kỳ lên.
+
+ 
+
+ Đảo mắt, nửa tháng liền đã qua .
+
+ 
+
+ Khoảng cách thi đại học chỉ còn dư lại hai ngày thời gian.
+
+ 
+
+ Hai ngày nay, trường học cũng không muốn cầu lớp 12 học sinh nhất định phải tới trường học đi học , học sinh có thể tự do về nhà ôn tập.
+
+ 
+
+ Trần Chí Quốc cùng Phương Mai vợ chồng nguyên bản cũng muốn cho Trần Bình về nhà ôn tập, nhưng Trần Bình cũng không có đáp ứng.
+
+ 
+
+ Thật muốn là đi về nhà ôn tập, chỉ sợ hắn hai ngày nay căn bản cũng không có đi ra ngoài cơ hội !
+
+ 
+
+ Lô Đông Vũ chờ người khai phá game đã tới gần kết thúc , liền hai ngày nay liền có thể lấy ra cuối cùng thành phẩm, Trần Bình còn muốn đối với này tiến hành xét duyệt đây.
+
+ 
+
+ Cho tới thi đại học sự tình, Trần Bình cũng không lo lắng, trong đầu ký ức những kia thi đại học đề mục hắn cũng đã bối thuộc làu, hầu như bế con mắt cũng có thể làm đúng rồi, thi đại học đối với hắn mà nói căn bản là không thành vấn đề!
+
+ 
+
+ 03 Niên ngày mùng 5 tháng 6, tám giờ tối.
+
+ 
+
+ Trần Bình đi tới quang vũ Khoa Kỹ Công Ty, tra nghiệm game cuối cùng thành phẩm.
+
+ 
+
+ Trải qua một phen kiểm tra sau khi, Trần Bình sắc mặt nghiêm túc đứng dậy.
+
+ 
+
+ Chu vi Lô Đông Vũ bọn người sốt sắng lên đến.
+
+ 
+
+ Một giây sau, Trần Bình trên mặt tràn trề nổi lên một vệt nụ cười; "Rất tốt! Cùng ta thiết tưởng bên trong game giống như đúc! Khổ cực các vị !"
+
+ 
+
+ Lô Đông Vũ đám người nhất thời liền thở phào nhẹ nhõm, có điều mọi người trên mặt cũng chẳng có bao nhiêu sắc mặt vui mừng.
+
+ 
+
+ Ở tại bọn hắn những này thâm niên game công tác giả xem ra, trò chơi này đến cùng có thể hay không hỏa bạo lên, thực sự là còn chờ thương thảo, hiện nay trên thị trường chân chính có thể hỏa bạo lên, đồng thời kiếm lời bồn mãn bát mãn game, căn bản cũng không có cái này loại hình!
+
+ 
+
+ Hay là Bubble Hall toán một khoản, thế nhưng Bubble Hall thành công, là có nguyên nhân đặc thù, trong đó nguyên nhân chủ yếu nhất, là long trọng!
+
+ 
+
+ Long trọng nhưng là hiện nay quốc nội game ngành nghề lĩnh quân giả, luận tuyên truyền năng lực, long trọng cùng quang vũ căn bản là không ở trên một trục hoành!
+
+ 
+
+ Thịnh Đại Năng đẩy hỏa game, có thể không ý nghĩa quang vũ cũng được!
+
+ 
+
+ Lô Đông Vũ chờ người làm được trò chơi này, bọn họ vẫn đúng là khó mà nói đến cùng có thể hay không hỏa bạo lên!
+
+ 
+
+ Nhưng mà, đối với điểm này, Trần Bình nhưng là tự tin tràn đầy, không có một chút nào nghi ngờ!
+
+ 
+
+ Ở game làm được trước, Trần Bình cũng đã liên lạc quá mấy nhà game Website cùng phần mềm download Website, đàm luận được rồi game lên giá sự tình.
+
+ 
+
+ Bởi vì quang vũ công ty căn bản không có danh tiếng, cũng cũng không thể cho những này Website mang đến thực tế tuyên truyền hiệu ứng, vì lẽ đó, muốn ở những này trên trang web bắt được tuyên truyền vị, còn cần tập trung vào 300 ngàn!
+
+ 
+
+ Đương nhiên, này tuyên truyền phí, Trần Bình cũng không phải bạch ra.
+
+ 
+
+ Tuy rằng tiền kỳ cần tập trung vào 300 ngàn tuyên truyền phí, bắt được cũng vẻn vẹn chỉ là mỗi cái Website một ngày tuyên truyền vị thời gian, thế nhưng, nếu như download lượng có thể đạt tiêu chuẩn, số tiền kia Trần Bình có thể tăng gấp đôi kiếm về!
+
+ 
+
+ Trần Bình cùng này mấy nhà Website ký kết từng người không giống hiệp ước, thế nào cũng phải tính được, nếu như trò chơi này download lượng có thể đột phá 100 ngàn, liền có thể thu hồi này 300 ngàn tuyên truyền phí.
+
+ 
+
+ Nếu như có thể đột phá 500 ngàn, Trần Bình còn có thể bắt được Website thanh toán 100 ngàn thù lao, dù sao download lượng đạt tới trình độ nhất định, đối với Website bản thân cũng là một loại tuyên truyền hiệu ứng.
+
+ 
+
+ Còn nếu như có thể đột phá 1 triệu, Trần Bình có thể bắt được 300 ngàn thù lao!
+
+ 
+
+ Download lượng càng nhiều, Trần Bình có thể bắt được thù lao cũng là càng nhiều.
+
+ 
+
+ Hiện nay, loại này Internet miễn phí download game offline, còn không thể vượt qua ngàn vạn, nếu như Trần Bình trò chơi này thật sự có thể vượt qua ngàn vạn download lượng, hắn có thể bắt được 3 triệu tiền thù lao!
+
+ 
+
+ Số tiền kia, rất ít.
+
+ 
+
+ Kiếp trước, trò chơi này là thu phí, ở M quốc 09 Niên login sau khi, cấp tốc hỏa bạo lên, 10 Niên login di động đoan nền tảng, thụ giới 9. 9 USD, mấy ngày ngắn ngủi bên trong, liền doanh thu vượt qua trăm vạn USD!
+
+ 
+
+ Mà ở tiến vào Z Quốc sau khi, trò chơi này càng là sáng tạo Quá Nguyệt thu nhập 20 triệu ghi chép!
+
+ 
+
+ Trò chơi này, cũng lấy tốc độ cực nhanh, hỏa bạo toàn cầu!
+
+ 
+
+ Vì lẽ đó, điểm ấy Website thu nhập, căn bản là không tha ở trong mắt Trần Bình!
+
+ 
+
+ Đương nhiên, trò chơi này ở kiếp trước khai phá thời điểm, tập trung vào nhân lực vật lực cũng không phải Trần Bình quang vũ công ty có thể sánh ngang.
+
+ 
+
+ Lúc trước khai phá trò chơi này bảo mở ở trò chơi này trên tập trung vào nhân lực vật lực, thậm chí còn thời gian, đều vượt xa quang vũ công ty, game hình thức nội dung chờ chút, cũng đều làm ra nhiều lần thay đổi to lớn.
+
+ 
+
+ Có thể Trần Bình đây?
+
+ 
+
+ Hắn chỉ là dùng một 9 người đoàn đội, diễn ra thời gian nửa tháng, liền hoàn thành trò chơi này khai phá.
+
+ 
+
+ Này thời gian nửa tháng bên trong, hắn phó cho Lô Đông Vũ chờ người gấp đôi tiền lương, điều này cũng làm cho không tới 100 ngàn mà thôi, thêm vào tiền kỳ thanh toán cho Website 300 ngàn, ở trò chơi này trên, hắn tổng cộng tập trung vào cũng không tới 400 ngàn!
+
+ 
+
+ Bởi vì từ vừa mới bắt đầu, Trần Bình liền biết trò chơi này cuối cùng thành hình sẽ là cái ra sao, vì lẽ đó hắn căn bản cũng không cần ở khai phá trong quá trình có bất kỳ khúc chiết, chỉ cần chiếu ý nghĩ của hắn đem game làm ra đến là được .
+
+ 
+
+ Thành phẩm thấp, nhưng cùng lúc, Trần Bình cũng không có bất kỳ tuyên truyền thủ đoạn, hắn chỉ có thể mượn dùng Website tuyên truyền thủ đoạn đến đợt thứ nhất tuyên truyền.
+
+ 
+
+ Trần Bình tin tưởng, trải qua Website ngăn ngắn một ngày tuyên truyền, trò chơi này chí ít sẽ không bị trực tiếp mai một xuống!
+
+ 
+
+ Chỉ cần có người chú ý tới trò chơi này, nó nhất định có thể hỏa bạo lên!
+
+ 
+
+ Bởi vì, đây là một khoản ở Trần Bình kiếp trước, trải qua nghiêm ngặt thị trường kiểm nghiệm game!
+
+ 
+
+ Ngày mùng 6 tháng 6 muộn 6 điểm, quang vũ Khoa Kỹ Công Ty khai phá đệ một trò chơi ở 7 trong nhà tiểu hình game cùng phần mềm trên trang web tuyến, cùng ngày, 7 gia Website trên, đều có thể tìm tới trò chơi này, tuyên truyền thời gian đem kéo dài 24 giờ.
+
+ 
+
+ Ngày mùng 7 tháng 6 buổi sáng, 03 Niên thi đại học bắt đầu.
+
+ 
+
+ Trần Bình tuy rằng quan tâm game sự tình, thế nhưng thi đại học cũng là đại sự, hắn chỉ có thể bình tĩnh lại tâm tình, an tâm cuộc thi.
+
+ 
+
+ Buổi sáng cuộc thi sau khi kết thúc, Trần Bình đều không đi công ty liếc mắt nhìn, dù sao ra trường thi, Trần Chí Quốc cùng Phương Mai liền tiến lên đón.
+
+ 
+
+ Ân cần hỏi vài câu cuộc thi tình huống, Trần Bình chỉ có thể làm ra một bộ mừng như điên dáng dấp; "Ba mẹ, ta vài đạo đề đều áp trong đó rồi! Lần này khẳng định thi đến tốt vô cùng, chỉ cần mấy môn khóa phát huy bình thường, nhất định có thể trên một quyển tuyến!"
+
+ 
+
+ Nghe được Trần Bình nói như vậy, Trần Chí Quốc nhất thời liền yên lòng, nhìn về phía một bên Uông Hải Long; "Lão Uông, nhà ngươi Uông Dương sao còn chưa có đi ra?"
+
+ 
+
+ Uông Hải Long cau mày, cũng là một mặt lo lắng, hầm hừ nói rằng; "Tiểu tử này khẳng định là không thi được, không dám ra đây !"
+
+ 
+
+ Uông Hải Long chính nói như vậy thời điểm, trường thi cửa, Uông Dương cất bước đi ra, chỉ có điều, Uông Hải Long Nhất mắt liền có thể nhìn ra, Uông Dương trên mặt, tràn đầy dại ra vẻ mặt..

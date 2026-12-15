@@ -1,0 +1,223 @@
+Chương 225: Cho Bình tử đồng học đưa ra code quá khó khăn! (1)
+
+Chương 225; Cho Bình tử đồng học đưa ra code quá khó khăn! (1)
+
+Năm giờ chiều, tiến vào xuống ban cao phong. 
+
+Khải Hàng cao ốc phụ cận, con đường bắt đầu hỗn loạn lên. 
+
+Ngoài cửa sổ thời tiết khốc nhiệt, người đi đường trốn ở hai bên đường trong bóng tối, bước chân vội vàng. 
+
+42 lâu, lại là thanh lương nghi nhân, điều hoà không khí mở rất đủ. 
+
+Đường Nhất Bình an vị tại 42 lâu trong xó xỉnh, ngay tại trong diễn đàn bò thiếp mời. 
+
+Cái kia hắn BUG treo thưởng dán, hiện tại đã đóng mấy trăm tầng lầu, tích lũy mười mấy cái các loại khác biệt ban thưởng. 
+
+Có trân quý như 5090 đại lão treo thưởng “đoàn đội danh ngạch” đại hán bên trong đẩy danh ngạch, còn có một số giá trị khác nhau mạng lưới tài nguyên, như VPS, mây server tài nguyên, trân quý tài khoản, ngành nghề phần mềm kích hoạt mã, giá trị khác nhau mạng lưới nhà cung cấp dịch vụ dùng tiền thay thế khoán chờ một chút. Còn có một số thí dụ như bàn phím, con chuột, figure, vật kỷ niệm loại hình vật thật, trừ cái đó ra, còn có một số trừu tượng đồ vật, thí dụ như “đêm qua nữ thần cho ta cách đêm hôn”“gọi một ngày ba ba” loại hình không thể nào hiểu được ban thưởng. 
+
+Từ nơi này thiếp mời bên trong, có thể đầy đủ lý giải tới, đương đại lập trình viên tinh thần nội tâm thế giới chi trống rỗng, cùng cách đối nhân xử thế chi trừu tượng. Những này trừu tượng bất luận, trong diễn đàn các đại lão treo thưởng những cái kia đủ loại ban thưởng, thấy Đường Nhất Bình cái kia nóng mắt a! 
+
+Không phải đâu không phải đâu! 
+
+Ta hiện tại nếu như mình đi viết một cái BUG, sau đó lại chính mình tìm tới cái này BUG, có phải hay không liền có thể ăn hết tất cả phần thưởng? 
+
+Không đúng không đúng….… 
+
+Ta OIFU thế nào bỗng nhiên liền biến thành loại nhân vật này? 
+
+Các ngươi rảnh rỗi như vậy, vì sao muốn cùng ta OIFU cống lên a! 
+
+Các ngươi liền không thể đi giúp ta điểm cống hiến code sao? 
+
+Bất quá….… Các ngươi có thể tìm tới BUG mới là lạ! 
+
+Ta code thế nhưng là trải qua [Điệp trùng] nhận chứng, nếu như các ngươi cái này đều có thể tìm tới BUG, cái kia có thể xứng đáng [Điệp trùng] nhóm hi sinh sao? 
+
+“Ngô….… Ta có nên hay không cũng tham gia náo nhiệt, làm cái treo thưởng gì gì đó?” Đường Nhất Bình ý tưởng đột phát. 
+
+Cũng không phải không được a….… 
+
+Treo thưởng cái gì đâu? 
+
+Ai! Treo thưởng cái gì không được a! 
+
+Làm trừu tượng ai không biết a! 
+
+“Ta cũng tới thêm một cái treo thưởng, chỉ cần có người có thể tìm tới ta code BUG, ta liền trực tiếp nữ trang!” 
+
+Đường Nhất Bình cái này treo thưởng, nhường thiếp mời nhiệt độ lần nữa phá trần. 
+
+“Dựa vào, như thế ưa thích nữ trang không cần treo thưởng, trực tiếp nữ trang đi ra liền tốt!” 
+
+“Cái gì? Có chuyện vui? Lúc đầu không có ý định tham dự, lần này không thể không tiếp nhận khiêu chiến!” 
+
+“Cái gì? Bình tử muốn nữ trang? Ta cũng không phải không được! Ta quản cái này kia!” 
+
+Ngay tại Đường Nhất Bình và việc vui mọi người cùng một chỗ làm việc vui thời điểm, có người tại trong diễn đàn @ hắn. 
+
+“Bình tử đại lão, ta đã đưa ra một cái PR, là OIFU tăng lên một cái cao độ tỷ lệ cùng cực lớn kiểu chữ không chướng ngại hình thức, bởi vì ta cảm thấy cần OIFU, khả năng càng nhiều là yếu thế quần thể cùng lão nhân, bọn hắn phổ biến thị lực không tốt….…” 
+
+Đường Nhất Bình sững sờ. 
+
+A? Đây là….… Có người cho ta đưa ra code? 
+
+Hắn nhanh mở ra khai nguyên hạng mục giao diện, sau đó liền thấy góc trên bên phải quả nhiên có nhắc nhở. 
+
+Hơn nữa không phải một cái, mà là hai cái. 
+
+“New pull request #1; Feat; Mới tăng cao nhanh nhiều dưới internet chở kính tượng….…” 
+
+“New pull request #2; Style; Gia tăng cao độ tỷ lệ cùng cực lớn kiểu chữ không chướng ngại hình thức.” 
+
+Nói thật, người khác đưa ra code, đối Đường Nhất Bình tới nói, là cái chuyện mới mẻ. 
+
+Lần trước có người cho hắn đưa ra code, hay là hắn vừa mới tuyên bố FOEW thời điểm. 
+
+Rất nhiều người cảm thấy hắn code quá bài cũ, quá tục khí, cho hắn đưa ra một đống code. 
+
+Kết quả….… 
+
+Về sau mọi người đều biết, lúc ấy đề giao có nhiều vui sướng, về sau hối hận liền nhiều hoàn toàn. 
+
+Trượt quỳ một cái so một cái nhanh. 
+
+FOEW nhất chiến thành danh chính là khi đó. 
+
+Bởi vì hắn code bug chồng chất bug hình thành máy mới chế đặc điểm, từ đó về sau, liền rốt cuộc không có bất kỳ người nào cho hắn đưa ra qua code. 
+
+Kết quả hắn “khai nguyên” phần mềm, cho tới bây giờ, đều chỉ có chính hắn một cái code cống hiến người….… 
+
+Đây coi như là cọng lông mở ra nguyên phần mềm a! Quẳng! 
+
+Mà bây giờ, vậy mà lại có người cho hắn đưa ra code! 
+
+Đường Nhất Bình cái kia kích động a! 
+
+Hẳn là, chính mình rốt cục có thể sát nhập người khác chi nhánh? 
+
+Cái thứ nhất đề giao lại là 5090 đại lão. 
+
+Nghiêm chỉnh mà nói, cái này không gọi đưa ra code. 
+
+Bởi vì 5090 đại lão làm, là cho Đường Nhất Bình xây hơn một cái mạng lưới nhiều bình đài có thể dùng kính tượng server, mà Đường Nhất Bình muốn làm, chính là đem cái này download địa chỉ đặt ở redeme bên trong mà thôi. 
+
+Đường Nhất Bình đo thử một chút, download tốc độ cực nhanh, trực tiếp chạy đầy mạng lưới. 
+
+Lập tức đem cái này PR kéo lấy tới. 
+
+Cái này xem như giúp Đường Nhất Bình giải quyết một cái vấn đề lớn, bởi vì là người bình thường tại nào đó HUB bên trên, chỉ sợ liên hạ chở địa phương cũng không tìm tới, hơn nữa rất nhiều người mạng lưới cũng không biện pháp download. 
+
+Sát nhập cái thứ nhất chi nhánh, Đường Nhất Bình vừa nhìn về phía cái thứ hai. 
+
+Quả nhiên, là vị kia gọi “một khỏa bụi” diễn đàn đại lão đề giao không chướng ngại làn da. 
+
+Đưa ra code đại lão, ID cũng gọi “yikechen” nhìn ra được, đây là một cái tân chú sách tài khoản. 
+
+Vị này đại lão, tỉ lệ lớn trước đó không chơi khai nguyên hạng mục. 
+
+Tại PR giải thích rõ bên trong viết, phụ thân của hắn trước kia tại trên công trường làm việc, ánh mắt của hắn không tốt, đưa ra cái này code, hi vọng có thể trợ giúp phụ thân hắn loại người này. 
+
+Nói thật, Đường Nhất Bình cảm thấy rất cảm động. 
+
+Quả nhiên, chính mình OIFU vẫn là phải dựa vào khai nguyên, cần nhờ hợp mưu hợp sức a! Chính mình làm sao lại không có nghĩ đến điểm này? Vẫn là kinh nghiệm quá ít. 
+
+Đường Nhất Bình nhanh hồi phục; “Cảm tạ đại lão! Ngài phụ thân cũng tại Hải Lăng sao?” 
+
+Đối phương chưa hồi phục. 
+
+Đại khái là đang bận khác. 
+
+Đường Nhất Bình cũng không sốt ruột, dù sao không có mấy người là chân chính lấy ra nguyên đương chủ nghiệp, phần lớn đều là làm xong nghề chính của mình về sau, là yêu phát điện. 
+
+Hắn hoán đổi giao diện, chạy tới nhìn đối phương đề giao code. 
+
+Quả nhiên là một cái không chướng ngại làn da, Đường Nhất Bình đại khái nhìn một chút, cảm thấy hẳn là không có vấn đề gì, vừa dự định kéo lấy ra, bỗng nhiên liền dừng lại….… 
+
+Không đúng, ta vừa rồi đã làm gì? 
+
+Ta có phải hay không nói, nếu như OIFU có BUG, ta liền nữ trang tới? 
+
+Ta….… Đến cùng đã làm gì? 
+
+Đường Nhất Bình lâm vào ngốc trệ. 
+
+Hắn viết OIFU phần mềm này thời điểm, kỳ thật không cho chính mình áp lực quá lớn. 
+
+Đem [Điệp trùng] tiêu ký đi ra tất cả BUG từ bỏ, là bởi vì BUG khu động là [0xT1P] tiêu chí, vạn nhất chính mình code bên trong xuất hiện loại này cơ chế, sẽ quay ngựa. 
+
+Mà chỉ cần Đường Nhất Bình chính mình viết ra BUG, liền nhất định sẽ có [Điệp trùng] vào ở, cho nên Đường Nhất Bình nhất định phải đem bọn nó toàn đuổi đi. 
+
+Nhưng người khác đề giao code không giống a, Đường Nhất Bình chỉ cần thẩm tra một chút, không có gì vấn đề, sát nhập chi nhánh liền tốt, cũng không phải Đường Nhất Bình chính mình viết, liền xem như bên trong có BUG, cũng sẽ không xuất hiện [Điệp trùng] vào ở tình huống. 
+
+Nhưng vấn đề là….… 
+
+Sát nhập chi nhánh về sau, nếu như bị người khác tìm tới BUG. 
+
+Chính mình há chẳng phải muốn nữ trang? 
+
+Kia không chính mình nữ trang định rồi? 
+
+Hẳn là ta quả nhiên ưa thích nữ trang? 
+
+Phi phi phi! 
+
+Làm sao có thể? 
+
+Hiện tại nhưng làm sao bây giờ? 
+
+Đường Nhất Bình bị chính mình xuẩn khóc. 
+
+Vì cái gì chính mình nói muốn nữ trang bạo chiếu trước đó, không có nghĩ tới chỗ này a! 
+
+Ta hiện tại tu vẫn còn đổi kịp sao? 
+
+Đường Nhất Bình nhìn về phía kia giao diện code. 
+
+Loại vật này, chỉ xem code logic, là không thể nào nhìn ra tất cả vấn đề. 
+
+Dính đến giao diện vấn đề, thiên kì bách quái, dù sao điện thoại di động hoàn cảnh ngàn ngàn vạn, nhận thức ngàn ngàn vạn, sử dụng tình huống ngàn ngàn vạn. 
+
+Chữ lớn thể, hình lớn tiêu bản đến liền vô cùng dễ dàng ra UI phương diện BUG, Đường Nhất Bình thậm chí không biết rõ, [Điệp trùng] đối loại này BUG có hiệu quả hay không, dù sao đây cũng không phải là logic BUG, chỉ là biểu hiện bên trên có thể sẽ biến hình hoặc tương đối xấu. 
+
+Ngô….… Loại này không thể tính BUG a. 
+
+Đường Nhất Bình muốn, ngược lại cũng sẽ không có ảnh hưởng quá lớn. 
+
+Cùng lắm thì liền nữ trang a! 
+
+Quả nhiên ta thích nữ trang đúng không? 
+
+Đường Nhất Bình vừa dự định sát nhập chi nhánh, “một khỏa bụi” đại lão trở về tin tức của hắn. 
+
+“Không, lần kia hắn không uống tới nước, bởi vì nóng bắn bệnh qua đời.” Một khỏa bụi đại lão nói, “hắn hiện tại….… Khả năng cũng đã bảy tám tuổi a.” 
+
+Đường Nhất Bình ngẩn người, trong lúc nhất thời không biết nên trả lời như thế nào. 
+
+Hắn cảm thấy mình trong lòng trĩu nặng. 
+
+“Cho nên, ta thấy được OIFU liền suy nghĩ, nếu như hắn lúc đương thời dạng này một cái phần mềm lời nói, nhất định sẽ rất vui vẻ a….… Uống qua kỳ nước mặc dù không tốt, nhưng là có thể uống tới liền tốt a! Thế nhưng là điện thoại di động của hắn, chỉ có nho nhỏ một cái màn hình, tất cả kiểu chữ cũng đều điều tới lớn nhất, rất nhiều chương trình hắn đều không dùng đến, lúc đầu giao diện nhất định sẽ rối loạn. Nếu như hắn lúc ấy xem không hiểu cái chương trình này làm sao dùng làm sao bây giờ? Nếu như điểm thời điểm, điểm không đến cái nút mở không ra làm sao bây giờ?” 
+
+Một khỏa bụi đại lão nói. 
+
+Đường Nhất Bình ngừng chính mình dự định sát nhập chi nhánh tay. 
+
+Nói thật, Đường Nhất Bình tại viết OIFU thời điểm, thật không có nghĩ tới nhiều như vậy. 
+
+Mười tám mười chín tuổi Đường Nhất Bình, cha mẹ của mình cũng mới tuổi hơn bốn mươi, cho nên hắn không muốn quá nhiều. 
+
+Đúng vậy a, nếu có dạng này một cái lão nhân, cần dạng này một bình nước thời điểm, bởi vì giao diện kẹp lại, vậy phải làm thế nào? 
+
+Kia sao có thể được? 
+
+Bọn hắn không phải người trẻ tuổi a, bọn hắn thậm chí sẽ không khởi động lại hoặc là tìm kiếm những phương pháp khác vòng qua. 
+
+Đường Nhất Bình hít sâu một hơi, lần nữa mở ra một khỏa bụi đại lão đề giao code, lại chăm chú nhìn một lần, sau đó bắt đầu khảo thí! 
+
+Là thời điểm để các ngươi mở mang kiến thức một chút, Tiên Thiên khảo thí Thánh thể Đường đồng học thực lực! 
+
+….… 
+
+Một cái khác xa xôi thành thị bên trong, trả lời xong vấn đề này “một khỏa bụi” ngẩng đầu lên, nhìn về phía ngoài xe đang chạy trốn tiểu nam hài. 
+
+Cái kia tiểu nam hài bảy tám tuổi, trong tay hắn bưng lấy mấy bình nước lọc, bước nhanh chạy hướng về phía ven đường ngay tại bên trong dải cây xanh bận rộn mấy tên xanh hoá công nhân.
