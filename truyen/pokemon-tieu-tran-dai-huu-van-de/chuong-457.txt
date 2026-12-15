@@ -1,0 +1,121 @@
+Chương 454: Đặc kỹ động tác
+
+"Suýt nữa quên mất, còn có như thế cái xen vào Running Shoes cùng Bicycle ở giữa đồ vật."
+
+ Roller Skates, nhìn danh tự liền biết đại khái là thứ gì, cũng có thể xưng là trượt patin giày, trượt băng giày.
+
+ Running Shoes ở trong game kích hoạt sử dụng, nhân vật trò chơi đi lại tốc độ biến thành ban đầu gấp hai ;
+
+ Roller Skates tốc độ không cố định, thuộc về song song bẻ cua (song song vòng trượt) trạng thái thì nhất là thảnh thơi, lúc này tốc độ di chuyển thấp hơn Running Shoes.
+
+ Khôi phục lại bình thường nhanh chân vòng trượt, tốc độ so Running Shoes nhanh hơn một chút.
+
+ Mấu chốt nhất không phải là Roller Skates ở trên đường cái này một chút chút nhanh chậm, mà là hắn có thể chơi một chút xiếc hiệu quả. . .
+
+ Vọt mạnh; Ăn mặc Roller Skates hoàn toàn đứng im trạng thái dưới, cửa sổ trò chơi tay hãm tốc độ cao nhất hướng một cái phương hướng đẩy, sẽ xuất hiện so phổ thông tốc độ di chuyển mau hơn rất nhiều cự ly ngắn vọt mạnh quá trình.
+
+ Có chút phải giống như Kart loại trò chơi, tại tranh tài bắt đầu đếm ngược trước một giây nhấn dưới đi tới khóa, sẽ xuất hiện cái ngắn ngủi phun ra hiệu quả, có như vậy điểm bắn ra cất bước ý tứ.
+
+ Xoay tròn bạo trùng, cũng có phiên dịch rất ngay thẳng xưng là trôi đi
+
+ Theo một phương hướng nào đó nhanh chân đi tới quá trình bên trong đột nhiên hướng phương hướng ngược hoạt động phương hướng cán, nhân vật trò chơi động tác trên diện rộng bị lệch, hoàn mỹ phiêu dật đến tiếp sau tự mang một cái vọt mạnh phun ra thúc đẩy trạng thái, đền bù bẻ cua tổn thất tốc độ.
+
+ Còn có chút lộn ngược ra sau, vũ trụ lộn mèo loại hình đặc kỹ hiệu quả, rất khó khăn thao tác, phải cần một khoảng thời gian học tập, mà lại đến đặc biệt NPC phát động mới có thể học được.
+
+ "Không nghĩ tới khóa đại biểu lần này đưa là Roller Skates. . ."
+
+ Dù sao muốn thử thử một lần mới cải tiến giày nhịn không kiên nhẫn xuyên, dứt khoát tìm trống trải địa phương tiện thể khảo thí trò chơi đạo cụ bên trong Roller Skates tại trong hiện thực có cái gì hiệu quả.
+
+ Phù Dung thành phố nội thành phạm vi không lớn, vùng ngoại ô có thật nhiều không khai thác đồi núi địa hình, rất dễ dàng tìm tới một mảng lớn không người khu vực.
+
+ Phía trước thảm thực vật tương đối thưa thớt, dưới đất là chập trùng gò nhỏ lăng, lúc này vừa mới đầu xuân, thực vật còn không có khôi phục sinh cơ, thảm cỏ chỉ có khô héo nhàn nhạt tầng một.
+
+ Cửa sổ trò chơi mặc vào Roller Skates, bảo trì đứng im trạng thái.
+
+ Xem xét bảng thuộc tính nhân vật, nếu như là mang giày chạy bộ, sẽ thêm vào gấp đôi tốc độ.
+
+ Lý Thập Tam trước mắt tốc độ năng lực giá trị là 35, mặc vào Running Shoes biểu hiện chính là; 35(+35).
+
+ Bây giờ đổi Roller Skates, tốc độ biểu hiện; 35(+35).
+
+ "Tốc độ trị số tăng thêm hiệu quả cùng Running Shoes đồng dạng nha. . . Không quan hệ, đi thử một chút đặc kỹ hiệu quả."
+
+ Bảo trì cơ thể đứng im trạng thái, cất bước đi tới đồng thời, ý niệm đồng thời thao tác cửa sổ trò chơi, Roller Skates phát động vọt mạnh hiệu quả, tốc độ đột nhiên tăng lên, một khoảng cách sau đó khôi phục bình thường.
+
+ Lặp đi lặp lại vọt mạnh mấy lần, đặc thù Speed Boost trạng thái dưới tốc độ tối thiểu so Running Shoes lại nhanh gấp đôi trở lên. . .
+
+ Tiếp theo là song song vòng trượt (song song bẻ cua), thuộc về tốc độ so bình thường tốc độ còn chậm một loại thảnh thơi thảnh thơi trượt phương thức, cũng phải chậm rãi kéo di chuyển khống chế phương hướng trượt cán. . .
+
+ Dùng ý niệm khống chế trò chơi không quan trọng cái gì trượt cán cùng phương hướng khóa, tìm xem cảm giác, truyền đạt chuyển hướng chỉ lệnh thời điểm tinh thần không cần kịch liệt như vậy là đủ.
+
+ Vọt mạnh có thể nghĩ, phi thường hữu dụng, song song vòng trượt tạm thời không nhìn ra dùng để làm gì, ngược lại là đang thong thả trượt quá trình bên trong để Lý Thập Tam quan sát được một chút chi tiết.
+
+ Sử dụng vòng trượt đặc kỹ lúc, hai chân sẽ treo lơ lửng giữa trời Levitate đại khái một đốt ngón tay độ cao.
+
+ Tỉ như nói vọt mạnh, tốc độ cực hạn bắn vọt cất bước đoạn này khoảng cách, hai chân nhưng thật ra là có chút cách mặt đất, tương đương với lơ lửng giữa trời nhanh chóng thúc đẩy.
+
+ Thảnh thơi thảnh thơi song song vòng trượt cũng giống vậy, toàn bộ quá trình tương đương với Ayumu chậm tốc trượt.
+
+ Chiếu rọi tại thế giới hiện thực, Lý Thập Tam lòng bàn chân cách mặt đất 10 centimet khoảng chừng, động tác không có ảnh hưởng quá lớn, muốn làm sao chạy liền chạy thế nào.
+
+ Khác biệt ở chỗ thảnh thơi trượt tốc độ di chuyển so mang giày chạy bộ hoặc là Roller Skates bình thường tốc độ chậm một chút.
+
+ "Nếu như là dạng này, song song vòng trượt kỳ thật rất hữu dụng, tại đá vụn bãi loại hình địa hình tốc độ chạy vốn là sẽ chịu ảnh hưởng. . ."
+
+ Gặp gỡ tình huống tương tự, thông qua thao tác Roller Skates, tiến vào song song vòng trượt trạng thái, hi sinh một chút cơ sở tốc độ, liền có thể tại hai chân lầm giẫm địa hình phức tạp đồng thời di chuyển.
+
+ Duy nhất phiền phức ở chỗ cần bảo trì di chuyển, song song vòng trượt một khi đình chỉ, vòng trượt đặc kỹ hiệu quả biến mất theo, hai chân lại phải giẫm trên mặt đất.
+
+ Kế tiếp thí nghiệm đặc kỹ là nghe xong liền biết rất hữu dụng trôi đi, quan phương phiên dịch là xoay tròn bạo trùng, ý tứ phi thường trực tiếp, tốc độ cao bẻ cua, tốc độ cao biến hướng đồng thời thêm vào một cái vọt mạnh trạng thái.
+
+ ". . . Thành công trôi đi đến tiếp sau thêm vào bổ sung, hình thành chiến đấu bên trong tốc độ cao biến hướng, hoặc là phi thường đặc thù hình cung biến hướng."
+
+ Quá trình này thuộc về vòng trượt đặc kỹ phạm trù, hai chân đồng dạng có 10 centimet treo lơ lửng giữa trời, sẽ không nhận đầm lầy, đá vụn loại hình địa hình ảnh hưởng.
+
+ Chuẩn bị. . .
+
+ Trước tiên dùng một cái vọt mạnh đem tốc độ nâng lên, cơ thể thẳng tắp chạy đồng thời, thông qua ý niệm tại cửa sổ trò chơi truyền đạt đảo ngược chỉ lệnh.
+
+ Sau đó. . . Chuyện gì cũng không có phát sinh.
+
+ "Ân? Ta thao làm kỹ thuật không có khả quan đúng không?"
+
+ Trong game sử dụng trôi đi, lộn ngược ra sau, vũ trụ lộn mèo loại hình vòng trượt đặc kỹ, thao tác vẫn là cần thoáng rèn luyện.
+
+ Tỉ như nói trôi đi, phương hướng ngược kéo cần điều khiển góc độ muốn tinh chuẩn, biên độ phải nhanh, nếu không sẽ bị phán định trôi đi thất bại, trực tiếp phanh lại, cũng có thể là trực chuyển cong, chưa đi đến nhập đến tiếp sau vọt mạnh trạng thái.
+
+ Những thứ này thao tác ở trong game có chút độ khó, toàn bằng ý niệm khống chế muốn đơn giản rất nhiều, cũng không còn một lần đều không thành công.
+
+ Lý Thập Tam tại hoang giao dã địa trái nhảy phải nhảy hơn nửa giờ, chưa từng chủ động phát động qua trôi đi trạng thái.
+
+ "Không hợp lý nha. . . Thử nhìn một chút lộn ngược ra sau."
+
+ Lên dốc quá trình bên trong vọt mạnh hoặc là xuống dốc thời điểm song song vòng trượt, có thể chơi ra lộn ngược ra sau trò gian.
+
+ Dã ngoại đồi núi trên khu vực sườn núi xuống dốc còn nhiều, vẫn không có thành công qua.
+
+ "Xem ra cần giải tỏa động tác. . ."
+
+ X Y bản, tìm Lumiose City Lục sắc trên quảng trường vòng trượt thiếu niên đối thoại mới có thể học được trôi đi, xưng là giải tỏa trôi đi động tác tương đối hợp lý, dù sao kể xong lời nói người chơi trực tiếp liền học được.
+
+ Lộn ngược ra sau cũng tại Lumiose City, tiến đỉnh phong quán cà phê tìm vòng trượt thiếu nữ giải tỏa. . .
+
+ Nếm thử nhiều lần như vậy làm không ra vòng trượt đặc kỹ, lý do hợp lý khả năng chẳng qua là đặc kỹ động tác không có giải tỏa.
+
+ Rõ ràng song song vòng trượt cũng thuộc về đặc kỹ động tác, mới vừa rồi còn dùng đến thật tốt. . .
+
+ Tại dã ngoại một thân một mình lanh lợi hai giờ, không nghĩ tới sẽ tiêu thời gian dài như vậy nghiên cứu, Lý Thập Tam cảm thấy có chút miệng đắng lưỡi khô.
+
+ Đang định kêu lên Tropius đến một hai rễ hoa quả giải giải khát, mới ý thức tới bây giờ là mùa xuân, chuối tiêu đồng dạng hoa quả chỉ có mùa hè cùng mùa đông mới có. . .
+
+ "Về trước nội thành đi."
+
+ Lấy ra Bicycle, Lý Thập Tam không khỏi lâm vào suy nghĩ, nếu như Roller Skates cùng Bicycle đồng thời sử dụng sẽ sinh ra dạng gì hậu quả? Xiếc Bicycle?
+
+ Cửa sổ trò chơi tiến hành nếm thử, sử dụng Bicycle đồng thời không thể đồng thời sử dụng Roller Skates, hai thứ đồ này trên bản chất là xung đột, cùng Running Shoes không tính là cùng một loại.
+
+ Running Shoes có thể gấp bội Bicycle tốc độ đi tới, Roller Skates thì không thể đồng thời trang bị.
+
+ Cũng đúng. . . Nếu như Roller Skates cũng có thể làm được gấp bội Bicycle tốc độ, cộng thêm nhiều như vậy đặc kỹ động tác, Running Shoes chẳng phải là bị hoàn toàn đào thải.
+
+ Nhưng nếu là thay cái góc độ, Roller Skates cùng Bicycle thuộc về một loại, có lẽ có thể cùng Running Shoes chồng chất sử dụng. . .

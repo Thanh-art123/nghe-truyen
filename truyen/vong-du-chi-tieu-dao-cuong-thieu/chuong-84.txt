@@ -1,0 +1,129 @@
+Chương 84: Sở Thiên toàn bộ thuộc tính
+
+ID; Tà Ảnh
+
+ Đẳng cấp; 14 cấp
+
+ Nghề nghiệp; Tiêu Dao Kiếm Hoàng
+
+ Danh vọng; 1046; tiền tài; 910 kim tệ
+
+ Độ đói; 0/295(độ đói chịu đựng hạn mức tối đa =100+ sức mạnh thuộc tính, đương độ đói đạt đến chịu đựng hạn mức tối đa lúc, mỗi giây sẽ tự động rơi xuống 1% HP. Độ đói có thể thông qua ẩm thực đến giảm thiểu. )
+
+ Cơ bản thuộc tính; Sức mạnh; 195, thể chất; 96, nhanh nhẹn; 137, tinh thần; 97
+
+ Cố định thuộc tính; May mắn; 22; ngộ tính; 20; mị lực; 30; thần bí; 20
+
+ Tốc độ di động; 10
+
+ HP; 1110
+
+ Lượng MP; 1100
+
+ Lực công kích; 500
+
+ Sức phòng ngự; 282
+
+ Trong số mệnh; 137
+
+ Lảng tránh; 137
+
+ Tốc độ; 137
+
+ Phản ứng lực; 80
+
+ Năng lực nhận biết; 80
+
+ Chăm chú lực; 40
+
+ Hỏa Hệ kháng tính; 20%
+
+ Thủy hệ kháng tính; 15%
+
+ Hệ sét kháng tính; 10%
+
+ Wind resistance; 0%
+
+ Hệ "đất" kháng tính; 0%
+
+ Hệ "Mộc" kháng tính; 0%
+
+ Hệ "kim" kháng tính; 0%
+
+ Quang hệ kháng tính; 0%
+
+ Ám hệ kháng tính; 0%
+
+ Độc hệ kháng tính; 0%
+
+ Hiện tại sử dụng bên trong trang bị
+
+ Lang Bì Đại Y, trang bị yêu cầu; Cận chiến nghề nghiệp, cấp bậc; Thanh Đồng, là Ác Lang Sáo Trang một trong, mặc hết thảy Ác Lang Sáo Trang sẽ có thêm vào bổ trợ. Thuộc tính; Phòng ngự +10, nhanh nhẹn +4, sức mạnh +3, thể chất +1
+
+ Lang Mao Trường Khố, trang bị yêu cầu; Cận chiến nghề nghiệp, cấp bậc; Thanh Đồng, là Ác Lang Sáo Trang một trong, mặc hết thảy Ác Lang Sáo Trang sẽ có thêm vào bổ trợ. Thuộc tính; Phòng ngự +10, nhanh nhẹn +5, sức mạnh +1
+
+ Lang Bì Đoản Ngoa, trang bị yêu cầu; Cận chiến nghề nghiệp, cấp bậc; Thanh Đồng, là Ác Lang Sáo Trang một trong, mặc hết thảy Ác Lang Sáo Trang sẽ có thêm vào bổ trợ. Thuộc tính; Phòng ngự +10, nhanh nhẹn +6, sức mạnh +1
+
+ Lang Cốt Hộ Oản, trang bị yêu cầu; Cận chiến nghề nghiệp, cấp bậc; Thanh Đồng, là Ác Lang Sáo Trang một trong, mặc hết thảy Ác Lang Sáo Trang sẽ có thêm vào bổ trợ. Thuộc tính; Phòng ngự +20, nhanh nhẹn +1, sức mạnh +4
+
+ Thêm vào bổ trợ; Mặc trọn bộ Ác Lang Sáo Trang, tốc độ tăng cường 20%
+
+ Cương Vương mặt nạ; Trang bị yêu cầu; Không, cấp bậc; Hoàng Kim, thuộc tính; Mị lực +5, may mắn +5, thần bí +5, ngộ tính +5
+
+ Huyết Lang Chi Giới; Trang bị yêu cầu; Không, cấp bậc; Hắc Thiết. Thuộc tính; Phòng ngự +20, nhanh nhẹn +1, sức mạnh +5, thể chất +2, tinh thần +2. Mỗi lần công kích, vô luận là có hay không bắn trúng, đều có 1% tỷ lệ hạ thấp mục tiêu 10% sinh mệnh, bên ta hồi phục số này giá trị.
+
+ Hổ Cốt Ngọc Bội; Trang bị yêu cầu; Sức mạnh 60, nhanh nhẹn 40. Cấp bậc; Hắc Thiết. Thuộc tính; Công kích +20, phòng ngự +10, nhanh nhẹn +3, thể chất +3, tinh thần +3, sức mạnh +3.
+
+ Hổ Văn Giới; Trang bị yêu cầu; Cận chiến nghề nghiệp. Cấp bậc; Thanh Đồng. Thuộc tính; Phòng ngự +20, công kích +10, thể chất +5
+
+ Ma Lang Chi Nhận; Trang bị yêu cầu; Cấp 10, đao kiếm loại nghề nghiệp, sức mạnh 100, nhanh nhẹn 70. Cấp bậc; Hoàng Kim. Thuộc tính; Công kích +80, sức mạnh +20, thể chất +5, tinh thần +5, nhanh nhẹn +20. Thủy hệ kháng tính +10%, Hỏa Hệ kháng tính +10%.
+
+ Kỹ năng
+
+ Độn Thiên Ma Lang Kích; Bay đến trên không 5 mét nơi, đối với phía dưới bán kính 50 mét phạm vi tiến hành tính chất hủy diệt đả kích, tạo thành 500% thương tổn, mê muội 5 giây, triển khai này kỹ năng lúc nằm ở vô địch trạng thái. Không tiêu hao, mỗi ngày có thể dùng một lần.
+
+ Âm Dương Tật Bộ; Skill bị động, sử dụng Ma Lang Chi Nhận lúc, tốc độ +50%, không tiêu hao.
+
+ Nhận Phán Âm Dương; Skill bị động, bán kính 2 mét bên trong, đòn công kích bình thường lúc đem đối với phạm vi công kích bên trong hết thảy mục tiêu đồng thời tạo thành thương tổn. Không tiêu hao.
+
+ Anh Hùng Huy Chương; Chỉ có thông qua Anh Hùng cấp thí luyện người chơi mới có tư cách đeo, là Thiên Khải thế giới anh hùng tượng trưng, mỗi ngày có thể làm người nắm giữ loại kém một lần vết thương trí mạng. Không thể giao dịch, không thể rơi xuống, không thể ăn cắp, không thể vứt bỏ, không thể lưu trữ, không cách nào hư hao.
+
+ Kỹ năng
+
+ Quan trắc; Toàn chức nghiệp tổng cộng có kỹ năng, hao tổn lượng MP 1 điểm, thăm dò không cao với mình đẳng cấp cấp mười quái vật thuộc tính
+
+ Tiêu Dao Trảm (sơ cấp), hao tổn lượng MP 10 điểm, tạo thành 150% thương tổn
+
+ Lược Đoạt (cao cấp); Từ quái vật trong thi thể, đạt được thêm vào vật phẩm, không tiêu hao, phạm vi bán kính 100 m.
+
+ Tham Lam (trung cấp), có thể trực tiếp kiếm lấy bán kính 100 m bên trong vật phẩm, không tiêu hao.
+
+ Thiểm Tập Thiên Liệt Phá; Đối với tự thân bán kính trăm mét bên trong hết thảy mục tiêu tiến hành 3 lần kiếm khí công kích, mỗi lần tương đương với đòn công kích bình thường. Mỗi ngày có thể dùng 1 lần, tiêu hao 100 lượng MP.
+
+ Nhị Trọng Nhân Sinh; Chủ động kỹ năng, triển khai sau khi, có thể tại nguyên trò chơi tên gọi bất biến dưới tình huống, có thể lại thu được một cái ID, lại bắt đầu một cái trò chơi tên gọi. Tùy ý sử dụng.
+
+ Hoàng Giả Bá Kiếm; Đơn thể công kích, tạo thành 200% thương tổn, 100% tấn công dữ dội, 100% trong số mệnh, 20% tỷ lệ khiến mục tiêu mê muội 5 giây. 20% tỷ lệ tại nguyên thương tổn trên cơ sở, hạ thấp mục tiêu 10% HP. Tiêu hao 200 lượng MP, [thời gian colddown] một giờ.
+
+ Tiêu Dao Bộ; 10 giây bên trong, tốc độ tăng cường 100%. Tiêu hao 100 lượng MP, [thời gian colddown] 1 phút
+
+ Nhị Trọng Nhân Sinh; Chủ động kỹ năng, triển khai sau khi, có thể tại nguyên trò chơi tên gọi bất biến dưới tình huống, lại thu được một cái ID, lại bắt đầu một cái trò chơi tên gọi. Có thể tùy ý sử dụng, thay đổi hai cái này ID.
+
+ Vật cưỡi
+
+ Thiên Quang Mã; Tốc độ di động +50, giá bán; 1 triệu kim tệ. Nắm giữ Thần Thú Ngựa Bạch Long một tia Huyết Mạch, là con cưng của trời, đủ để đạt đến tốc độ ánh sáng, cực kỳ hi hữu. Có thể 4 người cùng kỵ.
+
+ Bây giờ còn không thể sử dụng trang bị
+
+ Đệ nhất thiên hạ đại bổng chuy; Thật nhiều thật nhiều năm trước, vượn loại còn chưa đi đến hóa thành nhân loại lúc, đã bị đánh làm ra đến rồi, niên đại xa xưa, rất có thu gom giá trị.
+
+ Trang bị yêu cầu; Cấp 15 cận chiến nghề nghiệp. Cấp bậc; Hoàng Kim. Này vũ khí làm một tay vũ khí, có thể cùng với những cái khác một tay vũ khí cùng sử dụng, thuộc tính có thể chồng chất. Thuộc tính; Sức mạnh +100.
+
+ Thuấn Lôi Ngoa; Dùng Lôi Thú trên đùi da lông cùng nanh vuốt chế thành, chất liệu thượng thừa, cực kỳ thư thích. Vô số Phù Văn khắc hoạ, khiến cho cực kỳ mạnh mẽ. Trang bị yêu cầu; Cấp 20, nhanh nhẹn 100. Cấp bậc; Hoàng Kim. Thuộc tính; Nhanh nhẹn +50, phòng ngự +50. Mang vào kỹ năng; Thuấn Lôi Thiểm
+
+ Thuấn Lôi Thiểm; Nhanh nhẹn tăng cường 50%, mỗi giây tiêu hao 100 lượng MP, có thể theo lúc mở ra cùng. Như lượng MP không đủ, thì lại tự động. Không [thời gian colddown].
+
+ Thiên Lôi Khải; Dùng Lôi Thú trên người tám khối cứng rắn nhất xương cốt chế thành, mang vào cực cường lôi điện chi lực, là cận chiến nghề nghiệp tha thiết ước mơ siêu cường trang bị. Trang bị yêu cầu; Cấp 20, sức mạnh 100, thể chất 60. Cấp bậc; Ám Kim. Thuộc tính; Thể chất +20, phòng ngự +100, sức mạnh +30, hệ sét kháng tính +20%. Mang vào kỹ năng; Thiên Lôi Khu
+
+ Thiên Lôi Khu; Phòng ngự +50%, tất cả công kích mang vào Lôi Điện thương tổn, hệ sét kháng tính +10%, mỗi giây tiêu hao 100 lượng MP, có thể theo lúc mở ra cùng. Như lượng MP không đủ, thì lại tự động. Không [thời gian colddown].
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

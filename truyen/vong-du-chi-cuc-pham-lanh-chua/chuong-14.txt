@@ -1,0 +1,57 @@
+Chương 0: Nhân vật thuộc tính —— Ninh Thiên hào (nguyền rủa tế sư)
+
+Nhân vật thuộc tính —— Ninh Thiên hào (nguyền rủa tế sư)
+
+ Ninh Thiên hào
+
+ Chủng tộc; Nhân tộc
+
+ Thân phận; Hồng Vũ đế quốc Hồ Lô thành thành dân
+
+ Danh vọng; Tiếng tăm lừng lẫy
+
+ Tên gọi; Bóng tối thần chi tế sư —— Âm ảnh chi thần tế sư, chịu đến Âm ảnh chi thần che chở, thụ thuộc tính tương khắc ảnh hưởng hạ thấp 50%, thăng cấp xác suất tăng lên 10%.
+
+ Nhất lưu người làm phép —— kỹ năng hiệu quả +30%, kỹ lực tiêu hao 20%, kỹ lực khoảng cách thời gian 20%, thi pháp khoảng cách +10, không nhìn mục tiêu 10% phép thuật kháng tính.
+
+ Thiên phú; Nguyền rủa đại sư —— hết thảy nguyền rủa hệ kỹ năng hiệu quả +25%, kéo dài thời gian +50%, đồng cấp tịnh hóa hệ kỹ năng có nhất định xác suất tịnh hóa thất bại.
+
+ Sở trường; Phép thuật cường hóa —— phép thuật loại hiệu quả +10%, kéo dài thời gian +10%.
+
+ Ma lực cội nguồn —— kỹ lực hạn mức tối đa +25%, kỹ lực tốc độ khôi phục +50%.
+
+ Nghề nghiệp; Nguyền rủa tế sư
+
+ Đẳng cấp; Thánh giai
+
+ Phó chức; Luyện kim sư (đại sư)
+
+ Chỉ huy; 0
+
+ Vũ lực; 0
+
+ Trí lực; 90
+
+ Chính trị; 0
+
+ Công kích; 550
+
+ Phòng ngự; 500
+
+ Sinh mệnh; 10000
+
+ Kỹ lực; 25000
+
+ Kỹ năng; Linh hồn nguyền rủa (12/12)—— bị động, nguyền rủa hệ kỹ năng tại trúng mục tiêu mục tiêu sau có nhất định xác suất phụ gia "Sinh mệnh trôi đi", "Hoảng hốt", "Thôi miên" hiệu quả.
+
+ Linh hồn nỗi đau —— bị động, nguyền rủa hệ kỹ năng hiệu quả +25%.
+
+ Sinh mệnh nguyền rủa (10/10)—— dùng trong phạm vi mục tiêu sinh mệnh hạn mức tối đa 25%, thụ hiệu quả trị liệu 50%, kéo dài năm phút đồng hồ.
+
+ Suy yếu nguyền rủa (10/10)—— dùng trong phạm vi mục tiêu công kích 25%, trúng mục tiêu 25%, có nhất định xác suất xuất hiện "Công kích thất lạc", kéo dài năm phút đồng hồ.
+
+ Ăn mòn chi mưa (10/10)—— dùng trong phạm vi mục tiêu phòng ngự 25%, đồng thời mỗi giây chịu đến máu tươi phá (10/10)—— đối với sinh mạng thấp hơn 50% mục tiêu sử dụng, đối trong phạm vi nhất định mục tiêu tạo thành nhất định trị số nổ tung thương tổn, đồng thời mỗi giây tổn thất sinh mệnh hạn mức tối đa 3% HP, kéo dài 5 giây.
+
+ Ám hắc chi thuẫn (10/10)—— gia trì một đạo tấm chắn, có thể hấp thu mức thương tổn cùng trí lực thuộc tính thành tỉ lệ thuận.
+
+ Trang bị; Nguyền rủa ám ma trượng (thánh)

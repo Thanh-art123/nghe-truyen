@@ -1,0 +1,27 @@
+Chương 739. Cộng đồng nắm giữ
+
+Chương 739; Cộng đồng nắm giữ
+Chương 740; Cộng đồng nắm giữ
+Kim tệ giá trị từ game bắt đầu đến hiện tại, hầu như có thể nói là một ngày một cái giá, thời gian càng lâu, giá trị liền càng thấp.
+Nhưng 1000 cái kim tệ hiện tại cũng không phải một con số nhỏ, giá trị hết mấy vạn, mặc dù đối với với nhìn quen thứ tốt Hàm Vân cùng Tặc Chi Lạc Ấn cũng không có sức hấp dẫn rất mạnh, nhưng bạch bạch được vẫn là rất thoải mái một chuyện.
+"Tốt rồi, hiện tại chúng ta tìm một chút, nhìn này 36 cái cửa hàng người nào vị trí tốt nhất, như vậy chúng ta liền trực tiếp bắt, thuộc về quyền ba người chúng ta người cộng đồng được hưởng, nếu như thời gian dài đều ở chỗ này, cũng có một chỗ có thể để cho chúng ta gởi bán đồ vật, càng thuận tiện một ít." Hàm Vân nói rằng.
+"Tìm một chút đi, nhớ tới đừng chỉ nhìn cửa hàng, cũng đến nhìn thành trấn ra vào phương hướng, cùng với mỗi một cái phương hướng các loại cửa hàng." Tặc Chi Lạc Ấn nói rằng.
+Ba người lập tức tách ra kiểm tra lên.
+Hàm Vân bốn phía nhìn một chút, thử ở này vị trí trung tâm bày sạp đi ra, có thể được báo cho nơi này là cấm chỉ bày sạp khu vực.
+"U, xem ra nơi này cửa hàng giá trị vẫn là rất cao." Hàm Vân khẽ gật đầu, liền đi ra phía ngoài, vừa đi, một bên kiểm tra.
+Đến những cửa hàng này bên cạnh, Hàm Vân tiếp tục thử bày sạp, vẫn như cũ nhắc nhở không thể.
+Mãi đến tận hắn rời đi những cửa hàng này năm mươi mét có hơn sau đó, một cái quầy hàng mới bị hắn cho thuận lợi xếp đặt đi ra, quay đầu lại nhìn một chút 36 cái cửa hàng, xem ra mục đích làm như vậy cũng là vì để cho những cửa hàng này giá trị cao hơn một chút, nếu không cửa hàng ưu thế liền ít đi rất nhiều, chỉ có thể làm làm một cái gởi bán vật phẩm địa phương.
+Sau mười mấy phút, ba người lại một lần nữa tụ tập ở cùng nhau.
+Bướm không yêu hoa bất đắc dĩ nói; "Ta thật giống đối cái này không hiểu lắm ai? Các ngươi nói đi, phản chính liền như thế 36 cái phòng nhỏ, tựa hồ người nào xem ra đều giống nhau, đều là ở chính giữa thành trấn vị trí đây."
+Hàm Vân; "Ta vừa nãy thử một chút, chung quanh đây không thể bày sạp, chỉ có ra cửa hàng năm mươi mét có hơn mới có thể bày sạp."
+"Không sai, ta cũng thử, xác thực là như vậy." Tặc Chi Lạc Ấn xoa xoa cằm, xoay người chỉ vào xa nhất ở phương Bắc một cái phòng nhỏ; "Nếu ta nói chúng ta liền lựa chọn cái kia một gian, cái kia cửa hàng đối diện Bắc Đại môn, tuy rằng một chút nhìn không được, còn cần chuyển mấy con phố, nhưng các loại hệ thống cửa hàng bên kia nhiều hơn một chút, quan trọng nhất là có một cái tiệm thuốc ngay ở cách đó không xa, khoảng cách cái kia cửa hàng gần nhất, mà một cái khác tiệm thuốc thì lại ở phía nam, có điều bên kia hệ thống khác cửa hàng đối lập thiếu một ít."
+Hàm Vân tán thành; "Ta gần như cũng là lựa chọn cái kia một mảng nhỏ địa phương tới chọn chọn, hành, liền theo ngươi nói đến, vị trí kia xác thực không sai."
+Ba người đi thẳng tới cửa hàng người quản lý npc bên cạnh,
+Hàm Vân mở miệng nói; "Chúng ta muốn sử dụng khế đất. "
+Npc; "Chọn xong vị trí à? Nếu như chọn xong, liền mang ta tới. Còn có, cửa hàng này thuộc về quyền các ngươi nên cũng thương lượng xong chưa?"
+Hàm Vân đáp; "Đúng, chọn xong, sẽ ở đó một bên, phía trước nhất cái kia một gian, thuộc về quyền chính là ba người chúng ta người cộng đồng nắm giữ."
+"Tốt lắm, chỉ cái kia đúng không?" Npc giơ ngón tay lên quá khứ, trước bị ba người vừa ý cửa hàng trong nháy mắt liền bị một tầng ánh sáng bao phủ lại.
+"Đối, chính là cái kia." Tặc Chi Lạc Ấn gật đầu.
+"Cửa hàng thuộc về quyền vì là Vân Ảnh, Tặc Chi Lạc Ấn, Bướm không yêu hoa, không thành vấn đề chứ?" Npc hỏi.
+Ba người đồng thời gật đầu; "Không."
+Npc trực tiếp đem khế đất cho cất đi, sau đó vung tay lên; "Tốt rồi, hiện tại cửa hàng là ba người các ngươi người, nhớ kỹ, nếu như muốn qua tay hoặc là bán cho ta, cần ba người các ngươi người đồng thời trình diện, nếu như ba người không có cách nào đồng thời trình diện, cũng có thể tới hai cái người ở chỗ này của ta nhấc lên xin, xin thời gian là 240 giờ, nếu như trong lúc không người phản đối, như vậy xin liền có thể có hiệu lực."

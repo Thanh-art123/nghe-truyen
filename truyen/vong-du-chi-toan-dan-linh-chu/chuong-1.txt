@@ -1,0 +1,151 @@
+Chương 1: Lãnh chúa thế giới
+
+Chương 01; Lãnh chúa thế giới
+
+ "Đáng chết, làm sao không có cách nào rời khỏi trò chơi!"
+
+ "Các ngươi cũng là dạng này? Đây là công ty game ác ý sao?"
+
+ "Ta cũng không dám lại chơi đùa, nhanh để cho ta trở về!"
+
+ Lãnh chúa thế giới, Đông Hán khu, vượt qua hơn trăm triệu người chơi phát hiện tự mình không cách nào offline, bị vây ở thế giới này.
+
+ « lãnh chúa Online » là một cái dung hợp toàn thế giới tất cả cổ đại văn minh thậm chí là truyền thuyết thần thoại võng du, cương vực là phổ thông thế giới gấp 10 lớn nhỏ, chia làm bốn khối đại lục —— Đông Phương đại lục (Châu Á văn minh), đại lục phương tây (Âu Mỹ văn minh), sa mạc đại lục (Ấn Độ Trung Đông Phi Châu), Atlantis đại lục (trung lập khu).
+
+ Mỗi cái đại lục lại phân làm một số cái văn minh, Đông Phương đại lục bao gồm Hoa Hạ văn minh, võ sĩ văn minh, Hàn Quốc văn minh, Thảo Nguyên văn minh những; đại lục phương tây bao gồm Rome văn minh, Hy Lạp văn minh, Macedonia văn minh, Viking văn minh những; sa mạc đại lục bao gồm Ai Cập văn minh, Cổ Ba Tư văn minh, cổ Ấn Độ văn minh, tù trưởng văn minh các loại.
+
+ Atlantis đại lục là trung lập khu, có đặc biệt NPC thế lực trấn giữ.
+
+ Mỗi cái văn minh ở vào khác biệt thời đại, Hoa Hạ văn minh là Đông Hán khu, Đông Doanh văn minh là chiến Quốc khu, Địa Trung Hải là Hy Lạp Rome Venice những nhiều cái văn minh dung hợp khu.
+
+ Nhưng mà Open Beta ngày đầu tiên, đang lúc người chơi muốn offline lúc, lại phát hiện tự mình lưu tại lãnh chúa thế giới.
+
+ Bọn hắn không thể tránh khỏi dung nhập thế giới này, từng cái trò chơi hệ thống nhưng thủy chung vận hành bình thường.
+
+ Đông Hán khu, Từ Châu Lang Gia quốc, Lang Gia thành phía Nam 60 cây số chỗ, Nghi Hà bờ bình nguyên, bạch quang lóe lên, 1 tòa thôn trang đột ngột từ mặt đất mọc lên.
+
+ Tại thôn trang ở giữa, có nhất khối hạch tâm bia đá, phía trên ghi lại toà này thôn trang tin tức.
+
+ 【 lãnh thổ 】; Hạ thôn (một cấp thôn trang)
+
+ 【 lãnh chúa 】; Sở Thiên (một cấp công sĩ)
+
+ 【 lệ thuộc 】; Đông Hán khu Từ Châu Lang Gia quốc
+
+ 【 đặc sản 】; Không
+
+ 【 nhân khẩu 】; 100/300
+
+ 【 dân tâm 】; 60
+
+ 【 trị an 】; 60
+
+ 【 phồn vinh độ 】; 10/50
+
+ 【 hành chính hiệu suất 】; 10/100(ảnh hưởng thôn trang tốc độ phát triển, hành chính hiệu suất càng thấp, dân tâm càng thấp, càng dễ dàng xuất hiện nhận hối lộ, phản loạn, cùng lãnh chúa cùng quan văn chính trị thuộc tính tương quan. )
+
+ 【 nông nghiệp hiệu suất 】; 10/100(ảnh hưởng lương thực sản lượng, cùng nông nghiệp kỹ thuật, quan văn chính trị thuộc tính tương quan. )
+
+ 【 kinh tế hiệu suất 】; 10/100(ảnh hưởng mậu dịch, thu thuế, cùng lãnh thổ chung quanh thành trì, con đường, quan văn chính trị thuộc tính tương quan. )
+
+ 【 văn hóa hiệu suất 】; 10/100(ảnh hưởng lãnh thổ quản lý nhân khẩu tốc độ phát triển. )
+
+ 【 quân sự cho điểm 】; 40(40 cái hương dũng)
+
+ 【 chúc phúc giá trị 】; 5/100(tăng lên bội thu, tường thụy xuất hiện xác suất, giảm xuống hồng thủy, địa chấn, nạn châu chấu, tuyết tai những tai nạn xuất hiện xác suất. )
+
+ 【 lương thực sản lượng 】; 200 đơn vị / năm (1 đơn vị vì 1 người hàng năm cần tiêu hao lương thực)
+
+ 【 thôn trang nhà kho 】; Lương thực 500 đơn vị, vật liệu gỗ 500 đơn vị, khoáng thạch 300 đơn vị
+
+ 【 phòng thủ thành trì công sự 】; Hàng rào gỗ (có chút ít còn hơn không công sự phòng ngự, binh sĩ lực phòng ngự +1)
+
+ 【 hiện có kiến trúc 】; Nhà tranh, mộc dân trạch, một cấp tiệm thợ rèn, một cấp tiệm tạp hóa, một cấp đồng ruộng, một cấp khai thác quặng
+
+ 【 có thể kiến tạo kiến trúc 】; Hương dũng doanh (có thể tăng lên hương dũng sức chiến đấu), một cấp y quán (sản xuất thảo dược, tăng lên dân tâm, khôi phục thương binh), một cấp Diêu nhà máy (sản xuất đồ gốm, tăng lên mậu dịch, cực nhỏ xác suất xuất hiện đặc sản)
+
+ Sở Thiên ở tại thôn trang đơn sơ lãnh chúa phủ hậu viện.
+
+ Nói là lãnh chúa phủ, trên thực tế chỉ là có phiến ngói che mưa chuyên mộc phòng ốc.
+
+ Đây đã là toàn thôn xa hoa nhất phòng ốc.
+
+ Đi qua 3 ngày thời gian, Sở Thiên lúc này mới dần dần tiếp nhận bị vây ở trong trò chơi sự thật, cũng hoàn thành xây thôn nhiệm vụ.
+
+ Hạ thôn xây dựng ở Nghi Hà một vùng bình nguyên bên trên, lệ thuộc vào Từ Châu Lang Gia quốc, đồng thời còn tới gần Hạ Bi, Tiểu Bái 2 tòa trọng yếu thành trì.
+
+ Dựa theo hiện thực vị trí, hạ thôn hẳn là tại gặp nghi một vùng, là nhất khối thừa thãi lương thực nơi.
+
+ "Hạ thôn tới gần dòng sông, ngược lại là có thể chế tạo thuyền gỗ, thông qua bắt cá đề cao lương thực sản lượng, phụ cận có một ngọn núi nguyên bản sườn núi nhỏ cũng thay đổi thành cỡ nhỏ dãy núi. Mỗi cách một đoạn thời gian, phụ cận đều biết có lưu dân hoặc là dã thú đổi mới. Đi săn, cũng là lương thực nơi phát ra."
+
+ Đơn sơ trên bàn gỗ trưng bày Sở Thiên vẽ ra viết ngoáy địa đồ, đây là hắn 3 ngày đến thăm dò chung quanh địa hình thành quả.
+
+ "Đinh! Người chơi 'Thần biết phù hộ ngươi' trở thành đệ nhất thế giới cái có được cấp hai thôn trang người chơi, ban thưởng hoàng kim chiêu mộ lệnh một viên, có thể chiêu mộ hoàng kim cấp phổ thông anh hùng, có cực nhỏ xác suất chiêu mộ đến đặc biệt anh hùng."
+
+ "Đinh! Người chơi 'Oai hùng lão Tần' trở thành Đông Hán khu cái thứ nhất có được cấp hai thôn trang người chơi, ban thưởng bạch ngân chiêu mộ lệnh một viên."
+
+ Hệ thống thông cáo âm thanh ngẫu nhiên vang lên.
+
+ Ngoại trừ không cách nào offline bên ngoài, hệ thống khác ngược lại là bình thường, thậm chí hảo hữu hệ thống cũng có thể sử dụng.
+
+ "Không may, làm sao tất cả mọi người không cách nào offline. Lại nói người chơi khác phát triển tốc độ cũng quá nhanh, nhanh như vậy đã có cấp hai thôn trang."
+
+ Sở Thiên giáng mở xếp hạng bảng, phía trên là từng cái người chơi lãnh thổ phồn vinh độ.
+
+ Xếp ở vị trí thứ nhất dứt khoát là tên là "Thần biết phù hộ ngươi" Giáo Đình khu người chơi, vị thứ hai là Đông Hán khu "Oai hùng lão Tần", bọn hắn lãnh thổ tổng phồn vinh độ là 55 cùng 52, không kém bao nhiêu.
+
+ Mà Sở Thiên chỉ có 1 tòa một cấp thôn trang, phồn vinh độ là 10, không xếp hạng.
+
+ Giữa người và người khác biệt, so với người cùng chó ở giữa khác biệt còn lớn hơn.
+
+ "Thôn trưởng, bên ngoài tới một đoàn lưu dân."
+
+ 1 cái cầm mộc trượng lão giả đi tới.
+
+ Đây là hạ thôn Lý trưởng lão, tại ban đầu thôn dân bên trong địa vị rất cao, gần với thôn trưởng Sở Thiên, thuộc về thanh đồng cấp phổ thông anh hùng.
+
+ 【 tính danh 】; Lý Nhị Cẩu
+
+ 【 thiên phú 】; Thanh đồng cấp (phổ thông anh hùng)
+
+ 【 đẳng cấp 】; 40
+
+ 【 kinh nghiệm 】; 12/100000
+
+ 【 thân phận 】; Hạ thôn trưởng già
+
+ 【 trung thành 】; 70
+
+ 【 thống soái 】; 5 【 vũ lực 】; 5 【 trí lực 】; 25 【 chính trị 】; 30 【 mị lực 】; 65
+
+ 【 trang bị 】; Mộc trượng (không thuộc tính)
+
+ 【 tương tính 】; 40(tương tính càng cao càng quái gở)
+
+ 【 đặc tính 】; Bội thu nhỏ (cấp E đặc tính, quản lý đồng ruộng lúc, xác suất nhỏ đề cao lương thực bội thu xác suất)
+
+ Hiện tại Sở Thiên trong tay không có đặc biệt anh hùng, chỉ có 1 cái Lý trưởng lão có thể dùng.
+
+ "Mang ta đi thôn cổng nhìn xem, tốt nhất có thể mời chào bọn này lưu dân."
+
+ Hạ thôn đang thiếu nhân khẩu, có một đám lưu dân đến, Sở Thiên tự nhiên dễ dàng tiếp nhận bọn hắn.
+
+ "Đinh! Hệ thống điều khiển phát sinh sai lầm, sai lầm ngài thu hoạch được ẩn tàng hệ thống —— thành tựu hệ thống quyền hạn, có thể thông qua giải tỏa thành tựu thu hoạch được đặc biệt ban thưởng."
+
+ Sở Thiên đang muốn cùng Lý trưởng lão đi mời chào lưu dân, trong đầu đột nhiên truyền đến hệ thống thanh âm nhắc nhở.
+
+ Hệ thống điều khiển sai lầm? Thành tựu hệ thống quyền hạn?
+
+ Sở Thiên giáng mở thành tựu hệ thống, nhìn thấy có thật nhiều màu xám thành tựu —— Bá Vương Biệt Cơ, tứ đại mỹ nữ, Hán Sơ Tam Kiệt, Vạn Lý Trường Thành, thống nhất 13 châu, bảy đại kỳ tích
+
+ Tựa hồ chỉ cần giải tỏa những này thành tựu, liền có thể thu hoạch được phần thưởng phong phú.
+
+ Một loại trong đó thành tựu đã thắp sáng —— 【 ta là lãnh chúa 】; Thu hoạch được khối thứ nhất lãnh thổ, ban thưởng ngẫu nhiên (nhỏ).
+
+ Sở Thiên tùy ý ấn mở cái này thành tựu.
+
+ "Đinh! Ngài thu hoạch được nhất khối hoàng kim chiêu mộ lệnh."
+
+ Cái này có một viên chiêu mộ lệnh rồi? Hơn nữa còn là hoàng kim chiêu mộ lệnh?
+
+ Sở Thiên ước lượng tới tay hoàng kim chiêu mộ lệnh, cái này thành tựu hệ thống, tựa hồ có chút nghịch thiên.

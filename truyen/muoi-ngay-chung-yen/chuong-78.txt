@@ -1,0 +1,71 @@
+Chương 78. Lại gặp Cực Đạo
+
+Chương 78; Lại gặp Cực Đạo
+Cái gọi là Caesar mật mã, là trước mắt tối giản dễ cũng phổ biến nhất làm người biết một loại mã hóa thủ đoạn.
+Nói ngắn gọn, chính là đem bảng chữ cái bên trên tất cả chữ cái đều tiến hành bình di, như "A" biến thành "B" "B" biến thành "C" chờ.
+Ví dụ như phổ biến từ đơn tiếng Anh "CAN" dùng Caesar mật mã mã hóa phương thức đem chữ cái bình di một lần, viết ra biến thành "DBO" .
+Nhìn như vậy đứng lên viết xuống là một chuỗi loạn mã, nhưng đi qua giải mã về sau lại có thể trở thành chuẩn xác từ đơn.
+"Hiện tại duy nhất cần xác nhận . . . Chính là chữ cái tiến hành mấy lần bình di?"
+Tề Hạ dù sao không phải là phá giải mật mã chuyên gia, mặc dù hắn biết rồi đại thể phương hướng, nhưng còn lại vấn đề chỉ có thể sử dụng ngốc nhất, trực tiếp nhất phương pháp ——
+Thử nghiệm.
+Hắn trước giả thiết từng chữ mẫu đều bị chệch hướng một lần, có thể hoa mấy phút phá giải về sau y nguyên chiếm được một chuỗi loạn mã.
+Thế là tiến hành lần thứ hai chệch hướng.
+Cái này nhìn như đơn giản một bước lại làm cho Tề Hạ yên tĩnh thật lâu.
+"MLGDRZDQVXL" .
+Bên tay hắn không có giấy bút, mọi thứ đều chỉ có thể dựa vào đại não tính toán, muốn đem cái này một chuỗi dài chữ cái từng cái đều bình di hai lần, đem "M" muốn trở thành "K" đem "L" muốn trở thành "J" là thật không phải sao một kiện đơn giản sự tình.
+"Vẫn là không đúng . . ."
+Vài phút về sau, Tề Hạ chậm rãi nhíu mày.
+Hắn đã thử hai lần, lại từ đầu đến cuối không có phá giải mật mã, chẳng lẽ là mình suy nghĩ phương hướng sai rồi?
+Tất cả chữ cái tổng cộng có thể chệch hướng 25 lần, nói một cách khác "A" có thể là trừ bỏ "A" bên ngoài bất luận cái gì chữ cái, nếu như từng cái đều muốn dựa vào tính nhẩm, công trình lượng biết lớn đến khó có thể tưởng tượng.
+"Đây chính là ngươi thủ đoạn?" Giang Nhược Tuyết ở một bên dựa vào khung cửa hỏi.
+Tề Hạ không trả lời, chỉ là ổn định tâm thần một chút, bắt đầu vòng thứ ba chệch hướng.
+Hiện tại bắt đầu, hắn muốn đem từng chữ mẫu đều ý đồ hướng về phía trước chệch hướng lần ba.
+Đem "M" tưởng tượng thành "J" đem "L" tưởng tượng thành "I" .
+Thế nhưng mà lần này, vẻn vẹn thí nghiệm năm chữ mẫu, Tề Hạ thần sắc trở nên trở nên nặng nề.
+Giang Nhược Tuyết cũng hơi hăng hái nhìn xem hắn; "A? Ngươi có phải hay không giải được?"
+Tề Hạ bờ môi khẽ động, đọc lên bản thân đáp án; "JI . . . DAO . . . WAN . . . SUI?"
+"Đúng đúng đúng!" Giang Nhược Tuyết vui vẻ vỗ tay, "Giải mã về sau nguyên lai thực sự là "Cực Đạo vạn tuế" nha? Ta còn tưởng rằng không thành công đâu."
+Vừa nhắc tới bốn chữ này, Tề Hạ hiếm thấy có chút khủng hoảng.
+Hắn đặt mông ngồi vào trên chỗ ngồi, có chút kinh khủng nhìn một chút Giang Nhược Tuyết, trong miệng tự lẩm bẩm hỏi; "Các ngươi đến cùng muốn làm gì . . . ?"
+"Cũng không cái gì a." Giang Nhược Tuyết lắc đầu, "Ta dù sao cũng phải chết, lần này coi như cùng ngươi chào hỏi."
+"Chào hỏi . . ." Tề Hạ hung hăng cắn răng, "Các ngươi lần trước cùng ta "Chào hỏi" giết chết ta hai người đồng bạn . . ."
+"A? Có việc này?" Giang Nhược Tuyết hơi ngây ra một lúc, "Nguyên lai Tiêu Tiêu động thủ một lần? Nàng nhưng lại không từng đề cập với chúng ta chuyện này, bất quá cũng không cái gọi là a, ngươi muốn nhiều đảm đương, Tiêu Tiêu vẫn luôn là như thế, bất quá người khác cũng không tệ lắm rồi."
+"Các ngươi đang cùng ta kéo cái quỷ gì lời nói . . ." Tề Hạ chậm rãi đứng người lên, " "Người cũng không tệ lắm" ? Ta hiện tại hận không thể đem nàng chém thành muôn mảnh . . ."
+"Ngươi thật giống như thật rất tức giận . . ." Giang Nhược Tuyết đi lên phía trước vỗ vỗ Tề Hạ bả vai, nói ra, "Như vậy đi, lần này trò chơi về sau ta sẽ chết, lấy mạng đổi mạng, dạng này có phải hay không nhường ngươi bớt giận?"
+Tề Hạ không có trả lời vấn đề này, chỉ cảm thấy trước mắt Giang Nhược Tuyết rất quái lạ.
+Hoặc có lẽ là, "Cực Đạo" người đều rất quái lạ.
+Hắn dừng một chút, quay đầu cầm lấy trên mặt bàn cái kia một phong thư, hỏi; "Nguyên lai mật mã đâu? Các ngươi từ bỏ mật mã, chẳng phải là lại sẽ hại chết ta đồng đội?"
+"Ngươi đang nói gì đấy, đây chính là "Mật mã" a." Giang Nhược Tuyết không hiểu nhìn xem Tề Hạ, "Đây không phải ngươi đồng đội phát ra tới bức thư sao?"
+"Ngươi . . ." Tề Hạ đồng dạng có chút không hiểu, "Ngươi nói "Cực Đạo vạn tuế" chính là mật mã? Các ngươi cùng "Địa Cẩu" là một đám?"
+"Đó cũng không phải, chúng ta cùng "Cầm tinh" không có quan hệ." Giang Nhược Tuyết lắc đầu, "Tề Hạ, ngươi muốn rõ ràng một cái logic quan hệ, tất nhiên Địa Cẩu nói "Tin chính là mật mã" mà "Tin là Cực Đạo vạn tuế" như vậy "Cực Đạo vạn tuế" chính là mật mã."
+"Cái gì . . . ?"
+Tề Hạ luôn cảm giác đây là một cái rất quỷ dị logic quan hệ.
+Giang Nhược Tuyết xem ra không giống như là loại kia hoàn toàn không có lý trí tên điên, nhưng nàng nói ra lời nói y nguyên khó hiểu.
+Tề Hạ chậm rãi đi đến trước ngăn tủ, nửa tin nửa ngờ tại chạm đến màn hình vào tay viết bốn cái chữ Hán "Cực Đạo vạn tuế" .
+Giang Nhược Tuyết thấy thế vừa cười vừa nói; "Bốn chữ này từ trong tay ngươi viết ra, thật đúng là có điểm không thể tưởng tượng nổi đâu."
+Chỉ nghe "Cùm cụp" một tiếng vang nhỏ, tủ cửa mở ra.
+Chương Thần Trạch lúc này chính ngồi ở bên trong run lẩy bẩy, nàng ngẩng đầu một cái, đối mặt Tề Hạ ánh mắt.
+Còn không đợi Tề Hạ nói cái gì, Chương Thần Trạch lập tức nhào tới, cùng hắn ôm nhau.
+"Tề Hạ! !"
+"Ta . . ." Tề Hạ thần sắc có chút xấu hổ, hai tay cũng không biết nên để ở nơi đâu.
+"Quá tốt rồi . . . Thực sự là làm ta sợ muốn chết . . ." Chương Thần Trạch toàn thân đều ở phát run, không biết là bởi vì hoảng sợ hay là bởi vì rét lạnh, "Ta còn tưởng rằng mình sẽ ở bên trong bị tươi sống nướng chết . . ."
+"Chương, Chương luật sư, ta nhớ được ngươi thật giống như không thích người khác đụng vào ngươi." Tề Hạ xấu hổ nói ra.
+"A . . ." Chương Thần Trạch vội vàng buông tay ra, xoa xoa khóc lê hoa đái vũ hai mắt, "Không có ý tứ . . . Ta không có cho ngươi mang đến khốn nhiễu a?"
+"Nhưng lại không có khốn nhiễu, chỉ là dọa ta một hồi." Tề Hạ lắc đầu, "Ta không quá ưa thích ở ngoài dự liệu sự tình, ở trong ấn tượng của ta ngươi không phải sao loại người này."
+"Thật, thật xin lỗi." Chương Thần Trạch chậm rãi cúi đầu xuống, khôi phục ngày xưa thần thái.
+Ngay tại hai người yên tĩnh lúc, trong phòng quảng bá lại vang lên.
+"Có đội ngũ thành công giải cứu đồng đội, trò chơi kết thúc."
+Toàn bộ công trình kiến trúc người bên trong lập tức huyên náo.
+Bởi vì cái gọi là có người vui vẻ có người buồn.
+Tề Hạ chỉ nghe một trận kịch liệt tiếng bước chân vang lên, tựa hồ có người nào đang tại hướng hắn ở tại gian phòng chạy tới.
+Hắn cảm giác không tốt lắm, lập tức đi ra ngoài nhìn lại.
+Chỉ thấy lão Lữ mặt mũi bầm dập, giờ phút này giống như là đào mệnh một dạng chạy về phía bản thân.
+"Tề tiểu tử . . . Cứu mạng a! !"
+Tề Hạ nhướng mày, phát hiện lão Lữ đi theo phía sau một cái tóc xanh, giờ phút này giống như một con chó điên một dạng truy đánh lấy hắn.
+"Lão Cẩu! Ta nói với ngươi rồi a? ! Ta nếu là chết ngươi nhất định phải đền mạng! !" Tóc xanh tựa hồ giết đỏ cả mắt, theo sát lão Lữ.
+"Đây không phải là bạn trai ngươi sao?" Tề Hạ quay đầu hỏi, " "Cực Đạo" người đều như vậy điên?"
+"Hắn cũng không phải "Cực Đạo" ." Giang Nhược Tuyết hai tay vây quanh, "Lần này ta nhân vật đóng vai trò chơi cũng dừng ở đây rồi, muốn diễn một cái yêu mù quáng nữ nhân thật tốt mệt mỏi."
+"Ý tứ chính là tiếp đó phát sinh sự tình ngươi mặc kệ?" Tề Hạ nói ra.
+"Mặc kệ, ta chờ chết." Giang Nhược Tuyết vào nhà ngồi xuống, bắt đầu nhắm mắt nghỉ ngơi.
+Tề Hạ gật gật đầu, từ trên mặt bàn nhặt lên cái kia hộp sắt.
+==============================78============================

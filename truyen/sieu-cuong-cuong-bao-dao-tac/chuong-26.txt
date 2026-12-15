@@ -1,0 +1,47 @@
+Chương 26. Chuyển chức nhiệm vụ
+
+Chương 26; Chuyển chức nhiệm vụ
+Chuyển chức npc nằm ở tiểu trấn vị trí trung tâm, Hàm Vân một đường chạy tới, phát hiện này npc chu vi tụ tập không ít player, nhìn kỹ, dĩ nhiên phần lớn đều giống như hắn, đẳng cấp đã đến 9 cấp.
+Vừa lúc đó, bên trong né qua một vệt kim quang, chu vi trong nháy mắt liền rùm beng nháo lên.
+Hàm Vân tự nhiên cũng bị kim quang kia hấp dẫn, xoay người nhìn lại, chỉ thấy một player đẳng cấp từ 9 cấp tăng lên tới level 10, mà từ chung quanh player trong tiếng trò chuyện không hiếm thấy biết, này 9 cấp tăng lên tới level 10 cũng là đại diện cho chuyển chức thành công.
+Hàm Vân kiểm tra một hồi này 9 cấp EXP nhu cầu, lại phát hiện bản cấp bản không có EXP nhu cầu biểu hiện, xem ra này chỉ phải hoàn thành chuyển chức nhiệm vụ sau khi, đẳng cấp tự nhiên sẽ tăng lên tới level 10 đi, liền hắn đi thẳng tới chuyển chức npc thân vừa tra xét chuyển chức tương quan.
+Một phen cẩn thận kiểm tra sau khi, Hàm Vân giải đến tân thế giới bên trong nghề nghiệp, cơ bản chia làm chiến sĩ, pháp sư, mục sư, thợ săn, kỵ sĩ, đạo tặc, triệu hoán sư này bảy đại loại, mà trong này mỗi một cái loại khác bên trong đều còn có mặt khác phân chia tỉ mỉ, chỉ là mới vừa chuyển chức là tiếp xúc không tới những này, hơn nữa nơi này chỉ là nói rõ đơn giản một hồi, theo đẳng cấp tăng lên, tương lai hội giải đến càng nhiều đại nghề nghiệp phía dưới phân chia tỉ mỉ nghề nghiệp khác nhau.
+Cái này không khó tưởng tượng, tỷ như pháp sư tương lai có thể sẽ phát triển trở thành vì là kim mộc thủy hỏa thổ hoặc là phong vũ lôi điện chờ chút sở trường nghề nghiệp, cái này cụ thể hay là muốn đợi được sau đó mới có thể biết.
+Đương nhiên, nơi này cũng sẽ không bài trừ có đặc thù nghề nghiệp tồn tại, tuy rằng giới thiệu mặt trên không có nói rõ, thế nhưng chỉ cần có điểm nhi game kinh nghiệm player đều sẽ không cho là nghề nghiệp cũng chỉ có như thế vài loại.
+Hiện tại vấn đề khó đã đặt tại trước mặt, rốt cuộc muốn lựa chọn nghề nghiệp gì tiến hành chuyển chức, điều này làm cho Hàm Vân có chút khó làm.
+"Thực sự là đau đầu a, đến cùng tuyển cái gì tốt đây?" Hàm Vân xoa đầu, nhìn chu vi những tên kia, tựa hồ những người khác phương hướng đều rất rõ ràng giống như vậy, nhưng cũng có giống như hắn đau đầu.
+"Ngất, tại sao không có thuật sĩ a? Uy, có ai biết thuật sĩ làm gì chọn sao?"
+"Ngốc hả? Giới thiệu không hiểu được à? Thuật sĩ thuộc về phép thuật loại nghề nghiệp chi nhánh, ngươi trước tiên lựa chọn pháp sư, sau đó nhất định có thể chuyển tới thuật sĩ!"
+"Bảy cái đại nghề nghiệp a.. Thật đáng buồn, ta ngược lại thật ra thật muốn chỉ có ba cái nghề nghiệp, đối với ta loại này nắm giữ lựa chọn tổng hợp chứng skill player tới nói, bảy đại nghề nghiệp thực sự là quá nhiều."
+"Lựa chọn tổng hợp chứng là bệnh không phải skill có được hay không? Thật không biết xấu hổ!"
+"Nhanh lên một chút đi, liền tuyển chiến sĩ không sai, trực tiếp đi tới liền chặt, thuận tiện! Chuyển chức nhiệm vụ cũng còn tốt làm."
+Nghe chu vi nghị luận, Hàm Vân không khỏi vui vẻ, nghề nghiệp thứ này kỳ thực không có cái gì tốt xấu phân chia, chỉ cần chơi đùa lên, cái nào nghề nghiệp cũng có thể phi thường nổi tiếng.
+"Chiến sĩ.. Không được, nghề nghiệp này một người thăng cấp có thể sẽ rất chậm chứ?" Hàm Vân gãi đầu một cái, tiếp tục không ngừng lặp lại xem giới thiệu.
+Tốt một phen xoắn xuýt sau khi, Hàm Vân trong lòng cơ bản có đáp án.
+Dù sao hắn vẫn là yêu thích một người chạy tới chạy lui, thậm chí ngay cả phó bản cũng không quá yêu thích dưới, đương nhiên phó bản thăng cấp là rất nhanh, vì lẽ đó cần phải nhanh chóng tăng lên đẳng cấp thời điểm vẫn là cần tìm cái đội ngũ dưới phó bản đi.
+Nếu như muốn một người hoành hành cởi xuống phó bản bên ngoài các loại địa đồ, có một nghề nghiệp là tối thuận tiện, vậy thì là đạo tặc nghề nghiệp, dù sao nghề nghiệp này là có ẩn thân một loại skill.
+"Suýt chút nữa đem chuyện này quên đi mất!" Hàm Vân vỗ đầu một cái, mở ra nhiệm vụ danh sách, kiểm tra trước từ npc thủ vệ trên người được cái kia manh mối.
+'Trấn nhỏ ở trong ở lại một vị tuổi già đạo tặc đại sư, hắn ẩn thân skill tu luyện vô cùng tuyệt vời, có người nói liền kinh nghiệm phong phú thợ săn cũng không cách nào khoảng cách gần phát hiện..'
+Đem manh mối lại nhìn một lần, Hàm Vân cảm thấy hắn thật giống cần chuyển chức trở thành đạo tặc sau khi, lúc này mới có nhất định cơ hội lợi dụng đến manh mối này. Tuy rằng mặt trên không có nói manh mối đến cùng là cái gì, thế nhưng từ đầu đúng chỗ đều giảng đạo cái kia vô cùng tuyệt vời ẩn thân skill, thậm chí gần người thợ săn đều không là vấn đề.
+"Đạt được, không muốn, đạo tặc nguyên bản ngay ở ta cân nhắc bên trong phạm vi, lại nói vẫn không có cố gắng trải nghiệm quá nghề nghiệp này đây."
+Hàm Vân cười ha ha, trong lòng xoắn xuýt trong nháy mắt hóa giải, nếu như chơi đùa không chuyển nghề nghiệp này, đến thời điểm từ đầu trở lại chính là, lãng phí không mất bao nhiêu thời gian, dù sao hắn mục tiêu thứ nhất vẫn là game thương nhân, nghề nghiệp gì không nghề nghiệp, quan hệ không coi là quá lớn.
+Chính là đạo tặc! Hàm Vân trực tiếp hướng về chuyển chức npc nói rằng; "Xin mời cho ta đạo tặc chuyển chức nhiệm vụ."
+Chuyển chức npc hỏi; "Nhất định phải lựa chọn đạo tặc à? Một khi nhận chuyển chức nhiệm vụ, 12 giờ bên trong không thể làm tiêu hoặc là thay đổi những nghề nghiệp khác chuyển chức nhiệm vụ."
+"Xác định." Hàm Vân gật đầu.
+Tin tức; Nhận đạo tặc chuyển chức nhiệm vụ.
+Đạo tặc nghề nghiệp chuyển chức nhiệm vụ nhắc nhở
+1, đến chỉ định tọa độ thu hồi nhiệm vụ phẩm.
+2, thanh lý bất kỳ 9 cấp quái vật 100 con.
+3, khiêu chiến chuyển chức boss.
+Nhiệm vụ sau khi trở lại chuyển chức npc tiếp thu chuyển chức gột rửa.
+(chú ý! Một khi nhiệm vụ trong quá trình tử vong, nhiệm vụ sẽ toàn bộ bố trí lại)
+Xem xong chuyển chức nhiệm vụ giới thiệu, Hàm Vân cảm giác cái này nên cùng những nghề nghiệp khác là như thế, dù sao cũng là bình thường nghề nghiệp chuyển chức, cũng không phải là đặc thù nghề nghiệp, không khó.
+Nhiệm vụ trong quá trình không thể bỏ xuống, như vậy liền muốn trước tiên từ khó nhất làm vừa mới bắt đầu, dưới cái nhìn của hắn, khó nhất nên chính là khiêu chiến chuyển chức boss, cái này tử vong tỷ lệ nên rất cao.
+Hàm Vân từ trong đám người lui đi ra, ở chung quanh đây đã có không ít player bắt đầu thét to tổ đội đi làm chuyển chức nhiệm vụ, có chính là xoạt quái, có chính là khiêu chiến boss, có điều Hàm Vân cảm thấy hay là muốn trước tiên tìm hiểu một chút chuyển chức boss thực lực, nếu như một người có thể đánh thắng được đi, vậy thì tỉnh đi triệu tập giúp đỡ.
+Mở ra địa đồ, lúc này mặt trên đã xuất hiện hai cái tọa độ, một người trong đó chính là nhiệm vụ 1 tọa độ, cái kia tạm thời không để ý tới, Hàm Vân bay thẳng đến thứ hai tọa độ chạy tới, bên kia có đạo tặc chuyển chức boss.
+Ra trấn nhỏ, hướng đông mấy ngàn mét, bên này có một mảnh đất trống lớn, không quái vật gì, đúng là có một ít player hoặc một người hoặc nhiều người, bọn họ mục tiêu công kích đều là mỗi người bọn họ chuyển chức boss.
+Chuyển chức boss xem ra lại như là một đoàn cái bóng mơ hồ, đẳng cấp là level 10.
+Hàm Vân đứng bên cạnh nhìn một lúc, cảm giác này chuyển chức boss thực lực cũng là như vậy, nếu như một người giết, cần chuẩn bị thêm một ít huyết dược liền có thể làm được, quái vật lượng máu trị không ít.
+Lúc này, một bên có năm người chiến đấu kết thúc, chuyển chức boss ở cái kia năm người vây công dưới dễ dàng bị giải quyết đi, một người trong đó xoay người rời đi, lưu lại bốn người nhưng là thét to lên; "Cần giết chuyển chức bên này, giá cả tiện nghi, an toàn nhanh chóng không áp lực, tuyệt đối điều hòa xe!"
+Hàm Vân này chân mày cau lại, cảm tình này bốn cái gia hỏa đã cướp bắt đầu trước kiếm tiền, nơi này xác thực có thể ung dung kiếm được tiền, dù sao một người đến giết này quái xác thực vẫn có một ít độ khó.
+Nhìn lại một chút những kia một người gian khổ chiến đấu đám gia hỏa, Hàm Vân bất đắc dĩ thở dài, xoay người hướng bốn người kia đi tới, nếu như giá cả tiện nghi, hắn không ngại trực tiếp bỏ tiền để cho bọn họ tới giúp mình đưa cái này quái vật giải quyết đi, muốn biết mình giết cần huyết dược, mà huyết dược cũng là cần tiền tệ tới mua..

@@ -1,0 +1,135 @@
+Chương 24: Lãnh địa giai đoạn trước kế hoạch
+
+.!
+
+ Tiếp theo, Lục Thiên lại là xe nhẹ đường quen mở ra lãnh chúa xe đẩy, xem xét đi lên Thiên Vũ thôn hiện tại có thể tu kiến một chút kiến trúc.
+
+ Từng dãy kiến trúc xuất hiện trước mặt hắn, vì người chơi sơ kỳ thuận lợi phát triển, không đến mức hai mắt che đậy, đang kiến thiết xong lãnh địa của mình về sau phát hiện cái gì đều kiến thiết không được,
+
+ Những này cơ bản sơ cấp kiến trúc không cần kiến trúc bản vẽ, chỉ cần tốn hao tương ứng tài nguyên liền có thể kiến tạo, mà một chút so sánh hi hữu kiến trúc hoặc là thăng cấp kiến trúc liền cần đặc biệt kiến trúc bản vẽ
+
+ 【 sơ cấp nhà dân 】; Có thể cung cấp thôn dân chỗ cư trú, lãnh địa cư dân có thể cư trú tại nhà dân bên trong an cư lạc nghiệp, nhà dân đẳng cấp càng cao có thể dung nạp cư dân càng nhiều.
+
+ Kiến trúc điều kiện; Vật liệu đá 10, vật liệu gỗ 10, đồng tệ 100 sơ cấp kiến trúc sư 1 tên.
+
+ 【 sơ cấp đốn củi trận 】; Tăng tốc vật liệu gỗ tài nguyên thu thập độ, bình quân sản xuất 10 đơn vị vật liệu gỗ / người / ngày.
+
+ Kiến tạo điều kiện; Vật liệu gỗ 100 đơn vị, tiền 100 đồng tệ.
+
+ 【 sơ cấp mỏ đá 】; Tăng tốc vật liệu đá tài nguyên thu thập độ, bình quân sản xuất 10 đơn vị vật liệu đá / người / ngày.
+
+ Kiến tạo điều kiện; Vật liệu gỗ 80 đơn vị, vật liệu đá 50 đơn vị, tiền 100 đồng tệ.
+
+ 【 sơ cấp tiệm may 】; Có thể chế tác quần áo, đồ phòng ngự. Chế tác đồ phòng ngự thuộc tính cùng hiệu suất cùng may vá cùng tiệm may đẳng cấp có quan hệ. Kiến trúc điều kiện; Sơ cấp may vá, vật liệu đá 30, vật liệu gỗ 50, tiền; 100 đồng tệ, sơ cấp kiến trúc sư 1 tên.
+
+ 【 sơ cấp tiệm thợ rèn 】; Có thể dùng tại chế tạo cùng bán ra làm bằng sắt vũ khí, nông cụ nơi chốn. Chế tạo vũ khí, nông cụ thuộc tính cùng chế tạo hiệu suất cùng thợ rèn cùng tiệm thợ rèn đẳng cấp có quan hệ, kiến trúc điều kiện; Sơ cấp thợ rèn, vật liệu đá 50, vật liệu gỗ; 20, tiền; 100 đồng tệ.
+
+ 【 sơ cấp Y quán 】; Nghiên cứu cùng bán ra đan dược, trị liệu bệnh nhân, có thể biên độ nhỏ gia tăng dân tâm. Nghiên cứu tốc độ cùng đan dược thuộc tính cùng y sư cùng y quán đẳng cấp có quan hệ.
+
+ Kiến trúc điều kiện; Sơ cấp y sư, vật liệu đá 40, vật liệu gỗ 20, tiền; 100 đồng tệ, sơ cấp kiến trúc sư 1 tên.
+
+ 【 sơ cấp thị trường 】; Thôn dân cùng người chơi lẫn nhau giao dịch vật liệu nơi chốn, đồng thời cũng là người chơi khu vực giao dịch, có thể thực hiện vượt địa giao dịch, sơ cấp thị trường đồng ý Hứa Huyện bên trong giao dịch, thị trường đẳng cấp càng cao, có thể giao dịch phạm vi lại càng lớn.
+
+ Kiến trúc điều kiện; Vật liệu đá 200, vật liệu gỗ 200, tiền 1000 đồng tệ.
+
+ 【 sơ cấp công sự phòng ngự 】; Dùng giản dị chất gỗ hàng rào chế tạo mà thành, có yếu ớt phòng ngự tác dụng, có thể ngăn cản dã thú.
+
+ Kiến tạo điều kiện; Vật liệu gỗ 100 đơn vị. Tiền 200 đồng tệ.
+
+ 【 sơ cấp dân binh doanh địa 】; Cơ sở kiến trúc, binh sĩ huấn luyện cơ sở nơi chốn, có thể chuyển chức đẳng cấp 10 trở lên nhân viên chiến đấu vì 1 giai chiến đấu đơn vị dân binh, chuyển chức phí tổn; 50 đồng / người / lần, chuyển chức hạn mức cao nhất; 10 người / ngày, có thể thăng cấp vì sơ cấp binh doanh.
+
+ Kiến tạo điều kiện; Vật liệu đá 150, vật liệu gỗ 300."
+
+ 【 sơ cấp săn chỗ 】
+
+ Giới thiệu; Dùng cho đi săn phòng nhỏ, có thể thông qua đi săn thu hoạch được đồng thời chuyển đổi thu hoạch được chút ít đồ ăn
+
+ Kiến tạo điều kiện; Vật liệu đá 30, vật liệu gỗ 20, tiền; 100 đồng tệ.
+
+ 【 sơ cấp ngư trường 】
+
+ Giới thiệu; Dùng cho bắt cá phòng nhỏ; Có thể thông qua bắt cá thu hoạch được đồng thời chuyển đổi trở thành chút ít đồ ăn
+
+ Kiến tạo điều kiện; Vật liệu đá 25, vật liệu gỗ 25, tiền; 100 đồng tệ.
+
+ . . .
+
+ Nhìn thấy kiến trúc về sau, Lục Thiên đem ánh mắt nhắm ngay trước mắt thôn trọng đại nhất vấn đề bên trên, bên trong rất nhiều kiến trúc đều rất trọng yếu, tỷ như công sự phòng ngự à, tiệm thợ rèn, tiệm may à.
+
+ Nhưng là những kiến trúc này đều không phải là trước mắt cực kỳ khẩn yếu, những vật này đều là dệt hoa trên gấm, mà không phải đưa than sưởi ấm trong ngày tuyết rơi bên ngoài, dân dĩ thực vi thiên, mà trước mắt mà nói, Thiên Vũ thôn cần có nhất giải quyết vậy dĩ nhiên chính là lương thực vấn đề,
+
+ Cổ đại vấn đề gì trọng yếu nhất, đó là đương nhiên đúng lương thực vấn đề, lương thực có phải hay không dư dả quyết định 1 cái Vương Triều trị cùng loạn, mỗi khi 1 cái Vương Triều không cách nào giải quyết bách tính vấn đề ăn lúc, liền chắc chắn đúng đại loạn điềm báo.
+
+ Thật giống như cái gọi là Khang Càn thịnh thế, "Róc xương quấn", "Văn tự ngục", "Cạo tóc dễ phục" .
+
+ Những này từng cái nhìn thấy mà giật mình chữ đều là cùng Khang Càn thịnh thế liên hệ với nhau, cái gọi là mặt ngoài thịnh thế phía dưới đúng muôn ngựa im tiếng, nhân dân chịu đủ tàn phá cục diện.
+
+ Mà làm cái gì Khang Càn thịnh thế bị thổi thành thịnh thế, đơn giản là Minh triều những năm cuối dẫn vào khoai lang bắt đầu đại quy mô địa phát triển ra tới, cho nên nói cùng nó nói là Khang Càn thịnh thế, không bằng nói là khoai lang thịnh thế.
+
+ Đây cũng là nơi quan trọng nhất, mà đem bối cảnh thiết trí tại Tam quốc thời kỳ « văn minh thế giới mới », lương thực vấn đề tự nhiên cũng là quan trọng nhất.
+
+ Cho nên Lục Thiên lấy ra toàn bộ tài nguyên đem bọn hắn đầu tư tại duy nhất 3 cái có thể sản xuất lương thực tài nguyên kiến trúc, đó chính là đồng ruộng cùng câu cá phòng nhỏ, câu cá phòng nhỏ cùng thợ săn phòng nhỏ Lục Thiên riêng phần mình kiến tạo 1 cái, bởi vì trong đó
+
+ Văn minh trung nông ruộng thu hoạch cũng là có chu kỳ, bất quá so trong hiện thực hơi ngắn, mỗi lần đồng ruộng cần 2 tháng mới có thể thành thục 1 lần, cái này cũng liền mang ý nghĩa mỗi cái thôn trang đều sẽ có 2 tháng cực độ khó khăn thời kì tại hai tháng này chờ đợi đồng ruộng thành thục quá trình bên trong, ngươi thôn trang cũng biết kinh lịch lên 1 cái thử thách to lớn,
+
+ Kiếp trước bên trong, liền có vô số dị nhân lãnh chúa liền mới ngã xuống cái hố to này bên trong, giai đoạn trước đem tài nguyên toàn bộ đầu nhập tại chiêu mộ thôn dân cùng kiến thiết đồng ruộng phía trên, kết quả không biết « văn minh thế giới mới » bên trong đồng ruộng đúng cần thời gian nhất định mới có thể thành thục, kết quả bọn hắn còn không có chống nổi đồ ăn thành thục kỳ hai tháng trước.
+
+ Bởi vì đồ ăn cực độ khan hiếm, bọn hắn bị ép hủy đi tường đông bổ tây tường, tại thị trường bán ra đại lượng tài nguyên tới lui mua sắm một chút đồ ăn, thật to kéo chậm thôn trang phát triển tốc độ, thậm chí dẫn đến toàn thôn lâm vào trạng thái đói bụng, dẫn đến thôn triệt để sụp đổ. Bị dã quái xâm lấn, hoặc là bị người chơi khác chỗ công diệt.
+
+ Đương nhiên làm người trùng sinh, Lục Thiên đương nhiên sẽ không phạm phải loại này sai lầm, hắn cũng không có tại ngay từ đầu đem tài nguyên toàn bộ vùi đầu vào thu hoạch to lớn, nhưng là cũng đồng thời cần bó lớn thời gian mới có thể để cho lương thực thành thục từ đó thu hoạch được thu hoạch đồng ruộng, mà là đồng thời thành lập 1 cái thợ săn phòng nhỏ cùng 1 cái bắt cá phòng nhỏ, hai cái này công trình kiến trúc đều là giai đoạn trước đồ ăn trọng yếu nơi phát ra.
+
+ Đương nhiên hai cái này kiến trúc cũng đều là cần nhất định hạn chế mới có thể kiến tạo, 2 cái kiến trúc phân biệt có thể xây dựng ở rừng rậm cùng dòng sông bên cạnh, thành lập về sau, thôn trang nông dân liền sẽ ở nhàn rỗi lúc chủ động đi thợ săn phòng nhỏ cùng bắt cá trong phòng nhỏ tiến hành câu cá cùng đi săn cùng ngắt lấy, từ đó thu hoạch được nhất định lượng đồ ăn, đương nhiên những thức ăn này chỉ có thể là đồng ruộng bên trong lấy được.
+
+ Bất quá đối với giai đoạn trước nhân số cũng không nhiều Thiên Vũ thôn tới nói đã miễn cưỡng đầy đủ, sơ cấp thợ săn phòng nhỏ cùng bắt cá phòng nhỏ mỗi ngày có thể thu lấy được đồ ăn vừa vặn đều là 30 mỗi ngày, nhiều nhất phái ra hai nhân vật bố trí ở trong đó, mà Lục Thiên cũng đã chuẩn bị xong thiết trí ở trong đó nhân vật.
+
+ Chính trị thuộc tính có thể tăng thêm thợ săn phòng nhỏ cùng bắt cá phòng nhỏ sản xuất, cho nên Lục Thiên cũng liền đem chính trị cao nhất Kê Thiệu cùng mình
+
+ Phân biệt bố trí tại thợ săn phòng nhỏ cùng bắt cá trong phòng nhỏ, hiện tại Kê Thiệu chính trị có 10 điểm, mà Lục Thiên chính trị trước mắt cũng có cái 8 điểm, đúng trước mắt toàn bộ Thiên Vũ thôn bên trong cao nhất 2 người.
+
+ Mỗi một điểm chính trị trên lý luận tới nói có thể tăng thêm 1% đồ ăn, vật liệu gỗ vật liệu đá cùng với khác tài nguyên sản lượng.
+
+ Nếu là đem Kê Thiệu sơ kỳ an bài tại mỗi cái thợ săn phòng nhỏ có thể thu hoạch được trợ giúp tương đối lớn.
+
+ Mà bước đầu tiên chính là trước tiên đem thôn trang quyền quản lý trước giao cho Kê Thiệu, những ngày này, mình cũng là cùng Kê Thiệu có thể nói là xuất sinh nhập tử, mình đối với Kê Thiệu cũng là tuyệt đối tín nhiệm.
+
+ Mặc dù Kê Thiệu không tính là đỉnh cấp lịch sử võ tướng, bất quá là chỉ có hi hữu cấp bậc truyền kỳ độ mà thôi, bất quá tại giai đoạn trước cũng coi là có chút ít còn hơn không.
+
+ Lãnh chúa sổ tay bên trong, hiện tại một cấp thôn xóm cấp bậc Thiên Vũ thôn ngoại trừ thôn trưởng bên ngoài, trước mắt hết thảy có thể thiết trí 2 cái thuộc hạ chức quan.
+
+ Theo thứ tự là thôn tào tòng sự cùng biệt giá xử lí.
+
+ Thôn tào tòng sự đúng thôn trưởng trợ lý, nhiệm vụ chủ yếu chính là quản lý lãnh địa bên trong chính sự, chủ thành văn tự bên trong án thư quyển, ở giữa trị sự tình, toàn bộ đều từ thôn tào tòng sự tiến hành quản lý, chủ yếu nhìn thuộc tính đúng chính trị thuộc tính.
+
+ Thôn biệt giá xử lí chủ quản trong thôn quân vụ, chủ thành bên trong quân đội cùng hộ vệ tùy hắn tới quản lý, chủ yếu quản lý trong thôn trị an cùng quân vụ, chủ yếu nhìn thuộc tính là Thống soái thuộc tính.
+
+ Đối với trước mắt Thiên Vũ thôn tới nói, thôn tào tòng sự khẳng định đúng từ Kê Thiệu tới đảm nhiệm đúng lựa chọn tốt nhất.
+
+ Về phần thôn biệt giá xử lí, tạm thời không có nhân tuyển thích hợp, cho nên vẫn như cũ từ Lục Thiên kiêm nhiệm.
+
+ Mà lại lấy trong lịch sử Kê Thiệu tính cách mà nói, « văn minh thế giới mới » bên trong NPC tính cách cũng là dựa theo chân thực lịch sử đến thiết trí.
+
+ Cho nên Lục Thiên tin tưởng, Kê Thiệu ẩn tàng trung thành thuộc tính tuyệt đối là phi thường cao, sẽ không dễ dàng phản bội.
+
+ Kê Thiệu mặc dù cao nhất thuộc tính đúng mị lực, nhưng là hắn thứ 2 cao thuộc tính chính là chính trị, đến lúc đó liên quan tới lãnh địa chủ yếu kiến thiết cùng quản lý công việc cũng có thể hoàn toàn giao cho hắn đến phụ trợ mình quản lý.
+
+ Lục Thiên nhìn xem Kê Thiệu hỏi; "Diên Tổ, ngươi cảm thấy chúng ta thôn trang này như thế nào, phải chăng có thể phát triển?"
+
+ "Chủ công lựa chọn cái này một khối địa phương ta xem qua, đúng là tương đối tốt, mà lại chỉ cần chúng ta giai đoạn trước có thể ổn định phát triển, nương tựa theo trong sơn cốc dễ thủ khó công địa thế, ta cảm thấy nhất định có thể đem Thiên Vũ thôn chế tạo thành 1 cái thế ngoại Đào Nguyên."
+
+ Kê Thiệu có chút tự tin nói.
+
+ "Như vậy Kê Thiệu, ta hiện tại nhậm chức mệnh ngươi vì thôn trang thôn tào tòng sự, thay ta quản lý tất cả lãnh địa kiến thiết cùng quản lý công việc, hi vọng ngươi sẽ không cô phụ kỳ vọng của ta."
+
+ "Chủ công, ta liền toàn quyền tiếp nhận, từ đó về sau ta nhất định sẽ tại thôn tào tòng sự trên vị trí toàn lực trợ giúp phụ trợ chủ công kiến thiết lãnh địa, tuyệt đối sẽ không có một chút tư tâm."
+
+ Kê Thiệu hai tay ôm quyền, khom người nói, trên mặt cũng là lộ ra một tia ý mừng rỡ nói đến, Lục Thiên nguyện ý đem tất cả thôn trang kiến thiết cùng quản lý công việc đều giao cho hắn cũng là đối với hắn cực lớn tín nhiệm.
+
+ Đối với dưới lãnh địa một bước công việc, Lục Thiên trực tiếp liền đối Kê Thiệu đặt câu hỏi; "Đúng rồi, Diên Tổ, ngươi là có hay không đối với tiếp theo chúng ta thôn trang nên như thế nào phát triển có ý kiến gì không? Ta cảm thấy đối với lãnh địa bước kế tiếp kiến thiết tốt nhất trước làm tốt quy hoạch công việc, mới có thể làm ít công to."
+
+ Kê Thiệu suy tư sau một lát nói ra; "Chủ công nói cực phải, đối với lãnh địa kiến thiết công việc, vẫn là cần sớm làm tốt quy hoạch công việc, tương lai phát triển mới có thể làm ít công to, ta cảm thấy chúng ta lãnh địa cũng hẳn là tiến hành trước tiến hành một phen quy hoạch, về sau thôn trang phát triển mới có thể làm ít công to."
+
+ Lục Thiên ngưng lông mày suy nghĩ sau một lát nói ra; "Dạng này, tiếp theo chúng ta chế định 1 cái lãnh địa phát triển lâu dài kế hoạch đi."
+
+ Kê Thiệu trầm ngâm một lát, gật đầu nói ra; "Minh công nói rất hay, lãnh địa phát triển không thể qua loa, chỉ có tạo dựng lên 1 cái lâu dài kế hoạch, mới có thể từng bước một an ổn phát triển, không phải tương lai là khẳng định phải đi đường quanh co."
+
+ !

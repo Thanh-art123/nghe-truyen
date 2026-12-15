@@ -1,0 +1,123 @@
+Chương 153: Trại lính(*Barracks)
+
+Thực tập chiến sĩ áo choàng; 12 phòng ngự; độ bền 9 20;+ 1 chí trọng kích (Barbarians(*Dã Man Nhân));+ 1 chí tìm kiếm dược tề (Barbarians(*Dã Man Nhân));+ 1 lực lượng;+ 7 sinh mệnh; yêu cầu cấp; 5.
+
+ Xanh thẫm chi nhanh nhẹn mũ giáp; 17 phòng ngự; độ bền 16 24;+ 10% kháng lạnh;+ 2 nhanh nhẹn, yêu cầu cấp; 11.
+
+ Đỏ quýt kỹ năng có thể xiềng xích giày; 9 phòng ngự; độ bền 8 16;+ 10% kháng thiểm điện;+ 3 nhanh nhẹn, yêu cầu cấp; 12.
+
+ Cường hóa chi nhanh nhẹn vòng xích giáp; 57 phòng ngự; độ bền 18 26;+ 1 nhanh nhẹn;+ 20% cường hóa phòng ngự; yêu cầu cấp; 10.
+
+ Thiên Lam lực lượng lượng dây đeo; 5 phòng ngự; độ bền 10 16;+ 12% kháng lạnh;+ 3 lực lượng; yêu cầu cấp; 5.
+
+ Nhanh nhẹn chiếc nhẫn; + 2 nhanh nhẹn.
+
+ Xanh thẫm chiếc nhẫn; + 9% kháng lạnh.
+
+ Thằn lằn chi nhanh nhẹn vòng cổ; + 5 pháp lực;+ 1 nhanh nhẹn.
+
+ Còn có cuối cùng một kiện kim sắc bao tay —— ác ma chi đốt ngón tay nặng tay bộ
+
+ Phòng ngự; 8
+
+ Độ bền; 6 14
+
+ Yêu cầu cấp; 4
+
+ + 15 công kích xác suất trúng
+
+ + 25% cường hóa phòng ngự
+
+ + 12% kháng lạnh
+
+ + 14% kháng hỏa
+
+ + 3 nhanh nhẹn
+
+ + 3 lực lượng
+
+ 5% gia tăng bạo suất (*tỉ lệ)
+
+ Hồi phục độ bền 1 tại trong vòng 1 ngày
+
+ Đây chính là Churu Raton lưu lại cho ta nguyên bộ trang bị, không thể không nói. Mặc dù chỉ có một kiện kim sắc trang bị, nhưng là trọn bộ trang bị lại tất cả đều là song thuộc tính tiểu cực phẩm (áo choàng, vòng cổ cùng chiếc nhẫn ngoại trừ, dù sao những vật này chỉ có thể ngộ mà không có thể cầu), hơn nữa cơ hồ đều là thêm nhanh nhẹn cùng kháng lạnh thuộc tính, đối với một cái thích khách tới nói đã là rất không tệ, khó trách tốc độ của hắn kinh người như thế.
+
+ Càng đáng giá nói chuyện cặp kia kim sắc nặng tay bộ, lại có gia tăng bạo suất (*tỉ lệ) thuộc tính. Mặc dù chỉ có 5% , có vẻ như nhìn không ra hiệu quả gì. Nhưng là bằng vào cái này thuộc tính, liền đã có thể vì hắn đánh lên max điểm, phải biết trừ BUG tiểu hộ thân phù bên ngoài, ta hiện tại cũng không thể đi ra một kiện gia tăng bạo suất (*tỉ lệ) trang bị.
+
+ Bất quá, ta cũng không phải là một cái dựa vào nhanh nhẹn ăn cơm Druid, Churu Raton địa cực phẩm đồ bộ đối với ta mà nói, chỉ có cái kia đỉnh phòng thủ cao cực phẩm song thuộc tính mũ giáp. Còn có kim sắc nặng tay bộ tương đối có giá trị, chỉ có thể khác lui khỏi vị trí hàng hai, lưu làm tình huống đặc biệt sử dụng hoặc là làm dự bị trang bị, đương nhiên, ngoại trừ bao tay cùng mũ giáp bên ngoài, trên tay của ta nguyên lai cái kia tương đối rác rưởi + 11 xác suất trúng thanh đồng chiếc nhẫn, cũng bị đổi thành+ 9% kháng lạnh xanh thẫm giới chỉ chỉ.
+
+ Về phần kia là cái gì Tự Do Liên Minh, Kashya để cho ta không cần chú ý. Hiện tại phải lấy tăng thực lực lên làm ưu tiên, Churu Raton chẳng qua là cái ngoài ý muốn mà thôi , bình thường tới nói, bọn họ là sẽ không ở Roger trong doanh địa hồ nháo , đối với cái này, ta cũng chỉ có thể dặn đi dặn lại để Kashya nhiều hỗ trợ chiếu nhìn một chút. Sau đó tạm thời đem chuyện này ném sau ót, dù sao liền Kashya các nàng đều không giải quyết được vấn đề, ta hiện tại lại phiền não cũng vô dụng.
+
+ Hiện tại đã là cùng Kashya phân biệt sau ngày thứ ba, vì truy tung Churu Raton, ta cùng Tiểu Tuyết cơ hồ ròng rã hành quân gấp hai cái giữa ban ngày, muốn trở về tự nhiên cũng phải tốn hao một số công phu, thẳng đến ngày thứ ba buổi sáng, tu đạo viện cái kia ẩn trong mây mù thân hình khổng lồ mới xuất hiện trước mắt của ta, một đường chém chém giết giết, kinh nghiệm rốt cục cũng lăn lộn đến cấp 18 bán. Không nên hiểu lầm. Ta cũng không phải là thỏa mãn, ngược lại là cảm thấy chậm. Xét đến cùng, Thái Ma Cao Địa(*Tamoe Highland ) cùng trong tu đạo viện quái vật điểm kinh nghiệm, với ta mà nói cũng đã dần dần biến ít.
+
+ "Ah ~~~~~ ta x~~~~~~ "
+
+ Luôn luôn dùng nho nhã lễ độ (? ) mà thụ thế nhân khen ngợi (? ) ta cũng không nhịn được kêu thảm tức giận mắng.
+
+ Tại tu đạo viện một cái góc trong hoa viên, xuyên qua một mảnh tiểu rừng cây về sau, trước mắt lập tức rộng mở trong sáng, mà ở phía đối diện, một cái tràn đầy rỉ sắt cổ lão đại môn xuất hiện trước mắt của ta, chính là trại lính(*Barracks) cửa vào , khiến cho ta tức giận là, phía ngoài cái kia tiểu hoa viên ta kỳ thật đã đi ngang qua nhiều lần, nhưng lại cho tới bây giờ không nghĩ tới trại lính(*Barracks) đại môn lại ở loại này địa phương không đáng chú ý, cho nên cũng chỉ là nhìn lướt qua liền lập tức rời đi, hiện tại như thế nào gọi ta không tức giận.
+
+ "Ngày, lão tử đốt đi ngươi. "
+
+ Nhìn trước mắt này mảnh này tiểu rừng cây, cũng là bởi vì nó tồn tại, ta mới mấy lần xem nhẹ nơi này, nghĩ tới đây, ta một cái giận từ trong tâm lên, càng ngày càng bạo, trên tay đã dấy lên một cái rào rạt hỏa cầu.
+
+ Chậm rãi, dù sao đều đã tìm được, làm gì lại tính toán chi li đây, cùng một mảnh tiểu rừng cây phân cao thấp, nhiều tiểu hài tử khí nha, ta ho khan vài tiếng, sự tình tuyên bố trước, ta hiện tại tuyệt đối không phải là bởi vì trong lòng không công bằng, tuyệt đối không phải! !
+
+ Chỉ là muốn khảo nghiệm một chút người đến sau, để bọn hắn biết phía trước địa lộ không có nhiều tạm biệt mà thôi, đúng, chính là như vậy! Ta thu hồi hỏa cầu trong tay, quang minh lẫm liệt hướng về phía trước rảo bước tiến lên.
+
+ Nói đi thì nói lại, là không phải là bởi vì mỗi cái mạo hiểm giả ý nghĩ đều giống như ta, cho nên mảnh này tiểu rừng cây mới một mực có thể may mắn còn sống sót đây? Quýnh. . .
+
+ Mở ra cái kia phiến nặng nề đại môn, một cỗ âm u hư thối khí tức nhào tới trước mặt, nhớ mang máng ở trong game, đi vào trại lính(*Barracks) gian phòng thứ nhất lúc quái vật tổng là có không ít, cho nên khi cánh cửa kia không tình nguyện tại "Ê a" chói tai trong rên rỉ mở ra thời điểm, ta cùng Tiểu Tuyết bọn chúng liền lập tức tiến nhập tác chiến trạng thái, đầu tiên chào đón hơn là quái vật gì đây? Mấy trăm tiểu ác ma? Mấy trăm huyết tinh nhất tộc(*Blood Clan)? Lại hoặc là nói là Brute? Đương nhiên, nếu như lao ra chính là mấy trăm Andariel, ta chết cũng chết nhắm mắt.
+
+ Kết quả ra ngoài dự liệu của ta, bên trong không có cái gì, cẩn thận hướng nhìn lại, chỉ thấy mờ tối trong đại sảnh, hơn mười ngọn lúc sáng lúc tối đèn ma pháp đang phát tán ra u lãnh thanh quang, vài chồng cao cao cái rương bốn phía tán loạn lấy, tựa hồ một bóng người cũng không có.
+
+ Ta cũng không buông lỏng cảnh giác, mang theo Tiểu Tuyết bọn chúng cẩn thận hướng về phía trước tiến gần đến, làm phía sau nhất một cái Quỷ Lang cũng bước vào bên trong lúc, cái kia phiến nặng nề cửa sắt lớn đột nhiên "Ê a" một tiếng, từ từ đóng lại, tại khe cửa biến mất trong tích tắc, toàn bộ đại sảnh đột nhiên tối xuống, không biết có phải hay không bởi vì hồi lâu không có ở hang động hoàn cảnh bên trong dạo qua, của ta con mắt căn bản là không cách nào bắt được những ma pháp kia đèn phát ra tung bay bày không chừng ám quang. Ánh mắt cực độ mơ hồ.
+
+ Chờ chút, tung bay bày không chừng tia sáng? Trong đại sảnh rõ ràng một điểm phong đều không có ah! !
+
+ Ta mở to hai mắt, cố gắng đánh giá chung quanh, trong chốc lát, những cái kia vách tường xuất hiện từng đạo từng đạo bóng đen to lớn, phảng phất sừng dài ác ma, những cái kia cái bóng không ngừng tại xung quanh ta trên vách tường vũ động. Trong tay vũ khí, vỡ ra miệng lớn. Tản ra vô cùng dữ tợn khí tức.
+
+ Cái này. . .
+
+ Ta nắm chặt nắm đấm, trên trán gân xanh cương, sau đó vung tay lên, sau lưng ta triệu hoán thú lập tức tứ tán nhào tới, không đến một lát, từ một số ẩn nấp địa phương, còn lại tầm mắt góc chết liền truyền đến vô số tiếng kêu thảm thiết.
+
+ " cắt. Dọa người trước đó, cũng nên sửa lại tạo hình đi, đây cái gì tố chất ah. "
+
+ Chờ trong đại sảnh bình tĩnh trở lại về sau, ta mới từ từ đi qua, không ngoài sở liệu, ẩm ướt thạch té ngổn ngang trên đất vô số cỗ hạt hoàng thi thể, chính là "Lão quen quái" tiểu ác ma cùng các pháp sư, bọn này đáng thương tiểu gia hỏa. Dùng bọn chúng IQ có thể muốn ra loại biện pháp này đến cho mạo hiểm giả chế tạo áp lực trong lòng, đã là mười phần không tầm thường, nhưng chỉ cần là hơi có một chút kinh nghiệm mạo hiểm giả, đều có thể từ trên tường cái bóng đánh giá ra thân phận của bọn nó, cho nên kết quả rất rõ ràng, mặc dù bọn chúng đối với mình sáng tạo ra được vĩ đại "Chiến thuật" là như vậy làm không biết mệt. Nhưng là cơ hồ không thành công đã từng.
+
+ Đúng rồi.
+
+ Nhìn lấy thi thể trên đất, ta đột nhiên linh cơ khẽ động, vội vàng thay đổi Churu Raton trên người có được món kia chiến sĩ áo choàng, bên trong có một cái tìm kiếm dược tề Barbarians(*Dã Man Nhân) kỹ năng, hiện tại không phải là thể nghiệm thời điểm sao?
+
+ Nhìn vào trong não hải hiện ra trọng kích cùng tìm kiếm dược tề phương pháp sử dụng, ta hắng giọng, bách không kịp đến đối với một cỗ thi thể sử dụng tìm kiếm dược tề.
+
+ "Hát. . ."
+
+ Một tiếng sấm rền tiếng vang trong đại sảnh quanh quẩn, ta cho tới bây giờ không nghĩ tới mình có thể phát ra to lớn như vậy thanh âm, hơi sơ suất không đề phòng phía dưới, liền lỗ tai của mình đều cho chấn ông ông tác hưởng.
+
+ Tắc bên trên lỗ tai. Ta tiếp tục đối với những thi thể khác sử dụng tìm kiếm dược tề. Thẳng đến pháp lực tiêu hao hơn phân nửa về sau mới ngừng lại được, không thể đang dùng. Có xét thấy pháp lực tốc độ hồi phục, không đến tình huống đặc biệt tuyệt đối đừng dùng xong pháp lực của mình, là một cái mạo hiểm giả cơ bản thường thức.
+
+ Dò xét bị mình sử dụng tới tìm kiếm dược tề Địa Thi thể, ta hai mắt tỏa sáng, một bình màu hồng phấn dược tề ánh vào của ta con mắt bên trong, nhân phẩm bạo phát, vậy mà hô lên một bình Hồi Phục Hoạt Lực Dược Tề(*Rejuvenation Potions), đặc biệt là tại bình thường tiểu ác ma loại quái vật này trên người, tỷ lệ khả năng còn chưa đủ một phần ngàn đây.
+
+ Ngoại trừ bình này trân quý Hồi Phục Hoạt Lực Dược Tề(*Rejuvenation Potions) bên ngoài, còn có 2 bình hạng nhẹ pháp lực dược tề, 1 bình hạng nhẹ Sinh Mệnh Dược Tề, 1 bình rất nhỏ Sinh Mệnh Dược Tề, thu hoạch thành quả có thể đủ tức chết những cái kia danh môn chính tông Barbarians(*Dã Man Nhân), đại khái gia tăng bạo suất (*tỉ lệ) cái này thuộc tính đối với tìm kiếm dược tề cũng có nhất định tăng thêm đi.
+
+ Bất quá trả ra đại giới cũng không phải là không có, ngoại trừ tiêu hao pháp lực, ta từ trong mừng rỡ kịp phản ứng lúc, lập tức cảm giác được cuống họng một trận khàn giọng bốc khói, hò hét kỹ năng quả nhiên không phải người nào đều có thể dùng , ta rốt cuộc minh bạch vì cái gì Barbarians(*Dã Man Nhân) giọng đều như vậy "To".
+
+ Tại ta quấn quít chặt lấy phía dưới, Kashya cuối cùng vẫn tướng quân doanh lộ tuyến nói cho ta biết, liền thợ rèn khả năng xuất hiện vài cái vị trí, cũng như tặng phẩm phụ cùng nhau nói ra , dựa theo suy đoán của ta, ngày mai, nhiều nhất hậu thiên, ta liền có thể tìm ra thợ rèn cũng đem xử lý (đương nhiên, nếu như nó vẫn tồn tại mà nói), dạng này tính đến, không có gì bất ngờ xảy ra ta nhiều nhất dùng 3 ngày tầm đó liền có thể xuyên qua trại lính(*Barracks), bất quá tiếp xuống nhà giam địa hình coi như thảm rồi, hơn nữa còn có ba tầng nhiều, ông trời phù hộ. . .
+
+ Thuận Kashya chỉ điểm lộ tuyến chậm rãi tiến lên, trên đường đi, ta cuối cùng cảm nhận được nàng lúc gần đi cười híp mắt gọi ta cẩn thận trong quân doanh quái vật lúc quỷ dị thần sắc, nói như thế nào đây, trong quân doanh quái vật cho ta cảm giác hoàn toàn khác biệt, đương nhiên, cũng không phải là chúng nói chúng nó xảy ra chuyện gì biến dị, tiểu ác ma còn là tiểu ác ma, vô luận là trong quân doanh , còn là phía ngoài, thực lực đều là giống nhau yếu ớt không chịu nổi, cũng không phải là bởi vì số lượng, trái lại, trong quân doanh loại kia quân đội thức túc xá ngắn gọn bố cục, nhất định không có khả năng xuất hiện rất lớn không gian, bởi vậy quái vật số lượng, từ ta tiến đến về sau gặp phải nhiều nhất một lần, cũng bất quá là trên trăm con tiểu ác ma mà thôi, so với bên trên bình nguyên cái kia động một tí mấy trăm số lượng tiểu ác ma doanh địa, cơ hồ có thể không cần tính.
+
+ Ta nói cho đúng là chiến thuật của bọn nó, từ vừa mới bắt đầu đi vào trại lính(*Barracks) đại sảnh, gặp được đám kia giả thần giả quỷ tiểu ác ma về sau, ta liền phát giác, tại loại này không gian chật hẹp bên trong, bọn quái vật chiến thuật tựa hồ biến hóa, đúng, biến càng thêm bỉ ổi.
+
+ Nói thí dụ như ta cẩn thận mở ra một cái phòng, rõ ràng nhìn thấy bên trong không có quái vật cái bóng, đang lúc ta an tâm đi tới thời điểm, đột nhiên cũng không biết từ trong cái góc nào duỗi mấy cái đao tới, mấy con, hoặc là mấy chục cái lén lén lút lút thân ảnh, lại đáp lấy u ám ánh đèn chậm rãi hướng ngươi dựa vào, có chút thậm chí trực tiếp từ ngươi trên đỉnh đầu nhảy xuống.
+
+ Đặc biệt là trong quân doanh mới tăng thêm hai loại quái vật; Black Rogue —— hắc ám thợ săn(*Corrupt Rogue) 3 tiến thể (tứ giai), cùng tiểu ác ma, gần như đạt tới ngũ giai đỉnh giai quái vật cấp cao, còn có Tử Vong Nhất Tộc(*Death Clan) —— cũng là Nguyệt Lượng Nhất Tộc(*Moon Clan) 3 tiến thể, hai loại quái vật đen không lưu đâu bộ dáng, tại mờ tối trong quân doanh hành động đặc biệt ẩn nấp, nếu là không kỹ càng trừng to mắt mà nói căn bản là không phát hiện được bọn chúng tồn tại, dù cho có bén nhạy Tiểu Tuyết ở một bên nhắc nhở, ta vẫn như cũ bị những này hèn mọn đánh lén chiến thuật cho nhiễu tâm mệt lực tụy.
+
+ Nhìn thấy trước kia ngu dốt vô cùng tiểu ác ma, đột nhiên từ một bên mờ tối nơi hẻo lánh bên trên mấy cái trong thùng gỗ phá thùng mà đến, trong óc của ta không khỏi thoáng hiện đã từng chủng tộc thuyết tiến hoá, vật cạnh thiên trạch kẻ phù hợp mới có thể sinh tồn các loại sinh vật danh từ, trong chốc lát, trong hồi ức sinh vật lão sư cái kia nguyên bản hèn mọn thân hình tiếu dung, giờ khắc này ở trong đầu ta lại có vẻ cao to như vậy cùng khó lường, liền liền cái kia nhìn như lơ đãng xẹt qua nữ sinh thân thể thủ thế, hiện đang hồi tưởng lại đến cũng là thâm ý sâu sắc ah. . .
+
+ *
+
+ *
+
+ Nói như thế nào đây, thời tiết lạnh, trời vừa tối liền mệt rã rời, ô ah ~~
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

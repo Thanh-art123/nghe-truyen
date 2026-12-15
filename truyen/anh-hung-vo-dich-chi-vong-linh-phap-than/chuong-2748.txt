@@ -1,0 +1,77 @@
+Chương 2758. Huyết sắc chi nhãn
+
+Chương 2758 huyết sắc chi nhãn
+Thời gian cùng số mạng, giữa hai bên phảng phất không có cái gì đặc thù liên hệ, nhưng hai người nhưng lại chặt chẽ kết hợp với nhau.
+Mutare có một viên nhiều mặt xúc xắc, nàng ném ra xúc xắc, lại thời gian sử dụng ánh sáng lực lượng, để cho mình lần nữa ném một lần, hai lần kết quả sẽ giống nhau sao? Nếu như làm lại mười lần, hay là một trăm lần đâu?
+Câu trả lời là bất đồng, khi nàng thay đổi quá khứ lúc, vô hình trung cũng đem số mạng dẫn dắt cũng cùng nhau thay đổi, khiến cho mỗi lần ném kết quả cũng không giống nhau. Nếu như xúc xắc chỉ có bốn cái mặt, sáu cái mặt, coi như kết quả bất đồng, cũng rất dễ dàng lấy được giống nhau ném kết quả, nhưng nếu như ngay cả xúc xắc đều nắm chắc mười mặt, thậm chí trên trăm mặt mức, chính giữa chỗ dọc theo người ra ngoài bất đồng kết quả, đem không có bất kỳ người nào có thể dự liệu.
+Dưới mắt Rode, liền trở thành Mutare xúc xắc. Ở thời gian trường hà trong, Mutare không sợ người khác làm phiền lần lượt đem xúc xắc ném ra, cảm thụ bất đồng kết quả mang đến biến hóa, giống như là phát hiện một mới mẻ đồ chơi, thế nào cũng sẽ không có ngán một khắc kia.
+Khi thời gian thay đổi, không có ai sẽ nhớ đã từng chuyện gì xảy ra, nhưng Mutare nhớ, nàng nhớ Rode mỗi lần sau khi tấn thăng bất đồng biểu hiện, cũng nhớ Rode coi như đánh bại bản thân, cũng vẫn là lộ ra tịch mịch mặt mũi.
+Trong thấm thoát, Rode trở thành Mutare ở thời gian trong giải buồn đối tượng, cũng trở thành làm bạn Mutare lâu nhất người, càng là trở lại quá khứ, Mutare liền đối với Rode càng phát ra tò mò, cứ việc nàng đã làm lại vô số thứ, nhưng mỗi một lần, Rode đều có thể cho nàng niềm vui mới, nàng cũng đối nam nhân trước mắt càng phát ra nhìn không thấu.
+Cứ việc những ký ức kia, cũng không tồn tại ở Rode trong đầu, nhưng Mutare sẽ không quên, đó là lần lượt thời gian hồi tố, cho nàng lưu lại khó có thể quên được trí nhớ.
+Ôm mấy phần bản thân cũng không thể phát giác mong đợi, Mutare cẩn thận ngưng mắt nhìn khí tức kéo lên Rode, muốn nhìn rõ hắn lần này, rốt cuộc tính toán tấn thăng thành loại nghề nghiệp nào?
+Mà ở một bên, Rode cũng mở ra hệ thống nhật ký, tấn thăng cấp bậc lúc riêng có liệt biểu, liền xuất hiện ở trước mắt của hắn.
+..
+"7 cấp chuyên nghiệp truyền kỳ Lich, cần trước đưa chuyên nghiệp; Necropolis hệ chuyên nghiệp. Cần kỹ năng; Truyền thuyết cấp Necromancy, tông sư cấp Mysticism, tông sư cấp Wisdom. Nhậm chức cần kinh nghiệm; 4000w."
+"7 cấp chuyên nghiệp địa ngục quân vương, cần trước đưa chuyên nghiệp; Tùy ý cấp sáu chuyên nghiệp. Cần kỹ năng; Tùy ý ba loại truyền thuyết cấp kỹ năng đặc thù. Ngạch ngoại cần điều kiện; Đạt được tội nghiệt chi nguyên một trong. Nhậm chức cần kinh nghiệm; 8000w."
+"7 cấp chuyên nghiệp vạn vật người giám thị, cần trước đưa chuyên nghiệp; Tùy ý cấp sáu chuyên nghiệp. Cần kỹ năng; Tông sư cấp Eagle Eye. Ngạch ngoại cần điều kiện; Vĩnh hằng ma nhãn. Nhậm chức cần điểm kinh nghiệm; 0."
+"7 cấp chuyên nghiệp ngày tận thế hàng vương, cần trước đưa chuyên nghiệp; Tùy ý cấp sáu chuyên nghiệp. Cần kỹ năng; Không. Ngạch ngoại cần điều kiện; Tấn thăng lúc đúng lúc gặp người thứ ba phim tư liệu trong lúc. Nhậm chức cần điểm kinh nghiệm; 1000w."
+"7 cấp chuyên nghiệp hắc ám pháp sư, cần trước đưa chuyên nghiệp; Necropolis hệ chuyên nghiệp hoặc thành Dungeon hệ chuyên nghiệp. Cần kỹ năng; Truyền thuyết cấp Wisdom tùy ý một hạng truyền thuyết cấp bốn hệ ma pháp. Nhậm chức cần kinh nghiệm; 3000w."
+"7 cấp chuyên nghiệp truyền kỳ lính đánh thuê, cần trước đưa chuyên nghiệp; Tùy ý cấp sáu chuyên nghiệp. Cần kỹ năng; Không. Ngạch ngoại cần điều kiện; Gia nhập lính đánh thuê doanh địa. Nhậm chức cần điểm kinh nghiệm; 800w."
+"7 cấp chuyên nghiệp vong linh nguyên tố sứ, cần trước đưa chuyên nghiệp; Necropolis hệ chuyên nghiệp. Cần kỹ năng; Truyền thuyết cấp Necromancy tùy ý một hạng truyền thuyết cấp bốn hệ ma pháp. Nhậm chức cần kinh nghiệm; 3000w."
+"7 cấp chuyên nghiệp Nguyên Tố Quân Chủ, cần trước đưa chuyên nghiệp; Tùy ý cấp sáu chuyên nghiệp. Cần kỹ năng; Tùy ý một hạng truyền thuyết cấp bốn hệ ma pháp. Ngạch ngoại cần điều kiện; Tùy ý một hạng nguyên tố lĩnh vực. Nhậm chức cần kinh nghiệm; 9000w."
+".."
+..
+Theo Rode mở ra tấn thăng lựa chọn, đại lượng có thể cung cấp tấn thăng chuyên nghiệp tin tức, gần như phải đem tầm mắt của hắn bao phủ hoàn toàn.
+Bởi vì trên người có chư nhiều kỹ năng đặc thù, có thể cung cấp Rode tấn thăng truyền kỳ chuyên nghiệp mười phần đa dạng, gần như mỗi hạng đẳng cấp cao kỹ năng đặc thù, cũng có thể mang đến không ít mới chuyên nghiệp lựa chọn, mà kỹ năng lẫn nhau giữa cũng có thể tổ hợp chồng chất ra nhiều hơn đặc thù chuyên nghiệp, cũng khiến Rode lựa chọn càng thêm phong phú.
+Mong muốn ở đó mấy trăm loại có thể cung cấp tấn thăng chuyên nghiệp trong, chọn lựa đối tự thân có lợi nhất chuyên nghiệp đương nhiên là chuyện khó.
+Đặt ở bình thường, Rode chắc chắn trải qua trăm chiều suy tư, nghĩ rõ ràng toàn bộ cấp chức ưu cùng kém, cuối cùng mới sẽ làm ra quyết định, thời gian không biết phải tốn bao lâu, nhưng ở bây giờ, Rode lại không cần phải phiền phức như thế.
+"Ngẫu nhiên tấn thăng một loại trong đó chuyên nghiệp."
+Rode quyết định sau cùng, liền là căn bản không làm lựa chọn, từ mà tiến hành ngẫu nhiên chuyên nghiệp tấn thăng.
+Rode không cách nào xác định, những thứ kia nhìn như lương lựa chọn tốt, có thể hay không bị đã từng thời không bên trong hắn trước một bước lựa chọn qua, nếu là mỗi một lần lựa chọn cũng cố định, không thể nghi ngờ sẽ ở Mutare trước mặt lộ ra sâu sắc sơ hở, từ đó cho nàng thừa cơ lợi dụng.
+Nguyên nhân chính là như vậy, Rode lựa chọn tốt nhất, chính là ngẫu nhiên tấn thăng một loại trong đó, chỉ cần có thể bảo đảm mỗi một lần đều là ngẫu nhiên tấn thăng, dù là Mutare đem thời gian làm lại vô số lần, cũng rất khó chiếm được giống nhau kết quả.
+"Tức sẽ tiến hành ngẫu nhiên tấn thăng, xin xác nhận có hay không tiếp tục?"
+Ngay cả hệ thống nhật ký trong, cũng xuất hiện tương ứng nhắc nhở, muốn cho Rode xác nhận có hay không tiếp tục tiến hành ngẫu nhiên tấn thăng, dù sao cấp chức tấn thăng ảnh hưởng trọng đại, hơn nữa không có sửa đổi có thể bất kỳ người nào ở tấn thăng cấp chức lúc cũng sẽ tuyển chọn tỉ mỉ một phen, căn bản không thể nào tiến hành ngẫu nhiên tấn thăng.
+"Tiếp tục." Rode căn bản không chút lay động, đã sớm làm ra quyết định nội tâm, như thế nào lại bởi vì hệ thống nhắc nhở mà thay đổi?
+Theo Rode xác nhận, rất nhanh, hệ thống nhật ký trong liền xuất hiện một trận mới nhắc nhở.
+..
+"Chuyên nghiệp cấp bậc tăng lên tới 7 cấp vạn vật người giám thị cấp 1.."
+"Lấy được điểm thuộc tính tự do 2, lấy được điểm kỹ năng 2.."
+"6 cấp chuyên nghiệp 【 thẩm phán giả ] hoàn thành, 【 thẩm phán giả ] chuyên nghiệp sở trường phải lấy cất giữ."
+"【 thẩm phán giả ] chuyên nghiệp sở trường; Căn cứ nhân vật bản thân đặc chất, đạt được một loại liên hệ tính cao nhất Devil huyết mạch. Trước mặt lấy được huyết mạch; Arch Devil huyết mạch. Cơ sở trạng thái dưới, hỏa hệ ma pháp giảm tổn thương 50% thể chất +5, chủ động kích hoạt trong huyết mạch lực lượng, sẽ tiến vào 【 Arch Devil hình thái ]."
+"【 vạn vật người giám thị ] chuyên nghiệp sở trường; Ngươi dung hợp vĩnh hằng ma nhãn lực lượng, ngươi có thể thấy được trên đời phát sinh bất cứ chuyện gì, tầm mắt +∞. Ngươi có thể sử dụng cặp mắt tiến hành chiến đấu, ghi chép cũng bắt chước kẻ địch phần mắt năng lực. Tiến vào trạng thái chiến đấu về sau, ngươi sắp mở ra coi vực năng lực. Ở ngươi sau khi chết, cặp mắt của ngươi đem hóa thành mới vĩnh hằng ma nhãn."
+"Ngươi thu được Cạnh Tốc thành tựu 【 năm tháng vàng son ]."
+"【 năm tháng vàng son ]; Nhậm chức tùy ý cấp bảy chuyên nghiệp. Cơ sở tưởng thưởng toàn thuộc tính +3, đeo lúc tăng lên 50% chỗ có thương tổn."
+..
+Cảm thụ vừa mới thăng cấp lực lượng, còn có tấn thăng làm truyền kỳ cấp chức về sau, cái loại đó sáng sủa một cảm giác mới, Rode nhổ ra một hớp thật dài trọc khí.
+Loại lực lượng này tăng lên trên diện rộng, mang đến tuyệt vời cảm giác, Rode đã rất lâu cũng không có thể nghiệm được, nhiều hơn thời điểm, hắn đều dựa vào vong linh số lượng tích lũy, giữa bất tri bất giác, đạt thành lực lượng chất biến, rất ít có thẳng như vậy xem tăng lên lực lượng cơ hội.
+"Vạn vật người giám thị.."
+Nói thầm cái này truyền kỳ cấp chức tên vị, Rode cũng cảm nhận được thuộc về vạn vật người giám thị chỗ kinh khủng.
+Vạn vật người giám thị, đây là một loại cần dung hợp vĩnh hằng ma nhãn chuyên nghiệp, hoàn thành sau khi tấn thăng, Rode liền mất đi vĩnh hằng ma nhãn, thay vào đó, là hắn tự thân hóa thành vĩnh hằng ma nhãn, có thể giám thị trên đời hết thảy.
+Chợt nhìn, loại này cấp chức đối với Rode mà nói, phảng phất không có quá lớn tăng lên, nếu như Rode cần giám thị kẻ địch, chỉ cần giao cho thủ hạ ma nhãn tổ chức tới tiến hành là được, cũng không cần hắn tự mình ra tay. Vậy mà, vạn vật người giám thị cùng vĩnh hằng ma nhãn khác biệt lớn nhất, là ở vạn vật người giám thị có thể cực tốt kiêm dung Rode tự thân phần mắt năng lực, tức đến từ Vampire Heroes đỏ thắm chi nhãn.
+Rode mở hai mắt ra, trên bầu trời, phảng phất cũng xuất hiện một con con mắt màu đỏ ngòm, đang từ trên hướng xuống trông coi đại địa, đại địa bên trên sinh vật thậm chí chưa kịp kinh ngạc, liền ở đó đôi huyết sắc mắt nhìn xoi mói, hoàn toàn hóa thành điên cuồng Vampire.
+Đỏ thắm mắt lực lượng, chỉ cùng Rode tự thân cấp bậc có liên quan, trong lúc nhất thời, toàn bộ cấp bảy dưới sinh vật, toàn bộ bị đỏ thắm mắt ảnh hưởng, hóa thành hung tàn khát máu Vampire, bắt đầu tập kích người khác, toàn bộ thế giới cũng lâm vào hỗn loạn tưng bừng, trên đời này đã không có bình thường sinh vật, có chẳng qua là vô cùng vô tận Vampire.
+Các thế lực lớn lần lượt thất thủ, thuộc về Vampire cuồng triều cuốn qua đại lục, Erathia Angel lần lượt giáng lâm, cùng hung mãnh Vampire triền đấu không nghỉ, AvLee sinh vật trăm không còn một, các tinh linh triều hóa thành Vampire đồng bạn luôn miệng kêu gọi, đổi lấy cũng là bọn nó hung mãnh tấn công.
+Làm đây hết thảy kẻ đầu têu, mới vừa tấn thăng truyền kỳ sinh vật Rode, cũng chỉ là đưa tay vuốt ve cằm, cảm thụ kia không gì sánh kịp sức mạnh cường hãn.
+"Không nghĩ tới vạn vật người giám thị vậy mà như thế thích hợp phối hợp đỏ thắm chi nhãn.. Đặt ở dưới tình huống bình thường, ta sợ rằng căn bản sẽ không tấn thăng cái này chuyên nghiệp."
+Tựa hồ là nghĩ đến cái gì, Rode trên mặt tâm tình vui sướng từ từ thu liễm, hắn lắc đầu một cái, dùng sáng sủa hẳn lên ánh mắt, nhìn về giống vậy hết sức kinh ngạc Heroes Mutare.
+Cho tới nay, Mutare cũng chưa bao giờ đem những người khác không coi vào đâu, vô luận là Nguyên Tố Quân Chủ, còn là địa ngục quân vương, ở thời gian lực lượng hạ, bọn họ cũng lộ ra buồn cười như vậy.
+Mutare thủy chung tin tưởng, cuối cùng ở ngày tận thế cuộc chiến trong thủ thắng, chinh phục toàn bộ thế giới tồn tại, nhất định là chính nàng. Trên đất hàng vương, chư thế Heroes, đều chỉ xứng trở thành nàng đá kê chân, không người nào có thể địch giết thời gian lực lượng.
+Vậy mà, Rode lại cho thấy Mutare trước đây chưa từng thấy tiềm lực, sự tồn tại của hắn, cho đã thành định số thời gian vô hạn loại khả năng, mỗi một lần từ Rode trên người, Mutare cũng có thể thu hoạch cảm giác hoàn toàn bất đồng.
+Hóa thành Vampire tự nhiên không chỉ có những thế lực khác sinh vật, ngay cả thuộc về Mutare thủ hạ, vào giờ khắc này cũng lần lượt trúng chiêu, trở thành không tình cảm chút nào, chỉ biết nghe theo Rode chỉ huy Vampire đại quân, cũng chỉ có truyền kỳ cấp bậc trở lên tướng lãnh, mới không có nhận đến ảnh hưởng.
+Vậy mà, lấy bình thường sinh vật khổng lồ kia cơ số đến xem, kia chút ít không bị biến chuyển thành Vampire truyền kỳ tướng lãnh, vào giờ khắc này cũng lộ ra không quan trọng.
+Bị Rode lấy đỏ thắm chi nhãn chuyển hóa ra Vampire, cũng không phải là bình thường cấp bốn Vampire, bọn nó mỗi người đều có cấp sáu Vampire Lord thực lực, đồng thời còn bị Rode trên người thần khí Cloak of the Undead King, gia trì một bộ khác thuộc về Power Lich làm phép mô bản, thực lực thả vào một bên cấp sáu sinh vật trong, đều thuộc về nổi bật vậy tồn tại, hơn nữa kia gần như vô cùng vô tận số lượng, đủ để trở thành bất cứ địch nhân nào ác mộng.
+Toàn bộ thế giới, cũng bởi vì Rode một lần tấn thăng, lâm vào bên bờ hủy diệt, ở trước mặt hắn, cái gì Nguyên Tố Quân Chủ, cái gì địa ngục quân vương, cũng phảng phất căn bản không đáng giá nhắc tới.
+"Đây chính là ngươi muốn sao?" Nhìn hơi sửng sốt đại hồng long, Rode chẳng qua là lắc đầu thở dài.
+"Hừ!" Nghe Rode giả vờ thở dài, Mutare cũng phát ra bất mãn tiếng hừ, "Được rồi, lần này ngươi lại thắng đây đều là cái quỷ gì lực lượng?"
+"Đây là thuộc về ta lực lượng." Rode chậm rãi nói, " nếu như ngươi hi vọng, cái này cũng có thể hóa thành thuộc về ngươi lực lượng."
+Mutare bĩu môi; "Ngươi nên biết, ta không thể nào để ngươi lưu lại loại lực lượng này. Thật là không có ý nghĩa, ta vẫn là thay cái ngươi lực lượng yếu một chút thời gian tuyến được rồi."
+Nhìn phụ cận vây lại, đem toàn bộ bầu trời cũng nuốt mất Vampire Lord, Mutare nhất thời cảm thấy không thú vị, nàng rất muốn thừa dịp Rode tấn thăng một cái rác rưởi một chút truyền kỳ chuyên nghiệp về sau, đem Rode ra sức đánh một trận, lại đem thời gian phục hồi như cũ, không ngờ rằng ở thời gian này tuyến bên trong, thuộc về Rode Vampire Lord gần như muốn nuốt sống toàn bộ thế giới, nàng cũng không phải là đến tìm những Vampire Lord đó chiến đấu.
+Nghe Mutare nói như vậy, Rode cũng chỉ có thể phát ra sâu sắc thở dài. Cứ việc tấn thăng thành đủ để cho Vampire bắt lại toàn bộ thế giới vạn vật người giám thị, nhưng Rode như cũ cầm Mutare không có cách nào.
+Ở thời gian này tuyến trong, Rode dùng đỏ thắm chi nhãn phối hợp bên trên mới tăng chuyên nghiệp sở trường, gần như chinh phục toàn bộ thế giới, nhưng sau một khắc, làm Mutare thay đổi quá khứ, Rode như cũ đang vì tấn thăng cấp chức lựa chọn mà ưu phiền.
+Nói cho cùng, dưới mắt sự kiện, cũng chỉ là một lần thuần túy ngẫu nhiên sự kiện, Rode trừ cảm khái tự thân may mắn ngoài, mong muốn ở những lúc khác tuyến trong phục khắc tình hình dưới mắt, không thể nghi ngờ lộ ra mười phần khó khăn.
+Bất đắc dĩ, Rode chỉ có thể đem ánh mắt nhìn về Mutare; "Ta biết ngươi tính toán để cho thời gian quay lại, nhưng có một việc, ta nhất định phải phải làm phiền ngươi."
+Mutare có chút bất đắc dĩ, nhưng vẫn là nhìn Rode một cái; "Nói đi."
+"Ngươi ở những thời gian khác tuyến bên trên nhìn thấy ta lúc, phiền toái nói với ta một tiếng 'Vạn vật người giám thị' không cần phải nói khác, chỉ dùng nói một câu nói này là được ." Rode suy nghĩ một chút nói.
+Vạn vật người giám thị, chỉ cần sau này thời gian tuyến bên trên bản thân có thể nghe được cái tên này, Rode lại mở ra tấn thăng bảng về sau, liền có thể ý thức được bản thân rốt cuộc nên lựa chọn cái đó chuyên nghiệp cũng chỉ có Mutare, mới có thể vượt qua thời gian, đem tin tức truyền đạt cho chính mình.
+"Cho nên, trừ 'Địa ngục quân vương' 'Nguyên Tố Quân Chủ' 'Truyền kỳ lính đánh thuê' ngoài, bây giờ lại thêm cái 'Vạn vật người giám thị' sao?"
+Mutare, khiến Rode hơi sững sờ, không kịp chờ hắn suy tính rõ ràng, liền nghe Mutare lời nói lần nữa truyền tới; "Hạ cái thời gian tuyến gặp lại."

@@ -1,0 +1,35 @@
+Chương 751. Phát hiện người đội đấu bồng
+
+Chương 751; Phát hiện người đội đấu bồng
+Chương 752; Phát hiện người đội đấu bồng
+Hai bên đường phố kiến trúc cũng không ít, đều là kiến trúc nhỏ, cũng có một chút npc đi lại, player thì lại rất ít đến bên này.
+Hàm Vân bắt đầu ở xung quanh dân cư cùng những kiến trúc khác bên trong tìm kiếm, mỗi tìm một chỗ đều đơn giản đánh dấu một hồi, miễn cho tìm có thêm sau đó lặp lại tìm kiếm.
+Trên căn bản đem phương viên trăm mét phạm vi bên trong hết thảy địa phương lật một lần, lăng là bất kỳ manh mối đều không có phát hiện, bất đắc dĩ, Hàm Vân không thể làm gì khác hơn là lại một lần nữa đem hi vọng ký thác ở xung quanh npc trên người.
+"Chào ngài, xin hỏi ngài gặp một cái người mặc đấu bồng, còn gánh một cái cây búa người sao?" Hàm Vân đi tới người gần nhất npc cư dân bên cạnh hỏi.
+"Không có a, ta mới vừa đi ra."
+Hàm Vân xoay người tiếp tục đi tới cái kế tiếp npc bên người hỏi dò; "Xin hỏi ngươi gặp một cái người mặc đấu bồng người, hắn còn gánh một cái Thiết Chùy."
+"Chưa từng thấy."
+"Chào ngài, xin hỏi.."
+"Người đội đấu bồng? Chưa từng thấy a, này một phiến tựa hồ không có người xuyên đấu bồng chứ?"
+"Quấy rối."
+Địa phương không lớn, npc không ít, này vừa hỏi chính là nửa giờ, thời gian cũng tới đến cơm tối trong lúc, mắt thấy không cái gì hi vọng, Hàm Vân liền trực tiếp lui ra game ăn cơm tối.
+Buổi tối rất sớm thượng tuyến sau đó, Hàm Vân tiếp tục ở xung quanh tìm kiếm người đội đấu bồng hạ lạc, đồng thời bắt đầu mở rộng phạm vi.
+Dù sao npc đều là đi tới đi lui, cũng không thiếu một ít ở toàn bộ thành trấn ở trong khắp nơi đi loạn npc.
+Hàm Vân suy nghĩ một chút, con ngươi sáng ngời, sau đó mở ra khu vực tin tức nát, sau đó phát sinh một cái tin tức; Có ai ở Huyễn Bạch thành bên trong nhìn thấy người mặc đấu bồng, còn gánh một cái cây búa npc, xin liên lạc ta một hồi, tin tức là thật cấp cho 1 kim tệ tin tức phí, cảm tạ!
+Liên tiếp phát ra ngoài mấy cái tin tức sau đó, Hàm Vân tiếp tục tìm kiếm lên, còn thỉnh thoảng phát một cái tin tức ở khu vực tin tức cột ở trong, hi vọng có khác biệt player phát hiện người đội đấu bồng tồn tại.
+Thời gian rất nhanh lại qua một canh giờ, ngay ở Hàm Vân còn muốn tiếp tục tìm kiếm xuống thời điểm, một cái private chat bỗng nhiên xuất hiện ở tin tức ở trong.
+; Tọa độ XXXXX; XXXXXX, tốc độ!
+Nhìn thấy tin tức sau đó, Hàm Vân tinh thần một trận, cuối cùng cũng coi như là có tin tức, liền lên vật cưỡi liền hướng bên kia tranh thủ.
+Hiện tại hắn ở khu đông thành,
+Mà tọa độ là ở khu tây thành, thật sự có một chút khoảng cách.
+Chờ Hàm Vân chạy tới tọa độ kia điểm sau đó, không có phát hiện cái kia npc tồn tại, đang muốn hỏi một chút, kết quả cái kia người lại phát tới một tọa độ điểm, chính là cửa tây bên kia.
+; Nhanh lên một chút a, nhìn dáng dấp muốn ra khỏi thành!
+Hàm Vân; Đa tạ, lập tức đến, ta cưỡi con nhện vật cưỡi, rất tốt nhận ra.
+Nhanh chóng chạy tới cửa tây, thành bên trong không có nhìn thấy, liền trực tiếp liền ra khỏi thành trấn, xa xa liền nhìn thấy một cái người mặc đấu bồng, gánh một cái cây búa npc, ở sau người hắn còn rất xa theo một cái player.
+; Có tới không a? Đều ra khỏi thành, Trời ơi!
+Hàm Vân nhìn lướt qua tin tức, vội vàng vọt tới, không nói hai lời liền quăng 2 kim tệ cho cái kia người, nói rằng; "Cảm tạ!"
+"Hơi, bằng hữu hào phóng, cảm tạ!"
+"Có nhiệm vụ tại người, không nói nhiều, đi rồi."
+Hàm Vân vung vung tay, trực tiếp điều khiển vật cưỡi liền hướng cái kia npc đuổi tới.
+Sắp tiếp cận thời điểm Hàm Vân liền xuống vật cưỡi, nhanh chóng từ một bên đuổi theo, cách mấy chục mét liền bắt đầu hỏi lên; "Chào ngài a, người đội đấu bồng."
+Này npc tên liền gọi làm người đội đấu bồng, gánh cái kia cây búa mặt trên thì có một cái hoa tuyết tiêu chí, cùng thợ rèn nói là giống như đúc, xem ra nơi này chính là chỗ đột phá.

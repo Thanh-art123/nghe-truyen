@@ -1,0 +1,147 @@
+Chương 358: Phó bản ghi chép
+
+Thế giới phó bản thông qua hiệu suất xếp hạng cùng phổ thông địa khu phó bản thông qua tốc độ xếp hạng tựu không giống nhau lắm, tốc độ xếp hạng chỉ cần nhìn thời gian là được rồi, lão ghi chép đến cuối cùng cơ bản đều sẽ bị tân ghi chép thay thế, bởi vì trò chơi tiến hành thời gian càng dài, ngoạn gia thu hoạch được hảo trang bị độ khó càng thấp , đẳng cấp cũng càng cao, đến đằng sau tân các người chơi liền có thể lợi dụng trang bị hoặc đợi cấp đến nghiền ép phó bản.
+
+ 
+
+ Hiệu suất xếp hạng thì là căn cứ ngoạn gia đẳng cấp, trang bị trình độ, phó bản biểu hiện, thông quan thời gian đến tiến hành tổng hợp đánh giá, tương đối liền muốn khách quan rất nhiều.
+
+ 
+
+ Hiệu suất xếp hạng chỉ biểu hiện hiệu suất cao nhất 10 cái thông quan ghi chép, xuống chút nữa cũng sẽ lưu đẳng đến 1000 vị, nhưng liền cần ngoạn gia chính mình triển khai xếp hạng, mặt khác ngoạn gia cũng có thể chủ động truyền vào ngoạn gia ID đến thẩm tra xếp hạng ghi chép, nhưng hệ thống sẽ chỉ bảo tồn cùng một cái tiểu đội thành tích tốt nhất tam cái ghi chép.
+
+ 
+
+ Hai loại ghi chép đều là mỗi một cái tiểu quan tạp độc lập xếp hạng, nhưng thông qua toàn bộ giai đoạn phó bản sau tắc sẽ thêm xuất hoàn chỉnh phó bản thủ thông ghi chép cùng hiệu suất xếp hạng ghi chép.
+
+ 
+
+ Nơi này cần giải thích một chút cái gì là hoàn chỉnh thông qua phó bản,
+
+ 
+
+ Lấy 35 cấp thế giới phó bản làm thí dụ, đả thông nó trên lý luận cần ít nhất khiêu chiến số lần là 4 thứ; 1 3, 4 6, 7 9, 10, nhưng ngoạn gia chính xác thông quan lúc rất không có khả năng như thế thuận, khả năng đánh tới nào đó một quan tựu tạp trụ, không hạ được đi, khiêu chiến thời gian nhưng lại còn thừa không có mấy, cũng chỉ có thể lưu trữ rời khỏi, ngày thứ hai lại đến tiếp tục khiêu chiến.
+
+ 
+
+ Lưu trữ vị trí bình thường tại phòng BOSS, cần đánh chết cái kia cửa ải BOSS mới có thể lưu trữ.
+
+ 
+
+ Ngoạn gia đọc đẳng sau liền sẽ theo lưu trữ địa phương trực tiếp bắt đầu, trước đó đánh rụng quái cùng BOSS là sẽ không lại đổi mới.
+
+ 
+
+ Nói cách khác ngoạn gia nếu như đánh tới cửa thứ năm BOSS kia, đánh không lại đi hoặc là thời gian không đủ, liền trở lại cửa thứ tư BOSS kia lưu trữ rời khỏi phó bản, như vậy lần sau lại tiến vào thời điểm, cửa thứ năm tiểu quái, cùng trước mặt tiểu quái cùng BOSS đều là không có.
+
+ 
+
+ Nhưng cần thiết phải chú ý chính là, khiêu chiến số lần là có hạn chế, căn cứ từng cái giai đoạn thế giới phó bản chiều dài cùng độ khó, thế giới phó bản khiêu chiến số lần cũng khác biệt, 35 cấp thế giới phó bản khiêu chiến số lần là 20 thứ, vượt qua 20 thứ, phó bản liền sẽ bị tự động thiết lập lại, ngoạn gia liền muốn bắt đầu lại từ đầu đánh.
+
+ 
+
+ Phó bản lưu trữ lúc, đẳng tại rời khỏi lúc đội trưởng trên thân, lần sau lại tiến vào cũng nhất định phải người đội trưởng này dẫn đội mới có thể tiến nhập tiến độ này.
+
+ 
+
+ Chỉ có tại 20 thứ bên trong từ đầu tới đuôi hoàn chỉnh tham gia một lần phó bản ngoạn gia, hắn thành tích mới có thể bị ghi vào đến hoàn chỉnh phó bản trong ghi chép.
+
+ 
+
+ Nếu như ngoạn gia tại Giáp tiến độ bên trong đánh 1 6 quan, lại chạy đến Ất tiến độ đánh 7 10 quan; hay là tại Bính tiến độ bên trong đả thông phó bản, nhưng trong đó đệ 6 quan bởi vì logout không đánh, là đồng đội tìm người khác qua, những tình huống này cái kia ngoạn gia đều chưa hoàn chỉnh hoàn thành phó bản, tự nhiên cũng sẽ không thượng ghi chép.
+
+ 
+
+ Bốn loại trong ghi chép tự nhiên là hoàn chỉnh phó bản thủ thông ghi chép bức cách tối cao, hệ thống coi trọng trình độ cũng tối cao, hệ thống sẽ ở thông quan sau trong ba ngày, mỗi cách một đoạn thời gian tựu tiến hành hoàn toàn trò chơi thông cáo.
+
+ 
+
+ Hoàn chỉnh phó bản hiệu suất xếp hạng hạng nhất thì là một ngày, hiệu suất thứ hạng là hội biến động, nếu như tại tuyên truyền trong hai mươi bốn giờ bị cướp đi hạng nhất, như vậy thông cáo liền sẽ bị đánh gãy, đổi thành người khác bị thông cáo một ngày.
+
+ 
+
+ Hoàn chỉnh phó bản thông qua hiệu suất mười hạng đầu cũng đồng dạng sẽ bị tuyên truyền, tất cả ngoạn gia khi tiến vào phó bản lúc đều có nhất cái 10 giây 20 giây đọc mưu cầu giai đoạn, lúc này ngoạn gia nhìn thấy chờ đợi giao diện chính là phía trước 10 tên xếp hạng giao diện.
+
+ 
+
+ Hệ thống làm như vậy, chính là vì kích thích ngoạn gia cạnh tranh tâm lý, cùng hoàn chỉnh phó bản ghi chép so sánh, cửa ải ghi chép tuyên truyền phạm vi bao trùm cùng tần suất đều muốn kém nhiều, đồng dạng cửa ải ghi chép chỉ là toàn bộ server thông cáo, thông cáo số lần cũng muốn thiếu hơn nhiều.
+
+ 
+
+ Mặt khác mỗi cái Server cũng có phó bản xếp hạng, nhưng cái bài danh này liền chỉ biết tại phó bản Server bên trong thông cáo một lần, về sau tại cửa sổ trò chơi bên trong cũng vô pháp trực tiếp nhìn thấy, chỉ có thể ở hệ thống phó bản bảng xếp hạng bên trong tiến hành phân loại kiểm tra, mới có thể tra tìm đến.
+
+ 
+
+ Mặc dù chỉ là cửa ải thủ thông, nhưng tốt xấu là hoàn toàn trò chơi phạm vi thông cáo, cho nên nhìn thấy hệ thống nhắc nhở, Vân Kiêu Hàn bọn người vẫn còn có chút đắc ý, bất quá trước mắt càng khẩn yếu hơn chính là mò thi.
+
+ 
+
+ Trong đội ngũ không có loại kia đại hồng thủ ngoạn gia, mò thi quyền lợi tự nhiên là quy Vân Kiêu Hàn cái đội trưởng này tất cả.
+
+ 
+
+ Vân Kiêu Hàn tiến lên sờ một cái, lấy ra ba món đồ.
+
+ 
+
+ 35 cấp màu lam bản giáp quần áo, +45 lực lượng, +45 thể chất.
+
+ 
+
+ 35 cấp chiếc nhẫn màu tím, +55 lực lượng, +55 thể chất, + 10% sinh mệnh cực đại nhất.
+
+ 
+
+ [ Ảnh Phùng Thuật ]; 4 giai trân quý cấp thông dụng kỹ năng, chỉ hướng hình kỹ năng, học tập tiền trí; Nắm giữ 2 cái ám hệ chủ động pháp thuật kỹ năng, 1 cái ảnh hệ chủ động pháp thuật kỹ năng, nhị chuyển ảnh hệ chuyển chức, dùng cái bóng của mình khống chế đối thủ, khống chế thời gian 12 giây, khống chế thời gian bên trong kỹ năng người sử dụng nhất định phải dẫn đạo cái kia pháp thuật, dẫn đạo bên trong bất kỳ động tác gì đều sẽ đánh gãy cái kia pháp thuật.
+
+ 
+
+ Thi pháp thời gian bên trong bị khống chế ngoạn gia đem cách mỗi 3 giây tiếp nhận một lần trí lực đối tinh thần kiểm định, thi pháp phương trí lực ném xúc xắc giá trị cao hơn mục tiêu phương 50% tắc đối phương đem chịu đến mỗi giây (3* trí lực) kéo dài thương tổn, đồng thời tạo thành định thân hiệu quả;
+
+ 
+
+ Như trí lực ném xúc xắc giá trị cao hơn mục tiêu tinh thần ném mạnh giá trị, nhưng cao hơn giá trị thấp hơn 50%, tắc không tạo thành bất cứ thương tổn gì, chỉ đối mục tiêu tạo thành định thân hiệu quả;
+
+ 
+
+ Như kiểm định thất bại, mục tiêu phương tắc tránh thoát khống chế, người thi pháp định thân ba giây, người thi pháp chủ động từ bỏ thi pháp tắc không nhận phản phệ.
+
+ 
+
+ Kỹ năng thời gian cooldown 3 phút đồng hồ.
+
+ 
+
+ Lần này phó bản thu hoạch lớn nhất chính là [ Ảnh Phùng Thuật ], so với cái khác rơi xuống đều tốt hơn nhiều.
+
+ 
+
+ Phất Y Ẩn Nháo Thị nhị chuyển nghề nghiệp là bóng đen pháp sư, [ Ảnh Phùng Thuật ] tự nhiên là thuộc sở hữu của hắn, kỹ năng này giá trị phi thường cao, 12 giây khống chế thời gian cực kỳ dài, chỉ là pháp thuật cần người thi pháp dẫn đạo cùng 3 giây phản phệ, hơi hạ thấp kỹ năng này giá trị.
+
+ 
+
+ Nhưng nói trở lại, nếu như không có hai cái này khuyết điểm, kỹ năng này cũng quá mức BT, chí ít cũng phải là hi hữu kỹ năng mới được.
+
+ 
+
+ Còn lại một kiện bản giáp cùng nhất cái tím chiếc nhẫn đều bị Vân Kiêu Hàn thu hoạch được.
+
+ 
+
+ Làm trong công hội đệ nhất T vị, thêm HP hạn mức cao nhất chiếc nhẫn khẳng định không có nhân sẽ cùng Vân Kiêu Hàn tranh, mà lại hắn làm trong đội ngũ T vị cùng phó bản chỉ huy, thiên nhiên nắm giữ vật phẩm thủ cần quyền. (thủ vị cần quyền, nắm giữ cái kia quyền lợi ngoạn gia sau khi mở miệng, đồ vật nhất định phải quy hắn, cái khác người không thể liều điểm tích lũy hoặc ném xúc xắc tranh nhu cầu, cũng có người đem hắn xưng là vừa cần quyền)
+
+ 
+
+ Đến mức món kia 35 cấp màu lam bản giáp quần áo, Vân Kiêu Hàn đã có giống nhau như đúc một kiện, hắn thực ra đối với cái này đồng thời không có cái gì nhu cầu, nhưng T vị trang bị đều là vật tư chiến lược, dù là chính mình không cần, cũng tuyệt đối không thể cầm tới trên thị trường bán, sẽ chỉ ở trong hội tiêu hóa.
+
+ 
+
+ Bởi vì T vị đối trang bị tính ỷ lại là cao nhất, T vị trang bị trực tiếp quan hệ toàn bộ công hội hoặc đoàn thể phó bản năng lực công phá, T vị trang bị không được, phó bản tựu qua không được, qua không được phó bản tựu xoát không được trang bị, mà nếu như T vị trang bị tốt, liền có thể dẫn người xoát phó bản, hình thành chính diện tuần hoàn.
+
+ 
+
+ Làm công hội hội trưởng, Vân Kiêu Hàn định đem cái này trang bị lấy ra làm ban thưởng, cái kia thuẫn chiến trước tiên vọt tới 35 cấp liền có thể thu hoạch được cái này 35 cấp màu lam bản giáp quần áo.
+
+ 
+
+ Đương nhiên phòng kỵ cũng có thể tham dự, bất quá đại đa số phòng kỵ đều là xuyên trọng giáp, bởi vì kỵ sĩ nhiều ít hội kiêm tu một điểm thần thuật, để tự mình khôi phục, cho nên chủ yếu vẫn là cân nhắc thuẫn chiến.

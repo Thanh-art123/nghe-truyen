@@ -1,0 +1,103 @@
+Chương 0: Nhân vật thuộc tính —— Mã Trung (thánh)
+
+Nhân vật thuộc tính —— Mã Trung (thánh)
+
+ Mã Trung
+
+ Chủng tộc; Nhân tộc
+
+ Thân phận; Hồng Vũ đế quốc Hồ Lô thành đồ long vệ quân đoàn trưởng
+
+ Danh vọng; Như sấm bên tai
+
+ Tên gọi; Nhất lưu vũ tướng —— tự thân sức chiến đấu +30%, tự thân bị thương tổn 10%, dưới trướng sĩ tốt sĩ khí +25%, dùng quân địch sĩ khí 10%, có nhất định xác suất có thể làm cho quân địch bởi vì sợ hãi mà phát sinh chạy tán loạn.
+
+ Thí thần giả —— thương tổn +10%, mỗi lần công kích có 5% xác suất đối mục tiêu tạo thành một đòn giết chết, như trúng vào chỗ yếu, phát động một đòn giết chết xác suất tăng gấp đôi, đối nắm giữ "Thần" thuộc tính mục tiêu thương tổn +25%.
+
+ Thần xạ thủ —— tinh chuẩn +80, tầm bắn +25, thương tổn +15%, 5% xác suất đối mục tiêu tạo thành một đòn giết chết.
+
+ Đồ long giả —— miễn dịch uy thế loại kỹ năng, đối loài rồng thương tổn +10%.
+
+ Thiên phú; Thí thần —— đối danh tướng hoặc thần cấp sinh vật thương tổn +15%, làm danh tướng hoặc thần cấp sinh vật sinh mệnh thấp hơn 40%, có 8% xác suất đối mục tiêu tạo thành một mũi tên tất sát. Đánh giết mạnh hơn tự thân danh tướng hoặc thần cấp sinh vật đem thu được vũ lực trị khen thưởng.
+
+ Sở trường; Bách phát bách trúng —— cung tên thương tổn +35%, tầm bắn +35, tinh chuẩn +50, 15% xác suất đối mục tiêu tạo thành 2 lần thương tổn.
+
+ Binh khí tinh thông —— sử dụng vật lý hệ binh khí thương tổn không giảm.
+
+ Bắn lén hại người —— sử dụng cung tên đánh lén tầm bắn +10, thương tổn +25%, 2% xác suất đối mục tiêu tạo thành một đòn giết chết.
+
+ Nghề nghiệp; Du hiệp
+
+ Đẳng cấp; Thánh giai
+
+ Cấp phó; Chế tên (cao cấp)
+
+ Chỉ huy; 42+10
+
+ Vũ lực; 92
+
+ Trí lực; 0
+
+ Chính trị; 0
+
+ Vũ tướng kỹ năng; Ngưng thị,
+
+ Uy thế —— một nửa đường nhỏ năm mét bên trong kẻ địch sản sinh kéo dài tính uy thế, suy yếu kẻ địch 8%——15% tổng hợp sức chiến đấu. Đối cùng tự thân vũ lực trị tương đương hoặc đẳng cấp vượt qua tự thân một cấp mục tiêu vô hiệu.
+
+ Sức sống —— tự thân sinh mệnh +30%, sinh mệnh tốc độ khôi phục tăng gấp đôi, thương tổn miễn dịch tăng gấp đôi, thể lực tăng gấp đôi.
+
+ Kỹ năng; Chăm chú xạ kích (8/12)—— bị động, tầm bắn +20, tinh chuẩn +20, cung tên thương tổn +10%, 5% xác suất đối mục tiêu tạo thành gấp đôi thương tổn.
+
+ Ngưng thần (5/10); Bị động, tinh chuẩn +35, trúng vào chỗ yếu xác suất +10%.
+
+ Xạ thủ chi tâm (6/10)—— bị động, xạ kích tốc độ +12%, tinh chuẩn +15.
+
+ Rình giết (8/10)—— tầm bắn +18, thương tổn +25%, 3% xác suất đối mục tiêu tạo thành một đòn giết chết, cần 4. 5 giây súc lực, tiêu hao kỹ lực 200.
+
+ Xuyên vân tiễn (6/10)—— sát thương 370, có cực mạnh lực xuyên thấu, tiêu hao kỹ lực 100.
+
+ Nặng bao nhiêu tên (7/10)—— nhiều nhất có thể đồng thời phóng ra chín mũi tên, mỗi mũi tên thương tổn tương đương với cơ sở thương tổn 85%, tiêu hao kỹ lực 100 điểm.
+
+ Tật phong (5/10)—— tốc độ di động +35%, 17% xác suất có thể né tránh bộ phận công kích, kéo dài 90 giây, tiêu hao kỹ lực 200 điểm, kỹ năng khoảng cách năm phút đồng hồ.
+
+ Trụy tinh tên (5/10); Đối mục tiêu tạo thành 310%+150 điểm thương tổn, tiêu hao kỹ lực 80, kỹ năng khoảng cách 120 giây.
+
+ Mưa lớn (2/5); Công kích +12%, tốc độ di động +16%, tốc độ xuất thủ +11%, kéo dài 150 giây, tiêu hao kỹ lực 150, kỹ năng khoảng cách mười phút.
+
+ Hóa mũi tên máu —— tiêu hao tự thân sinh mệnh hạn mức tối đa 20% HP hóa thành mũi tên, thương tổn +20%, 5% xác suất đối mục tiêu tạo thành một đòn giết chết. Kỹ năng khoảng cách bốn tiếng.
+
+ Trang bị; Vân văn Xạ Điêu cung (hoàng kim); Công kích +50, tầm bắn +10, 30% xác suất phát động xuyên thấu hiệu quả, 10% đối mục tiêu tạo thành gấp đôi thương tổn.
+
+ Kim tinh mãng bì túi đựng tên (hoàng kim); Dùng gửi trong đó mũi tên mang vào 15 điểm độc tố hiệu quả, có thể gửi mũi tên số; 220/1000.
+
+ Huyết sư giáp da (hoàng kim); Phòng ngự +50, sinh mệnh +200, thương tổn miễn dịch 5%, mang vào kỹ năng "Huyết sư cơn giận" .
+
+ Huyết sư cơn giận —— dùng tự thân thương tổn tăng lên 10%, kéo dài 45 giây, kỹ năng khoảng cách mười phút.
+
+ Thiên Huyền quốc tiên phong tướng quân ấn (đặc thù); Chỉ huy thấp hơn bảy mươi nhân viên đeo chỉ huy +10, thống binh sĩ sức chiến đấu +10%(binh sĩ hạn mức tối đa 5000), mang vào kỹ năng "Hành quân gấp" .
+
+ Vật cưỡi; Huyết quan hoàng điểu
+
+ Tư chất; Màu vàng
+
+ Công kích; 305
+
+ Phòng ngự; 270
+
+ Sinh mệnh; 7000
+
+ Kỹ lực; 8500
+
+ Kỹ năng; Phượng hoàng máu —— bị động, miễn dịch hỏa hệ thương tổn, tự thân hỏa hệ kỹ có thể tổn thương +20%, tại chết trận sau
+
+ Có 25% xác suất niết bàn trùng sinh, niết bàn sau phượng hoàng máu đem càng thêm tinh khiết.
+
+ Hoàng động cửu thiên —— bị động, tốc độ phi hành +20%, né tránh năng lực +20%.
+
+ Hoàng hỏa phi vũ —— hai cánh thượng bay ra sáu mươi nói bị ngọn lửa bọc ánh sáng vũ, mỗi đạo ánh sáng vũ đối mục tiêu tạo thành (180%+40) điểm thương tổn, xuyên thấu +30, bị trúng mục tiêu mục tiêu đem chịu đến kéo dài 15 giây thiêu đốt thương tổn, tiêu hao kỹ lực 150, kỹ năng khoảng cách 60 giây.
+
+ Bão táp cơn giận —— bị động hiệu quả; Đối phong thuộc tính thương tổn miễn dịch 30%, tốc độ phi hành +15%. Chủ động hiệu quả
+
+ Triệu hoán một cái bão táp con đường, đối con đường xung quanh mục tiêu tạo thành (255%+50) điểm thương tổn, huyết quan hoàng điểu ở trong đường hầm tốc độ phi hành +60%, tiêu hao kỹ lực 300, kỹ năng khoảng cách 240 giây.
+
+ Phượng hoàng chi diễm —— triệu hoán vô tận phượng hoàng hỏa diễm từ trên trời giáng xuống, hỏa diễm mang vào thiêu đốt, thương tổn sâu sắc thêm hiệu quả, triệu hoán hoàng diễm càng nhiều, tiêu hao kỹ lực càng nhiều, tối hao phí thấp kỹ lực 500.

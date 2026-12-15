@@ -1,0 +1,915 @@
+Chương 865: Cấp 49 nhân vật chính tương quan số liệu, kỹ năng(tiếp)
+
+Hết hạn trong trò chơi ngày mùng 2 tháng 3, cấp 49 nhân vật chính trang bị cùng bọc hành lý bên trong vật phẩm cùng kỹ năng
+
+ 
+
+ Trang bị thuộc tính là lấy 5 điểm phân cấp, cấp 5 toán một cái cấp bậc trang bị, đề cao 5 điểm tương quan thuộc tính, nhất cái nhan sắc phẩm chất đồng dạng đề cao 5 điểm, sử thi màu cam đi lên đều là mỗi một cái sắc gia tăng 10 điểm, hoàn mỹ đến sử thi cũng là thêm 10 điểm.
+
+ 
+
+ [ Lôi Trảo chi nhận 】; 43 cấp màu cam sử thi phẩm chất, một tay vũ khí, ma pháp đao, lực lượng +75, thể chất +75
+
+ 
+
+ Trang bị đặc hiệu 1; Nắm giữ nên vũ khí thi pháp, thi pháp thời gian giảm bớt 0. 5 giây.
+
+ 
+
+ Trang bị đặc hiệu 2; Chiến đấu bên trong chịu đến công kích có 15% xác suất không bị đánh gãy hoặc kéo dài thi pháp đầu, nhưng cùng [ Chuyên Chú Kỹ Xảo ] hiệu quả chồng lên.
+
+ 
+
+ Trang bị đặc hiệu 3(màu xanh ấu long chi nha); Vật lý công kích lúc phụ thêm Lôi hệ thương tổn, Lôi hệ thương tổn vi (1* lực lượng thuộc tính), vật phòng cùng ma kháng đối nên thương tổn không có tác dụng, sẽ chỉ thụ bị mục tiêu công kích Lôi hệ kháng tính ảnh hưởng.
+
+ 
+
+ Trang bị đặc hiệu 4(màu xanh ấu long chi nha); Vật lý công kích lúc, mỗi lần công kích có 5% xác suất tê liệt đối thủ 1 giây, sử dụng khí hệ công kích pháp thuật lúc, có 15% xác suất tê liệt mục tiêu 1.5 giây, như nên pháp thuật bản thân mang theo tê liệt hiệu quả, tắc tê liệt xác suất chồng lên, tê liệt thời gian thì lại lấy thời gian dài một hạng làm chuẩn.
+
+ 
+
+ Trang bị tự mang kỹ năng [ cường hiệu mắc xích thiểm điện 】; Sử dụng đối mục tiêu ném ra mắc xích thiểm điện, tạo thành (3* trí lực + 1.5* ma pháp công kích lực) thương tổn, thiểm điện có thể liên tục tiếp tục bắn ra nhảy 14 thứ, mỗi lần nhảy đánh hậu thương tổn cắt giảm 2.5%. Phạm vi công kích 40 yard, bắn ra khoảng thời gian không được vượt qua 30 yard.
+
+ 
+
+ Ngâm xướng thời gian 1 giây (nguyên 1.5 giây), kỹ năng thời gian cooldown 1 phút đồng hồ.
+
+ 
+
+ Làm một thanh ma pháp đao, [ Lôi Trảo chi nhận ] không giống thông thường một tay đao kiếm như thế chỉ có vật công không có ma công, [ Lôi Trảo chi nhận ] vật công cùng ma công cơ bản thuộc về cùng một cấp bậc, mà lại [ Lôi Trảo chi nhận ] chung quy là sử thi trang bị, hắn lực công kích vật lý cùng Vân Kiêu Hàn hiện tại dùng [ Nok'gar trường kiếm ] so sánh, muốn cao hơn rất nhiều, cho dù cùng bình thường 45 cấp màu vàng một tay vũ khí so sánh, cũng muốn cao hơn một đoạn nhỏ.
+
+ 
+
+ [ Thiểm Vũ chi cự nhân thuẫn 】; Cấp 38 màu cam sử thi phẩm chất, cự hình thuẫn, song cầm loại hình, thể chất +70.
+
+ 
+
+ Trang bị đặc hiệu 1; Đương ngoạn gia sử dụng thuẫn bài loại kỹ năng lúc, công kích thương tổn đề cao 25%, khống chế thời gian gia tăng 1 giây.
+
+ 
+
+ Trang bị đặc hiệu 2; Ngoạn gia đón đỡ thành công lúc, có 20% xác suất phát động tái sinh hiệu quả, sinh mệnh tốc độ khôi phục đề cao 400%, kéo dài 4 giây.
+
+ 
+
+ Trang bị đặc hiệu 3; Đương ngoạn gia không công kích cũng không sử dụng kỹ năng lúc, ngoạn gia hội tự hành sử dụng thuẫn bài che đậy phía sau 10 yard nửa vòng tròn phạm vi bên trong tất cả quân đội bạn, đồng thời chỉ tính toán mỗi giây bên trong đầu 5 thứ thương tổn. Bị đánh gãy hậu 15 giây bên trong không cách nào lại thứ bắt đầu dùng.
+
+ 
+
+ Trang bị tự mang kỹ năng [ Thiểm Vũ 】; Ngoạn gia có thể hướng 25 yard phạm vi bên trong tùy ý vị trí tiến hành thoáng hiện, đến mục tiêu vị trí lúc lại hướng chung quanh vung vẩy thuẫn bài, tạo thành 5 yard bên trong tất cả địch nhân 1 giây choáng váng, đồng thời tạo thành (15+ 0.6* lực lượng +0. 25* lực công kích) vật lý thương tổn, kỹ năng thời gian CD 30 giây.
+
+ 
+
+ Bởi vì rót vào đại lượng cự nhân tro tàn, phó bản trang bị nắm giữ cực thấp tự mình năng lực khôi phục, tại không sử dụng thời điểm, trang bị bền bỉ hội chậm chạp tăng lên.
+
+ 
+
+ Những thứ không nói khác, chỉ là cơ bản phòng ngự một hạng, cái này một mặt thuẫn bài tựu bù đắp được Vân Kiêu Hàn trên thân nguyên bộ đồ phòng ngự tổng cộng, còn có tràn ra.
+
+ 
+
+ Lúc đầu thuẫn bài phòng ngự chính là tất cả trang bị bên trong thêm nhiều nhất, song cầm cự thuẫn bởi vì là hai tay sử dụng, so với một tay thuẫn bài phòng ngự chí ít còn phải cao hơn rất nhiều, trang bị phẩm chất còn như thế cao, phòng ngự biến thái cũng liền hợp tình hợp lí.
+
+ 
+
+ Mặc dù chỉ tăng thêm một hạng thể chất thuộc tính, nhưng 3 đầu trang bị đặc hiệu cùng nhất cái trang bị tự mang kỹ năng so với thuộc tính càng thêm hữu dụng.
+
+ 
+
+ Trong đó nhất làm cho Vân Kiêu Hàn xem trọng chính là "Trang bị đặc hiệu 3" cùng trang bị tự mang kỹ năng, cái trước tại đoàn chiến bên trong tác dụng là không cần nói cũng biết, mà cái sau chính là Vân Kiêu Hàn thiếu thốn nhất chuyển vị kỹ năng, chớ đừng nói chi là còn tự mang choáng váng hiệu quả.
+
+ 
+
+ "Trang bị đặc hiệu 1" 25% thương tổn không có gì đại dụng, Thuẫn Kích loại kỹ năng thương tổn đều rất thấp, thêm 25% cũng không có nhiều, nhưng 1 giây khống chế thời gian kéo dài tựu rất dễ sử dụng, 2 giây [ Thuẫn Kích ] liền có thể biến 3 giây, thậm chí [ Thiểm Vũ ] 1 giây choáng váng đều có thể biến thành 2 giây, có thể nói là hợp nhau lại càng tăng thêm sức mạnh.
+
+ 
+
+ "Trang bị đặc hiệu 2" là tam cái trang bị đặc hiệu bên trong giá trị thấp nhất, nhưng lấy Vân Kiêu Hàn nhị chuyển chức nghiệp cùng thể chất thuộc tính, vẫn có thể phát huy tác dụng cực lớn.
+
+ 
+
+ [ Ghamoora chi nón trụ 】; Cấp 38 màu tím Giáp bảo vệ đầu, +55 lực lượng, +55 thể chất, trang bị đặc hiệu; 15% xác suất phát động mai rùa hiệu quả, 10 giây bên trong tổng hợp phòng ngự vật lý đề cao 20%, nên hiệu quả tại 30 giây bên trong chỉ có thể phát động một lần.
+
+ 
+
+ Như đã trang bị cái khác Ghamoora sáo trang, tắc mỗi nhiều một kiện, trang bị đặc hiệu phát động xác suất đề cao 10%.
+
+ 
+
+ Ghamoora sáo trang, cần tập hợp đủ năm kiện đeo mới có thể kích hoạt sáo trang hiệu quả.
+
+ 
+
+ Cấp 50 màu tím Giáp bảo vệ đầu, +65 lực lượng, +65 thể chất, gia tăng 20% tầm mắt, đồng thời thoáng đề cao thính giác.
+
+ 
+
+ Phía sau đầu này thuộc tính xem ra đi tương đương gân gà, nhưng trong thực chiến vẫn còn có chút dùng, có thể nhường ngoạn gia sớm hơn phát hiện địch nhân, cũng càng khó bị đánh lén, đặc biệt là tại đối mặt loại kia gà mờ tiềm hành giả thời điểm càng là hữu dụng, có thể rõ ràng hơn nghe được tiếng bước chân.
+
+ 
+
+ 45 cấp màu vàng bản giáp quần áo, +65 lực lượng, +65 thể chất, +5% lực lượng, nên kiện trang bị vật phòng thêm vào tăng lên 15%. Bộ y phục này cơ sở vật phòng vốn là so với bình thường 45 cấp màu vàng bản giáp muốn cao một chút, mặt khác còn thêm vào tăng lên 15% vật phòng, thực tế vật phòng tương đương với đồng cấp đồng phẩm chất bình thường bản giáp 1.5 lần.
+
+ 
+
+ 43 cấp màu vàng bản giáp quần, +65 lực lượng, +65 thể chất, +5% lực lượng, +5% thể chất.
+
+ 
+
+ Cấp 48 màu tím bản giáp hộ thủ, +65 lực lượng, +65 thể chất, +65 tinh thần.
+
+ 
+
+ 45 cấp màu vàng Giáp bảo vệ bàn chân tử, +65 lực lượng, +65 thể chất, +65 tinh thần, +3% thể chất.
+
+ 
+
+ 41 cấp hoàn mỹ cấp màu vàng nội giáp, +60 thể chất, +60 tinh thần, + 10% thể chất, + 10% tinh thần.
+
+ 
+
+ Cái này rất có thể là « Lựa Chọn » bên trong xuất hiện kiện thứ nhất nội giáp, nội giáp cũng coi như đồ phòng ngự một loại, là xuyên tại trong quần áo, mà lại chiếu cố vật phòng cùng ma kháng.
+
+ 
+
+ Nội giáp tại vật phòng phương diện cùng Vân Kiêu Hàn hiện tại xuyên [ Ghamoora chi Giáp ] vật phòng số liệu không sai biệt lắm, chỉ thấp không đến 20 điểm vật phòng, mặc dù [ Ghamoora chi Giáp ] là tử trang, nội giáp là trang bị hoàng kim, nhưng [ Ghamoora chi Giáp ] cùng 40 cấp thông thường màu tím bản giáp trang so sánh, vật phòng cũng là muốn cao hơn một chút, cái này cũng có thể thấy được nội giáp tại cơ sở vật phòng phương diện căn bản là cùng thông thường bản giáp áo một cái cấp bậc, coi như thấp cũng thấp không nhiều, so với bản giáp quần vật phòng muốn cao, nói cách khác ngoại trừ thuẫn bài cùng áo bên ngoài, nội giáp chính là vật phòng xếp thứ ba vị đồ phòng ngự bộ phận.
+
+ 
+
+ Càng mấu chốt chính là nội giáp ma kháng, nội giáp ma kháng cùng vật phòng là nhất cái cấp độ thượng, nội giáp cũng không có bản giáp, trọng giáp, giáp da, bố giáp phân chia, cái đó vật phòng có thể cùng bản giáp so sánh, ma kháng cũng có thể cùng bố giáp trang ma kháng đánh đồng, là một kiện song phòng trang.
+
+ 
+
+ Tương tự song phòng trang còn có phi phong cùng đai lưng, nhưng phòng ngự tựu kém xa, đừng bảo là cùng áo so, cùng giày cùng hộ thủ so với cũng không bằng, nhất là đai lưng, thêm phòng ngự là ít nhất.
+
+ 
+
+ Bất quá nội giáp toán đồ phòng ngự, phi phong cùng đai lưng là trang sức loại, đồng cấp đồng phẩm chất đồ phòng ngự tại thuộc tính phương diện muốn so trang sức thấp 5 điểm.
+
+ 
+
+ Trang sức cùng kèm theo trang bị (đồ trang sức loại thuộc tính là đẳng cấp + 10 điểm thuộc tính, trang bị là +5)
+
+ 
+
+ [ khôi đầu long(Corythosaurus) cốt liên 】; Cấp 48 màu tím dây chuyền, +70 lực lượng, +70 thể chất, + 15% thể chất thuộc tính (bao quát trang bị thuộc tính).
+
+ 
+
+ [ cự hùng bạch ngân dây chuyền 】; 35 cấp màu tím dây chuyền, +55 thể chất, + 20% sinh mệnh tốc độ khôi phục, + 10% thể chất thuộc tính (bao quát trang bị thuộc tính).
+
+ 
+
+ Chiếc nhẫn này coi như không tệ, đáng tiếc cùng trước đó nhất cái 35 cấp chiếc nhẫn màu tím có xung đột, nếu có không chỉ một chiếc nhẫn mang theo theo tỉ lệ phần trăm tặng thêm sinh mệnh cực đại nhất hiệu quả, tắc chỉ có hiệu quả cao nhất chiếc nhẫn kia có thể có hiệu quả, Vân Kiêu Hàn trước đó có một viên 35 cấp chiếc nhẫn màu tím, +55 lực lượng, +55 thể chất, + 10% sinh mệnh cực đại nhất, chiếc nhẫn này + 10% sinh mệnh cực đại nhất hiệu quả tựu tựu không cách nào có hiệu quả.
+
+ 
+
+ Loại này hạn chế chỉ tồn tại ở chiếc nhẫn cùng hộ phù bên trong, mà nếu như là loại hình khác trang sức mang cái hiệu quả này liền có thể chồng lên, tỉ lệ phần trăm tặng thêm sinh mệnh cực đại nhất hiệu quả xem như rất cường lực một đầu hiệu quả, so với theo tỉ lệ phần trăm thêm thể chất mạnh hơn không ít, nếu như ngoạn gia có thể chồng chất nên hiệu quả, một chút lượng máu cao chức nghiệp cũng rất dễ dàng đem sinh mệnh hạn mức cao nhất đống đến rất khoa trương tình trạng.
+
+ 
+
+ Chiếc nhẫn cùng hộ phù đều có thể nắm giữ nhiều cái, lại không giống đai lưng, phi phong, mang cơ sở nhất định phòng ngự thuộc tính, kèm theo hiệu quả cho dù tốt, nên đào thải còn phải đào thải, mà chiếc nhẫn cùng hộ phù chỉ cần có một đầu cực phẩm hiệu quả liền có thể sử dụng thật lâu, nghĩ gom góp nhiều cái thêm cùng một cường lực hiệu quả chiếc nhẫn hoặc hộ phù đều không phải là việc khó, cho nên không thêm vào hạn chế hiển nhiên là không được.
+
+ 
+
+ Chiếc nhẫn
+
+ 
+
+ 43 cấp chiếc nhẫn màu vàng, +70 lực lượng, +70 thể chất, +70 tinh thần, + 12% sinh mệnh cực đại nhất.
+
+ 
+
+ [ Tucker Sa á cự nhân chiếc nhẫn 】; 45 cấp chiếc nhẫn màu vàng, +70 lực lượng, +70 thể chất, + 12% thể chất thuộc tính (bao quát trang bị thuộc tính).
+
+ 
+
+ Trang bị đặc hiệu; Chịu đến lúc công kích có 20% xác suất phát động "Sa da" hiệu quả, chịu đến vật lý thương tổn giảm xuống 20%, pháp thuật thương tổn giảm xuống 10%. Sa da hiệu quả kéo dài 15 giây, 30 giây bên trong sẽ không tái diễn phát động.
+
+ 
+
+ [ Gelihast giới chỉ 】; 40 cấp màu vàng hoàn mỹ phẩm chất chiếc nhẫn, +65 lực lượng, +65 nhanh nhẹn, + 10% tốc độ di chuyển.
+
+ 
+
+ Trang bị tự mang kỹ năng [ Gelihast Tật Bôn 】; Kích hoạt hậu tốc độ di chuyển thêm vào đề cao 40%, kéo dài 20 giây, thời gian cooldown 2 phút đồng hồ. Nhặt khóa lại.
+
+ 
+
+ [ khôi đầu long(Corythosaurus) giới chỉ 】; Cấp 48 chiếc nhẫn màu vàng, +75 lực lượng, +75 thể chất, + 10% lực lượng thuộc tính (không bao gồm trang bị).
+
+ 
+
+ Trang bị tự mang kỹ năng [ khôi đầu long(Corythosaurus) va chạm 】; Chỉ hướng loại kỹ năng, đối 60 yard phạm vi bên trong đơn nhất mục tiêu khởi xướng va chạm, va chạm hậu trăm phần trăm tiến hành (2* lực lượng) đối (lực lượng + thể chất) kiểm định, mục tiêu thể trạng mỗi cao hơn người sử dụng nhất cái quy cách tắc lực lượng tích số hệ số giảm 0. 2.
+
+ 
+
+ Kiểm định thành công tắc đem mục tiêu đánh lui 20 yard, như mục tiêu tại đánh lui quá trình bên trong đụng vào chướng ngại vật, tắc mục tiêu choáng váng 3 giây, đồng thời tạo thành (5* lực lượng) thương tổn; như mục tiêu đụng vào những sinh vật khác, tắc mục tiêu cùng nên sinh vật đồng đều choáng váng 2 giây, đồng thời đối hai cái mục tiêu đồng đều tạo thành (3* lực lượng) thương tổn.
+
+ 
+
+ Kiểm định thất bại thì không cách nào đánh lui mục tiêu, tạo thành thương tổn giảm phân nửa, kỹ năng người sử dụng choáng váng 1 giây.
+
+ 
+
+ Có thể xông phá độ cứng trung đẳng cùng trung đẳng trở xuống chướng ngại vật, nhưng mỗi xông phá nhất cái chướng ngại vật xung phong cực hạn khoảng cách giảm bớt 10 yard.
+
+ 
+
+ Thời gian cooldown 30 giây.
+
+ 
+
+ Chiếc nhẫn này không thuộc loại tính coi như không tệ, trang bị tự mang kỹ năng cũng rất cho lực, Vân Kiêu Hàn đem [ khôi đầu long(Corythosaurus) giới chỉ ] trang bị hậu dùng thử một chút, [ khôi đầu long(Corythosaurus) va chạm ] xung phong tốc độ chỉ có thể coi là đã trên trung đẳng, không có [ Anh Dũng Trùng Phong ] nhanh, nhưng kỹ năng này là chỉ hướng loại kỹ năng, chỉ cần mục tiêu không sử dụng chuyển vị kỹ năng lóe ra xung phong phạm vi bên ngoài tựu tất nhiên trúng đích. Cho dù mục tiêu chuyển vị đến kỹ năng người sử dụng phía sau, chỉ cần người sử dụng không hướng xong 60 yard khoảng cách, túi cái ngoặt trở về cũng sẽ tiếp tục va chạm mục tiêu, cho nên tốc độ chậm một chút cũng có thể tiếp nhận.
+
+ 
+
+ Vấn đề duy nhất là đánh gãy, bởi vì xung phong tốc độ không phải đặc biệt nhanh, địch nhân nếu như phản ứng rất nhanh vẫn là có cơ hội đánh gãy.
+
+ 
+
+ Dự bị
+
+ 
+
+ Trung đẳng kháng độc chiếc nhẫn; Độc kháng tính đề cao 25%,
+
+ 
+
+ [ Tịnh Hóa giới chỉ 】; Cấp 25 chiếc nhẫn màu tím, +45 lực lượng, ngoạn gia sử dụng Tịnh Hóa kỹ năng đến thanh trừ trên người tất cả mặt trái trạng thái, ngạnh khống trạng thái dưới không cách nào sử dụng, thuấn phát, thời gian cooldown 5 phút đồng hồ.
+
+ 
+
+ 40 cấp chiếc nhẫn màu tím, +60 lực lượng, +60 nhanh nhẹn, + 1% vật lý hút máu.
+
+ 
+
+ 40 cấp chiếc nhẫn màu tím, +60 lực lượng, +60 thể chất, +60 tinh thần.
+
+ 
+
+ Phi phong
+
+ 
+
+ [ Serra'kis phi phong 】; 40 cấp màu vàng hoàn mỹ cấp phi phong, +60 lực lượng, +60 thể chất, + 25% axit kháng. Đòn công kích bình thường có 20% xác suất mất đi.
+
+ 
+
+ Đai lưng
+
+ 
+
+ [ Serra'kis đai lưng 】; 41 cấp màu vàng hoàn mỹ cấp đai lưng, +65 lực lượng, +65 thể chất.
+
+ 
+
+ Trang bị đặc hiệu 1; Lúc công kích có 10% xác suất giảm xuống đối phương vật phòng 30%, kéo dài 5 giây.
+
+ 
+
+ Trang bị đặc hiệu 2; Có thể tại trong dây lưng cất giữ hai bộ trang bị tiến hành thay thế, tiến hành nhất phím thay đổi trang phục lúc, thay đổi trang phục cần thiết tiêu tốn thời gian theo 2 giây biến thành 1 giây, thay đổi trang phục lúc lọt vào công kích có 50% xác suất không ảnh hưởng thay đổi trang phục đọc đầu.
+
+ 
+
+ Garibaldi
+
+ 
+
+ [ Nok'gar trường kiếm 】; Cấp 39 màu tím trác việt cấp một tay kiếm, +55 lực lượng, +55 thể chất.
+
+ 
+
+ Trang bị đặc hiệu; Lúc công kích có 10% xác suất giảm xuống mục tiêu 33% phòng ngự vật lý, kéo dài 15 giây, cùng một mục tiêu tại 30 giây bên trong sẽ không lặp đi lặp lại phát động nên đặc hiệu.
+
+ 
+
+ [ Duệ Trảo chi kiếm 】; Cấp 33 màu tím trác tuyệt một tay kiếm, +50 lực lượng, +50 thể chất, lúc công kích có 5% xác suất phụ thêm phá giáp đặc hiệu, nên thứ công kích không nhìn địch quân phòng ngự vật lý.
+
+ 
+
+ [ Pudra chuẩn tước bội kiếm 】; Cấp 23 màu tím trác tuyệt một tay kiếm, lực công kích tương đương với 40 cấp màu trắng một tay kiếm. +40 thể chất, +40 nhanh nhẹn, đương nên bội kiếm không ở vào công kích tư thái lúc, có 25% xác suất chống đỡ phổ thông quy cách vũ khí cận chiến vật lý công kích, đồng thời tạo thành đối thủ 0. 5 giây cứng ngắc.
+
+ 
+
+ [ hắc thiết đại thuẫn 】; 41 cấp màu vàng hoàn mỹ phẩm chất, cỡ lớn thuẫn, lực lượng +60, thể chất +60.
+
+ 
+
+ Trang bị đặc hiệu 1; Mỗi thụ 5 thứ công kích, lần sau đòn công kích bình thường tắc hoàn toàn miễn thương.
+
+ 
+
+ Trang bị đặc hiệu 2; Giảm bớt 10% đến từ đòn công kích bình thường thương tổn.
+
+ 
+
+ Cấp 50 màu tím trọng giáp mũ giáp, +65 lực lượng, +65 thể chất, +65 cơ trí.
+
+ 
+
+ Cấp 50 màu tím trọng giáp áo, +65 lực lượng, +65 thể chất, +65 cơ trí.
+
+ 
+
+ Cấp 50 màu tím trọng giáp quần, +65 thể chất, +65 tinh thần, +65 cơ trí.
+
+ 
+
+ 45 cấp màu tím trọng giáp hộ thủ, +60 lực lượng, +60 thể chất, +60 cơ trí.
+
+ 
+
+ 45 cấp màu tím trọng giáp giày, +55 lực lượng, +55 thể chất, + 7.5% tốc độ di chuyển.
+
+ 
+
+ Dây chuyền; Cấp 30 màu lam dây chuyền; +45 lực lượng, +45 thể chất.
+
+ 
+
+ 35 cấp chiếc nhẫn màu xanh lam, +50 thể chất, +50 tinh thần.
+
+ 
+
+ Cấp 30 chiếc nhẫn màu xanh lam, +45 lực lượng, +45 thể chất.
+
+ 
+
+ 20 cấp chiếc nhẫn màu xanh lam, +35 thể chất, + 25% sinh mệnh tốc độ khôi phục.
+
+ 
+
+ 35 cấp chiếc nhẫn màu tím, +55 lực lượng, +55 thể chất, + 10% sinh mệnh cực đại nhất.
+
+ 
+
+ Cấp 38 màu tím phi phong, +55 điểm lực lượng, +55 điểm thể chất, +55 điểm cơ trí.
+
+ 
+
+ [ nhanh gọn thay đổi trang phục đai lưng 】; 35 cấp màu vàng hoàn mỹ cấp đai lưng, +60 điểm lực lượng, +60 điểm thể chất, +60 điểm tinh thần.
+
+ 
+
+ Trang bị đặc hiệu; Có thể tại trong dây lưng cất giữ hai bộ trang bị tiến hành thay thế, tiến hành nhất phím thay đổi trang phục lúc, thay đổi trang phục cần thiết tiêu tốn thời gian theo 2 giây biến thành 1 giây, thay đổi trang phục lúc lọt vào công kích có 50% xác suất không ảnh hưởng thay đổi trang phục đọc đầu.
+
+ 
+
+ Bản giáp thuyết minh
+
+ 
+
+ Bản giáp phòng ngự tỉ lệ Giáp cao rất nhiều, cơ hồ là đồng cấp đồng phẩm chất trọng giáp 1.5 lần đến 2 lần, còn có thể đề cao hạ bàn tính ổn định, gia tăng đánh bại cùng đánh lui kháng tính, không quá nặng lượng cũng rất cao, nếu như ngoạn gia lực lượng cùng thể chất không đủ cao, căn bản xuyên bất động.
+
+ 
+
+ Ngoạn gia phụ trọng chỉ cần vượt qua 50% liền sẽ mang đến một loạt mặt trái hiệu quả, tỉ như di tốc giảm xuống, tốc độ đánh giảm xuống, sức chịu đựng tiêu hao tăng lên lần vân vân. Mà lại xuyên bản giáp sau dù là chỉ có một kiện, ngoạn gia thi pháp xác suất thành công liền không còn là trọng giáp 50%, mà là 25%.
+
+ 
+
+ Có thể nói, bản giáp chính là người thi pháp thiên địch, thần thuật cũng giống như thế.
+
+ 
+
+ Bất quá Thánh kỵ loại chức nghiệp có thể tại kỹ năng đạo sư kia thông qua học tập một ít kỹ năng, đến từ bỏ bộ phận năng lực lấy đề cao thi pháp xác suất thành công, nhưng xuyên trọng giáp rất dễ dàng rất dễ dàng liền có thể thăng đầy thi pháp xác suất thành công, bản giáp nhưng cần một lần nữa học tập một bộ kỹ năng.
+
+ 
+
+ Lãng phí không ít thanh kỹ năng vị không nói, tăng lên suất cũng không cao, cho dù học hết kỹ năng đạo sư cái kia có thể học được tăng lên thi pháp xác suất thành công kỹ năng, tối cao cũng chỉ có thể đến 75%, còn muốn từ bỏ khá nhiều năng lực, tỉ như quang phôi hệ kỹ năng cùng pháp lệnh hệ kỹ năng tựu cũng không thể học được, trước đó học cũng sẽ bị tự động lãng quên.
+
+ 
+
+ Cho nên Thánh kỵ sĩ vẫn là hội càng nhiều mặc trọng giáp, mà không phải bản giáp.
+
+ 
+
+ Đặc biệt đại +4 thể trạng, nhanh nhẹn giảm xuống 15%, tỉ lệ né tránh giảm xuống 15%, căn cứ bản giáp chủng loại, nhanh nhẹn thuộc tính còn muốn bị cắt giảm 1/3, cho nên tăng lên nhanh nhẹn thuộc tính đối Vân Kiêu Hàn tới nói không ý nghĩa quá lớn.
+
+ 
+
+ Nói ra, những thứ này bọc hành lý số liệu ta đều là mỗi ngày tính toán, một ngày không thiếu.
+
+ 
+
+ Bọc hành lý
+
+ 
+
+ 21 2 cái [ Slime sinh mệnh chất nhầy 】; 10 giây bên trong có thể trở về phục 25% lượng máu, thời gian cooldown 2 phút đồng hồ (trị liệu dược tề công cộng CD).
+
+ 
+
+ 34 bình [ Noether An chất lượng tốt trị liệu dược thủy 】; 6 giây bên trong có thể khôi phục 35% huyết lượng, thời gian cooldown 3 phút đồng hồ (trị liệu dược tề công cộng CD).
+
+ 
+
+ 12 bình [ cường hiệu trị liệu dược tề 】; 10 giây bên trong khôi phục 50% huyết lượng, thời gian cooldown 2 phút đồng hồ.
+
+ 
+
+ 50 phân [ Corsica hồng ngư 】; Thức ăn loại, tại trong vòng 30 phút đề cao 10% lực lượng cùng 10% thể chất (không bao gồm trang bị), đồng thời cung cấp khá nhiều bão thực độ, 1 phân có thể bảo chứng ngoạn gia kịch liệt vận động 6 giờ, lấy Vân Kiêu Hàn tình huống cùng online thời gian, một ngày 3 phần tựu dư xài.
+
+ 
+
+ 10 phân [ giải axit thanh ngư thang 】
+
+ 
+
+ Ngày mùng 2 tháng 3
+
+ 
+
+ 10 căn [ Nguyệt Quang Thạch hơi sáng trượng ] mithril 7 khắc mỗi ngày 0 khắc đến 2 khắc, bình quân 1 khắc. Ngày 25 ngân khoáng khởi công.
+
+ 
+
+ 172 cái xám ma tinh, 173 cái bạch ma tinh, 177 cái lục ma tinh, 364 cái lam ma tinh, 7 1 cái tím ma tinh. Cấp 48 lúc mỗi giờ 23 cái ma thú, 16 lam, 7 tím.
+
+ 
+
+ Khiêu chiến cấp ma thú là lam ma tinh, khổ thống cấp là màu tím.
+
+ 
+
+ Gào lang hướng ngươi phát khởi công kích, nó là ngươi vị trí cái này vùng khu vực nhỏ bên trong gào lang bên trong người mạnh nhất, nó tại phó bản khu vực bên trong tác chiến, hoàn toàn thuộc tính đạt được 10% cường hóa.
+
+ 
+
+ Xám ma tinh nhất cái 1 ngân, bạch ma tinh 2 ngân, lục ma tinh 10 ngân, nhưng mà này còn đều là tiểu ma tinh, nếu là bên trong ma tinh cùng đại ma tinh giá bán còn muốn cao hơn.
+
+ 
+
+ Ngày mùng 2 tháng 3, 1810 [ thằn lằn chi vảy 】, 1810 cái [ thằn lằn chi da 】, 610 bình [ thằn lằn chi huyết 】, 430 cái [ thằn lằn chi tâm 】. Buôn lậu mậu dịch một lần 500/500/ 250/ 150.
+
+ 
+
+ Đánh khôi đầu long(Corythosaurus) là 7 giờ 230/ 230/80/50.
+
+ 
+
+ 12 72 cái [ cự nhân tro tàn 】, 11 cái [ á cự nhân tinh hoa 】, 90 [ á cự nhân thân thể mảnh vỡ 】, 182 [ á cự nhân chi huyết 】, 23 cái [ á cự nhân nguyên tố bụi 】, 7 cái [ Độc Nhãn á cự nhân chi nhãn 】, 3 cái [ áo thuật tinh hoa 】, á cự nhân chi huyết 10 cái quái xuất 1 cái, á cự nhân thân thể mảnh vỡ 20; 1
+
+ 
+
+ [ á long chi vảy 】, [ á long chi da 】, 19 cái [ á long chi huyết 】, 11 cái [ á long tinh hoa 】, 8 cái [ á long chi tâm 】3/4/5 kim
+
+ 
+
+ 2 cái [ cự long chi huyết 】, 1 cái [ cự long chi dực 】
+
+ 
+
+ 2 cái ngang cấp chất phụ gia có thể đem chất phụ gia đẳng cấp đề cao cấp 5, 5 cái đồng phẩm chất chất phụ gia có thể đem chất phụ gia phẩm chất đề cao một cái cấp bậc.
+
+ 
+
+ Ngày mùng 2 tháng 3, 198 cái cấp 50 màu lam chất phụ gia. 9 bình màu tím cấp 50 chất phụ gia.
+
+ 
+
+ Mỗi ngày 20 bình cấp 50 màu lam chất phụ gia, hủy đi tự 12 kiện lam trang. 2 cấp phân giải sảnh, lãnh chúa đặc quyền phân giải danh ngạch một tuần 25 cái, vượt qua 25 kiện bộ phận, cũng chỉ có thể cùng người chơi khác một dạng đãi ngộ, không có thêm vào phân giải thu nhập cùng thêm vào chất phụ gia.
+
+ 
+
+ Người chơi bình thường là 1.2 bình chất phụ gia / kiện, Vân Kiêu Hàn là 1.8 cái chất phụ gia / kiện. Một ngày 18 cái.
+
+ 
+
+ Cấp độ F hối đoái bằng chứng 20 cái, F+ cấp hối đoái bằng chứng 1 cái, E cấp hối đoái bằng chứng 1 cái, cấp E hối đoái bằng chứng 2 cái, E+ cấp hối đoái bằng chứng 3 cái, D cấp hối đoái bằng chứng 5 cái, cấp D hối đoái bằng chứng 1 cái,
+
+ 
+
+ D+ cấp hối đoái bằng chứng 1 cái (hai đổi một)
+
+ 
+
+ Chất phụ gia tương quan quy tắc cùng đại khái giá cả
+
+ 
+
+ [ Đồng Kính chi kiếm ] Vân Kiêu Hàn cầm tới tiệm thợ rèn nhìn qua, có thể đánh hai cái lỗ, lỗ khoan phí là 1 kim, nhất cái lỗ 50 ngân. Giá cả mặc dù không rẻ, nhưng cũng chưa nói tới đặc biệt quý.
+
+ 
+
+ [ Đồng Kính chi kiếm ] là 35 cấp trang bị hoàng kim, đánh 1 cái lỗ cần tiêu hao nửa bình 35 cấp màu vàng chất phụ gia, 2 cái lỗ liền muốn tiêu hao 1 bình, mặt khác khảm nạm lúc còn cần 1 bình màu vàng chất phụ gia, cũng là 1 cái lỗ nửa bình.
+
+ 
+
+ 35 cấp màu lam chất phụ gia giá thị trường là 20 ngân, 5 bình màu lam chất phụ gia mới có thể hợp thành nhất cái màu tím chất phụ gia, sau đó 5 bình màu tím mới có thể hợp thành một bình màu vàng, cho nên 35 cấp màu vàng chất phụ gia lý luận giá tiền là 5 kim. 2 cái chất phụ gia thăng hợp thành hậu có thể đạt được cao cấp 5 đồng phẩm chất chất phụ gia. (35 cấp lúc giá cả)
+
+ 
+
+ [ long quần triệu hoán quyển trục 】; Nhưng làm tiêu hao phẩm sử dụng, sử dụng số lần 3/3, long tộc tương quan huyết mạch mới có thể sử dụng.
+
+ 
+
+ Căn cứ người sử dụng huyết mạch phẩm chất, loài rồng thân hòa độ, ngoạn gia đẳng cấp, cống phẩm số lượng cùng giá trị triệu hoán một số danh tướng ứng thực lực long tộc, triệu hoán kéo dài thời gian chí ít vì nửa giờ, có thể thông quá gia tăng cống phẩm đến gia tăng kéo dài thời gian.
+
+ 
+
+ Cuốn quyển trục có thể thông qua "Long mạch tẩy luyện nghi thức" chuyển hóa làm kỹ năng, nhưng nếu như quyển trục đã bị sử dụng qua, thì không cách nào bị chuyển hóa.
+
+ 
+
+ Long mạch tẩy luyện nghi thức sử dụng vật liệu không thể vì bên ngoài thân thể, lân phiến, làn da các loại tài liệu, nhất định phải là huyết, tinh hoa, tâm loại hình nội tại cao cấp vật liệu.
+
+ 
+
+ (trở lên bộ phận tiêu hao một lần giám định cơ hội có thể thấy được)
+
+ 
+
+ Long mạch tẩy luyện nghi thức chia làm ba loại cấp bậc
+
+ 
+
+ Cấp thấp tẩy luyện; Sử dụng 100 phân thằn lằn huyết mạch vật liệu, 10 phân á long huyết mạch vật liệu.
+
+ 
+
+ Trung cấp tẩy luyện; Sử dụng 100 phân á long huyết mạch vật liệu, 10 phân cự long huyết mạch vật liệu.
+
+ 
+
+ Cao cấp tẩy luyện; Sử dụng 100 phân cự long huyết mạch vật liệu, 10 phân viễn cổ cự long huyết mạch vật liệu.
+
+ 
+
+ Sử dụng tẩy luyện nghi thức cấp bậc càng cao, cuối cùng được đến kỹ năng càng cường đại.
+
+ 
+
+ (trở lên bộ phận tiêu hao hai lần giám định cơ hội có thể thấy được)
+
+ 
+
+ Chung cực tẩy luyện nghi thức rõ ràng chi tiết vật liệu biểu; 50 phân [ cự long chi huyết 】, 30 phân [ cự long tinh hoa 】, 15 phân [ cự long chi tâm 】, 5 phân [ cự long long hạch 】, 5 phân [ viễn cổ cự long chi huyết 】, 3 phần [ viễn cổ cự long tinh hoa 】, 2 phân [ viễn cổ cự long chi tâm 】, 1 phân [ viễn cổ cự long long hạch 】, 1 phân [ viễn cổ cự long chi nguyên 】.
+
+ 
+
+ (trở lên bộ phận tiêu hao ba lần giám định cơ hội có thể thấy được)
+
+ 
+
+ Thông tin thuỷ tinh nâu
+
+ 
+
+ Mặt khác khối này thuỷ tinh nâu giao cho ngươi, ta bên này còn có một cái khác khối thuỷ tinh nâu, cái này hai khối thuỷ tinh nâu cố hóa đơn giản pháp thuật, dùng pháp lực kích hoạt hậu có thể tiến hành đơn giản thông tin, thông nội dung bức thư không thể vượt qua 5 cái từ đơn (10 cái chữ), mỗi 48 giờ mới có thể tất cả sử dụng một lần. Nếu như ta muốn gặp Drizzt, sẽ dùng cái này ghi chú rõ thời gian cùng địa điểm, nếu như không nói địa điểm, kia ngay ở chỗ này thấy.
+
+ 
+
+ Vân Kiêu Hàn theo Zaknafein trên tay tiếp nhận thuỷ tinh nâu, đây là nhất khối màu đen thạch anh tinh thể, hiện lên lục giác trụ hình thể hình, loại này không thấu ánh sáng tinh thể là thế giới ngầm đặc sản, có coi như không tệ pháp thuật độ dẻo , bình thường đều là làm thi pháp vật liệu sử dụng, bất quá giá trị đồng dạng cũng không tính đặc biệt cao.
+
+ 
+
+ Vân Kiêu Hàn trước mắt khối này thuỷ tinh nâu rõ ràng thuỷ tinh nâu bên trong người nổi bật, có lớn nhỏ cỡ nắm tay, tại thuỷ tinh nâu bên trong cũng coi như rất lớn, tính chất tinh tế tỉ mỉ, màu đen mà mỡ nhuận, khả năng còn trải qua chà sáng xử lý, nhưng bởi vì chung quanh không có nguồn sáng, ngoại bộ quang trạch còn nhìn không ra. Dù là không có cố hóa pháp thuật, khối này thuỷ tinh nâu giá trị khẳng định cũng sẽ không thấp.
+
+ 
+
+ Thần bí lam bảo thạch
+
+ 
+
+ [ Cond thân vương tư nhân lệnh bài 】, đây là một loại tiêu hao phẩm, sử dụng khối này lệnh bài sau Vân Kiêu Hàn hội thu hoạch được một lần chủ động gặp mặt Cond thân vương cơ hội, có thể hướng Cond thân vương đưa ra trần thuật, nhưng có thể hay không có thể thuyết phục Cond thân vương, liền muốn xem ngoạn gia năng lực thuyết phục cùng có khả năng xuất ra thuyết phục căn cứ có hữu dụng hay không, « Lựa Chọn » bên trong cũng không tồn tại có thể đề cao thuyết phục suất đạo cụ.
+
+ 
+
+ [ địa tinh khởi bác khí Version 1 】; Có thể phục sinh một tên ngoạn gia, đồng thời khôi phục 20% huyết lượng, hoặc dùng một tên huyết lượng 20% trở xuống NPC tại 5 giây bên trong khôi phục 20% huyết lượng, sử dụng số lần 3/3 thứ, sử dụng nên đạo cụ cần kéo dài dẫn đạo 5 giây, dẫn đạo quá trình sẽ bị ngạnh khống đánh gãy.
+
+ 
+
+ Vật này vẫn có chút ý tứ, hạ phó bản thời điểm có thể dùng đến phục sinh mục sư ngoạn gia, cứu vớt tình thế nguy hiểm. Bất quá Vân Kiêu Hàn coi trọng nhất vẫn là cấp NPC khôi phục 20% huyết lượng, anh hùng cấp NPC lượng máu là phi thường nhiều, mà lại đối anh hùng cấp NPC tiến hành trị liệu, hiệu quả sẽ rất kém, cho nên [ địa tinh khởi bác khí Version 1 ] tại thời khắc mấu chốt có thể phát huy tác dụng rất lớn, nhưng [ địa tinh khởi bác khí Version 1 ] sử dụng điều kiện vẫn tương đối hà khắc, dùng vẫn còn có chút phiền phức.
+
+ 
+
+ Trang bị đặc hiệu; Lúc công kích có 10% xác suất dùng mục tiêu đổ máu, mục tiêu mỗi 3 giây tổn thất nhất định huyết lượng, kéo dài 12 giây, mỗi 3 giây tổn thất huyết lượng tương đương ngoạn gia lực lượng giá trị
+
+ 
+
+ [ á cự nhân hộ phù 】; Hoàn mỹ cấp vật phẩm, giảm xuống 50% á cự nhân đối thương tổn của ngươi, giảm xuống 25% loại cự nhân đối thương tổn của ngươi, giảm xuống 10% cự nhân đối thương tổn của ngươi, lực lượng thuộc tính đề cao 10%, thể chất thuộc tính đề cao 10%.
+
+ 
+
+ Hộ phù đặt ở bọc hành lý bên trong liền có thể có hiệu lực, phó bản hộ phù bởi vì là đặc thù hộ phù, còn cần nắm giữ cự nhân tương quan huyết mạch mới có thể có hiệu lực.
+
+ 
+
+ Có thể nắm giữ hộ phù phẩm chất đẳng cấp, cùng đồng thời có hiệu lực hộ phù số lượng đồng đều cùng ngoạn gia tước vị tương quan.
+
+ 
+
+ [ Cuồng Bạo hộ phù 】; Cấp 39 màu tím trác việt cấp vật phẩm, có thể chủ động sử dụng kích hoạt cuồng bạo trạng thái, gia tăng 30% vật lý thương tổn, giảm xuống 15% hộ giáp, giảm xuống 15% ma kháng, thêm 20% tốc độ di chuyển. Kéo dài thời gian 30 giây, thời gian cooldown 5 phút đồng hồ.
+
+ 
+
+ Hộ phù đặt ở bọc hành lý bên trong liền có thể có hiệu lực.
+
+ 
+
+ Có thể nắm giữ hộ phù phẩm chất đẳng cấp, cùng đồng thời có hiệu lực hộ phù số lượng đồng đều cùng ngoạn gia tước vị tương quan.
+
+ 
+
+ [ Serra'kis hộ phù 】; 41 cấp hoàn mỹ cấp hộ phù, + 20% axit kháng, + 20% đối khủng long loại á long thương tổn, lực lượng thuộc tính đề cao 5%, thể chất thuộc tính đề cao 5%.
+
+ 
+
+ Thân trên hậu kiểm trắc, như đã có 50% trở lên axit kháng, tắc chồng lên hiệu quả giảm phân nửa.
+
+ 
+
+ Hôn ám thị giác hộ phù.
+
+ 
+
+ [ đặc thù Do'Urden gia tộc gia huy 】
+
+ 
+
+ Phải biết phổ thông Do'Urden gia tộc gia huy thượng lúc đầu có kèm theo một chút chú ngữ, tỉ như có thể để cho thành viên gia tộc có thể nhanh chóng khống chế đi qua thuần dưỡng động vật cùng ma thú chú ngữ, đồng thời ở một mức độ nào đó đề cao thuần dưỡng năng lực.
+
+ 
+
+ Tên kia chết mất gia tộc võ kỹ trường là một tên thuần dưỡng cao thủ, hắn hao tốn khá nhiều đại giới đối cái này miếng gia huy tiến hành đặc thù cường hóa, tiến một bước cường hóa Do'Urden gia tộc gia huy phụ thêm thuần dưỡng năng lực tăng lên hiệu quả, còn tăng cường đối động vật cùng ma thú khống chế hiệu quả.
+
+ 
+
+ Phản ứng đến Vân Kiêu Hàn trên thân, chính là [ Montbrun gia tộc thuần dưỡng kỵ thuật ] kỹ năng đẳng cấp tăng lên một cấp, cái này hay là bởi vì [ Montbrun gia tộc thuần dưỡng kỵ thuật ] phẩm chất quá cao, nếu như trao đổi đến phổ thông thuần dưỡng kỹ năng thượng có thể muốn gia tăng hai cấp. Mà nếu như là phổ thông huy chương, tắc căn bản không có khả năng đối [ Montbrun gia tộc thuần dưỡng kỵ thuật ] có tăng lên, tựu liền phổ thông thuần dưỡng kỹ năng cũng nhiều lắm là chỉ có thể tăng lên một cấp.
+
+ 
+
+ Càng mấu chốt chính là, cái này gia tăng một cấp tại [ Montbrun gia tộc thuần dưỡng kỵ thuật ] max cấp hậu vẫn hội có tác dụng , tương đương với thêm vào nhiều hơn một cấp, tỉ như [ Montbrun gia tộc thuần dưỡng kỵ thuật ] cao nhất có thể lên tới cấp 5, nhưng có cái này miếng đặc thù gia huy, tối cao liền có thể lên tới cấp 6. Đương nhiên, Vân Kiêu Hàn hiện tại cũng không biết rõ [ Montbrun gia tộc thuần dưỡng kỵ thuật ] đến cùng có thể lên tới mấy cấp.
+
+ 
+
+ Mà lại cái này miếng gia huy không chỉ ngồi đối diện kỵ thuần dưỡng kỹ năng có hiệu quả, đối sủng vật thuần dưỡng kỹ năng cũng đồng dạng có hiệu quả, cho nên chỉ dựa vào cái hiệu quả này liền có thể giá trị hồi giá vé.
+
+ 
+
+ Ngoài ra, gia huy còn có thể tăng cường Hắc ám tinh linh năng lực thiên phú. Tỷ như Hắc ám tinh linh quý tộc bình thường đều phải nắm giữ [ Phù Không Thuật 】 , bình thường một ngày chỉ có thể dùng một hai lần, cũng chính là thời gian CD 12 giờ, mà Do'Urden gia tộc gia huy tắc có thể nhường hắc ám tinh linh sứ giả dùng [ Phù Không Thuật ] CD hạn chế hạ thấp 4 giờ, mặt khác đối [ Yêu Hỏa Thuật ] cũng có rút ngắn thời gian CD hiệu quả.
+
+ 
+
+ Bất quá cái này rút ngắn CD hiệu quả liền không có giống như thuần dưỡng năng lực như thế được cường hóa, cái nhà này huy hiệu quả đối Vân Kiêu Hàn tới nói cũng không có ý nghĩa gì, hai cái này kỹ năng hắn cũng không biết, mà lại cái nhà này huy có thể đối Hắc ám tinh linh có tác dụng, chưa hẳn có thể đối chủng tộc khác có tác dụng.
+
+ 
+
+ Mà lại [ Phù Không Thuật ] mặc dù là ngũ giai khí hệ pháp thuật, nhưng huyền phù cao độ cũng rất thấp, chủ yếu tác dụng là hàng thấp ngoạn gia trọng lượng, làm cho hành động càng thêm nhanh nhẹn, cái này phép thuật phụ trợ chủ yếu là phối hợp nhanh nhẹn hình ngoạn gia dùng, Vân Kiêu Hàn cái này thể trạng, cái này một thân bản giáp, coi như dùng [ Phù Không Thuật ] cũng là hạt cát trong sa mạc, người khác có thể hiện lên 30 centimet cao, hắn sợ là chỉ có thể huyền phù 5 centimet cao, căn bản không thích hợp Vân Kiêu Hàn.
+
+ 
+
+ [ Yêu Hỏa Thuật ] tựu lại càng không cần phải nói, đây là nhất cái tam giai thần thuật, còn muốn tiền trí kỹ năng, Vân Kiêu Hàn đầu óc hỏng mới có thể đi học kỹ năng này.
+
+ 
+
+ Loại này gia huy cũng chỉ có tại Hắc ám tinh linh ngoạn gia trên tay mới có thể phát huy toàn bộ tác dụng, bởi vì hai cái này kỹ năng đều là Hắc ám tinh linh chủng tộc thiên phú kỹ năng, học tập lúc có thể miễn rơi tiền trí kỹ năng.
+
+ 
+
+ 24 giờ một lần cưỡng ép thuần phục pháp chú,
+
+ 
+
+ Năng lực đặc thù —— [ đơn thể cưỡng ép khống thú chú thuật 】; Có thể đối một cái động vật hoặc ma thú phát động bùa này thuật, nếu như là đi qua thuần hóa mục tiêu, người sử dụng có thể cưỡng ép thu hoạch hắn 2 giờ quyền khống chế; nếu như là hoang dại mục tiêu, tắc có thể đề cao 20% hàng phục xác suất thành công. Chú thuật thời gian cooldown vi 24 giờ.
+
+ 
+
+ Đặc thù gia huy cùng hộ thân phù, chỉ cần đặt ở bọc hành lý bên trong liền có thể có hiệu lực, gia huy chỉ có quý tộc mới có thể mang theo, cho nên cần chuẩn tước trở lên tước vị, chuẩn tước có thể mang một viên, nam tước là hai cái, tử tước là ba cái, cứ thế mà suy ra. Mà lại gia huy không giống hộ thân phù như thế còn có thực địa tước vị cùng cung đình tước vị mang theo số lượng khác biệt, bất kể có hay không nắm giữ lãnh địa, chỉ cần là ngang nhau tước vị, gia huy mang theo số lượng đều như thế.
+
+ 
+
+ 2 cái [ biến hình trái cây 】; Đối một cái cơ thể sống sinh vật mục tiêu ném ra trái cây, mục tiêu tại dùng ăn trái cây hậu lại biến thành Juniper berry, kéo dài 15 giây, tại trong lúc này bên trong mục tiêu đem không cách nào làm bất kỳ động tác gì, nhưng mục tiêu sinh mệnh tốc độ khôi phục đem đề cao vi lúc đầu 25 lần, phó bản đạo cụ có thể sử dụng 5 thứ, phó bản đạo cụ đối không có sinh mệnh mục tiêu vô hiệu, mà lại xác suất thành công cũng không phải là trăm phần trăm, đối cao đẳng huyết mạch hoặc BOSS tác dụng sẽ có hạ xuống. Ngoạn gia cũng có thể chính mình ăn biến hình trái cây, trăm phần trăm thành công biến hình.
+
+ 
+
+ [ kỳ quái xà phòng 】; Tiêu hao phẩm, hết thảy 10 khối, hiện tại dư 9 khối, ngoạn gia có thể đem kỳ quái xà phòng ném tới ném mạnh phạm vi bên trong tùy ý một cái góc, ném mạnh phạm vi do nhân vật lực lượng thuộc tính quyết định, xà phòng chung quanh 50 yard phạm vi bên trong tất cả nam tính ngoạn gia, quái vật hoặc NPC đều đem chịu đến mạc danh lực lượng thúc đẩy, cưỡng chế đi tới xà phòng chung quanh, đồng thời ý đồ nhặt nên xà phòng, xoay người nhặt xà phòng động tác đem kéo dài 20 giây, ngoạn gia kéo dài thời gian giảm phân nửa. Lần thứ nhất sử dụng nên xà phòng có 10% tỉ lệ thu hoạch được "Gay" xưng hào, sau khi mỗi nhiều một lần sử dụng tỉ lệ đề cao 10%, cho đến một lần cuối cùng trăm phần trăm thu hoạch được "Gay" xưng hào.
+
+ 
+
+ "Gay" xưng hào một khi thu hoạch được, cho dù không trang bị cũng đem một mực có hiệu quả, tất cả khác phái hướng giới tính NPC đối thu hoạch được nên danh hiệu ngoạn gia ban đầu độ thiện cảm giảm 20, cùng tính hướng giới tính NPC đối thu hoạch được nên danh hiệu ngoạn gia độ thiện cảm thêm 50, đương xưng hào thu hoạch giả cùng người chơi khác trò chuyện lúc, nên xưng hào có nhất định xác suất tự hành trang bị, đồng thời thay thế trước mắt trang bị xưng hào.
+
+ 
+
+ [ Đồng Kính chi kiếm 】; 35 cấp màu vàng hoàn mỹ cấp một tay kiếm, +55 thể chất, +55 tinh thần.
+
+ 
+
+ Trang bị tự mang kỹ năng [ đơn thể kính phản 】; Kích hoạt hậu 5 giây bên trong, có thể đem nhất cái đơn thể thuật pháp bắn ngược cấp người thi pháp, không thể bắn ngược tinh thần loại pháp thuật cùng trị liệu loại thần thuật, nếu như nhằm vào pháp thuật quá cường, bắn ngược xác suất thành công liền sẽ tùy theo hạ xuống, thấp nhất vi 50%. Kỹ năng thời gian CD 40 giây.
+
+ 
+
+ Đao loại vũ khí tại « Lựa Chọn » bên trong cũng không tính là đặc biệt phổ biến, nhưng Vân Kiêu Hàn vẫn là có thể sử dụng, bất quá một tay trong đao loan đao, hoặc là một tay trong kiếm thứ kiếm tựu không thích hợp hắn, Vân Kiêu Hàn sử dụng cái này cao kỹ xảo cỡ trung vũ khí lúc lại chịu đến tốc độ công kích giảm phân nửa trừng phạt.
+
+ 
+
+ Đao hệ vũ khí cơ sở vũ khí thương tổn bình thường muốn so kiếm hệ vũ khí cao một chút, nhưng « Lựa Chọn » dù sao cũng là cái phía tây huyễn bối cảnh trò chơi, kiếm hệ vũ khí nhiều hơn nhiều, mà lại kiếm là song nhận vũ khí, lại có thể Thứ Kích, thích hợp với càng nhiều kỹ năng.
+
+ 
+
+ Đao hệ vũ khí có thể sử dụng kỹ năng tương đối liền muốn chật hẹp một chút, mà lại đao hệ vũ khí trang bị đặc hiệu cùng trang bị kỹ năng cũng thường thường càng thiên hướng về công kích.
+
+ 
+
+ [ Đồng Kính chi kiếm ] làm hoàn mỹ cấp trang bị, trên lý luận tới nói hẳn là có bốn đầu trang bị tăng cường hiệu quả, nhưng bây giờ chỉ có 2 đầu thuộc tính cùng 1 cái trang bị kỹ năng, thiếu một đầu hiệu quả.
+
+ 
+
+ Giải thích duy nhất chính là [ đơn thể kính phản ] chiếm dụng hai cái trang bị tăng cường hiệu quả, loại tình huống này vẫn tương đối thường gặp, một chút tương đối cường lực trang bị đặc hiệu hoặc trang bị kỹ năng liền có khả năng chiếm dụng nhiều cái trang bị tăng cường hiệu quả.
+
+ 
+
+ Nhưng cũng có khả năng chỉ chiếm dùng nhất cái trang bị tăng cường hiệu quả, tỉ như Vân Kiêu Hàn lấy được kia mặt [ Thiểm Vũ chi cự nhân thuẫn 】, trang bị tự mang kỹ năng [ Thiểm Vũ ] chính là cái cùng [ đơn thể kính phản ] không sai biệt lắm trình độ kỹ năng, nhưng chỉ chiếm dùng nhất cái trang bị tăng cường hiệu quả.
+
+ 
+
+ Cái này cũng rất tốt nói rõ vì cái gì [ Thiểm Vũ chi cự nhân thuẫn ] là cực phẩm, so với một chút phẩm chất hơi kém truyền kỳ trang bị cũng mạnh hơn một chút.
+
+ 
+
+ [ Liệt Diễm quân đao ] cùng [ Đồng Kính chi kiếm ] so sánh, cái trước bởi vì là đao loại vũ khí, cơ sở vũ khí thương tổn vốn là muốn cao một chút, còn gia tăng 55 điểm lực lượng, ngoài ra còn có hai đầu công kích loại trang bị đặc hiệu, tại phát ra phương diện cường không phải một điểm nửa điểm.
+
+ 
+
+ Bọc hành lý bên trong kỹ năng
+
+ 
+
+ [ Áo Thuật Chuyên Chú 】; Hiếm thấy cấp chuyên nghiệp kỹ năng, học tập giai vị không hạn, học tập tiền trí yêu cầu; [ Chuyên Chú Kỹ Xảo 】, trí lực thuộc tính vĩnh cửu tăng phúc 100% trở lên, tinh thần thuộc tính vĩnh cửu tăng phúc 25% trở lên, nắm giữ 5 cái chủ động thi pháp kỹ năng (không bao gồm loại pháp thuật kỹ năng).
+
+ 
+
+ Đề cao 20% thi pháp xác suất thành công (như mặc bản giáp, mà lại thi pháp xác suất thành công đã ở 50% trở lên, tắc chỉ gia tăng 10%, như thi pháp xác suất thành công đã ở 75% trở lên, tắc chỉ gia tăng 5%).
+
+ 
+
+ Thi pháp bị đánh gãy hoặc kéo dài xác suất giảm xuống 20%(như thi pháp bị đánh gãy hoặc kéo dài xác suất đã vượt qua 50% tắc chỉ giảm xuống 10%, vượt qua 75% tắc chỉ giảm xuống 5%, cái này đánh gãy không cân nhắc bị khống chế kỹ năng khống chế, chỉ là cân nhắc bị thương tổn kỹ năng hoặc phổ công đánh gãy hoặc kéo dài).
+
+ 
+
+ Pháp thuật hoặc loại uy lực pháp thuật đề cao 10%. Trí lực thuộc tính vĩnh cửu tăng phúc đề cao 10%, tinh thần thuộc tính vĩnh cửu tăng phúc đề cao 5%.
+
+ 
+
+ [ Long Mạch Minh Tưởng 】; Hiếm thấy cấp chuyên nghiệp kỹ năng, long ngữ kỹ năng, học tập giai vị không hạn.
+
+ 
+
+ Kỹ năng học tập tiền trí; Có á long huyết mạch, nắm giữ pháp lực rãnh, tinh thần thuộc tính vĩnh cửu tăng phúc 25% trở lên.
+
+ 
+
+ Pháp lực giá trị tốc độ khôi phục vĩnh cửu đề cao 50%, tinh thần thuộc tính vĩnh cửu tăng phúc đề cao 15%, đề cao 10% thi pháp xác suất thành công (như mặc bản giáp, mà lại thi pháp xác suất thành công đã ở 50% trở lên, tắc chỉ gia tăng 5%, như thi pháp xác suất thành công đã ở 75% trở lên, tắc chỉ gia tăng 2.5%).
+
+ 
+
+ Tại sử dụng long ngữ kỹ năng hoặc long hống kỹ năng lúc uy lực đề cao 20%.
+
+ 
+
+ [ Không Gian Bình Chướng 】; Truyền thuyết cấp thông dụng kỹ năng, học tập giai vị không hạn, không gian hệ pháp thuật, kỹ năng học tập tiền trí; Không gian hệ kỹ năng hai cái, trí lực thuộc tính vĩnh cửu tăng phúc 75% trở lên, tinh thần thuộc tính vĩnh cửu tăng phúc 25% trở lên, nắm giữ ngũ đại đỉnh cấp huyết mạch chi nhất, mà lại chi nhánh huyết mạch phẩm chất vi cao đẳng trở lên. Chí ít nắm giữ 20 điểm truyền thuyết độ, học tập phó bản kỹ năng đem tiêu hao 10 điểm truyền thuyết độ.
+
+ 
+
+ Chế tạo nhất cái Không Gian Bình Chướng 360 độ vô góc chết bao phủ lại chính mình, đưa ngươi cùng cảnh vật chung quanh ngăn cách, nên Không Gian Bình Chướng sẽ có được (25%* tự thân sinh mệnh hạn mức cao nhất +3* trí lực + 1.5* ma pháp công kích lực) độ bền, mà lại cắt giảm chịu đến 50% pháp thuật thương tổn cùng 25% vật lý thương tổn, đối khống chế kháng tính đề cao 50%, địch nhân kỹ năng kiểm định đem có một nửa xác suất không cách nào phát động, bình chướng bản thân không có song phòng.
+
+ 
+
+ Tại bình chướng bị kích phá phía trước ngoạn gia sẽ không nhận thương tổn, nhưng ngoạn gia đối ngoại công kích đồng dạng muốn cắt giảm 30% pháp thuật thương tổn cùng 15% vật lý thương tổn hiệu quả. Ngoạn gia có thể tự hành giải trừ Không Gian Bình Chướng hiệu quả.
+
+ 
+
+ Trừ phi chịu đến độ ưu tiên cao hơn kỹ năng áp chế, nếu không tại thuẫn phá đi trước, ngoạn gia thi pháp đầu cũng sẽ không bị đánh gãy hoặc kéo dài, cũng sẽ không sinh ra chuyển vị. Phó bản kỹ năng có cực cao kỹ năng độ ưu tiên, cho dù chịu đến độ ưu tiên cao hơn kỹ năng khống chế, khống chế kết thúc hậu vẫn có thể tiếp tục trước đó thi pháp đầu.
+
+ 
+
+ Ngâm xướng thời gian 1 giây, thời gian cooldown 90 giây.
+
+ 
+
+ Nên kỹ năng có thể giao dịch, kỹ năng thu hoạch được hậu nhất định phải tại trong vòng 60 ngày hoàn thành học tập, nếu không kỹ năng sẽ bị hệ thống thu hồi.
+
+ 
+
+ [ Lôi Đình Chi Lao 】; Hiếm thấy cấp thông dụng kỹ năng, học tập giai vị không hạn, khí hệ, học tập tiền trí yêu cầu; Đồng thời nắm giữ sức chịu đựng đầu cùng pháp lực đầu, nắm giữ [ Lôi Kích Thuật 】, đồng thời nắm giữ tam cái trở lên khí hệ kỹ năng chủ động, thể chất thuộc tính vĩnh cửu tăng phúc 90% trở lên, trí lực thuộc tính vĩnh cửu tăng phúc 75% trở lên.
+
+ 
+
+ Ngoạn gia lấy thân thể cường hãn tố chất đem Lôi Điện chi lực thai nghén tại trong cơ thể mình, tại lúc cần phải tắc thông qua pháp thuật thủ đoạn đem dẫn bạo đồng thời tung khắp tự thân chung quanh, hình thành nhất cái vờn quanh tự thân 25 yard bán kính phạm vi lôi đình lao ngục. Lôi đình lao ngục đem theo ngoạn gia di động mà di động.
+
+ 
+
+ Lôi đình trong lao ngục tràn ngập Lôi hệ phong bạo, tất cả thân ở trong gió lốc mục tiêu trừ kỹ năng người sử dụng bên ngoài không phân địch ta mỗi 0. 5 giây hội tiếp nhận một lần lôi điện công kích, đồng thời có nhất định xác suất bị tê liệt 1 giây.
+
+ 
+
+ Lần đầu tiếp nhận lôi điện công kích đem tạo thành (2* trí lực) Lôi hệ thương tổn, đồng thời có 20% xác suất tê liệt, 2 giây bên trong lần thứ hai tắc tê liệt xác suất đề cao đến 40%, sở thụ Lôi hệ thương tổn đồng dạng đề cao 20%, lần thứ ba tê liệt xác suất đề cao đến 60%, Lôi hệ thương tổn gia tăng 40%, cứ thế mà suy ra. Hiệu quả vô thượng hạn.
+
+ 
+
+ Thuấn phát, kỹ năng kéo dài 6 giây, thời gian cooldown 2 phút đồng hồ.
+
+ 
+
+ Học tập nên kỹ năng sau ngoạn gia Lôi hệ kháng tính mãi mãi đề cao 20%, đồng thời có thể hấp thu 20% Lôi hệ thương tổn chuyển hóa làm tự thân HP.
+
+ 
+
+ Nhìn thấy kỹ năng này, Vân Kiêu Hàn miệng đều muốn tiểu sai lệch, kỹ năng này tại hiếm thấy cấp kỹ năng bên trong cũng tuyệt đối là cực phẩm trong cực phẩm, so với một chút hi hữu kỹ năng đều không kém, nhưng còn chỉ cần hao tổn nhất cái thông dụng thanh kỹ năng vị, giá trị thật sự là cao đến kinh người.
+
+ 
+
+ Bất quá không phải hi hữu kỹ năng cũng mang ý nghĩa kỹ năng độ ưu tiên có lẽ không đạt tới hi hữu kỹ năng tầng thứ, đối BOSS, phẩm chất cao huyết mạch cùng cấp cao thứ mô bản địch nhân tạo thành hiệu quả có thể muốn có chút mất giá.
+
+ 
+
+ Kỹ năng này quả thực chính là tùy thân lưới điện a, vẫn là phạm vi cực lớn, mặc dù bởi vì chỉ lợi dụng trí lực, không lợi dụng ma công, kỹ năng lần đầu tạo thành thương tổn mặc dù không cao lắm, nhưng không chịu nổi có thể chồng lên a, chồng lên tần suất còn như thế cao, 0. 5 giây chồng lên một lần, còn có 1 giây tê liệt hiệu quả, quả thực không nên quá thoải mái.
+
+ 
+
+ Mà lại làm một cái dùng thân thể của mình dựng dục ra lưới điện, chỉ tính thân thể thuộc tính, không tính ma công mới hợp lý a, thực ra Vân Kiêu Hàn cảm thấy kỹ năng này không đem trang bị thuộc tính bài trừ liền đã rất cho mặt mũi, bất quá cân nhắc đến trang bị thuộc tính cũng là gia trì đến ngoạn gia trên người, toán cùng không tính đều nói thông, hắn cũng liền không đi xoắn xuýt cái này.
+
+ 
+
+ Nhất làm cho Vân Kiêu Hàn cảm giác thoải mái là thương tổn cùng tê liệt xác suất là vô thượng hạn, nhưng cái này cũng đồng dạng thuyết minh đối đặc biệt địch nhân cường đại tê liệt xác suất muốn suy giảm, không phải 100% tê liệt xác suất lại hướng lên chồng lên tựu không ý nghĩa.
+
+ 
+
+ Có lẽ chính là nguyên nhân này mới khiến cho kỹ năng này không trở thành hi hữu kỹ năng hoặc truyền thuyết phẩm chất kỹ năng, lúc này Vân Kiêu Hàn ngược lại hi vọng kỹ năng này là hi hữu kỹ năng.
+
+ 
+
+ [ Sinh Mệnh Khí Tức Mật Ngữ 】; Long hống kỹ năng, hiếm thấy cấp chuyên nghiệp kỹ năng, học tập giai vị không hạn, sử dụng phát ra "Thanh âm" không phải gào thét, mà là nhỏ giọng nói nhỏ, thông qua sóng âm phản hồi, tất cả có sinh mệnh lực sinh vật đều sẽ tại người sử dụng không chỗ che thân.
+
+ 
+
+ Kỹ năng học tập tiền trí; Có cự long huyết mạch (thằn lằn huyết mạch không thể học tập), hoàn toàn nắm giữ long ngữ, có học tập long hống năng lực, lực lượng thuộc tính vĩnh cửu tăng phúc 30%, thể chất thuộc tính vĩnh cửu tăng phúc 30%, tinh thần thuộc tính vĩnh cửu tăng phúc 30%.
+
+ 
+
+ Phó bản kỹ năng cùng loại với "Sinh mệnh trinh sát pháp thuật", có phản ẩn năng lực, mà lại có thể quan trắc đến chướng ngại vật sau sinh vật, phạm vi 100 yard, kỹ năng kéo dài thời gian là 30 giây, thời gian cooldown 3 phút đồng hồ.
+
+ 
+
+ Sinh Mệnh Khí Tức Mật Ngữ còn có thể cướp đoạt địch quân sinh vật sinh mệnh đến trị liệu chính mình hoặc quân đội bạn, tất cả phạm vi công kích bên trong mục tiêu mỗi 5 giây tổn thất 1% huyết lượng, kỹ năng người sử dụng mỗi 5 giây có thể trở về phục tương ứng tỉ lệ lượng máu, cụ thể hồi phục hiệu quả căn cứ địch quân mục tiêu số lượng mà chồng lên, nhưng khôi phục hạn mức cao nhất không được vượt qua 20%, vượt qua 20% tràn ra bộ phận tắc hội chia đều cấp phạm vi bên trong quân đội bạn.
+
+ 
+
+ Kỹ năng này tựu ngưu, mặc dù chủ yếu tác dụng là phản ẩn cùng trinh sát, nhưng đồng dạng phản ẩn kỹ năng nào có như thế lớn phạm vi, mà trinh sát kỹ năng mặc dù phạm vi có như thế đại, thậm chí càng lớn, có thể thường thường lại không có phản ẩn năng lực, có thể nói là đem trinh sát cùng phản ẩn năng lực cực giai kết hợp với nhau.
+
+ 
+
+ Huống chi kỹ năng này còn có nhất định năng lực khôi phục, mặc dù hồi máu lượng có chút thấp, nhưng là theo tỉ lệ phần trăm hồi máu, đối Vân Kiêu Hàn loại này siêu cấp huyết ngưu tới nói vẫn là có không tệ hiệu quả.
+
+ 
+
+ [ Sinh Mệnh Khí Tức Mật Ngữ ] làm long hống kỹ năng, điều kiện học tập tựu siêu cấp hà khắc rồi, nắm giữ cự long huyết mạch cái này học tập yêu cầu tựu ngăn cản cơ hồ tất cả ngoạn gia, hiện tại ngoạn gia đều chỉ là hoàn thành một lần huyết mạch thức tỉnh, đi cự long huyết mạch lộ tuyến ngoạn gia tối đa cũng chỉ có thể nắm giữ thằn lằn huyết mạch, phải chờ tới lần thứ hai huyết mạch thức tỉnh mới có thể thức tỉnh á long huyết mạch, cho nên tại huyết mạch cái này tạp trụ.
+
+ 
+
+ Mà lại có cự long huyết mạch không có nghĩa là tựu có học tập long hống năng lực, long hống cùng long tức là hai chuyện khác nhau, hội long tức đều phải là tương đối cao phẩm chất á long, giống như khủng long loại hình á long liền không có long tức, chớ đừng nói chi là tương đối càng cao cấp hơn long hống.
+
+ 
+
+ Đến mức long ngữ thì càng khó khăn , bình thường muốn tới thức tỉnh cự long huyết mạch mới có thể hoàn toàn nắm giữ long ngữ, còn phải là huyết thống rất thuần chính cự long huyết mạch, đại đa số cự long huyết mạch chỉ là nắm giữ một chút thường quy long ngữ, liền giống với là chuyên nghiệp dùng từ cùng thường ngày dùng từ khác nhau, huyết thống không thuần chính long tộc hoặc ngụy long dùng thường ngày long ngữ tiến hành câu thông đồng thời không có vấn đề, nhưng muốn sử dụng long ngữ kỹ năng sẽ rất khó, bình thường cũng liền nắm giữ cùng năng lực thiên phú tương quan long ngữ kỹ năng.
+
+ 
+
+ Hà khắc như vậy điều kiện học tập cơ hồ tựu là không thể nào đạt tới, lại thêm học tập giai vị không hạn điều kiện, có thể thấy được kỹ năng này hoàn toàn là ngoài ý muốn sản phẩm, tại hiện tại giai đoạn là không nên bị tuôn ra tới
+
+ 
+
+ Bởi vì nhậm chức bác học học giả phó chức, Vân Kiêu Hàn cầm tới kỹ năng sau chỉ cần đem quang tiêu lơ lửng tại học tập tiền trí yêu cầu, liền có thể nhìn thấy nào học tập tiền trí yêu cầu là hắn đã đạt đến, nào không đạt tới, thậm chí có đôi khi còn sẽ có đoạn ngắn ghi chú. Mà lúc này cũng có thể thấy được Vân Kiêu Hàn lúc trước vất vả lấy được Long Thân hình Cổ Alken nhân huyết mạch cực đại giá trị.
+
+ 
+
+ Long Thân hình Cổ Alken nhân huyết mạch điều thứ tư hiệu quả cùng thứ bảy đầu hiệu quả theo thứ tự là
+
+ 
+
+ Ngoạn gia tại học tập không gian hệ, long ngữ kỹ năng lúc lại thoáng giảm xuống học tập tiền trí yêu cầu;
+
+ 
+
+ Ngoạn gia có thể học tập long hống cùng mô phỏng long tức kỹ năng.
+
+ 
+
+ Cái trước nhường Vân Kiêu Hàn có thể không nhìn "Có cự long huyết mạch" đầu này học tập tiền trí điều kiện, dù sao chỉ cần á long huyết mạch là được, xem như nhiều cái học tập yêu cầu bên trong tương đối thấp.
+
+ 
+
+ Mà cái sau tắc nhường Vân Kiêu Hàn có học tập long hống năng lực, cái này lại thỏa mãn nhất cái học tập tiền trí điều kiện.
+
+ 
+
+ Đến mức hoàn toàn nắm giữ long ngữ, Long Thân hình Cổ Alken nhân huyết mạch khẳng định cũng là không đạt được, Long Thân hình Cổ Alken nhân mặc dù có thể nuôi dưỡng cự long, nhưng cũng chỉ là nắm giữ bộ phận long ngữ, nghĩ hoàn toàn nắm giữ kia hoàn toàn là không thể nào. Dù sao người khác cự long huyết mạch chỉ cần huyết thống không đủ thuần khiết cũng không thể hoàn toàn nắm giữ long ngữ, huống chi là Long Thân hình Cổ Alken nhân.
+
+ 
+
+ Nhưng Vân Kiêu Hàn nhưng kỳ quái phát hiện mình đã thỏa mãn hoàn toàn nắm giữ long ngữ học tập tiền trí điều kiện, ở phía sau nhắc nhở bên trong, hắn mới làm cho rõ ràng chính mình đến cùng là thế nào thỏa mãn.
+
+ 
+
+ Nguyên lai là hắn "Bác học h

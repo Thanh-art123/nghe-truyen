@@ -1,0 +1,145 @@
+Chương 210: Danh vọng cùng quân hàm
+
+Lần này báo danh quân viễn chinh người chơi số lượng càng khổng lồ, nếu như không phải Lục Vô thiết trí năm triệu người đếm được cánh cửa, hắn thật sợ toàn bộ Bắc Kỳ người chơi đều đi xa chinh, nhà cũng không cần.
+
+ Tại năm triệu người số đủ số về sau, Lục Vô quả quyết mở ra đổi mới.
+
+ ( đổi mới nội dung; Danh vọng cùng quân hàm hệ thống )
+
+ Danh vọng hệ thống giới thiệu vắn tắt; Danh vọng hệ thống hiện giai đoạn chỉ phục vụ tại vượt server hoạt động, tại vượt server chinh chiến hình thức bên trong, chém giết đối địch quái vật thu hoạch được danh vọng, cụ thể danh vọng trị số xem đối địch sinh vật thực lực mà định ra
+
+ Du hồn cấp; 1 điểm danh vọng
+
+ U hồn cấp; 3 điểm danh vọng
+
+ Quỷ Đốc Cấp; 10000 danh vọng
+
+ Quỷ Tướng cấp; 80 ngàn danh vọng
+
+ Người chơi thu hoạch đến danh vọng nhưng tại danh vọng thương thành mua sắm đặc thù vật phẩm.
+
+ Quân hàm hệ thống giới thiệu vắn tắt; Vốn có đầy đủ danh vọng về sau, nhưng tại quân hàm trong hệ thống trao đổi đem đối ứng quân hàm.
+
+ Danh sách như sau
+
+ Ngũ trưởng (một đến mười giai); 100 điểm danh vọng trao đổi (mỗi một cấp cần 100 danh vọng)
+
+ Thuộc tính; HP + 30(mỗi một cấp gia tăng 30 HP)
+
+ Thập trưởng (một đến mười giai); 200 điểm danh vọng trao đổi (mỗi một cấp cần 200 danh vọng)
+
+ Thuộc tính; 400 HP (mỗi một cấp gia tăng 40 HP) sức chịu đựng thuộc tính +2(mỗi một cấp thêm 2 điểm)
+
+ Bách hộ trưởng (một tới bảy giai); 300 điểm danh vọng trao đổi (mỗi một cấp cần 300 danh vọng)
+
+ Thuộc tính; 900 HP (mỗi một cấp gia tăng HP 50) sức chịu đựng thuộc tính + 25(mỗi một cấp +3 điểm)
+
+ Danh vọng cửa hàng vật phẩm như sau
+
+ Level 1 danh vọng thương thành (Ngũ trưởng cấp có thể mua mua)
+
+ ( nhiệt huyết phun trào (quân hàm kỹ năng) ); 500 danh vọng
+
+ Kỹ năng hiệu quả; Phát động vốn kỹ năng về sau, chủ thuộc tính thu hoạch được 1.2 gấp đôi thành, tiếp tục 10 phút, thời gian cooldown 2 giờ.
+
+ ( đao binh triệu hoán (quân hàm kỹ năng) ); 800 danh vọng
+
+ Kỹ năng hiệu quả; Triệu hoán 10 cái thực lực tương đương tại Level 30 Cuồng chiến sĩ đao binh gia nhập chiến đấu (sau khi chết biến mất), tiếp tục thời gian nửa giờ, thời gian cooldown 5 giờ.
+
+ Level 2 danh vọng thương thành (thập trưởng cấp có thể mua mua)
+
+ ( thiết kỵ triệu hoán (quân hàm kỹ năng) ); 1500 danh vọng
+
+ Kỹ năng hiệu quả; Triệu hoán 10 cái thực lực tương đương tại Level 50 Kỵ Sĩ Chiến Sĩ gia nhập chiến đấu (sau khi chết biến mất), tiếp tục thời gian nửa giờ, thời gian cooldown 5 giờ.
+
+ ( cực nóng dược tề (duy nhất một lần vật phẩm) ); 500 danh vọng
+
+ Vật phẩm hiệu quả; Uống thuốc này tề về sau, tất cả kỹ năng (bao quát phổ công) bổ sung Hỏa thuộc tính tổn thương, tiếp tục thời gian 10 phút
+
+ Level 6 danh vọng thương thành (Thiên tướng quân cấp mua sắm)
+
+ ( phục sinh dược tề (duy nhất một lần vật phẩm) ); 5000 danh vọng
+
+ Vật phẩm hiệu quả; Uống thuốc này tề về sau, dược hiệu tiếp tục năm phút đồng hồ, tại trong lúc này tử vong, đem tại chỗ đầy trạng thái phục sinh (sân thi đấu các loại trường hợp không thể sử dụng)
+
+ ( chiến tranh hò hét (quân hàm kỹ năng) ); 5000 danh vọng
+
+ Kỹ năng hiệu quả; Phát xuất chiến tranh gào thét, lấy tự thân làm trung tâm tạo ra một cái bao trùm bán kính 35 mét chiến tranh quầng sáng, phạm vi bên trong quân đội bạn (bao quát tự thân) đem thu hoạch được chủ thuộc tính 1.3 lần tăng lên, tiếp tục mười phút đồng hồ, thời gian cooldown 8 giờ.
+
+ Hiện giai đoạn Lục Vô hết thảy mở ra mười cái giai đoạn quân hàm, mỗi cái quân hàm dưới thương thành vật phẩm đều có hơn trăm kiện, tất cả đều là thương thành chỗ mua sắm không đến vật phẩm.
+
+ Nhất là Level 6 trong Thương Thành phục sinh dược tề, dùng ăn thuốc này tề người chơi tương đương với để Lục Vô hoa Hồn Tệ chữa trị rất nhỏ tổn thương linh hồn, đem một lần nữa đầu nhập chiến trường, cho nên yết giá cực cao.
+
+ Cái này một đợt đổi mới cũng làm cho Bắc Kỳ Quân các người chơi điên cuồng, các loại danh vọng thương thành kỹ năng cùng tăng phúc đạo cụ nhìn bọn hắn hoa mắt, nội tâm các loại khát vọng.
+
+ Mà quân hàm càng là cường đại, trực tiếp tăng phúc thuộc tính cùng HP.
+
+ Cái này tại pháp sư cùng Thích khách xem ra, đây quả thực là thần khí.
+
+ Bọn hắn bản thân mỗi lần thăng cấp sau gia tăng HP liền không nhiều, nhưng nếu như có quân hàm liền không đồng dạng.
+
+ Nếu như một cái pháp sư đem danh vọng tấn cấp đến cái thứ năm giai đoạn, không đề cập tới cái khác thuộc tính, liền HP tăng phúc liền đạt đến 3500, hoàn toàn biến thành hình người xe tăng, trong chiến đấu căn bản vốn không cần tránh Thích khách chém giết, trực tiếp cứng rắn ném kỹ năng là được rồi.
+
+ Danh vọng hệ thống xuất hiện có thể nói để rất nhiều bình dân người chơi thấy được tương lai quang minh.
+
+ Hồn Tệ cái này đông Tây Thổ hào còn có thể đi mua sắm, nhưng danh vọng lại là chỉ có thể vượt server đánh quái đoạt được, nhiều tiền hơn nữa cũng mua không được đồ vật. Chỉ cần đủ chăm chỉ, hoàn toàn có thể dựa vào danh vọng hệ thống rút ngắn cùng người chơi cao cấp ở giữa chênh lệch.
+
+ Bất quá những vật này cũng không tốt đạt được là sự thật.
+
+ Dù vậy, cũng lay động các người chơi tâm, mà những cái kia chưa báo danh thành công người chơi càng là nện đủ ngừng lại ngực, tiếc nuối bỏ lỡ một lần cơ hội vùng lên.
+
+ Lần này sớm mở ra danh vọng hệ thống 5 triệu tên người chơi thì vui vẻ ra mặt, các loại đắc ý, đều xắn tay áo lên chuẩn bị tiến đến Thương Hư đại vực, thật tốt chặt một phen Thương Hư đại vực bên kia quái vật.
+
+ Hết thảy đều chuẩn bị sẵn sàng, lúc này Lục Vô chỉ cần chờ đợi Thương Hư bên kia phản hồi tình huống là được, nhánh đại quân này tùy thời có thể xuất chinh.
+
+ Bắc Kỳ, tuyệt cảnh sườn đồi.
+
+ Bạch lão đầu sườn núi trong phòng nhỏ, ngoại trừ Bạch lão đầu, còn ra phát hiện bốn bóng người.
+
+ "Ngô Vương!" Xuất hiện ở nơi này bốn người đồng thời hướng Bạch lão đầu một chân quỳ xuống.
+
+ "Biết ta vì cái gì để cho các ngươi ẩn thế sao?" Bạch lão đầu nhìn qua trước mặt Băng Phong, Đại Hỏa, nát đất, man ngưu tứ đại Quỷ Hoàng cấp cấp dưới mở miệng nói.
+
+ Băng Phong bọn người trong lòng tràn đầy nghi hoặc, dù sao lần này tị thế kéo dài đến mấy trăm ngàn năm, coi là thật sạch sẽ sự chịu đựng của bọn hắn, nếu như không phải Bắc Minh uy áp tại, bọn hắn đã sớm chạy đến, bất quá giờ phút này nhưng không có một người mở miệng hỏi thăm.
+
+ "Mau tới, trên người nàng ấn ký đoán chừng lại nhanh hiển hiện, làm Nghịch Thiên Minh lão đại, nếu như nàng không muốn bại lộ lời nói, vì có tiếp tục chuyển thế một đường có thể đi, bất quá lần này, ta nhớ nàng sẽ không như thế làm, mà bây giờ ta, là nên giúp nàng một tay!
+
+ "Mà ta thành thần thời cơ cũng đến!" Nói xong Bạch lão đầu trên mặt lộ ra nụ cười.
+
+ Nghe được thành thần thời cơ, Băng Phong bọn người sắc mặt ngưng tụ.
+
+ Bọn họ cũng đều biết Bắc Minh thực lực đã đạt đến Hư Thần cảnh giới đỉnh cao, cách phong thần chỉ kém tại Âm Thần Bảng bên trên lấp cái trước danh tự mà đã xong.
+
+ Nguyên bản bọn hắn ngay tại nghi hoặc vì sao Bắc Minh vẫn luôn không đi phong thần, chỉ là không nghĩ tới vị lão đại này lúc này đột nhiên nghĩ thông suốt.
+
+ "Ngô Vương, ngươi nói nàng thế nhưng là lão tổ tông?" Băng Phong lúc này ngẩng đầu hỏi.
+
+ "Ừm! Nàng nên trở về tới, cho nên Tiên Giới những người kia sẽ không bỏ qua cho nàng, cho nên các ngươi rõ ràng ta sau đó phải làm cái gì a?" Bắc Minh nhìn qua cấp dưới cười nói.
+
+ Bốn người lông tơ dựng thẳng lên, trong lòng bọn họ đồng thời hiển hiện hai chữ; "Nghịch thiên!"
+
+ "Sợ sao?"
+
+ "Không sợ, lão tổ có dũng khí này, ta thân là hậu bối, tự nhiên dám đi theo Ngô Vương đi nghịch thiên!" Băng Phong gương mặt non nớt bên trên tràn ngập kiên nghị.
+
+ "Ta Đại Hỏa thề sống chết đi theo Ngô Vương, đã sớm nhìn những cái kia người mắt cao hơn đầu không vừa mắt, nếu như lúc trước ta trở thành Bắc Kỳ Vương, khẳng định cũng gia nhập Nghịch Thiên Minh."
+
+ Lời nói này xong, còn lại ba người ánh mắt đồng thời nhìn về phía Đại Hỏa.
+
+ "Khụ khụ.. Ta nói là nếu như, tóm lại ta hiện tại thề sống chết thuần phục Ngô Vương, tuyệt không hai lòng!" Đại Hỏa ý thức được cái gì, vội vàng giải thích nói.
+
+ "Thề chết cũng đi theo Ngô Vương!" Liệt Sơn cùng man ngưu lúc này cũng quả quyết tuyên thệ nói.
+
+ "Kỳ thật các ngươi sợ ta thật sẽ không trách các ngươi, tiếp tục trốn đi, một trận chiến này tất nhiên sẽ không tác động đến các ngươi."
+
+ "Thề chết cũng đi theo Ngô Vương!" Bốn người lần nữa trăm miệng một lời.
+
+ "Thật sự là đồ đê tiện! Ha ha ha!" Bắc Minh nhìn qua bốn người không khỏi cười ha ha.
+
+ "Đã muốn nghịch thiên, cái kia Ngô Vương phải chăng muốn đi một chuyến Đại Đế chỗ sớm tiếp nhận phong xá, tại đại chiến trước tốt tăng thực lực lên!" Lúc này Băng Phong mở miệng hỏi.
+
+ "Không cần, ta thành thần thời cơ hay là tại tiên nhân cái kia!"
+
+ Phía dưới bốn người nghe nói đều là sững sờ, lập tức nghĩ đến một cái khác loại thành thần truyền thuyết, trong lòng hít vào một ngụm khí lạnh.
+
+ Giờ khắc này bọn hắn phát hiện, vị này bọn hắn thuần phục mấy trăm ngàn năm Bắc Kỳ Vương quả nhiên không có đổi, vẫn là cái kia điên cuồng đến cực hạn mãnh nhân!

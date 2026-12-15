@@ -1,0 +1,205 @@
+Chương 52: Tô Chúc toàn thuộc tính
+
+Võng Du chi cấm khu Tà Thần Chương 52; Tô Chúc toàn thuộc tính
+
+ Lực lượng chiếc nhẫn [ ám kim ]
+
+ Chức nghiệp; Cận chiến loại
+
+ Lực công kích; 10
+
+ Lực lượng; 5
+
+ Nhanh nhẹn; 2
+
+ Trí lực; 1
+
+ Bị động; Bắt tay giảng hòa; Cùng NPC lúc bắt tay sẽ ngẫu nhiên gia tăng độ thiện cảm.
+
+ Kỹ năng chủ động
+
+ Lực lượng tăng lên; 0/1000, mỗi lần tiến công sẽ tạo thành lực công kích hấp thu, kỹ năng thời gian một giây đồng hồ, kỹ năng thời gian bên trong, mỗi lần công kích tốc độ sẽ dẫn đến điệp gia lần trước tổn thương ngẫu nhiên tỉ lệ phần trăm, không hạn chế, lực lượng hấp thu phóng thích CD30 phút.
+
+ Thôi động chi lực; Tại tiến công lúc, vũ khí xông về trước trong nháy mắt có thể phóng thích thôi động trợ lực, có thể gia tăng công kích tổn thương, điệp gia bạo kích cùng lực lượng thúc đẩy, nhu cầu 50 MP, CD180 giây.
+
+ Đấm móc tận lực; Tay không tình huống dưới phóng thích, khả tạo thành lực lượng tăng thêm, cánh tay tốc độ tăng thêm, cánh tay nhanh nhẹn tăng thêm, CD60 giây.
+
+ Đẳng cấp; 5
+
+ Ám kim trang bị!
+
+ Tô Chúc mặc dù không nghĩ tới sẽ ở lúc này liền xuất hiện ám kim trang bị, nhưng là Tô Chúc biết, ở bên trong đo ròng rã ba tháng thời gian, chỉ nghe nói ra hiện ba kiện ám kim trang bị, kia là toàn bộ khảo thí phục a
+
+ Cho nên lúc đó Tô Chúc liền biết Cấm Khu Thế Giới cùng trước đó trò chơi cơ hồ không sai biệt lắm, tỉ lệ rơi đồ vô cùng để cho người ta trứng đau nhức, nhưng không nghĩ tới cấp 9 tinh anh quái không chỉ có phát nổ Kiến Bang Lệnh, thế mà còn ra hiện ám kim trang bị.
+
+ Mà lại, chiếc nhẫn này kèm theo bốn cái kỹ năng, có thể nói là ám kim trang bị ở trong cực phẩm.
+
+ Kinh khủng nhất vẫn là cái kia lực lượng tăng lên, đây quả thực là một cái khác biến tướng Ký Ức tổn thương, kỹ năng này cần chính là tốc độ xuất thủ, đây đối với Tô Chúc tới nói đơn giản chính là lượng thân định chế.
+
+ Ám kim phẩm cấp trang bị quả nhiên không phải là dùng để trưng cho đẹp, vẻn vẹn cấp 5 ám kim mà thôi.
+
+ Tô Chúc trực tiếp đem chiếc nhẫn mang lên, thay thế đến Cửu U giới chỉ, mỗi cái người chơi chỉ có thể đeo hai cái nhẫn, cho nên Tô Chúc hiện tại chỉ có thể bỏ qua Cửu U giới chỉ mà đeo thu nạp giới chỉ cùng lực lượng chiếc nhẫn.
+
+ Thay thế đến về sau Tô Chúc nhìn một chút thuộc tính của mình.
+
+ id; Tô Thiên Tà
+
+ Đẳng cấp; 7(18,9%)
+
+ Sinh mệnh; 475(bạch ngân áo giáp kèm theo 200 sinh mệnh)
+
+ Ma pháp; 156
+
+ Chức nghiệp; Ký Ức Thích Khách
+
+ Phó chức nghiệp; Mục Thụ Nhân (25%)
+
+ Lực công kích; 1669
+
+ Ma pháp lực; 00
+
+ Lực lượng; 11
+
+ Nhanh nhẹn; 20
+
+ Tinh thần; 0
+
+ Thể chất; 3
+
+ Tinh chuẩn; 5
+
+ Chuẩn xác tinh thông; 5
+
+ Tốc độ tinh thông; 40
+
+ Tinh thần tinh thông; 0
+
+ Kháng tính tinh thông; 0
+
+ Nhưng phân phối điểm thuộc tính; 0
+
+ Bọc hành lý ba lô; 22/2010 cách
+
+ Xưng hào; Không
+
+ Công hội; Không
+
+ Chủng tộc; Nhân tộc
+
+ Kỹ năng; Tiềm Hành thuật; năm giây bên trong mở ra ẩn thân trạng thái, bị công kích, chủ động công kích, dò xét chiếu kỹ năng chờ biến mất, kỹ năng CD30 giây, cần ma pháp 20 điểm.
+
+ Bối Thứ thuật; Tiềm Hành tình huống dưới công kích tạo thành 120% công kích tổn thương, kỹ năng CD30 giây, cần ma pháp 20 điểm.
+
+ Kỹ năng đặc thù; Giới thiệu vắn tắt; Mỗi cấp 8 khai phát một loại kiểu mới Ký Ức Thích Khách kỹ năng, vô thượng hạn. Những nghề nghiệp khác kỹ năng cùng nhân tộc thích khách giống nhau. Ký Ức Thích Khách đặc thù sẽ để ngài biến vô cùng sắc bén, đồng thời cũng sẽ trở nên càng thêm chuyên dùng trí nhớ Ký Ức và số liệu Ký Ức thống trị hóa, Ký Ức Thích Khách, sẽ cho ngài một cái hoàn toàn mới chức nghiệp thể nghiệm, kỹ năng khai phát càng nhiều càng sẽ thể hiện Ký Ức Thích Khách đặc thù.
+
+ Kỹ năng đặc thù 1; công kích Ký Ức lv0; độ thuần thục; 5/500; mỗi lần phóng thích kỹ năng công kích, Ký Ức 50% tổn thương, mỗi lần phóng thích phổ công, Ký Ức 10% tổn thương , đẳng cấp càng cao điệp gia càng cao, mỗi lần phóng thích 100 ma pháp lực, CD30 phút.
+
+ Huyễn tránh; Có thể thuấn gian di động một mét đến hai mét khoảng cách, CD500 giây.
+
+ Thụ Ngữ Chi Thuật lv0; độ thuần thục;4/1000; nhưng nhằm vào thực vật tiến hành giao lưu, độ thuần thục càng cao giao lưu càng thông thuận.
+
+ Bắn vọt thuật; Di động cao tốc lúc sử dụng có thể tạo thành gấp đôi tổn thương, đồng thời kèm theo 05 giây tê liệt hiệu quả, CD180 giây.
+
+ Trang bị
+
+ Họa múa chi dao găm [ hoàng kim ]
+
+ Lực công kích; 1045
+
+ Nhanh nhẹn 5
+
+ Chuẩn xác 5
+
+ Lực lượng 5
+
+ Kỹ năng bị động; Tự chủ ngăn cản cùng một thời gian mức thương tổn lớn nhất kỹ năng, CD30 giây.
+
+ Chủ công kỹ năng; Họa Vũ Lan Thiên, triệu hoán kiếm khí kiếm ảnh công kích địch nhân, tạo thành năm mét đường kính phạm vi tổn thương, cơ sở tổn thương làm công kích lực tổng cộng, kèm theo 20% bạo kích, 10% gấp ba, 1% bốn lần, CD30 giây.
+
+ Đẳng cấp; 5
+
+ Thu nạp giới chỉ [ hoàng kim ]
+
+ Lực công kích; 1
+
+ Ma pháp lực; 1
+
+ Duy nhất bị động; Kỹ năng hấp thu, có thể hấp thu thấy kỹ năng phóng thích toàn bộ quá trình, thu nạp về sau có thể phóng thích, mỗi cái kỹ năng có thể phóng thích 2 lần, mỗi lần cần 50 điểm ma pháp cùng như Kiền Kim tiền, kỹ năng CD60 giây.
+
+ Kỹ năng; 0/2
+
+ Đẳng cấp; 1
+
+ Kỳ Lân giáp nhẹ [ bạch ngân ]
+
+ Chức nghiệp; Cận chiến loại
+
+ Lực phòng ngự; 25
+
+ Ma ngự lực; 15
+
+ Thể chất; 10
+
+ Nhanh nhẹn; 2
+
+ HP; 200
+
+ Đẳng cấp; 5
+
+ Lực lượng chiếc nhẫn [ ám kim ]
+
+ Bọc hành lý ba lô [ bạch ngân ]
+
+ Kèm theo 10 ô chứa ba lô dung lượng.
+
+ Đẳng cấp; 1
+
+ Cái này một thân thuộc tính đã viễn siêu trước mắt người chơi thuộc tính, cao tới 69 lực công kích căn bản không có khả năng có người chơi có thể phòng ngự Tô Chúc tiến công, đồng thời Tô Chúc đem mỗi cấp 5 điểm tinh thông thuộc tính cơ hồ toàn bộ đều đặt ở phương diện tốc độ, mặc dù dạng này sẽ giảm bớt một chút cân bằng thuộc tính, nhưng là đối với Tô Chúc mà nói, chỉ cần có tốc độ là được rồi, cái khác đều có thể dùng trang bị để đền bù.
+
+ Chỉ là, đẳng cấp này để Tô Chúc có chút bó tay rồi, cấp 5 về sau thăng cấp rõ ràng khó khăn rất nhiều, đoán chừng cũng là Cấm Khu Thế Giới cố ý thiết định, cấp 5 trước đó để người chơi nhanh chóng đạt tới, sau đó có nhất định giết quái năng lực về sau lại giảm xuống tốc độ lên cấp, hai ngày qua này Tô Chúc mỗi ngày mới thăng một cấp, hơn nữa còn là vượt cấp cày quái, từ đó càng thêm chứng minh về sau đẳng cấp sẽ càng khó thăng.
+
+ Ngay tại Tô Chúc quan sát mình thuộc tính thời điểm, đội ngũ bỗng nhiên đứng tại nguyên địa, Tô Chúc ngẩng đầu liền thấy, sơn tặc lãnh địa cuối cùng, một cái cự đại hình chữ nhật tấm ván gỗ bình đài, tựa như là công viên cảnh hồ bên trên quan cảnh đài, lại đằng sau chính là sơn trại của sơn tặc đại sảnh.
+
+ Nhưng là tại trên bình đài lúc này chí ít đứng đấy hơn một trăm hào người chơi, cái này khiến Tô Chúc không khỏi giật mình, đã có người bắt đầu khai hoang sơn tặc lãnh địa? Phải biết đây là cấp 10 cày quái khu, đây cơ hồ là 0 chuyển đẳng cấp cao nhất quái vật.
+
+ Đám người dừng ở nguyên địa, Thu Vân cùng Vọng Thiên Lam Sắc bọn người lại là nhíu mày.
+
+ Yên Vũ Ly Thương nói; "Ca, phía trước là thương cùng công hội, Long Chi Cốc đối thủ một mất một còn."
+
+ Tô Chúc nghe vậy khẽ giật mình, sau đó ồ một tiếng nói; "Bọn hắn làm sao nhiều người như vậy?"
+
+ "Không rõ ràng, đoán chừng cũng là hướng về phía sơn tặc lãnh địa tới, khó trách chúng ta nhẹ nhàng như vậy thanh lý đi lên, nguyên lai sớm đã bị người nhanh chân đến trước." Yên Vũ Ly Thương lắc đầu nói, sơn tặc lãnh địa quái vật ít là bởi vì bị người dọn dẹp một lần, cho nên đổi mới đương nhiên sẽ không quá nhiều, Long Chi Cốc đội ngũ lúc này mới nhanh chóng đi tới sơn trại đại sảnh nơi này.
+
+ Tô Chúc đi về phía trước mấy bước, sau đó nhìn thấy, tại cái này chất gỗ trên bình đài, đại lượng giá gỗ tại trên bình đài tạo thành từng đạo hỗn loạn lưới phòng hộ, những vật này là cơ quan sư cơ quan thuẫn cùng cơ quan kẹp!
+
+ Tô Chúc nhìn thoáng qua thương cùng công hội đội ngũ, phần lớn đều là cấp 5 trở lên, mà lại chí ít có hơn 20 cái cơ quan sư ở chung quanh bố trí cơ quan, mà tại những này cơ quan bên trong lại là đứng đấy một cái khôi ngô to con sơn tặc.
+
+ Này sơn tặc mày rậm trừng mắt, trên người cơ bắp nhìn qua vô cùng phát đạt, hai mắt dị thường hung tàn, trong tay búa phòng tai còn mang theo hai cái rất lớn lỗ hổng.
+
+ Sơn tặc đầu mục lv11[ bạch ngân ]
+
+ HP; 6900
+
+ MP; 1500
+
+ Kỹ năng; Cuồng bạo chi lực, Kim Cương Chi Thân, nổi trận lôi đình
+
+ Giới thiệu vắn tắt; Sơn tặc đầu mục, có cường hãn lực phòng ngự, lực công kích, lực trùng kích, táo bạo dị thường, Hồng Diệp Trấn chung quanh ác bá một trong.
+
+ Ngay lúc này, Tô Chúc bọn người chợt thấy, thương cùng công hội trong đội ngũ, một cái cao tới cấp 9 cung tiễn thủ, id cảm mạo, hắn lúc này đứng tại bình đài bên trái trên sườn núi kéo căng trường cung.
+
+ "Hoàng kim vũ khí!" Yên Vũ Ly Thương nhìn thấy kia cung tiễn thủ trường cung không khỏi hoảng sợ nói.
+
+ Vèo một tiếng
+
+ Mũi tên nhanh chóng xông về sơn tặc đầu mục vị trí, sau đó phù một tiếng đánh trúng kia sơn tặc chỗ mi tâm.
+
+ Miss!
+
+ "! ! !" Hoàng kim vũ khí cung tiễn thủ thế mà không cách nào phá phòng? Phải biết, vật lý công kích, ngoại trừ ám ảnh giả cùng thích khách bên ngoài chính là cung tiễn thủ, thế mà phá phòng đều làm không được? Mà lại lúc này sơn tặc đầu mục trên thân còn bị Đại Tế Ti nguyền rủa hạ độc, coi như thế vẫn như cũ không thể phá phòng?
+
+ Đây chính là nhất chuyển quái vật lực phòng ngự?
+
+ Kinh ngạc!
+
+ (tấu chương xong)

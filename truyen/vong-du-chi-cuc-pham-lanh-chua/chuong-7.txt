@@ -1,0 +1,83 @@
+Chương 0: Nhân vật thuộc tính —— Du Đại Du
+
+Nhân vật thuộc tính —— Du Đại Du
+
+ Du Đại Du
+
+ Chủng tộc; Nhân tộc
+
+ Thân phận; Hồng Vũ đế quốc Hồ Lô thành Hải Long quân đoàn quân đoàn trưởng
+
+ Danh vọng; Như sấm bên tai
+
+ Tên gọi; Nhị lưu danh tướng —— dùng dưới trướng sĩ tốt tinh thần +10%, công kích +10%, phòng ngự +10%, có nhất định xác suất để quân địch xuất hiện chạy tán loạn, tướng lĩnh có thể điều động bộ phận đại quân lực lượng cường hóa tự thân, dùng tướng lĩnh ở trên chiến trường thu được càng mạnh hơn cá nhân sức chiến đấu.
+
+ Tam lưu vũ tướng —— tự thân sức chiến đấu +15%, dưới trướng sĩ tốt sĩ khí +10%.
+
+ Hải tặc sát thủ —— nắm giữ nên tên gọi người đối hải tặc có nhất định lực uy hiếp, cùng hải tặc lúc tác chiến, dùng hải tặc sức chiến đấu hạ thấp 5%, sĩ khí hạ thấp 10%.
+
+ Hải quân thượng tướng —— tại thủy vực hoàn cảnh, sĩ khí +50%, tăng lên trên diện rộng sĩ tốt tại dưới nước sinh tồn năng lực, suy yếu quân địch 5% sức chiến đấu, tăng lên đối thủy tặc, hải tặc, hải thú cùng hải tộc thu phục xác suất.
+
+ Thiên phú; Hải chiến thống soái —— tại thủy vực hoàn cảnh (bao quát biển rộng, sông lớn, hồ nước, đầm lầy, dung nham các), dưới trướng sĩ tốt tinh thần +25%, công kích, phòng ngự +20%, sinh mệnh +15%, trúng mục tiêu +30%. Mức độ lớn cường hóa sĩ tốt tại dưới nước bơi lội tốc độ, độ linh hoạt cùng bế khí thời gian. Tăng lên trên diện rộng hạm đội tại sóng gió năng lực chống cự.
+
+ Sở trường; Binh khí tinh thông —— sử dụng vật sở hữu lý hệ binh khí thương tổn không giảm.
+
+ Luyện binh —— binh sĩ trưởng thành tốc độ tăng lên 15%, có cực thấp xác suất luyện được càng cao cấp hơn binh chủng. (có thể huấn luyện binh chủng vảy giáp thuỷ binh)
+
+ Hải chiến tinh thông —— tại thủy vực hoàn cảnh, dưới trướng sĩ tốt tinh thần +25%, công kích, phòng ngự, thương tổn miễn dịch +10%, sinh mệnh hồi phục tốc độ +80%, tăng lên trên diện rộng sĩ tốt tại đặc thù hải vực sinh tồn năng lực.
+
+ Hoa tiêu —— dùng đội tàu đi tốc độ +15%, mức độ lớn hạ thấp đặc thù thủy vực đối đội tàu tạo thành lực cản.
+
+ Công kích loại chiến tranh khí giới am hiểu —— dưới trướng sĩ tốt sử dụng công kích loại chiến tranh khí giới uy lực cùng trúng mục tiêu +15%, phóng ra tốc độ cùng tầm bắn +5%.
+
+ Quân đoàn kỹ năng; Tường sắt —— phòng ngự +11%, thương tổn miễn dịch +11%.
+
+ Mãnh công —— công kích +11%, thương tổn +6%.
+
+ Tàu chuyến —— tại thủy vực thượng tàu chuyến tốc độ +15%.
+
+ Hải long ngâm —— tại thủy vực lúc tác chiến, dùng dưới trướng hết thảy sĩ tốt thu được "Hải long ngâm" trạng thái.
+
+ (hải long ngâm —— mỗi lần công kích có 10% xác suất tại thân thể xung quanh ngưng tụ một cái loại nhỏ hải long bóng mờ, làm hải long bóng mờ số lượng đạt đến một ngàn, có thể tại bầu trời hội tụ thành một cái to lớn hải long, đối địch quân một lần phát động công kích. Hội tụ tiểu hải long số lượng càng nhiều, công kích phạm vi càng rộng, thương tổn càng cao. )
+
+ Nghề nghiệp; Võ thuật gia
+
+ Đẳng cấp; 9 giai
+
+ Cấp phó; Thi nhân (cao cấp)
+
+ Chỉ huy; 88
+
+ Vũ lực; 70
+
+ Trí lực; 0
+
+ Chính trị; 0
+
+ Công kích; 390
+
+ Phòng ngự; 400
+
+ Sinh mệnh; 8200
+
+ Kỹ lực; 4800
+
+ Kỹ năng; Kiếm kinh (10/12); Bị động, thương tổn +10%, 15% xác suất đối mục tiêu tạo thành gấp đôi thương tổn, 15% xác suất cách đương đi vật lý hệ thương tổn.
+
+ Côn thuật (6/10); Bị động, sát thương 280, nhất định xác suất có thể đem mục tiêu quất bay, song phương thực lực chênh lệch càng lớn, xác suất càng cao.
+
+ Núi cao vỡ (8/10); Sát thương 400, thưởng tổn tích lũy +20%, 10% xác suất đối mục tiêu tạo thành gấp đôi thương tổn, nhất định xác suất có thể đối mục tiêu tạo thành trí tàn đả kích. Tiêu hao kỹ lực 200.
+
+ Nộ chiến bốn phương (6/10); Một nửa đường nhỏ ba mét bên trong kẻ địch tạo thành (185%+50) điểm thương tổn, đồng thời dùng mục tiêu chịu đến kéo dài ba giây giảm tốc độ hiệu quả, tiêu hao kỹ lực 200, kỹ năng khoảng cách 3 phút.
+
+ Hộ thân (7/10); Bị động, thương tổn miễn dịch 50 điểm, miễn dịch 5% phép thuật thương tổn.
+
+ Chiến tranh gào thét (3/10); Dùng xung quanh trong phạm vi nhất định quân đội bạn công kích +7%, sĩ khí +7%, tác dụng phạm vi càng rộng kỹ lực tiêu hao càng nhiều, kéo dài năm phút đồng hồ, tối hao phí thấp kỹ lực 200, kỹ năng khoảng cách mười phút.
+
+ Trang bị; Tứ lăng tử kim côn (hoàng kim); Công kích +50, thương tổn +5%, 10% xác suất đối mục tiêu tạo thành 1. 5 lần thương tổn, đón đỡ hiệu quả +10%.
+
+ Hắc nham loạt áo giáp (sáo trang)(hoàng kim); Phòng ngự +200, sinh mệnh +200, thương tổn miễn dịch 60 điểm, phép thuật thương tổn miễn dịch 8%, 10% xác suất hoàn toàn miễn dịch mũi tên công kích.
+
+ Đầm lầy thủy hành ủng (đặc thù); Phòng ngự +30, tốc độ di động +10%. Tại đầm lầy thượng hành quân, đại quân tốc độ di động +10%, sinh mệnh hạn mức tối đa +5%.
+
+ Kịch độc giáp tay (hoàng kim); Công kích +10, phòng ngự +10, đón đỡ +2, công kích bao trùm 35 điểm độc tố thương tổn.

@@ -1,0 +1,89 @@
+Chương 1292. Dũng
+
+Chương 1292; Dũng
+Bạch Vũ trả lời là, "Bởi vì công chúa đã già rồi, vương tử còn cực kỳ tuổi trẻ, sợ hắn thay lòng đổi dạ, "
+Cái này kỳ thực không có gì đặc biệt tiêu chuẩn đáp án, bởi vì ngươi có thể não đại động mở, nói bất luận cái gì ngươi cảm thấy đáp án chính xác, đối phương đã không có biện pháp nói ngươi đối với, cũng không còn biện pháp nói ngươi sai, chỉ cần đáp án của ngươi phụ họa Logic là được,
+Chỉ là Bạch Vũ vừa may ở online xem qua cái này một đề mà thôi,
+Lý Liên Tinh điểm gật đầu, ý bảo Bạch Vũ tiếp tục,
+Bạch Vũ suy nghĩ một chút nói,
+Có người đi mua hành, hỏi hành bao nhiêu tiền một cân, bán hành nhân nói 1 đồng tiền 1 cân, đây là 100 cân, tổng cộng 100 nguyên,
+Mua hành nhân lại hỏi; Xanh nhạt cùng xanh lá mạ xa nhau bán không phải, bán hành nhân nói; Bán, xanh nhạt 7 tóc, xanh lá mạ 3 tóc,
+Sau đó, mua hành người đều mua, hợp xưng xanh nhạt 50 cân, xanh lá mạ 50 cân, cuối cùng tính toán xanh nhạt 50* 7 bằng 35 nguyên, xanh lá mạ 50* 3 bằng 15 nguyên, mua hành nhân cho bán hành nhân 50 nguyên liền đi, mà bán hành nhân nhưng buồn bực vì sao rõ ràng muốn bán 100 nguyên hành, cái kia mua hành người làm sao chỉ tốn 50 nguyên liền mua đi đâu, ngươi nói đây là vì cái gì,
+Vấn đề này Lý Liên Tinh suy nghĩ một chút cũng phát hiện vấn đề,
+Song phương cứ như vậy ngươi tới ta đi ra khỏi mấy đạo đề, trong đó hỗn tạp một ít dị thường gian nan, ly kỳ cổ quái đề mục, nhưng hai người đều đáp đi ra, cũng đều thắng được trận trận tiếng vỗ tay,
+Mãi cho đến cuối cùng mấy đề..
+Bạch Vũ hỏi, "Ở một cái đi thông bảo tàng đường thạch Tử Lộ cửa, tả hữu tất cả trang web một người, đã biết một người trong đó chỉ nói nói thật, một cái chỉ nói lời nói dối, ta nên hỏi cái gì, mới có thể đi lên chính xác bảo tàng đường đâu, "
+Cái này đề cũng bị Lý Liên Tinh đáp đi ra,
+Lý Liên Tinh lại ra khỏi một đạo,
+5 cái hải tặc cướp được 100 mai kim tệ, rút thăm quyết định mọi người 1 đến 5 dãy số,
+Đầu tiên, từ 1 hào đưa ra phân phối phương án, sau đó mọi người tiến hành biểu quyết, làm nhiều hơn phân nửa nhân đồng ý lúc (bao quát một nửa ) dựa theo hắn đề án tiến hành phân phối, bằng không hắn sẽ bị ném vào Đại Hải làm mồi cho cá mập,
+Nếu như 1 hào sau khi chết, lại do 2 hào đưa ra phân phối phương án, sau đó mọi người 4 người tiến hành biểu quyết, làm lại gần làm một nửa hoặc vượt lên trước nửa số người đồng ý lúc dựa theo hắn đề án tiến hành phân phối, bằng không sẽ bị ném vào Đại Hải làm mồi cho cá mập,
+Lần lượt loại suy,,,
+Mỗi cái hải tặc đều là người rất thông minh, đều có thể cực kỳ lý trí phán đoán được mất, do đó làm ra tuyển trạch,
+Xin hỏi, cái thứ nhất hải tặc đưa ra như thế nào phân phối phương án mới có thể khiến cho chính mình tiền lời tối đại hóa ?
+Bạch Vũ đáp một câu, 1 hào chỉ dùng cho 3 hào, 5 hào mỗi bên 1 mai kim tệ, tự cầm 98 mai kim tệ là được rồi,
+Nói xong không đợi Lý Liên Tinh trả lời, đã trực tiếp đi lên đài, ở ? Trên nền bắt đầu vẽ một chút
+Hạ Tân thấp giọng hỏi hướng bên cạnh Chúc Hiểu Huyên nói, "Ngươi hiểu không, "
+Chúc Hiểu Huyên tức giận trả lời, "Đương nhiên hiểu, "
+Hạ Tân còn muốn giảng giải cho nàng dưới cũng chỉ có thể bỏ qua,
+Sau đó, Bạch Vũ tiếp lấy ra đạo đề này có thể lợi hại,
+Chỉ thấy hắn ở ? Trên nền lấy xuống một cái to lớn hình vuông, sau đó đem hình vuông mỗi điều tuyến phân 7 đoạn, phân biệt ở cảng tìm một cái ? Điểm,
+Liền lằn ngang ở trên điểm làA, B, D, E, F, H điểm, dựng thẳng dưới điểm làA, B' ' D' E' F' ' H' sẽ ở đối diện tuyến thượng cũng hoa lên giống nhau điểm, tổng cộng 28 cái điểm,
+Sau đó phía sau, từ mỗi điểm dọc theo đi phân biệt đồng dạng điều tuyến liên tiếp lên còn lại 27 cái điểm,
+Vẫn vẻ vẻ, vẽ dưới nhìn mắt người đều lăng loạn, cuối cùng viết xuống một câu, xin hỏi; Xin hỏi nơi này có bao nhiêu góc vuông hình tam giác,
+Này đề vừa ra, toàn bộ hội trường đều sôi trào,
+Nói như thế, đây chính là đem hình vuông thượng đẳng bên cách 28 cái điểm, phân biệt cùng còn lại 27 cái điểm liền đứng lên, trung gian tuyến tung hoành phân bố, rậm rạp lẫn nhau giao thoa cùng mạng nhện tựa như, mắt thường hầu như đều không phân rõ, quỷ mới biết bên trong có bao nhiêu góc vuông hình tam giác,
+"Con bà nó! cái này đề biến thái như vậy, "
+"Có lầm hay không, "
+"Đây là người có thể tính đi ra, vậy làm sao coi là, "
+"Đây chỉ có thượng đế mới biết, "
+"Ta đoán chừng phải cầm một kính hiển vi đến xem, tri chu đều kết không ra cái lưới này a, "
+"Đây là người sao, "
+Dưới là một trận sóng to gió lớn,
+Liền Lý Liên Tinh cũng là sắc mặt cứng ngắc nhìn chằm chằm cái này rậm rạp chằng chịt cùng mạng nhện tựa như mánh khóe, hoàn toàn nói không nên lời, mặc dù biết là từ từng cái điểm dọc theo đi, có thể trời mới biết tính thế nào góc vuông hình tam giác, trong này có có mấy trăm cái đường thẳng,
+Một đống người, liền thấy Lý Liên Tinh đi tới Bạch Vũ bên người, ngơ ngác đứng ở đồ hình trước, nhìn chằm chằm hồi lâu, dĩ nhiên không thể nói ra lời,
+Cuối cùng toát ra một câu, "Quên đi, ta bỏ qua, ánh mắt ta đều xem tìm, "
+Lý Liên Tinh quyết định trân quý chính mình ánh mắt,
+Ở Bạch Vũ viết ra đáp án sau đó, dưới vang lên cho đến nay nhiệt liệt nhất tiếng vỗ tay,
+Liền phía trước vài cái lão sư, cũng vì Bạch Vũ cổ chưởng,
+Trận đầu tỷ thí, cuối cùng lấy Bạch Vũ thắng lợi,
+Điều này cũng làm cho Hạ Tân yên tâm, thầm nghĩ lão tam quả nhiên là có có chút tài năng thảo nào cố ý đem ưu thế làm cho rơi, chỉ vì cùng Lý Liên Tinh công bằng quyết đấu,
+Hắn thắng quang minh chính đại, làm cho đối phương thua tâm phục khẩu phục, Bạch Vũ tự tin tự có thực lực này,
+Hắn cũng quả thật làm cho hết thảy khán giả chứng kiến thực lực của hắn
+Hạ Tân đang suy tư về đâu, đã bị Chúc Hiểu Huyên tạo nên đi nói lời xã giao,
+"Tốt, đã trải qua khẩn trương kích thích đệ nhất hiệp thi đấu, bây giờ là trắng hội trưởng trước thắng một bậc, mọi người có phải hay không nhìn rất đã đâu, như vậy để cho chúng ta nghỉ ngơi khoảng khắc, "
+Hạ Tân bù vào một câu, "Quảng cáo sau đó, càng thêm đặc sắc, "
+Mới nói xong, liền gây nên dưới đài một trận khen ngược thanh âm,
+"Tiếp tục, tiếp tục, "
+"Đặc sắc rất, nghỉ ngơi cái gì, "
+"Nhanh một chút, "
+Còn kém không đối Hạ Tân ném trứng gà hương tiêu bì
+Hạ Tân còn nghĩ làm cho Bạch Vũ nghỉ ngơi một chút đâu,
+Bạch Vũ đi tới Hạ Tân bên người nhỏ giọng nói câu, "Ta có thể tiếp tục, không cần nghỉ ngơi, "
+"A, không cần uống nước sao, "
+"Không có việc gì, "Bạch Vũ cuời cười ôn hòa,
+Kỳ thực, hắn đã nói khô miệng khô lưỡi, trí lực du hí cũng tương đối hao tổn não,
+Bất quá, khán giả nhiệt tình như vậy, hắn lựa chọn tiếp tục,
+Bởi vì hai người thanh âm đều là đi qua Microphone trực tiếp phát thanh đi ra, chuyện này nhất thời làm cho trắng Vũ Nhân khí tăng vọt, thắng được dưới đài hảo cảm của không ít người,
+Lý Liên Tinh đương nhiên không thể để cho một mình hắn làm náo động, mặc dù có chút ảo não chính mình thua, bất quá, hắn không hoảng hốt, tận lực bồi tiếp hắn hiệp
+Hắn cũng tới đến Hạ Tân bên người nói câu, "Ta đây cũng tiếp tục, đừng lo, "
+Hạ Tân rất muốn nói, người nào quản ngươi a,
+Việc đã đến nước này, hắn cũng không có thể nói gì, vỗ Bạch Vũ bả vai nói, "Nỗ lực lên, "
+Sau đó hướng về phía dưới đài lớn tiếng tuyên bố, "Cái kia, tiếp tục tranh tài, "
+Kế tiếp, chính là Lý Liên Tinh ra đề,
+Không cần suy nghĩ, Hạ Tân cũng biết, hàng này sẽ không ra cái gì công bằng đề, nhưng Bạch Vũ cũng không phải dễ dàng như vậy sống chung
+Hạ Tân đối với Bạch Vũ vẫn có lòng tin,
+Liền thấy Lý Liên Tinh vẻ mặt cười đắc ý nói, "Mới vừa chúng ta liều mạng trí phải không, cái kia tiếp lấy, chúng ta liền nhiều lần dũng a ! một cái tốt học sinh hội trưởng, nhất định phải có can đảm đối mặt bất kỳ trắc trở, phải có có can đảm cùng bất luận cái gì ác thế lực làm đấu tranh dũng khí, dù cho, ngươi cần đối mặt thảm đạm nhân sinh, cần nhìn thẳng vào đầm đìa hiến máu, "
+"Ta đề mục cũng rất đơn giản, ngươi e rằng đều nghe qua, nhưng ta cần ngươi cho ta cái đáp án rõ ràng, "
+"Hiện tại, ngươi lái một chiếc đi thông trung tâm thành phố bệnh viện nhân dân xe lửa, tình huống tương đương nguy cấp, trên xe lửa có vượt lên trước 10 cái trọng thương bệnh nhân chờ sốt ruột cứu, ngươi chỉ cần dừng lại xe lửa, liền sẽ để bọn họ không kịp cấp cứu, mà mất đi sinh mệnh, sau đó, ở tiền phương của ngươi xuất hiện một đạo cửa ngã ba, "
+"Ở cửa ngã ba, con đường chính xác bên trên, có 5 cái 10 tới tuổi tiểu hài tử, uổng Cố đại nhân, mệnh lệnh của lão sư, ở trên đường sắt chơi bóng cao su, mà ở sai lầm trên đường, đó là bỏ hoang đường sắt, có 1 cái tiểu hài tử nghe theo lão sư đang ra lệnh, ở bỏ hoang đường sắt bên trên chơi, "
+"Hiện tại, xe lửa tiếp cận cửa ngã ba, xin hỏi, ngươi sẽ lựa chọn thế nào, "
+"Đây là.." Hạ Tân khẽ nhíu mày một cái đầu, hắn nhớ rõ, cái này đề Ức Toa cũng thi đậu hắn,
+Lúc đó, hắn lựa chọn tàu chệch bánh,
+Bởi vì, Hạ Tân chính là người như vậy, hắn không có biện pháp tuyển chọn thương tổn bất cứ người nào, hắn tình nguyện thương tổn tới mình, dù cho, tàu chệch bánh chính mình sẽ chết, hắn cũng tuyệt đối sẽ không nghiền ép hài tử đi qua,
+Nhưng, Lý Liên Tinh cái này đề mục có điểm không giống nhau, mặc kệ Bạch Vũ là tuyển trạch tàu chệch bánh, vẫn là xe lửa dừng lại, hắn đều muốn hại chết trên xe lửa 10 cái chờ sốt ruột cứu người,
+Ở chỗ này, hắn phải làm ra một lựa chọn khó khăn,
+Hạ Tân thoáng muốn dưới liền phát hiện, cái này đề mục có chuyện, mặc kệ Bạch Vũ lựa chọn như thế nào, hắn đều là sai, là đã định trước không có khả năng thắng,
+Dũng khí, không phải giết người mượn cớ,
+Đáp án giữ tại Lý Liên Tinh trong tay,
+Dưới lập tức náo nhiệt, một đống người tại nơi nghị luận ầm ĩ lấy, sau đó, tuyệt đại bộ phân người đem ánh mắt đầu đến rồi vẻ mặt ngưng trọng Bạch Vũ trên mặt, chờ đấy câu trả lời của hắn,

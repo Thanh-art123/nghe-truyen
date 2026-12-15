@@ -1,0 +1,63 @@
+Chương 856. Không chừa thủ đoạn nào thi chạy
+
+Chương 856; Không chừa thủ đoạn nào thi chạy
+Một mảnh trong không gian đen kịt, có một to lớn trời bình, ba người ngay ở trời bình một mặt, Trộm Bảo Địa Tinh ở trời bình một phía khác. ︽
+Mà to lớn trời bình hai đầu, đều là một khối 100*100 hình vuông lục địa.
+Trần Mặc ba người, còn có Trộm Bảo Địa Tinh, đều là ở từng người lục địa dưới góc trái khởi điểm nơi.
+Gợi ý của hệ thống; Địa Tinh (Gnome) khiêu chiến 'Không chừa thủ đoạn nào thi chạy' sắp bắt đầu!
+Điều kiện thắng lợi; Thi chạy phân ba lần tiến hành, trước hết đạt đến góc trên bên phải điểm cuối một phương thu được một lần thắng lợi, thu được hai lần phe thắng lợi, thắng được khiêu chiến.
+Quy tắc; Player một phương, di động lúc có thể lựa chọn trên dưới phải trái phương hướng di động, di động ô đến xúc xắc quyết định. Trộm Bảo Địa Tinh một phương, có thể tùy ý quyết định di động phương hướng cùng 1 đến 6 trong vòng di động ô mấy. Nhưng ở ván đầu tiên trong game, Trộm Bảo Địa Tinh chỉ có thể di động, không cách nào sử dụng đạo cụ công kích player, player thì lại có thể sử dụng đang di động trong quá trình thu được đạo cụ công kích hạn chế Trộm Bảo Địa Tinh, mà ở thứ hai thứ ba cục trong game, quy tắc trò chơi sẽ có nhỏ bé biến hóa.
+Mặt khác, song phương ở tình huống bình thường thay phiên di động, một phương di động sau khi, một phương khác mới có thể di động, nhưng khi một phe khác hai trong vòng mười giây không di động, di động quyền sẽ chuyển đến trên tay đối phương.
+Đếm ngược thập giây sau, trò chơi bắt đầu.
+Thập, chín, tám..
+"Trò chơi này, không công bằng a!"
+Mê Lộ thiếu nữ cái thứ nhất gọi lên.
+Ba người ở dưới góc trái, liếc mắt nhìn qua, có thể nhìn thấy phía trước 100*100 ô vuông trên, hầu như mỗi một cái ô vuông, đều có một ít thẻ đạo cụ, quái vật cùng không biết dấu chấm hỏi.
+Trộm Bảo Địa Tinh có thể ở những này ô vuông trên tùy ý di động, player cần dựa vào xúc xắc đến tìm vận may, cứ việc ở thứ một trò chơi giữa, Trộm Bảo Địa Tinh không thể công kích player, nói cách khác nó chỉ có thể đơn thuần di động đến góc trên bên phải điểm cuối, nhưng như vậy đối với player tới nói vẫn là rất không công bằng.
+Trộm Bảo Địa Tinh mỗi lần có thể di động sáu ô. Player vận khí cho dù tốt, cũng không thể di động sáu ô, dựa theo xác suất tới nói, player bình quân mỗi lần di động là di động ba đến bốn ô.
+Nói cách khác, player muốn thắng được thi đấu, chí ít mỗi lần lắc xúc xắc lúc. Nhất định phải vừa vặn có thể đến hữu hiệu đạo cụ từng người trên, thu được đạo cụ, có thể ngăn cản Trộm Bảo Địa Tinh di động ba đến bốn ô mới được.
+Vì lẽ đó nhìn như cuộc so tài thứ nhất giữa, có thể công kích player càng chiếm ưu thế, nhưng kỳ thực cũng không phải như vậy.
+Chỉ là cuộc so tài thứ nhất sau khi, Trộm Bảo Địa Tinh cũng có thể công kích, player tình thế liền càng ác liệt.
+Nếu như player có thể thắng được một cuộc tranh tài cũng còn tốt, nếu như thắng không được, thứ 2 cuộc tranh tài thứ ba cơ bản đừng đùa.
+"Hối hận cũng vô dụng. Trước tiên vui đùa một chút lại nói, ô vuông bên trong đạo cụ nói không chắc rất lợi hại."
+Trần Mặc quét hình vuông sân bãi một chút, nói rằng.
+"Ô vuông bên trong đạo cụ lợi hại, chúng ta thắng ván đầu tiên, sau khi hai cục càng là vấn đề."
+Mê Lộ thiếu nữ cúi đầu ủ rũ nói rằng, nàng phảng phất nhìn thấy ván thứ hai Trộm Bảo Địa Tinh điên cuồng ngược các nàng tình hình.
+Nơi này là Trộm Bảo Địa Tinh địa bàn, mỗi cái ô vuông bên trong đồ vật, Trộm Bảo Địa Tinh so với các nàng càng rõ ràng cách dùng. Trộm Bảo Địa Tinh có thể tùy ý di động đến muốn đi ô vuông, có thể nói là muốn làm sao đối phó ba người liền làm sao đối phó. Ba người còn phải bằng vận khí để ngăn cản Trộm Bảo Địa Tinh công kích cùng công kích Trộm Bảo Địa Tinh. Suy nghĩ một chút cũng làm người ta ủ rũ.
+"Được rồi, thua cũng không có gì, hơn nữa chúng ta còn chưa có thua đâu!"
+Tiểu Tiểu Chiến Sĩ đúng là nhìn rất thoáng, nhìn phía trước ô vuông, nóng lòng muốn thử dáng vẻ.
+"Được rồi, là chúng ta đi trước. Nho nhỏ ngươi đầu xúc xắc được rồi, ngươi vận khí tốt hơn ta."
+Nghe Tiểu Tiểu Chiến Sĩ vừa nói như vậy, Mê Lộ thiếu nữ cũng không nói cái gì, xem ra đối với Tiểu Tiểu Chiến Sĩ tương đương có hảo cảm.
+"Ta xem một chút, bên phải thứ 5 ô có thẻ đồ án. Di động tới đó lẽ ra có thể đến một cái thẻ, chúng ta di động tới đó là tốt rồi."
+Ba người ở dưới góc trái, chỉ có thể hướng lên trên hoặc là hướng về phải di động. Bởi vì muốn di động đến góc trên bên phải, bất luận hướng lên trên vẫn là hướng về phải di động, đối với ba người tới nói đều giống nhau, khác biệt duy nhất, chính là thu được đạo cụ.
+Trộm Bảo Địa Tinh còn chưa bắt đầu di động, tạm thời tới nói, thu được thẻ loại đạo cụ đối với ba người tới nói là tối tốt đẹp.
+Tiểu Tiểu Chiến Sĩ quyết định đi tới phương hướng, tay hơi động, xúc xắc rơi xuống đất, một con số 5 lúc này xuất hiện.
+Trần Mặc thấy không nhịn được không nói gì.
+Này muội chính là thanh khống trò chơi a.
+"Oa ha ha, nho nhỏ thật là lợi hại!" Mê Lộ thiếu nữ hưng phấn kêu to.
+Gợi ý của hệ thống; Đội ngũ thu được "Hai điểm phá hoại thẻ" một tấm!
+Hai điểm phá hoại thẻ; Có thể phá hoại kẻ địch trên địa bàn tùy ý hai cái chỉ định ô vuông, chỉ định ô vuông xa nhất chỉ có thể khoảng cách kẻ địch 7 cái ô vuông, bị phá hỏng ô vuông không cách nào bình thường thông qua. Này thẻ nhất định phải ở kẻ địch quyết định đi tới phương hướng trước sử dụng, đồng thời không thể sử dụng đến hoàn toàn phong tỏa kẻ địch đến điểm cuối di động con đường, bằng không hệ thống sẽ tùy cơ khôi phục một chỗ đã phá hoại ô vuông.
+"Thứ tốt!"
+Trần Mặc cùng Mê Lộ thiếu nữ vừa thấy, đều là ánh mắt sáng lên.
+Hai điểm này phá hoại thẻ một khi sử dụng, liền có thể hoàn toàn để Trộm Bảo Địa Tinh ít đi một hiệp, thậm chí khả năng còn muốn đi trở về vừa đến mấy bước.
+Ba người di động sau, Trộm Bảo Địa Tinh nhưng là hướng lên trên trực tiếp di động sáu cái ô vuông, đồng thời thu được một cái lâm thời trạng thái.
+Lâm thời trạng thái —— hai lần di động; Lần sau di động lúc, có thể ở đồng nhất phương hướng trên di động hai lần đồng dạng ô vuông con số!
+"Còn có như vậy lâm thời trạng thái? Không xong rồi, nhanh lên một chút đem hai điểm phá hoại thẻ dùng rớt!"
+Mê Lộ thiếu nữ thấy này, lập tức phiền muộn nói rằng.
+Vừa vặn được hai điểm phá hoại thẻ, hiện tại là phải dùng mất rồi.
+Không phải vậy để Trộm Bảo Địa Tinh lần sau di động 12 ô, ba nhân mã trên sẽ cạm bẫy lớn thế yếu.
+Sử dụng hai điểm phá hoại thẻ, nhưng là để Trộm Bảo Địa Tinh mới vừa được hai lần di động trạng thái hoàn toàn mất đi hiệu quả.
+Trộm Bảo Địa Tinh chỉ có thể lựa chọn hai trong vòng mười giây không di động, thu được rút lui hai ô.
+Nhìn như hai điểm phá hoại thẻ dùng đến rất có giá trị, nhưng Trần Mặc biết bọn họ vẫn là bị thiệt thòi.
+Hai điểm phá hoại thẻ dùng được, kết quả cũng không thể rất tốt đối phó Trộm Bảo Địa Tinh, Trộm Bảo Địa Tinh hành động tuy rằng bị hạn chế, nhưng nó dưới một hiệp có thể di động hai lần, được hai loại đạo cụ, ba người vận khí một khi không được, này thiệt thòi nhưng là ăn lớn.
+"Phía trên thứ sáu ô lại là thẻ, chúng ta qua xem một chút!"
+Tiểu Tiểu Chiến Sĩ tiếp tục lắc xúc xắc, lần này mục tiêu của nàng là phía trên thứ sáu ô.
+Chẳng qua xúc xắc rơi xuống đất, lần này Tiểu Tiểu Chiến Sĩ nhưng là không may mắn như vậy, chỉ là lắc số lượng chữ 3, ba người đến phía trên thứ 3 ô.
+Này ô vuông, cùng vừa vặn Trộm Bảo Địa Tinh đạt đến ô vuông giống như, là một cái có thể thu được tùy cơ trạng thái ô vuông.
+Gợi ý của hệ thống; Đội ngũ thu được trạng thái "Hai tuyển một"!
+Hai tuyển một; Xin mời ở trở xuống hai loại trạng thái bên trong tuyển chọn một loại.
+Một, dưới một hiệp, ta phương đội ngũ có thể tùy ý di động vừa đến sáu ô.
+Hai, dưới một hiệp, hạn chế kẻ địch di động.
+"Ha ha, nho nhỏ ngươi thật là lợi hại, trạng thái này quá lợi hại!"
+Không đi đến muốn ô vuông, nhưng Tiểu Tiểu Chiến Sĩ vận khí vẫn như cũ nổ tung, càng là thu được một cái tương đối khá trạng thái hiệu quả.
+..

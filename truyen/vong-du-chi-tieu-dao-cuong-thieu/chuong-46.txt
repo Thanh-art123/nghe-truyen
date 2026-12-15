@@ -1,0 +1,81 @@
+Chương 46: Chính xác số liệu
+
+Thật không tiện, nhân vật chính số liệu tính toán sai lầm, hẳn là lợi hại hơn. Bỏ ra nửa giờ, cuối cùng là toán đúng rồi.
+
+ Bởi lượng MP so với tưởng tượng nhiều, vì lẽ đó Sở Thiên chỉ làm cho sức mạnh thêm giờ.
+
+ Trở xuống là của hắn chính xác số liệu
+
+ ID; Tà Ảnh
+
+ Đẳng cấp; Cấp 10
+
+ Nghề nghiệp; Tiêu Dao Kiếm Hoàng
+
+ Danh vọng; 181; tiền tài; 123 kim tệ
+
+ Độ đói; 0/214(độ đói chịu đựng hạn mức tối đa =100+ sức mạnh thuộc tính, đương độ đói đạt đến chịu đựng hạn mức tối đa lúc, mỗi giây sẽ tự động rơi xuống 1% HP. Độ đói có thể thông qua ẩm thực đến giảm thiểu. )
+
+ Cơ bản thuộc tính; Sức mạnh; 114, thể chất; 50, nhanh nhẹn; 71, tinh thần; 50
+
+ Cố định thuộc tính; May mắn; 20; ngộ tính; 18; mị lực; 28; thần bí; 18
+
+ HP; 610
+
+ Lượng MP; 600
+
+ Lực công kích; 258
+
+ Sức phòng ngự; 200
+
+ Trong số mệnh; 71
+
+ Lảng tránh; 71
+
+ Tốc độ; 71
+
+ Phản ứng lực; 80
+
+ Năng lực nhận biết; 80
+
+ Chăm chú lực; 40
+
+ Hỏa Hệ kháng tính; 0%
+
+ Thủy hệ kháng tính; 0%
+
+ Wind resistance; 0%
+
+ Hệ sét kháng tính; 0%
+
+ Hệ "đất" kháng tính; 0%
+
+ Hệ "Mộc" kháng tính; 0%
+
+ Hệ "kim" kháng tính; 0%
+
+ Quang hệ kháng tính; 0%
+
+ Ám hệ kháng tính; 0%
+
+ Độc hệ kháng tính; 0%
+
+ Quan trắc; Toàn chức nghiệp tổng cộng có kỹ năng, hao tổn lượng MP 1 điểm, thăm dò không cao với mình đẳng cấp cấp mười quái vật thuộc tính.
+
+ Tiêu Dao Trảm (sơ cấp), hao tổn lượng MP 10 điểm, tạo thành 150% thương tổn
+
+ Lược Đoạt (sơ cấp), từ quái vật trong thi thể, đạt được thêm vào vật phẩm, không tiêu hao
+
+ Tham Lam (sơ cấp), có thể trực tiếp kiếm lấy bán kính mười mét bên trong vật phẩm, không tiêu hao
+
+ Thiểm Tập Thiên Liệt Phá; Đối với tự thân bán kính trăm mét bên trong hết thảy mục tiêu tiến hành 3 lần kiếm khí công kích, mỗi lần tương đương với đòn công kích bình thường. Mỗi ngày có thể dùng 1 lần, tiêu hao 100 lượng MP.
+
+ Nhị Trọng Nhân Sinh; Chủ động kỹ năng, triển khai sau khi, có thể tại nguyên trò chơi tên gọi bất biến dưới tình huống, có thể lại thu được một cái ID, lại bắt đầu một cái trò chơi tên gọi. Tùy ý sử dụng.
+
+ Hoàng Giả Bá Kiếm; Đơn thể công kích, tạo thành 200% thương tổn, 100% tấn công dữ dội, 100% trong số mệnh, 20% tỷ lệ khiến mục tiêu mê muội 5 giây. 20% tỷ lệ tại nguyên thương tổn trên cơ sở, hạ thấp mục tiêu 10% HP. Tiêu hao 200 lượng MP, [thời gian colddown] một giờ.
+
+ Tiêu Dao Bộ; 10 giây bên trong, tốc độ đạt đến 200%. Tiêu hao 100 lượng MP, [thời gian colddown] 1 phút
+
+ Nhị Trọng Nhân Sinh; Chủ động kỹ năng, triển khai sau khi, có thể tại nguyên trò chơi tên gọi bất biến dưới tình huống, lại thu được một cái ID, lại bắt đầu một cái trò chơi tên gọi. Có thể tùy ý sử dụng, thay đổi hai cái này ID.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

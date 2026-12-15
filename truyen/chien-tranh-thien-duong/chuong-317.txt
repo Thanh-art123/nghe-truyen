@@ -1,0 +1,61 @@
+Chương 318. Trong nhà gỗ tùy tùng
+
+Chương 318; Trong nhà gỗ tùy tùng
+* Chương 318; Trong nhà gỗ tùy tùng *
+20221018 tác giả; Tĩnh mịch đêm dài
+theo lệ cũ kết thúc một ngày huấn luyện, trở lại trong thế giới hiện thực Lâm Trì, uể oải dựa vào ở trên ghế sa lon.
+hắn nhìn chằm chằm trên bàn trà từ gia chính người máy làm tốt đồ ăn, thật dài thở một hơi, ngẩng đầu, đem ánh mắt đờ đẫn dừng lại trên trần nhà.
+có lẽ là bởi vì quen thuộc « Chiến Tranh Thiên Đường » cách chơi, mấy ngày nay đang chơi 《 Kiếm Nhận 》 thời điểm, hắn luôn cảm thấy có chút không quá thuận tay. Không riêng gì giả lập nhân vật động tác quá mức ngốc trệ, phát động kỹ năng lúc ngắn ngủi trì hoãn thời gian, cũng làm hắn phá lệ bực bội.
+trừ cái đó ra, bọn hắn tiểu đội rèn luyện cũng còn có vấn đề, theo Lâm Trì, muốn lấy loại này phối hợp thắng được sân thi đấu tranh tài thắng lợi, căn bản chính là nhiệm vụ không thể hoàn thành.
+có lẽ chính mình là đang lãng phí thời gian? Cùng hắn đem thời gian tiêu vào không cách nào chiến thắng trong trận đấu, còn không bằng tiến vào chính mình am hiểu hơn lĩnh vực..
+tuy nói Lâm Trì rất muốn đem chiến đội chuyển dời đến « Chiến Tranh Thiên Đường » bên trong, bất quá cái này vừa mới chính thức mở máy chủ không bao lâu trong trò chơi, trước mắt cũng còn không có bất kỳ nghề nghiệp nào thi đấu sự tình, thậm chí liền một cái có tiền thưởng tranh tài đều không có.
+nếu như muốn ở trong Chiến Tranh Thiên Đường kiếm tiền lời nói, chính mình hẳn là cũng chỉ có thể đi làm dẫn chương trình . Nhưng vấn đề ở chỗ, Lâm Trì đối với những cái kia dựa vào trực tiếp kiếm tiền "Tuyển thủ chuyên nghiệp" vẫn luôn rất không ưa. Cũng hoàn toàn không có bất luận cái gì trực tiếp kỹ xảo, thậm chí không biết nên đối với người xem nói cái gì.
+"Ừm.."
+Lâm Trì suy tư một lát, chậm rãi đứng lên, dạo bước đến phòng khách bên cạnh trước gương, trừng mắt mắt cá chết nhìn chăm chú mình trong kính, hắng giọng một cái, chậm rãi mở miệng nói
+"Mọi người tốt, ta là.."
+"Các vị chào buổi tối.."
+"Ngươi tốt.."
+thử nói vài câu về sau, Lâm Trì xấu hổ gãi gãi đầu, quả quyết từ bỏ trực tiếp suy nghĩ. Đối với hắn loại này "Lão cá mặn" đến nói, coi như muốn cưỡng ép đổi nghề làm dẫn chương trình, cũng không phải một lát liền có thể thích ứng.
+"Vẫn là quên đi."
+hắn thở dài, ngồi trở lại đến trên ghế sa lon cấp tốc quét dọn rơi người máy nấu nướng đồ ăn.
+vì thân thể khỏe mạnh cân nhắc, dù cho tại "Cơm nước no nê" về sau, Lâm Trì cũng chưa lập tức trò chơi, mà là mở ra trước điện thoại, kiểm tra một hồi « Chiến Tranh Thiên Đường » quan phương trang web hòa luận đàn.
+vừa mới mở ra trang web, liền có mới giữ gìn thông báo bắn ra ngoài, cùng trước đó vẫn là chữa trị một bộ phận BUG, thuận tiện gia tăng một chút mới nội dung
+thân ái các người chơi
+cảm tạ các vị đối với « Chiến Tranh Thiên Đường » duy trì, vốn trò chơi đã online đổi mới phiên bản mới, chữa trị một chút BUG, đồng thời gia nhập bộ phận chức năng mới.
+lần này đổi mới nội dung có
+BUG chữa trị bộ phận
+số rất ít Phi tù người chơi biểu thị, bọn hắn tại tử vong lúc lại tuôn ra trên thân tất cả sử thi cùng Truyền Thuyết cấp trang bị, vì giảm bớt tử vong trừng phạt, chúng ta vì tử vong rơi xuống gia tăng hạn chế số lượng, hiện tại mỗi tên người chơi tại tử vong lúc, nhiều nhất chỉ có thể rơi xuống trong ba lô hai kiện trang bị.
+chữa trị bộ phận người chơi có thể sẽ sinh ra ở giữa không trung hoặc là trong nước, bắt đầu lập tức tử vong vấn đề.
+sửa đổi 4 số 187 số liệu lỗ thủng, hiện tại người chơi tiến vào trò chơi lúc, sẽ không lại xuất hiện buồn nôn nôn mửa cảm giác .
+sửa đổi tại giáng lâm hình thức xuống, người chơi có thể sẽ giáng lâm đến NPC trên thi thể vấn đề, hiện tại gia nhập giáng lâm hình thức các người chơi, chỉ có thể giáng lâm đến còn sống NPC trên thân.
+nội dung đổi mới bộ phận
+gia nhập một tấm bản đồ mới "Cơ thể sống thành thị bỗng nhiên la Tư Khắc" nơi đó đồ khiến cho dùng mới đặc thù quy tắc, cũng gia nhập đại lượng mới NPC cùng tân kịch tình.
+gia nhập mới hình thức "Cỡ nhỏ tử vong thi đấu" tại cỡ nhỏ tử vong thi đấu bên trong, 2040 tên người chơi sẽ ngẫu nhiên tiến vào một tấm cỡ nhỏ bản đồ, triển khai nhanh tiết tấu chiến đấu. Tại nên hình thức xuống, người chơi chiến thắng điều kiện cũng có biến hóa.
+đối với người chơi tư nhân phòng ốc hệ thống tiến hành hoàn thiện, hiện tại các người chơi có thể tại chính mình tư nhân trong phòng, xem xét chính mình chiêu mộ đến NPC tùy tùng .
+trở lên chính là lần này đổi mới toàn bộ nội dung, chúc các vị người chơi trò chơi vui sướng.
+đọc xong lần này đổi mới nội dung, Lâm Trì lại mở ra diễn đàn nhìn một chút, chỉ thấy bên trong vẫn là như cũ, cũng không có cái gì đáng giá chú ý tin tức.
+hắn đóng lại trình duyệt, đứng lên hoạt động một chút gân cốt, sau đó liền nằm tiến vào máy chơi game, từ nội bộ khởi động khóa an toàn về sau, đem thân thể của mình, cố định tại bằng da trên ghế nằm.
+..
+cảnh vật trước mắt lần nữa hóa thành ngũ thải tân phân "Vạn hoa đồng" làm Lâm Trì ánh mắt lại lần nữa rõ ràng xuống tới thời điểm, hắn đã xuất hiện tại chính mình gian kia rách rách rưới rưới trong nhà gỗ .
+cùng trước đó khác biệt, hắn rất nhanh liền phát hiện căn này nhà gỗ mặc dù còn là rất phá, diện tích lại lớn thêm không ít, nguyên bản thấp bé trần nhà, hiện tại chừng cao năm mét, mà trong phòng không gian, cũng so trước đó lớn hơn rất nhiều.
+là vì thuận tiện NPC ra vào sao?
+hồi tưởng lại đổi mới thông báo nội dung, Lâm Trì ngắm nhìn bốn phía, rất nhanh liền phát hiện căn phòng trung ương trên bàn gỗ, thêm ra một bản màu đen vỏ ngoài cuốn sổ, trên trang bìa dùng thiếp vàng chữ lớn viết "Tùy tùng danh sách" tựa đề lớn.
+Lâm Trì lật ra bản bút ký tờ thứ nhất, đập vào mi mắt chính là một tấm giấy trắng, tiếp lấy lại lật mở một tờ, xuất hiện trên giấy chính là cái nào đó đầu trọc Độc Nhãn Long ảnh chân dung ảnh chụp, cùng giới thiệu văn tự
+đặc thù NPC —— "Điên cuồng Ywen" .
+nên NPC thích hợp với cận đại, hiện đại, tương lai bản đồ. Không cách nào tại nguyên thủy, cổ đại, thời Trung cổ cùng đặc thù trong bản đồ sử dụng.
+"Điên cuồng Ywen đến từ Liên Xô, là lấy phát rồ xưng bạo phá chuyên gia, hắn cơ hồ có thể tại bất kỳ vị trí nào lắp đặt bom, mà lại một khi lắp đặt liền không cách nào bị dỡ bỏ."
+hắn lật đến trang kế tiếp, chỉ thấy rượu đỏ tóc dài ngự tỷ, tại trong tấm ảnh bày ra một bộ không kiên nhẫn bộ dáng, dưới tấm ảnh phương đồng dạng xuất hiện NPC giới thiệu
+đặc thù NPC —— "Khai thác mỏ Hoàng hậu" Media.
+nên NPC thích hợp với cận đại, hiện đại, tương lai bản đồ. Không cách nào tại nguyên thủy, cổ đại, thời Trung cổ cùng đặc thù trong bản đồ sử dụng.
+"Được vinh dự "Khai thác mỏ Hoàng hậu" Media, có được khoáng vật học cùng công trình học song bác sĩ học vị, là hoàn toàn xứng đáng công trình học đại sư. Bất quá xin chú ý, nữ tử này mở ra bảng giá phi thường cao, nếu như ngươi không có tiền, tốt nhất đừng vọng tưởng chiêu mộ nàng."
+nói cách khác, cái này danh sách bên trong NPC, là dựa theo chiêu mộ trình tự sắp xếp ?
+ý thức được điểm này, Lâm Trì đem tay phải đầu ngón tay, đặt tại Media ảnh chụp bên cạnh cái kia "Triệu hoán tùy tùng" đỏ khung bên trên.
+hai giây về sau, hắn nghe tới nhà gỗ trước cửa chính, truyền đến một trận tiếng gõ cửa dồn dập.
+"Có người sao? Là ta!"
+Media âm thanh quen thuộc kia, nương theo lấy tiếng đập cửa theo cổng vang lên.
+Lâm Trì mở ra cửa gỗ, người mặc một bộ áo da bó người nữ tử lập tức sải bước đi tiến vào nhà gỗ, tửu hồng sắc tóc dài ở sau lưng không ngừng chập chờn.
+dáng người bốc lửa "Khai thác mỏ Hoàng hậu" liếc nhìn Lâm Trì, sau đó liền nhíu mày lại đánh giá căn này rách rách rưới rưới phòng, hỏi; "Vì cái gì đem ta gọi vào cái địa phương quỷ quái này? Ta chính nghiên cứu khoáng thạch thành phần đâu."
+"Ta chỉ là nghĩ ngươi ." Lâm Trì thuận miệng nói bậy một cái lý do, sau đó lại đột nhiên nghĩ đến cái gì, lập tức hỏi; "Ngươi vừa rồi nói, ngươi đang nghiên cứu khoáng thạch?"
+"Đúng vậy a, ta phòng thí nghiệm tại Australia Melbourne, làm sao rồi?" Media không ngừng nháy mắt, giống như là có chút hoang mang bộ dáng.
+"Không có việc gì." Lâm Trì lắc đầu, ngồi vào trước bàn một thanh chiếc ghế bên trên, như có điều suy nghĩ hừ một tiếng; "Lần này có ý tứ .."
+(tấu chương xong)

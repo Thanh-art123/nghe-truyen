@@ -1,0 +1,183 @@
+Chương 108: Ta biết là ai!
+
+Mike Harris đau đầu vuốt vuốt huyệt thái dương.
+
+ 
+
+ "Ba —— "
+
+ 
+
+ "Các ngươi không phải nói đã đối trò chơi làm ra rất nhiều lần kiểm trắc sao? Làm sao sẽ còn xuất hiện BUG?" Mike Harris dùng chất vấn ngữ khí hỏi, hắn nặng nề mà đem bút ngã ở trên bàn, hai tay chống bàn, nhìn chung quanh bốn phía, "Ta nói bao nhiêu lần, bao nhiêu lần!"
+
+ 
+
+ Những người còn lại sát bên chửi mắng, từng cái rụt lại đầu không dám nói lời nào.
+
+ 
+
+ Mỗi tuần, bọn hắn đều sẽ thu được một chút phát hiện BUG khiếu nại tin, nhưng rất nhiều khiếu nại tin đều là đùa ác bố trí, mà lần này, bọn hắn chân chính trên ý nghĩa đụng phải một cái BUG, bởi vì tại thiết lập bên trong, vị trí kia thật là không cho phép người chơi hiện giai đoạn leo lên đi.
+
+ 
+
+ Tuy nói vị này người chơi đem cái này BUG cực kì kỹ càng giới thiệu một lần, còn đem đi lên phương thức tường giải ra, nhưng là vấn đề ở chỗ tu bổ BUG lời nói, là muốn tạm thời ngừng phục, lúc này mới khai phục bao lâu a? Lại ngừng phục? Ngừng phục là sẽ tạo thành người chơi đại lượng xói mòn, nhất là xuất hiện BUG loại này bê bối sau lại ngừng phục, đây đối với trò chơi phát triển cực kì bất lợi.
+
+ 
+
+ "Bộ trưởng, ta cho rằng đây không phải một cái BUG, cái này trong mắt của ta chỉ là một cái kỹ xảo vận dụng." Bỗng nhiên ở giữa một thanh âm đánh gãy Mike Harris nổi giận.
+
+ 
+
+ Mike Harris nổi giận mắng; "Không phải BUG? Hiện giai đoạn không cho phép người chơi leo lên vị trí, bị người chơi leo lên, đây chính là một cái BUG! Không thể nghi ngờ."
+
+ 
+
+ "Bộ trưởng, ngài có thể giúp ta giải thích một chút BUG sao?" Đứng dậy vị kia bộ môn kỹ thuật thành viên Thác Ân mạnh miệng nói.
+
+ 
+
+ "Cho người chơi mang đến gian lận hiệu quả và lợi ích thực chất lợi ích. . ." Mike Harris do dự một chút, thốt ra.
+
+ 
+
+ "Như vậy vấn đề tới, hắn đứng tại lầu ba vị trí này, mang đến cái gì gian lận hiệu quả và lợi ích thực tế lợi ích đâu? Đơn giản chính là cày quái thời điểm thuận tiện một chút, sẽ không bị quái vật đánh trúng." Thác Ân làm ra giải thích, hắn nói ra; "Nhưng là, sẽ ảnh hưởng đến cày quái hiệu suất cùng tốc độ sao? Hắn thương hại vẫn là cái kia tổn thương, lại không thể nhanh chóng cày quái."
+
+ 
+
+ "Bộ trưởng đại nhân, ngài nổi giận nếu như có thể giải quyết vấn đề, ta tùy thời hoan nghênh, nhưng chúng ta bây giờ không phải là nghị luận BUG cùng cãi lộn thời gian, chúng ta muốn suy nghĩ là, làm sao cho ra một cái thể diện, có thể thuyết phục người chơi thuyết pháp, tận khả năng giảm bớt trò chơi sắp phát sinh tổn thất."
+
+ 
+
+ Mike Harris trầm mặc, hắn hướng toàn thể thành viên cúi người chào thật sâu, "Là ta quá nóng nảy, hướng các vị tạ lỗi."
+
+ 
+
+ "Biện pháp giải quyết kỳ thật có rất nhiều loại, thông thường giải quyết BUG biện pháp, chính là phong tỏa địa đồ, đem cái này địa đồ vị trí bổ sung tường không khí, đây là tương đối thô bạo." Thác Ân chỉ ra nói; "Cho nên bộ trưởng ngươi không cần lo lắng cho bọn ta không có cách nào xử lý vấn đề, chỉ là chúng ta vì cái gì không xử lý đến càng thêm thỏa đáng một chút, hướng phía một cái càng tốt phát triển đi cân nhắc đâu?"
+
+ 
+
+ "Càng tốt phát triển?" Mike Harris xâm nhập suy nghĩ.
+
+ 
+
+ Thác Ân là bộ phận kỹ thuật tuổi trẻ luồng, có một bộ mình đặc biệt kiến giải.
+
+ 
+
+ "Vâng." Thác Ân gật đầu nói ra; "Vừa rồi thu được BUG khiếu nại, đồng thời tra ra xác thực có người chơi lợi dụng mình người thao tác tại hiện giai đoạn leo lên một cái hiện giai đoạn người chơi không cho phép leo lên một vị trí, ta về sau tra xét một chút trò chơi cơ sở dữ liệu hồ sơ video, tìm được ghi chép tọa độ, thấy được vị này người chơi thao tác."
+
+ 
+
+ "Cực kì kinh diễm." Thác Ân cười nói ra; "Một loại phi thường khó khăn thao tác."
+
+ 
+
+ "Chờ một chút, ta khả năng biết là tên hỗn đản nào đào móc cái này BUG!" Mike Harris nhẫn nhịn thật lâu, phát hiện mình hô không ra cái tên kia, chỉ có thể nói ra; "Có phải là một cái Trung Quốc người chơi?"
+
+ 
+
+ "Vâng." Thác Ân kinh ngạc hỏi; "Bộ trưởng ngươi biết hắn?"
+
+ 
+
+ "Nói nhảm, lần trước cũng là hắn làm cho chúng ta không phát không được một cái video thông cáo." Mike Harris đối người chơi này ấn tượng rất sâu sắc, lúc ấy còn bị tuyển thủ chuyên nghiệp thuyết giáo một trận.
+
+ 
+
+ "Vậy nhưng thật khó lường." Thác Ân chuyện trò vui vẻ, dừng một chút lại nói ra; "Bộ trưởng đại nhân, ta ý nghĩ rất đơn giản,
+
+ 
+
+ Chúng ta chỉ cần không thừa nhận đây là cái BUG là được rồi."
+
+ 
+
+ "Không thừa nhận?" Mike Harris không có kịp phản ứng.
+
+ 
+
+ "Vâng, ngươi cũng đã nói, vị trí này hiện giai đoạn không thể leo núi, thế nhưng là qua một đoạn thời gian, chính là một cái nhưng leo núi địa hình, nhưng là. . . Ai biết được? Người chơi biết sao? Bọn hắn không biết!" Thác Ân nói; "Cho nên! Chúng ta chỉ cần phát cái thông cáo trực tiếp nói cho bọn hắn, đây là một cái có thể lên đi địa hình, đi lên biện pháp tự hành nghiên cứu phát minh, ngầm thừa nhận cái kia Trung Quốc người chơi leo núi phương thức là chúng ta trò chơi sớm liền chuẩn bị tốt, dự thiết quá cao độ khó thao tác kỹ xảo, cái này không cũng rất nhẹ nhõm liền giải quyết vấn đề?"
+
+ 
+
+ Mike Harris có chút minh bạch Thác Ân ý tứ.
+
+ 
+
+ "Cứ như vậy, chúng ta cổ vũ người chơi đi nghiên cứu cùng khai phát trong trò chơi thao tác, nói không chính xác sẽ còn khai phát một loại hoàn toàn mới chạy khốc trò chơi phương thức." Thác Ân vui đùa nói.
+
+ 
+
+ Trên thực tế.
+
+ 
+
+ Cũng may mà cái kia địa hình, tại bọn hắn bên này thiết lập bên trong, bản thân liền là có thể lên đi một vị trí.
+
+ 
+
+ Chính là muốn đợi đến trong trò chơi xuất hiện mới một nhóm nghề nghiệp thông dụng kỹ năng, mà vừa lúc liền có một cái tên là 'Leo núi' nghề nghiệp thông dụng kỹ xảo, có thể bò lên trên vị trí này.
+
+ 
+
+ Bọn hắn sở dĩ nhận định là cái BUG, đơn giản ngay tại lúc này không cho phép đi lên vị trí, bị người chơi đi lên.
+
+ 
+
+ Thác Ân ý tứ.
+
+ 
+
+ Chính là chế tạo ra một loại, nơi này bản thân liền cho phép người chơi đi lên, nhưng phải dựa vào người chơi tự hành nghiên cứu phát minh đi lên kỹ xảo, che giấu đây là một cái BUG chân tướng, như vậy hết thảy vấn đề cũng giải quyết dễ dàng, kỳ thật a. . . Cái này BUG mang không cho người chơi bao lớn ích lợi, cũng là cung cấp công ty game có thể đi dùng một chút tương đối ôn hòa phương thức đi giải quyết.
+
+ 
+
+ Nếu là cái này BUG có thể để cho một cái người chơi nhanh chóng xoát cấp, ba phút có thể xoát một hai cấp trình độ, đó nhất định là giây phong, mà lại không có bất luận cái gì chỗ trống.
+
+ 
+
+ Thế nhưng là trước mắt cái này cổ bảo lầu ba ban công vị trí.
+
+ 
+
+ Người chơi nhảy tới độ khó cao không nói, nhảy tới ích lợi vẻn vẹn pháp sư nghề nghiệp cày quái không cần mang hồng dược, mang lam dược vô hạn xoát dưới đáy dã quái là được rồi, sẽ không tăng lớn cày quái hiệu suất.
+
+ 
+
+ Như vậy dứt khoát kiến tạo thành dạng này hình thức.
+
+ 
+
+ Chúng ta là cho phép lầu ba cầu nhảy thượng nhân.
+
+ 
+
+ Nhưng muốn một cái người chơi đánh ra độ khó siêu cao cấp cao kỹ xảo mới có thể đi lên.
+
+ 
+
+ Cấp cao kỹ xảo làm sao tới? Tự mình khai phát mình đi luyện đi!
+
+ 
+
+ Không chỉ có tốt khích lệ người chơi, đề cao người chơi nhiệt tình, còn đem trò chơi BUG cực kì tốt ẩn giấu đi.
+
+ 
+
+ Không thể không nói, đánh ra cái này độ khó siêu cao kỹ xảo, mà vẻn vẹn thu hoạch được một cái không cần hồng dược, trạm lột cày quái ưu thế, hai cái chống đỡ một chút tiêu, cũng không xê xích gì nhiều, trước nói cái này độ khó siêu cao kỹ xảo a? Thác Ân suy nghĩ, hiện giai đoạn, cũng không có mấy cái người chơi có thể dùng ra tới.
+
+ 
+
+ Độ khó quá lớn.
+
+ 
+
+ "Đợi chút nữa ta cho tổng bộ làm thông báo, để bọn hắn cho toàn thể người chơi phát cái hệ thống thông cáo tin tức." Mike Harris công nhận Thác Ân phương thức xử lý.
+
+ 
+
+ Chỗ này lý phương thức so với hắn chuẩn bị bạo lực xử lý muốn tốt rất nhiều.
+
+ 
+
+ Ít nhất là một cái tốt phát triển, mà không phải một cái tuần hoàn ác tính.

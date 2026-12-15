@@ -1,0 +1,131 @@
+Chương 18: Huấn luyện bộ kỵ
+
+Ngày thứ ba, Hạ Thôn tòa thứ nhất binh doanh kiến trúc một cấp kỵ binh doanh chính thức hoàn thành, kỵ binh doanh còn bổ sung 1 cái tiểu Mã cứu, lấy cung cấp kỵ binh bình thường chăm sóc chiến mã.
+
+ Kỵ binh doanh cần không gian thật lớn, cho nên xây ở Hạ Thôn bên ngoài, hàng rào gỗ từ thôn kéo dài đến kỵ binh doanh.
+
+ "Một cấp kỵ binh doanh, có thể huấn luyện khinh kỵ binh."
+
+ 【 binh chủng 】; Khinh kỵ binh
+
+ 【 phẩm giai 】; Cấp 1 kỵ binh
+
+ 【 lực công kích 】; 10 【 lực phòng ngự 】; 5 【 tốc độ 】; 20
+
+ 【 kỹ năng 】; Cấp thấp điều tra (biên độ nhỏ tăng lên thu hoạch được quân địch tình báo xác suất), cấp thấp kỵ xạ (kỵ xạ lúc, biên độ nhỏ tăng lên tỉ lệ chính xác), cấp thấp phi nhanh (công kích lúc, lực công kích +2, lực phòng ngự 1, cực nhỏ xác suất để quân địch lâm vào hỗn loạn)
+
+ 【 đặc tính 】; Ngàn kỵ quyển bình cương (cấp E đặc tính, kỵ binh hệ anh hùng đảm nhiệm chủ tướng lúc, toàn bộ thuộc tính +1)
+
+ 【 quân lương 】; 2 lượng
+
+ 【 nhất định phải trang bị 】; Chiến mã, đao kiếm
+
+ 【 ngoài định mức trang bị 】; Cung tiễn, trường mâu, giáp da
+
+ Huấn luyện khinh kỵ binh, nhất định phải có một thớt chiến mã cùng một cây đao kiếm.
+
+ Đao kiếm giá cả còn tốt, phổ thông đao kiếm không đến 1 lượng bạch ngân liền có thể mua được. Chiến mã, bổng lộc, cung tiễn mới đúng đầu to. Phổ thông chiến mã muốn 20 lượng bạch ngân, mỗi tháng cần tiêu hao lương thảo cũng là một hạng to lớn chi tiêu. Lại thêm 1 cái khinh kỵ binh quân lương là 2 lượng bạch ngân, có thể nuôi nổi kỵ binh hoặc là có được nông trường, toàn dân giai binh Thảo Nguyên lãnh chúa, hoặc là phú khả địch quốc quan nội lãnh chúa.
+
+ Bất quá khinh kỵ binh thuộc tính bạo tạc, thuộc tính cơ sở cao, còn có được 3 cái cấp thấp kỹ năng!
+
+ Khăn vàng binh lực công kích chỉ có 7, 1 cái có chút ít còn hơn không kỹ năng, khinh kỵ binh lực công kích lại đạt đến 10, 3 cái thực dụng cấp thấp kỹ năng, tốc độ còn nhanh quá phận.
+
+ Hiện tại Hạ Thôn chỉ có bốn con chiến mã, trong đó một thớt chính Sở Thiên sử dụng, một thớt bị ban thưởng cho Hoa Mộc Lan. Chỉ có hai thớt nhàn rỗi chiến mã, nói cách khác có thể huấn luyện lưỡng cái khinh kỵ binh.
+
+ Khinh kỵ binh huấn luyện chu kỳ là 1 4 ngày.
+
+ Sở Thiên an bài lưỡng cái hương dũng tại kỵ binh doanh huấn luyện.
+
+ Kỵ binh doanh có tự mang NPC huấn luyện viên, nhưng không vì thôn trang xuất chiến.
+
+ "Thôn trưởng, chuồng heo đã xây xong."
+
+ Sở Thiên vừa an bài lưỡng cái hương dũng huấn luyện, Lý trưởng lão vô cùng lo lắng tới.
+
+ Sở Thiên đi theo Lý trưởng lão đi một cấp trại nuôi heo. Đây là 1 cái rộng rãi mộc nhà lều, dùng thấp bé tường đất cách thành từng cái chuồng heo.
+
+ 【 tên 】; Cấp hai trại nuôi heo
+
+ 【 xuất chuồng số lượng 】; 500
+
+ 【 có thể xây dựng thêm đến 】; 1000
+
+ 【 hiệu quả 】; Bình quân xuất chuồng trọng lượng +2%
+
+ "Còn muốn chọn lựa heo mẹ, lai giống heo đực, một đầu heo đực có thể vì 20 đầu heo mẹ lai giống."
+
+ Lý trưởng lão nhắc nhở Sở Thiên.
+
+ Trước mắt trại nuôi heo có thể chăn nuôi thương phẩm heo số lượng là 500 đầu, có thể xây dựng thêm đến sản xuất 1000 đầu thương phẩm heo.
+
+ Muốn phong phú trại nuôi heo, còn cần thời gian.
+
+ "Hướng thôn dân mua sắm ưu lương lai giống heo đực, cùng heo mẹ."
+
+ Sở Thiên còn là lần đầu tiên chăn heo.
+
+ Hắn đưa tới 1 cái thôn dân, đem « cấp thấp chăn heo thuật » giao cho hắn, cứ như vậy người thôn dân này đã là cái nhân tài đặc thù —— cấp thấp chăn heo hộ chuyên nghiệp.
+
+ Trại nuôi gà cũng tạo dựng lên, chia làm chuồng gà cùng đất trống, gà mầm có thể từ thôn dân trong tay thu thập đi lên.
+
+ Cá đường xây ở Nghi Hà phụ cận, nuôi dưỡng cá bột.
+
+ Xưởng đóng tàu thời gian kiến tạo muốn càng dài, một cấp xưởng đóng tàu có thể kiến tạo thuyền là cỡ nhỏ tấm ván gỗ thuyền, chia làm dân dụng cùng quân dụng lưỡng loại, cái trước có thể dung nạp 23 người, dùng cho trên nước giao thông hoặc ngư nghiệp nuôi dưỡng, đánh bắt, cái sau có thể dung nạp 10 người, dùng cho tại trên nước giao chiến. Đương nhiên cái sau phí tổn cao hơn.
+
+ Ngày thứ năm, cấp hai bộ binh doanh cũng hoàn thành, có thể đem hương dũng huấn luyện thành chính quy binh sĩ. Cấp hai bộ binh doanh có thể huấn luyện binh chủng có lưỡng loại, "Bộ binh hạng nhẹ", "Tinh nhuệ bộ binh hạng nhẹ" .
+
+ "Kỳ quái, cấp hai bộ binh doanh còn không thể huấn luyện bộ binh hạng nặng? Chẳng lẽ muốn cấp 3 bộ binh doanh mới có thể huấn luyện bộ binh hạng nặng? Bất quá dù cho có thể huấn luyện bộ binh hạng nặng,
+
+ Lấy một thôn trang tài lực hẳn là cũng nuôi không nổi."
+
+ Sở Thiên xem xét "Bộ binh hạng nhẹ", "Tinh nhuệ bộ binh hạng nhẹ" thuộc tính.
+
+ 【 binh chủng 】; Bộ binh hạng nhẹ
+
+ 【 phẩm giai 】; Cấp 1 bộ binh
+
+ 【 lực công kích 】; 7 【 lực phòng ngự 】; 5 【 tốc độ 】; 5
+
+ 【 kỹ năng 】; Cấp thấp phấn nhanh chóng (lâm vào khổ chiến lúc, có thể biên độ nhỏ đề cao sĩ khí, một ngày chỉ có thể dùng một lần), cấp thấp thuẫn trận (tạo thành thuẫn trận lúc, phòng ngự +1), cấp thấp thương trận (tạo thành thương trận lúc, đối kỵ binh tổn thương gia tăng)
+
+ 【 đặc tính 】; Nam nhi sao không mang Ngô Câu (bộ binh hệ đem lĩnh đảm nhiệm chủ tướng lúc, toàn bộ thuộc tính +1)
+
+ 【 quân lương 】; 1 lượng
+
+ 【 nhất định phải trang bị 】; Đao kiếm hoặc là trường mâu
+
+ 【 ngoài định mức trang bị 】; Cung tiễn, giáp da, tấm chắn
+
+ Bộ binh hạng nhẹ thuộc tính cơ sở cùng khăn vàng binh, nhưng là có 3 cái cấp thấp kỹ năng, chân chính lúc tác chiến khẳng định là bộ binh hạng nhẹ càng thêm thực dụng.
+
+ Khăn vàng binh thủy chung là tặc binh, mà bộ binh hạng nhẹ đã là quan binh.
+
+ Tinh nhuệ bộ binh hạng nhẹ thuộc về cấp 2 bộ binh, lực công kích 9, lực phòng ngự 6, tốc độ 6, có được trung cấp phấn nhanh chóng, cấp thấp thuẫn trận, cấp thấp thương trận ba cái kỹ năng, đặc tính cùng bộ binh hạng nhẹ đồng dạng.
+
+ Về phần tinh nhuệ bộ binh hạng nhẹ bổng lộc là một hai 500 tiền, tương đương với 1.5 cái bộ binh hạng nhẹ.
+
+ Nếu như nhiều tiền, nhân khẩu ít, đi tinh nhuệ bộ binh hạng nhẹ không có vấn đề. Nếu như Tiền thiếu, thanh niên trai tráng lao lực dư dả, tựa hồ bộ binh hạng nhẹ càng thêm có lời.
+
+ Sở Thiên do dự một hồi, chọn lựa 50 cái dân tráng, trực tiếp huấn luyện vì tinh nhuệ bộ binh hạng nhẹ, hàng năm cần thanh toán 900 lượng bạch ngân bổng lộc.
+
+ 50 cái tinh nhuệ bộ binh hạng nhẹ đủ để đánh bại ngang cấp 200 cái hương dũng, dù sao bọn hắn là chức nghiệp binh sĩ, chỉ cần thanh hương dũng sĩ khí đánh sụp đổ, hương dũng liền sẽ chạy trối chết.
+
+ Cứ như vậy Hạ Thôn có 2 cái khinh kỵ binh, 50 cái tinh nhuệ bộ binh hạng nhẹ, còn có một đám hương dũng.
+
+ Hiện tại Hạ Thôn căn bản là nuôi không nổi nhiều như vậy tinh nhuệ, bất quá vì ứng đối tháng sau có thể sẽ bộc phát khăn vàng náo động, Sở Thiên lựa chọn bạo binh.
+
+ Nếu như không có tiền phát quân lương, chỉ có thể đi đoạt khăn vàng binh.
+
+ Khi tất cả kiến trúc hoàn thành, Hạ Thôn phồn vinh độ thăng lên đến 213 điểm, thỏa mãn thăng cấp cấp 3 thôn trang phồn vinh độ điều kiện.
+
+ "Đinh! Đông Hán khu hệ thống thông cáo; Lãnh chúa lịch nguyên niên cuối tháng sáu, 'Khăn vàng tung tích' hoạt động sắp mở ra, đại cổ khăn vàng quân ẩn hiện, bốn phía cướp bóc lương thực, ngàn dặm không có người ở, gà chó không nghe thấy. Mời từng cái lãnh chúa chuẩn bị sẵn sàng, dùng lực lượng của mình cùng trí tuệ bảo vệ mình thôn trang cùng bách tính!"
+
+ "Đinh! Đông Hán khu hệ thống thông cáo; Lần này vì sử thi chiến dịch 'Loạn Hoàng Cân' thêm nhiệt hoạt động, thiết quốc gia bảng xếp hạng, châu bảng xếp hạng, quận bảng xếp hạng, đánh giết khăn vàng binh, khăn vàng đầu mục có thể đạt được điểm tích lũy, từng cái bảng xếp hạng điểm tích lũy một trăm người đứng đầu lãnh chúa có thể thu hoạch được phong phú ban thưởng!"
+
+ Sở Thiên đang muốn xem xét cấp hai thôn trang thăng cấp đến cấp 3 thôn trang điều kiện, đột nhiên vang lên hệ thống thông cáo.
+
+ Nguyên bản đây là dùng cho luyện rơi một nhóm nhỏ yếu lãnh chúa hoạt động, bất quá tất cả người chơi bị vây ở « lãnh chúa » về sau, cái này hoạt động liền rất nguy hiểm, có người chơi có thể sẽ bị khăn vàng binh giết chết.
+
+ "Tiệm thợ rèn chế tạo binh khí, đồ phòng ngự tác phường chế tạo giáp da cùng mộc thuẫn, y quán góp nhặt dược thảo, còn có tất cả người toàn lực gặt gấp lúa mì!"
+
+ Sở Thiên lập tức điều động toàn bộ thôn trang lao lực.

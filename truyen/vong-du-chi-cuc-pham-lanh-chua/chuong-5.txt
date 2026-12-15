@@ -1,0 +1,117 @@
+Chương 0: Nhân vật thuộc tính —— Vệ Thanh (nhất lưu)
+
+Nhân vật thuộc tính —— Vệ Thanh (nhất lưu)
+
+ Vệ Thanh
+
+ Chủng tộc; Nhân tộc
+
+ Thân phận; Hồng Vũ đế quốc Hồ Lô thành Vũ Lâm quân quân đoàn trưởng
+
+ Danh vọng; Như sấm bên tai
+
+ Tên gọi; Nhất lưu danh tướng —— dùng dưới trướng sĩ tốt sĩ khí +45%, công kích +15%, phòng ngự +15%, có nhất định xác suất dùng quân địch xuất hiện chạy tán loạn, tướng lĩnh có thể điều động đại quân lực lượng dùng cho công kích, phòng thủ hoặc cường hóa tự thân, nhiều nhất điều mỗi danh sĩ tốt 15% lực lượng, nhân số hạn mức tối đa ba mươi vạn.
+
+ Thiên phú; Thống soái; Làm đại quân thống soái, dưới trướng hết thảy sĩ tốt đem thu được "Khí thế như cầu vồng", "Đồng tường thiết tường", "Không gì không xuyên thủng", "Sức sống vô hạn" bốn loại trạng thái bị động, quân đội điều hành dễ sai khiến, 35% xác suất tại dưới trướng sĩ tốt chịu đến lớn hơn tự thân sinh mệnh hạn mức tối đa 10% thương tổn, chịu đựng đến thương tổn sẽ bình quân gánh vác đến đại quân hết thảy thành viên trên thân (thành viên sinh mệnh thấp hơn tự thân sinh mệnh hạn mức tối đa 10%, không sẽ phải chịu gánh vác thương tổn).
+
+ Khí thế như cầu vồng —— sĩ khí +30%, tại đại quân nằm ở ưu thế, sĩ khí tăng lên tốc độ lên cao; đại quân ở thế yếu, sĩ khí suy yếu tốc độ xuống hàng.
+
+ Tường đồng vách sắt —— phòng ngự +30%, tại nhất định xác suất hạ có thể miễn dịch chịu đến thương tổn.
+
+ Không gì không xuyên thủng —— công kích +20%, tại nhất định xác suất hạ nhưng đối với mục tiêu tạo thành gấp đôi thương tổn.
+
+ Sức sống vô hạn —— sinh mệnh +20%, tự thân sinh mệnh hồi phục tốc độ tăng gấp đôi, thể lực hồi phục tốc độ tăng gấp đôi.
+
+ Sở trường; Lãnh đạo —— dưới trướng sĩ tốt sĩ khí +40%, tổng hợp sức chiến đấu +8%.
+
+ Hành quân —— dưới trướng sĩ tốt tốc độ di động +10%, bền tiêu hao 10%.
+
+ Luyện binh —— binh sĩ trưởng thành tốc độ tăng lên 25%, có cực thấp xác suất luyện được càng cao cấp hơn binh chủng. Có thể huấn luyện hết thảy thường quy binh chủng, trụ sở riêng binh chủng Vũ Lâm quân.
+
+ Binh khí tinh thông —— sử dụng vật sở hữu lý hệ binh khí thương tổn không giảm.
+
+ Thống soái kỹ năng; nhanh như gió —— tốc độ di động +25%, thể lực tiêu hao 10%, né tránh xác suất +25%.
+
+ Bất động như sơn —— phép thuật kháng tính +25%, thương tổn miễn dịch +10%, 25% xác suất miễn dịch mặt trái trạng thái, 5% xác suất miễn dịch chí tử thương tổn, mức độ lớn thế yếu sĩ khí trượt tốc độ.
+
+ Quân đoàn kỹ năng; Tường sắt —— phòng ngự +12%, thương tổn miễn dịch +12%.
+
+ Mãnh công —— công kích +12%, thương tổn +7%.
+
+ Sức sống —— sinh mệnh +10%, sinh mệnh tốc độ khôi phục +5.
+
+ Tập đoàn xung phong —— thống nhất kỵ binh xung phong bước đi, xung phong tốc độ +10%, xung phong thương tổn tăng lên 5%——20%, kỵ binh số lượng càng nhiều, thưởng tổn tích lũy càng cao.
+
+ Quân trận; Quân trận lực lượng —— tại đại quân bày xuống quân trận sau, trong quân trận hết thảy sĩ tốt chịu đến thương tổn miễn dịch hiệu quả +10%, sĩ tốt tại chịu đến chí tử thương tổn lúc đó có 10% xác suất đem thương tổn chia đều đến trong quân trận cái khác sĩ tốt trên thân.
+
+ (nắm giữ trận hình; Ngư lân trận, hình tròn trận, trùy hình trận, nhạn hình trận)
+
+ Nghề nghiệp; Kỵ sĩ
+
+ Đẳng cấp; 9 giai
+
+ Cấp phó; Không
+
+ Chỉ huy; 91
+
+ Vũ lực; 65
+
+ Trí lực; 0
+
+ Chính trị; 0
+
+ Công kích; 440
+
+ Phòng ngự; 380
+
+ Sinh mệnh; 9500
+
+ Kỹ lực; 6200
+
+ Kỹ năng; Kỵ sĩ vinh quang (8/12); Bị động, sinh mệnh +360, phòng ngự +120, nguyên tố kháng tính +25.
+
+ Dũng khí (8/10); Bị động, công kích +10%, 15% xác suất miễn dịch mặt trái trạng thái, 5% xác suất miễn dịch bộ phận thương tổn.
+
+ Hộ thân (6/10); Bị động, thương tổn miễn dịch 36 điểm.
+
+ Thương quyết (8/10); Đơn thể công kích (thay thế đòn công kích bình thường), sát thương 300, 10% xác suất đối mục tiêu tạo thành 2. 5 lần thương tổn, không tiêu hao.
+
+ Xung phong (8/10); Thương tổn +18%, yêu cầu thấp nhất cùng mục tiêu cách nhau 20 mét, mỗi tăng lên 10 mét, thương tổn +2. 5%, thương tổn nhiều nhất tăng lên 25%, tiêu hao kỹ lực 100.
+
+ Bạo kích đâm xuyên (5/10); Đối mục tiêu tạo thành (280%+64) điểm thương tổn, xuyên thấu +20%, có thể thụ xung phong kỹ năng bổ trợ, tiêu hao kỹ lực 200.
+
+ Trang bị; Long uy kèn lệnh (đặc thù); Ở trên chiến trường thổi lên kèn lệnh, dùng quân địch tổng hợp sức chiến đấu 5%, đồng thời khiến cho ta phương quân đoàn sĩ khí +50%, tổng hợp sức chiến đấu +10%, kéo dài hai giờ.
+
+ Vũ Lâm quân quân đoàn; Cấp sáu, quân đoàn có thể chứa đựng nhân số 10000/20000, quân đoàn tốc độ di động +15%, thương tổn +15%, phòng ngự +15%, sinh mệnh +15%, sĩ khí +50%, quân đoàn binh sĩ trưởng thành tốc độ +30%, có thể thiết lập một tên phó tướng.
+
+ Quân đoàn đồ đằng; Ngưng tụ quân đoàn chi hồn đặc thù đồ đằng, quân hồn đem theo quân đoàn đẳng cấp tăng lên mà không ngừng cường hóa.
+
+ Quân hồn —— dùng quân đoàn hết thảy thành viên thực lực tổng hợp tăng lên 20%, 5% xác suất đang công kích không nhìn mục tiêu 30% phòng ngự hiệu quả, 12% xác suất dùng chịu đến hẳn phải chết thương tổn sĩ tốt thu được "Quân hồn" hiệu quả, tại sau hai phút bên trong, nên sĩ tốt tổng hợp sức chiến đấu tăng lên 15%, miễn dịch tất cả hẳn phải chết thương tổn, hai phút sau lập tức tử vong.
+
+ Vũ Lâm quân
+
+ Đẳng cấp; 9 giai địa cấp
+
+ Công kích; 350
+
+ Phòng ngự; 320
+
+ Sinh mệnh; 5400
+
+ Kỹ lực; 3600
+
+ Đặc tính 1; Bôn tập —— tốc độ di động +10%, thể lực tiêu hao 5%.
+
+ Đặc tính 2; Bất động —— phòng ngự +10%, chịu đựng đến thương tổn miễn dịch 10%.
+
+ Đặc tính 3; Vinh quang —— sĩ khí +20%, 75% xác suất miễn dịch mặt trái trạng thái, 5% xác suất đối mục tiêu tạo thành gấp đôi thương tổn.
+
+ Đặc tính 4; Bất khuất —— chiến đấu, HP mỗi hạ thấp 10%, công kích tăng lên 5%, cao nhất tăng lên 30%.
+
+ Kỹ năng; Xung phong —— thương tổn +15%, yêu cầu thấp nhất cùng mục tiêu cách nhau 20 mét, mỗi tăng lên 10 mét, thương tổn +2%, thương tổn nhiều nhất tăng lên 20%, tiêu hao kỹ lực 150.
+
+ Đâm xuyên —— sát thương 350, xuyên thấu thủ cái mục tiêu sau nhưng đối với sau người mục tiêu kế tục tạo thành thương tổn, thụ "Xung phong" kỹ năng bổ trợ, 10% xác suất đối mục tiêu tạo thành gấp đôi thương tổn, tiêu hao kỹ lực 100.
+
+ Cưỡi ngựa bắn cung —— sát thương 280, tại chạy nhanh nhưng đối với viễn trình mục tiêu phát động công kích.
+
+ Cửu vũ thương —— trong nháy mắt bùng nổ ra chín đạo bóng thương, như xòe đuôi khổng tước, đối ngay phía trước tạo thành phạm vi thương tổn, mỗi đạo bóng thương nắm giữ tương đương với thân tự công kích 80% lực sát thương, chín ảnh thương chồng chất, có 25% xác suất đối mục tiêu tạo thành một đòn giết chết thương tổn. Tiêu hao kỹ lực 300, kỹ năng khoảng cách 90 giây.

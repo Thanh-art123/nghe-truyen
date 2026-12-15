@@ -1,0 +1,455 @@
+Chương 464: Cường đại Phi Lăng ✡
+
+Tiểu cô nương rốt cục biết nói chuyện!
+
+ 
+
+ Trương Dương đại hỉ, nói; "Phi Lăng, ngươi biết bản thân là ai chăng?"
+
+ 
+
+ Phi Lăng lộ ra một tia mờ mịt, lắc lắc đầu nói; "Ta tựa hồ biết cái gì, nhưng mỗi lần muốn đi nghĩ thời điểm, liền sẽ từng đợt đau đầu!"
+
+ 
+
+ Trương Dương vỗ vỗ đầu của nàng, nói; "Nghĩ không ra cũng không cần suy nghĩ! Về sau, liền để ca ca tới chiếu cố ngươi!"
+
+ 
+
+ "Ừm!" Phi Lăng dùng sức nhẹ gật đầu.
+
+ 
+
+ Trương Dương mở ra Phi Lăng nhân vật bảng, nhìn xuống tiểu cô nương các hạng thuộc tính.
+
+ 
+
+ [ Phi Lăng ](sinh vật hình người)
+
+ 
+
+ Đẳng cấp; 30
+
+ 
+
+ Lượng HP; 43530
+
+ 
+
+ Hộ giáp giá trị; 1960
+
+ 
+
+ Cận chiến lực công kích; 58886488(công kích cách nhau; 3.8 giây)
+
+ 
+
+ Kỹ năng
+
+ 
+
+ [ Hỏa Long Thương ]; Đối mục tiêu tạo thành tương đương với 100% cận chiến công kích hỏa diễm thuộc tính thương tổn. Cần; Vũ khí cận chiến. Thời gian cooldown; 1 giây. Tiêu hao; 50 năng lượng.
+
+ 
+
+ [ Chiến Long Thương ]; Đối mục tiêu tạo thành tương đương với 150% cận chiến công kích vật lý thương tổn, đồng thời có 10% tỷ lệ làm mục tiêu hôn mê 2 giây. Nên hiệu quả đối thủ lĩnh cấp quái vật cũng có thể có hiệu quả, nhưng tỷ lệ giảm xuống. Cần; Vũ khí cận chiến. Thời gian cooldown; 1 phút đồng hồ. Tiêu hao; 50 năng lượng.
+
+ 
+
+ [ Long Ưng Biến hình ]; Biến thân thành Long Ưng, đồng thời có thể sử dụng Long Ưng trạng thái dưới nhiều loại kỹ năng, nhưng không cách nào sử dụng hình người trạng thái dưới bất luận cái gì kỹ năng.
+
+ 
+
+ Đặc thù; 
+
+ 
+
+ Chú thích; Người chơi Chiến Ngự tùy tùng.
+
+ 
+
+ Trương Dương lập tức bị Phi Lăng ngưu bức đến nổ HP, hộ giáp giá trị cùng lực công kích dọa cho nhảy một cái! Đây cũng quá kinh khủng, cấp 30 liền có hơn 4 vạn HP? Nói đùa cái gì, phải biết coi như là Hàn Doanh Tuyết bọn họ cũng chỉ chẳng qua có được 5 vạn tả hữu HP, đây là hưởng thụ hắn Thể Lực Quang Hoàn! Mà Phi Lăng trước mắt lượng HP cũng chỉ là cơ bản thuộc tính, còn không có từng chiếm được tăng cường!
+
+ 
+
+ Lực công kích phương diện, Hỏa Long Thương mặc dù chỉ tương đương với mỗi năm giây nhiều đánh một lần chém thường, lại là hỏa diễm thuộc tính thương hại, có thể không nhìn hộ giáp giá trị! Chiến Long Thương thì càng ngưu bức, 150% cơ sở vũ khí thương tổn, lại thêm còn có nhất định tỷ lệ hôn mê hiệu quả, liền Boss cũng có thể đánh xỉu, cái này hiệu quả tuyệt đối tiêu chuẩn!
+
+ 
+
+ Mà lại, còn có thể biến thân?
+
+ 
+
+ Trương Dương không khỏi hiếu kì, nói; "Phi Lăng, ngươi còn có thể biến thân?"
+
+ 
+
+ "Đúng vậy, ca ca!" Phi Lăng trên người bạch quang lóe lên, thế mà liền đến cái đại biến người sống, hóa thân đầu một cái mỹ lệ Long Ưng, liền băng cột đầu đuôi cộng lại chừng dài bốn, năm mét, xòe hai cánh càng là mấy đạt bảy tám mét, toàn thân lông chim tiên diễm, mỹ lệ vô cùng!
+
+ 
+
+ [ Phi Lăng ](Long Ưng hình thái)
+
+ 
+
+ Đẳng cấp; 30
+
+ 
+
+ Lượng HP; 32950
+
+ 
+
+ Hộ giáp giá trị; 880
+
+ 
+
+ Ma pháp công kích lực; 31923792
+
+ 
+
+ Kỹ năng
+
+ 
+
+ [ Nộ Hỏa Phún Xạ ]; Trên không trung phun ra ra ngọn lửa rừng rực, đối chỉ định 10x 10 m hình tròn khu vực bên trong tất cả đối địch mục tiêu mỗi giây tạo thành 3000 điểm hỏa diễm thương tổn, tiếp tục 10 giây, cần dẫn dắt. Thời gian cooldown; 30 giây. Tiêu hao; 100 tập trung giá trị
+
+ 
+
+ [ Hỏa Diễm Đạn ]; Đối mục tiêu phát xạ một viên Hỏa Diễm Đạn, tạo thành tương đương với 200% ma pháp công kích lực hỏa diễm thuộc tính thương tổn. Ngâm xướng thời gian; 2 giây. Tiêu hao; 20 tập trung giá trị
+
+ 
+
+ Kèm theo; Có thể bay đi.
+
+ 
+
+ Ngưu bức! Quá ngưu bức!
+
+ 
+
+ Phi Lăng hiện tại thuộc tính này liền đã mạnh đến không được, huống chi trên người nàng còn mang theo bốn tầng phong ấn, giải khai sau đó khẳng định sẽ còn thật to tăng cường, tuyệt đối là trâu bò hò hét!
+
+ 
+
+ Đến lúc này, Trương Dương có thể hoàn toàn khẳng định hắn cái này nhiệm vụ chính tuyến làm chính là giá trị tuyệt đối đến!
+
+ 
+
+ Đáng tiếc, Phi Lăng Long Ưng hình thái mặc dù mười phần uy vũ, lại không thể lâu dài người phụ trách, chỉ có thể ở trong thời gian ngắn dùng song trảo nắm lên Trương Dương phi hành một đoạn ngắn khoảng cách.
+
+ 
+
+ Trên đường đi vừa đánh vừa đi, khi Trương Dương rốt cục đi vào mục đích thời điểm, Phi Lăng cũng lên tới cấp 65, các hạng thuộc tính lại có tăng lên rất nhiều.
+
+ 
+
+ Xuất hiện tại Trương Dương trước mắt là một cái tiểu trấn, mà hắn lúc này đang đứng tại tiểu trấn phía tây trên đỉnh núi, có thể rõ ràng mà quan sát toàn bộ tiểu trấn. Đây là một tòa nhân loại tiểu trấn, lối kiến trúc là hoàn toàn phương tây hóa, trong tiểu trấn ở giữa là một tòa quảng trường, mà tại lối vào thì là một tòa gác chuông.
+
+ 
+
+ Trương Dương có thể khẳng định, đây chính là ở kiếp trước Châu Á người chơi tại Hỗn Loạn Chi Vực chiếm lĩnh tòa thứ nhất lãnh địa. Mặc dù về sau tại cao cấp địa khu còn sẽ có khác lãnh địa xuất hiện, nhưng đây chính là người chơi tiến vào Hỗn Loạn Chi Vực sau trạm thứ nhất, hậu phương liền là thông hướng Châu Á truyền tống môn!
+
+ 
+
+ Cái này tiểu trấn thủ giữ thông hướng Châu Á truyền tống môn duy nhất thông lộ, khu khác người chơi nếu như muốn tiến vào Châu Á, hoặc là đánh tới, hoặc là Tiềm Hành đi qua, đương nhiên, nếu như có được phi hành kỵ sủng liền đơn giản nhiều, có thể bay thẳng đi qua!
+
+ 
+
+ Nhưng phi hành kỵ sủng nào có dễ dàng đạt được như vậy, bởi vậy khối này lãnh địa chiến lược ý nghĩa vô cùng trọng yếu! Đây chính là Châu Á môn hộ, đã mất đi khối này tấm bình phong thiên nhiên, dị khu người chơi đem có thể tiến quân thần tốc, tùy ý tiến công Châu Á tùy ý một chỗ lãnh địa!
+
+ 
+
+ Bất quá, Trương Dương có chút sầu muộn, bởi vì hắn còn không biết làm như thế nào thu được nơi này Lãnh Địa Lệnh!
+
+ 
+
+ Tới trước trong trấn đi vòng vòng đi.
+
+ 
+
+ Đỉnh núi ra bên ngoài, liền là vô tận vách núi, vách đá đứng vững, loại trừ phi hành tọa kỵ căn bản là không có cách xuyên qua! Trương Dương từ khác một bên xuống núi, nhưng muốn đi đến tiểu trấn, vẫn còn muốn quấn bên trên một cái rất lớn vòng tròn, để hắn cảm khái không có phi hành tọa kỵ liền là không tiện!
+
+ 
+
+ Rất nhanh, một cái mộ địa xuất hiện tại Trương Dương trước mặt, nhưng nơi này dĩ nhiên đã trở thành vong linh nhạc viên, từng cái khô lâu tại nghĩa địa bên trong mờ mịt du đãng, thỉnh thoảng lại phát ra kinh người tiếng vang.
+
+ 
+
+ [ du đãng Khô Lâu binh ](phổ thông, vong linh)
+
+ 
+
+ Đẳng cấp; 105
+
+ 
+
+ Lượng HP; 16200
+
+ 
+
+ Hộ giáp giá trị; 100
+
+ 
+
+ Công kích từ xa lực; 48085408
+
+ 
+
+ Cận chiến lực công kích; 31283728
+
+ 
+
+ Kỹ năng
+
+ 
+
+ [ Phá Giáp Tiễn ]; Đối mục tiêu tạo thành 150% vũ khí tầm xa thương tổn, cùng làm mục tiêu hộ giáp giá trị giảm xuống 50%, tiếp tục 10 giây.
+
+ 
+
+ Chú thích; 7 năm trước, nơi này đã từng bộc phát qua một trận chiến tranh, vô số nhân loại dũng sĩ vì chống cự ác ma mà hi sinh sinh mệnh của mình.
+
+ 
+
+ "Không cần đi về phía trước!" Đang lúc Trương Dương muốn đi vào mộ địa đại khai sát giới thời điểm, một cái vóc người còng lưng lão nhân lại là chống quải trụ không biết từ nơi nào chui ra, vừa đi đường còn một bên ho khan.
+
+ 
+
+ [ người thủ mộ Douglas ](phổ thông, sinh vật hình người)
+
+ 
+
+ Đẳng cấp; 1
+
+ 
+
+ Chú thích; Không phải chiến đấu hình NPC.
+
+ 
+
+ Trương Dương nhìn về phía lão đầu, nói; "Lão nhân gia, không cần lo lắng, nơi này quái vật không tổn thương được ta!"
+
+ 
+
+ Gặp Trương Dương dừng lại, Phi Lăng cũng rơi xuống từ trên không, thu hồi Long Ưng hình thái, lần nữa biến thành một cái mười bảy mười tám tuổi mỹ thiếu nữ, hộ vệ tại Trương Dương bên người.
+
+ 
+
+ "Ta lo lắng không phải ngươi!" Douglas lắc đầu, kém chút đem Trương Dương cho tức chết, "Không nên thương tổn bọn họ!"
+
+ 
+
+ "Vì cái gì, bọn chúng không phải vong linh sao?" Trương Dương nói.
+
+ 
+
+ "Không sai, bọn họ hiện tại đúng là vong linh, nhưng ở rất nhiều năm trước, bọn họ lại là nhân loại anh hùng, không có bọn họ, liền không có Mạc Ninh trấn hòa bình!" Douglas nhìn xem nghĩa địa bên trong không ngừng khập khiễng mà đi khô lâu, lộ ra thương cảm thần sắc.
+
+ 
+
+ Trương Dương trong lòng hơi động, lão đầu nói tới Mạc Ninh trấn tất nhiên liền là hắn muốn có được khối kia lãnh địa! Hắn đang mờ mịt không biết nên làm sao ra tay, nơi này lại tựa hồ như muốn xuất hiện một cái nhiệm vụ, mặc dù không biết cuối cùng có thể hay không đạt được Lãnh Địa Lệnh, nhưng dù sao cũng so con ruồi không đầu bay loạn phải tốt hơn nhiều!
+
+ 
+
+ Hắn nghĩ nghĩ, nói; "Thế nhưng là tùy ý bọn họ ở chỗ này du đãng cũng không phải một cái biện pháp, vạn nhất có người đi qua bị bọn họ thương tổn, thậm chí giết chết, lại nên do ai tới gánh chịu trách nhiệm đâu?"
+
+ 
+
+ Douglas cũng là thở dài một tiếng, nói; "Bọn họ khi còn sống đều là không sợ dũng sĩ, dù cho chiến tử sau đó, cũng y nguyên tràn đầy cố chấp chiến ý! Có lẽ, chỉ có Minh Tĩnh Thánh Thủy, mới có thể khiến bọn họ buông xuống chấp niệm, linh hồn đạt được cuối cùng giải thoát!"
+
+ 
+
+ Trương Dương vội vàng nói; "Lão nhân gia, ở nơi nào có thể tìm được Minh Tĩnh Thánh Thủy, làm một mạo hiểm giả, ta nguyện ý vì những thứ này chiến tử sa trường dũng sĩ tận một phần lực!"
+
+ 
+
+ "Nếu như ngươi đủ cường đại, như vậy, liền đi Huyết Độc cốc chỗ sâu nhất, nơi đó có một cái suối đầm, bên trong liền có Minh Tĩnh Thánh Thủy!" Douglas lắc đầu, quay người đi trở về , nói, "Người trẻ tuổi, tuyệt đối không nên cậy mạnh, trước đó đã có rất nhiều 'Dũng sĩ' vừa đi sau đó liền không lại quay lại, hi vọng ngươi không phải trở thành kế tiếp mất đi tính mạng người!"
+
+ 
+
+ "Đinh! Douglas hướng về ngươi ban bố nhiệm vụ; Minh Tĩnh Thánh Thủy, có tiếp nhận hay không?"
+
+ 
+
+ Tiếp nhận.
+
+ 
+
+ "Đinh! Ngươi thu được vật phẩm; Một cái không bình!"
+
+ 
+
+ [ Minh Tĩnh Thánh Thủy ](nhiệm vụ độ khó; Cấp B)
+
+ 
+
+ Nhiệm vụ miêu tả; Đi trước Huyết Độc cốc, thu hoạch một bình Minh Tĩnh Thánh Thủy. Chú ý, Huyết Độc cốc nguy hiểm trùng điệp, ngươi tốt nhất cẩn thận một chút, đồng thời mang lên một ít đồng bạn! Huyết Độc cốc ở chỗ này mặt tây.
+
+ 
+
+ Độ hoàn thành; Thu được Minh Tĩnh Thánh Thủy 0/1
+
+ 
+
+ Trương Dương mỉm cười, nói; "Phi Lăng, chúng ta đi!"
+
+ 
+
+ "Ừm, ca ca!" Phi Lăng vọt lên không trung, lập tức biến thân thành Long Ưng, thấy Trương Dương là không ngừng hâm mộ. Chỉ là phi hành kỵ sủng chỉ có thể ngộ mà không thể cầu, hắn cũng không biết lúc nào có thể đụng vào một cái phi hành kỵ sủng.
+
+ 
+
+ Cái thứ nhất phi hành kỵ sủng nha, cũng không cần quá cao yêu cầu, chỉ cần có thể bay, bay nhanh là đủ rồi, thuận tiện đi đường, đến mức sức chiến đấu có thể về sau từ từ nói!
+
+ 
+
+ Đại bạch hùng gào thét một tiếng, tại Trương Dương điều khiển hạ hướng về phương tây Tật Bôn mà đi, trên đường đi lại là một phen cuồng chém, Trương Dương đi tới Huyết Độc cốc.
+
+ 
+
+ Sơn cốc này danh phù kỳ thực, ở giữa là một cái chảy xuôi chất lỏng màu xanh lục sông nhỏ, xa xa liền có thể nghe được vô cùng mùi tanh hôi, sông nhỏ hai bên thì là màu đỏ như máu cát đá đường, cũng không biết có phải hay không máu tươi nhuộm đỏ, mà tại đầu này huyết lộ lên thế mà còn có vài cọng dược thảo sinh trưởng, thật không biết là cỡ nào trọng khẩu vị!
+
+ 
+
+ Trương Dương lúc này mới nghĩ đến, hắn còn không có đem Thải Dược Thú đem thả ra tới!
+
+ 
+
+ Vội vàng thanh toán xong 1000 kim tệ, đem Thải Dược Thú cho kêu gọi ra, vật nhỏ vòng quanh Trương Dương chân dạo qua một vòng, lại nhìn chằm chằm Phi Lăng nhìn một hồi, vội vàng mở ra cánh thịt bay mất, tựa như sợ Phi Lăng cũng sẽ giống Vệ Yên Nhi như thế *** nó.
+
+ 
+
+ Bành! Bành! Bành!
+
+ 
+
+ Ầm ầm tiếng bước chân truyền đến, một cái cự nhân xuất hiện ở Trương Dương trước mắt, thân cao chừng khoảng mười mét, trên người cũng chỉ có giữa háng mới vây quanh một khối tấm màn che, trên vai trái khiêng một cây lang nha bổng, tay phải thì kéo lại lấy một cái hoa ban mãnh hổ. Chẳng qua kia mãnh hổ hiển nhiên đã bị cự nhân đánh chết, tứ chi khô tàn, đâu còn có một chút điểm thân là mãnh thú bá khí!
+
+ 
+
+ [ Man Hoang thực nhân ma ](tinh anh, sinh vật hình người)
+
+ 
+
+ Đẳng cấp; 110
+
+ 
+
+ Lượng HP; 110 vạn
+
+ 
+
+ Hộ giáp giá trị; 1200
+
+ 
+
+ Cận chiến lực công kích; 91949994
+
+ 
+
+ Kỹ năng
+
+ 
+
+ [ nổ đầu chuy ]; Lấy lực lượng cường đại oanh kích mục tiêu đầu, tạo thành 150% cận chiến thương tổn, cùng làm mục tiêu lọt vào hôn mê, tiếp tục 2 giây.
+
+ 
+
+ Chú thích; Dã man cự nhân tộc một cái chi nhánh, y nguyên duy trì nguyên thủy nhất đi săn phong cách, thích ăn thịt người.
+
+ 
+
+ "Ca ca, người khổng lồ này thế mà ăn thịt người!" Phi Lăng lộ ra phi thường phẫn nộ, ưỡn một cái trường thương, liền muốn giận dữ xông lên.
+
+ 
+
+ Trương Dương liền tranh thủ nàng ngăn cản, nói; "Phi Lăng, trước không nên vọng động, ngươi bây giờ hay là hắn đối thủ, để cho ta tới!" Trước mắt đẳng cấp áp chế lên điều đã đến cấp 30, Phi Lăng cũng chỉ nếu tăng nữa tầm mười cấp liền có thể trở thành chiến lực mạnh mẽ, nhưng bây giờ vẫn là ở một bên ngoan ngoãn xem kịch đi, vạn nhất treo liền muốn rớt một cấp, mặc dù nói sủng vật, tùy tùng thăng cấp muốn kinh nghiệm ít, nhưng cấp bậc cao đồng dạng muốn tiêu hao không ít thời gian!
+
+ 
+
+ Hắn vỗ vỗ đại bạch hùng, Kim Nhĩ Hùng Vương lập tức nổi giận gầm lên một tiếng, tật hướng về thực nhân ma vọt tới.
+
+ 
+
+ "Ăn. . . Ăn ngon!" Kia thực nhân ma nhìn thấy Trương Dương lúc, lập tức hai mắt tỏa ánh sáng, tay phải buông lỏng, đem con hổ kia vứt bỏ tại trên mặt đất, sau đó hai tay bỗng nhiên vung lên lang nha bổng, hướng về đại bạch hùng hung hăng đập tới.
+
+ 
+
+ Bành!
+
+ 
+
+ Trương Dương người ở giữa không trung, không cách nào làm ra tránh né động tác, nhưng tấm chắn trong tay đã là giơ lên, che lại hắn anh tuấn mặt!
+
+ 
+
+ 730! Ngăn cản phản thương.
+
+ 
+
+ Đại bạch hùng cũng là không cam lòng yếu thế, gầm thét vỗ ra gấu trảo.
+
+ 
+
+ 4412!
+
+ 
+
+ 4291!
+
+ 
+
+ Đại bạch hùng công kích cũng không phải là trưng cho đẹp, một lần chém thường thêm một lần đánh ra, tạo thành hơn 8000 thương hại! Đáng tiếc, Kim Nhĩ Hùng Vương còn chỉ có cấp 98, nếu như có thể bước qua cấp 100 ngưỡng cửa này, công kích kia lực liền có thể tăng lên một cấp bậc!
+
+ 
+
+ Không có cách, ai bảo Trương Dương cuối cùng này cấp ba là hệ thống trực tiếp cho, có thể kỵ sủng đẳng cấp nhưng lại không cùng theo thăng, chỉ có thể đánh quái chậm rãi góp nhặt!
+
+ 
+
+ Phi Lăng hóa thành một cái Long Ưng, ở trên bầu trời vỗ cánh mà múa, ba ba ba phun ra từng mai từng mai Hỏa Diễm Đạn, tại thực nhân ma trên thân liên tiếp nổ tung, mỗi một lần thương hại đều đạt đến hơn 6000!
+
+ 
+
+ Trương Dương há mồm trợn mắt, Phi Lăng lúc này mới chỉ có cấp 65 a, nhận được đẳng cấp áp chế tình huống dưới, DPS đã không thể so cấp 98 Kim Nhĩ Hùng Vương yếu đi, nếu là nàng lại tăng mấy cấp, đây không phải là ngưu bức đến phát nổ!
+
+ 
+
+ Trương Dương tin tưởng, khi Phi Lăng đạt tới cùng Tôn Hinh Ngọc bọn họ đẳng cấp tương đương thời điểm, nàng phát ra năng lực tuyệt đối sẽ không yếu hơn bọn họ!
+
+ 
+
+ Hiện tại tương đương với ba đánh một, thực nhân ma mặc dù có được 110 vạn siêu cao HP, nhưng ở hai người một sủng oanh kích hạ, HP lại là như đái tháo giống như cuồng tiết không chỉ!
+
+ 
+
+ "Ngao ——" cái này thực nhân ma nổi giận gầm lên một tiếng, lang nha bổng lên đột nhiên qua thoáng qua một vệt tinh hồng chi quang, tật hướng về Trương Dương đứng đầu gõ đi, cười láo lĩnh nói, "Đòn khiêng lên nở hoa!"
+
+ 
+
+ Ba!
+
+ 
+
+ 7336!
+
+ 
+
+ Bởi vì đón đỡ còn tại làm lạnh, Trương Dương lập tức bị đập vừa vặn, mấy đạo máu tươi lập tức từ đầu nón trụ bên trong chảy ra, cắt đầy gương mặt.
+
+ 
+
+ Đây là quái vật kỹ năng nổ đầu chuy, chẳng những tạo thành một lần không tầm thường thương hại, còn đem hắn đánh vào2 giây hôn mê!
+
+ 
+
+ "Ca ca ——" Phi Lăng lập tức lo lắng kêu một tiếng, thân hình bỗng nhiên từ không trung bay thấp, lần nữa biến trở về hình người, trường kiếm đâm ra, Chiến Long Thương phát động!
+
+ 
+
+ 7867!
+
+ 
+
+ Vận khí bạo rạp, Phi Lăng một thương này thế mà phát động hôn mê đặc hiệu, đồng dạng đem thực nhân ma đánh vào2 giây hôn mê!
