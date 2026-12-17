@@ -1,0 +1,189 @@
+Chương 1425:Tính toán hành tinh tọa độ
+
+Chương 1425Tính toán hành tinh tọa độ
+
+Biết Natalia da mặt mỏng, Eros thật cũng không đang trêu chọc nàng, thân thể nghiêng về phía trước, đem Natalia ôm ở trong ngực.
+
+Cái này cả một cái buổi tối, hai người đều duy trì lấy ăn ý, ai cũng không có nói Thân Phận chuyện,
+
+Eros không có giảng giải chính mình Ngụy Trang thành vị kia Tinh Linh Thần Tử nguyên nhân, Natalia cũng không có hỏi.
+
+Hết thảy liền cùng trước đó một dạng.
+
+Cùng một ngày buổi tối, ngay tại Eros cùng Natalia rúc vào với nhau sưởi ấm lúc, bên kia Clark Giáo Thụ trong nhà lại đèn đuốc dài minh.
+
+Vị này tóc hoa râm lão trên thân Giáo Thụ bọc lấy mấy tầng áo dày vật, đang ngồi ở tầng cao nhất dùng để tiến hành Thiên Văn học Nghiên Cứu trong phòng vùi đầu viết cái gì.
+
+Tại hắn cách đó không xa, mấy vị trẻ tuổi Học Sinh đang vây quanh một trận Thiên Văn kính viễn vọng Quan Sát Tinh Không, trong miệng còn thỉnh thoảng báo ra một chút Chuyên Nghiệp danh từ.
+
+Mấy phút sau, một vị Học Sinh nhìn thấy chính mình Lão Sư thả ra trong tay bút máy, ở đó xoa xoa tay, liền nhịn không được mở miệng nói ra
+
+“Lão Sư, nếu không thì ngài đi nghỉ trước đi, những thứ này Số Liệu ta đến giúp ngài ghi chép.”
+
+Clark Giáo Thụ cười lắc đầu nói; “Lớn tuổi, cảm giác thiếu, coi như nằm trên giường đoán chừng cũng ngủ không được, còn không bằng nhiều ghi chép chút Số Liệu.”
+
+“Thế nhưng là trong Night bên trong thời tiết lạnh, ngài Thân Thể cuối cùng không bằng chúng ta những người tuổi trẻ này.”
+
+Còn lại vài tên Học Sinh cũng tại bây giờ quay đầu phụ họa nói; “Đúng vậy a, đúng vậy a! ngài Thân Thể cuối cùng không bằng chúng ta.”
+
+Clark Giáo Thụ cười mắng; “Đừng cho là ta lớn tuổi Thân Thể liền không tốt, người ta cốt tốt đây.”
+
+Gặp không khuyên nổi chính mình Lão Sư, người trẻ tuổi nhìn chung quanh một chút, nói
+
+“Như vậy đi, ngày mai ban ngày, ta để cho ta Phụ Thân an bài một cái công tượng tới cho Lão Sư ngài gian phòng này tu một cái lò sưởi trong tường.”
+
+“Có lò sưởi trong tường, căn này Quan Tinh Thất hẳn là cũng sẽ không lạnh như vậy.”
+
+Clark Giáo Thụ nghĩ nghĩ, cảm thấy cái này giống như đúng là một hảo phương pháp, lúc này liền cũng không ngăn cản.
+
+“Vậy thì làm phiền ngươi.”
+
+“Không phiền phức, không phiền phức, chỉ là một câu nói chuyện.” vị kia Học Sinh liên tục khoát tay.
+
+Tại đầu năm nay, có thể học Thiên Văn học cơ bản đều là trong nhà có chút tài sản người, không có tiền cũng học không dậy nổi.
+
+Cho nên cái này thật đúng là không phải vị trẻ tuổi kia mạo xưng là trang hảo hán.
+
+Xoa xoa đôi bàn tay, Cảm Giác tay ấm một chút sau, Clark Giáo Thụ liền lần nữa cầm lấy bút máy, muốn tiếp lấy viết.
+
+Nhưng một giây sau, hắn liền nhịn không được phàn nàn lên tiếng; “A ~ Thực sự là gặp quỷ, mực nước bị đông lại.”
+
+“Khí trời chết tiệt này.”
+
+Người trẻ tuổi nghe vậy, vội vàng đi tới Clark Giáo Thụ bên gối, từ trong lồng ngực của mình lấy ra một chi bút máy.
+
+“Lão Sư, dùng ta chi này.”
+
+Chi kia bút máy một mực đặt ở trong ngực hắn, bị hắn nhiệt độ cơ thể sưởi ấm, bởi vậy bên trong mực nước cũng không có bị đông lại.
+
+Clark Giáo Thụ tiếp nhận chính mình Học Sinh đưa tới bút, trêu ghẹo nói
+
+“Nhìn, ta lại có bút máy.”
+
+Trẻ tuổi Học Sinh cười theo cười, chợt, thăm dò hướng về chính mình Lão Sư trước mặt cuốn sổ bên trên nhìn một chút.
+
+Chỉ một cái liếc mắt, hắn Chú Ý Lực liền đều bị notebook bên trên Tinh Diệu Công Thức hấp dẫn.
+
+...
+
+r_ Nguyệt ☉_x = r_ địa ☉ * cos(α_ địa ) r * cos(δ_ Nguyệt ) * cos(α_ Nguyệt )
+
+r_ Nguyệt ☉_y = r_ địa ☉ * sin(α_ địa ) r * cos(δ_ Nguyệt ) * sin(α_ Nguyệt )
+
+r_ Nguyệt ☉_z = r * sin(δ_ Nguyệt )
+
+...
+
+r_ Nguyệt ☉ ≈ (1.5e8 384400 * cos(α_ Nguyệt ) 384400 * sin(α_ Nguyệt ) 0) ngàn mét
+
+...
+
+Người trẻ tuổi sững sờ nhìn xem notebook bên trên nội dung, một hồi lâu, mới hướng mình Lão Sư hỏi
+
+“Lão Sư, ngài đây là tại tính toán cái gì?”
+
+Clark Giáo Thụ cũng không quay đầu lại nói, tính toán Ngân Nguyệt tọa độ.
+
+Trẻ tuổi Học Sinh kinh hãi nói; “Cái này cũng có thể sử dụng Số Học tính toán ra tới?”
+
+Clark Giáo Thụ viết chữ Động Tác dừng lại một chút, tiếp lấy cười trêu ghẹo nói
+
+“Nhường ngươi lên lớp nghe giảng ngươi không lắng nghe, lần này không hiểu a?”
+
+Trẻ tuổi Học Sinh gãi đầu một cái, lộ ra nụ cười ngượng ngùng.
+
+Clark Giáo Thụ thấy thế, hướng về phía bên kia đang tại quan trắc hành tinh vận động quỹ tích Học Sinh vẫy vẫy tay nói
+
+“Các ngươi cũng ghé qua đó một chút, ta bây giờ dạy các ngươi tính thế nào hành tinh tọa độ.”
+
+Mấy cái khác Học Sinh nghe được có đồ mới có thể học, vội vàng buông xuống trong tay kính viễn vọng, bước nhanh chạy tới bên bàn đọc sách, trơ mắt nhìn ngồi ở đó Clark Giáo Thụ.
+
+Clark Giáo Thụ đưa tay mang tới một tấm trống không giấy nháp, ở phía trên viết mấy cái công thức.
+
+Đường cong = Góc độ × π / 180
+
+“Tính toán hành tinh tọa độ rất đơn giản, trước tiên dùng công thức này đem góc độ chuyển đổi thành đường cong, để tại tiến hành tiếp xuống hàm số lượng giác.”
+
+x = r * cos(δ) * cos(α)
+
+y = r * cos(δ) * sin(α)
+
+z = r * sin(δ)
+
+“Tiếp đó tại dùng công thức này, đem thiên thể tại xích đạo hệ tọa độ bên trong vị trí ( xích kinh α, đỏ vĩ δ) cùng Cự Ly r, chuyển đổi thành ba chiều góc vuông hệ tọa độ bên trong tọa độ (x, y, z).
+
+...
+
+Clark Giáo Thụ ngữ khí thư giãn kể, bên cạnh mấy cái kia Học Sinh nghe như si như say, con mắt dần dần phát sáng lên.
+
+Dù sao lấy hướng về cũng không có nghe nói qua ai có thể tính toán ra hành tinh tọa độ.
+
+Ngoài cửa sổ thâm trầm trong trẻo lạnh lùng Night sắc, cũng không có giội tắt mấy vị này học viên trong lòng đối với Tri Thức khát vọng.
+
+Cũng không biết qua bao lâu, Clark Giáo Thụ vuốt vuốt mi tâm, buông xuống trong tay bút, hướng về phía bên người Học Sinh nói
+
+“Hôm nay chỉ tới đây thôi, đột nhiên Cảm Giác có chút choáng đầu.”
+
+Trẻ tuổi Học Sinh trên mặt toàn bộ đều lộ ra tiếc nuối thần sắc, nhưng cũng đều có thể hiểu được, dù sao Lão Sư lớn tuổi, lại chịu Night đến bây giờ, Tinh Lực không tốt rất bình thường.
+
+“Lão Sư, ta đỡ ngài đi nghỉ ngơi.” Trong đó một cái học viên vội vàng chạy tới Clark bên người Giáo Thụ, đưa tay đỡ chính mình Lão Sư.
+
+Clark Giáo Thụ cũng không khinh thường, gật đầu một cái, liền từ trên ghế đứng dậy đi xuống lầu dưới.
+
+Vừa đi hắn còn vừa nói; “Bây giờ đã rất muộn, các ngươi đêm nay liền tại đây ở lại a.”
+
+“Ở đây phòng trọ rất nhiều, ngoại trừ lầu hai phía ngoài cùng gian kia hài tử của ta gian phòng bên ngoài, còn lại các ngươi cũng có thể ở.”
+
+“Tốt, Lão Sư!” Học Sinh nhóm đáp.
+
+Cứ như vậy, cái này vài tên Học Sinh liên thủ đem Clark Giáo Thụ đỡ đến lầu một trên giường phòng ngủ.
+
+Clark Giáo Thụ tựa ở đầu giường, đối với mình Học Sinh phất phất tay
+
+“Các ngươi cũng sớm đi nghỉ ngơi đi, ngủ ngon!”
+
+Cái này vài tên học viên gật đầu một cái, cùng đáp; “Lão Sư ngủ ngon!”
+
+Nói xong, bọn hắn liền rời đi gian phòng, riêng phần mình tìm kiếm gian phòng đi.
+
+Đương nhiên, bọn hắn chưa quên đem cửa phòng ngủ cho khép lại.
+
+Nhìn mình Học Sinh bóng lưng biến mất ở cửa ra vào, Clark Giáo Thụ lúc này mới nằm vào Băng Lãnh ổ chăn.
+
+Cảm thụ được trong chăn ý lạnh, Clark Giáo Thụ nhỏ giọng oán trách vài câu gặp quỷ thời tiết, sau đó mới nhắm mắt lại.
+
+Cũng không biết qua bao lâu, trong mơ mơ màng màng Clark Giáo Thụ đột nhiên nghe được một hồi như có như không kỳ quái nỉ non
+
+“Ngươi muốn biết chân thực Thế Giới sao?”
+
+“Ngươi nghĩ muốn hiểu rõ Tinh Không sao?”
+
+“Ngươi muốn nhìn một mắt chân thực Tinh Thần sao?”
+
+Trong trẻo lạnh lùng ánh trăng lẳng lặng từ Ngân Nguyệt bên trong vẩy xuống, xuyên thấu qua Quan Tinh Thất phía trên cửa sổ mái nhà, rắc vào trên bàn còn chưa kịp sửa sang lại giấy nháp bên trên, chiếu sáng cái kia từng hàng Số Học công thức.
+
+Night còn dài đằng đẵng...
+
+...
+
+...
+
+...
+
+【 Tính toán mặt trăng tọa độ thật sự thật đơn giản, trước tiên dùng ta phía trên nâng lên cái kia hai cái công thức, sau đó lại dùng r_ Nguyệt ⊕ = r_ Nguyệt ☉ r_ địa ☉ Tính toán địa tâm đến mặt trăng vectơ.】
+
+Tiếp lấy lại dùng |r| = √(r_x² + r_y² + r_z²) công thức này, tính toán địa tâm đến mặt trăng Cự Ly.
+
+Đằng sau dùng N = r_ Nguyệt ⊕ / |r_ Nguyệt ⊕| Công thức này, đem địa tâm vectơ chuyển đổi thành đơn vị vectơ, thuận tiện đằng sau tính toán.
+
+Tại sau đó dùng cái này δ = arcsin(N_z) công thức, từ đơn vị vectơ Z trọng lượng bên trong trực tiếp rút ra đỏ vĩ.
+
+Tiếp lấy lại dùng A = arctan2(N_y, N_x) tính toán đơn vị vectơ tại trên mặt bằng hình chiếu cùng đang Nam Phương hướng cái góc.
+
+Cuối cùng lại dùng α = α + A, nhận được Mục Tiêu thiên thể Xích Kinh.
+
+Đúng không, rất đơn giản a, đưa vào công thức là được rồi, quan trắc Số Liệu cái gì trên mạng đều có.
+
+Có thể có Bảo Bảo không hiểu, vì cái gì cái này trong tính toán không dùng đến Kepler Đệ Tam định luật, đây là bởi vì mặt trăng vận động cơ chế cùng hành tinh khác biệt.
+
+Kepler Đệ Tam định luật tính toán là vòng quanh Thái Dương chuyển hành tinh, nhưng Nguyệt Lượng là vòng quanh Địa Cầu chuyển, cho nên không cần đến nó.

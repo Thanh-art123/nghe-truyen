@@ -1,0 +1,75 @@
+Chương 347. Manufacturer Problems - Vấn Đề Của Nhà Sản Xuất
+
+?Gần hai năm đã trôi qua kể từ khi Crimson Sea (Biển Đỏ Thẫm) đột phá.
+Một cây cầu đã được tạo ra dẫn ra thế giới bên ngoài, và thành phố đang hồi phục.
+Aegis biết rằng Thành phố Đỏ Thẫm vẫn còn tồn tại, nhưng tất cả các đoàn lữ hành và các thành phố khác lại không biết điều đó.
+Các đoàn lữ hành thường xuyên ghé thăm Biển Đỏ Thẫm chỉ nhìn thấy một đám mây đỏ khổng lồ không rõ nguồn gốc ở nơi lẽ ra phải là Thành phố Đỏ Thẫm.
+Gần như tất cả các đoàn lữ hành đều quay đầu lại ngay khi nhìn thấy sương mù đỏ.
+Chắc chắn rồi, các đoàn lữ hành rất mạnh mẽ, nhưng đây là thứ có thể phá hủy cả một thành phố.
+Đến gần nó không phải là một ý kiến hay.
+Và đó đã là quyết định đúng đắn.
+Số ít người thực sự quyết định đến gần hơn và điều tra đã nhanh chóng đối mặt với Crimson Sea (Biển Đỏ Thẫm).
+Crimson Sea (Biển Đỏ Thẫm) đã cướp đi sinh mạng của vài Experts (Chuyên Gia) từ các Đoàn Lữ Hành, và ngay cả một Specialist (Chuyên Viên) cũng gần như đã chết nếu họ không phản ứng hoàn hảo.
+Specialist (Chuyên Viên) đã chiến đấu chống lại sự lôi cuốn tinh thần của Crimson Sea (Biển Đỏ Thẫm) bằng tất cả sức mạnh của mình, và vài người đã giữ chặt anh ta lại.
+Lý do duy nhất Specialist (Chuyên Viên) sống sót và hồi phục là vì anh ta là một Late Specialist (Chuyên Viên Giai Đoạn Cuối) trong khi Crimson Sea (Biển Đỏ Thẫm) là một Early Fanatic (Cuồng Tín Giai Đoạn Đầu).
+Về phần các thành phố, họ đơn giản không nghe thấy gì từ Thành phố Đỏ Thẫm, và những người họ cử đi hoặc không quay lại hoặc báo cáo rằng chỉ còn lại sương mù đỏ của thành phố.
+Trong mọi trường hợp, không ai biết rằng Thành phố Đỏ Thẫm vẫn còn tồn tại.
+Việc đầu tiên sau khi xây dựng cây cầu là cử các sứ giả đến các thành phố xung quanh và nói cho họ biết chuyện gì đang xảy ra.
+Trong khi Thành phố Đỏ Thẫm đã thay đổi vĩnh viễn, cuối cùng nó sẽ hồi phục.
+Vậy mà, trong khi thành phố đang thở phào nhẹ nhõm, các Nhà sản xuất lại trở nên căng thẳng hơn.
+Sự hiện diện của Crimson Sea (Biển Đỏ Thẫm) đã tác động mạnh nhất đến các Nhà sản xuất.
+Đầu tiên, Crimson Sea (Biển Đỏ Thẫm) đã loại bỏ sự hiện diện của Ký Sinh, và thống đốc đã tận dụng cơ hội này để canh gác liên tục cây cầu duy nhất dẫn vào thành phố.
+Mọi loài động vật tiếp cận thành phố đều sẽ bị giết.
+Trong vài ngày, ba loài động vật đã bị giết.
+Một con chuột, một con chim và một con chó.
+Sau đó, không có thêm loài động vật nào xuất hiện nữa.
+Tất cả những loài động vật này đều được Ký Sinh cử đến, và tất cả chúng đều đã bị giết.
+Trong khi việc tìm thấy Ký Sinh bên trong thành phố gần như là không thể, việc tìm thấy hắn bên ngoài thành phố lại cực kỳ dễ dàng.
+Suy cho cùng, không có nhiều thứ di chuyển trong thế giới bên ngoài.
+Những thứ duy nhất di chuyển là gió, các đoàn lữ hành, Specter và tay sai của Specter.
+Không có gì khác.
+Tay sai của Ký Sinh giống như những con gà trong sa mạc.
+Không có nơi nào để chúng ẩn nấp.
+Vì Ký Sinh không thể vào thành phố nữa, nên việc các Nhà sản xuất tìm thấy Specter trở nên khó khăn hơn nhiều.
+Gần như mọi Nhà sản xuất đều đã giao dịch với Ký Sinh.
+Một thay đổi khác là Crimson Sea (Biển Đỏ Thẫm) cũng tiêu thụ Specter.
+Hầu hết các Hatchlings (Ấu Trùng) mới xuất hiện bên trong thành phố đều vô tình nhìn vào Crimson Sea (Biển Đỏ Thẫm) vì chúng không biết về nó, và nhiều Specter mạnh hơn cũng đã bị giết.
+Số lượng Specter lang thang tự do trong Thành phố Đỏ Thẫm có lẽ đã giảm hơn 70%.
+Tất nhiên, những người bình thường vui mừng về sự thay đổi đó, nhưng các Nhà sản xuất lại không vui.
+Mọi thứ càng kéo dài như thế này, sức mạnh của Kugelblitz càng tăng lên.
+Họ có những Specter mạnh nhất, và họ tiếp tục sản xuất ra những Người Chiết Xuất mạnh hơn bất kỳ ai khác.
+Ví dụ, Kugelblitz đã có thêm một Specialist (Chuyên Viên) khác, nâng tổng số lên 21.
+Vị trí thứ hai là Anatomy, chỉ với sáu người.
+Trong hai năm qua, tổng cộng có năm Specter đã bị bắt bởi tất cả các Nhà sản xuất cộng lại, con số này thấp đến nực cười so với mức trung bình từ 10 đến 20 con bị bắt mỗi năm.
+Đáng buồn thay, Dark Dream không nhận được bất kỳ con nào trong số đó.
+Cuộc chiến giành Specter trở nên tàn khốc hơn bao giờ hết, và Dark Dream chỉ đơn giản không thể cạnh tranh với các Nhà sản xuất mạnh hơn.
+Trong hai năm qua, Dark Dream đã cố gắng hồi phục sau tất cả những tổn thất của mình.
+Họ bây giờ có một Early Veteran (Cựu Binh Giai Đoạn Đầu) đó là Nick.
+Một Peak John, đó là Jenny, trưởng nhóm của các Johns.
+Năm Mid Johns, với Taren là một trong số họ. Taren là trưởng nhóm của các Newbies (Tân Binh).
+Ba Early Johns.
+Bốn Initial Johns.
+Và mười Newbies (Tân Binh) với các cấp độ sức mạnh khác nhau.
+Đáng buồn thay, họ thậm chí không thể hy vọng cạnh tranh với Spartans đã bị phá hủy với một Veteran (Cựu Binh) và 13 Johns của họ.
+Dark Dream rõ ràng là Nhà sản xuất yếu nhất.
+Nhà sản xuất yếu nhất tiếp theo là Solace, với hơn 20 Veterans (Cựu Binh) và thậm chí cả hai Experts (Chuyên Gia).
+Dark Dream thậm chí không có 10% sức mạnh của họ.
+Nếu không có Julian, Dark Dream đã bị các Nhà sản xuất khác tiêu thụ rồi.
+Julian là bạn của mọi người, và không Nhà sản xuất nào khác coi Dark Dream là một mối đe dọa nhờ cậu ta.
+Tại sao ai đó lại sợ một vũ khí nếu vũ khí đó được người bạn thân nhất của họ sử dụng?
+Tuy nhiên, Julian vẫn phải cực kỳ cẩn thận.
+Trong khi có vẻ như Julian có thể tự do đi lại trong thành phố, thực tế lại không dễ dàng như vậy.
+Sức mạnh tinh thần của Julian hoạt động rất giống với sức mạnh tinh thần của Crimson Sea (Biển Đỏ Thẫm).
+Không khó để Julian hoàn toàn thao túng tâm trí của các Experts (Chuyên Gia) hoặc các Specialists (Chuyên Viên) yếu, nhưng các Specialists (Chuyên Viên) mạnh lại có khá nhiều kháng cự.
+Cố gắng ảnh hưởng đến một Specialist (Chuyên Viên) mạnh là cực kỳ rủi ro đối với Julian.
+Nếu cậu thắng, cậu sẽ có thêm một công cụ, nhưng nếu cậu thất bại, Julian chắc chắn sẽ chết.
+Suy cho cùng, Specialist (Chuyên Viên) sẽ tấn công Julian, gọi thêm các Specialists (Chuyên Viên) mạnh hơn, những người cũng sẽ kháng cự lại sức mạnh của Julian, và trấn áp Julian.
+Đây là lý do tại sao nhận thức của công chúng về Julian lại cực kỳ quan trọng đối với sự sống còn của cậu.
+Mọi người, từ dân thường đến Experts (Chuyên Gia) đều cảm thấy như họ thường xuyên gặp Julian ở đâu đó và nói chuyện với cậu.
+Tuy nhiên, các Specialists (Chuyên Viên) và đặc biệt là các Heroes (Anh Hùng) cực kỳ hiếm khi gặp cậu, và nếu họ có gặp, Julian sẽ chỉ nói xin chào trước khi biến mất.
+Ở gần những Người Chiết Xuất mạnh mẽ như vậy là nguy hiểm vì nhiều người trong số họ có các công cụ và phương pháp để xác nhận liệu ai đó có phải là Specter hay không.
+Về phần các Heroes (Anh Hùng)…
+Họ chưa bao giờ thực sự nhìn thấy Julian.
+Điều đó có nghĩa là Julian cũng không thực sự là bạn của họ.
+Họ biết rằng có một người tên Julian tồn tại và rằng cậu được đánh giá cao, nhưng về cơ bản chỉ có vậy thôi.
+Vì vậy, nhìn chung, điều này có nghĩa là Dark Dream an toàn trước Solace và Gemini, nhưng điều đó không nhất thiết mở rộng đến Phòng Thí Nghiệm của Ghosty, Anatomy và Kugelblitz.

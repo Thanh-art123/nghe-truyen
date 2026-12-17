@@ -1,0 +1,48 @@
+Chương 173. Vi phân và tích phân suy nghĩ cùng thình lình xảy ra tập kích
+
+Chương 173; Vi phân và tích phân suy nghĩ cùng thình lình xảy ra tập kích
+Tick cả người đều lộn xộn, hắn nguyên lai tưởng rằng mình sớm học tập hai tháng Áo Số, tri thức dự trữ sung túc, làm lên áo số đề đến hẳn là thuận buồm xuôi gió mới đúng.
+Nhưng cái này đề thứ nhất liền đem hắn cho làm khó.
+Nếu là cái này biểu thức số học dừng bước tại mấy trăm mấy ngàn, hắn còn có thể kiên trì chậm rãi tính ra kết quả, nhưng mà cái cuối cùng trị số lại là chín vạn chín ngàn 990 vạn..
+Không đúng, quy luật, nhất định là có cái gì quy luật!
+Tick rất nhanh liền kịp phản ứng, ban đầu ở Yeata hải cảng thời điểm, Carl từng làm qua một chỉ số cầu hoà phương bàn trò chơi, đồng dạng là hết sức phức tạp tính toán, nhưng thông qua một cái kỳ diệu chỉ số công thức, liền nhẹ nhõm đem nguyên bản phức tạp tính toán quá trình đơn giản hoá đến một vị học đồ tìm chút thời giờ liền có thể tính ra đến tình trạng.
+Nghĩ tới đây, Tick một thanh cầm lấy bút lông chim, tại giấy viết bản thảo bên trên nhanh chóng tính toán ra, đem trước mười liệt chỉ số tích cho liệt kê tại trên giấy, sau đó từng cái tương gia cầu hoà, nhiều lần cân nhắc mỗi cái trị số ở giữa giống nhau điểm cùng điểm khác biệt.
+【1, 4, 9, 16, 25.. 】
+【5, 14, 30, 76.. 】
+Tick cắn bút lông chim cuối cùng trầm tư suy nghĩ, từng cái sổ tự trong đầu lướt qua, hắn thử đem trước tại Áo Số trên lớp học được chỉ số Công thức tính tổng thay vào đi vào, dùng cầu ra giá trị, cùng kết quả tiến hành so sánh, sau đó không ngừng sửa đổi công thức, lấy tìm kiếm một cái đáp án chính xác.
+Không được, mười số lượng quá ít, căn bản không đủ để xác nhận quy luật..
+Tick bút lông chim tại giấy viết bản thảo bên trên không ngừng run run, cái này đến cái khác sổ tự cùng ký hiệu bị viết ra, nhưng rất nhanh lại bị vạch tới, lại bắt đầu lại từ đầu tính toán.
+Một tờ lại một tờ bị ném vứt bỏ trên mặt đất, chậm rãi không có qua mắt cá chân.
+Trong lúc bất tri bất giác, sắc trời đã tảng sáng, Tick đã toán một cái buổi chiều thêm một buổi tối, tròng mắt bên trong tràn đầy tơ máu, nhưng mà tinh thần lại là càng phát phấn khởi, sau cùng bỗng nhiên đứng lên, kích động khó tự kiềm chế.
+"Nguyên lai là dạng này, nguyên lai là dạng này!"
+Tựa như là trong sa mạc hành tẩu, đã đói khát khó nhịn người, đột nhiên trông thấy một mảnh ốc đảo, Tick tinh thần phấn chấn lại lần nữa cầm qua một tờ giấy viết bản thảo, đem trước cầu ra giá trị cùng sử dụng công thức tính ra đến đáp án từng cái đối ứng.
+"Tất cả đều là đúng, ta công thức là đúng!"
+Tick vô cùng hưng phấn, bắt chước Carl chỉ số Công thức tính tổng, tại trang giấy bên trên trịnh trọng viết xuống một hàng một cái khác đi công thức.
+【Sn=1 \6 (n+1)(2n+1)n 】
+Viết xong về sau, Tick lần nữa ngồi xuống đến, tâm tình cực kỳ thư sướng, thứ phát hiện này không biết quy luật, đang tiến hành quy nạp tổng kết cảm giác khiến người không khỏi trầm mê trong đó.
+Tick không kịp chờ đợi liền nhìn về phía kế tiếp đề mục.
+【 có 5 con Hầu Tử tại bờ biển phát hiện một đống quả đào, quyết định sáng ngày thứ hai đến chia đều. Cái thứ nhất Hầu Tử đến sớm nhất, nhưng nó vô luận như thế nào đều không thể đem quả đào chia đều, liền ăn nhiều ra một cái kia, còn lại vừa lúc chia 5 phần, nó cầm lên một phần của mình đi.
+Sau đó cái thứ hai Hầu Tử đuổi tới, cũng không hiểu biết đã có Hầu Tử tới qua, cũng ăn một cái, lại bình quân chia năm phần, đem mình này một phần cất giấu.
+Thứ ba, con thứ tư, con thứ năm Hầu Tử đều là dạng này, ăn hết một cái quả đào, còn lại vừa vặn có thể chia đều năm phần. Hỏi hết thảy có bao nhiêu cái quả đào? 】
+Khi nhìn đến cái đề mục này lần đầu tiên, Tick liền thở phào, cái này không phải liền là một cái đơn giản phương trình đề sao?
+Cái gì nhảy giếng ếch xanh, hoạt động ốc sên.. Hắn tại Yeata hải cảng thời điểm liền gặp những cái kia đám học đồ làm qua rất nhiều lần, chỉ cần thiết lập mấy ẩn số thay vào công thức bên trong tiến hành tính toán liền tốt.
+Có thể thẳng đến nâng bút chuẩn bị tiến hành tính toán, Tick mới bỗng nhiên phát hiện không đúng, bởi vì lần này Carl cho ra điều kiện thực tế là quá ít.
+Duy nhất biết được điều kiện cũng là những này quả đào trọn vẹn bị chia cắt năm lần, lại bị chia cắt trước đó đều muốn giảm bên trên một viên, về phần mỗi lần bị chia cắt số lượng cùng sau cùng một con Hầu Tử chia xong còn thừa lại mấy khỏa quả đào, toàn TM là ẩn số.
+Tick đem đã có điều kiện viết ra, suy nghĩ hồi lâu, tóc đều nắm chặt rơi tận mấy cái, trong lúc nhất thời lại có một loại không có chỗ xuống tay cảm giác, trong lòng không khỏi sinh ra một cỗ sắp xuất hiện đề người hành hung một trận xúc động.
+Đây thật là người có thể làm ra đến đề mục?
+Tick rơi vào đường cùng, chỉ có thể trước tùy tiện tính ra một con số, cũng giả thiết nó vì quả đào tổng số, thử thay vào tính toán, lại từ từ tìm kiếm trong đó quy luật.
+Một đêm này cùng Tick bị những này đốt não áo số đề tra tấn Vu sư cũng không tại số ít, đại bộ phận Vu sư đổ vào trước ba đề bên trên, táo bạo đem trước mặt giấy viết bản thảo xé thành hai nửa, hay là cái bàn đập vỡ nát, tuy nhiên chân chính dũng sĩ lại có thể đi ngược dòng nước, hưởng thụ loại này đã thống khổ lại vui sướng cảm giác.
+..
+Cùng lúc đó, bị mấy trăm tên Vu sư nhớ, hận không thể hành hung một trận Carl, giờ phút này lại tại ma lực lĩnh vực bên trong tiến hành mới tràng cảnh kiến thiết.
+Cái thứ hai tụ hội địa điểm bị Carl cho biến thành một cái thư viện kiểu dáng, bên trong chất đầy đủ loại kiểu dáng Áo Số thư tịch, sau đó Carl liền bắt đầu suy nghĩ lên hẳn là lấy cái gì làm mồi nhử, hấp dẫn những cái kia các vu sư tại ma lực lĩnh vực bên trong thời gian dài ngưng lại.
+Muốn phá giải một vị chính thức Vu sư tinh thần tần suất, từ đó điều lấy đối phương toán lực, cũng không phải là một chuyện dễ dàng.
+Herlam lấy ra 【 Vô Diện Giả hội nghị 】 tốn hao một hai năm thời gian mới hoàn thành đối mười mấy vị tam hoàn Vu sư tinh thần tần suất phá giải.
+Carl cũng không có nhiều thời giờ như vậy chậm rãi chờ đợi, thế là liền nghĩ đến một cái tăng tốc tiến độ biện pháp, đó chính là khiến cái này Vu sư đợi tại ma lực lĩnh vực bên trong điên cuồng làm bài tiêu hao tinh thần lực, từ đó khiến cho tăng tốc trí não phá giải tiến độ.
+Vi phân và tích phân có lẽ là cái lựa chọn tốt, đầy đủ đốt não, lúc trước hắn đưa ra rất nhiều lý luận cùng công thức, không ít Vu sư còn ở vào biết nó như thế mà không biết giá trị mê mang trạng thái, học tập vi phân và tích phân cũng có trợ giúp những này Vu sư hiểu biết những cái kia công thức cùng lý luận suy luận quá trình.
+Đương nhiên, Grimm Farrell các vu sư đối vi phân và tích phân cũng không phải là hoàn toàn không biết gì cả, tỉ như bọn họ dùng cho tính toán số Pi chỗ áp dụng cắt tròn pháp —— dùng tròn bên trong tiếp đa giác đều chu vi đến không ngừng tiếp cận chu vi hình tròn dài, liền liền vận dụng đến vi phân và tích phân tri thức.
+Thậm chí có Vu sư thành công lợi dụng cùng loại với mưu hợp phương đóng phương pháp suy luận tính toán ra viên cầu thể tích phép tính, đồng thời cho ra kết quả vô cùng chuẩn xác.
+Chỉ có thể nói người thông minh nơi nào đều có, chỉ là dĩ vãng nguyện ý chuyên chú nghiêm túc nghiên cứu toán học Vu sư cũng không nhiều.
+Đại bộ phận Vu sư hay là càng thích Nguyên Tố, tạo hình học cái này chỉ cần học tập liền có thể trực quan thu hoạch được lực lượng, nắm giữ ma pháp khoa mục, cơ bản chỉ có những cái kia luyện kim thuật sư nhóm mới có thể tốn thời gian xâm nhập nghiên cứu cái đồ chơi này.
+Đang lúc Carl suy nghĩ thời điểm, một trận không có tới tim đập nhanh đột nhiên hiển hiện trong lòng..
+Cơ hồ nháy mắt, Carl liền từ ma lực lĩnh vực bên trong tránh ra, bỗng nhiên mở mắt ra, trước mặt không có vật gì, nhưng vô hình ma lực bình chướng đã gia trì ở trên người hắn.
+Ngay sau đó chính là một đạo rất nhỏ, phảng phất lưỡi đao cắt đứt vải vóc tiếng vang, một thanh quái dị dao găm từ không trung chậm rãi hiển hiện, thượng diện giăng đầy phức tạp phù văn, trực tiếp hướng về cổ của hắn chèo thuyền qua đây.

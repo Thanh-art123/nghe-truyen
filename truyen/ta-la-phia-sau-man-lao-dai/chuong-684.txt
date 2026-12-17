@@ -1,0 +1,99 @@
+Chương 684. Halloween hoạt động
+
+Chương 684; Halloween hoạt động
+Nương theo lấy Lục Vô thả ra hoạt động báo trước, diễn đàn các người chơi bắt đầu nhằm vào trong hoạt động cho bắt đầu kịch liệt thảo luận.
+Mà thảo luận nội dung cũng đều khác hẳn nhau, cơ bản trên đều là đang thương lượng như thế nào từ cẩu quan phương trong tay nhiều chụp một chút "Tệ" đi ra.
+Trong thời gian ngắn, Lục Vô tuyên bố chính thức dán liền bị các người chơi đưa thọt tới trang đầu "Nóng thiếp bảng" thứ nhất.
+【 Halloween hoạt động báo trước 】
+Hoạt động một; Dọa ngươi nhảy một cái (thời gian hoạt động; Toàn thiên)
+Hoạt động giới thiệu; Tại hoạt động thời gian, tất cả người chơi đều sẽ thu hoạch được một mai "Biến thân kẹo đường" dùng ăn sau nhưng căn cứ từ mình ý nghĩ cải biến chính mình hình thái (không hạn chế) tại hoạt động thời gian, các người chơi liền có thể sử dụng chính mình biến hóa hình thái đi kinh hãi người chơi khác, mỗi khi mục tiêu người chơi bị kinh sợ, ngươi sẽ thu hoạch được "Kinh hãi giá trị" có thể này đổi lấy hoạt động vật phẩm.
+Hoạt động ban thưởng
+Kinh hãi giá trị 100 điểm; 50 hồn tệ
+Kinh hãi giá trị 500 điểm; Cấp 100 màu xanh lam trang bị một cái (ngẫu nhiên)
+Kinh hãi giá trị 1 500 điểm; Cấp 160 màu xanh lam phẩm chất trang bị một cái (ngẫu nhiên)
+Kinh hãi giá trị 3 500 điểm; Một tháng phó bản miễn phí sử dụng quyển (không hạn chế)
+Kinh hãi giá trị 10000 chút; Cấp 200 trở lên màu tím phẩm chất trang bị một cái (trừ vũ khí bên ngoài có thể tùy ý lựa chọn bộ kiện)
+..
+Hoạt động hai, không cho kẹo đường liền quấy rối (thời gian hoạt động 15002000)
+Hoạt động giới thiệu; Tại hoạt động thời gian, mở ra toàn server vượt châu hình thức, các người chơi nhưng tiến về cái khác server, hướng cái khác server người chơi đòi hỏi hoạt động kẹo đường, đồng thời ở trong lúc này tất cả người chơi mỗi 10 phút đồng hồ thân trên sinh ra một mai "Ngày lễ kẹo đường" này kẹo đường không thể ăn dùng, ở đối mặt cái khác server người chơi đòi hỏi thời khắc lựa chọn "Đưa cho kẹo đường" hoặc "Cự tuyệt" bị cự tuyệt người chơi có thể dùng ăn kỹ năng quấy rối, có 30% tỷ lệ dùng đối phương thân trên kẹo đường giảm bớt 3 điểm chi 1.
+Hoạt động chú thích; Thân trên không kẹo đường người chơi đang bị quấy rối lúc, sẽ nhận đến nguyền rủa, biến thành bí đỏ đèn, cần muốn cùng server người chơi sử dụng một khỏa kẹo đường đem nó giải cứu
+Đòi hỏi kẹo đường (hoạt động kỹ năng); 20 phút đồng hồ thời gian cooldown
+Cự tuyệt đưa cho kẹo đường (hoạt động kỹ năng); Không thời gian cooldown
+Quấy rối (hoạt động kỹ năng); 20 phút đồng hồ thời gian cooldown
+Hoạt động ban thưởng; Lần này ở sau khi kết thúc, dựa theo người chơi thân trên kẹo đường số lượng đưa cho "Halloween hoạt động gói quà" ban thưởng, thân trên kẹo đường càng nhiều người chơi chỗ thu được ban thưởng càng cao, đồng thời lấy các server lớn tổng kẹo đường lượng bình chọn ra hạng thứ nhất, đưa cho này server toàn thể người chơi hoạt động danh hiệu ban thưởng.
+Hoạt động ba, yêu quái đại tác chiến (thời gian hoạt động 20; 002400)
+Hoạt động giới thiệu; Lần này hoạt động mở ra sau, tất cả tham dự lần này hoạt động người chơi sẽ bị truyền tống đến hoạt động địa đồ "Halloween rừng rậm" ngẫu nhiên thu hoạch được đặc thù hình thái, giống nhau server người chơi vì một phe cánh, hợp tác tiêu diệt đối phương trận doanh người chơi
+Ngẫu nhiên biến đổi hình thái như sau (32 loại)
+Cương thi, xác ướp, không đầu Knight, chân to quái, Vampire, người sói, tử thần, khô lâu, khoa học quái nhân, Bán Nhân Mã, u linh, ma quỷ, Medusa, căm hận..
+Cương thi khắc chế; Xác ướp, Vampire, người sói
+Xác ướp khắc chế; Không đầu Knight, Medusa, u hồn
+Không đầu Knight khắc chế; Chân to quái, căm hận, Bán Nhân Mã
+..
+Hoạt động quy tắc; Mỗi một loại hình thái đều có thể khắc chế ba loại đối ứng hình thái dưới sinh vật, đụng vào bị khắc chế mục tiêu, đã mục tiêu bị phán định vì tử vong, cần muốn cùng trận doanh server người chơi cộng tác hợp tác, cam đoan tại hoạt động kết thúc trước bản trận doanh người chơi số người nhiều nhất (mỗi tấm địa đồ nhiều nhất dung nạp mười vạn tên người chơi, từ mỗi cái server người chơi ngẫu nhiên xứng đôi 20000 người tham gia)
+Hoạt động ban thưởng; Chiến thắng phương trận doanh người chơi thu hoạch được "Halloween gói quà "
+Hoạt động bốn, vượt châu cuộc thi đấu (thời gian hoạt động; Toàn thiên)
+Hoạt động giới thiệu; Lần này vượt châu chiến mở ra sau, các người chơi ở vượt châu xứng đôi tiến vào sân thi đấu lúc, đem ngoài định mức mở ra vượt châu xứng đôi hình thức, mỗi tên người chơi thu hoạch được ba lần vượt châu cơ hội khiêu chiến!
+Hoạt động ban thưởng; Mỗi lần chiến thắng thu hoạch được ba lần sân thi đấu điểm tích lũy ban thưởng
+..
+Này một lần Lục Vô mở ra Halloween hoạt động ở ngươi chơi quần thể bên trong tiếng vọng to lớn.
+Bởi vì này một lần hoạt động thuộc về toàn server hoạt động, cạnh tranh tất nhiên tồn tại, tại hoạt động còn chưa chính thức mở ra trước, các server lớn các người chơi đã ở lẫn nhau nói dọa rồi.
+Đều biểu thị chính mình server mới đúng mạnh nhất, cái khác đều là đệ đệ.
+Đây cũng chính là Lục Vô nghĩ muốn thấy được, bởi vì dạng này mới có niềm vui thú nha.
+..
+Cùng ngày hoạt động sắp tiến đến, các server lớn chủ thành dời gạch rực rỡ hẳn lên, nguyên bản sáng sủa bầu trời cũng trong nháy mắt trở nên âm trầm, còn chưa ban đêm cũng đã màn đêm buông xuống.
+Trong kiến trúc bên ngoài cũng đều trưng bày bí đỏ đèn, điểm ánh nến, một ít khu vực còn mọc ra rồi xoay cong cổ thụ, bầu trời bên trong thường xuyên có quạ đen bay qua, bầu không khí trở nên âm trầm.
+Nương theo lấy trò chơi nhắc nhở vang lên, hoạt động chính thức mở ra rồi.
+【 hoạt động nhắc nhở; Dọa ngươi nhảy một cái hoạt động mở ra, toàn server người chơi thu hoạch được "Biến thân kẹo đường" một mai, đi thu hoạch ngươi kinh hãi giá trị a! 】
+Sớm đã chuẩn bị sẵn sàng các người chơi tại thời khắc này nhao nhao từ không gian bên trong lấy ra rồi hoạt động đạo cụ "Biến thân kẹo đường" đem nó nuốt xuống sau bắt đầu ảo tưởng chính mình mới hình thái.
+Bởi vì này một lần hoạt động là dựa vào thu được kinh hãi giá trị đến đổi lấy ban thưởng, cho nên các người chơi cân nhắc biến hóa hình thái tự nhiên là càng dọa người càng tốt, bởi vì dạng này mới có thể từ người khác hoảng sợ bên trong thu hoạch lợi ích.
+Vì thế, rất nhiều người chơi chuyên môn tra xét rất nhiều tư liệu, từ mọi người đặc biệt sợ hãi sự vụ vì tham khảo bắt đầu biến thân.
+Trong thời gian ngắn, yêu ma quỷ quái đều xông ra.
+Dọa người hoạt động cũng chính thức mở ra.
+Bắc Kỳ đại địa trên, có người chơi nâng lấy lưỡi hái trang phục thành rồi tử thần, có biến hóa thành rồi dữ tợn Zombie, tóm lại các loại khủng bố giống loài cái gì cần có đều có.
+Giờ phút này bọn họ mục đích chỉ có một cái, đe dọa gặp phải tất cả người chơi, dùng cái này thu hoạch kinh hãi giá trị đem đổi lấy hoạt động ban thưởng.
+Nhưng mà như thế nào dọa người cũng không phải là chỉ là biến đổi cái hình thái đơn giản như vậy, rất nhiều người chơi càng là chính mình chế tạo ra rồi một chút phối hợp đe dọa lúc sử dụng đặc thù đạo cụ, bắt đầu ở Bắc Kỳ đại địa chạy trốn gây án.
+Đơn giản nhất biện pháp hữu hiệu nhất chính là, đột nhiên xuất hiện dọa đối phương nhảy một cái, dựa vào đánh bất ngờ đến thu được người khác kinh hãi giá trị.
+Cao đoan một điểm là chính mình tìm hoàn cảnh, đem nó bố trí một phen, sau đó ôm cây đợi thỏ, chờ đợi mục tiêu người chơi vào hố, sau đó đối với hắn tiến hành kinh hãi.
+Càng có "Biến thái" người chơi từ lòng người góc độ cân nhắc, biến đổi thành rồi buồn nôn nhuyễn trùng ý đồ đe dọa người chơi nữ.
+Đối với chính mình tạo hình, rất nhiều người chơi tràn ngập rồi lòng tin, cảm thấy hôm nay tất nhiên có thể thu lấy được một bút không ít hoạt động thù lao.
+Bất quá theo lấy hoạt động tiến hành, các người chơi rất nhanh phát hiện rồi một cái rất vấn đề nghiêm túc.
+Chinh chiến người chơi tâm lý tố chất quá mẹ nó tốt rồi!
+Đều là kinh lịch qua máu và lửa tẩy lễ, càng là gặp nhiều rồi khuôn mặt dữ tợn quỷ quái, các người chơi tâm lý tố chất đều mạnh đáng sợ.
+Khu vực giọng nói kênh nội càng là bởi vậy nghị luận ầm ĩ
+"Được rồi được rồi, đại gia đừng dọa ta rồi có được hay không, khó nói coi là biến cái quỷ ta liền sợ rồi? Không biết rõ lão tử một ngày giết thật nhiều đâu, có thể hay không có chút sáng ý, ta ở Minh phủ đi rồi một vòng không có dọa cho phát sợ một cái người, cũng không có bị dọa cho phát sợ một lần, ta nhanh phật hệ rồi.."
+"Ha ha ha, ta cũng phát hiện rồi vấn đề này, gặp nhiều không trách, tâm lý tố chất đều quá mạnh rồi, vừa mới gặp được người ở chôn xương nơi bố trí một cái âm trầm hoàn cảnh, ý đồ dọa ta, ta bình tĩnh một nhóm, nếu không phải biến đổi hình thái dưới không thể tấn công, ta thậm chí có đem hắn biến thành kinh nghiệm xúc động (buồn cười) "
+"Mẹ nó, lão tử biến côn trùng chính là vì rồi tìm nữ tính mục tiêu ra tay, kết quả chuyển rồi tầm vài vòng rồi liền thu hoạch rồi 100 điểm kinh hãi giá trị, các ngươi không thể dạng này a, còn có thể hay không thật tốt chơi đùa (điên cuồng đập bàn, jpg) "
+"Quá phận a, vừa mới bị một cái người chơi đùa nghịch, hắn cố ý giả bộ như bị kinh sợ bộ dáng, lúc đó ta còn thật vui vẻ, kết quả vừa nhìn thu hoạch đến kinh hãi giá trị, phát hiện chỉ có 0, hắn con mẹ nó là giả vờ, cái kia chó tệ pháp sư!"
+"Ta gặp được cái tiểu học sinh, bị ta giật nảy mình, vậy mà đạt được rồi 200 kinh hãi giá trị, thoải mái a, ta tựa hồ phát hiện rồi một đầu làm giàu biện pháp (buồn cười) "
+"Trên lầu, ta cũng gặp phải cái tiểu học sinh, cũng ý đồ dọa hắn nhảy một cái, nhưng mà hắn rất ghét bỏ đối ta khoát tay áo, nói cho ta không sai biệt lắm là được rồi, lúc đó ta một mặt dấu chấm hỏi, có chút tự bế rồi, cái này tạo hình ta suy nghĩ thật lâu, coi là có thể trở thành hoạt động lần này vương bài (Cầu Cầu gào khóc. jpg) "
+..
+Nương theo lấy hoạt động tiến hành, tuyệt đại bộ phận người chơi đều gặp được rồi như thế cái vấn đề.
+Phát hiện căn bản không dọa được đối phương, từng cái một tâm lý tố chất mạnh không thể tưởng tượng nổi.
+Trừ phi ngẫu nhiên vận khí tốt gặp được mới vừa vào chinh chiến manh mới, còn có thể thu hoạch một chút kinh hãi giá trị, gặp được người chơi già dặn kinh nghiệm cơ bản trên đều là một cái dạng, chẳng những không dọa được đối phương, thậm chí có thể làm cho đối phương cười lên tiếng, quả thực không cho mặt.
+Dạng này không thể nghi ngờ để rất nhiều chuẩn bị sẵn sàng làm một vố lớn người chơi cảm thấy vô cùng uể oải, cảm thấy đối thủ đều quá mạnh rồi, quá khó khăn giải quyết rồi.
+Dạng này một màn chẳng những phát sinh ở Trung server, cũng ở những server khác đồng dạng phát sinh.
+Cũng chính vì vậy, rất nhanh các người chơi tao thao tác xuất hiện rồi.
+Này bộ phận người chơi mãi mãi cũng là một cái tâm tính.
+Chơi game nha, dù sao không dọa được người rồi, nhanh như vậy vui chính là trọng yếu nhất.
+Này bộ phận thoạt đầu lựa chọn quan sát thế cục người chơi cũng tại lúc này nuốt xuống rồi biến thân kẹo đường.
+Sau đó Bắc Kỳ đại địa trừ rồi yêu ma quỷ quái bên ngoài, còn nhiều thêm một luồng sa điêu khí tức.
+Ví dụ như giờ phút này Minh Phủ thành nội, hai cái người chơi nhìn nhau một mắt, sau đó đều tự lấy ra biến thân kẹo đường nuốt xuống.
+Lập tức một cái biến thành rồi bọt biển bảo bảo, một cái biến thành rồi Patrick Star.
+"Này ~ bọt biển bảo bảo, chúng ta đi bắt thủy mẫu a!"
+"Tốt, Patrick Star!"
+"A ha ha ha ~!"
+Nương theo lấy sa điêu tiếng cười, hai người nâng lấy túi lưới chạy về phía Minh Phủ thành bên ngoài.
+Bốn phía người chơi thấy như vậy một màn trong nháy mắt hóa đá, cảm thấy chính mình khả năng tiến sai rồi trò chơi..
+..
+Ví dụ như vậy còn có rất nhiều.
+Thám tử lừng danh Conan, Teletubbies, Dr. Slump, Pikachu, Luffy, siêu Xayda..
+Các loại phim hoạt hình nhân vật nhao nhao đăng tràng, tự kỷ khí tức ở các server lớn tràn ngập.
+Kia bộ phận biến thành quái vật người chơi nhìn thấy bọn này sa điêu người chơi thời điểm, cũng nhịn không được che mặt.
+Đều là người chơi, đồng dạng hoạt động, bằng cái gì các ngươi có thể như thế tú.
+Bọn này sa điêu người chơi tồn tại liền phảng phất là hoạt động bên trong một dòng nước trong, ở Bắc Kỳ đại địa chơi đùa đồng thời, để những cái kia nghĩ muốn thu hoạch kinh hãi giá trị người chơi cảm thấy mười phần nghẹn cong.
+Bởi vì ở đe dọa những này biến ảo thành anime nhân vật người chơi lúc, bọn họ thường xuyên sẽ nhịn không ngưng cười lên tiếng, trong nháy mắt liền rách công, chẳng những không có dọa cho phát sợ đối phương, ngược lại cảm giác chính mình rất mất mặt.
+Giờ khắc này, rất nhiều biến thân quỷ quái người chơi lật bàn xúc động đều có rồi.
+Còn mẹ nó có thể hay không thật tốt đem hoạt động tiến hành tiếp rồi, quả thực quá mẹ nó quá phận!
+Mỗi khi hoạt động thời gian, nhóm này sa điêu người chơi luôn luôn tao thao tác không ngừng, cho nên bị bọn họ xưng là hoạt động u ác tính.
+Bởi vì bọn hắn tham gia hoạt động từ trước tới giờ không ấn chính thức sáo lộ đến, hoàn toàn là làm sao vui vẻ, vui sướng liền làm sao tới.
+Để người chơi khác nghiến răng đồng thời nhưng lại không thể làm gì.

@@ -1,0 +1,129 @@
+Chương 498. Bậc năm đầu lâu
+
+Chương 498; Bậc năm đầu lâu
+Vương Đào trước đó đánh giết con kia đóng băng Zombie lãnh chúa là bậc bốn, đầu lâu của nó là 【 bậc bốn binh khí cỡ nhỏ đóng băng lãnh chúa đầu lâu 】. Mà lần này đánh giết đóng băng Zombie lãnh chúa là bậc năm, kia rơi xuống bậc năm binh khí sinh vật cũng cực kỳ hợp lý.
+【 bậc năm binh khí cỡ trung đóng băng lãnh chúa đầu lâu 】
+【 HP; 10000/10000(hạn mức cao nhất 200000) 】
+【 trạng thái; Nhưng tỉnh lại 】
+【 tăng phúc; Băng liên 】
+【 độ phù hợp; 0% 】
+【 băng liên; Phụ cận phạm vi bên trong Băng thuộc tính đồng bạn càng nhiều, mình cùng đồng bạn ngoài định mức gia tăng công kích, phòng ngự liền càng cao (binh khí lượng máu hạn mức cao nhất ảnh hưởng tăng phúc hiệu quả cùng tăng phúc phạm vi) 】
+Cùng bậc bốn binh khí so sánh, cái này bậc năm đầu lâu là "Cỡ trung" chỉnh thể vẻ ngoài cũng xác thực so trước đó cái kia cỡ nhỏ lớn không ít.
+Về phần cụ thể thuộc tính, ngoại trừ HP hạn mức cao nhất từ 10 vạn đã tăng tới 20 vạn bên ngoài, phương diện khác cũng không có gì khác biệt, hoặc là nói tạm thời nhìn không ra, đều là chỉ có một cái "Băng liên" tăng phúc. Vương Đào đoán chừng bậc bốn cùng bậc năm khác biệt, hẳn là ngay tại cái này tăng phúc lên.
+Thế là, Vương Đào lập tức sử dụng một viên phổ thông bậc ba tinh hạch kích hoạt. Một lát sau, hắn thấy được băng liên cụ thể thuộc tính.
+【 bậc năm binh khí cỡ trung đóng băng lãnh chúa đầu lâu 】
+【 HP; 10000/10000(hạn mức cao nhất 200000) 】
+【 trạng thái; Thức tỉnh 】
+【 tăng phúc; Băng liên 】
+【 độ phù hợp; 1% 】
+【 băng liên nhân số; 1/200 】
+【 băng liên phạm vi; Khoảng cách binh khí 50 m bên trong 】
+【 ngoài định mức công kích; 6%(hạn mức cao nhất 30%) 】
+【 ngoài định mức phòng ngự; 6%(hạn mức cao nhất 55%) 】
+【 ngoài định mức Băng thuộc tính phòng ngự; 1%(hạn mức cao nhất 10%) 】
+Trước đó bậc bốn băng liên lớn nhất nhân số là 100 người, nhưng cái này bậc năm băng liên là 200 người, tăng lên gấp đôi.
+Thức tỉnh trường học học sinh vừa vặn có hơn hai trăm một điểm, nếu như cỡ nhỏ đóng băng lãnh chúa đầu lâu cùng cỡ trung đóng băng lãnh chúa đầu lâu cùng một chỗ sử dụng, kia hoàn toàn là đầy đủ.
+Bậc bốn băng liên phạm vi là 25 mét bên trong, mà bậc năm băng liên phạm vi là 50 m bên trong! Nhìn như nhiều gấp đôi, nhưng dựa theo diện tích tính toán, bậc bốn băng liên phạm vi là hai ngàn mét vuông tả hữu, bậc năm băng liên phạm vi có gần tám ngàn mét vuông, là lúc đầu 4 lần! So một cái tiêu chuẩn sân bóng còn muốn lớn hơn một chút.
+Cái phạm vi này tăng lên là cực kỳ khả quan, không cần lo lắng phạm vi quá nhỏ, không thi triển được, cực kỳ thuận tiện áp dụng một chút chiến thuật.
+Cuối cùng liền là băng liên gia tăng thuộc tính, bậc bốn đóng băng lãnh chúa đầu lâu gia tăng thuộc tính chỉ có ngoài định mức công kích cùng ngoài định mức phòng ngự, hạn mức cao nhất theo thứ tự là 25% cùng 50%.
+Mà cái này bậc năm đóng băng lãnh chúa đầu lâu chẳng những có ngoài định mức công kích, ngoài định mức phòng ngự, còn nhiều thêm một cái ngoài định mức Băng thuộc tính phòng ngự!
+Trước nói ngoài định mức công kích cùng ngoài định mức phòng ngự, nó hai so với bậc bốn binh khí, đều tăng lên 5% hạn mức cao nhất đi tới 30% cùng 55%.
+5% nhìn như không nhiều, nhưng đối với nhân viên chiến đấu tới nói, có thể tăng lên 1% liền đã rất tốt —— khả năng cũng bởi vì nhiều cái này 5% công kích, có thể một kích giết chết địch nhân; cũng có thể là bởi vì nhiều cái này 5% phòng ngự, để cho mình không đến mức bị một kích nháy mắt giết.
+Mà lại càng quan trọng hơn là, cái này 5% tăng lên không phải nhằm vào một cái nào đó người, mà là có thể để băng liên bên trong 200 người đều thu hoạch được tăng lên! Kia cái hiệu quả này thì càng cường đại!
+Lại nói ngoài định mức Băng thuộc tính phòng ngự, đây là bậc bốn không có thuộc tính, hạn mức cao nhất là 10% cái này thuộc tính tại hiện tại loại này băng thiên tuyết địa hoàn cảnh bên trong, hẳn là là rất không tệ. Nhất là về sau tại đối mặt đóng băng bầy zombie thời điểm, này lên kia xuống, ưu thế lớn hơn!
+"Loại binh khí này, xác thực cực kỳ thích hợp bọn hắn.."
+Vương Đào yên lặng nhẹ gật đầu, sau đó tại Phan Kiến ánh mắt khiếp sợ bên trong, hắn đem cái này dữ tợn Zombie đầu lâu đặt ở Phan Kiến trên tay.
+"Vương, Vương hiệu trưởng, cái này. . ."
+"Đây không phải phổ thông đầu lâu, mà là một cái binh khí sinh vật.."
+Vương Đào cho Phan Kiến tỉ mỉ giải thích một chút đóng băng lãnh chúa đầu lâu công năng.
+"Tê —— mạnh như vậy!"
+Sau khi nghe xong, Phan Kiến hít sâu một hơi, sau đó trong mắt tỏa ánh sáng.
+Hắn coi là binh khí sinh vật đều là Dạ Ma Ⅰ hình loại kia chiến đấu, không nghĩ tới còn có loại này phụ trợ!
+Đối với bọn hắn thức tỉnh trường học tới nói, Dạ Ma Ⅰ hình hoặc là Ⅱ hình, khẳng định là không bằng cái này đóng băng lãnh chúa đầu lâu! Rốt cuộc bọn hắn vừa vặn hơn hai trăm học viên, có thể trình độ lớn nhất hưởng thụ được tăng phúc hiệu quả!
+Vương Đào cái này lại lấy ra trước đó cái kia bậc bốn đóng băng lãnh chúa đầu lâu, cũng đưa cho Phan Kiến.
+"Cái này bậc bốn binh khí coi như là không ràng buộc đưa cho trường học a, nó có thể tăng phúc 100 người, vừa mới cái kia có thể tăng phúc 200 người. Đầy đủ trường học chúng ta sử dụng. Ngươi quay đầu nhìn xem ai phù hợp, liền để ai kích hoạt hai cái này binh khí.."
+Vương Đào sẽ không cùng bọn hắn thời gian dài ở cùng một chỗ, cho nên chưởng khống hai cái này binh khí người phải lần nữa chọn lựa.
+Về phần Vương Đào vừa nói, cái này "Bậc bốn binh khí không ràng buộc đưa cho trường học" là có ý gì, đó là bởi vì uỷ ban trước đó nói qua, vô luận là Vương Đào hay là các lão sư khác, giáo chức công thậm chí học sinh, chỉ là có người là trường học cung cấp vật phẩm có giá trị, trường học là sẽ dùng điểm tích lũy hoặc là tinh hạch loại hình đồ vật đền bù bọn hắn, để tránh rét lạnh mọi người trái tim.
+Cho nên Vương Đào vừa mới đạt được cái kia bậc năm đầu lâu, hắn xem như bán cho trường học, mà cái này bậc bốn đầu lâu, là miễn phí đưa cho trường học. Rốt cuộc cũng là hiệu trưởng, làm nhiều điểm cống hiến cũng là nên.
+"Đúng!"
+Phan Kiến kích động gật đầu, có hai tên này, bọn hắn thực lực tổng hợp sẽ tăng cường rất nhiều!
+Bất quá tại kích động sau khi, Phan Kiến giống là nghĩ đến cái gì, lại liền vội vàng hỏi.
+"Vương hiệu trưởng, ngài vừa nói chỉ có Băng thuộc tính đồng bạn mới có thể hưởng thụ được băng liên hiệu quả, nhưng cái gì là Băng thuộc tính đồng bạn?"
+"Liền là có được Băng thuộc tính thức tỉnh hoặc là dị năng.. Tỉ như cái này."
+Vương Đào lấy ra hai cái tinh hạch, một viên là bậc ba Băng thuộc tính phòng ngự tinh hạch, một cái khác viên là bậc ba bóc ra tinh hạch.
+Vừa mới bọn này đóng băng Zombie bên trong có không ít là bậc ba, Vương Đào lại lấy được một nhóm bậc ba Băng thuộc tính phòng ngự tinh hạch. Tăng thêm lúc trước hắn cất rất nhiều cấp thấp bóc ra tinh hạch, trên cơ bản cũng là đủ học viên này sử dụng.
+Vương Đào đơn giản cho Phan Kiến giải thích một chút cái này tinh hạch tác dụng.
+"Thì ra là thế! Dung hợp cái này tinh hạch về sau, chẳng những có thể gia tăng Băng thuộc tính phòng ngự, còn có thể hưởng thụ được băng liên hiệu quả.. Vương hiệu trưởng ngài cân nhắc đến thật chu đáo a!"
+Phan Kiến lời này là thật tâm, Vương Đào đã đem tất cả vấn đề đều cân nhắc đến, hắn căn bản không cần quan tâm kỹ thuật trên vấn đề, chỉ cần phụ trách đến tiếp sau an bài là được! Không hổ là Vương hiệu trưởng a!
+"Bất quá nếu là có người không nguyện ý dung hợp Băng thuộc tính phòng ngự tinh hạch, không nguyện ý hưởng thụ băng liên hiệu quả, chúng ta cũng không bắt buộc, rốt cuộc một người nhiều nhất chỉ có thể dung hợp bốn cái dị năng.."
+Vương Đào nghĩ nghĩ lại nói.
+Hắn có thể dùng hiệu trưởng thân phận, đến ép buộc tất cả mọi người nhất định phải dung hợp Băng thuộc tính phòng ngự tinh hạch, nhưng hoàn toàn không tất yếu. Vạn nhất người ta gần giống như hắn, dung hợp bốn cái rất mạnh dị năng, không nguyện ý từ bỏ. Cho nên hết thảy đều xem chính bọn hắn.
+"Minh bạch!"
+Phan Kiến lập tức gật đầu, bất quá hắn không giống Vương Đào thấy như thế mở, hắn là chuẩn bị đi trước cho học viên thậm chí lão sư đều làm một lần tư tưởng công tác. Rốt cuộc loại này chỗ tốt đốt đèn lồng đều tìm không đến..
+"Được rồi, kia ngươi đi mau đi."
+"Đúng!"
+Phan Kiến trên lưng một cái túi tinh hạch, dẫn theo hai cái đầu, hấp tấp đi triệu tập tất cả nhân viên.
+Vương Đào thì là trở lại lều vải, kiểm kê lần này chiến lợi phẩm.
+Cái này bậc năm đóng băng Zombie lãnh chúa hết thảy tuôn ra tới ba loại vật phẩm cùng năm cái chiến lợi phẩm bao khỏa.
+Ba loại vật phẩm theo thứ tự là một viên tinh hạch, một viên thức tỉnh bí chìa cùng chính nó binh khí đầu lâu.
+【 bậc năm tinh hạch gai băng 】
+【 phẩm chất; Trác tuyệt (80%) 】
+【 độ tinh khiết; 30%(tác dụng phụ; Thân thể cứng ngắc) 】
+【 gai băng; Tiêu hao năng lượng, thức tỉnh năng lượng, bắn ra một cây gai băng (chỉ có Băng hệ Giác Tỉnh giả có thể dung hợp) 】
+Cái này tinh hạch cùng lần trước cũng giống vậy, đều là gai băng dị năng, chỉ bất quá đây là bậc năm. Tạm thời không thấy được Băng hệ Giác Tỉnh giả, loại này tinh hạch trước hết ép nhà kho.
+Sau đó Vương Đào mở ra chiến lợi phẩm bao khỏa.
+Cái thứ nhất chiến lợi phẩm trong bao hết thảy 5 viên tinh hạch, theo thứ tự là màu cam 【 bậc năm tinh hạch toàn năng 】 màu cam 【 bậc năm tinh hạch thức tỉnh 】 màu đỏ 【 bậc năm tinh hạch đại lực 】 màu lam 【 bậc năm tinh hạch Băng thuộc tính phòng ngự 】 cùng màu tím 【 bậc năm tinh hạch phòng ngự 】.
+Cái thứ hai chiến lợi phẩm trong bao là chế tác vật liệu.
+【 thu hoạch được; Bậc năm đóng băng xương cốt *2 】
+【 thu hoạch được; Bậc năm đóng băng móng tay *2 】
+【 bậc năm đóng băng xương cốt; Chế tác vật liệu, có thể gia tăng trang bị Băng thuộc tính lực phòng ngự 】
+【 bậc năm đóng băng móng tay; Chế tác vật liệu, có thể gia tăng trang bị Băng thuộc tính lực phòng ngự 】
+Chế tác vật liệu vậy cùng lần trước con kia không sai biệt lắm, liền là đẳng cấp không giống.
+Cái thứ ba chiến lợi phẩm trong bao là một viên thức tỉnh quả cầu năng lượng, cái thứ tư chiến lợi phẩm trong bao là mấy chục bình dược tề.
+【 thu hoạch được; Thức tỉnh quả cầu năng lượng *1 】
+【 thu hoạch được; Băng thuộc tính tăng phúc dược tề *20 】
+【 thu hoạch được; Băng thuộc tính phòng ngự dược tề *20 】
+Cũng đều là trước đó từng thu được đồ vật.
+Vương Đào nhìn về phía cái cuối cùng chiến lợi phẩm bao khỏa, bên trong là hai tấm bản vẽ.
+【 thu hoạch được; Hàn băng dây chuyền chế tác bản vẽ *1 】
+【 thu hoạch được; Phòng Đóng Băng Bì Giáp Áo chế tác bản vẽ *1 】
+【 hàn băng dây chuyền chế tác bản vẽ; Có thể chế tạo ra một cái hàn băng dây chuyền. Tài liệu cần thiết; Đóng băng móng tay *1, bậc năm tinh hạch *1 】
+【 hàn băng dây chuyền; Thuộc tính không biết 】
+【 Phòng Đóng Băng Bì Giáp Áo chế tác bản vẽ; Có thể chế tạo ra một kiện Phòng Đóng Băng Bì Giáp Áo . Tài liệu cần thiết; Đóng băng xương cốt *1, bậc năm tinh hạch *1, khối sắt *40, cái đinh *40, cao su *40 】
+【 Phòng Đóng Băng Bì Giáp Áo ; Thuộc tính không biết 】
+Trước đó con kia bậc bốn đóng băng lãnh chúa Zombie, tuôn ra tới là hàn băng chiếc nhẫn cùng bậc bốn Phòng Đóng Băng Bì Giáp Áo bản vẽ. Lần này không có hàn băng chiếc nhẫn bản vẽ, mà là hàn băng dây chuyền. Cũng có một kiện Phòng Đóng Băng Bì Giáp Áo nhưng là bậc năm.
+Vương Đào lập tức lấy ra vật liệu chế tác, một lát sau, hai kiện trang bị theo thứ tự chế tác hoàn thành, Vương Đào trước nhìn dây chuyền.
+【 hàn băng dây chuyền 】
+【 bậc năm (trác tuyệt) 】
+【 Băng thuộc tính công kích +20, Băng thuộc tính phòng ngự +20 】
+Đây là một đầu óng ánh sáng long lanh màu băng lam dây chuyền, nhìn qua tựa như là dùng khối băng chế tác đồng dạng, hết sức xinh đẹp. Sờ lên xúc cảm băng lạnh buốt lạnh, cùng trước đó đóng băng vòng tay không sai biệt lắm.
+Mà nó thuộc tính, lại là tăng lên 20 Băng thuộc tính công kích cùng 20 Băng thuộc tính phòng ngự!
+Cái này thuộc tính rất mạnh, ngoại trừ vũ khí bên ngoài, những bộ vị khác trang bị có thể gia tăng công kích rất ít, dây chuyền loại này không thường nổ đồ vật liền chớ đừng nói chi là, nhưng cũng tiếc.. Vương Đào cùng tiểu đội thành viên đều không cách nào dùng a!
+Vương Đào không có thức tỉnh Băng thuộc tính, Lam Ngọc Liên bọn hắn cũng đều không có. Cho nên sử dụng sợi dây chuyền này, cái kia chỉ có Băng thuộc tính phòng ngự có thể có hiệu lực.. Mặc dù 20 Băng thuộc tính phòng ngự cũng rất tốt, nhưng trọng yếu nhất công kích nhưng phát huy không được, có chút quá lãng phí..
+Mà lại Vương Đào trên cổ là mang theo một sợi dây chuyền.
+【 thể năng dây chuyền 】
+【 bậc bốn (trác tuyệt) 】
+【 tinh thần lực phòng ngự +20, thể lực tiêu hao 20% bổ sung chuyên chú hiệu quả (chuyên chú hiệu quả cần thức tỉnh năng lượng) 】
+【 chuyên chú; Sử dụng dị năng lúc tiêu hao năng lượng giảm bớt 】
+Đầu này thể năng dây chuyền mặc dù không gia tăng lực công kích, nhưng cái khác thuộc tính cũng không tệ lắm. Giảm bớt dị năng tiêu hao năng lực này vẫn còn tốt, Vương Đào hiện tại không thiếu lam lượng. Nhưng cái này giảm bớt thể lực tiêu hao rất không tệ. Rốt cuộc thể lực cái đồ chơi này, ngoại trừ sử dụng dược tề bên ngoài, rất khó bổ sung, mà dược tề là có thời gian cooldown, có thể tiết kiệm tự nhiên là tốt.
+"Đầu này Băng thuộc tính dây chuyền các ngươi ai muốn?"
+Vương Đào đem sợi dây chuyền này thuộc tính cho đám người giải thích một chút, mọi người nghe được đều giống như Vương Đào lộ ra đáng tiếc thần sắc. Có thể gia tăng công kích, nhưng là Băng thuộc tính.. Cũng không dùng tới a!
+Vệ Chấn Quốc bọn hắn tự nhiên là lắc đầu, đối bọn hắn mà nói, chỉ là tăng lên một chút Băng thuộc tính phòng ngự mà thôi, mình mang quá lãng phí.
+Đinh Vũ Cầm chúng nữ cũng lắc đầu, bọn họ ngược lại là thật thích dây chuyền cái này kiểu dáng, nhưng chủ yếu là tác dụng không lớn, mang theo là lãng phí.
+Vương Đào nghĩ nghĩ, liền đem dây chuyền đeo lên Giang Thi Tuyết trên cổ.
+"Cho ngươi mang đi, rốt cuộc ngươi một mực là khoảng cách gần chiến đấu, gia tăng điểm phòng ngự cũng là tốt."
+Dây chuyền không có độ bền, dưới tình huống bình thường, không cần lo lắng sẽ hư hao, kia đặt ở không gian ba lô cũng có chút lãng phí.. Giang Thi Tuyết luôn luôn là chiến đấu tại phía trước nhất, còn không bằng cho nàng mang. Nếu như về sau có người đã thức tỉnh Băng thuộc tính, vậy liền lại nói.
+"Tốt ~ "
+Giang Thi Tuyết đương nhiên sẽ không phản đối, nàng cái gì đều nghe Vương Đào. Nàng đối cái này dây chuyền cũng mười điểm thích.
+Vương Đào nhìn về phía một kiện khác trang bị.
+【 Phòng Đóng Băng Bì Giáp Áo 】
+【 bậc năm (trác tuyệt) 】
+【 độ bền +70, lực phòng ngự +70, Băng thuộc tính phòng ngự +40, phòng lạnh giữ ấm 】
+Cái này bậc năm Phòng Đóng Băng Bì Giáp Áo thuộc tính cùng cái kia bậc bốn có chút cùng loại, đều là độ bền cùng lực phòng ngự không cao, nhưng Băng thuộc tính phòng ngự cực kỳ cao, đồng thời có một cái phòng lạnh giữ ấm thuộc tính, cực kỳ thích hợp tại đây loại rét lạnh hoàn cảnh bên trong sử dụng.
+Bất quá cái này trang bị đối Vương Đào bọn hắn tới nói không có tác dụng gì, bởi vì bọn hắn đều là xuyên Dạ Ma sáo trang. Mặc dù Dạ Ma sáo trang không như vậy giữ ấm, nhưng gia tăng thuộc tính không sai, cực kỳ thích hợp chiến đấu.
+Cái kia kiện bậc bốn trên bì giáp áo cho lúc trước Phan Kiến sử dụng, rốt cuộc Phan Kiến thực lực yếu, không phải cực kỳ phòng đóng băng . Còn món này bậc năm trên bì giáp áo, có thể đặt ở trường học trong bảo khố coi như khích lệ.
+Lần này chiến lợi phẩm ngoại trừ cái này bậc năm lãnh chúa Zombie bên ngoài, cái khác Zombie cũng tuôn ra tới lượng lớn tinh hạch, tinh hạch đều tại trong tay Vương Đào, hắn đem một vài tinh hạch đều hợp thành một chút, sau khi trở về cũng có thể đặt ở trong bảo khố.
+"Chúng ta nghỉ ngơi một đêm, ngày mai trở về đi."
+Tạm thời cũng không có cái khác tầng thứ hai tin tức, Vương Đào chuẩn bị đi trở về tiến hành lần thứ tư thức tỉnh!
+"Tốt!"
+Đám người gật đầu, bọn hắn cũng rất chờ mong Vương Đào bốn lần thức tỉnh.
