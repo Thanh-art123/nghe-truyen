@@ -1,0 +1,137 @@
+Chương 10. Cường hóa
+
+Chương 10; Cường hóa
+Vì ứng đối Nuobien, Tần Nhiên chỉ đề thăng ba loại chủ chiến kỹ năng.
+Theo thứ tự là Đồ Thủ Cách Đấu hoả dược vũ khí. Hạng nhẹ súng ống cùng trốn tránh .
+tên; Đồ Thủ Cách Đấu (vô song)
+thuộc tính tương quan; Lực lượng, nhanh nhẹn, thể chất
+kỹ năng thuộc loại; Công kích
+hiệu quả; Ngươi hai tay, hai chân cũng là ngươi lớn nhất vũ khí tốt, đề bạt 60% lực phá hoại
+đặc hiệu; Vô song hai chân cận chiến (ngươi hai chân tại công kích lúc, sẽ thu hoạch được lực lượng thuộc tính, nhanh nhẹn thuộc tính đẳng cấp +3 đặc hiệu)
+tiêu hao; Thể lực
+điều kiện học tập; Lực lượng D, nhanh nhẹn D, thể chất D
+ghi chú; Ngươi Đồ Thủ Cách Đấu năng lực là có một không hai!
+..
+kỹ năng Đồ Thủ Cách Đấu đề bạt, tương quan thuộc tính đề bạt..
+lực lượng D+→ C
+nhanh nhẹn D→D+
+thể chất D→D+
+..
+tên; Hoả dược vũ khí. Hạng nhẹ súng ống (vô song)
+thuộc tính tương quan; Lực lượng, thể chất, cảm giác
+kỹ năng thuộc loại; Công kích
+hiệu quả; Ngươi biết sử dụng súng lục, Súng trường, súng không có giảm thanh, M16, Súng tiểu liên cùng súng bắn tỉa phương pháp, đề bạt 60% lực phá hoại
+đặc hiệu; Đại Sư nhắm chuẩn (ngươi đang nhắm vào mục tiêu lúc có thể thu hoạch được cảm giác thuộc tính đẳng cấp +3 hiệu quả, bàn nhỏ dẫn đầu phát động hiểu ý hiệu quả)
+tiêu hao; Thể lực
+điều kiện học tập; Lực lượng D thể chất D cảm giác D
+ghi chú; Tại ngươi nhắm chuẩn dưới bất kỳ người nào đều hẳn là cảm thấy trong lòng run sợ!
+(hiểu ý; Đánh trúng yếu hại lúc, có tỷ lệ ngoài định mức gia tăng gấp đôi thương tổn. )
+..
+kỹ năng hoả dược vũ khí. Hạng nhẹ súng ống. Đề bạt, tương quan thuộc tính đề bạt..
+lực lượng đã đạt tới loại này hình kỹ năng, trước mắt đẳng cấp đề bạt hạn mức cao nhất, vô pháp đề bạt!
+thể chất đã đạt tới loại này hình kỹ năng, trước mắt đẳng cấp đề bạt hạn mức cao nhất, vô pháp đề bạt!
+cảm giác đã đạt tới loại này hình kỹ năng, trước mắt đẳng cấp đề bạt hạn mức cao nhất, vô pháp đề bạt!
+..
+tên; Trốn tránh (vô song)
+thuộc tính tương quan; Nhanh nhẹn
+kỹ năng thuộc loại; Phụ trợ
+hiệu quả; Ngươi biết trong chiến đấu né tránh phương pháp. Đề bạt 60% trốn tránh
+đặc hiệu; Vô song linh hoạt cước bộ; Chân ngươi bước để thân thể ngươi càng thêm linh hoạt, đề bạt 40% trốn tránh hiệu quả
+tiêu hao; Thể lực
+điều kiện học tập; Nhanh nhẹn D
+ghi chú; Ngươi có thể lợi dụng nghiêng người, lăn lộn các loại kỹ xảo đến né tránh đối thủ công kích!
+..
+kỹ năng trốn tránh đề bạt, tương quan thuộc tính đề bạt..
+nhanh nhẹn đã đạt tới loại này hình kỹ năng, trước mắt đẳng cấp đề bạt hạn mức cao nhất. Vô pháp đề bạt!
+..
+Từ Đại Sư Cấp Bậc tăng lên tới vô song cấp bậc, ba loại kỹ năng tổng cộng tốn hao Tần Nhiên 53000 tích phân 32 Điểm Kỹ Năng.
+Bên trong Đồ Thủ Cách Đấu cao quý nhất, tốn hao 20000 tích phân 12 Điểm Kỹ Năng.
+trốn tránh thứ hai, tốn hao 18000 tích phân 10 Điểm Kỹ Năng.
+hoả dược vũ khí. Hạng nhẹ súng ống rẻ nhất, tốn hao 15000 tích phân 10 Điểm Kỹ Năng.
+Bất quá. To lớn tốn hao, mang đến hiệu quả cũng là cực kỳ rõ ràng.
+Trừ bỏ tương ứng kỹ năng nhắc nhở bên ngoài, đặc hiệu cũng có rõ rệt đề bạt.
+Riêng là Đồ Thủ Cách Đấu. Hai chân cận chiến đặc hiệu, hoàn toàn để Tần Nhiên đem lực lượng, nhanh nhẹn tăng lên tới một cái khác tầng thứ.
+Lúc trước cùng Nuobien đối chiến bên trong, Tần Nhiên lại chính là dựa vào vô song cấp bậc hai chân cận chiến mang đến ngoài định mức thuộc tính, hoàn toàn áp chế đối phương.
+Mà trốn tránh cùng hoả dược vũ khí. Hạng nhẹ súng ống cũng đồng dạng không tầm thường.
+Cái trước gia tăng 100% trốn tránh hiệu quả, để Tần Nhiên tại cùng người lúc giao thủ có một loại như cá gặp nước cảm giác.
+Cái sau đặc hiệu bên trong thêm ra hiểu ý đặc hiệu, tuy nhiên mấy cái tỉ lệ rất thấp, chỉ khi nào phát động, cũng đủ để đối với địch nhân hình thành trí mạng thương hại.
+Mà tại tốn hao 53000 tích phân 32 Điểm Kỹ Năng. Lại đạt được [vinh dự kích sát] Nuobien tích phân, Điểm Kỹ Năng về sau, Tần Nhiên giờ phút này còn có được ——
+tích phân; 69 690(trước đó tính toán sai lầm, đã đổi); Điểm Kỹ Năng; 9; hoàng kim Điểm Kỹ Năng; 2; vàng Kim thuộc tính điểm; 2
+Một cái đối bên cạnh người mà nói đầy đủ, nhưng đối Tần Nhiên tới nói, lại là lộ ra giật gấu vá vai tích phân, Kỹ Năng Điểm Số.
+Không nói trước tiềm hành tăng lên tới vô song cấp bậc cần 18000 tích phân 10 Điểm Kỹ Năng cùng một bản chí ít 30000 tích phân 10 Điểm Kỹ Năng Ma Dược học Sách Kỹ Năng.
+Vẻn vẹn là Thiêu Đốt Chi Thủ cơ sở → nhập môn, liền cần 10000 tích phân cùng 5 cái Điểm Kỹ Năng, liền để Tần Nhiên không thể không suy nghĩ nhiều thi một lát.
+Phải biết, cái này có thể chỉ là cơ sở → nhập môn mà thôi!
+Về sau, còn sẽ có tinh thông, chuyên gia, Đại Sư, vô song mấy cái đại cấp bậc.
+Này lại cần bao nhiêu tích phân, Điểm Kỹ Năng?
+Tần Nhiên chỉ cần suy nghĩ một chút, liền đối cái kia khổng lồ sổ tự cảm thấy đau răng.
+Có thể càng thêm khiến Tần Nhiên cảm thấy bất đắc dĩ là. Hắn vậy mà vạn phần mong đợi cái này làm hắn đau răng bàng con số lớn.
+Bời vì, một khi không phải cái số này, hắn cần phải bỏ ra có thể cũng không phải là phổ thông Điểm Kỹ Năng, mà chính là hoàng kim Điểm Kỹ Năng!
+Liền tựa như đạt tới vô song cấp bậc Đồ Thủ Cách Đấu hoả dược vũ khí. Hạng nhẹ súng ống trốn tránh . Muốn muốn tăng lên đến dưới một cái cấp bậc 'Siêu phàm ' cần đều là hoàng kim Điểm Kỹ Năng.
+Đồ Thủ Cách Đấu 45000 tích phân 1 hoàng kim Điểm Kỹ Năng.
+hoả dược vũ khí. Hạng nhẹ súng ống 30000 tích phân cùng 1 hoàng kim Điểm Kỹ Năng.
+trốn tránh 40000 tích phân cùng 1 hoàng kim Điểm Kỹ Năng.
+To lớn tích phân số lượng cùng hoàng kim Điểm Kỹ Năng, để Tần Nhiên hoàn toàn trợn mắt hốc mồm.
+Hắn vô pháp tưởng tượng lấy hắn một cái phó bản nhiều nhất 1 hoàng kim Điểm Kỹ Năng thu nhập, nên như thế nào đền bù trước mắt lỗ hổng.
+Dù sao, hắn hạch tâm kỹ năng Dawn kỵ sĩ Đoán Thể thuật cũng là hoàn toàn dựa vào hoàng kim Điểm Kỹ Năng đến đề thăng, mà lại. Vẻn vẹn nhập môn → tinh thông, liền cần 10000 tích phân cùng 3 hoàng kim Điểm Kỹ Năng.
+Mà theo đẳng cấp đề bạt, tất nhiên sẽ cần càng nhiều hoàng kim Điểm Kỹ Năng.
+"Đề cao thông quan đánh giá sao?"
+"Hoặc là lấy tu luyện phương thức đến giảm bớt số này đáng giá sao?"
+Tần Nhiên cau mày thầm nghĩ.
+Đây là hắn duy hai có thể nghĩ đến biện pháp.
+Về phần hướng người chơi mua sắm?
+Người chơi ở giữa Điểm Kỹ Năng mua sắm là có, nhưng là hoàng kim Điểm Kỹ Năng, lại là căn bản không có khả năng.
+Bời vì, hoàng kim Điểm Kỹ Năng chỉ có thể là chính mình sử dụng.
+'Hoàng kim Điểm Kỹ Năng là đồ tốt a!'
+'Đáng tiếc thu hoạch được độ khó khăn quá lớn, mà lại, trừ bỏ chính mình sử dụng bên ngoài, căn bản không thể giao dịch, đổi lấy!'
+Đây là một lần nói chuyện phiếm lúc, Vô Pháp Vô Thiên chính miệng nói tới.
+Mặc dù không cách nào Vô Thiên là nói nhiều, mà lại thỉnh thoảng sẽ khoác lác. Nhưng là Vô Pháp Vô Thiên cũng sẽ không tại dạng này sự tình bên trên nói láo.
+Lại thêm, hắn thâm niên người chơi đối 'Hoàng kim Điểm Kỹ Năng' ngậm miệng không nói, đều đủ để để Tần Nhiên minh bạch hoàng kim Điểm Kỹ Năng đặc thù tính.
+Bất quá, Tần Nhiên Ninh Khẳng hoàng kim Điểm Kỹ Năng bình thường một điểm.
+Dạng này hắn cũng không cần vì trước mắt sự tình mà phát sầu.
+Nhưng cái này cũng không có ảnh hưởng Tần Nhiên tiếp tục đề bạt chính mình kỹ năng.
+Tần Nhiên cũng sẽ không bời vì trước mắt nhìn như buồn ngủ chuyện khó. Liền lâm vào lo trước lo sau 'Đầm lầy' bên trong, không thể tự kềm chế.
+Tại hắn mười bốn tuổi lúc, đối mặt hắn này con số trên trời tiền chữa bệnh dùng đều không hề từ bỏ, càng thêm không cần phải nói trước mắt chỉ là nhìn như buồn ngủ chuyện khó.
+Thiêu Đốt Chi Thủ (cơ sở → nhập môn) cần 10000 tích phân cùng 5 cái Điểm Kỹ Năng. Là không thanh toán?
+"Vâng!"
+Tần Nhiên nói ra.
+tên; Thiêu Đốt Chi Thủ (nhập môn)
+thuộc tính tương quan; Không
+kỹ năng thuộc loại; Công kích
+hiệu quả; Lấy một đạo 50° hình mũi khoan hỏa diễm bao trùm trước mặt ngươi 2.5 gạo phạm vi, tạo thành khá mạnh cấp chớ làm tổn thương, bàn nhỏ dẫn đầu xuất hiện bị bỏng hiệu quả (bị bỏng; Đối phương tiếp tục thiêu đốt 1 giây sau, tiến hành một lần thể chất phán định, thấp hơn cấp E khác lúc, đem sẽ tiếp tục lâm vào thiêu đốt trạng thái 4 giây, thẳng đến bị bỏng hiệu quả biến mất)
+tiêu hao; 1 khỏa vỡ vụn cấp bậc Hồng Bảo Thạch cùng một số bụi núi lửa tẫn
+điều kiện học tập; Thần bí tri thức (tinh thông)
+ghi chú; Đây là một cái lấy chú ngữ, thủ thế cùng thi pháp đồ vật tạo thành ma pháp, cần cẩn thận tỉ mỉ hoàn thành sở hữu trình tự sau mới có thể phát ra, nếu như không muốn nhận phản phệ lời nói, mời ghi khắc điểm này!
+..
+Góc độ gia tăng 5°. Phạm vi bao trùm cũng gia tăng 0.5 gạo, nó điều kiện cũng không hề biến hóa.
+Mà tăng lên tới hạ cái cấp bậc thì cần muốn cấp bậc chuyên gia thần bí tri thức cùng 20000 tích phân 10 Điểm Kỹ Năng.
+Hết thảy đều như là Tần Nhiên đoán trước.
+Đối với cấp bậc chuyên gia thần bí tri thức Tần Nhiên trở nên càng phát ra bức thiết.
+Nhưng bốn cái trước đưa kỹ năng Luyện Kim Thuật Ma Dược học Chiêm Tinh Thuật thần kỳ Sinh Vật Học lại làm cho Tần Nhiên không thể nại có thể.
+Dù cho chỉ cần cơ sở đẳng cấp liền có thể, cũng đồng dạng là không có thể hoàn thành nhiệm vụ.
+Chí ít, trong ngắn hạn là không thể nào.
+Sau đó, Tần Nhiên để Vô Pháp Vô Thiên trợ giúp đổi lấy bộ phận tích phân, đụng với đầy đủ Điểm Kỹ Năng về sau, lựa chọn đề bạt tiềm hành .
+Vì cái gì không để dành được tích phân, Điểm Kỹ Năng mua sắm Ma Dược học Sách Kỹ Năng?
+Nếu quả thật có thể mua xuống Ma Dược học Sách Kỹ Năng, Tần Nhiên thậm chí không ngại tăng giá.
+Nhưng trước mắt sự thực là; Chung quanh thâm niên người chơi căn bản không có Ma Dược học Sách Kỹ Năng.
+Mà hướng 'Lái Buôn' mua sắm. Lại ký kết 'Khế ước bán thân' ?
+Thật muốn ký kết 'Khế ước bán thân' lời nói, Tần Nhiên Ninh Khẳng chính mình qua Phó Bản Thế Giới bên trong qua tìm vận may.
+Cho nên, Tần Nhiên lựa chọn đề bạt tiềm hành đẳng cấp.
+tên; Tiềm hành (vô song)
+thuộc tính tương quan; Nhanh nhẹn
+kỹ năng thuộc loại; Phụ trợ
+hiệu quả; Tốt hơn lợi dụng bóng mờ, để cho người khác khó mà phát hiện. Đề bạt 60% ẩn nấp
+đặc hiệu; Vô song bóng mờ che đậy; Ngươi tại trong bóng tối thu hoạch được tốt hơn ẩn tàng, đề bạt 40% tiềm hành hiệu quả.
+tiêu hao; Thể lực
+điều kiện học tập; Nhanh nhẹn D
+ghi chú; Ngươi trốn ở trong bóng tối, đem không nhìn người bình thường hai mắt!
+..
+kỹ năng tiềm hành đề bạt, tương quan thuộc tính đề bạt..
+nhanh nhẹn đã đạt tới loại này hình kỹ năng, trước mắt đẳng cấp đề bạt hạn mức cao nhất, vô pháp đề bạt!
+..
+Khi đề bạt sau khi hoàn thành Tần Nhiên ánh mắt nhìn về phía còn thừa tích phân Kỹ Năng Điểm Số mục đích ——
+tích phân; 23 690; Điểm Kỹ Năng; 0; hoàng kim Điểm Kỹ Năng; 2; vàng Kim thuộc tính điểm; 2
+"Đem Nuobien còn thừa vũ khí trang bị buôn bán sau. Tất nhiên còn sẽ có một nhóm tích phân Điểm Kỹ Năng nhập trướng!"
+"Bất quá, còn thừa đại bộ phận kỹ năng, cũng phải cần hoàng kim Điểm Kỹ Năng đến đề thăng!"
+"Mà không cần hoàng kim Điểm Kỹ Năng đề bạt kỹ năng, đối đã hình thành hệ thống ta tới nói đề cao rất có hạn.. Cùng tiến hành không tất yếu đề bạt, kém xa vì lần sau phó bản mua sắm một số thiết yếu đồ vật!"
+Tần Nhiên ánh mắt nhìn về phía kế tiếp Phó Bản Thế Giới; thông linh người hợp tác !
+Nghĩ đến tôn này đáng sợ quan tài lớn bằng đồng thau, Tần Nhiên hơi hơi nheo cặp mắt lại.

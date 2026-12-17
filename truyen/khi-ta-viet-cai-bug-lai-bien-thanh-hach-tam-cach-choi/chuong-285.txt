@@ -1,0 +1,61 @@
+Chương 285. Bug phái cùng cơ chế phái lại một lần giao phong
+
+Chương 285; bug phái cùng cơ chế phái lại một lần giao phong
+Lilith sinh khí trong phòng khách vòng vo vài vòng, nhưng là cho dù là nàng đem mình CPU cho đốt bốc khói, cũng nghĩ không ra được một cái phù hợp biện pháp giải quyết.
+Làm sao làm?
+Trò chơi đã login, hiện tại cái này bản bản đã hoàn toàn định hình, liền xem như muốn đổi, cũng chỉ có thể các loại tương lai tuyên bố 70 phiên bản lại nói.
+Với lại, 70 phiên bản vẫn chỉ là tại quy hoạch bên trong, căn bản đều còn chưa có bắt đầu nghiên cứu phát minh, muốn lên dây làm sao cũng phải là nửa năm về sau sự tình. Cho dù 70 phiên bản login, cùng 60 phiên bản cũng đều là lẫn nhau độc lập trạng thái, không ảnh hưởng lẫn nhau.
+Cái kia 60 phiên bản làm cái gì? Không phải triệt để gửi sao?
+Nhưng vậy có một tin tức tốt, trước mắt trò chơi này thu thập tâm tình tiêu cực còn xa nhiều hơn chính diện cảm xúc, dù sao cho tới bây giờ, cái này bug vẫn chỉ là tại phạm vi nhỏ xuất hiện.
+Đinh giảng sư đoàn đội là cái thứ nhất phát hiện, với lại lúc này đã là rạng sáng, chính là người chơi nhất ít thời điểm, còn không có truyền bá ra.
+Mặc dù có chút đoàn đội trong đêm đi nếm thử, nhưng ở Niefalo trước mặt từng lượt đất diệt đoàn, đầu tiên cũng biết sinh ra đại lượng tâm tình tiêu cực. Chỉ có tại chức nghiệp giải tỏa thành công thời điểm, mới có thể thu hoạch nhất định chính diện cảm xúc.
+Từ trước mắt đến xem, tâm tình tiêu cực vẫn là càng nhiều hơn một chút.
+"Đáng giận!
+"Cố Phàm, ngươi trước giúp ta nhìn chằm chằm điểm, ta muốn thật tốt nghĩ một hồi lần này đột phát tình huống muốn xử lý như thế nào!"
+Lilith nói xong, không có dấu hiệu nào biến mất.
+Hiển nhiên, nàng cũng không cam lòng như thế từ bỏ, nhưng là mình lại nghĩ không ra cái gì quá tốt biện pháp, trời mới biết nàng lại đi tìm cái nào túi khôn tìm kiếm mới trợ giúp.
+Bất quá Cố Phàm vậy không thèm để ý, chí ít cho tới bây giờ, hết thảy đều như kế hoạch tiến hành!
+. . .
+Sáng ngày thứ hai.
+《 Âm Ảnh Thế Giới 》 kỳ diệu bug, bị trực tiếp chống đỡ các lớn diễn đàn game cùng trang web nóng lục soát!
+Không chỉ có là người chơi trong đám đang nhanh chóng truyền bá, tại video trang web cùng trực tiếp trên bình đài, vậy có vô số UP chủ hòa dẫn chương trình tại giới thiệu.
+Đương nhiên, cũng không ít nhân chủ trương buồn bực thanh âm phát đại tài, tuyệt đối không nên lộ ra. Loại này ngưu bức bug, mình trộm đạo dùng là được rồi, khiến cho mọi người đều biết, đây không phải là tại báo tin phía chính phủ tranh thủ thời gian chữa trị sao?
+Nhưng điều này hiển nhiên là một loại lừa mình dối người ý nghĩ, một phương diện nguyện ý chia sẻ người chơi rất nhiều, căn bản ngăn không được; một phương diện khác, Đinh giảng sư đều cầm cái này bug đánh xuống Niefalo toàn bộ server thủ sát, phía chính phủ có thể không biết?
+Còn ý đồ giấu diếm phía chính phủ đó là thật suy nghĩ nhiều.
+Thế là mọi người dứt khoát điên cuồng thảo luận, bắt đầu cuồng hoan.
+"Không nghĩ tới a Nghịch Thiên Đường lại còn có thể làm ra như thế nghịch thiên bug, cái này toàn năng nghề nghiệp không là hoàn toàn siêu mô hình sao? Toàn viên siêu nhân, 15 người liền đem phổ thông Niefalo cho xử lý, muốn là dựa theo bình thường, không bug nghề nghiệp, 25 người vậy quá sức qua a!"
+"Bởi vì cái này phó bản là động thái nhân số độ khó, nhiều người, Boss HP cũng biết biến nhiều. Đương nhiên, cái này toàn năng nghề nghiệp vậy xác thực quá nghịch thiên, trực tiếp song hệ thiên phú thậm chí tam hệ thiên phú tăng thêm, cái này ai chịu nổi!"
+"Cái này toàn năng nghề nghiệp thật quá sung sướng! Ta là không nghĩ tới có một ngày ta mục sư có thể một bên xoát Thánh Quang Thuật một bên buff thuẫn, thậm chí về sau chơi chán trị liệu, còn có thể chuyển thành hệ hỏa, lửa pháp tăng thêm lửa địa ngục thuật sĩ, đột xuất một cái đốt!"
+"Chúng ta đoàn sáng hôm nay khẩn cấp tập hợp đi khai hoang, chỉ tiếc cái thứ nhất Boss không có gặp được Niefalo, không biết đánh tới hàng mới có thể gặp được, ai, khó chịu!"
+"Hiện tại có nghề nghiệp gì cường thế hơn? Lửa pháp + thuật sĩ? Vẫn là chiến sĩ + kỵ sĩ? Đạo tặc + cuồng bạo chiến sĩ đâu?"
+"Còn không rõ ràng lắm, trước mắt kiểm tra xong đến đều là chút cạn tầng, vừa xem hiểu ngay nghề nghiệp phối hợp, tiếp tục nghiên cứu lời nói, nói không chừng có thể tìm tới một chút càng mạnh hơn."
+"Hâm mộ Đinh giảng sư cái kia phục! Hắn cái kia đoàn bản tiến độ đã nhanh thành server công hội phù hợp, đi vào liền trực tiếp đánh Niefalo. Chúng ta server công hội tra xét toàn bộ đoàn tiến độ, không có một cái nào đoàn đi lên liền đụng Niefalo, khó đỉnh a!"
+"Các đại lão nhanh lên nghiên cứu khoa học a, nghiên cứu khoa học tốt ta trước tiên chép làm việc!"
+"Ta cho mọi người giội cái nước lạnh đi, vẫn là khác nghiên cứu khoa học, cũng đừng suy nghĩ cái gì đoàn bản tiến độ chuyện, không cần thiết tại chuyện này bên trên lãng phí quá nhiều tinh lực. Rõ ràng, đó là cái vô cùng nghiêm trọng bug, trực tiếp phá hủy trò chơi tầng dưới chót cơ chế, cho nên phía chính phủ khẳng định rất nhanh liền khẩn cấp ngừng phục chữa trị, thậm chí có khả năng sẽ trở về. Mọi người không cần thiết giày vò cái này chút, đến lúc đó một lần ngăn, vẫn là cái gì cũng bị mất."
+"Làm sao lại là bug? Mọi người đều biết, Nghịch Thiên Đường không có bug, chỉ có ẩn tàng cơ chế!"
+"Trước đó cái kia mấy lần nói là ẩn tàng cơ chế ta còn có thể tiếp nhận, lần này còn nói là ẩn tàng cơ chế, có phải hay không quá mạnh mẽ một điểm?"
+"Không biết a, kỳ thật bây giờ quay đầu nhìn, sẽ phát hiện có rất nhiều phục bút tại!"
+Theo các người chơi thảo luận xâm nhập, một cái không thể tránh né vấn đề, lần nữa bị đẩy lên trước sân khấu.
+Cái kia chính là. . . Cái này đến cùng phải hay không một cái bug?
+Điều này rất trọng yếu!
+bug phái cùng cơ chế phái cái này chính phản song phương biện thủ môn lại lần nữa rời núi, triển khai gần đây đến nay kịch liệt nhất một lần biện luận!
+Đầu tiên phát biểu, đương nhiên là bug phái người chơi.
+Dù sao cái này toàn năng nghề nghiệp xuất hiện, trực tiếp đột phá nguyên bản cố định nghề nghiệp quy hoạch, để 《 Âm Ảnh Thế Giới 》 từ một cái truyền thống MMORPG trò chơi, biến thành một cái kỳ hoa trò chơi. Mặc kệ là từ cơ chế bên trên vẫn là từ trị số đi lên nói, nguyên bản hệ thống đều bị nghiêm trọng phá hư, đoàn bản độ khó vậy chợt hạ xuống.
+"Đây nhất định là bug, không hề nghi ngờ!
+"Nếu như bất luận cái gì người chơi đều có thể tùy ý học tập những nghề nghiệp khác kỹ năng, cái kia đây không phải toàn bộ lộn xộn sao? Ta cảm thấy đây nhất định không phải nhà thiết kế bản ý. Bằng không nhà thiết kế ban đầu thiết kế nghề nghiệp làm gì đâu? Trực tiếp toàn bộ không nghề nghiệp tự do kỹ năng không được sao?"
+"Đúng, với lại dung Nham Sơn miệng với tư cách trong trò chơi cái thứ nhất đoàn bản, độ khó hiển nhiên là thiết kế tỉ mỉ. Cái thứ nhất Boss với tư cách đoàn bản chuyển vận máy kiểm tra, xem như đoàn đội tiến vào đoàn bản môn hạm, đằng sau Boss độ khó tăng lên, nhưng tổng tới nói cũng còn tại có thể tiếp nhận phạm vi bên trong. Niefalo với tư cách toàn bộ đoàn bản Boss, trên cơ bản là toàn bộ đoàn tốt nghiệp mới có thể đánh qua được. Cái này độ khó thiết kế, cực kỳ hợp lý a!
+"Hiện tại cái này tình huống như thế nào? Mọi người người đồng đều toàn chức cao thủ về sau, 15 người, trên thân đều không có một kiện đoàn bản trang bị, trực tiếp liền cho Niefalo xử lý? Mặc dù Đinh giảng sư cái đoàn này đều là game thủ hàng đầu, thủ pháp tốt, nhưng vậy không có đạo lý đơn giản như vậy a? Điều này hiển nhiên là trị số thiết kế sập! Từ khía cạnh chứng minh, cái này độ khó tuyệt đối không phải phía chính phủ mong muốn."
+"Đúng, trừ cái đó ra còn có một số bằng chứng, ví dụ như, trò chơi này từ vừa mới bắt đầu định vị, rõ ràng liền là loại kia độ khó cao MMORPG trò chơi, từ luyện cấp đến năm người bản, lại đến đoàn bản, độ khó cao là một mạch tương thừa.
+"Nhưng cái này toàn chức bug vừa ra tới, phía trước nội dung vẫn như cũ rất khó, mà phía sau nội dung lại độ khó chợt hạ xuống, đây không phải độ khó treo ngược sao? Coi như độ khó có biến hóa, cũng hẳn là là phía trước đơn giản, đằng sau khó a?"
+Cái này chút bug phân phát nói xác thực cực kỳ có sức thuyết phục, lôi kéo được một nhóm lớn người qua đường người chơi.
+Nhưng cơ chế phái cũng không cam chịu nhận thua, rất nhanh liền đưa ra một cái mạnh mẽ có lực phản bác luận điểm.
+"Tốt, cái kia mời các ngươi bug phái giải thích một chút, kỹ năng cam điểm, tím điểm, điểm xanh, điểm màu lục, lại là chuyện gì xảy ra? Nếu như nguyên vốn không tồn tại loại này toàn chức nghiệp thiết kế, tại sao phải vẽ vời cho thêm chuyện ra làm ra cái này chút điểm số?"
+Ở trong game, người chơi có thể học tập bất luận cái gì kỹ năng đều có tinh xảo trình độ khái niệm, ví dụ như mục sư kỹ năng bên trong, gặp nạn áp chế cái này đỉnh cấp giảm thương kỹ năng liền cần hao phí màu cam điểm số.
+Dựa theo bình thường MMORPG trong trò chơi màu cam đại biểu truyền thuyết, màu tím đại biểu sử thi, màu lam đại biểu tinh xảo, màu xanh lá đại biểu ưu tú ngầm thừa nhận vẽ điểm, cực kỳ nhiều người chơi vậy đem kỹ năng này xưng là truyền thuyết kỹ năng.
+Nhưng cái điểm số này hệ thống, lại khắp nơi lộ ra kỳ quái.
+Bởi vì đại bộ phận nghề nghiệp màu cam điểm số, đều là bất mãn. Ví dụ như mục sư, mặc dù màu cam điểm số hạn mức cao nhất có sáu cái điểm, nhưng cho dù học được mục sư toàn bộ kỹ năng, tối đa cũng liền chiếm ba cái điểm.
+Vừa mới bắt đầu thời điểm liền có người đối với cái này đưa ra chất vấn, nhưng người chơi khác suy đoán, cái này có thể là lưu cho đến tiếp sau đổi mới nội dung. Ví dụ như lại mở cái phiên bản mới, liền lại nhiều thêm ba cái màu cam kỹ năng, cũng liền miễn cưỡng tròn tới.
+Nhưng lúc này cái này toàn chức cách chơi xuất hiện, lại bắt đầu để các người chơi một lần nữa xem kỹ cái này một cơ chế.
+Nếu như màu cam điểm 6 điểm, là đối toàn chức nghiệp màu cam kỹ năng một loại hạn chế đâu? Cái này càng hợp lý!
+Không chỉ có như thế, cơ chế phái còn nhằm vào bug phái đưa ra mấy cái quan điểm, tiến hành từng cái bác bỏ.
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

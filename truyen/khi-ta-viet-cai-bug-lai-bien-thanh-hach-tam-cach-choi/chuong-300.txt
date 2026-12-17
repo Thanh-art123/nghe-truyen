@@ -1,0 +1,60 @@
+Chương 300. Khang Dũng phương án
+
+Chương 300; Khang Dũng phương án
+Trong văn phòng, Khang Dũng nhìn xem trò chơi hậu trường số liệu, biểu hiện trên mặt có chút phức tạp.
+"Chuyện này rốt cuộc là như thế nào?"
+Từ 《 Tinh Linh Thế Giới 》 tổ hạng mục báo cáo đến xem, trò chơi này đúng là ra vô cùng nghiêm trọng bug. Hơn nữa còn thuộc về là mơ hồ không đi qua loại kia bug, phàm là nghiêm túc nhìn một chút kỹ năng cùng thiên phú miêu tả, liền biết đây tuyệt đối là lập trình viên nồi.
+Nhưng vấn đề là, hai cái này bug xuất hiện, xác thực cho 《 Tinh Linh Thế Giới 》 máy chủ thử nghiệm mang đến trước đó chưa từng có nhiệt độ.
+Mặc kệ là người chơi già dặn kinh nghiệm chảy trở về hoạt động, vẫn là mới người chơi dẫn lưu hiệu quả, lại hoặc là các người chơi online thời gian dài. . .
+Cái này chút số liệu rõ ràng đều so bình thường tăng gấp bội!
+Thậm chí đều không cần xem xét hậu trường số liệu, chỉ cần tùy tiện tìm chủ thành, nhìn xem cọc gỗ đứng nơi đó người, nhìn xem từng cái server xếp hàng nhân số, liền biết trò chơi này trước mắt đến cùng có bao nhiêu nóng nảy.
+Quý Hoành vội vàng nói; "Khang tổng, thật xin lỗi, ta kiểm điểm! Lần này xuất hiện nghiêm trọng bug, ta hẳn là phụ trách."
+Khang Dũng ngược lại là rất khoan dung, dù sao cái này bug tại khách quan bên trên vậy xác thực tăng lên trò chơi nhiệt độ.
+"Không quan hệ, không ảnh hưởng toàn cục. Bất quá. . . Đến tiếp sau ngươi dự định làm cái gì?"
+Quý Hoành nói ra; "Khang tổng, cái này không có gì để nói nhiều, ta đã để chương trình tổ đi khẩn cấp chữa trị bug.
+"Trước mắt còn không thể xác định xây xong hai cái này bug cần phải bao lâu, ta cảm thấy nhanh lời nói, một hai ngày liền có thể lấy hoàn thành, chậm lời nói ba ngày cũng liền không sai biệt lắm.
+"Chỉ cần đem mấy cái này kỹ năng cùng thiên phú thêm một chút hạn định, để bọn chúng phù hợp nguyên bản miêu tả, không còn lẫn nhau phát động, hẳn là là có thể.
+"Đồng thời, đến tiếp sau bồi thường phương án vậy tại làm."
+Khang Dũng trầm ngâm một lát; "Ba ngày. . . Cái này chữa trị thời gian có hay không quá nhanh hơn một chút? Hoặc là nói. . . Cái này bug có thể không tu sao?"
+Quý Hoành sửng sốt một chút, sau đó vội vàng lắc đầu; "Khang tổng, đương nhiên không thể không tu!
+"Cái này bug chỉ là để bộ phận người chơi nhất thời thoải mái, nhưng là từ lâu dài đến xem, đối trò chơi tính cân bằng thế nhưng là hủy diệt tính đả kích a!
+"Có vô hạn ánh sao sữa loại này BD, cái khác trị liệu còn chơi cái gì? Dựa theo chúng ta nguyên bản thiết kế, 10 người đoàn cần 3 cái sữa, 25 người đoàn cần 7~ 8 cái sữa, nhưng bây giờ đâu? 25 người đoàn thậm chí hai ba cái sữa là đủ rồi.
+"Mấu chốt là cái này bd còn đặc biệt vô não, chỉ cần đứng ở nơi đó thả một cái kỹ năng là được, cái khác vội vã cuống cuồng tăng máu trị liệu nghề nghiệp đều biến thành thằng hề.
+"Hắc ám mắt xích cái này BD vậy là đồng dạng không hợp thói thường, các loại kỹ năng liên hoàn phát động biến thành động cơ vĩnh cửu, AOE năng lực hoàn toàn so cái khác BD mạnh chí ít gấp ba bốn lần, mấu chốt đây là cái viễn trình BD, tại phó bản bên trong tẩu vị yêu cầu lúc đầu cũng không cao.
+"Thật như vậy làm tiếp, chí ít có bảy thành trở lên thua ra người chơi muốn chơi hắc ám mắt xích, cái khác BD còn có đường sống sao?
+"Hai cái này BD có lẽ có thể làm cho người chơi thoải mái một lượng tuần, nhưng rất nhanh bọn hắn liền chơi chán, về sau làm cái gì đâu?
+"Muốn ta nói, khi cần quyết đoán thì sẽ quyết đoán, tốt nhất lập tức liền phát thông cáo nói đây là nghiêm trọng bug, sau đó trong vòng hai ngày khẩn cấp chữa trị."
+Khang Dũng nhíu mày, hắn yên lặng ngồi xuống, lâm vào trầm tư.
+Quý Hoành nói cái này chút, hắn đương nhiên đều là hiểu.
+Vô hạn ánh sao sữa cùng hắc ám mắt xích hai cái này bởi vì bug mà xuất hiện đặc thù BD, vậy quả thật làm cho 《 Tinh Linh Thế Giới 》 máy chủ thử nghiệm trước mắt trò chơi hoàn cảnh trở nên thập phần không cân bằng.
+Nhưng vấn đề là, bọn chúng mang đến nhiệt độ cũng là thật cao a!
+Nếu như bây giờ liền phát thông cáo, sau đó một trong vòng hai ngày khẩn cấp chữa trị, như vậy không hề nghi ngờ, trước mắt che trời lấp đất nhiệt độ đều lại biến thành công dã tràng.
+Bị dẫn lưu đến mới người chơi nói không chừng lập tức liền muốn xói mòn, vừa tẩy thành ánh sao sữa cùng hắc ám mắt xích max cấp người chơi vậy rất có thể tại chỗ lui bơi, trên internet tuyên truyền hai loại BD dài video clip tất nhiên cũng biết rất nhanh mai danh ẩn tích.
+Đến tiếp sau khả năng sẽ bị dẫn lưu tới người chơi, tự nhiên cũng liền bị vĩnh viễn chận ở ngoài cửa.
+Để Khang Dũng vứt bỏ cái này chút lưu lượng cùng nhiệt độ, đơn giản so giết hắn còn khó chịu hơn.
+"Có hay không cái gì. . . Vẹn toàn đôi bên biện pháp?
+"Một phương diện tận khả năng chuyển hóa trước mắt nhiệt độ cùng lưu lượng, hấp dẫn mới người chơi tiến đến, đồng thời vậy ánh mắt dài xa một chút, duy trì ở trò chơi tương lai tính cân bằng?"
+Quý Hoành sửng sốt một chút; "Khang tổng, nghĩ lại a!
+"Trò chơi có bug liền muốn chữa trị, đây là thiên kinh địa nghĩa sự tình, huống chi cái này cái này bug còn xác thực ảnh hưởng tới người chơi khác trò chơi trải nghiệm. Không thể bị nhất thời nhiệt độ che đậy hai mắt a!"
+Khang Dũng đứng dậy đi hai bước; "Ngươi nhìn dạng này được hay không?
+"bug đâu, nên tu vẫn là muốn tu, nhưng là chúng ta trước không phải rõ ràng nói muốn tu, trước phơi một trận. Trước hết để cho các người chơi chơi bên trên hai tuần, thậm chí một tháng.
+"Trong khoảng thời gian này, trên mạng nhiệt độ khẳng định sẽ kéo dài lên men, sẽ hấp dẫn đại lượng mới người chơi tiến vào.
+"Các loại trong khoảng thời gian này qua đi, chúng ta ra lại thông cáo chữa trị bug, dạng này cho dù có một bộ phận người chơi biết lui bơi, nhưng dẫn lưu tiến đến mới người chơi đủ nhiều, chúng ta trên tổng thể vẫn là có lời.
+"Tại trong thông báo chúng ta thái độ thành khẩn một điểm, cùng mọi người giải thích một chút đây thật ra là bug, chữa trị là vì giữ gìn lương trò chơi tốt hoàn cảnh, đồng thời cũng là vì chăm sóc cái khác BD người chơi trò chơi trải nghiệm. Lại nhiều cho một chút bồi thường phương án, hẳn là cũng là có thể."
+Vì sao a không thể rõ ràng nói muốn tu?
+Bởi vì một khi rõ ràng nói rồi, vẫn như cũ sẽ tạo thành cùng lập tức chữa trị không sai biệt lắm kết quả, vẫn là sẽ đem trước mắt đã có nhiệt độ dọa cho chạy.
+Quý Hoành mơ hồ cảm thấy dạng này có chút không ổn; "Khang tổng, cái này sẽ có hay không có một điểm. . ."
+Khang Dũng đầy không thèm để ý khoát tay áo; "Đây đã là chúng ta trước mắt tối ưu tuyển mà! Vừa vặn thừa dịp thời gian này, các ngươi nhiều kiểm tra một chút, đem cái khác ẩn tàng bug vậy đều cùng nhau chữa trị. Đây không phải vẹn toàn đôi bên mà."
+Quý Hoành trầm mặc.
+Hiển nhiên, trước mắt bày ở trước mặt bọn hắn liền ba con đường.
+Đầu tiên là lập tức tuyên bố đây là bug, cũng lấy tốc độ nhanh nhất chữa trị.
+Thứ hai là hoàn toàn mặc kệ cái này bug, để các người chơi rộng mở chơi.
+Nhưng hai loại biện pháp đều có vấn đề, cái trước sẽ trực tiếp đánh gãy trò chơi trước mắt nhiệt độ chuyển hóa, cáo biệt rất nhiều lưu lượng, để mới người chơi không còn chảy vào, cái sau sẽ nghiêm trọng phá hư trò chơi tính cân bằng, để trò chơi cách chơi trở nên xơ cứng.
+Cho nên Khang Dũng mới đưa ra một cái từ nhìn bề ngoài vẹn toàn đôi bên biện pháp, đã chỉ có thể là chuyển hóa trò chơi nhiệt độ, lại muốn cân nhắc trò chơi thời gian dài cách chơi, cân bằng các loại BD cường độ.
+Với lại cái này cách làm vậy tìm không ra quá nhiều khuyết điểm, dù sao các người chơi đều một chút nhìn ra đây là bug, như vậy phía chính phủ chữa trị bug, không phải thiên kinh địa nghĩa sự tình sao?
+Ngược lại là các ngươi cái này chút thoải mái chơi bug người chơi, mới có vấn đề a?
+Đến lúc đó cho dù sẽ có người chơi phun phía chính phủ, tất nhiên cũng sẽ có người chơi khác đến giữ gìn phía chính phủ.
+Xem ra, đúng là tốt nhất phương thức xử lý.
+Quý Hoành vẫn cảm thấy làm như vậy có chút không ổn, nhưng nhìn Khang Dũng bộ dáng, lộ ra nhưng đã hạ quyết tâm muốn làm như vậy.
+Cho nên hắn cũng không nói thêm cái gì, chỉ là nhẹ gật đầu; "Tốt Khang tổng, cái kia cứ làm như thế."
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

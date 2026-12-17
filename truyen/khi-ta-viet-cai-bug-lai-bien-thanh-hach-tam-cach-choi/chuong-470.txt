@@ -1,0 +1,90 @@
+Chương 470. Còn có cao thủ?
+
+Chương 470; Còn có cao thủ?
+Cố Phàm tiếp tục giải thích nói; "Như vậy máy tính cụ thể là thế nào chứa đựng con số nhỏ đâu?
+"Đây chính là ta trước đó nói tới 'Lơ lửng điểm số' lơ lửng chút ý tứ là, số lẻ là có thể lưu động.
+"Cũng tỷ như 1000.101 cái này số nhị phân số, liền có thể để bày tỏ bày ra vì 1.000101 x 2^3, cái này có chút cùng loại với toán học bên trên khoa học tính toán pháp.
+"Tại chương trình bên trong, vì để cho số nhị phân dùng đến khoa học tính toán pháp, đồng thời quy phạm hoá, liền muốn cam đoan số lẻ bên trái chỉ có 1 vị, đồng thời nhất định phải vì 1, chúng ta trước mắt tuyệt đại đa số máy tính sử dụng lơ lửng điểm số, đều là IEEE chế định quốc tế tiêu chuẩn, áp dụng ký hiệu vị + chỉ số vị + số đuôi cách thức.
+"Tóm lại, bởi vì tồn tại thuật toán đến số nhị phân ở giữa chuyển hóa, cho nên dựa theo loại phương thức này đến tính toán, 0.1+0.2 cũng không có nghĩa là hoàn chỉnh 0.3, bởi vì tại tính toán cơ bên trong, rất nhiều con số nhỏ đều không thể sử dụng hết cả số nhị phân đến biểu thị, cho nên chỉ có thể dùng gần như mấy phương thức đến chứa đựng, như vậy hai cái gần như số tăng theo cấp số cộng, cũng chỉ có thể là một cái gần đây số.
+"Thuật toán chuyển số nhị phân tính toán, sau đó lại chuyển thuật toán chuyển vận, điều này sẽ đưa đến trước sau hai cái số không bằng nhau tình huống."
+Lilith chau mày; "Cái kia vì sao a không thể dùng thuật toán chính xác tính toán đâu!"
+Cố Phàm ho nhẹ hai tiếng; "Cái này. . . Nếu như muốn từ đầu giải thích 『 máy tính tại sao phải sử dụng số nhị phân 』 lời nói, cũng quá phức tạp, một chốc một lát nói không rõ.
+"Nhưng nhằm vào vấn đề này, ta có thể từ một cái góc độ khác đến thuyết minh vì sao a mọi người sẽ dễ dàng tha thứ loại này sai sót, bởi vì loại này sai sót bản thân liền là không thể tiêu trừ.
+"Cho dù là thuật toán, cũng biết xuất hiện rất nhiều không cách nào trừ sạch tình huống. Thuật toán chỉ là có thể chính xác biểu đạt 2 cùng 5 có thể trừ sạch số lượng, nhưng đối với 1/3, 1/7 dạng này số lượng, thuật toán cũng liền không thể ra sức, cũng tương tự sẽ sinh ra sai sót.
+"Cho nên mặc kệ áp dụng cái dạng gì tiến chế, sai sót đều là tất nhiên tồn tại."
+Lilith cảm thấy đại não bốc khói; "Tốt a, ta đã biết, tại tính toán cơ bên trong 0.1+0.2≠0.3, như vậy cái này bug lại là chuyện gì xảy ra?"
+Cố Phàm thở phào một cái; "Li tổng ngươi có thể hiểu được điểm này lời nói, cái này bug giải thích liền hơi dễ dàng một chút.
+"Đơn giản tới nói chính là, lập trình viên tại viết động thái độ khó dấu hiệu lúc, không có cân nhắc đến loại này 999 đằng sau còn mang con số nhỏ cực đoan tình huống đặc biệt, không có vì loại này trường hợp đặc biệt chuyên môn viết một cái phán định, bởi vậy tại trị số lẫn nhau chuyển hóa quá trình bên trong, chương trình không cách nào phán định cái số này cụ thể ở vào cái nào độ khó khu ở giữa bên trong, liền trực tiếp xuống làm thấp nhất độ khó.
+"Đứng tại người góc độ nhìn lại, 4999.99 đương nhiên vẫn là ở vào 5000 trong vòng khu ở giữa, nhưng đối với chương trình tới nói lại cũng không là như thế. Nói cách khác, 0.1+0.2=0. 30 triệu000000004, nó tràn ra 0.3 bình thường khu ở giữa."
+Lilith quả thực là nghẹn họng nhìn trân trối, mặc dù nàng như cũ không thể nào tiếp thu được, nhưng từ chương trình góc độ đến xem, cái này bug xuất hiện vẫn thật là là hợp tình hợp lý.
+Với lại, đây cũng không phải là Cố Phàm ăn nói lung tung, cái khác trò chơi cũng xuất hiện qua cùng loại bug.
+Lilith rất nhanh lại ý thức được vấn đề mới; "Nhưng giả thiết đúng như như lời ngươi nói, cái này trường hợp đặc biệt hẳn là rất khó phát động mới đúng chứ? Chỉ có khi tiến vào Boss phòng thời điểm độ khó trị số vừa vặn kẹt tại 999 mang con số nhỏ tình huống, mới sẽ phát động. Thế nhưng là vì sao a đến trong trò chơi, người người đều có thể phát động! !"
+Cố Phàm ho nhẹ hai tiếng; "Cái này. . . Ta nhìn một chút."
+Hắn vẫn là mở ra 《 Hoang Ngôn Chi Huyết 》 chương trình, cẩn thận tra xét 『 người cuồng tín 』 tương quan dấu hiệu.
+"Li tổng, đây là bởi vì người cuồng tín cái quái vật này ném kỹ đặc thù thiết lập.
+"Cái này ném kỹ, là cần người chơi dùng tay tránh thoát. Dựa theo động thái độ khó thiết lập, càng chậm tránh thoát người chơi liền càng đồ ăn, bởi vậy động thái độ khó sẽ theo ném kỹ thời gian tăng trưởng mà tăng trưởng, cái này cực kỳ hợp lý a?"
+Lilith suy nghĩ một chút; "Ân. . . Hợp lý."
+Động thái độ khó là 《 Hoang Ngôn Chi Huyết 》 cơ sở nhất thiết lập, đơn giản tới nói chính là, càng đồ ăn người chơi độ khó càng cao.
+Như vậy từ ném kỹ góc độ đến cân nhắc, trúng ném kỹ người chơi khẳng định là đồ ăn, trúng ném kỹ còn tránh thoát rất chậm người chơi thì càng đồ ăn. Bởi vậy, ném kỹ tiếp tục trong lúc đó tiếp tục tăng trưởng động thái độ khó, đó là cái phi thường hợp lý thiết kế.
+Cố Phàm tiếp tục nói; "Nhưng là, nếu như một mực tiếp tục gia tăng động thái độ khó, tựa hồ cũng không quá hợp lý.
+"Đối với một cái ném kỹ tới nói, loại này các biện pháp trừng phạt không khỏi quá nghiêm khắc một chút.
+"Cho nên, vì phù hợp động thái độ khó nguyên bản thiết kế ý đồ, cũng vì tránh cho một chút không hiểu ra sao cả bug, chương trình bên trên đối cái này ném kỹ động thái độ khó trị số tiến hành hạn chế, để nó nhiều nhất chỉ có thể tăng trưởng đến trước mắt độ khó đẳng cấp bên dưới 4999.99, không thể tăng trưởng đến kế tiếp độ khó đẳng cấp.
+"Chỉ có làm người chơi lại bị cái khác quái vật đánh một cái thời điểm, mới có thể đột phá cái này trị số, đi vào kế tiếp động thái độ khó đẳng cấp.
+"Đây cũng là cái tương đối hợp lý thiết lập."
+Lilith khẽ gật đầu; "Ân. . . Tựa hồ. . ."
+Cố Phàm tiếp tục nói; "Nhưng là hai vấn đề này điệp gia cùng một chỗ thời điểm, liền xuất hiện một cái hoàn toàn mới vấn đề.
+"Cái kia chính là làm người chơi duy trì cái này trị số trực tiếp tiến vào Boss chiến thời điểm, hệ thống sẽ đối với trước mắt động thái độ khó tiến hành một lần một lần nữa phán định, sau đó. . . Liền không có sau đó."
+Lilith không khỏi trợn mắt há hốc mồm, tạm thời đã mất đi ngôn ngữ.
+Từ trên nguyên lý, nàng đã miễn cưỡng tiếp nhận cái này bug.
+Nhưng là từ kết quả bên trên lại hoàn toàn không cách nào tiếp nhận!
+Bởi vì cái này bug xuất hiện, trên thực tế để người chơi đánh ra thành thần kết cục độ khó diện rộng hạ thấp!
+Nguyên bản người chơi mong muốn đem động thái độ khó xuống đến thấp nhất, là một cái dài đằng đẵng quá trình, không chỉ có muốn cẩn thận từng li từng tí thu thập đạo cụ, không thể bị đánh đến, còn muốn tận khả năng cho quái vật tạo thành đại lượng tổn thương. Trong lúc đó chỉ cần có bất kỳ sai lầm nhỏ, cũng rất có thể phí công nhọc sức.
+Mà bị liên tục đánh trúng đến mấy lần dẫn đến động thái độ khó trướng đi lên về sau, còn muốn hạ quả thực là khó như lên trời.
+Rất nhiều người chơi cũng chỉ có thể mở lại.
+Ở trong quá trình này, tự nhiên là sẽ sinh ra đại lượng tâm tình tiêu cực.
+Nhưng còn bây giờ thì sao? Người chơi căn bản không cần phiền toái như vậy, chỉ cần tại tiến Boss phòng trước đó tìm người cuồng tín ôm một cái, đem động thái độ khó thẻ thành 4999.99, lại tiến Boss phòng, động thái độ khó trực tiếp liền biến thành thấp nhất!
+Từ trên mạng các người chơi đối với 『 người cuồng tín 』 cái quái vật này phong bình, cũng có thể nhìn ra cái này bug nặng bực nào chủ quan nghĩa.
+Trước đó, người cuồng tín cơ hồ đã trở thành 《 Hoang Ngôn Chi Huyết 》 trò chơi này phân quái top 1, cũng có thể nói là xuất sinh bảng hạng nhất.
+Khi đó các người chơi đơn giản đối với nó hận đến nghiến răng, thậm chí mong muốn đón xe đi vào Nghịch Thiên Đường tổng bộ, trực tiếp thanh đao gác ở nhân viên developer trên cổ, để bọn hắn đem cái này tiểu quái cho xóa.
+Bởi vì cái đồ chơi này ném kỹ phạm vi lớn, phán định rộng, một khi trúng không chỉ có là trong trò chơi nhân vật nhận tinh thần bạo kích, trò chơi bên ngoài người chơi cũng sẽ nhận nghiêm trọng đánh vào thị giác.
+Nhất là cái kia chút nhanh thông người chơi, càng là hận đến nghiến răng.
+Bởi vì coi như bằng nhanh nhất nhanh lên một chút ấn phím tránh thoát, cũng như cũ cần tiêu tốn ước chừng ba bốn giây thời gian. Đối nhanh thông người chơi tới nói tranh thủ thời gian, cái này ba bốn giây đơn giản khiến người ta muốn chết.
+Nhưng là hiện tại thế nào?
+Người chơi bình thường cùng nhanh thông người chơi đều yêu cái này quái!
+Đối với người chơi bình thường tới nói, nếu như cảm thấy trò chơi quá khó, tiến Boss phòng tìm nó ôm một cái, trực tiếp độ khó xuống đến thấp nhất, đánh Boss độ khó trên diện rộng hạ xuống.
+Mà đối với nhanh thông người chơi tới nói thì càng sướng rồi, bọn hắn có thể dựa vào phương pháp này toàn bộ hành trình bảo trì độ khó thấp, đánh một chút Boss lật xe tình huống càng là giảm mạnh!
+Đối với mong muốn đánh thành thần kết cục người chơi tới nói, thì càng là một cái to lớn tin mừng.
+Động thái độ khó vốn chính là mong muốn buồn nôn người chơi, nhưng tại trời xui đất khiến phía dưới, lại thành một loại nào đó phía chính phủ trốn học công cụ.
+Các người chơi thậm chí hận không thể đem người cuồng tín xem như mình cha ruột cúng bái.
+"Người cuồng tín! Đầu to bé con! Cuồng nhiệt người hâm mộ! Đơn giản liền là 《 Hoang Ngôn Chi Huyết 》 thứ nhất người tốt!"
+"Cuồng tín anh giúp ngươi đem trò chơi độ khó xuống đến thấp nhất, còn không nói cảm ơn cuồng tín anh!"
+"《 Hoang Ngôn Chi Huyết 》 thiếu ai đều được, liền là không thể thiếu khuyết cuồng tín anh, không có cuồng tín anh Charlton thị là không hoàn chỉnh!"
+"Phía chính phủ có thể hay không đem cuồng tín anh ném kỹ đổi đến phạm vi lại lớn một điểm? Ta muốn cho hắn càng nhanh ôm đến ta, cảm ơn!"
+"Nghịch thiên a!"
+"Có hay không đại lão có thể cho cuồng tín anh khai phát một cái mỹ thiếu nữ mod? Không có ý tứ khác, hoàn toàn là xuất phát từ thực dụng cân nhắc."
+Lilith phẫn nộ vò đầu; "Đáng giận a! !"
+Mặc dù sinh khí, nhưng rất rõ ràng lần này nàng có lực không sử dụng ra được, Cố Phàm rõ ràng đều không có tham gia trò chơi khai phát làm việc, đem nồi vung ra Cố Phàm trên thân hiển nhiên không quá phù hợp a?
+Nhưng muốn nói vẫn tồn tại cái khác nội ứng. . .
+Cái này bắt lại coi như phiền toái.
+Cố Phàm vội vàng khuyên giải; "Li tổng, kỳ thật lạc quan một điểm nghĩ, chí ít trước mắt các người chơi đối với cái này thành thần kết cục tiếng mắng, lại lớn hơn một chút."
+Lilith sửng sốt một chút; "A? Có đúng không?"
+Nàng tùy tiện mở ra một cái diễn đàn nhìn một chút, phát hiện thật đúng là.
+Mắng thành thần kết cục người chơi vẫn là cùng trước đó nhiều, thậm chí mơ hồ trở nên càng nhiều.
+Đây là vì cái gì đây?
+Bởi vì cái này bug mặc dù cải thiện người chơi trải nghiệm, nhưng bởi vì bug mới cải thiện trải nghiệm, đây không phải là càng thêm chứng minh thành thần kết cục ngay từ đầu liền là đang cố ý buồn nôn người chơi sao?
+Một trò chơi cái nào đó kết cục, nếu như dùng bug mới miễn cưỡng đạt tới bình thường trò chơi trải nghiệm, đó chỉ có thể nói phía chính phủ từ vừa mới bắt đầu liền là cố ý a?
+Đối với điểm này, bug phái cùng cơ chế phái hiếm thấy đạt thành nhất trí.
+Lần này không có người nào nói đây là cơ chế, rõ ràng liền là tinh khiết bug!
+Dù sao lơ lửng điểm tính toán bug cũng coi là trò chơi lĩnh vực kinh điển bug, nhưng phàm là hơi tìm hiểu một chút máy tính tri thức người, đều có thể nhìn ra.
+Như vậy đây đối với Lilith thu thập tâm tình tiêu cực có chỗ tốt gì sao?
+Đương nhiên cũng là có.
+Nếu như các người chơi cảm thấy đây là đặc thù nào đó cơ chế, như vậy bọn hắn tại du ngoạn quá trình bên trong bị hố, sinh ra tâm tình tiêu cực sẽ tương đối hơi ít, bởi vì bọn hắn lại càng dễ tiếp nhận cùng loại thiết lập.
+Nhưng nếu như là bug, cho dù sử dụng bug về sau trò chơi trải nghiệm trở nên bình thường một chút, các người chơi cũng như cũ sẽ sinh ra đại lượng tâm tình tiêu cực.
+Bởi vì bug cũng không bị cho rằng là trò chơi bình thường trải nghiệm một bộ phận.
+Lilith thở dài; "Tốt a, đây cũng là bất hạnh trong vạn hạnh. . ."
+Nhưng mà nàng đang tại cảm khái, đột nhiên lại xoát đến một đầu video.
+"Nặng bàng! 《 Hoang Ngôn Chi Huyết 》 vậy mà cũng tồn tại thẻ đại sư kiếm biện pháp? Tay cầm tay dậy ngươi như thế nào đem GP phán định tấm tăng lên gấp đôi!"
+Nhìn thấy cái này tiêu đề, Lilith trong nháy mắt trừng lớn hai mắt, kém chút một ngụm lão huyết phun ra ngoài.
+"Cái gì đồ vật! !"
+Còn có cao thủ?
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

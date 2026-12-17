@@ -1,0 +1,68 @@
+Chương 738. Dẫn xà xuất động
+
+Chương 738; Dẫn xà xuất động
+An bài Triệu Vân suất lĩnh 4 vạn Ngân Long thiết kỵ làm tiên phong, lại mệnh lệnh quân đội lấy cảnh giới trận hình hướng tuyển định mục tiêu tiến vào. Thương Tập lúc này mới có thời gian đến xem xét hệ thống nói tới quốc chiến điểm tích lũy.
+Mở ra phụ kiện mỗi chữ mỗi câu kỹ càng tìm đọc một lần, Thương Tập đối cái này quốc chiến điểm tích lũy cơ bản rõ ràng trong lòng.
+Quốc chiến điểm tích lũy cùng trước đó xuất hiện qua nhiệm vụ điểm tích lũy trên cơ bản không có cái gì quá lớn chênh lệch, đơn giản chính là phạm vi mở rộng đến toàn cầu, điểm tích lũy hàm kim lượng tăng lên không ít.
+Căn cứ hệ thống quy tắc, quốc chiến bên trong mỗi đánh giết một tên quân địch, căn cứ quân địch thực lực có thể đạt được tương ứng điểm tích lũy. Tứ giai sĩ tốt một điểm điểm tích lũy, ngũ giai ba điểm, lục giai mười điểm, thất giai 30 điểm, bát giai 100 điểm, cửu giai trực tiếp nhảy đến 1,000 điểm.
+Thấp hơn tứ giai binh lính mỗi giảm xuống nhất giai điểm tích lũy giảm bớt hai phần ba, đánh giết một tên bình dân quốc chiến điểm tích lũy càng là thấp đến 0. 1 điểm. Rất hiển nhiên hệ thống là không cổ vũ đồ sát bình dân.
+Mà võ tướng dựa theo sơ cấp năm điểm, trung cấp mười điểm, cao giai 30 điểm, tam lưu 100 điểm, nhị lưu 500 điểm, nhất lưu 3,000 điểm, siêu nhất lưu 3 vạn điểm, Nhân cấp 20 vạn, Địa cấp 40 vạn, Thiên cấp 1 triệu phân chia.
+Nếu như là đặc thù binh chủng hoặc là xưng hào võ tướng, tắc căn cứ đặc thù binh chủng hoặc là xưng hào cường hóa biên độ lại làm tăng cường.
+Lấy một thí dụ, một tên thông thường Nhân cấp võ tướng giá trị 20 vạn quốc chiến điểm tích lũy, cấp S xưng hào có thể tăng phúc 100% tổng hợp chiến lực, tắc nên võ tướng giá trị đề thăng làm 40 vạn quốc chiến điểm tích lũy.
+Bắt được địch tướng cho điểm cống hiến dựa theo giết địch 120% tính toán, từ điểm này nhìn hệ thống là cổ vũ bắt được địch.
+Trừ giết địch, còn có một cái quan trọng hơn điểm tích lũy thu hoạch con đường —— chiếm thành!
+Mỗi chiếm cứ một ngôi chợ nhỏ, ban thưởng 1 vạn điểm quốc chiến điểm tích lũy, trung cấp 5 vạn, cao cấp 20 vạn, cự thành 1 triệu, Vương thành 10 triệu!
+Nếu như là hai cái hoặc hai cái trở lên thế lực liên hợp công chiếm thành trì, hệ thống sẽ tự động căn cứ hai cái thế lực tại công thành quá trình bên trong công hãm hợp lý phân chia điểm tích lũy, tóm lại chính là ra bao nhiêu lực được bao nhiêu điểm tích lũy, vô cùng công bằng công chính. Điểm ấy tương tự thích hợp với liên hợp đánh giết kẻ địch.
+Đương nhiên, nếu như tại sơ kỳ chiếm cứ một tòa thành thị, về sau không có giữ vững bị quân địch đoạt lại đi, vậy nên bộ phận quốc chiến điểm tích lũy tự động khấu trừ, ngăn chặn lẫn nhau xoát quốc chiến điểm tích lũy có thể.
+Mà tại quốc chiến đại lục quân địch định nghĩa phi thường rộng khắp, lấy Thương Tập làm thí dụ, trừ cùng một chỗ từ Hoa Hạ khu đến Hoa Hạ người chơi cùng này phụ thuộc quân đội, tất cả mọi người tại quân địch phạm trù bên trong.
+Mặt khác, cùng một quốc khu ở giữa người chơi lẫn nhau công phạt không có điểm tích lũy ban thưởng, nhưng tương tự cũng sẽ không có bất luận cái gì đến từ hệ thống xử phạt.
+Nghiên cứu xong quốc chiến điểm tích lũy hệ thống về sau, đã trôi qua hơn phân nữa canh giờ. Tại hành quân quá trình bên trong không ngừng gặp được ngẫu nhiên truyền tống mà đến Hoa Hạ người chơi. Dựa theo trước đó quốc chiến hội nghị chế định quy tắc, trừ phi vận khí nghịch thiên gặp cùng là Giáp cấp người chơi Viêm Hoàng Lợi Nhận 3 người, không phải vậy tất cả gặp phải Hoa Hạ khu người chơi đều tạm thời cần nghe theo Thương Tập chỉ huy.
+Thương Tập đối với mấy cái này vụn vặt lẻ tẻ người chơi cũng không coi trọng, những player này đại bộ phận đều là tán nhân, dù cho mang theo tùy tùng số lượng cũng tương đối có hạn, cao nhất một nhân tài mang chỉ là 500 quân đội.
+Bất quá căn cứ vật tận kỳ dụng nguyên tắc, đồng thời cũng vì gánh vác lên chính mình làm chỉ có 4 tên Giáp cấp người chơi trách nhiệm, Thương Tập vẫn là mang lên bọn hắn, đồng thời an bài một vị giáo úy chuyên môn phụ trách quản lý.
+Sự thật chứng minh, Tử Vong đại lục cũng không phải là chỉ là ba lần hiệu suất sản xuất, căn cứ Thương Tập tự thể nghiệm, Tử Vong đại lục quân đội tốc độ tiến lên cũng trên phạm vi lớn tăng cường. Ba lần hành quân tốc độ không có, nhưng hai lần vẫn là không sai biệt lắm. Sĩ tốt thể lực, nội lực tốc độ khôi phục đồng dạng trên phạm vi lớn tăng lên.
+Cái này tới một mức độ nào đó cũng biểu thị quốc chiến chiến đấu độ chấn động đem tiến một bước tăng lên.
+"Đinh, chúc mừng người chơi Thương Tập, ngài dưới trướng tướng lĩnh Triệu Vân thành công công chiếm trung cấp thành trì Bắc Hương thành, ngài thu hoạch được quốc chiến điểm tích lũy 5 vạn điểm, ngài trước mắt quốc chiến điểm tích lũy tổng số vì 89737 điểm."
+Nghe được hệ thống nhắc nhở, Thương Tập lập tức sửng sốt. Bắc Hương thành, đây cũng là Quách Gia Hí Chí Tài bọn hắn liên hợp tuyển định tòa thành thị kia, chỉ là để Thương Tập khó hiểu chính là, Triệu Vân không phải đi làm tiên phong sao? Làm sao nhanh như vậy liền đem Bắc Hương thành công phá rồi? Chẳng lẽ Tử Vong đại lục quân đội sức chiến đấu yếu đến theo thành mà thủ đều chịu không được 4 vạn Ngân Long thiết kỵ một đợt công kích tình trạng?
+"Chủ công, Triệu Vân tướng quân phát tới quân tình khẩn cấp!"
+Đúng vào lúc này, Trần Quan vội vàng mà đến, mang đến Triệu Vân đưa lên quân tình khẩn cấp.
+Trên thực tế, Tử Vong đại lục quân đội sức chiến đấu cũng không yếu, thậm chí có thể nói thật to vượt qua Hoa Hạ khu bình quân tiêu chuẩn. Lấy bị Triệu Vân công chiếm Bắc Hương thành làm thí dụ, làm một tòa trung cấp thành thị, trong thành quân coi giữ 5 vạn, lại trên cơ bản đều là tứ giai quân đội.
+Tiêu chuẩn này đã thật to vượt qua hán chư hầu bình quân tiêu chuẩn, liền ngay cả Bình Châu cũng làm không được tại một tòa trung cấp thành trì bên trong bố trí 5 vạn tứ giai quân đội!
+Sở dĩ nhanh như vậy bị Triệu Vân công phá, vận khí thành phần chiếm rất lớn tỉ lệ.
+Triệu Vân suất lĩnh 4 vạn Ngân Long thiết kỵ đảm nhiệm tiên phong đại tướng, dưới trướng toàn viên cao giai kỵ binh, hành quân tốc độ tự nhiên không phải 70 vạn trọng trang tập đoàn có thể so sánh với.
+Mà Triệu Vân một đường phi nước đại, đến Bắc Hương thành thời điểm, Bắc Hương thành quân coi giữ vừa mới tập kết hoàn tất, cũng chuẩn bị ra khỏi thành ngăn địch.
+Bọn hắn muốn ngự địch tự nhiên không phải Triệu Vân, nếu như biết có 4 vạn thấp nhất lục giai, gần nửa thất giai cao giai đặc thù binh chủng chính đánh tới chớp nhoáng, bọn họ đánh chết cũng sẽ không xảy ra thành!
+Bắc Hương thành quân đội muốn đối phó mục tiêu chính là rải rác, không thành quy mô tham chiến người chơi. Căn cứ Triệu Vân trở lại đến thẩm vấn tin tức, những này Tử Vong đại lục dân bản địa quân đội giống như biết phải có dị nhân hàng thế, đồng thời chuẩn bị vượt lên trước một bước chủ động xuất kích!
+Triệu Vân nhìn thấy cái cơ hội tốt này, không kịp xin chỉ thị Thương Tập, vội vàng điều động 5,000 quân đội đánh nghi binh Bắc Hương thành. Bắc Hương thành quân đội không có suy nghĩ nhiều, lập tức phái ra 2 vạn đại quân nghênh địch.
+5,000 đánh nghi binh bộ đội dựa theo Triệu Vân mệnh lệnh, làm bộ tan tác, quân địch không nghi ngờ lừa dối, suất quân truy kích.
+Sau đó Triệu Vân lại điều động 8,000 quân đội, giả vờ như phục binh, tiến công truy kích quân đội. Lúc bắt đầu đợi Bắc Hương thành 2 vạn đại quân còn có chút hỗn loạn, nhưng phát hiện phục binh chỉ có 8,000, lại chiến lực không cao về sau (Triệu Vân hạ lệnh cố ý yếu thế) quân địch bắt đầu dần dần ổn định trận cước đồng phát lên phản kích.
+Hai bên một trận cháy bỏng, sau đó lưu thủ 3 vạn Bắc Hương thành quân đội nhìn không được, lại điều động 2 vạn quân đội tiếp viện, ý đồ nhất cử ăn Triệu Vân 13,000 quân đội.
+Sau đó.. Sau đó liền không có sau đó.
+Thấy quân địch mắc câu, Triệu Vân lúc này không giấu giếm thực lực nữa, toàn quân xuất kích. Toàn lực ra tay Ngân Long thiết kỵ cơ hồ trong nháy mắt liền đem Bắc Hương thành quân đội đánh tan.
+Sau đó Triệu Vân tự mình dẫn 2,000 hãn tốt, thừa dịp Bắc Hương thành không kịp phản ứng thời điểm một đường cuồng đột tiến mạnh, thuận lợi chiếm lĩnh cửa thành. Chờ ngoài thành quân đội thu thập xuất chiến 4 vạn Bắc Hương thành chủ lực về sau, còn lại 1 vạn một mình tại Quách Gia chiêu hàng hạ dứt khoát lưu loát đầu hàng, Triệu Vân lấy không có ý nghĩa đại giới, thành công chiếm cứ Bắc Hương thành!
+"Toàn quân tạm thời đình chỉ tiến lên, nhanh triệu quân sư cùng các bộ chủ tướng đến đây thương thảo quân tình!"
+Đại quân lập tức đình chỉ tiến lên, mà đạt được truyền triệu các lộ tướng lĩnh cũng nhao nhao chạy đến.
+"Quân tình khẩn cấp, những này nghi thức xã giao tạm thời trước miễn!"
+Thương Tập phất phất tay, ngừng lại chúng tướng hành lễ, sau đó nói; "Chư vị, Tử Long tướng quân vừa mới tập kích bất ngờ công chiếm Bắc Hương thành, đồng thời hướng bổn Tướng đưa ra một cái mới đề nghị. Bổn Tướng cho rằng có nhất định khả thi, bất quá một người trí ngắn, còn mời chư vị cùng một chỗ trần thuật hiến kế!"
+Nói, lập tức có người đem Triệu Vân đề nghị phó bản phân phát đến từng cái võ tướng trong tay.
+Đề nghị của Triệu Vân nói đến rất đơn giản, chính là lấy Bắc Hương thành cùng Triệu Vân bản thân làm mồi nhử, dẫn dụ chung quanh từng cái thành thị dân bản địa quân đội tiến công.
+Mà Thương Tập suất lĩnh 70 vạn đại quân tắc bí mật thiết hạ vòng mai phục, đem ý đồ phản công Bắc Hương thành quân địch một mẻ hốt gọn, tiêu diệt quân địch sinh lực, tiến tới giảm xuống công chiếm chung quanh thành trì độ khó.
+Thấy mọi người đem đề nghị nhìn không sai biệt lắm, Thương Tập lần nữa mở miệng nói; "Đối với Tử Long tướng quân đề nghị, chư vị thấy thế nào?"
+Trầm mặc một hồi, Hí Chí Tài đầu tiên mở miệng; "Nếu quả thật có thể nhất cử tiêu diệt chung quanh thành thị viện quân, đối quân ta bước kế tiếp hành động phi thường có lợi. Nhưng mà, đề nghị này có hai cái chỗ khó, không giải quyết hai điểm này kế hoạch gần như không có khả năng thành công."
+"Cái nào hai cái chỗ khó?"
+"Đệ nhất!" Hí Chí Tài duỗi ra một ngón tay, "Chung quanh thành thị là không sẽ xuất binh chi viện Bắc Hương thành? Nếu như không, vây điểm đánh viện binh cơ hồ liền mất đi ý nghĩa!"
+"Thứ hai, như thế nào ẩn tàng quân ta hành tung? chúng ta là ròng rã 70 vạn đại quân, không phải 7,000 quân đội, như thế nào làm được ẩn nấp hành tung? Quân địch một khi phát hiện quân ta, dụ địch xâm nhập đồng dạng không có khả năng áp dụng!"
+"Mà hai điểm này bên trong, lại đặc biệt ẩn tàng hành tung khó khăn nhất. Dù cho thuộc hạ dẫn động thiên thời, hạ xuống đầy trời sương mù cũng không được. Quân địch thống soái không phải đồ ngốc, hạ xuống sương mù chẳng phải là giấu đầu lòi đuôi?"
+Hí Chí Tài hai tay một đám, không có cách nào nói.
+"Tiên sinh lời ấy có lý, bất quá đối với ẩn nấp hành tung, bổn Tướng đã có đại khái ý nghĩ."
+Nói, Thương Tập vung tay lên, Lạc Thư lần nữa hiển hiện, quanh mình sông núi địa hình tất cả thu vào đáy mắt.
+"Chư vị lại nhìn, nơi này có một cái sơn cốc, rời xa các nơi đại lộ, mà vừa mới bổn Tướng cũng đã mệnh lệnh Diên Thần tự mình tiến đến điều tra, trong cốc sương mù tràn ngập, phi thường thích hợp ẩn nấp hành tung. chúng ta đem bộ đội chủ lực trú đóng ở trong cốc, vẻn vẹn chừa lại chút ít bộ đội bên ngoài mê hoặc quân địch, hoàn thành ẩn nấp độ khó không lớn!"
+Nói Thương Tập điều chỉnh Lạc Thư tỉ lệ xích, để sơn cốc địa hình càng thêm rõ ràng hiện lên ở trước mặt mọi người.
+Chỉ thấy sơn cốc hiện lên hồ lô hình, chỉ cần trấn giữ hai bên hẻm núi, trừ phi quân địch toàn bộ biết bay, không phải vậy gần như không có khả năng tiến vào hẻm núi.
+Hí Chí Tài cau mày, cẩn thận quan sát một trận, sau đó gật đầu nói; "Nơi đây ngược lại là một cái nơi đến tốt đẹp, chỉ là cần kỹ càng điều tra, hiểu rõ trong cốc có độc hay không trùng mãnh thú, chướng khí tà ma. Không có làm rõ ràng trước đó tuyệt đối không thể tùy tiện tiến vào."
+"Đương nhiên, quân sư yên tâm, Diên Thần đã tại làm chuyện này."
+"Điểm thứ hai giải quyết, điểm thứ nhất như thế nào giải quyết?"
+"Chủ công, thuộc hạ có cái đề nghị!"
+"Văn Nhược mời nói!"
+"Quân ta tùy hành không phải có rất nhiều dị nhân sao? Thuộc hạ đề nghị điều động dị nhân cùng chút ít quân đội vào ở Bắc Hương thành, tốt nhất lấy liên tiếp không ngừng mà tình thế vào ở. Cho quân địch tạo tạo thành mảnh khu vực này dị nhân ngay tại hướng Bắc Hương thành tập kết giả tượng, dụ làm hoặc là nói ép buộc quân địch tiến công Bắc Hương thành."
+Thương Tập nghe vậy lập tức hai mắt tỏa sáng, liên tục gật đầu nói; "Văn Nhược kế này rất tốt, không bằng chúng ta dứt khoát đùa giả làm thật. Bổn Tướng hạ lệnh khu vực bên trong dị nhân toàn bộ hướng Bắc Hương thành tập kết.
+Dị nhân thực lực tổng hợp vốn là cao hơn nhiều Tử Vong đại lục dân bản địa, dân bản địa có thể tại sơ kỳ chiếm cứ quyền chủ động, toàn bộ nhờ vào bọn hắn chiếm cứ tiên cơ. Nếu như bỏ mặc dị nhân tập kết, dù cho không cần chúng ta động thủ, những cái kia dân bản địa thành thị cũng sẽ bị dị nhân tuần tự công chiếm, trọng áp phía dưới bọn hắn nghĩ không động thủ đều không được!"

@@ -1,0 +1,77 @@
+Chương 22. Vung nồi tiên nhân
+
+Chương 22; Vung nồi tiên nhân
+Lilith nhíu mày, nàng nhìn về phía màn ảnh máy vi tính, phát hiện phía trên này bug chữa trị ghi chép thật đúng là tương đương kỹ càng .
+Phát hiện thời gian, chữa trị thời gian đều nhớ rõ ràng, mà bug cụ thể biểu hiện hình thức cùng chữa trị sau kết quả khảo nghiệm, vậy đều ghi chép .
+Nói cách khác, trò chơi này lúc đầu có mười mấy cái bug, Cố Phàm cùng Tô Đồng hai cái người cực khổ khảo thí, chữa trị, tu đến hai cái .
+Nhìn như vậy đến .. Kéo dài khảo thí thời gian, thông báo tuyển dụng khảo thí tổ trưởng xác thực làm ra tác dụng .
+Nhưng cái này cũng không thể hoàn toàn giải đáp Lilith nghi vấn; "Thế nhưng là vì sao a 《 Địa Ngục Quỹ Tích 》 chỉ khảo nghiệm ba ngày, cũng chỉ có một cái bug, 《 Sisyphus 》 khảo nghiệm hai tuần lại có hai cái bug?
+"Từ các ngươi sửa chữa bug tổng số tới nói, vậy rõ ràng tăng lên!"
+Cố Phàm nghiêm túc nói; "Các ngươi ác ma vậy khắc thuyền tìm gươm sao? Cái này hai trò chơi là một dạng khai phát độ khó sao?
+"《 Địa Ngục Quỹ Tích 》 là tiêu chuẩn FPS trò chơi, đã có sẵn mô bản có thể sử dụng, bug vốn lại ít; 《 Sisyphus 》 là ngươi bản gốc cách chơi, không có mô bản, ta chỉ có thể hiện viết dấu hiệu, bug đương nhiên nhiều!
+"Chẳng lẽ ngươi với tư cách người thiết kế, chẳng lẽ không biết loại này dính đến tầng dưới chót vật lý quy tắc mới cách chơi có bao nhiêu khó tả sao!"
+Lilith nhất thời nghẹn lời, nhưng rất nhanh vẫn tìm được mới góc độ; "Nhưng dù cho như thế ..
+"Vì sao a các ngươi chữa trị xem ra đều là một chút không quan hệ đau khổ bug, ngược lại đem trọng yếu nhất hai cái bug cho lưu lại!"
+Cố Phàm có lý chẳng sợ nói; "Cái gì gọi là không quan hệ đau khổ bug? Bug liền là bug, chúng ta đều là đối xử như nhau, chỉ có thể nói cái này chút bug tồn tại ở trò chơi tầng ngoài, tương đối tốt phát hiện!
+"Mà không phát hiện cái kia hai cái bug là tầng sâu bug, ta suy đoán, bọn chúng đều cùng công cụ biên tập tầng dưới chót vật lý quy tắc có quan hệ, nào có dễ dàng như vậy liền đo đi ra!
+"Không, thậm chí cái này đều không nhất định xem như bug, phải gọi thiết kế lỗ thủng !"
+Lilith biểu lộ trong nháy mắt chấn kinh; "Tốt, ngươi thừa nhận đây là chính ngươi ghi phần mềm lỗ thủng!"
+Cố Phàm có chút không nói lắc đầu; "Ngươi móc móc ngươi cái kia lỗ tai đi, cái gì vậy nghe không rõ a!
+"Ta lúc nào nói đây là chương trình lỗ thủng? Ta nói đây là thiết kế lỗ thủng! Là ngươi từ vừa mới bắt đầu cho ta thiết kế phương án liền có vấn đề!"
+Lilith kém chút bị tức bốc khói; "Cái gì? Bên ta án tại sao có thể có vấn đề, ngươi đem lời nói rõ ràng ra!"
+Cố Phàm yên lặng thở dài, hắn lại bắt đầu giống trước đó một dạng, nhanh chóng loại bỏ bug nguồn gốc .
+Lilith thì là ở một bên không phục không cam lòng nhìn xem .
+Rốt cục, Cố Phàm lại loại bỏ hơn nửa giờ, cuối cùng là khóa chặt bug mã lệnh cốt lõi .
+"Nhìn, cái này chính là ta nói, tầng dưới chót quy tắc vấn đề! Mà cái này tầng dưới chót quy tắc vấn đề, lại cùng ngươi thiết kế phương án cùng một nhịp thở!
+"Ngươi tại phương án bên trong viết rất rõ ràng, nói chúng ta lần này chỉ có thể là dùng một cái vật lý động cơ tương đối chân thực trò chơi mô bản, đúng không?"
+Lilith xụ mặt gật đầu .
+Đây đúng là nàng tại thiết kế phương án bên trong rõ ràng viết, nguyên nhân rất đơn giản; Nàng muốn để cái này khối đá lớn tốt hơn lăn xuống núi, không có chân thực vật lý động cơ, sao có thể rất tốt mô phỏng quá trình này đâu? Làm sao có thể để người chơi phá phòng cũng cống hiến tâm tình tiêu cực đâu?
+Cho nên, Cố Phàm tại chế tác trò chơi này thời điểm, vậy xác thực tuyển dụng trước mắt tương đối tiên tiến vật lý động cơ .
+"Nhưng càng là chân thật vật lý động cơ, liền càng dễ dàng phát động một chút ly kỳ bug, nhất là tại dính đến thụ lực cùng vật lý hiệu quả cái này một khối .."
+Cố Phàm chỉ vào trong đó mấy hàng dấu hiệu; "Tại Sisyphus không có khiêng tảng đá tình huống dưới, nhảy vọt vốn là cái không có ý nghĩa động tác, nhưng ở cái này vật lý động cơ tác dụng dưới, lại không hiểu cho tảng đá thực hiện một cái lực, dẫn đến nó càng lăn càng nhanh .
+"Còn có long vỗ cánh cái này bug, cũng là đồng lý .."
+Cố Phàm nói xong, nhanh chóng tìm tới một cái khác đoạn dấu hiệu; "Ngươi thiết kế phương án bên trong viết, cự long có thể làm nhiễu người chơi, có thể dùng cánh đem người chơi cho vỗ xuống, cho nên đầu này cự long khẳng định là có mô hình, có va chạm thể tích, vẫn phải có vật lý hiệu quả, cái này không có vấn đề a?
+"Cho nên ta cứ làm như vậy .
+"Ai có thể nghĩ tới người chơi lại còn có thể nhảy đến lưng rồng lên a!
+"Về phần cái này long vỗ cánh thao tác liền càng kỳ quái hơn, người chơi bị long cánh đập tới trong nháy mắt lên nhảy, nhảy vọt điệp gia long cánh bản thân lực lượng và khí lưu thăng lực, cho nên người chơi mới bay lên .
+"Về phần hắn cụ thể có thể bay cao bao nhiêu, vậy cũng là trong trò chơi vật lý động cơ tự động tính toán, cùng ta không hề có một chút quan hệ .."
+Lilith con mắt có chút trợn to, mặt mũi tràn đầy đều viết không thể tưởng tượng nổi .
+"Ngươi ý là, 100% nồi đều là vật lý động cơ?"
+Cố Phàm lắc đầu; "Ta không có nói như vậy a, ta cảm thấy, 70% nồi cho vật lý động cơ tương đối hợp lý ."
+Lilith gật đầu; "Tốt, coi như ngươi có chút nhân tính, với tư cách lập trình viên ngươi xác thực hẳn là lưng 30% nồi ."
+Nhưng mà, Cố Phàm lập tức lắc đầu; "Ta lúc nào nói ta muốn lưng 30% nồi? Cái này 30% là ngươi!"
+Lilith kinh ngạc; "Thế nào lại là ta!"
+Cố Phàm giải thích nói; "Nếu như không phải ngươi tại thiết kế phương án trung điểm tên phải dùng chân thực vật lý động cơ, làm sao có thể xuất hiện loại tình huống này? Coi như cái này động cơ có vấn đề, đó cũng là căn cứ ngươi nhu cầu tới chọn!
+"Với lại ngươi tại thiết kế bản thảo bên trong vậy chưa từng làm qua bổ sung nói rõ a!
+"Ngươi cũng không nói cái này khối đá lớn không thể gia tốc a? Ngươi cũng không nói con rồng này không thể giẫm a?
+"Ngươi không có viết đồ vật sao có thể xem như bug đâu?
+"Ngươi nếu là tại thiết kế phương án bên trong viết, vậy ta có thể không làm cho ngươi sao?
+"Ngươi tranh công có thể, ta đều cho ngươi viết, ngươi không cần công năng ta cũng không dám loạn thêm a, bằng không đến lúc đó ngươi lại muốn nói ta tự tác chủ trương!
+"Tóm lại, thiết kế phương án là ngươi viết, trò chơi động cơ vậy là dựa theo ngươi yêu cầu đến chọn, coi như tồn tại lỗ thủng, đó cũng là ngươi không nghĩ tới tạo thành, có quan hệ gì với ta!
+"Ngươi cái này nhà thiết kế đều không nghĩ tới các người chơi khả năng sẽ như vậy chơi, ta cái chương trình này viên lại làm sao lại muốn đến!
+"Ngươi nói, đây rốt cuộc là chương trình lỗ thủng vẫn là thiết kế lỗ thủng ?"
+Lilith ngây dại, nàng tựa hồ tại cố gắng tìm kiếm Cố Phàm trong lời nói này lỗ thủng, nhưng lại tìm không thấy .
+Thậm chí không hiểu cảm thấy tựa hồ còn rất có đạo lý!
+Nàng cúi đầu, cau mày; "Tại sao lại là ta vấn đề!"
+Mặc dù hoang mang, mặc dù không phục, nhưng Lilith phát hiện nàng thật đúng là rất khó phản bác .
+Thậm chí cũng không thể nói đây là hai cái bug, bởi vì bọn chúng cũng không tồn tại bất luận cái gì dấu hiệu sai lầm, ngược lại càng giống là tại trò chơi này vật lý động cơ quy tắc phía dưới, rất nhiều nhân tố ảnh hưởng lẫn nhau về sau mà trời xui đất khiến phát sinh một loại nào đó tình huống ngoài ý muốn.
+Để Cố Phàm vì hai cái này bug phụ trách? Quả thật có chút không có đạo lý .
+Nhưng Lilith hiển nhiên không cam tâm cứ như vậy từ bỏ; "Các loại, vẫn là không đúng, chẳng lẽ hẳn là ta toàn trách? Cái khác người liền không có một chút trách nhiệm sao?"
+Cố Phàm yên lặng thở dài; "Nếu như nhất định phải nói như vậy ..
+"Ta cảm thấy sở dĩ xuất hiện cái này bug, có vật lý động cơ nguyên nhân, có ngươi thiết kế bản thảo nguyên nhân, ngoài ra, còn có một cái rất trọng yếu nguyên nhân .
+"Cái kia chính là Đinh giảng sư!
+"Bất quá nha, Đinh giảng sư nguyên nhân, cũng vẫn là có thể quy kết đến trên người ngươi ."
+Lilith chấn kinh, nàng chỉ mình; "Đinh giảng sư nguyên nhân tại sao phải quy kết đến trên người của ta?"
+Cố Phàm có lý chẳng sợ nói; "Ngươi suy nghĩ thật kỹ, cái này ba triệu mở rộng kinh phí toàn bộ nện vào Đinh giảng sư trên thân, đây có phải hay không là ngươi làm quyết định?
+"Nếu như giống trước đó một dạng chỉ làm cho hắn mở rộng hai giờ, hắn có phải hay không liền căn bản sẽ không phát hiện cái này bug?"
+Lilith ngây ngẩn cả người .
+Dựa theo nguyên bản phương án, chỉ mua hai giờ?
+Đúng vậy a, nói như vậy tựa hồ thật đúng là không có việc gì ..
+Phải biết, Đinh giảng sư trực tiếp ngày đầu tiên thế nhưng là đêm giáng sinh, căn bản vô sự phát sinh .
+Hắn trực tiếp hai giờ, căn bản cũng không có phát hiện bất luận cái gì bug . Từ lúc ấy trạng thái đến xem, Đinh giảng sư đều sắp bị trò chơi này làm phá phòng, thậm chí có chút nghi ngờ nhân sinh, rời khỏi trò chơi về sau liền không thể chờ đợi được đi đánh hai ván FPS trò chơi cho hả giận .
+Đến ngày hôm sau, trên mạng trực tiếp 《 Sisyphus 》 trò chơi này dẫn chương trình vậy trên diện rộng giảm bớt .
+Nếu như không phải thương đơn cưỡng chế yêu cầu Đinh giảng sư chí ít trực tiếp năm ngày, hắn ngày hôm sau hơn phân nửa sẽ không lại mở ra 《 Sisyphus 》 trò chơi này, tự nhiên vậy sẽ không phát hiện trong trò chơi tồn tại bug .
+Mà để Đinh giảng sư phát sóng liên tục năm ngày quyết định này, chính là Lilith làm ra .
+Động cơ vậy rất đơn giản, nàng muốn báo thù, muốn dùng trò chơi này đến thật tốt tra tấn một cái Đinh giảng sư .
+Chỉ là không nghĩ tới, hoàn toàn ngược lại ..
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.) 22

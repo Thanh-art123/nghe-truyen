@@ -1,0 +1,53 @@
+Chương 356. Thẻ dũng giả kiếm
+
+Chương 356; Thẻ dũng giả kiếm
+Dũng giả kiếm là 《 Truyền Thuyết Huyễn Tưởng Vô Tận 》 bên trong một thanh đặc thù vũ khí, so với cái khác sẽ bạo vũ khí tới nói, dũng giả kiếm ưu thế lớn nhất liền là nó sẽ không bạo, chỉ sẽ rơi vào ngủ say, qua một đoạn thời gian mới sẽ một lần nữa thức tỉnh.
+Thanh kiếm này ban đầu là tại một cái đặc thù thời gian trong di tích thu hoạch, ban đầu tổn thương cũng không tính đặc biệt cao. Nhưng là tại sau này nguyên tố trong tế đàn, có thể tiếp tục dùng nguyên tố lực cho kiếm khai quang, cũng tăng lên lực công kích của nó.
+Tại vừa phát hiện thanh kiếm này thời điểm, các người chơi vẫn là rất kích động.
+Dù sao sẽ không bạo điểm này, đã đủ để cho nó cùng trong trò chơi những vũ khí khác làm ra hết sức rõ ràng đã phân biệt.
+Nhưng chơi đến đằng sau, các người chơi lại càng ngày càng cảm thấy cái này đem dũng giả kiếm cũng có chút tẻ nhạt vô vị.
+Đầu tiên nó tổn thương cũng không phải là cao nhất, lực công kích đại khái là hậu kỳ ma vương quân đỉnh cấp một tay kiếm tổn thương 70%. Cho dù tại khai quang trạng thái dưới tổn thương gấp bội, biến thành 140% nhưng bởi vì là một tay kiếm, cho nên tổn thương như cũ so ra kém ma vương quân đỉnh cấp hai tay vũ khí, ví dụ như hai tay kiếm, hai tay chuy, hai tay búa các loại.
+Mà nó sẽ không bạo thuộc tính đặc biệt, không chỉ có không để cho nó biến thành các người chơi thường sử dụng nhất vũ khí, ngược lại biến thành đốn cây cắt cỏ chuyên môn vũ khí.
+Bởi vì các người chơi tại du ngoạn quá trình bên trong, nhất là hậu kỳ, sẽ góp nhặt rất nhiều cao tổn thương ma vương quân vũ khí, những vũ khí này tổn thương so dũng giả kiếm cao hơn, hoặc là ngang hàng.
+Vũ khí ngăn chứa có hạn, cho nên các người chơi vậy căn bản không có khả năng lại có dư thừa riêng phần mình mang đốn củi búa, cái cuốc các loại chuyên môn thu thập vũ khí.
+Nhưng là nếu như dùng cái này chút ma vương quân vũ khí đốn cây lời nói, đối các người chơi tới nói là phi thường thua thiệt.
+Cho nên, các người chơi tự nhiên mà vậy liền dùng dũng giả kiếm tới chém cây cắt cỏ, dù sao dũng giả kiếm là sẽ không bạo, cho dù lâm vào ngủ say, chờ khoảng cái mười mấy phút cũng liền khôi phục, cái gì đều không ảnh hưởng.
+Điều này hiển nhiên là có chút không quá phù hợp dũng giả kiếm bức cách.
+Diễn đàn bên trên vậy có rất nhiều người chơi đậu đen rau muống qua điểm này, nhưng đậu đen rau muống về đậu đen rau muống, mọi người cũng cảm thấy tại trước mắt bộ này hệ thống vũ khí dưới, tựa hồ cũng không có quá tốt phương án giải quyết.
+Nhưng Ngụy Thành Kiệt lúc này nhìn thấy cái video này, lại cho các người chơi cung cấp một loại khác phương thức giải quyết!
+. . .
+Tại trong video, UP chủ tiến hành một hệ liệt thao tác, cũng ở trên màn ảnh phối tương ứng phụ đề với tư cách phân tích.
+"Cái này còn muốn từ ta trước đó phát hiện một cái đặc thù quá tải bug nói lên.
+"Ta phát hiện, ở trong game, vũ khí trên thực tế có ba loại khác biệt trạng thái.
+"Một loại là cầm trên tay, một loại là ném xuống đất. Nhưng còn có loại thứ ba, cái kia chính là cũng không trên tay, vậy không trên mặt đất, mà là lấy một loại hư không kết nối phương thức tiếp tục 'Dính' tại dũng giả trên tay!
+"Mà khi 'Dính' vũ khí đủ nhiều thời điểm, dũng giả liền sẽ tiến vào một loại đặc biệt siêu năm trạng thái, cái này chút hư không kết nối vũ khí, liền có thể lấy bị mang đến cái khác lưu trữ!
+"Trước mắt ta còn không xác định cái này nguyên lý bên trong là cái gì, dựa theo lẽ thường tới nói, loại này bug bình thường là xuất hiện tại kỹ năng bộ nhớ không đủ hoặc là dấu hiệu có lỗ thủng tình huống, 《 Truyền Thuyết Huyễn Tưởng Vô Tận 》 ta dù sao cũng là tại PC bưng chơi, hẳn là không đến mức bộ nhớ không đủ hoặc là cơ năng yếu đuối.
+"Cho nên ta suy đoán, có thể là cùng phía chính phủ sử dụng mới động cơ có quan hệ. . ."
+Vị này UP chủ một bên giải thích, một bên tại trong tấm hình tiến hành tương ứng biểu thị thao tác.
+Chỉ gặp hắn tại thành trấn bên trong tìm một chỗ bậc thang, sau đó để dũng giả đưa lưng về phía bậc thang ngồi xuống, sau đó cẩn thận từng li từng tí chậm chạp thôi động trục quay, để dũng giả cùng bậc thang bảo trì khoảng cách nhất định.
+Sau đó, hắn mở ra ba lô, bắt đầu hướng trên mặt đất ném vũ khí, dùng cho khảo thí khoảng cách.
+Nếu như dựa theo bình thường trò chơi cơ chế, trong trò chơi vũ khí chỉ có hai loại trạng thái, hoặc là cầm trên tay, hoặc là ném xuống đất.
+Không có khả năng xuất hiện cũng không trên tay vậy không trên mặt đất điệp gia trạng thái.
+Nhưng UP chủ lại thông qua một chút đặc biệt thao tác, thẻ ra cái này một trạng thái!
+Dựa theo UP chủ nếm thử, trong trò chơi ném ra vũ khí đều là ngầm thừa nhận ném ở dũng giả phía sau. Nhưng là, bởi vì trong trò chơi vũ khí có trọng lượng, vậy có va chạm thể tích, cho nên ném ở dũng giả phía sau thời điểm, khả năng lại bởi vì không gian không đủ, mà dẫn đến ném thất bại.
+Lúc này trong trò chơi sẽ bắn ra tương ứng chữ viết nhắc nhở, đồng thời vũ khí cũng biết lần nữa trở lại dũng giả trong hành trang.
+Nếu như vẻn vẹn lời như vậy, ngược lại cũng không đủ phát động cái gì bug.
+Nhưng tên này UP chủ lại phi thường cơ trí ở đây trên cơ sở nghĩ đến biện pháp khác.
+Nếu như đồng thời ném nhiều món vũ khí, phía trước vũ khí có thể ném, nhưng đằng sau vũ khí không cách nào ném đâu?
+Chỉ gặp tên này UP chủ đầu tiên là một hơi ném năm đem liên phát cung, cái này chút cung chủ yếu là vì lấp đầy dũng giả sau lưng cùng bậc thang ở giữa khe hở.
+Sau đó, UP chủ lại tuyển định hai thanh kiếm, một thanh là ma vương quân một tay kiếm, một thanh là ma vương quân hai tay kiếm.
+Hắn trước đem nguyên bản ngầm thừa nhận trang bị ma vương quân một tay kiếm ném đi, trang bị bên trên ma vương quân hai tay kiếm, sau đó lại nhanh chóng điểm kích hai lần thực đơn khóa, đem ma vương quân hai tay kiếm vậy ném đi.
+Lúc này trong tấm hình bắn ra nhắc nhở không cách nào ở chỗ này lấy ra .
+Sau đó, thần kỳ một màn phát sinh.
+Trước đó ném đi cung tiễn phát động loại thứ nhất trạng thái, cũng chính là bình thường ném xuống đất, cũng chiếm hết dũng giả cùng sau lưng bậc thang ở giữa không gian.
+Cuối cùng ném đi ma vương quân hai tay kiếm phát động loại thứ hai trạng thái, nó cũng không có được thành công ném ra, mà là một lần nữa về tới trong hành trang.
+Nhưng mà ở giữa ném ma vương quân một tay kiếm lại tiến vào một loại phi thường trạng thái đặc thù, người chơi trên thực tế cũng không có trang bị nó, thế nhưng là dũng giả trên tay lại cầm ma vương quân một tay kiếm, với lại tất cả động tác công kích vậy đều hoàn toàn nhất trí.
+Bất quá khác nhau ở chỗ, cho dù người chơi lựa chọn thu kiếm, thanh kiếm này vậy sẽ không bị thu lại, mà là sẽ lấy một loại bug phương thức một mực bám vào tại dũng giả trên tay.
+"Đây chính là quá tải trạng thái, chúng ta có thể dùng loại phương thức này, đem nào đó một thanh vũ khí kẹt tại dũng giả trên tay. Lúc này nếu như chúng ta ném đi trước mắt trang bị kiếm, như vậy kẹt lại kiếm cũng biết cùng một chỗ rơi xuống, đồng thời sẽ rơi xuống hai đem; mà nếu như chúng ta đối trước mắt trang bị kiếm tiến hành đặc biệt thao tác, ví dụ như dùng thủy nguyên tố lực cho nó dán lại tài liệu khác, như vậy cái này chút thao tác đều sẽ chuyển dời đến kẹt lại trên thân kiếm!
+"Với lại, khi chúng ta đọc đến lưu trữ thời điểm, hệ thống cũng sẽ không đem thanh trừ hết.
+"Nói cách khác, nếu như chúng ta thẻ tốt một thanh vũ khí, đọc đến một cái khác lưu trữ, như vậy lúc này ném đi vũ khí, đồng dạng có thể cho kẹt lại vũ khí rơi ra ngoài.
+"Hiểu rõ nguyên lý này, chúng ta liền có thể đi làm dũng giả kiếm.
+"Không sai, liền là tại ban đầu cái kia cái thời gian trong di tích!
+"Cái này di tích khiêu chiến tức cũng đã hoàn thành vậy không quan hệ, bởi vì có thể lặp lại làm, mà mỗi lần lặp lại làm, đều sẽ cho chúng ta một thanh trải nghiệm bản dũng giả kiếm.
+"Chúng ta muốn làm, liền là dùng biện pháp này, đem trải nghiệm bản dũng giả kiếm cho mang ra!"
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

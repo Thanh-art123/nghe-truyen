@@ -1,0 +1,230 @@
+Chương 679. Dìu nàng ra ngoài
+
+Chương 679; Dìu nàng ra ngoài
+Một trận thắng lợi huy hoàng!
+Làm chiến đấu kết thúc lúc, quang mang đem toàn bộ 1000 cái chiến đấu không gian bao phủ, các người chơi trở lại chính mình vị trí, mà theo sát phía sau vang lên, là phấn chấn lòng người hệ thống thông báo.
+【 toàn phục thông cáo; Thế giới Boss Bất Tử Nham Mãng đã bị đánh giết. 】
+【 toàn phục thông cáo; Chúc mừng toàn thể người chơi thành công hoàn thành toàn phục nhiệm vụ chính tuyến; Vĩnh Sinh Chi Tuyền 】
+【 toàn phục thông cáo; Tất cả người chơi thu hoạch được Thật Hoàn Đồng Tuyền nước *1 】
+【 Thật Hoàn Đồng Tuyền nước
+Kỳ vật, đã khóa lại
+Sử dụng sau tinh lực giá trị tốc độ khôi phục 20/ thiên, vĩnh cửu hữu hiệu.
+Mỗi cái anh hùng chỉ có thể sử dụng một lần. 】
+【 toàn phục thông cáo; Yasha thế giới mới tăng dã ngoại kiến trúc
+1, Thanh Xuân Tuyền (Fountain of Youth)
+Thanh xuân suối phun cho bất luận cái gì bộ đội tính tạm thời sĩ khí đề cao, cũng để già yếu người khôi phục thanh xuân.
+Viếng thăm phần sau đội tất cả thành viên sĩ khí 1, hiệu quả duy trì 1 ngày.
+Uống nước suối có thể làm không phải vong linh binh chủng hoặc là anh hùng 【 phản lão hoàn đồng 】3 năm, mỗi cái binh chủng hoặc anh hùng chỉ có thể có hiệu lực một lần.
+2, Man Lực Tuyền (Fountain of Strength)
+Trong truyền thuyết Dã Man Nhân Chiến Thần từng tại cái này trong suối nước thanh tẩy qua vết thương.
+Từ nay về sau uống qua cái này mát lạnh nước suối người trong chiến đấu có thể tạm thời đề cao có khả năng tạo thành đối thủ mức thương tổn, thiên phú xuất chúng người còn có thể lĩnh ngộ đến Dã Man Nhân Chiến Thần kỹ xảo chiến đấu.
+Viếng thăm sau anh hùng mức thương tổn 25% hiệu quả duy trì 1 ngày.
+Npc binh chủng uống sau có xác suất vĩnh cửu thu hoạch được trở xuống 3 cái đặc kỹ bên trong 0~3 cái
+【 chiến kỹ "Vô song" ; Công kích số lần 1 】
+【 chiến kỹ "Bất khuất "; Nhận chí tử tổn thương sau tiến nhập 3 hiệp không tử trạng thái, trong lúc đó miễn dịch tức tử, nhận bất cứ thương tổn gì đều sẽ không tử vong, vô pháp được chữa trị. 3 hiệp sau tử vong. 】
+【 chiến kỹ "Tàn nhẫn" ; Đánh giết địch quân binh chủng sau phá hủy địch quân thi thể, cũng có xác suất lâm thời cướp đoạt đối phương một cái nào đó đặc kỹ. 】. 】
+3, Tốc Độ Tuyền Thủy (Fountain of Speed)
+Cái này nước suối năng lượng đến từ phương nào? Không người biết được. Nhưng là nếu như ngươi chân trần chảy qua lạnh buốt nước suối, nó sẽ tạm thời đề cao tốc độ của ngươi. Uống nó, ngươi còn có thể sẽ lĩnh hội tốc độ chân lý.
+Viếng thăm sau anh hùng cùng binh chủng tốc độ di chuyển 3, hiệu quả tiếp tục 1 ngày.
+Anh hùng uống sau có xác suất làm anh hùng vĩnh cửu thu hoạch được tốc độ 1(mỗi cái anh hùng chỉ có thể thu hoạch được 1 lần)
+4, Năng Lượng Trì (Pool of Power)
+Ngươi đem chính mình hoàn toàn ngâm ở Năng Lượng Trì Ma Lực trong nước, tận khả năng nín thở. Làm ma pháp dòng năng lượng qua thân thể ngươi thời điểm nó giao phó ngươi lúc tác chiến tạm thời tổn thương đề cao cùng sinh mệnh điểm số đề cao.
+Viếng thăm sau anh hùng HP 25% ma pháp tổn thương 25% hiệu quả duy trì 1 ngày.
+Anh hùng uống sau có xác suất vĩnh cửu thu hoạch được tri thức hoặc là pháp mạnh 1(mỗi cái anh hùng chỉ có thể thu hoạch được 1 lần)
+5, Hoạt Lực Phún Tuyền (Fountain of Vigor)
+Mọi người tin tưởng cái này suối phun từ sâu trong lòng đất sưu tập năng lượng. Khi ngươi ngâm mình tắm tại ấm áp trong nước, ngươi cảm thấy nó dường như rót vào toàn thân, khiến cho ngươi sinh mệnh tạm thời đề cao.
+Vô tận sinh mệnh khí tức vờn quanh, để ngươi trở nên càng thêm cường tráng.
+Viếng thăm sau anh hùng HP 25% hiệu quả chỉ có thể duy trì một trận chiến đấu.
+Anh hùng uống sau có xác suất vĩnh cửu thu hoạch được 20 điểm sinh mệnh hạn mức cao nhất (mỗi cái anh hùng chỉ có thể thu hoạch được 1 lần) 】.
+Một chuỗi dài toàn phục thông cáo kết thúc, ngay sau đó là thuộc về chính Thất Cáp hệ thống nhắc nhở.
+【 hệ thống nhắc nhở; Chúc mừng ngài thành công chiến thắng Hỗn Độn Ma Quái Bất Tử Nham Mãng. Đang tính toán ngài độ cống hiến. . . 】
+【 hệ thống nhắc nhở; Kết toán hoàn tất.
+Chúc mừng ngài thu hoạch được
+1, tự nhiên kỳ quan Vĩnh Sinh Chi Tuyền. Đã truyền tống đến ngài lãnh địa thành Thần Tuyển, thu xếp tại Bất Hủ sâm lâm tự nhiên kỳ quan Bất Hủ Mộc chung quanh.
+2, Thật Hoàn Đồng Tuyền nước (có thể giao dịch)*5 】
+【 Vĩnh Sinh Chi Tuyền
+Tự nhiên kỳ quan
+Chiếm diện tích; 5*5
+Đặc kỹ
+1, đồng thời có được Thanh Xuân Tuyền, Man Lực Tuyền, Tốc Độ Tuyền Thủy, Năng Lượng Trì, Hoạt Lực Phún Tuyền tất cả đặc kỹ.
+2, Vĩnh Sinh Chi Tuyền; Cường hóa Thanh Xuân Tuyền phản lão hoàn đồng hiệu quả, có thể vô hạn có hiệu lực, nhưng mỗi có hiệu lực một lần, lần sau có hiệu lực xác suất đều sẽ diện rộng hạ thấp.
+3, đặc sản; Tô Sinh Hoa sản lượng; 1 đơn vị / chu
+4, thủ hộ thú; 6 cấp 8 giai thần thoại binh chủng; Vĩnh sinh đại xà (ngủ đông bên trong, 3 tháng sau thức tỉnh).
+5, lãnh địa đối toàn bộ sinh linh chủng tộc hấp dẫn độ 20%.
+Nói rõ; Hấp thu Thật Bất Tử Nham Mãng tất cả quy tắc Hoàn Đồng Tuyền, thu hoạch được vĩnh sinh lực lượng.
+Vĩnh Sinh Chi Tuyền là tất cả Thanh Xuân Tuyền, Man Lực Tuyền, Tốc Độ Tuyền Thủy, Năng Lượng Trì, Hoạt Lực Phún Tuyền đầu nguồn, nếu như Vĩnh Sinh Chi Tuyền bị hủy, tất cả đối ứng nước suối đều sắp biến mất.
+Lực lượng của nó là tất cả trật tự sinh linh tha thiết ước mơ bảo vật, hết thảy tuổi thọ có hạn sinh linh đều sẽ bị nó hấp dẫn.
+Bảo vệ tốt nó, nó sẽ vì tất cả trật tự sinh linh mang đến to lớn tăng thêm. 】
+"Lợi hại a. . . Vĩnh Sinh Tuyền phối hợp Bất Hủ Mộc, tạo thành kéo dài tuổi thọ sáo trang, một bên ăn lá cây một bên uống nước, cho lão niên binh chủng cùng anh hùng cưỡng ép tục mệnh.
+Yasha thế giới giống Aguerd lão sư như thế, bởi vì thiên phú nguyên nhân tuổi thọ đến cùng đều không thể đột phá anh hùng nhiều không kể xiết, bị khốn tại tuổi thọ binh chủng liền càng nhiều.
+Có thể sống lâu 1 năm, liền nhiều 1 năm cơ hội. Cái này Vĩnh Sinh Tuyền đối bọn hắn lực hấp dẫn, thắng qua hết thảy vinh hoa phú quý vàng bạc tài bảo.
+Còn có toàn phục ban thưởng Thật Hoàn Đồng Tuyền nước, tương đương với toàn bộ Yasha thế giới hiện tại tất cả người chơi mỗi ngày tinh lực giá trị 20.
+Chế tạo bảo vật muốn tiêu hao tinh lực, nghiên cứu ma pháp muốn tiêu hao tinh lực, ba ba ba cũng phải tiêu hao tinh lực, tinh lực bao nhiêu đều chê ít.
+Đặc biệt là đối hậu cần binh chủng cùng anh hùng đến nói, tinh lực giá trị quả thực quá trọng yếu."
+Thất Cáp mỹ tư tư điểm chính mình Thật Hoàn Đồng Tuyền nước.
+"Có thể giao dịch Thật Hoàn Đồng Tuyền hết thảy có 5 giọt.
+Aguerd lão sư là Kiến Trúc Sư, lịch sử tiếng vọng mỗi tuần đều muốn đi, kiến tạo kiến trúc cũng phải tiêu hao tinh lực, chiếu cố nhân ngoại nương muội càng là muốn tiêu hao tinh lực, nhất định phải cho một giọt.
+Schmidt hảo muội muội muốn tạo ra bảo vật, lao khổ công cao, khẳng định phải cho một giọt.
+Elena là Chế Dược Sư, lần trước vùng biển hỗn độn có thể thuận lợi đến Doanh Châu Elena không thể bỏ qua công lao, cũng phải cấp một giọt.
+Nhược Kỳ Nhi là Quyển Trục Sư, mặc kệ là ma pháp quyển trục hay là phụ trợ kỹ năng quyển trục đều rất tiêu hao tinh lực, cũng không thể rơi xuống.
+Ai nha, cái này thừa cuối cùng một giọt.
+Nông cụ thiên tài Nhuyễn Ải Nhân Norlin, nghiên cứu bộ xương nông phu thăng cấp Nimbus, nghiên cứu cao sản hạt giống Tyndall lão gia tử, có thể sử dụng ma pháp vẽ Centaur chi mẫu Rem, còn có nhiều như vậy Yêu Tinh kiến trúc đội Yêu Tinh. . .
+Không đủ phân, căn bản không đủ phân."
+"Chúa cứu thế ca ca, chúa cứu thế ca ca."
+Tử Uyển lung lay Thất Cáp, đem Thất Cáp từ mơ màng bên trong tỉnh lại.
+Nàng chỉ về đằng trước nói; "Ngươi mau nhìn a, hỗn độn tiết điểm."
+Thất Cáp đột nhiên ngẩng đầu, tại trước mắt hắn, đen như mực Hoàn Đồng Tuyền đã khôi phục vốn có thánh khiết cùng sáng tỏ, ngay tại chậm rãi biến mất.
+Theo Hoàn Đồng Tuyền tiêu tán, một đoàn đen như mực, như là bùn nhão cầu giống nhau hạch tâm cũng bạo lộ ra.
+Đây chính là bị hỗn độn nhét vào Hoàn Đồng Tuyền thể nội hỗn độn tiết điểm.
+Tử Uyển bước về trước một bước, phẫn hận nhìn xem hỗn độn tiết điểm, nói với Thất Cáp
+"Chúa cứu thế ca ca, chính là thứ này hại Trí Tuệ Thụ Lâm biến thành bộ dáng bây giờ, chúng ta nhanh lên đem nó hủy đi."
+"Ừm." Thất Cáp dùng sức gật đầu, đối hỗn độn tiết điểm ném ra một đạo Ma Pháp Thần Tiễn.
+Không có bất kỳ cái gì phòng hộ, đã mất đi lực lượng hỗn độn tiết điểm yếu ớt cùng giấy giống nhau, bị Ma Pháp Thần Tiễn trong nháy mắt xuyên thủng, sau đó ầm vang vỡ vụn, sụp đổ biến mất.
+Theo hỗn độn tiết điểm vỡ vụn, những cái kia bị ô nhiễm hỗn độn khu bắt đầu cấp tốc khôi phục.
+Vạn vật khôi phục, đại địa lần nữa toả ra sinh cơ bừng bừng, hết thảy đều tại Trọng Tân Khai Thủy, tràn đầy hi vọng cùng sức sống.
+Ánh nắng tung xuống, đem không trung không tiêu tan mây đen khu trục, bị hỗn độn áp chế các thực vật, lúc này dần dần thức tỉnh.
+Bọn chúng bắt đầu ở ánh nắng ấm áp chiếu rọi xuống, mở rộng xanh nhạt phiến lá, xông phá cứng rắn thổ nhưỡng, dò ra nho nhỏ đầu, tò mò nhìn quanh cái này thế giới mới.
+Một lùm bụi, từng mảnh từng mảnh lục sắc, bắt đầu ở nguyên bản hắc ám vũng bùn đại địa bên trên lan tràn, vì đại địa phủ thêm một tầng áo xanh.
+Những động vật cũng bắt đầu bọn chúng phồn diễn sinh sống.
+Bị Trí Tuệ Thụ Lâm che giấu những động vật từ trong ngủ mê tỉnh lại, bọn nó mở rộng tứ chi, một lần nữa đạp lên làm bạn Trí Tuệ Thụ Lâm lữ trình.
+Rừng rậm cùng trên thảo nguyên, các loại tiểu động vật nhóm bắt đầu ở phụ mẫu đồng hành, vung ra chân phi nước đại, ngao ngao trực khiếu, chúc mừng lấy thế giới tân sinh. .
+Hồ nước cùng dòng sông một lần nữa, bọn cá cấp tốc xuất hiện, cũng bắt đầu sinh sôi đời sau, trong chớp mắt liền đem dòng sông chen lấn rộn rộn ràng ràng.
+Bỗng nhiên ở giữa, nhiệt độ không khí có chút lên cao, tịnh hóa chi vũ rơi xuống từ trên không, làm dịu chịu đủ hỗn độn rực rỡ đại địa.
+Tại nước mưa tẩm bổ dưới, các loại thực vật đều cạnh tướng mở ra, những cái kia đóa hoa xinh đẹp, như là từng khỏa minh châu, tô điểm ở trên mặt đất, chết đi Trí Tuệ Thụ tại đóa hoa vờn quanh hạ một lần nữa nảy mầm, tại không lâu tương lai, trưởng thành bọn chúng liền sẽ tại Yasha thế giới hạ xuống hình chiếu, vì đi ngang qua anh hùng cung cấp trợ giúp.
+Gió nhẹ lướt qua đại địa, truyền đến mỗi một cái góc. Thất Cáp cũng có thể cảm nhận được loại này khôi phục khí tức, trên mặt lộ ra vui sướng nụ cười.
+Vạn vật khôi phục cảnh tượng, hết thảy đều vào lúc này Trọng Tân Khai Thủy.
+Hỗn độn bị khu trục, hi vọng cùng sức sống một lần nữa chiếu cố cái này trí tuệ chi địa.
+"Thật tốt a." Thất Cáp mừng rỡ cảm thán một tiếng; "Tất cả trật tự sinh linh đều sẽ thích cái này mỹ hảo cảnh tượng."
+Thất Cáp nhìn về phía cây Thế Giới, ấn suy nghĩ của hắn, Yggdrasil cũng nhất định sẽ tại hỗn độn bị đuổi tản ra sau một lần nữa toả ra sự sống.
+Thế nhưng, hắn nhìn thấy lại không phải mình tưởng tượng bên trong mỹ hảo cảnh tượng.
+Yggdrasil kia che khuất bầu trời to lớn tán cây, vậy mà lấy tốc độ mà mắt thường cũng có thể thấy được đang nhanh chóng ố vàng, khô héo lá cây như mưa rơi bay lả tả rơi xuống.
+"Đây là? ! Chẳng lẽ nói hỗn độn trộm gia rồi?" Thất Cáp giật mình, lập tức cưỡi lên Tử Uyển; "Tử Uyển, chúng ta mau qua tới."
+"Ừm!"
+Tử Uyển cảm nhận được Thất Cáp lo lắng tâm tình, lập tức mở ra cánh, nương theo lấy gió mạnh phóng tới cây Thế Giới.
+Làm Thất Cáp tới gần cây Thế Giới lúc, kinh ngạc phát hiện, Yggdrasil trên mặt cũng không có kinh hoảng.
+Hắn trên cành cây to lớn đôi mắt vui mừng nhìn xem chung quanh vạn vật khôi phục cảnh tượng, có loại chết cũng không tiếc thoải mái.
+"Đậu xanh! Ba cái nhiệm vụ ban thưởng không có cho ta, ngươi cũng không thể chết a."
+Thất Cáp trong lòng quýnh lên, lập tức vọt tới cây Thế Giới bên người, cao giọng hô
+"Yggdrasil miện hạ! Ngài hiện tại là tình huống gì?"
+Hắn lấy ra một đống lớn đẳng cấp cao Thổ hệ tài nguyên, khẩn trương nói
+"Lần trước gặp mặt thời điểm ta đáp ứng sẽ cho ngươi mang đủ thật tốt thổ nhưỡng, ta đều mang đến, những này đối ngươi có trợ giúp sao?"
+"Ha ha ha." Yggdrasil tán thưởng mà vui mừng nhìn xem Thất Cáp, cười ha hả
+"Hảo hài tử, không cần như thế. Thân thể của ta bị hỗn độn ăn mòn thủng trăm ngàn lỗ, cũng sớm đã đi đến cuối con đường, may mắn, ta hoàn thành ta sứ mệnh.
+Tại sau khi ta chết, ta vị trí sẽ lưu lại 3 viên hạt giống, kia chính là tân sinh cây Thế Giới chi chủng.
+Ngươi chiến thắng hỗn độn, cứu vớt Trí Tuệ Thụ Lâm, trong đó hai viên là ta đưa cho ngươi phần thưởng."
+"Yggdrasil. . ." Tử Uyển nhìn xem ngay tại cấp tốc khô héo cây Thế Giới, trong mắt mười phần bi thương; "Vì thủ hộ Trí Tuệ Phiến Đá, ngươi vất vả."
+"Ha ha ha, Tử Uyển điện hạ, không cần bi thương, các ngươi đã làm được các ngươi có thể làm hết thảy, Trí Tuệ Phiến Đá cùng Trí Tuệ Thụ Lâm cũng thành công bảo toàn.
+Với ta mà nói, đã đầy đủ."
+Thất Cáp trong lòng thở dài, sốt ruột mà hỏi thăm
+"Cây Thế Giới, có cái gì chúng ta có thể giúp ngươi không?"
+"Ha ha ha ha, giúp cái gì, ta đều sống lâu như vậy.
+Ta một tiếng này kinh nghiệm cùng tri thức, đều chứa đựng tại Trí Tuệ Phiến Đá bên trong, ta chết rồi, nhưng ta vĩnh viễn còn sống, đời này không hối hận."
+Yggdrasil cười một tiếng, nói
+"Thất Cáp, thế giới mới cây mời ngươi sẽ hỗ trợ gieo xuống đi, ngươi kết thúc hỗn độn âm mưu, cũng nên từ ngươi gieo xuống hi vọng mới."
+Thất Cáp hít sâu một hơi; "Đã như vậy. . ."
+"Khó mà làm được."
+Đúng lúc này, trong không khí đột nhiên truyền đến một tiếng vang dội mà yếu ớt âm thanh, ngay sau đó, một cánh cửa ánh sáng sau lưng Thất Cáp mở ra.
+Huyễn Mộng tiên tử Mirola trên tay mang theo một con một mặt sững sờ 【 Sâm La Chi Nữ 】 từ truyền tống môn bên trong bay ra.
+Cơ Nha Quân, Thất Cáp từ Trùng Hoặc Ma hư không mảnh vỡ bên trong mang ra 【 Sâm La Chi Nữ 】 thủ lĩnh.
+"Cơ Nha Quân? Mirola?" Thất Cáp nghi hoặc mà hỏi thăm; "Các ngươi làm sao tới."
+"Hừ hừ!" Mirola đem Cơ Nha Quân ném xuống đất, đắc ý nói
+"Ta phụng Vận Mệnh Nữ Thần chi mệnh, đến đây cứu vớt thế giới nha."
+Mirola vỗ vỗ Cơ Nha Quân trên đầu cây mầm, nhanh chóng nói
+"Còn nhớ rõ ta bàn giao thế nào ngươi đi."
+"A nha." Cơ Nha Quân khéo léo lên tiếng, vội vàng giơ lên trên tay mình nhánh cây.
+Nàng một bên tả hữu đung đưa nhánh cây, một bên cầu khẩn
+"Sâm La thế giới bao la hùng vĩ chi hiền, căng cứng Thiên Chi Trụ, chúng ta Sâm La Hồng Sam Vương, mời ngài hưởng ứng Cơ Nha Quân hiệu triệu, giáng lâm nơi đây."
+Mirola hướng về Thiên Không vươn tay, cao giọng nói
+"Ta đại diện vận mệnh, yêu cầu trí tuệ cho phép, Trí Tuệ Thụ Lâm, cửa lớn mở rộng!"
+Binh! !
+Một tiếng tiếng vang lanh lảnh tại Thiên Không truyền đến, ngay sau đó, một mảnh to lớn thế giới hiện lên ở không trung.
+Mảnh thế giới này giống như Trí Tuệ Thụ Lâm thảm thực vật rậm rạp, sinh cơ bừng bừng, Thất Cáp con ngươi co rụt lại, kinh ngạc nhìn thấy một viên to lớn vô cùng hồng sam cây rơi xuống từ trên không, xuống đến cây Thế Giới Yggdrasil bên người!
+"Ừm?"
+Ngay tại khô héo cây Thế Giới cảm thấy một cỗ to lớn sinh mệnh lực chảy tới trên người mình, ngừng lại chính mình tử vong tiến trình.
+Ngay sau đó, hồng sam vương duỗi ra rễ cây, cắm rễ đi vào thổ nhưỡng, lẳng lặng tại Trí Tuệ Thụ Lâm bên trong rơi vào ngủ say.
+Cùng lúc đó, tươi tốt Trí Tuệ Thụ Lâm bên trong, dài bao nhiêu ra rất nhiều lớn nhỏ cùng Trí Tuệ Thụ tương đương, làm ngoại hình hoàn toàn khác biệt cự mộc.
+"Hừ hừ!" Mirola bay đến Thất Cáp trên bờ vai, đắc ý nói
+"Sâm La Hồng Sam Vương là Sâm La thế giới căng cứng Thiên Chi Trụ, có trở thành thế giới chi cơ mạnh mẽ tiềm lực.
+Tại ngươi đánh xuống Trùng Hoặc Ma mảnh vỡ thời điểm, chúng ta cũng đã bắt đầu đối Sâm La Hồng Sam Vương bù đắp chữa trị công việc, đồng thời đã sớm thành công.
+Coi như ngươi cùng Tarnum chiến bại, chúng ta cũng có thể mang theo Trí Tuệ Phiến Đá cùng Yggdrasil rời đi Trí Tuệ Thụ Lâm, di chuyển đến Sâm La thế giới.
+Đương nhiên, các ngươi có thể thành công khẳng định không thể tốt hơn.
+Sau này, Sâm La thế giới đem cùng Trí Tuệ Thụ Lâm cùng nhau thủ hộ Trí Tuệ Phiến Đá, hồng sam vương đem thay thế Yggdrasil chức trách, tạm thời tiếp quản Trí Tuệ Phiến Đá thủ hộ giả công việc, thẳng đến Yggdrasil khôi phục hoàn tất.
+Mà tân sinh, đại diện Sâm La Hồng Sam Vương Tree of Knowledge, cũng đem tạm thời thay thế Trí Tuệ Thụ, tại Yasha thế giới hạ xuống hình chiếu trợ giúp những anh hùng mạnh lên.
+Nhiều nhất chỉ cần 3 năm thời gian, Yggdrasil liền có thể khôi phục hoàn tất, nếu như đến tiếp sau các ngươi Yasha thần tuyển đánh xuống Sâm La thế giới hư không mảnh vỡ đủ nhiều lời nói, còn có thể tăng tốc cái này tiến trình."
+Nói đến đây, Mirola vỗ vỗ Thất Cáp bả vai, vui vẻ nói
+"Ngươi thật đúng là lợi hại a, thế mà thật đem hỗn độn đuổi ra ngoài.
+Vận Mệnh thần thượng cùng Ma Pháp thần thượng đều đối ngươi biểu phi thường hài lòng, đây là các nàng ủy thác ta đến đưa cho ngươi phần thưởng."
+Mirola trên tay sáng lên tia chớp, tia chớp dung nhập Thất Cáp thể nội, để Thất Cáp nói không nên lời dễ chịu.
+Ngay sau đó, hệ thống nhắc nhở vang lên lần nữa.
+【 hệ thống nhắc nhở; Chúc mừng người chơi hoàn thành nhiệm vụ; Trí tuệ kẽ hở 】
+【 hệ thống nhắc nhở; Ngài phụ trợ kỹ năng 【 Ma Lực Cầu Nguyện Thuật 】 miễn phí tăng lên đến cấp Đại Sư. 】
+【 cấp Đại Sư Ma Lực Cầu Nguyện Thuật
+Thi pháp ma pháp lúc, có thể Cầu Nguyện Ma Pháp Nữ Thần, tiêu hao 3 lần MP, đem ma pháp tăng lên tới cấp Đại Sư hiệu quả.
+Mỗi ngàyhạn chế sử dụng 20 lần. 】
+【 hệ thống nhắc nhở; Bởi vì ngài Ma Pháp Sứ Đồ đặc kỹ, ngài tất cả ma pháp tương quan phụ trợ kỹ năng đề thăng làm cấp Đại Sư. 】
+【 hệ thống nhắc nhở; Chúc mừng người chơi hoàn thành nhiệm vụ; Cứu vớt cây Thế Giới 】
+【 hệ thống nhắc nhở; Ngài phụ trợ kỹ năng 【 Hạnh Vận Thuật 】 miễn phí tăng lên đến cấp Đại Sư. 】
+【 hệ thống nhắc nhở; Ngài phụ trợ kỹ năng 【 Lãnh Đạo Thuật 】 miễn phí tăng lên đến cấp Đại Sư. 】
+【 cấp Đại Sư Hạnh Vận Thuật
+May mắn 4,
+Anh hùng chỗ mang theo bộ đội có xác suất phát động cầu vồng may mắn (3 lần tổn thương hoặc là càng cường đại thi pháp hiệu quả).
+Trên trận binh chủng mỗi có một lần hành động không có phát động may mắn, đều sẽ ra lệnh lần may mắn phát động xác suất gia tăng. 】
+【 cấp Đại Sư Lãnh Đạo Thuật
+Sĩ khí 4
+Anh hùng chỗ mang theo bộ đội phát động sĩ khí dâng cao lúc tốc độ di chuyển 5. 】
+【 hệ thống nhắc nhở; Ngài thu hoạch được tổ hợp bảo vật 【 vận mệnh chi chu 】 tin tức. 】
+【 vận mệnh chi chu, vận mệnh hệ tổ hợp bảo vật điểm cuối cùng, trong truyền thuyết có thể tại 【 vận mệnh trường hà 】 đi thuyền thần chu.
+Từ 【 Vận Mệnh Thiên Xứng 】 cùng 【 ngẫu nhiên bình nước 】 tạo thành mà thành.
+Khi ngươi thành công tổ hợp ra 【 vận mệnh chi chu 】 lúc, có thể thông qua 【 vận mệnh chi chu 】 xuyên qua vận mệnh trường hà, đi tới 【 Huyễn Mộng Giới 】. 】
+【 ngẫu nhiên bình nước; Từ tổ hợp bảo vật 【 hàng ách chi thủy 】 cùng 【 sĩ khí chi bình 】 tạo thành. 】
+【 hàng tai chi thủy từ kiềm chế giới chỉ, ma quỷ mặt nạ, sa đọa trụy sức tạo thành. 】
+【 sĩ khí chi bình từ Dũng Khí Lệnh, Dũng Khí Huân Chương, anh dũng huy chương tạo thành. 】
+"Tê ~ quả nhiên! May mắn cùng sĩ khí nhìn xem là hai bộ hệ thống, nhưng kỳ thật đều là Vận Mệnh Nữ Thần tại quản.
+Vận Mệnh Nữ Thần giấu thật sâu a."
+Thất Cáp đôi mắt đều sáng lên.
+"Đùi a! Quả nhiên Vận Mệnh Nữ Thần mới thật sự là đùi.
+Vận Mệnh Thiên Xứng cùng ngẫu nhiên trình độ, một bộ may mắn hệ, một bộ sĩ khí hệ, hợp lại chính là 【 vận mệnh chi chu 】.
+Hết thảy từ bốn kiện tổ hợp bảo vật, tổng cộng 12 kiện tán kiện mới có thể tổ hợp mà thành mạnh mẽ bảo vật, cái này cần mạnh bao nhiêu tổ hợp hiệu quả? Thật sự là ngẫm lại cũng làm người ta chờ mong.
+Mấu chốt là, đưa nó tổ hợp đi ra về sau, còn có thể đi Thần quốc cùng Vận Mệnh Nữ Thần gặp mặt, ta có quá nhiều vấn đề muốn hỏi nàng."
+Thất Cáp kiểm tra xong ban thưởng, vui vẻ thở phào nhẹ nhõm.
+Hắn hướng về Mirola nói một tiếng cảm tạ, sau đó đem trước mặt mình Thổ hệ tài nguyên toàn bộ đẩy lên cây Thế Giới trước mặt.
+"Yggdrasil miện hạ, trước đó ngài nói không cần, vậy bây giờ luôn có cần đi.
+Những này có lẽ có thể tăng tốc ngài khôi phục, mời ngài nhận lấy."
+Cây Thế Giới có chút nở nụ cười; "Ha. 20 cái 6 cấp Thổ hệ tài nguyên, còn có vượt qua 300 cái 5 cấp Thổ hệ tài nguyên, so với chúng ta lúc trước đã nói xong nhiều gấp đôi nhiều.
+Đây thật là đưa than sưởi ấm trong ngày tuyết rơi.
+Thất Cáp, ta xuất phát từ nội tâm cảm tạ ngươi đối ta cùng Trí Tuệ Thụ Lâm trợ giúp, mặc kệ là khu trục hỗn độn cũng tốt, vẫn là cho ta tài nguyên cũng tốt.
+Ta cùng Trí Tuệ Thụ nhất tộc đều thích trợ giúp đi ngang qua anh hùng.
+Bởi vì trợ giúp bọn hắn trưởng thành, bọn họ mới có thể tốt hơn đối phó hỗn độn.
+Đối với chúng ta những này cùng Yasha thế giới ban sơ trật tự sinh linh đến nói, trợ giúp anh hùng chính là tại trợ giúp chính chúng ta.
+Mà ta dám khẳng định, ngươi là ta làm ra có giá trị nhất một bút đầu tư.
+Cho nên, ta quyết định lại thêm vào một điểm."
+Cây Thế Giới lắc lư một cái thân thể, nhao nhao lá khô rất nhiều rất nhiều rơi xuống, rất nhanh, từ hắn trên tán cây, rớt xuống một cái vàng óng ánh hình tròn trái cây, vừa vặn rơi tại Thất Cáp trên tay.
+【 hệ thống nhắc nhở; Chúc mừng người chơi hoàn thành nhiệm vụ Yggdrasil quà tặng. 】
+【 hệ thống nhắc nhở; Chúc mừng người chơi thu hoạch được cây Thế Giới chi chủng. 】
+"Đây là con của ta, cũng là ta tất cả đứa bé bên trong có tiềm lực nhất cái kia.
+Đưa nó gieo trồng tại Ma Lực màu mỡ địa phương, nó liền có thể mọc rễ nảy mầm.
+Tại ngươi có cần thời điểm, liền đi cùng hắn đối thoại, hắn sẽ đem Trí Tuệ Phiến Đá lực lượng truyền cho ngươi, để ngươi đẳng cấp trực tiếp tăng lên một cấp.
+Trừ cái đó ra, hắn còn có rất rất nhiều chỗ tốt. Chờ ngươi đưa nó gieo trồng tại trên lãnh địa, ngươi liền có thể cảm nhận được."
+Thất Cáp đại hỉ.
+"Yggdrasil miện hạ, ngươi yên tâm, ta nhất định sẽ không bạc đãi hắn.
+Tại ta trên lãnh địa có tốt vài miếng rừng rậm, còn có một gốc đồng dạng có trí tuệ cây, hắn nhất định sẽ tại lãnh địa của ta thượng khỏe mạnh trưởng thành."
+Thất Cáp ám xoa xoa mà hỏi thăm
+"Yggdrasil miện hạ, ta có một vấn đề.
+Ta nghe nói, Tinh Linh nhất tộc là ngươi đã từng sáng tạo? Xin hỏi là thật sao?"
+"Ngô, không chính xác, nhưng cũng không thể nói không đúng."
+Yggdrasil nói
+"Ta kỳ thật trên bản chất chính là một gốc Trí Tuệ Chi Thụ, chỉ là nhiều tuổi nhất, lực lượng mạnh một điểm mà thôi, cùng cái khác Trí Tuệ Chi Thụ không hề có sự khác biệt.
+Vừa lúc bắt đầu, chúng ta Trí Tuệ Thụ nhất tộc sinh hoạt tại hải ngoại đại lục, cũng ngay tại lúc này đại gia thường nói Tinh Linh tiểu lục địa.
+Khi đó thế giới mới sinh, cũng không có nhiều như vậy rối loạn lung tung tên.
+Sớm nhất Tinh Linh nhất tộc, kỳ thật chính là chúng ta Trí Tuệ Chi Thụ đản sinh Hoa Yêu.
+Về sau chúng ta Trí Tuệ Thụ nhất tộc tiếp vào Ma Pháp Nữ Thần nhiệm vụ, muốn ẩn vào thế giới khe hở, thủ hộ Trí Tuệ Phiến Đá, đem thế giới khe hở biến thành Yasha năng lượng cùng Ma Pháp Thần quốc ở giữa thông đạo, trợ giúp Yasha thế giới đề cao Ma Lực nồng độ.
+Đến thế giới khe hở, cũng ngay tại lúc này cây Thế Giới rừng về sau, bởi vì khe hở quy tắc không còn hoàn thiện, chúng ta nhất tộc đem vô pháp sinh ra Hoa Yêu.
+Cái này quá mức đáng tiếc.
+Lúc ấy, Tử Xá cùng Mine hai vị nữ thần cũng tương tự cảm thấy một cái tân sinh chủng tộc như vậy mất đi mười phần đáng tiếc, chúng ta Trí Tuệ Thụ nhất tộc liền tại các nàng hai vị trợ giúp dưới, từ trên quy tắc cùng chúng ta Hoa Yêu làm cắt chém.
+Nữ thần đem Hoa Yêu bên trong một bộ phận thay đổi giới tính, từ nữ tính biến thành nam tính, cũng ban cho bọn hắn toàn thể cao hơn trí tuệ cùng ma pháp thích ứng tính, đem bọn hắn đặt tên là Tinh Linh, ý là cây cối tinh phách cùng linh hồn.
+A, đúng, ngay từ đầu Tinh Linh tộc cũng không hoàn thiện, bị cưỡng ép thay đổi giới tính nam tính cũng có sinh dục năng lực, về sau chậm rãi mới có hoàn mỹ giới tính phân hoá.
+Chúng ta đem chúng ta tri thức dạy bảo cho Tinh Linh tộc, liền rời đi Tinh Linh tiểu lục địa, đi vào thế giới khe hở bên trong.
+Đây chính là Tinh Linh nhất tộc sinh ra."
+Chờ, chờ một chút? ! ngươi giống như dùng rất bình thường giọng điệu nói ra cái gì đồ vật ghê gớm.
+Thay đổi giới tính, từ nữ tính biến thành nam tính? Tinh Linh tộc nguyên lai tất cả đều là nữ tính sao?
+Nam tính cũng có sinh dục năng lực? Kia là cái gì cấu tạo? Người tới, dìu nàng ra ngoài?

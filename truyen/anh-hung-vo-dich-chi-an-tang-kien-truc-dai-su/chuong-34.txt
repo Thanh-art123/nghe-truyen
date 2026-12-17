@@ -1,0 +1,154 @@
+Chương 34. Mệnh trung chú định
+
+Chương 34; Mệnh trung chú định
+Ngay tại kết toán
+Lấy ít thắng nhiều 3; Ngẫu nhiên ban thưởng +30%
+Vô tổn thương; Ngẫu nhiên ban thưởng +20%
+Ban đầu địch quân vì 3 giai ẩn tàng binh chủng; Ngẫu nhiên ban thưởng +30%
+2 giai đoạn độ khó cao chiến đấu; Cố định ban thưởng +100% giải tỏa đặc thù ngẫu nhiên ban thưởng.
+Cố định ban thưởng; 3000 kim tệ, 2 thủy tinh, 2 bảo thạch 0 điểm kinh nghiệm (đã đến hạn mức cao nhất vô pháp thu hoạch, mời người chơi mau chóng chuyển chức).
+Hệ thống nhắc nhở; Ngay tại rút ra ngẫu nhiên ban thưởng
+Ngẫu nhiên ban thưởng tổng cộng tăng thêm vì 80%
+Mời lựa chọn ngẫu nhiên ban thưởng loại hình
+Ngẫu nhiên kiến trúc bản vẽ, ngẫu nhiên binh chủng (toàn chủng tộc 2~3 cấp, 13 giai) ngẫu nhiên ẩn tàng phụ trợ kỹ năng
+Độ khó cao chiến đấu đặc thù tuyển hạng; Ngẫu nhiên ẩn tàng ma pháp (13 cấp)
+Đây cũng quá thoải mái đi! Thất Cáp nước bọt chảy ròng.
+Ẩn tàng binh chủng chính là không giống, tất cả ngẫu nhiên ban thưởng liền không có một cái chênh lệch.
+Có binh chủng có kiến trúc có phụ trợ kỹ năng!
+Còn có ma pháp!
+Nhất có tỉ suất chi phí hiệu quả khẳng định là binh chủng, nhưng là Thất Cáp hiện tại có cái vấn đề rất lớn, chỉ huy lực không đủ.
+Không có chuyển chức không nhìn thấy cụ thể chỉ huy giá trị, cũng không có thêm chỉ huy phụ trợ kỹ năng, đây đều là vì có thể chuyển chức Kiến Trúc Sư lưu lại di chứng.
+Ngẫu nhiên kiến trúc bản vẽ không nhất định là ẩn tàng, mà lại hậu kỳ muốn chuyển Kiến Trúc Sư, trước thả.
+Phụ trợ kỹ năng cũng trước thả, nguyên nhân trước đó giải thích qua.
+80% ban thưởng tăng thêm giống nhau có hai loại tình huống, tăng lên phẩm chất hoặc là số lượng gấp đôi.
+Thất Cáp nhìn một chút MP của mình.
+Chỉ còn lại 32 điểm.
+Tuyển ẩn tàng ma pháp mặc dù bây giờ có khả năng không dùng được, nhưng tương lai có hi vọng.
+Nhưng vấn đề là Thất Cáp không có Trí Tuệ Thuật a!
+Ngẫu nhiên đến 2 cấp 3 cấp trực tiếp lãng phí, học đều học không được.
+Anh Hồn thế giới phụ trợ kỹ năng chia làm sơ cấp, trung cấp, cao cấp, cấp Đại Sư, Truyền Kỳ cấp. Nghe nói còn có Bán Thần cấp cùng Thần cấp, nhưng là kiếp trước cũng không có người chơi từng chiếm được.
+2 cấp ma pháp muốn sơ cấp Trí Tuệ Thuật, 3 cấp ma pháp muốn trung cấp Trí Tuệ Thuật.
+Bởi vì nghề nghiệp cùng phụ trợ kỹ năng hạn chế, bốn cái nhìn xem cực kỳ tốt tuyển hạng thế mà không có một cái có thể chọn!
+Thất Cáp chuyển chức tâm tình càng ngày càng bức thiết, không có nghề nghiệp đã ảnh hưởng nghiêm trọng đến sự phát triển của hắn.
+Bất đắc dĩ, Thất Cáp đành phải lựa chọn binh chủng.
+Hệ thống nhắc nhở; Chúc mừng người chơi thu hoạch được nông dân *50.
+Nông dân
+Thành Bảo 1 cấp 1 giai binh chủng
+Công; 1
+Phòng; 1
+Tổn thương; 1
+Sinh mệnh; 1
+Tốc độ; 3
+Đặc kỹ
+Người trồng trọt; Mỗi ngày cung cấp 1 cái ngẫu nhiên đồ ăn (hạn định nông sản phẩm) cần tại lãnh địa đóng giữ lúc mới có thể có hiệu lực.
+Nói rõ; Gặt lúa ngày giữa trưa, mồ hôi mạ hạ thổ, ai ngờ món ăn trong mâm, hạt hạt đều vất vả.
+Nông dân đến rồi! Thất Cáp vô cùng hưng phấn!
+Yêu tinh nhóm bụng có thể cứu!
+Ngươi có thể sẽ hỏi, nông dân mỗi ngày cung cấp 1 cái đồ ăn, chính hắn mỗi ngày không phải cũng phải tiêu hao đồ ăn sao?
+Đây không phải không có thua thiệt không có kiếm?
+Nông dân cung cấp là 1 cái đồ ăn, có đồ ăn có thuộc tính.
+Chẳng hạn như khoai tây, dùng ăn sau tương đương với 3 đơn vị đồ ăn, có thể quản 3 ngày.
+Đương nhiên cũng có một chút đồ ăn có thêm thuộc tính nhưng là mặc kệ no bụng.
+Chẳng hạn như cà rốt, dùng ăn sau đối Hấp Huyết Quỷ loại binh chủng tổn thương +10% chỉ có thể tính 0. 5 đơn vị đồ ăn.
+Đem 50 cái nông dân kéo đến khu nghỉ ngơi.
+Thất Cáp điều chỉnh một chút đội ngũ, đem bộ đội làm thành quen thuộc nhất Centaur Xạ Thủ hệ thống, để phòng ngừa xảy ra bất trắc.
+Sau đó liền muốn mở bảo rương, Creder đo đạc thước ta đến rồi!
+Trong lòng lại sốt ruột điều tra cũng không thể quên, Thất Cáp đầu tiên là tha một vòng, xác định phụ cận không có dạo chơi dã quái, lại quan sát một hồi bảo rương, xác định không phải cạm bẫy.
+Lúc này mới ngồi xổm xuống giải tỏa.
+Hệ thống nhắc nhở; Bảo rương giải tỏa bên trong.
+Giải tỏa phán định; Vô điều tra thuật, mở khóa độ khó +20%
+Người chơi đẳng cấp 10, bảo rương đẳng cấp 20, mở khóa độ khó +1000% mở khóa thất bại tỉ lệ 60%(hạn mức cao nhất)
+1000 độ khó bảo rương thế nhưng khiêu chiến không nhỏ.
+Coi như thân kinh bách chiến Thất Cáp cũng không dám nói ổn qua.
+Trò chơi nhỏ là cờ tướng.
+Một chiêu mất mạng, tuyệt sát vô giải, Thất Cáp hai mươi mấy cái hiệp liền bị khiêng đi.
+Hệ thống nhắc nhở; Leng keng! Mở khóa thất bại, mời người chơi không nên nản chí, tiếp tục cố lên nha!
+Lại đến lại đến!
+Cái thứ hai trò chơi nhỏ là xe đua.
+1000 độ khó hạ máy tính nhanh đến mức cùng vội vàng đi đầu thai giống nhau.
+Thất Cáp liền bọn hắn đuôi khói đều ăn không được.
+Hệ thống nhắc nhở; Leng keng! Mở khóa lại thất bại nữa nha, có phải hay không xe đua đối với ngươi mà nói quá khó, nếu không phải thử một chút đấu địa chủ?
+Cái thứ ba trò chơi thật đúng là đấu địa chủ.
+Thất Cáp là địa chủ, bài rất tốt, 4 cái 2, 4 cái A, 3 cái K, thanh này ổn!
+Hai cái nông dân một cái là Lầu Tháp Thần Đèn, một cái là Thành Lũy Thụ Yêu.
+Đơn đi một tấm 3 thăm dò một chút.
+Thần Đèn; Vương nổ!
+Đại ca ngươi có lầm hay không? Ta là 3 a? !
+Thần Đèn; Máy bay.
+Mùa xuân!
+Thất Cáp; ? ? ?
+Hệ thống nhắc nhở; Leng keng! Ai nha! Mở khóa thất bại nữa nha! Đấu địa chủ đều không thích hợp ngươi lời nói nếu không suy tính một chút phi hành cờ?
+Thất Cáp; 凸 (艹皿艹) ngươi cái chết Loli âm ta nhịn ngươi thật lâu!
+Đến! ngươi nói cho ta nghe một chút đi vương nổ tiếp 5 cái ba không mang ngươi để ta làm sao thắng!
+Mười bảy tấm bài đem ta giây!
+Liên tiếp thất bại năm mươi mấy lần về sau, Thất Cáp rốt cục thành công!
+"Không dễ dàng a!" Thất Cáp lệ rơi đầy mặt, trò chơi nhỏ khó là một phương diện, chính yếu nhất vẫn là mỗi lần thất bại về sau đều muốn bị cái kia chết cái kẹp âm trào phúng!
+Đáng ghét! Quá làm người tâm tính!
+Hệ thống nhắc nhở; Chúc mừng người chơi thu hoạch được Creder đo đạc thước.
+Creder đo đạc thước
+2 cấp bảo vật
+Trang bị bộ vị; Tạp vật
+Thuộc tính; Lực công kích +1, linh cảm +1
+Đặc kỹ; Có thể đối một tấm kiến trúc bản vẽ tiến hành cải tiến, khiến cho phát sinh thay đổi. (mỗi tuần một lần)
+Sử dụng nhu cầu; Sơ cấp Kiến Trúc Thuật, sơ cấp Hội Đồ Thuật, Kiến Trúc Sư nghề nghiệp.
+Nói rõ; Creder thật sự là quá lười biếng! Xưa nay không chịu quét dọn vệ sinh! Nếu là không có ta cái này bạn thân, có trời mới biết hắn thiết kế công xưởng sẽ loạn thành bộ dáng gì!
+Nha! Trời ạ! Nhìn một cái! Lại có nhiều như vậy rác rưởi rơi ở trên bàn, để ta cho hắn thanh lý thanh lý, hả? Đây là cái gì? Một mảnh phá đầu gỗ! Quét đi quét đi!
+—— Đạo Tặc Bán Thần Anosaki
+Creder sở dĩ hiện tại không có trở thành Chân Thần, sẽ không là cho ngươi trộm nghèo đi?
+Thất Cáp nội tâm nhổ nước bọt.
+Hệ thống nhắc nhở; Nhiệm vụ khẩn cấp đã xuất hiện! Nhiệm vụ khẩn cấp đã xuất hiện! Người chơi chú ý!
+Tình huống như thế nào?
+Thất Cáp vội vàng mở ra thanh nhiệm vụ
+Quà tặng giá cả
+(màu đỏ nhiệm vụ khẩn cấp)
+Nhiệm vụ yêu cầu; Cứu vớt Schmidt Mullich.
+Nhiệm vụ nói rõ; Ngài từng cứu vớt qua vị này thiếu nữ, ngài đã từng từng chiếm được thiếu nữ quà tặng.
+Vận mệnh mỗi một lần lọt mắt xanh đều không phải ngẫu nhiên.
+Đã từng, bởi vì ngài thiện lương, may mắn tại thời khắc mấu chốt đứng ở bên cạnh ngài.
+Bây giờ, thiếu nữ mạng sống như treo trên sợi tóc, chỉ có anh hùng ngài có thể đứng ở bên cạnh nàng.
+Mời ghi nhớ, hết thảy ngẫu nhiên đều là mệnh trung chú định, hết thảy quà tặng sớm đã công khai ghi giá.
+Nhiệm vụ thời hạn; 4 tiếng
+Nhiệm vụ ban thưởng; Không biết
+Nhiệm vụ trừng phạt; Npc Schmidt Mullich tử vong, Schmidt cầu nguyện vòng tay vĩnh cửu hư hao, Nữ Thần May Mắn chán ghét.
+Đậu xanh! Ai dám động đến muội muội ta!
+Thất Cáp tức giận!
+Hack CD đều không có tốt liền muốn đến kỳ rồi?
+Quyết không cho phép!
+Vấn đề bây giờ là Schmidt ở nơi nào cũng không biết, thời gian chỉ có 4 tiếng, làm sao bây giờ?
+Không nóng nảy, từng bước một đến, trước hết nghĩ biện pháp tìm tới Schmidt!
+Diễn đàn phát bài viết? Không được, sa điêu người chơi mặc dù nhiệt tình, nhưng cũng không thiếu cố ý nói loạn tìm thú vui.
+Liền 4 tiếng chậm trễ một chút liền không có.
+Schmidt ta nhớ được lần trước cùng ta tách ra thời điểm nói là muốn đi thành Vinh Quang.
+Thành Vinh Quang! Lý Tiểu Bạch!
+Thất Cáp mở ra bạn tốt hệ thống xem xét, cái này ngốc tử quả nhiên không có thêm ta bạn tốt!
+Mặc kệ! Mở đại chiêu!
+Hạ tuyến!
+Schmidt chữa trị xong cái cuối cùng thôn dân, đứng dậy lau mồ hôi nước.
+Thôn Mudek thôn trưởng xoa xoa đôi bàn tay bên trong vết chai, nói; "Đại tiểu thư, thật sự là vất vả ngươi."
+Schmidt đứng dậy, lắc đầu nói; "Không có gì tốt vất vả, vốn chính là chúng ta Avala gia tộc thua thiệt các ngươi."
+Nàng đảo mắt thôn dân chung quanh liếc mắt một cái, toàn bộ thôn Mudek linh linh tinh tinh chỉ còn ba mươi mấy cái thôn dân.
+Đều là lão nhân phụ nữ cùng tiểu hài, sắc mặt phát vàng, gầy như que củi.
+Thôn trưởng nói; "Đại tiểu thư ngài tuyệt đối không được nói như vậy, ngài có phụ thân là tốt nhất lãnh chúa, nếu như không có cái kia đáng chết Thánh Chiến, chúng ta vốn là chung quanh đây giàu có nhất thôn."
+Schmidt trong lòng thở dài.
+Phụ thân của nàng, Avala Mullich lãnh địa là Mudek, Laer, Io cái này ba cái thôn. bọn họ tiểu Thành Bảo ngay tại cái này ba cái thôn trung gian.
+Đã từng Avala lĩnh cũng là xa gần nghe tiếng giàu có lãnh địa.
+Trên lãnh địa thôn dân cần cù chịu làm, mẹ của mình thông minh khắc khổ, tại toàn bộ lãnh địa trải rộng ra con tằm nuôi dưỡng, chế được tơ lụa xa gần nghe tiếng.
+Phụ thân của mình anh dũng quả cảm, mang theo bộ đội thanh chước chung quanh đây dã quái, thủ hộ một phương an bình.
+Schmidt từ nhỏ đến lớn quá trình chính là lãnh địa càng thêm giàu có quá trình.
+Y phục của mình từ vải bố đến tơ ngỗng lại đến tơ tằm, trong nhà thủ vệ từ Thương Binh đến Kích Binh lại đến Thần Xạ Thủ, lại đến Griffin. Mắt thấy liền muốn xây thượng Kiếm Sĩ Doanh, lần thứ ba Thánh Chiến bắt đầu.
+Bởi vì Anh Hồn số lượng binh lính không đủ, phụ thân bị ép điều động thôn dân huấn luyện thành Thương Binh lao tới chiến trường, về sau càng là liên tiếp chinh chiêu ba lượt, ba cái trong làng 14 tuổi trở lên 50 tuổi trở xuống tráng niên nam tử cơ hồ đều bị chinh chiêu đi.
+Mẫu thân lo lắng phụ thân bôn tẩu khắp nơi chuẩn bị muốn đem phụ thân cùng lĩnh dân từ tiền tuyến vớt trở về. Kết quả gia tài đi hơn phân nửa không thu hoạch được gì, cả ngày lấy nước mắt rửa mặt.
+Không có cách nào a, ngay cả Mullich gia tộc tộc trưởng đều đã tự thân khó đảm bảo, ai cũng giúp không được chúng ta.
+Nhưng là coi như thế nhà mình đều đã xem như phi thường tốt rồi.
+Người trong thôn so với mình gia khổ gấp trăm lần.
+Vốn là không có bao nhiêu tích súc gia đình, trong nhà tráng niên vừa đi, toàn bộ gia liền sập.
+Trong 2 năm qua, Schmidt tận mắt chứng kiến vô số 60 tuổi lão nhân khom người chở đi lưng, cõng năm gần 5, 6 tuổi cháu trai cháu gái, trong đất run run rẩy rẩy bận rộn, chỉ vì một ngụm không đến nỗi chết đói lương thực. (Npc nông dân cần bình thường gieo trồng mới có thể ra sinh đồ ăn. )
+"Schmidt đại tiểu thư, Thánh Chiến lúc nào mới có thể kết thúc a."
+Schmidt lấy lại tinh thần, tra hỏi chính là Sherry, trong thôn một vị hành thương nữ nhi.
+Khi còn bé gia cảnh nàng rất tốt, nàng phụ thân thường xuyên mang nàng đến Thành Bảo tham gia nhà mình tiệc tối, đặc biệt thích mặc xinh đẹp váy công chúa.
+Bây giờ mẫu thân của nàng bị bệnh liệt giường, vì trị liệu mẫu thân bệnh, trong nhà chỉ có một điểm tích súc đều đã tiêu hết.
+Schmidt mặc dù biết trị liệu ma pháp, nhưng cũng sẽ không xua tan tật bệnh, chỉ có thể nhìn bọn hắn bị Thánh Quang thành giáo hội ép khô một điểm cuối cùng gia tài.
+Vì thế Schmidt một mực phi thường tự trách.
+Schmidt biết nàng là muốn hỏi phụ thân của mình lúc nào có thể trở về, nhưng không dám trực tiếp hỏi.
+Bởi vì quanh mình giống nàng hài tử như vậy nhiều lắm, hỏi như vậy cửa ra lời nói, không biết bao nhiêu người sẽ thương tâm.
+Chiến tranh đáng chết này.

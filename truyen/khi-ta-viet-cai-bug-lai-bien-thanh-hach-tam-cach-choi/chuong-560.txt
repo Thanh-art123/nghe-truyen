@@ -1,0 +1,115 @@
+Chương 560. Xác suất này không có tâm bệnh a!
+
+Chương 560; Xác suất này không có tâm bệnh a!
+Vừa mới bắt đầu thời điểm, 50 rút ra 2 cái.
+Sau đó, liền bắt đầu 60 rút ra một cái, 70 rút ra một cái.
+Với lại lệch ra thường trú ao tình huống cũng xuất hiện.
+Vừa mới bắt đầu thời điểm Đinh giảng sư còn có thể tự an ủi mình, 70 rút nhỏ giữ gốc ăn đầy cũng không quan hệ, bình quân xuống tới rút số thấp hơn 70 coi như âu.
+Nhưng mà, càng về sau bên cạnh rút số càng nhiều, thậm chí cũng bắt đầu xuất hiện 90 rút mới ra vàng tình huống!
+Cái này khoa học sao?
+Đương nhiên, cũng không phải là mỗi một lần đều như thế không phải, cho dù là phía sau cũng xuất hiện qua 40 rút hoặc là 50 rút ra sớm vàng tình huống, cái này phép tính bản thân vẫn là đầy đủ bảo đảm ngẫu nhiên tính.
+Nhưng dù vậy, Đinh giảng sư cũng có thể rõ ràng cảm giác được, mình vận khí càng ngày càng kém.
+Ra vàng cần rút số càng ngày càng nhiều!
+Theo lý thuyết cái này hai nhân vật đều là rút đến tam tinh không sai biệt lắm liền có thể lấy thu tay lại, hai sao cùng tam tinh hai cái này ngăn vị là tương đối có lời ngăn vị.
+Nhưng Đinh giảng sư là dẫn chương trình, hắn đều đã lập xuống Flag, muốn bắt lại hai cái này nhân vật đầy tinh, sao có thể nuốt lời?
+Vậy cũng chỉ có thể kiên trì lên!
+"Ta đi, cái này lại ăn đầy giữ gốc.
+"Tám mươi rút, nên ra, thật nên ra!
+"Chín mươi rút còn không ra a!
+"Không phải anh em! Đây đối với sao!
+"Cái này không đúng sao, nói xong giữ gốc đâu? Tại sao không có giữ gốc a??"
+Đinh giảng sư đã triệt để hồng ấm, hắn có thể làm đều đã làm, bao quát đi rửa mặt, hoặc là đổi một cái trong trò chơi địa điểm, cùng loại huyền học hành vi một cái không rơi.
+Nhưng không có cách, vẫn là càng rút càng không phải!
+Mấu chốt là chín mươi rút mới ra vàng chuyện này, kỳ thật đã đánh xuyên tâm hắn lý ranh giới cuối cùng.
+Như loại này trò chơi trên cơ bản đều có nhỏ giữ gốc thuyết pháp, cũng chính là 70 rút trái phải, cũng có đặc biệt không phải tình huống dưới 80 rút mới ra, nhưng tuyệt đối sẽ không càng nhiều.
+Bởi vì 80 rút lời nói, đã đem thu hoạch xác suất đội lên 100% lại không ra cái kia chính là trò chơi ra bug.
+Nhưng 《 Truyền Thuyết Huyễn Tưởng Vô Tận 2 》 vẫn thật là có thể xuất hiện 90 rút mới ra vàng tình huống.
+Cái này mẹ nó vì sao a a?
+Đinh giảng sư quả thực là trăm mối vẫn không có cách giải, hắn ấn mở rút thẻ giao diện nói rõ trang, lại kỹ càng nhìn rất nhiều lượt.
+Sau đó rốt cục tại trong câu chữ nhìn ra ít đồ.
+"Cơ sở rút thẻ xác suất có, tổng hợp rút thẻ xác suất cũng có.
+"So cái khác trò chơi thấp điểm, nhưng trên đại thể còn tại có thể tiếp nhận phạm vi bên trong, đây là ngay từ đầu liền đã biết chuyện.
+"Nhưng là cái này 90 rút 100 rút mới ra vàng lại là chuyện gì xảy ra a?
+"Ân? Các loại.
+"Quy tắc này bên trong, kỳ thật cũng không có viết rút thẻ xác suất tăng lên hoặc là 80 rút giữ gốc thuyết pháp a?"
+Đinh giảng sư mộng, trong lúc nhất thời có chút không có quay lại.
+Ở cái địa phương này, kỳ thật phía chính phủ quy tắc cũng không có như vậy nghiêm ngặt.
+Cái khác rút thẻ trò chơi, trên cơ bản đều là 80 rút hoặc là 90 rút giữ gốc, có hai loại phổ biến cách làm
+Một loại là từ 50 hoặc là 60 rút ra bắt đầu, mỗi một rút đều ngoài định mức gia tăng xuất hàng xác suất, lời như vậy đến 80 rút liền sẽ tăng lên tới 100% liền nhất định ra.
+Một loại khác là trực tiếp 80 rút tăng lên tới 100%.
+Tương đối mà nói loại thứ hai sẽ quá đơn giản thô bạo một chút, cho người chơi "Ngẫu nhiên cảm giác" không đủ mạnh, cho nên nghiệp giới vẫn là lấy loại thứ nhất cách làm chiếm đa số.
+Lúc này, trò chơi công ty sẽ viết rõ; 80 rút hoặc là 90 rút nhất định ra.
+Nhưng cụ thể là cái gì cơ chế, mỗi lần xác suất tăng lên bao nhiêu, cái này chút liền sẽ không viết rõ, phía chính phủ cũng không có cưỡng chế yêu cầu.
+Trên thực tế, phía chính phủ chỉ yêu cầu viết rõ "Cơ sở rút ra xác suất" cùng "Tổng hợp rút ra xác suất" hai cái này số liệu, cái khác sẽ không can thiệp quá nhiều.
+Cũng có chút cực kỳ nghịch thiên trò chơi, thậm chí dứt khoát liền làm thành thật xác suất, 1.5% tổng hợp rút ra xác suất kết quả hơn một trăm rút đều không ra tình huống cũng cực kỳ phổ biến.
+Như loại này trò chơi, trên thị trường đã không phải là rất nhiều gặp, bởi vì bị người chơi mắng quá lợi hại.
+"Chẳng lẽ nói Nghịch Thiên Đường cái này rút thẻ là thật xác suất?
+"Vậy cũng không thể đủ a, thật xác suất lời nói, ta mở đầu bằng cái gì 50 rút hai cái?
+".. Có lẽ xác xuất nhỏ sự kiện cũng biết phát sinh?
+"Ai nha phiền quá à! Vẫn là tiếp tục nạp tiền a."
+Đinh giảng sư quả thực là muốn phá phòng, nhưng bây giờ hắn xoắn xuýt cái này chút cũng không có ý nghĩa.
+Có người khả năng sẽ nghĩ tới giải bao, nhưng vấn đề là loại trò chơi này tương quan phép tính và số liệu đều là đặt ở hậu trường.
+Nếu như đặt ở trước sân khấu, cái kia có chút kỹ thuật đại lão phá giải trước sân khấu số liệu về sau hơi sửa đổi một chút liền biến phá giải bản, còn đến mức nào.
+Hậu trường số liệu là không thể nào đi phá giải, một mặt là phòng hộ tương đối nghiêm mật, một mặt khác là thật như vậy làm lời nói, vài phút tiến cục cảnh sát, một trảo một cái chuẩn.
+Nghịch Thiên Đường vận doanh võng du, là ngay từ đầu liền làm tốt toàn bộ trước sau đài số liệu, sau đó không đi cải biến, cũng không phải là chỉ có trước sân khấu.
+Cho nên Đinh giảng sư vì đổi lấy mình Flag, chỉ có thể kiên trì quất xuống.
+Hết thảy 420 rút trái phải, cuối cùng là đem Băng Xuyên thiếu tướng cho rút đầy tinh.
+Sau đó lại là 530 rút, tiểu Loli Tinh Huỳnh lại còn kém một cái đầy tinh!
+Thậm chí đây là tại lệch ra không tính quá đa tình huống bên dưới.
+Đinh giảng sư kém chút thổ huyết, nhìn xem cái này tứ tinh Tinh Huỳnh, quả thực là buồn từ đó đến.
+Nào có kết hôn kết một nửa đạo lý?
+"Mẹ, lại sung mười cái 648!
+"Ta mẹ nó thật đúng là không tin, ta ngược lại muốn xem xem hôm nay còn có thể không phải đến mức nào!"
+Đinh giảng sư phá phòng, mưa đạn ngược lại là vui vẻ.
+"Chết cười, quả thực là phản lừa dối tuyên truyền video!"
+"Không nghĩ tới a? Vừa mới bắt đầu là Nghịch Thiên Đường cố ý dẫn ngươi mắc câu, ngươi nạp tiền liền bị lừa rồi!"
+"Rất tốt, ôm ta 1 tinh Băng Xuyên thiếu tướng trở về, quả quyết dừng tay, cái này ao người nào thích rút ai rút, rút đều là lớn oan loại."
+"Đã sớm nói với ngươi thừa dịp âu khí tranh thủ thời gian rút, ngươi không nghe, nhất định phải đi đo cái gì lẻ tẻ nhân vật tổn thương, hiện tại tốt đi?"
+"Thoát âu nhập phi rồi! Hi vọng về sau mỗi ngày đều có thể nhìn thấy tiểu Đinh rút thẻ!"
+"Nếu là lại đến mười cái 648 còn bất mãn tinh vậy liền quá có tiết mục hiệu quả."
+"Không có khả năng, thật nói như vậy đoán chừng xác suất liền cùng hệ thống nói rõ bên trong không khớp, giảng sư liền phải đi tìm phía chính phủ bình đài báo cáo."
+Đinh giảng sư khí thế hùng hổ lại nạp xong rồi tiền, sau đó lại lần điểm xuống một phát mười liên rút.
+Nhưng mà một giây sau, trên màn hình một đạo kim quang hiện lên, lại một đạo kim quang hiện lên.
+"Xxx!
+"Xxx!!"
+Đinh giảng sư liên tục phát ra hai tiếng gầm thét, chỉ bất quá tiếng thứ nhất là kinh ngạc vui mừng gầm thét, mà tiếng thứ hai là tuyệt vọng gầm thét.
+Đây là trong truyền thuyết song vàng!
+Nếu như đặt ở bình thường, điều này không nghi ngờ chút nào là cực âu biểu tượng, nhưng bây giờ không phải, bởi vì hắn chỉ kém một cái Tinh Huỳnh liền đầy tinh.
+Đầy tinh về sau ra lại làm cái gì?
+Đáp án là không thế nào xử lý, đại khái lại biến thành có thể đổi một lần mười liên rút đạo cụ.
+Cho nên Đinh giảng sư tâm tình tâm thần bất định hô to; "Lệch ra a! Lần này nhất định phải lệch ra a!
+"Cho ta tùy tiện lệch ra một cái cái gì thường trú đều được a, van cầu!"
+Nhưng mà, hai cái Tinh Huỳnh hình bóng vô tình đánh nát hắn huyễn tưởng.
+Đinh giảng sư trong nháy mắt ngồi phịch ở trên ghế, trong lúc nhất thời tắt tiếng.
+Mưa đạn lại một lần nữa nổ mạnh.
+"666 không tưởng được kết cục!"
+"Âu Henri thức phần cuối a chết cười!"
+"Có thể, cho hôm nay rút thẻ vẽ lên gấp đôi viên mãn dấu chấm tròn, biên tập tổ có thể bắt đầu chuẩn bị chia cắt phiến rồi!"
+"Tiểu Đinh ngươi thật sự là trời sinh ăn chén cơm này, đầy người đều là tiết mục hiệu quả!"
+"Cái này gọi cái gì, thoát âu nhập phi, sau đó lại thoát Phi nhập Âu? Chỉ là thao tác bên trên xuất hiện một điểm tỳ vết nhỏ, tràn ra một cái.
+"Nhanh đo một cái lục tinh Tinh Huỳnh tổn thương, nhất định rất mạnh!"
+Qua một thời gian thật dài, Đinh giảng sư mới rốt cục từ trên ghế ngồi xuống, có chút sinh không thể luyến nhìn một chút mình hai cái đầy tinh nhân vật.
+Đến, mười cái 648 trắng sung.
+Sung xong về sau cái thứ nhất mười liền liền là song vàng, quả thực là lớn không nói.
+"Phục bàn một cái.
+"Tính cả ban đầu đưa 50 rút, không sai biệt lắm liền theo 1000 rút tới cũng được a.
+"1000 rút, không sai biệt lắm là.. Ta đếm xem, 15 cái vẫn là 16 cái vàng.
+"Làm! Thật đúng là mẹ nó là 1.5% tổng hợp rút ra suất?
+"Đây đối với sao?
+"Ta làm sao luôn cảm giác giống như nơi nào có vấn đề a?"
+Đinh giảng sư gãi đầu một cái, cảm giác đại não có chút quá tải.
+Hắn hết thảy rút 6 chỉ Băng Xuyên thiếu tướng cùng 6 chỉ Tinh Huỳnh, sau đó còn sai lệch 4 chỉ thường trú ao nhân vật.
+Từ lệch ra tình huống đến xem, xác thực còn tính là không tệ.
+Dù sao phía chính phủ cho ra lệch ra thường trú xác suất là 40% mà hắn trên thực tế là 25% cái này rất khá.
+1 đơn 648 không sai biệt lắm là 80 rút, mà 1000 rút liền là 12.5 đơn 648.
+Mỗi cái đầy tinh UP nhân vật không sai biệt lắm là 4000 khối tiền không đến bộ dáng.
+Đinh giảng sư biểu lộ có chút xoắn xuýt; ".. Tính như vậy xuống tới, kỳ thật cũng còn tính là bình thường? Thậm chí so cái khác trò chơi muốn tiện nghi?
+"Cái khác trò chơi lời nói, theo mong muốn xác suất tính, hơn ngàn khối rút một cái đầy tinh nhân vật cũng có thể.
+"Nhưng vì sao a ta vẫn là như thế khó chịu a!!"
+Từ xác suất đi lên nói, cũng hoàn toàn không có tâm bệnh.
+Ao thẻ nói rõ ngay từ đầu liền viết, tổng hợp xác suất 1.5% 1000 rút 15 cái vàng, ngươi liền nói có phải hay không hoàn mỹ phù hợp a!
+Mặc dù không phải thời điểm cực kỳ không phải, nhưng nên âu thời điểm cũng âu, phía trước 50 rút 2 vàng, phía sau mười liền song vàng, cái này không đều là âu sao?
+Hoàn mỹ bắt đầu hoàn mỹ phần cuối, đây không phải thật tốt sao?
+Về phần quá trình, đừng hỏi, hỏi liền là quá trình không trọng yếu.
+Đinh giảng sư rất kỳ quái, rõ ràng từ trên số liệu nhìn hết thảy đều rất bình thường, cũng phù hợp âu không phải đinh luật bảo toàn, nhưng vì sao a chính mình là cao hứng không nổi đâu?
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

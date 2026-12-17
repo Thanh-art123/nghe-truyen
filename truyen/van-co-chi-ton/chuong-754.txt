@@ -1,0 +1,197 @@
+Chương 759: Thu thập huyết thú
+
+function redirecttohost{
+
+ 
+
+ var host = ;
+
+ 
+
+ = "" + host;
+
+ 
+
+ }
+
+ 
+
+ var errormsgdata = {
+
+ 
+
+ "400 "; "Xin mời cầu xuất hiện ngữ pháp sai lầm",
+
+ 
+
+ "401 "; "Không có phỏng vấn quyền hạn",
+
+ 
+
+ "403 "; "Phục vụ khí từ chối chấp hành nên thỉnh cầu",
+
+ 
+
+ "404 "; "Chỉ định mặt giấy không tồn tại",
+
+ 
+
+ "405 "; "Xin mời cầu phương pháp đối với chỉ định tài nguyên không thích dùng",
+
+ 
+
+ "406 "; "Khách hàng đoan không thể nào tiếp thu được tương ứng số liệu",
+
+ 
+
+ "408 "; "Chờ đợi thỉnh cầu thì phục vụ khí siêu thì",
+
+ 
+
+ "409 "; "Xin mời cầu cùng trước mặt tài nguyên Trạng thái xung đột, dẫn đến thỉnh cầu không cách nào hoàn thành",
+
+ 
+
+ "410 "; "Xin mời cầu tài nguyên đã không tồn tại, đồng thời không có bật địa chỉ",
+
+ 
+
+ "500 "; "Phục vụ khí thử nghiệm chấp hành thỉnh cầu thì gặp phải tình huống ngoài ý muốn",
+
+ 
+
+ "501 "; "Phục vụ khí không có chấp hành nên thỉnh cầu cần thiết công năng",
+
+ 
+
+ "502 "; "Võng quan hoặc thay quyền phục vụ khí từ thượng du phục vụ khí thu được hưởng ứng vô hiệu",
+
+ 
+
+ "503 "; "Phục vụ khí tạm thời không cách nào xử lý nên thỉnh cầu",
+
+ 
+
+ "504 "; "Đang đợi thượng du phục vụ khí hưởng ứng thì, võng quan hoặc thay quyền phục vụ khí siêu thì",
+
+ 
+
+ "505 "; "Phục vụ khí không ủng hộ thỉnh cầu bên trong sử dụng http phiên bản",
+
+ 
+
+ "1 "; "Không cách nào phân tích phục vụ khí dns địa chỉ",
+
+ 
+
+ "2 "; "Liên tiếp thất bại",
+
+ 
+
+ "7 "; "Thao tác siêu thì",
+
+ 
+
+ "100 "; "Phục vụ khí bất ngờ đóng lại liên tiếp",
+
+ 
+
+ "101 "; "Liên tiếp đã bố trí lại",
+
+ 
+
+ "102 "; "Phục vụ khí từ chối liên tiếp",
+
+ 
+
+ "104 "; "Không cách nào liên tiếp đến phục vụ khí",
+
+ 
+
+ "105 "; "Không cách nào phân tích phục vụ khí dns địa chỉ",
+
+ 
+
+ "109 "; "Không cách nào phỏng vấn nên phục vụ khí",
+
+ 
+
+ "138 "; "Không cách nào phỏng vấn mạng lưới",
+
+ 
+
+ "130 "; "Thay quyền phục vụ khí liên tiếp thất bại",
+
+ 
+
+ "106 "; "Hỗ network liên tiếp đã gián đoạn",
+
+ 
+
+ "401 "; "Từ hoãn tồn bên trong chọn đọc số liệu thì xuất hiện sai lầm",
+
+ 
+
+ "400 "; "Hoãn tồn bên trong không tìm được thỉnh cầu điều mục",
+
+ 
+
+ "331 "; "Mạng lưới đã tạm dừng",
+
+ 
+
+ "6 "; "Không cách nào tìm tới nên văn kiện hoặc mục lục",
+
+ 
+
+ "310 "; "Trùng định hướng quá nhiều",
+
+ 
+
+ "324 "; "Phục vụ khí đã đứt mở liên tiếp, tạm thời chưa gửi đi bất kỳ số liệu",
+
+ 
+
+ "346 "; "Thu được đến từ phục vụ khí lặp lại tiêu đầu",
+
+ 
+
+ "349 "; "Thu được đến từ phục vụ khí lặp lại tiêu đầu",
+
+ 
+
+ "350 "; "Thu được đến từ phục vụ khí lặp lại tiêu đầu",
+
+ 
+
+ "118 "; "Liên tiếp siêu thì "
+
+ 
+
+ };
+
+ 
+
+ var ecode = "ecode "nerhtml;
+
+ 
+
+ var emsg = errormsgdataecode;
+
+ 
+
+ = emsg;
+
+ 
+
+ "emsg "nerhtml = emsg;
+
+ 
+
+ "emsg_t "nerhtml = ecode + "Sai lầm!";
+
+ 
+
+ 
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

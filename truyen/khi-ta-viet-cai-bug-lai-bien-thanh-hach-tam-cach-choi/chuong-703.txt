@@ -1,0 +1,86 @@
+Chương 703. Đại lượng bug bị phát hiện
+
+Chương 703; Đại lượng bug bị phát hiện
+"Cùng nguyên bản 《 Địa Ngục Quỹ Tích 》 so sánh, cái này cả nhà thùng phiên bản đến cùng có những địa phương nào không giống chứ?
+"Mỹ thuật tài nguyên phương diện cơ hồ nhìn không ra quá nhiều khác nhau.
+"Trò chơi động cơ sửa lại, nhưng tầng dưới chót vật lý quy tắc tựa hồ không có khác biệt lớn. Đương nhiên khác biệt lớn nhất ở chỗ, đạn không có cách nào quẹo cua.
+"Nhưng nghiêm chỉnh mà nói cũng không phải không thể rẽ ngoặt, mà là rẽ ngoặt biên độ trên diện rộng giảm nhỏ, dẫn đến không cách nào lách qua bức tường đánh trúng đằng sau quái vật.
+"Cảm giác bên trên, tựa hồ là cho đạn tăng thêm một cái đặc thù lực, đến thực hiện."
+Hắc long lâm vào trầm tư.
+《 Địa Ngục Quỹ Tích 》 trò chơi này dù sao cũng là trò chơi cổ, có rất nhiều người đều phá giải qua sau lưng nó nguyên lý.
+Đơn giản tới nói, 《 Địa Ngục Quỹ Tích 》 bom nơtron lại nhận trọng lực ảnh hưởng, cũng chính là sẽ tự nhiên dưới mặt đất rơi, bắt chước chân thật quỹ tích.
+Nhưng bởi vì điệp gia nguyên bản mô bản bên trong "Vung súng" bug, dẫn đến người chơi tại vung súng thời điểm cũng cho đạn thực hiện một cái tương đối không hợp thói thường ngoại lực, từ đó làm cho đạn giống 『 nhận trọng lực hạ xuống 』 quẹo cua.
+Hiện tại, đạn vẫn như cũ có thể rẽ ngoặt, chỉ là biên độ trên diện rộng giảm nhỏ.
+"Như vậy, có hai loại khả năng tính.
+"Một loại là Nghịch Thiên Đường điều thấp vung súng lúc cho đạn thực hiện ngoại lực, một loại khác là Nghịch Thiên Đường cho đạn ngoài định mức tăng lên lực kéo.
+"Xem ra chỉ có thể là loại thứ nhất.
+"Nếu như là loại thứ hai lời nói, súng ống sức giật không phải cũng sẽ phát sinh tương ứng biến hóa a? Nhưng trước mắt không có cảm giác sức giật có cái gì rõ ràng khác nhau.
+"Nếu như là loại thứ nhất lời nói, vậy liền thật vô kế khả thi.
+"Không đúng, cũng có vấn đề.
+"Điều thấp vung súng lúc cho đạn thực hiện ngoại lực, nghe rất đơn giản, nhưng loại chuyện này rất có thể dính đến trò chơi tầng dưới chót dấu hiệu, hẳn là sẽ không rất tốt đổi.
+"Đương nhiên, đối với đỉnh cấp lập trình viên tới nói, không có cái gì là không thể thay đổi, chỉ là thời gian cùng hiệu suất vấn đề.
+"Nhưng ta nhớ được Lá Gan Đế nói qua, lấy lập trình viên thói quen mà nói, nếu có những phương thức khác có thể giải quyết vấn đề, như vậy lập trình viên liền sẽ không áp dụng phiền toái hơn phương thức.
+"Điều thấp vung súng lúc cho đạn thực hiện ngoại lực, so với cho đạn gia tăng lực kéo, liền là một loại phiền phức phương thức.
+"Huống chi.. Nghịch Thiên Đường hẳn là cho trò chơi này lưu lại ẩn tàng cơ chế, không có khả năng để người chơi tại một cái vĩnh viễn không có khả năng thông quan trong trò chơi một mực gặp tra tấn.
+"Vậy liền lại về tới ban đầu vấn đề; Nếu như cho đạn ngoài định mức gia tăng lực kéo lời nói, xác thực sẽ san bằng vung súng đường cong, nhưng cũng biết để đạn xạ tốc cùng sức giật rõ ràng tăng lên.
+"Sức giật không có cảm giác ra có thay đổi gì, xạ tốc lời nói, chỉ dựa vào cảm giác là cảm giác không ra.
+"Chờ chút, chẳng lẽ nói..
+"Cho đạn thực hiện lực kéo phương thức, là dùng những phương thức khác đến đạt thành?
+"Nói trở lại, bản mới sân chơi cảnh so với bản cũ, tựa hồ sáng lên rất nhiều a, tia sáng cấp độ cảm giác cũng càng mạnh.
+"Những kiến trúc kia phế tích bên trong cửa sổ thủy tinh, không khỏi cũng quá sáng lên một chút, đây là dùng vạn vật công cụ biên tập mới nhất tia sáng truy tung kỹ thuật sao?"
+Hắc long suy đoán, trò chơi này thực hiện "San bằng vung súng đạn đường đạn đường cong" chức năng này, hẳn không phải là sửa chữa vung súng lúc thụ lực số liệu, mà là đơn giản thô bạo trực tiếp tại đạn bay về phía trên phương hướng tăng lên một cái lực.
+Với lại cái này lực hẳn không phải là súng ống phát ra, bằng không sức giật biến hóa sẽ dẫn đến người chơi thị giác run run càng thêm kịch liệt. Mong muốn một lần nữa điều chỉnh từng cái súng ống sức giật, là khá là phiền toái chuyện.
+Như vậy cái này lực thêm ở chỗ nào?
+Hắc long có một loại phỏng đoán.
+"Là họng súng ngắm chuẩn vật thể!"
+Nói cách khác, làm người chơi xạ kích lúc, đạn phi hành đường đi bên trên vật thể, sẽ hướng đạn thực hiện lực hấp dẫn, cái này lực rất mạnh, tại nó tác dụng dưới, cho dù là vung súng vung ra đến đường cong đường đạn, cũng sẽ bị san bằng.
+Biện pháp này đơn giản thô bạo, chỉ cần vô não viết một đầu công năng, cho tất cả cảnh tượng đạo cụ toàn bộ tăng thêm một chút tham số là có thể.
+Bởi vì 《 Địa Ngục Quỹ Tích 》 thể lượng không lớn, mà bây giờ trò chơi phối trí đều tương đối cao, cho nên cũng không cần lo lắng vì vậy mà sinh ra ngoài định mức tính toán dẫn đến trò chơi kẹt ngừng lại.
+Tương đương đơn giản thô bạo đổi pháp, nhưng lại rất tốt phong kín vung súng lỗ thủng.
+Nhưng Nghịch Thiên Đường thật hoàn toàn không có ý định cho người chơi đường sống sao?
+Tựa hồ cái kia chút lấp lóe tấm gương, tại nhắc nhở một thứ gì đó.
+《 Địa Ngục Quỹ Tích 》 sân chơi cảnh, là tại hiện đại đô thị phế tích bên trong, có sụp đổ cao ốc, có thả neo xe buýt, cũng có đủ loại những kiến trúc khác.
+Mà tại cái này chút cảnh tượng bên trong có đại lượng pha lê, bao quát cao ốc pha lê, thương hộ cửa sổ sát đất, thả neo kiếng xe các loại.
+Cái này chút tại nguyên bản trong trò chơi liền tồn tại, chỉ bất quá không giống hiện tại như thế sáng.
+Đó là bởi vì nguyên bản thiên huyễn công cụ biên tập tia sáng truy tung công năng không có cường đại như vậy.
+Mà bản mới trò chơi sử dụng vạn vật công cụ biên tập, tự mang rất tốt tia sáng truy tung hiệu quả, cho nên cái này chút pha lê sẽ chiếu ra cảnh tượng bên trong tia sáng, để hết thảy lộ ra càng thêm chân thật.
+"Phanh!"
+Hắc long đối bên cạnh một khối kiếng xe bắn một phát súng, pha lê ứng thanh vỡ vụn.
+Tựa hồ không có chuyện gì xảy ra.
+Hắn trầm mặc một lát, lại hướng phía thêm gần một khối pha lê bắn một phát súng, lần này, hắn rõ ràng cảm giác được mình bên trái bức tường bên trên phát ra một tiếng vang giòn, đó là đạn lạc đánh vào bê tông trên kết cấu thanh âm.
+"Thì ra là thế, ta hiểu!
+"Mấu chốt vẫn là quỹ tích a!"
+Hắc long biết vì sao a mình bên trái bức tường bên trên sẽ xuất hiện vết đạn; Bởi vì hắn đánh pha lê một thương kia, mặc dù miểng thủy tinh, nhưng đạn cũng bị bắn ngược trở về!
+Cái này cực kỳ trừu tượng, dù sao tại trong cuộc sống hiện thực pha lê là không thể nào bắn ngược đạn.
+Nhưng rất rõ ràng, tại trò chơi này bên trong xuất hiện một chút tình huống ngoài ý muốn, đạn bị pha lê hấp dẫn, nhưng pha lê đem đạn coi là tia sáng một loại, đối với nó tiến hành phản xạ.
+"Nói cách khác.. Ta có thể tại cái này chút lung ta lung tung mảnh kiếng bể bên trong, tìm tới một đầu tia sáng phản xạ sau quỹ tích, đánh trúng con này ác ma?
+"Cứ như vậy, liền không cần lại đi ra công sự che chắn cùng nó đối thương, mà là có thể giống trước đó đánh cố định cái bia??"
+..
+Theo thời gian chuyển dời, các người chơi bắt đầu phát hiện càng ngày càng nhiều ẩn tàng cơ chế!
+Cái này chút ẩn tàng cơ chế chợt nhìn tương đương ngẫu nhiên, nhưng là cẩn thận cân nhắc lời nói, lại có cảm giác tựa hồ tồn tại một ít tiềm ẩn liên quan tính.
+《 Địa Ngục Quỹ Tích 》 vung súng bug chạy tới 《 Trước Ngục Đặc Công 》 bên trong, mà 《 Địa Ngục Quỹ Tích 》 lại ra một cái dùng tấm gương phản xạ đạn mới bug;
+《 Sisyphus 》 đá lăn gia tốc bug chạy tới 《 Địa Ngục Liệt Ma 》 bên trong, con này xấu xí địa ngục liệt ma nguyên bản chạy rất chậm, nhưng dựa theo nhất định quy luật điểm kích nhảy vọt khóa liền có thể lấy để nó càng nhảy càng xa, ngược lại là 《 Sisyphus 》 lại ra một cái có thể thời gian dài đem tảng đá gánh tại trên thân bug;
+《 Địa Ngục Xe Đua 》 kéo phiêu bug chạy tới 《 Máy mô phỏng chứng giận trên đường 》 bên trong, thế là người chơi có thể dùng kéo phiêu nhanh chóng hất ra mong muốn quấy rối cỗ xe, để khiêu chiến độ khó trên diện rộng hạ xuống; mà 《 Địa Ngục Xe Đua 》 thì là xuất hiện người chơi lẫn nhau tạp vị cản hủy đi ngăn lại ác ma cỗ xe bug;
+《 Tinh Thần Kế Hoạch 》 bên trong các người chơi nói chuyện nội dung sẽ ảnh hưởng đến 《 Thần Bỏ Đi Thành 》 Hạ Di trí tuệ nhân tạo, rất nhiều người chơi không thể không tại đã thông quan 《 Tinh Thần Kế Hoạch 》 tình huống tại lại lần nữa trở về du ngoạn, đến hoạt động cả Hạ Di trí tuệ nhân tạo, trái lại lại dẫn đến 《 Tinh Thần Kế Hoạch 》 thông quan suất tăng thêm một bước;
+《 Nhịp Tim Giấc Mơ 》 bản thân khiêu chiến nội dung tương đối đơn giản, ngược lại là không có xuất hiện cái gì đặc biệt nghiêm trọng bug, nhưng mỗi lần 《 Nhịp Tim Giấc Mơ 》 bị kinh sợ trở về lúc, cũng biết ngay tiếp theo 《 Hoang Ngôn Chi Huyết 》 cùng một chỗ trở về, các người chơi có ý thức lợi dụng điểm này, tại khiêu chiến Hoang Ngôn Chi Huyết Boss cùng GP xác suất thành công lúc, độ khó giảm xuống rất nhiều;
+《 Truyền Thuyết Huyễn Tưởng Vô Tận 1 》 cùng 《 Truyền Thuyết Huyễn Tưởng Vô Tận 2 》 mặc dù sửa đổi nguyên tố phản ứng cách chơi, nhưng cái trước bởi vì nhanh thông người chơi cũng sớm đã nghiên cứu ra không cần nguyên tố phản ứng cũng có thể nhanh chóng thông quan tuyến đường, cho nên tương đối buông lỏng công khắc; cái sau càng là không có quá đại nạn độ;
+《 Thiên Mệnh Ngọa Long Truyền 》 bên trong, thiên mệnh người thân phận tựa hồ cùng mất tâm người thân phận phát sinh một loại nào đó rối loạn, dẫn đến người chơi sử dụng cẩm nang để thiên mệnh người ba hiệp không động liền có thể lấy kích phát một loại nào đó ẩn tàng mất tâm người thân phận, để hắn lẫn vào yêu ma thế lực nội bộ, các loại mang binh đánh tới thời điểm, lại phát động thiên mệnh người tụ hợp hiệu quả, tương đương với xúi giục số lớn quân đội;
+《 Kẻ Trộm Lửa 》 bên trong các người chơi thành công thẻ ra mất tâm người kiến thiết bug, để mất tâm người hoàn thành cuối cùng một viên gạch kiến thiết, từ đó để người khác có thể thông quan;
+《 Phi Thăng 》 không có cái mới bug xuất hiện, nhưng đối với đã thuần thục nắm giữ đánh đao kỹ năng các người chơi tới nói, bình thường thông quan cũng không tính cái gì quá lớn việc khó;
+《 Nghịch Thiên Hành 》 người chơi thì là ngẫu nhiên phát hiện 《 Phi Thăng 》 bên trong mới có "Không lặn" bug, cũng thông qua cái này phương thức đem nhân vật thẻ tiến hư không thành công câu dẫn đánh giết Tự Nhiên chân nhân.
+Tóm lại, các người chơi có thể nói là bát tiên qua biển, riêng phần mình lộ ra thần thông!
+Mà nương theo lấy cái này đến cái khác bug bị phát hiện, diễn đàn cũng biến thành càng ngày càng náo nhiệt, lần này khiêu chiến nhiệt độ cũng liên tục tăng lên.
+Bởi vì sau gia nhập người chơi cũng có thể hưởng thụ được tiền nhân nghiên cứu khoa học thành quả, có thể trực tiếp dùng cái này chút đã bị nghiệm chứng bug.
+Theo thời gian chuyển dời, lần này khiêu chiến người chơi không chỉ có không có giảm bớt, ngược lại càng ngày càng nhiều!
+Cũng có rất nhiều nước ngoài người chơi bởi vậy sinh ra đối nguyên bản trò chơi hứng thú.
+Dù sao dựa theo trong nước bạn trên mạng thuyết pháp, những trò chơi này cơ hồ đều là tại thiến tinh túy cách chơi về sau, còn có thể giữ lại những nội dung này, chơi mặc dù có chút nhỏ tra tấn, nhưng cũng như cũ tại tiêu chuẩn dây phía trên.
+Cái kia nguyên bản có đặc thù cơ chế trò chơi, tốt biết bao nhiêu chơi a?
+Trong lúc vô tình, còn làm ra vì nguyên bản trò chơi tuyên truyền hiệu quả.
+Rất nhiều người chơi bởi vì thao tác vấn đề, rất khó thắng được tiền thưởng, nhưng bằng mượn mình thông minh tài trí nếm thử phá giải trò chơi câu đố quá trình, cũng như cũ để bọn hắn cảm thấy rất vui vẻ.
+Có lẽ cái này mới là trò chơi Nghịch Thiên Đường lớn nhất mị lực chỗ.
+..
+Nhưng căn cứ cảm xúc đinh luật bảo toàn, các người chơi cao hứng, Lilith liền phi thường không cao hứng.
+"Cố Phàm!!
+"Cái này chút bug đến cùng là chuyện gì xảy ra!"
+Lilith kém chút tức giận đến ngất đi, lúc này nàng chính nhìn xem 《 Địa Ngục Quỹ Tích 》 thông quan thu hình lại, phẫn nộ chất vấn.
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

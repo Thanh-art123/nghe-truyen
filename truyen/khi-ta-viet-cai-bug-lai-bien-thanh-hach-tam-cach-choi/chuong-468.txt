@@ -1,0 +1,90 @@
+Chương 468. Cái này ném kỹ coi như không tệ!
+
+Chương 468; Cái này ném kỹ coi như không tệ!
+Gia Cát Quân thao túng nhân vật trò chơi rời đi Boss phòng, tiếp tục chạy tới kế tiếp khu vực.
+Nhưng mà đúng vào lúc này, hắn nhìn thoáng qua mình động thái độ khó biểu hiện, tại chỗ liền có chút không kéo được.
+Bởi vì lúc này hắn động thái độ khó là; Đẳng cấp 1(0 điểm).
+"Cái gì thời điểm biến? ? ?"
+Gia Cát Quân đều kinh hãi, bởi vì hắn rõ ràng nhớ kỹ, trước đó khi tiến vào Boss phòng trước đó, hắn độ khó cấp bậc là đẳng cấp 6(3999.34 điểm) đây là một cái cơ hồ không giới hạn độ khó.
+Mà lúc này đẳng cấp 1(0 điểm) mới càng phù hợp trước đó hắn cùng Boss lúc chiến đấu trải nghiệm.
+Nếu như dựa theo bình thường trò chơi cơ chế mà nói, muốn từ đẳng cấp 6 xuống đến đẳng cấp 1, là một cái dài đằng đẵng quá trình.
+Người chơi nhất định phải tại thời gian dài bên trong bảo trì vô hại, cũng đối quái vật tạo thành đại lượng tổn thương cùng đánh giết, lại từ trong địa đồ thu hoạch rất nhiều tài nguyên, mới có thể làm đến.
+Lấy cái kia chút nhanh thông các người chơi tình huống đến xem, cho dù hết thảy thuận lợi, cũng cần một giờ cất bước.
+Một giờ thời gian ở trong game xem như rất dài ra, với lại quá trình bên trong mỗi xuất hiện một hai lần sai lầm, thời gian này sẽ còn trên phạm vi lớn kéo dài.
+Nhưng bây giờ, trò chơi độ khó vậy mà trực tiếp từ kiêu căng nhất đến thấp nhất?
+Gia Cát Quân lập tức hưng phấn ý thức được; Nếu như cái này thao tác có thể phục lời nói cũ rích, cái kia mong muốn đạt thành "Trò chơi thời gian 70% ở vào thấp nhất độ khó" điểm này, liền đơn giản nhiều lắm!
+Rất nhanh, hắn đi vào kế tiếp Boss cửa phòng, cũng cố gắng phục hiện.
+Mặc dù chợt nhìn, ảnh hưởng nhân tố biết rất nhiều, nhưng Gia Cát Quân nương tựa theo mình trò chơi kinh nghiệm suy đoán, cần có nhất ưu tiên khảo thí nhân tố kỳ thật chỉ có hai cái; Một cái là động thái độ khó đẳng cấp 6, một cái khác liền là cụ thể động thái độ khó trị số.
+Bởi vì mặc kệ là bug vẫn là ẩn tàng cơ chế, nó dù sao cũng phải là có dấu vết mà lần theo. Động thái độ khó biến hóa ra hiện bug, như vậy loại này bug rất có thể là bởi vì động thái độ khó bản thân một ít trị số.
+Đầu tiên, Gia Cát Quân phí hết một phen trắc trở, đem mình động thái độ khó lại lần nữa kéo đến Level 6.
+Thật có ý thức đi làm điểm này vẫn rất không dễ dàng, bởi vì một khi tử vong cũng trở lại đèn bânsân, động thái độ khó đẳng cấp liền sẽ trở lại Level 3.
+Cho nên, Gia Cát Quân nhất định phải tại bảo đảm mình không tử vong tình huống dưới, bị quái vật đánh, ăn đặc biệt kỹ năng, lại hoặc là cố ý đem trên người mình vật tư khống chế tại nhất định phạm vi bên trong, cho dù quái vật rơi mất đạo cụ cũng không thể nhặt.
+Giày vò một phen về sau, thật vất vả xoát đến độ khó 6, sau đó đi vào thử nghiệm đánh một cái Boss.
+Quả nhiên, đã chết cực kỳ thảm.
+Boss đơn giản tựa như là có đa động chứng chó dại, một bộ tơ lụa liên chiêu kém chút đem Gia Cát Quân sọ não cho làm nát.
+"Cho nên không phải động thái đẳng cấp vấn đề, mà là trị số vấn đề?
+"Xác thực, nếu thật là 'Động thái đẳng cấp 6 đi gặp Boss sẽ biến động trạng thái đẳng cấp 1' loại này đơn giản bug, vậy khẳng định sớm đã có gà quay người chơi phát hiện, không có khả năng đến bây giờ trên mạng đều không có bất luận cái gì tiếng vang.
+"Cái kia chính là trị số vấn đề?
+"Hẳn là muốn đem trị số khống chế tại một cái phi thường cụ thể khu ở giữa bên trong, mới có thể phát động cái này bug."
+Trong lúc vô tình, Gia Cát Quân cũng bắt đầu cảm thấy cái này tựa hồ là cái bug mà không phải cơ chế.
+Dù sao "Carter định số giá trị" loại chuyện này, nói thế nào đều cùng cơ chế kéo không lên một bên, hẳn không có nhà thiết kế sẽ cố ý thiết kế loại này kỳ quái cơ chế.
+Hắn sở dĩ sẽ làm ra dạng này phán đoán, là bởi vì 《 Hoang Ngôn Chi Huyết 》 đến bây giờ đều đem bán đã lâu như vậy, các người chơi cũng đã gần đem trò chơi lật đến đáy hướng lên trời.
+Nếu như "Trị số rộng rãi biến hóa" sẽ trực tiếp dụ phát động thái độ khó bug, sớm như vậy nên có người phát hiện.
+Gia Cát Quân phát động cái này bug, tất nhiên là một loại phi thường ngẫu nhiên tình huống, bản thân xác suất rất thấp, chỉ là hắn vận khí tốt, cho nên đuổi kịp.
+Nghĩ như vậy muốn phục hiện cái này bug, điều kiện hẳn là cũng sẽ khá hà khắc mới là.
+Nghĩ tới đây, Gia Cát Quân đơn giản khảo nghiệm mấy cái trị số, ví dụ như khác biệt số nguyên, con số nhỏ, hoặc là nguyên bản cái kia trị số 3999.34.
+Mà tại một phen khảo thí về sau, Gia Cát Quân cuối cùng là tìm được ở trong đó quy luật.
+Đơn giản tới nói, cái này trị số nhất định phải là X999. XX cách thức, mới sẽ phát động cái này đặc thù bug!
+Trong đó, trăm vị, mười vị, vị trí chữ đều phải là 9, ngàn chữ số chữ có thể là 1 đến 4 tùy ý số lượng, ngoài ra, nhất định phải có con số nhỏ.
+Nếu như là 1999.12, liền có thể lấy phát động, nếu như là 1999.00, liền không thể phát động.
+Với lại, chỉ cần phù hợp cái này một quy luật, bất luận nguyên bản độ khó cấp bậc là mấy cấp, khi tiến vào Boss chiến về sau đều sẽ tự động phán định là Level 1 (0 điểm).
+Đồng thời cái này bug chỉ có khi tiến vào Boss chiến thời điểm mới hội thành lập.
+Giả thiết người chơi đang chạy bức tranh đánh quái quá trình bên trong, phát động động thái độ khó biến hóa, để động thái độ khó trị số biến thành độ khó 6(4999.12 điểm) như vậy lúc này trong trò chơi độ khó vẫn như cũ là độ khó khăn nhất.
+Đến tiếp sau nếu như bất luận là gia tăng vẫn là giảm bớt độ khó, đều là tại cái này trị số bên trên biến hóa.
+Duy chỉ có một loại tình huống có thể phát động bug; Bảo trì cái này độ khó đẳng cấp tiến vào Boss chiến, sau đó cái này độ khó liền sẽ biến thành độ khó 1(0 điểm).
+Gia Cát Quân cho rằng, khả năng này là bởi vì tiến vào Boss chiến trường cảnh trên thực tế đối trò chơi tiến hành đổi mới, bởi vậy hệ thống cơ chế đối độ khó điểm số lần nữa tiến hành phán định, tiến tới tạo thành cái này bug.
+Như vậy, tại đèn bânsân ở giữa truyền tống hoặc là trọng sinh có thể hay không lấy phát động đâu?
+Đơn giản thử một cái về sau phát hiện không được, bởi vì mặc kệ là truyền tống vẫn là trọng sinh, đều sẽ đem tất cả tiểu quái toàn bộ phục sinh, mà động trạng thái độ khó cũng biết trở lại ban đầu nhất độ khó 3.
+Luôn tới nói, cái này bug xuất hiện điều kiện kỳ thật tương đương hà khắc, bình thường du ngoạn quá trình bên trong gặp được khả năng rất thấp.
+Gia Cát Quân có thể vừa lúc gặp được, chỉ có thể nói là thuần túy vận khí.
+Bất quá cái này cũng chưa nói tới quá kỳ quái, dù sao người chơi nhiều cái gì tình huống đặc biệt đều có thể gặp được, Gia Cát Quân chỉ là vừa lúc thành cái này may mắn.
+Duy nhất vấn đề là. . . Cho dù đã phát hiện cái này bug, lại nên như thế nào lợi dụng đâu?
+Gia Cát Quân phản ứng đầu tiên là, mở đầu liền thông qua một ít thao tác, đem độ khó thẻ thành đặc biệt X999 cái này trị số, sau đó đi tìm cái thứ nhất Boss kích hoạt độ khó 1. Lại về sau nha, liền tận khả năng bảo trì toàn bộ hành trình vô hại, đả thông toàn bộ kết cục.
+Nhưng tỉ mỉ nghĩ lại, biện pháp này là bớt đi một số việc, nhưng tỉnh không nhiều.
+Bởi vì sơ kỳ nội dung trò chơi vốn chính là tương đối đơn giản, đem độ khó hạ cũng không tính quá khó. Giống nguyên bản đánh thành thần kết cục cái kia chút người chơi, không đều là làm như vậy sao?
+Khó không phải hàng một lần, mà là nửa đường lật xe về sau, làm sao nhanh chóng đến đâu hàng trở về?
+Gia Cát Quân phát hiện cái này bug, trước mắt chỉ có thể thông qua cố ý an bài quá trình đi đụng một cái vừa lúc số lượng, nhưng đụng quá trình bản thân cũng là phải tốn thời gian.
+". . . Có biện pháp gì hay không, có thể tại bất cứ lúc nào, đều ổn định đem cái này số lượng cho tiến đến 999 mang con số nhỏ đâu?"
+Gia Cát Quân cố gắng nghĩ lại mình tại trò chơi quá trình bên trong gặp được những quái vật này, cùng bọn chúng phương thức công kích đối động thái độ khó trị số ảnh hưởng.
+Đột nhiên, Gia Cát Quân hai mắt tỏa sáng.
+Bởi vì hắn nghĩ đến một cái tương đối động thái điều tiết phương thức, cái kia chính là trong trò chơi một loại đặc thù ném kỹ!
+Cái khác công kích, trên cơ bản đều sẽ có cố định động thái độ khó biến hóa trị số.
+Ví dụ như, bị tiểu quái sờ một chút, ước chừng là gia tăng 20 đến 50 điểm không đợi động thái độ khó trị số, căn cứ tiểu quái loại hình khác biệt, cái này động thái độ khó trị số sẽ có khác nhau.
+Nhưng cùng với loại hình, cùng chương tiết tiểu quái, sờ một chút trị số là vĩnh viễn cố định không thay đổi.
+Bởi vì cái này giá trị trên cơ bản đều là có không có cả, cho nên mong muốn vừa lúc đem động thái độ khó trị số tiến đến 999 mang con số nhỏ cách thức, cái này kỳ thật rất khó.
+Cho dù trải qua kín đáo tính toán, sắp xếp xong xuôi kỹ càng quá trình, trong lúc đó phàm là xuất hiện bất kỳ một lần sai lầm, ví dụ như bị nhiều sờ một cái, vậy liền triệt để xong đời.
+Nhưng rất nhanh, Gia Cát Quân kinh ngạc vui mừng phát hiện, có cái đặc biệt công kích khác biệt, cái kia chính là ném kỹ.
+Tại 《 Hoang Ngôn Chi Huyết 》 trò chơi này bên trong, người chơi bị ném kỹ bắt trúng cũng không phải là cái gì đều không làm được, chỉ có thể chờ đợi trò chơi kết thúc. Người chơi là có thể "Tránh thoát" cái này có chút cùng loại với một ít trong trò chơi QTE, mặc dù chỉ là lặp lại, tần số cao địa điểm theo cái nào đó cái nút, nhưng loại này thao tác xác thực có thể cho nhân vật càng nhanh tránh thoát.
+Ở chính giữa ném kỹ quá trình bên trong, động thái độ khó điểm số là sẽ kéo dài tăng trưởng.
+Nhưng là loại này tiếp tục tăng trưởng, lại sẽ không đột phá trước mắt độ khó đẳng cấp hạn mức cao nhất, cũng chính là tối đa đạt đến trước mắt đẳng cấp độ khó điểm số 4999.99, mà sẽ không đột phá 5000 đồng tiến nhập xuống một cái độ khó đẳng cấp.
+"Nói như vậy, chẳng phải là. . ."
+Gia Cát Quân khó mà kiềm chế mình tâm tình kích động, hắn vội vàng tìm tới một cái mang ném kỹ tiểu quái, cẩn thận từng li từng tí khống chế khoảng cách, câu dẫn nó ra ném kỹ.
+Cái này tiểu quái mặc giáo hội trang phục, phần đầu cồng kềnh.
+Nó chính thức tên là 『 người cuồng tín 』 đồng thời bởi vì nó vẻ ngoài cùng cơ chế, cũng bị các người chơi thân thiết xưng là "Đầu to bé con" hoặc là "Cuồng nhiệt người hâm mộ" .
+Loại này tiểu quái tại cơ hồ mỗi một cái chương tiết đều có, nó công kích hình thức tương đối đơn nhất, chỉ cần người chơi khống chế tốt khoảng cách, nó có lẽ sẽ trực tiếp ra một cái ôm ném kỹ; chỉ có số ít tình huống dưới, làm người chơi tương đối gần thời điểm, xảy ra một chiêu không thương không ngứa đòn công kích bình thường.
+Một khi ôm lấy người chơi, nó phần đầu liền sẽ phun ra đại lượng không rõ chất lỏng, đối người chơi tạo thành ăn mòn tác dụng.
+Mặc dù mất máu tốc độ cũng không tính nhanh, nhưng lại sẽ nhanh chóng tích luỹ mặt trái trạng thái đầu, sẽ kéo dài nhận ăn mòn, phát cuồng các loại hiệu quả ảnh hưởng.
+Mấu chốt là cái này ném kỹ, nhào tới khoảng cách rất xa, phạm vi rất lớn, với lại phán định tương đối mê, các người chơi vô ý thức đệm bước mong muốn tránh ra lúc, lại rất dễ dàng bị bắt được né tránh sau dao động.
+Một khi bị ôm lấy, nhân vật cùng người chơi đều sẽ phải gánh chịu nghiêm trọng tinh thần tổn thương.
+Mấu chốt là ôm lấy về sau thời gian rất dài, người chơi đến dùng sức điểm theo QTE tiến hành tránh thoát, đây đối với các người chơi tới nói cũng là tương đương để cho người ta bực bội một việc.
+Nhưng lúc này đối với Gia Cát Quân tới nói, cái này tiểu quái thế nào thấy thân thiết như vậy động lòng người đâu?
+Không nói hai lời, tiến lên trực tiếp bị ôm!
+Mắt nhìn thấy người cuồng tín đầu to càng ngày càng tới gần, không ngừng phun ra nước chua, Gia Cát Quân lại không chút nào vì mà thay đổi, hắn chỉ là nghiêm túc nhìn xem plugin bên trên biểu hiện động thái độ khó trị số.
+Quả nhiên, tăng trưởng rất nhanh, thẳng đến 4999.99 về sau, không còn biến hóa.
+Lúc này Gia Cát Quân mới nhanh chóng nhấn cái nút tránh thoát, cũng nhanh chóng hướng về hướng Boss phòng.
+Dọc theo con đường này vẫn có một ít cái khác tiểu quái, bị sờ một chút liền phí công nhọc sức, nhưng cũng may 《 Hoang Ngôn Chi Huyết 》 bản đồ thiết kế vẫn tương đối không sai, một đường Parkour cũng sẽ không đặc biệt khó, chỉ cần đối cái kia chút âm người tiểu quái thêm chút chú ý liền có thể an toàn đến điểm cuối.
+Đẩy khai Boss cửa phòng, Gia Cát Quân trước tiên nhìn về phía lúc này động thái độ khó đẳng cấp.
+Quả nhiên, đổi mới về sau, biến thành độ khó 1(0 điểm)!
+"Xxx, thẻ thành công!
+"Thật đúng là cái không hợp thói thường bug a! Vì sao a trò chơi này bên trong vậy mà sẽ có loại này bug?"
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)
