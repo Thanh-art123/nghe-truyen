@@ -1,0 +1,167 @@
+Chương 425: Này trần phi bỉ trần
+
+Chương 425; Này trần phi bỉ trần
+
+“Học bá từ thay đổi bắt đầu ()” tra tìm mới nhất chương!
+
+Goldbach phỏng đoán lúc ban đầu chỉ chính là, nhậm một lớn hơn 2 số nguyên, đều có thể viết thành ba cái số nguyên tố chi cùng.
+
+Sau lại, bởi vì tiền mặt toán học thưởng, đã không sử dụng “1 cũng là tố số” cái này ước định.
+
+Nguyên sơ phỏng đoán trần thuật, cũng liền biến thành, nhậm một lớn hơn 5 số nguyên, đều nhưng viết thành ba cái số nguyên tố chi cùng.
+
+Đến nỗi, hiện giờ thường thấy phỏng đoán trần thuật, còn lại là Euler tự cấp Goldbach hồi âm trung, sở đưa ra đồng giá phiên bản.
+
+Cũng chính là, nhậm một lớn hơn 2 số chẵn, đều nhưng viết thành hai cái số nguyên tố chi cùng.
+
+Nơi này đồng giá thay đổi, liền rất đơn giản.
+
+Từ n5 bắt đầu suy xét.
+
+Đương n vì số chẵn, n=2+(n2) n2 cũng là số chẵn, có thể phân giải vì hai cái số nguyên tố cùng.
+
+Đương n vì số lẻ, n=3+(n3) n3 cũng là số chẵn, có thể phân giải vì hai cái số nguyên tố cùng.
+
+Này cũng bị xưng là “Cường ca đức Bach phỏng đoán” hoặc là “Về số chẵn Goldbach phỏng đoán”.
+
+Trần Chu biên tự hỏi, biên ở giấy nháp thượng, ký lục một ít tất yếu nội dung.
+
+Đối với toán học phỏng đoán nghiên cứu, phỏng đoán thuyết minh, phỏng đoán công thức hoá.
+
+Là ban đầu, cũng là quan trọng nhất một bước.
+
+Thói quen tính lấy bút điểm giấy nháp một chút, Trần Chu ở giấy nháp trung gian không một đoạn, sau đó cắt một cái hoành tuyến.
+
+Hoành tuyến phía dưới, Trần Chu viết “Nhược Goldbach phỏng đoán” bảy chữ.
+
+Sau đó, Trần Chu tiếp tục ở giấy nháp thượng, viết một ít về nhược Goldbach phỏng đoán nội dung.
+
+Cái gọi là “Nhược Goldbach phỏng đoán” là từ “Cường ca đức Bach phỏng đoán” đẩy ra.
+
+Này trần thuật vì “Nhậm một lớn hơn 7 số lẻ, đều có thể viết thành ba cái số nguyên tố chi cùng”.
+
+Đến nỗi “Mạnh yếu chi phân” còn lại là “Cường ca đức Bach phỏng đoán” thành lập nói, kia “Nhược Goldbach phỏng đoán” tất nhiên thành lập.
+
+Tương đối, hai người khó khăn, cũng không giống nhau.
+
+Ở 2012 năm đến 2013 năm, Peru toán học gia Harald Helfgott phát biểu hai thiên luận văn, tuyên bố hoàn toàn chứng minh rồi nhược Goldbach phỏng đoán.
+
+Rồi sau đó, Helfgott đồng sự, cũng dùng máy tính nghiệm chứng này một chứng minh quá trình.
+
+Cho nên, từ Cường ca đức Bach phỏng đoán mà đến nhược Goldbach phỏng đoán, cuối cùng vẫn là trước một bước bị giải quyết.
+
+Mà Cường ca đức Bach phỏng đoán mới nhất nghiên cứu thành quả, tắc còn dừng lại ở 1973 năm, Trần lão tiên sinh sở phát biểu về “1+2” kỹ càng tỉ mỉ chứng minh thượng.
+
+Tại đây lúc sau, Cường ca đức Bach phỏng đoán liền cơ hồ không có tiến triển.
+
+Tuy rằng ở 2002 thâm niên, có người làm ra điểm đồ vật.
+
+Nhưng là, rất khó nói là thực chất tính tiến triển.
+
+Đến nỗi nhược Goldbach phỏng đoán bị chứng minh, tương đối ứng thành quả, cũng không có bị bình di ứng dụng đến Cường ca đức Bach phỏng đoán thượng.
+
+Về này một điểm, Trần Chu liền nhớ rõ Đào Triết Hiên giống như liền nói quá.
+
+Nghiên cứu nhược Goldbach phỏng đoán một cái cơ bản kỹ thuật, cũng chính là HardyLittlewood cùng Vinogradov phương pháp.
+
+Là không quá khả năng có thể dùng đến Cường ca đức Bach phỏng đoán trung.
+
+Cường ca đức Bach phỏng đoán nghiên cứu, cơ bản hạn định ở phân tích số luận cái này phạm trù nội.
+
+Trần Chu cũng nghiên cứu quá nhược Goldbach phỏng đoán chứng minh phương pháp, bao gồm kia một cái cơ bản kỹ thuật.
+
+Hắn vẫn là man tán thành Đào Triết Hiên quan điểm.
+
+Đây cũng là Cường ca đức Bach phỏng đoán khó nguyên nhân.
+
+Một phương diện là đại gia tựa hồ tìm không thấy, bất luận cái gì tân công cụ.
+
+Về phương diện khác là, trước mắt thoạt nhìn, nó giống như cùng cái khác toán học lĩnh vực liên tiếp, thập phần mỏng manh.
+
+Rất khó làm được tá lực đả lực.
+
+Tương đối, đối với Riemann phỏng đoán, không sai biệt lắm mỗi quá mấy năm, liền có chút tân phát hiện.
+
+Hơn nữa, này đó phát hiện, có rất nhiều từ tính tử lý luận xuất phát, có chút là căn cứ vào Hình học không giao thoa, có chút đảo cũng vẫn là căn cứ vào phân tích số luận.
+
+Hơn nữa, thường thường còn có một ít toán học gia, sẽ hưng phấn tuyên cáo chính mình chứng minh rồi Riemann phỏng đoán.
+
+Như vậy đối lập dưới, kỳ thật, liền tạo thành một cái Goldbach phỏng đoán nghiên cứu khốn cảnh.
+
+Đó chính là, thật sự tận sức với làm nó toán học gia, thật sự không nhiều lắm.
+
+Toán học nghiên cứu, bao gồm vật lý nghiên cứu, kỳ thật cũng đều là ăn thanh xuân cơm.
+
+Phần lớn toán học thành quả cùng vật lý thành quả, đều là ở nghiên cứu giả tuổi trẻ khi, đề ra.
+
+Cho nên, đối với ca đoán như vậy một cái khó ra thành quả toán học phỏng đoán.
+
+Đại bộ phận toán học gia, là không muốn đi này cô độc, hao phí thanh xuân Tu La chi lộ.
+
+Nói lên, còn có một cái thực xấu hổ nguyên nhân là.
+
+Nghiên cứu ca đoán người, ở dần dần giảm bớt lúc sau.
+
+Đi ra ngoài tham gia một cái học thuật hội nghị, ngươi đều sẽ phát hiện, không có người có thể cùng ngươi thảo luận ý tưởng cái loại này.
+
+Đương nhiên, Trần Chu là có gan đi đi như vậy một cái cô độc Tu La chi lộ.
+
+Đối với hắn mà nói, lúc trước Cramér phỏng đoán, không cũng bị xưng là “Không ai có thể tiếp cận chứng minh” sao?
+
+Nhưng cuối cùng, không phải là bị hắn biến thành Cramér định lý?
+
+Cái kia được xưng tố số khoảng cách vấn đề, quan trọng nhất hai đại phỏng đoán chi nhất Legendre phỏng đoán, không cũng đồng dạng bị hắn chứng minh rồi?
+
+Mà hai đại phỏng đoán một cái khác, sinh đôi tố số phỏng đoán, tuy rằng không phải hắn chứng minh.
+
+Nhưng Đào Triết Hiên cùng Trương Ức Đường, là dùng hắn phân bố giải cấu pháp nha?
+
+Ước tương đương là gián tiếp chứng minh sao……
+
+Cho nên, Trần Chu có tin tưởng, ở ca đoán trên đường, nhìn đến không giống nhau phong cảnh.
+
+Hơn nữa, gần vài thập niên thời gian, ca đoán cũng tịch mịch lâu lắm.
+
+Trần Chu cần thiết làm thế giới một lần nữa nhận thức cái này, lệnh Hoa Quốc người thương nhớ đêm ngày Goldbach phỏng đoán.
+
+Đến nỗi cái gọi là, hiện có công cụ, vô pháp giải quyết ca đoán vấn đề này.
+
+Cần thiết dẫn vào nào đó cách mạng tính tân ý tưởng, mới có khả năng giải quyết ca đoán.
+
+Đối với Trần Chu tới nói, cũng không phải việc khó.
+
+Phân bố giải cấu pháp sở lấy được tốt đẹp hiệu quả, là rất có khả năng từ Cramér định lý, Legendre định lý cùng với sinh đôi tố số định lý mặt trên, bình chuyển qua Goldbach phỏng đoán thượng.
+
+Mặc kệ nói như thế nào, Trần Chu hiện tại càng thêm cảm thấy, ca đoán cái này chỉ là chính mình cảm giác không sai biệt lắm đến lúc đó, mà tuyển vì đầu đề toán học phỏng đoán.
+
+Kỳ thật có càng thêm trọng đại ý nghĩa.
+
+Cũng mặc kệ Trần Chu tin tưởng, cuối cùng có thể giải quyết ca đoán.
+
+Nhưng vạn nhất giải quyết đâu?
+
+Đó có phải hay không có thể nói, cho dù rất nhiều người không có hứng thú, không muốn vì này hao phí thời gian toán học nan đề.
+
+Kỳ thật cũng có không giống nhau phong cảnh?
+
+Có phải hay không ý nghĩa, Trần Chu có khả năng thay đổi một ít người ý tưởng?
+
+Có lẽ sẽ đối hiện tại toán học giới, tạo thành một ít vi diệu ảnh hưởng.
+
+Thu hồi suy nghĩ, Trần Chu ở vừa rồi sở hoa đến hoành tuyến phía trên, bắt đầu viết đến
+
+【 nhậm một đầy đủ đại số chẵn, đều có thể tỏ vẻ trở thành một cái tố ước số cái số không vượt qua a cái số, cùng một cái khác tố ước số cái số không vượt qua b cái số chi cùng, nhớ làm “a+b”. 】
+
+Đây là về Cường ca đức Bach phỏng đoán mệnh đề, cũng chính là ca đoán mệnh đề.
+
+Mà Trần lão tiên sinh sở chứng minh “1+2” thành lập, cũng chính là “Nhậm một đầy đủ đại số chẵn, đều có thể tỏ vẻ thành hai cái số cùng, trong đó một cái là tố số, một khả năng khác vì tố số, có thể là hai cái tố số tích số”.
+
+Đây cũng là Trần lão tiên sinh đem đại si pháp vận dụng đến mức tận cùng, đoạt được đến kết quả.
+
+Này một kết quả được xưng là “Trần thị định lý”.
+
+Nhìn chính mình viết xuống “Trần thị định lý” bốn chữ.
+
+Trần Chu không lý do cười một chút.
+
+Này trần phi bỉ trần.

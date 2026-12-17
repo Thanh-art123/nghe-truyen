@@ -1,0 +1,63 @@
+Chương 1010. Khóa chặt
+
+Chương 1010; Khóa chặt
+Thành phố Cầm Đảo, Hòe Lĩnh thôn.
+Căn cứ giám sát biểu hiện, người hiềm nghi cướp bóc tiệm vàng sau chạy trốn đến Hòe Lĩnh thôn, về sau liền không có lại giám sát bên trong xuất hiện qua.
+Vương Tiêu một mực dẫn người tại Hòe Lĩnh thôn loại bỏ tìm kiếm hiềm nghi xe gắn máy hạ lạc.
+Vì để tránh cho đánh cỏ động rắn, Vương Tiêu điều tra so với ẩn nấp, đều là chọn lựa hai người tổ một, nhập nhà tìm tòi sắp xếp.
+Mặc dù cũng tìm được một chút có xe gắn máy người ta, nhưng xe gắn máy kiểu dáng, loại hình, nhãn hiệu đều không khớp, điều tra hiệu quả cũng không lý tưởng.
+Vương Tiêu lại đổi một loại điều tra phương thức, một là mở rộng loại bỏ phạm vi, hai là cải biến điều tra phương hướng, từ trước đó nhập nhà điều tra, cải thành đi cùng xe gắn máy tương quan cửa hàng điều tra, tỉ như trạm xăng dầu, xe gắn máy tiệm sửa chữa các loại.
+Bởi vì điều tra phạm vi khá lớn, Trung Đội 2 tổ một nhân thủ không đủ, mời nơi đó đồn công an hiệp trợ điều tra, hai người tổ một.
+Hai người tổ điều tra từ một cục thành phố đội viên cùng một nơi đó đồn công an nhân viên cảnh sát tạo thành, cục thành phố đội viên phản bác kiến nghị kiện hiểu rõ hơn, đồn công an nhân viên cảnh sát đúng nơi đó tình huống quen thuộc hơn, cộng tác có thể làm được bổ sung, tra để lọt bổ sung.
+Giang Dương cùng tổ là một nữ cảnh sát thành viên, hai mươi tuổi ngoài, tuổi tác so Giang Dương còn muốn nhỏ một chút.
+Nữ cảnh sát thành viên gọi Tương Văn Văn, chải lấy bím tóc đuôi ngựa, tướng mạo thanh tú, dáng người cao gầy, rất có sức sống, "Giang đồng chí, các ngươi cục thành phố hình sự trinh sát đại đội tra án có phải hay không rất nguy hiểm?"
+Giang Dương nói, " hoàn toàn chính xác tương đối nguy hiểm, liền lấy chúng ta hiện tại tra vụ án tới nói, nghi phạm cướp bóc tiệm vàng thời gian chuy đả thương một nữ nhân viên cửa hàng đầu, một tên khác giặc cướp trong tay cầm súng giới, một khi tại bắt bắt quá trình bên trong phát sinh xung đột, nghi phạm rất có thể sẽ nổ súng."
+"Bọn hắn còn có súng!" Tương Văn Văn hơi có vẻ giật mình, hắn chỉ là một cái cảnh giác, bình thường làm nhiều nhất liền là một chút điều giải tranh chấp công việc, so với nghiêm trọng cũng bất quá là đánh nhau ẩu đả cùng ăn cắp, đối mặt phần tử có súng ít nhiều có chút chột dạ.
+Mấy phút đồng hồ sau, hai người đi bộ đến một chỗ Sửa xe ngoài tiệm, nhà này Sửa xe cửa hàng nhìn không lớn, cổng treo một cái cũ bảng hiệu, viết Sửa xe hai chữ, bên cạnh có một cái viện, đặt lấy mấy chiếc cũ nát xe, có nông dùng ba lượt, có xe gắn máy, còn có một chiếc xe van.
+Giang Dương đi đến cửa tiệm, đánh giá một phen, hỏi, "Vị nào là lão bản?"
+"Ta là, thế nào nha." Một người trung niên nam tử mặc một bộ tro không lưu thu vệ Y, ngẩng đầu nhìn Giang Dương một chút.
+Giang Dương hai người cũng không mặc lấy đồng phục cảnh sát, Giang Dương lộ ra ngay cảnh sát chứng nhận, "Đại ca, chúng ta là cảnh sát, muốn theo các ngươi hiểu rõ một chút tình huống."
+"Ôi, ta cái này tiểu điếm còn là lần đầu tiên có cảnh sát tới cửa, có chuyện gì nha?" Sửa xe cửa hàng lão bản tiện tay cầm lên một đầu cũ khăn mặt xoa xoa tay.
+"Đại ca, ngươi xưng hô như thế nào?"
+"Ta họ Phương."
+"Cảnh sát đồng chí, ngươi gọi ta lão Phương là được rồi."
+Giang Dương lấy ra một tờ ảnh chụp, "Phương ca, ngươi nhìn một chút tấm hình này, có hay không thấy qua phía trên xe gắn máy."
+Phương lão bản duỗi duỗi tay, lại rụt trở về, "Tay ta có bên trên có mỡ, đừng cho ngươi tìm tòi ô uế."
+Phương lão bản nhìn một hồi, lông mày nhíu lại, "Chiếc xe gắn máy này lúc nào sửa chữa qua?"
+"Chúng ta đang tìm chiếc xe gắn máy này tung tích, xe gắn máy tình huống cụ thể chúng ta cũng không phải rất rõ ràng."
+Phương lão bản nghĩ nghĩ, "Nói như thế nào đây, trước đó ta cũng đã gặp một chiếc cái này kiểu dáng xe gắn máy, còn giúp lấy sửa chữa qua cản phiến bùn cùng buji, về phần có phải hay không cùng một chiếc xe ta vậy không rõ ràng."
+Nói đến cản phiến bùn, Giang Dương đổi một tấm hình, vừa vặn quay chụp đến xe gắn máy cản phiến bùn, "Ngươi nhìn xem chiếc xe gắn máy này cản phiến bùn cùng ngươi thay đổi giống nhau sao?"
+Phương lão bản cẩn thận nhìn nhìn, "Đúng đúng, trong tiệm của ta dùng liền là cái này bảng hiệu cản phiến bùn, không phải nguyên trang bảng hiệu, rất có thể là cùng một chiếc xe."
+"Chiếc xe này lúc nào sửa chữa?"
+"Thời gian cụ thể ta vậy nhớ không rõ, có chừng hai ba tháng đi."
+"Ngươi nhận biết sửa chữa xe gắn máy người sao?"
+"Ta không biết, liền đến qua một lần."
+"Hắn lúc ấy là thế nào trả tiền?"
+"Ta nhớ không rõ, bất quá, chúng ta đều là thu tiền mặt làm chủ."
+"Ngươi có thể miêu tả một chút người kia tướng mạo sao?"
+"Tuổi không lớn lắm, cũng liền chừng ba mươi tuổi đi, liền là người bình thường, đầu tóc ngắn, cụ thể như thế nào ta vậy nhớ không rõ lắm."
+Giang Dương nói, " ngươi biết hắn là cái nào thôn sao?"
+"Hẳn là phụ cận làng a, xa vậy sẽ không tới ta cái này tu, dù sao tiệm của ta nhỏ, vậy không có danh khí lớn như vậy."
+Trọng yếu như vậy đầu dây, Giang Dương cũng không hi vọng đứt mất, nghiêm mặt nói, "Ngươi mới hảo hảo ngẫm lại liên quan tới tên kia tu xe gắn máy nam tử tình huống, đây đối với chúng ta tới nói rất trọng yếu."
+Phương lão bản gãi đầu một cái, "Ta nhớ được Sửa xe thời điểm, chúng ta vậy tán gẫu qua vài câu, hắn giống như đề cập qua một câu là Lý Cáp thôn."
+"Lý Cáp thôn?"
+"Đúng, tựa như là Lý Cáp thôn."
+"Lý Cáp thôn khoảng cách chúng ta thôn có bao xa?"
+"Không xa, cũng liền vài dặm sự tình, một mực hướng phía tây đi liền đến, dễ tìm vô cùng."
+Giang Dương đem những này tình huống đều ghi xuống, tiếp tục nói, "Phương lão bản, vẫn là đến phiền phức ngươi một chút, đảo lộn một cái trước kia thanh toán ghi chép, nhìn xem có thể hay không tìm tới sửa chữa xe gắn máy nam tử thanh toán tin tức."
+Phương lão bản có chút khó khăn, "Cái này đều hai ba tháng, không dễ tìm."
+"Nếu không chính ta tìm, ngươi ở bên cạnh nhìn xem."
+"Cái này không tốt lắm đâu."
+Một bên nữ cảnh sát thành viên Tương Văn Văn nói, "Phương lão bản, ta là Đỗ Tập Trấn đồn công an, ngươi cung cấp cái này đầu dây rất trọng yếu, xin ngài phải tất yếu giúp chúng ta một tay."
+Nghe Tương Văn Văn, Phương lão bản nới lỏng khẩu, "Được rồi, vậy ta liền giúp các ngươi điều tra thêm."
+..
+Lý Cáp thôn, thôn tây.
+Một đen một trắng hai chiếc xe con lặng yên lái vào Lý Cáp thôn, một chiếc Volkswagen, một chiếc Toyota đều là so với thường gặp bảng hiệu, cũng không dễ thấy.
+Ô tô đứng tại một đầu đường nhỏ bên đường, lục tục đi xuống mấy tên nam tử, cầm đầu nhân chính thức Hàn Bân.
+Vương Tiêu cùng Giang Dương đi chầm chậm chạy tới, "Hàn đội, ngài đã tới."
+"Tình huống thế nào?"
+Vương Tiêu hướng phía trước đẩy Giang Dương một thanh, "Ngươi cho Hàn đội báo cáo."
+Giang Dương tâm lý rõ ràng, đây là Vương Tiêu cho hắn cơ hội biểu hiện tự nhiên sẽ không cự tuyệt, "Trước đó, ta cùng đồn công an cảnh sát nhân dân Tương Văn Văn tại Hòe Lĩnh thôn phụ cận loại bỏ hiềm nghi xe gắn máy, tại hỏi thăm một nhà Sửa xe cửa hàng thời điểm, lão bản phản ứng gặp qua giám sát bên trong xe gắn máy, theo lão bản nói xe gắn máy chủ xe có thể là Lý Cáp thôn.
+Sau đó, hai chúng ta đến Lý Cáp thôn điều tra, hỏi thăm mấy hộ thôn dân, trong đó có một nhà thôn dân phản ứng, bổn thôn có một cái gọi là Tống Giai Bằng người liền có một chiếc dạng này xe gắn máy.
+Về sau, chúng ta xác định Tống Giai Bằng gia vị trí, nhưng là không cùng đối phương tiếp xúc, ta hỏi thăm xung quanh hàng xóm, bọn hắn đều phản ứng Tống Giai Bằng có một chiếc tương tự xe gắn máy, bất quá, mấy ngày gần đây nhất đều chưa từng gặp qua chiếc xe gắn máy này.
+Từ hiện hữu tình huống đến xem, Tống Giai Bằng gia xe gắn máy cơ bản phù hợp hiềm nghi xe gắn máy tình huống."

@@ -1,0 +1,80 @@
+Chương 824. Tiểu nhân vật đại trách nhiệm
+
+Chương 824; Tiểu nhân vật đại trách nhiệm
+"Các vị, thế nào nhìn?" Yamamura Nofu dò hỏi.
+Chúng người nhất thời đều không nói gì.
+"Hoặc là chung đảng người đến, hoặc là quân thống người." Minato Lăng Chí đơn giản phân tích nói.
+"Bên ngoài có thể phát cái gì tình báo đâu? Chỉ có thể nói rõ Băng Sương, Thanh Long hoặc Bạch Hồ còn tại trong cục?" Yamamura Nofu đã suy nghĩ không đủ.
+"Gần nhất cũng không cái gì tình báo? Trước đó cũng liền một cái nghi xương chiến sự." Tần Thiên phân tán chúng người lực chú ý nói.
+"Không đúng sao, có một cái." Cao Binh rất mau trở lại nhớ tới; "Cái này không vừa mới chúng ta bắt được một chung đảng sao? Hắn có tình báo a."
+Cao Binh vẫn là thông minh, một câu điểm phá.
+Tần Thiên sững sờ, hắn phát hiện hắn phạm sai lầm.
+"Đúng a." Minato Lăng Chí cũng là vỗ đùi.
+"Nhưng việc này, người biết coi như nhiều." Tần Thiên nói.
+"Không nhiều, chỉ chúng ta những người này, tăng thêm Sakai đội trưởng cùng đại tảo đãng thẩm vấn tổ người, cùng bây giờ tại giải mã người." Yamamura Nofu nói.
+Tần Thiên nhẹ nhàng thở ra, may mắn người biết coi như nhiều, không có cách nào lập tức hoài nghi đến trên đầu mình tới.
+Liền ở Yamamura Nofu rất ánh mắt hoài nghi nhìn xem chúng người lúc, có người gõ cửa.
+"Mời đến."
+Đi vào là lần này giải mã khoa khoa trưởng, người tổng phụ trách, một Nhật Bản nữ nhân, tên vi Tiểu Lâm tốt tử.
+Tiểu Lâm tốt tử tốt nghiệp với kinh đô đại học mã hóa giải mã hệ, đây là một nhà học thuật nghiên cứu cực tốt đại học.
+Tiểu Lâm tốt tử đang nghiên cứu chính là một hạng tán liệt hàm số vi cơ sở mã hóa tán liệt giá trị, bình thường là một cái 16 vị 16 vị tiến chế số.
+Hạng kỹ thuật này tương lai bị phát triển thành 32 vị 16 tiến chế vị, cũng chính là tương lai MD5 mã hóa phép tính.
+"A, tốt tử đồng học, nhanh ngồi." Yamamura Nofu chủ động đứng lên, chào hỏi Tiểu Lâm tốt tử.
+Cái này thái độ, tựa hồ Tiểu Lâm tốt tử mới là thượng cấp của hắn đồng dạng.
+"Các vị, cho mọi người giới thiệu một chút, kinh đô đại học nghiên cứu sinh, Nhật Bản mã hóa giải mã phương diện đỉnh cấp chuyên gia, chỉ là lâm thời tại Băng Thành, sau tục tiến về Nam Thành tổ kiến chuyên nghiệp mã hóa phá mật công việc, dẫn đầu toàn bộ quân Nhật ngành tình báo tại Hoa Hạ mã hóa công việc." Yamamura Nofu giới thiệu rất cao cấp.
+Đúng là một cấp cao nhân tài.
+"Các vị tốt." Tiểu Lâm tốt tử dùng tiếng Nhật rất hữu hảo chào hỏi.
+Nữ nhân này tiêu chí, đoan trang, có khí chất, giống thời đại mới Nhật Bản chức nghiệp nữ tính.
+"Ta tới là hồi báo một chút lần trước tình báo giải mã tiến độ." Tiểu Lâm tốt tử hồi đáp.
+"Phá giải a?" Yamamura Nofu rất chờ mong nói.
+"Không có ý tứ, trước mắt tạm chưa phá giải." Tiểu Lâm tốt tử rất trực tiếp hồi đáp.
+Chúng người đều rất kinh ngạc.
+"Là gặp được cái gì khó khăn sao? Có phải hay không quyển mật mã hàng mẫu không đủ?" Yamamura Nofu dò hỏi, cũng không trách tội dáng vẻ.
+"Đầu tiên đây không phải quyển mật mã mã hóa phương thức." Tiểu Lâm tốt tử lập tức phủ định.
+"Ồ? Ngươi là thế nào bài trừ?"
+Tần Thiên kinh ngạc.
+Bởi vì vi chung đảng bên này, sử dụng quyển mật mã là thường thấy nhất nhất thông dụng đơn giản nhất cũng là hiệu quả cực tốt tình báo mã hóa phương thức.
+"Lý do rất đơn giản, quyển mật mã mã hóa phương thức mật văn sản xuất đều là số lượng, đương nhiên địch nhân cũng có thể sử dụng chữ cái cùng với con số chiếu rọi phương thức, nhưng là vi toàn bộ chữ hoặc toàn định chữ cái, tiếp theo, quyển mật mã tính đặc thù, sẽ rất ít dùng đến mấy cái đặc thù số lượng, tỉ như mở đầu vi 0, hoặc 1, hoặc cao đáng giá số lượng, 999 các loại, những này đều có quy luật có thể tìm ra."
+"Nhưng này mật mã xuyên đều không phù hợp, loại bỏ quyển mật mã mã hóa sau, giảm mạnh lượng công việc của chúng ta, chúng ta tiến hành phân công phá giải, từ đơn biểu thay thế, nhiều biểu thay thế, chuyển vị thay thế, chuyển đưa thay thế, song chữ cái thay thế các loại đồng đều vi phá giải, cuối cùng chúng ta nhận vi đây là một cái hàm số mã hóa."
+Tiểu Lâm tốt tử rất chuyên nghiệp giải thích nói.
+"Hàm số mã hóa? Cái gì ý tứ?" Yamamura Nofu hỏi.
+Tại những phương diện này, tất cả mọi người là người ngoài ngành.
+"Tiếp thu song phương ước định cẩn thận hàm số mã hóa, cũng chính là y=f (X) chúng ta đã cần biết f (X) phương trình, cũng cần biết X, X chính là mật văn mấy tổ." Tiểu Lâm tốt tử hồi đáp.
+"Cái kia có thể giải mã sao?" Cao Binh hỏi.
+"Rất khó. Nhưng chúng ta sẽ cố gắng." Tiểu Lâm tốt tử lại hưng phấn lại uể oải, bởi vì vi vừa tới Hoa Hạ liền gặp khiêu chiến.
+"Xem ra muốn thẩm, điện báo viên khả năng biết mã hóa phương thức, hoặc là cho hắn mật văn người biết mã hóa phương thức." Yamamura Nofu nói.
+"Được, vậy ta đi làm việc." Tiểu Lâm tốt tử đi ra.
+"Chờ một chút." Cao Binh gọi lại, dò hỏi; "Địch nhân vi sao áp dụng phức tạp như vậy lại đơn hướng mã hóa phương thức?"
+"Mã hóa phức tạp hơn cao, nói rõ tình báo càng tuyệt mật, giá trị cùng khẩn cấp trình độ cũng càng cao, ta dám khẳng định, đây là một phần vô cùng trọng yếu tình báo tuyệt mật." Tiểu Lâm tốt tử hạ kết luận.
+Cái này khiến chúng người đều rất kinh ngạc.
+Càn quét đội trong lúc vô tình điều tra ra một cái tiểu ngoại vi điện báo viên, vậy mà trong lúc vô tình thu hoạch tình báo tuyệt mật.
+"Kia vất vả Tiểu Lâm bạn học. Xin nhờ." Yamamura Nofu gật đầu xin nhờ.
+Tiểu Lâm tốt tử cũng liền ra ngoài bận rộn.
+"Một lần nữa thẩm vấn đi, đối với người này tiến hành cách ly, chỉ có ta, Cao Binh, Tần Thiên, Minato Lăng Chí bốn người có đối với hắn thẩm vấn quyền, những người khác đồng đều không thể tự mình tiếp cận hắn." Yamamura Nofu cảm giác mật văn đã bị tiết lộ, như vậy không thể lại để cho ẩn núp người tiếp cận điện báo viên.
+Yamamura Nofu cũng cảm giác hắn phạm sai lầm, chính là không có đầy đủ coi trọng chuyện này.
+"Tốt, vậy chúng ta bây giờ liền khải động thẩm vấn." Minato Lăng Chí nói.
+Rất nhanh tới địa lao.
+Đem thủ vệ đều đuổi đi, phạm nhân buộc chặt trên ghế, có thể cho hắn ngồi liền đã không tệ đãi ngộ.
+Tần Thiên nhìn xem người này, thoi thóp, tại càn quét đội liền bị hành hạ một vòng, mới chuyển giao cái này tới.
+"Bằng hữu, chúng ta đã biết đây là một phần tình báo tuyệt mật." Minato Lăng Chí lên cái đầu.
+Điện báo viên ngẩng đầu lên, nhìn thoáng qua chúng người, nói ra; "Không phải ta không nói, mà là ta chỉ là một điện báo viên, nội dung tình báo cùng mã hóa phương thức đều là không biết rõ tình hình, ta không có cách nào trả lời các ngươi."
+"Không hỏi ngươi mã hóa, chúng ta muốn biết ngươi thượng tuyến, hoặc là biện hộ cho báo là ai đưa cho ngươi?" Yamamura Nofu hỏi.
+"Ta nói cũng vô dụng, bởi vì vi hắn đã hi sinh." Điện báo viên nói đến hi sinh lúc, hốc mắt rõ ràng đỏ lên.
+Nhìn ra được, hắn không có nói láo.
+Tần Thiên cũng là trong lòng chua chua, chắc hẳn tên này ẩn núp người chính là bởi vì vi phần tình báo này mà hi sinh a.
+Kia là cũng giống như mình người.
+"Luôn có danh hiệu a? Hoặc là danh hiệu của ngươi là cái gì?" Tần Thiên hỏi.
+Chỉ cần biết danh hiệu, phát cho Duyên An, Duyên An liền có thể đồng bộ tin tức, từ đó nhanh chóng giải mã tình báo.
+"Ta chỉ là tiểu lâu lâu, không có danh hiệu." Đối phương trả lời.
+"Tên thật." Tần Thiên lại hỏi.
+Đối phương vẫn không có trả lời.
+"Ngươi không muốn hắn thời điểm chết, đoàn đội của ngươi ngay cả tên của ngươi cũng không biết đi." Minato Lăng Chí tiến lên dò hỏi.
+Đối phương vẫn không nói.
+"Gia hình tra tấn đi."
+Yamamura Nofu nói.
+Minato Lăng Chí từ một đống cực hình đạo cụ bên trong, tìm ra năm cái cái đinh cùng một cái búa tới.
+Minato Lăng Chí đi đến phạm nhân trước mặt, loay hoay.
+"Ngươi nếu không lại, ta muốn lên hình." Minato Lăng Chí lạnh như băng nói.
+"Van cầu các ngươi, bỏ qua cho ta đi, ta là thật cấp bậc quá thấp, ta như biết, toàn định nói cho ngươi biết, ta là thật không biết a, không có cách nào a." Điện báo viên khóc kể lể.
+"Ai mà tin, ngươi muốn phát là tình báo tuyệt mật, liền xem như điện báo viên, cấp bậc cũng sẽ không thấp. Ngươi không nói, ta coi như động thủ." Minato Lăng Chí ngồi xổm xuống.
+Ngắm chuẩn lấy cái đinh tại đối phương mu bàn chân bên trên, giơ lên chuy, nhìn điện báo viên một chút.

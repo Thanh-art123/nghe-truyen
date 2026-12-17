@@ -1,0 +1,179 @@
+Chương 357: Có ý tưởng? ( đại gia trung thu quá thời hạn song tiết vui sướng )
+
+Chương 357; Có ý tưởng? ( đại gia trung thu quá thời hạn song tiết vui sướng )
+
+Ý tưởng đã xác định, Trần Chu liền không hề do dự.
+
+Do dự chính là đối thời gian lớn nhất không phụ trách!
+
+Trần Chu đem vở bài sai khép lại, lấy ra tân giấy nháp cùng bút.
+
+Cùng với lúc trước viết, kia che kín công thức cùng toán học ký hiệu giấy nháp.
+
+Nhìn thoáng qua lúc trước nghiên cứu nội dung, Trần Chu đại khái suy tư một chút.
+
+Liền đề bút bắt đầu từ phân bố giải cấu pháp vào tay, đối Legendre phỏng đoán, cũng chính là m^2(m+1)^2 chi gian tố số tổng cái số tiến hành nghiên cứu.
+
+【 từ phân bố giải cấu pháp cũng biết, ở vào m^2(m+1)^2 chi gian tố số tổng cái số phân bố quy luật, là chợt cao chợt thấp, nhưng tổng thể xu thế lại là càng ngày càng nhiều. 】
+
+【 nói cách khác, tố số phân bố vì tùy cơ phân bố hiện tượng……】
+
+Thói quen tính lấy bút điểm điểm giấy nháp, sau đó Trần Chu lấy bút đem tùy cơ phân bố hiện tượng vòng một chút.
+
+Cái này hiện tượng nguyên nhân rất đơn giản.
+
+Ở trong giới tự nhiên, chỉ tồn tại hai loại hiện tượng, xác định tính hiện tượng vì tất nhiên quy luật, tùy cơ tính hiện tượng vì thống kê quy luật.
+
+Mà tố số phân bố trùng hợp vì tùy cơ phân bố hiện tượng.
+
+Nó phục tùng số lý môn thống kê trung toàn cục định lý trung bình quân giá trị ổn định tính.
+
+Nó ở trung tâm cực hạn định lý trung cực hạn phân bố, đúng là shota phân bố.
+
+Nghĩ vậy, Trần Chu khóe miệng không khỏi lộ ra một tia mỉm cười.
+
+Phân bố giải cấu pháp ra đời, vẫn là từ lúc ban đầu shota phân bố, được đến linh cảm.
+
+Ở số lý môn thống kê thượng, có như vậy một cái kết luận.
+
+Nếu một cái chỉ tiêu, đều không phải là đã chịu mỗ một cái nhân tố quyết định tác dụng, mà là đã chịu đại lượng lẫn nhau độc lập tùy cơ nhân tố tổng hợp ảnh hưởng sở tạo thành.
+
+Hơn nữa, trong đó mỗi một cái nhân tố, ở tổng ảnh hưởng trung, sở khởi tác dụng đều là nhỏ bé.
+
+Như vậy, cái này chỉ tiêu phân bố, liền sẽ trình shota phân bố.
+
+Cái này kết luận, Trần Chu ở nghiên cứu phân bố giải cấu pháp thời điểm, liền đã từng chứng minh quá.
+
+Trần Chu sở dụng chứng minh phương pháp, cũng đúng là trung tâm cực hạn định lý.
+
+Trần Chu hiện tại cảm giác, ẩn ẩn có chút kỳ diệu.
+
+Rồi lại là cái loại này vừa ý sẽ không thể ngôn truyền mỹ cảm.
+
+Phảng phất Cramér phỏng đoán cùng Legendre phỏng đoán chi gian vi diệu liên hệ, bị hắn phát hiện.
+
+Cũng phảng phất, toàn bộ số luận thế giới đều như có như không, thể hiện một loại liên hệ.
+
+Trần Chu có thể cảm nhận được, lại không cách nào chuẩn xác bắt lấy.
+
+Loại cảm giác này, Trần Chu cũng không thích.
+
+Liền một vị toán học gia mà nói, hắn càng thích có thể chuẩn xác dùng toán học công thức, hoặc là toán học ký hiệu, thuyết minh ra tới đồ vật.
+
+Cái loại này toán học mỹ cảm, là có thể chặt chẽ nắm trong tay.
+
+Thu hồi suy nghĩ, Trần Chu tiếp tục ở giấy nháp thượng viết đến
+
+【 xét thấy trở lên shota phân bố hiện tượng, từ phân bố giải cấu pháp nhưng tiến hành kỹ càng tỉ mỉ phân tích cùng nghiên cứu……】
+
+【 từ Pm=2/3×4/5×6/7×10/11×12/13×16/17×18/19×……×2n/(2n+1)＞0, trong đó 2n+1 vì nhỏ hơn m+1 lớn nhất kỳ tố số, thả này đó kỳ tố số là liên tục kỳ tố số, có thể được đến……】
+
+【 đương m nhỏ lại ( 1≤m＜17 ) khi, này xác suất biến hóa biên độ đại, tức lý luận xác suất cùng thực tế xác suất biên độ biến hóa đại, cho nên khác biệt tiểu, chính xác độ cao……】
+
+【 đương m dần dần tăng đại ( m≥17 ) khi, này xác suất biến hóa biên độ dần dần thu nhỏ, tức lý luận xác suất cùng thực tế xác suất biến hóa biên độ dần dần trở nên thong thả, tạo thành lý luận giá trị tổng so thực tế giá trị đại nhất định tỷ lệ, cho nên khác biệt đại, chính xác độ không cao……】
+
+Trong bất tri bất giác, Trần Chu bên cạnh Triệu Kỳ Kỳ ba người, đã theo thứ tự lên giường ngủ.
+
+Ngủ trước, Triệu Kỳ Kỳ còn duỗi đầu nhìn thoáng qua.
+
+Đương nhìn đến Trần Chu trước mặt, kia rậm rạp, tràn đầy giấy nháp khi.
+
+Tức khắc chỉ cảm thấy một trận đầu đại, quả nhiên vẫn là khoa chính quy giai đoạn chương trình học, tương đối hòa ái dễ gần.
+
+Vô luận là phục biến hàm số, vẫn là phiếm hàm phân tích, đều so này ngoạn ý thân thiết nhiều……
+
+Chu Minh Lý cùng Lý Lễ cũng có đồng dạng ý tưởng.
+
+Nhưng càng nhiều, bọn họ cũng ở xác định một sự kiện.
+
+Đó chính là, Trần Chu tựa hồ muốn đột phá!
+
+Lúc trước vài lần, Trần Chu nghiên cứu toán học phỏng đoán khi, không đều là thời khắc mấu chốt mới bạo gan sao?
+
+Vốn dĩ bọn họ tam còn kỳ quái đâu, cảm giác tính tính thời gian, cũng không sai biệt lắm tới rồi thời khắc mấu chốt.
+
+Nhưng chính là không gặp Trần Chu bạo gan nghiên cứu Legendre phỏng đoán.
+
+Tương phản, bọn họ còn yên lặng nhìn Trần Chu dốc lòng làm vật lý đầu đề, rồi lại không biết như thế nào khuyên giải an ủi.
+
+Lúc ấy, bọn họ cũng hoài nghi quá Trần Chu, có phải hay không bởi vì ngoại giới dư luận áp lực, dẫn tới hắn từ bỏ cùng Đào Triết Hiên Trương Ức Đường hai vị đại lão thi đấu.
+
+Nhưng là hiện tại, bọn họ tin tưởng.
+
+Trần Chu tiểu tử này khẳng định vẫn luôn ở nghẹn đại chiêu, không đến thời gian không bỏ cái loại này.
+
+Lúc trước vật lý đầu đề gì đó, đều là thủ thuật che mắt.
+
+Hắn khẳng định đã sớm ở trong đầu tính toán quá vô số lần về Legendre phỏng đoán chứng minh rồi.
+
+Nếu không sao có thể, này vật lý đầu đề một kết thúc, Legendre phỏng đoán nghiên cứu, liền tiến vào bạo gan giai đoạn?
+
+Trần Chu không biết ký túc xá tam huynh đệ ý tưởng, nếu là biết đến lời nói, phỏng chừng lại đến dở khóc dở cười.
+
+Kỳ thật, hắn thật không những người này tưởng như vậy ngưu bẻ.
+
+Nhưng có một chút, Triệu Kỳ Kỳ ba người tưởng không sai.
+
+Về Legendre phỏng đoán nghiên cứu, Trần Chu xác thật có tân ý tưởng.
+
+Ở đối Legendre phỏng đoán lướt qua nghiên cứu trung, Trần Chu phát hiện, đương đem chỉnh thể tư tưởng, hàng giá trị tư tưởng, bình quân giá trị tư tưởng, này tam đại toán học tư tưởng cùng phân bố giải cấu pháp kết hợp, đi giải quyết Legendre phỏng đoán trung vấn đề khi.
+
+Sẽ có một cái Legendre hằng số R xuất hiện.
+
+Chỉ cần đem lý luận giá trị thừa lấy cái này Legendre hằng số R, là có thể đủ đem những cái đó chợt cao chợt thấp tố số tổng cái số bình quân giá trị, cầu ra tới!
+
+Này có thể nói là một cái cực đại đột phá.
+
+Đây cũng là Trần Chu lựa chọn bạo gan nghiên cứu nguyên nhân.
+
+Đối mặt Legendre phỏng đoán dụ hoặc, Trần Chu cảm thấy chính mình tinh lực, quả thực không cần quá dư thừa.
+
+【 phân bố hàm số Pn(x) có, limn→∞Pn(x)=limn→∞P｛(k=1→n∑Xknμ)/o√n≤x｝=∫∞→x(1/√2π)e^(t2/2)dt……】
+
+Trần Chu bút đi theo đại não vận chuyển, đi theo lưu sướng ý nghĩ, một khắc chưa đình.
+
+Rốt cuộc, 3 giờ sáng tả hữu.
+
+Trần Chu hoàn thành cái này đại đột phá!
+
+Cái này Legendre hằng số R, ở trải qua đại lượng số liệu tính toán lúc sau, bị hắn cầu được!
+
+【R=lim[R1+R2+R3+……+R(n1)+Rn]1/n=lim[(1r1)+(1r2)+(1r3)+……+(1r(n1))+(1rn)]1/n=1r……】
+
+【 nơi này r là căn cứ phân bố giải cấu pháp đoạt được đến cực hạn giá trị, hơn nữa căn cứ phân bố giải cấu pháp tiến hành rồi sàng chọn……】
+
+【lim[r1+r2+r3+……+r(n1)+rn]1/n(n→∞) là nhất định tồn tại, này giá trị liền nhớ làm r……】
+
+【……】
+
+【 bởi vậy, Legendre hằng số R=0.89111352746……(n→∞)】
+
+Buông bút, Trần Chu duỗi người.
+
+Này ngoạn ý tính toán lượng, thật không phải giống nhau đại.
+
+Hơn nữa, số lẻ mặt sau con số……
+
+Trần Chu liếc mắt Legendre hằng số R, cùng với cực hạn giá trị r cầu giải quá trình, này hai cái trị số số lẻ mặt sau, đều có mấy chục vị……
+
+Nhưng này kỳ thật không tính cái gì, chân chính lệnh Trần Chu cảm khái.
+
+Vẫn là kia tràn đầy giấy nháp.
+
+Ước chừng có 7 trương!
+
+Mặt trên tất cả đều là rậm rạp công thức cùng toán học ký hiệu!
+
+Cơ hồ nhìn không thấy một chút lưu bạch địa phương!
+
+Hơi làm nghỉ tạm, Trần Chu đem giấy nháp sửa sang lại một chút.
+
+Sau đó mở ra vở bài sai, nghiệm chứng Legendre hằng số R chính xác tính.
+
+Nếu này một chạy bộ đúng rồi, kia phân bố giải cấu pháp đem ứng dụng, đem bị hoàn thiện.
+
+Legendre phỏng đoán nghiên cứu, cũng đem tới một cái điểm cong!
+
+Mở ra vở bài sai sau, Trần Chu hít sâu một hơi.
+
+Mới triều vở bài sai thượng, nhìn lại.

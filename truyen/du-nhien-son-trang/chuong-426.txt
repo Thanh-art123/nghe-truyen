@@ -1,0 +1,113 @@
+Chương 426. Phường thị chi loạn: Lựa chọn
+
+Chương 426; Phường thị chi loạn; Lựa chọn
+Phòng ngự thiên phú và chuyển vận thiên phú, mặc kệ là loại nào, ba vị trí đầu danh sách tổng cộng bảy cái kỹ năng thiên phú tăng max cũng phải cần 35 điểm thiên phú.
+Nói cách khác, ánh sáng là một loại thiên phú, ba vị trí đầu cái danh sách, lấy Đường Long bây giờ 20 cái điểm kỹ năng thiên phú, đều khó có khả năng tăng max, chỉ có thể tăng max cái nào đó thiên phú chi nhánh trước hai cái danh sách ba cái kỹ năng thiên phú, cùng thứ ba danh sách bên trong một cái kỹ năng thiên phú, tổng cộng bốn cái kỹ năng thiên phú.
+Như vậy, tách ra thêm điểm hiển nhiên là không thực tế, chỉ có thể lựa chọn bên trong một cái chi nhánh.
+Càng nghĩ, Đường Long cuối cùng đưa ánh mắt về phía chuyển vận thiên phú chi nhánh.
+Hắn thấy, không hề nghi ngờ, nếu như bây giờ muốn chọn một chi nhánh để thực lực mình phóng đại lời nói, chuyển vận thiên phú chi nhánh, tuyệt đối là thích hợp nhất.
+Không nói đến cái khác, phòng ngự thiên phú chi nhánh, cái này chi nhánh, cho dù đối với thực lực tăng lên vậy phi thường to lớn, thế nhưng là làm sao đều là phương diện phòng ngự, chân chính dùng cho chiến đấu, đặc biệt là dùng cho tăng lên đối địch năng lực phương diện, hiển nhiên là không có quá đại bang trợ.
+Quét sạch có phòng ngự, không có bại ra năng lực thì có ích lợi gì?
+Trái lại, chuyển vận thiên phú liền hoàn toàn khác biệt!
+Đặc biệt là chuyển vận thiên phú một hai danh sách ba cái kỹ năng thiên phú, tuyệt đối là thích hợp hắn nhất lúc này sử dụng ba cái kỹ năng thiên phú, không có cái thứ hai!
+"Phòng ngự thiên phú, tạm thời vẫn là thôi đi, tình huống bây giờ, ta điểm ra phòng ngự thiên phú, dù là tăng lên rất nhiều năng lực phòng ngự, nhưng là đối với Lữ Hạo bực này tu vi người tới nói, tại thực lực tuyệt đối chênh lệch phía dưới, vậy căn bản không có tác dụng quá lớn, bây giờ lựa chọn tốt nhất, vẫn thua ra phương diện tăng lên, phối hợp ta pháp bảo Thanh Phong kiếm, tuyệt đối có không tưởng được hiệu quả!" Đường Long trong lòng âm thầm suy nghĩ đường.
+Nghĩ được như vậy, Đường Long vậy không chần chờ nữa, quả quyết tướng điểm kỹ năng thiên phú đặt ở chuyển vận thiên phú chi nhánh!
+Thiên phú tên; Pháp ao
+Thiên phú đẳng cấp; 5
+Thiên phú thăng cấp; Đầy
+Năng lực thiên phú; Bị động tăng thêm 25 lực giá trị, tinh lực giá trị, tinh thần.
+Đầu tiên là pháp ao, điểm đầy về sau, Đường Long đầu tiên là nhìn trời một chút phú năng lực, phát hiện chưa từng xuất hiện cùng (đạo tâm) thiên phú hiệu quả đặc biệt về sau, chính là không để ý nữa. Ngược lại nhìn mình thuộc tính biến hóa.
+Quả nhiên, tinh thần thuộc tính từ nguyên bản bình quân 155 điểm, trực tiếp vượt qua lực lượng, thể chất các loại mấy loại khác thuộc tính một mảng lớn, đạt đến 194 điểm!
+Đồng thời. Ôn dịch giá trị (nguyên pháp lực giá trị) cùng tinh lực giá trị nhan sắc vậy rõ ràng sâu một chút, hiển nhiên cũng là pháp ao tăng thêm hiệu quả, đồng thời Đường Long mình vậy có thể cảm nhận được trên thân thể một ít kỳ diệu biến hóa, đặc biệt là trên tinh thần, để hắn cảm giác tinh thần vô cùng!
+Đối với cái này. Đường Long tự nhiên rất là hài lòng!
+Ngay sau đó, hắn lại đem ánh mắt đặt ở chuyển vận thiên phú thứ hai danh sách, ánh mắt thời gian lập lòe, lại lần nữa đầu nhập vào 10 điểm thiên phú số, tướng hai cái kỹ năng thiên phú trực tiếp điểm đầy!
+Thiên phú tên; Điên cuồng trút xuống
+Thiên phú đẳng cấp; 5
+Thiên phú thăng cấp; Đầy
+Năng lực thiên phú; Bị động tăng thêm công kích loại pháp thuật 25 lực, tăng lên công kích loại pháp thuật độ chính xác 10 động sửa đổi).
+..
+Thiên phú tên; Pháp lực thiêu đốt
+Thiên phú đẳng cấp; 5
+Thiên phú thăng cấp; Đầy
+Năng lực thiên phú; Thiêu đốt pháp lực, kích hoạt trạng thái dưới, pháp lực tiêu hao gấp bội, công kích loại pháp thuật kỹ năng uy lực +50 thăng công kích loại pháp thuật phạm vi công kích 10/p>
+Xuất hiện!
+Khi Đường Long trông thấy hai cái này max cấp kỹ năng thiên phú năng lực thiên phú thời điểm. Con mắt đột nhiên sáng lên!
+Max cấp (điên cuồng trút xuống) ngoại trừ nguyên bản liền tồn tại năng lực thiên phú bên ngoài, lại là nhiều một cái 'Tăng lên công kích loại pháp thuật độ chính xác 10 cái này ngoài định mức thuộc tính!
+Mà max cấp (pháp lực thiêu đốt) cũng là ngoài định mức nhiều một cái 'Tăng lên công kích loại pháp thuật phạm vi công kích 10 hiệu quả!
+Hai cái kỹ năng thiên phú, rõ ràng đều là nhiều một đầu ngoài định mức thuộc tính!
+"Không nghĩ tới thật có thể!"
+Nguyên bản Đường Long điểm đầy (pháp ao) cái thiên phú này kỹ năng, phát hiện không có gì thay đổi về sau, liền đã không thế nào lại ôm hi vọng cái này sau hai cái kỹ năng thiên phú hội xuất hiện lần nữa (đạo tâm) cái thiên phú này kỹ năng lúc trước điểm đầy về sau, xuất hiện ngoài định mức thuộc tính tình huống, không nghĩ tới loại tình huống này, thế mà xuất hiện lần nữa!
+Với lại. Lần này, vừa xuất hiện vẫn là liên tiếp hai cái!
+Cái này không thể nghi ngờ để Đường Long phi thường ngoài ý muốn, vậy vô cùng hưng phấn!
+Chẳng lẽ, ngoại trừ thứ nhất danh sách ban đầu kỹ năng thiên phú bên ngoài. Cái khác tất cả kỹ năng thiên phú, max cấp về sau, đều có như thế một cái ngoài định mức thuộc tính không thành?
+Vẫn là nói, chỉ có thứ hai danh sách hai cái thiên phú mới có loại tình huống này?
+Hoặc là dứt khoát chỉ có một ít đặc biệt kỹ năng thiên phú, mới có loại tình huống này?
+Xem không hiểu, Đường Long hoàn toàn xem không hiểu!
+Bất quá bây giờ Đường Long hiển nhiên là không có có tâm tư đi xoắn xuýt cái này. Hắn lập tức hướng về cái này nhiều xuất hiện hai cái ngoài định mức thuộc tính nhìn lại!
+Đầu tiên là max cấp (điên cuồng trút xuống) ngoài định mức thuộc tính, công kích pháp thuật độ chính xác +10/p>
+Cái này thuộc tính, nói như thế nào đây, Đường Long chợt nhìn, còn thật là có chút xem không hiểu, thế nhưng là liên hệ đằng sau cái kia 'Tự động sửa đổi' bốn chữ, Đường Long lại là có chút suy đoán.
+"Chẳng lẽ nói, đây là một loại cùng tự động nhắm chuẩn cùng loại năng lực?"
+Ý nghĩ này vừa nhô ra, Đường Long lập tức liền kích động!
+Không hề nghi ngờ, nếu như cái suy đoán này là nói thật, đây tuyệt đối là một cái phi thường nghịch thiên hiệu quả!
+Phải biết, đây cũng không phải là trong trò chơi, trong trò chơi pháp thuật, căn bản vốn không dùng nhắm chuẩn, một khi đối mục tiêu thi triển, không phải trực tiếp trúng đích, liền là bị né tránh, cho dù là bị phòng ngự hoàn toàn triệt tiêu miễn trừ, cũng coi là trúng đích, không còn cái khả năng thứ ba!
+Thế nhưng, trong hiện thực, pháp thuật thi pháp, rõ ràng cũng không phải là trong trò chơi đơn giản như vậy tình huống!
+Trong hiện thực pháp thuật công kích, trừ ra có thể trực tiếp lấy linh thức loại hình khóa chặt loại hình bên ngoài, liền là hai bước, thi pháp, sau đó công kích!
+Loại tình huống này, tỉ lệ chính xác có bao nhiêu thấp, có thể nghĩ, dù sao địch nhân cũng không hội đứng đấy bất động cho ngươi đánh!
+Với lại liền xem như loại kia linh thức khóa chặt pháp thuật, cũng không phải là nhất định liền có thể trúng đích..
+"Tê! ~ "
+Nghĩ đến chỗ mấu chốt, Đường Long càng phát ra cảm giác cái này ngoài định mức thuộc tính kinh khủng!
+Đây quả thực là đối với hắn loại này trời sinh đối nhắm chuẩn cái gì vốn là không thích người tới nói, siêu cực phẩm thuộc tính a!
+Đừng xem thường cái này 10 biết, có cái này thuộc tính, Đường Long trên cơ bản rốt cuộc không cần lo lắng pháp thuật chạy không!
+Dù sao hắn cũng không phải thật không hội nhắm chuẩn, mà chỉ cần 'Ngắm' cái không sai biệt lắm, thêm nữa cái này 10 động sửa đổi, kết quả này..
+Chậc chậc, chỉ là suy nghĩ một chút. Đều để người chờ mong!
+Đáng tiếc, đêm hôm khuya khoắt, tạm thời hắn cũng không thể kiểm tra một chút cái này thuộc tính năng lực, bằng không hắn còn thật là nghĩ tới đã nghiền. Thử một chút loại kia nã pháo tất trúng nhanh / cảm thấy ngọn nguồn là cái gì cảm giác!
+Tạm thời đè xuống trong lòng lập tức thí nghiệm một cái ý nghĩ, Đường Long không kịp chờ đợi vừa nhìn về phía (pháp lực thiêu đốt) cái thiên phú này kỹ năng ngoài định mức thuộc tính.
+So sánh với mà nói, (pháp lực thiêu đốt) cái thiên phú này kỹ năng ngoài định mức thuộc tính liền so cái trước muốn dễ lý giải nhiều, công kích pháp thuật phạm vi công kích tăng lên mười phần trăm, đại khái ý tứ liền là nguyên bản một cái phạm vi công kích vì 10* 10 pháp thuật. Biến thành 11* 11 phạm vi.
+"Cái này ngoài định mức thuộc tính, tạm thời tới nói ngược lại là không coi là bao nhiêu cường đại." Đường Long sờ lên cằm thầm nghĩ.
+Bất quá Đường Long cũng không có khinh thường cái này ngoài định mức thuộc tính, mặc dù bây giờ tới nói, cái này ngoài định mức thuộc tính khả năng tác dụng không lớn, thế nhưng là nếu như đến cao hơn tu vi, hoặc học xong càng cường đại pháp thuật, cái này thuộc tính tác dụng cũng có chút kinh khủng!
+Cái này ngoài định mức thuộc tính, ngược lại là cùng (đạo tâm) cái thiên phú này kỹ năng ngoài định mức thuộc tính hiệu quả có chút cùng loại, càng là đến hậu kỳ, tác dụng liền càng rõ lộ ra!
+Lắc đầu. Mặc dù biết kết quả này, bất quá đây cũng là về sau sự tình, Đường Long vậy không còn đi suy nghĩ nhiều, ngay sau đó, hắn chính là nhìn về phía chuyển vận thiên phú chi nhánh bên trong thứ ba danh sách bốn cái thiên phú.
+Thứ hai danh sách hai cái kỹ năng thiên phú, đều cho hắn kinh hỉ, cái này khiến hắn càng chờ mong thứ ba danh sách kỹ năng thiên phú.
+Thứ hai danh sách, có hai cái kỹ năng thiên phú.
+Mà thứ ba danh sách, thì là có bốn cái kỹ năng thiên phú.
+Bốn cái kỹ năng thiên phú, hắn bây giờ lại là chỉ còn xuống 5 điểm điểm thiên phú. Nói cách khác, hắn chỉ có thể điểm đầy cái này thứ ba danh sách bên trong một cái kỹ năng thiên phú, hoặc là thắp sáng hai cái hoặc toàn bộ kỹ năng thiên phú, lại không điểm đầy.
+Đây đối với Đường Long tới nói. Không thể nghi ngờ lại là một lựa chọn.
+Bất quá cái lựa chọn này cũng không có để Đường Long suy tư bao lâu, rất nhanh hắn liền có dự định.
+" (Ngũ Hành tinh nghiên) tạm thời coi như xong, cái thiên phú này kỹ năng, nhất định phải là trước đó hoặc lâm thời lựa chọn một cái thuộc tính là gia trì điểm, từ đó mới có thể tăng cường uy lực pháp thuật, mặc dù này thiên phú đối với Đạo Thiên Môn loại này vốn là am hiểu Ngũ Hành pháp thuật môn phái nghề nghiệp tới nói. Tác dụng không thể coi thường, thế nhưng là ta bây giờ lại không thế nào cần, tạm thời từ bỏ."
+(Ngũ Hành tinh nghiên) cái thiên phú này, không hề nghi ngờ, đối với Đường Long cái này Đạo Thiên Môn nghề nghiệp người tới nói, tuyệt đối là phi thường trọng yếu, hơn nữa còn là nhất định phải điểm ra tới một cái thiên phú, bởi vì Đạo Thiên Môn cái nghề nghiệp này, bất kể là phía trước kỳ còn là hậu kỳ, đều là có không ít Ngũ Hành pháp thuật, đặc biệt là hậu kỳ, mỗi một cái Ngũ Hành pháp thuật, uy lực đều phi thường đáng sợ.
+Bất quá, tạm thời tới nói, cái thiên phú này cũng có chút gân gà, bởi vì hiện tại hắn học được Ngũ Hành pháp thuật còn quá ít, với lại uy lực cũng không có gì đặc biệt, còn không bằng ngự khí chi thuật uy lực cao, cho nên coi như muốn điểm ra đến, vậy không nhất thời vội vã.
+Bài trừ (Ngũ Hành tinh nghiên) cái thiên phú này kỹ năng sau.
+Ngay sau đó, Đường Long lại đem (dục huyết phấn chiến) cái thiên phú này kỹ năng cho từ bỏ.
+(dục huyết phấn chiến) cái thiên phú này kỹ năng, cùng (Ngũ Hành tinh nghiên) cái thiên phú này kỹ năng tình huống kỳ thật đều không khác mấy, mặc dù tăng thêm công kích uy lực pháp thuật đều phi thường có thể nhìn, nhưng là chân chính muốn phát động, lại cũng không dễ dàng.
+Cái trước cần đối ứng Ngũ Hành pháp thuật, mà cái sau, thì cần muốn lấy hao tổn HP làm đại giá, cũng chính là biến tướng thụ thương, mà lại là thụ thương càng nặng, tăng thêm uy lực càng cao.
+Loại tình huống này, Đường Long tự nhiên là không cần.
+Ít nhất đối phó một cái Lữ Hạo, hắn còn không cần!
+Khác không nói, có tiểu na di phù loại này bảo mệnh bảo bối tại, hắn muốn phải bị thương cũng khó khăn!
+Về phần cố ý thụ thương, tốt a, ý nghĩ này, Đường Long từ đầu tới đuôi đều không có suy nghĩ qua, êm đẹp đi tự mình hại mình, hắn nhưng không có loại kia yêu thích.
+Cho nên cùng (Ngũ Hành tinh nghiên) tạm thời tới nói, cái thiên phú này kỹ năng, Đường Long cũng là không cần điểm ra tới.
+Mà từ bỏ hai cái này thiên phú về sau, cuối cùng vậy chỉ còn lại (tiên linh chi kiếm) cùng (sắc bén không thể đỡ) hai cái kỹ năng thiên phú.
+Bất quá tại hai cái này thiên phú ở giữa, Đường Long còn thật là có chút đung đưa không ngừng, trong lúc nhất thời căn bản là không có cách xác định.
+(tiên linh chi kiếm) vì một kiện chủ yếu vũ khí pháp bảo kèm theo cao nhất % hai mươi lăm ngoài định mức bản thân thuộc tính, kèm theo thời gian cao nhất tiếp tục một ngày, thời gian sau khi kết thúc mặc dù không có thời gian cooldown loại hình hạn chế, bất quá lại muốn lần nữa chủ động kèm theo mới có hiệu quả.
+(sắc bén không thể đỡ) vì trước mắt sử dụng vũ khí pháp bảo kèm theo cao nhất 15% không nhìn năng lực phòng ngự, không có bất kỳ cái gì hạn chế, chỉ cần là trước mắt sử dụng vũ khí pháp bảo, liền có thể bổ sung loại này thuộc tính.
+Hai cái năng lực, có thể nói mỗi một cái đều phi thường ra sức, với lại đều phi thường để cho người ta trông mà thèm, mặc kệ là cái nào thiên phú, có thể nói đối với lúc này Đường Long tới nói, đều là vô cùng trọng yếu.
+Thế nhưng, hắn lại là chỉ có thể lựa chọn bên trong một cái..
+" (tiên linh chi kiếm) cái thiên phú này, đối với ta hiện tại tới nói thật là quá trọng yếu, ta hiện tại cảnh giới này, chính yếu nhất thủ đoạn công kích liền là phi kiếm, mà ta phi kiếm, bản thân liền là một món pháp bảo cấp vũ khí, tính có thể so với pháp khí nhưng mạnh hơn nhiều, nếu như có thể tăng lên % hai mươi lăm thuộc tính, tuyệt đối có thể cùng thấp nhất trung phẩm pháp bảo tương đương.." Nhìn xem (tiên linh chi kiếm) cái thiên phú này, Đường Long rất là buồn khổ.
+Pháp bảo là cái gì?
+Đây chính là cao giai tu giả sử dụng đồ vật a!
+Loại này đẳng cấp vũ khí, tuyệt đối là khiêu chiến vượt cấp căn bản, đặc biệt là phi kiếm, dù là chỉ là pháp bảo hạ phẩm cấp phi kiếm, phá vỡ Kim Đan kỳ phía dưới tu giả phòng ngự, đây tuyệt đối là dễ như trở bàn tay sự tình!
+Mà đẳng cấp này vũ khí, nếu như lại đề thăng % hai mươi lăm các phương diện thuộc tính, tỉ như trình độ sắc bén, trấn áp năng lực, ngự khí tốc độ, cùng tu giả pháp lực phù hợp trình độ các loại, đây cũng là một loại gì khái niệm?
+Có thể không chút do dự nói, chỉ cần tướng (tiên linh chi kiếm) cái thiên phú này điểm đầy, đối với Lữ Hạo loại cấp bậc kia tu giả, Đường Long hoàn toàn không cần lo lắng đối phương phòng ngự pháp thuật, ngự khí chi thuật dưới, phi kiếm công kích tuyệt đối là một đâm một cái chuẩn!
+Thế nhưng, để Đường Long buồn khổ là, (sắc bén không thể đỡ) cái thiên phú này, cũng là có không sai biệt lắm từng loại tác dụng!
+Chỉ là một cái là tăng lên một món pháp bảo các phương diện cơ bản thuộc tính, một cái là biến tướng trực tiếp suy yếu địch nhân năng lực phòng ngự mà thôi.
+Với lại so sánh với mà nói, cái sau còn không có thời gian hạn chế, càng thêm không có sử dụng sau cũng chỉ có thể khóa chặt một món pháp bảo mới có thể có hiệu lực hạn chế!
+Cái này, mới là để Đường Long chân chính buồn bực phương!
+"Đây chính là không nhìn phòng ngự a! Vô luận đối phương là cái gì phòng ngự, trực tiếp suy yếu 15%!"
+Đem hai cùng so sánh xuống tới, tốt nửa ngày, cắn răng một cái, Đường Long quả quyết vẫn là lựa chọn cái sau, (sắc bén không thể đỡ)!
+Kỳ thật, từ vừa mới bắt đầu, Đường Long liền biết hai cái này kỹ năng thiên phú, (sắc bén không thể đỡ) mới là lựa chọn tốt nhất, chỉ là hắn có chút xoắn xuýt (tiên linh chi kiếm) có chút lòng tham không đáy tâm tư mà thôi.
+Dù sao, một cái là gia trì mình, một cái là suy yếu đối thủ, một cái là nhìn mình một món trong đó vũ khí pháp bảo uy lực sinh ra cụ thể hiệu quả, một cái lại là bất kể đối phương mạnh bao nhiêu phòng ngự thủ đoạn, toàn diện cắt giảm căn cứ vào cái kia phòng ngự thủ đoạn cố định phòng ngự tỉ lệ phần trăm!
+Đương nhiên, cái này cũng không thể nói cụ thể loại nào hiệu quả tốt, thế nhưng là tổng tới nói, vẫn là cái sau tương đối tốt chính là.
+Về phần cả hai đều tuyển, ngay từ đầu Đường Long ngược lại cũng nghĩ qua, đây cũng là Đường Long vừa mới xoắn xuýt nguyên nhân chỗ, bất quá rất nhanh hắn liền từ bỏ.
+Ngoại trừ là bởi vì 'Cùng hai loại đều tám lạng nửa cân, không bằng tướng một loại phát huy đến cực hạn' ý nghĩ thế này quấy phá bên ngoài, càng trọng yếu hơn là, hắn muốn biết, hai cái này thứ ba danh sách kỹ năng thiên phú, là không là vậy cùng thứ hai danh sách hai cái kỹ năng thiên phú, max cấp về sau, là không là vậy hội ngoài định mức kèm theo một loại năng lực thiên phú!
+Như vậy, 5 điểm thiên phú tự nhiên là chỉ có thể tập trung ở một cái kỹ năng thiên phú lên!
+Có lựa chọn, Đường Long cũng không muốn nhìn xem thấy thèm, quả quyết tướng cuối cùng còn lại 5 điểm thiên phú đặt ở (duệ không thể đỡ) bên trên!
+Bất quá, coi như Đường Long vừa mới tướng điểm thiên phú ném xuống, đang chuẩn bị nhìn một chút max cấp (duệ không thể đỡ) năng lực thiên phú thời điểm, đột nhiên, Đường Long lông mày nhíu lại, hướng về cửa gian phòng phương hướng nhìn sang; "Đều lúc này, còn có ai tới tìm ta?" (chưa xong còn tiếp.)

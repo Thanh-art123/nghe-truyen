@@ -1,0 +1,179 @@
+Chương 169: Đại số cùng số luận
+
+Chương 169; Đại số cùng số luận
+
+Trần Chu nhìn mắt đồng hồ, tiết tấu không tồi, thời gian còn có một ít có dư.
+
+30 phút thảo luận thời gian, hắn tổng cộng hoa rớt 25 phút, xem xong rồi còn lại người bốn bộ bài thi, làm được trong lòng hiểu rõ.
+
+Căn cứ hắn đối mỗi người hiểu biết, chỉ cần bọn họ cẩn thận nghe xong chính mình dặn dò, vậy không nhiều lắm vấn đề.
+
+Khảo thí loại chuyện này, có đôi khi cũng là xem trường thi phát huy.
+
+Nhìn Dương Y Y bốn người trở lại từng người chỗ ngồi ngồi xong, Trần Chu bắt đầu xem chính mình bài thi.
+
+Thời gian tới gần 9 điểm nửa thời điểm, giám thị lão sư ra tiếng nhắc nhở không chuẩn lại thảo luận, mỗi cái đoàn đội tiểu tổ thành viên, chạy nhanh từng người trở lại chỗ ngồi, chuẩn bị đáp đề.
+
+Buổi sáng 9 điểm nửa, đoàn thể khảo thí thi viết, đúng giờ bắt đầu.
+
+Theo đáp đề bắt đầu khẩu lệnh, Trần Chu bắt đầu động bút.
+
+Dựa theo trình tự từ đệ 1 đề bắt đầu làm khởi.
+
+Tuy nói là 6 đạo đề tuyển 5 nói giải đáp, nhưng Trần Chu đem sở hữu 6 đạo đề mục xem một lần sau, liền không đem yêu cầu này treo ở trong lòng.
+
+Trần Chu tính toán dựa theo trình tự làm 5 đạo đề, sau đó kết thúc.
+
+Bởi vì hắn cảm thấy này 6 đạo đề đều không sai biệt lắm, đơn giản là có rất nhiều một cái dấu chấm hỏi, có rất nhiều 2 cái hoặc là 3 cái dấu chấm hỏi.
+
+Cũng chính là, nhiều viết điểm biểu thức số học khác nhau thôi.
+
+“Đại số cùng số luận” bài thi đệ 1 đề là về Euclid không gian cao đẳng đại số vấn đề.
+
+【 thiết V=R^n vì Euclid không gian, g vì tác dụng với V chính giao Ma trận. Đương a∈V, tồn tại Sa tỏ vẻ phản hàm số Sa(x)=x[2(x, a)/(a, a)]a,??x∈V. ]
+
+Đề làm không dài, nhưng hữu dụng tin tức đầy đủ hết.
+
+Trần Chu lại lần nữa xem xong đề mục sau, không có tạm dừng liền nhìn về phía đệ ( 1.1 ) tiểu hỏi.
+
+【 nếu a=(g1)b≠0, thỉnh chứng minh ker(Sag1)=ker(g1)⊕Rb. 】
+
+Vấn đề xem xong, Trần Chu đồng dạng không có tạm dừng liền hạ bút bắt đầu giải đáp.
+
+Thông qua chính giao Ma trận cùng Euclid không gian quan hệ vào tay, Trần Chu ý nghĩ dị thường rõ ràng, hạ bút càng là vững vàng.
+
+【…… Bởi vì Sa(x)=x[2(x, a)/(a, a)]a,??x∈V……】
+
+【…… Cố ker(Sag1)=ker(g1)⊕Rb, đến chứng. 】
+
+Thu phục một cái tiểu hỏi, 10 phân tới tay.
+
+Trần Chu lại tiếp theo chứng minh đệ (1.2) tiểu hỏi.
+
+Đệ 1 đề tổng cộng hai cái tiểu hỏi, mỗi cái tiểu hỏi 10 phân, tổng cộng 20 phân.
+
+6 đạo đề phân giá trị hoàn toàn tương đồng, toàn bộ là 20 phân đề.
+
+Từ giữa tuyển 5 đề, mãn phân 100 phân.
+
+Trần Chu đem đệ 1 đề hai cái tiểu hỏi toàn bộ thu phục sau, liền bắt đầu giải đáp đệ 2 đề.
+
+Đề này tổng cộng 4 cái tiểu hỏi, mỗi cái tiểu hỏi 5 phân, phân giá trị thập phần bình quân.
+
+Đề mục loại hình như cũ là đại số đề.
+
+Bất quá cùng đệ 1 đề bất đồng chính là, đề này khảo sát chính là trao đổi đàn nội dung.
+
+Đề mục đề làm nhưng thật ra so cái khác mấy đề đều phải trường.
+
+Nhưng là đề mục khó khăn, nói như thế nào đâu, Trần Chu cảm thấy loại này đề mục càng dài, tin tức càng nhiều đề, thường thường liền càng đơn giản.
+
+Hơn nữa đề mục 4 cái tiểu hỏi bên trong cũng tồn tại liên hệ, tầng tầng tiến dần lên, vì chỉnh đạo đề giải đáp cung cấp tốt đẹp trợ lực.
+
+Đệ 3 đề.
+
+Trần Chu xem xong đề mục, trong lòng hơi hơi mỉm cười, rốt cuộc tới rồi đại số số nguyên vấn đề.
+
+Đại số số luận chính là nghiên cứu đại số số nguyên, là số luận đại gia đình một cái quan trọng chi nhánh.
+
+Trần Chu hãy còn nhớ rõ mới vừa thượng đại nhất thời, hắn sớm nhất xem chính là 《 cơ sở số luận 》 này cơ sở giáo tài.
+
+Cho nên, hắn khó tránh khỏi có một ít thân thiết cảm.
+
+Hơn nữa, số luận giới minh châu, Goldbach phỏng đoán cùng Hoa Quốc tình duyên cũng là không bình thường.
+
+Đề này, đề mục thực đoản.
+
+【 thiết ζ là thỏa mãn phương trình ζ=1+Nη ( đối với số nguyên N≥3 cùng đại số số nguyên η ) đơn vị căn. Chứng minh ζ=1. 】
+
+Trần Chu cầm lấy bút, hơi suy tư, liền bắt đầu đáp đề.
+
+Thực mau, đệ 3 đề thu phục.
+
+Ngay sau đó đó là đệ 4 đề cùng đệ 5 đề.
+
+Đệ 4 đề là về hữu hạn đàn vấn đề.
+
+Đệ 5 đề là về phục Ma trận cùng nhau ách thay đổi vấn đề.
+
+Trần Chu ý nghĩ không có chút nào cách trở liền giải đáp ra tới.
+
+Đương đem này đó đề mục toàn diện giải đáp xong sau, hắn cảm giác cùng ban đầu xem xong đề mục khi giống nhau.
+
+Mấy vấn đề này đối với những người khác hoặc nhiều hoặc ít sẽ có một ít khó khăn, nhưng đối với đã đem toán học hệ khoa chính quy chương trình học toàn bộ học xong hắn, không có chút nào trở ngại.
+
+Thậm chí, cùng hắn đã từng ở đại một kỳ trung khảo khi giống nhau, hắn liền giấy nháp cũng chưa dùng đến.
+
+Mỗi một đạo đề đáp án, mỗi một đạo đề bước đi, đương hắn xem xong đề mục khi, liền thực rõ ràng xuất hiện ở trong óc.
+
+Hắn chẳng qua là đem này đó đáp án cùng bước đi, từ ở trong đầu tiến hành tính toán, biến thành chân chân thật thật viết ở bài thi thượng mà thôi.
+
+Nhìn thoáng qua tràn ngập biểu thức số học bài thi, Trần Chu bình đạm đứng dậy, trước tiên giao bài thi.
+
+Trường thi mọi người, trong nháy mắt toàn bộ đem ánh mắt tập trung ở Trần Chu trên người, nhìn theo hắn đi ra 1308 phòng học.
+
+Trần Chu cũng thản nhiên tiếp thu những người này ánh mắt, hắn là bằng thực lực cái thứ nhất nộp bài thi người.
+
+Bất quá, Trần Chu không biết chính là, hắn không chỉ là ở 1308 phòng học cái này trường thi là cái thứ nhất nộp bài thi người.
+
+Ở Thần Hưng toán học trung tâm cái này địa điểm thi, hắn cũng là cái thứ nhất nộp bài thi người.
+
+Ở toàn bộ Hoa Quốc sở hữu đang ở tiến hành Khâu tái đoàn thể tái khảo thí địa phương, vô luận là Yến Kinh, Hỗ Thượng, vẫn là Hoàn tỉnh, Tô tỉnh, đài tỉnh, cũng hoặc là mặt khác địa phương.
+
+Trần Chu đều là cái thứ nhất nộp bài thi người.
+
+Đi ra 1308 phòng học sau, Trần Chu đảo không vội vã phản hồi đại học Yến Kinh.
+
+Rốt cuộc, liền tính không đợi Triệu Kỳ Kỳ ba người, Dương Y Y cũng là cần thiết phải đợi một chút sao.
+
+Trường thi Dương Y Y chính nhìn chính mình còn thừa nửa đường đề bài thi, chu lên miệng, hơi hơi nhăn cái mũi, ở trong lòng nói thầm; “Hắn hiện tại càng lúc càng nhanh……”
+
+Ngay sau đó, Dương Y Y liền nhanh hơn chính mình giải đề tốc độ, nỗ lực đuổi theo Trần Chu bước chân.
+
+Cùng Dương Y Y bất đồng chính là, trường thi có không ít thí sinh, vẫn luôn chờ đến Trần Chu thân ảnh hoàn toàn biến mất ở 1308 phòng học cửa, bọn họ mới rốt cuộc cúi đầu tiếp tục giải đáp chính mình đề mục.
+
+Chẳng qua, những người này rõ ràng bị Trần Chu ảnh hưởng đáp đề tiết tấu.
+
+Bọn họ thật sự buồn bực, như thế nào chính mình mới làm 3 đạo đề nhiều điểm, Trần Chu cũng đã làm xong nộp bài thi?
+
+Những người này chủ yếu là không có cùng Trần Chu ở cùng trường thi khảo quá thí đại học Yến Kinh học sinh.
+
+Bọn họ chỉ nghe nói quá Trần Chu truyền thuyết, lại chưa từng tự mình cảm thụ quá.
+
+Lại không nghĩ rằng, này lần đầu tiên, cũng là duy nhất một lần cảm thụ, liền đem chính mình cảm thụ hỏng rồi.
+
+Hoa không ít thời gian, những người này mới đem cảm xúc ổn định, một lần nữa ở bài thi thượng tìm về ý nghĩ.
+
+Còn không chờ bọn họ tiếp tục đáp đề đâu, lại một người đứng lên, đi trước tiên nộp bài thi.
+
+Những người này không thể tránh khỏi lại ngẩng đầu nhìn thoáng qua.
+
+Này một mắt, bọn họ chỉ cảm thấy trước tiên nộp bài thi người này, cho bọn hắn cảm thụ còn muốn gì với Trần Chu.
+
+Tuy rằng nàng là cái thứ hai nộp bài thi.
+
+Nhưng nàng thị phi toán học chuyên nghiệp học sinh nha!
+
+Không sai, người này chính là Dương Y Y.
+
+Dương Y Y ở giải đáp xong cuối cùng dư lại nửa đường đề sau, dựa theo Trần Chu nhắc nhở, lại kiểm tra rồi hai lần.
+
+Tránh cho xem nhẹ một ít bước đi chi tiết, cùng rõ ràng tính tỉnh lược vấn đề.
+
+Ở xác định không có lầm sau, nàng cũng không nghĩ lãng phí thời gian, liền đứng dậy nộp bài thi.
+
+Theo Dương Y Y thân ảnh dần dần tới gần 1308 phòng học cửa, cho đến cuối cùng biến mất ở 1308 phòng học cửa.
+
+1308 phòng học trường thi, đại bộ phận người tâm thái đều bị ảnh hưởng.
+
+Vốn dĩ có một ít người là khiêng lấy Trần Chu một người trước tiên nộp bài thi sở tạo thành ảnh hưởng, nhưng cuối cùng không có khiêng lấy Dương Y Y lại lần nữa trước tiên nộp bài thi sở tạo thành ảnh hưởng.
+
+Chính như Trần Chu lúc trước suy nghĩ, khảo thí loại chuyện này, có đôi khi cũng là xem trường thi phát huy.
+
+Không có biện pháp, những người này kháng áp năng lực vẫn là kém một chút, ảnh hưởng trường thi phát huy.
+
+Trường thi ngoại, Trần Chu vừa thấy đến ra tới Dương Y Y, liền hướng nàng phất phất tay.
+
+Dương Y Y nghi hoặc triều Trần Chu đi đến.
+
+Trần Chu đang ở cùng Thần Hưng toán học trung tâm địa điểm thi người phụ trách chi nhất đang nói chuyện cái gì.

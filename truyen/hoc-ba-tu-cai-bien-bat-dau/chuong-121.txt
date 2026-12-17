@@ -1,0 +1,147 @@
+Chương 121: Nộp bài thi lúc sau
+
+Chương 121; Nộp bài thi lúc sau
+
+“Nếu α là số vô nghĩa, tắc tùy ý μ∈[0, 1] đều là danh sách {nα[nα]} tụ điểm, trong đó [x] tỏ vẻ lấy chỉnh hàm số.”
+
+Đây là một cái thực dễ dàng chứng minh suy luận.
+
+Tuy rằng đơn giản, nhưng lại thực dụng.
+
+Bởi vậy, Trần Chu ý nghĩ đã mở ra, bắt đầu hạ bút giải đáp cuối cùng một đề.
+
+“... Suy xét lợi dụng phép phản chứng, phản thiết limn→+∞f(n)=L, bởi vì μ là số vô nghĩa...”
+
+“... Đem có f([nkμ])=f([nkμ]nkμ) suy xét đối này thức lấy k→+∞ cực hạn...”
+
+“... Đây là nói L=limn→+∞f([nkμ])=limn→+∞f([nkμ]nkμ)=f(0)...”
+
+“... Lại lấy tùy ý số thực x0, tồn tại xu với chính vô cùng chính số nguyên danh sách {mk} thỏa mãn x0+mkμ[x0+mkμ]→0(k→+∞).”
+
+“Cố có thể được đến L=limn→+∞f([x0+mkμ])=limn→+∞f([x0+mkμ]x0mkμ+x0)=f(x0)...”
+
+“Tổng hợp kể trên nội dung, có thể suy ra (?x)f(x)≡f(0) nhưng là định nghĩa ở thật trục thượng liên tục giống hệt hàm số cũng không nhỏ nhất chính chu kỳ, vì thế lật đổ phản thiết, mệnh đề đến chứng.”
+
+Viết xong lúc sau, Trần Chu quay đầu lại lại loát một lần.
+
+Không có kiểm tra đến sai lầm.
+
+Trần Chu liền chuẩn bị nộp bài thi.
+
+Bất quá, hắn nhìn mắt giấy nháp, vẫn là chỗ trống.
+
+Nghĩ nghĩ, Trần Chu đem tên viết đi lên.
+
+Sau đó, đứng dậy, nộp bài thi, chạy lấy người.
+
+Kỳ trung khảo thí quý đệ nhất môn, số phân 1 kết thúc.
+
+Ngồi ở Trần Chu phía sau vị kia đồng học còn ở vùi đầu giải đề, đột nhiên vừa nhấc đầu, phát hiện Trần Chu người không có.
+
+Vị đồng học này lại nhìn nhìn bốn phía, xác thật là chỉ có Trần Chu một người không có.
+
+Hắn âm thầm nói thầm một tiếng; “Không phải khẩn trương đến hô hấp dồn dập sao? Này cũng có thể trước tiên nộp bài thi?”
+
+Rời đi phòng học sau, Trần Chu lập tức trở về ký túc xá.
+
+Mở ra máy tính, lấy ra giấy nháp cùng bút, tiếp thượng khảo thí trước suy nghĩ, tiếp tục làm đầu đề.
+
+Cùng Thẩm Tĩnh công tác giống nhau, Trần Chu sở phụ trách bộ phận, cũng yêu cầu tiến hành thông đoạn phân tích.
+
+Từ phi cơ trực thăng hướng hoặc bối hướng vệ tinh phương hướng vào tay, suy xét vệ tinh góc ngắm chiều cao.
+
+Cái này đầu đề kỳ thật xem như một lần mô phỏng thực nghiệm, đem toán học phân tích làm công cụ.
+
+Kết hợp hình học chờ toán học phương pháp, toàn diện phân tích toàn cánh thông tin các loại tham số.
+
+Nghĩ vậy, Trần Chu ý nghĩ hoàn toàn buông ra.
+
+Hắn không hề câu nệ với đầu đề mặt ngoài.
+
+Mà là càng nhiều kết hợp bất đồng toán học chương trình học đặc điểm, lợi dụng tổng hợp toán học phương pháp, đi giải quyết cái này đầu đề.
+
+Đại khái qua nửa giờ, Triệu Kỳ Kỳ ba người kết bạn về tới ký túc xá.
+
+Tiến ký túc xá môn, Triệu Kỳ Kỳ lại hỏi; “Trần ca, cuối cùng một đề như thế nào giải, có phải hay không siêu cương?”
+
+Trần Chu nghĩ nghĩ, nói; “Không tính siêu cương đi..”
+
+Triệu Kỳ Kỳ ba người cho nhau nhìn nhìn, Lý Lễ ra tiếng hỏi; “Trần Chu, cuối cùng kia đề là số phân 2 nội dung?”
+
+Trần Chu quay đầu nhìn thoáng qua Lý Lễ, nhẹ nhàng gật gật đầu; “Xem như đi, ta dùng chính là số luận trung Dirichlet tới gần định lý một cái suy luận đi giải quyết. Cái này định lý ở số phân 2 bên trong cũng có, về Fourier cấp số trục kiểm nhận liễm một cái kết quả.”
+
+Nghe được Trần Chu nói, Lý Lễ nói; “Ta nghĩ đến cũng là cái này định lý, chẳng qua này bộ phận nội dung ở số phân 2 cuối cùng, ta còn không có hoàn toàn nắm giữ, hơn nữa ngươi theo như lời suy luận ta cũng không biết..”
+
+Triệu Kỳ Kỳ cùng Chu Minh Lý hai người như suy tư gì..
+
+Trần Chu ngược lại nói; “Ngô giáo thụ làm đề chủ chi tranh, mỗi lần đều là siêu cương đề, các ngươi hẳn là thói quen nha. Hơn nữa lúc này mới siêu đến số phân 2 cuối cùng một chương, không thể tính siêu cương đề.”
+
+Triệu Kỳ Kỳ; “Vậy ngươi làm gì nói số luận định lý một cái suy luận?”
+
+Trần Chu; “Đều là tương thông, giống nhau giống nhau.”
+
+Triệu Kỳ Kỳ; “...”
+
+Chu Minh Lý; “...”
+
+Lý Lễ mặc không lên tiếng đi đến án thư ngồi xong, đem số phân 2 giáo tài đem ra.
+
+Khảo thí sau khi kết thúc, Hoàng Diệp Mi cầm thu tốt bài thi, đi tới Ngô Tây Bình văn phòng.
+
+Đẩy cửa ra, Hoàng Diệp Mi liền nói; “Ngô giáo thụ, không nghĩ tới ngươi ra bài thi còn có đồng học có thể trước tiên nộp bài thi, cũng không biết làm thế nào.”
+
+Ngô Tây Bình chính nằm ở bàn làm việc thượng viết tài liệu, đầu cũng không nâng nói; “Liền Trần Chu một người đi?”
+
+Hoàng Diệp Mi lược hiện kinh ngạc hỏi; “Ngươi làm sao mà biết được?”
+
+Ngô Tây Bình trả lời; “Trước mắt tới xem, trừ bỏ hắn, không ai có thể hoàn toàn làm ra này trương bài thi.”
+
+Dừng một chút, Ngô Tây Bình buông trong tay bút, ngẩng đầu cười nói; “Xem ra ngươi cái này phụ đạo viên, đối chúng ta toán học hệ học sinh vẫn là không đủ quan tâm a.”
+
+Hoàng Diệp Mi hơi hơi sửng sốt, không có lý giải Ngô Tây Bình ý tứ, nàng nói; “Gần nhất toán học hệ tân sinh cũng không phát sinh sự tình gì nha. Khai giảng này hai tháng, sở hữu học sinh ký túc xá ta cũng đều đi qua, đều rất không tồi a.”
+
+Ngô Tây Bình hỏi; “Vậy ngươi đi Trần Chu bọn họ ký túc xá khi, không phát hiện cái gì bất đồng?”
+
+Hoàng Diệp Mi nghĩ nghĩ, trả lời; “Ân.. Đi thời điểm, Trần Chu không ở. Theo mặt khác đồng học nói, hình như là đi thư viện đọc sách đi.”
+
+Đột nhiên, Hoàng Diệp Mi nghĩ tới khai giảng khi, Trần Chu từ nàng kia ôm đi một chồng giáo tài thư.
+
+Kia vẫn là mới vừa khai giảng không bao lâu, nàng liền đi Trần Chu ký túc xá.
+
+Nhìn đến kia đôi giáo tài, nàng tùy tay phiên phiên, chỉ có một hai vốn có chữ viết, nàng cũng liền không để ý.
+
+Hiện tại tinh tế tưởng tượng, nàng phát hiện không đúng, mới ôm đi không bao lâu thư, liền có hai vốn có chữ viết? Là xem xong rồi, vẫn là tùy tay họa?
+
+Ngô Tây Bình đem lần này khảo thí bài thi lấy lại đây, tìm được Trần Chu, nhìn một lần.
+
+7 đạo đại đề, đáp viết lưu niệm tích tinh tế, ý nghĩ rõ ràng, đáp án toàn đối.
+
+Ngô Tây Bình lấy ra hồng bút, xoát xoát xoát câu vài cái, viết xuống một cái màu đỏ rực con số “101”.
+
+Sau đó, đem bài thi đưa cho Hoàng Diệp Mi.
+
+Hoàng Diệp Mi tiếp nhận bài thi, nhìn thoáng qua, lại lập tức ngẩng đầu nhìn Ngô Tây Bình.
+
+Ngô Tây Bình cười nói; “Tiểu tử này, dự kiến bên trong.”
+
+Hoàng Diệp Mi từ Ngô Tây Bình trong giọng nói, thế nhưng nghe ra một tia tán thưởng.
+
+Nàng làm toán học hệ phụ đạo viên tuy rằng cũng không lâu, nhưng cũng nghe qua Ngô Tây Bình đại danh.
+
+Ngô Tây Bình ra số phân bài thi, bọn học sinh đều là kêu khổ liên tục, không phải siêu cương chính là siêu cương.
+
+Thậm chí có học sinh bởi vậy lựa chọn quải rớt số phân, lựa chọn trùng tu.
+
+Này vẫn là nàng lần đầu tiên nghe được Ngô Tây Bình, không chút nào che giấu khích lệ một vị học sinh.
+
+“Đúng rồi, chúng ta trường học sinh viên khoa chính quy nếu đơn độc xin đầu đề, có cái gì yêu cầu sao?” Ngô Tây Bình bình thường trừ bỏ lên lớp thay, chính là đầu đề, đối với trường học quy định phương diện này sự, hiểu biết, nhưng không thân biết.
+
+Hoàng Diệp Mi nghi hoặc hỏi; “Sinh viên khoa chính quy? Là ngươi vị kia vẫn luôn mang theo Thẩm Tĩnh sao?”
+
+Thẩm Tĩnh cái này học sinh, Hoàng Diệp Mi đảo vẫn là biết đến, từ đại nhị bắt đầu, cũng đã đi theo Ngô Tây Bình làm đầu đề.
+
+Hiện giờ Thẩm Tĩnh đã đại tam, nếu cũng đủ ưu tú, xác thật có thể độc lập xin đầu đề, nhưng căn cứ trường học quy định, vẫn là khó, rất khó.
+
+Ngô Tây Bình đầu tiên là gật gật đầu, tiện đà lại lắc lắc đầu; “Là Thẩm Tĩnh cùng Trần Chu.”
+
+Hoàng Diệp Mi hơi hơi sửng sốt, như thế nào lại là Trần Chu, hắn liền tính toán phân khảo mãn phân, cũng không đến mức xin đầu đề đi? Này không phải cái mới vừa vào học hai tháng sinh viên năm nhất sao?

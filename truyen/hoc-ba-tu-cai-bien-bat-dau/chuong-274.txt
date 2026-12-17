@@ -1,0 +1,183 @@
+Chương 274: Không bắt lấy sao? ( 7 tịch vui sướng! )
+
+Chương 274; Không bắt lấy sao? ( 7 tịch vui sướng! )
+
+Lệnh Trần Chu trước mắt sáng ngời văn hiến, là về số luận nghiên cứu lĩnh vực một khác công cụ.
+
+Cũng chính là, viên pháp.
+
+Nó cùng si pháp vẫn luôn là số luận nghiên cứu lĩnh vực, nhất quan trọng hai đại phương pháp.
+
+Đương nhiên, trừ bỏ si pháp cùng viên pháp, cũng có mật suất chờ phương pháp.
+
+Viên pháp toàn xưng là HardyLittlewoodRamanujan viên pháp.
+
+Tên cũng chính là Anh quốc toán học gia ha đại, Anh quốc toán học gia Lý đặc nhĩ ngũ đức cùng Ấn Độ toán học gia Ramanujan.
+
+Này ba người, Trần Chu không một cái xa lạ.
+
+Ramanujan, hắn ở toán học thượng trác tuyệt cống hiến, thế cho nên ở Ấn Độ, hắn cùng thánh hùng Gandhi, thi nhân Tiger đám người một đạo, được xưng là “Ấn Độ chi tử”.
+
+Hơn nữa, hiện tại quốc tế thượng có hai hạng lấy Ramanujan mệnh danh toán học giải thưởng lớn.
+
+Đều là Anh quốc toán học gia ha đại cùng Lý đặc nhĩ ngũ đức, thì tại Diophantus phân tích, chồng chất số luận, tích tính số luận, tam giác cấp số chờ nội dung, làm ra trác tuyệt nghiên cứu.
+
+Hơn nữa bọn họ cộng đồng hoàn thành Hoa Lâm định lý tân chứng minh.
+
+Nói đến tam giác cấp số, Fourier cấp số chính là một loại tam giác cấp số.
+
+Đến nỗi ba người chi gian quan hệ, dùng ha đại nói tới nói, hắn ở toán học thượng lớn nhất thành tựu là “Phát hiện Ramanujan”.
+
+Ramanujan đó là ở ha đại dưới sự trợ giúp, dần dần ở toán học gia bộc lộ tài năng.
+
+Nói lên ha đại.
+
+Từ ở nào đó ý nghĩa có thể nói, hắn ảnh hưởng Hoa Quốc một thế hệ toán học gia tư tưởng.
+
+Hoa Quốc sở dĩ sẽ ở số luận thượng, hoặc là nói ở Goldbach phỏng đoán thượng, từ Trần lão tiên sinh làm được “1+2” nông nỗi.
+
+Kỳ thật, cùng ha đại cũng nhiều ít đạt đến một chút quan hệ.
+
+Trần lão tiên sinh lão sư là Hoa lão tiên sinh, Hoa lão tiên sinh lão sư đâu, chính là vị này ha đại.
+
+Chẳng qua, Trần lão tiên sinh đem Goldbach phỏng đoán đẩy mạnh đến “1+2” sử dụng phương pháp là thêm quyền si pháp, cũng không phải viên pháp.
+
+Viên pháp lúc ban đầu là bởi vì ha đại cùng Lý đặc nhĩ ngũ đức ở chồng chất tố số luận làm sự, phát ra minh phương pháp.
+
+Sau đó, bọn họ phát hiện này ngoạn ý giống như cùng Goldbach phỏng đoán có như vậy chút liên hệ.
+
+Vì thế liền hoàn thiện viên pháp lý luận, cấp ra một loại phương pháp, một loại dùng toán học ngôn ngữ miêu tả 【 có hủy đi pháp 】 này ngoạn ý phương pháp.
+
+Cũng chính là thông qua viên pháp tiêu chí tính tích phân công thức.
+
+【∫01e^(2πimα)dα】
+
+Suy xét cái này tích phân, m=0 khi, ∫01e^0dα=1.
+
+m≠0 khi, chỉ số thượng không thể là 0, căn cứ Euler công thức, toàn bộ mịch liền thành 0.
+
+Cho nên toàn bộ tích phân cũng chính là 0.
+
+Lợi dụng cái này tính chất, liền có thể đem tích phân cải tạo thành hủy đi pháp hàm số.
+
+Mỗi một cái N=p1+p2, p1, p2≥3 hủy đi pháp liền có thể viết thành D(N)=∫01(2＜p≤N∑e^(2πiαp)^2)e^(2πiα(N))dα.
+
+Cùng lý, N=p1+p2+p3, p1, p2, p3≥3 hủy đi pháp liền có thể viết thành T(N)=∫01(2＜p≤N∑e^(2πiαp)^3)e^(2πiα(N))dα.
+
+Như vậy, chứng 【 luôn có hủy đi pháp 】 chính là muốn chứng đối tùy ý thỏa mãn đề ý N luôn có D(N)＞0, cùng với T(N)＞0.
+
+Đến này, liền có thể bắt đầu thảo luận tích phân.
+
+Đây là 【 viên pháp 】 chủ yếu tư tưởng.
+
+Viên pháp bản chất chính là ứng dụng ở số luận trung Fourier phân tích.
+
+Đơn giản tới nói, chính là đối chu vi hình tròn thượng hàm số tiến hành phân tích.
+
+Tương đối, làm một quả tiền xu chính phản diện si pháp, này mục đích còn lại là cấp ra tố số phân bố một loại xấp xỉ phỏng chừng.
+
+“Nếu si pháp lộ, khả năng đi không thông nói, vậy thử xem viên pháp đi……”
+
+Trần Chu trong lòng nghĩ, nhưng là trên tay động tác lại không nóng nảy.
+
+Hắn bắt đầu tìm tòi viên pháp tướng quan văn hiến tư liệu.
+
+Có bột mới gột nên hồ.
+
+Đối với viên pháp vận dụng, Trần Chu còn không có hoàn toàn hiểu rõ.
+
+Càng đừng nói, lập tức liền dùng đến giải quyết Cramér phỏng đoán tu chỉnh vấn đề đi lên.
+
+Trần Chu hai mắt dị thường sáng ngời, trong ánh mắt còn mang theo một tia chờ mong.
+
+Gắt gao mà nhìn chằm chằm trước mắt màn hình máy tính, hấp thu mặt trên tri thức nội dung, đi phong phú chính hắn tri thức mặt.
+
+Kỳ thật, trừ bỏ si pháp cùng viên pháp, số luận lĩnh vực, còn có không ít tiểu kỹ xảo.
+
+Tỷ như nói nghĩa rộng Riemann phỏng đoán, liền có thể bị dùng để chứng minh một ít hữu hạn đặc thù tình huống.
+
+Sau đó lợi dụng này đó đặc thù tình huống đi chứng minh những thứ khác.
+
+Tựa như cái gọi là “Vô 0 điểm khu vực”.
+
+Tuy rằng còn không biết như thế nào chứng minh sở hữu phi bình phàm 0 điểm thật bộ đều là 1/2.
+
+Nhưng là đã có thể chứng minh 0 điểm nhất định ở nào đó bao hàm cái gọi là “Tới hạn tuyến” khu vực nội, mà cái này khu vực ở thật trục phụ cận rất nhỏ.
+
+Lúc sau, mọi người liền vẫn luôn ở sử dụng cùng loại kết luận đi chứng minh khác vấn đề.
+
+Chẳng qua, Trần Chu cũng không quá thích loại này phương pháp.
+
+Bởi vì dùng một cái chưa bị chứng minh phỏng đoán, đi giải quyết một cái khác phỏng đoán, hắn tổng cảm thấy có điểm quái.
+
+Vạn nhất Riemann phỏng đoán bị chứng ngụy đâu?
+
+Cho dù cái này xác suất rất nhỏ, cho dù đã có hơn một ngàn cái toán học vấn đề là dựa vào Riemann phỏng đoán giải quyết, Trần Chu cũng vẫn cứ không muốn đi nếm thử.
+
+Hắn vẫn là hy vọng đem mỗi một bước dẫm đến kiên định điểm.
+
+Đương nhiên, nếu có một ngày, hắn có thể đem Riemann phỏng đoán chứng minh rồi nói.
+
+Vậy phải nói cách khác.
+
+Thời gian chậm rãi về phía trước đi tới, Trần Chu cũng đã ở xoát vài thiên văn hiến sau, ngược lại bắt đầu rồi thực chiến.
+
+Một bên Dương Y Y có chút tò mò nhìn Trần Chu viết ở giấy nháp thượng nội dung.
+
+Chẳng qua, nàng nhìn một lần, lại không phải quá xem hiểu.
+
+Dương Y Y tự nhiên không tính toán thâm nhập nghiên cứu một chút, nàng chỉ là bị Trần Chu này cổ trạng thái hấp dẫn.
+
+Này trạng thái có điểm quen thuộc……
+
+Nói như thế nào đâu, tựa như……
+
+Tựa như lần trước Trần Chu mau giải quyết mưa đá phỏng đoán khi cái loại cảm giác này.
+
+Chẳng lẽ nói?
+
+Nghĩ như vậy Dương Y Y, trong ánh mắt mang theo một tia kinh ngạc.
+
+Nàng nhớ tới lần trước nghe Trần Chu nói qua một lần, hắn ở nghiên cứu chính là Cramér phỏng đoán, cái này giống như cũng là cái bối rối toán học giới gần trăm năm toán học nan đề đi?
+
+Nhanh như vậy liền phải giải quyết sao?
+
+Dương Y Y liền như vậy nhìn Trần Chu, trong lúc nhất thời có chút thất thần.
+
+Trần Chu chính toàn thân tâm nghiên cứu, như thế nào dùng viên pháp giải quyết Cramér phỏng đoán tu chỉnh vấn đề.
+
+Đang xem văn hiến khi, có như vậy trong nháy mắt, hắn cảm giác chính mình bắt được kia chợt lóe lướt qua linh cảm.
+
+Nhưng là, theo thời gian trôi qua, hắn càng thêm cảm thấy, này vấn đề, thật mẹ nó khó……
+
+Không hề nghi ngờ, hắn không có bắt lấy trong nháy mắt kia linh cảm.
+
+Hắn cũng không có thành công giải quyết cái này tu chỉnh vấn đề.
+
+Chậm rãi, Trần Chu trong tay bút ở giấy nháp thượng cọ xát tốc độ chậm lại.
+
+Trần Chu nguyên bản sáng ngời hai mắt cũng trở nên có chút mê mang.
+
+Hắn lông mày đã bất tri bất giác nhăn ở một khối.
+
+“Ai……” Khẽ thở dài, Trần Chu cuối cùng đình bút.
+
+Chỉ thói quen tính cầm bút, ở giấy nháp thượng không ngừng điểm.
+
+Vẫn luôn nhìn Trần Chu Dương Y Y, nhẹ giọng hỏi; “Như thế nào thở dài?”
+
+Trần Chu rất là uể oải quay đầu nhìn Dương Y Y; “Chợt lóe lướt qua, ta không bắt lấy……”
+
+“Không bắt lấy sao?”
+
+“Ân, cảm giác liền thiếu chút nữa……”
+
+Nghe được Trần Chu nói như vậy, Dương Y Y cũng thay Trần Chu cảm thấy thập phần tiếc hận.
+
+Đặc biệt vừa rồi, nàng còn nhìn đến Trần Chu hết sức chăm chú, thần thái phi dương bộ dáng.
+
+Phảng phất đáp án liền ở trước mắt.
+
+Nghĩ nghĩ, Dương Y Y nói; “Lần sau lại bắt lấy thì tốt rồi, ta tin tưởng ngươi.”
+
+Trần Chu nhìn Dương Y Y chân thành ánh mắt, nhẹ nhàng gật gật đầu.

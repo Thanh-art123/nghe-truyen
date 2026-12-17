@@ -1,0 +1,327 @@
+Chương 559: Này trận gió, quát đến cũng thật kịp thời……
+
+Chương 559; Này trận gió, quát đến cũng thật kịp thời……
+
+Trên thực tế, nói là tân toán học nói, cũng hoàn toàn không đối.
+
+Bởi vì đây là cơ sở toán học nội dung.
+
+Là về cầu giải đặc thù vector.
+
+Đặc thù vector cùng đặc thù giá trị, chỉ chính là một cái Ma trận thừa lấy một cái vector, liền tương đương với làm một cái tuyến tính biến hóa.
+
+Nhưng cái này vector phương hướng, thường thường sẽ phát sinh thay đổi.
+
+Nhưng nếu là tồn tại một cái Ma trận A, làm cái này vector v tại tuyến tính biến hóa sau, phương hướng vẫn cứ bảo trì bất biến, chỉ là kéo duỗi hoặc là áp súc nhất định bội số.
+
+Cũng chính là, Av=λv.
+
+Như vậy, cái này vector v chính là đặc thù vector, λ chính là đặc thù giá trị.
+
+Mà nơi này truyền thống giải pháp, chính là từ tính toán đặc thù đa thức bắt đầu, sau đó cầu giải đặc thù giá trị, lại cầu giải tề thứ phương trình bậc một tổ, cuối cùng đến ra đặc thù vector.
+
+Không sai, này bộ phận nội dung, ở toán học gia trong mắt, chính là lại bình thường bất quá, cơ sở toán học cầu giải công thức.
+
+Nhưng là, Trần Chu ở tính toán trung vi tử chấn động xác suất thời điểm phát hiện.
+
+Đặc thù vector cùng đặc thù giá trị hình học bản chất, kỳ thật chính là không gian vector xoay tròn cùng súc phóng.
+
+Mà trung vi tử ba cái hương vị, cũng chính là điện tử, μ tử cùng τ tử, không phải tương đương với không gian trung, ba cái vector chi gian biến hóa sao?
+
+Cũng bởi vậy, ở nghiên cứu trung vi tử chấn động tương quan đầu đề khi, Trần Chu một không cẩn thận phát hiện, đặc thù vector cùng đặc thù giá trị chi gian, là tồn tại càng phổ biến quy luật.
+
+Vì thế, một loại tân kỳ diệu giải pháp, liền như vậy hiện lên ở Trần Chu trong óc.
+
+“Biết đặc thù giá trị, chỉ cần liệt một cái đơn giản phương trình, đặc thù vector liền có thể giải quyết dễ dàng……”
+
+Như vậy nghĩ Trần Chu, trong tay bút, cũng không ngừng ở giấy nháp thượng thư viết, bắt đầu miêu tả trong đầu tân công thức.
+
+Đem vật lý vấn đề thay đổi thành toán học vấn đề, vẫn luôn Trần Chu thói quen tính nghiên cứu phương thức.
+
+Mà một khi có thể đem vật lý vấn đề, thay đổi thành toán học vấn đề, như vậy đối Trần Chu mà nói, cũng liền không hề là cái gì vấn đề.
+
+Tuy rằng cách giải quyết trung vi tử chấn động tương quan đầu đề, còn có không nhỏ khoảng cách.
+
+Chính là, cái này tân phát hiện, vẫn là lệnh Trần Chu tràn ngập hứng thú.
+
+“Thông qua xóa bỏ nguyên thủy Ma trận hành cùng liệt, sáng tạo tử Ma trận nói……”
+
+“Tử Ma trận cùng nguyên thủy Ma trận đặc thù giá trị tổ hợp ở bên nhau, liền có thể tính toán nguyên thủy Ma trận đặc thù vector……”
+
+“Cũng liền có thể được đến ∣^Uαi∣2= ( λiξα ) ( λiXα ) / ( λiλj ) ( λiλk )……”
+
+Trần Chu chậm rãi đình bút, nhìn giấy nháp thượng nội dung.
+
+Tân công thức đã bị hắn cầu được, chỉ kém cái chứng minh quá trình.
+
+Chứng minh quá trình nói……
+
+Trần Chu lại lần nữa lấy ra một trương tân giấy nháp, nắm chặt trong tay bút.
+
+Chứng minh bắt đầu.
+
+“Trước định nghĩa A vì một cái nxn ách mễ đặc Ma trận, nó có đặc thù giá trị λi ( A ) cùng phú phạm đặc thù vector vi……”
+
+“Đặc thù vector trung mỗi cái nguyên tố đánh dấu vì vi, j……”
+
+“Thông qua xóa bỏ jth hành cùng jth liệt, có thể được đến A tử Ma trận Mj, lớn nhỏ vì ( n1 ) × ( n1 ) nó đặc thù giá trị vì λk ( Mj )……”
+
+“Sau đó, thông qua chứng minh có thể được đến một cái Cauchy so nội hình công thức……”
+
+“Lại từ dẫn lý 1 cùng dẫn lý 2 có thể chứng minh……”
+
+“…… Thông qua cộng ách định nghĩa, công thức 7 bên trái góc đối nguyên tố, quyết định λi ( A ) InA tử Ma trận……”
+
+“…… Bởi vậy, ứng dụng dẫn lý 2, tất nhiên kết luận chính là, nếu đặc thù vector trung một cái nguyên tố biến mất, vi, j=0, như vậy Ma trận A đặc thù vector phương trình, đem hóa thành này tử Ma trận Mj một cái đặc thù vector phương trình.”
+
+Trần Chu ý nghĩ thập phần rõ ràng, toàn bộ chứng minh quá trình cũng thập phần thông thuận.
+
+Không có gặp được một đinh điểm trở ngại, liền đem cái này tân công thức cấp chứng minh rồi.
+
+“Có điểm ý tứ, thời gian dài như vậy, cư nhiên không có người phát hiện cái này?”
+
+Trần Chu nhìn trước mắt giấy nháp thượng chứng minh quá trình, trên mặt mang theo một tia kỳ quái tươi cười.
+
+Thật muốn nói lên nói, cái này tân công thức cũng không phức tạp.
+
+Mà tân công thức chứng minh phương pháp, Trần Chu cũng ít nhất có thể cấp ra năm loại phương pháp.
+
+Nhưng chính là như vậy một cái cũng không phức tạp tân công thức cùng chứng minh quá trình, vì cái gì thời gian dài như vậy, đều không có người phát hiện đâu?
+
+Trần Chu có chút buồn bực, lại cũng có chút tiểu xác hạnh.
+
+Này thuyết minh, còn phải là hắn!
+
+Không có hắn nói, ai biết cái này công thức, lại đến yên lặng bao lâu thời gian, mới có thể cùng thế nhân gặp mặt đâu?
+
+Này đảo không phải Trần Chu tự luyến, mà là cái này tân công thức giá trị, xác thật man đại.
+
+Mặc kệ là đối số học, vẫn là đối vật lý học, cùng với công trình học được nói, đều có thập phần hiện thực ý nghĩa.
+
+Ở này đó ngành học, vẫn là có rất rất nhiều vấn đề, đều là đề cập đến đặc thù vector cùng đặc thù giá trị tính toán.
+
+Liền tỷ như nói, Trần Chu phát hiện cái này tân công thức ngọn nguồn, trung vi tử chấn động xác suất tính toán.
+
+Lại tỷ như nói, ở máy móc học tập lĩnh vực, số liệu hàng duy, người mặt phân biệt, cũng đều đề cập Ma trận đặc thù giá trị cùng đặc thù vector lý luận thực tế ứng dụng.
+
+Suy nghĩ một chút, ở bất luận cái gì dưới tình huống, ngươi không cần biết Ma trận trung bất luận cái gì nguyên tố, liền có thể tính toán ra ngươi muốn bất cứ thứ gì, còn chưa đủ ngưu bức sao?
+
+Đương nhiên, Trần Chu cũng không có đi tưởng nhiều như vậy, cũng không có suy nghĩ cái này tân công thức, khả năng sẽ mang đến ảnh hưởng.
+
+Trần Chu cũng không có tính toán, lập tức đem cái này tân công thức tương quan nội dung, cấp sửa sang lại ra tới, sau đó phát biểu tập san.
+
+Hắn chỉ cảm thấy, này ngoạn ý vẫn là tặc dùng tốt.
+
+Ít nhất, ở trung vi tử chấn động xác suất tính toán thượng, tỉnh hắn không ít sự.
+
+Muốn nói sửa sang lại thành luận văn gửi bài nói, như thế nào đến, cũng đến chờ hắn giải quyết trung vi tử chấn động tương quan đầu đề lại nói.
+
+Trần Chu vừa lòng đem này “Ngẫu nhiên phát hiện” tân công thức, cùng với nó chứng minh quá trình, cấp thu thập hảo, đặt ở một bên.
+
+Sau đó, giơ tay nhìn nhìn đồng hồ, thời gian đã sắp đến giữa trưa.
+
+Nghĩ nghĩ, Trần Chu cũng không có tiếp tục trung vi tử chấn động tương quan đầu đề nghiên cứu, mà là lựa chọn đi trước giải quyết cơm trưa.
+
+Nếu chứng minh tân công thức thời gian điểm, vừa lúc tạp như thế chính xác, vậy không cần thiết mạnh mẽ kéo thời gian sao.
+
+Buổi chiều, còn lại là thuộc về cực tiểu mô hình cương lĩnh thời gian.
+
+Vật lý học đầu đề cùng toán học đầu đề luân chuyển sao.
+
+Đến nỗi nghiên cứu cùng chứng minh tân công thức thời gian, rốt cuộc là thuộc về toán học, vẫn là vật lý học.
+
+Trần Chu cảm thấy, còn là nên về đến vật lý học thượng.
+
+Rốt cuộc, tân công thức phát hiện, trực tiếp nhất mà hữu hiệu tác dụng, vẫn là trung vi tử chấn động tương quan đầu đề nghiên cứu.
+
+Phải biết rằng, trung vi tử chấn động xác suất tính toán vấn đề, chính là trung vi tử chấn động tương quan đầu đề trung tâm vấn đề.
+
+Kia nghiên cứu tân công thức cùng chứng minh tân công thức thời gian, không được tính ở vật lý học đầu đề trên đầu?
+
+Lại lần nữa ngồi ở án thư Trần Chu, từ một khác đôi giấy nháp, tìm ra mấy trương, cẩn thận nhìn.
+
+Không sai, ở Trần Chu trên bàn sách, hai cái ngành học đầu đề, đối ứng hai đôi giấy nháp.
+
+Này còn chỉ là hắn bế quan lúc sau, sở hoàn thành “Nghiên cứu bản thảo”.
+
+Trước kia kia mấy đôi giấy nháp, đều bị hắn đặt ở án thư phía dưới.
+
+Bằng không nói, trên bàn sách, đã sớm chất đầy.
+
+Thời gian ở chậm rãi trôi đi, nhưng là Trần Chu trước sau đang nhìn trong tay giấy nháp.
+
+Hắn trong đầu, không ngừng nhìn lại, không ngừng tổng kết mấy ngày nay nghiên cứu nội dung.
+
+Cực tiểu mô hình cương lĩnh đệ nhị vấn đề, cũng không có hắn trong dự đoán dễ dàng như vậy giải quyết.
+
+Nguyên bản Từ Thần Dương sở mang đến linh cảm, cùng với kia bị hắn cho rằng vững vàng ý nghĩ, cũng phảng phất đi vào một cái tân phân nhánh khẩu.
+
+Trần Chu ở cực tiểu mô hình cương lĩnh nghiên cứu trung, lại gặp được tân phiền toái.
+
+“Yêu cầu bảo đảm cực tiểu mô hình duy nhất tính, nhưng trên thực tế, nó rất có khả năng cũng không phải duy nhất……”
+
+Buông trong tay giấy nháp, Trần Chu nhíu mày suy tư.
+
+Lúc này Trần Chu, cùng buổi sáng khí phách hăng hái hắn, hoàn toàn bất đồng.
+
+Buổi sáng hắn, phảng phất là một cái khống chế giả, đem tất cả đồ vật toàn bộ nắm ở trong tay.
+
+Nhưng hiện tại hắn, phảng phất một cái cầu tác giả, sờ không rõ phương hướng ở nơi nào.
+
+Bỗng dưng, Trần Chu duỗi tay lấy ra một xấp tân A4 giấy nháp.
+
+Vặn ra nắp bút, bắt đầu vùi đầu với giấy nháp trong vòng.
+
+Hắn tính toán một loại tân tư thái, một lần nữa nghiên cứu một lần toàn bộ cực tiểu mô hình cương lĩnh.
+
+Nếu không biết phương hướng ở đâu, vậy từ đầu lại đi một lần đi!
+
+Nghĩ như vậy Trần Chu, đã ở giấy nháp thượng, nhanh chóng lưu lại rõ ràng chữ viết.
+
+Đương nhiên, Trần Chu cũng không phải hoàn toàn từ đầu lại đến.
+
+Hắn là vì đi chải vuốt rõ ràng kia nguyên bản phương hướng.
+
+Đơn giản tới nói, chính là đem linh cảm mang đến ý nghĩ, cấp chải vuốt rõ ràng.
+
+Cho nên, tuy rằng Trần Chu ở giấy nháp thượng, nhanh chóng viết nghiên cứu nội dung.
+
+Nhưng này đó nội dung, cùng phía trước so sánh với, cũng đã thiếu rất nhiều.
+
+Đại bộ phận tự hỏi cùng tính toán quá trình, đều ở Trần Chu trong đầu hoàn thành.
+
+Mà cùng lúc trước bất đồng chính là, Trần Chu bắt đầu đi bắt càng nhiều chi tiết.
+
+Mặc kệ là chính hắn nghiên cứu quá trình, vẫn là hắn sở chải vuốt văn hiến tư liệu.
+
+Trần Chu một cái cũng chưa buông tha.
+
+Hắn đem sở hữu nội dung, sở hữu chi tiết, đều ở trong đầu, một lần nữa lọc.
+
+“Ta nhớ rõ, có cái văn hiến nội dung, là thông qua dẫn vào một ít khái niệm, tới đơn giản hoá vốn có chứng minh trung tính toán, đây cũng là năm gần đây hình học đại số học giả, nghiên cứu một ít kỳ tính thốc kết quả ứng dụng……”
+
+Trần Chu hồi ức văn hiến tư liệu chải vuốt nội dung, nhớ tới một cái cũng không bị hắn xem trọng phương pháp.
+
+Bởi vì ở Trần Chu xem ra, sở hữu khái niệm, đều có sở hữu cực hạn tính.
+
+Chỉ có thông qua thật thật tại tại chứng minh quá trình, tính toán quá trình, suy luận quá trình.
+
+Mới có thể đạt được rõ ràng chính xác kết quả.
+
+Nhưng là hiện tại, hắn bỗng nhiên cũng tưởng thử một chút loại này phương pháp.
+
+Mặc kệ có hay không dùng……
+
+Dù sao học thuật nghiên cứu, chính là thử lỗi quá trình sao.
+
+Trần Chu đem trước mặt chưa viết xong giấy nháp cầm lấy, đặt ở một bên.
+
+Sau đó ở tân giấy nháp thượng, bắt đầu chính mình “Thử lỗi”.
+
+“Thử dẫn vào trừu tượng K thốc khái niệm, dùng để đơn giản hoá một ít hình học miêu tả……”
+
+“Thông qua như vậy khái niệm dẫn vào, đơn giản hoá Shokurov vốn có chứng minh trung tính toán……”
+
+Nhưng không bao lâu, Trần Chu liền đem trước mặt này trương “Thử lỗi” giấy nháp, xoa thành một đoàn.
+
+Loại này nghiên cứu phương pháp, bị Trần Chu từ bỏ.
+
+Nguyên nhân có hai cái.
+
+Một cái là, Trần Chu cũng không có tại đây loại phương pháp thượng, nhìn đến càng có hiệu nghiên cứu tiến triển.
+
+Cái thứ hai là, loại này nghiên cứu phương pháp, Trần Chu vẫn là cảm thấy không quá đáng tin cậy.
+
+“Quả nhiên, phương thức này, cũng không thích hợp ta……”
+
+Hơi hơi lắc lắc đầu, Trần Chu lại đem lúc trước chưa viết xong giấy nháp, cầm trở về.
+
+Trần Chu đảo không phải nói như vậy chứng minh quá trình, có cái gì sai lầm.
+
+Nhưng hắn chính là không thói quen, cũng không thích loại này phương pháp.
+
+Bởi vậy, Trần Chu từ lúc ban đầu bắt đầu, chính là lấy tính toán quá trình cực kỳ nghiêm cẩn, mà làm thế nhân biết.
+
+Loại này đơn giản hoá tính toán phương pháp, cùng phong cách của hắn, thập phần không đáp.
+
+Hơn nữa, thói quen với ở tính toán trong quá trình, liền thông qua tính toán, tới bảo đảm toàn bộ nghiên cứu quá trình chính xác tính Trần Chu, vô pháp thông qua như vậy nghiên cứu phương pháp, đạt được hữu hiệu phản hồi.
+
+Trở lại chính mình quen thuộc nghiên cứu phương thức sau, Trần Chu cũng không hề chỉnh như vậy chuyện xấu.
+
+Mỗi người nghiên cứu phương pháp, đều không giống nhau.
+
+Nhưng chỉ có thích hợp chính mình, có thể phát huy chính mình sở trường, mới là tốt nhất.
+
+Có thể hấp thu người khác sở trường, hóa thành mình dùng.
+
+Nhưng là, không nên hoàn toàn vứt bỏ chính mình, biến thành người khác.
+
+Theo thời gian không ngừng trôi đi, Trần Chu trước mặt giấy nháp, lại dần dần nhiều lên.
+
+Chẳng qua, nhiều chỉ là giấy nháp bản thân.
+
+Trần Chu đối với cực tiểu mô hình cương lĩnh đệ nhị vấn đề nghiên cứu, vẫn là không có lấy được thực chất tính đột phá.
+
+Nâng lên tay, nhìn thời gian, Trần Chu bất đắc dĩ nói; “Tính, trước phóng một chút đi, ngày mai lại xem……”
+
+Đúng lúc vào lúc này, một trận gió thổi vào trong phòng, đem trên bàn sách giấy nháp, thổi tan đầy đất.
+
+Trần Chu vội không ngừng đi quan cửa sổ.
+
+Lúc này ngoài cửa sổ sắc trời đã tối sầm xuống dưới.
+
+Yến Kinh mùa đông, vẫn là rất lãnh.
+
+Trần Chu cũng là ở giữa trưa khi, nhìn đến thời tiết không tồi, mới mở ra cửa sổ, chuẩn bị thông thông gió.
+
+Kết quả lại là, một đầu chui vào cực tiểu mô hình cương lĩnh trung hắn, liền quên mất thời gian, cũng quên mất quan cửa sổ.
+
+Duỗi tay đóng lại cửa sổ, kéo lên bức màn, Trần Chu bắt đầu thu thập bị gió thổi loạn giấy nháp.
+
+Này đó giấy nháp, nhưng không đơn giản là hợp lại đến một khối là được.
+
+Trần Chu còn phải dựa theo nguyên bản trình tự, cho chúng nó lại nhất nhất phóng hảo.
+
+Đối này, Trần Chu tuy rằng trong lòng cảm thấy rất phiền, lại cũng cũng không có cách khác.
+
+Ai làm hắn ái dùng A4 giấy nháp làm nghiên cứu đâu?
+
+Mà không phải ở trên máy tính, tiến hành vô giấy hóa đầu đề nghiên cứu.
+
+Bỗng nhiên, thu thập giấy nháp Trần Chu, sững sờ ở tại chỗ.
+
+Hắn hai mắt, gắt gao nhìn chằm chằm một trương, vừa mới nhặt lên giấy nháp.
+
+Này trương giấy nháp thượng nội dung, cũng không phải chiều nay “Từ đầu lại đến” thành quả.
+
+Mà là đang bế quan chi sơ, rất đúng tiểu mô hình cương lĩnh đệ nhị vấn đề triển khai nghiên cứu khi, sở chải vuốt văn hiến nội dung.
+
+Lúc này Trần Chu, trong đầu không ngừng hiện lên cực tiểu mô hình cương lĩnh nội dung.
+
+Này trương giấy nháp thượng nội dung, cũng ở hắn trong đầu, cùng cực tiểu mô hình cương lĩnh nội dung, đan chéo ở cùng nhau.
+
+“Ta hiểu được……”
+
+Này một nháy mắt, Trần Chu trong đầu nguyên bản sờ không rõ phương hướng, trở nên rõ ràng lên.
+
+Nguyên bản ý nghĩ, cũng tại đây một khắc, nháy mắt rõ ràng!
+
+Hắn biết cực tiểu mô hình cương lĩnh đệ nhị vấn đề, giải quyết như thế nào!
+
+Không rảnh lo cái khác còn tán loạn trên mặt đất giấy nháp, Trần Chu duỗi tay rút ra ghế dựa, trực tiếp ngồi xuống.
+
+Nắp bút, vặn ra.
+
+Tân giấy nháp, trải lên.
+
+Cực tiểu mô hình cương lĩnh đệ nhị vấn đề giải quyết, như vậy bắt đầu!
+
+Thời gian trôi đi, tại đây một khắc, đã quấy nhiễu không đến Trần Chu bất luận cái gì nỗi lòng.
+
+Trong mắt hắn, chỉ có không ngừng bị viết ra tới toán học ký hiệu.
+
+Hắn trong đầu, chỉ có kia đã rõ ràng chứng minh quá trình.
+
+Một bước lại một bước suy luận.
+
+Một bước lại một bước thâm nhập.

@@ -1,0 +1,72 @@
+Chương 739. Giấu diếm
+
+Chương 739; Giấu diếm
+Thành phố hình sự trinh sát đại đội Trung Đội 2, tổ một văn phòng.
+Mã Cảnh Ba cùng Hàn Bân bọn người lần lượt trở về văn phòng.
+Mã Cảnh Ba nhìn thoáng qua trên tường biểu, đã là ba giờ sáng.
+"Mọi người buông xuống trong tay công việc, đều ngồi lại đây, chúng ta triển khai cuộc họp."
+Đám người vào chỗ về sau, Mã Cảnh Ba tiếp tục nói, "Ta trước nói một chút pháp y tình huống bên kia, nam tính là người bị hại gọi Mã Kim Lộ, tử vong thời gian là tối hôm qua chín giờ rưỡi đến 1130 ở giữa, bởi vì mất máu quá nhiều mà chết, người bị hại hết thảy thân trúng thất đao, mỗi một đao đều cắm rất sâu, hẳn là có ý thức muốn đưa người bị hại vào chỗ chết."
+Nếu như nghi phạm thật chỉ là trộm cướp cùng cưỡng bức, tại không có lưu lại minh xác chứng cớ tình huống dưới, chỉ cần dùng đao dọa đi hoặc quẹt làm bị thương người bị hại liền có thể đào tẩu, cả hai vết thương khẳng định là khác biệt.
+Mã Cảnh Ba cách nhìn cùng Hàn Bân không mưu mà hợp.
+Mã Cảnh Ba lật ra tư liệu, liếc nhìn, "Mã Kim Lộ năm nay 21 tuổi, là Cầm Đảo thương học viện đang học sinh viên, nhà hắn tại ngoại địa, ta đã để cho người ta thông tri nhà của hắn hôn nhân."
+"Nữ tính người bị hại giao Nhâm Linh Linh cùng Mã Kim Lộ là tình lữ, Hàn Bân, ngươi cho Nhâm Linh Linh làm qua ghi chép, tình huống cụ thể ngươi tới nói một chút."
+Hàn Bân hắng giọng, "Nhâm Linh Linh cũng là Cầm Đảo thương học viện đang học sinh viên, hắn cùng Mã Kim Lộ bên ngoài thuê phòng ở, cũng chính là hiện trường phát hiện án. Theo hắn nói, Mã Kim Lộ đêm đó có việc, cho nên trở về tương đối trễ. Hắn không cho người hiềm nghi để cửa, người hiềm nghi rất có thể là từ cửa sổ đi vào."
+"Người hiềm nghi trên đầu mang theo tất chân, hắn không có thấy rõ cụ thể dung mạo, thân cao khả năng tại 1 80 tả hữu, tiếp lấy hắn liền bị người hiềm nghi đánh ngất xỉu, không có nhìn thấy Mã Kim Lộ bị hại thời gian tình cảnh."
+"Người hiềm nghi có thể là mười giờ rưỡi đến hiện trường, 1130 Nhâm Linh Linh tỉnh lại, nhìn thấy bạn trai tử thi, sau đó gọi điện thoại báo cảnh sát."
+Giang Dương đập đi đập đi miệng, "Hiện tại học sinh thật sự là có tiền đốt, trường học không ở, nhất định phải ra thuê phòng."
+Mã Cảnh Ba nói, " người trẻ tuổi nha, có thể lý giải."
+"Từ hiện trường đến xem cái này vụ án tương đối phức tạp, trộm cướp, cưỡng bức, giết người đều có thể là gây án động cơ, nhưng từ nam tính người bị hại vết thương trên người đến xem, ta càng có khuynh hướng cái sau."
+Hoàng Thiến Thiến hỏi, "Mã đội, kia có phải hay không là người hiềm nghi tại gây án trên đường, Mã Kim Lộ vừa vặn trở về, người hiềm nghi sợ hãi để lộ tin tức, liền đem Mã Kim Lộ cho diệt khẩu."
+Mã Cảnh Ba đáp, "Nếu thật là vì diệt khẩu mà giết nhân, như vậy, nữ tính người bị hại đồng dạng tại hiện trường, theo lý thuyết đồng dạng khả năng bị diệt khẩu. Nhưng bị giết chỉ có nam tính người bị hại, cho nên ta càng có khuynh hướng cái sau."
+"Có thể đem nam tính người bị hại xung quanh quan hệ làm điều tra phương hướng, xem hắn khi còn sống với ai có mâu thuẫn hay là xung đột lợi ích."
+Mã Cảnh Ba ngáp một cái, "Ta an bài một chút nhiệm vụ, Vương Tiêu cùng Giang Dương đi một chuyến Cầm Đảo thương học viện điều tra một chút Mã Kim Lộ xung quanh quan hệ."
+"Hàn Bân cùng Bao Tinh đi hiện trường phụ cận thăm viếng, thu thập giám sát."
+"Ta lưu tại cục thành phố cho Mã Kim Lộ gia thuộc làm cái ghi chép."
+Nói xong, Mã Cảnh Ba đứng lên duỗi lưng một cái, "Thời Gian không còn sớm, mọi người đi ký túc xá nghỉ ngơi biết a, trời đã sáng lại nói tiếp tra."
+"Vâng." Đám người đồng ý.
+Hiện tại đã là ba giờ sáng nhiều, mọi người một đêm không có chợp mắt, đã sớm lại khốn vừa mệt.
+Hiện trường đã thăm dò xong, vậy cùng người chứng kiến làm ghi chép, trước mắt còn không có không có phát hiện trọng đại manh mối, nghỉ ngơi trước một đêm, ngày mai tiếp lấy tra án hiệu suất cao hơn.
+Hàn Bân không có đi ký túc xá, lấy ra chồng chất giường, trực tiếp ở văn phòng ngủ.
+Về ký túc xá vậy không nỡ ngủ, còn không bằng ngay tại văn phòng ngủ, còn có thể tiết kiệm Thời Gian.
+Tám giờ sáng, Hàn Bân bị một trận chuông điện thoại di động bừng tỉnh, Hàn Bân lấy điện thoại di động ra xem xét, biểu hiện trên màn ảnh chính là Vương Đình dãy số.
+Hàn Bân nhấn hạ nút trả lời, "Uy."
+Vương Đình quan tâm nói, "Còn tại bận bịu sao?"
+Hàn Bân ngáp một cái, "Tối hôm qua bận đến ba giờ hơn, ta liền không có trở về, ngay tại văn phòng ngủ."
+"Khổ cực như vậy nha. Ngươi ban đêm muốn ăn cái gì, ta làm cho ngươi."
+Hàn Bân cười cười, "Hôm nay còn phải tra án, không biết phải bận rộn đến mấy điểm, buổi chiều rồi nói sau."
+"Vậy được, ngươi lại nghỉ ngơi biết a. Đừng quá mệt mỏi."
+"Được rồi." Hàn Bân dập máy điện thoại, lại ngáp một cái, ngủ trễ, cả người đều mê man rất khó chịu.
+Ngủ tiếp, đoán chừng cũng không ngủ được.
+Hàn Bân rửa mặt, đi nhà ăn ăn điểm tâm, ăn no rồi cơm, Hàn Bân tinh thần mới tốt nữa một chút.
+Khoảng chín giờ, Hàn Bân cùng Bao Tinh lái xe chạy tới Nam Phật thôn.
+Bởi vì sát đường nguyên nhân, gian phòng kia chung quanh có không ít cửa hàng, ban ngày làm ăn, ban đêm là không ai.
+Bởi vì là một đầu đường nhỏ, lộ không phải rất rộng rãi, Hàn Bân hai người không có lái xe qua, đứng tại một cái không có gì đáng ngại địa phương, đi tới hiện trường phát hiện án tòa nhà phụ cận.
+Tòa nhà chung quanh lôi kéo đường ranh giới, trên cửa, trên cửa sổ sát giấy niêm phong.
+Đi ngang qua nhân thỉnh thoảng chỉ trỏ.
+Tòa nhà chung quanh có một cái quầy bán quà vặt, một cái sửa điện thoại di động cửa hàng, một nhà bán vịt hàng.
+Hàn Bân đi đến quầy bán quà vặt bên trong, mua một bao thuốc lá, hút thuốc hút một hơi, "Lão bản nương, nghe ngóng ngươi chút chuyện chứ sao."
+"Chuyện gì?"
+"Ngươi biết bên cạnh sát giấy niêm phong gia đình kia sao?"
+Lão bản nương lườm Hàn Bân một chút, "Ngươi nói là chủ thuê nhà, vẫn là nói thuê phòng nhân?"
+"Thuê phòng?"
+Lão bản nương hừ một tiếng, "Hừ, ta biết cái loại người này làm gì, sớm tối đạt được sự tình."
+Hàn Bân hỏi lại, "Có ý tứ gì?"
+Lão bản nương bĩu môi, dùng xem kỹ ánh mắt nhìn Hàn Bân, "Ta đây là quầy bán quà vặt, ngươi nếu muốn đánh nghe điểm loạn thất bát tao sự tình, thay cái địa."
+"Lộn xộn cái gì sự tình?"
+"Ngươi còn cùng ta giả ngu? Ngươi thật sự cho rằng ta không biết gia đình kia là làm gì? Trời vừa tối liền làm nam nhân, có thể làm gì chuyện tốt. Đi đi, ngươi đi nơi khác nghe ngóng đi."
+Hàn Bân nghe được một chút nói bóng gió, biết lão bản nương khả năng hiểu lầm, lấy ra cảnh sát chứng nhận, "Ngươi nhìn kỹ, ta là cảnh sát."
+Lão bản nương hơi kinh ngạc, "Ài ôi, cảnh sát đồng chí nha, ngươi không nói sớm.. Ta còn tưởng rằng ngươi nghe ngóng nhà nàng, là muốn tìm điểm việc vui đây."
+Bao Tinh cau mày nói, "Đi đi, khác nói mò, đội trưởng của chúng ta hỏi ngươi cái gì, ngươi liền thành thành thật thật trả lời."
+"Kỳ thật, ta biết cũng không nhiều, đều là đoán."
+"Ngươi nói xem, đều biết cái gì?"
+Lão bản nương ra bên ngoài nhìn nhìn, nhỏ giọng nói, "Như thế nói với ngài đi, chúng ta cái này mặc dù không phải đại lộ, nhưng cũng là một đầu đường nhỏ, chung quanh hộ gia đình đều ở phụ cận đây mua đồ, chúng ta hàng này đều là cửa hàng, hò hét ầm ĩ vậy không thích hợp ở nhân. Có cái gì thương phẩm, liền bán cái gì thương phẩm, không có thương phẩm, vậy liền bán nhân chứ sao."
+Lão bản nương nói mịt mờ, nhưng Hàn Bân cũng nghe đã hiểu, "Bên cạnh người thuê là bán dâm?"
+"Ta cũng là suy đoán, ban ngày bình thường đều đóng kín cửa, vậy không cùng người chung quanh lui tới. Hơn chín giờ đêm, mười điểm, liền bắt đầu có nam tử xa lạ ra vào, có đôi khi còn có thể nghe được loại kia thanh âm."
+"Ngươi nếu biết vì cái gì không tiến hành báo cáo?"
+"Kỳ thật đi, bọn hắn làm loại kia sinh ý, đối ta cửa hàng vậy không có gì ảnh hưởng, bọn hắn khai trương thời điểm, chúng ta vậy đóng cửa về nhà. Ngẫu nhiên cũng trở về đến ta trong tiệm mua chút đồ vật, ta liền giả vờ không biết thôi, cũng không dễ dàng. Có phải hay không, thật muốn dễ dàng lời nói, ai làm loại sự tình này."
+"Sát vách thuê phòng hết thảy có mấy người?"
+"Hai cái, một nam một nữ, nhìn xem niên kỷ cũng không lớn, cũng liền hai mươi tuổi thoát ra dáng vẻ, tiểu tử dáng dấp rất tinh thần, nữ hài vậy rất xinh đẹp. Đáng tiếc, làm chút cái gì không được."
+"Ngươi biết hai người bọn họ là quan hệ như thế nào sao?"
+Lão bản nương lắc đầu, "Ta đây không rõ ràng, nọ cái nào có ý tốt hỏi."
+"Bất quá đi, hai người quan hệ nhìn xem cũng không tệ lắm, có đôi khi ban ngày cũng sẽ đồng tiến đồng xuất, nắm tay, ôm cánh tay, nhìn xem cùng tiểu tình lữ giống như. Ta nếu không phải bọn hắn hàng xóm, tận mắt nhìn đến có không ít nam nhân đi vào, ta vậy sẽ không hướng bên kia nghĩ."
+Nếu như lão bản nương nói là sự thật, như vậy Nhâm Linh Linh ghi chép chân thực tính liền muốn một lần nữa phán định..

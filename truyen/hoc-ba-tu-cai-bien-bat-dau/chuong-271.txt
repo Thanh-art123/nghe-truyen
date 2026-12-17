@@ -1,0 +1,159 @@
+Chương 271: Này còn dùng nói?
+
+Chương 271; Này còn dùng nói?
+
+Số nguyên tố, cũng chính là tố số.
+
+Chỉ chính là lớn hơn 1 số tự nhiên, trừ bỏ 1 cùng nó tự thân ngoại, không thể bị mặt khác số tự nhiên chia hết số.
+
+Tố số cái số là vô cùng, về này một điểm chứng minh, cổ Hy Lạp toán học gia Euclid sớm tại hắn tác phẩm 《 hình học nguyên bản 》 trung liền cấp ra kinh điển chứng minh.
+
+Cũng bởi vì tố số cái số là vô cùng, cho nên liền có người sẽ hỏi, tố số phân bố quy luật là cái gì?
+
+100000 dưới có bao nhiêu cái tố số?
+
+Một cái tùy cơ 100 vị số bao lớn có thể là tố số?
+
+Này cũng liền xúc tiến số luận cửa này thuần toán học khoa phát triển, cũng liền có hay không mỗi cái lớn hơn 5 số chẵn đều nhưng viết thành hai cái tố số chi cùng Goldbach phỏng đoán.
+
+Cũng liền có hay không tồn tại vô cùng nhiều sinh đôi tố số, dãy Fibonacci nội hay không tồn tại vô cùng nhiều tố số, hay không có vô cùng nhiều Mason tố số, hay không tồn tại vô cùng cái hình thức như X??+1 tố số, mọi việc như thế vấn đề.
+
+Nơi này, có giống “Ở một cái lớn hơn 1 số cùng nó 2 lần chi gian, nhất định tồn tại ít nhất một cái tố số” “Tồn tại tùy ý chiều dài tố số đẳng cấp dãy số” như vậy lợi dụng tố số định lý giải quyết vấn đề.
+
+Nhưng càng nhiều, còn chỉ là một cái phỏng đoán.
+
+Nếu muốn phân cấp nói, Trần Chu hiện tại nghiên cứu Cramér phỏng đoán, đại khái ở Mason tố số vấn đề phía trên, ở Legendre phỏng đoán cùng sinh đôi tố số phỏng đoán dưới.
+
+Cho nên, hiện tại Trần Chu có điểm không dám xác định, ý nghĩ của chính mình, đến tột cùng có phải hay không đối.
+
+Một cái cuối cùng gần trăm năm, không ai có thể đủ tiếp cận chứng minh toán học phỏng đoán, hắn cư nhiên phát hiện giống như có điểm không đúng, yêu cầu đi tu chỉnh.
+
+Kỳ thật nói không đúng lời nói, dùng từ là không thỏa đáng.
+
+Bởi vì Trần Chu cũng không phải chứng ngụy, chỉ là tìm được rồi “Cải tiến” lúc sau số nguyên tố khoảng thời gian phỏng đoán.
+
+Tựa như 2014 năm, Đào Triết Hiên bọn họ chứng minh Erdos phỏng đoán giống nhau.
+
+Trần Chu cải tiến chỉ là một cái càng vì ôn hòa phỏng đoán.
+
+Cho dù chứng minh ra tới, cũng hoàn toàn không có thể thuyết minh Cramér phỏng đoán chính là sai.
+
+Hơn nữa này giá trị là nhỏ hơn Caramel phỏng đoán.
+
+Bởi vì cải tiến sau vấn đề, này tố số khoảng cách vẫn là nhỏ hơn Cramér phỏng đoán.
+
+Buông bút, duỗi tay xoa xoa huyệt thái dương, Trần Chu biểu tình có điểm cổ quái.
+
+Giấy nháp thượng, viết chính là
+
+【N trong vòng liền nhau tố số lớn nhất khoảng cách phỏng đoán, (Pn+1≤N)max(Pn+1Pn)≈logN(logNloglogN)+2(N≥7)】
+
+Nơi này N chỉ đó là lớn hơn hoặc bằng 7 tùy ý số tự nhiên.
+
+“log” còn lại là đối số tự nhiên viết chữ giản thể.
+
+Mà Cramér phỏng đoán thuyết minh là 【limn→∞sup(Pn+1Pn)/(logPn)??=1】.
+
+Giữa hai bên khác biệt đó là, đem (logPn)?? Sửa vì logN(logNloglogN)+2, thả lấy N≥7.
+
+Nếu từ vấn đề này giải quyết trung, có thể được đến một chút dẫn dắt, nói không chừng là có thể thuận thế giải quyết Cramér phỏng đoán vấn đề.
+
+Nghĩ như vậy Trần Chu, một lần nữa cầm lấy bút, liền tính toán trước giải quyết cái này cải tiến vấn đề.
+
+Trần Chu giải quyết ý nghĩ cùng Erdos phỏng đoán chứng minh phương pháp giống nhau, là căn cứ vào một cái thành lập đại tố số khoảng cách đơn giản phương pháp.
+
+Một cái đại tố số khoảng cách tương đương với hai cái tố số chi gian một trường liệt phi tố số, hoặc là xưng là hợp lại số.
+
+Đơn giản cử cái ví dụ, trước từ con số 2, 3, 4,…… 101 bắt đầu.
+
+Sau đó mỗi cái số hơn nữa 101 giai thừa, cũng chính là 101!.
+
+Này liệt con số liền biến thành 101! +2, 101! +3, 101! +4,…… 101! +101.
+
+Bởi vì 101! Có thể bị từ 2 đến 101 con số chia hết, bởi vậy này liệt con số mỗi cái số đều là hợp lại số.
+
+Cũng chính là 101! +2 có thể bị 2 chia hết, 101! +3 có thể bị 3 chia hết, lấy này loại suy.
+
+Loại này đơn giản phương pháp, kỳ thật là cao trung đại số phương pháp rất nhỏ biến hình.
+
+Nếu đạt được hợp lại dãy số biểu là khả năng, như vậy liền có thể lấy này tiến hành tố số khoảng cách vấn đề nghiên cứu.
+
+Một buổi trưa thời gian, Trần Chu ở thư viện, toàn thân tâm nghiên cứu Cramér phỏng đoán tu chỉnh vấn đề.
+
+Tuy rằng không có giải quyết vấn đề, nhưng là Đào Triết Hiên chờ năm vị giáo thụ nghiên cứu phương pháp, vẫn là cho Trần Chu không ít thu hoạch.
+
+Cũng không giống ngay từ đầu, hắn nếm thử dùng loại này phương pháp đi giải quyết Cramér phỏng đoán như vậy.
+
+Buổi chiều 6 giờ, Trần Chu cùng Dương Y Y tay cầm tay đi ra thư viện.
+
+Nếu về tới Yến Đại, về tới lúc trước học tập sinh hoạt tiết tấu, kia Trần Chu bên cạnh, tự nhiên có Dương Y Y làm bạn.
+
+Loại trạng thái này, cũng là Trần Chu nhất quen thuộc cùng thích trạng thái.
+
+Mỗi lần gác xuống bút, một quay đầu là có thể nhìn đến yêu nhất nữ hài, thật sự thực hảo.
+
+Vốn dĩ cùng Dương Y Y tính toán trực tiếp đi thực đường ăn cơm rưới món kho, lại không nghĩ rằng Thẩm Tĩnh điện thoại đánh lại đây.
+
+Trần Chu chuyển được điện thoại; “Học trưởng, đã trở lại?”
+
+Thẩm Tĩnh nói; “Đúng vậy, vừa đến trường học, ngươi ở đâu đâu?”
+
+Trần Chu trả lời; “Mới từ thư viện ra tới.”
+
+Thẩm Tĩnh bên này trầm mặc hai giây, mới nói nói; “Hảo đi, ngươi trừ bỏ đi thư viện, cũng không địa phương đi……”
+
+Trần Chu tức khắc không vui nói; “Ai nói, còn có vật viện, còn có máy gia tốc phòng thí nghiệm, ta đều có thể đi a!”
+
+Thẩm Tĩnh im lặng không nói, hắn rất tưởng nói, trừ bỏ học tập cùng nghiên cứu địa phương, còn có sao?
+
+Nhưng Thẩm Tĩnh cuối cùng không có nói như vậy, hắn nói; “Ta tới tìm ngươi đi, Ngô tiến sĩ bên kia công đạo điểm sự tình.”
+
+Trần Chu đáp; “Hảo, ta cùng Y Y đi thực đường, ngươi lại đây đi.”
+
+Chờ đến Trần Chu cùng Dương Y Y đi vào thực đường khi, Thẩm Tĩnh đã ở thực đường cửa chờ.
+
+Vừa thấy đến Thẩm Tĩnh, Trần Chu liền cười hỏi; “Học trưởng, như thế nào? Lưu lại cảm giác không tồi đi?”
+
+Nghe được lời này, Thẩm Tĩnh tức giận nói; “Khó chịu!”
+
+Trần Chu kinh ngạc hỏi; “Sao có thể? Ta đều đi rồi, bọn họ khẳng định có rất nhiều vấn đề đuổi theo ngươi hỏi nha? Này còn không phải là ngươi biểu diễn thời gian sao?”
+
+Thẩm Tĩnh nhìn Trần Chu liếc mắt một cái, bất đắc dĩ nói; “Ta cũng tưởng như vậy nha, nhưng sự thật không phải a……”
+
+Thẩm Tĩnh ngay sau đó liền bắt đầu rồi phun tào, đem hắn còn không có bắt đầu trang bức, đã bị người ngạnh sinh sinh đánh gãy, sau đó còn giúp Trần Chu trang sóng bức ngọn nguồn, toàn phun ra.
+
+Trần Chu nghe xong, không cấm cười ha ha lên.
+
+Dương Y Y ở một bên cũng nhịn không được nhẹ giọng cười nói; “Học trưởng, đây là ngươi không có nắm chắc cơ hội nha, ngươi nhiều học học hắn, không phải được rồi?”
+
+Thẩm Tĩnh nghe vậy, nhíu mày nhìn đôi tình lữ này, khẽ thở dài; “Ai, ta cũng là như vậy tưởng, chính là học không tới nha! Hắn có thể một tuần học được như vậy nhiều đồ vật, còn đem đầu đề giải quyết, nhưng ta không được nha……”
+
+Trần Chu nhịn cười ý, trêu ghẹo nói; “Nam nhân sao, như thế nào có thể nói chính mình không được?”
+
+Thẩm Tĩnh; “……”
+
+Trần Chu nghĩ đến Thẩm Tĩnh trong điện thoại nói Ngô tiến sĩ có chuyện công đạo, liền hỏi nói; “Học trưởng, ngươi nói Ngô tiến sĩ công đạo điểm sự tình?”
+
+Thẩm Tĩnh gật gật đầu, trầm ngâm một chút, nói; “Là công đạo điểm sự tình. Ngô tiến sĩ hy vọng, hy vọng ngươi không cần từ bỏ tài liệu học mặt trên thiên phú, nàng cảm thấy ngươi nhất định có thể ở phương diện này làm ra một ít thành tựu.”
+
+Trần Chu đợi một hồi, thấy Thẩm Tĩnh tựa hồ nói xong, liền hỏi nói; “Không có? Liền này?”
+
+Thẩm Tĩnh khó hiểu nhìn Trần Chu; “Liền này đó a, làm sao vậy?”
+
+“Không, không có gì……” Trần Chu lược hiện xấu hổ, hắn còn tưởng rằng Ngô Hinh Nguyệt tiến sĩ có cái gì đầu đề thượng sự muốn công đạo đâu, kết quả là chuyện này.
+
+Thẩm Tĩnh; “Ngươi tưởng cái gì?”
+
+Trần Chu; “Không có gì…… Kia gì, cảm tạ Ngô tiến sĩ quan tâm, bất quá, này còn dùng nói sao?”
+
+Thẩm Tĩnh; “……”
+
+Mấy người lại đơn giản nói chuyện phiếm vài câu, Trần Chu lấy ra di động gọi điện thoại.
+
+Buổi tối, vẫn là đi ra ngoài ăn một đốn đi.
+
+Hiện tại Thẩm Tĩnh trở về, vừa lúc đem Phương Kết Minh cũng kêu thượng.
+
+Phương Kết Minh lần này đầu đề thượng, không hai lời liền đáp ứng hỗ trợ, Trần Chu vẫn là nhớ kỹ.
+
+Chờ đến cùng Phương Kết Minh sẽ cùng, bốn người liền lập tức ra cổng trường, gần đây tìm một nhà cá nướng cửa hàng.

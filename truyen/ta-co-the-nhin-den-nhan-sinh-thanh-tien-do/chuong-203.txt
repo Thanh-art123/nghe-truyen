@@ -1,0 +1,74 @@
+Chương 203 phòng học sát thủ!
+
+Trần Yến Hiên nghe xong lời này về sau, cũng không có quá nhiều giải thích, mà là nói ra“Ta là tới dự thính!”
+“Lập trình năng lực +0.01%........”
+Vị lão sư kia tên là Tiết Trọng Đạo, giảng trong chốc lát điểm tri thức về sau, liền muốn gọi đồng học đi lên, khảo nghiệm một chút nghe giảng bài thành quả.
+
+Tại trong lớp của hắn, cho tới bây giờ là cấm đồng học mang điện thoại loại hình điện tử sản phẩm đến lên lớp.
+Mà Trần Yến Hiên bởi vì lần đầu lên lớp, không hiểu quy củ này, cũng là cầm điện thoại di động lên xem xét tư liệu.
+
+Kết quả bị Tiết Trọng Đạo phát hiện, nhìn thấy có người vậy mà tại trong lớp của chính mình chơi điện thoại, Tiết Trọng Đạo không khỏi giận dữ nói
+“Tên kia chơi điện thoại di động đồng học, xin ngươi đi lên!”
+
+Trần Yến Hiên cũng là từ xem xét trong tư liệu trong nháy mắt đánh thức, nhìn thấy người bên cạnh đều dùng một mặt đồng tình ánh mắt nhìn về phía chính mình.
+Trần Yến Hiên cũng là giải thích nói“Lão sư, kỳ thật ta không phải đang chơi.......”
+
+Nói còn không có nói ra miệng, liền bị Tiết Trọng Đạo đánh gãy nói ra“Không cần giải thích cho ta, ta muốn là của ngươi làm bài kết quả!”
+Ngay sau đó Trần Yến Hiên ngẩng đầu nhìn lên, một đạo lập trình đề mục sôi nổi đáy mắt
+
+“Phân tích phía dưới nhu cầu, cùng sử dụng dấu hiệu thực hiện
+1.công năng miêu tả; mô phỏng máy kế toán công năng, đối với định nghĩa.......”
+
+Nhìn thấy đề này về sau, Trần Yến Hiên cũng là một giây cũng không hề dùng đến, nhanh chóng từ trên máy vi tính đánh lên dấu hiệu cùng chương trình đến.
+Public static void main(string[] args) {
+Int a=20;......
+
+Theo từng hàng dấu hiệu bị Trần Yến Hiên đánh xuống, sau đó Tiết Trọng Đạo nhìn thấy Trần Yến Hiên đánh xuống dấu hiệu sau.
+Cũng là nhẹ gật đầu, nói ra“Ngươi tên là gì? Ta tại sao không có gặp qua ngươi?”
+
+Trần Yến Hiên thành thật trả lời“Lão sư ngài tốt, ta gọi Trần Yến Hiên, là Lý Tùng hiệu trưởng đặc phê ta đến dự thính!”
+
+Tiết Trọng Đạo cũng là nghĩ lên đoạn thời gian trước Lý Tùng cùng hắn nói qua có cái học sinh muốn tới dự thính, hay là cái sinh viên năm thứ 2, lúc đầu tưởng rằng cái cá nhân liên quan.
+
+Không nghĩ tới hôm nay thấy một lần, phát hiện năng lực vậy mà so với hắn mang có chút lớn bốn học sinh năng lực còn mạnh hơn.
+Trần Yến Hiên đang làm xong đề mục sau, cũng là đem hắn cầm điện thoại sự tình từ đầu chí cuối giải thích một chút, Tiết Trọng Đạo nhẹ gật đầu.
+
+Nói ra“Trần Yến Hiên đúng không, về sau ngươi tại trong lớp của ta có thể mang điện thoại, nhưng là giới hạn tại nhìn tư liệu!”
+Trần Yến Hiên vội vàng nói cảm tạ“Tạ ơn lão sư!”
+Trở lại trên chỗ ngồi sau, nhìn thấy bạn học chung quanh đều dùng ánh mắt lộ vẻ kỳ quái nhìn về phía mình.
+
+Đợi đến tan học đằng sau, những bạn học kia cũng là đem Trần Yến Hiên vây quanh, hỏi
+
+“Trần Đồng Học, ngươi là thế nào từ Tiết Lão Ma nơi đó muốn tới có điện thoại di động đặc quyền, giống chúng ta tại trên lớp học, máy tính muốn giả phần mềm, phòng ngừa lên lớp chơi game. Điện thoại càng là đừng nghĩ!”
+
+Trần Yến Hiên cũng là hồi đáp“Tiết lão sư hẳn là nhìn ta là năm thứ hai đại học, chiếu cố ta!”
+Câu nói này ngữ đưa tới chung quanh đồng học một trận bất mãn,
+
+“Thôi đi! Ta từ ĐH năm 3 bắt đầu liền nghe nói ngươi sự tích, không nghĩ tới ngươi vậy mà có thể đến lớp chúng ta, hiện tại ta duy nhất tuổi tác ưu thế cũng không có!”
+Một vị đồng học vẻ mặt cầu xin nói ra.
+
+Mà đổi thành một vị cũng là nói“Trần Đồng Học, khiêm tốn cố nhiên là tốt sự tình, nhưng là quá phận khiêm tốn, đối với chúng ta tổn thương càng lớn hơn!”
+Lúc này Trần Yến Hiên cũng là biết mình lời nói này đắc tội đám người, cũng là cũng như chạy trốn rời đi phòng học.
+
+Đi đến kế tiếp“Thụ hại lớp”.
+Trần Yến Hiên cũng đi toán học chuyên nghiệp lớp đi một chuyến, còn đi máy tính chuyên nghiệp lớp đi một chuyến.
+Tại trong lớp học, hắn cũng là hiện ra một chút năng lực của mình.
+Nghe lão sư giảng giải,
+“Toán học năng lực +0.001%......”
+
+“Máy tính kỹ thuật +0.01%........”
+Trần Yến Hiên tại ĐH năm 4 trong lớp“Loạn tú” sự tình, cũng là bị truyền đến sân trường trên tường.
+Ban đêm, Trần Yến Hiên trở lại phòng ngủ sau, Ngô Địch cũng là tướng tá vườn trên tường sự tình nói cho Trần Yến Hiên, cũng nói ra
+
+“Nhị ca, ngươi lại toàn trường nổi danh! Cũng thu được một cái ngoại hiệu, gọi“Phòng học sát thủ”!”
+Nghe được cái ngoại hiệu này, Trần Yến Hiên trên đầu không khỏi toát ra mấy đầu hắc tuyến, nói ra“Cái ngoại hiệu này là ai lên?”
+
+Lúc này Tôn Hạo cùng Chu Dương Tuyền hai người cũng là đem Ngô Địch bán, nói ra
+“Lão nhị （ nhị ca ） chúng ta làm chứng, cái ngoại hiệu này là từ Ngô Địch trong miệng truyền đi!”
+Nghe được mình bị hai người không lưu tình chút nào bán, Ngô Địch cũng là phát ra một tiếng oán giận, nói ra
+
+“Rõ ràng nói xong thay ta bảo mật!”
+Mà lúc này, Trần Yến Hiên cũng là một mặt hạch thiện đi đến Ngô Địch trước mặt, nói ra
+“Lão Tứ, hai người chúng ta trò chuyện chút!”
+
+Sau đó, tại 206 trong ký túc xá truyền đến một trận giết heo tiếng kêu, sau đó, chỉ thấy được Ngô Địch, một mặt thụ thương biểu lộ, từ phòng vệ sinh đi ra.

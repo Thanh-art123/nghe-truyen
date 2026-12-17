@@ -1,0 +1,273 @@
+Chương 441: Noether sứ mệnh ( 4000 tự đại chương )
+
+Chương 441; Noether sứ mệnh ( 4000 tự đại chương )
+
+“Hình học đại số vấn đề?”
+
+Trần Chu nhẹ giọng cười cười, nói; “Vậy ngươi hẳn là đi hỏi ta đạo sư, ngươi vừa rồi cũng nói, hắn chính là hình học đại số lĩnh vực đại sư.”
+
+Nói xong, Trần Chu nhìn nhìn biểu.
+
+Vị này Noether học tỷ, đã chậm trễ hắn hơn mười phút thời gian.
+
+Nếu mặt sau, nàng lại không nói ra xảo ngộ mục đích, Trần Chu liền tính toán lập tức cất bước chạy lấy người.
+
+Noether nhìn đến Trần Chu xem biểu động tác, tự nhiên cũng minh bạch Trần Chu ý tứ.
+
+Không hề vòng vo, Noether nói; “Ngươi biết Artin L hàm số đi?”
+
+Trần Chu khẽ nhíu mày; “Artin L hàm số?”
+
+Noether gật gật đầu; “Đúng vậy, Artin L hàm số.”
+
+“Này ta đương nhiên biết.” Trần Chu khó hiểu nói, “Nhưng vấn đề của ngươi nếu cùng Artin L hàm số có quan hệ, vậy ngươi liền càng hẳn là đi hỏi Artin giáo thụ, tin tưởng hắn càng hiểu biết phụ thân hắn công tác.”
+
+Noether lắc lắc đầu; “Artin giáo thụ không thích hợp chúng ta, hắn cũng sẽ không trợ giúp chúng ta.”
+
+Trần Chu lúc này liền có điểm mộng bức, hắn nhìn Noether nói; “Artin giáo thụ không thích hợp các ngươi, chẳng lẽ ta liền thích hợp các ngươi? Nếu nói, Artin giáo thụ sẽ không trợ giúp các ngươi, chẳng lẽ thân là Artin giáo thụ học sinh ta, liền sẽ trợ giúp các ngươi? Còn có, các ngươi là chỉ?”
+
+Đối mặt Trần Chu này một liên xuyến nghi vấn, Noether cũng không có cảm thấy không lễ phép, ngược lại khóe miệng lộ ra một tia ý cười.
+
+Nàng chậm rãi nói; “Ngươi biết Artin giáo thụ phụ thân, Emir Artin giáo thụ để lại cho đời sau hai đại toán học nan đề sao?”
+
+Trần Chu sửng sốt một chút, nhẹ giọng nói; “Galois đàn Artin L hàm số tuyến tính tỏ vẻ? Còn có cấp định chứng số a, cầu a là bất đồng số nguyên tố p mô nguyên căn tần suất?”
+
+“Không sai!” Nghe được Trần Chu nói, Noether biểu tình lại trở nên kích động lên, “Này hai đại toán học nan đề, không chỉ là Emir Artin giáo thụ để lại cho đời sau toán học nan đề, cũng là đại số trong lĩnh vực quan trọng nhất hai đại nan đề!”
+
+Trần Chu nhìn Noether liếc mắt một cái, nhưng hắn không phải thực minh bạch, người này vì cái gì kích động như vậy.
+
+Chẳng lẽ nói, trước mắt Noether học tỷ, thật sự cùng đại số nữ vương có quan hệ?
+
+Nhưng này không phải Emir Artin giáo thụ lưu lại sao?
+
+Trần Chu nhìn không ra đáp án.
+
+Bất quá, đối với Noether trong miệng nói, Trần Chu vẫn là man tán đồng.
+
+Đặc biệt là L hàm số cái này ngoạn ý, ở hiện đại toán học trung, xác thật chiếm rất quan trọng địa vị.
+
+Từ Euler suy xét hàm số ζ(S)=∑n=1→∞n^(S) cũng chứng minh rồi này ở S=2 điểm giá trị 1+1/2^2+3^2+……=π^2/6 bắt đầu.
+
+Lúc sau Riemann ở này trứ danh luận văn trung, đưa ra này một hàm số thỏa mãn ba cái điều kiện.
+
+Một cái là này có biểu đạt thức ∑n=1→∞n^(S)=p∏prime1/1p^(S).
+
+Một cái là này ở 1S cùng S giá trị, có tính đối xứng, thỏa mãn nhất định hàm số phương trình.
+
+Cuối cùng một cái, còn lại là này bình phàm 0 điểm phân bố ở thẳng tắp Re(S)=1/2 thượng.
+
+Trước hai cái thực dễ dàng dùng sơ đẳng phương pháp chứng minh, mà cái thứ ba, chính là trứ danh Riemann giả thiết.
+
+Mà cho tới bây giờ, này một hàm số, cũng thông thường bị xưng là Riemann ζ hàm số.
+
+Cũng là mỗ một loại hàm số đặc thù tình hình, này một loại hàm số tắc bị xưng là L hàm số.
+
+L hàm số có cùng loại kể trên ba cái điều kiện tính chất, đồng thời chúng nó ở đặc thù điểm giá trị, có cùng loại Euler biểu đạt thức.
+
+Đừng cảm thấy này một mơ hồ thuyết minh, nhìn giống sơ đẳng đại số giống nhau.
+
+Trên thực tế, nó hàm nghĩa khắc sâu vô cùng.
+
+Đến nỗi nguyên nhân sao……
+
+Nó bao hàm Mỹ quốc Clay viện nghiên cứu ở 21 thế kỷ sơ đưa ra bảy cái trăm vạn tiền thưởng nan đề Thiên niên kỷ trung ba cái —— Phỏng đoán Birch và SwinnertonDyer, Hodge phỏng đoán cùng Riemann phỏng đoán.
+
+Trừ cái này ra, còn có mặt khác rất nhiều trứ danh phỏng đoán.
+
+Từ ở nào đó ý nghĩa tới nói, L hàm số này một thuyết minh sau lưng, ẩn tàng rồi một loạt vô cùng to lớn toán học kết cấu.
+
+Này đó kết cấu sau lưng, không chỉ là vấn đề bản thân hàm nghĩa, còn bao hàm rất nhiều cường hữu lực giải quyết công cụ.
+
+Ngoài ra, L hàm số về cơ bản có hai loại bất đồng khởi nguyên L hàm số, phân biệt là Motivic L hàm số cùng tự thủ L hàm số.
+
+Artin L hàm số, cũng liền bao hàm tại đây trong đó.
+
+Mà Motivic L hàm số tắc khởi nguyên với đại số số luận cùng hình học đại số.
+
+Mọi người đều biết, đại số số luận một cái trung tâm vấn đề, là cầu giải số nguyên hệ số một nguyên đa thức phương trình.
+
+Đối với mỗi một cái tố số p, đều có thể suy xét mô p tình hình, cũng được đến hữu hạn vực thượng một nguyên đa thức phương trình.
+
+Trên nguyên tắc tới nói, có thể thực dễ dàng cầu giải.
+
+Mà mô p giải, như thế nào liên hệ với số nguyên giải, lại là số luận một cái vấn đề quan trọng.
+
+Gauss cùng Euler phát hiện trứ danh lần thứ hai lẫn nhau phản luật, chính là này một vấn đề, ở một nguyên lần thứ hai đa thức đặc thù tình hình giải.
+
+Sau lại, theo 20 thế kỷ sơ loại vực luận này một quan trọng phát hiện, đối với lớn hơn nữa một loại một nguyên đa thức phương trình, giải quyết này một vấn đề.
+
+Nhưng là này một loại phương trình cũng không phải từ đa thức số lần hạn định, mà là quyết định bởi với phương trình nội chứa tính đối xứng.
+
+Càng thêm chính xác mà nói, quyết định bởi với nó Galois đàn.
+
+Không thể không nói, toán học phát triển, thật là dựa nào đó đại thần.
+
+Không ngừng với Gauss Euler Riemann, Galois ở 19 thế kỷ sơ cách mạng tính công tác, chính là lần đầu tiến cử đàn luận.
+
+Hơn nữa lợi dụng đàn luận tới chính xác mà độ lượng đa thức tính đối xứng.
+
+Cũng bởi vậy, toán học gia nhóm lần đầu tiên có thể tránh đi rườm rà tính toán, dùng càng sâu trình tự trừu tượng tính chất, đi xử lý mặt ngoài càng thêm cụ thể vấn đề.
+
+Này cũng tiêu chí hiện đại đại số bắt đầu.
+
+Một nguyên đa thức phức tạp tính, cũng liền ở chỗ Galois đàn phức tạp tính.
+
+Mà loại vực luận xử lý trao đổi Galois đàn tình hình.
+
+Đến nỗi phi trao đổi tình hình, tắc bởi vì muốn phức tạp nhiều, trở thành hiện đại Langlands cương lĩnh một cái quan trọng mục tiêu.
+
+Langlands cương lĩnh chính là Trần Chu luận văn tam đại thẩm bản thảo người chi nhất, Langlands giáo thụ làm ra tới.
+
+Có thể nói, từ trình độ nhất định thượng, L hàm số dẫn đường hiện đại đại số phát triển.
+
+Mà làm có lãnh đạo địa vị đại số gia, Emir Artin giáo thụ sở lưu lại hai cái nan đề, xác thật có thể nói là đại số trong lĩnh vực quan trọng nhất hai đại nan đề.
+
+Chính là, này cùng hiện tại chính mình, có bao nhiêu quan hệ đâu?
+
+Trần Chu liền nói; “Xác thật là hai cái rất quan trọng nan đề, chính là này hai cái nan đề giải quyết, lại không phải dễ dàng như vậy. Nếu ngươi ở nghiên cứu chúng nó, kia chúc ngươi vận may.”
+
+Noether không để ý đến Trần Chu nói, nàng nhìn chằm chằm Trần Chu nói; “Chẳng lẽ ngươi không cảm thấy giải quyết như vậy nan đề, là thập phần có lực hấp dẫn một sự kiện sao?”
+
+Trần Chu cau mày nhìn về phía Noether, đây là muốn mượn sức chính mình?
+
+Thấy Trần Chu không nói gì, Noether tiếp tục nói; “Thậm chí còn, chúng ta có thể căn cứ vào này, giải quyết L hàm số này một hệ liệt vấn đề! Bao gồm Langlands cương lĩnh ở bên trong một loạt vấn đề!”
+
+Trần Chu toét miệng, vị này học tỷ, sợ không phải không ngủ tỉnh đi?
+
+Langlands cương lĩnh? BSD phỏng đoán? Hodge phỏng đoán? Riemann phỏng đoán?
+
+Này một hệ liệt…… Vấn đề?
+
+Trần Chu rất tưởng hỏi một chút nàng, nàng có giải quyết qua toán học phỏng đoán sao?
+
+Nếu như không có, hắn có thể nói cho nàng một ít kinh nghiệm.
+
+Toán học phỏng đoán cũng thật không phải toán học suy nghĩ vớ vẩn, tùy tùy tiện tiện liền giải quyết một loạt vấn đề.
+
+Đó là toán học gia trí tuệ kết tinh, là yêu cầu toán học linh cảm.
+
+Xa không phải ngoài miệng nói nói đơn giản như vậy.
+
+“Cái này……” Trần Chu chần chờ nói, “Các ngươi nghiên cứu thì tốt rồi, không cần tính thượng ta.”
+
+Noether sửng sốt một chút, chợt nói; “Chẳng lẽ ngươi không có hứng thú sao?”
+
+Trần Chu lắc lắc đầu, đúng sự thật nói; “Cảm thấy hứng thú là cảm thấy hứng thú, nhưng giải quyết nan đề, cũng không phải là chỉ dựa vào cảm thấy hứng thú, là được.”
+
+Rốt cuộc, này một hệ liệt vấn đề, xác thật lệnh Trần Chu vô hạn hướng về.
+
+Muốn nói không có hứng thú, vậy quá giả.
+
+Tin tưởng trên thế giới bất luận cái gì một vị toán học gia, đều sẽ không đối Riemann phỏng đoán, đối BSD phỏng đoán, đối Hodge phỏng đoán, không có hứng thú.
+
+Nghe được Trần Chu nói, Noether yên lặng nhẹ nhàng thở ra, đây mới là chính mình nhìn trúng người.
+
+Tạm dừng một lát, Noether lại lần nữa nói; “Này hai đại nan đề, kỳ thật không chỉ là Emir Artin giáo thụ một người đề ra, cũng không chỉ là hắn một người nghiên cứu đầu đề.”
+
+“Này hai đại nan đề, cũng là Emir Noether giáo thụ, Richard bố tha nhĩ giáo thụ cùng Hull mục đặc ha tắc giáo thụ nghiên cứu đầu đề.”
+
+“Đặc biệt là Emir Noether giáo thụ, làm đại số nữ vương, nàng tại đây hai vấn đề nghiên cứu thượng, sớm có dự kiến tính!”
+
+Noether thanh âm, từ bình đạm chậm rãi lại lần nữa trở nên kích động.
+
+Đặc biệt là nói đến Emir Noether vị này đại số nữ vương khi, thân thể của nàng tựa hồ đều đang run rẩy.
+
+Chú ý tới này đó Trần Chu, trong lòng cũng có chính mình đáp án.
+
+Xem ra, chính mình lúc trước suy đoán là đúng.
+
+Trước mắt vị này Noether học tỷ, cùng toán học sử thượng đại số nữ vương, có không giống bình thường liên hệ.
+
+Cùng lúc đó, Trần Chu đại khái cũng đoán được Noether cùng chính mình nói đông nói tây như vậy nửa ngày ý đồ.
+
+Quả nhiên, không chờ Trần Chu hỏi ra khẩu, Noether liền chính mình bình phục tâm tình; “Xin lỗi, vừa rồi có chút thất thố. Ngươi đại khái suy nghĩ, ta cùng Emir Noether giáo thụ, là cái gì quan hệ đi?”
+
+“Ta xác thật tò mò các ngươi chi gian là cái gì quan hệ, theo ta được biết, Emir Noether giáo thụ chính là chung thân chưa gả?” Trần Chu gật gật đầu, đảo cũng không giấu giếm ý nghĩ của chính mình.
+
+Noether nghe vậy, khóe miệng hơi hơi mỉm cười, giải thích nói; “Emir Noether, là ta ông cố nãi nãi.”
+
+Trần Chu ngay từ đầu không phản ứng lại đây, nhưng ngay sau đó liền minh bạch.
+
+Emir Noether giáo thụ còn có ba cái đệ đệ.
+
+Nói vậy, trước mắt Noether học tỷ, chính là mỗ một người hậu đại đi?
+
+Trần Chu không nghĩ tới chính mình ở lần đầu tiên gặp mặt khi đoán mò, cư nhiên thật đúng là liền đoán đúng rồi.
+
+Chẳng lẽ nói, ở Mỹ quốc này, liền dễ dàng như vậy gặp được toán học thế gia?
+
+Chính mình đạo sư Artin giáo thụ đúng vậy, hiện tại vị này Noether học tỷ thân phận, cũng bị chứng thực.
+
+Trần Chu nghĩ nghĩ, nói; “Cho nên, đây là ngươi muốn nghiên cứu mấy vấn đề này nguyên nhân sao?”
+
+Noether gật gật đầu, nàng biểu tình có vẻ rất là trầm trọng; “Từ ông cố nãi nãi qua đời sau, Noether gia tộc tuy rằng không có lại ra quá một người cũng đủ trứ danh toán học gia, nhưng là Noether gia tộc người, đều không có từ bỏ quá ở toán học thượng vinh quang.”
+
+“Từ ta xuất thân khi khởi, phụ thân ta liền nói cho ta, Noether gia tộc con cái cần thiết một lần nữa nhặt lên ngày xưa toán học vinh quang.”
+
+“Cho nên, gia tộc bọn ta nhiệm vụ, hoặc là nói là ta nhiệm vụ, chính là muốn giải quyết này đó toán học di lưu vấn đề.”
+
+“Cũng bởi vậy, ta lựa chọn đại số lĩnh vực tiến hành nghiên cứu cùng học tập. Ta cùng ta đạo sư Michelle giáo thụ, cũng vẫn luôn ở thử giải quyết này đó nan đề.”
+
+Nói đến này, Noether biểu tình biến hóa một chút, ngữ khí kiên định nói; “Ta cũng tin tưởng, chúng ta cuối cùng có thể giải quyết này đó di lưu toán học nan đề, ta cũng có thể đủ sử Noether gia tộc, khôi phục ngày xưa toán học vinh quang!”
+
+Trần Chu nghe xong, nhìn nhìn lại trước mắt này tinh xảo nữ hài, không biết nên nói cái gì hảo.
+
+Ít nhất, này phân gánh vác khởi gia tộc sứ mệnh dũng khí, Trần Chu vẫn là rất bội phục.
+
+Vứt bỏ mặt khác không nói, từ lần trước Noether hỏi chính mình vấn đề tới xem, này nữ hài toán học thiên phú cũng không kém.
+
+Tuy rằng không tính đứng đầu, cũng so ra kém chính mình, nhưng là có này phân cường đại nội tâm nói, cũng đủ để ở toán học thượng, lấy được nhất định thành quả.
+
+Đến nỗi nàng trong miệng nan đề, vậy không chỉ là xem thiên phú vấn đề.
+
+Trần Chu trong lúc suy tư, Noether lại lần nữa mở miệng nói; “Trần Chu đồng học, ta trịnh trọng mời ngươi, gia nhập ta cùng ta đạo sư đầu đề tổ, cùng chúng ta cùng nhau, cộng đồng nghiên cứu này đó nan đề. Ngươi không cần lập tức cự tuyệt ta, ta hy vọng ngươi nghiêm túc suy xét một chút ta mời.”
+
+Noether ngữ khí thực thành khẩn, ánh mắt cũng thực chân thành tha thiết.
+
+Tân sinh vũ hội cũng không phải nàng lần đầu tiên nhìn thấy Trần Chu, lúc trước nàng là xem qua Trần Chu báo cáo hội.
+
+Cũng là từ kia tràng báo cáo hội, Noether nhận thức đến Trần Chu.
+
+Vị này tuổi trẻ học sinh, cho nàng để lại khắc sâu ấn tượng.
+
+Cho nên, mới có sau lại tân sinh vũ hội vấn đề cố vấn.
+
+Đó là một lần vấn đề cố vấn, cũng là một lần thực lực thử.
+
+Lại trải qua trong khoảng thời gian này, Noether sở nghe được các vị giáo thụ đối Trần Chu đánh giá.
+
+Nàng rốt cuộc hạ quyết tâm, mời Trần Chu.
+
+Lúc này mới có hôm nay này một mạc.
+
+Trần Chu có chút khó hiểu hỏi; “Vì cái gì là ta? Ta còn là cảm thấy Artin giáo thụ, càng có thể trợ giúp các ngươi đi?”
+
+Noether lại lần nữa lắc lắc đầu, nói ra đồng dạng lời nói; “Artin giáo thụ không thích hợp chúng ta, hắn cũng sẽ không trợ giúp chúng ta.”
+
+Trần Chu; “Vì cái gì?”
+
+Noether trầm mặc một hồi, mới nói một câu; “Bởi vì Emir Artin giáo thụ cùng Emir Noether giáo thụ quan hệ.”
+
+Trần Chu sửng sốt một chút, chợt nói; “Xin lỗi, ta không có thám thính riêng tư ý tứ.”
+
+Noether nhẹ giọng cười nói; “Mặt khác, Artin giáo thụ đều là cổ giả, ngươi khẳng định so với hắn thú vị nhiều. Hơn nữa, thân là bạn cùng lứa tuổi chúng ta, giao lưu lên, khẳng định càng phương tiện.”
+
+Trần Chu cũng cười nói; “Học thuật giao lưu, có cái gì thú vị không thú vị, ta ngược lại cảm thấy này đó toán học giáo thụ, có đôi khi rất đáng yêu.”
+
+Noether hơi hơi sửng sốt, ngẩng đầu nhìn Trần Chu liếc mắt một cái, người này là thật đến không hiểu, vẫn là?
+
+Trần Chu này sẽ lại nhìn nhìn biểu, sau đó quay đầu cùng Noether nói; “Ngươi mời, ta đại khái vô pháp đáp ứng. Bất quá, ngươi nếu gặp được cái gì vấn đề, yêu cầu câu thông, hoặc là kiến nghị nói, có thể cho ta phát bưu kiện.”
+
+Nói xong, lưu lại vẻ mặt dại ra Noether, Trần Chu lập tức hồi chính mình ký túc xá đi.
+
+Nhìn Trần Chu bóng dáng, Noether một hồi lâu mới hồi phục tinh thần lại.
+
+Tuy rằng Trần Chu cự tuyệt nàng, nhưng nàng cũng không có tính toán liền như vậy từ bỏ.
+
+Như nhau nàng, cho dù biết chính mình ở toán học thượng thiên phú, khả năng cũng không xông ra.
+
+Nhưng vẫn như cũ dứt khoát kiên quyết đi lên toán học con đường này giống nhau.
+
+Trần Chu là nàng thực xem trọng người.
+
+Nàng trực giác nói cho nàng, Trần Chu người này toán học thiên phú, cực kỳ đáng sợ!

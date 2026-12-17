@@ -1,0 +1,139 @@
+Chương 130: Clifford phân tích
+
+Chương 130; Clifford phân tích
+
+Trần Chu nhìn Ngô Tây Bình nghiêm túc biểu tình, hắn đột nhiên cảm giác bị gõ một gõ hình như là chính mình, mà không phải Thẩm Tĩnh.
+
+Làm vị này học sinh tự hỏi một hồi, Ngô Tây Bình mới nói nói; “Có hay không phương hướng đâu?”
+
+Trần Chu không nói chuyện, mà là tìm một trương A4 giấy nháp cùng bút lông, xoát xoát xoát viết xuống một hàng tự.
+
+【Clifford phân tích trung toàn thuần hàm số cập tương quan tính tử tính chất 】
+
+Tạm dừng một lát, Trần Chu tiếp tục viết đến
+
+【Clifford phân tích là hàm số lý luận chủ yếu chi nhánh chi nhất, nó nghiên cứu chính là định nghĩa với thật ( hoặc phục ) cao duy Euclid không gian, lấy giá trị với phép nhân không thể trao đổi Clifford đại số hàm số các loại phân tích tính chất, phiếm hàm tính chất, tính tử lý luận cập các loại biên giá trị vấn đề...】
+
+Ngô Tây Bình rất có hứng thú nhìn, nhẹ nhàng gật gật đầu; “Clifford phân tích là kinh điển đơn nguyên phục phân tích, bốn nguyên số phân tích cùng đa nguyên phục phân tích ở cao duy không gian tự nhiên mở rộng.”
+
+Trần Chu buông bút, tiếp theo Ngô Tây Bình nói nói; “Ở Clifford phân tích trung, nhiệt điểm nghiên cứu vấn đề chi nhất, là nghiên cứu ở khoảng cách Euclid cùng phi Euclid độ lượng hạ các loại toàn thuần hàm số tính chất, cùng với cùng toàn thuần hàm số tương quan các loại tích phân tính tử tính chất.”
+
+“Đơn nguyên phục phân tích cùng đa nguyên phục phân tích chủ yếu nghiên cứu đối tượng là toàn thuần hàm số, mà toàn thuần hàm số ở Clifford phân tích trung đối ứng hàm số chúng ta xưng là chính tắc hàm số.”
+
+Ngô Tây Bình mắt lộ ra tán thưởng chi sắc; “Như thế nào nghĩ đến nghiên cứu vấn đề này?”
+
+Trần Chu giải thích nói; “Suy nghĩ khá dài thời gian, vừa vặn đọc sách thấy được cái này phương diện.”
+
+Ngô Tây Bình gật gật đầu; “Trước mắt, phục Clifford phân tích trung chính tắc hàm số và tương quan tính tử, cái này phương diện lý luận nghiên cứu xác thật không nhiều lắm. Là một cái không tồi nghiên cứu phương hướng.”
+
+Dừng một chút, Ngô Tây Bình lại hỏi; “Có cái gì cụ thể ý tưởng sao?”
+
+Trần Chu nhìn nhìn Ngô Tây Bình, Ngô Tây Bình chính diện mang mỉm cười nhìn hắn.
+
+Nghĩ nghĩ, Trần Chu hơi chút tổ chức một chút ngôn ngữ; “Cauchy tích phân công thức ở kinh điển đơn nguyên phục phân tích cùng đa nguyên phục phân tích trung, đều khởi có tầm ảnh hưởng lớn tác dụng. Nó đã là toàn thuần hàm số tích phân biểu đạt thức, cũng là nghiên cứu toàn thuần hàm số các loại tính chất quan trọng công cụ.”
+
+“Mặt khác, Cauchy tích phân công thức ở Clifford phân tích trung cũng khởi thập phần quan trọng tác dụng, là nghiên cứu chính tắc hàm số tính chất công cụ, hơn nữa nó có thể cung cấp đủ loại tích phân tính tử.”
+
+Nghe được Trần Chu nói, Ngô Tây Bình tán dương; “Cái này ý nghĩ thực không tồi, thông qua Cauchy tích phân công thức đi nghiên cứu các loại tích phân tính tử tốt đẹp tính chất.”
+
+“Ân…” Lược hơi trầm ngâm, Ngô Tây Bình tiếp tục nói, “Cái này ý nghĩ còn có thể lại mở rộng một chút, tỷ như, tích phân tính tử tốt đẹp tính chất ở cầu giải thiên vi phân phương trình khi, khởi mấu chốt tác dụng. Ngươi có thể từ tương quan tính tử một ít phiếm hàm tính chất, vì cầu giải phục thiên vi phân phương trình thành lập lý luận cơ sở.”
+
+“Thiên vi phân phương trình……” Trần Chu lặp lại nhấm nuốt Ngô Tây Bình lời này, theo cái này ý nghĩ, trong đầu tương quan tri thức không ngừng hiện lên.
+
+Trần Chu liền như vậy đứng lặng ở Ngô Tây Bình bàn làm việc bên, lâm vào tự hỏi bên trong.
+
+Khi thì lộ ra bừng tỉnh chi sắc, khi thì nhíu chặt mày.
+
+Ngô Tây Bình nhìn đến Trần Chu trên mặt biến hóa biểu tình, không tiếng động cười cười.
+
+Vì không đánh gãy Trần Chu ý nghĩ, hắn tận lực đem động tác phóng nhẹ, thong thả lấy ra giấy nháp cùng bút, lo chính mình ở giấy nháp thượng viết biểu thức số học.
+
+Trong lúc nhất thời, Ngô Tây Bình văn phòng chỉ còn lại có ngòi bút ở trang giấy thượng xẹt qua sàn sạt thanh.
+
+Thật lâu sau, Trần Chu từ nhập định trạng thái phục hồi tinh thần lại, hắn nhẹ giọng nói; “Lão sư, cảm ơn ngài.”
+
+Ngô Tây Bình hướng Trần Chu cười cười, nói; “Sẽ không nói ta thiên vị ngươi học trưởng đi?”
+
+“Khụ khụ……” Trần Chu ho nhẹ hai tiếng, “Lão sư ngươi nhất định là hiểu lầm cái gì, ta như thế nào sẽ như vậy cảm thấy đâu……”
+
+Tạm dừng một chút, Trần Chu tiếp tục nói; “Lão sư, cái này đầu đề thâm nhập đi xuống nói, khó khăn có điểm đại ai, ngươi xem có phải hay không?”
+
+Ngô Tây Bình ngẩng đầu nhìn Trần Chu liếc mắt một cái, chậm rì rì nói; “Không có việc gì, ta tin tưởng ngươi có thể. Ân, câu nói kia nói như thế nào tới?”
+
+Trần Chu; “Câu nào lời nói?”
+
+Ngô Tây Bình cười nói; “Ta xem trọng ngươi nga!”
+
+Trần Chu; “……”
+
+Từ Ngô Tây Bình văn phòng ra tới, đã mau buổi chiều 4 điểm.
+
+Trần Chu đem vừa rồi hắn viết giấy nháp cũng mang theo ra tới, chiết hảo cất vào túi.
+
+Sau đó lấy ra di động nhìn thoáng qua, Dương Y Y cho hắn đã phát vài điều tin tức.
+
+【 ngươi như thế nào đi lâu như vậy? 】
+
+【 ngươi còn tới hay không thư viện? 】
+
+【 ngươi lại không tới, vị trí đã bị người chiếm nga. 】
+
+【 hảo đi, vị trí không có, ngươi đừng tới……】
+
+Trần Chu cười trở về một cái tin tức 【 ta lập tức lại đây, bị Ngô giáo thụ lưu lại 】.
+
+Chờ Trần Chu đi vào thư viện, Dương Y Y bên cạnh, vốn dĩ thuộc về hắn vị trí, quả nhiên có người chiếm.
+
+Người này Trần Chu cũng gặp qua một mặt, Dương Y Y một vị khác bạn cùng phòng, kêu Vưu Vũ Nhu, cùng Lý Tĩnh giống nhau, là thiên văn hệ.
+
+Vật viện thiên văn hệ cũng chỉ có Lý Tĩnh cùng Vưu Vũ Nhu hai vị này nữ sinh.
+
+Đương nhiên, vật lý hệ cũng chỉ có Dương Y Y một vị nữ sinh.
+
+“Này không hảo đem vị trí cướp về đi?” Trần Chu chần chờ đi hướng Dương Y Y hai người.
+
+Đi mau đến hai người bên người khi, Vưu Vũ Nhu ngẩng đầu nhìn hắn một cái, cười cười, sau đó đứng dậy đem sách vở thu thập một chút, liền đem vị trí nhường cho Trần Chu.
+
+Trần Chu nhẹ giọng nói; “Cảm ơn.”
+
+Dương Y Y nghe được Trần Chu thanh âm, ngẩng đầu lên.
+
+Nhìn đến Vưu Vũ Nhu cấp Trần Chu làm vị trí, nàng hơi hơi lắc lắc đầu, sau đó nhìn về phía Vưu Vũ Nhu.
+
+Vưu Vũ Nhu hướng nàng nhẹ nhàng cười; “Vẫn là không quấy rầy các ngươi vợ chồng son.”
+
+Nói xong, Vưu Vũ Nhu ôm sách vở đi đến cách đó không xa một cái chỗ ngồi.
+
+Dương Y Y nhìn Trần Chu nói; “Ngươi đem ta tiểu tỷ muội tễ đi rồi.”
+
+Trần Chu trả lời; “Kia ta đem nàng kêu trở về?”
+
+“Tính.” Dương Y Y lắc lắc đầu, “Ngươi như thế nào tới như vậy vãn?”
+
+Trần Chu giải thích nói; “Ta bị Ngô giáo thụ lưu lại, cấp gõ một đốn.”
+
+“Gõ một đốn? Ngươi bị giáo thụ đánh?” Dương Y Y kinh ngạc nhìn Trần Chu.
+
+Trần Chu cười nói; “Không phải, là nói chút sự tình. Ngươi như thế nào như vậy đáng yêu, giáo thụ sao có thể đánh ta?”
+
+Dương Y Y trả lời; “Là ngươi chưa nói rõ ràng sao. Ta mặc kệ, ngươi làm ta đợi lâu như vậy, ngươi còn đem ta tiểu tỷ muội tễ đi rồi, ngươi nói làm sao bây giờ đi?”
+
+Trần Chu nghĩ nghĩ, nói; “Ân…… Thỉnh các ngươi ăn cơm?”
+
+Dương Y Y hỏi; “Ăn cái gì?”
+
+Trần Chu; “Ngươi muốn ăn cái gì?”
+
+Dương Y Y; “Tùy tiện, đều có thể.”
+
+Trần Chu trầm ngâm nói; “Ách…… Cơm rưới món kho?”
+
+“.……” Dương Y Y nhìn mắt Trần Chu, “Ngươi hảo không thành ý……”
+
+Một trận không kiên nhẫn ho khan tiếng vang lên, đánh gãy hai người đối thoại, Trần Chu cùng Dương Y Y liếc nhau, vội vàng im tiếng.
+
+Dương Y Y hừ nhẹ một tiếng, một lần nữa cầm lấy bút, bắt đầu xem chính mình thư.
+
+Trần Chu tắc lấy ra kia trương chiết tốt giấy nháp, hắn ánh mắt không tự giác ngừng ở “Clifford phân tích” thượng.
+
+Hắn yêu cầu càng nhiều tương quan văn hiến thư tịch, vì chính mình nạp điện.

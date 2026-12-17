@@ -1,0 +1,141 @@
+Chương 204: 1 cổ làm khí
+
+Chương 204; 1 cổ làm khí
+
+Đệ n cấp số lẻ tại tiến hành mưa đá phỏng đoán giải toán khi đặc tính, bị chứng minh rồi ra tới.
+
+Nhưng Trần Chu bút lại chưa dừng lại.
+
+Lấy ra một trương tân giấy nháp, ngòi bút cùng trang giấy liền bắt đầu rồi thân mật tiếp xúc.
+
+Hắn tính toán một tiếng trống làm tinh thần hăng hái thêm, đem mưa đá phỏng đoán nghiên cứu, tiếp tục đẩy mạnh đi xuống.
+
+Ít nhất, ở quân huấn khi các loại tự hỏi.
+
+Hắn yêu cầu hoàn toàn phóng xuất ra tới.
+
+【 đặc tính 2, nếu đối số tự kim tự tháp trung đệ n cấp, tiến hành lần đầu tiên mưa đá phỏng đoán giải toán khi, chỉ có thể bị 2 chia hết một lần này 2^ hạng số lẻ, tiếp tục tiến hành lần thứ hai mưa đá phỏng đoán giải toán. 】
+
+【 trong đó đem có 2^ hạng chỉ có thể bị 2 chia hết thứ, có 2^ hạng chỉ có thể bị 2 chia hết 2 thứ, có 2^ hạng chỉ có thể bị 2 chia hết 3 thứ,…… có 2 hạng chỉ có thể bị 2 chia hết n4 thứ, chỉ có hạng nhất có thể bị 2 chia hết n3 thứ, một khác hạng có thể bị 2 chia hết n2 thứ hoặc n2 thứ trở lên. 】
+
+【 nếu tiếp tục đối số tự kim tự tháp trung đệ n cấp, trước hai lần tiến hành mưa đá phỏng đoán giải toán khi, chỉ có thể bị 2 chia hết một lần này 2^ hạng số lẻ, tiếp tục tiến hành lần thứ ba mưa đá phỏng đoán giải toán……】
+
+Trần Chu xoát xoát viết từ con số kim tự tháp thượng đoạt được tới, đệ n cấp số lẻ tại tiến hành mưa đá phỏng đoán giải toán khi đặc tính 2.
+
+Bút tích lấp đầy một chỉnh trương A4 giấy nháp.
+
+Một giây nhớ kỹ s//
+
+Này đó nội dung đó là Trần Chu tự hỏi nội dung.
+
+Đem đệ n cấp số lẻ tại tiến hành mưa đá phỏng đoán giải toán khi đặc tính 2, từng bước một mở rộng đến giống nhau hình thức trung.
+
+Về đặc tính 2 chứng minh, Trần Chu cũng đồng dạng từ lần đầu tiên mưa đá phỏng đoán giải toán bắt đầu chứng minh.
+
+Nơi này Trần Chu lấy xảo.
+
+Hắn đem đặc tính 2 cùng đặc tính tiến hành rồi liên hệ.
+
+Đồng dạng lợi dụng dãy số phương thức tiến hành chứng minh.
+
+Nói như vậy, chứng minh trung sẽ có
+
+【…… Đệ n cấp trung lần đầu tiên tiến hành mưa đá phỏng đoán giải toán khi, chỉ có thể bị 2 chia hết một lần hạng liền vì; a2, a4, a6,…… a2r,…… a2^. 】
+
+【 ở cái này dãy số trung, ở giữa cách khoảng cách vì 2 hạng, công sai vì 2^2, cũng liền có thể đem dãy số viết vì a2, a2+2^2, a2+22^2,…… a2+r2^2,…… a2+)2^2 hình thức……】
+
+Dựa theo cái này ý nghĩ, Trần Chu đem tân hình thức dãy số tiến hành lần đầu tiên mưa đá phỏng đoán giải toán, lại tiến hành lần thứ hai mưa đá phỏng đoán giải toán.
+
+Nhìn được đến giải toán kết quả, Trần Chu lược một suy nghĩ, đem này tiến hành rồi thay đổi.
+
+【 đem 3^22 coi như là a, 3a2+ coi như là tùy ý số nguyên b……】
+
+Thay đổi xong, Trần Chu ý nghĩ càng thêm rõ ràng.
+
+Hắn liếc mắt một cái vì chứng minh đặc tính viết hạ hai cái số luận kết luận, ở chứng minh đặc tính 2 trong quá trình, đồng dạng yêu cầu dùng đến.
+
+Vận dụng này hai cái số luận kết luận, Trần Chu thực dễ dàng liền suy ra, “Ở thượng thức trung, tùy ý liền nhau 2^r hạng trung đều có hạng nhất có thể bị 2^ chia hết” này một kết luận.
+
+Bởi vậy, Trần Chu hoàn thành đặc tính 2 chứng minh bước đầu tiên.
+
+Đây cũng là nhất quan trọng một bước.
+
+Có bước đầu tiên trải chăn, ở lúc sau từng bước một chứng minh đến giống nhau hình thức, liền dễ dàng nhiều.
+
+Ý nghĩ không ngừng, vững như lão cẩu.
+
+Trong tay bút, không ngừng ở giấy nháp thượng, đem trong đầu tự hỏi, nhất nhất biến thành hiện thực.
+
+Đây là một loại cực kỳ nhẹ nhàng vui vẻ cảm giác.
+
+【…… Dưới đây có thể suy ra đặc tính 2 giống nhau hình thức chính xác. 】
+
+Đến này, Trần Chu xem như đem giai đoạn trước chứng minh mưa đá phỏng đoán chuẩn bị công tác toàn bộ hoàn thành.
+
+Mà này đó kết luận, tất cả đều là lợi dụng con số kim tự tháp được đến.
+
+Trần Chu buông bút, nhìn thời gian, đã buổi chiều 3 điểm.
+
+“Không nghĩ tới, nhìn đơn giản, ý nghĩ cũng thực thông thuận hai cái đặc tính chứng minh, cư nhiên hoa ta nhiều như vậy thời gian……”
+
+Lẩm bẩm tự nói một tiếng, Trần Chu không hề nghĩ nhiều, thu liễm suy nghĩ, đem lúc trước giấy nháp sửa sang lại một chút, cầm trong tay loát một lần.
+
+Đây là Trần Chu vì đem ý nghĩ lý đến càng rõ ràng một ít.
+
+Bởi vì từ con số kim tự tháp dẫn phát chứng minh ý nghĩ, là ở quân huấn khi phát sinh, này trong đó khả năng có một ít chi tiết địa phương, Trần Chu không có suy xét đến.
+
+Cho nên, lý một lý ý nghĩ, là rất cần thiết.
+
+Hơn nữa, đối mặt thế giới cấp nan đề, Trần Chu cảm thấy lại tiểu tâm cẩn thận một ít, cũng không quá.
+
+Đây cũng là hắn vì cái gì sẽ bị người khen tính toán cực kỳ nghiêm cẩn nguyên nhân.
+
+Buông giấy nháp, lại lấy ra một trương tân giấy nháp.
+
+Trần Chu lại lần nữa tiến vào đối mưa đá phỏng đoán chứng minh thế giới bên trong.
+
+Đầu tiên, Trần Chu yêu cầu tiến hành công thức hoá thay đổi.
+
+Cũng chính là đối mưa đá phỏng đoán chứng minh, thay đổi vì một cái càng phù hợp hắn hiện tại chứng minh phương thức tự thuật hình thức.
+
+Tự thuật hình thức thay đổi, cũng liền thay đổi mưa đá phỏng đoán chứng minh hình thức.
+
+Đương nhiên, cái này chứng minh hình thức, là hướng Trần Chu lúc trước này đó chuẩn bị thượng, đi dựa vào.
+
+Cũng bởi vậy, Trần Chu yêu cầu trước chứng minh “Con số kim tự tháp trung đệ n cấp sở hữu số lẻ, đều là nhưng thông qua hữu hạn thứ mưa đá phỏng đoán giải toán sau, trở thành một cái so nó tự thân tiểu nhân số lẻ” này một kết luận.
+
+Đem kết luận tiến hành công thức hoá, là chứng minh nhất định phải đi qua quá trình.
+
+【 thiết số lẻ a trải qua thứ mưa đá phỏng đoán giải toán sau, này hình thức vì a=3^/2^a+3^/2^+3^/2^+……+3/2^+/2^b】
+
+【 lên làm thức trung đầu hạng hệ số 3^/2^ trung mẫu số mịch chỉ số lần đầu tiên xuất hiện b+b2+b3+……+b≥2 khi……】
+
+【…… Bởi vậy, ． có thể xác định, số lẻ a là có thể thông qua bao nhiêu thứ mưa đá phỏng đoán giải toán, mà trở thành một cái nhỏ hơn nó tự thân số lẻ, tên gọi tắt a, phù hợp điều kiện “a＞a”. 】
+
+Công thức hoá hoàn thành sau, đó là đối kết luận chứng minh rồi.
+
+Này một bước nhưng thật ra không như vậy phí não tế bào.
+
+Có giai đoạn trước trải chăn, Trần Chu ở chứng thực “Đệ n cấp trung ‘ phù hợp điều kiện a＞a’ số lẻ tính toán phương pháp” khi, mặc kệ là ý nghĩ thượng, vẫn là tính toán thượng, đều nhẹ nhàng rất nhiều.
+
+Đặc biệt là Trần Chu đối đặc tính cùng đặc tính 2 vận dụng, có thể nói là khởi động toàn bộ chứng thực quá trình.
+
+Lại kết hợp con số kim tự tháp nội dung, Trần Chu lại sửa sang lại ra tới một trương về “Đệ n cấp trung số lẻ liên tục tiến hành mưa đá phỏng đoán giải toán khi, mỗi lần được đến ‘ phù hợp điều kiện a＞a’ số lẻ cái số” bảng biểu.
+
+Kỹ càng tỉ mỉ bày ra lần đầu tiên giải toán, lần thứ hai giải toán, thẳng đến lần thứ 2 giải toán đầu hạng hệ số kinh giải toán sau số lẻ cái số.
+
+Ở lần thứ 2 mưa đá phỏng đoán giải toán một lan, trong đó quy luật là lợi dụng giải toán lộ tuyến cùng loại mà được đến.
+
+Đem này bộ phận nội dung chứng minh hoàn thành, bên ngoài sắc trời đã tối sầm xuống dưới.
+
+Chờ đến Trần Chu lại lần nữa buông bút, chuẩn bị duỗi người khi, hắn mới phát hiện bất tri bất giác đã buổi tối 7 giờ.
+
+Nhìn thoáng qua bên cạnh Dương Y Y, chính vùi đầu nhìn giáo tài.
+
+Dương Y Y lòng có sở cảm, quay đầu nhìn về phía Trần Chu.
+
+Nàng hướng Trần Chu hơi hơi mỉm cười, nhẹ giọng nói; “Đi thôi, cơm nước xong, lại trở về?”
+
+Trần Chu gật gật đầu; “Có phải hay không đợi ta thật lâu? Như thế nào không kêu ta?”
+
+Dương Y Y cười nói; “Xem ngươi như vậy chuyên chú làm việc, ta như thế nào nhẫn tâm đánh gãy ngươi đâu?”
