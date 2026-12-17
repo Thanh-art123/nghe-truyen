@@ -1,0 +1,83 @@
+Chương 200: Kiến thiết
+
+Chương 200; Kiến thiết
+
+“Thứ này làm sao phiền toái như vậy.” Linton hiện tại ngay tại thành lập Dungeon, không nghĩ tới thứ này thao tác vẫn rất phiền phức tỉ như nói còn muốn thiết kế Dungeon phong cách cái gì. Trước đó Linton coi là Dungeon chính là một cái hố, xuống dưới chính là quái loại hình tình huống, nhưng là trên thực tế Dungeon chỉ là một cái trên nghĩa rộng Dungeon, chuẩn xác mà nói vẫn là phó bản.
+
+Bên này thiết kế thời điểm, còn có chủ đề, tỉ như nói là cổ đại mộ huyệt chủ đề, dã thú hang động chủ đề, hoặc là phế tích chủ đề. Mặt khác còn có cái gì quy mô, phong cách thậm chí trang trí chờ một đống lớn điều chỉnh, bất quá những thứ này còn tốt cũng có thể ngầm thừa nhận . Cái này ngầm thừa nhận, tựa như là căn cứ hệ thống bên này số liệu tiến hành chủ động điều chỉnh tạo ra. Dù sao cũng là thí nghiệm, Linton cơ hồ đều tuyển ngầm thừa nhận để nó chính mình tạo ra.
+
+Tóm lại một trận nhanh chóng thao tác về sau, Linton click kiến tạo, thế là bên này Dungeon bắt đầu tạo ra.
+
+“Hệ thống nhắc nhở; Ngay tại đọc đến cảnh vật chung quanh số liệu.”
+
+“Hệ thống nhắc nhở; Ngay tại đọc đến chung quanh sinh vật số liệu.”
+
+“Hệ thống nhắc nhở; Tạo ra Dungeon thất bại, sinh vật số liệu dị thường.”
+
+“Cái gì?” Linton hơi sững sờ, bởi vì hắn trước mặt xuất hiện một sai lầm báo cáo, sau đó tạo ra liền thất bại . Nhìn một chút, biểu hiện chính là sinh vật số liệu dị thường, đây là ý gì? Linton không hiểu ra sao.
+
+Đáng tiếc không có cái gì kiến tạo cơ đến giúp đỡ, xem ra kiến tạo bên này làm việc cũng là Hệ Thống Cơ hỗ trợ xử lý xét thấy hiện tại Hệ Thống Cơ lời nói giống như nhiều một chút, Linton trực tiếp hỏi hỏi nhìn nó tình huống.
+
+“Cảnh vật chung quanh bên trong sinh vật đẳng cấp cao hơn cấp một Dungeon có khả năng tạo ra ma vật đẳng cấp hạn mức cao nhất.” Hệ Thống Cơ ngược lại là thật đúng là chăm chú trả lời.
+
+“Thì ra là thế.” Linton nghe xuống liền hiểu. Đạo lý kia rất đơn giản, chung quanh quái đẳng cấp quá cao. Ngươi suy nghĩ một chút tỉ như ngươi đan lưới du lịch, một tấm bản đồ quái bình quân đẳng cấp 20 cấp, sau đó ngươi tiến vào tấm địa đồ này phó bản, bên trong đều là cấp năm cấp sáu quái, cái này hợp lý sao? Ngươi cũng 20 cấp mới có thể chạy đến phó bản cửa ra vào, bên trong đều là cấp năm cấp sáu liền có thể đánh quái, cái này quá kì quái đi.
+
+Cho nên đây chính là sinh vật dị thường vấn đề, Linton nhẹ gật đầu, xem ra quả nhiên kiến thiết không phải một chuyện dễ dàng, còn tốt chính mình sớm trở về không phải vậy căn bản không kịp chậm như vậy chậm thử.
+
+Nhìn một chút chung quanh, Linton hiện tại vị trí đang ở trước đó hai nước giao chiến chiến trường. Đúng vậy chính là con sông kia phụ cận, bên cạnh còn có cái kia bị Jericho đạn đạo tạc bằng núi. Đương nhiên hiện tại bộ đội đã không thấy, lưu lại một chút doanh địa vết tích mà thôi.
+
+Linton nhìn một chút bên kia bờ sông, bên kia vốn là Yetis bộ đội đế quốc doanh địa, hiện tại đương nhiên cũng không có người. Bất quá lưu lại một chỗ hài cốt, so nhìn bên này đi lên liền nghiêm trọng nhiều. Linton nhìn một chút, tại bờ sông đã thấy không ít chiến đấu dấu vết lưu lại không ít khôi giáp, vũ khí, cờ xí đều rơi trên mặt đất, bất quá cũng hẳn là thanh lý qua chiến trường không thấy được cái gì thi thể, đồng thời có thể sử dụng khôi giáp vũ khí đều mang đi, hỏng mới bị lưu tại nơi này.
+
+Nhìn tình huống này, chiến thắng hẳn là bọn hắn bên này, dù sao hắn bên này chiến đấu vết tích rất ít, chiến trường chính tại bên kia bờ sông bên kia, đều tấn công vào người ta doanh trại hẳn là thắng chứ. Về phần đến cùng hiện tại chiến tranh thế nào, Linton cũng không biết, lúc trở về hỏi lại đi.
+
+Hiện tại hắn quan tâm là bên này quái vật đẳng cấp vấn đề. Trên lý luận tới nói, bên này quái vật đẳng cấp cũng sẽ không quá cao, bởi vì lúc trước không phải cử hành qua yến hội chiêu đãi cái kia Kiếm Thánh sao, lúc đó Linton nhớ kỹ Larouze nguyên soái để cho mình vệ binh đi đánh vài đầu thịt rừng tới làm thịt nướng ấy nhỉ, hẳn là chung quanh đây ma thú đúng không. Larouze nguyên soái thủ hạ binh sĩ nên tính là tinh anh binh sĩ, bất quá cũng chỉ là binh sĩ mà thôi, bọn hắn có thể đánh thắng ma thú, hẳn là sẽ không quá mạnh đi.
+
+Linton hiện tại cũng vô pháp xác thực phán đoán quái vật đẳng cấp, bởi vì không nhìn thấy, chính hắn đi thử cũng vô dụng, 5 cấp quái cùng 30 cấp quái còn không đều là một quyền giây, thấy thế nào cường độ nha. Thậm chí hắn thành lập Dungeon cũng không có biểu hiện nói cái gì năng lượng cao nhất tạo ra bao nhiêu đẳng cấp quái, hạn mức cao nhất này trị số đều không có cho, đây chính là để chính hắn suy nghĩ thôi.
+
+Tin tức tốt là, trước đó kiến thiết thất bại thời điểm cũng không có khấu trừ hắn điểm tích lũy, cho nên mình có thể một mực thử, thẳng đến kiến thiết đi ra mới thôi. Vẫn là câu nói kia, còn tốt có dư thừa thời gian, không phải vậy thật phải gấp chết.
+
+“Cái kia cấp hai thử một chút?” Linton đột nhiên nghĩ đến, nếu cấp một Dungeon đẳng cấp không đủ, bên này có thể kiến thiết cấp hai Dungeon sao? Dù sao thử một chút lại nói thôi.
+
+Thế là Linton lập tức bắt đầu kiến thiết cấp hai Dungeon, bất quá lúc đầu hắn là chuẩn bị một đường ngầm thừa nhận loại hình đi qua nhưng là đang ở hắn chế tác thời điểm, đột nhiên nghĩ đến một vấn đề. Nhiệm vụ của mình, có thể là có cho điểm loại hình a, độ hoàn thành cao thấp cái gì, nếu như ảnh hưởng này đến chính mình điểm cống hiến thu hoạch đâu?
+
+Đúng vậy cái này không thể không hơi chăm chú nghiên cứu một chút, nếu là cấp một thí nghiệm tính chất Dungeon ngầm thừa nhận còn chưa tính, cấp hai mình bây giờ điểm tích lũy liền có thể tạo một cái mà thôi, cái này tại chính mình cái này trong nhiệm vụ cho điểm chiếm tỷ lệ hẳn là coi như đầu to nếu như có, cho nên để phòng vạn nhất, chính mình vẫn là chăm chú điểm tạo đi.
+
+Suy nghĩ một chút, Linton bắt đầu chăm chú thiết kế Dungeon . Nhìn một chút chiến trường, Linton đột nhiên có chủ ý. Thế là thiết kế chủ đề chính là cứ điểm. Sau đó biên soạn một cái bối cảnh cố sự, chủ yếu là dạng này.
+
+Sau đại chiến, một cái đi ngang qua vong linh vu sư phát hiện nơi này, bởi vì tử khí dày đặc, thế là muốn ở chỗ này tu luyện cái gì, thế là ở chỗ này thành lập một cái cứ điểm. Về phần sinh vật, liền tạo ra một đống lớn vong linh sinh vật làm cho này bên cạnh chủ đề, mà BOSS chính là cái kia vong linh vu sư cái gì.
+
+Trước đó nói qua Dugeon này thiết kế nếu là đi chi tiết lời nói, vẫn có thể thiết lập nhiều vô số . Linton hình như là tìm được cảm giác, thế là không ngừng điều chỉnh một chút, vẫn thật sự cùng chính mình nghĩ ra được bối cảnh cố sự không sai biệt lắm có thể khép lại. Đột nhiên Linton cảm thấy thiết kế này vẫn rất có ý tứ cảm giác mình giống như biến thành trò chơi sáng tác giả một dạng.
+
+Có thể là bởi vì phát hiện vật có ý tứ, Linton chuyến này thao tác chính là 2 giờ thời gian, thậm chí làm xong về sau chính hắn cũng không phát hiện đi qua đã lâu như vậy. Lấy lại tinh thần Linton mới ý thức tới vấn đề, cái này mình còn có thật nhiều Dungeon muốn kiến thiết đâu, mỗi cái đều làm như vậy, cái này lại sợ không còn kịp rồi.
+
+Mặc dù còn có chút vấn đề, Linton vẫn là click kiến thiết. Thế là bên này hệ thống dựa theo Linton đưa vào một chút tin tức, bắt đầu tiến hành điều chỉnh cùng tạo ra.
+
+“Hệ thống nhắc nhở; Ngay tại đọc đến cảnh vật chung quanh số liệu.”
+
+“Hệ thống nhắc nhở...”
+
+Một đống lớn nhắc nhở về sau, Linton trước mắt đột nhiên bắt đầu xuất hiện biến hóa. Chung quanh mặt đất bắt đầu chậm rãi hở ra, tiếp lấy làm ảo thuật bình thường xuất hiện tường vây, cây cột, phòng ốc. Linton đều thấy choáng, những vật này cảm giác đều là trên đất đất biến thành chí ít Linton chính mình coi trọng đi là như vậy, nhưng là đây chẳng qua là đất mà thôi a, biến ra những vật này cảm giác căn bản cũng không phải là đất, có đầu gỗ phòng ở, có bằng sắt tường vây, đây quả thực quá không khoa học a.
+
+Hơi chút thay đổi mắt công phu, Linton phát hiện mình đã thân ở một nơi kỳ quái . Chung quanh xác thực biến thành một cái cứ điểm, mà lại là rất lớn loại kia cứ điểm, từ bờ sông một mực lan tràn đến trước đó đỉnh bằng núi. Cứ điểm bên trong có không ít kiến trúc, nhìn qua đơn giản tựa như là một cái thành nhỏ cảm giác.
+
+Càng để cho người kinh ngạc chính là chung quanh đột nhiên xuất hiện không ít quái vật, đúng vậy chính là Linton thiết kế vong linh sinh vật, những thứ này cũng đều là dựa theo Linton yêu cầu điều chỉnh hậu sinh thành, tỉ như Linton nhìn thấy không ít Khô Lâu binh sĩ, những binh lính này thậm chí còn mặc trước đó Linton trên mặt đất nhìn thấy những cái kia tổn hại khôi giáp, cầm những cái kia tổn hại vũ khí.
+
+Những biến hóa này, vẻn vẹn trong nháy mắt phát sinh sự tình, liền xem như Linton, nhìn cũng là trợn mắt hốc mồm. Cái này kiến thiết công năng cũng quá thần kỳ một chút đi, mặc dù nói mình có thể hiểu được, dù sao hiểu rõ võng du là tình huống gì, nếu như bị người bình thường nhìn thấy lời nói, bọn hắn sẽ cho rằng là tình huống như thế nào?
+
+“Hệ thống nhắc nhở; Đã tạo thành bản xem trước, phải chăng lần nữa tiến hành điều chỉnh?” Lúc này Hệ Thống Cơ lần nữa đánh thức trong lúc kinh ngạc Linton. Nghe được đối phương, Linton hơi gật đầu, xem ra cái này còn có thể tiến hành một lần cuối cùng điều chỉnh, không hài lòng địa phương còn có thể lại sửa chữa một chút, bất quá tình huống này Linton đã hài lòng, trực tiếp điểm kích xác nhận.
+
+“Hệ thống nhắc nhở; Cấp hai Dungeon kiến thiết thành công, ngay tại tạo ra cho điểm.”
+
+“Hệ thống nhắc nhở; Dungeon thiết kế cho điểm A cấp.”
+
+“Hệ thống nhắc nhở; Bởi vì ngươi lần đầu thiết kế ra A cấp Dungeon, ngươi thu được 100.000 điểm tích lũy ban thưởng.”
+
+“Ai? Còn có loại chỗ tốt này?” Nghe được nhắc nhở, Linton cũng không biết Dugeon này về sau ở trong nhiệm vụ sẽ có hay không có đặc thù ban thưởng, dù sao nhiệm vụ còn chưa hoàn thành, nhưng là thế mà thu được 10 vạn ban thưởng, đây cũng là chuyện tốt. Bất quá đây cũng là chỉ có thể thu hoạch được một lần đi, dù sao chính nó cũng đã nói lần đầu.
+
+Chính nhìn xem nhắc nhở đâu, đột nhiên phía trước một cái Khô Lâu trực tiếp giơ kiếm hướng phía Linton chặt tới. Khô lâu này trước đó đang ở Linton trước mặt nhưng là trước đó vẫn luôn không nhúc nhích, chỉ là hiện tại click hoàn thành kiến tạo về sau giống như bị kích hoạt lên bình thường, lập tức liền bắt đầu hành động.
+
+Bất quá Linton chỉ là hơi sửng sốt một chút, một giây sau, một thanh nắm chặt đối phương chặt tới kiếm, lật tay chính là một quyền, liền nghe “phanh” một tiếng, Khô Lâu trực tiếp bạo liệt, vỡ thành mấy khối.
+
+“Xem ra cũng không có cái gì GM quyền hạn a.” Linton nói ra, xem ra chính mình tiến chính mình sáng tạo phó bản cũng sẽ nhận công kích, cũng không có cái gì đặc quyền. Nói đến đây, Linton ngược lại là tới điểm hứng thú, nếu không thông quan một chút chính mình thiết kế phó bản? Cảm giác giống như là đan lưới bơi a.
+
+Bất quá mặc dù có chút hứng thú, nhìn đồng hồ, Linton cảm thấy thôi được rồi. Cái này một lần tỉ mỉ thiết kế Dungeon liền xài 3 giờ thời gian, thành quả mặc dù không tệ, nhưng là mình còn có năm cái cấp 1 Dungeon thiết kế mục tiêu đâu, cũng không biết gặp được khó khăn gì, vẫn là đừng lãng phí thời gian.

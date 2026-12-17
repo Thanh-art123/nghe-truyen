@@ -1,0 +1,271 @@
+Chương 0: Đủ loại tin tức
+
+Fraxure
+
+ Lv; 40
+
+ Độ thân mật; ?
+
+ Thuộc tính; Long
+
+ Tư chất; Lam
+
+ Tính cách; Dũng cảm
+
+ Giới tính; Hùng tính
+
+ Đặc tính; Mold Breaker
+
+ Năng lực thiên phú; Không
+
+ Di truyền kỹ năng; Outrage
+
+ Truyền thụ kỹ năng; False Swipe, Taunt, Dragon Claw, Scary Face, Crunch, Dragon Dance, Dual Chop, Dragon Pulse
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Không
+
+ . . .
+
+ Skiddo
+
+ Lv; 28
+
+ Độ thân mật; 180(nhiệt tình)
+
+ Thuộc tính; Thảo
+
+ Tư chất; Lục
+
+ Tính cách; Sáng sủa
+
+ Giới tính; Hùng tính
+
+ Đặc tính; Sap Sipper
+
+ Năng lực thiên phú; Không
+
+ Di truyền kỹ năng; Synthesis, Growth
+
+ Truyền thụ kỹ năng; Leech Seed, Vine Whip, Razor Leaf, Worry Seed, Take Down, Bulldoze
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Không
+
+ . . .
+
+ Gardevoir
+
+ Lv; 38
+
+ Độ thân mật; 234(trung thành)
+
+ Thuộc tính; Siêu năng lực, yêu tinh
+
+ Tư chất; Lam
+
+ Tính cách; Ôn hòa
+
+ Giới tính; Giống cái
+
+ Đặc tính; Synchronize
+
+ Di truyền kỹ năng; Destiny Bond, Heal Pulse
+
+ Truyền thụ kỹ năng; Hypnosis, Confusion, Psybeam, Teleport, Double Team, Life Dew, Calm Mind, Dazzling Gleam, Healing Wish
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Không
+
+ . . .
+
+ Chansey
+
+ Lv; 16
+
+ Độ thân mật; 180(nhiệt tình)
+
+ Thuộc tính; Phổ thông
+
+ Tư chất; Hoàng
+
+ Tính cách; Ngây thơ
+
+ Giới tính; Giống cái
+
+ Đặc tính; Serene Grace
+
+ Năng lực thiên phú; Không
+
+ Di truyền kỹ năng; Copycat
+
+ Truyền thụ kỹ năng; Pound, Defense Curl, Life Dew, Sweet Kiss
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Không
+
+ . . .
+
+ Ninetales
+
+ Lv; 19
+
+ Độ thân mật; 255(đến chết cũng không đổi)
+
+ Thuộc tính; Hỏa
+
+ Tư chất; Lam
+
+ Tính cách; Tỉnh táo
+
+ Giới tính; Giống cái
+
+ Đặc tính; Flash Fire
+
+ Năng lực thiên phú; Extrasensory, Tâm Linh Cảm Tri
+
+ Di truyền kỹ năng; Extrasensory, Confuse Ray
+
+ Truyền thụ kỹ năng; Ember, Quick Attack, Spite, Fire Spin, Incinerate
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Không
+
+ . . .
+
+ Jigglypuff
+
+ Lv; 29
+
+ Độ thân mật; 190(nhiệt tình)
+
+ Thuộc tính; Bình thường, yêu tinh
+
+ Tư chất; Tử
+
+ Tính cách; Sợ tịch mịch
+
+ Giới tính; Giống cái
+
+ Đặc tính; Cute Charm
+
+ Năng lực thiên phú; Trấn An Thanh Âm
+
+ Di truyền kỹ năng; Misty Terrain, Dazzling Gleam
+
+ Truyền thụ kỹ năng; Sing, Copycat, Sweet Kiss, Disarming Voice, Disable, Charm, Echoed Voice, Stockpile, Swallow, Spit Up, Round, Rest
+
+ Đĩa CD kỹ năng; Không
+
+ Mang theo đạo cụ; Siêu cấp Mark bút
+
+ —— —— Bạch sắc Hoàng sắc Lục sắc Lam sắc Tử sắc Kim sắc Thất Thải
+
+ —— —— phổ thông huấn luyện gia, Tinh Anh huấn luyện gia, Đại Sư huấn luyện gia, Thiên Vương huấn luyện gia, Quán Quân huấn luyện gia
+
+ —— —— 【 độ thân mật thấp hơn 0 là cừu hận, 45 là không chết không thôi, 0 đến 75 là lạnh lùng, 75 đến 150 là bạn tốt, 150 đến 225 là nhiệt tình, 225 đến 254 là trung thành, 255 là đến chết cũng không đổi 】
+
+ —— —— Lv
+
+ Độ thân mật
+
+ Thuộc tính
+
+ Tư chất
+
+ Tính cách
+
+ Giới tính
+
+ Đặc tính
+
+ Năng lực thiên phú
+
+ Di truyền kỹ năng
+
+ Truyền thụ kỹ năng
+
+ Đĩa CD kỹ năng
+
+ Mang theo đạo cụ
+
+ —— —— nhân vật; 1, nhân vật chính Akimoto
+
+ 2, Bell Bell thịt nướng cửa hàng Hosono Youmo
+
+ 3, Grace, Norus, Serena
+
+ —— —— 【 túc chủ tin tức 】
+
+ Tên; Akimoto
+
+ Thân phận; Pokémon liên minh cư dân, Thu Diệp chăn nuôi phòng chủ nhân, liên minh sơ cấp chăn nuôi gia
+
+ Năng lực thiên phú; Yêu tinh lực lượng, sinh mệnh lực lượng, sinh mệnh bản nguyên (ngủ đông)
+
+ Có được Pokémon; Một số
+
+ Tài sản; Liên minh tiền 26 vạn nguyên
+
+ Hệ thống đạo cụ; Pokeball 5 cái, cửa hàng tích phân 20, đặc chế cần câu (Lục)1 cái
+
+ 【 nhiệm vụ 】
+
+ —— —— 【 nhiệm vụ chính tuyến (ba) ban bố; Nếu chăn nuôi phòng đã xây xong, như vậy thì để nó danh tự vang vọng toàn bộ Kalos đi!
+
+ Trong một năm để chăn nuôi phòng trở thành Kalos địa phương nổi danh chăn nuôi phòng —— ban thưởng; Sinh mệnh hạch tâm (Tử) 】
+
+ —— —— 【 có thể chọn nhiệm vụ chi nhánh ban bố; Một cái ưu tú chăn nuôi gia không chỉ có phải hiểu được phong phú chăn nuôi tri thức, cũng muốn có được thực lực cường đại!
+
+ Chứng minh chính mình, trong vòng hai năm tại Vaniville Town thành lập liên minh sơ cấp đạo quán, trở thành đạo quán huấn luyện gia —— ban thưởng; Key Stone x1, chỉ định Mega Evolution Stone x1 】
+
+ —— —— 【 có thể chọn nhiệm vụ chi nhánh ban bố; Vì dùng bồi dưỡng ra toàn bộ yêu tinh hệ Pokémon chăn nuôi gia, sao có thể giản dị tự nhiên đây?
+
+ Trong vòng hai năm tham gia Kalos Contests, thu được ba hạng đầu.
+
+ Tên thứ ba ban thưởng; Lam sắc vật phẩm phiếu hối đoái x1
+
+ Tên thứ hai ban thưởng; Lam sắc vật phẩm phiếu hối đoái x1, Dũng Triều Chi Thạch x1
+
+ Phần thưởng đệ nhất; Tử sắc vật phẩm phiếu hối đoái x1, tư chất giám định dụng cụ chế tác kỹ thuật 】
+
+ —— —— 【 vật phẩm tin tức 】
+
+ Tên
+
+ Phẩm chất
+
+ Công dụng
+
+ Giới thiệu
+
+ —— —— Mạt Miên viên thuốc, Tiết Lê viên thuốc, Đoản Giới viên thuốc, Lịch Tảo viên thuốc
+
+ —— —— Pokemon Egg dịch nuôi cấy; Nguyện Vọng phấn, Honey, Mê Thất chi hoa, Nghênh Phong thảo, Lam sắc phẩm chất Dawn Stone, đối ứng thuộc tính bảo thạch
+
+ —— —— cấp 1 đến 18 Pokémon bị tính làm phổ thông thực lực, 16 đến 36 là Tinh Anh, 36 đến 50 là Đại Sư cấp, 60 đến 70 là Thiên Vương, 90 đến 100 là Quán Quân.
+
+ —— —— 【 trước mắt thành tựu nhiệm vụ; Tính gộp lại năm lần phát minh Lục sắc trở lên phẩm chất Pokémon đạo cụ cùng đồ ăn, hoặc bồi dưỡng Lục sắc trở lên tư chất Pokemon Egg 】
+
+ 【 thành tựu tiến độ; 5 5(Mạt Miên viên thuốc, Đoản Giới viên thuốc, Tiết Lê viên thuốc, Lịch Tảo viên thuốc, Hải Dương Chi Lệ) 】
+
+ 【 thành tựu đạt thành, ban thưởng; Pokémon tư chất tiến giai dược tề (Lam)x1, đã cấp cho 】
+
+ 【 tiếp theo thành tựu tiến độ; 5 15 】
+
+ —— —— —— —— —— —— —— ——
+
+ PS; Tiểu đồng bọn có thể thêm một thêm
+
+ Galar khu vực; Solgaleo
+
+ Alola khu vực; Lunala
+
+ —— —— trước mắt phát biểu luận văn; (nguyên tố lực lượng tồn tại luận chứng)
+
+ (Eevee tiến hóa ẩn tàng nhân tố)

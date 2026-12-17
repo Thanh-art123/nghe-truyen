@@ -1,0 +1,151 @@
+Chương 11: Bug Bite đập vào bảng danh sách 4 càng
+
+Hai tuần lễ lặng lẽ trôi qua, hấp thu lần thứ nhất sai lầm huấn luyện kinh lịch Nhan Kiệt buông lỏng đối Weedle huấn luyện, mỗi một lần huấn luyện đều sẽ sử dụng hệ thống, thời khắc chú ý Weedle trạng thái.
+
+ 
+
+ Cũng bởi vì như thế, mỗi một lần Nhan Kiệt đều có thể tại Weedle thụ thương trước đó để nó đình chỉ huấn luyện. Trải qua một tuần lễ quen thuộc, cái thứ hai tuần lễ Weedle cũng hoàn toàn thích ứng phòng trọng lực trọng lực. Hiện tại có thể triển khai tiếp xuống huấn luyện.
+
+ 
+
+ Mở ra phòng trọng lực huấn luyện hình thức. Huấn luyện hình thức dưới, phòng trọng lực biết hướng phía huấn luyện bên trong Pokemon phát xạ vô hại laser. Mà Weedle muốn làm, chính là hết sức né tránh những này laser.
+
+ 
+
+ Laser tốc độ rất nhanh, hơi không chú ý liền sẽ bị bắn trúng. Tại một lần lại một lần né tránh laser xạ kích trung, Weedle huấn luyện tốc độ của nó cùng năng lực phản ứng.
+
+ 
+
+ "Nhanh như vậy liền có thể tại trong trọng lực thất thuần thục huấn luyện, xem ra nó gần nhất huấn luyện rất khắc khổ a."
+
+ 
+
+ Nhìn xem Weedle tại trong trọng lực thất huấn luyện, đi đến Nhan Kiệt phụ cận Cố Phong cười nói đến.
+
+ 
+
+ "Cố huấn luyện viên, ngươi tại sao lại ở chỗ này. Ta còn chưa kịp cảm tạ huấn luyện viên ngài cung cấp tư liệu, không phải ta cũng không có cách nào đưa nó bồi dưỡng thành dạng này."
+
+ 
+
+ "Không có gì, những này chẳng qua là ta nên làm mà thôi, huống hồ Trần giáo sư ngày đó luận văn, vốn chính là Đằng Tường tập đoàn bán tinh phẩm Pokemon quảng cáo thôi."
+
+ 
+
+ "? ? ?"
+
+ 
+
+ Nghe huấn luyện viên lời nói, Nhan Kiệt chỉ là cảm giác đầu đầy dấu chấm hỏi, thế mà còn có loại này thao tác.
+
+ 
+
+ Nhìn xem Nhan Kiệt dáng vẻ Cố Phong cười nói đến; "Mấy năm trước Đằng Tường tập đoàn vừa mới lên thị, đem ánh mắt nhắm ngay cấp cao huấn luyện gia thị trường. Vừa vặn lúc ấy Trần giáo sư vừa vặn chuẩn bị tuyên bố liên quan tới huấn luyện bồi dưỡng Weedle cùng Carterpie luận văn. Đằng Tường trực tiếp từ Trần giáo sư trong tay mua đi hai cái luận văn bên trong bồi dưỡng Pokemon đồ ăn phối phương, làm đi vào cấp cao thị trường cất bước. Cho nên tại luận văn bên trong, bồi dưỡng Pokemon đồ ăn mới có thể là Đằng Tường tập đoàn tinh phẩm Pokemon đồ ăn."
+
+ 
+
+ "Bất quá bởi vì Trần giáo sư luận văn trung cực hạn rèn luyện đối Pokemon tư chất yêu cầu cũng nghiêm khắc vô cùng, cho nên cũng rất ít người có thể hoàn thành chiếu vào phía trên kế hoạch tiến hành xong thành Pokemon bồi dưỡng. Đại đa số Weedle tối đa cũng chỉ có thể hoàn thành một nửa, có lẽ ngươi Weedle là cái thứ nhất dựa theo kế hoạch này thành công bồi dưỡng."
+
+ 
+
+ Cố huấn luyện viên cười đưa cho Nhan Kiệt đầy đủ cổ vũ. Đồng thời quan sát đến bên trong trọng lực thất Weedle vất vả di chuyển nhanh chóng tránh né lấy laser.
+
+ 
+
+ "Tốt, không sai biệt lắm. Ngươi Pokemon đã rất mệt mỏi. Dù cho đã thuần thục tại trọng lực hoàn cảnh bên trong hành động nhưng là dạng này cao tốc vận động cũng rất dễ dàng đối Pokemon chiếu thành tổn thương."
+
+ 
+
+ Lúc này theo huấn luyện viên lời nói Nhan Kiệt trong mắt đối Weedle trạng thái quét hình cũng cho ra kết quả. Chính như huấn luyện viên nói tới Weedle trạng thái kia một cột khỏe mạnh đằng sau xuất hiện cái tiểu dấu móc. Phía trên tiêu chí lấy Weedle đã rất nhỏ kéo thương.
+
+ 
+
+ "Đối với chuyên nghiệp huấn luyện gia tới nói, dù cho không có hệ thống bọn hắn cũng có thể bằng vào mắt thường quan sát biết được Pokemon trạng thái. Ta còn nhất định phải càng thêm cố gắng mới được, có hệ thống cũng không có nghĩa là ta có thể buông lỏng."
+
+ 
+
+ Nhan Kiệt trong lòng tự hỏi, đồng thời cũng lập tức đè xuống kết thúc huấn luyện cái nút, phòng trọng lực hệ thống tự động cho trong trọng lực thất thi triển trọng lực chiêu thức Pokemon tuyên bố dừng lại chỉ lệnh. Lúc này Nhan Kiệt tại ôm ra Weedle đồng thời cho nó cho ăn Oran Berry quả.
+
+ 
+
+ "Mang theo nó đi điều trị thất đi, hiện tại hẳn là Trần Tấn trực ban, hắn Chimecho có thể giúp trị cho ngươi tốt nó. Ta còn muốn đi nhìn xem cái khác người mới ngươi tiếp tục cố gắng."
+
+ 
+
+ Nhìn xem Nhan Kiệt trong ngực Weedle, Cố Phong cười đề nghị đến. Nói xong hắn rời đi phòng trọng lực, hướng phía cái khác phòng huấn luyện đi đến.
+
+ 
+
+ Weedle trị liệu rất thuận lợi, Chimecho Heal Pulse vô cùng thuần thục, cũng không lâu lắm Weedle thương thế liền chữa khỏi, tại thông qua xoa bóp giúp Weedle giãn ra thân thể một cái, Trần Tấn đem Weedle còn tới Nhan Kiệt trong tay.
+
+ 
+
+ "Rất không tệ, gần nhất Weedle đều không có nhận quá mức thương tổn nghiêm trọng. Hôm nay hơi có chút kéo thương, là bắt đầu ở trong trọng lực thất tiến hành né tránh huấn luyện sao?"
+
+ 
+
+ "Ân, đúng thế. Weedle thích ứng rất nhanh. Hôm nay né tránh huấn luyện đại khái tiến hành mười phút, ta muốn đợi nó nghỉ ngơi một hồi ngày mai một lần nữa nếm thử."
+
+ 
+
+ "Ân, buổi chiều có thể mang theo nó nhiều tiến hành một chút kỹ năng huấn luyện. Ngươi Weedle thiên phú rất tốt, ta muốn nó Poison Sting cùng String Shot hẳn là học được không kém bao nhiêu đâu. Ngươi có thể thử để nó học tập Bug Bite hoặc là Electroweb. Trong căn cứ có thể thuê huấn luyện CD. Chiếu vào huấn luyện CD bên trên phương pháp huấn luyện là được rồi. Đương nhiên hai cái này chiêu thức dạy học độ khó rất lớn, phải làm cho tốt chuẩn bị tâm lý."
+
+ 
+
+ "Ân, tạ ơn ngài nhắc nhở." Nghe Trần Tấn đề nghị Nhan Kiệt cười cảm tạ lấy Trần Tấn trợ giúp. Cảm tạ sau liền dẫn Weedle rời đi.
+
+ 
+
+ Nhìn xem Nhan Kiệt rời đi bóng lưng, Trần Tấn thuận tay phát cái tin tức.
+
+ 
+
+ "Đường ca, ngươi bộ kia kế hoạch huấn luyện, giống như có người muốn hoàn thành."
+
+ 
+
+ Cũng không lâu lắm, đối phương phát tới tin tức.
+
+ 
+
+ "Kia một bộ?"
+
+ 
+
+ "Gia hỏa này, " nhìn xem điện thoại di động tin tức Trần Tấn bất đắc dĩ lắc đầu tiếp lấy đưa tin.
+
+ 
+
+ "Bồi dưỡng Weedle bộ kia. Tiểu tử kia Pokemon thiên phú rất tốt, dù cho dùng Đằng Tường tập đoàn cắt xén bản Pokemon đồ ăn cũng làm cho nó thành công. hắn chuẩn bị tham gia tháng sau thành thị người mới thi đấu đến lúc đó ngươi có thể đi nhìn xem thành quả."
+
+ 
+
+ "Biết , chờ hắn bồi dưỡng hoàn thành, ta sẽ đi xem một chút."
+
+ 
+
+ Nghe đường ca trả lời tin tức, Trần Tấn tắt điện thoại di động. Mặc dù Nhan Kiệt đã từng bởi vì chính mình vấn đề để con kia Weedle thụ thương, nhưng là Nhan Kiệt đối với mình Pokemon quan tâm, chính là để Trần Tấn chỗ thưởng thức một điểm.
+
+ 
+
+ Thông qua mấy ngày nay hiểu rõ Trần Tấn biết Nhan Kiệt thành tích học tập không tốt, cho nên Trần Tấn tại mình đủ khả năng địa phương, không ngại giúp Nhan Kiệt một thanh. Nếu như bị mình đường ca nhìn trúng, dù cho tiểu tử này thành tích học tập lại chênh lệch, cũng hẳn là có thể tiến vào Trường Thanh đại học.
+
+ 
+
+ . . .
+
+ 
+
+ Đi tới trụ sở huấn luyện thuê kỹ năng đĩa CD địa phương, Nhan Kiệt thử giải Bug Bite cùng Electroweb điểm kỹ năng tin tức.
+
+ 
+
+ Bug Bite Weedle ngược lại là không có bất kỳ cái gì học tập độ khó Weedle hoàn toàn đạt đến học tập Bug Bite điều kiện, về phần Electroweb liền tương đối khó làm. Bởi vì Weedle bản thân không có mang theo Điện thuộc tính. Cho nên nếu như Weedle muốn học tập Electroweb, cần ngoài định mức tại Pokemon trong đồ ăn gia nhập nhất định lượng Thunder Stone bột phấn. Đây là Nhan Kiệt chỗ không đủ sức.
+
+ 
+
+ Bất quá nhìn Electroweb chiêu thức, Nhan Kiệt cũng nhận dẫn dắt, mặc dù điều kiện có hạn mình không thể để Weedle học tập Electroweb. Nhưng là có lẽ có thể thử để Weedle phun ra hình lưới sợi tơ. Như vậy Weedle, liền nhiều hơn một loại hạn chế địch nhân phương pháp.
+
+ 
+
+ Mặc dù có ý nghĩ, nhưng là Nhan Kiệt không có lập tức đi nếm thử, đem ý nghĩ ghi lại ở điện thoại di động cuốn sổ bên trong. Hắn không giống tại bởi vì chính mình tùy ý làm bậy mà tổn thương đến Weedle, hắn chuẩn bị cùng huấn luyện viên thảo luận một chút ý nghĩ này của mình khả thi về sau lại bắt đầu nếm thử. May mắn trại hè học viên thân phận có thể miễn phí thuê năm tấm kỹ năng CD, Nhan Kiệt mang theo thuê CD, tìm được một cái giáo sư Pokemon điểm kỹ năng phòng huấn luyện.

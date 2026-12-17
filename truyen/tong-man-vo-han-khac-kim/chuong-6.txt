@@ -1,0 +1,279 @@
+Chương 03: Cải tạo lò siêu sóng
+
+"Có người hướng công ty quyên tặng server? Vẫn làIBM kiểu mới nhất thức?"
+
+ 
+
+ Hôn ám mà tạp nhạp trong phòng, đôi thế một chồng chồng sách bản, bẩn thỉu trên sàn nhà trải rộng ngổn ngang dây cáp, từng đài quen cũ phục vụ khí trải rộng mỗi một góc. . .
+
+ 
+
+ Nơi đây, chính là 'Sword_Art_Online' bộ nghiên cứu môn.
+
+ 
+
+ Làm trên thế giới đệ nhất khoảnVRM sờRPG(giả thuyết cảnh thật đại quy mô tuyến thượng nhân vật sắm vai trò chơi), Sword Art OnlineSAO bỏ vào vô số trò chơi người ái mộ chờ mong.
+
+ 
+
+ Nhưng hiển nhiên, thân là cầu thật vụ thực nhân viên nghiên cứu, Kayaba Akihiko cũng không thèm để ý hoàn cảnh làm việc như thế nào.
+
+ 
+
+ Ở nơi này độc chúc cho hắn trong phòng làm việc, quanh năm đều là một bộ loạn tao tao dáng dấp, vì phòng ngừa tài liệu trọng yếu mất đi, Kayaba Akihiko cũng không cho phép bảo khiết nhân viên tiến hành quét tước.
+
+ 
+
+ Ngoại trừ nữ nhân kia, không ai có thể ở nơi đây tùy ý lật tới lật lui. . .
+
+ 
+
+ "Đúng vậy, đoán chừng là cái hồ tác phi vi phú nhị đại a !? Nghe nói là muốn mượn cơ hội này, khai hỏa trong tay hắn điện Tử Nguyên linh kiện chủ chốt hãng danh hào. . ."
+
+ 
+
+ Trêu khẽ tông hắc sắc sợi tóc, Koujiro Rinko ngồi ở mềm mại trên ghế xoay, mím môi trong chén nóng bỏng đặc biệt nùng cây cà phê.
+
+ 
+
+ Ở trước người của nàng, người khoác nghiên cứu viên áo khoác ngoài Kayaba Akihiko, đang đang cầm một bản thật dầy sách vở, nhanh chóng lật xem thâm ảo tư liệu.
+
+ 
+
+ "Vậy sao?" Kayaba Akihiko lạnh nhạt nói, cái kia tối đen trong con ngươi, lộ ra rõ ràng mệt mỏi
+
+ 
+
+ "Bất quá, nói chuyện cũng tốt, ngược lại lấyArgus công ty dự toán, nhiều lắm chỉ có thể cung cấp một máy kiểu mới server, có tên kia đầu tư, Open Beta lúc ngoạn gia số lượng cũng có thể đề thăng. . ."
+
+ 
+
+ "Hoàn toàn chính xác a. . ." Niết lên một bản thật dầy lập trình nhập môn thư, Koujiro Rinko nhẹ giọng cảm khái nói; "Đáng tiếc, Argus công ty tuyên truyền độ mạnh yếu không đủ, nếu không.. Ngươi 'Sword Art Online', nhất định sẽ càng hỏa bạo a !?"
+
+ 
+
+ "Hiện tại như vậy đủ rồi. . ."
+
+ 
+
+ Bên môi vi vi vung lên, buộc vòng quanh hơi lộ ra lạnh lùng tiếu ý, theo 'Ba' một tiếng, Kayaba Akihiko thả tay xuống Trung Thư tịch, lấy lãnh đạm giọng nói nói rằng
+
+ 
+
+ "Như vậy thì tốt, cái loại này 'Dụng tâm sáng tạo trò chơi, không có tiền chơi ngươi mất cảm giác' thu lệ phí Võng Du, mới là làm bẩn lý tưởng của ta. "
+
+ 
+
+ "Vậy sao. . ." Koujiro Rinko thở dài, ném ra trong tay thật dầy quyển kia 'C ngôn ngữ; Từ nhập môn đến buông tha', đem nóng bỏng cây cà phê đặt ở trong sách, kéo ghế ra đi ra ngoài phòng
+
+ 
+
+ "Ngươi nên chỉnh lý phòng, Kabaya. Xem. Tóc. Tuyến. Bên trong. Văn. Võng "
+
+ 
+
+ "Ân, có lẽ vậy. . ."
+
+ 
+
+ Theo Koujiro Rinko ly khai, Kayaba Akihiko ngưng mắt nhìn trắng bệch Computer màn ảnh, nhẹ giọng lẩm bẩm nói
+
+ 
+
+ "Lại có thể có người quyên tặng thập đài server, thật đúng là niềm vui ngoài ý muốn. . ."
+
+ 
+
+ "Mười vạn người kích thước Sword Art Online, thật để cho lòng ta ushio dâng trào. . ."
+
+ 
+
+ Từ đầu đến cuối, hắn đều chẳng bao giờ hoài nghi tới, vị kia quyên tặng giả chân chính ý đồ. . .
+
+ 
+
+ ◇◇◇◇◇◇◇◇
+
+ 
+
+ Bên kia, Ada gia tộc kỳ hạ nghiên cứu sở. . .
+
+ 
+
+ "Thế nào? Phân tích hoàn thành sao?" Trên mặt tràn đầy ấm áp tiếu ý, Kariya đứng ở một cái ải vị thành niên trước người, ngưng mắt nhìn trong tay hắn một xấp xấp số liệu tư liệu.
+
+ 
+
+ "Đương nhiên! Tuy là ta kém xa Kabaya học trưởng, nhưng căn cứ thiết kế đồ, hoàn thành 'NERvGear gia dụng máy móc' từng cái bộ phận nghịch hướng công trình, với ta mà nói không cần tốn nhiều sức!"
+
+ 
+
+ Một đầu Hoàng Mao ải vị thành niên, cung kính hướng Kariya đưa ra một chồng tư liệu.
+
+ 
+
+ Những tài liệu này, minh xác tiêu xuất 'NERvGear gia dụng máy móc' từng cái bộ phận công năng, cùng với có thể bị sửa chữa, do đó tiết kiệm chi phí bộ kiện.
+
+ 
+
+ Căn cứ hắn tư liệu tiến hành sửa chữa, liền có thể đem 'NERvGear gia dụng máy móc' vô hại biến hóa, mặc dù ởSAO bên trong tử vong, cũng sẽ không bị mũ trò chơi đem đại não thiêu hủy.
+
+ 
+
+ "Làm không tệ, so với Hikari kiện tiên sinh, ngươi không có cô phụ hai triệu đô la đích lương hàng năm. "
+
+ 
+
+ Lật tới lật lui dày tư liệu, Kariya khẽ cười nói
+
+ 
+
+ "Bất quá, dùng cho mua bán mũ giáp, còn có thể dựa theoArgus công ty cung cấp phương thức sản xuất hàng loạt, bộ phận này sửa chữa bản mũ giáp, là ta dùng để lén lút sử dụng cơ hình. "
+
+ 
+
+ "Nhưng là, chưa cắt giảm mũ giáp khả năng đối với đại não tạo thành thương tổn. . ." Nghe vậy, so với Hikari kiện nghiêm túc nhắc nhở, nhưng Kariya lại lắc đầu
+
+ 
+
+ "Cái này không có quan hệ gì với ngươi, căn cứ ta cùng vớiArgus hiệp ước, ta không có quyền đối với 'NERvGear gia dụng máy móc' tiến hành sửa chữa. "
+
+ 
+
+ "Được rồi. . ." So với Hikari kiện thở dài, hắn rất thông minh không có truy nguyên.
+
+ 
+
+ Vị này thấp bé thanh niên tóc vàng, đã từng cũng là Kayaba Akihiko cùng Koujiro Rinko đồng học, ở nguyên tác 'Sword Art OnlineUW' bên trong cũng không thiếu vai diễn.
+
+ 
+
+ Vốn lấy học thức cùng nghiên cứu năng lực mà nói, so với hắn bắt đầu Kayaba Akihiko càng biến thái nhiều lắm, nhất là hắn khai thác 'Nhân tạo Diêu Quang' cùng có thể để nhân loại ý thức mấy triệu gấp đôi tốc độ 'Soul_Translator hệ thống', so với Kayaba Akihiko không biết cao hơn đi nơi nào. . .
+
+ 
+
+ Nhưng bây giờ, hắn bị Ada tài phiệt lấy lương cao thuê làm, trở thành Kariya chó săn.
+
+ 
+
+ "Làm phiền ngươi ở sửa chữa bản trong nón an toàn tiến hành sửa chữa, lắp lưỡng chủng công năng. " Kariya trịnh trọng nói, mà so với Hikari kiện cũng nhanh chóng xuất ra bản bút ký, cẩn trọng ghi chép cấp trên mệnh lệnh.
+
+ 
+
+ "Đầu tiên, ta cần một loại ở trong game 'Chủ động gọi ra bàn điều khiển' công năng, dễ dàng cho ta ở trong game đánh cắpAdmin quyền hạn, đối số theo tiến hành sửa chữa. "
+
+ 
+
+ "Thứ nhì, giúp ta lắp bên trên 'Cưỡng chế hiện ra trò chơi' cùng 'Ngoại giới thông tin' năng lực, cam đoan ta đang tiến hành trò chơi thời điểm, tùy thời có thể cưỡng chế rời khỏi, đồng thời có thể cùng ngoại giới tiến hành tin tức lẫn nhau. . ."
+
+ 
+
+ "Hiểu! Cam đoan hoàn thành nhiệm vụ!" Nghe vậy, so với Hikari kiện gật đầu, đối với hắn loại này thiên tài mà nói, bản này liền một bữa ăn sáng.
+
+ 
+
+ "Tốt, ghi nhớ kỹ đối với cái kia thập đài server sửa chữa muốn bí mật một điểm, đây chính là ta đưa cho Kabaya tiên sinh kinh hỉ. . ."
+
+ 
+
+ Ngay sau đó, Kariya hướng một bên hầu hạ lấy bí thư ý bảo nói
+
+ 
+
+ "Ngoạn gia bên kia thông báo tuyển dụng, tiến hành thế nào?"
+
+ 
+
+ "May mắn không làm nhục mệnh, đã hoàn thành. "
+
+ 
+
+ Vóc người cao gầy, tướng mạo xinh đẹp bí thư tiểu thư, nghiêm mặt nói rằng
+
+ 
+
+ "Các nơi trẻ tuổi kiếm đạo, cung đạo, thậm chí cách đấu tuyển thủ, tinh nhuệM sờRPG trò chơi ngoạn gia, cùng với làm ngài hộ vệ xuất ngũ binh sĩ, đều đã chuẩn bị ổn thỏa rồi. "
+
+ 
+
+ "Như vậy sao. . ." Nụ cười càng phát ra ôn hoà, Kariya nhẹ giọng cảm khái nói
+
+ 
+
+ "Vạn sự đã chuẩn bị, chỉ còn thiếu gió đông. . ."
+
+ 
+
+ "Sword Art Online nội trắc, không để cho ta thất vọng a. . ."
+
+ 
+
+ Theo hắn thoại ngữ, bí thư tiểu thư khẽ vuốt càm ý bảo, liền tiếp tục đi làm việc chuẩn bị Kariya sắp xếp hành trình.
+
+ 
+
+ Ở Kariya trước mắt, đang để từng cái rõ ràng ảnh chụp.
+
+ 
+
+ Asada Shino, Kirigaya Suguha, Yuuki Asuna, Konno Yuuki, Shinozaki Rika, Ayano Keiko. . .
+
+ 
+
+ "Hơn nữa, con mồi cũng rất khả ái, không phải vậy sao?"
+
+ 
+
+ "Ngô ân ~~" tại hắn phía sau, màu vàng quang trần chậm rãi hội tụ, có chói mắt tóc vàng Pumpkin váy Loli, đang lấy xem rác rưới nhãn thần nhìn chằm chằm vị này 'Master' .
+
+ 
+
+ Kỳ danh là 'AbigailWilliams', Ngân chi chìa khóa người có được, Cthulhu ngoại thần con nối dòng, câu thông "Còn cáchSothoth" cầu. . .
+
+ 
+
+ Cùng với, Kariya tiên sinh nuôi dưỡng khả ái Loli đồ chơi.
+
+ 
+
+ "Lấy lệnh chú khiến cho, qua đây để cho ta sờ đầu một cái. . ." Kariya nhẹ nhàng nâng tay lên, ba thanh đỏ thẫm chìa khoá văn lộ ở tại nộp lên xiên.
+
+ 
+
+ Vô hình hồng sắc xiềng xích chặt lặc ở tóc vàng Loli trên cổ, điều khiển nàng không tình nguyện ngồi xổm Kariya trước người, tùy ý người đàn ông này chà đạp nàng trơn bóng tịnh lệ tóc vàng.
+
+ 
+
+ Thế nhưng, theo lệnh chú phóng thích, nhưng Kariya trên mu bàn tay đỏ thẫm văn lộ nhưng chưa ảm đạm, xuất xứ từ ngoại thần khẽ kêu âm thanh triệt, nhưng không thể ảnh hưởng đến Kariya mảy may.
+
+ 
+
+ Thế giới phía bên ngoài, xa xôi Tinh Giới trong, vô số Tinh Hồng bọt biển tạo thành trong đại dương, lên tới hàng ngàn tỉ đôi mắt tập trung vào Kariya chỗ ở Sword Art Online thế giới, cái kia hàng tỉ trong ánh mắt, mãn doanh lấy đạm mạc ý.
+
+ 
+
+ Thần minh không có lửa giận, cũng không hiểu cái gì gọi là phẫn nộ.
+
+ 
+
+ Mặc dù, bọn hắn quyền bính bị thấp kém nhân loại ăn cắp!
+
+ 
+
+ ◇◇◇◇◇◇◇◇
+
+ 
+
+ PS; Trước giờ nói một chút, ta chương tiết đều là ba nghìn chữ đại chương tiết, cùng những cái này mỗi chương thứ 1 ngàn năm trăm chữ, một ngày bốn năm canh yêu diễm đồ đê tiện hoàn toàn bất đồng! Tmd 1500 chữ chương tiết có thể nhìn ra cái gì a! Vẫn là hơn ba ngàn chữ đại chương tiết thoải mái a ! ~~
+
+ 
+
+ Hình ảnh là nào đó Họa Sư tìm ra manh mối ý đồ, truyền lưu chỉ có thấp độ nét, vì làm ra bức tranh này tới, ta dùngPS sửa đã lâu, tu ý đồ sửa nổ tung, ân, ngươi cực kỳ da a ~~
+
+ 
+
+ Lão Thiết nhóm, xin nhờ thuận tay ấn một cái cất dấu, cầu một lớp hoa tươi, khen thưởng, phiếu đánh giá! Ta nhất là cần khen thưởng a!
+
+ 
+
+ Từ từ nhắm hai mắt ấn linh! Đánh nhiều đánh thiếu là một duyên!
