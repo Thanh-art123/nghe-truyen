@@ -1,0 +1,129 @@
+Chương 458: Truy Tường Bác Dịch tối ưu giải
+
+Chương 458; Truy Tường Bác Dịch tối ưu giải
+
+Liên quan tới lái tự động phép tính, Trần Phàm từng có qua một cái vô cùng khôi hài ý nghĩ
+
+"Nếu đều là lái tự động, nhường hết thảy xe đều tuân theo thống nhất quy tắc hành động, đối với cá biệt không tuân thủ quy tắc giao thông người đi đường, liền dựa vào kiểm tra an toàn cơ chế dừng ngay, như vậy chẳng phải giải quyết vấn đề rồi?"
+
+Vấn đề này thậm chí không có đi đến Lý Nhan bên kia, bị cha của nàng liền phủ định sạch sẽ.
+
+Lái tự động nếu như chỉ cầu "An toàn" hoặc nói mục đích đúng là vì "Tuân theo thống nhất quy tắc hành động" vậy dứt khoát tăng cường tài xế giáo dục được rồi, năng lực ứng biến còn mạnh hơn một chút.
+
+Lái tự động là vì càng tốt hơn nhưng tuyệt đối không phải giải quyết cái gì "Người không nghe lời" loại hình sự tình.
+
+Mà là truy cầu cao hơn hiệu suất, tại trên lý luận thông suốt thành thị trên đường, làm nào đó nhất đoạn xuất hành tìm kiếm hiệu suất cao nhất con đường cũng không khó.
+
+Nhưng số lượng cấp vừa đi lên, vấn đề liền sẽ trở nên vô cùng phức tạp.
+
+Lộ tuyến sẽ giao nhau, con đường cũng không nhất định thông suốt, vấn đề ảnh hưởng lẫn nhau, cuối cùng diễn biến thành một cái thấp kém hiệu quả nhưng có thể được vận chuyển trạng thái.
+
+Lý Nhan thi đua đầu đề, chính là tìm tìm một cái hiệu suất tối ưu thông hiểu.
+
+Giả thiết toàn bộ khu vực xe cộ đều là lái tự động, là vì toàn diện kỹ thuật cung cấp có thể thực hiện điều kiện.
+
+Ngay từ đầu cùng Lý Nhan thảo luận cái vấn đề này Trần Phàm thực ra không quá lý giải, hắn luôn cảm thấy nếu một cái khu vực đều là lái tự động, sắp xếp hết thảy xe cộ hành động không cũng rất đơn giản sao?
+
+Cái này liền đã đạt thành "Nhường hết thảy xe tuân theo thống nhất quy tắc hành động" cũng liền mang ý nghĩa không tồn tại loạn lái xe, không tồn tại mở sai xe, cái kia nếu có thể cho một chiếc xe tính toán tối ưu đường đi, trực tiếp sử dụng cho hết thảy xe không được sao?
+
+Học xong hắn cũng không phải là cái nhìn này.
+
+Trần Phàm một mực xem nhẹ một cái vấn đề mấu chốt, lộ tuyến có giao nhau, đi "Tối ưu lộ tuyến" xe cộ cũng tất nhiên sinh ra giao nhau.
+
+Hướng nói đơn giản mỗi chiếc xe đều lại bởi vì giao nhau lộ tuyến dẫn đến chờ đợi, chờ đợi quá trình tổn thất thời gian, sẽ hay không so với trực tiếp đi một điều lộ trình càng xa nhưng số lượng xe chạy nhỏ hơn lộ tuyến đến nhanh nhanh?
+
+Người bình thường lái xe sẽ không tính toán như thế gầy, bởi vì hiện nay xuất hành xây dựng ở "Có thể sử dụng liền được" trên cơ sở, phương hướng chính xác con đường dễ đi so với hiệu suất cao quan trọng hơn.
+
+Dù sao hiệu suất lại cao hơn lộ tuyến, phía trước một cái ngu xuẩn quay đầu hoặc hai cái đại ca róc thịt cọ, trực tiếp liền phế đi.
+
+Sở dĩ cái này vấn đề mấu chốt đặt ở sinh hoạt hàng ngày bên trong, cũng chỉ là một cái đơn giản "Cao phong kẹt xe" .
+
+Nhưng ở lái tự động tối ưu đường đi lựa chọn đầu đề bên trong, chính là cái dắt một phát động toàn thân đáng sợ vấn đề.
+
+Mỗi chiếc xe đều truy cầu tối ưu đường đi, cái kia làm một con đường xe tương đối nhiều dẫn đến tắc nghẽn lúc, bị chận xe cùng với sắp bị chận xe liền chọn mặt khác lộ trình dài nhưng chỉnh thể tốn thời gian ngắn hơn con đường. . .
+
+Sau đó đầu này đường liền sẽ biến chặn.
+
+Đương nhiên trên máy tính có thể thời gian thực đổi mới động thái cân bằng, trong hiện thực lái xe cũng không thể tùy thời hoán đổi a.
+
+Trần Phàm thế là mới phản ứng được, vấn đề này muốn khó khăn lời nói, có thể rất khó.
+
+Càng khó, hắn lại càng tốt kỳ Lý Nhan chuẩn bị làm sao làm.
+
+Loại này hiếu kỳ nhường hắn thậm chí có chút lăn lộn khó ngủ, vừa vặn lại thả nghỉ hè, thế là hắn cho Lý Nhan phát đi tin tức
+
+"Nhan thần, ta càng nghĩ càng loạn, ngươi bây giờ là có mạch suy nghĩ sao?"
+
+"Có, chính là khá là phiền toái."
+
+Ngọa tào, ngay cả ngươi đều nói phiền phức, cái kia còn có ta chuyện gì?
+
+"Có thể nói một chút không?"
+
+Hỏi xong Trần Phàm liền hối hận, liền Lý Nhan đều nói phiền phức, hiện nay trực tiếp thông qua hơi trò chuyện lại có thể nói ra cái gì đâu?
+
+"Giải quyết Truy Tường Bác Dịch tối ưu giải, chí ít tại lý tưởng tình huống dưới coi như có thể làm được."
+
+Trần Phàm ngây ngẩn cả người.
+
+Đánh cờ luận hắn vẫn là đại khái giải qua, nhưng Lý Nhan nói nội dung hắn cơ bản không hiểu rõ.
+
+"Có hứng thú, qua đây văn phòng đi."
+
+"Hiện nay?"
+
+"A buổi tối đúng không, vậy ngươi xem ngày mai lúc nào rảnh rỗi đi."
+
+"Sẽ không quấy rầy ngươi công tác sao?"
+
+"A ngày làm việc đúng không, không có việc gì."
+
+Lý Nhan đây là bận đến quên ghi thời gian rồi?
+
+Trần Phàm nghi hoặc ngày thứ hai liền được giải đáp.
+
+Hắn gõ mở Lý Nhan cửa phòng làm việc thời điểm, đập vào mi mắt chính là đứng tại bạch bản điên cuồng diễn toán Lý Nhan, chân hắn một bên để đó hai cái ghế, bên trên chồng chất rất nhiều bản sách tham khảo tịch, cùng với đại lượng tính toán bản nháp giấy.
+
+Căn bản không dám quấy rầy.
+
+"Ngồi trước một lát, để cho ta lại suy nghĩ một hồi." Lý Nhan nhìn chằm chằm bạch bản cùng trong tay mình số liệu cau mày nói.
+
+Trần Phàm gật gật đầu, cẩn thận từng li từng tí di động, yên tĩnh ngồi ở trên ghế sa lon.
+
+Cái này "Một hồi" rất nhanh liền biến thành hai mươi phút.
+
+Trần Phàm cảm giác trăm trảo cào tâm, hắn thật muốn biết Lý Nhan tại nói cái gì, lại xảy ra sợ quấy rầy hắn.
+
+Cửa đột nhiên lại bị gõ, không nghĩ tới Lý Nhan trực tiếp hô câu "Tiến vào" .
+
+Thảo. . . Nguyên lai là có thể bị quấy rầy sao?
+
+Người đến là Lưu Lập Vĩ, hắn cùng Trần Phàm bốn mắt nhìn nhau thời điểm, hai người biểu lộ đều có chút vi diệu.
+
+"Lý tổng, quấy rầy ngài. . . Hiện nay có thể nói sao?"
+
+Xem ra Lý Nhan trầm tư thời điểm khí tràng phi thường cường đại, cự người ở ngoài ngàn dặm.
+
+"Đều để ngươi tiến đến, nhất định có thể nói."
+
+"Theo ngài yêu cầu, chúng ta phân tích gần nhất một tuần siêu cấp sinh hoạt giới tất cả bình đài số liệu, có cái đặc biệt tin tức khác muốn cùng ngài nói một chút.'Du nhìn' mặt trời sống tăng trưởng đường cong hơi cường điệu quá, tại quá khứ bốn ngày hoàn thành số liệu gấp bội."
+
+Lý Nhan trên tay không ngừng, bất quá đáp lại Lưu Lập Vĩ, "Ồ? Nguyên nhân?"
+
+"Tiết điểm cần phải tại ngài đưa vào mạng lưới đạt nhân. . ."
+
+"Các ngươi làm công tác, đừng nói là ta."
+
+"Nhưng đúng là ngài quyết sách."
+
+"Lập Vĩ, " Lý Nhan trên tay bút vẫn là không ngừng, "Học với ai loại này biểu đạt?"
+
+Lưu Lập Vĩ tự giễu cười một tiếng, "Là ta suy nghĩ nhiều quá. Đưa vào mạng lưới đạt nhân về sau, du nhìn nhiều hơn không ít thú vị đoạn video ngắn, tăng thêm kiến thức tinh cầu bên kia cũng nhiều chút làm phổ cập khoa học video, toàn bộ siêu cấp sinh hoạt giới video phát ra lượng tăng vọt. Chúng ta người sử dụng mua sắm lưu lượng thẻ số lượng cũng tại kéo lên."
+
+"Cái này thực ra cũng coi như chúng ta hạch tâm sức cạnh tranh, chỉ có Giao Long có thể làm được. Hắn hắn điện thoại di động nhìn không có hai cái video lưu lượng liền trống."
+
+"Đúng! Trên mạng cũng có rất nhiều thanh âm tại khoa trương, trước mắt tại video lĩnh vực, giống như đối thủ cạnh tranh đều rất yên tĩnh, căn bản không lấy ra được đoạn ứng đối." Lưu Lập Vĩ trong thanh âm lộ ra hưng phấn, "Ta cảm giác hiện tại điện thoại có liên tục không ngừng mua sắm động lực, không ít người đang nói là xoát video đều muốn mua Giao Long điện thoại."
+
+"Lập Vĩ, " Lý Nhan thanh âm rất bình thản, "Mạng lưới thuyết pháp vẻn vẹn hình vui lên, cũng không nên nói 'Cảm giác' mấy theo nói chuyện."
+
+"Được rồi."

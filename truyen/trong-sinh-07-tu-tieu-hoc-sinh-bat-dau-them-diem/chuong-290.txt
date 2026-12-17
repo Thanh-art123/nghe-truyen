@@ -1,0 +1,165 @@
+Chương 281: Kinh hỉ cùng phiền phức người chế tạo
+
+Chương 281; Kinh hỉ cùng phiền phức người chế tạo
+
+"Ta thực ra ngay từ đầu cũng là ý nghĩ này, nhưng không biết vì cái gì, chạy không thích hợp." Nhìn Hạ Tử Tường dáng vẻ, còn kém đem máy tính trực tiếp móc ra hỏi Lý Nhan, "Sở dĩ ta phía sau dùng tổ hợp toán học giải pháp."
+
+"Thảo. . ." Lại Nhất Ninh cùng Đặng Vũ Địch ném ghét bỏ ánh mắt, "Nguyên lai Tường Thần cũng như thế sẽ chứa?"
+
+Bên kia Hồ Tuấn Hi biểu thị nghe không hiểu theo không kịp không nên quấy rầy ta ta muốn ngẩn người.
+
+"Ta cũng nghĩ qua tổ hợp toán học, nhưng là bởi vì dp cấu tứ đã rất hoàn thiện, liền không có nếm thử."
+
+"Ta cmn?" Lại Nhất Ninh lại đưa mắt nhìn sang Lý Nhan, "Còn có cao thủ?"
+
+Đặng Vũ Địch ngược lại là không có gì cảm xúc, hắn chính khi tiến vào thói quen Lý Nhan trang bức giai đoạn sơ cấp.
+
+"Nhan thần giác được dp tốt làm vẫn là tổ hợp toán học tốt làm?"
+
+"Tổ hợp toán học giải pháp thực ra rất trực tiếp, chính là cánh cửa cao, nếu như ta đệ nhất thời gian nghĩ đến cái này, liền trực tiếp dùng." Lý Nhan thở dài, "Thế nhưng dp cách làm tốt tới tay, chính là chuyển di một bước này khó khăn nghĩ, trước nghĩ đến đâu cái dùng cái nào đi."
+
+"Ngươi tổ hợp toán học mạch suy nghĩ. . . Như thế nào?" Hạ Tử Tường đã dừng lại đôi đũa trong tay.
+
+Lý Nhan sững sờ, nội tâm nở nụ cười một tiếng.
+
+Hảo tiểu tử, kiểm tra ta đây?
+
+Xem ra cái này Hạ Tử Tường là tư duy khoáng đạt thích hợp giải quyết yêu cầu cao đề mục tuyển thủ, Đặng Vũ Địch thì là siêu cấp ổn cẩn thận tuyển thủ, Lại Nhất Ninh đại khái xen vào giữa hai bên.
+
+Sở dĩ Đặng Vũ Địch nhìn xem cao điệu thực ra vô cùng khiêm tốn, vị này Hạ Tử Tường mặt ngoài rất khách sáo, nội tâm hẳn là rất kiêu ngạo.
+
+Cái này không có gì không tốt, thậm chí rất lấy Lý Nhan ưa thích.
+
+"Bố trí tư thế biểu thị phân biệt áp dụng hai loại phương pháp X, Y đồng thời đạt được giống nhau hạt châu sắp xếp số lượng. Đối với mỗi một kết quả A, nó có X*Y loại khả năng tính. Bởi vậy, tửgma (AI^2) tựu biểu thị áp dụng hai loại phương pháp, đi qua các loại trình tự đạt tới kết quả cuối cùng tổng cộng."
+
+Hạ Tử Tường liên tục gật đầu, "Không tầm thường, không tầm thường a nhan Thần, nói thật, ta cũng không quá dám đem ngươi trở thành niên đệ nhìn."
+
+"Không có gì, tuổi tác bày ở đây."
+
+Hai mươi mấy tuổi linh hồn trang cái non, dễ chịu.
+
+"Oa, ngươi trường thi bên trên chính là như thế viết sao Tường Thần?" Lại Nhất Ninh hỏi.
+
+"Là cái này mạch suy nghĩ, cuối cùng kiểm tra không có vấn đề gì, cũng không biết có thể hay không để lọt cái gì." Hạ Tử Tường khôi phục khiêm tốn khách khí bộ dáng.
+
+"Móa nó, ta cảm giác muốn trở thành cùi bắp nhất cái kia!" Lại Nhất Ninh đột nhiên đánh một cái ngáp, lộ ra càng thêm suy yếu, "Ta cùng địch như thần đề thứ hai treo, nhưng địch Thần ngày đầu tiên 285, bình thường vẫn còn so sánh ta ổn. Tường Thần gặp được nan đề mới hiển lộ ra chiến thần bản sắc, sợ không phải muốn chém day2 max điểm, 545 kinh khủng như vậy!"
+
+Vừa dứt lời, tất cả mọi người ý thức được một cái đáng sợ sự tình.
+
+Ngày đầu tiên 280, ngày thứ hai ba đề tài cũng không có vấn đề gì Lý Nhan. . .
+
+"Lần đầu tiên cầm quốc gia thi đấu đệ nhất?"
+
+Cái này một mực bị mọi người hữu ý vô ý trốn tránh đi vấn đề, từ Lại Nhất Ninh nói ra miệng.
+
+Lý Nhan cười khoát khoát tay, phô bày chính mình chuẩn khảo chứng, "Ta thế nhưng là B tổ, nói không chừng liền chính thức thành tích đều không có."
+
+Các loại trở về ký túc xá, Hạ Tử Tường trực tiếp liền đem máy tính đem đến Lý Nhan mặt bàn.
+
+"Ta muốn biết ngươi dp giải pháp, mặc dù khả năng có hơi phiền toái, sở dĩ ta trước đại khái. . ."
+
+"Không phiền phức."
+
+Lý Nhan nói xong mở ra sổ ghi chép, liền đề mục đều không có nhìn liền bắt đầu đưa vào dấu hiệu.
+
+Tốc độ nhanh chóng có thể so với đánh chữ.
+
+Thấy Hồ Tuấn Hi là trợn mắt hốc mồm.
+
+Trần Phàm cũng không khỏi cảm khái, "Lý Nhan, coi như biết rồi ngươi có thể, nhưng mỗi lần nhìn ta mỗi lần vẫn là không thể không sợ hãi thán phục một chút."
+
+Hạ Tử Tường không nói gì, hắn hết sức chăm chú mà nhìn chằm chằm vào Lý Nhan viết ra từng hàng dấu hiệu, càng xem mày nhíu lại được càng chặt.
+
+Viết hai phần ba đo, mỗi một bước cũng còn cùng hắn sơ thảo giống nhau như đúc.
+
+Đột nhiên, Lý Nhan ngừng lại.
+
+"Có thể là bước này."
+
+if val=0 then continue ;
+
+"Cái này ưu hóa rất trọng yếu, là chi tiết."
+
+Hạ Tử Tường nhắm mắt lại, một lúc lâu sau mới mở ra, "Là ta không để ý đến."
+
+"Ta cảm giác, bên kia hai vị giống như là thiên thần luận bàn, chỉ là dư ba tựu để cho chúng ta phàm nhân mở mắt không ra." Hồ Tuấn Hi co quắp trên giường bày nát, "A không, không là chúng ta, chỉ là ta mà thôi, Trần Phàm niên đệ cũng rất phi phàm."
+
+"Ta tâm phục khẩu phục, Lý Nhan." Hạ Tử Tường đứng người lên, trịnh trọng triều Lý Nhan vươn tay, "Rất cao hứng biết ngươi."
+
+"Nại. . . Nại Tư hình mét cầu nôn?"
+
+Toàn bộ ký túc xá bộc phát ra vui sướng tiếng cười.
+
+"Sau đó liền chờ thành tích, nhan Thần, ngươi quả thực chính là năm nay giải thi đấu lớn nhất kinh hỉ." Hạ Tử Tường rốt cục trầm tĩnh lại.
+
+"Kinh hỉ sao?" Lý Nhan nhìn xem chính mình chuẩn khảo chứng, "Có lẽ đồng thời cũng là phiền phức."
+
+Hắn không có nói sai, lúc này tổ ủy hội trong văn phòng, Hoa Hạ máy tính học cùng lúc cũng là giải thi đấu tổ ủy hội chủ tịch Đỗ Đức, chính nhìn trong tay phiếu điểm không nói một lời.
+
+Toàn bộ học được tầng quản lý, các tỉnh học được chủ tịch đều ở đây.
+
+"Phát hiện thiên tài, đối chúng ta mà nói là thiên đại hảo sự." Đỗ Đức một bộ tròn con mắt, hói đầu tóc trắng, lâu dài nhíu mày bĩu môi dẫn đến một mặt hung tướng, "Đây là chúng ta tổ chức thi đua một cái mục đích, cũng là thành quả."
+
+Tất cả mọi người không có lên tiếng âm thanh, mà là đều nhìn về Lâm Giang tỉnh máy tính học được có thể chủ tịch.
+
+Đồng dạng mái đầu bạc trắng mà lại pháp lệnh văn sâu nặng, nhưng thời khắc này có thể chủ tịch thoạt nhìn tựa như con cừu nhỏ.
+
+Đỗ Đức thì là một con sói.
+
+"Lão Hứa, ngươi cảm giác được chúng ta bây giờ xấu hổ sao?"
+
+Có thể chủ tịch hít sâu một hơi, thật lâu mới nói, "Ta xác thực không nghĩ tới Lý Nhan, có thể trưởng thành đến. . . Loại trình độ này."
+
+"Ta nghe Kim Lý Sự nói, Lý Nhan từ tiếp xúc máy tính đến tham gia tỉnh thi đấu vòng tròn, cũng không bao lâu." Đỗ Đức thanh âm vô cùng có lực xuyên thấu, "Loại này trưởng thành đường cong, hẳn là muốn dự đoán."
+
+"Chủ tịch, đúng là ta nhất thời không có khai khiếu."
+
+"Hiện nay làm sao đây? B loại danh ngạch, viết rõ ràng không đưa vào chính thức tranh tài thành tích, chúng ta tận lực, đem hắn sắp xếp tiến vào A loại trường thi, kết quả người ta cầm đệ nhất. Ngày thứ hai đề mục còn cầm max điểm, nhất khôi hài chính là dùng máy tính còn mẹ nó là toàn trường duy nhất một đài ra trục trặc!" Đỗ Đức vỗ tay một cái bên trong phiếu điểm.
+
+Thanh âm tại phòng họp tiếng vọng.
+
+Thực ra những người khác không có gì áp lực, tất cả nan đề đều đặt ở có thể chủ tịch trên đầu.
+
+Bất quá bọn hắn cũng không vui, Lý Nhan hoành không xuất thế, đại biểu cho áp lực như núi lão Hứa trở thành nhất người thắng lớn, mười vị trí đầu ăn tam tịch, trả lại một cái lần đầu tiên học sinh cầm xuống thứ nhất, có thể nói xuất tẫn danh tiếng.
+
+Bắc Kinh thành phố máy tính học được chủ tịch sắc mặt tựu rất khó coi, ký thác kỳ vọng thậm chí đại biểu hết thảy tuyển thủ phát biểu Hạ Tử Tường, bởi vì ngày thứ nhất bình thường biểu hiện cuối cùng khuất tại thứ hai.
+
+"Cái này nếu là không đưa vào chính thức thành tích, liền muốn làm trò cười, người ta quay đầu tiếp nhận phỏng vấn nói hai câu, ta cũng không dám nghĩ." Đỗ Đức phất phất tay, "Không cấp trung học sinh tham gia chính thi đấu, B tương tự thi đấu không đưa vào chính thức thành tích, cam đoan máy tính sẽ không trục trặc. . ."
+
+"Lão Đỗ, ta là ngươi ta khẳng định công bố, ngoại trừ loại này đại thiên tài, ai cũng là thích nghe ngóng, quy tắc tại thiên tài trước mắt không đáng giá nhắc tới." Có người xách một câu.
+
+"Công bố khẳng định là muốn công bố, " Đỗ Đức thở dài, "Chính là muốn đồng bộ làm tốt phỏng vấn cùng văn chương, thái độ nhất định phải tốt, tốt tiện đem Lý Nhan chuyện này chân tướng nói rõ, cùng phiếu điểm đồng thời tuyên bố."
+
+"Đem sự tình hướng chúng ta vì nhân tài ưu tú mở khơi dòng phương hướng dẫn."
+
+"Cũng cuối cùng không phụ sự mong đợi của mọi người."
+
+Hai vị phó chủ tịch quyết định phương hướng.
+
+"Lão Hứa, việc này ngươi bao nhiêu được giúp đỡ cùng một chỗ làm a?" Đỗ Đức hỏi.
+
+Có thể chủ tịch gật gật đầu, "Cái kia. . . Nếu là hắn biện hộ qua?"
+
+"Ngươi còn hỏi?" Đỗ Đức không nói lắc đầu, "Cái này cần phải nếu là? Cái này bài thi kiểm tra 580 là khái niệm gì ngươi ta đều rõ ràng, hắn coi như biện hộ biểu hiện bình thường, ta cũng phải đem cái này học sinh trung học hướng quốc tế thi đấu đưa."
+
+"Đưa đập không ra thành tích là hắn vấn đề, không tiễn chính là vấn đề của chúng ta." Phó chủ tịch biểu thị nhận đồng.
+
+"Ta ngược lại rất là hiếu kỳ đứa nhỏ này biện hộ, theo hắn tốc độ phát triển, muốn thật đến tập huấn đội bồi dưỡng một năm, ghê gớm a." Đỗ Đức lộ ra nụ cười, "Chúng ta làm xong chuyện của chúng ta, phía sau cái kia đều đại trường cao đẳng đau đầu đi, ta nhìn Hoa đại bên kia đối đứa nhỏ này chú ý rất mật thiết a."
+
+Hàn huyên tới cái này đại gia tựu tích cực đi lên, ngươi một lời ta một câu trò chuyện năm nay riêng phần mình tỉnh có thể cử đi bao nhiêu cái.
+
+Đỗ Đức thì là cho có thể chủ tịch đưa điếu thuốc, lôi kéo đến hành lang đi.
+
+"Lão Hứa, không phải ta nói ngươi, nói cho ngươi rất nhiều lần rồi, có chút phong hiểm có thể từ tỉnh học được khiêng tựu từ tỉnh học được khiêng, ngươi ngược lại là bảo thủ, áp lực không tất cả ta bên này sao?"
+
+"Ta là thật không có dự liệu được sẽ có hôm nay, hắn tỉnh tuyển không bằng Đặng Vũ Địch."
+
+"Đặng Vũ Địch không phải cũng giết tiến vào mười vị trí đầu rồi? Lý Nhan phàm là có thể đi vào tập huấn đội, ngươi cho ta làm B loại ta đô đầu lớn." Đỗ Đức hung hăng hít một ngụm khói, âm thầm qua đem phổi.
+
+"Mặc kệ thế nào nói, là niềm vui bất ngờ, mặc dù có hơi phiền toái, nhưng kinh hỉ lớn xa hơn phiền phức."
+
+"Ngươi còn không biết xấu hổ nói phiền phức, hừ." Đỗ Đức lạnh xong vẻ mặt lại cười, "Cũng may ngươi cái lão gia hỏa vẫn là lưu lại một tay, cho hắn làm ra cái đơn độc thông báo công khai, cái này mới có đặc thù thao tác không gian."
+
+"Còn không mời ta ăn một bữa cơm cảm tạ một chút Lâm Giang vận chuyển tốt như vậy nhân tài?"
+
+"Ngươi mời ta còn tạm được đi!"

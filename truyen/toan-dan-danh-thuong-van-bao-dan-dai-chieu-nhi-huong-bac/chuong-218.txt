@@ -1,0 +1,214 @@
+Chương 218. Dập Đình toàn thể danh sách thành viên
+
+Chương 218; Dập Đình toàn thể danh sách thành viên
+Đế Đảng hướng tất cả Dập Đình thành viên thông cáo từ bi tế chủ tử vong tin tức.
+Bây giờ bốn mươi bảy tịch đã trống chỗ.
+Tại lần sau Dập Đình mở ra thành viên mới gia nhập khảo nghiệm trước.
+Tất cả Dập Đình thành viên trong hai mươi bốn giờ đều có thể lựa chọn phải chăng muốn đem tự mình ghế đổi được 47 tịch.
+Nếu có hai vị hoặc trở lên Dập Đình thành viên đều muốn đổi đến bốn mươi bảy tịch, như vậy thì lẫn nhau thương lượng quyết định.
+Bất luận là vũ lực vẫn là những phương thức khác quyết định đều có thể.
+*
+Giả thiết thứ 50 tịch muốn đổi đến thứ 47 tịch, lại không người tranh luận.
+Như vậy 50 tịch thành viên thì sẽ trở thành 47 tịch thành viên.
+Trống chỗ ra thứ 50 tịch, còn có thể lần nữa tiến hành phải chăng có người nghĩ thay đổi ghế.
+Giả thiết trống chỗ 50 tịch đã không ai nghĩ thay đổi.
+Như vậy, 50 tịch phía sau tất cả Dập Đình thành viên toàn bộ tự động tấn thăng một cái ghế.
+51 tịch tự động biến thành 50 tịch, 52 tịch tự động biến thành 51 tịch..
+Thẳng đến trống đi đếm ngược thứ 72 tịch, cho năm sau Dập Đình thành viên mới mới thôi.
+【 Dập Đình 】
+1 tịch —— Đế Đảng
+2 tịch —— Tha Hóa Tự Tại Thiên
+3 tịch —— Đại Hoàn Vũ Ác Sát Cực
+4 tịch —— vạn giới công địch
+5 tịch —— Thái Nhất vô cùng lớn
+6 tịch —— thần →
+7 tịch —— lấy hồng
+8 tịch —— chư thiên chán ghét mà vứt bỏ người
+9 tịch —— tuyệt đối không phải tồn tại
+10 tịch —— Thái Cổ Hư Long
+11 tịch —— Pandora
+12 tịch —— cái kia từ hắn
+13 tịch —— hoang đường
+14 tịch —— chung yên Titan
+15 tịch —— Nguyên Thủy tôn
+16 tịch —— cửu chín
+17 tịch —— Louis mười sáu
+18 tịch —— Phạn Thiên Kiếp
+19 tịch —— Nữ Kỳ
+20 tịch —— chân lý viên hoàn
+21 tịch —— Thánh Hoàng
+22 tịch —— Sấm Ngôn Chủ Mẫu
+23 tịch —— vô thượng phía trên
+24 tịch —— Tuế Nguyệt Thiềm
+25 tịch —— Đạo Tạng Hỗn Độn chủ
+26 tịch —— Bỉ Ngạn Cống Chủ
+27 tịch —— chiều không gian Bạo Quân
+28 tịch —— không chu thiên
+29 tịch —— thôn trụ hình đói khát
+30 tịch —— uế chủ
+31 tịch —— triết học Thượng Đế
+32 tịch —— diệt thế thần
+33 tịch —— Trật Tự Thiên Uyên
+34 tịch —— Trụ Kiệt
+35 tịch —— Cực Lạc điên
+36 tịch —— quần tinh
+37 tịch —— ẩn danh
+38 tịch —— Thái Âm Thái Dương
+39 tịch —— tự tại đại thần quan
+40 tịch —— Pulu
+41 tịch —— Mencius
+42 tịch —— nghịch lý chi thìa
+43 tịch —— Morpheus
+44 tịch —— toàn tri đại học sĩ
+45 tịch —— Tang Hồ
+46 tịch —— tổng thống
+47 tịch —— (từ bi tế chủ tử vong)
+48 tịch —— siêu việt Thần quốc
+49 tịch —— Dịch Bệnh Hoắc Tổ
+50 tịch —— nhân viên quản lý
+51 tịch —— mai vi nghĩ
+52 tịch —— tên là hư vô
+53 tịch —— Lục Nhâm Thần Hoàng
+54 tịch ——Z tiến sĩ
+55 tịch —— Dị Họa Thiên Công
+56 tịch —— Táng Nhận
+57 tịch —— Nguyệt Chủ
+58 tịch —— Sư Vương
+59 tịch —— Tử Vi tinh
+60 tịch —— Vận Mệnh nữ thần
+61 tịch —— nhiễu sóng Thiên Phụ
+62 tịch —— quân chủ luận
+63 tịch —— cấm giới chi nhãn
+64 tịch —— hình học phi Euclid thú
+65 tịch —— Hôi Tẫn Tư Mệnh
+66 tịch —— Vật Vong Ngã
+67 tịch ——4 04
+68 tịch —— Thi La
+69 tịch —— kiêu
+70 tịch —— Đồ Tận Thành
+71 tịch —— Domino
+72 tịch —— Linh Duy
+Dập Đình trừ trước ba tịch bên ngoài, cái khác ghế cũng không thể đại biểu cái gì.
+Cộng thêm bên trên ghế cao thấp tại Dập Đình cũng không ảnh hưởng.
+Đa số tình huống phía dưới, thành viên sẽ chính là chờ đến năm Dập Đình tuyển nhận thành viên mới, tất cả thành viên ghế tự động hướng phía trước một vị, trống đi sau cùng ghế.
+Cá biệt có cùng từ bi tế chủ đã từng quen biết Dập Đình lão thành viên, giật mình tại tế chủ vẫn lạc.
+Trong đó có người biết tế chủ đến từ bên trong thế giới.
+Khó có thể tưởng tượng vị này từ giữa thế giới mà đến cường giả sẽ còn bị tử vong.
+Cái khác Dập Đình thành viên nghĩ thì là, mình có thể đem đa nguyên vũ trụ nhận biết Thượng Đế đưa đến chủ vũ trụ Thái Dương hệ sinh hoạt.
+Từ bi tế chủ trước kia đảm nhiệm Địa Cầu mẫu thần công nhân vệ sinh, thay tạo vật chủ làm lấy vô thượng tồn tại lười đi làm sự tình.
+Cái khác đa nguyên vũ trụ Thượng Đế bất luận loại nào nguyên do, đều sẽ bị từ bi tế chủ vĩnh hằng trục xuất trở về.
+Hiện tại chủ vũ trụ rốt cục về tới "Lớn miễn ký" chính sách thời đại.
+Đã từng bị từ bi tế chủ ngăn ở chủ vũ trụ bên ngoài vô số vị Thượng Đế, nếu là biết tế chủ đã vẫn lạc.
+Sợ rằng sẽ giống như bị điên đi vào chủ vũ trụ cắm rễ sinh tồn.
+Cuối cùng tại mảnh này thời thời khắc khắc tiến bộ trong vũ trụ không ngừng đột phá hạn mức cao nhất gông cùm xiềng xích.
+*
+Trở lại bên trong thế giới.
+Đồ Tận Thành Thương Khung Kiếm đám người vì Bi Minh chi chủng tiến về bên trong thế giới.
+Bọn hắn bị Tề Nghiễn từ Linh Duy cách trở bên trong giải phóng ra ngoài sau hiểu rõ đến đại khái tình huống.
+Đám người phát hiện, từ bi tế chủ mặc dù chết, nhưng vẫn tại Dập Đình thanh giao dịch bên trong cất kỹ đáp ứng cho đám người Bi Minh chi chủng, thậm chí còn lưu lại không ít có thể đổi thành tài liệu quý hiếm đạo cụ.
+Đám người đồng thời cũng biết từ bi tế chủ là Tề Nghiễn lão sư.
+"Vậy ngươi lão sư vẫn rất lợi hại.." Luôn luôn tự ngạo Đồ Tận Thành ngữ khí mềm nhũn mấy phần, "Cũng rất tốt."
+Từ bi tế chủ xem như Dập Đình bên trong đối người mới tốt nhất tiền bối.
+Chỉ bất quá, ai cũng không nghĩ tới đây cũng là từ bi tế chủ tính toán một vòng
+Có lẽ đối Dập Đình người mới hữu hảo là thật, muốn dùng cái này sớm thiết kế cạm bẫy cũng là thật.
+...
+Tái Thiên Đô, một tuần sau.
+Trở lại chủ vũ trụ Tề Nghiễn hơi mệt chút, một mực nghỉ ngơi.
+Hắn nhà ở bên trong ngẫu nhiên làm lấy Ether giáo đình tương lai quy hoạch thiết kế.
+Nếu như có thể, Tề Nghiễn rất muốn giống phim truyền hình bên trong nhân vật như thế tràn ngập giãy dụa.
+Hắn vừa vặn bất đắc dĩ vào trong tâm ngoại trừ lý tính suy nghĩ bên ngoài cái gì cũng không dư thừa.
+Có lẽ là bởi vì Tề Nghiễn nguyên bản lớn nhất tình cảm gông xiềng chính là lão sư.
+Từ nhỏ đã là tử cung khoang thuyền hài nhi hắn, hiện tại ngay cả lão sư cũng bị mất.
+Tề Nghiễn suy tư rất đa số cái gì lão sư nhất định phải giữ chính mình lại tới.
+Hoặc nhiều hoặc ít không thể rời đi [ta không tồn tại thế giới].
+Ta không tồn tại thế giới, bản thân liền gồm có lấy không chiều sâu triết học.
+Tựa như tạo vật chủ cảnh giới là không thể cùng không có không khái niệm.
+Cho dù là dùng Hoài Nam Tử bên trong cực kỳ phức tạp [không] đi hình dung tạo vật chủ, đều thuộc về bởi vì hệ thống ngôn ngữ thiếu thốn không có cách nào biểu đạt, nhưng lại không thể không nêu ví dụ tử, mới xuất hiện không chính xác hình dung.
+Bởi vì năng lực giới hạn một khi có thể bị mơ hồ hình dung hoặc là bị lý giải, đều đã không cách nào trở thành topol cấp bậc vũ trụ đối thủ.
+Từ bi tế chủ thân vì bên trong thế giới sinh vật, chỉ sợ là phổ thông khái niệm thần bên trong nhất hiểu đều tồn tại thế giới đến cỡ nào khó giải.
+Bởi vì ta không tồn tại thế giới, căn bản sẽ không để ý ngươi là có hay không có bao nhiêu toàn tri.
+Mà là nhất định phải một người khác có thể tìm tới ngươi.
+Dù là ngươi là một cái gặp được bất luận cái gì khó khăn đều có thể tuyệt đối khắc phục tiến lên người.
+Ai dám cam đoan một người khác giống như ngươi đặc thù.
+Về phần lão sư vì cái gì đứng tại tạo vật chủ bên kia.
+Có lẽ giống Hải Đăng quốc không muốn Long quốc thật ngã xuống, Long quốc cũng không hi vọng Hải Đăng quốc thật ngã xuống.
+Cứ như vậy bảo trì vĩnh viễn cân bằng, song phương lẫn nhau đánh cờ, ai cũng không nên đánh phá cân đối.
+Chỉ bất quá đối với khoa học bất kỳ cái gì bí ẩn chưa có lời đáp thăm dò đều vĩnh viễn không ngừng nghỉ.
+Tề Nghiễn trong đầu toát ra một cái ý niệm trong đầu.
+Hắn nghĩ lại đi một chuyến bên trong thế giới, tiến vào [ta không tồn tại thế giới] khảo nghiệm.
+..
+Kiêu Du lúc chạng vạng tối phân đi vào Tề Nghiễn trụ sở, muốn trợ giúp đối phương tỉnh lại.
+Có lẽ là nàng cảm thấy Tề Nghiễn một số phương diện cùng mình có chút giống.
+Chỉ bất quá, tự mình thông qua cấm địa thần đèn đã tìm tới trợ giúp Kiêu Dận khôi phục biện pháp.
+Nhưng Tề Nghiễn không có cách nào giống tự mình đồng dạng có lựa chọn tốt hơn.
+Tề Nghiễn đều quên Kiêu Du từ lúc nào không có xưng hô tự mình danh tự mà không phải Linh Duy.
+Kiêu Du hiếu kì hỏi từ bi tế chủ đã từng là một người thế nào.
+Tề Nghiễn nói đến hắn tính cả những học sinh khác trong mắt Tào Bách Trị.
+"Trước kia lúc đi học, ta lần thứ nhất tại toán học thi đua thu hoạch được đồng bài, làm ta cùng lão sư nói ta cố gắng thông qua rốt cục cầm tới thành tích tốt lúc, lão sư để cho ta không muốn nghĩ như vậy."
+"Vì cái gì?"
+"Lão sư nói nếu như ngươi tin tưởng vững chắc cố gắng liền nhất định có hồi báo, làm ngươi nhìn thấy kẻ thất bại liền sẽ trở thành lạnh lùng trào phúng người, trào phúng đối phương phải chăng không đủ cố gắng đưa đến vận mệnh bất công, có thể trên thế giới luôn có rất nhiều người nỗ lực cố gắng cũng không có hồi báo. Nếu như đem thành tích học tập hoặc là kiếm tiền so sánh leo cây, hầu tử dễ dàng liền sẽ học được, ngựa vằn lại cố gắng cũng học không được."
+"Người với người nhìn như không có khác nhau, trên thực tế khả năng so động vật cùng động vật ở giữa còn muốn lớn."
+"Cho nên lão sư ta nói bất luận cái gì cố gắng đều là loại may mắn, bởi vì xã hội cần năng lực vừa lúc ở thiên phú của ngươi bên trong, coi như không có năng lực cũng không có việc gì, không phải không ưu tú mà là trên thế giới không đợi đến thuộc về ngươi thời đại."
+..
+Tề Nghiễn là tử cung khoang thuyền ống nghiệm hài nhi không có cha mẹ.
+Nhưng cũng sẽ giống tất cả tiểu hài đồng dạng muốn biết tự mình từ chỗ nào tới.
+Không có người trả lời Tề Nghiễn, thế là hồi nhỏ hắn chỉ có thể từ trên sách đi tìm đáp án.
+Làm Tiểu Tề nghiễn hỏi các lão sư khác, vì cái gì trên sách vẽ vật thực nam sinh nữ quyết định bởi tại nữ nhân, có thể tự mình cảm thấy quyết định bởi tại nam nhân lúc.
+Các lão sư khác cho ra không nhịn được trả lời.
+Tề Nghiễn sau đó suy nghĩ đến cùng quyết định bởi tại ai.
+Nếu có một ngày nhân loại giống Hải Đăng quốc trong lịch sử, nói nhân loại có hơn một trăm loại giới tính.
+Đồng dạng viết nhập giáo khoa sách, đồng dạng có LG BT người ủng hộ chuyên gia xuất ra khoa học nguyên lý.
+Tự mình có phải hay không cũng nên cho rằng đây là đúng.
+Muốn hỏi Tào Bách Trị so với các lão sư khác chỗ đặc biệt.
+Tề Nghiễn cùng những học sinh khác sẽ trích dẫn dư hoa một câu; [cây cối sinh trưởng không thể rời đi ánh nắng, nhưng cây cối sẽ lấy cây bản thân phương thức trưởng thành, mà không phải lấy ánh nắng phương thức trưởng thành.]
+Cái khác lão sư tốt điểm xuất phát rất tốt, nhớ ngươi hơn có thể sống thành hắn cho rằng có tiền đồ người.
+Tào Bách Trị tại bình thường giáo dục bên trong hi vọng dưới đáy học sinh, có thể lấy phương thức của mình trưởng thành.
+—— lữ nhân dựa vào chòm sao phân biệt phương hướng, nhưng lữ nhân bước ra mỗi cái dấu chân, đều mang bôn ba người đặc hữu nhiệt độ cơ thể cùng trọng lượng.
+"Bất quá, lão sư cũng có lời được không một thời điểm."
+Tề Nghiễn tựa hồ nghĩ tới điều gì.
+Lão sư cuối cùng vẫn là hi vọng tự mình theo ý nghĩ của hắn tới.
+"Có lẽ còn chưa nhất định."
+Kiêu Du nghĩ đến cái gì nói.
+Nàng lần này tới tìm đủ nghiễn, không chỉ là nói chuyện phiếm.
+Căn cứ điều tra, tại Giang Thành sinh hoạt Tào Bách Trị không có biến mất.
+Tề Nghiễn vô ý thức cảm thấy không có khả năng, diệt tuyệt pháp tính cả phân thân đều không thể lưu lại.
+Kiêu Du đứng dậy để Tề Nghiễn tận mắt đi xem một chút.
+Cái sau giống như là nghĩ tới điều gì khởi hành tiến về.
+Trở lại Giang Thành.
+Sư mẫu kinh ngạc Tề Nghiễn đến, nàng chào hỏi đối phương trước ngồi về sau, gọi điện thoại cho trượng phu nhiều mua ít thức ăn.
+Tề Nghiễn tại ghế sô pha thấp thỏm sắp nhìn thấy lão sư.
+Thật lâu.
+Làm cửa phòng mở ra cái kia khắc.
+Tề Nghiễn một lần nữa nhìn thấy tóc mai điểm bạc trung niên nhân.
+Hắn rốt cuộc biết chủ vũ trụ lão sư vì cái gì còn sống.
+Cùng nó nói đối phương là Tào Bách Trị, không bằng nói là từ bi tế chủ chế tạo người bình thường.
+Chỉ bất quá người bình thường tướng mạo / ký ức cùng năng lực đều là lại bình thường cực kỳ đơn giản giáo sư trung học.
+Tựa như là từ bi tế chủ chứng minh tự mình có tại chủ vũ trụ sống qua chứng minh.
+Tề Nghiễn duy nhất một lần cùng Tào Bách Trị biện luận tranh chấp bên trong.
+Tào Bách Trị chúc mừng Tề Nghiễn trước khi tốt nghiệp, hứa hẹn lát nữa đem thiếu Tề Nghiễn hết thảy đều trả lại đối phương.
+Cái kia không chỉ là ở đâu thế giới đem lựa chọn cơ hội trả lại.
+Còn bao gồm chủ vũ trụ Tề Nghiễn trong lòng chưa từng có ngôn hành bất nhất lão sư.
+Tào Bách Trị đem giỏ thức ăn buông xuống cười một tiếng; "Trở về nha."
+Tề Nghiễn hầu kết trên dưới nhấp nhô đạo cúi đầu; "Ừm, trở về.."
+—— ——
+—— ——
+PS
+Rốt cục muốn kết thúc, quyển sách viết xong ta không tồn tại thế giới liền hoàn tất.
+Lúc đầu ta không tồn tại thế giới chính là đại kết cục, chỉ là tác giả đem cái khác kịch bản đều chém đứt (sẽ không ảnh hưởng nhiều ít đọc thể nghiệm, cố sự đều sẽ rất hoàn chỉnh).
+Nhả rãnh hạ hiện tại chỉ có thể viết Nguyễn Ngọc nữ chính phần diễn, cái khác nhân vật nữ chính vở kịch phần cũng còn không có triển khai đâu.
+Bình thường tới nói quyển sách nửa đoạn sau kịch bản chủ yếu là, từ bi tế chủ sau khi chết sẽ xuất hiện đa nguyên vũ trụ mới nhân vật, cùng Dập Đình thành viên khác ra sân.
+Bên trong thế giới trước đó nhân vật chính thực lực tác giả cảm giác đều quá yếu, bên trong thế giới liền đi một lần, căn bản tiếp xúc không đến nhiều ít Dập Đình thành viên.
+Tỉ như 29 tịch —— thôn trụ hình đói khát. Nhân vật này đại cương bên trong thiết lập là, tại nhỏ nhất Planck thời gian đơn vị bên trên thôn phệ cái khác đa nguyên vũ trụ, mỗi thôn phệ hơn một cái nguyên vũ trụ liền sẽ thu hoạch được bị thôn phệ đa nguyên trong vũ trụ tất cả năng lực.
+Đa nguyên vũ trụ cường giả di dân chủ vũ trụ, linh cảm đến từ trong hiện thực di dân, quốc cùng quốc ở giữa sẽ phát sinh di dân, nhất là phú hào phá lệ yêu di dân, từ bi tế chủ chết rồi, mang ý nghĩa không có di dân hạn chế, đa nguyên vũ trụ thuộc tính thế giới quan sẽ triển khai càng nhiều.
+Dù sao từ bi tế chủ trở thành công nhân vệ sinh về sau, liền không đã cho những cường giả khác di dân đến chủ vũ trụ cơ hội, Địa Cầu mẫu thần tự mình cũng sẽ không tự mình làm loại sự tình này.
+Dập Đình thành viên danh tự, không ít là tác giả nhìn ít tài liệu trở lại như cũ hoặc là bán ma đổi, không thế nào chuunibyou; Không chu thiên, Tử Vi tinh, 4 04, mai vi nghĩ, Morpheus, nghịch lý chi thìa, Mencius, Tang Hồ, cái kia từ hắn.. Dù sao danh tự cũng không có bản quyền, tựa như rất nhiều nhân vật chính đều gọi Lâm Phàm Diệp Phàm cũng không có việc gì, những tên này làm trò chơi tên cũng không tệ.
+Mencius; Đến từ đối Mạnh Tử sai lầm phiên dịch cũng có thể gọi mạnh Hughes.
+Tang Hồ; Cổ đại chính là chỉ cung tiễn hàm nghĩa..
+Nhanh kết thúc lấp hố lấp đầu óc rất mộng, Da Vinci cùng Picasso danh ngôn đều mơ hồ, hi vọng thật to thứ lỗi, cũng cảm tạ bất luận cái gì độc giả tất cả chỉ ra chỗ sai, cùng lỗi chính tả cùng câu có vấn đề.
+Trong sách còn có một chút thường thức sai lầm, là tác giả để cho tiện độc giả lý giải, cố ý viết tin tức sai lầm.
+Nâng cái khác ví dụ nói rõ.
+Edison còn nhỏ, mẫu thân bởi vì cấp tính viêm ruột thừa cần khẩn cấp giải phẫu, nhưng trong nhà tia sáng lờ mờ, bác sĩ không cách nào thao tác. Edison dùng ngọn nến cùng tấm gương, vì giải phẫu cung cấp đầy đủ chiếu sáng, cuối cùng cứu được mẫu thân.
+Dùng ngọn nến cùng tấm gương cung cấp chiếu sáng, mặc kệ là khoa học Logic vẫn là lịch sử đều là giả sai lầm, nhưng sách giáo khoa vẫn là viết lên.
+Bao quát sách giáo khoa bên trên, Edison phát minh bóng đèn, cái này cũng là sai lầm, nhưng vẫn là đang giáo khoa trên sách.
+Ta trước kia sẽ vì thuận tiện sáng tác, ngẫu nhiên viết một chút không thích hợp miêu tả.. Về sau không như thế viết, hiện tại độc giả hiểu được đều nhiều lắm.
+Đốt hết, chỉ còn lại tuyết trắng xám.

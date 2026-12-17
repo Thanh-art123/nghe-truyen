@@ -1,0 +1,127 @@
+Chương 500: Danh dự hiệu trưởng (1)
+
+Chương 500; Danh dự hiệu trưởng (1)
+
+Tương lai nhất hào siêu tính đưa vào sử dụng về sau, Hác Cường dùng nó đến thu thập và chỉnh lý số liệu, nghiên cứu phát minh "Tương lai AI" .
+
+Tương lai AI có thể tạo ra phù hợp nhân loại đối thoại thói quen hồi phục, tức tiến hành đối thoại, cũng được, phân biệt hình ảnh, hình ảnh và nhiệm vụ, cũng được, ứng dụng đến công ty đang nghiên cứu trí năng người máy tương lai 1. 0 trên người chó robot.
+
+Nó sẽ tại nhiều hơn nữa lĩnh vực phát huy hắn quan trọng tác dụng.
+
+Tỷ như, đang giáo dục lĩnh vực, tương lai AI có thể làm trí năng phụ đạo hệ thống, là học sinh học tập cung cấp cá tính hóa chỉ đạo; chỉ cần cho ra đề mục, có thể cho ra kỹ càng giải đáp quá trình.
+
+Tại chữa bệnh lĩnh vực, tương lai AI có thể làm chữa bệnh trợ thủ, là bác sĩ cung cấp chẩn bệnh cùng chữa trị đề nghị.
+
+Tại tài chính lĩnh vực, tương lai AI có thể làm trí năng phục vụ khách hàng cùng nguy hiểm ước định công cụ, đề cao tài chính phục vụ chất lượng cùng hiệu suất.
+
+Theo kỹ thuật không ngừng phát triển, tương lai AI vậy đem không ngừng tiến bộ cùng hoàn thiện, có thể xử lý càng thêm phức tạp nhiệm vụ cùng vấn đề.
+
+Có thể nói, tương lai AI có thể việc làm rất nhiều.
+
+Vì tương lai AI làm cơ sở, diễn sinh càng nhiều chuyên nghiệp phiên bản, tỉ như lái tự động, quân sự ứng dụng, gia đình phục vụ các loại.
+
+Tất nhiên, Hác Cường cũng sẽ cho hạn chế một ít công năng, tỉ như phạm pháp công năng.
+
+Hiện nay, tương lai AI hạng mục vừa mới bắt đầu, giống như vừa mới mang thai thai nhi giống nhau, chưa thành hình.
+
+Tương lai AI kỹ thuật cơ cấu bao gồm ba cái bộ phận chủ yếu; Dự luyện tập mô hình, finetuning mô hình cùng suy luận động cơ.
+
+Dự luyện tập mô hình là tương lai AI cơ sở, thông qua học tập hàng loạt kho ngữ liệu đến thành lập ngôn ngữ quy tắc cùng từ ngữ tri thức.
+
+Finetuning mô hình thì là tại dự luyện tập mô hình trên cơ sở, nhằm vào đặc biệt nhiệm vụ tiến hành điều khiển tinh vi, vì thích ứng khác nhau ứng dụng tràng cảnh.
+
+Suy luận động cơ thì là dùng cho căn cứ người sử dụng đưa vào cùng mô hình tham số, tính toán ra tạo ra hồi phục xác suất phân bố.
+
+Nói được đơn giản một chút,
+
+Truyền thống lập trình phương pháp; Cần nhân loại minh xác biên soạn tương ứng quy tắc đến kể ngươi nghe thế nào phân chia mèo cùng cẩu.
+
+Lập trình lượng công việc thì phi thường lớn, vậy khó bao trùm tất cả quy tắc.
+
+Máy móc học tập (mô phỏng não người); Cho máy tính cung cấp hàng loạt về mèo cùng cẩu hình ảnh, tức toàn cục theo, mỗi tấm hình ảnh cũng tiêu chú là mèo hay là cẩu (giám sát học tập). Máy tính thông qua phân tích những thứ này số liệu, chính mình "Học tập" làm sao phân chia mèo cùng cẩu.
+
+Hoặc là, cho máy tính hàng loạt không có đánh dấu số liệu, nhường máy tính chính mình tìm ra số liệu bên trong hình thức hoặc là kết cấu (không phải giám sát học tập). Thông qua số liệu đến luyện tập mô hình, có thể máy tính có thể giải quyết phức tạp vấn đề, mà không phải ỷ lại nhân loại dự đoán thiết định quy tắc.
+
+Tức Hác Cường không muốn viết mật mã rồi, muốn cho máy móc có thể tự mình (đưa vào) nghe được, nhìn thấy, sờ đến, ngửi được, đã hiểu cũng (chuyển vận) làm được, nói ra, vẽ ra đến, biểu hiện ra ngoài, thích ứng mới đồ vật hoàn thành phức tạp nhiệm vụ không còn cần nhân loại can thiệp.
+
+Tất nhiên, đây là toàn diện trí tuệ nhân tạo.
+
+Tương lai AI làm không được sờ, nghe các loại động tác, chỉ có thể nghe, nhìn xem, họa và biểu hiện, chỉ có thể coi là nửa nhân tạo trí năng.
+
+Hác Cường mục tiêu xa xôi, nhưng vẫn là cần từng bước từng bước đi.
+
+Một ngày buổi chiều,
+
+Hác Cường ngồi xe về đến Hách phủ, vừa đi vào đại sảnh, nhìn thấy con lớn nhất một tay cầm giấy ăn, một tay che mũi, có chút khó hiểu; "Tử Mặc, ngươi làm cái gì đâu?"
+
+Bên cạnh người hầu nhìn thấy Hác Cường, hơi cúi đầu một chút, sau đó giải thích nói; "Tiên sinh, đại thiếu gia muốn cho cậu chủ nhỏ chùi đít, Nhị phu nhân liền để hắn thử một chút."
+
+"Ừm, loại sự tình này liền để trẻ con trải nghiệm một chút." Hác Cường cười cười.
+
+Tại Hách phủ có một quy định, chỉ cần không liên quan đến hài tử an toàn, cũng đừng có can thiệp, dù là hài tử ngã sấp xuống rồi.
+
+Hác Tử Mặc nhìn thấy ba ba quay về, tay nhỏ vẫn như cũ che lấy cái mũi nhỏ, cau mày nói; "Ba ba, ta giúp đệ đệ chùi đít, hắn kéo thịch thịch rồi, có thể thúi chết."
+
+"Ngươi lớn như vậy lúc cũng giống như nhau a." Hác Cường cười ha hả nói, "Cho nên a, hiểu rõ phụ mẫu nuôi các ngươi không dễ dàng đi."
+
+Hác Tử Mặc trong đầu hơi nghi hoặc một chút khó hiểu, hỏi ngược lại; "Ba ba, nãi nãi nói ngươi là nàng tay phân tay nước tiểu đem ngươi nuôi lớn? Là thật sao?"
+
+Thúi như vậy đồ vật, ba ba cũng có thể ăn được?
+
+Ba ba hồi nhỏ, trong nhà có nghèo như vậy sao?
+
+Hác Cường dở khóc dở cười, đành phải kiên nhẫn cũng hài tử giải thích một chút.
+
+Hắn con lớn nhất cùng đại nữ nhi, bắt được hắn về sau, thích hỏi một ít kỳ kỳ quái quái vấn đề, tỉ như nói "Vì sao bọn họ có hai cái mụ mụ? Người khác chỉ có một mụ mụ cùng ba ba?" "Vì sao trong nhà nhiều như vậy thúc thúc a di?" "Là có gà hay là trứng có trước?"
+
+Rất nhiều vấn đề thật khó trả lời, lẽ nào trả lời "Các ngươi ba ba quá lợi hại, cho nên cưới hai cái lão bà" "Đời sống quá khó khăn rồi, chỉ có làm gà, mới có thể còn sống?"
+
+Hác Cường bồi tiếp bọn nhỏ chơi đùa một lúc, phát hiện lão ba không ở trong nhà, liền chuyển hướng ôm tiểu nữ nhi mẫu thân hỏi.
+
+Lưu Phượng Thanh mặt lộ vẻ không vui, trong giọng nói mang theo một chút trào phúng, nói ra; "Cha ngươi về nhà rồi, cái thôn kia ủy cán bộ danh hiệu, hắn là không nỡ a.
+
+Trong nhà có người mỗi ngày nâng lấy hắn, ha ha, ở chỗ này cũng không có gì người quen nâng hắn, đoán chừng là có chút không thói quen."
+
+Nàng dừng lại một chút, nét mặt trở nên nhu hòa chút ít, nói tiếp đi; "Ta qua mấy ngày cũng phải trở về một chuyến, ông ngoại ngươi bà ngoại lớn tuổi, cơ thể không được như xưa, phải đi xem bọn hắn."
+
+Hác Cường nhẹ gật đầu; "A, tốt. Mụ, ngươi lúc trở về mang chút ít thuốc bổ đi, cho ông ngoại bà ngoại bồi bổ thân thể."
+
+"Cái này ngươi cũng không cần quan tâm, bình thường cũng mua cho bọn họ . Haizz, tuổi tác cao, ăn bấy nhiêu thuốc bổ đều không có cái gì dùng ."
+
+"Ừm, điều này cũng đúng." Hác Cường đã hiểu, trên thị trường thuốc bổ đều không có cái gì dùng, mua lại chính là giao trí thông minh thuế.
+
+Tất nhiên, chính hắn cũng làm cho nhân giúp thu mua một ít hoang dại dược liệu dự bị.
+
+Nói trở lại,
+
+Năm nay người một nhà tại Thâm Quyến lễ mừng năm mới, Hác Cường Đường Ca người một nhà vậy tại tết Nguyên Đán đầu năm thời trở về quê quán.
+
+Hai nhà người lưu tại Thâm Quyến lễ mừng năm mới, cũng liền mang ý nghĩa quê quán các thân thích không cách nào tượng thường ngày đến nhà chúc tết.
+
+Theo thời đại biến thiên, thế hệ tuổi trẻ kết thân thích quan hệ coi trọng trình độ dần dần giảm xuống, phần lớn chỉ lo bận rộn sự nghiệp của mình cùng đời sống.
+
+Nếu không phải Hác Cường làm giàu rồi, đoán chừng những kia thân thích vậy không thế nào đến nhà.
+
+Năm tháng như thoi đưa, Hác Cường ngoại công đã 75 tuổi tuổi, bà ngoại vậy 73 tuổi.
+
+Đến rồi cái tuổi này, mỗi một ngày đều có vẻ đầy đủ trân quý.
+
+Mặc dù không muốn hướng chỗ xấu nghĩ, nhưng không thể không thừa nhận, ở độ tuổi này lão nhân hơi không cẩn thận, một hồi bệnh nhẹ đều có thể biến thành sinh mệnh kết thúc.
+
+Hác Cường trọng sinh đã có 8 năm, thế sự biến thiên, cảnh còn người mất.
+
+Thời gian cực nhanh, đã từng khuôn mặt quen thuộc dần dần mơ hồ.
+
+Những năm gần đây, hắn cùng sơ trung cao trung đồng học dường như cắt đứt liên lạc, ngẫu nhiên tại xã giao giới truyền thông QQ trong đám nhìn thấy bọn họ tình hình gần đây, cũng chỉ là nhìn liếc qua một chút.
+
+Sinh hoạt quỹ đạo đem bọn hắn mang hướng phương hướng khác nhau, bây giờ chỉ còn lại có trong hồi ức đoạn ngắn.
+
+Hắn đại học bạn cùng phòng Lưu Dương sau khi tốt nghiệp về đến Tương Tỉnh điện lực bộ môn công tác, ba, bốn năm trôi qua, vẫn là một tên bình thường công nhân viên chức.
+
+Lúc mới bắt đầu, Lưu Dương thường tại bạn cùng phòng trong đám hướng mọi người châm biếm, nói mình một trường đại học nổi tiếng sinh lại cùng học sinh tốt nghiệp trung học làm lấy đồng dạng công việc, cầm không sai biệt lắm tiền lương.
+
+Chẳng qua, dưới sự giúp đỡ của Hác Cường, Lưu Dương gia mở một nhà tương lai chạy bằng điện xe gắn máy Thụ Quyền cửa hàng, mấy năm này vậy kiếm được đầy bồn đầy bát, chất lượng sinh hoạt đạt được rồi rõ rệt tăng lên.
+
+Một vị khác bạn cùng phòng Lý Vân Phong đi hoạn lộ, tại Hác Cường giúp đỡ cùng mình nỗ lực dưới, là định hướng lựa chọn và điều động sinh hắn lên chức tương đối nhanh, năm ngoái đã làm tới Việt Tỉnh một hương trấn trưởng trấn.
+
+Vốn có thể sắp đặt tại tỉnh thị thẳng cơ
