@@ -1,0 +1,147 @@
+Chương 393: Đang phát triển Rust
+
+Chương 393; Đang phát triển Rust
+
+Mấy ngày sau,
+
+Sứ giả đoàn thuận lợi đến Rust Bộ Lạc, Moaila đích thân ra ngoài nghênh đón.
+
+Moaila đối Nguyệt Thạch Thành có phức tạp tâm lý,
+
+Một phương diện, nàng có thể nhạy cảm phát giác được chính mình dần dần mất đi đối bộ lạc lực khống chế, tình huống này từ khi Fandral từ Nguyệt Thạch Thành trở lại về sau càng ngày càng rõ ràng, một cái khác điều đi Nguyệt Thạch Thành Magni cũng xuất hiện trường hợp này.
+
+Từ thư từ qua lại bên trong, Moaila nhìn ra hai người thái độ biến hóa, cũng không phải nói hai người không tại trung thành, mà là hai người bọn họ tựa hồ thay đổi đến không tại đem Rust lợi ích đặt ở vị thứ nhất.
+
+Moaila có chút hiếu kỳ, vị kia Lãnh Chúa đến cùng có cái gì lãnh tụ mị lực, có thể để tàn nhẫn lãnh khốc Duergar vì đó bái phục.
+
+Chính là bởi vậy, Moaila đối Nguyệt Thạch Thành từ đầu đến cuối ôm lấy một tia lòng cảnh giác, nàng có chút kháng cự trở thành Nguyệt Thạch Thành phụ thuộc, nhưng bất lực ngăn cản khuynh hướng như thế, cũng là lúc trước các loại bình đàm phán là cái sai lầm.
+
+Một phương diện khác, Nguyệt Thạch Thành lại cho Rust mang đến rất nhiều biến hóa mới,
+
+Trọng yếu nhất biến hóa là mang đi đại lượng thanh tráng niên sức lao động, không những cung cấp công việc ổn định cương vị, còn định kỳ thanh toán lương tuần.
+
+U Ám Địa Vực tài nguyên tranh đoạt từ trước đến nay là tàn khốc, vì nuôi sống tộc nhân, mỗi cái bộ lạc đều tại minh tranh ám đấu, khôn sống mống chết là nơi này không đổi pháp tắc.
+
+Rust Bộ Lạc bị giới hạn địa hình cùng tự nhiên tài nguyên, không có cách nào đại quy mô phát triển nông nghiệp, đi qua trong bộ lạc lớn nhất sản nghiệp là bắt nô ngành nghề, khắp nơi bắt lấy nô lệ bán hướng xung quanh thành bang.
+
+Cái nghề này lợi nhuận lớn, nguy hiểm cũng cao.
+
+Cực cao tỉ lệ tử vong, vừa vặn có thể tiêu hao hết quá thừa nhân khẩu.
+
+Mà bây giờ, theo đại lượng sức lao động bị điều đến Nguyệt Thạch Thành,
+
+Trong bộ lạc lập tức trống trải ra, nhân khẩu số lượng hạ thấp hoàn cảnh hợp lý dung lượng phía dưới, dẫn đến Rust nghênh đón một đợt hài nhi triều,
+
+Lại thêm những cái kia lao động nhập cư cùng sung quân tộc nhân, mỗi tháng sẽ hướng trong nhà gửi đến một khoản tiền, làm cho Rust kinh tế càng thêm phồn vinh,
+
+Nguyệt Thạch Thành lương thực, công nghiệp chủng loại cùng dược tề, Hàn Đàm Thành thủy sản cùng trân châu, liên tục không ngừng địa chuyển vận đến Rust,
+
+Rust tự thân kẹp ở Hắc Đài Thành cùng Nguyệt Thạch Thành ở giữa, không có mặc cho gì an toàn vấn đề,
+
+Bởi vì không dựa vào dòng sông, cái này sóng duy trì liên tục nửa năm thú triều cũng không có lan đến gần nó, bởi vậy bộ lạc nghênh đón một đợt đại phát triển.
+
+Chỉ là.. Đại giới là cái gì đây?
+
+Moaila có chút do dự.
+
+Lưu Uyên cũng đối Rust phát triển cảm thấy kinh ngạc.
+
+"Moaila nữ sĩ, lại gặp mặt, nhìn ra được các ngươi bộ lạc càng ngày càng tốt."
+
+Moaila thu hồi trong lòng suy nghĩ, cười yếu ớt nói; "May mắn mà có Nguyệt Thạch Thành trợ giúp, những cái kia phái ra ngoài thợ mỏ cùng binh sĩ đều thu được một bút không sai thu vào."
+
+Lưu Uyên cười nói; "Đào quáng cùng tham gia quân ngũ đều là vất vả công tác, bọn họ trả giá xứng đáng phần này tiền lương."
+
+"Lại lần nữa cảm ơn ngài."
+
+Lưu Uyên vung vung tay; "Cảm ơn không cần nói nữa, gần đây Nguyệt Thạch Thành muốn xóa một nhóm binh sĩ, Rust tôi tớ quân có thể trở về nhà."
+
+"A?" Moaila hơi kinh ngạc nói, "Có thể là chúng ta cũng không tốt thu xếp những thứ này.."
+
+Ý thức được chính mình lỡ lời, Moaila lập tức sửa lời nói; "Chúng ta hoan nghênh các binh sĩ về nhà, thế nhưng có thể hay không lại trì hoãn một cái, chúng ta cần chuẩn bị một chút."
+
+Phái ra ngoài tôi tớ quân không cần thanh toán quân phí, tất cả chi tiêu từ Nguyệt Thạch Thành phụ trách,
+
+Hiện tại đột nhiên nhiều ra một phần quân phí chi tiêu, tại dự toán bên trên còn cần điều chỉnh một chút.
+
+Huống hồ, Moaila có chút do dự,
+
+Nguyệt Thạch Thành thanh toán quân phí, cho binh sĩ lương tuần là cao hơn tại Rust, nếu như binh sĩ trở lại về sau, phát hiện lương tuần giảm xuống, sợ rằng sẽ ảnh hưởng quân đội sĩ khí cùng trung thành, đến lúc đó nếu như phát sinh một chút xung đột, những cái kia về nhà binh sĩ sẽ đứng tại một bên nào còn chưa nhất định đây.
+
+Moaila do dự một hồi, nói ra; "Lãnh chúa tiên sinh, nếu như có thể mà nói, có thể hay không để những binh lính kia lưu tại Nguyệt Thạch Thành, ngài quặng mỏ cũng cần công nhân không phải sao? Không bằng đem xóa binh sĩ an bài vào quặng mỏ, thế nào?"
+
+Lưu Uyên gật đầu nói; "Xác thực, quặng mỏ không quản bao nhiêu người đều không chê nhiều, tất nhiên ngươi đồng ý, vậy thì làm như vậy đi."
+
+"Đa tạ."
+
+..
+
+Sứ giả đoàn tiến vào Rust Bộ Lạc chỉnh đốn,
+
+Moaila vạch ra một cái khu vực cho sứ giả đoàn.
+
+Sau bữa ăn,
+
+Lưu Uyên tại Rust Bộ Lạc bên trong chuyển vài vòng, Moaila đi cùng.
+
+Đây là hắn lần thứ nhất tiến vào trong bộ lạc,
+
+Trước đây đều là tại bộ lạc bên ngoài cắm trại, triệu Moaila đi ra đàm luận sự tình,
+
+Hiện tại có Biến Hóa Linh, Lưu Uyên tức giận, không cần để ý vấn đề an toàn,
+
+Nếu không được chết thì chết, dù sao Toàn Tri Chi Chủ nơi đó còn nhiều.
+
+Tản bộ trên đường,
+
+Nơi này cư dân đều dùng thân mật ánh mắt tò mò, đánh giá tản bộ Lưu Uyên.
+
+"Nơi này quần chúng vẫn là rất hữu hảo." Lưu Uyên nói.
+
+Moaila giải thích nói; "Bọn họ sở dĩ đối với ngài ôm lòng hảo cảm, là vì đoạn thời gian trước, ngài là binh lính chết trận thanh toán xong một bút khả quan tiền trợ cấp, lại thêm các ngươi quân đội đãi ngộ vẫn luôn không sai, cái này cũng dẫn đến Nguyệt Thạch Thành tôi tớ quân đến chiêu này quyên thời điểm, rất nhiều người vì tranh đoạt danh ngạch ra tay đánh nhau."
+
+Lưu Uyên cười nói; "Rust Bộ Lạc là cái địa phương tốt a, dân tâm có thể dùng."
+
+Moaila sửng sốt một chút, không nói gì.
+
+Dân tâm xác thực có thể dùng, nhưng bị người nào dùng cũng không biết.
+
+Nhìn xem xung quanh nóng bỏng ánh mắt, Moaila cảm thấy Rust Bộ Lạc thay đổi đến càng ngày càng lạ lẫm.
+
+..
+
+Bên kia, Oakenshield về đến nhà, lập tức đưa tới không nhỏ oanh động.
+
+Một quán rượu nhỏ bên trong,
+
+Oakenshield vừa mới bước vào, thanh âm bên trong giống như là bị người nhấn xuống tạm dừng chốt, nháy mắt biến mất,
+
+Mọi người không nhúc nhích nhìn chăm chú cái này Oakenshield.
+
+Oakenshield không coi ai ra gì đi đến quen thuộc quầy bar phía trước, điểm một ly đi qua thích nhất rượu.
+
+"Một ly Hall rượu, ít muối. Brigitte, ngươi lại mập."
+
+Trải qua thời gian dài quản lý ngàn người quy mô dã luyện xưởng, Oakenshield trên thân một cách tự nhiên dưỡng thành một cỗ thượng vị giả khí chất, nói chuyện phảng phất có một loại không cho cự tuyệt sức mạnh.
+
+Quầy bar phía trước nam nhân kinh ngạc nhìn xem Oakenshield, quên đi công việc trên tay.
+
+"Ta nói một ly Hall rượu!"
+
+"A? A nha! Lập tức liền tốt. Thật là khiến người giật mình, Oakenshield, ngươi thế mà còn sống trở về!"
+
+"Đúng vậy, ta cũng không có nghĩ đến chính mình có thể còn sống, mang ta cùng đi ra bắt nô tay già đời đều hãm vào thú triều bên trong, chỉ có ba người may mắn sống tiếp được, đáng tiếc trong đó một cái bị Lizardmen kẻ cướp đoạt giết." Oakenshield cười khổ nói.
+
+Lúc này, sau lưng truyền đến mấy cái thanh âm quen thuộc
+
+"Oakenshield, chúng ta đều cho rằng ngươi chết, bất quá, theo những cái kia phái ra ngoài Nguyệt Thạch Thành công nhân cùng binh sĩ viết thư nói, ngươi làm đại quan, mới đầu chúng ta đều không tin."
+
+"Đúng vậy a đúng vậy a, ngươi làm đại quan? ! Có người nhìn thấy ngươi đi theo vị kia Lãnh Chúa sau lưng, đồng thời đi."
+
+"Oakenshield, ngươi còn nhớ ta không?"
+
+Brigitte một bên rót rượu, vừa nói; "Nếu như ngươi nguyện ý hàn huyên một chút một năm này phát sinh cố sự, hôm nay rượu coi như là ta mời khách."
+
+"Ha ha, tại sao lại không chứ, cố sự này từ chỗ nào bắt đầu nói lên đâu, ta suy nghĩ một chút.. Chúng ta áp vận nô lệ, gặp phải một nhóm Crypt Fiend tập kích, tổn thất nặng nề, đánh bậy đánh bạ phát hiện một chỗ địa lao.."
+
+Oakenshield ngồi tại trên ghế chậm rãi mà nói, trong tửu quán Duergar không khỏi hướng hắn áp sát tới.

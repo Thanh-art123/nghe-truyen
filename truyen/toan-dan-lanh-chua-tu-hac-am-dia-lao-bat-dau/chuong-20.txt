@@ -1,0 +1,175 @@
+Chương 20: Kiến thiết
+
+Chương 20; Kiến thiết
+
+Thừa dịp Lưu Uyên ngủ công phu, Kobold vất vả cần cù vận chuyển, thuận lợi mang về trang bị cùng thi thể.
+
+Lúc này, khoảng cách làn sóng đầu tiên thú triều còn có 3 ngày 6 giờ.
+
+【 lãnh địa đặc tính; Thuần hóa đã phát động 】
+
+【 Monet Rust 】 Lv; 4
+
+Lý trí phán định; Xúc xắc điểm số 8. Phán định thành công, mục tiêu chống cự độ giảm mạnh.
+
+Chống cự độ; 74→44
+
+【 Toxu Rust 】 Lv; 2
+
+Lý trí phán định; Xúc xắc điểm số 3. Phán định thất bại, mục tiêu chống cự độ không có biến hóa.
+
+Chống cự độ; 52
+
+【 Manticore 】 Lv5
+
+Lý trí phán định; Xúc xắc điểm số 5. Phán định thành công, mục tiêu chống cự độ lượng nhỏ giảm xuống.
+
+Chống cự độ; 75→65
+
+Vận khí không tệ, xúc xắc ra một cái 8 điểm.
+
+Sau đó.
+
+Giao dịch xong trang bị cùng thi thể, kim tệ lại sung dụ.
+
+Kim tệ số dư; 7850
+
+Lưu Uyên tra xét Lãnh Chúa sổ tay bên trên có thể chọn kiến trúc.
+
+【 kiến trúc chỗ trống; 3】
+
+【 có thể chọn kiến trúc; Beholder chi trụ, Điểu Các, chế giới chỗ, phòng điều trị, cấp 3 lãnh địa 】
+
+【 Beholder chi trụ 】; Mỗi tuần có thể sinh sản 5 chỉ Beholder (cấp 1) chỉ có phí tổn 25 kim tệ. Kiến thiết tiêu hao tài nguyên; Thủy tinh 200
+
+【 Điểu Các 】; Mỗi tuần có thể sinh sản 7 chỉ Harpy (cấp 1) chỉ có phí tổn 30 kim tệ. Kiến thiết tiêu hao tài nguyên; Tảng đá 200, thủy tinh 100, gỗ 100
+
+【 chế giới chỗ 】; Nhưng đánh tạo quân giới trang bị, cần bản thiết kế. Kiến thiết tiêu hao tài nguyên; Sắt thép 500, tảng đá 500
+
+【 phòng điều trị 】; Vô khuẩn không gian, có thể dùng tại phẫu thuật hoặc nghiên cứu. Kiến thiết tiêu hao tài nguyên; Thủy tinh 1000
+
+Từ bốn cái kiến trúc bên trong lựa chọn ba cái.
+
+Lưu Uyên trực tiếp từ bỏ phòng điều trị, bởi vì cái này vô khuẩn không gian hiện nay cũng không dùng được, mặt khác 1000 cái thủy tinh thực tế mua không nổi, tại thị trường giao dịch một cái thủy tinh bán 7 kim tệ.
+
+Hắn rất kỳ quái, vì cái gì kiến trúc danh sách sẽ có phòng điều trị loại này quái dị kiến trúc, nếu biết rõ loại này kỳ huyễn loại thế giới, chính là không bao giờ thiếu điều trị thủ đoạn, ở trong đó có hay không có ẩn tình khác.
+
+Hắn rất nhanh liền tại thị trường giao dịch góp đủ kiến trúc Điểu Các cùng Beholder chi trụ tài nguyên.
+
+Bởi vì sắt thép 10 kim tệ 1 đơn vị, hắn hiện tại mua không nổi, cho nên không có xây dựng chế giới chỗ.
+
+【 Beholder chi trụ xây dựng hoàn thành 】
+
+【 Điểu Các xây dựng hoàn thành 】
+
+Dưới mặt đất tầng hai xuất hiện tiếng vang.
+
+Lưu Uyên nâng cốt trảo đèn, xuôi theo cầu thang hướng phía dưới đi đến.
+
+Dưới mặt đất tầng hai toàn bộ lớn nhỏ cùng phía trên nhất trí, bởi vì tất cả đều là đất trống, hơi có vẻ trống trải.
+
+Điểu Các nằm ở dưới mặt đất tầng hai phía tây, vẻ ngoài là một cái bên trong khảm vách đá lầu các.
+
+Beholder chi trụ ngoại hình tựa như một cái cây cột lớn, kết nối lấy trần nhà cùng địa gạch. Chỉnh thể huyết nhục cảm nhận, lại tả hữu nhúc nhích, tựa như một cái ruột, ở giữa là một cái to lớn tròng mắt, che kín tia máu.
+
+"Chiêu mộ 5 cái Beholder, 7 cái Harpy."
+
+Điểu Các bên trong bay ra 7 cái nữ yêu, phẩy phẩy cánh, tại Lưu Uyên trước mặt hạ xuống.
+
+"Nguyện ý hướng tới ngài hiệu trung, Lãnh Chúa đại nhân."
+
+Harpy
+
+Lv; 1
+
+Độ trung thành; 80
+
+Nhân khẩu; 2
+
+Trạng thái; Khỏe mạnh
+
+Lực lượng; 4
+
+Nhanh nhẹn; 9
+
+Trí lực; 5
+
+Kháng tính; 3
+
+Sinh mệnh; 90/90
+
+Tinh lực; 100/100
+
+Giới thiệu; Harpy là cái khát máu tàn nhẫn dưới mặt đất sinh vật, yêu thích ăn mục nát, có thể từ ngoài ngàn mét nghe được thi thể hương vị, am hiểu dùng bén nhọn móng vuốt cào mù địch nhân.
+
+Kỹ năng; Cấp tốc trở về. Tại cất cánh tiến công địch nhân về sau, gia tốc bay trở về vị trí cũ.
+
+Những này Harpy ngoại hình cũng không dễ nhìn, trên thân thể bao trùm lấy màu nâu xám lông vũ, trên mặt cũng mọc đầy màu xám lông tơ, mà lại đỉnh đầu là trọc, lộ ra trên da đầu thịt thừa, giống như là kền kền.
+
+Cánh tay của nàng kết nối lấy cánh, cánh mở rộng ước chừng 3 mét, ưng trảo cường tráng có lực.
+
+Harpy cái đầu không cao, dáng người nhỏ gầy, vì năng lực phi hành, dùng thân thể tận lực nhẹ nhàng linh hoạt.
+
+Lưu Uyên điểm hỏi; "Các ngươi đơn lần phi hành nhiều nhất có thể đứng trên không bao lâu?"
+
+Cầm đầu Harpy đáp; "Nếu như tại không gió hoàn cảnh bên trong, chúng ta có thể đứng trên không phi hành 10 phút, nếu như tại gió lớn hoàn cảnh bên trong, chúng ta có thể đứng trên không 1 giờ."
+
+"10 phút có thể bay bao xa?"
+
+"Ước chừng 4 km."
+
+Lưu Uyên nhẹ gật đầu, đối với các nàng tính cơ động cảm thấy hài lòng, hỏi tiếp; "Các ngươi lúc phi hành có thể vận chuyển đa trọng vật thể?"
+
+"Chúng ta nhiều nhất bắt lấy 20 kg vật phẩm phi hành."
+
+Lưu Uyên; "Vậy các ngươi có thể mặc giáp tác chiến sao?"
+
+Harpy; "Lãnh Chúa đại nhân, chúng ta bình thường sẽ không mặc giáp chiến đấu. Bởi vì trong chiến đấu, chúng ta cánh diện tích lớn nhất, dễ dàng nhất gặp phải công kích, bởi vậy cần cao tốc phi hành tránh đi những tổn thương này, bảo vệ cánh, thế nhưng phụ trọng sẽ hạn chế tốc độ phi hành, gia tăng cánh thụ thương xác suất, một khi cánh thụ thương, chúng ta sẽ không thể không rời khỏi chiến đấu."
+
+Lưu Uyên cho các nàng định vị là cao cơ động thích khách, cũng có thể dùng làm cơ động chi viện binh chủng.
+
+Cấp tốc trở về kỹ năng này có thể để các nàng tại công kích phía sau trở về trận hình phía sau, thuộc về đánh lén thần kỹ.
+
+Mặt khác 5 chỉ Beholder cũng từ Beholder chi trụ bên trong bay ra.
+
+Không giống bình thường chính là, Beholder sinh ra phương thức càng giống là Beholder chi trụ sự phân bào nhiễm sắc thể, từ trụ thân thể bàng chi từng chút từng chút tách ra ngoài.
+
+Thoạt nhìn cái này Beholder chi trụ không giống như là kiến trúc, càng giống là vật sống.
+
+Beholder cũng coi là chính mình lão binh trồng, từ ngày đầu tiên liền theo chính mình khai hoang, trác tuyệt viễn trình năng lực, bổ khuyết khai hoang lúc chuyển vận không đủ vấn đề.
+
+Đến bây giờ, hắn có 2 chỉ cấp ba Beholder, 3 chỉ cấp hai Beholder, còn có 5 chỉ mới vừa chiêu mộ Beholder.
+
+Toàn bộ mà nói, Beholder tốc độ lên cấp rất nhanh, khả năng là bởi vì bọn họ xem như viễn trình binh chủng, rất dễ dàng liền cọ đến kinh nghiệm.
+
+Trước mắt binh chủng hình thành; 13 cái Kobold phụ trách hàng phía trước khiêng tổn thương, 10 chỉ Beholder viễn trình chuyển vận, 7 chỉ Harpy phụ trách cơ động quấy rối, 1 cái Duergar cận chiến chuyển vận, còn có một cái nhện lớn phụ trách điều trị cùng tăng thêm, Lưu Uyên chính mình thì ngồi tại con nhện bên trên viễn trình chỉ huy.
+
+Hai ngày trước dự định xi măng cùng cát đến hàng, giao xong số dư về sau, trên người hắn còn có 1600 kim tệ.
+
+Cân nhắc đến có Lala điều trị pháp thuật, bởi vậy không cần thiết mua dược tề, còn sót lại tiền có thể tích trữ, hoặc là mua vào hồi phục tinh lực dược tề hoặc trang bị.
+
+Một cái khác thiếu trang bị là không gian thu nạp loại trang bị.
+
+Luôn là dựa vào Kobold vận chuyển chiến lợi phẩm quá mức tốn thời gian phí sức.
+
+Bất quá, đi dạo một vòng thị trường giao dịch, hiện nay tìm không được không gian loại trang bị, khả năng là cái này thế giới không có loại này trang bị, cũng có thể loại này trang bị vô cùng khan hiếm, các người chơi đều muốn giữ lại.
+
+Bất quá may mắn là, hắn tìm tới hồi phục tinh lực trang bị.
+
+【 bí pháp dây chuyền 】
+
+【 phẩm chất; Lam 】
+
+【 giới thiệu vắn tắt; Tinh Linh Miranda chế tạo, từ lam bảo thạch tô điểm bí pháp dây chuyền. 】
+
+【 kỹ năng; Bổ ma. Một ngày một lần, là xung quanh 20 mét phạm vi bên trong quân đội bạn hồi phục 35 điểm tinh lực. 】
+
+Trải qua cò kè mặc cả, hắn lấy 630 kim tệ giá cả mua bên dưới.
+
+Xi măng đến hàng về sau, tiếp xuống có thể bắt đầu bên ngoài xây dựng công trình.
+
+Tiếp xuống một đoạn thời gian, có thể lưu tại địa lao, kiến thiết công sự phòng ngự, mặt khác tăng lên tiễn thuật.
+
+Mãi cho đến thú triều tiến đến, đều không cần thiết ra ngoài thăm dò.
+
+Chờ thú triều kết thúc về sau, lại tiếp xúc U Ám Địa vực thế lực khác.

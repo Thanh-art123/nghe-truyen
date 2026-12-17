@@ -1,0 +1,58 @@
+Chương 763. Ngạo mạn Microsoft
+
+Chương 763 ngạo mạn Microsoft
+Năm 1995 ngày 24 tháng 8, Whatever You Like tuyên phát hành trình tạm kết thúc một phần, cái này thủ khoe của ca khúc bị fan ca nhạc tự sát chưa thoả mãn chờ mặt trái tin tức cùng với bộ phận truyền thông chủ lưu bất mãn chỗ liên lụy, bị như mặt trời ban trưa TL tổ C hợp mạnh đơn Waterfalls áp chế ở B bảng thứ hai, ban bố tuần thứ hai không có thể như Daniel mong muốn lên đỉnh, nhưng đơn khúc lượng tiêu thụ phi thường cao.
+Công ty Netscape trong phòng họp, Tống Á ngửa mặt tựa lưng vào ghế ngồi, ngáy lên.
+Bởi vì lập tức sẽ trở về Chicago đi học, lần này tuyên phát cường độ là hắn nhập hành tới nay cao nhất lên đường, chạy thông báo, bên trên talk's show, fan ca nhạc biết, hiện trường biểu diễn, thỉnh thoảng sẽ có tin tức ở các loại truyền thông bên trên ra kính, mỗi ngày chỉ ngủ ba, bốn giờ, thật mệt lả.
+Một ít tới họp Netscape quản lý cấp cao ở tiến sĩ Trần nhắc nhở hạ cũng không đánh nhiễu hắn, yên lặng ngồi xuống.
+"Ngươi làm sao vậy APLUS, ta mới vừa vẫn còn ở trên ti vi thấy được ngươi, ở San Francisco khu hoạt động hiện trường ca hát."
+Cho đến tổng giám đốc Netscape Barksdale cùng Marc Andreessen đi vào phòng họp, tiến sĩ Trần mới đem hắn đánh thức, Barksdale hỏi; "Kỳ thực hôm nay cái này sẽ ngươi không có gì tất muốn đích thân trình diện ."
+"Ta đến tìm Jim hàn huyên một chút."
+Tống Á ngáp một cái, "Hắn ở đâu?"
+"Hắn sẽ đến, nhưng muốn tối nay, cùng chúng ta cùng nhau nhìn Microsoft Windows95 buổi họp báo." Barksdale trả lời.
+Jim Clark giá trị đã vượt qua một tỷ, đang từng bước thối lui ra Netscape quản lý một đường, bắt đầu đưa ánh mắt nhìn về phía mới đầu tư mạo hiểm hạng mục.
+"Được rồi, ta chờ hắn."
+Tống Á chạy tới bên này một là thuận đường, hai là hắn đang đang rầu rĩ 3DFX vòng kế tiếp huy động vốn, cần tìm Jim Clark thỉnh giáo một chút.
+Căn cứ tiến sĩ Trần cùng tiến sĩ Mai đó hiểu được tình huống, 3DFX 3D API Glide lấy được đông đảo công ty game công nhận, gia tốc chip kiêm dung trước mắt tương đối chủ lưu D3D cùng OpenGL mở ra thức đồ hình kho, cộng thêm bản thân mới vừa ở Netscape thu được thành công, đầu gió bay heo mang ném, cảm thấy hứng thú người vốn là rất nhiều.
+Nhưng trước mắt có một vấn đề, Microsoft sẽ ở nhà hắn Windows95 trong kèm theo một cái gọi Windows Games SDK đồng loại API, hoặc là xưng là DirectX 1. 0, có Microsoft hệ điều hành gia trì, cộng thêm Bill Gates gần đây liên tiếp đối ID Software công ty người sáng lập, thiên tài Game engine lập trình viên John Carmack lấy lòng, Carmack cũng cho phi thường hữu thiện đáp lại. Những thứ kia người đầu tư lại bắt đầu do dự lên.
+D3D là Microsoft bản thân OpenGL tắc từ Jim Clark sáng lập SGI công ty chủ đạo.
+3DFX cũng nhanh không trả nổi cho chip gia công phương sau này chi phí, lại không lập tức giải quyết huy động vốn vấn đề, vì tháng mười sản xuất ES bản 3D gia tốc chip dòng tiền một khi gãy lìa, công ty lập tức sẽ phải xong đời.
+"Ta bây giờ tham dự Netscape cùng 3DFX hạng mục cũng cùng Microsoft sinh ra cạnh tranh quan hệ, thật đúng là làm người đau đầu đâu."
+Bây giờ không tâm tình mắng 3DFX kia ba cái tên lường gạt, chờ Jim Karak đến, Tống Á tranh thủ cùng hắn đơn độc kể khổ.
+"Bọn họ chính là như vậy, ỷ vào nhà mình hệ điều hành thị chiếm suất cao đối người cạnh tranh tiến hành giảm chiều không gian đả kích, cho nên ta lập chí muốn lật đổ bọn họ."
+Jim Clark hận thấu Microsoft, "Nếu như chỉ vì chuyện này, ta sẽ để cho SGI càng sâu cùng 3DFX hợp tác, lại giúp một tay Bối Bối thư, nhưng ngươi biết, 3DFX ba tên kia trong đó có người là từ SGI đi ra, hơn nữa bọn họ miệng không có giữ cửa, quản lý công ty cũng không thông thạo, ngươi phải tìm chuyên nghiệp người quản lí để thay thế bọn họ phụ trách thường ngày quản lý, giống như Netscape bên này Barksdale, nếu không 3DFX sớm muộn phá sản."
+"Ách, ngươi còn chưa phải ném sao?"
+Tống Á lòng nói tốt nhất đem vị này đại lão cũng kéo vào được, hắn một khi gia nhập, những thứ kia do dự người đầu tư tuyệt đối cướp bể đầu, "Ta có thể để cho 3DFX cho ngươi ưu đãi nhất huy động vốn điều kiện."
+"Ta thì thôi, ta bây giờ chỉ đối Internet xí nghiệp cảm thấy hứng thú." Jim Karak không chịu ném.
+"Có mục tiêu mới rồi? Vậy cũng mang theo ta đi!" Tống Á lập tức nắm lấy cơ hội.
+"Ây.. Có thể, để cho thủ hạ ngươi vị kia tiến sĩ Trần tới tìm ta người nói." Jim Clark lần này không có quá hảo ý nghĩ mắng hắn.
+"Buổi họp báo muốn bắt đầu."
+Lúc này Barksdale qua tới nhắc nhở, hai người trở lại phòng họp lớn, phụng bồi những người khác cùng nhau nhìn Microsoft buổi họp báo.
+Netscape một mực ở khiêng Internet đại kỳ công kích, cười nhạo cùng miệt thị Microsoft, thành công lên sàn sau càng ngày một nhiều hơn, nhưng cái này không đại biểu bọn họ thật sẽ xem thường đối thủ, làm một nhà phần mềm công ty, bọn họ giá thị trường đã xếp hạng toàn cầu hàng đầu, cùng dầu mỏ cùng xe hơi đám cự đầu cùng với Intel, IBM loại này lão bài khoa học kỹ thuật xí nghiệp ở một thê đội.
+Microsoft đối Windows95 gửi gắm kỳ vọng, buổi họp báo thanh thế rất lớn, thuần màu xanh da trời bối cảnh tường, ngẩng đầu mong đợi các khán giả chật ních phát hình khoan khoái Rock âm nhạc hội trường.
+Nương theo tiếng hoan hô, Bill Gates dẫn người đăng tràng, hắn sở thuộc gã đeo kính trận doanh từ hình ảnh bên phải lên đài, tựa hồ vì càng gần sát trẻ tuổi quần thể, mấy tên buông lỏng theo âm nhạc đung đưa tứ chi, hơi lộ ra cố ý, càng không có chút nào thưởng thức tính có thể nói, sống sờ sờ chính là mấy cái tốt nghiệp trung học dạ vũ trong núp ở góc lẫn nhau sưởi ấm độc thân a trạch, hay là đã không lưu hành disco dạ vũ.
+Sau đó là Microsoft tổng giám đốc Ballmer hói trận doanh, từ hình ảnh phía bên trái lên đài, Ballmer là nhảy cố gắng nhất, tứ chi đong đưa biên độ lớn nhất cái đó, nghiêng ngả, bóng loáng sáng loáng Địa Trung Hải nóc thỉnh thoảng ngay mặt hướng ống kính, lệnh Tống Á liên tưởng tới điện ảnh Người Dơi trở về trong phản diện Penguin..
+"Thật tức cười, cái này tên hề!" Jim Clark đối Ballmer rủa xả đưa tới trong phòng họp lớn tiếng cười ầm lên.
+Đám này xuyên các loại màu sắc Polo áo phông xứng quần tây đeo đồng hồ điện tử triệu triệu phú ông không có một đạp chuẩn nhịp, còn toàn toét miệng yên lặng cười ngây ngô..
+Tống Á cảm giác kia lúng túng vị cũng mau muốn xuyên thấu qua màn ảnh lao ra ngoài, "Nếu như chúng ta làm buổi họp báo, ta có thể lên đài giúp các ngươi hát một bài." Hắn nói.
+"Ha ha!" Jim Clark đám người vừa cười .
+"Nếu như các ngươi cũng muốn lên đài khiêu vũ lời, có thể cần ta giúp một tay hơi huấn luyện một chút." Tống Á lại nói.
+Lần này nhạt nhẽo đều là kỹ thuật trạch, bọn họ thật lên đài đoán chừng so Microsoft những người này cũng không tốt gì..
+"Mọi người tốt, hoan nghênh các vị Microsoft phấn đi tới hiện trường.."
+Johnny Carson người nối nghiệp, NBC đương gia talk's show chủ trì Jay Leno kết thúc đây hết thảy, hắn bắt đầu chủ trì buổi họp báo, lấy trước Microsoft năm gần đây một mực không có xử lý tốt hệ thống kiêm dung vấn đề chơi cái ngạnh, sau đó nói; "Phía dưới cho mời Microsoft chủ tịch, người này cũng lợi hại lắm ta nói cho các ngươi biết, liền Ross Perot đều chỉ xứng làm tài xế cho hắn.."
+Ross Perot chính là lần trước tổng tuyển cử thời đại biểu thứ ba đảng kẻ quấy rối, quân nhân xuất thân, kiên định phái bảo thủ, nhưng hắn đồng thời lại là khoa học kỹ thuật nghiệp một viên, ở IBM công tác qua một đoạn thời gian, sau đó sáng lập bản thân EDS công ty cùng IBM cạnh tranh, còn đặc biệt sùng bái trích lời cùng tam đại kỷ luật tám hạng chú ý, đem tôn sùng là làm người chuẩn tắc. Hắn có một lần lái xe chở Bill Gates bị phóng viên vỗ tới, sau liền lưu truyền tới nay hắn chỉ xứng cho Gates làm tài xế cái này ngạnh.
+Dĩ nhiên chẳng qua là đùa giỡn lời, "Các ngươi đều biết, chúng ta cùng quả táo có nhiều khác nhau, nhưng bây giờ! Chúng ta đạt thành nhận thức chung." Ở hiện trường người xem nhiệt liệt hoan hô trong Gates đứng ở biểu diễn trước đài nói.
+"Ừm?"
+Jim Clark bọn họ lập tức khẩn trương lên, quả táo dở sống dở chết a bây giờ, Microsoft sẽ nguyện ý cùng đã từng đối thủ vứt bỏ hiềm khích lúc trước? Kéo bọn họ một thanh tới ứng đối mới cạnh tranh?
+"Cho tới bây giờ, chỉ có quả táo còn kiên trì cho là Windows 3.1 là một hỏng bét hệ điều hành, bây giờ! Chúng ta đồng ý! Windows 3.1 đúng là cái hỏng bét hệ điều hành, nó rất rác rưởi, hoàn toàn vô dụng, bởi vì.. Chúng ta có Windows95!"
+Gates dùng lời nói này thay mới hệ điều hành kéo ra cái khăn che mặt, các khán giả lại cười to.
+Nguyên lai chẳng qua là cầm quả táo lấy roi đánh thi thể chơi ngạnh, đáng thương quả táo, Jim Clark bọn họ rối rít trầm tĩnh lại.
+"Xem ra không sai."
+Mới hệ điều hành so Windows 3.1 tinh xảo nhiều lắm, Netscape người lợi dụng không nhiều biểu diễn hình ảnh cùng Gates chính miệng tiết lộ lời nói phân tích ra, "Tốt hơn cửa sổ hệ điều hành, như vậy mà thôi! Bọn họ càng ngày càng giống ngạo mạn IBM còn không có đối Internet triều cường làm ra bất kỳ phản ứng nào.." Barksdale thật cao hứng, có lẽ đáy lòng còn có chút may mắn đi.
+"Đúng vậy, chúng ta cùng SUN bên trong nối mạng máy chủ hạng mục tiếp tục vững bước đẩy tới là được, đúng, đem thu mua án đưa vào thực hiện.."
+Jim Clark tại chỗ lại mở cái tiểu hội, nếu Microsoft chiếc này tàu hàng lớn vẫn không có quay đầu tiến vào Internet lĩnh vực triển khai cạnh tranh dấu hiệu, Netscape chỉ biết tiếp tục bước nhanh tiến lên, công nhân viên thấp nhất gấp bội, cứng mềm đầu tư cũng giống vậy, từ thị trường chứng khoán tan tới tiền rất lớn một bộ phận còn muốn tiến hành các loại mua bán sáp nhập, tốt duy trì được ở Internet nghiệp giới lãnh đạo địa vị.
+"APLUS, ngươi cảm thấy thế nào?" Marc Andreessen chú ý tới Tống Á đỡ cái trán tại chỗ ngồi bên trên sững sờ.
+"A, ta? Ta không có ý kiến gì, có tiên sinh Barksdale, có Jim ở, ta cũng không có vấn đề gì."
+Mới vừa rồi Gates mở ra Windows95 bắt đầu thực đơn biểu diễn lúc, Tống Á trong đầu lại xuất hiện kỳ diệu cảm giác quen thuộc, cửa sổ tương lai sẽ còn tồn tại? Nhưng Netscape trình duyệt, JavaScript bản thân cũng giống vậy quen thuộc a? Đó chính là nói.. Mọi người đều là người thắng rồi?
+Nếu Microsoft sẽ không biến mất, vậy mình tính toán giảm cầm Microsoft cổ phiếu còn muốn hay không..
+"Chớ suy nghĩ quá nhiều, tất cả mọi người đi mua một phần Windows95, thật tốt nghiên cứu đi." Jim Clark tuyên bố tan họp.

@@ -1,0 +1,231 @@
+Chương 334: BUG ba ngàn, chỉ lấy một bầu!
+
+Chương 334; BUG ba ngàn, chỉ lấy một bầu!
+
+Báo trước phiến ngắn ngủi năm mươi giây, thấy vô số da đầu run lên.
+
+Weibo bình luận trong nháy mắt sôi trào
+
+"Má ơi ta một cái Học Văn đều muốn vọt lên!"
+
+"Đầu năm nay ai còn chơi RTS? Ta chơi!"
+
+"Chờ mong, giống như sang năm liền có thể chơi nữa!
+
+"Ta TM cảm giác giống nhìn một bộ phim a! Giá trị về giá vé!"
+
+"Ta có cái to gan ý nghĩ, trò chơi này có thể hay không bên trên đấu trường a! ?"
+
+"Ngươi đừng có ý nghĩ này."
+
+"Như cái này Giang Sơn, cuối cùng rồi sẽ chia năm xẻ bảy. . . Vậy liền từ ta, nặng sách một bút!"
+
+"Khắc hệ + nhiều văn minh, điên rồi điên rồi điên rồi!"
+
+"Bắc Sơn cùng Kình Dược thứ nhất trò chơi, ta thật là siêu cấp chờ mong!"
+
+"Cái kia kình xương chiến hạm cùng huyết nhục cơ giáp giao chiến ống kính, ta lặp đi lặp lại nhìn mười lần!"
+
+Có chút video up chủ tại chỗ tuyên bố, ăn tết trong lúc đó tạm dừng đổi mới, năm sau lại làm « Đại Minh sắc lệnh » tương quan phân tích.
+
+Toàn bộ RTS vòng tròn, bị một hơi quấy nóng.
+
+Người chơi ngoài miệng hô hào không cảm giác, bình luận lại một khóa tam liên, điên cuồng phát.
+
+Thậm chí ngay cả đắm chìm thật lâu RTS lão bầy đều nổ ra một nhóm ngủ say mười năm lão đầu,
+
+Ngoài miệng mắng "Sẽ không lại là bình hoa trò chơi a" kết quả từng cái tay so đầu óc nhanh, toàn điểm hẹn trước.
+
+Người chơi cảm xúc, ngay tại sôi trào.
+
+Mà Lục Minh, ngồi ở văn phòng, nhìn xem cái này bạo đỏ báo trước phiến, biểu lộ tỉnh táo dị thường.
+
+Hắn phi thường rõ ràng,
+
+Chi này báo trước phiến, là hộp nhà máy bên kia dựa theo Bắc Minh thiết lập chỉ đạo đánh ra tới,
+
+Chỉnh thể hiệu quả đương nhiên là không lời nói, biên tập lưu loát, tràng diện hùng vĩ, bầu không khí kéo căng, hoàn toàn đối nổi "Rung động" hai chữ.
+
+Trọng yếu là, Lục Minh cũng biết rõ,
+
+Loại này báo trước tính chất video càng nhiều hơn chính là tuyên truyền thêm nhiệt,
+
+Là marketing tiết tấu, là mánh lới, đây đều là cũ đường.
+
+Báo trước phiến là cho người chơi nhìn, cũng không phải cho công trình sư nhìn.
+
+Nó đại biểu không được trò chơi thực cơ, càng không thể nói rõ trò chơi đã hoàn thành.
+
+Hiện tại trò chơi vòng, hai năm trước liền đem báo trước phiến làm được một mực treo người chơi xưởng đều có!
+
+Trước mắt cái này « Đại Minh sắc lệnh; Hồn thiên nguy cơ » tiến độ, Lục Minh trong lòng phi thường rõ ràng, còn kém xa lắm.
+
+Trò chơi bản thể, trên thực tế. . . Còn chưa làm xong.
+
+. . .
+
+Vài ngày sau, Bắc Minh trong văn phòng,
+
+Trong phòng họp, bầu không khí có chút khẩn trương.
+
+Hội nghị hôm nay, đã là năm nay sau cùng một lần hội nghị,
+
+Mà chủ đề của hội nghị, chính là nhằm vào hiện hữu BUG tiến hành nhiệm vụ phân phát,
+
+Lục Minh ngồi dựa vào vị trí gần cửa sổ, trong tay là vừa pha tốt trà.
+
+Triệu Kỳ Lượng đứng tại phía trước nhất, mở ra hội nghị màn hình, giao diện bên trên thình lình viết mấy chữ
+
+【 trước mắt Bug liệt biểu tập hợp; Phiên bản v 0.8. 7 】
+
+Triệu Kỳ Lượng cầm trong tay tấm phẳng, ho nhẹ một tiếng.
+
+Phía trên lít nha lít nhít chính là trước mắt làm chủ còn không có xử lý xong các loại BUG,
+
+Tại Triệu Kỳ Lượng thống kê dưới, những thứ này BUG đều làm ra đơn giản chải vuốt,
+
+Sau đó còn sử dụng màu đỏ, màu vàng, màu lam ba loại nhan sắc tiến hành đánh dấu, dùng để biểu thị nghiêm trọng, trọng yếu bình thường.
+
+"Chư vị, trước mắt tất cả tập hợp BUG, trên cơ bản đều ở nơi này."
+
+"Chủ yếu liên quan đến hạch tâm cơ chế, chiến đấu biểu hiện, kịch bản diễn xuất, còn có hệ thống nhảy chuyển Logic sụp đổ."
+
+"Mà chúng ta năm sau nếu như muốn tiến hành quy mô ép đo, những này là nhất định phải ưu tiên giải quyết."
+
+". . ."
+
+Hắn đem tấm phẳng nâng cao, biểu hiện cho mọi người nhìn.
+
+Phía trên lít nha lít nhít, tất cả đều là BUG số hiệu.
+
+"Mọi người nhìn cuối cùng cái này một hàng. . . Là chúng ta mấy ngày nay mới xuất hiện vấn đề."
+
+"Những thứ này Bug chúng ta đã đưa về nghiêm trọng cột, tiết sau nếu như không trước xử lý, liền không có cách nào tiến vào cuối cùng ép đo."
+
+"Cho nên, đề nghị của ta là tiết trước đem trọng tâm đặt ở khối này."
+
+Mọi người nhao nhao gật đầu,
+
+Đúng lúc này, hàng sau Lục Minh bỗng nhiên lên tiếng,
+
+"Kỳ Lượng, ngươi cái này Bug liệt biểu. . . Ta nhìn một chút?"
+
+Triệu Kỳ Lượng sửng sốt một chút, gật gật đầu, đem tấm phẳng đưa tới.
+
+"Lục tổng, phía trên này là trước mắt mới nhất mới một bản, còn không có dẫn xuất đến văn kiện bên trong."
+
+Lục Minh tiếp nhận tấm phẳng, nhìn xem cái kia từng nhóm màu đỏ kiểu chữ,
+
+Những thứ này BUG đại bộ phận BUG thuộc về bình thường khai phát chu kỳ bên trong thường gặp vấn đề,
+
+Miêu tả tỉ mỉ xác thực, còn có nơi phát ra cùng Screenshots.
+
+Hắn trầm ngâm một lát, đột nhiên hỏi
+
+"Ngươi phía trên này Bug. . . Có chuẩn bị phần không?"
+
+Triệu Kỳ Lượng trừng mắt nhìn
+
+"A? Còn không có. . . Cái này tấm phẳng là chủ ký ghi chép nguyên, ta mỗi lần đều là phía trên đổi xong lại dẫn xuất."
+
+Lục Minh nhẹ gật đầu, thần sắc không thay đổi.
+
+Nhiều như vậy BUG, đợi chút nữa liền muốn từng cái được chữa trị. . .
+
+Đáng tiếc!
+
+Nhưng là đi, nhiều như vậy, không chữa trị, trò chơi thượng tuyến cũng là vấn đề a!
+
+Lục Minh nghĩ chẳng qua là vấn đề nhỏ, cũng không phải là hi vọng trò chơi xuất hiện ảnh hưởng trò chơi vận hành bình thường to lớn BUG!
+
+Cho nên, Lục Minh ánh mắt, nhìn về phía màu vàng, cùng màu lam những cái kia,
+
+Thông qua Triệu Kỳ Lượng đánh dấu,
+
+Lục Minh nghiên cứu một hồi, tiêu ký mấy cái Bug,
+
+Những thứ này bug phân biệt phân bố tại bốn phe cánh.
+
+Mỗi cái trận doanh một đến hai cái, cực kỳ cân đối.
+
+Bởi vì cái gọi là BUG ba ngàn, ta chỉ lấy một bầu!
+
+Sau đó, Lục Minh đem tấm phẳng lại đưa cho Triệu Kỳ Lượng,
+
+"Kỳ Lượng a!"
+
+"Những thứ này, vấn đề nghiêm trọng các ngươi tiếp tục xử lý, mấy cái này ta tiêu ký ra, ta trước mang về Kình Dược bên kia nhìn xem."
+
+"Soa bình lớp huấn luyện bên kia vừa vặn cần một chút có thể thực thao hạng mục!"
+
+"Đến lúc đó làm xong, ta lại sắp xếp người chuyên môn cùng các ngươi kết nối!"
+
+Triệu Kỳ Lượng nghe được sững sờ, còn vô ý thức mắt nhìn Lục Minh vừa mới tiêu ký mấy đầu Bug.
+
+Đều là bình thường BUG, giống như không phải rất nghiêm trọng,
+
+Mà lại, Lục tổng điều vẫn rất đều đều, giống như mỗi cái trận doanh đều có một chút,
+
+Bất quá BUG loại vấn đề này cũng không tốt nói, mặc dù hắn điểm loại,
+
+Nhưng là chưa chừng cái nào đó nhỏ BUG phía sau nhưng thật ra là vấn đề lớn,
+
+Trong này Logic rất khó ước định. . .
+
+Bất quá, đã Lục tổng muốn bắt đi thực thao,
+
+Vậy khẳng định không có vấn đề,
+
+Lục tổng thế nhưng là lão bản a!
+
+"Được rồi, Lục tổng!"
+
+Lục Minh gật gật đầu,
+
+"Các ngươi đâu, liền chuyên tâm xử lý những cái kia chân chính trí mạng."
+
+"Chớ cho mình áp lực quá lớn."
+
+"Các ngươi đô chủ công nhân bốc vác trình sư, ta không muốn để cho các ngươi bởi vì mấy cái Bug, đem năm đều qua đập."
+
+"Nên ngày nghỉ nghỉ, đừng mang theo BUG ăn tết."
+
+"Các ngươi nếu là nghỉ đều lo lắng đề phòng, năm sau cũng không làm xong sống, có phải hay không cái này lý nhi?"
+
+Lời nói này đến thực sự.
+
+Không riêng Triệu Kỳ Lượng, một phòng chương trình, mỹ thuật, Q tổ A tất cả đều nhẹ nhàng thở ra.
+
+Đúng vậy a, ai không muốn qua cái an tâm an tâm năm?
+
+Triệu Kỳ Lượng cũng gật gật đầu, cười nói
+
+"Được rồi Lục tổng, vậy cái này mấy đầu ta liền không đứng vào ưu tiên cấp."
+
+"Năm sau ngài bên kia có Tân An sắp xếp, chúng ta lại kết nối."
+
+. . .
+
+Đi ra Bắc Minh văn phòng một khắc này, Lục Minh rốt cục thở dài ra một hơi.
+
+Bắc Minh phía sau Bug nhiệm vụ, giai đoạn tính giải quyết.
+
+Về phần hắn chọn lựa ra BUG,
+
+Đã là hắn trong kế hoạch nội dung.
+
+Dù sao, mùa xuân mau tới nha.
+
+Hắn đến sớm, loại một ít hạt giống.
+
+Đến lúc đó, những đồ chơi này tự nhiên sẽ nở hoa.
+
+Đây chính là hắn tỉ mỉ chọn lựa, ký thác kỳ vọng BUG a!
+
+Bất quá, Lục Minh vẫn là có ý định trước cho người chuyên nghiệp nhìn xem,
+
+Dù sao cũng không thể ra cái vấn đề lớn gì, tối thiểu đến làm cho trò chơi vận chuyển bình thường bắt đầu,
+
+Chỉ cần xác định không phải cái gì thói xấu lớn về sau, liền có thể trước cứ như vậy, đến tiếp sau chậm rãi tu cũng có thể!
+
+Dù sao trò chơi vòng am hiểu nhất, chính là vá víu mà!

@@ -1,0 +1,64 @@
+Chương 621. Xâm phạm bản quyền cùng nổ ra tới đại cổ đông
+
+Chương 621 ; Xâm phạm bản quyền cùng nổ ra tới đại cổ đông
+Toutiao vận hành mô thức, chính là đề xuất tin tức.
+Cụ thể tới nói chính là, dựa trên “Chỉnh sửa thuật toán và truyền thông thông minh” để thực hiện mục tiêu “Thông tin đi tìm người” phục vụ cho nhu cầu đọc phân mảnh và đa khung cảnh trong thời đại internet di động, kỳ thực chính là một cái công cụ tìm kiếm càng thêm trí năng hóa.
+Phía trước, Toutiao còn có biên tập, về sau Lữ Tiêu Nhiên nói dạng này sẽ bị người lên án, dứt khoát, Trương Nhất Minh liền triệt tiêu biên tập, liền nguyên bản ứng dụng..
+Như thế nào đề xuất?
+Khai thác sở thích dựa trên hành vi đọc, vị trí địa lý, nghề nghiệp, độ tuổi và các thông tin khác của người dùng.
+Xử lý ngôn ngữ tự nhiên và nhận dạng hình ảnh; Trích xuất hàng chục đến hàng trăm đặc điểm chiều cao từ mỗi mẩu thông tin và phân loại thông tin. Trích xuất tóm tắt, phân tích chuyên đề, nhận dạng chất lượng thông tin, lọc từ nhạy cảm, tính toán chỉ số năng lượng tích cực và một loạt xử lý.
+Sau đó đề xuất nó một cách chính xác; Các đề xuất được đưa ra dựa trên mức độ phù hợp giữa đặc điểm người dùng, đặc điểm môi trường và đặc điểm bài viết.
+Ở một khía cạnh nào đó, điều này không cấu thành hành vi xâm phạm bản quyền — Về bản chất, đó là nhà cung cấp dịch vụ công nghệ chứ không phải nhà cung cấp dịch vụ nội dung.
+Đương nhiên, cái này rất vô sỉ — Bởi vì nó tải tác phẩm lên máy chủ của chính nó và khi chúng ta đọc tác phẩm của Jinri Toutiao, chúng ta đang đọc tác phẩm trên máy chủ của Jinri Toutiao mà không có chuyển hướng trực tiếp đến các máy chủ khác.
+Nói như vậy, nhân gia tân tân khổ khổ làm ra đồ vật, bị ngươi sử dụng miễn phí, dù là trên thân ai cũng chịu không được!
+Điều quan trọng là bạn đang kiếm tiền từ những bài đọc này!
+Thế là, Tencent, Baidu, NetEase, Sohu, khởi tố khởi tố, khiển trách khiển trách, 《 Tân Kinh Báo 》thậm chí còn đăng một bài xã luận; Tiêu đề của ngày hôm nay là của ai? Sohu, Dayoo trực tiếp đem Toutiao cho tố cáo!
+Hảo, đây là tiền đề chính!
+Nói thêm một chút, hai ngày trước, series B của Toutiao đã trực tiếp huy động được 100 triệu USD và định giá của Toutiao đã vượt quá 500 triệu USD, cũng coi như là đại bối cảnh.
+...
+“Luật sư nói thế nào?”
+Trương Nhất Minh ; “Luật sư nói bây giờ khó định nghĩa bản quyền..”
+Bên cạnh luật sư chen vào nói; “Là một ứng dụng đề xuất tin tức, trước tiên Toutiao phải thu thập nội dung tương ứng trên mỗi trang web tin tức thông qua chương trình thu thập thông tin trên máy tính, tiếp đó nó có thể phân tích và đề xuất tin tức cho người dùng, như vậy, nó có quyền thu thập nội dung của các trang web tin tức không? theo các quy tắc internet hiện hành, miễn là trang web đang được thu thập dữ liệu không phản đối việc thu thập dữ liệu của nó thì trang web đó có quyền làm như vậy.”
+“Nếu một trang web tin tức phản đối việc trình thu thập thông tin thu thập dữ liệu, trang web đó có thể thiết lập danh sách trắng hoặc danh sách đen trong một tệp dành riêng cho trình thu thập thông tin đọc, cấm một số trình thu thập thông tin thu thập thông tin hoặc chỉ cho phép một số trình thu thập thông tin nhất định thu thập thông tin. Nếu chương trình thu thập thông tin có hành vi lừa đảo và bị cấm nhưng vẫn bắt được, website có thể khởi tố người sử dụng chương trình thu thập thông tin để lấy thông tin theo quy định tại Điều 2 Luật Chống cạnh tranh không lành mạnh.”
+Quá nhiều, quá dài, Lữ lão sư không chút nghe hiểu, nhưng hắn nghe rõ một câu nói —— Chỉ cần khác website không phản đối bắt lấy, tức là có quyền..
+“Cho nên, bây giờ làm xong khác website, liền không có vấn đề?”
+“Làm thế nào để làm điều đó a?”
+“.. Từng nhà bái phỏng, cầu người tha thứ, thực sự không được, cho nhất định đăng lại phí, còn có thể làm thế nào?”
+Luật sư nói tiếp; “Hai năm trước, các trang web tin tức đã yêu cầu Google và Baidu trả phí. Hầu hết mọi người đều phản đối, ta nghĩ trường hợp này rất phù hợp với tình hình hiện tại.!”
+Trương Nhất Minh cũng đã nói; “Theo thỏa thuận Robots..”
+“Đại ca, nếu muốn làm cho Toutiao trở nên lớn mạnh, không thể chỉ là một công ty công nghệ, còn phải đóng một vai trò định hướng giá trị nhất định, bây giờ đại chúng chống lại xâm phạm bản quyền, chúng ta nhất định phải thái độ tốt đẹp, điệu thấp xử lý!”
+Ngươi cầm khác website nội dung nuôi sống chính mình, còn nói kỹ thuật gì vô tội?
+Có xấu hổ hay không?
+Hỏi ngươi, có xấu hổ hay không?
+Trương Nhất Minh gật đầu một cái, đang chuẩn bị nói cái gì, phụ tá của hắn chạy tới; “Weibo tuôn ra Lữ đổng cũng là đại cổ đông của Toutiao!”
+Lữ Tiêu Nhiên ngây ra một lúc, nhìn chằm chằm Trương Nhất Minh ; “Ngươi làm?”
+“Nếu ta không tuân thủ thỏa thuận, định giá của Toutiao sẽ không là 500 triệu USD!”
+Cũng đúng, một khi tuôn ra Lữ Tiêu Nhiên là đại cổ đông của Toutiao, giá trị thị trường dự đoán nhất định sẽ làm ra điều chỉnh..
+Không chừng có thể tăng gấp đôi!
+“.. Ta còn tưởng rằng ngươi nghĩ vung nồi.”
+“Làm sao bây giờ?”
+“Ta đều là đại cổ đông, đương nhiên muốn cùng ngươi cùng một chỗ nói xin lỗi!”
+“..”
+....
+“Liên quan tới ‘Toutiao’ dính líu xâm phạm bản quyền chuyện này, trên thực tế, ta cùng Trương Nhất Minh lần thứ nhất gặp mặt liền tán gẫu qua chuyện này, lúc đó, bản quyền internet còn không có chính quy như vậy, cho nên, căn cứ vào thỏa thuận Robots và các quy tắc về bến cảng an toàn trong bộ đệm của hệ thống, cách làm của chúng ta là hợp pháp!”
+“Toutiao vận hành pháp tắc là đề xuất đọc!”
+“Chúng ta muốn làm là một công ty công nghệ chứ không phải một công ty truyền thông — Toutiao ngay cả biên tập cùng phóng viên cũng không có. Nếu như chúng ta xâm phạm bản quyền, cái kia Baidu chắc chắn cũng là xâm phạm bản quyền!”
+“Có một hiện tượng rất thú vị trong ngành truyền thông. Có hai điều rất quan trọng mà họ rất coi trọng, nhưng thực ra họ có chút không rõ ràng về chúng. Một là giá trị của nội dung, trước hết, mọi người đều cần những bài viết hay. Thứ hai, giá trị của người dùng dù bài viết có hay đến đâu cũng cần được người đọc nhìn nhận qua các kênh. Lý do khiến các phương tiện truyền thông cáo buộc chúng ta vi phạm bản quyền, kỳ thực chính là nội dung cùng con đường như thế nào chia cắt giá trị.”
+Nhìn bài phát biểu thông báo dài này, Lữ 70 tỷ đau cả đầu; “.. Đây cũng quá nhiều a, ngươi liền nói chúng ta phải nên làm như thế nào!”
+Trương Nhất Minh giải thích một chút; “Trên thực tế, nội dung trên trang web không liên quan đến việc chuyển mã. Chúng ta đã chuyển mã nội dung đó trên thiết bị đầu cuối di động..”
+Chuyển mã có nghĩa là liên kết ban đầu bị xóa trực tiếp..
+Truy cập trang web chính thức của Toutiao từ máy tính, thấy rằng nó tương đối chuẩn hóa, tương tự như các kênh tin tức của Baidu và Google. Mỗi tin tức được đề xuất đều có bản tóm tắt tin tức và liên kết đến trang web gốc nơi tin tức được đăng.
+Phiên bản di động liền không chút kiêng kỵ..
+Khắp nơi đều là quảng cáo.
+“Đây không phải đùa nghịch lưu manh sao?”
+Trương Nhất Minh giảng giải; “Tư bản tích lũy sau lưng, cũng là như vậy thô bỉ không chịu nổi, nếu như chúng ta không làm như vậy, cái khác đối thủ cạnh tranh cũng sẽ làm, BAT có thể làm lớn, dựa vào là chính là không biết xấu hổ!”
+“UC, Sohu, NetEase đều làm điều này, chỉ bất quá đám bọn hắn không có nhiều khách hàng di động như chúng ta, cho nên, mới có thể khởi tố chúng ta!”
+“Được, ta biết làm sao làm..”
+Nửa giờ sau, Lữ Tiêu Nhiên tại trên Weibo ban bố ‘Ta cùng với Toutiao’ rõ ràng đưa ra ‘Trong thời đại internet di động, các đề xuất được cá nhân hóa có triển vọng phát triển lớn hơn nhiều so với tìm kiếm. Những gì Toutiao làm là đề xuất mọi thứ dựa trên sở thích của người dùng’ còn kém công khai đối với các con vợ nói ‘Chúng ta động kỳ thực là Baidu bánh gatô, các ngươi đừng theo mù quấy nhiễu.’
+Mặt khác còn nói ‘Ta là làm nội dung, nếu như thứ ta viết bị người trích dẫn, hơn nữa lấy ra mưu lợi, ta cũng rất khó chịu, căn cứ vào cái này, chúng ta đã quyết định mời Cục quản lý bản quyền tham gia Toutiao, còn có, chúng ta sẽ công bố User Agent, bất kỳ trang web truyền thông nào không muốn hợp tác với chúng ta đều có thể chặn chúng ta. Chúng ta có tổng cộng 380 triệu người dùng, hơn 53 triệu người dùng hoạt động hàng ngày, 135 triệu người dùng hoạt động hàng tháng và số lần khởi động trung bình hàng ngày của mỗi người là khoảng 9, thời gian sử dụng trung bình hàng ngày của mỗi người vượt quá 76 phút. Ta tin rằng giới truyền thông nên hiểu dữ liệu này có ý nghĩa gì!’
+“Chúng ta sẽ mời 3000 đến 5000 nhà sản xuất nội dung tham gia Toutiao, khởi chạy tài khoản Toutiao và tập trung vào nội dung gốc!”
+Trực tiếp giúp đỡ Toutiao học thuộc lòng sách..
+Hắn cũng không muốn dạng này, vấn đề là, ByteDance quan hệ đến sau đó đại bố cục, Lữ 70 tỷ lại là đại cổ đông, hắn không đứng ra khiêng nồi, ai khiêng đâu?
+Sau khi hắn đứng ra, một đống người bắt đầu thảo luận tới sự kiện xâm phạm bản quyền, càng nhiều người bắt đầu thảo luận Toutiao..
+….
+( Tấu chương xong )

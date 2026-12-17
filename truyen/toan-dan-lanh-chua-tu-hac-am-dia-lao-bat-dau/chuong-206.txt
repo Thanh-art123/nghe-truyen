@@ -1,0 +1,145 @@
+Chương 206: Anubarak
+
+Chương 206; Anubarak
+
+【 Anubarak 】
+
+Lv6
+
+Trạng thái; Khỏe mạnh
+
+Độ trung thành85
+
+Nhân khẩu20
+
+Lực lượng16
+
+Nhanh nhẹn12
+
+Trí lực18
+
+Kháng tính24
+
+Sinh mệnh310/310
+
+Tinh lực330/330
+
+Giới thiệu; Ta chính là chúa tể.
+
+Thiên phú
+
+Gai nhọn vỏ ngoài; Bắn ngược 20% cận chiến tổn thương, ngoài định mức gia tăng 5 điểm kháng tính. Nhận đến đơn vị lần thứ nhất tổn thương lúc, dùng tổn thương nơi phát ra choáng váng 1 giây, cùng một cái đơn vị 120 giây bên trong không thể lại phát động.
+
+Bầy trùng ý chí; Phóng thích tin tức tố điều khiển phe mình Crypt Fiend hành động. Khích lệ tin tức tố; Dùng Crypt Fiend tốc độ công kích đề cao 10% săn bắn tin tức tố; Dùng Crypt Fiend tốc độ di chuyển đề cao 10% cường công tin tức tố; Dùng Crypt Fiend kháng tính +2
+
+Một cái Crypt Fiend cũng trong lúc đó chỉ chịu 1 loại tin tức tố ảnh hưởng.
+
+Kỹ năng
+
+Địa thứ; Mãnh kích mặt đất, tại trước mặt đánh ra một đạo thẳng tắp địa thứ, tạo thành (trí lực *3+20) điểm thương tổn, đồng thời đem đường đi bên trên đơn vị ném trên không, sau khi hạ xuống mê muội 13 giây (mê muội thời gian chịu mục tiêu kháng tính ảnh hưởng). Thời gian cooldown3 phút, tiêu hao60 điểm tinh lực.
+
+Pháp lực thiêu đốt; Hướng một cái mục tiêu phóng ra một đạo phản tên ma pháp, thiêu đốt mục tiêu đơn vị 36 lần (bội số chịu mục tiêu kháng tính ảnh hưởng) trị số trí lực tinh lực, đồng thời tạo thành cùng thiêu đốt tinh lực giá trị bằng nhau ma pháp tổn thương. Thời gian cooldown20 giây, tiêu hao40 điểm tinh lực.
+
+Xác thối giáp trùng; Từ 10 mét phạm vi bên trong tùy ý một cỗ thi thể bên trên triệu hoán một cái giáp trùng, trong cùng một lúc bên trong nhiều nhất khống chế 10 chỉ giáp trùng. Anh hùng đẳng cấp mỗi đề cao cấp 5, khống chế giáp trùng số lượng gia tăng 10 chỉ. Anubarak có thể nuốt phệ giáp trùng khôi phục sinh mệnh giá trị, mỗi thôn phệ 1 chỉ giáp trùng, hồi phục 10 điểm sinh mệnh giá trị. Đơn lần triệu hoán tiêu hao 5 điểm tinh lực, thời gian cooldown 5 giây.
+
+【 giáp trùng 】
+
+Lực lượng4
+
+Nhanh nhẹn4
+
+Trí lực
+
+Kháng tính4
+
+Sinh mệnh90/90
+
+Thời gian tồn tại10 phút
+
+Kỹ năng
+
+Đào đất; Chui xuống đất, mỗi giây khôi phục 2 điểm sinh mệnh giá trị.
+
+Cùng hưởng; Anubarak thu hoạch được giáp trùng tầm mắt.
+
+Anubarak thuận lợi tấn thăng làm anh hùng cấp đơn vị, phía sau lưng của hắn mọc ra vô số gai nhọn.
+
+Các hạng thuộc tính không có quá lớn biến hóa, trừ kháng tính, lập tức kéo đến 24 điểm.
+
+Ngoài ra, còn nhiều thêm 2 cái thiên phú và 1 cái kỹ năng.
+
+Gai nhọn vỏ ngoài, xem như là một cái bị động thiên phú, cận chiến lúc có thể phản tổn thương 15% nếu như một đối một đơn đấu lời nói, muốn xử lý Anubarak 310 lượng máu, chính mình liền muốn phản tổn thương 62 điểm thương tổn, có thể nói là một cái dệt hoa trên gấm, chân chính mấu chốt chính là hắn choáng váng hiệu quả, có thể đưa đến xuất kỳ bất ý tác dụng.
+
+Bầy trùng ý chí, chủ yếu là điều khiển Crypt Fiend, tại khác biệt thời điểm cho bọn họ một số khác biệt tăng thêm, xem như là không sai chỉ huy loại thiên phú.
+
+Kỹ năng mới xác thối giáp trùng, có thể từ trên thi thể kéo giáp trùng, đã có thể trinh sát, lại có thể hồi máu, tương đương với di động túi máu, đánh nhau lúc còn có thể quấy rối địch nhân.
+
+Duy nhất thiếu hụt chính là tinh lực quá ít, cái này anh hùng tựa hồ rất thiếu lam, mà còn thanh mana hạn mức cao nhất lại nhỏ, mà lại hắn kỹ năng đều là hao tổn lam nhà giàu, chỉ là triệu hoán 10 cái giáp trùng liền tiêu hao hắn 50 điểm tinh lực.
+
+Bên trên chiến trường không có mấy phút, khả năng liền muốn bởi vì thiếu lam mà lui ra chiến trường.
+
+Chuyển trống không xong Crypt Fiend sào huyệt,
+
+Lưu Uyên mang theo đội ngũ trở về.
+
+Nơi này quá đáng cằn cỗi, cũng không có cái gì đáng giá Lưu Uyên ghé mắt đồ vật, đại khái đồ tốt đều để Âm Ảnh Thành dọn đi rồi.
+
+Mặc dù cái này trùng mẫu tựa hồ cùng Âm Ảnh Thành đạt thành một loại quan hệ, nhưng mãi đến trùng mẫu bị tiêu diệt, Âm Ảnh Thành cũng không có phái ra một binh một tốt trước đến chi viện.
+
+Trừ phát hiện mấy cái in Âm Ảnh Thành tiêu chí lương thực túi, không có tìm được Âm Ảnh Thành cái khác viện trợ.
+
+Xem ra Âm Ảnh Thành đã bỏ đi nơi này, có lẽ bọn họ ngay tại co vào phạm vi thế lực, hoán đổi thành chiến lược thủ thế.
+
+Địa lao,
+
+Tắm xong Lưu Uyên, bình yên ngồi trên ghế, nghiêm túc nhìn cách đó không xa ngay tại giao chiến hai người.
+
+Fisher cầm trong tay 【 vỡ nát cầu nguyện 】 hướng về lôi văn phát động công kích.
+
+Dựa vào cực nhanh tốc độ di chuyển, lôi văn không ngừng biến đổi vị trí, quay thân tránh né, tại hắn Chú Hỏa phía dưới, Fisher kháng tính bị xuống đến 12 điểm.
+
+Fisher da dày thịt béo, hoàn toàn không để ý những này, nắm vỡ nát cầu nguyện, liên tiếp không ngừng mà phát động công kích, có chút công kích bị Tam Xoa Kích chống chọi, có chút thì bị lôi văn đạp nước trụ hóa giải.
+
+Đánh lấy đánh lấy, Fisher dần dần rơi vào hạ phong, hắn là Trương Bác ban đầu anh hùng, không quản là tự thân đẳng cấp vẫn là kinh nghiệm chiến đấu, đều so lôi văn loại này Hàn Đàm Thành uy tín lâu năm anh hùng lạc hậu một đoạn.
+
+Lôi văn bắt lấy công kích trống rỗng, cấp tốc vọt tới, giẫm lên cột nước ngất ở Fisher, khát máu cuồng bạo vừa mở, liên tiếp không ngừng công kích nện ở Fisher trên thân.
+
+Ngồi tại trên ghế, quan sát chiến đấu toàn bộ quá trình Lưu Uyên, liên tiếp gật đầu.
+
+Song phương kỹ xảo chiến đấu cùng chém giết kinh nghiệm đều vô cùng phong phú, Lưu Uyên cảm thấy chính mình nhìn xong được ích lợi không nhỏ.
+
+Quả nhiên, luyện tập binh đánh không chỉ cần phải chính mình bắt đầu thực chiến, còn muốn đi nhìn xem người khác là thế nào đánh,
+
+Tựa như nhìn du hí phát sóng trực tiếp một dạng, trước học được một bản lĩnh sáo lộ, lại đi trong trò chơi luyện một chút, có thể đưa đến làm ít công to hiệu quả.
+
+Chờ mình học được những này, lại thêm chính mình thật tổn thương, ngày sau cầm Cưa Thịt Đao xông pha chiến đấu cũng không phải không có khả năng.
+
+Thắng bại đã phân.
+
+Lưu Uyên vội vàng hô ngừng.
+
+Lôi văn rất mạnh, hắn đã liên tục đánh bại Fria, Anubarak cùng Fisher.
+
+Fria dạng này quần áo nhẹ thích khách, không ra Ảnh Tập Khiêu Dược, thậm chí đều đuổi không kịp lôi văn, mà Anubarak hiện tại mới cấp 6, càng không phải là đối thủ của hắn, Fisher khiêng đến lâu nhất, nhưng cũng là thua trận.
+
+Hiện tại Lưu Uyên đối thuộc hạ anh hùng thực lực, có sơ bộ nhận biết.
+
+Tối cường vẫn là Hàn Đàm Thành uy tín lâu năm tay chân lôi văn,
+
+Thứ nhì là Fisher, đương nhiên Fria cũng không kém, nàng cùng Fisher khó phân sàn sàn nhau, chỉ là Fisher càng chịu đánh, để nàng dạng này thích khách đi đánh thịt trang xe tăng, có chút khó khăn nàng.
+
+Fria thích hợp đánh lén ám sát, dựa vào Tái Sinh Từ đặc tính, không nhận ma pháp ảnh hưởng, có thể thần tốc đột tiến đến địch nhân Pháp Sư trước mặt, không cần lo lắng bị ma pháp khống chế.
+
+Anubarak đẳng cấp bây giờ quá thấp, vẫn không thể phát huy ra tự thân năng khiếu, hắn am hiểu là bầy trùng chỉ huy, tại đơn đấu phương diện tương đối ăn thiệt thòi.
+
+Ngoài ra còn có ba vị, Lala, Vivian cùng Nicole.
+
+Ba vị này dưới tình huống bình thường sẽ không đi tiền tuyến chém giết, trừ Lala ở hậu phương cho bộ đội tăng thêm, có thể sẽ có gặp phải địa phương thích khách tập kích nguy hiểm,
+
+Mặt khác hai cái hiện nay chủ yếu ở tại Nguyệt Thạch Thành, dấn thân sinh sản cùng nghiên cứu phát minh nhiệm vụ, trừ phi địch nhân đánh tới Nguyệt Thạch Thành, hai nàng sẽ không tham dự vào trong chiến tranh đi.
+
+Thăm dò anh hùng chiến lực về sau, Lưu Uyên lại cảm thấy anh hùng vẫn là quá ít.
+
+Giống Kobold bộ đội, Harpy bộ đội vân vân, đều thiếu một cái ra dáng lãnh đạo,
+
+Qua mấy ngày cần thiết đi xung quanh thổ dân nơi đó thăm hỏi một cái, hoặc là trong thành thông báo một chút thông báo tuyển dụng thông báo, nhìn xem có thể hay không hấp dẫn một chút thổ dân anh hùng trước đến nhờ vả.

@@ -1,0 +1,205 @@
+Chương 10: Chiêu mộ
+
+Chương 10; Chiêu mộ
+
+"Rượu! Liệt tửu! Ta ngửi thấy, để ta uống một ngụm."
+
+Trong phòng giam truyền đến Duergar tiếng kêu to.
+
+"Cho ta cũng tới một ngụm đi!"
+
+"Hảo tửu!"
+
+"Để ta uống một ngụm, ta cái gì đều có thể làm!"
+
+Dwarf đều là tửu quỷ, rượu đối với Duergar mà nói, là vật hiếm có, ngày trước chỉ có đi mặt đất giao dịch thời điểm, mới có thể mua chút rượu giải giải khát.
+
+Lưu Uyên ý thức được đây là một cơ hội, lập tức đi đến bọn họ cửa phòng giam, nói ra; "Muốn uống rượu? Ta tại sao phải cho các ngươi rượu?"
+
+Monet đào tại trên lan can, nói ra; "Ta sẽ đánh tạo trang bị, ngươi cho ta uống rượu, ta giúp ngươi đánh trang bị thế nào?"
+
+"Ta không có công cụ cùng tài liệu, làm sao chế tạo?"
+
+"Đơn giản, ngươi đem kiến lính vỏ ngoài cho ta, ta giúp ngươi đập một cái giáp nhẹ."
+
+Oshield vội vàng mở miệng nói; "Lãnh Chúa đại nhân, ta có thể gia nhập ngài quân đội, chỉ cần ngài cung cấp rượu liền được."
+
+【 Oshield Rust nguyện ý gia nhập quân đội của ngươi, cần cung cấp mỗi tuần 1 thăng rượu, có đồng ý hay không? 】
+
+Đơn giản như vậy liền xúi giục? Lưu Uyên trong lòng có chút hoài nghi, có phải hay không là trá hàng?
+
+Tuy có hoài nghi, nhưng hắn vẫn là quyết định thử xem, vì vậy điểm đồng ý.
+
+Trước mắt xuất hiện một cái giao diện.
+
+【 Oshield Rust 】
+
+Duergar
+
+Lv; 2
+
+Độ trung thành; 60
+
+Nhân khẩu; 2
+
+Trạng thái; Thụ thương
+
+Lực lượng; 7
+
+Nhanh nhẹn; 6
+
+Trí lực; 6
+
+Kháng tính; 7
+
+Sinh mệnh; 92/140
+
+Tinh lực; 90/100
+
+Giới thiệu; Duergar là sinh hoạt tại U Ám Địa vực chỗ sâu Dwarf phân loài, tính cách ngạo mạn, ngang ngược, tàn khốc, có tích trữ nô truyền thống, tốt nô dịch những giống loài khác, am hiểu chế tạo vật phẩm.
+
+Độ trung thành 60, miễn cưỡng hợp cách.
+
+Lưu Uyên đi vào thị trường giao dịch gian phòng, múc một ly liệt tửu, đưa cho Oshield.
+
+"Ta hi vọng ngươi giá trị thật giá trị chén rượu này."
+
+"Chúng ta Duergar là trời sinh chiến sĩ, nguyện ý vì ngài mà chiến."
+
+Oshield miệng nhỏ hơi ăn, nếm nếm hương vị, một cỗ chua cay vị cắm ở trong cổ họng.
+
+"Hảo tửu, ha ha ha, rất lâu không uống đến mạnh như vậy rượu."
+
+Nói xong, nâng chén uống một hơi cạn sạch.
+
+Lưu Uyên vui mừng cười cười, nói ra; "Chỉ cần vì ta mà chiến, rượu bao no!"
+
+【 độ trung thành 60→65】
+
+Độ trung thành đề cao, thỏa mãn bọn họ nhu cầu, có thể đề cao độ trung thành.
+
+Lưu Uyên giải ra hắn còng tay, đem hắn từ phòng giam bên trong thả ra.
+
+"Lãnh Chúa đại nhân, Oshield Rust hướng ngài tuyên thệ hiệu trung! Sau này vì ngài mà chiến."
+
+Oshield đứng tại Lưu Uyên trước mặt, thân cao không đủ một mét ba, nhưng thể trạng cường kiện, cho dù ở xám xịt hoàn cảnh bên trong, cũng có thể nhìn ra trên cánh tay hắn mạnh mẽ bắp thịt đường cong.
+
+Lưu Uyên vỗ vỗ bờ vai của hắn, khích lệ một phen.
+
+Sau đó lại bắt chước làm theo, hỏi thăm Monet cùng Toxu có nguyện ý hay không gia nhập.
+
+Bất quá bị cự tuyệt.
+
+"Ngươi quá yếu nhỏ, tha thứ ta nói thẳng, nhìn không ra ngươi có bất kỳ tiềm lực."
+
+"Ta sẽ không phản bội Rust thị tộc."
+
+"Duergar chưa từng khuất phục."
+
+Monet cùng Toxu không có đồng ý, lúc trước bọn họ cam tâm tình nguyện mang theo còng tay đi vào, cũng là đánh lấy bằng vào lực lượng tránh ra còng tay, bắt cóc Lãnh Chúa ý nghĩ xấu.
+
+Có thể cái này mưu đồ không có thực hiện, còng tay hiệu quả áp chế 10 điểm phía dưới đơn vị.
+
+Bọn họ cảm thấy thất lạc các đồng bạn, nhìn thấy hắn lưu lại ký hiệu, sẽ đuổi tới, chờ mấy ngày liền có thể thoát khốn, bởi vậy bình tĩnh lại, lặng lẽ đợi đồng đội.
+
+Mà Oshield là cái mười phần tửu quỷ, bụng con sâu rượu bị câu đi lên, liền không quan tâm, không có tiết tháo chút nào làm phản.
+
+Lưu Uyên trong lòng âm thầm cảnh giác, cho Duergar rượu muốn hạn lượng cung ứng, đồng thời cẩn thận bọn họ phản bội, chính mình có thể cho bọn họ rượu, mặt khác Lãnh Chúa cũng có thể.
+
+Nghỉ ngơi một giờ, qua 【 say rượu 】 trạng thái.
+
+Bằng vào tiên nữ bùa hộ mệnh khôi phục hiệu quả, cuối cùng có thể đi ra thăm dò.
+
+Lưu Uyên kiểm tra trạng thái của mình.
+
+【 Lưu Uyên 】
+
+Trạng thái; Khỏe mạnh
+
+Lực lượng; 4
+
+Nhanh nhẹn; 3
+
+Trí lực; 8
+
+Kháng tính; 3
+
+Sinh mệnh; 90/90
+
+Tinh lực; 65/120
+
+Điểm đủ ba cái Beholder, một cái Duergar, đi ra cửa.
+
+Suy nghĩ sau đó, hắn quyết định hướng mạch nước ngầm phương hướng thăm dò.
+
+Trên đường đi, đánh nát trứng trùng loại này công việc bẩn thỉu, bị giao cho Duergar cùng Beholder, chính mình thảnh thơi đi sau lưng Duergar.
+
+So sánh ngày hôm qua, trứng trùng bên trong tuôn ra ấu trùng rõ ràng nhiều rất nhiều, gần tới một nửa trứng trùng bên trong, đã dựng dục ra có thể hành động ấu trùng.
+
+Lưu Uyên trong lòng dự đoán, không sai biệt lắm ngày mai liền sẽ có đại lượng ấu trùng ấp đi ra.
+
+Hôm nay phải vất vả vất vả, muốn đem Địa Huyệt xung quanh một dặm trong vòng tất cả trứng trùng dọn dẹp sạch sẽ.
+
+Đường kính nửa mét con cọp trứng, sít sao bám vào nham thạch hoặc nơi hẻo lánh bên trong, rậm rạp chằng chịt xếp cùng một chỗ.
+
+Bạo liệt trứng trùng, tản ra mùi gay mũi, loại này mùi đối với trưởng thành cá thể đến nói, là một loại đặc thù tin tức tố, hấp dẫn bọn họ chạy tới.
+
+Chỉ chốc lát sau, Lưu Uyên liền gặp phải cái thứ nhất kiến lính.
+
+Thân dài hẹn 2 mét 5, toàn thân màu đen dầu lượng, giống như là bám vào một tầng màu đen giáp trụ, một đôi lớn hàm cắn vang lên kèn kẹt.
+
+"Lên!"
+
+Oshield một ngựa đi đầu, nâng búa nhỏ bổ tới, hắn thân cao so kiến lính thấp, một búa chém vào lớn hàm bên trên, toát ra đốm lửa nhỏ.
+
+Mặc dù hình thể kém xa kiến lính, nhưng tính linh hoạt nhưng vượt xa kiến lính.
+
+Lăn mình một cái, nhanh nhẹn địa tránh thoát đủ đâm, huy động búa nhỏ chém hướng trên đầu nó chào hỏi.
+
+Lưu Uyên xách theo Cưa Thịt Đao, quấn phía sau quấy rối, không ngừng công kích phía sau lưng của nó.
+
+Ba cái Beholder ở tại nơi xa, không ngừng phóng thích tinh thần xạ tuyến.
+
+Chỉ dùng 5 phút, cái này thành niên thể Crypt Fiend liền ầm vang ngã xuống đất.
+
+Có Oshield gia nhập, trận chiến đấu này so với ngày hôm qua mà nói nhẹ nhõm rất nhiều.
+
+Lưu Uyên nhìn một chút trạng thái, cảm thấy còn có thể tiếp tục thâm nhập sâu thăm dò.
+
+Càng là thăm dò, càng là đối với nơi này kỳ diệu cảnh tượng hiếu kỳ.
+
+Cái này dưới mặt đất thế giới, tên gọi U Ám Địa vực.
+
+Phiến khu vực này hang động giao thoa, kỳ thạch hiểm trở.
+
+Trống trải địa phương cao có thể ngàn trượng, chật hẹp địa phương đến nghiêng người mới có thể thông qua.
+
+Có địa phương là hang động đá vôi cảnh tượng, trên măng đá nhỏ xuống giọt nước, giọt nước hội tụ vào một chỗ, rót thành tia nước nhỏ, theo vách đá, hướng chảy càng tầng dưới.
+
+Có địa phương tựa như thâm uyên, sâu không thấy đáy, dựa vào kéo dài cầu đá liên kết.
+
+Có địa phương giống quặng mỏ, bên trong xuất hiện ánh sáng nhạt lòe lòe tảng đá.
+
+Trải qua Oshield nhắc nhở, loại này tảng đá gọi là đá thủy tinh.
+
+Đại bộ phận địa phương đen kịt một màu, ánh sáng từ phát sáng cây nấm cùng trứng trùng cung cấp.
+
+Tỏa ra lam quang cự hình cây nấm, cao nhất có thể đạt tới 7 mét.
+
+Oshield kiên nhẫn dạy Lưu Uyên làm sao phân chia có thể ăn được cây nấm, cùng với có độc cây nấm.
+
+Ngừng ngừng đi đi, hẹn một giờ, bọn họ cuối cùng đã tới sông ngầm dưới lòng đất.
+
+Lưu Uyên trong lòng dự đoán, nếu như trên đường tránh đi Crypt Fiend, trực tiếp hướng cái này đi, ước chừng chỉ cần 20 phút liền có thể đến.
+
+Sông ngầm dưới lòng đất lưu vực, trứng trùng rõ ràng ít đi rất nhiều, bờ sông hai mươi mét bên trong không có trứng trùng vết tích.
+
+Oshield nhắc nhở, dòng sông bên trong có nguy hiểm cự tích.
+
+Hướng hạ du đi, sẽ gặp phải sinh vật nguy hiểm. Tại Oshield khuyên bảo, Lưu Uyên lựa chọn hướng trứng trùng dày đặc hơn thượng du thăm dò.
+
+Giữa trưa, nghỉ ngơi một giờ, khôi phục thể lực.
+
+Lưu Uyên kiểm tra thu hoạch của mình, trải qua cho tới trưa đánh quái, tuôn ra 355 kim tệ.
+
+Lúc này là ăn vào ấu trùng tiền lãi, mới có thể đánh ra nhiều kim tệ như vậy, mặt đất thế giới quái vật mật độ, so với nơi này kém xa tít tắp, kim tệ thu hoạch tốc độ muốn thấp rất nhiều.

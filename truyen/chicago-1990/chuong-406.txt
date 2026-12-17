@@ -1,0 +1,73 @@
+Chương 406. Mosaic
+
+Chương 406 Mosaic
+"Đại học Minnesota đem bọn họ Gopher thu lệ phí, bây giờ chúng ta đều ở đây chơi UIUC(đại học Illinois Champagne phân hiệu) NCSA(quốc gia siêu máy tính ứng dụng trung tâm) Mosaic."
+Champagne thị rời Chicago còn rất xa hai trăm cây số, đoàn người đi xe đi về phía nam, trên đường Andrew cùng Henry thuận tiện cho Tống Á khoa phổ một ít Internet ngành nghề mới nhất động tĩnh.
+Bất quá bọn họ trong lời nói xen lẫn chuyên nghiệp dùng từ đối Tống Á mà nói có chút khó hiểu, chỉ có thể không ngừng cắt đứt, "Chờ chút, chờ chút, các ngươi nói rõ một chút, chuột đất (Gopher) là cái gì? Mosaic (Mosaic) vậy là cái gì?"
+"Gopher là một căn cứ vào TCP/IP ứng dụng tầng hiệp nghị, nó có bản thân tiếp lời cùng kiểm soát hệ thống, người dùng có thể thông qua 70 đầu đường phỏng vấn trên internet Gopher máy chủ, tra tìm hoặc là download tài liệu. Dùng rất tốt, đáng tiếc người dùng càng ngày càng nhiều, mạng bắt đầu ùn tắc, đại học Minnesota tháng hai phần bắt đầu liền không lại miễn phí cung cấp phỏng vấn."
+Andrew giải thích, "Công ty chúng ta không phải mới vừa nộp phí mua qua phục vụ sao? Ngươi không biết? Có chút vòng âm nhạc thông tin, thông qua căn cứ vào Gopher All Music (All Music) kho số liệu tra tìm, rất phương tiện."
+Loại này nhỏ chi tiêu Tống Á ước chừng cũng liền hơi nhắm một cái sau đó ký tên đồng ý, kia nhớ rất nhiều, bất quá đây không phải là trọng điểm, "Thật sao? Kia NCSA Mosaic đâu?"
+"NCSA Mosaic là căn cứ vào HTTP World Wide Web trình duyệt, bây giờ còn đang khảo nghiệm giai đoạn, chúng ta tham gia chí nguyện kế hoạch, giúp một tay nói đề ý kiến cái gì ." Henry nói; "Nó rất khốc, chống đỡ giao diện đồ họa."
+"Chính là rất không ổn định." Andrew không quá ưa thích, "Mặt ngoài quá lòe loẹt không có tác dụng gì, thuần văn bản Gopher khách hàng bưng đã rất thuận tay ."
+Tống Á nửa hiểu nửa không vừa nghe vừa hỏi, thời gian đuổi đi rất nhanh, lão Mike ở Andrew dưới sự chỉ dẫn, đem xe dừng ở UIUC trong sân trường một bãi đậu xe.
+Mới vừa xuống xe, bên cạnh liền truyền tới cô bé tiếng hít vào, "APLUS?" Cái này chỗ đại học công lập cô bé tựa hồ so đại học Chicago muốn sáng sủa rất nhiều, các nàng xem đến bản thân, trước che miệng mặt kinh ngạc, sau đó theo ở phía sau chỉ chỉ trỏ trỏ, tụ ước chừng năm, sáu người về sau, liền lấy dũng khí vây quanh đòi ký tên.
+"Không có sao, Mike."
+Ngăn lại ngăn trở lão Mike, Tống Á mỉm cười thay các nàng ở trên y phục hoặc là trong sách vở nhanh chóng ký tên rất hay.
+"Ngươi sẽ cùng Fergie phục hợp sao?"
+"Ngươi thật không nên bị nàng khuê mật dẫn dụ APLUS."
+"Ngươi sẽ đổi học tới đây sao?"
+Các cô gái nhân cơ hội hỏi các loại vấn đề.
+"Rất hân hạnh được biết ngươi, xin chào, đúng, hôm nay khí trời tốt." Tống Á nói khách sáo cùng các nàng ngoắc nói đừng, một ít cao lớn nam vận động viên quăng tới ánh mắt bất thiện, trường này thể dục hạng mục cũng làm rất tốt, đặc biệt là bóng bầu dục cùng bóng rổ, dĩ nhiên bây giờ chắc chắn sẽ không có xông lại bắt nạt mình gia hỏa .
+"Đi bên này." Hai vị kỹ thuật trạch quen cửa quen nẻo, đem hắn mang vào NCSA, một căn màu đỏ lầu nhỏ bốn tầng.
+Ở khách tới thăm sổ ghi chép bên trên ghi danh về sau, đi vào một gian máy tính thất, bên trong để hai hàng máy vi tính, có chút lôi thôi lếch thếch áo ca rô người đàn ông da trắng ngồi trước máy vi tính, chuyên tâm gõ bàn gõ, nhìn thấy ngôi sao lớn đi vào bọn họ cũng liền mí mắt giơ lên, tiếp theo sau đó bận rộn.
+"Đều là giống như chúng ta tới tham gia trao đổi hoạt động người tình nguyện, kỳ thực đều là tới chơi chơi ."
+Henry thấp giọng nói, bọn họ đều là gương mặt quen, quá khứ cùng những người kia thân thiết chào hỏi, "Ngươi ngồi cái này đi." Andrew để cho Tống Á ở một máy vi tính trước ngồi xuống, cơ khí đã mở, trên màn ảnh chỉ có cái lẻ loi trơ trọi màu xám tro trình duyệt khách hàng bưng giao diện.
+"Ta tới dạy ngươi thao tác."
+Andrew tay nắm tay bắt đầu dạy, "Nhìn thấy phía trên URL cột sao? Ngươi gõ http, sau đó dấu hai chấm, lại đôi nghiêng đòn khiêng.."
+Tống Á rất lưu loát thao tác, đôi nghiêng đòn khiêng sau lập tức tiếp cái WWW điểm.
+"Ngươi đây không phải là chơi qua World Wide Web nha." Andrew cười nói, cũng không để ý; "Điểm phía sau tiếp NCSA, điểm, Mosaic.."
+Báo xong địa chỉ trang web, Tống Á không chờ hắn dạy liền gõ xuống trở về xe.
+Một mang NCSA Mosaic đồ hình LOGO Website rất nhanh xoát đi ra, "Nơi này rất nhanh, chúng ta ở nhà thì không được, cái này hình ảnh không cần thiết chút nào, cuối cùng sẽ tăng thêm rất lâu.."
+Kỹ thuật trạch nhóm cũng không phải là chút nào không dính khói lửa trần gian, cảm giác vị này ngôi sao lớn là thật đến rồi hiểu tuyến đầu kỹ thuật vì vậy từng cái một lặng lẽ tiến tới Tống Á sau lưng vây xem.
+"Kỹ thuật sẽ về phía trước phát triển, tốc độ đường truyền cũng thế." Có người không đồng ý, "Giao diện đồ họa, thấy tức đoạt được là lớn xu thế."
+"Bây giờ có thể dùng con chuột thao tác." Andrew tiếp tục dạy.
+"Nha."
+Tống Á hoạt động con chuột, tùy ý chọn cái màu xanh da trời siêu liên tiếp kiểu chữ, kim đồng hồ chuyển tới điểm xuống bên trái khóa.
+Trang bìa lần nữa nhảy chuyển, sau đó tăng thêm đến một nửa kẹp lại bất động, "Ừm?" Hắn nhìn về phía Andrew.
+Sau lưng kỹ thuật trạch nhóm phát ra một trận tiếng cười, "Hiện tượng bình thường, trang bìa trong hình ảnh dùng quá nhiều ." Có người giải thích.
+"Ngươi xoát.." Andrew miệng mới vừa mở ra, liền thấy Tống Á tướng kim đồng hồ thuần thục chuyển đến khách hàng bưng lên bên hình tròn mang đầu mũi tên đổi mới biểu tượng bên trên, điểm một cái.
+Trang bìa lần nữa từ đầu tăng thêm.
+"Ngươi khẳng định chơi qua cái này." Henry khó chịu, có thể cảm giác ông chủ đang giả heo ăn thịt hổ, "Không ai sẽ lần đầu tiên chơi cũng biết cái đó biểu tượng là làm gì."
+"Ây.."
+Tống Á không muốn cùng hắn giải thích bản thân tình cờ không lý do sẽ có cái loại đó tựa như từng quen cảm giác quen thuộc cảm giác, "Ta căn bản không biết cái này, thật là lần đầu tiên thao tác."
+Hay là tăng thêm đến một nửa kẹp lại, hắn lại điểm xuống đổi mới biểu tượng bên trái tiểu tam giác hình lui về phía sau cái nút, trang bìa trở lại trước trang chủ bên trên.
+"Những thứ này biểu tượng rất dễ hiểu đúng không?" Có người sau lưng hỏi.
+"Đúng vậy a." Tống Á trả lời, loại cảm giác quen thuộc này nên là bản thân mơ hồ trí nhớ tạo thành cho nên loại này trình duyệt tương lai sẽ hỏa hoạn? Kia xác thực có thể đầu tư một cái a, chẳng qua là nghe nói NCSA kinh phí rất đầy đủ, hơn nữa chi tiền đến từ chính phủ, còn cùng Gore Thượng nghị sĩ kiên định chống đỡ có liên quan, không thể nào tiếp nhận bên ngoài người đầu tư.
+"Mark." Henry đối vừa rồi đáp lời người kia nói; "Đồ hình chức năng thật không cân nhắc bỏ đi sao?"
+"Henry, các ngươi khỏi nói chuyện này được không? HTML vốn là chống đỡ hình ảnh chức năng." Vị này gọi Mark đáp lại nói.
+"Vị này là Marc Andreessen, NCSA Mosaic chính là hắn cùng so nạp hai người hoàn thành ." Andrew thay Tống Á giới thiệu.
+"Ngươi tốt."
+Tống Á bỏ qua con chuột, đứng lên bắt tay đối phương, vị này Marc Andreessen thậm chí còn cao hơn chính mình mấy cm, thấp nhất một mét chín lăm trở lên, cùng vận động viên vậy khôi ngô, hoàn toàn không nhìn ra là có thể ở NCSA công tác lập trình viên, ngược lại càng giống cái loại đó đặc biệt thích ức hiếp yếu bạn học nhỏ người da trắng học sinh.
+"Ngươi tốt APLUS, là tới UIUC chơi phải không? Hay là nói đại học Chicago có tương tự hạng mục?"
+Người này trên mặt mang cảnh giác hoàn thành bắt tay.
+"Không rõ lắm, ta chẳng qua là năm nhất sinh."
+Tống Á cười nói, "Cái này trình duyệt rất tuyệt, là ngươi biên soạn sao?"
+"Đúng vậy, ta cùng so nạp, liền hai người."
+Trong chốc lát, một vị khác lập trình viên so nạp cũng tới, vị này người da trắng chính là tiêu chuẩn lập trình viên dáng ngoài, gầy gò, mang mắt kính, kém cỏi trao đổi, đầy mặt mùi sách vở.
+Một đám người khoanh tay đứng hàn huyên, phần lớn thời gian là kỹ thuật trạch nhóm xách theo các loại các dạng đề nghị, thảo luận không khí rất tốt.
+"Đại khái tháng sáu thả ra 1. 0 khảo nghiệm bản đi."
+So nạp cho cái thời gian đại khái điểm, "Đến lúc đó sẽ phải đem kiêm dung FTP cùng Gopher chờ chức năng cộng vào."
+Tống Á nhân cơ hội đem Andrew cùng Henry kéo qua một bên, "Giúp ta hỏi bọn họ một chút có chấp nhận hay không đầu tư, lặng lẽ ." Hắn nói.
+"Nơi này là NCSA.." Hai người nét mặt quả nhiên giống như nghe được một chuyện tiếu lâm, "Ta còn tưởng rằng ngươi chẳng qua là nghĩ đến tìm hiểu một chút internet tuyến đầu động tĩnh, ông chủ." Henry nói.
+"Cái này trình duyệt, NCSA không coi trọng a? Liền cho hai cái lập trình viên, thả ra chuyển thành thương nghiệp hóa không thể được sao?" Tống Á hỏi.
+Thương nghiệp hóa chuyện hai cái kỹ thuật trạch liền không hiểu được, "Ta tìm so nạp hỏi một chút đi, hắn là toàn chức Mark chẳng qua là đến giúp đỡ sinh viên chưa tốt nghiệp." Andrew đi tìm so nạp âm thầm trò chuyện trò chuyện, đối phương quả nhiên trực tiếp cự tuyệt .
+"Vậy các ngươi tiếp tục cùng bên này giữ liên lạc." Tống Á không khỏi có chút tiếc nuối, lại lưu lại chơi một hồi, càng thao tác càng cảm thấy có không tên cảm giác quen thuộc.
+Trở lại Chicago vẫn không ngừng hồi vị cái đó trình duyệt, "Ta phải tìm thạo việc tới hỏi một chút." Hắn gọi điện thoại cho Palm người sáng lập Jeffrey Hawkins.
+"Mạng trình duyệt, thương nghiệp hóa?"
+Hawkins dĩ nhiên thạo việc, nhưng không nhìn thế nào tốt, "Bây giờ những thứ kia làm mạng đều là chút người chủ nghĩa lý tưởng, mỗi một người đều liều mạng la hét tự do, miễn phí, đại học Minnesota Gopher thu lệ phí sau không có kiếm được tiền gì mắng đảo chịu không ít. Bây giờ mạng phục vụ đều dựa vào đại học cùng nghiên cứu cơ cấu kinh phí ở chống đỡ, trước kia làm Aparnet quân đội cũng không màng tiền, không tìm được lợi nhuận phương hướng a. Hay là chuyên tâm làm phần cứng đi APLUS, chúng ta đời thứ nhất PDA sản phẩm liền sắp vấn thế nếu như ngươi có thể lại ném bút tiền vào, có lẽ chúng ta có thể trước quả táo một bước.."
+Người này mượn cơ hội lại bắt đầu đòi tiền.
+Nhưng là hắn không biết bây giờ bản thân cũng là quả táo cổ đông nữa nha, hừ hừ, bọn thủ hạ tự do cạnh tranh đi đi, người nào thắng đều được.
+Tống Á cúp điện thoại, luôn cảm thấy không cam lòng, lại nghĩ tới đến rồi chút gì, cho A+ bàn đạp công ty tổng giám đốc Riise cúp điện thoại.
+"Ngươi quên lần trước chúng ta tán gẫu qua Silicon Valley địa sản chuyện sao?"
+Riise đối đầu cơ đất nhớ mãi không quên, "Tùy tiện làm cái công nghệ cao hạng mục danh nghĩa ở Sunnyvale cầm mạng trình duyệt tính công nghệ cao a?"
+Đây cũng là một con đường, Tống Á lần nữa trầm ngâm.

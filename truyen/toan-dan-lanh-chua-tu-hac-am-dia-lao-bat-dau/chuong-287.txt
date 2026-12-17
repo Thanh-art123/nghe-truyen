@@ -1,0 +1,137 @@
+Chương 287: Nhanh thông Rust
+
+Chương 287; Nhanh thông Rust
+
+Bộ đội từ Nguyệt Thạch Thành khi xuất phát, không có làm bất luận cái gì ngụy trang,
+
+Hơn năm ngàn người, cộng thêm một cái cây nấm lớn,
+
+Liền trùng trùng điệp điệp địa xuất phát.
+
+Đi qua hành thương cùng mạo hiểm giả toàn bộ đều nhìn thấy bộ đội xuất phát cảnh tượng,
+
+Bao gồm từ Rust bộ lạc đi ra mua sắm Duergar thương đội.
+
+"Lão đại, xảy ra chuyện! Nguyệt Thạch Thành bộ đội xuất phát."
+
+Đẩy ra khách sạn cửa lớn, một cái tuổi trẻ Duergar xông vào.
+
+Nằm trên giường một cái trung niên Duergar,
+
+Vuốt vuốt hình méo mó râu, xoa xoa mắt, nói ra; "Xuất phát liền xuất phát thôi, bao lớn sự tình, ngươi cũng đi theo cùng nhau đi?"
+
+"Không phải a lão đại, hướng bắc mặt đi."
+
+"Ta biết."
+
+"Ngươi quên Fandral đội trưởng cho chúng ta nhiệm vụ sao? Hắn nói.."
+
+"Hắn nói, tới vào một nhóm lương thực, thuận tiện thăm dò một cái địa lao thái độ." Nằm ở trên giường Duergar lười biếng nói.
+
+"Đúng a! Hiện tại Nguyệt Thạch Thành quân đội xuất phát, cái này thái độ còn không rõ ràng sao?"
+
+"Vậy thì thế nào? Ngươi nếu là muốn trở về ngươi liền trở về tốt."
+
+Tuổi trẻ Duergar dậm chân nói ra; "Lão đại, lại không trở về, nhà chúng ta đều mất rồi!"
+
+"Nhà? Ngươi quản chỗ kia kêu nhà? Ngươi ở lại đây mấy tháng, ngươi sẽ quên nguyên lai nô lệ oa tử." Hắn cười lạnh nói, "Một cái trục xuất lão nhân, cuồng nhiệt bắt nô địa phương, có cái gì tốt lưu luyến."
+
+Tuổi trẻ Duergar sắc mặt vài lần biến ảo, cuối cùng cắn răng nói ra; "Ngươi là sợ bộ lạc về sau vứt bỏ ngươi sao? Nếu như ngươi sợ hãi, xin cho phép ta mang theo thương đội trở về, ngươi liền lưu tại cái này thật tốt dưỡng lão đi!"
+
+"Ha ha, tuổi trẻ, tuổi trẻ thật tốt a, ta lúc còn trẻ cũng giống ngươi dạng này, vì quân công, vì vinh dự dám đánh dám liều, đến bây giờ quay đầu lại nhìn xem, phát hiện nguyên bản huynh đệ, chiến hữu, bằng hữu, đều đổ vào công kích trên đường, còn có chút trúng nguyền rủa, gặp phải bộ lạc trục xuất, đến ta cái này niên kỷ, khó tránh khỏi cũng sẽ cô độc."
+
+Trung niên Duergar từ trên giường ngồi dậy, nói tiếp; "Ta khuyên bọn họ, ta thật khuyên qua, ta khuyên bảo bọn họ không muốn đối địch với Nguyệt Thạch Thành, không muốn thả bụi tháp bộ đội quá cảnh, nhưng bọn họ nhất định muốn dính líu địa lao cùng bụi tháp xung đột."
+
+"Cho nên ngươi liền làm phản sao? Nguyệt Thạch Thành cho ngươi chỗ tốt gì? Bộ lạc của chúng ta bị tiêu diệt, ngươi, ta, chúng ta thương đội, chính là mặc người ức hiếp chó hoang, có bao nhiêu chủng tộc cừu hận chúng ta? Ngươi có lẽ so ta rõ ràng hơn, ngươi cho rằng không quay về liền có thể yên tâm dưỡng lão sao? Lão đại, ngươi thiển cận làm ta thất vọng."
+
+Trung niên Duergar quơ lấy trên bàn rượu uống từng ngụm lớn, cũng không quay đầu lại hỏi; "Hiện tại rượu đắt a, chợ đen bên trong cũng là có tiền mà không mua được, lương thực đều cầm đi cất giữ, ngươi đoán bình rượu này là ở đâu ra?"
+
+"Ta không có hứng thú!"
+
+"Bình rượu này đến từ một vị cố nhân, ta nguyên lai tưởng rằng hắn đã chết tại Crypt Fiend trong miệng, không nghĩ tới lần trước thương đội vào thành mua sắm thời điểm, ngoài ý muốn gặp hắn, thật không nghĩ tới, nơi này Lãnh Chúa dùng rượu đón mua hắn, đáp ứng mỗi tuần cho hắn một thùng rượu, nghe nói đây là sớm nhất hứa hẹn, cho dù hiện tại lương thực lại trân quý, cũng tin trông coi ước định cho hắn uống không hết rượu ngon."
+
+"Nào có Lãnh Chúa ngốc như vậy? Ngươi có phải hay không bị lừa, hiện tại rượu giá cả, quán rượu đều là theo ounce bán, một thùng rượu là khái niệm gì?"
+
+"Ha ha, ngươi nếu là đi nhìn hắn quản lý luyện sắt xưởng, liền sẽ không kinh ngạc như vậy."
+
+"Nói như vậy, ngươi đã tìm kĩ đường ra?"
+
+"Vị cố nhân kia rất tình nguyện kéo ta một cái, trọng yếu nhất chính là, hắn nguyện ý cùng ta không ràng buộc chia sẻ rượu ngon của hắn, ta có lý do gì cự tuyệt đâu?"
+
+Trung niên Duergar lau khô râu đưa rượu lên bọt, cười nói; "Đây không phải là chính ta đường ra, là ta giúp toàn bộ thương đội tìm tới đường ra, vị kia hào phóng Lãnh Chúa đại nhân, gặp mặt liền đưa ta một bộ phòng ở, cùng với một tấm hạn ngạch lương thực lãnh phiếu, mỗi ngày lĩnh một lần có thể lĩnh nửa năm, ta vị cố nhân kia muốn để ta vào luyện sắt xưởng, giúp hắn quản lý công nhân."
+
+"Thương đội những người khác đâu? Bọn họ làm sao bây giờ? Ngươi đem chúng ta đều bán cho vị kia Lãnh Chúa?"
+
+"Ta nói, ta là toàn bộ thương đội tìm tới đường ra, qua một thời gian ngắn ngươi sẽ rõ, mao đầu tiểu tử, cái gì cũng không hiểu."
+
+"Ta sẽ không lưu lại, ta muốn trở về, ta muốn vì Rust mà chiến!"
+
+"Xin cứ tự nhiên."
+
+"Ta muốn mang mọi người cùng nhau trở về."
+
+"Nếu như ngươi có thể thuyết phục bọn họ, người nào muốn trở về liền đi tốt, thế nhưng lại nói phía trước, về sau muốn tìm ta cầu tình, liền không có dễ dàng như vậy."
+
+"Không có người sẽ tìm đến ngươi cầu tình, đi theo ngươi tân chủ nhân thật tốt chó vẩy đuôi mừng chủ đi."
+
+"Đi ra thời điểm khép cửa lại."
+
+"Ầm!"
+
+Trung niên Duergar lắc đầu, phối hợp rót chén rượu.
+
+Đóng sập cửa mà đi Duergar, tại trong thương đội khắp nơi du thuyết, được đến nhiều nhất trả lời chắc chắn là chờ lão đại lên tiếng,
+
+Cuối cùng chỉ kéo đến hai người,
+
+Ba vị này Duergar lén lén lút lút ẩn núp đi, rời đi Nguyệt Thạch Thành,
+
+Mặc dù Nguyệt Thạch Thành lúc đầu cũng không có thiết lập gác cổng,
+
+Nhưng bọn hắn cảm thấy chiến tranh đã bắt đầu, về sau lẫn nhau chính là địch nhân.
+
+Qua sông,
+
+Bọn họ ba đi một đầu chật hẹp tiểu đạo,
+
+Một lát cũng không dám nghỉ ngơi,
+
+Mỏ kim cương nói, lật vách đá, bơi qua mạch nước ngầm,
+
+Trước ở Nguyệt Thạch Thành quân đội đến phía trước,
+
+Về tới Rust bộ lạc,
+
+Khi nhìn thấy Bael cổ ân lúc,
+
+Bọn họ ba đã mệt mỏi mệt lả,
+
+Nhưng vẫn gắng gượng, hướng Bael cổ ân hồi báo thương đội đội trưởng làm phản một chuyện, cùng với Nguyệt Thạch Thành bộ đội ngay tại tới gần.
+
+Bael cổ ân chỉ là cúi đầu trầm ngâm một hồi, liền mở miệng nói; "Tìm kiếm Rayzen đã làm phản sao? Thật là khiến người ta ngoài ý muốn, cái kia láu cá tiểu tử."
+
+"Ngài, ngài không tức giận sao?"
+
+"Là dạng này, vừa rồi chúng ta gặp mặt mở cái hội, quyết định có điều kiện địa đầu hàng, cho nên đoán chừng là không đánh được. Tìm kiếm Rayzen đại khái cũng là đoán được sẽ như vậy. Vất vả ngươi chạy về đến nói cho ta cái này tình báo, ngươi trung thành, bộ lạc sẽ khắc ghi."
+
+"Đầu hàng?" Duergar chỉ cảm thấy một trận choáng váng,
+
+Nghe tới đầu hàng hai chữ lúc, trong đầu trống rỗng, thế cho nên Bael cổ ân phía sau nói cổ vũ lời nói toàn bộ đều không nghe lọt tai.
+
+Miệng hắn run rẩy nói ra; "Chúng ta, thật không chống cự sao?"
+
+"Hắc Đài Thành viết phong thư tới, xem như là tương đối chính thức địa nói cho chúng ta biết, Hắc Đài Thành sẽ không can thiệp địa lao cùng giữa chúng ta xung đột, để chính chúng ta nghĩ biện pháp giải quyết. Cũng không biết tại Hàn Đàm Thành phương hướng, Drow đến cùng gặp bao lớn tổn thất, có thể nhẫn khí im hơi lặng tiếng đến loại này tình trạng, ta cũng là lần thứ nhất gặp."
+
+Bael cổ ân nói xong, lại nhìn về phía trước mặt người tuổi trẻ; "A đúng, còn không biết tên của ngươi đâu? Qua một thời gian ngắn sẽ tại trong bộ lạc khen ngợi ngươi dũng cảm hành động."
+
+"Không, Frank." Nói xong, trước mắt hắn tối đen, mới ngã xuống đất.
+
+"Frank? Frank.."
+
+Ngoài thành,
+
+Lưu Uyên một mặt kinh ngạc địa tiếp kiến Rust sứ giả,
+
+"Cái gì? Đầu hàng?"
+
+Đây là cho đến trước mắt, lần thứ nhất gặp phải đầu hàng địch nhân.
