@@ -1,0 +1,141 @@
+Chương 81: Hoàn Thiện Mạng Lưới
+
+Chương 81; Hoàn Thiện Mạng Lưới
+
+Trong tĩnh thất, Vương Kỳ vẫn đang bình tĩnh đan dệt kinh vĩ, cấu trúc thuật toán. Hợp lực giữa hắn và Jarvis có thể sánh ngang với một nhóm lập trình viên hàng đầu. Mà trình độ lý thuyết của riêng Vương Kỳ đã gần đạt tới, thậm chí vượt qua cả những lập trình viên huyền thoại trên Trái Đất. Dưới sự hợp tác toàn lực của họ, không có vấn đề gì không thể công phá, không có BUG nào có thể tồn tại lâu dài.
+
+Chân Xiển Tử đợi rất lâu, mới đợi được lúc Vương Kỳ dừng lại nghỉ ngơi. Hắn hỏi; "Vì sao ngươi lại cho bọn họ Vạn Tượng Quái Văn?"
+
+"Có lợi cho ta." Vương Kỳ không cần suy nghĩ đáp.
+
+"Không nhìn ra." Chân Xiển Tử nói; "Bọn họ là Cổ Pháp tu, cho dù học được, thì có lợi ích gì cho ngươi?"
+
+"Từng có một đại thi hào thích đọc thơ của mình cho bà lão mù chữ nghe, và cảm thấy thơ mà bà lão không hiểu thì không phải là thơ hay." Vương Kỳ nói; "Đạo lý cũng tương tự. Vạn Tượng Quái Văn vốn là để cho đại chúng sử dụng. Vạn Tượng Quái Văn mà Cổ Pháp tu cũng hiểu mới là Vạn Tượng Quái Văn tốt."
+
+Vạn Tượng Quái Văn là ngôn ngữ bậc cao, chỉ cách ngôn ngữ tự nhiên một bước. Với những người không thông thạo pháp môn toán khí, nó nhiều nhất cũng chỉ là một loại "ngôn ngữ man tộc" với văn phạm kỳ quái, thậm chí có một số bộ lạc man tộc nguyên thủy chưa khai hoá ở biên cương, ngôn ngữ của họ còn nguyên thủy và u mê hơn, ngữ pháp thậm chí còn trái ngược với thói quen ngôn ngữ của tu sĩ Thần Châu Trung Thổ hơn cả Vạn Tượng Quái Văn.
+
+Đến bước "ngôn ngữ tự nhiên" thì có chút khó khăn.
+
+Kiếp trước Vương Kỳ cũng từng nghe nói, có người dùng một số ngôn ngữ nhỏ có đặc điểm rõ ràng làm hướng để công phá phân tích ngôn ngữ tự nhiên. Về phương diện này, ngôn ngữ biến tố do cấu trúc đơn giản nên có ưu thế hơn. Tính biến tố của tiếng Anh vẫn chưa rõ ràng lắm, sự biến đổi bên trong từ ngữ chưa mạnh mẽ như vậy. Ngôn ngữ biến tố cực đoan và ngôn ngữ kết dính cực đoan thì sự biến đổi từ câu đơn giản hơn, cũng giúp dễ dàng tổng hợp bằng phương pháp toán học hơn.
+
+Đáng tiếc là, ngôn ngữ của Thần Châu rất giống tiếng Hán, thuộc loại ngôn ngữ đơn lập, thuộc loại khó xây dựng mô hình toán học nhất.
+
+Vì vậy trong thời gian ngắn, dựa vào ngôn ngữ tự nhiên để điều khiển toán khí là không có hy vọng.
+
+Cho nên, Vương Kỳ tạm thời hạ thấp mục tiêu, quyết định dựa trên cơ sở Vạn Tượng Quái Văn, phái sinh ra một loại "ngôn ngữ bậc cao mà Cổ Pháp tu cũng có thể hiểu". Vương Kỳ dự định gọi nó là "Càn Khôn Quái Văn".
+
+Chân Xiển Tử càng thêm nghi hoặc; "Giản hoá.. việc này cũng không liên quan gì đến ngươi.."
+
+Vương Kỳ ngay cả ngôn ngữ assembly cũng có thể dùng để viết chương trình, càng không cần phải tự mình giản hoá Vạn Tượng Quái Văn.
+
+"Thứ nhất, thứ này là để cho mọi người dùng. Người khác càng sử dụng, thì càng có thể thúc đẩy Vạn Tiên Huyễn Cảnh và Tâm Ma Huyền Võng phát triển. Mà Vạn Tiên Huyễn Cảnh và Tâm Ma Huyền Võng càng phát triển, ta càng mạnh mẽ. Thứ hai, quyển sách đó kỳ thực ta chỉ ký tên thôi, là do một đám người trong Vạn Pháp Môn làm ra." Vương Kỳ cười ha hả; "Bây giờ ta chỉ cần ký tên vào mục Biên tập, là có thể khiến một cuốn chuyên khảo bán chạy đặc biệt rồi, lợi hại không!"
+
+Sau khi dựng xong Tâm Ma Huyền Võng trên đảo Linh Hoàng, Vương Kỳ đã khôi phục liên lạc với Thần Châu. Mặc dù "tốc độ mạng" của cậu hiện tại vẫn còn rất chậm, nhưng cơ bản đã có thể sử dụng được.
+
+Cuốn sách này là do một nhóm đệ tử Vạn Pháp Môn mà Tô Quân Vũ lôi kéo viết cách đây nửa tháng, nằm trong hộp thư linh thức của cậu khoảng ba ngày. Những đệ tử Vạn Pháp Môn đó trong thư gửi kèm tha thiết mong Vương Kỳ có thể chỉ điểm, sửa chữa, tiện thể ký tên.
+
+Vương Kỳ cảm thấy vừa hay có ích, nên liền lấy ra dùng. Là một kẻ thuộc trường phái thực nghiệm, cậu luôn kiên trì thực tiễn là tiêu chuẩn kiểm nghiệm chân lý duy nhất, vì vậy liền coi những Cổ Pháp tu đó là "tình nguyện viên" để bọn họ thay mình thực tiễn.
+
+Chân Xiển Tử cảm thán; "Ngươi thật sự không sợ bọn họ nghiên cứu ra pháp môn chống lại Tâm Ma Đại Chú? Đừng quên, chính ngươi cũng đã từng làm được chuyện tương tự."
+
+Vương Kỳ cười nói; "Hắc hắc hắc, không cùng một đẳng cấp."
+
+Mặc dù vì tiện lợi, Vương Kỳ dùng Vạn Tượng Quái Văn để lập trình, nhưng cậu không phải là một lập trình viên đơn thuần, mà là một nhà toán học. Trong tay cậu viết là Vạn Tượng Quái Văn, nhưng trong lòng lại là số không và số một, âm và dương.
+
+Đây là sự khác biệt về tư duy.
+
+Về lý thuyết, mọi người ở Lạc Trần Kiếm Cung quả thực có thể phá giải hạn chế của Tâm Ma Đại Chú của Vương Kỳ. Nhưng, điều này yêu cầu bọn họ có thể gỡ bỏ lớp đóng gói mà Vương Kỳ viết, sau đó tự học ngôn ngữ assembly, vượt qua hai lớp trình biên dịch, đi thẳng đến tầng cuối của logic.
+
+Muốn làm được đến mức độ này, thì phải có trình độ vượt xa đại đa số tu sĩ Vạn Pháp Môn.
+
+Đùa à, nếu đám người vô dụng ở Lạc Trần Kiếm Cung có trình độ này, hoặc là thiên phú tốt đến mức có thể tự học đến trình độ này trong vòng vài ngày ngắn ngủi, thì Kim Pháp Tiên Đạo đã sớm bị bọn họ nghiên cứu thấu triệt rồi!
+
+Chân Xiển Tử cảm thán; "Ngươi mở cả chỗ mua《Vạn Tượng Quái Văn》trong hệ thống, chính là vì mục đích này?"
+
+Vương Kỳ cười gật đầu; "Kỳ thực còn có một mục đích nữa. Đám người kia không có toán khí, cho nên chỉ có thể tự mình luyện tập đúng không? Cho dù bọn họ không dám quá mạnh tay với bản thân, chỉ dám thử một chút, ta cũng có thể thu thập được rất nhiều dữ liệu."
+
+Chân Xiển Tử im lặng một lúc, mới khen; "Nước cờ này, cao minh."
+
+Vương Kỳ vươn vai giữa không trung; "Ưm.. Ta tự mình lập đại nguyện, nguyện thiên hạ ai ai cũng có thể tu tiên, đã được mấy năm rồi nhỉ? Cảm giác chỉ còn cách thành công một bước nữa thôi!"
+
+"Đúng vậy.." Chân Xiển Tử ngữ khí phức tạp; "Ai ai cũng có thể tu tiên, ai ai cũng như rồng.. chuyện mà thời đại Thánh Hoàng, Tiên Nhân thượng cổ còn tồn tại cũng không ai dám nghĩ.. vậy mà đã gần ngay trước mắt rồi."
+
+Tuy nói là vậy, nhưng Vương Kỳ cũng rõ ràng, lý do cậu có thể nhanh chóng đạt được thành quả như vậy, hoàn toàn là dựa trên sự tích lũy kỹ thuật chung của Tiên Minh hai nghìn năm, các đời tu sĩ, vạn vạn thiên tài. Tiên Minh đã sắp đến bước nhảy vọt kỹ thuật tiếp theo, nói không chừng ngay cả Siêu Nhân Cự Biến cũng gần ngay trước mắt.
+
+Cậu chỉ là người thúc đẩy đứng trên điểm ngoặt của lịch sử.
+
+Chân Xiển Tử chuyển chủ đề, hỏi; "Tâm Ma Huyền Võng của ngươi hiện tại xây dựng đến mức nào rồi?"
+
+"Đại khái đạt tới trình độ một phần ba của Thần Kinh Huyền Võng?" Vương Kỳ suy nghĩ; "Nửa đoạn trước đều là bắt chước, nhưng Tâm Ma Huyền Võng này tạm thời không hỗ trợ phàm nhân lên mạng, cũng không hỗ trợ các chức năng khác, rất nhiều chỗ có thể giản hoá.. nhưng dùng để chiến đấu như trận chiến Thần Kinh thì đủ rồi."
+
+Vương Kỳ không muốn sao chép lại một cái Thần Kinh Tâm Ma Huyền Võng. Ý tưởng thực sự của cậu, vẫn là tạo ra một Huyền Võng phù hợp hoàn toàn với tu pháp của mình, sau đó để nó trở thành xu hướng chủ đạo.
+
+Sự khác biệt giữa hai loại này, giống như ứng dụng Android và ứng dụng Symbian.
+
+Chân Xiển Tử có chút nghi hoặc; "Ta nhớ ngươi trước đó còn nói, ít nhất cũng phải mười ngày mới đạt được một phần mười công dụng của Thần Kinh Huyền Võng, cũng chính vì vậy mà ngươi mới vội vàng xây dựng Huyền Võng này.."
+
+Vương Kỳ cười khổ; "Chuyện này à, tiến độ công việc vượt mức.. phải nhờ phúc của Toán Quân."
+
+"Toán Quân?"
+
+Vương Kỳ lấy ra một cuốn sách, mặt không chút thay đổi; "Chúng ta đều tưởng Toán Quân là một lão già điên cuồng, không màng hậu quả. Nhưng nghĩ lại xem, Toán Quân từ khi xuất đạo đến nay, đã từng sai lầm bao giờ chưa?"
+
+Chân Xiển Tử có chút lúng túng; "Cái này.. ta không rõ lắm.."
+
+"Chưa từng. Toán Quân nhìn thì có vẻ cuồng vọng, nhưng thực tế lại là một người rất thận trọng." Vương Kỳ nhìn cuốn sách trên tay; "Trong mấy tháng này, Toán Quân liên tục công bố luận văn, một mình đẩy nhanh nhánh Hỗn Độn của toán học này lên một trăm năm hắn căn bản là sau khi suy nghĩ thấu đáo trong tinh hải, một mình suy diễn một nhánh toán học đến mức chín muồi, mới quay về làm màu, từ đầu đến cuối đều không bị ai bắt bẻ được chỗ sai.."
+
+"Năm đó hắn có thể chỉ bằng luận chứng toán học mà áp đảo Vân Trung Công Tử Kha Lan Âm, tuyệt đối không phải kẻ lỗ mãng!"
+
+Chân Xiển Tử kinh hãi; "Một mình đẩy nhanh một nhánh học thuật lên một trăm năm.. chẳng phải ngươi nói, Kim Pháp chi đạo phải mọi người cùng nhau cố gắng, mới có thể nhanh chóng đạt được tiến bộ sao? Nếu một mình suy tư, thì giống như đi trên dây, một bước sai, bước nào cũng sai, không thể đi lâu dài.."
+
+"Toán Quân đã rời đi mấy trăm năm? Suy nghĩ mấy trăm năm?" Vương Kỳ lắc đầu; "Hắn chính là có thiên phú này.. đương nhiên, điều này không có nghĩa là một mình hắn mạnh hơn toàn bộ toán gia Thần Châu cộng lại, mà chỉ nói rõ trong lĩnh vực mà mọi người đều bỏ qua này, hắn đã suy nghĩ đủ lâu, và luôn giữ đúng hướng. Hơn nữa, hắn còn luôn giấu kín, chưa suy nghĩ chín muồi thì từ chối thảo luận với người khác.. cũng khó trách Ca Đình đấu không lại con quái vật này."
+
+Tuy nhiên, lần này Vương Kỳ cũng coi như là nhờ phúc của Toán Quân. Do toán học Hỗn Độn đột nhiên tiến bộ vượt bậc, việc xây dựng mô hình cho hệ thống động lực học Hỗn Độn cũng trở nên dễ dàng hơn.
+
+"Hệ thống động lực học" trong "lý thuyết hệ thống động lực học" không chỉ đơn thuần là một khái niệm vật lý cổ điển, nó quan tâm đến việc mô tả và dự đoán hệ thống, hệ thống mà nó quan tâm thông qua hành vi tập thể của các thành phần tương tác lẫn nhau mà xuất hiện những thay đổi phức tạp ở cấp độ vĩ mô. Từ "động lực" có nghĩa là thay đổi.
+
+Các nhà nghiên cứu trên Trái Đất thậm chí còn liệt kê cả "thị trường chứng khoán" và "dân số toàn cầu" là các hệ thống động lực học.
+
+Mà dòng người di chuyển, cấu trúc thần lực cũng có thể được coi là hệ thống động lực học Hỗn Độn để mô tả.
+
+Đây cũng là lý do Vương Kỳ có thể nhanh chóng xây dựng Tâm Ma Huyền Võng.
+
+Chân Xiển Tử đột nhiên thở dài; "Nói đến, Quan Vô Cực tên nhóc đó rốt cuộc còn sống không?"
+
+Vương Kỳ nhún vai; "Không biết."
+
+Lúc này, đã bảy ngày kể từ khi Quan Vô Cực tiến vào cấm địa Phượng Hoàng Trủng. Tròn bảy ngày, không có chút tin tức nào, giống như bốc hơi khỏi nhân gian.
+
+Vương Kỳ lúc trước chính là vì lời hứa "cho ngươi cơ hội cuối cùng" mà xây dựng Tâm Ma Huyền Võng trước vài ngày.
+
+Nhưng lúc này bảy ngày trôi qua, vậy mà không có chút tin tức nào, điều này không khỏi khiến người ta cảm thấy có chút thất vọng.
+
+Chân Xiển Tử hỏi; "Đối với chiếc nhẫn đó.. ngươi không có chút năng lực cảm ứng nào sao?"
+
+"Đây chính là tính toán Thánh Đế Tôn! Ta lưu lại năng lực cảm ứng, chẳng phải là cho Thánh Đế Tôn cơ hội lần theo dấu vết tiêu diệt ta sao?" Vương Kỳ lắc đầu; "Tất cả cơ chế bên trong đều đã được thiết lập sẵn. Sau khi khởi động, nó sẽ truyền linh tê đến khắp nơi, mà bên ta chỉ có thể bị động tiếp nhận."
+
+Tuy nhiên, đối với đối tượng thí nghiệm Hợp Thể Kỳ tên Quan Vô Cực đó, Vương Kỳ vẫn giữ thái độ "có được thì tốt, không có cũng không sao". Chiếc nhẫn mà cậu đưa cho đối phương, Vương Kỳ cũng là dựa theo pháp "ký sinh thần linh" của Thánh Đế Tôn mà tự mình nghiên cứu ra, không phải thứ cốt lõi nhất.
+
+Chú thích các thuật ngữ khoa học
+
+Ngôn ngữ bậc cao (高级语言); Ngôn ngữ lập trình gần với ngôn ngữ tự nhiên của con người, dễ đọc và dễ viết hơn ngôn ngữ bậc thấp (như Assembly).
+
+Ngôn ngữ tự nhiên (自然语言); Ngôn ngữ được sử dụng hàng ngày bởi con người, như tiếng Việt, tiếng Anh, tiếng Trung..
+
+Ngôn ngữ biến tố (屈折语); Loại hình ngôn ngữ mà các từ biến đổi hình thái để thể hiện chức năng ngữ pháp, ví dụ như biến đổi đuôi để thể hiện số ít, số nhiều, thời quá khứ,..
+
+Ngôn ngữ kết dính (黏着语); Loại hình ngôn ngữ mà các yếu tố ngữ pháp được "dán" vào từ gốc để tạo thành từ mới và thể hiện các quan hệ ngữ pháp.
+
+Ngôn ngữ đơn lập (独立语); Loại hình ngôn ngữ mà các từ không biến đổi hình thái, quan hệ ngữ pháp được thể hiện qua trật tự từ. Tiếng Hán là một ví dụ điển hình.
+
+Ngôn ngữ assembly (汇编语言); Ngôn ngữ lập trình bậc thấp, gần với ngôn ngữ máy, khó đọc và khó viết hơn ngôn ngữ bậc cao.
+
+Trình biên dịch (编译器); Chương trình dịch mã nguồn viết bằng ngôn ngữ lập trình thành ngôn ngữ máy mà máy tính có thể hiểu và thực thi.
+
+Đóng gói (封装); Một khái niệm trong lập trình hướng đối tượng, che giấu các chi tiết triển khai bên trong của một đối tượng và chỉ cung cấp một giao diện để tương tác với đối tượng đó.
+
+Hỗn độn (混沌); Một khái niệm trong toán học và vật lý, chỉ một hệ thống nhạy cảm với điều kiện ban đầu, một thay đổi nhỏ ban đầu có thể dẫn đến kết quả rất khác biệt.
+
+Hệ thống động lực học hỗn độn (混沌动力系统); Một hệ thống động lực học thể hiện tính chất hỗn độn.
+
+Mô hình toán học (数学模型); Một mô tả toán học của một hệ thống hoặc hiện tượng.

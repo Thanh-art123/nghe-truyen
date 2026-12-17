@@ -1,0 +1,101 @@
+Chương 225: Thuật Toán Trực Giác của Máy Móc
+
+Chương 225; Thuật Toán Trực Giác của Máy Móc
+
+Sự thật chứng minh, Jarvis quả thực đã sao chép một phần tư duy của Vương Kỳ, và cần phải đặc biệt chú thích, chỉ bao gồm phần lý trí, không hề có bất kỳ yếu tố cảm tính hay hài hước nào. Ngay cả khi được yêu cầu kể một câu chuyện cười lạnh, Jarvis cũng chỉ nghiêm túc kể lại một số câu chuyện nổi tiếng nhất ở Thần Châu.
+
+Như "Thiên nhược hữu tình thiên diệc lão" như "Thùy tử bệnh trung kinh tọa khởi" như "Nói cho các ngươi nghe một chút kinh nghiệm sống" Jarvis đều không hề biết. Những câu hỏi và trả lời này khiến Vương Kỳ lắc đầu lia lịa, thầm nghĩ may mà không ban cho Jarvis bất kỳ cái tên nào trong hai cái tên R2D2 và C3PO.
+
+Tên chàng trai nhạt nhẽo này chắc chắn sẽ làm ô uế cái tên sáng chói nhất của giới robot hài kịch!
+
+Bài kiểm tra Turing nhanh chóng được hoàn thành. Đối với một thế giới có thể chế tạo hồn phách, ý nghĩa của bài kiểm tra Turing thực ra không phải là để phán định một pháp khí có sở hữu ý chí hay không, mà là để kiểm tra hiệu năng của bản thân ý chí hậu thiên đó.
+
+Hơn nữa, đây cũng không phải là bài kiểm tra mang tính quyết định, mà chỉ là một trong số những chỉ tiêu về hiệu năng của ý chí hậu thiên.
+
+Bài kiểm tra Turing kéo dài liên tục một canh giờ. Lúc này mới có hơn một nửa số người phán đoán được đâu là Jarvis.
+
+"Vì là ý chí mới sinh, nên kho thông tin dự trữ còn thiếu, chưa hoàn thiện. Nhưng Jarvis có chức năng học tập, nhờ vào Vạn Tiên Huyễn Cảnh có thể nhanh chóng trưởng thành, cho nên đây không phải là vấn đề." Ngô Thừa Đạo vừa ghi chép vừa nói; "Nói đi cũng phải nói lại, năng lực học tập của Jarvis đáng lẽ ra phải rất mạnh, nhưng mà lần điều chỉnh bổ sung cuối cùng của Vương sư huynh hình như là đã hạn chế năng lực học tập của nó?"
+
+Vương Kỳ gật đầu; "Jarvis có thể tự do dự trữ kiến thức, nhưng không được tự ý sửa đổi quy tắc hành vi của mình, không được phép thêm vào động cơ hành động của bản thân."
+
+"Chẳng phải điều này đã hạn chế tiềm năng phát triển của nó sao?" Ngô Thừa Đạo tỏ vẻ không thể hiểu nổi; "Trong số những ý chí hậu thiên mà Tiên Minh đã phát triển, năng lực học tập của Jarvis là tương đối xuất sắc đây cũng là nhờ sư huynh thiên tư hơn người. Không tận dụng cho tốt, thật đáng tiếc."
+
+Vương Kỳ kiên trì nói; "Chúng ta vẫn giữ bản sao lưu của ý chí hậu thiên chưa được khai phát, tạo ra thêm một Jarvis nữa cũng không phải là không thể, nhưng mà, ta cần là một trợ lý cá nhân vừa tay, trợ lý cá nhân này chỉ có thể do chính ta điều chỉnh."
+
+Trên mạng có quá nhiều kẻ kỳ quái, lỡ Jarvis học theo thì phải làm sao?
+
+Trên Trái Đất, nơi chỉ số năng lượng cố định, hình thái sinh mệnh đơn nhất, có một điểm mà con người chắc chắn không thể nào sánh bằng trí tuệ nhân tạo đó là khả năng tương thích với Internet. Trí tuệ nhân tạo kết hợp với Internet có thể nhanh chóng đột phá giới hạn vật lý của trí tuệ máy tính cá nhân, có thể tiến hóa thành "siêu trí tuệ nhân tạo" với tốc độ ánh sáng, dễ dàng vượt qua khả năng hiểu biết của con người.
+
+Nhưng ở Thần Châu, nỗi lo lắng này không tồn tại. Ở đây, bất kỳ ai cũng có thể thông qua tu luyện để thăng hoa bản chất sinh mệnh của mình. Trong mắt tu sĩ Thần Châu, "siêu trí tuệ nhân tạo" cũng chỉ là một loại yêu thú có điểm xuất phát cao hơn. Hơn nữa, máy tính mạnh nhất của Tiên Minh, Vạn Tiên Huyễn Cảnh cấp Tiên Khí đã hợp nhất với Thương Sinh Quốc Thủ Phùng Lạc Y, những ý chí hậu thiên thông thường không thể nào thôn tính được.
+
+Sau đó.. những siêu trí tuệ nhân tạo ôm ấp suy nghĩ kiểu "Hình thái sinh mệnh con người là trở ngại cho sự tiến hóa của loài người" "Con người quá dễ tự diệt vong, ta phải cứu lấy loài người" bắt đầu hoành hành trong phim ảnh, truyện tranh, tiểu thuyết.
+
+"Tiếp theo, chúng ta sẽ tiến hành bài kiểm tra thứ hai." Ngô Thừa Đạo vừa lật xem bản ghi chép hỏi đáp của bài kiểm tra Turing vừa nói; "Nội dung kiểm tra là Năng lực giải quyết vấn đề."
+
+Cũng giống như người ta thường dùng năng lực giải quyết vấn đề hóc búa để đánh giá trí thông minh của người khác, tiêu chuẩn đánh giá ý chí hậu thiên cũng có thể suy ra từ đó.
+
+Bạc Hiểu Nhã tò mò hỏi; "Vậy thì dùng cái gì cho tốt? Cờ vua à?"
+
+Nàng đã không còn nhắc đến chuyện tính toán nữa.
+
+Ngô Thừa Đạo lắc đầu; "Các trò chơi cờ loại đều là trò chơi tổng bằng không hữu hạn, ngay cả khi bao gồm cả những loại cờ như Song Lục có yếu tố ngẫu nhiên là "tung xúc xắc" thì vẫn là hữu hạn. Trong những trò chơi này, số lượng thế cờ xuất hiện là hữu hạn, do đó, con người không thể nào địch lại máy tính có năng lực tính toán vượt trội, có thể liên tục thực hiện phương pháp vét toàn bộ."
+
+Bạc Hiểu Nhã tranh luận; "Nhưng mà, bởi vì lượng tính toán quá lớn, cho nên vét cạn là không thể nào thực hiện được đúng không?"
+
+"Chính vì lượng tính toán của vét cạn quá lớn, cho nên mới tồn tại một thuật toán xấp xỉ có tên là Kỳ Đạo."
+
+Ngô Thừa Đạo lắc đầu; "Nhưng mà, điều đó chẳng có ý nghĩa gì cả, những thuật toán xấp xỉ gì đó, Jarvis chỉ cần nạp đủ số lượng ván cờ là có thể phân tích ra được rồi. Chiến thắng trong cờ vây chẳng có ý nghĩa gì."
+
+Tô Quân Vũ sáng mắt lên; "Bài Vô Định? Trò chơi này chứa đầy tính bất định, về độ phức tạp và tính đa dạng thì lớn hơn cờ truyền thống."
+
+Đối với con người, trò chơi trên bàn chỉ là trò tiêu khiển, cờ vây mới là thứ kiểm tra trí thông minh hơn, nhưng đối với máy móc thì lại ngược lại, cờ vây có thể vét cạn không hề có độ khó, nhưng trò chơi trên bàn chứa đầy tính bất định lại trở nên rất đáng sợ.
+
+Mặc dù trên lý thuyết, trò chơi trên bàn cũng có thể vét cạn ra tất cả mọi khả năng, nhưng lượng tính toán đó lại càng lớn hơn.
+
+"Ừm, ý tưởng rất hay, sau khi ta về có lẽ sẽ thử xem." Ngô Thừa Đạo vừa mở một tài liệu vừa đọc vừa nói; "Nhưng đối kháng ở đây không có nhiều ý nghĩa, cho dù là tổng bằng không hay tổng dương. Hành vi đối kháng chỉ là tính toán dưới một số quy tắc nhất định, học tập nó là rất đơn giản.."
+
+Thương Nam Thành bổ sung; "Hơn nữa, đối kháng không phải là tất cả của trí thông minh, thậm chí không phải là toàn bộ năng lực giải quyết vấn đề."
+
+Phần mềm chuyên dụng được rèn luyện trăm ngàn lần để vượt qua một loại kiểm tra ngẫu nhiên nào đó tất nhiên không thể coi là trí tuệ nhân tạo.
+
+"Năng lực mà bài kiểm tra ý chí hậu thiên của Thiên Cơ Các đề cập đến, thực ra bao gồm hai điều này phán đoán ngoài vấn đề và trực giác." Ngô Thừa Đạo lật xem tập hợp các câu hỏi, rồi đưa ra một câu hỏi kỳ quái; "Một thanh phi kiếm xuyên thủng núi lớn bởi vì nó được cấu tạo từ ngũ kim tinh hoa? Chữ nó ở đây là chỉ ai? Phi kiếm? Hay là núi?"
+
+Đại từ hồi chỉ, một hiện tượng ngôn ngữ rất phổ biến, chỉ khi một vật thể xuất hiện lần đầu trong một ngữ cảnh nhất định, sẽ dùng danh từ cụ thể để chỉ, nhưng lần thứ hai sẽ dùng đại từ để chỉ.
+
+Đối với con người, việc hiểu câu hỏi này rất đơn giản, bởi vì đó chính là "thường thức" hoặc "bản năng". Nhưng đối với ý chí hậu thiên có bản chất là máy tính, để đưa ra phán đoán kiểu này còn cần phải đạt đến một trình độ nhất định.
+
+Hơn nữa, Jarvis là do Ngô Thừa Đạo đích thân điều chỉnh, không được nạp vào bất kỳ bộ câu hỏi nào tương tự. Nó chỉ có thể dựa vào bản thân mình để trả lời câu hỏi này.
+
+"Phi kiếm, tiên sinh." Jarvis đưa ra câu trả lời.
+
+"Cao Liễu Lan nói với Kim Chi Cung; Cảm ơn, bởi vì lời an ủi của nàng ấy khiến nàng cảm thấy khá hơn nhiều là ai cảm thấy khá hơn nhiều? Cao Liễu Lan, hay là Kim Chi Cung?"
+
+Đối với pháp khí, việc hiểu được một người sẽ nói "cảm ơn" với người khác trong trường hợp nào, và hiểu được hành vi nào sẽ khiến một người "cảm thấy khá hơn nhiều" rõ ràng là một thách thức to lớn. Nhưng đối với con người, "trực giác" về mặt ngôn ngữ có thể giải thích tất cả, thậm chí không cần phải thông qua suy luận logic.
+
+"Cao Liễu Lan, tiên sinh."
+
+Câu trả lời của Jarvis khiến Vương Kỳ âm thầm phấn chấn.
+
+Dù sao cũng là ý thức tách ra từ đầu óc ta! Quá ngu ngốc thì sẽ khiến ta trông như bị thiểu năng!
+
+Nhưng mà.. Jarvis hình như chính là ta lúc bị thiểu năng thì phải?
+
+Sau khi trải qua một loạt câu hỏi và trả lời, Ngô Thừa Đạo chúc mừng Vương Kỳ; "Chúc mừng sư huynh! Ý chí hậu thiên này đủ mạnh rồi, đã có thể xử lý được phần lớn vấn đề! Nói về kết quả, thì năng lực của nó ở một số phương diện thậm chí còn vượt qua cả sư huynh đấy!"
+
+"Hừ hừ, ngươi nói thẳng ra ta bị thiểu năng thì sẽ càng mạnh hơn cũng được.."
+
+"Bây giờ, bài kiểm tra kết thúc." Ngô Thừa Đạo ra lệnh cuối cùng cho Jarvis, rồi nói với Vương Kỳ; "Vương sư huynh, thử xem sao?"
+
+Chú thích
+
+Bài kiểm tra Turing (图灵测试); Một bài kiểm tra nhằm đánh giá khả năng của máy tính thể hiện hành vi thông minh tương đương với con người.
+
+Ý chí hậu thiên (后天意志); Ý chí được tạo ra một cách nhân tạo, trái ngược với ý chí tiên thiên vốn có.
+
+Song Lục (双陆); Một loại cờ cổ của Trung Quốc, sử dụng xúc xắc để quyết định nước đi.
+
+Trò chơi tổng bằng không (零和博弈); Một loại trò chơi mà lợi ích của một người chơi chính là thiệt hại của người chơi khác. Tổng lợi ích và tổng thiệt hại luôn bằng không.
+
+Trò chơi tổng dương (正和博弈); Một loại trò chơi mà lợi ích của tất cả người chơi có thể cùng tăng lên.
+
+Đại từ hồi chỉ (代词回指); Hiện tượng ngôn ngữ khi đại từ được sử dụng để chỉ về một danh từ đã được nhắc đến trước đó.

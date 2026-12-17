@@ -1,0 +1,131 @@
+Chương 33: Pháp Khí Đồ Long - Click là có
+
+Chương 33; Pháp Khí Đồ Long Click là có
+
+Rạng sáng, Vương Kỳ nhận được loạt thông tin đầu tiên do Tô Quân Vũ gửi đến, không khỏi cảm thán, trình độ đồng môn của những tu sĩ Vạn Pháp Môn này thật cao.
+
+Cũng chỉ có Thần Châu, thế giới mà người nghiên cứu nắm quyền, mới xuất hiện nơi hội tụ phần lớn các nhà toán học như Vạn Pháp Môn. Dù là Princeton hay Göttingen, mật độ dân số các nhà toán học cũng kém xa sơn môn của Vạn Pháp Môn. Trên Trái Đất muốn tùy tiện tập hợp một nhóm có trình độ thế này không phải chuyện đơn giản, ít nhất là không giống như Tô Quân Vũ chỉ cần gọi vài tiếng là có thể lập đội.
+
+Nhưng nói một cách khách quan, tuy việc này tạo ra môi trường học thuật tương đối tốt, nhưng lại dẫn đến tình trạng hôn nhân vô cùng tệ hại. Vương Kỳ thậm chí còn nghe nói đến lời đồn đáng sợ "Nếu là người của Vạn Pháp Môn mà không có thanh mai trúc mã, không tìm được tình yêu đích thực trong hồng trần lịch luyện, không đảm nhiệm ngoại vụ, thì sẽ rất khó tìm được nửa kia".
+
+Tô Quân Vũ liên lạc với Vương Kỳ; "Này sư đệ, đệ thấy thế nào?"
+
+"Rất tốt." Vương Kỳ vừa nhai cá khô, vừa nhanh chóng lướt qua thành quả của bọn họ; "Đại khái thêm bảy tám ngày nữa là có thể đạt tiêu chuẩn tối thiểu rồi nhỉ? Cứ tung ra bản thử nghiệm, tìm một nhóm đệ tử ngoại môn dùng để biên dịch lộ thứ cho toán khí phổ thông, rồi liên tục kiểm tra bổ sung.. cứ như vậy khoảng nửa năm là có thể ra bản ổn định."
+
+Nói ra thì mấy người này cũng thật sự chú trọng tính thực dụng, có hơi giống ngôn ngữ Ruby, cũng có hơi giống Perl. Trong đám đệ tử Vạn Pháp Môn mà cũng có người có giác ngộ này, thật hiếm thấy. Ta còn tưởng bọn họ sẽ lao thẳng vào con đường cao cấp của Lisp chứ.
+
+Tô Quân Vũ đột nhiên do dự; "Sư đệ, hỏi đệ một câu."
+
+"Ừm?"
+
+"Con gái của Trần chưởng môn.."
+
+Sau hội nghị, khi Tô Quân Vũ phân công nhiệm vụ cho các đệ tử, Trần Doanh Gia vẫn nói chuyện với hắn vài câu. Lúc này hắn mới nhận ra có chút gì đó không đúng.
+
+"Tsk tsk." Vương Kỳ lập tức rạng rỡ hẳn lên; "Tiểu muội nhà ta."
+
+Vương Kỳ không biết, trong lòng Tô Quân Vũ ở đầu dây bên kia đã bắt đầu gào thét Trời ạ ngươi có cần phải như vậy không hả cái vẻ mặt khoe khoang này của ngươi ta cũng không biết nên nói thế nào nữa chẳng lẽ là "Ê anh bạn tôi vừa chơi khăm anh xong" sao..
+
+"Có bạn gái rồi, sao không nói cho ta biết.."
+
+Vương Kỳ tỏ vẻ kỳ lạ; "Cần thiết phải báo cáo với huynh sao? Huynh là cha ta à?"
+
+Tô Quân Vũ cảm thấy hắn nói cũng có lý, nếu Vương Kỳ thật sự gửi linh tín nói chuyện này, hắn chắc chắn sẽ trả lời một câu "Bệnh à". Hắn bắt đầu nhanh chóng vận chuyển Bạch Trạch Toán, căn cứ vào tình hình đã biết, suy đoán phản ứng có thể có của Trần Doanh Gia. Khi trong tính toán xuất hiện "máu tươi và phi kiếm" Tô Quân Vũ rùng mình một cái, khuyên nhủ Vương Kỳ; "Sư đệ à, đệ đã có người yêu rồi, thì nên giữ mình trong sạch.."
+
+"Thế nào, ghen tị chứ!" Vương Kỳ hoàn toàn không biết bên Vạn Pháp Môn đã xảy ra chuyện gì, đắc ý dạt dào; "Nói chứ, gần đây sư muội nói với ta là nàng muốn chuyên tâm tu luyện, bảo ta ít làm phiền nàng. Gần đây nàng thế nào rồi? Vẫn ổn chứ?"
+
+Khóe miệng Tô Quân Vũ giật giật; "Ít làm phiền.."
+
+Tức là đừng có gửi mấy câu chuyện cười nhạt nhẽo cấp thấp mà chẳng ai hiểu, ghi âm tiếng cười tiếng hát của mình nữa..
+
+Tô Quân Vũ cảm thấy áy náy, cuối cùng không nói cho Vương Kỳ biết chuyện gì đã xảy ra, chỉ nói; "Trần sư muội, nàng.. rất tốt, chỉ là trông có vẻ tâm trạng không tốt lắm.."
+
+"Sư muội nhà ta ấy mà, nàng trời sinh đã không có biểu cảm gì. Ta lại thấy điểm này rất đáng yêu."
+
+Tô Quân Vũ không chịu nổi nữa.
+
+Anh bạn, đừng có nói chuyện với giọng điệu khoe khoang như vậy.. không phải kiểu "trông có vẻ" như ngươi nghĩ đâu.. nàng ấy thật sự.. thật sự.. Mẹ kiếp ta không nói nổi nữa..
+
+Tô Quân Vũ áy náy vội vàng cúp linh tín, Vương Kỳ thì vẫn đang tiếp tục nghiên cứu vấn đề lập trình.
+
+Mấy ngày nay, thông qua "danh mục" Hoàng Thư Nhân của Tiên Đạo Phần Thư Cương, hắn đã chọn rất nhiều pháp môn Cổ Pháp để thử nghiệm, đồng thời, liên hệ giữa hắn và JARVIS cũng ngày càng được củng cố. Hiện tại, toàn bộ thần thông phòng ngự bị động của hắn đều do trí tuệ nhân tạo này xử lý, còn bản thân hắn thì không ngừng bổ sung khuyết điểm.
+
+Nếu hiện tại hắn đối đầu trực diện với bản thân của mấy ngày trước, lúc giao chiến với Hắc Tu Giao Vương, tỷ lệ chiến thắng chắc chắn trên tám phần.
+
+"Ngoài ra, kỹ thuật dùng USB, khụ, dùng Linh Tê Bình để thi triển pháp thuật có phải cũng nên đưa vào kế hoạch phát triển rồi không, dù sao trong cùng một cảnh giới, Linh Tê có thể ghi lại cũng có hạn. Sau khi tu pháp ban đầu chiếm phần lớn, chỗ còn lại cũng chỉ có bấy nhiêu, còn phải chừa chỗ cho diễn hóa sau này nữa nói một cách dễ hiểu là đừng nhồi đầy ổ đĩa hệ thống, sẽ bị lag."
+
+Nghiên cứu "bản cài đặt miễn phí trên ổ cứng".. thôi cái này cứ nghĩ vậy thôi. Vương Kỳ còn chưa biết cách phân chia ổ C, ổ D, ổ F cho pháp cơ của mình, chứ đừng nói đến chuyện crack.
+
+Chờ đến khi ngôn ngữ bậc cao hoàn thiện, Vương Kỳ sẽ có thể hoàn toàn nắm giữ Thiên Diễn Đồ Lục, nắm được bí quyết nhanh chóng diễn hóa trong đấu pháp, tùy ý thay đổi, thêm bớt thần thông của mình, thậm chí bất cứ lúc nào cũng có thể tản công tu luyện lại.
+
+Như vậy, dùng Thiên Diễn Đồ Lục để diễn hóa suy nghĩ của mình về vật lý học, cho dù tương lai vật lý học có xuất hiện bước đột phá mang tính cách mạng, cũng có thể xóa bỏ tu pháp sai lầm.
+
+..
+
+Sáng hôm sau, Vương Kỳ ra ngoài đi đến phân đàn Lang Đức của Tiên Minh. Vừa rồi hắn nhận được một thông báo, nói là có một kiện hàng ở dịch quán, bảo hắn đến lấy.
+
+"Haiz, dịch vụ chuyển phát nhanh quốc doanh nên cút khỏi ngành chuyển phát nhanh đi, đến cả phi kiếm vận chuyển cũng không chịu dùng." Vương Kỳ than thở.
+
+May mà tu sĩ Tiên Minh rất coi trọng hiệu quả, hơn nữa Vạn Tiên Huyễn Cảnh cũng đã giải quyết rất nhiều công việc, không có những việc lằng nhằng như đăng ký các kiểu. Vương Kỳ nhanh chóng nhận được kiện hàng của mình. Hắn nôn nóng tìm một chỗ không người trong đại sảnh Tiên Minh, mở ra xem, thì ra là một khẩu súng và vài cái Linh Tê Bình.
+
+Ừm, dùng thuật ngữ chuyên ngành của Trái Đất, hẳn là một khẩu súng lục có hình dáng rất dị cùng vài cái USB.
+
+Vương Kỳ cầm khẩu súng lên, xem xét, quả nhiên phát hiện có chỗ để cắm Linh Tê Bình. Ngoài ra, trong gói hàng còn có một tờ hướng dẫn. Trên đó có một chuỗi mã bí ẩn, nhắc nhở "Vui lòng sử dụng gần Vạn Tiên Chân Kính hoặc khu vực có tín hiệu Vạn Tiên Huyễn Cảnh mạnh".
+
+"Trông giống như chìa khóa bí cảnh.." Vương Kỳ mở lộ thứ Huyễn Châu tức là thứ thường được gọi là "trình duyệt" nhập mã bí ẩn vào.
+
+Một luồng linh quang quét qua, những cái Linh Tê Bình đặt trước mặt Vương Kỳ lần lượt dựng đứng lên, linh quang quét qua trên Linh Tê Bình. Vương Kỳ cảm thấy có dòng dữ liệu chảy vào trong Linh Tê Bình.
+
+"Đây.. đây là.."
+
+Vương Kỳ mơ hồ đoán được điều gì đó, nhưng lại cảm thấy có chút khó tin.
+
+Hình bóng của Phùng Lạc Y lại xuất hiện trước mặt Vương Kỳ; "Xem ra ngươi đã nhận được rồi."
+
+Vương Kỳ chỉ vào Linh Tê Bình đang nhận dữ liệu trước mặt cùng thanh tiến trình rất giống của con người, hỏi; "Sư phụ, đây là?"
+
+"Mượn pháp súng trong tay ngươi, thi triển pháp thuật ra mà thôi." Phùng Lạc Y nói; "Pháp môn do ngươi sáng tạo, ngươi hẳn là quen thuộc."
+
+"Trực tiếp dùng Linh Tê Bình thi triển pháp thuật.. hóa ra người đã làm ra rồi." Vương Kỳ nói; "Ta còn đang tính tự mình nghiên cứu phát triển."
+
+"Có một số pháp môn, bản thân không phức tạp, nhưng lại rất tốn sức, hoặc cần linh lực đặc thù, có pháp môn thì lại xung đột với tu pháp của bản thân ngươi." Phùng Lạc Y nói; "Đây là thứ ta chuẩn bị cho ngươi, tổng cộng có mười bốn Linh Tê Bình, mỗi bình đều kiêm luôn tác dụng của linh trì, đã được nạp đầy linh lực đặc thù trong Hóa Linh Phường, hiện tại lại được đưa thêm linh tê thần thông vào, chỉ cần mượn pháp súng kia là có thể phát huy ra."
+
+Hóa Linh Phường chính là nơi chuyển đổi tính chất linh khí, sản xuất hàng loạt linh khí đặc thù, nguyên liệu thô của thiên tài địa bảo.
+
+"Trước mặt ngươi có tổng cộng mười bốn Linh Tê Bình, mười bình là Chung Thiên Đồ Long Kiếm Khí, pháp môn kiếm tu trong Cổ Pháp chuyên dùng để đối phó với yêu tộc. Mỗi kích tương đương với toàn lực nhất kích của tu sĩ Nguyên Thần kỳ. Long yêu chưa đạt đến Yêu Thần, đều không tránh khỏi bị thương, Long tộc Yêu Thần kỳ cũng có thể ngăn cản đôi chút. Mỗi Linh Tê Bình đều có Chung Thiên Kiếm Linh, có thể kích phát chín lần Chung Thiên Đồ Long Kiếm Khí."
+
+Vương Kỳ hiểu rõ, đây chính là băng đạn, chín viên.
+
+Ngoài ra, đây có tính là "pháp khí đồ long click là có" không nhỉ?
+
+Phùng Lạc Y lại nói; "Bốn Linh Tê Bình còn lại chứa Tiên Linh chi khí, là Trích Tiên Điểm Hóa chi pháp. Nếu ngươi thành công đánh vào Long tộc, có lẽ có thể dùng nó để phân biệt ai là Trích Tiên."
+
+"Triệu Thanh Phong kia hả?"
+
+Phùng Lạc Y gật đầu; "Trích Tiên Điểm Hóa chi thuật này thuộc loại bản thân rất đơn giản, nhưng lại có yêu cầu đặc biệt cao đối với pháp lực thi triển. Cần một triệu đơn vị linh khí thiên địa mới có thể hợp thành một đơn vị Tiên Linh chi khí, hơn nữa ta nghi ngờ đây chỉ là Tiên Linh chi khí cấp thấp nhất. Một đơn vị Chung Thiên Kiếm Linh cũng chỉ cần bảy đến tám nghìn đơn vị linh khí thiên địa."
+
+"Do Tiên Linh chi khí đặc thù, nên một Linh Tê Bình chỉ đủ cho ngươi sử dụng một lần Trích Tiên Điểm Hóa chi thuật. Ngoài ra, bản thân Linh Tê Bình cũng có thể hấp thụ linh khí để từ từ hồi phục. Một lần Chung Thiên Đồ Long Kiếm Khí cần ôn dưỡng một tháng, còn một lần Trích Tiên Điểm Hóa chi thuật thì cần ôn dưỡng chín tháng."
+
+Vương Kỳ gật đầu, lại cầm khẩu súng lên; "Khẩu súng này không tệ."
+
+Vương Kỳ thật sự cảm thấy không tệ. Trong khẩu súng này, linh nguyên tự sinh, ít nhất cũng là cực phẩm trọng khí.
+
+"Trung phẩm bảo khí, nếu không cũng chưa chắc đã chịu được linh áp của Chung Thiên Đồ Long Kiếm Khí."
+
+Cao hơn cả chủ vũ khí Khôn Sơn Kiếm của ta một bậc. Vương Kỳ lật qua lật lại xem vài lần, rồi hỏi; "Khẩu súng này chỉ có thể kích phát Chung Thiên Đồ Long Kiếm Khí và Trích Tiên Điểm Hóa chi thuật thôi sao?"
+
+"Nếu ngươi tự mình biên dịch ra những Linh Tê Bình thần thông khác, cũng có thể dùng khẩu súng này để kích phát." Phùng Lạc Y nói; "Luận văn và đồ phổ luyện khí liên quan ta sẽ gửi riêng cho ngươi."
+
+Vương Kỳ cất Linh Tê Bình đi, thầm nghĩ; "Năng lực nghiên cứu phát triển của Tiên Minh quả thực không thể xem thường."
+
+Hiện tại, mảnh ghép cuối cùng trong bức tranh tương lai cũng đã xuất hiện. Pháp thuật sẽ trở nên rẻ mạt, thần thông sẽ không ngừng mất giá. Giá thành của kỹ thuật sẽ ngày càng thấp, phạm vi ứng dụng cũng sẽ ngày càng rộng. Tu sĩ cũng có thể được giải phóng khỏi việc tu luyện công pháp, bỏ qua công phu ngồi thiền vận chuyển chu thiên.
+
+Bậc thang giữa giai cấp thứ nhất "phàm nhân" và giai cấp thứ hai "tu sĩ" sẽ bị phá vỡ.
+
+Đây là một bước nhảy vọt to lớn của kỹ thuật Tiên đạo, là khởi đầu của thời đại mới cho tu sĩ, cũng là khởi đầu của thời đại phàm nhân.
+
+Chú thích
+
+Princeton, Göttingen; Hai trường đại học nổi tiếng thế giới về toán học.
+
+Ruby, Perl, Lisp; Các ngôn ngữ lập trình. Ruby và Perl được biết đến với tính thực dụng, trong khi Lisp được coi là ngôn ngữ bậc cao, phức tạp hơn.

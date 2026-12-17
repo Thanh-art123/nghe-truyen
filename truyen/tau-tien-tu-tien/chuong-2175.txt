@@ -1,0 +1,197 @@
+Chương 182: Tiến Bộ Vượt Bậc
+
+Chương 182; Tiến Bộ Vượt Bậc
+
+"Ừm, giải quyết xong." Vương Kỳ gật đầu, vô cùng hài lòng với những gì mình đã làm trong thực tế.
+
+Và hắn cũng rất hài lòng với thành tích mình đã làm được ở tầng đáy của huyễn giới.
+
+Ít nhất hắn có tự tin, sau khi được hắn sửa đổi, ma triều cơ bản sẽ bị áp chế.
+
+"Xem đi, xem đi, thế nào mới là tình cảm cao thượng?" Vương Kỳ tự nói với mình; "Bọn họ không chịu đàm phán với ta, còn đánh ta, ta vẫn không tính toán chuyện cũ mà giúp đỡ họ, debug cho huyễn giới của họ.. ta chẳng phải là người tốt sao? Chắc chắn là vậy!"
+
+"Đương nhiên, Cứu Tế Thiên Ma Vương cũng tuyệt đối là người tốt. Bất kể là đối với người tị nạn, hay là đối với ta."
+
+"Xem đi, xem đi, giống như Cứu Tế Thiên Ma Vương và ta, giúp đỡ lẫn nhau mới là chính đạo!"
+
+"Chỉ cần mỗi người đều cho đi một chút tình yêu, vũ trụ sẽ có một ngày mai tốt đẹp hơn!"
+
+Vương Kỳ nói như vậy.
+
+Hắn đang tiến bộ một cách nhanh chóng.
+
+Trong thuật toán lượng tử, có một thuật toán rất quan trọng, gọi là biến đổi Fourier lượng tử. Biến đổi Fourier, bản thân nó là một khái niệm vô cùng quan trọng trong cơ học lượng tử. Biến đổi Fourier vốn được dùng để xử lý các hàm tuần hoàn. Nó có thể khai triển các hàm tuần hoàn thỏa mãn điều kiện thành tổ hợp tuyến tính của các hàm lượng giác (hàm sin và/hoặc cosin) hoặc tích phân của chúng. Từ thuyết sóng ban đầu đến hàm sóng sau này, việc xử lý "sóng" chắc chắn không thể tách rời biến đổi Fourier.
+
+Khi Vương Kỳ nhập đạo, nó thậm chí còn được coi là môn học bắt buộc của Tiên Viện.
+
+Tự nhiên, máy tính lượng tử phổ dụng cũng có liên quan đến biến đổi Fourier.
+
+Biến đổi Fourier lượng tử thực ra không thể tăng tốc quá trình tính toán biến đổi Fourier cổ điển. Nó là một thuật toán lượng tử hiệu quả để thực hiện biến đổi Fourier trên biên độ lượng tử, là một thuật toán điều khiển các cổng logic lượng tử.
+
+Và trong rất nhiều thuật toán, biến đổi Fourier lượng tử cũng chiếm một vị trí rất cốt lõi.
+
+Đương nhiên, trước đây Vương Kỳ cũng không nghĩ rằng mình có thể nhanh chóng thực hiện được việc hiện thực hóa pháp thuật của máy tính lượng tử phổ dụng như vậy, tự nhiên cũng không cố ý nghiên cứu qua.
+
+Nhưng, biến đổi Fourier rời rạc là một hạng mục khá cổ xưa rồi.
+
+Với trình độ hiện tại của Vương Kỳ, có tìm hiểu qua hay không cũng không quan trọng lắm.
+
+Trong quá trình nghiên cứu nền tảng toán học, hắn đã không thể tránh khỏi việc suy nghĩ về các lĩnh vực liên quan đôi khi, ngay cả chính hắn cũng không có ý thức đó.
+
+Nhưng khi hắn thật sự muốn bước chân vào lĩnh vực này, sự tích lũy sâu dày của học phái Trúc Cơ trong những năm qua đã thể hiện ra.
+
+Vương Kỳ vận dụng thuật toán lượng tử, nhanh chóng xử lý tầng hàm số mà Cứu Tế Thiên Ma Vương đã xây dựng.
+
+Cùng với quá trình nghiên cứu, Vương Kỳ đại khái đã hiểu được cách làm của Cứu Tế Thiên Ma Vương.
+
+Nàng hoàn toàn không hiểu lập trình, cũng chẳng có trình độ toán học gì đáng nói.
+
+Cứu Tế Thiên Ma Vương chẳng qua là theo tư duy "xây dựng huyễn thuật" để xây dựng huyễn giới. Nàng sử dụng một quan niệm mộc mạc, liên tục để suy nghĩ về thế giới này, dùng những đường nét phức tạp và biến đổi để biểu thị kết cấu pháp thuật của mình chỉ là dưới tác dụng của năng lực biết trước có giới hạn, chúng đã hình thành một hệ thống hữu cơ có thể vận hành.
+
+Điều này tương đương với cái gì?
+
+Đại khái là..
+
+Một người tùy tiện ném một ít cành cây và đá, thật sự là ném tùy ý, không có một chút cố ý nào.
+
+Nhưng, những cành cây, hòn đá, sợi dây này lại tự động quấn vào nhau, hình thành một cái bẫy có thể săn bắt động vật.
+
+Cứu Tế Thiên Ma Vương thậm chí chỉ cần "cảm thấy ở đây nên như thế này" là được.
+
+Với tu vi của Cứu Tế Thiên Ma Vương, "bản thiết kế pháp thuật" hoàn chỉnh có lẽ không thể trực tiếp truyền về từ tương lai..
+
+Nhưng, những "kiến thức" "cảm nhận" lẻ tẻ lại có thể truyền về.
+
+Điều này tương đương với nguồn cảm hứng liên tục, có thể đảm bảo "chính xác".
+
+Đặt vào người thường, đây là chuyện không dám nghĩ tới.
+
+Nhưng quá khứ tương lai quy về một thân lại làm được.
+
+Điều duy nhất khiến Vương Kỳ thở dài là..
+
+Ít nhất ở cảnh giới của Cứu Tế Thiên Ma Vương, việc "liên tục dự đoán điểm rơi của đầu bút trong giây tiếp theo" vẫn còn quá khó khăn.
+
+Nếu không, huyễn giới của Cứu Tế Thiên Ma Vương phần lớn có thể dự đoán được cuộc tấn công lần này của hắn, từ đó để lại một loại "tường lửa" vốn dùng để phòng ngừa cuộc tấn công của hắn.
+
+Tuy nhiên, khi sự hiểu biết của Vương Kỳ về huyễn cảnh này không ngừng tăng lên, bản thân Vương Kỳ cũng không thể tránh khỏi việc bị xâm thực.
+
+Nói một cách chính xác, bây giờ cái thân thể Di sư huynh Vương Kỳ đời thứ hai này cũng bắt nguồn từ một phần của huyễn cảnh này. Nó cũng sẽ bị tâm ma của Cứu Tế Thiên Ma Vương làm tổn thương.
+
+Nếu Vương Kỳ còn ở tầng bề mặt, đương nhiên sẽ không tồn tại vấn đề này. Ở tầng bề mặt của huyễn giới, ý thức cá nhân và hệ thống huyễn giới của Cứu Tế Thiên Ma Vương được phân biệt nghiêm ngặt, nguồn dữ liệu của hai bên cũng không giống nhau.
+
+Nhưng, bây giờ, ở đây, cơ chế bảo vệ này không còn hiệu quả như vậy nữa.
+
+Vương Kỳ không ngừng cảm thấy "nhục thân" của mình xuất hiện sai sót, thậm chí tạp niệm nảy sinh, truyền rất nhiều tâm ma sang bản thể.
+
+Mỗi khi xảy ra chuyện này, Di sư huynh Vương Kỳ đời thứ hai sẽ thở dài một tiếng, tự tạo ra trong cơ thể mình một loại Thần Ôn Chú Pháp có thể giết chết bản thân nhưng không làm tổn hại đến "tổng thể" rồi tự sát.
+
+Đoạn dữ liệu ý thức này sẽ biến thành một đống mã lỗi.
+
+Sau đó, một Vương Kỳ hoàn toàn mới lại xuất hiện trong huyễn giới.
+
+"Trò chơi này.." Vương Kỳ ánh mắt rực sáng; "Dù có liên tục hồi sinh, cũng phải phá đảo!"
+
+Vương Kỳ hiện tại có thể được gọi là Di sư huynh Vương Kỳ đời thứ ba đương nhiên, gọi là Vương Kỳ mới cũng không sao.
+
+Nhưng chính Vương Kỳ cũng cảm thấy, cái thân thể dữ liệu này chẳng bao lâu nữa cũng sẽ bị tâm ma của Cứu Tế Thiên Ma Vương giết chết.
+
+Nếu cái hiện tại này gọi là Vương Kỳ mới, thì cái tiếp theo sẽ không dễ gọi chẳng lẽ gọi là Vương Kỳ Thần, rồi Vương Kỳ Thần mới?
+
+Vẫn là dùng số để đánh dấu thì tốt hơn.
+
+Lý do Vương Kỳ có thể liên tục tạo tài khoản mới như gian lận, không phải vì hắn đã có được quyền hạn cao hơn Thất Đế.
+
+Thực ra, hắn chỉ nhìn thấu được phương thức vận hành của luồng dị lực trong cơ thể mình mà thôi.
+
+Dị lực này dựa trên nền tảng "chu thiên vận chuyển".
+
+Nó sẽ liên tục kiểm tra chu thiên vận chuyển pháp lực của vật chủ, và ghi lại sau một chu thiên, sau đó tiến hành quét lặp đi lặp lại trong quá trình chu thiên vận chuyển, trích xuất dữ liệu, xây dựng "nhân vật" của huyễn giới.
+
+Lúc đầu Vương Kỳ phát hiện ra sức mạnh đó quá nhanh, đến nỗi dị lực đó còn chưa hoàn thành việc quét.
+
+Cho nên công thể của Di sư huynh Vương Kỳ cuối cùng được hoàn thiện theo tình hình trong "trình giả lập".
+
+Chỉ có điều, bên trong có một cái bug.
+
+"Nếu cá thể bị kiểm tra không có chu thiên tuần hoàn, thì phải làm sao?"
+
+Đương nhiên, bản thân Vương Kỳ chắc chắn phải tiến hành chu thiên tuần hoàn. Đây là nền tảng của tất cả các công pháp.
+
+Nhưng, "trình giả lập" lại không cần.
+
+Hơn nữa, rất thú vị là, mấy ngày trước, Thiên Cơ Các thật sự đã từng thảo luận về "công pháp không có chu thiên tuần hoàn".
+
+Đó chính là cuộc thảo luận nảy sinh từ con đường "đoạn tự chỉ" trong cuộc đại thảo luận nội bộ của Vạn Pháp Môn.
+
+Để tránh tự quy chiếu và tuần hoàn vô hạn, liền dứt khoát từ bỏ khái niệm tuần hoàn.
+
+Chỉ có điều, toàn vũ trụ chưa chắc đã có công pháp quỷ dị như vậy.
+
+Turing chân nhân quả thực cũng đã có một số ý tưởng, nhưng..
+
+Nói thật, hiệu suất của công pháp này rất thấp, hoàn toàn không thể dùng để chiến đấu.
+
+Nhưng.. trình giả lập mà!
+
+Vương Kỳ có thể lợi dụng bug này, liên tục xoát lượng dữ liệu vào huyễn giới.
+
+Đương nhiên, lượng dữ liệu hắn xoát vào sẽ không cấu thành thực thể dữ liệu có trật tự theo nguyên tắc của huyễn giới.
+
+Điểm này cần phải do thân thể huyễn giới của Vương Kỳ tự mình hoàn thiện.
+
+Vương Kỳ lại khá sẵn lòng làm phiền phức như vậy.
+
+Dù sao.. huyễn giới này thật sự quá quý giá.
+
+Giống như Vương Kỳ đã nói, những kẻ ngốc đó hoàn toàn không biết dùng.
+
+Bây giờ, Cứu Tế Thiên Ma Vương đã chìm vào giấc ngủ sâu. Và từ trước đó nữa, nàng đã mở quyền hạn của nơi này.
+
+Nói cách khác, chỉ cần là hành vi không gây ra sự phản kích bản năng của nàng, ở đây đều là hợp pháp.
+
+Điều này tương đương với một cường giả quá khứ tương lai quy về một thân mở ra sức mạnh của mình, để cho mọi người đi thể ngộ, đi học hỏi.
+
+Kết quả họ lại chỉ coi nó như một huyễn thuật bình thường "được duy trì bởi sức mạnh của Cứu Tế Thiên Ma Vương"?
+
+A phì!
+
+Cho dù là huyễn thuật, huyễn thuật này cũng được liên kết với một cường giả quá khứ tương lai quy về một thân!
+
+Giai đoạn đầu của siêu máy Turing giai đoạn đầu của máy tính nghịch thời tự, toàn bộ quá trình của nó đều là cổ điển, chỉ có cổng logic hoặc phần dữ liệu là nghịch thời tự.
+
+Nói cách khác, phàm là có đặc tính này, đều là siêu máy Turing thực sự.
+
+Dù cho siêu máy Turing này chỉ có một cổng logic nghịch thời tự, khả năng tính toán thảm hại, nó vẫn là siêu máy Turing.
+
+Giống như qubit đối với bit cổ điển. Khi cổng logic chỉ giới hạn ở "một" máy tính lượng tử cũng chỉ mạnh hơn máy tính cổ điển hai lần. Hai cổng logic, máy tính lượng tử mạnh hơn bốn lần. Ba cổng logic, mạnh hơn tám lần, bốn là mười sáu lần.
+
+Máy tính nghịch thời tự và máy tính lượng tử ở giai đoạn đầu đều có "giới hạn trên" cao hơn.
+
+Nhưng điều này không có nghĩa là làm một máy tính lượng tử ở mức "giới hạn dưới" là vô nghĩa.
+
+Nếu không, các cơ quan nghiên cứu kỹ thuật lượng tử của Trung Quốc đã trở thành nơi ăn không ngồi rồi.
+
+Chắc chắn không phải.
+
+Thực ra, những "máy tính lượng tử" hoặc "máy tính nghịch thời tự" năng lực thấp đó mới là "nền tảng".
+
+Nguyên lý toán học nội tại của chúng đều giống hệt nhau.
+
+Chỉ cần thực hiện được quá trình "từ không đến một" phần còn lại có thể được xem như phiên bản lặp lại của định luật Moore trong lĩnh vực này.
+
+Và thứ mà Vương Kỳ đang có được, rất có thể chính là bí quyết "từ không đến một".
+
+Phương pháp luyện ra cổng logic nghịch thời tự đầu tiên rất có thể đã được đóng gói trong Nguyên Anh pháp.
+
+Và Vương Kỳ thì đã tìm thấy một thuật toán có ý nghĩa pháp thuật mặc dù nó vẫn còn bị bao bọc trong lớp sương mù dày đặc.
+
+Nhưng dù nghiên cứu thất bại, cũng có thể cung cấp cho Vương Kỳ rất nhiều cảm hứng.
+
+Vương Kỳ thậm chí còn cảm thấy, khi mình kết thúc lần nghiên cứu này, cũng gần như đã đặt xong nền tảng để bước vào bước tiếp theo.
+
+Ừm.. đại khái là loại..
+
+Cho hắn một cổng logic nghịch thời tự, hắn có thể bay lên trời.
+
+Tuy nhiên, nói đi cũng phải nói lại, nói thì nghe rất lợi hại, nhưng thực ra cũng chỉ đến thế mà thôi.

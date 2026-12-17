@@ -1,0 +1,133 @@
+Chương 240: Tiếp Cận
+
+Chương 240; Tiếp Cận
+
+Làm thế nào để dự đoán chuyển động của một người đi bộ? Hay nói cách khác, quá trình này có thể dự đoán được không?
+
+Đại đa số mọi người sẽ trả lời ngay lập tức là "có thể" đúng không? Bởi vì người ta thường sẽ đi thẳng đến đích đến của mình.
+
+Chẳng qua chỉ là đường thẳng thôi mà!
+
+Nhưng, thật sự đơn giản như vậy sao?
+
+Không.
+
+Bởi vì người đi bộ trên đường luôn luôn không chỉ có một.
+
+Người đi bộ sẽ tự động tránh người khác, mỗi một hành động của mỗi người đi bộ sẽ tạo ra ảnh hưởng nhất định đến những người xung quanh.
+
+Ngoài ra, con người cũng sẽ vô thức có xu hướng đi cùng những người cùng hướng với mình. Xu hướng này rất nhỏ, và hai người cũng sẽ không đến quá gần nhau. Nhưng, nó vẫn tồn tại một cách tinh tế.
+
+Hơn nữa, thời gian mỗi người nhận ra sự tiếp cận của người khác, phản ứng và thực hiện hành động tránh né cũng không giống nhau.
+
+Tốc độ đi bộ của mỗi người cũng không giống nhau.
+
+Mỗi khoảnh khắc, sự di chuyển của mỗi người tạo ra ảnh hưởng đến những người xung quanh với cường độ và hướng khác nhau, tổng thể cường độ và hướng thay đổi liên tục. Có quá nhiều đại lượng không xác định, quá nhiều yếu tố không xác định. Ở cấp độ vĩ mô, những ảnh hưởng này lại triệt tiêu lẫn nhau, tạo thành một "dòng người" khổng lồ.
+
+Giống như chuyển động Brown vậy.
+
+Chuyển động Brown trong toán học còn được gọi là quá trình Wiener, là một quá trình ngẫu nhiên. Các gia số độc lập, lượng entropy chuẩn khiến kỳ vọng toán học của quá trình này luôn bằng không. Đây là một quá trình hoàn toàn ngẫu nhiên, hoàn toàn không thể đảo ngược.
+
+Tuy nhiên..
+
+"May mắn là về tổng thể không phải là quá trình Wiener." Vương Kỳ nhìn chằm chằm vào những ảnh hưởng lặp đi lặp lại, suy nghĩ; "Người đi bộ luôn có một đích đến.. căn cứ để người đi bộ lựa chọn đường đi hoặc là bản năng sinh học, hoặc là kỳ vọng lợi ích chủ quan."
+
+Ít nhất không phải là hoàn toàn ngẫu nhiên.
+
+Ít nhất kỳ vọng toán học không phải tuyệt đối bằng không.
+
+Tốt lắm, chỉ cần có một tia hy vọng là được.
+
+Theo lệnh của Vương Kỳ, hàng nghìn con chim máy bay tứ tán, tập trung theo dõi một số người xuất hiện lặp đi lặp lại trước và sau khi kẻ sát nhân gây án. Còn có những điểm dị biệt không hoàn toàn phù hợp với hướng chung của dòng người.
+
+Đây là một phần tâm thần của Vương Kỳ.
+
+Một phần tâm thần khác của hắn thì đứng trên con đường Thần Kinh đã được tự động hóa tế bào, quan sát, tính toán.
+
+Đối với Jarvis, tự động hóa tế bào dòng người của một thành phố là một gánh nặng quá lớn. Hắn không chút do dự men theo Vạn Tiên Huyễn Cảnh, chiếm dụng một phần năng lực tính toán nhàn rỗi của Vạn Tiên Chân Kính.
+
+Nói một cách đơn giản chính là.. hack.
+
+Hành vi liều lĩnh rõ ràng như vậy không thể nào qua mắt được Phùng Lạc Y. Nhưng Vương Kỳ cũng biết rõ, mặc dù Vạn Tiên Huyễn Cảnh rất lợi hại, năng lực tính toán nhàn rỗi nhiều đến mức khủng khiếp, nhưng các cơ quan nghiên cứu trên toàn Thần Châu đều trông chờ vào những năng lực tính toán nhàn rỗi này, vô số dữ liệu nghiên cứu đều chạy trên đó. Hắn xin xếp hàng thật sự không biết phải đợi đến bao giờ.
+
+May mắn thay, hiện tại hắn cũng coi như là một đặc quyền nhỏ. Vào ngày hắn chiếm dụng năng lực tính toán của Vạn Tiên Chân Kính, hắn đã nhận được tin nhắn của Phùng Lạc Y. Phùng Lạc Y trong lòng mắng hắn một trận, sau đó nói lần này Vương Kỳ sử dụng năng lực tính toán nhàn rỗi của Vạn Tiên Chân Kính sẽ phải trả phí theo tiêu chuẩn gấp đôi bình thường.
+
+Gấp đôi, Vương Kỳ cảm thấy con số này đổi lấy thời gian. Không lỗ.
+
+Còn một luồng tâm thần khác của hắn thì đang tính toán đường đi có thể có của kẻ sát nhân ở những vị trí mà camera giám sát không nhìn thấy.
+
+Ngoại trừ thời gian gây án xác định, "kẻ sát nhân trong một khoảng thời gian nhất định phải ở đây" ra, không có bất kỳ điều kiện nào khác đã biết.
+
+Hắn sẽ gặp nạn nhân ở đâu?
+
+Hắn sẽ di chuyển theo quy luật nào?
+
+Hắn sẽ rời khỏi đường lớn trong phạm vi giám sát, đi vào một con hẻm nhỏ vào thời điểm nào?
+
+Hoàn toàn không biết.
+
+Nhưng có một điều có thể chắc chắn.
+
+Tên này thường gây án vào ban đêm, giết người một cách trắng trợn trên đường. Ngoài ra, động cơ gây án của hắn không rõ ràng, nhưng nếu là săn lùng ngẫu nhiên, chắc chắn sẽ mất một chút thời gian để xác định nạn nhân.
+
+Khoảng thời gian này không thể quá dài, vì hắn cần phải che giấu rất kỹ.
+
+"Tất cả những kẻ có lối sống không điều độ, lêu lổng ở Thần Kinh đều bị Luật Chính ty theo dõi." Một phần tâm thần khác của Vương Kỳ đang lật xem kết quả điều tra của Thần Kinh Hình Luật Ty; "Hắn có thể dành một chút thời gian mỗi ngày để đi dạo, gây án trong lúc đi dạo. Hoặc là trên đường đi làm, trên đường về nhà."
+
+"Hắn không thể công khai đi thu thập thông tin của những tên côn đồ. Hắc hắc, nếu có một người như vậy, cứ hỏi thăm mọi người về chuyện của những tên côn đồ vô lại, những người bị hắn hỏi thăm nhất định sẽ biến mất.. truyền thuyết này chắc chắn sẽ còn phổ biến hơn cả bản thân kẻ sát nhân."
+
+"Hắn cũng không nên là người thường xuyên bị bắt nạt.. mẹ kiếp có thực lực giết người mà còn bị bắt nạt, đây không phải là Trái Đất nơi mà cơ quan bạo lực nhà nước cực kỳ hùng mạnh, mà là Thần Châu, là thế giới mà sức mạnh cá nhân rất lớn!"
+
+"Bản thân hắn có tiềm chất thu hút những tên côn đồ vô lại đó.. khoe khoang tiền bạc, giả vờ ngốc nghếch lắm tiền, hay là sắc đẹp?"
+
+"Gặp được rồi, thì giết chết, trút bỏ dục vọng của mình."
+
+"Thời gian hắn lang thang là có hạn, tốc độ cũng sẽ không quá nhanh. Hắn sẽ đi qua đường lớn, sau đó thu hút những tên côn đồ địa phương trong hẻm nhỏ."
+
+"Vì không có khả năng giết nhiều người cùng lúc, nên có thể suy đoán, sau khi giết người hắn sẽ đi theo một con đường nào đó để trở lại đường lớn, trở về cuộc sống bình lặng của mình."
+
+Kết hợp với phân tích của Thần Kinh Hình Luật Ty, Vương Kỳ đưa ra phán đoán như vậy.
+
+Nghiên cứu quy luật hoạt động của những tên côn đồ vô lại, suy đoán hai cá thể này sẽ gặp nhau trong hoàn cảnh nào ở địa điểm cụ thể này, từ đó tìm ra những ngã tư mà hắn có thể đi qua.
+
+Cho dù có ba mươi vụ án, có thể tìm ra ba mươi bộ kết quả khác nhau. Nhưng, so sánh ba mươi bộ nghi phạm khác nhau, tập trung lựa chọn những người trùng lặp cũng không có tác dụng.
+
+Bởi vì số lượng thật sự quá nhiều.
+
+Nhưng, Vương Kỳ không hy vọng dùng cách này để tìm ra đáp án cuối cùng. Hơn nữa, thứ này không có bằng chứng, hoàn toàn dựa vào tính toán toán học, rất khó được chấp nhận.
+
+Nhưng, không sao cả.
+
+"Thời gian tên sát nhân biến thái này đi từ nhà đến hiện trường vụ án nằm trong một khoảng giá trị nhất định."
+
+"Thời gian này không thể quá dài, nhưng cũng không thể quá ngắn. Và hắn đều ra khỏi nhà vào giờ này mỗi ngày."
+
+"Nếu không, những kẻ chỉ có ghi chép ra khỏi nhà bất thường vào ngày gây án đã sớm bị Thần Kinh Hình Luật Ty tóm gọn rồi."
+
+"Dựa theo quy luật của dòng người, tính toán những tuyến đường mà tên này có thể đi qua."
+
+"Thêm vào khả năng hắn lang thang ở khu vực không có camera giám sát.."
+
+"Kết hợp cả hai, chính là một bản đồ lộ trình đầy khả năng."
+
+Nơi mà bản đồ lộ trình này hội tụ chính là nơi mà tên đó chắc chắn phải đi qua.
+
+Mặc dù "nơi chắc chắn" này có thể có rất nhiều. Nhưng..
+
+"Tao cảm thấy tao đã rất gần mày rồi, đồ khốn.." Vương Kỳ điều khiển luồng tâm thần của thân xác gõ nhẹ ngón tay lên mặt bàn, trong tay nghịch một chiếc thẻ nhớ đặc biệt.
+
+Đây là luồng tâm thần nhàn rỗi cuối cùng của Vương Kỳ. Hơn bốn mươi luồng tâm thần còn lại đang miệt mài đọc tài liệu liên quan, luận văn, chuyên khảo học thuật. Hy vọng có thể mang lại cho mình một chút cảm hứng.
+
+"Phần còn lại chỉ là công việc kiên nhẫn thôi mà.." Vương Kỳ lẩm bẩm một mình; "Phải chuẩn bị một bộ trang bị phù hợp rồi."
+
+Chú thích
+
+Chuyển động Brown (布朗运动); Chuyển động ngẫu nhiên của các hạt lơ lửng trong môi trường lỏng hoặc khí.
+
+Quá trình Wiener (维纳过程); Mô hình toán học cho chuyển động Brown, là một loại quá trình ngẫu nhiên liên tục.
+
+Gia số độc lập (独立的增量); Một tính chất của quá trình Wiener, nghĩa là sự thay đổi của quá trình trong các khoảng thời gian không chồng chéo là độc lập với nhau.
+
+Lượng entropy chuẩn (正态的熵量); Một tính chất của quá trình Wiener, nghĩa là sự thay đổi của quá trình trong một khoảng thời gian tuân theo phân phối chuẩn.
+
+Kỳ vọng toán học (数学期望); Giá trị trung bình của một biến ngẫu nhiên.

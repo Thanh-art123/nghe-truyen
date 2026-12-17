@@ -1,0 +1,133 @@
+Chương 28: Nhân Cơ Nhất Thể
+
+Chương 28; Nhân Cơ Nhất Thể
+
+Nếu dùng giấy bút để tính toán, một người bình thường đại khái cần một phút rưỡi mới hoàn thành một lệnh logic.
+
+Nhưng nếu tính toán mỗi synapse trong não, thì độ phức tạp của não người tương đương với 10^15 transistor, tương đương với việc có thể xử lý 50 tỷ lệnh logic mỗi giây.
+
+Dùng các tiêu chuẩn khác nhau để nhìn nhận não người, kết quả thu được lại khác biệt đến vậy.
+
+Vương Kỳ cho rằng, điều này chứng tỏ ý thức của con người rốt cuộc không phải dùng để tính toán con số. "Ý thức" giống như "giao diện thao tác" của não bộ, dùng để xử lý dữ liệu. Sinh tồn không cần tính toán chính xác từng dữ liệu, mà cần đưa ra phán đoán mơ hồ về tình hình, vì vậy sinh vật mới chọn cách thức này để xây dựng ý thức.
+
+Chỉ là, "hệ thống" này sử dụng ngôn ngữ rất kỳ quái, thuật toán dùng lại càng kỳ quái hơn, tạm thời không thể phân tích được.
+
+Mà không thể phân tích, tự nhiên cũng không thể viết giao thức, để ý thức kết nối trực tiếp với mạng. Tín hiệu điện tử đối với não người chỉ là loạn mã, ý thức của con người đối với máy tính cũng là dữ liệu không thể phân tích. Như vậy việc tải lên ý thức cũng không thể thực hiện được. Ngược lại, Vương Kỳ cũng không có cách nào để cho máy tính điều khiển pháp lực, pháp khí của mình, giải phóng tư duy của bản thân.
+
+Nhưng, rốt cuộc vẫn có cách để vượt qua.
+
+Công nghệ thực tế ảo mà Địa Cầu đang nghiên cứu, thực chất là "giải mã tín hiệu thần kinh của người dùng" hoặc "giải mã ngôn ngữ cơ thể của người dùng" chứ không phải trực tiếp giải mã "ý thức" của người dùng.
+
+Mà Vương Kỳ lại có lựa chọn tốt hơn, không cần lặp lại thí nghiệm, ghi lại tín hiệu thần kinh hay ngôn ngữ cơ thể. Pháp cơ của hắn được xây dựng dựa trên cấu trúc và nền tảng của máy tính, bản thân có thể nhập xuất ngôn ngữ máy, và phản ánh lên tầng ý thức; Jarvis lại được viết dựa trên ý thức của hắn, có thể hợp nhất với ý thức của hắn. Hiện tại sau khi số hóa dữ liệu tu luyện của bản thân, hắn chỉ còn cách nhân cơ hợp nhất một bước.
+
+Bắt chước giao thức mạng tâm ma mà Phùng Lạc Y viết ở Thần Kinh, Vương Kỳ đã viết thành công giao thức giữa Jarvis và hệ thống pháp lực của bản thân.
+
+Đối với lời giải thích của Vương Kỳ, Mao Tử Miểu ôm đầu vẻ đau khổ; "Tiểu Kỳ ngươi vẫn thích mấy thứ kỳ quái này.."
+
+"Học hỏi khiêm tốn đi đồ mèo ngốc!" Vương Kỳ không khách khí gõ Mao Tử Miểu một cái; "Đây chính là kết hợp tu luyện của Thiên Linh Lĩnh đấy, hơn nữa còn là tiên tiến nhất! Gọi ngươi tới xem là để chỉ điểm cho ngươi đấy!"
+
+"Ta đâu phải tu theo con đường này!" Mao Tử Miểu phản đối; "Ta không cần thiết.."
+
+"Toán học không tốt thì ngươi hỏi đạo cái gì hả đồ mèo ngốc!"
+
+Mao Tử Miểu bĩu môi; "Tiểu Kỳ ngươi đúng là tu sĩ Vạn Pháp Môn.."
+
+Vương Kỳ lại lần nữa cảm thán con mèo ngốc này không cầu tiến, sau đó chuyển sang chỉ vào sân; "Ngươi tiếp tục xem bên kia."
+
+Trong sân, ba mươi sáu thanh phi kiếm di chuyển xen kẽ theo một quỹ đạo phức tạp, lấy trung tâm sân làm tâm. Kiếm khí quấn quýt lẫn nhau, kiếm quang tung hoành kích động. Vòng kiếm xoay càng lúc càng nhanh, sau đó linh khí thiên địa bị dẫn động, rơi vào vòng kiếm, dương khí bốc lên, âm khí lắng xuống, biến hóa vô cùng nhưng lại đâu vào đấy, bài hợp, tạo thành cửa ra vào.
+
+"Bài Hợp Âm Dương Môn Hộ Kiếm Trận, trong các kiếm trận Cổ Pháp, chỉ có cái này còn hợp khẩu vị của ta." Vương Kỳ nói; "Dùng Âm Dương, Bài Hợp, mở đóng để giải thích sự vật, hình thành pháp độ, cũng có nghĩa là nắm giữ then chốt."
+
+"Âm Dương, mở đóng.." Mao Tử Miểu đảo mắt; "Chẳng phải là lý luận của máy tính sao? Còn nói gì mà hợp khẩu vị, chẳng qua là cải biên cho đơn giản thôi chứ?"
+
+"A ha ha ha.." Vương Kỳ cười hai tiếng không thành thật; "A Trĩ Miêu, ngươi biết quá nhiều rồi đấy."
+
+Trong sân, kiếm trận nhỏ bé kia lại biến đổi. Trường Sinh, An Lạc, Phú Quý, Tôn Vinh, Hiển Danh, Ái Hảo, Tài Lợi, Đắc Ý, Hỷ Dục.. đủ loại ý niệm tích cực, dục vọng hướng thượng diễn sinh, rồi rèn thành một thể, là "Thủy"; Tử Vong, Ưu Hoạn, Bần Tiện, Khổ Nhục, Khí Tổn, Vong Lợi, Thất Ý, Hữu Hại, Hình Lục, Tru Phạt.. đủ loại mặt tối tăm, nỗi sợ hãi của con người phân chia thành hình, rồi tích tụ thành khối, là "Chung". Ý niệm Thủy Chung xoay chuyển, đủ loại pháp độ sinh diệt ngẫu nhiên, nhưng nguyên khí của kiếm trận vẫn luôn duy trì ở trạng thái đỉnh phong.
+
+Dù kiến thức nông cạn đến đâu, Mao Tử Miểu cũng nhận ra có gì đó không đúng. Uy năng Cổ Pháp không bằng Kim Pháp không có nghĩa là thi triển pháp độ Cổ Pháp tiêu hao tâm lực ít hơn, hơn nữa kiếm trận này vừa nhìn đã biết là loại cực kỳ phức tạp. Cô nghi hoặc nói; "Tiểu Kỳ ngươi chẳng lẽ đã kết thành Kim Đan rồi? Ngươi thật sự không âm thầm điều khiển kiếm trận sao?"
+
+Vương Kỳ chỉ vào chiếc nhẫn "Toán Học" trên ngón tay; "Là nó."
+
+Mao Tử Miểu cười híp mắt chào chiếc nhẫn; "Nhẫn lão gia gia, lâu không gặp. Ông khôi phục thực lực rồi sao?"
+
+Chân Xiển Tử trả lời yếu ớt; "Thật sự không phải lão phu.."
+
+Jarvis bật ra một màn hình ánh sáng; "Là ta."
+
+Mao Tử Miểu trợn tròn mắt, nhìn Vương Kỳ chằm chằm; "Miêu?"
+
+"Ta lợi hại chứ?" Vương Kỳ đắc ý nói; "Trừ một vị Tiêu Dao tu sĩ nào đó, chưa có ai học được chiêu này. Hơn nữa kỹ thuật của ta rõ ràng có tính phổ biến hơn của hắn."
+
+Vương Kỳ lại nhìn sân. Bài Hợp Âm Dương Môn Hộ Kiếm Trận là bí trận của Quỷ Cốc Tung Hoành ngày xưa, là hộ sơn đại trận. Đã được gọi là "Môn Hộ" là căn cơ của Tung Hoành Đạo, tính phòng ngự trong các kiếm trận Cổ Pháp cũng thuộc hàng đầu. Huống chi lúc này kiếm trận đã diễn sinh ra nhiều biến hóa như vậy. Vương Kỳ số hóa nó, dùng ma trận sắp xếp lại, lại kết hợp với yếu nghĩa của Bạch Trạch Chân Trận Trảm, khiến nó mạnh hơn về uy lực, biến hóa và nhiều mặt khác.
+
+"Ta giỏi công mà yếu thủ, kiếm trận này đúng là bù đắp khuyết điểm của ta." Vương Kỳ thu hồi kiếm trận, hàng chục thanh phi kiếm đồng loạt cắm vào sàn đá xanh. Hắn run người, vận công bức ra những cây ngân châm cắm trên người, sau đó chỉ vào bộ trường bào Hỗn Độn mới có được hôm qua. Trường bào tỏa ra ánh sáng xanh, tự động bay đến người Vương Kỳ. Sau khi Vương Kỳ mặc xong, pháp y lóe lên vài cái, rồi ẩn đi hào quang. Vương Kỳ nói; "Bộ trường bào này cũng là do Jarvis dùng pháp lực của ta luyện chế, hoàn toàn do nó điều khiển."
+
+Xét về tốc độ tính toán dấu phẩy động, não người nghiền nát bất kỳ siêu máy tính nào, nhưng năng lực tính toán mà con người thể hiện ra lại luôn kém hơn máy tính gia đình. Ưu điểm của con người không nằm ở loại tính toán này.
+
+Đối với Jarvis mà nói, phòng ngự bị động luôn đơn giản hơn tấn công chủ động, bố trí kiếm trận luôn đơn giản hơn thi triển kiếm pháp, bởi vì cái sau liên quan đến các biến số mà nó không thể hiểu được. Nhưng trình độ của nó về trận pháp thì Vương Kỳ không thể nào sánh kịp. Đây không phải là vấn đề sức mạnh, mà là do cấu trúc nền tảng quyết định. Jarvis thậm chí còn mạnh hơn Vương Kỳ về phòng ngự bị động ngươi không thể mong đợi một trí tuệ nhân tạo sẽ phạm sai lầm tính toán vì yếu tố chủ quan.
+
+Mao Tử Miểu chỉ vào những cây ngân châm vừa cắm trên người Vương Kỳ; "Mấy cây châm này.."
+
+"Hoàn thành chứng minh thực nghiệm về tương tác giữa người và máy." Vương Kỳ chỉ vào vài pháp khí xung quanh không thấy rõ công dụng; "Đây đều là linh kiện của máy tính. Ta đã tinh luyện lại, thay thế toàn bộ linh kiện nhập xuất thành hệ thống Thiên Ca, để nó truyền tải hoàn toàn bằng sóng điện từ, những cây ngân châm kia là thứ ta dùng để tăng cường khả năng cảm ứng sóng điện từ của bản thân. Ngoài ra, những cây ngân châm này cũng là đạo cụ phụ trợ để ta nghiên cứu tín hiệu đầu ra. Ta tự mình làm nổi bật phần Thiên Ca Hành trong tu luyện, để nó tự nhiên lưu chuyển, xảy ra biến đổi âm dương khi đi qua Âm Dương quẻ, sau đó những cây ngân châm này sẽ dựa theo sự biến đổi âm dương của pháp lực Thiên Ca trong huyệt đạo, phát ra sóng điện từ."
+
+Mao Tử Miểu rủ tai; "Không hiểu.. cái này có tác dụng gì?"
+
+Vương Kỳ chỉ vào con thú cơ quan nằm lăn lóc trên sàn nhà, con thú cơ quan tự động đi hai bước. Mao Tử Miểu vẫn không hiểu; "Rồi sao?"
+
+"Con thú cơ quan này không phải để cho tu sĩ luyện hóa, mà là để máy tính điều khiển từ xa."
+
+Mao Tử Miểu lúc này mới phát ra tiếng kinh ngạc. Cô cầm con thú cơ quan lên, phát hiện quả nhiên như Vương Kỳ nói, đây là loại mà tu sĩ không thể luyện hóa!
+
+"Nhưng mà Tiểu Kỳ ngươi đã không còn dùng ngân châm nữa.."
+
+"Ta vừa tạo ra một thần thông mới, có thể thay thế ngân châm." Vương Kỳ có chút tiếc nuối nhìn những cây ngân châm; "Ta vốn còn nghĩ có khả năng phải cấy ghép vĩnh viễn, nên đã sử dụng vật liệu cấy ghép được đấy."
+
+"Thú vị ghê!" Mao Tử Miểu vỗ tay; "Nhưng mà hình như chẳng có tác dụng gì?"
+
+Vương Kỳ che mặt; "Cũng đúng.. không sao, không phải ai cũng có thể nhìn ra sự vĩ đại của pháp môn này. Thôi được rồi, lát nữa lại giải thích cho ngươi."
+
+Đến mức này rồi, lái Gundam cũng được luôn đấy!
+
+Mao Tử Miểu lại hỏi; "Vậy Mệnh Chi Hỏa là sao?"
+
+Vương Kỳ nói; "Ta còn chưa vào Kim Đan, mức độ khống chế pháp lực còn rất thấp, nếu bao phủ cả căn nhà thì pháp lực dễ bị tán loạn. Ta bất đắc dĩ phải liên tục kích phát Mệnh chi Hỏa."
+
+Mao Tử Miểu khó hiểu; "Có ý nghĩa gì?"
+
+Vương Kỳ tùy ý chỉ một cái, bên ngoài nhà lập tức xuất hiện ba hư ảnh Minh Vương tay cầm pháp khí hàng phục, ra sức đánh nhau. Mao Tử Miểu cảm thấy linh lực dao động, sát khí đập vào mặt đây lại không phải ảo ảnh, mà là linh thể chân thật!
+
+"Để thử nghiệm pháp thuật." Vương Kỳ nói; "Jarvis mượn căn cơ của ta để thi triển pháp thuật, vì vậy phạm vi nó thi triển pháp thuật phải là nơi ta có thể khống chế, ta đang nghĩ cách kéo dài khoảng cách này. Pháp Vực này là một ý tưởng. Đáng tiếc là thất bại."
+
+Mao Tử Miểu chỉ vào những vị Minh Vương phẫn nộ kia; "Cái đó! Là thuật Phật môn Cổ Pháp đúng không! Cả cái này cũng được? Vậy chẳng phải ngươi cái gì cũng biết rồi sao?"
+
+"Pháp thuật hộ giáo của Phật môn. Đây là pháp độ cao cấp nhất mà ta đã phân tích. Rất tốn bộ nhớ.."
+
+"Cái gì?"
+
+Vương Kỳ chợt nhận ra mình lỡ lời, nói; "Thiên Diễn Đồ Lục có thể thăng hoa vô hạn, nhưng linh thức tồn tại được trong một cảnh giới nhất định là có hạn, vì vậy số lượng thần thông có thể nắm giữ thông qua phương pháp này cũng có hạn.. Ừm, không bằng gọi là vị trí pháp thuật hoặc thanh kỹ năng."
+
+Chân Xiển Tử xen vào; "Nhóc con, cái này còn khác gì trò chơi ngươi làm ra nữa?"
+
+Vương Kỳ nói; "Trò chơi có giao diện thao tác rất thân thiện với người dùng, rất dễ sử dụng. Nếu có thể thi triển pháp thuật đơn giản như trò chơi, tại sao lại không làm?"
+
+Chỉ cần một ý niệm là có thể thi triển kỹ năng, vậy còn cần gì phải tự mình vất vả thi triển nữa?
+
+Người khác đều dùng hệ thống trò chơi để tu luyện thăng cấp, còn ta lại biến cả một hệ thống tu luyện thành trò chơi! Đợi ta giải quyết xong vấn đề "điểm kinh nghiệm" và "phó bản" hừ hừ, ta sẽ tạo ra vô số nhân vật chính hệ thống, sau đó Xin chào người dùng, ta là cha ngươi.
+
+Chân Xiển Tử cảm thấy có gì đó không đúng; "Khoan đã, Xin chào người dùng, ta là cha ngươi là có ý gì?"
+
+Chú thích
+
+Synapse (突触); Là một cấu trúc cho phép một neuron (tế bào thần kinh) truyền tín hiệu điện hoặc hóa học đến một neuron khác hoặc đến một tế bào đích effector (ví dụ như tế bào cơ hoặc tế bào tuyến).
+
+Transistor (晶体管); Là một linh kiện bán dẫn được sử dụng để khuếch đại hoặc chuyển mạch tín hiệu điện tử và năng lượng điện.
+
+Giao thức (协议); Là một tập hợp các quy tắc hoặc quy trình chi phối việc truyền dữ liệu giữa các thiết bị trong một mạng.
+
+Tín hiệu điện tử (电子信号); Là tín hiệu được tạo ra bằng cách thay đổi dòng điện hoặc điện áp.
+
+Loạn mã (乱码); Dữ liệu không thể hiểu được do lỗi trong quá trình mã hóa hoặc giải mã.
+
+Thực tế ảo (虚拟现实); Công nghệ tạo ra trải nghiệm tương tác mô phỏng bằng máy tính, thường bao gồm hình ảnh, âm thanh và các giác quan khác.
+
+Ngôn ngữ máy (机器语言); Ngôn ngữ lập trình cấp thấp nhất, bao gồm các chỉ thị được CPU của máy tính trực tiếp hiểu.

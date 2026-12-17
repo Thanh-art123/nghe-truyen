@@ -1,0 +1,111 @@
+Chương 170: Pháp Cơ Của Vương Kỳ
+
+Chương 170; Pháp Cơ Của Vương Kỳ
+
+Nút thắt cổ chai Von Neumann chỉ ra rằng cách thức xử lý song song của máy Von Neumann sẽ lãng phí thời gian, làm giảm hiệu suất tính toán. Phần cứng càng phát triển, lượng tính toán càng lớn, vấn đề này càng trở nên rõ ràng.
+
+Ngoài ra, còn có các vấn đề như máy Von Neumann quá phụ thuộc vào bộ nhớ, phần cứng phát triển bị cản trở thì sự phát triển hệ thống cũng sẽ bị đình trệ.
+
+Để giải quyết một loạt vấn đề này, các nhà khoa học Trái Đất bắt đầu nghiên cứu kiến trúc phi Von Neumann.
+
+Tuy nhiên, cũng giống như hình học phi Euclide là sự mở rộng của hình học Euclide, kiến trúc phi Von Neumann không phải là phủ nhận kiến trúc Von Neumann mà là sự mở rộng của nó, là một cách thể hiện khác của khái niệm cốt lõi của kiến trúc Von Neumann.
+
+Cho dù máy tính thay đổi như thế nào, năm khái niệm bộ xử lý, bộ điều khiển, bộ nhớ, thiết bị đầu vào và thiết bị đầu ra sẽ được giữ lại. Ngay cả nếu máy tính tương lai không đặc biệt chia thành năm phần cứng, nhưng về mặt khái niệm, năm cấu trúc này vẫn sẽ được phân tách ra.
+
+Sử dụng mô hình toán học này để xây dựng pháp cơ cũng khả thi!
+
+"Nhưng mà.." Vương Kỳ sờ sờ cằm, nghi ngờ nói; "Ta có thể nghĩ ra, người khác không lẽ không nghĩ ra sao?"
+
+Chân Xiển Tử hỏi; "Ngươi đang nghĩ gì vậy?"
+
+"Đi tra tư liệu." Vương Kỳ đứng dậy, chuẩn bị đi thư viện một lần nữa. Sau đó, hắn ngồi xuống vỗ đầu một cái, nói; "Bây giờ rõ ràng đã có máy tính cá nhân rồi, sao còn phải đi thư viện nữa chứ?"
+
+Xem ra vẫn chưa chuyển biến được tư tưởng rồi!
+
+Vì vừa nãy khi thăm dò cấu trúc bên trong máy tính, Vương Kỳ đã đưa vào ngọc bài một lượng lớn pháp lực và linh thức, sơ bộ luyện hóa máy tính này. Vương Kỳ đặt tay lên máy tính, đưa pháp lực vào, màn hình "desktop" màu xanh lam lại hiện ra trước mặt hắn.
+
+Vì đã sử dụng một loại máy tính bằng đồng khác ở thư viện, Vương Kỳ không hề xa lạ với thao tác của máy tính. Hắn nhanh chóng điều khiển máy tính kết nối với Vạn Tiên Huyễn Cảnh, bắt đầu tra cứu tư liệu về Trúc Cơ.
+
+"May mắn thế giới này không có băng thông rộng chỉ có WiFi, nếu không muốn lên mạng trong phòng còn phải đi tìm dây mạng." Vương Kỳ lẩm bẩm, tìm kiếm tư liệu về Trúc Cơ trong kho dữ liệu của Tiên Minh.
+
+Trúc Cơ cũng là một môn học vấn. Nguyên lý của pháp cơ, lựa chọn, cấu trúc pháp cơ, đều có lý luận chuyên môn. Chỉ là loại nghiên cứu này vẫn là "thuật" là tầng ứng dụng nông cạn nhất. Chỉ có tu sĩ Luyện Khí hậu kỳ sắp Trúc Cơ và tu sĩ thiết kế pháp cơ cho hậu bối thân thiết mới nghiên cứu một chút. Phần lớn thời gian, nó không được coi là một lĩnh vực riêng biệt, mà là một vấn đề phụ thuộc của các lĩnh vực lớn để nghiên cứu.
+
+"Nhưng mà thật sự kỳ quái đấy." Vương Kỳ chỉ vào một bảng trên màn hình ảo thuật nói; "Lý luận chuyên khảo quan trọng nhất, vĩ đại nhất của Kim Pháp đều chỉ cần mười mấy hai mươi điểm công trạng, bộ 《Trúc Cơ Luận Tập》 dùng một lần rồi vứt này lại cần đến trăm điểm công trạng. Một phương pháp cấu trúc chi tiết và cơ sở lý luận của pháp cơ thượng phẩm cũng là ba trăm."
+
+"Phổ biến lý luận có lẽ là để cho đệ tử có ngộ tính cao có thể nổi bật giữa vô số đệ tử cấp thấp." Chân Xiển Tử phân tích; "Mà lý luận chủ lực có lẽ ai cũng sẽ nghiên cứu một chút, cho nên đây có thể là ép đệ tử dành nhiều thời gian mài giũa tâm tính, rèn luyện pháp lực."
+
+Vương Kỳ gật đầu; "Chắc vậy. Nhưng mà trong điều khoản bổ sung cũng nói, đệ tử đại phái được ưu đãi."
+
+"Đệ tử chân truyền Ngũ Tuyệt môn phái được giảm giá bốn mươi phần trăm, nội môn Ngũ Tuyệt và chân truyền nhất lưu môn phái thì bằng nhau; nội môn nhất lưu môn phái, chân truyền nhị lưu môn phái thì được giảm giá sáu mươi phần trăm.."
+
+Chân Xiển Tử suy nghĩ một chút, nói; "Bất lợi cho tán tu."
+
+"Đó là điều đương nhiên." Vương Kỳ nói như điều hiển nhiên; "Chuyện cầu đạo, quần sách quần lực rất hiệu quả, càng có thể tránh được việc nghiên cứu trùng lặp."
+
+Tu sĩ thật sự có tài hoa giống như những nhà khoa học vĩ đại, cơ bản sẽ không có trường hợp tách rời khỏi giới học thuật. Chỉ cần nắm vững được "ngôn ngữ khoa học" được giới học thuật công nhận, tự nhiên có thể được giới học thuật chấp nhận ví dụ như với thân phận tán tu bái nhập Vạn Pháp Môn, cuối cùng leo lên vị trí Phó Môn Chủ như Hoa La Canh. Chỉ cần có tài hoa, dù tính cách có xấu xa, cô độc đến đâu cũng có thể trở thành trung tâm của giới học thuật ví dụ như Toán Quân Poincaré trâu bò đến mức không ai sánh bằng.
+
+Mà tán tu tách rời khỏi tập thể này, thường là đại danh từ cho việc thiếu kiến giải lý luận. Mà tán tu có thiên phú thường được môn phái thích hợp thu nạp.
+
+Trong tán tu không có tông sư. Đây là kết quả tất yếu của sự phát triển Kim Pháp Tiên đạo.
+
+Sau khi xem kỹ danh sách đổi điểm, Vương Kỳ thở phào nhẹ nhõn; "Ta đại khái đã hiểu."
+
+Chân Xiển Tử hỏi với vẻ hứng thú; "Hiểu cái gì?"
+
+"Không phải là không có ai nghĩ đến việc dùng kiến trúc Von Neumann để Trúc Cơ." Vương Kỳ chỉ vào danh sách đổi điểm này nói; "Kiến trúc Von Neumann là sự hiện thực hóa kỹ thuật của kiến trúc Turing, cho nên có người đã nghĩ đến việc dùng phương pháp này để Trúc Cơ nhằm giảm bớt độ khó cấu trúc pháp cơ Đồng Thanh Tiên Nga!"
+
+"Loại pháp cơ mượn khéo này từ rất sớm đã có người nghĩ đến rồi. Trong số ít pháp cơ, có một Chính Tam Phẩm và một Hạ Tứ Phẩm là sử dụng kiến trúc này."
+
+"Chính Tam Phẩm? Hạ Tứ Phẩm?" Chân Xiển Tử có chút không hài lòng; "Chất lượng thấp quá."
+
+"Vốn dĩ là phiên bản mượn khéo của pháp cơ Đồng Thanh Tiên Nga mà."
+
+Chân Xiển Tử nghi ngờ hỏi; "Vậy tại sao ngươi lại nghĩ đến việc sử dụng cái này?"
+
+"Người khác chỉ suy diễn đến Chính Tam Phẩm, Hạ Tứ Phẩm là vì tư chất của người Trúc Cơ có hạn." Vương Kỳ rót nước cho máy tính, nghiêm túc nói; "Mà ta thì khác. Ta vừa nghĩ xong, chỉ có môn này mới có thể tiếp nhận hoàn toàn mấy môn công pháp của ta!"
+
+Kết nối năm bộ phận bộ xử lý, bộ điều khiển, bộ nhớ, thiết bị đầu vào và thiết bị đầu ra của kiến trúc Von Neumann mới là khái niệm cốt lõi nhất. Kiến trúc phi Von Neumann cũng sẽ giữ lại những khái niệm này, giống như hình học phi Euclide cũng sẽ giữ lại bốn tiên đề đầu tiên của hình học Euclide!
+
+"Vì là máy tính, cho nên bẩm sinh đã phù hợp với tâm pháp của Diệu Định Toán Kinh, Hình Học Thư!"
+
+"Sau đó, kiến trúc Von Neumann của thế giới này không có bus, sử dụng trường.. Thiên Ca Hành là một trong những tâm pháp đầu tiên giao phó ý nghĩa vật lý cho trường! Mà mấy môn tâm pháp khác đều có thể sử dụng thoái tương can quy nhất."
+
+"Sau đó, máy tính chắc chắn sẽ liên quan đến lý thuyết thông tin. Thiên Thương Quyết có thể sử dụng khái niệm entropy thông tin để tích hợp vào!"
+
+"Tiến hóa liên quan đến biến đổi, nhưng quá trình tiến hóa sẽ được ghi lại trong vật chất di truyền của sinh vật. Mà biểu đạt của vật chất di truyền của sinh vật bản thân chính là chương trình.. Thiên Diễn Đồ Lục có thể làm bộ nhớ!"
+
+"Thiết bị đầu ra thì, Đại Tượng Tương Ba Công có thể khiến biến đổi của sóng vật chất vô hình tùy tâm sở dục, có thể biểu đạt thành bất kỳ hình thái nào!"
+
+"Ba Văn Huyền Khí thiết kế hiệu ứng quan sát, bị quan sát sẽ sụp đổ.. Đối với ta mà nói, chính là chỉ cần cảm ngộ pháp lực trong cơ thể sẽ thay đổi bản chất của bản thân. Đây quả thực là thiết bị đầu vào bẩm sinh."
+
+..
+
+Càng suy nghĩ, Vương Kỳ càng hưng phấn.
+
+"Máy Von Neumann là sự hiện thực hóa kỹ thuật của máy Turing, nói cách khác, ta hoàn toàn có thể tham khảo pháp cơ Đồng Thanh Tiên Nga. Ngoài ra còn có hai pháp cơ kém hơn để tham khảo!"
+
+Tính toán như vậy, Vương Kỳ cần ít nhất sáu trăm điểm công trạng để đổi lấy tư liệu Trúc Cơ của Tiên Minh để tham khảo. Nếu Vương Kỳ có được thân phận chân truyền, thì chỉ cần hai trăm năm mươi điểm công trạng là được.
+
+"Chậc chậc." Vương Kỳ nhìn về phía đỉnh núi Tân Sơn, lại thở dài; "Xem ra, lại đến lúc cày điểm rồi."
+
+Chú thích
+
+Nút thắt cổ chai Von Neumann (冯诺依曼瓶颈 Phùng Nặc Y Mạn bình cảnh); Một hạn chế trong kiến trúc máy tính Von Neumann, nơi hiệu suất bị ảnh hưởng bởi tốc độ truyền dữ liệu giữa CPU và bộ nhớ.
+
+Kiến trúc phi Von Neumann (非冯结构 Phi Phùng kết cấu); Kiến trúc máy tính khác với kiến trúc Von Neumann truyền thống, nhằm mục đích khắc phục nút thắt cổ chai Von Neumann.
+
+Hình học phi Euclide (非欧几何 Phi Âu hình học); Hệ thống hình học không tuân theo tất cả các tiên đề của hình học Euclide, đặc biệt là tiên đề về đường thẳng song song.
+
+Hoa La Canh (华罗庚 Hoa La Canh); Nhà toán học Trung Quốc nổi tiếng.
+
+Poincaré (庞家莱 Bàng Gia Lai); Henri Poincaré, nhà toán học, nhà vật lý lý thuyết và triết gia khoa học người Pháp.
+
+Thoái tương can quy nhất (退相干归一 Thoái tương can quy nhất); Thuật ngữ trong vật lý lượng tử, liên quan đến sự mất đi tính kết hợp lượng tử.
+
+Entropy thông tin (信息熵 Tín tức thương); Khái niệm trong lý thuyết thông tin, đo lường lượng thông tin chứa trong một thông điệp.
+
+Hiệu ứng quan sát (观察者效应 Quan sát giả hiệu ứng); Trong vật lý lượng tử, hiệu ứng quan sát đề cập đến việc hành động quan sát một hệ lượng tử có thể thay đổi trạng thái của hệ đó.
+
+Máy Turing (图灵机 Đồ Linh ky); Một mô hình toán học của tính toán, cung cấp một định nghĩa chính xác về thuật toán.
+
+Kiến trúc Turing (图灵架构 Đồ Linh kiến trúc); Kiến trúc máy tính dựa trên máy Turing.

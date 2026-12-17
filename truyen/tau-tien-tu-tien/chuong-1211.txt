@@ -1,0 +1,107 @@
+Chương 25: Giáo Viên
+
+Chương 25; Giáo Viên
+
+Áo Lưu đứng dậy; "Bản thân nhỏ bé ra sao, ta không cảm nhận được. Ta chỉ cảm nhận được sự tự đại của các ngươi, Nhân tộc."
+
+"Ngươi vòng vo nói một hồi lâu, cũng chỉ là cố ý nói những lời khiến người ta không hiểu. Như vậy thì thôi đi. Định nghĩa duy nhất chính xác của chiều dài?" Hắn đứng lên, phẫn nộ quát; "Đây chỉ là cách hiểu của Nhân tộc các ngươi về từ này mà thôi, bớt dùng cái giọng điệu tự cho là mình nắm giữ chân lý tuyệt đối đó đi."
+
+"Thế à?" Vương Kỳ ngoáy ngoáy lỗ tai; "Chẳng lẽ chiều dài còn có thể có cách hiểu khác sao?"
+
+Áo Lưu bất bình nói; "Cái gọi là 'chiều dài' vốn là một khái niệm mơ hồ. Mọi người đều có thể hiểu, cũng không cần các ngươi dùng những lý thuyết to tát mà vô dụng này để giải thích.."
+
+"Ồ, có thể giải thích rõ ràng những thứ không thể nói rõ, không phải rất lợi hại sao?" Lần này Vương Kỳ dứt khoát không thèm nhìn mặt Áo Lưu nữa.
+
+"Đó cũng chỉ là cách nói của riêng ngươi." Áo Lưu cố gắng không để mình nổi giận; "Mỗi người đều có thể có cách hiểu riêng của mình về nó."
+
+"Cách hiểu riêng à." Vương Kỳ nhướng mí mắt; "Ngươi cũng có à?"
+
+Áo Lưu gật đầu; "Theo ta thấy, từ chiều dài này là.."
+
+"À, ta không hỏi ngươi thấy thế nào. Ngươi chỉ cần trả lời có hoặc không là được." Vương Kỳ nói; "Xem ra là có rồi.."
+
+"Đó là đương nhiên." Áo Lưu hừ một tiếng. Hắn vốn nổi tiếng là "linh cơ" có chút trí tuệ nhanh nhạy. Lúc nãy khi Vương Kỳ giảng giải về độ đo Lebesgue, hắn đã hiểu rõ quy tắc của "trò chơi chữ" này ít nhất bản thân hắn cho là như vậy.
+
+Vương Kỳ trợn trắng mắt; "Vậy trong định nghĩa chiều dài vừa mới ra lò sau khi ngươi nghe xong bài giảng của ta, 'trống không' có chiều dài không? Nếu có, vậy có phải là bằng không?"
+
+Áo Lưu dường như không cảm thấy chi tiết không quan trọng này có gì quan trọng, gật đầu; "Phải thì sao?"
+
+"Tổng chiều dài của các đoạn thẳng không chồng chéo lên nhau, có phải là tổng chiều dài của từng đoạn thẳng đó không?"
+
+Áo Lưu cười lạnh; "Nói nhảm."
+
+"Vậy.." Vương Kỳ lại dùng kiếm khí vẽ một đường trên mặt đất; "Theo định nghĩa của ngươi, chiều dài từ ba thước đến năm thước trên đoạn thẳng này, có phải là năm trừ ba thước, tức là hai thước không?"
+
+"Không thì sao?" Áo Lưu đã mất kiên nhẫn; "Không thì còn gọi là 'chiều dài' làm gì?"
+
+"Vậy là xong rồi. Dù sao định nghĩa chiều dài của ngươi cũng chỉ là một biến thể của độ đo Carathéodory mà thôi, nói lại những lời ta nói bằng cách thay đổi vài chữ thì có ý nghĩa gì?"
+
+Áo Lưu lại ngây người; "Cái gì?"
+
+"Sao đến cái này cũng không hiểu." Vương Kỳ ôm trán; "Các ngươi là những học sinh kém nhất mà ta từng dạy.."
+
+"Ta không hề quan tâm đến việc quan niệm của ngươi về chiều dài được xây dựng như thế nào, ta chỉ muốn nói, nếu quan niệm của ngươi không có mâu thuẫn logic nội tại, vậy thì nó nhất định là giống hệt như độ đo Carathéodory mà ta vừa dạy. Đây là lý do tại sao ta nói độ đo Carathéodory là định nghĩa duy nhất chính xác của chiều dài đương nhiên ngươi có thể có định nghĩa riêng của ngươi, chỉ là nó nhất định sẽ tương đương với độ đo Carathéodory. Rõ chưa? Hiểu chưa?" Vương Kỳ nói; "Nếu đến cái này cũng không hiểu, vậy thì ta khuyên ngươi trước mắt đừng học lớp của ta nữa, tìm một giáo viên đồng mông học (giáo viên dạy vỡ lòng) mà học lại cho tốt đi. Ta ở đây không thích hợp với ngươi."
+
+Áo Lưu quát; "Đây căn bản chính là.." Hắn cuối cùng cũng hiểu ra, kêu lên; "Đây căn bản chính là cưỡng ép nói mình đúng! Ngươi chẳng định nghĩa cái gì cả, ngươi chỉ tự xưng là đã chứng minh sự tồn tại của cái gọi là độ đo Carathéodory, nhưng không giải thích 'tại sao'. Tại sao chiều dài từ ba thước đến năm thước lại là năm trừ ba thước? Ngươi lại viết thẳng nó vào trong định nghĩa, điều này chẳng nói lên được gì cả."
+
+"Haizz," Vương Kỳ cũng mất kiên nhẫn. "Độ dài của đoạn thẳng từ ba thước đến năm thước đương nhiên cũng có thể không bằng hai thước, chỉ cần ngươi không chọn độ đo Carathéodory mà đổi sang một loại độ đo khác là được vấn đề là điều này trái với kinh nghiệm chủ quan của ngươi. Không phải là tại sao độ dài của nó bằng hai thước, mà là đầu tiên ngươi yêu cầu thuộc tính hai thước này, sau đó gọi nó là 'chiều dài'. Đây không phải là vấn đề 'gà có trước hay trứng có trước' quan hệ nhân quả rất rõ ràng."
+
+"Ngươi.."
+
+"Ngươi cái gì mà ngươi? Biết quy tắc lên lớp không?" Vương Kỳ vỗ vỗ bàn học; "Một chút lễ phép cũng không có."
+
+"Cái này có ý nghĩa gì?" Áo Lưu nói; "Rốt cuộc cái này có ý nghĩa gì?"
+
+"Vẫn chưa nghĩ ra à." Vương Kỳ lại thở dài; "Các ngươi thật sự là những học sinh kém nhất mà ta từng dạy."
+
+"Nói cho cùng, khái niệm 'chiều dài' này nói chính xác là 'chiều dài' phù hợp với kinh nghiệm chủ quan của chúng ta, những sinh linh huyết nhục này, nó là tự có tự tại. Nó tồn tại khách quan, không chịu sự chi phối của chủ quan cá nhân của ngươi. Ngươi có nói toạc cả trời, định nghĩa của chiều dài cũng sẽ không thay đổi vì ngươi. Đương nhiên ngươi có thể dùng pháp thuật tẩy não, đồng thời thay đổi kinh nghiệm của tất cả sinh linh trong thiên địa này, bóp méo nhận thức của họ, dùng một loại độ đo khác để thay thế độ đo Carathéodory. Nhưng, điều này vô nghĩa. Nếu loại độ đo này mâu thuẫn với những sự kiện khách quan mà họ trải qua trong sinh hoạt hàng ngày, vậy thì nó chắc chắn sẽ sụp đổ."
+
+Vương Kỳ nói; "Nói cho cùng, chỉ cần ngươi thừa nhận khái niệm 'chiều dài từ ba thước đến năm thước chính là năm trừ ba thước' vậy tất cả những gì còn lại cần hỏi tại sao, đều chỉ là suy diễn tự nhiên của logic mà thôi đây cũng là điểm tuyệt vời của lý thuyết độ đo. Tất cả đều là chân thực không hư."
+
+Áo Lưu ngây người nói; "Đây rốt cuộc là khái niệm chủ quan, hay là.. khách quan.."
+
+"Có gì là tuyệt đối chủ quan không? Không có." Vương Kỳ khoát tay làm động tác "phủ định"; "Cái gọi là 'chân thực chủ quan' chẳng qua là một loại ảo giác khắc sâu trong đầu ngươi."
+
+"Ảo giác.." Áo Lưu đột nhiên cảm thấy toàn bộ nhân sinh quan của mình đều bị phủ định.
+
+"Ngay từ đầu khi ngươi hỏi ta 'hình học hải dương của Thánh tộc'.. Không, từ một triệu năm trước, khi Yêu tộc canh tân học hỏi hình học Hyperbolic từ Long tộc, các ngươi đáng lẽ phải hiểu rõ. Thế giới bằng phẳng mà chúng ta nhìn thấy, chẳng qua là kết quả của việc ánh sáng mà mắt chúng ta nhìn thấy phản ánh vào trong tư duy. Thực tế thì sao? Thế giới này có bằng phẳng không? Hiển nhiên là không. Ngay cả năm tiên đề mà Nhân tộc chúng ta gọi là Họa Thiên Pháp, nói cho cùng cũng chỉ là một khái niệm tự có phù hợp với kinh nghiệm chủ quan của chúng ta mà thôi. Thế giới không nhất thiết phải phù hợp với khái niệm này."
+
+Hắn lại chỉ vào Long tộc; "Nguyệt Lạc Lưu Ly từng nói với ta, Long tộc ban đầu sử dụng sóng âm của tiếng rồng để định vị, vì vậy trong đại dương, họ nghe thấy một thế giới cong. Đây là câu chuyện khi văn minh của họ còn mông muội. Mà sau này, họ đến những nơi mà sóng âm của tiếng rồng không còn hiệu quả như xưa đất liền, thậm chí là vũ trụ. Họ phải học cách cảm nhận 'ánh sáng'. Ánh sáng cơ bản truyền theo đường thẳng, vì vậy họ tự nhiên lĩnh ngộ được hình học bằng phẳng. Cũng chính vào lúc đó, họ nhìn thấu được một điểm.."
+
+"Cái gọi là kinh nghiệm chủ quan, và trí tuệ được xây dựng trên kinh nghiệm chủ quan, đều chẳng qua là cái lồng giam do các giác quan hữu hạn của chúng ta tạo ra khi chúng ta mới sinh ra đời, còn đang yếu đuối." Hắn chỉ vào huyệt thái dương của mình; "Nếu chỉ dựa vào trí tuệ linh tính chủ quan, mà không học hỏi logic khách quan, vậy thì tâm linh của ngươi vĩnh viễn cũng không thể phá vỡ được tầng tri kiến chướng lớn nhất này, chỉ có thể quanh quẩn trong cái tôi chủ quan đáng thương."
+
+"Các ngươi dường như thích mỗi người đều tạo ra một bộ định nghĩa riêng của mình cho một số thứ mang tính khái niệm, hình thành 'hệ thống' của riêng mình, cảm thấy mình là một Yêu có chủ kiến, có trí tuệ. Nhưng theo ta thấy, các ngươi thật sự rất đáng thương." Vương Kỳ nhìn chằm chằm bầy Yêu, trong ánh mắt tràn đầy sự thương hại; "Các ngươi đều không biết, làm như vậy là đang chà đạp linh quang trí tuệ mà mình vất vả tu luyện được. Làm như vậy chẳng qua là khiến cho cuộc đối thoại giữa các ngươi tràn đầy sự mơ hồ mà không tự biết, khiến cho sự giao tiếp của các ngươi vô cùng khó khăn. Các ngươi bị giam cầm trong thế giới nhỏ bé do trí tuệ của chính mình tạo ra."
+
+"Đối với Nhân tộc chúng ta, toán học chính là một bộ 'chân ngôn'. Nó dùng để nói rõ ràng những 'thứ mơ hồ không thể nói rõ ràng'. Cái gọi là những thứ 'không thể nói không thể nói' cái gọi là những thứ 'vận dụng áo diệu tồn hồ nhất tâm' rơi vào toán học thì đều phải trở nên rõ ràng minh bạch, có thể được người khác lý giải."
+
+"Điều này cũng khiến cho Nhân tộc chúng ta có thể chia sẻ trí tuệ của nhau." Vương Kỳ lại chỉ vào ngực mình; "Khi ta giảng giải cho các ngươi những đạo lý đó, ta có thể cảm nhận được. Tất cả các bậc tiên hiền của Nhân tộc đều ở bên ta. Trí tuệ của họ đang giúp ta phá vỡ tầng chướng ngại lớn nhất này, đẩy ta đến gần 'Đạo'."
+
+"Đây mới là áo diệu trong trí tuệ của Nhân tộc chúng ta."
+
+Nói đến đây, Vương Kỳ lại thở dài; "Ta là hy vọng có thể dạy cho các ngươi áo nghĩa trí tuệ này. Nhưng, các ngươi thật sự khiến người ta thất vọng.. các ngươi thật sự là những học sinh kém nhất mà ta từng dạy." Hắn lấy ra giáo án mà mình đã chuẩn bị sẵn, giũ giũ, rồi xé đi.
+
+"Đây là những thứ ta vốn định dạy cho các ngươi." Hắn lạnh lùng nhìn bầy Yêu; "Xem ra bây giờ là không cần thiết nữa rồi."
+
+"Ngày mai không có tiết của ta. Vì vậy, ta cho các ngươi hai ngày. Các ngươi hãy suy nghĩ kỹ xem, các ngươi đi học rốt cuộc là vì ai các ngươi là vì ta mà đến học sao? Các ngươi học giỏi rồi, ta có được lợi ích gì không?"
+
+Nói xong, Vương Kỳ vỗ vỗ vai Triệu Thanh Đàm, hai người trực tiếp rời đi.
+
+Áo Lưu ngơ ngác đứng tại chỗ, bất động.
+
+Tiêu có chút lo lắng. Nàng đứng dậy, khuyên nhủ; "Áo Lưu công tử, ngươi không cần phải quá bận tâm. Vừa rồi người kia cũng nói, Nhân tộc lấy toán học làm nền tảng lập đạo, toán học của họ gấp ngàn vạn lần chúng ta, cũng là chuyện bình thường."
+
+Áo Lưu ngẩng đầu, lộ ra nụ cười khổ, muốn mở miệng nói gì đó. Nhưng, một ngụm máu lẫn lộn với mảnh vụn nội tạng phun ra trước.
+
+Tiếp đó, Tiêu nhìn thấy trong mắt Áo Lưu ánh sáng trắng như ánh nến, thứ khiến Yêu tộc sợ hãi nhất. Cùng lúc đó, khí tức pháp lực hỗn loạn sôi trào không thể che giấu được nữa.
+
+Tiêu kinh hãi nói; "Tính mệnh linh quang dao động!"
+
+Tính mệnh linh quang trong miệng Yêu tộc và đạo tâm, mệnh hỏa trong miệng Nhân tộc giống nhau, không phải là lực lượng thực tế tồn tại, mà là một loại khái niệm hóa hư chỉ.
+
+Nó là tổng hòa của tất cả linh tính, trí tuệ, tư niệm hậu thiên của Yêu tộc sau khi khai linh. Cứ cho là nó chính là "ý thức tự ngã" của Nhân tộc.
+
+Cũng là tư tưởng điều khiển pháp lực.
+
+Mà khi Yêu tộc bắt đầu phủ định bản thân, phủ định quan niệm ngày xưa, tính mệnh linh quang mà họ thu được hậu thiên sẽ dao động như ánh nến!
+
+Một tiếng thét chói tai của một cây vang lên trên đồng băng Nam Minh.

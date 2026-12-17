@@ -1,0 +1,81 @@
+Chương 223: Thành Công
+
+Chương 223; Thành Công
+
+Sự kết hợp của Vương Kỳ, Bạc Hiểu Nhã và Trần Do Gia có thể gọi là xa hoa. Bạc Hiểu Nhã xuất thân từ Bạc gia, là dòng dõi toán học, gia học uyên thâm, trò chơi thời thơ ấu chính là giải toán. Còn Trần Do Gia thì thiên tư hơn người, ngay cả đại tông sư Trần Cảnh Vân cũng tự than không bằng. Vương Kỳ tích lũy hai kiếp, Trái Đất kiếp trước lại có nội hàm mạnh hơn Thần Châu. Nếu họ chuyển sang chuyên làm lập trình, chỉ trong vài tháng có thể đạt đến cảnh giới "code ngàn dòng, bug không dính thân".
+
+Tuy nhiên, khối lượng công việc lần này cũng quá lớn.
+
+Thuật toán của ý thức không hoàn toàn tương thích với bản thân toán khí. Ba người họ cần phải phân giải thuật toán của ý thức, lấy ra một phần để phân tích, cố gắng giảm thiểu phần không chắc chắn trong đó, thay thế bằng những thứ đơn giản và rõ ràng, rồi cắm lại để chạy thử. Nếu ý thức này vẫn còn vấn đề khi vận hành, thì chỉ có thể tiếp tục lặp lại để tìm ra phần không tương thích.
+
+Quá trình này tốn mất nửa tháng. Nếu không phải tốc độ tính toán của tu sĩ kinh người, có thể thức trắng đêm không ngủ, thì thời gian này còn phải tăng lên gấp mười mấy lần.
+
+Sau hơn nửa tháng vất vả, cuối cùng, một thứ miễn cưỡng có thể sử dụng đã xuất hiện.
+
+Nói là miễn cưỡng có thể sử dụng. Hệ thống mới này có tốc độ tính toán không chậm, nhưng lấy Cầu Đạo Ngọc làm thiết kế mẫu, chất liệu tiên khí làm nền tảng, về lý thuyết nó phải nhanh hơn nhiều lần mới đúng. Hơn nữa, nó cũng chỉ có thể phản ứng với những mệnh lệnh đơn giản.
+
+Tiếp đó, Ngô Thừa Đạo kết nối Jarvis từ xa vào bộ phận thực chứng của Thiên Cơ Các, thử để nó điều khiển các loại cơ quan, sau đó lại liên tục sử dụng Jarvis tính toán các loại đề bài, xử lý các loại dữ liệu đồ thị, thậm chí thử nghiệm cấu trúc, tạo tác pháp thuật, tải xuống ứng dụng. Nếu có phần nào không linh hoạt, không trôi chảy, Thương Nam Thành sẽ chèn thêm tập dữ liệu ngẫu nhiên, tiến hành tính toán lặp. Đồng thời, Thần Phong dẫn theo bốn tu sĩ Trúc Cơ còn lại kiểm tra toàn bộ hệ thống, xóa bỏ những phần có tỷ lệ sử dụng thấp nhất trong hệ thống.
+
+Phương pháp này thực chất là phương pháp con người hình thành tự ý thức.
+
+Não bộ trẻ sơ sinh có một trăm tỷ tế bào thần kinh, nhưng chúng lại cô lập với nhau. Thời thơ ấu, các tế bào thần kinh này tiếp tục phát triển, tạo ra một lượng lớn sợi trục và sợi nhánh để kết nối. Sự kết nối này diễn ra ngẫu nhiên, không ổn định, nhưng cung cấp cho não bộ nhiều lựa chọn đa dạng. Và khi đứa trẻ suy nghĩ, các kết nối vô dụng hoặc kém hiệu quả bị xóa bỏ, các đường dẫn thường xuyên sử dụng, tối ưu nhất được chuyên biệt hóa, tốc độ truyền tín hiệu thần kinh trong đó được tăng cường hơn nữa. "Não càng dùng càng linh" không phải là ảo giác, mà là não bộ của bạn thực sự đã được rèn luyện để trở nên đặc biệt phù hợp với việc xử lý một loại vấn đề nào đó.
+
+Cần lưu ý rằng, tế bào não của con người là loại tế bào duy nhất sau khi sinh ra sẽ không được phân hóa từ tế bào gốc nữa. Kể từ khi sinh ra, tế bào não của con người không ngừng giảm đi.
+
+Nói cách khác, sự hình thành ý thức và sự giảm thiểu tế bào não diễn ra đồng thời.
+
+Đây cũng là một hướng suy nghĩ quan trọng trong nghiên cứu trí tuệ nhân tạo của giới khoa học Trái Đất. Có lẽ vấn đề của chúng ta không phải là thiếu sức mạnh tính toán, mà là sức mạnh tính toán quá mạnh? Ngay từ đầu đã chuẩn bị đủ các nút tính toán dự phòng, để nó tự lặp lại, tự phát triển, sau đó xóa bỏ những phần vô dụng hoặc kém hiệu quả.
+
+Còn ở Thần Châu, hướng suy nghĩ này đã được ứng dụng thực tế.
+
+Hơn nữa, khác với việc một khi các mạch não đã hình thành thì khó có thể đảo ngược, thứ tự của các thuật toán có thể được viết lại bất cứ lúc nào.
+
+Đối với một thế giới mà độ khó sáng tạo kỹ thuật thấp hơn nhiều so với nghiên cứu lý thuyết, việc mô phỏng tự nhiên và suy nghĩ "Tôi phải làm như thế nào để tái hiện hiện tượng này" đơn giản hơn nhiều lần so với việc suy nghĩ "Theo lý thuyết này, tôi sẽ gây ra hiện tượng gì". Vì có liên quan đến linh khí, nên rất nhiều quy luật ở đây trở nên đặc biệt kỳ quái. Con đường tái hiện so sánh tổng kết sẽ thuận lợi hơn.
+
+Mặc dù việc mù quáng theo đuổi hoạt động hộp đen là không nên. Nhưng trong trường hợp lý thuyết không theo kịp, việc liên tục thử nghiệm để giảm thiểu tham số và xác định biến số là điều tất yếu.
+
+Nếu nói giai đoạn trước Vương Kỳ ba người chỉ là quên ăn quên ngủ, thì giai đoạn này họ quả thực sắp phát điên. Linh tê tập được chèn vào, thứ tự thuật toán mới được tạo ra đều là ngẫu nhiên. Mà việc đánh giá một đoạn dữ liệu nào đó được sử dụng có thường xuyên hay không, có phải là chìa khóa hay không, lại liên quan đến thống kê học.
+
+Rất tiếc, xác suất học của Thần Châu tương đối lạc hậu, nên thống kê học cũng không phát triển.
+
+Mặt khác, tất cả mọi người đều rất bận rộn. Thần Phong và Ngô Thừa Đạo đều có kế hoạch nghiên cứu của riêng mình, không thể chỉ dựa vào việc nghiên cứu ý chí hậu thiên, chỉ là ý chí hậu thiên rất hiếm, lại có liên quan mật thiết đến lĩnh vực của họ, nên đặc biệt đến tham gia, dự định tích lũy thêm một số nghiên cứu. Thương Nam Thành mới kết đan không lâu, gần đây cũng không có việc gì lớn, hoàn toàn là đến giúp đỡ. Nhưng mục đích thực sự của hắn là làm một dự án ngắn hạn để tạo dựng danh tiếng trong giới học thuật. Vương Kỳ cố gắng như vậy là vì tiên khí giải quyết sớm một ngày thì có thể sử dụng Jarvis sớm một ngày! Bạc Hiểu Nhã rất thích nghi với vai trò fan cuồng của Vương Kỳ, Vương Kỳ cố gắng thế nào thì nàng cũng cố gắng như vậy. Còn Trần Do Gia gần đây đang gặp khó khăn trong lý thuyết xác suất, lần tính toán này lại có liên quan mật thiết đến lĩnh vực xác suất, nàng không thể không dồn hết tâm trí vào.
+
+Chất lượng không đủ thì số lượng bù đắp.
+
+Một tháng sau, tất cả mọi người đều tiều tụy đi không ít, còn trong thư phòng của Thần Phong lại có thêm hai hình chiếu.
+
+Đối mặt với một đống dữ liệu đầy tính chất không chắc chắn, Tô Quân Vũ gãi đầu; "Ta thực sự rất ghét loại bài toán đầy tính chất không chắc chắn này!"
+
+"Haha, Tô Quân Vũ, ngươi không được rồi chứ? Không được rồi chứ?" Bạc Tiếu Phong không khách khí cười nhạo đối thủ cũ của mình. Nhưng rất nhanh, tiếng quát của Bạc Hiểu Nhã đã cắt ngang hắn; "Anh! Anh cũng chẳng khá hơn Tô sư huynh là bao! Phần của anh vẫn chưa hoàn thành! Còn kém hơn cả em!"
+
+"Ừm.. em gái. Ở nhà em không như vậy mà.."
+
+Nhìn bộ dạng chán nản của Bạc Tiếu Phong, Tô Quân Vũ cười thầm trong lòng. Mấy ngày trước, hắn và Bạc Tiếu Phong bị Vương Kỳ và Bạc Hiểu Nhã lôi đến làm cu li. Tô Quân Vũ vốn đang chuẩn bị kết đan, đã từ chối mọi nhiệm vụ nghiên cứu. Nhưng mà, kiếm thêm một khoản thu nhập trong vòng chưa đầy một tháng, bổ sung thêm tích lũy cũng là một lựa chọn rất tốt.
+
+Hắn lại nhìn sang Vương Kỳ bên cạnh. Tên nhóc này đã không còn sức để nói đùa hay làm việc khác. Hắn cứ ngồi trước bàn làm việc, đầu cúi thấp, nhưng vẫn cố gắng mở to đôi mắt đầy tơ máu, nhìn chằm chằm vào từng dòng code. Mà đối diện hắn, Trần Do Gia cũng có động tác tương tự, trán hai người suýt nữa thì chạm vào nhau.
+
+Nhìn Trần Do Gia rồi lại nhìn Bạc Hiểu Nhã, Tô Quân Vũ thầm giơ ngón tay cái với Vương Kỳ trong lòng; Cao tay.
+
+Trần Do Gia lại gục đầu xuống bàn một lần nữa, dường như cuối cùng cũng không chịu nổi nữa. Lúc này, Tô Quân Vũ nhớ ra điều gì đó, truyền âm hỏi; "Trần chưởng môn hình như còn một người con trai nữa, đã là Nguyên Thần tông sư rồi đúng không? Gọi cả anh trai ngươi đến đây, chẳng phải sẽ thuận tiện hơn nhiều sao?"
+
+Trần Do Gia giật mình, cơn buồn ngủ cũng tan biến không ít. Nàng trừng mắt nhìn Tô Quân Vũ đầy địch ý, mấp máy môi, cũng dùng phương pháp truyền âm đáp lại; "Nếu là người của lão già đó phái đến, miễn bàn. Quan hệ của ta và nhà rất tệ!"
+
+Tô Quân Vũ chỉ là hỏi thăm một câu, không ngờ lại bị hắt hủi. Hắn xoa xoa mũi, chịu thua.
+
+Ngay lúc này, Ngô Thừa Đạo đột nhiên hô to; "Được rồi được rồi! Cuối cùng cũng thành công!"
+
+Chú thích
+
+Bug (错误 Sai lầm); Lỗi trong chương trình máy tính khiến chương trình hoạt động không đúng như mong đợi.
+
+Thứ tự thuật toán (算理路秩); Cách thức sắp xếp các bước tính toán trong một thuật toán.
+
+Hộp đen (黑箱); Một hệ thống mà người ta chỉ có thể quan sát đầu vào và đầu ra, nhưng không biết được cấu trúc bên trong và cách thức hoạt động của nó.
+
+Tham số (参数); Các giá trị có thể được điều chỉnh để thay đổi hoạt động của một hệ thống hoặc mô hình.
+
+Biến số (变量); Các đại lượng có thể thay đổi giá trị trong một hệ thống hoặc mô hình.
+
+Thống kê học (统计学); Ngành khoa học nghiên cứu về thu thập, phân tích, giải thích, trình bày và tổ chức dữ liệu.
+
+Xác suất học (概率学); Ngành toán học nghiên cứu về khả năng xảy ra của các sự kiện.

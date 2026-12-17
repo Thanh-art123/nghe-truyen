@@ -1,0 +1,68 @@
+Chương 704: Đuổi bắt sẽ không dừng lại
+
+Người đăng; jumyjon
+Ở việc trải qua làm người ta suốt đời khó quên kinh hiểm phi hành sau, nặng mấy chục tấn Boeing 738 rốt cuộc ở trên xa lộ dừng hẳn. Hai chiếc bạn bay F15C cũng từ đầu đỉnh cướp bay mà qua.
+
+ "UA 6 32 lần chuyến bay dừng ở Chicago ngoại ô 57 cái trên xa lộ, tạm thời không nhìn ra nó có bất kỳ hủy diệt tính phá hư dấu hiệu. Là, nó an toàn hạ xuống, không có rơi tan, nó không có rơi tan!"
+
+ Theo không quân phi công báo cáo, toàn mỹ canh giữ ở truyền thông đầu cuối trước toàn bộ người đều phát ra một hồi hoan hô. Từ bạch cung đến đầu đường, từ cao quan đến bình dân, mọi người tâm rốt cuộc bình tĩnh lại, ngắn ngủi mà kinh hãi cướp máy bay sự kiện xem bộ dáng là muốn chấm dứt.
+
+ Mặc dù không biết cướp máy bay phần tử kinh khủng rốt cuộc muốn làm gì? Nhưng không nghi ngờ chút nào hắn không đem cả bộ máy bay hành khách cùng nhân viên phi hành đoàn mang theo xuống địa ngục. Mà thở nhẹ nhỏm một cái thật dài sau đó, Chu Thanh Phong cũng chậm rãi từ chỗ tài xế ngồi bò dậy, rời đi buồng lái này đi tới khoang phổ thông cửa khoang.
+
+ Tràn đầy buồng phi cơ người ít nhất một nửa cũng hôn mê bất tỉnh, số ít mấy cái còn thanh tỉnh cũng tê liệt ngã xuống tại chỗ ngồi bên trên không cách nào nhúc nhích, nửa canh giờ này phi hành lộ trình cũng làm đám người này cho giày vò hư rồi.
+
+ "Chúng ta đây là hạ xuống sao?"Một người trung niên người da trắng nắm thật chặt tay vịn, vẻ mặt đưa đám hướng Chu Thanh Phong hỏi.
+
+ Chu Thanh Phong một bên mở cửa khoang ra, một bên mắt liếc đối phương đi tiểu ướt quần, thật xin lỗi nói; "Không sao, mọi người đều rất an toàn. Ta muốn với các vị nói gặp lại sau, chúc các ngươi lần sau phi hành khoái trá. "
+
+ Cửa buồng mở ra, Chu Thanh Phong tung người nhảy xuống. Mà vị kia tè ra quần người da trắng tiếp tục khóc tang nói nói; "Sau này ta mới không ngồi máy bay rồi, ta không bao giờ nữa ngồi máy bay rồi. Bất quá có thể còn sống thật là tốt, thật tốt!"
+
+ Chu Thanh Phong rời đi, trong buồng phi cơ tất cả đều là một nhóm mừng đến chảy nước mắt mọi người, những thứ này đại nạn không chết gia hỏa từng cái lẫn nhau ôm, ăn mừng chính mình cuối cùng từ Quỷ Môn quan quay trở vể, đồng thời gọi điện thoại đem tin tức truyền cho chính mình thân bằng. Tình cảnh kia náo nhiệt thoáng như tết mừng năm mới.
+
+ Mà đang máy bay bên ngoài, Helena lái xe vọt tới Chu Thanh Phong trước mặt. Nàng dừng hẳn sau khi xuống xe, trực tiếp nhào tới, ôm lấy Chu Thanh Phong liền cường bạo không dứt.
+
+ "Victor, Victor, Victor, . . . , ta thật là quá yêu ngươi, ngươi là ta anh hùng, ta canh giữ, ta hết thảy. "Cười ha hả Helena hôn thật lâu, cuối cùng kéo Chu Thanh Phong lên xe, "Đi thôi, tìm một chỗ để cho ta làm tròn lời hứa, ta đều không kịp đợi. "
+
+ "Ha ha ha. . . . "Chu Thanh Phong cũng là cười không được, nếu không phải cô nàng này quá trọng yếu, hắn thật đúng là không muốn bất chấp vô cùng nguy hiểm tới cứu nàng. Bất quá cứu sau, cô nàng này nhiệt tình thật ra khiến người cảm thấy coi như đáng giá. Hai người cứ như vậy lái xe, nghênh ngang chuồn mất.
+
+ Mà đang ròng rã hơn mười phút sau, William. Bob mới mang theo thủ hạ xuất hiện. Nếu không phải Helena sự quan trọng đại, nếu không phải hắn liều mạng thúc giục, hiện trường mười mấy cảnh sát không người nguyện ý xông lên. Trên thực tế bọn họ chậm chậm từ từ thật lâu, cũng là quả thực không muốn cùng cái gọi là cướp máy bay tội phạm chạm mặt.
+
+ Ngay khi Chu Thanh Phong hạ xuống sau, đuổi bắt suốt đêm đám cảnh sát này đám mới từ vô tuyến điện bên trong biết được 'Cướp máy bay' sự tình. Mà căn cứ Helena chạy trốn trước đôi câu vài lời, thật đúng là nói không chừng cái này to gan lớn mật gia hỏa có phải là thật hay không là cứu đàn bà mà cướp máy bay?
+
+ Lại không người dám xác định, cái này từ trên trời hạ xuống gia hỏa có phải là ngày hôm trước ở 'Vui vẻ con khỉ' đại phát thần uy 'Sparta dũng sĩ' . Nếu như là mà nói, toàn bộ người đều cảm thấy gáy cổ chợt lạnh loại này không cố kỵ gì, lại đảm thức qua nhân gia hỏa quá đáng sợ!
+
+ "Nhớ, Helena sự tình đừng khắp nơi tuyên dương, chúng ta cũng không phải ở truy kích Helena lúc gặp phải máy bay hạ xuống. Đây là hai món không có chút quan hệ nào sự tình. "William. Bob ổn định tâm thần, bắt đầu với thông đồng làm bậy cảnh sát thống nhất đường kính.
+
+ Cướp máy bay án kiện bây giờ là cả nước nhìn chăm chú, hậu kỳ nhất định sẽ có đại lượng nhân viên chuyên nghiệp tới truy xét. William. Bob cũng không muốn đem Helena vụ án dính líu vào, cái kia sẽ đem hắn định che giấu sự thật ra ánh sáng.
+
+ Mà theo thời gian trôi qua, càng ngày càng nhiều ô ô kêu loạn xe cảnh sát cùng xe cấp cứu chạy tới, còn có mấy chiếc máy bay trực thăng quanh quẩn trên không trung. Một đống lớn phóng viên đang đề phòng tuyến bên ngoài bày ra tư thế, ý vị báo cáo.
+
+ "Căn cứ trên máy hành khách giảng thuật, cướp máy bay phần tử kinh khủng mang theo thuốc nổ cùng súng máy lên máy bay, điều này thật sự là chúng ta sân bay kiểm tra an ninh trọng đại sai lầm. "
+
+ "Bất quá bây giờ vụ án để cho người vô cùng khó hiểu, cướp máy bay tội phạm từ Chicago lên đường bay đi Washington, cướp máy bay sau lại lập tức quay đầu trở lại Chicago. Bây giờ còn không cách nào lý thanh này nguyên nhân ở trong. "
+
+ "Chúng ta ở Chicago sân bay tìm được cái gọi là 'Cướp máy bay tội phạm', tên kia Turkey quốc tịch nam tử bị người đánh ngất xỉu ở trong nhà cầu, hắn tuyên bố chính mình bị cướp bóc. Cảnh sát cho là có người giả tên thay thế nên nam tử lên máy bay, hiện tại phần tử kinh khủng thân phận thành mê. "
+
+ "Cảnh sát cùngFBI đã phong tỏa Chicago chung quanh toàn bộ con đường, toàn mỹ sân bay tai kiếp máy án kiện sau đều không thể không tạm thời tắt, vì vậy tạo thành tổn thất cao đến hơn một tỷ đô la. "
+
+ "Chúng ta phỏng vấn thứ nhất chạy tới hiện trường William. Bob thám viên. Theo hắn tuyên bố, cướp máy bay tội phạm tại hắn chạy tới trước liền chạy đi. FBI đang ở đối với hiện trường tiến hành điều tra, hắn đối với bắt được người này rất có lòng tin. "
+
+ Phóng viên đối diện máy quay phim tiến hành báo cáo, mà vừa mới tiếp nhận phỏng vấn Bob thám viên cũng không giống nhau hắn nói như vậy có lòng tin. Cướp máy bay án kiện không về hắn quản, nhưng Helena vụ án vẫn là phải hắn phụ trách, cái này nữu lại với bốc hơi khỏi thế gian giống nhau tan biến không còn dấu tích.
+
+ "Thông báo dọc đường toàn bộ trạm xăng dầu, quán trọ, cửa hàng, truy nã Helena. Kelvin nữ nhân này. Đồng thời phải chú ý bên người nàng hẳn còn có một vô cùng nguy hiểm nam tử. "
+
+ "Để cho ngân hàng phương diện nhìn chằm chằm nàng thẻ tín dụng, bất quá nữ nhân này bị chuyên nghiệp huấn luyện, nàng chỉ sợ sẽ không tùy tiện quẹt thẻ. "
+
+ "Càng nhức đầu là, giả thiết thật là cướp máy bay tội phạm cứu đi nàng. Như vậy rốt cuộc người này là người nào? Đây quả thực là trên đời này to gan nhất, điên cuồng nhất cứu, vì nữ nhân này, lại muốn cướp máy bay từ mấy trăm cây số bên ngoài bay tới!"
+
+ William. Bob cảm thấy chính mình tựa hồ chọc phải cái gì đại phiền toái, hắn mơ hồ có loại không hiểu sợ hãi. Hiện tại thu tay lại lập tức thoát đi Hoa Kỳ mới phải chính xác con đường, thậm chí nghĩ đủ phương cách với Helena đạt thành giải hòa cũng được, tiếp tục hiện tại vũng bùn trong tuyệt đối không có quả ngon để ăn.
+
+ "Không, không được!"Thật vất vả bắt leo lên cơ hội, Bob thám viên không muốn buông tha với Chicago cao tầng cài đặt quan hệ. "Ta không thể nhút nhát. "
+
+ "Helena cha tham gia một cái cực kỳ bí mật hạng mục, sẽ có một đoạn thời gian không cách nào đối ngoại liên lạc, phải thừa dịp thời gian này đem nữ nhân kia giải quyết. Còn có cái đó cứu đi người nàng, dù là từ trên trời hạ xuống thì như thế nào? Ta làFBI, là hắn sợ hãi ta, mà không phải ta sợ hãi hắn!"
+
+ Thật vất vả lần nữa cho mình lấy dũng khí, William. Bob rốt cuộc đến một cái tin tốt bọn họ từ chỗ khác con đường biết được bán ma túy thủ lĩnh Chris lưu lại hồ sơ đen vị trí chỗ ở, hơn nữa đã giành trước một bước đem từ New York nhà ta tủ sắt ngân hàng trong lấy ra ngoài.
+
+ Yeah. . . , không có những thứ kia hồ sơ đen làm chứng cớ, William. Bob nhất phương nhất thời buông lỏng rất nhiều, "Tiếp theo chính là đem Helena đóng chặt, để cho nàng vĩnh viễn không cách nào xoay mình. "
+
+ Nhưng vấn đề là nữ nhân kia rốt cuộc chạy đi đâu? (chưa xong còn tiếp. ).

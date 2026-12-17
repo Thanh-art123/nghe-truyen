@@ -1,0 +1,157 @@
+Chương 42: Giao Thức Tương Tác Thần Quốc - Toán Khí
+
+Chương 42; Giao Thức Tương Tác Thần Quốc Toán Khí
+
+Đôi khi, một sản phẩm phụ được tạo ra trong quá trình chứng minh một bài toán lại có thể dẫn đến một sức mạnh to lớn hơn cả bản thân vấn đề.
+
+Lấy lịch sử Trái Đất làm ví dụ. Alan Turing, để chứng minh định lý tính không quyết định, đã phát triển một loại máy móc kỳ diệu, máy Turing. Đối với các nhà toán học thời bấy giờ, tầm quan trọng của máy Turing không lớn bằng định lý tính không quyết định. Nó chỉ là một sản phẩm phụ.
+
+Tuy nhiên, sản phẩm phụ này cuối cùng đã dẫn đến sự ra đời của máy tính sau này, mở ra kỷ nguyên thông tin.
+
+Có rất nhiều ví dụ như vậy. Nhiều công cụ toán học chỉ được phát triển để chứng minh một vấn đề nào đó, cuối cùng lại sinh ra nhiều tác dụng mạnh mẽ hơn.
+
+Cellular automaton tương đương với máy Turing, đối với Toán Quân mà nói, chỉ là tạm thời học một thứ mà đối thủ giỏi để chế nhạo, tiện thể làm cho lý thuyết của mình dễ hiểu hơn.
+
+Tuy nhiên, một câu nói của Turing Chân Nhân lại gợi mở cho hắn.
+
+"Hắc hắc.. đây chẳng phải là đúng lúc cần thì có sao?" Vương Kỳ đọc đi đọc lại bài luận văn này, vẻ mặt rất vui mừng; "Đây chẳng phải là cầu nối giữa máy Turing và cellular automaton sao?"
+
+Chức năng đặc trưng nhất của hệ thống cellular automaton là khả năng mô phỏng mạnh mẽ của nó. Nó có thể bắt chước rất nhiều thứ phức tạp.
+
+Dòng người đi bộ, dòng khí, quần thể tế bào, thiên thể..
+
+Chỉ cần thiết lập quy tắc phù hợp, cellular automaton có thể mô phỏng tất cả.
+
+Và sau khi thêm vào một số quy tắc hữu hạn, nó có thể trở thành một máy tính tương đương với máy Turing.
+
+"Nền tảng tu pháp ban đầu của ta xuất phát từ kiến trúc Von Neumann, máy Turing là sự trừu tượng hóa toán học của kiến trúc này. Theo bài luận văn của Toán Quân, ta có thể mượn một số toán khí đặc biệt, chuyển hóa tu pháp của mình thành một biểu thức dạng cellular automaton."
+
+"Mà dù là Thái Sơ Kiếm Thần Trận của Lạc Trần Kiếm Cung hay Thần Đạo Quá Độ của Thánh Đế Tôn, đều là kết quả của tập hợp sản phẩm cộng với công pháp. Ta cũng có thể sử dụng cellular automaton để mô phỏng."
+
+"Như vậy, chính là sự tương tác giữa hai hệ thống cellular automaton với quy tắc khác nhau.."
+
+"Nếu là như vậy.."
+
+Vương Kỳ cảm thấy ý tưởng này dường như khả thi.
+
+Thật sự khả thi!
+
+Từ hồi ở Thần Kinh, hắn đã dùng phương pháp tương tự để tính toán đám đông.
+
+Phùng Lạc Y cũng từng dùng phương pháp này để trình bày cho hắn bức tranh toàn cảnh cuối cùng của nền văn minh vũ trụ.
+
+Cellular automaton có thể tính toán Thần đạo, Nhân đạo.
+
+Tương tự, nó cũng có khả năng mô phỏng công pháp. Mặc dù Vương Kỳ chưa thử, nhưng dựa vào sự hiểu biết của hắn về cellular automaton và tu pháp, điều này cũng nằm trong khả năng của cellular automaton.
+
+Nói cách khác, thứ hắn đang đối mặt bây giờ là một hệ thống với cellular automaton làm môi trường tính toán.
+
+"Thứ này hơi lạ lẫm.." Nghĩ đến đây, Vương Kỳ bắt đầu suy nghĩ cách phân tích Thái Sơ Kiếm Thần Trận của Lạc Trần Kiếm Cung từ góc độ cellular automaton. Tư duy của hắn kết nối với mạng lưới bên trong Thái Sơ Kiếm Thần Trận, mượn nhờ kiếm cung đại trận này cùng với vài món toán khí cao cấp trên tay để suy diễn những điều huyền bí bên trong.
+
+Tuy nhiên, hắn nhanh chóng phát hiện ra rằng thứ này quá xa lạ.
+
+Mặc dù cellular automaton có thể tương đương với máy Turing, nhưng trên Trái Đất không có nhiều máy tính sử dụng cellular automaton làm cấu trúc toán học. Chưa nói đến cellular automaton, ngay cả các hệ thống tính toán khác tương đương với máy Turing, chẳng hạn như phép tính lambda, thuật toán đệ quy cũng không phải là nền tảng toán học của máy tính.
+
+Bởi vì trên Trái Đất, chỉ có máy Turing mới có thể dễ dàng chuyển đổi thành cấu trúc cơ học.
+
+Có thể có một số máy tính tế bào sinh vật, máy tính hóa học rất hiếm đang cố gắng tìm kiếm đột phá từ cellular automaton, nhưng máy tính điện tử luôn luôn là máy Turing cấu trúc Von Neumann. Cellular automaton, phép tính lambda, thuật toán đệ quy đều rất khó biến thành cấu trúc cơ học trực tiếp.
+
+Vì trên Trái Đất không tồn tại máy tính hoàn toàn dựa trên cấu trúc cellular automaton, nên đương nhiên cũng thiếu các kỹ thuật lập trình liên quan.
+
+Vương Kỳ có thể lập trình trên máy Turing, nhưng điều đó không có nghĩa là hắn có thể sử dụng cùng một phương pháp để đối phó với cellular automaton.
+
+Ban đầu hắn cũng không cần kỹ năng kỳ lạ như vậy. Mặc dù kỹ thuật lập trình này chỉ cần sửa đổi một chút trên kỹ thuật lập trình ban đầu của hắn. Tuy nhiên, cái "một chút" đó có thể tốn rất nhiều thời gian của hắn.
+
+Lý do hắn gặp phải tình huống này chỉ là vì, đây là Thần Châu.
+
+Đây là vũ trụ Thần Châu cho phép tồn tại hộp đen công nghệ khổng lồ.
+
+Ở đây vốn đã tồn tại một hệ thống dựa trên cellular automaton.
+
+"Phải vượt qua môi trường xa lạ này.. phải vượt qua môi trường xa lạ này.."
+
+Tư duy của Vương Kỳ đang sôi sục. Thần quốc ảo cảnh trong tay Thánh Đế Tôn ngày đó, trong mắt Vương Kỳ bây giờ, chỉ là một số thuật toán thích nghi với môi trường tính toán này mà thôi.
+
+Chỉ vậy thôi.
+
+Sau khi suy diễn hồi lâu, Vương Kỳ cuối cùng bắt đầu nghiên cứu giao thức tương tác Thần QuốcToán Khí.
+
+Tuy nhiên, chẳng mấy chốc, hắn lại cảm thấy khó khăn.
+
+Một lúc sau, hắn đột nhiên vỗ đầu; "Ta ngu quá! Không dùng tài nguyên lớn như vậy.. Không dùng một nhóm người giỏi như vậy, lại muốn tự mình công phá? Ta ngu sao?"
+
+Dùng danh nghĩa công cộng, kêu gọi nhân tài công cộng, dùng tài nguyên công cộng, hoàn thiện tu pháp của mình! Đây mới là phong cách của Vương Kỳ!
+
+Đương nhiên, xét về kết quả, "công cộng" cũng có thể thu được lợi ích, hơn nữa thành quả của Vương Kỳ trong tay họ có thể phát huy giá trị rất lớn.
+
+"Turing Chân Nhân không phải hỏi ta thấy thế nào sao? Ta sẽ gửi những suy nghĩ chân thực nhất của ta lúc này cho hắn."
+
+"Ồ ồ, đúng rồi đúng rồi, ta nhớ ra rồi, ban đầu khi sư phụ đưa ta đến đây, chính là vì công nghệ phương diện này.. Nói cách khác, hắn quan tâm đến tất cả các công nghệ liên quan đến Nhân đạo! Ta cứ nói với hắn như vậy.. ừm ừm, Sư phụ, đây là điểm mấu chốt trong công nghệ Nhân đạo! Con cần sự hỗ trợ kỹ thuật của Tiên Minh!."
+
+"Ngoài ra.. để ta nghĩ xem.. Ta còn cần gì nữa? À đúng rồi, lúc trước bộ đó là do Trần Phong cùng ta làm ra. Có hắn thì càng tốt.. Nói cách khác, ta cứ giới thiệu hắn vậy.."
+
+"Sau đó.. còn.. còn.."
+
+Vương Kỳ bắt đầu viết những thứ mới. Những thứ này đều là công việc hiện tại của hắn, còn có một phần là quan điểm, triển vọng của hắn về lý thuyết hỗn loạn. Ngoài ra, hắn còn viết một bức thư cho Trần Phong, nội dung chính bao gồm việc tính toán ảnh hưởng của lý thuyết hỗn loạn lên quần thể sinh vật, nguyên lý hội tụ của các sinh vật như tế bào thần kinh. Tuy nhiên, cái sau muốn hoàn thành, phải đợi đến khi những lĩnh vực cao cấp hơn như "đồng bộ hỗn loạn" có manh mối, mới có thể thấy được tia sáng.
+
+Tuy nhiên, bây giờ dùng để dụ dỗ Trần Phong, đệ tử Thiên Linh Lĩnh kém toán học nhảy vào hố, vẫn hoàn toàn không thành vấn đề.. khụ khụ, cũng không thể nói như vậy, tâm nguyện của Trần Phong chẳng phải là làm người tốt sao? Chẳng phải là thiên hạ người người làm việc thiện sao? Trong một xã hội tốt đẹp, ngay cả loại người như ta cũng sẽ chọn làm người tốt! Mà bộ kỹ thuật này chính là chìa khóa dẫn đến thế giới lý tưởng đó! Ta đây là đang giúp huynh đệ thực hiện lý tưởng!
+
+Vương Kỳ nghĩ, suýt nữa thì phải bội phục chính mình.
+
+Sau khi viết xong, hắn lại nhờ Mễ truyền những thứ này lên Thần Châu.
+
+Vì Thánh Đế Tôn vẫn còn đó, nên Mễ không thể làm lớn, chỉ có thể truyền từng ký tự một, tương đương với tốc độ mạng chỉ vài kb.
+
+Trong quá trình truyền tải, Mễ đương nhiên cũng đọc được những thứ Vương Kỳ viết. Nàng có chút tò mò; "Quần thể.. Đây là một bộ lý thuyết có thể Kim Pháp hóa cả tu pháp của chúng ta sao?"
+
+"Về lý thuyết thì đúng là vậy. Nhưng, ta dù sao cũng không phải chuyên nghiên cứu về sinh linh chi đạo." Vương Kỳ lắc đầu; "Thực ra ta thấy sư tỷ có thể tự học những nội dung liên quan, sau đó tự mình sửa đổi!"
+
+Mễ gật đầu; "Ừm, đúng vậy."
+
+Vương Kỳ đột nhiên nhớ ra một vấn đề; "Đúng rồi, sư tỷ, tỷ hình như không hề ngạc nhiên trước quan điểm thế giới là hỗn loạn.."
+
+Mễ gật đầu; "Cũng không có gì đáng ngạc nhiên. Chúng ta vốn vẫn nhìn nhận như vậy."
+
+Vương Kỳ kinh ngạc; "Ồ, các tỷ không có khái niệm về luật nhân quả?"
+
+"Chúng ta ngay cả tư duy ổn định cũng không có, làm sao có thể tin rằng thế giới là ổn định.." Khuôn mặt nhỏ nhắn của Mễ lộ ra vẻ thông tuệ không thuộc về trẻ nhỏ. Ánh mắt nàng lấp lánh, như xuyên qua vạn năm; "Trong mắt chúng ta, tất cả đều là vô trật tự. Dòng chảy của nước biển, sự thay đổi của mặt trời, sự va chạm của băng đá và đá trong vành đai hành tinh, còn có bản thân chúng ta, tất cả đều không chắc chắn."
+
+Hằng tinh của Hải Thiên Tinh là một sao khổng lồ đỏ, độ ổn định so với sao chủ tự như Thần Châu Thái Dương Tinh quả thực kém hơn rất nhiều.
+
+"Tuy nhiên, trong quan niệm của chúng ta, thứ càng cao thì càng ổn định.." Ánh mắt Mễ mơ màng; "Vành đai hành tinh cao hơn nước biển, vành đai hành tinh ổn định hơn nước biển.. Mặt trời cao hơn vành đai băng, biến đổi chậm hơn. Còn các vì sao.. ngoại trừ những cá thể quan sát bầu trời hàng vạn năm như ta, những người khác đều không phát hiện ra. Bầu trời sao thực ra ổn định hơn cả mặt trời. Tính vô trật tự của nó cần đến hàng chục vạn năm mới thể hiện ra.."
+
+"Vì vậy, lúc trước ta đã đưa ra một quan niệm thứ càng cao quý thì càng ổn định. Niềm tin này chính là động lực để ta, Hi, Xuân nỗ lực duy trì sự ổn định của bản thân.."
+
+"Sau khi biết được thuyết nhân quả của các ngươi, ta mới cảm thấy có hy vọng. Nhưng trong mắt ta, trời đất vốn dĩ nên hỗn loạn.."
+
+Vương Kỳ có chút ngạc nhiên; "Trước đây tỷ không nói.."
+
+"Chúng ta ngưỡng mộ hình thái sinh mệnh của các ngươi, tự nhiên sẽ cảm thấy, một số ý tưởng của các ngươi có lý hơn.." Mễ cúi đầu; "Ta nghĩ như vậy."
+
+Vương Kỳ lắc đầu, cười; "Cứ cảm thấy, rất nhiều đạo lý mà Nhân tộc Kim Pháp chúng ta tìm ra, đến chỗ các tỷ lại là điều hiển nhiên.. Thật đáng ghen tị, quả là chủng tộc được trời chọn!"
+
+Mễ lắc đầu; "Một thế giới không có tính xác định, thật sự quá tuyệt vọng.. Ngươi sẽ không muốn thử đâu."
+
+"Chậc.. Nhân tộc chúng ta lại thấy thế giới quan không thể thay đổi số phận, tất cả đều đã được định sẵn là u ám và tuyệt vọng."
+
+"Các ngươi và chúng ta thật sự rất khác biệt." Mễ cảm thán; "Có lúc ta còn cảm thấy, hai chủng tộc chúng ta có thể cùng tồn tại trong một vũ trụ, chính là một kỳ tích."
+
+Vương Kỳ cười; "Cũng không đến mức khoa trương như vậy. Nhưng mà.. đúng là kỳ tích."
+
+Chú thích các thuật ngữ khoa học
+
+Định lý tính không quyết định (不可判定性定理); Một định lý quan trọng trong khoa học máy tính và logic toán, nói rằng tồn tại các bài toán mà không thể giải quyết bằng thuật toán. Nói cách khác, không có chương trình máy tính nào có thể luôn luôn đưa ra câu trả lời đúng hoặc sai cho bài toán đó.
+
+Máy Turing (图灵机); Một mô hình toán học của máy tính, được Alan Turing phát minh. Nó bao gồm một băng giấy vô hạn, một đầu đọc/ghi, và một bộ quy tắc. Máy Turing có thể thực hiện bất kỳ phép tính nào mà một máy tính hiện đại có thể thực hiện.
+
+Cellular automaton (元胞自动机); Một mô hình rời rạc trong toán học và khoa học máy tính. Nó bao gồm một lưới các ô, mỗi ô có một trạng thái. Trạng thái của mỗi ô thay đổi theo thời gian dựa trên một tập hợp các quy tắc, thường phụ thuộc vào trạng thái của các ô lân cận.
+
+Kiến trúc Von Neumann (冯氏架构); Kiến trúc máy tính phổ biến nhất hiện nay, trong đó dữ liệu và lệnh được lưu trữ trong cùng một bộ nhớ.
+
+Phép tính lambda (拉姆达演算); Một hệ thống hình thức trong logic toán, dùng để nghiên cứu hàm số và tính toán.
+
+Thuật toán đệ quy (递归算法); Một loại thuật toán tự gọi chính nó trong quá trình thực hiện.
+
+Lý thuyết hỗn loạn (混沌理论); Một nhánh của toán học nghiên cứu các hệ thống động lực nhạy cảm với điều kiện ban đầu.
+
+Đồng bộ hỗn loạn (同步混沌); Hiện tượng hai hoặc nhiều hệ thống hỗn loạn trở nên đồng bộ hóa với nhau, mặc dù chúng có điều kiện ban đầu khác nhau.

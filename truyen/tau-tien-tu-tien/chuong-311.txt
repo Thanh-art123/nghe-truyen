@@ -1,0 +1,79 @@
+Chương 66: Sắp Xếp
+
+Chương 66; Sắp Xếp
+
+Nhiều người cho rằng lập trình không yêu cầu quá cao về phần cứng máy tính. Trên thực tế, nếu chỉ xử lý đồ họa linh tinh thì đúng là không cao. Nhưng nghiên cứu khoa học không thể thiếu cơ sở dữ liệu, mô hình hóa.. Điều này lại có yêu cầu về phần cứng.
+
+Nếu đối mặt với lý thuyết vật lý cần các công cụ toán học như không gian Hilbert mới có thể xử lý, thì siêu máy tính cũng sẽ rất chậm.
+
+Mà khi Vương Kỳ nhìn thấy cái máy tính trong thư phòng của Thần Phong, liền có cảm giác "dù bán mình đi nhưng lần này không lỗ".
+
+Tiên Minh rất ủng hộ Bộ Thực Chứng, mua máy tính dưới danh nghĩa Bộ Thực Chứng, chi phí thường chỉ bằng 1/10 so với mua dưới danh nghĩa cá nhân. Ban đầu Vương Kỳ nghĩ rằng nếu tên này có thể đưa ra một cái máy tính mới loại trọng khí trở lên thì hắn có thể đồng ý. Nhưng hắn không ngờ, máy tính cỡ lớn của Thần Phong lại là bảo khí.
+
+Máy tính cấp bậc này nếu sử dụng hợp lý, có thể làm được rất nhiều việc. Ít nhất trước khi Kết Đan, bản thân hắn không cần lo lắng không có cách nào suy diễn tu pháp.
+
+Sau khi Vương Kỳ bắt tay với Thần Phong, đồng ý gia nhập, Thần Phong cũng không giấu giếm máy tính của mình với hắn nữa. Vương Kỳ đưa linh thức vào máy tính này, hài lòng gật gật đầu; "Ngoại trừ tư liệu trong bộ nhớ. Máy tính này so với máy mới cũng không khác biệt gì, lộ trật rất đầy đủ, ngoại trừ Sinh Linh chi đạo, làm những thứ khác cũng được Ối mẹ ơi!"
+
+Thần Phong giật mình; "Làm sao vậy?"
+
+"《Ngự Thú và Trảm Sát》.. Loại lộ trật ảo cảnh giải trí này ngươi cũng cài vào đây? Phí của trời rồi!" Ánh mắt Vương Kỳ nhìn Thần Phong có chút kỳ quái. Dùng siêu máy tính chơi game kỳ thực không khác gì máy tính cấu hình cao thông thường, bởi vì phần mềm của máy tính thông thường căn bản không thể phát huy hết sức mạnh tính toán của siêu máy tính, lộ trật máy tính cũng vậy.
+
+Thần Phong có chút xấu hổ; "Khụ khụ, ta đã nói rồi toán học của ta bình thường, không biết dùng lắm, dù sao bên trong còn phần trống."
+
+"Ngươi không biết dùng, mua loại cao cấp như vậy làm gì?"
+
+Bảo khí là pháp khí cao cấp có thể cung cấp cho Kim Đan, Nguyên Anh sử dụng, hơn nữa giá trị của máy tính cao hơn nhiều so với vũ khí thông thường.
+
+Thần Phong vẻ mặt kỳ quái; "Người ta tặng.. Dù sao ngươi cũng không cần quản nhiều. Ngươi theo ta làm, thiết bị của ta ngươi cứ việc dùng."
+
+Chỉ có ông chủ phòng thí nghiệm tư nhân mới bá đạo như vậy.
+
+Nụ cười của Vương Kỳ có chút nịnh nọt; "Ông chủ, cái kia, còn một vấn đề nữa, chuyện thự danh luận văn, phân chia thế nào?"
+
+Quyền thự danh luận văn, trên Trái Đất chỉ có thể tích lũy tư lịch vô hình cho các nhà khoa học, nhưng ở Thần Châu, điều này có thể trực tiếp mang lại lợi ích thiết thực. Ví dụ như phân chia công trị, tác giả đứng tên đầu tiên có thể độc chiếm 60%.
+
+Thần Phong trả lời rất sảng khoái; "Về phương diện toán học, nếu chủ đề của ngươi liên quan đến nghiên cứu của Bộ Thực Chứng, vậy ngươi nhất định phải ghi rõ là của Bộ Thực Chứng, nếu không liên quan thì ngươi tùy ý. Sau đó, ừm, phần liên quan đến thần kinh, hồn phách ngươi chỉ phụ trách xử lý dữ liệu, cho nên quyền thự danh thường không có phần của ngươi. Cuối cùng nếu liên quan đến nhân tâm, nhân đạo, mọi người sẽ dựa vào cống hiến để phân chia quyền thự danh, cụ thể thì đến lúc đó bàn bạc."
+
+Vương Kỳ tính toán một chút, phát hiện điều kiện của Thần Phong quả thực là cực kỳ ưu đãi, bèn nói; "Ông chủ, khi nào ta đến làm việc?"
+
+Máy tính cao cấp rất hấp dẫn đối với các nhà vật lý và toán học.
+
+"Thí nghiệm gần đây chủ yếu là ta tự làm quen với quá trình, còn có là thăm dò cho nghiên cứu sau này, không có nhiều nội dung giá trị, việc sắp xếp phân loại tư liệu tương đối đơn giản, ngươi cũng không có nhiều việc phải làm." Thần Phong lấy ra một đống dữ liệu từ thư phòng; "Mang về xử lý hết chỗ này là được rồi."
+
+Vương Kỳ cất vào túi trữ vật, rồi hỏi; "Thí nghiệm phương diện nào?"
+
+"Nói cho ngươi cũng không hiểu." Thần Phong lắc đầu; "Dù sao hiện tại ta vẫn đang đi theo con đường của người khác, có thể ra kết quả hay không là phải xem vận may."
+
+Thí nghiệm sinh học đôi khi chính là như vậy. Ví dụ như ngươi biết là một gen nào đó dẫn đến một cơ chế nào đó, muốn tìm ra cụ thể là gen nào, ngươi phải lần lượt tạo đột biến các đoạn gen, thử nghiệm tất cả các gen, cuối cùng mới có thể xác định được là gen nào đang có hiệu lực.
+
+Mà đáng tiếc là, phần lớn gen trong cơ thể sinh vật là gen ẩn, không biểu hiện tính trạng hoặc vô nghĩa, đây căn bản là một quá trình dựa vào may mắn.
+
+Vương Kỳ tự biết kiếp trước không có dòng máu Âu hoàng, cùng Thần Phong dựa vào may mắn không phải là lựa chọn sáng suốt. Hơn nữa, hắn giống như rất nhiều tinh anh trong giới vật lý lý thuyết, là một kẻ tay chân vụng về, phế vật trong phòng thí nghiệm, đối với lĩnh vực sinh học cũng mù tịt, muốn hỗ trợ cày cuốc làm thí nghiệm cũng không biết bắt đầu từ đâu.
+
+Nghĩ đến đây, Vương Kỳ thở dài; "Ta càng ngày càng lo lắng cho tương lai hợp tác của chúng ta.. Căn bản không cùng lĩnh vực, làm sao có thể vui vẻ chơi đùa cùng nhau?"
+
+"Nghiên cứu xuyên lĩnh vực cũng không ít." Thần Phong lại chọn ra một số chuyên khảo lý thuyết từ thư phòng; "Sinh Linh chi đạo ngươi ít nhiều cũng phải tìm hiểu một chút, bỏ công sức ra xem hết mấy quyển này đi. Tư liệu đổi bằng danh nghĩa Bộ Thực Chứng, mỗi người trong Bộ Thực Chứng đều có thể tự do sử dụng."
+
+Vương Kỳ liếc nhìn giá sách, thở dài; "Phù hợp với ta không nhiều lắm."
+
+"Gần đây ta sẽ bổ sung thêm chuyên khảo toán học, cần gì thì nói với ta, ta sẽ xem xét đổi Nhưng liên quan đến Phiêu Miểu chi đạo thì không được, ta báo cáo lên Tiên Minh sẽ không được thông qua."
+
+Vương Kỳ nghe vậy liền vui vẻ, mặt dày đưa danh sách sách mà Hilbert liệt kê cho hắn ra.
+
+Thần Phong tiếp tục nói; "Gian phòng phía sau ta đang tìm người sửa chữa, vẫn chưa thể ở được, cho nên ngươi cũng không cần chuyển đến đây. Gần đây ta phải chuẩn bị một số vật liệu thí nghiệm, lại nuôi thêm chuột bạch. À, còn nữa, nhà bếp thì đang sửa chữa.."
+
+Vương Kỳ lại lộ vẻ kỳ quái; "Nhà bếp? Sở thích của ngươi cũng là nấu nướng sao? Nói trước nhé, việc này ta không nhận đâu."
+
+Thần Phong cười thần bí; "Sẽ có ích đấy."
+
+"Thôi, coi như ta chưa nói." Vương Kỳ xem ra đã biết Thần Phong muốn chơi trò "biết trước như thần" gì đó, liền chuyển sang câu hỏi tiếp theo; "Ở đây ngoài Bi Phong ra, còn người khác không?"
+
+Thần Phong ho nhẹ một tiếng; "Bi Phong sư đệ không cùng đường với chúng ta, hắn chỉ là tiện đường đến giúp đỡ."
+
+"Tiện đường?"
+
+"Hắn và ta cùng khóa, gần đây được thăng lên Chân Truyền. Lần này gần Thần Kinh có di tích văn minh Yêu tộc mới, không còn nằm trong tầm kiểm soát của Tiên Minh, hơn nữa hình như còn là quần thể di tích lớn, có Cổ Linh Nhai và Linh Thú Sơn dẫn đầu, nhiều môn phái cùng thực hiện nhiệm vụ khảo cổ, hắn được sư trưởng dẫn theo tham gia thực tập tích lũy kinh nghiệm." Thần Phong giải thích; "Chỉ là, hiện tại việc khai phá di tích của chúng ta đang gặp khó khăn, hình như là Cổ Pháp 56 vạn năm trước đã sửa đổi linh cấm của di tích, dẫn đến linh cấm phát sinh biến hóa không thể dự đoán, hiện tại toàn bộ khu vực di tích đều rất kỳ quái, tiến độ nhiệm vụ khảo cổ bị đình trệ, hắn liền rảnh rỗi, đến giúp ta thu thập tư liệu và cho chuột ăn."
+
+Vương Kỳ vẻ mặt vi diệu; "Hắn đi cho chuột ăn.."
+
+"Gần đây chuột bạch của ta đều hưng phấn quá độ, không biết hắn dùng cách gì, mấy thí nghiệm đều phải dừng lại." Thần Phong rất phiền lòng.

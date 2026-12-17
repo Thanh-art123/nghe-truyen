@@ -1,0 +1,131 @@
+Chương 124: Tổn thương chồng chất tổn thương
+
+Chương 124; Tổn thương chồng chất tổn thương
+
+Thấy Vương Kỳ cải tiến Viêm Hỏa Vân Khí Đồ, Chân Xiển Tử rất phấn chấn.
+
+Theo hắn thấy, Vương Kỳ rốt cuộc cũng đưa ra một số thành quả mà mình có thể hiểu được. Đồ hình mà tu sĩ thượng cổ mấy vạn năm trước có thể vẽ ra, hắn tuyệt đối cũng có thể hiểu! Kim Pháp tu chẳng phải đã nói sao, Tiên đạo đang không ngừng phát triển!
+
+Thế nhưng, khi Chân Xiển Tử đề nghị Vương Kỳ giải thích nguyên lý bên trong, Vương Kỳ lại trợn trắng mắt; "Lịch sử đúng là đang phát triển nhưng chỉ giới hạn trong hai nghìn năm Kim Pháp được thiết lập, còn có giai đoạn Cổ Pháp từ không đến có. Lão đầu ngươi đừng quên, thời đại của ngươi thuộc về giai đoạn đại suy thoái kéo dài mấy vạn năm, hơn nữa còn là đáy của đại suy thoái."
+
+Chân Xiển Tử tức giận đến mức thẹn quá hóa giận; "Ngươi tự mình tính toán đi, lão phu nhìn là được."
+
+Học bá gãi đầu, hỏi; "Lão đầu à. Cùng thời với Hình Hà Ma Quân có một vị đại tu, hiện nay gọi là Hình Hà Thần Quân Euclid, ngươi biết không?"
+
+"Đương nhiên biết, Họa Thiên Ngũ Thức, Họa Thiên Ngũ Vấn thời xưa cũng là thần thông rất nổi tiếng."
+
+Vương Kỳ lại hỏi; "Vậy ngươi có biết đạo lý tính toán của Hình Hà Thần Quân Họa Thiên Ngũ Thức không?"
+
+"Ờ.."
+
+"Vậy thì không có gì để nói rồi." Vương Kỳ xòe tay; "Họa Thiên Ngũ Lý, Họa Thiên Ngũ Chính, Nhị Thập Tam Nghĩa là cơ sở trong những cơ sở. Nếu ngay cả không gian Euclid cũng chưa hiểu rõ, ngươi đừng hòng đặt chân vào lĩnh vực này."
+
+Họa Thiên Ngũ Lý và Họa Thiên Ngũ Vấn, tức là năm tiên đề và năm định đề Euclid trên Trái Đất. Hình học phi Euclid, không gian Hilbert nhiều chiều cũng như fractal, chiều phân dạng đều dựa trên hình học Euclid.
+
+Cái gọi là chiều phân dạng, chính là chiều phân số. Tất cả fractal đều có thể được mô tả bằng chiều phân dạng.
+
+Chân Xiển Tử không chịu buông tha. Vương Kỳ thở dài, nói; "Ngươi muốn xem thì cứ xem đi, đừng hối hận đấy."
+
+Nói xong, học bá không để ý đến Chân Xiển Tử nữa, tự mình suy nghĩ.
+
+"Cái này có diện tích, chiều tô pô chắc chắn là hai chiều." Hắn cắn đầu bút; "Theo định nghĩa chiều phân dạng lớn hơn chiều tô pô, đồ hình này hẳn là lớn hơn hai chiều nhỏ hơn ba chiều."
+
+Trong lúc suy nghĩ, Vương Kỳ viết trên giấy "lớn hơn nhị tướng nhỏ hơn tam tướng".
+
+"Tướng" là từ ngữ mà Thần Châu Tiên đạo dùng để giải thích "chiều".
+
+Đây là thói quen hắn mới hình thành gần đây, khi viết nháp kiên trì sử dụng ngôn ngữ toán học của Thần Châu.
+
+Vương Kỳ vừa viết xong câu này, Chân Xiển Tử liền có cảm giác muốn phát điên. Theo Vương Kỳ học lỏm được kha khá bài giảng ở Tiên Viện, hắn cũng hiểu được "nhị tướng" là gì, "tam tướng" là gì. Nhưng "lớn hơn nhị tướng nhỏ hơn tam tướng"? Cái quái gì thế này!
+
+Vì Vương Kỳ trước đó đã nhắc nhở hắn, vì giữ thể diện, lão đầu cũng không tiện hỏi lại.
+
+Tiếp theo, Vương Kỳ dùng ngôn ngữ Thần Châu viết ra một công thức như thế này; K = (1/L) Df.
+
+"Nếu một đồ hình được tạo thành từ b đồ hình tương tự thu nhỏ theo tỉ lệ 1/a so với hình gốc, thì có; a^D = b, D = (lnb)/(lna).. Chia nhỏ đồ hình này một cách thô sơ.. là như thế này, tiếp tục chia nhỏ.."
+
+Vương Kỳ không ngừng tính toán, tính toán chiều phân dạng của fractal này, tính toán biểu thức của fractal này, tính toán tất cả mọi thứ của fractal này!
+
+Ngọc giới "Toán học" phát ra ánh sáng mờ ảo. Mặc dù đối với hàm logarit, nó lực bất tòng tâm, nhưng sử dụng hợp lý vẫn có thể giảm bớt một phần khối lượng công việc cho Vương Kỳ.
+
+Vương Kỳ cứ thế tính toán, tính toán, mãi cho đến khi trời tờ mờ sáng.
+
+Khi Vương Kỳ duỗi lưng viết xong công thức cuối cùng, hắn mới nhận ra mình dường như đã quá nhập tâm vào việc tính toán; "Chết tiệt, tính toán quá đà rồi.. Khốn kiếp muốn ngủ quá!"
+
+Chân Xiển Tử thở dài; "Ngươi rõ ràng đã trích xuất được phần hữu ích từ toàn bộ Tồn Tư Đồ.."
+
+Thiếu niên xua tay; "Vẫn chưa đủ. Linh Bảo Phân Hình Đồ là fractal, không phải chỉ dựa vào cảm quan trực tiếp là có thể miêu tả chính xác, thực tế Viêm Hỏa Vân Khí Đồ cũng chỉ miêu tả được một hình ảnh sơ lược."
+
+"Vậy hình ảnh hoàn chỉnh thì sao?"
+
+Vương Kỳ đắc ý chỉ vào công thức trên giấy; "Chính là cái này! Đồ hình không thể miêu tả chính xác bằng bút thì phải dùng toán học để miêu tả."
+
+Chân Xiển Tử nhìn chằm chằm vào công thức của Vương Kỳ, xem rất lâu. Cuối cùng, lão đầu phát ra một tiếng thở dài chán nản; "Lão phu.. xem không hiểu!"
+
+"Cho nên nói, hao hết tinh thần cũng không cần sợ! Linh Bảo Phân Hình Đồ ở trạng thái không hoàn chỉnh còn có thể giúp ta bình phục tâm ma, điều dưỡng tinh thần, bản hoàn chỉnh này không thể duang một phát khôi phục tinh thần của ta thì thật sự không hợp lý!"
+
+Lão giả có chút do dự; "Việc tu hành tối kỵ tùy tiện. Phương pháp này ngươi vừa mới sáng tạo ra, vào lúc mấu chốt này tốt nhất đừng thử."
+
+"Ta đây là tu luyện khoa học, có lý luận chỉ đạo!" Vương Kỳ không tin tà, ngược lại khoanh chân nhắm mắt Tồn Tư.
+
+Bước đầu tiên của Tồn Tư là phác họa Tồn Tư Đồ trong đầu. Đối với Vương Kỳ đã nắm vững biểu thức của Thượng Thanh Phân Hình Đồ, bước này ngược lại đơn giản hơn vô số lần so với việc phác họa Viêm Hỏa Vân Khí Đồ.
+
+Rất nhanh, một đồ hình phức tạp xuất hiện trong đầu Vương Kỳ. Cảm giác nắm giữ tất cả năm tháng của bản thân lại xuất hiện!
+
+Không, lần này không phải nắm giữ. Thiếu niên cảm thấy "bản ngã" "Linh Bảo" của mình biến thành một vòng xoáy, bắt đầu điên cuồng nuốt chửng ký ức, nuốt chửng "bản ngã" "nguyên thủy"!
+
+"Đây là.."
+
+Sau đó, "bản ngã" bắt đầu lớn mạnh, Vương Kỳ cảm thấy hồn phách chi lực của mình đang tăng vọt!
+
+Sự thay đổi của hồn phách dẫn đến sự thay đổi của pháp lực. Pháp lực của Vương Kỳ bắt đầu dần dần dung nhập vào hồn phách.
+
+Đúng lúc này, một luồng pháp lực ngưng tụ như sợi tơ từ đan điền của Vương Kỳ vươn ra. Luồng pháp lực này ngưng mà không phát, trực tiếp men theo hồn phách của Vương Kỳ, đâm vào vòng xoáy do Linh Bảo Phân Hình Đồ tạo ra.
+
+"Hình Hà Thư? Cái này là, Thiên Vị Pháp Trục?"
+
+Vương Kỳ sửng sốt. Linh Bảo Phân Hình Đồ có thể hỗ trợ tu luyện hồn phách, điều này còn nằm trong dự đoán của hắn. Nhưng Phân Hình Đồ gây ra sự thay đổi pháp lực của hắn lại nằm ngoài dự đoán.
+
+Vương Kỳ thầm kêu không ổn, chuẩn bị dừng lại quá trình tu luyện này. Thế nhưng, Thiên Vị Pháp Trục tượng trưng cho trục số vừa xâm nhập vào vòng xoáy phân dạng, Vương Kỳ liền cảm thấy pháp lực và hồn phách của mình đồng thời bắt đầu xoay chuyển điên cuồng, vậy mà lại cùng mất khống chế!
+
+Hồn phách hỗn loạn, huyễn ma tư sinh.
+
+Cảnh tượng trước mắt Vương Kỳ lần lượt biến mất, chỉ còn lại vô số hình ảnh phức tạp và tráng lệ. Đường bờ biển khúc khuỷu, dãy núi nhấp nhô, mặt cắt gồ ghề, mây bay biến ảo, dòng sông uốn lượn, mạch máu chằng chịt, bầu trời đầy sao lấp lánh..
+
+Dần dần, những cảnh tượng này bị lực lượng của Hình Hà Thư trừu tượng hóa thành các hình học. Những hình học này đều cực kỳ bất quy tắc, cực kỳ không trơn nhẵn.
+
+Đây là những đối tượng hình học phức tạp và bất quy tắc mà hình học Euclid truyền thống không thể mô tả! Những hình ảnh này đều là fractal!
+
+Fractal tiếp tục được đơn giản hóa. Bất quy tắc, vỡ vụn, phân số.. những khái niệm như vậy tràn ngập ý chí của Vương Kỳ.
+
+Sau đó, thiếu niên cảm thấy Thiên Vị Pháp Trục kết nối với Linh Bảo Phân Hình Đồ bắt đầu thu liễm.
+
+Fractal chính là chiều phân dạng, trục số của nó đương nhiên là thu liễm.
+
+Học bá cảm thấy một trận lạnh lẽo thấu xương. Hình Hà Thư ban đầu dựa trên hình học Euclid. Chỉ có kết hợp nó với Dịch Định Toán Kinh thành Thiên Vị Công mới có thể liên quan đến hình học cấp độ cao hơn. Mà trục số thu liễm.. căn bản không thể tương thích với hình học Euclid truyền thống!
+
+Trục số vừa bắt đầu thu liễm, Vương Kỳ liền cảm thấy đan điền truyền đến một trận đau nhức. Sau đó, tu vi toàn thân hắn sụp đổ, xung đột. Dưới sự kích động của pháp lực, Vương Kỳ không nhịn được phun ra một ngụm máu.
+
+Mao Tử Miểu ngây người nhìn cảnh tượng này. Nàng bị sự dao động pháp lực bất thường trong phòng đánh thức, vừa lúc nhìn thấy cảnh này. Cú sốc quá lớn khiến nàng ngây người vài giây. Sau đó, thiếu nữ phát ra tiếng kêu thảm thiết; "Tiểu Kỳ!"
+
+Chú thích
+
+Họa Thiên Ngũ Lý (画天五理); Năm tiên đề Euclid.
+
+Họa Thiên Ngũ Chính (画天五正); Năm định đề Euclid.
+
+Nhị Thập Tam Nghĩa (二十三义); 23 định nghĩa trong cuốn "Nguyên Tố" của Euclid.
+
+Hình Hà Thần Quân Euclid (几何神君欧立德); Euclid, nhà toán học Hy Lạp, được coi là "cha đẻ của hình học".
+
+Không gian Euclid (欧氏正宇); Không gian Euclid, một loại không gian hình học thỏa mãn các tiên đề Euclid.
+
+Hình học phi Euclid (非欧几何); Các hệ thống hình học bác bỏ ít nhất một trong các tiên đề Euclid.
+
+Không gian Hilbert nhiều chiều (希尔伯特高维相空间); Không gian Hilbert, một khái niệm trong toán học và vật lý, thường được sử dụng để mô tả các hệ thống với vô hạn số chiều.
+
+Fractal (分形); Fractal, một cấu trúc hình học có tính chất tự tương tự, nghĩa là nó có thể được chia thành các phần nhỏ hơn, mỗi phần đều là một bản sao thu nhỏ của toàn bộ cấu trúc.
+
+Chiều phân dạng (分维); Chiều phân dạng, một khái niệm trong toán học được sử dụng để mô tả độ phức tạp của fractal.
+
+Tô pô (拓扑); Tô pô học, một nhánh của toán học nghiên cứu các tính chất của không gian được bảo toàn dưới các biến đổi liên tục.

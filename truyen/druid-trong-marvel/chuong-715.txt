@@ -1,0 +1,67 @@
+Chương 704. Hộ vệ mới
+
+Chương 704; Hộ vệ mới
+Chủ nhật sáng sớm, ánh sáng mặt trời vẩy tại Hell's Kitchen tĩnh mịch trên đường phố, ấm áp tia sáng khiến mấy cái kẻ lang thang dễ chịu vén lên đắp lên trên người túi ngủ, bọn họ chuyển động một thoáng thân thể bẩn thỉu, nhận lấy ánh sáng mặt trời tắm gội.
+Bọn họ ngày hôm qua ngủ rất trễ, bởi vì mỗi đến thời điểm cuối tuần, Hell's Kitchen liền có mấy trận náo nhiệt xe bay giải thi đấu.
+Chỉ cần bọn họ mặc hơi sạch sẽ một điểm liền có thể ở nơi đó tìm đến một điểm việc vặt, chỉ cần bọn họ không phải là kẻ nghiện, những cái kia làm việc vặt kiếm được tiền đầy đủ bọn họ sinh hoạt đến cuối tuần thi đấu đến.
+Eddie Brock lái một chiếc vừa mua xe rác, mang lấy đầy mặt mỏi mệt lão Kiều y đang chạy về nhà.
+Đi qua mấy cái kẻ lang thang thời điểm, Eddie dừng xe lại, hắn từ chỗ ngồi phía sau cầm ra một cái rất lớn túi nhựa, bên trong chứa là buổi tối hôm qua xe bay giải thi đấu Party lên không người hỏi thăm các loại điểm tâm.
+Eddie xách lấy túi nhựa xuống xe đi tới mấy cái ngủ ở góc tường kẻ lang thang trước mặt, hắn đem túi nhựa để dưới đất, sau đó vừa cười vừa nói; "Bọn tiểu nhị, những thứ này đầy đủ các ngươi vượt qua mấy ngày, đem những số tiền kia tiết kiệm tới, New York mùa đông thật sẽ chết người, các ngươi cần tìm cho bản thân cái có thể tránh gió gian phòng.
+Nghe nói khu Harlem rất nhiều loại kia không có người cư trú nhà, các ngươi chẳng lẽ không có cân nhắc gửi ít tiền đến nơi đó?"
+Một cái mặt mọc đầy râu kẻ lang thang mở ra túi nhựa, cười lấy cầm ra một cái tinh xảo bánh ngọt nhỏ nhét vào trong miệng của bản thân, nói; "Lão Kiều y xem như là hết khổ, vì cái gì ngươi không thể để cho chúng ta đi ngươi nơi đó qua cái mùa đông? Ta cam đoan, mùa xuân thứ nhất ta liền rời đi nơi đó!"
+Mấy cái khác kẻ lang thang phảng phất ngửi đến mùi thơm của thức ăn, bọn họ nhao nhao từ trong túi ngủ bò lên.
+Nghe đến râu quai nón kẻ lang thang mà nói, những thứ này kẻ lang thang nhóm nhao nhao phụ họa, tựa như nói đùa kêu lên; "Không sai, chỉ cần ngươi có thể thu lưu lại chúng ta, sau đó thu thập rác rưởi việc, chúng ta giúp ngươi làm đi!"
+Đã sớm tại Hell's Kitchen thân quen Eddie, cười lạnh hai tay giơ lên ngón tay giữa, nói; "Cút ngay, các ngươi đám hỗn đản kia!
+Trông cậy vào người khác gửi thiện tâm cứu các ngươi không bằng đi bến tàu khu tìm phần việc vặt, các ngươi lười biếng liền Thượng Đế đều không muốn nhìn thấy các ngươi."
+Liền ở Eddie lúc nói chuyện, lão Kiều y không kiên nhẫn thò đầu ra ngoài cửa sổ, đối với hắn kêu lên; "Mau cút lên tới tiểu tử, chúng ta cần về nhà uống chén cà phê nóng, đừng để ý tới những thứ này đáng chết quỷ lười, Thượng Đế sẽ không thu bọn họ !"
+Eddie cười lấy xông đám này kẻ lang thang vẫy vẫy tay, vừa cười vừa nói; "Xem, đó mới là lão đại, ta phải trở về.
+Những thức ăn này là ta giao thù lao, nhớ sau đó thấy cái gì chuyện kỳ quái tới cho ta biết một thoáng, ta hiện tại là Hell’s Kitchen đặc phái phóng viên, ta cần một ít tin tức."
+Râu quai nón kẻ lang thang một bên híp lấy mắt hưởng thụ nhấm nuốt lấy trong miệng điểm tâm, một bên mơ hồ không rõ mà nói; "Gần nhất trên đường mấy cái tàn tật gia hỏa mất tích, ngươi cảm thấy đây coi là tin tức sao?"
+Eddie nghe xong sững sờ một thoáng, sau đó vừa cười vừa nói; "Hell's Kitchen ít mấy người tính toán cái gì tin tức? Có lẽ bọn họ rời đi nơi này, có lẽ.."
+Râu quai nón kẻ lang thang cười lạnh lắc đầu, nói; "Bọn họ đều là thiếu cánh tay cụt chân phế vật, trừ nơi này bọn họ còn có thể đi nơi nào?
+Ta nghe nói có người lại dùng giúp người khôi phục thân thể tàn tật tới hấp dẫn người đi tham gia thí nghiệm gì hạng mục."
+Eddie giật mình nhìn lấy râu quai nón kẻ lang thang, hỏi; "Ngươi là làm sao biết ?"
+Râu quai nón nhìn lấy Eddie không có vấn đề cười một tiếng, kéo lên bản thân đùi phải ống quần, lộ ra một đoạn thô ráp làm bằng gỗ chi giả, sau đó tự giễu cười một cái nói; "Ta liền là những phế vật kia một thành viên trong số đó, bọn họ cũng tới tìm ta.."
+Eddie nhìn lấy râu quai nón trên mặt kỳ quái biểu tình, thở dài mà nói; "Ngươi làm lựa chọn rất sáng suốt, những người kia hiển nhiên ở tiến hành phi pháp thí nghiệm, nếu không bọn họ hẳn là đăng báo tìm kiếm người tình nguyện, một điểm này đều không khó!
+Ta trở về tra một chút, nếu quả thật có chuyện như thế, ta sẽ cho ngươi một bút tiền hoa hồng.
+Đương nhiên, cái kia phải chờ ta cầm tới tiền thù lao mới được!
+Lão huynh, nếu như đó là thật, nhất định nhớ còn sống, ta sẽ cho ngươi mở trương con số xinh đẹp chi phiếu!"
+..
+Sáng sớm rời giường Alvin ở Fox trên đầu trọc hôn một cái, sau đó buồn cười sờ sờ, kết quả bị cái cô nương này sinh khí nện một quyền.
+Đi vào nhà vệ sinh, Alvin nhìn lấy trong gương bản thân, hài lòng thổi một tiếng huýt sáo, nói một tiếng "Thật là đẹp trai!" Lúc này mới nhanh chóng rửa mặt súc miệng một phen, chuẩn bị xuống lầu cho mọi người chuẩn bị một điểm bữa sáng, mỗi ngày ăn lão thành bánh bao cũng sẽ khiến người chán ghét, ít nhất chính lão Thành liền không làm sao thích ăn.
+Xuống lầu trước đó Alvin trước đi nhỏ Kinney gian phòng, hắn mới vừa vào cửa liền nhìn đến tiểu cô nương bày đặt trên giường không ngủ, nàng thế mà ghìm mập sói Messimos cổ, nằm ở mập gấu trên bụng ngủ ngon ngọt, cái mũi nhỏ thế mà còn thỉnh thoảng bốc lên hạnh phúc bong bóng.
+Alvin bất đắc dĩ thở dài, nhẹ chân nhẹ tay đi qua, chuẩn bị đem nhỏ Kinney ôm vào giường ngủ.
+Cô nương này xác thực rất nghe lời, bản thân đã nói không khiến nàng mang mập gấu ngủ, nàng liền tự mình xuống giường cùng mập gấu ngủ, mập gấu tắm rửa phiền phức, nhưng nhỏ Kinney là cái vẫn tính thích sạch sẽ tiểu cô nương!
+Khả năng này liền là khác loại núi không tới liền ta, ta đi liền núi a!
+Alvin vào cửa động tĩnh kinh động Messimos, con này xui xẻo mập sói duỗi lấy cổ phát ra "Ách ách" thê thảm tiếng hừ, nghĩ muốn hướng Alvin cầu cứu.
+Alvin phảng phất không có nhìn đến đồng dạng, đi qua đem nhỏ Kinney tính cả mập sói cùng một chỗ ôm lên tới đặt lên giường, sau đó còn thiếp tâm đem mập sói hướng nhỏ Kinney trong cánh tay nhét nhét, nói đùa, bị đáng yêu như thế cô nương ôm lấy ngủ là nhiều chuyện hạnh phúc? Ngươi ăn ta uống ta còn dám oán giận?
+Nắm lấy mập sói rầm rì khóe miệng, Alvin cẩn thận đang ngủ say nhỏ Kinney trên trán hôn một thoáng, sau đó đứng người lên tới Alvin uy hiếp dường như đá mập gấu một chân, ý tứ, hôm nay ngươi nếu là không tắm rửa, lão tử buổi tối liền lột da của ngươi ra!
+Đem bản thân ngụy trang thành gấu trúc mập gấu mở rộng lấy đen như mực tứ chi, lợn chết không sợ bỏng nước sôi trở mình lộ ra màu trắng cái bụng, đầu to lên mắt quầng thâm bên trong, mắt nhỏ nhanh chóng nháy hai lần phảng phất không có minh bạch Druid lão đại yêu cầu, nó hai con chân trước bụm mặt, đem bản thân làm thành nghe không hiểu tiếng người nhược trí mập gấu, quay đầu liền lại ngủ thiếp đi.
+Alvin trút căm phẫn dường như nhìn hằm hằm một mắt vẫn cứ ở rầm rì "Cầu cứu" mập sói, đem cái vật nhỏ này giật nảy mình, quyết định đóng lại miệng sói, vẫn là đừng đi mạo phạm Druid uy nghiêm.
+Alvin hài lòng hừ một tiếng, lại ở nhỏ Kinney cái mũi nhỏ lên hôn một cái, ra khỏi phòng đi xuống lầu.
+Đi tới phòng ăn đại sảnh thời điểm, dậy sớm lão Thành đã đem phòng ăn cửa lớn mở ra, cửa chõ bên trong các loại bánh bao đã lên thế bắt đầu chưng.
+Mặt quỷ John con trai Robin mở rộng cà phê của bản thân nghiệp vụ, hắn không ở thoả mãn với "Lũng đoạn" Robert siêu thị cà phê tiêu thụ, hắn còn ở lão thành quầy hàng bên cạnh chống lên một cái nho nhỏ lò vi ba, nấu lên một ấm lớn cà phê, chuẩn bị cho bản thân cùng em gái nhiều kiếm một điểm "Đại học tiền tiết kiệm".
+Đi qua không ít thượng chuẩn bị đuổi đi bắt đầu làm việc người đều sẽ ở nơi này dừng lại tới, mua lấy hai cái bánh bao lớn, ở phối hợp một ly cà phê hoặc là sữa đậu nành liền đem một ngày bữa sáng giải quyết.
+Bất quá trước kia thời điểm bọn họ kiểu gì cũng sẽ cùng lão Thành trò chuyện vài câu, nhưng hôm nay một cái đứng ở cửa nhà hàng nam nhân hấp dẫn lực chú ý của bọn họ.
+Nơi này cư dân khả năng không thông minh, nhưng mắt nhất định rất linh quang, nam nhân kia mặc dù nhìn lấy rất hòa khí, nhưng người nơi này đều có thể từ trên thân cảm giác được nguy hiểm.
+Alvin hiếu kì đi tới cửa, nhìn thoáng qua cái kia nhúng tay mà đứng người đàn ông trung niên, hắn lưu lấy một đầu hơi dài tóc muối tiêu, đặt ở phần bụng hai tay che kín vết chai.
+Alvin ngược lại là không có sốt ruột hỏi thăm lai lịch của người đàn ông này, hắn đầu tiên là cười lấy đối với Robin vẫy vẫy tay, nói; "Đồng nghiệp, cho ta tới ly cà phê, như cũ!"
+Mười ba tuổi Robin cười ngây ngô lấy dùng một cái sạch sẽ cái ly đổ lên một ly cà phê, ở bên trong tăng thêm sữa bò, bưng cho Alvin, sau đó nói; "Alvin hiệu trưởng, cà phê của ngài, nhiều sữa không nên đường."
+Alvin cười lấy nhận lấy cà phê, ở Robin vỗ vỗ lên bả vai, vừa cười vừa nói; "Ngươi là cái có tiền đồ tiểu tử, nhưng điều kiện tiên quyết là không nên bởi vì kiếm tiền quên mất việc học, đó mới là mấu chốt nhất.
+Thời điểm không có chuyện gì nhiều tới cùng Nick bọn họ chơi chơi, ngươi cùng Richard là cùng một cái tuổi tác đúng không?"
+Robin thật thà cười một tiếng, gãi gãi đầu của bản thân, gật đầu biểu thị biết, sau đó liền xoay người bận rộn tử cà phê "Sự nghiệp" đi.
+Việc buôn bán của hắn không tệ, thường ngày hắn đều là làm tốt cà phê đặt ở lão thành trên quầy hàng khiến hắn thay bán, bản thân chỉ kiếm một điểm tiền vất vả.
+Nhưng mỗi đến thời điểm cuối tuần, hắn liền sẽ bản thân đến trông giữ bình cà phê, như vậy có thể khiến thu nhập của hắn vượt lên mấy phen.
+Nơi này cư dân đều biết hắn là mặt quỷ John con trai, cũng biết tình huống của bọn hắn, mọi người đều vui sướng ở nơi này mua một ly cà phê, rốt cuộc đây là mới vừa cần, ở nơi nào đều muốn mua, nơi này còn tiện nghi không ít.
+Alvin cười lấy nói với lão Thành; "Xem một chút Robin, ta cảm thấy ta hẳn là cho Nick tên hỗn đản kia tiểu tử một điểm áp lực, có lẽ khiến hắn bận rộn trong đầu của hắn liền sẽ không có những cái kia ý niệm kỳ quái."
+Lão Thành cười lấy lắc đầu, nói; "Nick hiện tại rất tốt, chúng ta nhìn lấy hắn từ cái kia không nói lời nào bé trai biến thành như vậy.
+Cái khác ta không biết, nhưng Nick tương lai nhất định là cái rất tuyệt lãnh tụ.
+Ai ~ Gia Văn vì cái gì liền là không được?"
+Alvin cười lấy nhìn lấy Thành thẩm ở lão thành trên lưng hung hăng niết một thoáng, nói; "Đó là vấn đề của các ngươi, ngươi hận không thể đem Gia Văn mỗi ngày nhốt ở trong nhà đọc sách, như vậy sao được?"
+Lão Thành thở dài nhìn thoáng qua vợ của bản thân, sau đó nói; "Vẫn là thôi đi, có lẽ tương lai Gia Văn làm cái luật sư, bác sĩ, kế toán thậm chí một cái IT nam cũng không sai, ít nhất hắn ở nơi này lớn lên, không có cái gì có thể hù sợ hắn.
+Có biết nói chuyện hay không, có phải hay không là lãnh tụ giống như cũng không có trọng yếu như vậy, chờ hắn lên đại học còn có thể học nha.."
+Alvin cười lấy điểm một cái sợ vợ lão Thành, nói; "Nguyện vọng của ngươi sẽ thực hiện, Hoa quốc đứa trẻ ở Mỹ liền không có thi không đậu trường học!"
+Lão Thành cao hứng chắp tay, nói; "Nhận ngài cát ngôn, nhận ngài cát ngôn, ha ha!"
+Alvin uống một hớp cà phê, xông đang bận rộn Robin dựng thẳng lên ngón tay cái, xem như là giúp hắn đánh một đợt quảng cáo, sau đó hắn quay đầu nhìn hướng cái kia người đàn ông trung niên, chỉ chỉ cách đó không xa một chiếc toa kiểu xe vận tải, vừa cười vừa nói; "Đồng nghiệp, ngươi là ai? Ta chỗ này khẳng định mời không nổi các ngươi như vậy bảo vệ!"
+Người đàn ông trung niên nhìn lấy Alvin, nhếch lấy miệng lộ ra đầy mặt nếp nhăn, nói; "Chúng ta là Pepper Potts tiểu thư hộ vệ mới, ta là Bryan Mills, nơi đó là ta mấy cái đồng nghiệp!
+Rất hân hạnh được biết ngươi, Alvin hiệu trưởng!"

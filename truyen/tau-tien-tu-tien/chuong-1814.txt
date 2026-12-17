@@ -1,0 +1,191 @@
+Chương 160: Luận về đặc tính siêu máy Turing của việc quá khứ vị lai quy về một thân
+
+Chương 160; Luận về đặc tính siêu máy Turing của việc quá khứ vị lai quy về một thân
+
+Bất kể là trong lịch sử Thần Châu hay lịch sử Địa Cầu, khái niệm "máy Turing" đều liên quan mật thiết đến "tính quyết định được".
+
+Nghiên cứu về "máy tính toán" thực ra còn sớm hơn cả thời đại hơi nước rất nhiều. Trong thời đại khoa học còn đang trong giai đoạn sơ khai, máy tính toán quay tay đã ra đời. Máy tính sai phân có khả năng tính toán nhất định, có thể thực hiện bốn phép tính cơ bản – "bộ não" tính toán chạy bằng hơi nước, cũng không phải là tin tức gì quá mới mẻ.
+
+Nhưng, chỉ có cấu trúc "máy Turing" này mới mang tính cách mạng.
+
+"Máy Turing" về bản chất là một mô hình tính toán trừu tượng, ý nghĩa trừu tượng hơn của nó là một loại máy logic toán học, có thể được coi là tương đương với bất kỳ cỗ máy logic mạnh mẽ tối thượng nào của quá trình toán học logic hữu hạn. Mà ý tưởng ban đầu của nó, là dùng máy móc để mô phỏng việc tính toán bằng giấy bút của con người. Kiến trúc Von Neumann là sự hiện thực hóa kỹ thuật của nó, biến nó thành thứ mà mọi người quen thuộc hơn là "máy tính".
+
+Mà nguyên nhân trực tiếp dẫn đến sự ra đời của nó, chính là hai trong ba vấn đề lớn; "tính hoàn bị" "tính tương thích" "tính quyết định được".
+
+Nó là mô hình trừu tượng dùng để phán đoán "liệu bất kỳ vấn đề nào cũng có thể hoàn thành phán đoán trong các bước hữu hạn hay không".
+
+Thực tế, hầu như tất cả các pháp thuật đã biết, đều thuộc về "hành động hoàn thành trong các bước hữu hạn".
+
+Dù cho là "tự thành tuần hoàn, sinh sôi không ngừng" đó cũng là sự tuần hoàn vô hạn của các hành động hữu hạn, chứ không phải là "hành động có các bước vô hạn".
+
+Nếu thay thế các hành động, kinh nghiệm liên quan đến "pháp thuật" bằng một loại "logic" vậy thì hầu như tất cả các thần thông đã biết đều có thể được coi là những thứ "có thể được tính toán bằng máy Turing".
+
+Nhưng, thần thông không thể tính toán bằng máy Turing, tương tự cũng tồn tại.
+
+Ví dụ như, năng lực đặc thù của việc quá khứ vị lai quy về một thân.
+
+Khác với một số tác phẩm giả tưởng có phong cách kỳ lạ, bấm ngón tay tính toán biết trước bao nhiêu năm, biết sau bao nhiêu năm nhưng lại chỉ có thể đi theo một nhân quả duy nhất, lại ngay cả một chút cây công nghệ vượt thời đại cũng không thể điểm ra.
+
+Ở vũ trụ này, chỉ cần "biết trước một giây tiếp theo" của sự tiên tri hữu hạn, liền đủ để khiến luật nhân quả truyền thống sụp đổ.
+
+Khi hành công, không cần phải thiết kế phức tạp – chỉ cần biết trước trạng thái của một giây tiếp theo, liền có thể tự động tìm ra giải pháp tối ưu.
+
+Mà khi vẽ bản thiết kế, cũng có thể thông qua việc không ngừng dự đoán vị trí của đầu bút ở giây tiếp theo, để tự dưng hoàn thành bất kỳ thiết kế kinh thiên động địa nào.
+
+Chỉ cần đến được "một giây" của tương lai.
+
+Đương nhiên, hiện tượng "nhân quả sai loạn" này, có lẽ chỉ là ảo giác cố hữu của sinh linh phàm tục, tương tự như cái nhìn nông cạn của ếch ngồi đáy giếng. Tương Hình Chi Đạo đã tiết lộ, thời không không có mũi tên tuyệt đối, nhân quả không có sự trước sau tuyệt đối. Nhưng, trí tuệ chỉ có thể suy nghĩ theo logic thời gian tuyến tính này, lại chỉ có thể cảm nhận được "nhân quả" với nhân ở quá khứ, quả ở tương lai.
+
+Vương Kỳ chỉ hai lần cảm nhận được năng lực này, một là Tâm Tưởng Sự Thành, một là Long Hoàng bệ hạ. Năng lực đọc tâm không chút kiêng dè nhưng tuyệt đối không đọc những "ký ức không muốn người khác biết" tuyệt đối không vượt qua quy phạm tự thân của Long Hoàng bệ hạ, đã đủ khiến người ta chấn động. Mà lời kể không phù hợp với thời gian về nội chiến Thiên Nhân của Tâm Tưởng Sự Thành, lại càng khiến người ta chấn động hơn.
+
+Nói cách khác, con đường đạt được từ "máy Turing" đến "máy phi Turing" thậm chí là "siêu máy Turing" thông qua thủ đoạn Tiên đạo, thực ra đã có từ rất sớm.
+
+Đó chính là.. "tu luyện đến cảnh giới quá khứ vị lai quy về một thân".
+
+Trong quá trình này, liền bao gồm sự quá độ từ "máy Turing" đến "siêu máy Turing".
+
+Trong công nghệ đen mà Thiên Nhân Đại Thánh đóng gói trong "Nguyên Anh Pháp" liền bao gồm "làm thế nào để tự tay tạo ra siêu máy Turing".
+
+Đương nhiên, người vừa mới bước lên cảnh giới đó, vẫn chưa thể tùy ý dự đoán tương lai. "Siêu máy Turing" do công thể của họ tạo thành, giống như "máy trần" vậy, cần không ngừng tích lũy, mới có thể phát triển hoàn toàn chức năng của nó.
+
+Nhưng điều tồi tệ là..
+
+"Thật không may, từ những tài liệu mà Vạn Pháp Môn Vương Kỳ nộp trong năm nay (chú thích tám) việc tu hành giai đoạn sau của Nguyên Anh Pháp rất có thể không bao gồm việc xây dựng loại siêu máy Turing này. Năng lực vượt qua logic thời gian tuyến tính này, rất có thể chỉ là để tiếp tục cải tạo ý thức, cuối cùng tải ý thức lên 'siêu máy Turing' thực sự là Tứ Thập Cửu Đạo, đạt đến cảnh giới 'ký thác Đại Đạo, bất tử bất diệt'.."
+
+Vương Kỳ đọc những dòng chữ này, trong lòng lại hơi chùng xuống một chút.
+
+Cái gọi là "tài liệu nộp trong năm nay" chính là chỉ những điều mắt thấy tai nghe về thế giới dưới lòng đất.
+
+Trong đó quan trọng nhất, tự nhiên là cuộc đối thoại với Tâm Tưởng Sự Thành.
+
+Tâm Tưởng Sự Thành đã nâng cao hiểu biết của hắn về Nguyên Anh Pháp đến một mức độ điên cuồng. Mà phần hiểu biết có thể chuyển hóa thành ngôn ngữ trần thuật trong đó, toàn bộ đều được hắn nộp lên.
+
+Mà Đồ Linh chân nhân chính là dựa trên phần hắn nộp lên, để đưa ra những suy đoán sâu hơn.
+
+Nơi trở về cuối cùng mà Thiên Nhân Đại Thánh chuẩn bị cho sinh linh phàm tục chính là "hợp đạo" hoàn thành bất tử bất diệt. Đương nhiên, họ không ép buộc sinh linh phàm tục hợp đạo, nhưng cũng không cần thiết phải thiết kế thêm một hệ thống "không hợp đạo nhưng có thể sở hữu năng lực tương đương với hợp đạo".
+
+Mà "giới hạn hợp đạo" của Tiên nhân Nguyên Anh Pháp cũng chính vì thế mà có. Trong dự tính của Thiên Nhân Đại Thánh, bước này sớm đã nên hợp đạo rồi. Ngươi không hợp đạo cũng là tự do của ngươi, nhưng họ cũng không có lý do gì để thiết kế thêm cảnh giới phía sau nữa. Hơn nữa, bước này đã vượt xa cảnh giới "vĩnh sinh" đơn thuần.
+
+Đã cho ngươi sự sống vĩnh hằng, cũng coi như là hết lòng hết dạ rồi đúng không?
+
+Mà trong suy đoán của Đồ Linh chân nhân, "quá khứ vị lai quy về một thân" có lẽ chỉ là khúc dạo đầu của việc thân hợp Đại Đạo. Thông qua đặc tính siêu phàm của việc quá khứ vị lai quy về một thân, tiếp tục cải tạo ý thức của người tu hành, khiến cho ý thức của họ có thể thích ứng với "Tứ Thập Cửu Đạo" một siêu máy Turing có lẽ hoàn toàn không tuân theo logic thời gian tuyến tính.
+
+Bước này từ "bình thường" đến "siêu phàm" có lẽ cần rất lâu – theo Vương Kỳ thấy, đây chính là việc khiến một con cá chỉ biết bơi theo một hướng học cách đi bộ, học cách bay. Điều này có lẽ còn cần thời gian lâu hơn cả việc cá tiến hóa thành loài bò sát, loài chim.
+
+Nhưng, khởi điểm của bước này chính là "vĩnh sinh" rồi đúng không?
+
+Thời gian thật sự không đáng giá lắm.
+
+Mà bài tổng thuật này của Đồ Linh chân nhân, chính là tổng kết mối quan hệ giữa tu luyện và lý thuyết toán học ở giai đoạn hiện tại, sau đó trình bày nhận thức mới của Ly Tông về "logic" và "nhân quả" sau cuộc khủng hoảng toán học gần đây nhất, và đưa ra triển vọng cho công việc "tu luyện đến quá khứ vị lai quy về một thân và thu được siêu máy Turing".
+
+Mà phía sau bài luận văn này, lại đính kèm một lời phê ngắn gọn. Đến từ Thương Sinh Quốc Thủ Phùng Lạc Y. Ông ta chỉ ra vài điểm mấu chốt trong luận điểm của Đồ Linh chân nhân, và yêu cầu tất cả các học giả nhìn thấy bài luận văn này tích cực hưởng ứng.
+
+— Xem ra đây chính là lý do phải gửi đến tay ta rồi?
+
+"Tài liệu quan trọng" trong bài tổng thuật này là do hắn đánh cược bằng tính mạng mà có được, "tính không quyết định được" làm nền tảng lý thuyết nhất lại liên quan mật thiết đến hắn, thậm chí "cuộc khủng hoảng toán học gần đây nhất" hoàn toàn là do hắn gây ra.
+
+Ngoài ra, nói đến tu pháp có mối liên hệ mật thiết nhất giữa "công thể" và "logic toán học, lý thuyết toán khí" vẫn là "Hư Tướng Tu Pháp" – do Vương Kỳ phát minh.
+
+Nếu nói cuộc thảo luận lớn như vậy mà không thông báo cho Vương Kỳ, thì cũng không hợp lý.
+
+Vương Kỳ thậm chí có thể tưởng tượng, đằng sau một bài luận văn mang tính chất tổng thuật, là một kế hoạch khổng lồ và vô số cường giả có liên quan.
+
+Nhưng..
+
+"Ta nghi ngờ việc thảo luận như vậy ở giai đoạn hiện tại có ý nghĩa lớn đến đâu.."
+
+Vương Kỳ rơi vào trầm tư.
+
+Lý do hắn có thể chiến thắng Tâm Tưởng Sự Thành, chính là vì hai điểm "trong vũ trụ này không tồn tại cường giả có thể đảo ngược luật nhân quả" và "ý thức của Tâm Tưởng Sự Thành rất dễ dàng có thể đảo ngược luật nhân quả" – mà kết quả cuối cùng thu được, chính là "nỗi sợ hãi" của hắn; ý thức của Tâm Tưởng Sự Thành trước khi toàn tri toàn năng sẽ bị cơ chế tường lửa tự mang của Tứ Thập Cửu Đạo xóa bỏ.
+
+Sau đó, nỗi sợ hãi này đã bị cưỡng chế thực thi.
+
+Bởi vì, chỉ cần có một cường giả cấp bậc Thiên Nhân Đại Thánh tồn tại, cục diện vũ trụ sẽ không như vậy.
+
+Mà suy luận sâu hơn liền có thể biết, cái gọi là "tiên tri hữu hạn" tất nhiên là "hạn chế rất lớn".
+
+Nếu không, Long Hoàng còn làm thực chứng làm gì?
+
+Nếu thật sự có thể thu được tất cả mọi thông tin của bất kỳ thời điểm nào ở giây tiếp theo, vậy thì thông qua việc không ngừng dự đoán "vị trí của đầu bút ở giây tiếp theo" liền thật sự có thể tự dưng viết ra bất kỳ thông tin nào, bất kỳ công thức nào, bất kỳ kết luận nào, bất kỳ sự thật nào!
+
+Rào cản mà ngay cả cường giả mạnh nhất trong vũ trụ có thể quan sát được như Long Hoàng cũng không thể thoát ra, để cho Nhân tộc hiện tại đi làm.. có chút tuyệt vọng.
+
+Nhưng mặt khác..
+
+Hắn lại không thể thờ ơ.
+
+Bởi vì, kế hoạch cuối cùng của hắn – đột nhập vào trục tâm vũ trụ, tìm kiếm thông tin sáng thế, liền cần sự hỗ trợ của siêu máy Turing.
+
+Kế hoạch ban đầu của hắn là lợi dụng hình thái thời không đặc biệt bên trong lỗ đen để xây dựng siêu máy Turing. Mà đánh giá của Phùng Lạc Y về ý tưởng này lại là.. "ý tưởng viển vông".
+
+Mà bây giờ, dường như các nhà toán học Ly Tông của Thần Châu đã tìm ra một con đường có tính khả thi lớn hơn.
+
+Trước đây hắn không cân nhắc dùng bản chất của "quá khứ vị lai quy về một thân" để làm siêu máy Turing bằng xương bằng thịt, chính là vì hắn đã có nhận thức "tiên tri hữu hạn của quá khứ vị lai quy về một thân không thể dùng như vậy".
+
+Mà nhận thức này lại là do Tâm Tưởng Sự Thành truyền thụ.
+
+Đồ Linh chân nhân lại thiếu đi phần tri kiến chướng này so với Vương Kỳ, quả nhiên là thiên tài tuyệt thế.
+
+Cho nên ý tưởng trong bài tổng thuật này, và "kế hoạch vĩ đại" dưới ý tưởng này, quả thực đáng tin cậy hơn kế hoạch ban đầu của Vương Kỳ.
+
+Ừm, sự khác biệt giữa "tỷ lệ thành công lớn hơn hoặc bằng không" và "tỷ lệ thành công lớn hơn không".
+
+Chưa kể tỷ lệ thành công của kế hoạch Đồ Linh chân nhân là mười mũ trừ mấy chục lần, cuối cùng vẫn mạnh hơn Vương Kỳ một chút.
+
+Hơn nữa, "hành động lớn" lần này của Tiên Minh cũng quả thực liên quan đến "kế hoạch lớn" của Vương Kỳ.
+
+Kế hoạch của Đồ Linh chân nhân thuận lợi, vậy thì đề xuất tìm kiếm trục tâm vũ trụ của mình sẽ càng được coi trọng hơn.
+
+Nhưng mà..
+
+"Ừm, chỉ từ biểu hiện của Tâm Tưởng Sự Thành mà xem, kế hoạch này không biết cần tiêu hao bao nhiêu nhân lực vật lực, bao nhiêu thời gian bao nhiêu trí tuệ nữa.."
+
+Vương Kỳ thấp giọng nói như vậy.
+
+Nếu kế hoạch lớn này liên quan đến quá nhiều tài nguyên, vậy thì cũng có ảnh hưởng tiêu cực đến sự phát triển của hắn.
+
+Dù sao, Vương Kỳ biết, đây là một hạng mục "trong thời gian ngắn" không thể thu được hồi báo.
+
+— "Thời gian ngắn" ở đây là "thời gian ngắn" của trường sinh giả.
+
+Tuy nhiên, nói đi cũng phải nói lại..
+
+"Cường giả có tu vi cao nhất Tiên Minh lại đi đến bước này rồi sao?"
+
+Dưới đây là chú thích cho các thuật ngữ khoa học xuất hiện trong các đoạn văn vừa rồi
+
+Siêu tân tinh (超新星 Supernova); Một vụ nổ sao cực kỳ mạnh mẽ, giải phóng một lượng năng lượng khổng lồ và vật chất ra không gian.
+
+Sản phẩm cyber hóa / Tái bác hóa sản vật (賽博化產物 Cybernetic product); Các sản phẩm kết hợp giữa máy móc, điện tử với cơ thể sinh học, hoặc các hệ thống được điều khiển, tăng cường bằng công nghệ.
+
+Cường hóa nghĩa thể (強化義體 Enhanced prosthesis); Các bộ phận cơ thể nhân tạo (tay, chân giả, v.v.) được cải tiến, tăng cường chức năng vượt trội so với bộ phận tự nhiên hoặc các loại nghĩa thể thông thường.
+
+Thép carbon (碳鋼 Carbon steel); Một loại hợp kim của sắt và carbon, trong đó carbon là nguyên tố hợp kim chính.
+
+Thép không gỉ (不鏽鋼 Stainless steel); Một loại hợp kim của sắt, chứa ít nhất 10.5% crôm, có khả năng chống ăn mòn cao.
+
+Klý thuyết của Grothendieck / Cách La Đằng Địch Khắc Klý luận (格羅滕迪克K理論 Grothendieck Ktheory); Một công cụ mạnh mẽ trong hình học đại số và topo đại số, được phát triển bởi Alexander Grothendieck, liên quan đến việc nghiên cứu các bó vectơ trên các không gian hình học. Chữ "K" bắt nguồn từ "Klasse" trong tiếng Đức, có nghĩa là "lớp".
+
+Huyền Luận / Lý thuyết dây (弦論 String Theory); Một khuôn khổ lý thuyết trong vật lý trong đó các hạt điểm được thay thế bằng các đối tượng một chiều gọi là dây. Nó nhằm mục đích thống nhất cơ học lượng tử và thuyết tương đối rộng.
+
+Phái Bourbaki / Bố Nhĩ Ba Cơ học phái (布爾巴基學派 Bourbaki group); Tên của một nhóm các nhà toán học Pháp hoạt động từ những năm 1930, với mục tiêu viết lại toàn bộ toán học trên một nền tảng hình thức và chặt chẽ.
+
+Giải Wolf (沃爾夫獎 Wolf Prize); Một giải thưởng quốc tế uy tín được trao tặng hàng năm tại Israel cho các nhà khoa học và nghệ sĩ xuất sắc.
+
+Giải Nobel (諾貝爾獎 Nobel Prize); Một bộ các giải thưởng quốc tế thường niên được trao cho những cá nhân có đóng góp xuất sắc trong các lĩnh vực vật lý, hóa học, y học hoặc sinh lý học, văn học và hòa bình.
+
+Giải Fields (菲爾茨獎 Fields Medal); Một giải thưởng được trao cho hai, ba hoặc bốn nhà toán học dưới 40 tuổi tại mỗi kỳ Đại hội Toán học Quốc tế (ICM) của Liên đoàn Toán học Quốc tế (IMU) diễn ra bốn năm một lần. Thường được coi là giải thưởng danh giá nhất trong toán học.
+
+Hiệu ứng quang điện (光電效應 Photoelectric effect); Hiện tượng các electron bị bật ra khỏi một vật liệu khi có ánh sáng (hoặc bức xạ điện từ khác) chiếu vào nó. Einstein đã giải thích hiện tượng này và nhận giải Nobel Vật lý năm 1921 cho công trình này.
+
+Phẫu thuật cắt thùy trán / Ngạch diệp thiết trừ thuật (額葉切除術 Lobotomy); Một phương pháp phẫu thuật thần kinh gây tranh cãi, trong đó các kết nối đến và đi từ thùy trán của não bị cắt đứt.
+
+Insulin bò / Ngưu di đảo tố (牛胰島素 Bovine insulin); Insulin được chiết xuất từ tuyến tụy của bò, từng được sử dụng rộng rãi để điều trị bệnh tiểu đường trước khi insulin người tái tổ hợp được phát triển.
+
+Tính toán Turing (圖靈計算 Turing computation); Các phép tính hoặc các vấn đề có thể được giải quyết bằng một máy Turing, một mô hình tính toán trừu tượng.
+
+Máy Turing (圖靈機 Turing machine); Một mô hình toán học của tính toán mô tả một máy trừu tượng có khả năng thao tác các ký hiệu trên một dải băng theo một bảng các quy tắc. Mặc dù đơn giản, máy Turing có thể được điều chỉnh để mô phỏng logic của bất kỳ thuật toán máy tính nào.
+
+Máy tính sai phân / Sai phân cơ (差分機 Difference engine); Một loại máy tính cơ học tự động được thiết kế để tính toán các bảng đa thức. Charles Babbage đã thiết kế một vài phiên bản vào thế kỷ 19.
+
+Kiến trúc Von Neumann (馮諾依曼架構 Von Neumann architecture); Một kiến trúc máy tính trong đó chương trình và dữ liệu được lưu trữ trong cùng một không gian bộ nhớ và được truy cập qua cùng một bus dữ liệu. Hầu hết các máy tính hiện đại đều dựa trên kiến trúc này.
