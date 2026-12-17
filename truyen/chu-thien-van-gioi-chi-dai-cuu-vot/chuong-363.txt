@@ -1,0 +1,85 @@
+Chương 363: Bạn Trả Tiền
+
+Lý Kiệt đưa Tô Minh Ngọc về chỗ ở, sau đó trò chuyện đơn giản vài câu rồi rời đi. Hắn cũng không lo lắng người khác nhận ra mình, danh tiếng của Lý Kiệt tuy lớn, nhưng phần lớn những người có thể nhận ra hắn đều là tân sinh, mà những học sinh lưu lại trường trên cơ bản đều là sinh viên năm 4 hoặc nghiên cứu sinh đang học, tân sinh đứng đầu như Tô Minh Ngọc thì ít càng thêm ít.
+
+Huống chi nam sinh đưa nữ sinh vào ký túc xá lại không chỉ Lý Kiệt một người, ánh mắt tùy tiện quét một cái, trong mười nữ sinh thì có năm người được nam sinh đưa, Lý Kiệt chìm trong đại quân đưa người không chút nào thu hút.
+
+Sau khi đưa xong Tô Minh Ngọc, Lý Kiệt đi tới một tòa ký túc xá khác, tòa này là chuyên dành cho nam sinh ở. Tầng một đến tầng ba là phòng ngủ dành cho sinh viên chưa tốt nghiệp lưu trú, tầng bốn là tầng chuyên dụng của nghiên cứu sinh. Học sinh hợp tác với Lý Kiệt là một nghiên cứu sinh đang học, nói là hợp tác, trên thực tế người chiếm giữ địa vị chủ đạo tuyệt đối trong đó là Lý Kiệt.
+
+Phát triển game thể loại nông trại đơn giản, nếu không phải vì Lý Kiệt cần thỉnh thoảng làm thêm "ngẫu nhiên gặp" Tô Minh Ngọc, hắn hoàn toàn có thể một mình làm. Sở dĩ tìm một đối tác chủ yếu là để giảm bớt công việc của bản thân.
+
+Lý Kiệt đã sớm ngay từ lúc tiến vào phó bản đã bắt đầu kế hoạch chuyện này, trước đó tuy rằng chưa từng học lập trình, nhưng hơn nửa năm thời gian đã đủ Lý Kiệt nắm giữ kỹ năng này.
+
+Đương nhiên, nếu thật sự muốn Lý Kiệt một mình đi phát triển client game cỡ lớn, vậy khẳng định là không hiện thực, bất quá dùng để phát triển game web thể loại nông trại thì dư dả.
+
+Game đang phát triển vẫn tiếp tục cách gọi "Nông Trại Vui Vẻ", mã nguồn hạch tâm tất cả đều do Lý Kiệt cung cấp, nghiên cứu sinh Ngụy Lâm chỉ phụ trách hoàn thành nhiệm vụ Lý Kiệt bố trí xuống, những ngoại vụ đàm phán các loại khác đều không cần hắn quản.
+
+Ngụy Lâm nhìn thấy Lý Kiệt lúc thần sắc mười phần kích động; "Thiên Đông, công việc ngươi giao cho ta trên cơ bản đều hoàn thành rồi, bất quá có một chút không biết nên nói hay không nên nói?"
+
+"Nói!"
+
+"À, chính là, chính là game này thật có thể kiếm tiền sao? Ta hôm qua chơi một chút, cảm giác có chút vô vị."
+
+Game nông trại bản độc lập khẳng định là vô vị, nhưng mà một khi gia nhập thuộc tính xã giao vậy liền hoàn toàn khác biệt rồi. Lý Kiệt cũng không đem kế hoạch toàn bộ nói cho Ngụy Lâm, trang web xã giao trong nước mới vừa hưng khởi không bao lâu, Ngụy Lâm lập tức không nhớ nổi cũng là chuyện bình thường.
+
+Sở dĩ game online hưng khởi, chính là bởi vì mọi người có thể ở trong thế giới mạng ảo cấu trúc một không gian ký thác tình cảm và phát tiết. "Nông Trại Vui Vẻ" nhìn như đơn giản, trên thực tế thỏa mãn dục vọng thăng cấp của mọi người, tâm lý tham món lời nhỏ, là một game nhỏ vừa không cần bỏ ra quá nhiều thời gian lại có thể giảm bớt áp lực.
+
+Trong sinh hoạt hàng ngày, nhân viên bán hàng thường thường chỉ cần nắm giữ tốt ba loại tâm thái của người tiêu dùng liền có thể không gì không thuận lợi; theo số đông, ganh đua so sánh, hư vinh.
+
+Thí dụ như công ty Apple, nó chính là một mực bắt lấy ba loại tâm thái này.
+
+"Nông Trại Vui Vẻ" nho nhỏ đồng dạng bắt lấy ba loại tâm thái này, mấu chốt là hoàn cảnh xã hội năm 08 lại chưa từng trải qua xung kích của điện thoại thông minh, gia nhập thuộc tính xã giao, "Nông Trại Vui Vẻ" làm sao có thể không hot?
+
+Điểm này không thể nghi ngờ, Lý Kiệt vỗ vỗ bả vai Ngụy Lâm mở miệng nói.
+
+"Yên tâm đi, có ta ở đây, khẳng định không có vấn đề gì. Đúng rồi, đã dự án hoàn thành rồi, ngày mai ta liền đem khoản tiền cuối cùng chuyển cho ngươi."
+
+Ngụy Lâm đến từ nông thôn, điều kiện gia đình tương đối khó khăn, làm người lại tương đối chất phác thành thật. Lời hắn vừa nói kỳ thật cũng không phải vì muốn tiền, trên dự án này hắn đã kiếm không ít tiền rồi.
+
+Lý Kiệt ban đầu cho hắn thù lao là hai vạn tệ lại thêm mười phần trăm thu nhập hậu kỳ, hai vạn tệ chia ba lần thanh toán, khi tiến độ dự án mỗi lần đẩy mạnh 30%, 40%, 30% thì lần lượt từng nhóm thanh toán. Kỳ thật cho dù khoản tiền cuối cùng không lấy được, Ngụy Lâm cũng không để ý, vấn đề hắn vừa rồi chủ yếu là lo lắng Lý Kiệt thua lỗ.
+
+"Thiên Đông, ngươi đừng hiểu lầm a.."
+
+Lý Kiệt hai tay đối xuống ấn ấn, ra hiệu Ngụy Lâm không cần tiếp tục nói xuống. Hắn đương nhiên biết Ngụy Lâm không phải người như vậy, nếu thật là người như vậy Lý Kiệt làm sao có thể dùng. Thân là Lý *Văn Ngu Tài Tử* Đại Minh Các Lão *Điệp Hải Truyền Kỳ* Nhiếp Chính Hoàng Thúc *Kiệt*, điểm nhìn người này vẫn là có.
+
+"Ta biết ngươi không phải ý tứ đó, hai ngày này ngươi có thể hơi nghỉ ngơi một chút, chờ ta dự án đàm phán tốt rồi sau đó ngươi có thể có việc bận rồi."
+
+Lý Kiệt dự định cùng công ty Ngũ Phân Chung dùng sách lược tương tự, tạm thời không trực tiếp tìm Chim Cánh Cụt đàm phán, trước tiên cùng 校內 (XiaoNei), Khai Tâm (Kaixin), 4399, 51, các trang web xã giao cỡ nhỏ khác hợp tác, chờ "Nông Trại Vui Vẻ" chính thức phát lực lại cùng Chim Cánh Cụt tiến hành đàm phán.
+
+Làm như vậy không phải vì tranh đoạt quyền chủ đạo, mà là vì bán một cái giá tốt. Trang mạng Chim Cánh Cụt lúc này đã là bá chủ lĩnh vực xã giao, địa vị không thể lay chuyển, muốn cùng trang mạng Chim Cánh Cụt đàm phán ngang hàng căn bản liền không khả năng.
+
+"Nông Trại Vui Vẻ" liên quan đến khoản tiền khởi động đầu tiên của kế hoạch tương lai, Lý Kiệt tự nhiên là mười phần quan tâm. Ở ký túc xá Ngụy Lâm lại đợi hơn nửa ngày, chơi một chút bản đầu tiên Nông Trại Vui Vẻ. Lòng của Ngụy Lâm rất tỉ mỉ, tinh thần trách nhiệm mạnh, hoàn thành nhiệm vụ không chút nào suy giảm.
+
+Cơ chế ứng dụng của bản đầu tiên Nông Trại Vui Vẻ tương đối đơn giản, chỉ có chức năng trồng rau, trộm rau đơn giản. Một số nội dung thăng cấp hậu kỳ Lý Kiệt cũng không lập tức thả ra, chủ yếu là vì phòng ngừa người khác bắt chước, thứ này muốn bắt chước quá đơn giản rồi, nếu như không thể bảo trì sáng tạo dẫn đầu, rất có thể bị chết đuối trên mạng.
+
+"Làm rất tuyệt, không có vấn đề lớn gì, một số vấn đề nhỏ ta trở về sửa chữa một chút là được rồi, cái đĩa cứng này ta trước mang đi, quay đầu chờ tin tức tốt của ta đi!"
+
+Ngụy Lâm cười gật gật đầu, học đệ trước mắt tuy rằng so với hắn trẻ tuổi, nhưng hắn vẫn là rất bội phục Lý Kiệt, bất luận là trên chuyên ngành hay là trên sinh hoạt, bản thân xa xa không bằng vị học đệ này.
+
+"Ừm, được."
+
+Lý Kiệt đi ra tòa ký túc xá nam sinh ngẩng đầu nhìn thoáng qua sắc trời, đã gần chập tối, một buổi chiều thời gian không biết không giác liền trôi qua rồi. Tô Minh Ngọc hôm nay bởi vì chuyển ký túc xá khó được xin nghỉ, từ trong túi lấy ra điện thoại di động gửi cho Tô Minh Ngọc một tin nhắn.
+
+"Minh Ngọc, xuống ăn cơm."
+
+Đinh đông!
+
+Đại khái qua một phút, tin nhắn của Tô Minh Ngọc liền trả lời lại.
+
+"?"
+
+"Vừa mới hoàn thành một kiện đại sự, vui vẻ, ta mua rau, ngươi trả tiền, ta nấu cơm."
+
+Tô Minh Ngọc trong ký túc xá chặt chẽ nắm điện thoại di động, ở trang chỉnh sửa tin nhắn đánh rồi lại xóa, xóa rồi lại đánh, do dự rất lâu, cuối cùng nhẹ nhàng gửi đi một chữ.
+
+"Được."
+
+Số người lưu lại trường nghỉ đông kỳ thật cũng không nhiều, trường học an bài bốn người một phòng, lúc này trong ký túc xá chỉ còn lại Tô Minh Ngọc một mình, ba người khác đã sớm đi ra ngoài rồi. Tô Minh Ngọc nguyên bản định đun một bình nước sôi đem màn thầu mua buổi sáng ngâm một chút, ăn kèm dưa muối đối phó một bữa.
+
+Lý Kiệt ở lầu dưới đợi một lát, đinh đông, tin nhắn đến rồi, nhìn thấy trên mặt chữ "Được" kia khóe miệng không khỏi lộ ra một tia ý cười, không qua một lát liền nghe thấy bạch bạch bạch tiếng xuống lầu, người đến rõ ràng là một đường chạy chậm xuống lầu.
+
+Tô Minh Ngọc đi tới gần khẽ thở dốc nói; "Không có ý tứ, để ngươi đợi lâu rồi."
+
+Lý Kiệt mỉm cười; "Không sao, đi thôi."
+
+Dưới bầu trời hôn ám, thân ảnh một nam một nữ dần dần biến mất trong khuôn viên trường.

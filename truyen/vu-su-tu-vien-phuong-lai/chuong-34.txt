@@ -1,0 +1,87 @@
+Chương 35: Đặc thù phương thức ( thượng )
+
+Vào đêm Wimpal lâu đài thoạt nhìn so ngày xưa muốn trầm trọng rất nhiều, tầng tầng lớp lớp mây đen che khuất ánh trăng, làm hơn phân nửa cái lâu đài đều lâm vào đến một mảnh trong bóng tối. Chỉ có kia tinh tinh điểm điểm ngọn đèn dầu chiếu sáng lên số rất ít góc, lại cũng lệnh người cảm thụ không đến nhiều ít độ ấm.
+
+ Dựa vào bên cửa sổ Loren nhiều ít có chút tâm tình phức tạp nhìn bên ngoài. Dựa theo quá khứ chính mình, căn bản sẽ không đi để ý nhiều người khác chết sống —— bọn họ cùng chính mình đều không phải là quan hệ họ hàng, thậm chí này tòa học viện tuyệt đại đa số người, cũng không biết chính mình cũng là nơi này học đồ. Chính mình tùy thời đều có thể đi luôn.
+
+ Bất quá hiện tại, tiếp tục vì này tòa học viện cống hiến sức lực vẫn như cũ là rất có lợi lựa chọn…… Ít nhất chính mình đã đạt được bọn họ tín nhiệm, hơn nữa vừa mới vừa qua khỏi đi mấy tháng, kế tiếp còn có rất nhiều thời gian. Bất luận là về thế giới này tri thức, vẫn là hư không ma pháp, chính mình sở hiểu biết vẫn như cũ còn xa xa không đủ.
+
+ Đến nỗi giáo hội —— trước nay đến Wimpal học viện ngày đó bắt đầu, Loren liền chưa từng có để ý quá cái này. Bất luận học viện cuối cùng như thế nào, chính mình đều chỉ là cái nho nhỏ học đồ mà thôi. Huống chi Draco đều bị chính mình đốt thành tro, liền tính lại lợi hại người cũng không có khả năng biết vị này giả mạo giáo sĩ là chết như thế nào.
+
+ Bất luận là Thánh Thập Tự giáo hội, cũng hoặc là trốn tránh đang âm thầm nào đó người, bọn họ mục đích đều khẳng định ở học viện trên người, chỉ cần chính mình cũng đủ cẩn thận, liền sẽ không bị ương cập cá trong chậu.
+
+ “Nếu ta là ngươi, liền sẽ tiểu tâm phía sau.”
+
+ Không có nghe được cửa mở thanh âm, nhưng chờ đến Loren quay đầu lại thời điểm, Dalton Kander đã đứng ở chính mình trước mặt, cứng đờ mặt ở hơi hơi ánh lửa hạ có vẻ sâu thẳm; “Bọn họ hai cái đâu?”
+
+ “Isaac không có gì ý kiến, chỉ là oán giận không thể đi thư viện —— nhưng là râu ria, hắn vẫn là thực hảo lừa gạt.” Loren đương nhiên biết Dalton nói người là ai; “Đến nỗi Ain…… Ain tựa hồ giống như đã nhận ra cái gì, bất quá xuất phát từ đối ngài tín nhiệm, nhưng thật ra không có hỏi nhiều.”
+
+ Dalton gật gật đầu tỏ vẻ vừa lòng, nhưng biểu tình như cũ không có gì biến hóa; “Lần này sự kiện xác thật vượt qua dự tính, nhưng còn chưa tới yêu cầu làm học đồ cũng tham dự tiến vào nông nỗi.”
+
+ Liền tính là làm cho bọn họ tham dự tiến vào, chỉ sợ cũng giải quyết không được cái gì vấn đề, chỉ có thể làm sự tình trở nên càng phiền toái. Lần này sự kiện hiển nhiên là giáo hội tại cố tình nhằm vào học viện, đã không phải học đồ nhóm có thể đụng vào phạm vi.
+
+ “Kế tiếp một đoạn thời gian, ta sẽ phi thường vội —— có lẽ hai tháng, có lẽ ba cái. Còn lại đạo sư cũng là giống nhau, Peter viện trưởng tắc sẽ đi cùng Fabian giáo chủ hiệp thương.” Dalton bình đạm nói; “Cho nên sẽ thường xuyên không ở học viện.”
+
+ “Ngài phụ trách khu vực đại khái là nơi nào?”
+
+ “Không có.” Dalton lắc đầu; “Đạo sư nhóm sẽ thay phiên trao đổi vị trí, nhưng toàn bộ công tước lãnh phạm vi quá lớn, chẳng sợ động viên mọi người, vẫn như cũ không đủ.”
+
+ “Như vậy khắp nơi giăng lưới phương thức căn bản không làm nên chuyện gì.” Loren cau mày lắc lắc đầu; “Liền tính thật sự có thể phát hiện cái gì vấn đề, cũng căn bản không kịp giải quyết —— ngài vừa mới cũng nói, công tước lãnh phạm vi rất lớn.”
+
+ “Này chỉ là tạm thích ứng chi sách, muốn cho giáo hội nhìn đến chúng ta xác thật là có làm, cũng không có trông cậy vào thật sự có thể phát hiện nhiều ít vấn đề.” Dalton hiển nhiên rất rõ ràng; “Cho nên chân chính muốn giải quyết vấn đề, vẫn như cũ cần thiết từ Thánh Thập Tự giáo hội xuống tay.”
+
+ “Ngài có cái gì nhiệm vụ muốn giao cho ta sao?”
+
+ Dalton không có trả lời, trầm mặc nhìn chăm chú Loren biểu tình như là muốn tìm kiếm cái gì. Sau một lúc lâu mới chậm rãi mở miệng; “Xác thật như thế, nhưng đều không phải là hoàn toàn là.”
+
+ Tuy rằng chỉ có chỉ khoảng nửa khắc, nhưng Loren cũng cảm nhận được Dalton để lộ ra tới, kia một tia không tín nhiệm hương vị…… Đối phương ở che dấu điểm này, tựa hồ là không nghĩ làm chính mình nhận thấy được.
+
+ Không bị tín nhiệm điểm này hắn đảo không phải không thể lý giải, rốt cuộc chính mình chỉ tới mấy tháng; Loren cũng chưa từng có trông cậy vào quá sẽ bị người khác hoàn toàn tín nhiệm —— rốt cuộc chính hắn liền chưa bao giờ hoàn toàn tín nhiệm quá người khác, tự nhiên cũng không có khả năng trông cậy vào người khác sẽ như vậy đối chính mình.
+
+ “Ngươi hiện tại trình độ, còn không đủ để gánh vác loại này công tác —— cũng không phải lo lắng an toàn của ngươi, mà là nếu ngươi làm tạp, rất có thể lại lần nữa nguy hiểm cho đến học viện.” Dalton rốt cuộc tìm được rồi một cái không tồi lấy cớ; “Cho nên kế tiếp thời gian, ta yêu cầu ngươi tiếp tục tiến tu chú thuật học, hơn nữa đem tinh thần lực cường hóa đến giống nhau Vu Sư trình độ.”
+
+ “Này không phải tác nghiệp, càng không phải bất luận cái gì yêu cầu. Mà là ta không thể tiếp thu một cái trình độ thấp hèn người, đi tiếp nhận hắn căn bản không có khả năng hoàn thành sứ mệnh.” Dalton ngữ khí như cũ là không chút khách khí; “Ngươi kiếm thuật cùng với thổ phỉ chiến đấu kỹ xảo, ở đối mặt nguyền rủa cùng dị thường đột biến thời điểm, căn bản không làm nên chuyện gì.”
+
+ “Ta sẽ tẫn ta có khả năng.” Loren làm chính mình biểu tình tận khả năng thành khẩn một ít; “Bất luận phát sinh chuyện gì, ta đều là ngài học đồ, Dalton đạo sư.”
+
+ “Ta học đồ?”
+
+ Dalton đột nhiên ghé mắt, không phải không có trào phúng nói; “Ngươi đại khái còn không rõ, này căn bản không đáng kiêu ngạo. Thậm chí nếu bị nào đó Vu Sư biết được, ngươi còn có khả năng bị người đuổi giết, minh bạch sao?”
+
+ “Ta còn tưởng rằng ngài tin tưởng ta năng lực.” Loren không thèm quan tâm cười đáp.
+
+ “Cuồng vọng vĩnh viễn đều không phải một cái Vu Sư ứng có phẩm chất.” Dalton lạnh lùng nói; “Huống chi ngươi hiện tại căn bản không có bất luận cái gì cuồng vọng tư bản.”
+
+ “Bất quá có một chút không sai, ngươi xác thật đã chứng minh quá chính mình, hơn nữa không ngừng một lần.” Dalton trầm mặc một lát, xốc lên chính mình màu đen trường bào, đem một con hộp đưa tới Loren trước mặt; “Cho nên ta trước tiên đem thứ này giao cho ngươi, làm đối với ngươi năng lực tín nhiệm.”
+
+ “Đây là……”
+
+ “Ngươi ma trượng.” Dalton đột nhiên rũ xuống mi mắt, như là nhớ lại cái gì dường như. Ngay sau đó lại khôi phục nguyên bản biểu tình; “Nhưng ở tinh thần lực của ngươi đạt tới ứng có trình độ phía trước, ta không cho phép ngươi mở ra cái hộp này.”
+
+ Đạo sư đem ma trượng giao cho chính mình học đồ, này ở Vu Sư thế giới tương đương với “Tốt nghiệp lễ vật”, tuyên cáo một người tân Vu Sư gia nhập bọn họ.
+
+ “Tuy rằng ngươi gần học tập mấy tháng, tri thức lượng xa xa không có đạt tới tiêu chuẩn, nhưng tiêu chuẩn…… Vĩnh viễn là cho người tầm thường.” Dalton tạm dừng một lát; “Lấy thi pháp giả mà nói, ngươi hoàn toàn mới giải cấu ma chú phương thức, đã có thể làm ngươi ở chú thuật học phương diện có được một vị trí nhỏ, cũng gần là một vị trí nhỏ.”
+
+ “Đến nỗi nhiệm vụ của ngươi, chờ đến ngươi năng lực cũng đủ, ta sẽ giao cho —— nhưng tuyệt không phải hiện tại, trước đó ngươi hàng đầu nhiệm vụ là tiếp tục rèn luyện chính mình tinh thần lực, tăng tiến ngươi đối hư không nhận tri, đạt tới Vu Sư ứng có nông nỗi.ｎｅt”
+
+ “Ta có cái nghi vấn, đạo sư.”
+
+ Đột nhiên mở miệng Loren ngăn cản Dalton rời đi bước chân; “Nếu Thánh Thập Tự giáo hội thật là chuẩn bị hoàn toàn phá hủy học viện, gần là Antony thần phụ chết còn không đủ để làm được điểm này. Như vậy đối phương tin tưởng đến tột cùng từ đâu mà đến? Vẫn là nói bọn họ có mười phần nắm chắc, có thể bắt được học viện nhược điểm?”
+
+ “Muốn thật là như vậy, này chẳng phải là nói chỉnh sự kiện sau lưng chủ đạo giả, chính là Thánh Thập Tự giáo hội mỗ vị? Cũng hoặc là nói bọn họ từ lúc bắt đầu liền biết Wimpal học viện nào đó bí mật, nào đó chỉ cần bị cho hấp thụ ánh sáng ra tới liền nhất định sẽ làm công tước……”
+
+ “Ở có mười phần nắm chắc phía trước, không cần vọng hạ quyết đoán!”
+
+ Dalton trực tiếp mở miệng đánh gãy Loren, ghé mắt nhìn về phía Loren ánh mắt so vừa mới còn muốn lạnh băng đến nhiều; “Cũng không cần ôm ấp ác ý phỏng đoán, càng không cần tìm kiếm sẽ làm ngươi hãm sâu vũng bùn bí tân.”
+
+ “Ở chúng ta đi tới trên đường cất giấu rất nhiều bí mật, bất luận là chính mình cũng hoặc là người khác.” Dalton lạnh băng thanh âm ý vị thâm trường; “Liền tỷ như…… Ta chưa bao giờ dò hỏi, ngươi ở cái kia dị giáo đồ Thần Điện đến tột cùng gặp được quá cái gì.”
+
+ “Bởi vì ta cũng không để ý, cũng không để bụng —— càng quan trọng là, ngươi vĩnh viễn sẽ không ăn ngay nói thật. Cho dù là chí thân chi gian, cũng sẽ có vĩnh viễn sẽ không nói xuất khẩu bí mật, huống chi là chúng ta Vu Sư cái này từ ra đời chi sơ, liền mang theo vô số bí mật quần thể.”
+
+ Một mình lưu tại phòng nội Loren ánh mắt hơi hơi lập loè, tối tăm ánh đèn hạ chiếu rọi hắn nhiều ra một chút độ cung khóe miệng.
+
+ Ta tôn kính Dalton Kander đạo sư, ngài như thế uyển chuyển cách nói, đã trực tiếp nói cho ta đã không có khác nhau.
+
+ Là ở nhắc nhở ta, hết thảy suy đoán tiền đề đều yêu cầu thiết thực chứng cứ sao?
+
+ Vẫn là nói ngài ở cảnh cáo ta, không cần đánh học viện bất luận cái gì chú ý đâu?

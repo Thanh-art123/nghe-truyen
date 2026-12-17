@@ -1,0 +1,157 @@
+Chương 242: Hữu Hiệu Lan Tiệt
+
+Ch ư ơ ng 243 h ữ u hi ệ u ch ặ n l ạ i
+
+“ Li ề n t ạ i đ â y n ơ i? ”
+
+Acous t ớ i T ố ng chi ê u m ỹ c ấ p ra đ ị a đ i ể m, kh ô ng ngh ĩ t ớ i c ư nhi ê n li ề n ở c ẩ u tr ấ n đ ồ n bi ê n ph ò ng ph ụ c ậ n.
+
+C ẩ u tr ấ n đ ồ n bi ê n ph ò ng ph í a tr ư ớ c c á ch đ ó kh ô ng xa c ó m ộ t ch ỗ qu ả ng tr ư ờ ng, n ơ i n à y coi nh ư l à b ố n ph ư ơ ng th ô ng su ố t, lui t ớ i xe, v ò ng c á i v ò ng nh ỏ l à c ó th ể đ i tr ư ớ c c á c ph ư ơ ng h ư ớ ng.
+
+Ng ồ i ở qu ả ng tr ư ờ ng gh ế d à i th ư ợ ng, Acous d õ i m ắ t tr ô ng v ề ph í a xa, nh ì n nh ì n c ẩ u tr ấ n đ ồ n bi ê n ph ò ng, l ạ i ph á t hi ệ n n ơ i đ ó tu ầ n tra v ệ binh đ ã thi ế u r ấ t nhi ề u.
+
+“ N ó i l ê n, c ẩ u tr ấ n hi ệ n t ạ i c ũ ng kh ô ng bi ế t nh ư th ế n à o. ”
+
+【 Kohl đ ặ c h á n s â m hi ệ n t ạ i nh ư c ũ kh ô ng c ó l ộ di ệ n, c ó ng ư ờ i n ó i h ắ n đ ã kh ô ng tr ị đ ư ợ c m à qua đ ờ i, c ũ ng c ó ng ư ờ i n ó i h ắ n hi ệ n t ạ i c ò n ở h ô n m ê b ấ t t ỉ nh d ù sao m ặ c k ệ l à lo ạ i n à o, hi ệ n t ạ i h á n s â m đ ố i v ớ i c ẩ u tr ấ n đ ã m ấ t đ i kh ố ng ch ế l ự c h ắ n m ấ y t ê n th ủ h ạ hi ệ n t ạ i c ũ ng l à tranh đ ấ u gay g ắ t, b ê n ngo à i đ ồ n bi ê n ph ò ng t ự nhi ê n mu ố n l ơ i l ỏ ng xu ố ng d ư ớ i, ph ò ng b ị ng ư ờ i m ộ t nh à. 】
+
+“ Ho ắ c! ”
+
+Acous nh ư ớ ng m à y, h ồ nghi m à nh ì n tho á ng qua th â n ả nh xu ấ t hi ệ n ở b ê n ng ư ờ i T ố ng chi ê u m ỹ.
+
+“ Ng ư ơ i l à nh ư th ế n à o bi ế t đ ế n? ”
+
+【 L à m ơ n, ng ư ơ i ch ẳ ng l ẽ kh ô ng bi ế t c ó internet lo ạ i đ ồ v ậ t n à y sao? Ta ch ỉ c ầ n l ê n m ạ ng l ư ớ t s ó ng m ộ t ch ú t, l à c ó th ể tra đ ư ợ c lo ạ i n à y kh ô ng xem nh ư b í m ậ t tin t ứ c h ả o đ i? L à ng ư ơ i qu á ki ế n th ứ c h ạ n h ẹ p. 】
+
+T ố ng chi ê u m ỹ b ĩ u m ô i, b ị Acous ch ọ c th ủ ng l ú c sau, n à ng c á c h ạ ng tr ị s ố đ ề u đ ã á m s ử a l ạ i tr ở v ề.
+
+N ế u l à kh ô ng b ị ng ư ờ i ta n ó i ph á, T ố ng chi ê u m ỹ v ẫ n l à y ê n t â m tho ả i m á i, nh ư ng l à Acous qu á kh ô ng c ó nh ã n l ự c th ấ y, đ em T ố ng chi ê u m ỹ ch ỉ nh ch ộ t d ạ ng ư ợ ng ng ù ng.
+
+Hi ệ n t ạ i ch ỉ l à tr ộ m m à đ em eo thu thu T ố ng chi ê u m ỹ đ ã t ừ ng l à c á i tr ạ ch n ữ, kh ô ng c ó tr ả i qua cao c ư ờ ng đ ộ s â u c ạ n ố m đ au tra t ấ n c ù ng c ự c đ oan th â n th ể c ả i t ạ o ph í a tr ư ớ c, c ó m ộ t đ o ạ n th ờ i gian n à ng tr ê n ng ư ờ i v ẫ n l à c ó ch ú t th ị t th ừ a.
+
+B ấ t qu á ở c ù ng Lucas ở b ê n nhau th ờ i đ i ể m, T ố ng chi ê u m ỹ v ẫ n l à th ự c g ầ y, đ á nh gi á Acous h ẳ n l à c ũ ng kh ô ng bi ế t.
+
+V ề ph ư ơ ng di ệ n kh á c, n à ng c ò n nh ớ r õ Acous c ù ng V đ ề u n ó i qua n à ng tr ọ ng n à ng nh ư ng nh ớ th ư ơ ng th ư ợ ng.
+
+Qu ả nhi ê n, Acous c ũ ng kh ô ng c ó ph á t hi ệ n c á i n à y tr ị s ố á m s ử a.
+
+【 B ấ t qu á mu ố n ta xem ra, h á n s â m ch ỉ đ ị nh c ò n s ố ng, b ằ ng kh ô ng, c ẩ u tr ấ n s ớ m th à nh m ộ t n ồ i ch á o nh ư ng h ắ n t ì nh hu ố ng hi ệ n t ạ i kh ẳ ng đ ị nh kh ô ng t ố t l ắ m. 】
+
+“ H ơ n n ữ a ng ư ờ i t ố t kh ô ng d à i th ọ, ng ư ờ i x ấ u tr ă m tri ệ u n ă m n ó i th ậ t, l ú c ấ y hoang b ả n Tam Lang đ ã ch ế t, ta r ấ t d à i m ộ t đ o ạ n th ờ i gian đ ề u kh ô ng th ể tin đ ư ợ c, c ả m gi á c h ắ n t ù y th ờ i s ẽ t ừ n ơ i đ ó nh ả y ra t ớ i. ”
+
+【 N ó i kh ô ng ch ừ ng ng ư ơ i đ o á n kh ô ng sai, qua kh ô ng bao l â u, hoang b ả n Tam Lang kh ô ng chu ẩ n th ậ t s ẽ t ừ ng ư ơ i th ấ y c ũ ng ch ư a g ặ p qua ng ư ờ i tr ê n ng ư ờ i ch ế t m à s ố ng l ạ i. 】
+
+T ố ng chi ê u m ỹ g ậ t g ậ t đ ầ u, đ em tay du ỗ i h ư ớ ng v ề ph í a m ộ t ph ư ơ ng h ư ớ ng.
+
+【 Sinh v ậ t khoa h ọ c k ỹ thu ậ t đ o à n xe t ớ i. 】
+
+“ Â n. ”
+
+Acous y ê n l ặ ng g ậ t g ậ t đ ầ u, theo sau đ i t ớ i ch í nh m ì nh xe m á y b ê n c ạ nh, v ư ợ t đ i l ê n.
+
+Qu ả nhi ê n, kh ô ng bao l â u, T ố ng chi ê u m ỹ theo nh ư l ờ i ph ư ơ ng h ư ớ ng khai l ạ i đ â y m ộ t chi ế c xe t ả i l ớ n, ch í nh v ữ ng b ư ớ c v ề ph í a đ ồ n bi ê n ph ò ng v ị tr í t ớ i g ầ n.
+
+Nh ư ng l à li ề n s ắ p đ ế n đ ồ n bi ê n ph ò ng th ờ i đ i ể m, r ồ i l ạ i ch ậ m r ã i chuy ể n bi ế n, v ò ng t ớ i r ồ i kh á c m ộ t ph ư ơ ng h ư ớ ng.
+
+Đ i ngang qua Acous b ê n ng ư ờ i th ờ i đ i ể m, Acous c ò n c ó th ể nh ì n đ ế n th ù ng xe m ặ t b ê n th ậ t l ớ n ch ủ ngh ĩ a nh â n đ ạ o GG đ á nh d ấ u, g ó c c ò n treo sinh v ậ t khoa h ọ c k ỹ thu ậ t logo.
+
+“ Trong xe m ặ t l à c á i g ì. ”
+
+【 M ộ t đ ố ng sinh m ệ nh duy tr ì h ệ th ố ng. 】
+
+“ B ê n trong ng ư ờ i? ”
+
+【 Ta kh ô ng bi ế t, ta nh ư ng kh ô ng c ó sinh m ệ nh th í nghi ệ m c ô ng n ă ng, ch ỉ bi ế t b ê n trong c ó c á i g ì thi ế t b ị. 】
+
+“ H ả o đ i. ”
+
+Acous ninh ninh motor ch â n ga.
+
+“ Ch ú ng ta theo sau. ”
+
+【 Ng ọ a t à o, ng ư ơ i li ề n nh ư th ế tr ắ ng tr ợ n t á o b ạ o m à theo sau? 】
+
+“ B ằ ng kh ô ng đ â u? ”
+
+Acous li ề n nh ư th ế c ư ỡ i motor, ch í nh đ ạ i quang minh m à đ i theo xe t ả i m ặ t sau.
+
+Th á i b ì nh ch â u v ố n d ĩ li ề n d â n c ư th ư a th ớ t, n à y chi ế c sinh v ậ t khoa h ọ c k ỹ thu ậ t xe t ả i c ó l ẽ l à v ì gi ấ u ng ư ờ i tai m ắ t, đ i v ố n d ĩ c ũ ng đ ề u l à t ư ơ ng đ ố i h ẻ o l á nh con đ ư ờ ng.
+
+M ộ t đ o ạ n hai đ o ạ n c ò n h ả o, đ i r ồ i n ử a ng à y, xe m ặ t sau v ẫ n lu ô n đ i theo chi ế c xe m á y, ng ố c t ử c ũ ng c ó th ể nh ậ n th ấ y đ ư ợ c kh ô ng đ ố i 
+
+K í nh.
+
+“ B ọ n h ọ ph á t hi ệ n ta. ”
+
+Acous ch ú ý t ớ i xe t ả i t ố c đ ộ r õ r à ng nhanh h ơ n, li ề n đ ố i v ớ i T ố ng chi ê u m ỹ n ó i.
+
+【 V ô ngh ĩ a, ng ư ơ i b ộ d á ng n à y theo d õ i b ọ n h ọ n ế u l à ph á t hi ệ n kh ô ng đ ư ợ c, ta ph ả i ho à i nghi b ọ n h ọ đ ạ i kh á i th ậ t l à đ ứ ng đ ắ n l à m bu ô n b á n. 】
+
+“ C ó th ể gi ú p ta h ắ c v ừ a xu ố ng xe t ử sao? ”
+
+【 C ó th ể, y ê u c ầ u th ờ i gian. 】
+
+“ Kia kh ô ng c ầ n. ”
+
+Acous nhanh h ơ n t ố c đ ộ, c ồ ng k ề nh xe t ả i th ự c mau li ề n b ị Acous chuy ê n m ô n tr ả i qua c ả i t ạ o xe m á y đ u ổ i theo.
+
+Theo sau, Acous đ em hai ch â n thu h ồ i, đ ạ p l ê n xe m á y đ ằ ng tr ư ớ c, ti ế p theo th ả ng ư ờ i nh ả y, th â n ả nh nh á y m ắ t li ề n ở kh ô ng trung x ẹ t qua m ộ t đ ạ o đ ư ờ ng cong, n ặ ng n ề m à n ệ n ở xe t ả i th ù ng xe th ư ợ ng.
+
+【 D ự a ng ư ơ i m ẹ n ó qu ả th ự c l à si ê u nh â n. 】
+
+T ừ Acous đ ệ nh ấ t th ị gi á c, nh ì n h ắ n ở th ù ng xe đ ỉ nh ch ó p l ạ c đ i ể m ch ỗ t ạ p ra ao h ã m, T ố ng chi ê u m ỹ nh ị n kh ô ng đ ư ợ c phun t à o n ó i.
+
+Th ù ng xe ph í a tr ê n đ ộ ng t ĩ nh t ự nhi ê n c ũ ng tr ố n b ấ t qu á b ê n trong xe ng ư ờ i ch ú ý, xe t ả i t ứ c kh ắ c b ắ t đ ầ u v ặ n v ẹ o l ê n, t ự a h ồ mu ố n đ em Acous n é m xu ố ng đ i.
+
+Nh ư ng l à Acous l ạ i tr ạ m đ ế n th ẳ ng t ắ p, gi ố ng nh ư l ò ng b à n ch â n m ọ c r ễ gi ố ng nhau, kh ô ng h ề c ó đ ã ch ị u b ấ t lu ậ n c á i g ì ả nh h ư ở ng.
+
+“ #! ”
+
+T à i x ế nh ấ t th ờ i l à m kh ô ng r õ r à ng l ắ m l à c á i g ì t ì nh hu ố ng, v ộ i v à ng đ ố i gh ế ph ụ s ú ng v á c vai, đ ạ n l ê n n ò ng b ả o v ệ nh â n vi ê n n ó i.
+
+“ M ặ t tr ê n chuy ệ n nh ư th ế n à o nhi? Xem m ộ t ch ú t! ”
+
+“ H ả o! ”
+
+B ả o v ệ nh â n vi ê n g ậ t g ậ t đ ầ u, theo sau m ở ra th ư ơ ng chi b ả o hi ể m, đ em đ ầ u d ò x é t đ i ra ngo à i.
+
+M à t à i x ế c ò n ở h ế t s ứ c ch ă m ch ú m à nh ì n t ì nh h ì nh giao th ô ng, m ộ t b ê n nhi c ò n c ẩ n c ẩ n tr ọ ng tr ọ ng m à l á i xe, đ i t ớ i S h ì nh đ ư ờ ng cong, th ử đ em t ê n n à y kh á ch kh ô ng m ờ i m à đ ế n n é m xu ố ng đ i.
+
+Nh ư ng m à, gi â y ti ế p theo, h ắ n b ê n tai đ ộ t nhi ê n truy ề n đ ế n h é t th ả m m ộ t ti ế ng, h ắ n v ộ i v à ng quay đ ầ u nh ì n v ề ph í a gh ế ph ụ, l ạ i th ấ y nguy ê n b ả n đ ồ ng đ ộ i đ ã kh ô ng th ấ y tung t í ch.
+
+Ch ỉ l à nh á y m ắ t c ô ng phu, ch í nh m ì nh b ê n ng ư ờ i li ề n thay đ ổ i ng ư ờ i.
+
+Acous đ em gh ế ph ụ ng ư ờ i n é m sau khi ra ngo à i, v ữ ng v à ng m à ng ồ i ở tr ê n ch ỗ ng ồ i, theo sau th ậ p ph ầ n l ỏ ng m à đ em m ộ t b à n tay đ á p ở t à i x ế tr ê n vai.
+
+“ B ằ ng h ữ u, xe đ ì nh m ộ t ch ú t. ”
+
+“ L ộ c c ộ c ”
+
+T à i x ế nu ố t nu ố t n ư ớ c mi ế ng, m ộ t vi ê n c ô ng ty t ậ n trung c ư ơ ng v ị c ô ng t á c s á ng l ê n n ó ng l ê n t â m ch ỉ l à thi ê u đ ố t trong nh á y m ắ t, li ề n quy ế t đ o á n m à d ẫ m h ạ phanh l ạ i.
+
+M ộ t th á ng m ấ y c á i ti ề n a, ch ơ i c á i g ì m ệ nh a l ạ i kh ô ng ph ả i hoang b ả n c ô ng ty, ch ơ i c á i g ì v õ s ĩ đ ạ o.
+
+Theo t à i x ế th à nh th à nh th ậ t th ậ t m à đ em xe d ừ ng l ạ i, Acous th â n m ậ t m à v ỗ v ỗ t à i x ế b ả vai.
+
+“ Th ự c h ả o v ì tr á nh cho ng ư ơ i l à m c á i g ì sao thi ê u th â n, ng ư ơ i tr ư ớ c ng ủ m ộ t l á t. ”
+
+D ứ t l ờ i, Acous li ề n đ em tay đ ặ t ở t à i x ế c á i ó t th ư ợ ng, t à i x ế bi ể u t ì nh t ứ c kh ắ c tr ở n ê n v ẻ m ặ t ho ả ng s ợ.
+
+“ Ch ờ, ch ờ m ộ t ch ú t ”
+
+Phanh!
+
+Acous đ em t à i x ế đ ầ u đ è l ạ i, m ộ t phen n ệ n ở xe đ ồ ng h ồ đ o th ư ợ ng.
+
+“ D ự a, xu ố ng tay c ó ch ú t tr ọ ng kh ô ng c ó vi ệ c g ì đ i? ”
+
+Acous nh í u nh í u m à y, nh ì n nh ì n đ ã v ỡ th à nh m ộ t m ả nh đ ồ ng h ồ đ o, nh ì n nh ì n l ạ i đ ỉ nh đ ầ u tr á t m ả nh v ỡ th ủ y tinh, đ ầ u m á u t ư ơ i đ ầ m đ ì a, tr ợ n tr ắ ng m ắ t t à i x ế, hi ể n nhi ê n l à t ạ m th ờ i kh ô ng chi ế m đ ư ợ c đ á p á n.
+
+【 Qu á th á o, EX, h ẳ n l à l ư u l ạ i h ắ n h ỏ i đ i ể m nhi đ ồ v ậ t. 】
+
+“ Ng ư ơ i kh ô ng ph ả i n ó i trong xe c ò n c ó ng ư ờ i đ â u? ”
+
+Acous m ở c ử a xe, t ừ tr ê n xe xu ố ng d ư ớ i, theo sau đ i t ớ i m ặ t sau th ù ng xe v ị tr í.
+
+Th ù ng xe m ô n l à kh ó a tr á i, nh ư ng Acous đ ề u kh ô ng c ầ n đ ộ ng th ủ, T ố ng chi ê u m ỹ đ ã tr ư ớ c ti ê n m ộ t b ư ớ c h ắ c nh ậ p, đ em th ù ng xe m ô n tr ự c ti ế p m ở ra.
+
+Gi â y ti ế p theo, đ ó l à th ù ng xe trung v ư ơ n v à i chi t ố i om h ọ ng s ú ng, ch ỉ h ư ớ ng v ề ph í a Acous.

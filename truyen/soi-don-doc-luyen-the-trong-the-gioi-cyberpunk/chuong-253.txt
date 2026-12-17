@@ -1,0 +1,135 @@
+Chương 253: Biến Trang Tiềm Nhập
+
+Ch ư ơ ng 254 bi ế n trang l ẻ n v à o
+
+” Jenny, ng ư ơ i kh í s ắ c nh ư th ế n à o nh ư th ế k é m? ”
+
+“ A g ầ n nh ấ t b ậ n qu á, d ự a, kh ô ng bi ế t chuy ệ n nh ư th ế n à o nhi, ch ú ng ta vi ệ n nghi ê n c ứ u hai ng à y n à y thi ế u v à i ng ư ờ i, kh ô ng ph ả i sinh b ệ nh ch í nh l à đ i v ề nh à th ă m ng ư ờ i th â n l à m đ ế n s ở h ữ u s ố ng đ ề u qu á n đ ế n d ư l ạ i ng ư ờ i tr ê n ng ư ờ i đ i.
+
+”
+
+“ Ha, v ậ y ng ư ơ i nh ư ng đ ủ xui x ẻ o. ”
+
+“ D ự a m ộ t c á i con m ẹ n ó c ô nhi, c ư nhi ê n n ó i mu ố n đ i v ề nh à th ă m ng ư ờ i th â n? C ô ng ty hi ệ n t ạ i li ề n lo ạ i l ý do n à y đ ề u ph ê? Kh ô ng đ ư ợ c h ô m n à o v ộ i xong n à y m ộ t tr ậ n nhi, ta c ũ ng ph ả i t ì m c á i l ý do xin ngh ỉ, h ả o h ả o ngh ỉ ng ơ i m ộ t ch ú t. ”
+
+Acous m ộ t b ê n nh ấ p r ư ợ u, m ộ t b ê n nghe chung quanh ng ư ờ i n ó i chuy ệ n v ớ i nhau, trong đ ó hai c á i c ô n ư ơ ng n ó i chuy ệ n kh ô ng kh ỏ i h ấ p d ẫ n h ắ n l ự c ch ú ý.
+
+“ Xem ra, Cassandra kh ô ng ph ả i duy nh ấ t m ộ t c á i ”
+
+Acous chau m à y, sinh v ậ t khoa h ọ c k ỹ thu ậ t c ư nhi ê n s ẽ tr ự c ti ế p đ ố i ch í nh m ì nh c ô ng ty b ê n trong ng ư ờ i xu ố ng tay r õ r à ng th ư ợ ng m ộ t l ầ n ki ế p xe, c ò n đ ề u l à nh â n vi ê n ngo à i bi ê n ch ế đ â u.
+
+“ Chi ê u m ỹ, ng ư ơ i h ả o sao? ”
+
+【 Đ ừ ng n ó ng v ộ i ta đ ang ở th ẩ m th ấ u ti ế n t ư m ậ t internet, c ò n h ả o ta c ó d ự ki ế n tr ư ớ c, ta tr ự c ti ế p h ư ớ ng ng ầ m m ấ y t ầ ng đ i t ì m. 】
+
+T ố ng chi ê u m ỹ xu ấ t hi ệ n ở Acous tr ư ớ c m ặ t, ng ồ i ở h ắ n đ ố i di ệ n.
+
+【 Qu ả nhi ê n kh ô ng ra ta s ở li ệ u, qu â n d ụ ng khoa h ọ c k ỹ thu ậ t c ũ ng h ả o, hoang b ả n c ũ ng h ả o, đ ề u th í ch đ em b í m ậ t ph ư ơ ng ti ệ n an b à i d ư ớ i m ặ t đ ấ t t ì m đ ư ợ c r ồ i, ng ầ m c ó m ộ t ch ỗ b í m ậ t vi ệ n nghi ê n c ứ u, ch ú ng ta đ i n ơ i đ ó l à đ ư ợ c r ồ i. 】
+
+“ C ó l ộ tuy ế n sao? ”
+
+【 C ó, y ê u c ầ u c ô ng nh â n thang m á y, ch ỉ c ó c ô ng nh â n thang m á y c ó th ể đ i th ô ng n ơ i đ ó b ấ t qu á c ó th ể đ i tr ư ớ c, ta c ó th ể n ế m th ử h ắ c đ i v à o. 】
+
+“ Â n. ”
+
+Acous m ộ t b ê n đ á p l ạ i, m ộ t b ê n ti ế p theo nghe kia hai c á i c ô n ư ơ ng đ ố i tho ạ i.
+
+“ N ó i l ê n, ch ú ng ta vi ệ n nghi ê n c ứ u c ũ ng đ i r ồ i m ộ t ng ư ờ i b ấ t qu á n à ng l à b ị đ ặ c c ô ng mang đ i, c ũ ng kh ô ng bi ế t ph ạ m v à o c á i g ì chuy ệ n n à y. ”
+
+“ A? Kh ô ng ph ả i l à đ ầ u c ơ tr ụ c l ợ i c á i g ì c ô ng ty c ơ m ậ t đ i? ”
+
+“ Nh ư th ế n à o s ẽ, kia c ô n ư ơ ng ta c ò n l à nh ậ n th ứ c, th à nh th ậ t b ổ n ph ậ n th ự c, nh ư th ế n à o kh ả n ă ng l à m lo ạ i s ự t ì nh n à y. ”
+
+“ Ta n ó i, Alyssa, ng ư ơ i ch í nh l à qu á d ễ d à ng tin t ư ở ng ng ư ờ i kh á c, tri nh â n tri di ệ n b ấ t tri t â m a, n ó i kh ô ng ch ừ ng nh â n gia sau l ư ng c ó c á i g ì ph á t t à i chi đ ạ o đ â u? Ở đ ê m chi th à nh n à y m ộ t kh ố i đ ị a ph ư ơ ng, ch í nh l à trinh ti ế t li ệ t n ữ, đ ề u c ó th ể v ì ti ề n đ i đ ư ơ ng b ờ c á t. ”
+
+“ C ũ ng l à ta nghe n ó i n à ng c ò n giao c á i l í nh đ á nh thu ê b ạ n trai, ta t ư ở ng, n à ng c ó l ẽ l à b ị m ê ho ặ c ”
+
+Acous nghe xong trong ch ố c l á t, kh ô ng l ạ i nghe đ ư ợ c c á i g ì h ữ u d ụ ng tin t ứ c sau, thanh ly trung r ư ợ u, Acous li ề n đ ứ ng l ê n, đ i theo trong đ ầ u T ố ng chi ê u m ỹ b à i h ư ớ ng d ẫ n, h ư ớ ng v ề c ô ng nh â n th ô ng đ ạ o đ i đ ế n.
+
+Sinh v ậ t khoa h ọ c k ỹ thu ậ t trang tr í c ó ch ú t qu á i qu á i, c ả m gi á c c ó ch ú t gi ố ng b ệ nh vi ệ n trang ho à ng, lu ô n l à s ẽ g ợ i l ê n Acous kh ô ng qu á t ố t đ ẹ p h ồ i ứ c, tuy r ằ ng trong kh ô ng kh í c ó nh à n nh ạ t h ư ơ ng ph â n h ư ơ ng v ị, nh ư ng Acous t ổ ng c ả m gi á c c ó th ể lo á ng tho á ng ng ử i đ ư ợ c n ư ớ c s á t tr ù ng h ư ơ ng v ị 
+
+Kh ô ng bao l â u, loanh quanh l ò ng v ò ng v à i b ư ớ c sau, Acous đ i t ớ i c á i g ọ i l à c ô ng nh â n thang m á y.
+
+“ Ch í nh l à n ơ i n à y? ”
+
+C á i n à y c ô ng nh â n thang m á y tho ạ t nh ì n dung m ạ o b ì nh th ư ờ ng, kh ô ng c ó g ì đ ặ c th ù, nh ư ng Acous m ớ i v ừ a m ộ t t ớ i g ầ n, c ử a thang m á y đ ỉ nh ch ó p li ề n s á ng l ê n quang mang, nhanh ch ó ng m à đ ả o qua Acous to à n th â n l ú c sau, đ è n ch ỉ th ị li ề n s á ng l ê n h ồ ng quang.
+
+【 Ta t ớ i thu ph ụ c. 】
+
+Acous đ ứ ng ở c ử a thang m á y kh ẩ u, l ẳ ng l ặ ng ch ờ đ ợ i.
+
+K ế t qu ả n à y nh ấ t đ ẳ ng, li ề n đ ợ i h ơ n n ử a ng à y, th ậ m ch í Acous đ ề u c ó ch ú t kh ô ng ki ê n nh ẫ n th ờ i đ i ể m, c ử a thang m á y ph í a tr ê n l ầ n n ữ a s á ng l ê n quang mang, l ạ i l ầ n n ữ a đ ả o qua Acous to à n th â n, ch ẳ ng qua l ú c n à y đ â y đ è n ch ỉ th ị, l ạ i l à s á ng l ê n l ụ c quang.
+
+Gi â y ti ế p theo, c ử a thang m á y li ề n b ị m ở ra.
+
+“ Ta b ộ th ô ng su ố t. ”
+
+Acous b ư ớ c ra b ư ớ c ch â n, đ i v à o thang m á y.
+
+“ Nh ư th ế n à o hoa nh ư th ế l â u th ờ i gian, chi ê u m ỹ, ng ư ơ i đ ư ợ c ch ư a a? ”
+
+【 D ự a n ế u l à m ạ nh m ẽ h ắ c nh ậ p n ó i, ta đ ã s ớ m xong vi ệ c nhi, nh ư ng l à nh â n gia hacker c ũ ng kh ô ng ph ả i ă n chay, th ự c d ễ d à ng b ạ i l ộ, cho n ê n ta l ấ y c á i x ả o, đ ơ n gi ả n s ử a l ạ i m ộ t ch ú t an ki ể m v ậ n h à nh logic, cho n ê n ph í đ i ể m nhi th ờ i gian. 】
+
+“ Th ì ra l à th ế, t ư ở ng qu á i chu đ á o sao. ”
+
+【 Nh ư ng kh ô ng ha h ả, hi ệ n t ạ i n à y thang m á y, ph í a tr ư ớ c ch ỉ c ầ n tr ạ m ch í nh l à c á nh â n, li ề n s ẽ b ị b ỏ v à o t ớ i nh ư ng n à y c ũ ng ho à n to à n kh ô ng b ả o hi ể m, s ớ m mu ộ n g ì v ẫ n l à s ẽ b ị ph á t hi ệ n c ó tr ụ c tr ặ c, ch ẳ ng qua l à v ấ n đ ề th ờ i gian. 】
+
+“ Â n, ch ú ng ta mau ch ó ng. ”
+
+Acous kh ô ng c ó đ ộ ng th ủ, T ố ng chi ê u m ỹ li ề n gi ú p đ ỡ Acous t ự đ ộ ng ấ n xu ố ng đ i tr ư ớ c ng ầ m m ư ờ i ba t ầ ng thang m á y.
+
+N ê n n ó i kh ô ng n ó i, Acous c ả m th ấ y, lo ạ i n à y m ọ i vi ệ c kh ô ng c ầ n ch í nh m ì nh đ ộ ng th ủ c ả m gi á c, v ẫ n l à r ấ t c ó b ứ c c á ch.
+
+Thang m á y v ậ n h à nh th ự c mau, m ư ờ i m ấ y t ầ ng l ộ tr ì nh gi â y l á t l ư ớ t qua, th ự c mau, c ử a thang m á y b ị l ầ n n ữ a m ở ra.
+
+“ K ế ti ế p đ â u? Chi ê u m ỹ? ”
+
+【 Sinh v ậ t khoa h ọ c k ỹ thu ậ t ng ầ m k ế t c ấ u l à v ò ng tr ò n c ấ u t ạ o, trung gian l à m ộ t t ò a đ ạ i h ì nh vi ệ n nghi ê n c ứ u, chung quanh v â y quanh m ộ t v ò ng h à nh lang d à i, ph â n b ố c á c lo ạ i nh ỏ, đ ộ c l ậ p ph ò ng nghi ê n c ứ u n ó i n à y đ ó ch ỉ l à l à m ng ư ơ i đ ừ ng lo l ắ ng l ạ c đ ư ờ ng, t ổ ng h ộ i đ i tr ở v ề nguy ê n đ i ể m. 】
+
+“ Ch ú ng ta mu ố n đ i trung gian đ ạ i h ì nh vi ệ n nghi ê n c ứ u? ”
+
+【 Kh ô ng, ch ú ng ta y ê u c ầ u xu ố ng ch ú t n ữ a đ i hai t ầ ng, t ì m đ ư ợ c 2463 h à o ph ò ng nghi ê n c ứ u. 】
+
+“ C ò n mu ố n đ i xu ố ng d ư ớ i hai t ầ ng? ”
+
+Acous nh í u nh í u m à y, n ó i.
+
+“ Ch ú ng ta đ â y v ì c á i g ì kh ô ng tr ự c ti ế p ng ồ i thang m á y qua đ i? ”
+
+【 Ta n ơ i n à y c ó th ể th í nghi ệ m t ớ i đ ó t í n hi ệ u, sinh v ậ t khoa h ọ c k ỹ thu ậ t t ự a h ồ ở n ơ i đ ó ph â n b ố kh ô ng í t tr ạ m g á c, đ ề ph ò ng th ậ p ph ầ n nghi ê m ng ặ t n ế u ng ư ơ i t ư ở ng v ừ a ra c ử a thang m á y đ ã b ị m ấ y ch ụ c kh ẩ u s ú ng tr ự c ti ế p ch ỉ v à o, v ậ y ng ư ơ i hi ệ n t ạ i li ề n c ó th ể quay đ ầ u l ạ i. 】
+
+“ Kia v ẫ n l à t í nh c ó th ể tr ễ ch ú t nhi b ạ i l ộ li ề n tr ễ ch ú t nhi b ạ i l ộ đ i. ”
+
+Acous g ậ t g ậ t đ ầ u, d ù sao c ũ ng l à ở nh â n gia đ ị a b à n, kh ô ng đ ế n v ạ n b ấ t đ ắ c d ĩ, v ẫ n l à tr ư ớ c ti ề m h à nh l ư u đ i 
+
+Nh ư ng m à, đ ư ơ ng Acous v ừ a chuy ể n đ ầ u, l ạ i ngh ê nh di ệ n nh ì n đ ế n m ộ t ng ư ờ i th â n xuy ê n sinh v ậ t khoa h ọ c k ỹ thu ậ t ch ế ph ụ c, b ê n h ô ng treo x ứ ng th ư ơ ng nam nh â n, t ự a h ồ l à ph ụ tr á ch an b ả o đ ặ c c ô ng.
+
+“ Uy! Ng ư ơ i ai? ”
+
+Đ ặ c c ô ng nh ì n nh ì n Acous kia m ộ t th â n ch í nh trang, t â m sinh nghi ho ặ c.
+
+“ Ng ư ơ i kh ô ng c ó m ặ c ch ế ph ụ c? Ng ư ơ i kh ô ng ph ả i n ơ i n à y c ô ng nh â n? Ng ư ơ i m ẹ n ó l à nh ư th ế n à o ti ế n v à o? ”
+
+Acous nghe v ậ y s ử ng s ố t, c ú i đ ầ u nh ì n nh ì n qu ầ n á o c ủ a m ì nh, l ạ i nh ì n nh ì n đ ặ c c ô ng ă n m ặ c, t ự h ỏ i m ộ t l á t.
+
+“ Đ a t ạ nh ắ c nh ở, ng ư ơ i kh ô ng n ó i ta c ò n kh ô ng c ó ch ú ý t ớ i đ â u ”
+
+“ C á i g ì ”
+
+Sau m ộ t l á t, th â n xuy ê n sinh v ậ t khoa h ọ c k ỹ thu ậ t ch ế ph ụ c Acous t ừ ph ò ng t ạ p v ậ t đ i ra, t ú m t ú m tr ê n ng ư ờ i qu ầ n á o.
+
+“ Ta n ó i huynh đ ệ b ớ t th ờ i gi ờ tr ở v ề luy ệ n c á i n ơ i đ i, g ầ y c ù ng ma c á n d ư ờ ng nh ư, qu ầ n á o m ặ c ở ta tr ê n ng ư ờ i qu á i kh ô ng h ợ p th â n. ”
+
+Ph ò ng t ạ p v ậ t n ộ i, b ị l ộ t s ạ ch ch ỉ c ò n c á i qu ầ n l ó t đ ặ c c ô ng đ ã s ớ m đ ã l â m v à o gi ấ c ng ủ s â u, đ á nh gi á kh ô ng c á i n ử a ng à y v ẫ n ch ư a t ỉ nh l ạ i.
+
+Ng ả i l ã o gia thi ệ n t â m, đ ả o c ũ ng kh ô ng c ó tr ự c ti ế p đ em h ắ n l ư ợ ng ở ch ỗ n à y, m à l à đ em ch í nh m ì nh thay th ế t â y trang c á i ở tr ê n ng ư ờ i h ắ n.
+
+“ Ti ệ n nghi ng ư ơ i, n à y th â n c ó th ể so ng ư ơ i qu ầ n á o đ á ng gi á nhi ề u. ”
+
+Acous h ơ i ch ú t x ử l ý m ộ t ch ú t qu ầ n á o, tuy r ằ ng nh ư c ũ kh ó ch ị u, nh ư ng l à Acous c ũ ng kh ô ng r ả nh lo nh ư v ậ y nhi ề u, d ù sao ph ỏ ng ch ừ ng c ũ ng xuy ê n kh ô ng đ ư ợ c bao l â u.
+
+【 T ấ m t ắ c nh ỏ v à i h à o a, xuy ê n tr ê n ng ư ờ i c ủ a ng ư ơ i, c ó m ộ t í t bu ồ n c ư ờ i. 】
+
+“ Thi ế u đ ặ c sao v ô ngh ĩ a, chi ê u m ỹ, ta đ ã đ ủ kh ó ch ị u ch ạ y nhanh ph í a tr ư ớ c d ẫ n đ ư ờ ng. ”
+
+【 H ả o h ả o h ả o 】

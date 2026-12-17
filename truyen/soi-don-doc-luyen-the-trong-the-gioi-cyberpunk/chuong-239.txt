@@ -1,0 +1,145 @@
+Chương 239: Khủng Phố Thiết Tưởng
+
+Ch ư ơ ng 240 kh ủ ng b ố thi ế t t ư ở ng
+
+Acous b ấ t tri b ấ t gi á c m à x ử l ý v à i lung b á nh bao, m ớ i kh ó kh ă n l ắ m l ử ng d ạ, bu ô ng xu ố ng chi ế c đ ũ a.
+
+Ch ỉ ch ừ a Cassandra nh ì n h ắ n ngh ẹ n h ọ ng nh ì n tr â n tr ố i.
+
+“ Ng ư ơ i th ậ t đ ú ng l à c ó th ể ă n. ”
+
+“ C ó th ể ă n sao? Ch ỉ l à l ử ng d ạ m à th ô i, ta c ơ m s á ng kh ô ng th í ch ă n qu á nhi ề u. ”
+
+“ Ta thi ê n c á c ng ư ơ i đ ư ơ ng l í nh đ á nh thu ê, đ ề u th ự c c ó th ể ă n sao? ”
+
+“ Th ậ t c ũ ng kh ô ng ph ả i. ”
+
+Cassandra nh ì n nh ì n ch í nh m ì nh tr ư ớ c m ặ t kh ô ng b à n, nh ị n kh ô ng đ ư ợ c c ư ờ i n ó i.
+
+“ Nguy ê n b ả n ta ở ch ú ng ta vi ệ n nghi ê n c ứ u đ ề u xem nh ư th ự c c ó th ể ă n d ù sao c ũ ng l à tr í nh ớ ho ạ t đ ộ ng sao, ti ê u hao li ề n l ớ n ch ú t, ta l ạ i kh ô ng y ê u ă n đ ồ ă n v ặ t c á i g ì. ”
+
+Cassandra che che mi ệ ng, nh ẹ nh à ng m à ợ m ộ t c á i, theo sau r ú t ra kh ă n gi ấ y xoa xoa mi ệ ng.
+
+“ H ả o, ta c ù ng ng ư ơ i n ó i m ộ t ch ú t ta hai ng à y n à y ở trong c ô ng ty ph á t hi ệ n đ i ta c ả m th ấ y kh ả n ă ng s ẽ r ấ t quan tr ọ ng, t ố t nh ấ t c ù ng ng ư ơ i n ó i m ộ t ch ú t. ”
+
+“ Ng ư ơ i n ó i đ i, ta nghe. ”
+
+Acous c ũ ng xoa xoa mi ệ ng, h ắ n c ũ ng kh ô ng ng ó ng tr ô ng c ó th ể t ừ Cassandra n ơ i n à y đ ư ợ c đ ế n c á i g ì h ữ u d ụ ng t ì nh b á o.
+
+R ố t cu ộ c c ó h ệ th ố ng nhi ệ m v ụ b ố i th ư, c ơ b ả n đ ã x á c đ ị nh b ắ t c ó c Adrian ti ế n s ĩ ph í a sau m à n đ ộ c th ủ, ch í nh l à tr ú c th ô n Ng ũ Lang t ậ p th ể.
+
+C ũ ng li ề n d ù ng kh ô ng Cassandra b ê n kia nhi l ạ i đ i ề u tra c á i g ì.
+
+“ L à c á i d ạ ng n à y, g ầ n nh ấ t ch ú ng ta c ô ng ty t ổ ch ứ c h ạ ng nh ấ t ki ể m tra s ứ c kho ẻ, c ấ p trong c ô ng ty t ấ t c ả m ọ i ng ư ờ i ki ể m tra r ồ i m ộ t l ầ n. ”
+
+“ Ki ể m tra s ứ c kho ẻ? Chuy ệ n t ố t a, n à y c ó c á i g ì v ấ n đ ề? ”
+
+“ Nguy ê n b ả n l à kh ô ng th à nh v ấ n đ ề, ch ú ng ta sinh v ậ t khoa h ọ c k ỹ thu ậ t c ô ng ty c ô ng nh â n, nguy ê n b ả n li ề n c ó l ệ th ư ờ ng ti ế n h à nh ki ể m tra s ứ c kho ẻ h ạ ng m ụ c r ố t cu ộ c ng ư ơ i bi ế t đ ế n, ch ú ng ta nghi ê n c ứ u h ạ ng m ụ c đ ề u l à sinh v ậ t k ỹ thu ậ t ph ư ơ ng di ệ n, n ế u thao t á c kh ô ng lo, ho ặ c l à ra ch ú t c á i g ì ti ể u ngo à i ý mu ố n, th ư ờ ng xuy ê n s ẽ th â n th ể xu ấ t hi ệ n v ấ n đ ề. ”
+
+Cassandra ch à x á t tay.
+
+“ Nh ư ng l à l ú c n à y đ â y ki ể m tra s ứ c kho ẻ c ó ch ú t kh ô ng gi ố ng nhau, b ỏ th ê m r ấ t nhi ề u t â n ki ể m tra s ứ c kho ẻ h ạ ng n à y đ ó h ạ ng m ụ c r ấ t k ỳ qu á i, th ậ m ch í c ó t í nh c á ch c ù ng h à nh vi th ó i quen ph ư ơ ng di ệ n, ph í a ch í nh ph ủ c á ch n ó i l à ph ò ng b ị Cyber b ệ nh t â m th ầ n giai đ o ạ n tr ư ớ c d ự tri ệ u. ”
+
+“ A, c á i n à y ”
+
+Acous suy t ư m ộ t ch ú t, n ó i ti ế p.
+
+“ N à y c ũ ng kh ô ng c ó g ì đ i? Ph ò ng b ị Cyber b ệ nh t â m th ầ n, t ự a h ồ c ũ ng l à th ự c b ì nh th ư ờ ng s ự. ”
+
+“ Ch í nh l à ch ú ng ta c ó kh ô ng í t kh ô ng c ó tr ả i qua ngh ĩ a th ể c ả i t ạ o, ho ặ c l à gi ố ng ta gi ố ng nhau, ngh ĩ a th ể c ả i t ạ o tr ì nh đ ộ phi th ư ờ ng th ấ p c ô ng nh â n, l à m theo ti ế n h à nh r ồ i n à y m ấ y h ạ ng ki ể m tra s ứ c kho ẻ, n à y li ề n r ấ t k ỳ qu á i ”
+
+Cassandra l ấ y ra m ộ t ph ầ n b á o c á o, m ặ t tr ê n d á n Cassandra ch í nh m ì nh đ ầ u to chi ế u.
+
+“ Nh ì n xem, b á o c á o ư ớ c ch ừ ng d à y v à i l ầ n. ”
+
+Acous ti ế p nh ậ n b á o c á o nh ì n nh ì n, tr ừ b ỏ tr ư ớ c v à i t ờ l à b ì nh th ư ờ ng th â n th ể ch ỉ ti ê u, m ặ t sau b ộ ph ậ n, c ư nhi ê n t ấ t c ả đ ề u l à tinh th ầ n m ặ t, phi th ư ờ ng chi tinh t ế.
+
+Ch ẳ ng s ợ Acous c ũ ng kh ô ng qu á hi ể u c á i n à y, c ũ ng c ó th ể đ ạ i th ể c ả m gi á c ra t ớ i kh ô ng th í ch h ợ p ch ỉ l à ph ò ng b ị Cyber b ệ nh t â m th ầ n, y ê u c ầ u tra đ ế n nh ư th ế ho à n to à n sao?
+
+“ H ơ n n ữ a, ta chuy ê n m ô n đ i ề u tra m ộ t ch ú t, l ầ n n à y đ ạ i th ể ki ể m t ự a h ồ kh ô ng ch ỉ l à ở c ô ng ty b ê n trong c ô ng ty c ò n l ấ y c ô ng í ch ki ể m tra s ứ c kho ẻ danh ngh ĩ a, c ấ p x ã h ộ i c á c gi ớ i ng ư ờ i ti ế n h à nh mi ễ n ph í ki ể m tra s ứ c kho ẻ mi ễ n ph í ki ể m tra s ứ c kho ẻ a! ”
+
+“ Kia x á c đ ị nh, kh ẳ ng đ ị nh kh ô ng th í ch h ợ p. ”
+
+C ô ng ty c ư nhi ê n s ẽ ch ủ đ ộ ng đ i l à m t ố t chuy ệ n n à y? Th á i d ư ơ ng đ á nh ph í a t â y nhi ra t ớ i?
+
+“ Nh ư th ế n à o, đ i ki ể m tra s ứ c kho ẻ ng ư ờ i nhi ề u sao? ”
+
+“ Nhi ề u, nh ư th ế n à o kh ô ng nhi ề u l ắ m, đ â y ch í nh l à sinh v ậ t khoa h ọ c k ỹ thu ậ t c ô ng ty, n ó i nguy ệ n ý cho ng ư ơ i mi ễ n ph í ki ể m tra s ứ c kho ẻ, ng ư ơ i s ẽ kh ô ng đ i? ”
+
+Cassandra đ em ch í nh m ì nh ki ể m tra s ứ c kho ẻ b á o c á o thu tr ở v ề, n ó i.
+
+“ L ầ n n à y x á c th ậ t r ấ t k ỳ qu á i, h ơ n n ữ a th ự c đ ộ t nhi ê n, li ề n ở Adrian ti ế n s ĩ m ấ t t í ch l ú c sau ta kh ô ng bi ế t n à y c ù ng ng ư ơ i s ự t ì nh c ó kh ô ng c ó quan h ệ, cho n ê n ta t ư ở ng í t nh ấ t mu ố n c ù ng ng ư ơ i n ó i m ộ t ti ế ng. ”
+
+“ H ả o, ta đ ã bi ế t, c ả m ơ n ng ư ơ i t ì nh b á o. ”
+
+Acous g ậ t g ậ t đ ầ u, t ừ tr ê n m ặ t t ớ i gi ả ng, sinh v ậ t khoa h ọ c k ỹ thu ậ t đ ộ ng t á c, c ù ng Acous mu ố n l à m s ự t ì nh l à kh ô ng c ó quan h ệ.
+
+H ắ n ch ỉ lo t ì m đ ư ợ c tr ú c th ô n Ng ũ Lang hang ổ, sau đ ó s á t đ i v à o, g ỡ xu ố ng l ã ng nh â n đ ầ u ch ó, c ứ u ra Adrian ti ế n s ĩ, n à y li ề n đ ã v ậ y l à đ ủ r ồ i, c ù ng sinh v ậ t khoa h ọ c k ỹ thu ậ t c ũ ng kh ô ng c ó qu á l ớ n quan h ệ.
+
+Nh ư ng l à v ậ n m ệ nh ch ú đ ị nh, Acous t ổ ng c ả m gi á c kh ô ng đ ú ng ch ỗ n à o.
+
+【 Relic. 】
+
+“ Â n ”
+
+“ Â n? ”
+
+L ú c n à y, Acous trong đ ầ u T ố ng chi ê u m ỹ đ ộ t nhi ê n th ì nh l ì nh m à n ó i m ộ t ti ế ng.
+
+【 Relic a, V hi ệ n t ạ i l à c á i g ì t ì nh hu ố ng, ng ư ơ i đ ã qu ê n? H ơ n n ữ a, n ế u sinh v ậ t khoa h ọ c k ỹ thu ậ t th ậ t c ù ng tr ú c th ô n Ng ũ Lang n ơ i đ ó c ó li ê n h ệ, c ũ ng x á c th ậ t c ó l à m đ ế n linh h ồ n s á t th ủ k ỹ thu ậ t kh ả n ă ng, kh ô ng ph ả i sao? Í t nh ấ t c ó th ể đ ổ i m ộ t c á i s ử d ụ ng quy ề n, cho d ù l à d ù ng m ộ t l ầ n. 】
+
+“ Ng ạ ch ”
+
+【 Relic2. 0 S ẽ l à m ch ứ a đ ự ng ở tinh phi ế n trung linh h ồ n ấ n k ý d ầ n d ầ n bao tr ù m nguy ê n ch ủ ý th ứ c, th ẳ ng đ ế n tinh phi ế n trung ý th ứ c tr ở th à nh ch ủ th ể nh â n c á ch, ho à n to à n thay th ế đ ư ợ c nguy ê n th â n V hi ệ n t ạ i c ò n h ả o h ả o, c ò n kh ô ng ph ả i l à b ở i v ì th â n th ể c ù ng linh h ồ n kh ô ng đ ủ th í ch x ứ ng, relic v ô ph á p l à m c ư ờ ng ni b ạ c tay ho à n to à n thay th ế đ ư ợ c V ý th ứ c sao? 】
+
+“ Ý c ủ a ng ư ơ i l à sinh v ậ t khoa h ọ c k ỹ thu ậ t l à v ì t ì m đ ư ợ c m ộ t c á i c ũ ng đ ủ th í ch x ứ ng th â n th ể? T ì m th ế th â n? Đ o ạ t x á?
+
+”
+
+Acous t ứ c kh ắ c ph ả n ứ ng l ạ i đ â y.
+
+“ V ì ai? ”
+
+【 N à y ta c ũ ng kh ô ng bi ế t nh ư ng l à đ ể tay l ê n ng ự c t ự h ỏ i n ó i, hoang b ả n Tam Lang s ự t í ch, ta ch í nh l à t ừ nh ỏ li ề n nghe đ ư ợ c, ta sinh ra tr ư ớ c m ộ t th ế k ỷ, nh â n gia c ũ ng đ ã tung ho à nh ho à n v ũ ng ư ờ i nh ư v ậ y, ch ế t nh ư v ậ y đ ộ t nhi ê n, ha h ả ta nh ư ng kh ô ng tin h ắ n kh ô ng cho ch í nh m ì nh đ ể đ ư ờ ng r ú t lui. 】
+
+Acous cau m à y, nh ị n kh ô ng đ ư ợ c ch ậ m r ã i h ú t m ộ t ng ụ m kh í l ạ nh.
+
+Lo ạ i chuy ệ n n à y th ậ t s ự c ó kh ả n ă ng sao?
+
+“ Ta ph ả i đ i tra m ộ t ch ú t, chi ê u m ỹ, ng ư ơ i đ ế n gi ú p ta. ”
+
+【 Gi ú p ng ư ơ i? Gi ú p ng ư ơ i c á i g ì? H ắ c m ộ t ch ú t sinh v ậ t khoa h ọ c k ỹ thu ậ t? Thu ho ạ ch m ộ t ch ú t tin t ứ c? 】
+
+T ố ng chi ê u m ỹ th â n ả nh xu ấ t hi ệ n ở Acous đ ố i di ệ n, ng ồ i ở Cassandra b ê n c ạ nh, c ò n v ư ơ n tay đ á p ở Cassandra tr ê n vai.
+
+Ch ẳ ng qua Cassandra kh ẳ ng đ ị nh kh ô ng c ả m gi á c đ ư ợ c l à đ ư ợ c.
+
+【 Mu ố n ta n ó i, ng ư ơ i kh ô ng c ầ n thi ế t tr ộ n l ẫ n c á i n à y, b ọ n h ọ á i th ế n à o th ế n à o, ch ú ng ta nhi ệ m v ụ c ũ ng ch ỉ l à t ì m đ ư ợ c c á i kia c á i g ì ti ế n s ĩ, c ấ p V ch ữ a kh ỏ i b ệ nh, kh ô ng ph ả i sao? 】
+
+“ L à nh ư th ế n à y, nh ư ng l à ”
+
+Sinh v ậ t khoa h ọ c k ỹ thu ậ t nh ư v ậ y c ô ng ty l ớ n, ch ỉ l à th ả ra m ộ t l ầ n mi ễ n ph í ki ể m tra s ứ c kho ẻ, li ề n c ó b ạ ch c ấ p ng ư ờ i t ì nh nguy ệ n l ạ c kinh kh ô ng d ứ t.
+
+N ế u th ậ t l à v ì t ì m đ ư ợ c m ộ t kh ố i th í ch x ứ ng, ph ư ơ ng ti ệ n đ o ạ t x á th â n th ể m ặ c k ệ l à v ì ai, c ù ng hoang b ả n Tam Lang giao d ị ch, v ẫ n l à v ì ch í nh m ì nh c ô ng ty cao t ầ ng, t ự a h ồ đ ề u th ự c d ễ d à ng l à c ó th ể đ ạ t t ớ i m ụ c đ í ch.
+
+M à gi ố ng nh ư v ậ y c ô ng ty l ớ n, tr ê n th ế gi ớ i nh ư ng c ò n c ó r ấ t nhi ề u c á i 
+
+Acous đ ã t ừ ng nghe hoang b ả n l ạ i tuy ê n d õ ng d ạ c h ù ng h ồ n m à n ó i qua, m ộ t c á i đ ạ i quan qu ý nh â n c ó th ể v ĩ nh sinh b ấ t t ử, ng ư ờ i th ư ờ ng ch ỉ c ó th ể l à m h ậ u b ị t à i li ệ u t ư ơ ng lai th ế gi ớ i c ó bao nhi ê u sao đ á ng s ợ.
+
+Nh ư ng l ú c n à y đ â y, ch ẳ ng s ợ ch ỉ l à b ắ t gi ó b ắ t b ó ng, Acous l ạ i l à t ự m ì nh c ả m nh ậ n đ ư ợ c.
+
+Acous l ã nh nhi ệ t kh ô ng x â m th â n th ể, kh ó đ ư ợ c c ả m gi á c đ ư ợ c c ó ch ú t kh ắ p c ả ng ư ờ i ph á t l ạ nh.
+
+【 Ng ư ơ i x á c đ ị nh? C ó l ẽ ch ỉ l à ta suy ngh ĩ nhi ề u, kh ô ng chu ẩ n l à c á i n à o c ô ng ty cao t ầ ng đ ạ i ph á t thi ệ n t â m, mu ố n h ồ i qu ỹ x ã h ộ i c á i g ì 】
+
+“ C ó l ẽ đ i, nh ư ng l à, ta t ư ở ng ta ph ả i x á c nh ậ n m ộ t ch ú t, m ớ i c ó th ể an t â m. ”
+
+L ú c n à y, Cassandra th ấ y Acous v ẫ n lu ô n m ặ t ủ m à y chau, nh ị n kh ô ng đ ư ợ c quan t â m h ỏ i.
+
+“ Ng ư ơ i x ả y ra chuy ệ n g ì? Acous? Kh ô ng qu á tho ả i m á i? Ng ạ ch n ơ i n à y đ ồ v ậ t t ư ơ ng đ ố i d ầ u m ỡ, ta l ầ n đ ầ u ti ê n ă n c ũ ng th ự c ”
+
+Acous ph ụ c h ồ i tinh th ầ n l ạ i, m ỉ m c ư ờ i v ẫ y v ẫ y tay.
+
+“ Kh ô ng c ó g ì. ”
+
+& Gt;

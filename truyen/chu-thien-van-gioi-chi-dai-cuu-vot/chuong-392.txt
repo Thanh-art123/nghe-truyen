@@ -1,0 +1,55 @@
+Chương 392: Kế hoạch khởi nghiệp
+
+Đơn xin du học của hai người đã nhận được phản hồi cách đây một thời gian, tất cả đều được chấp thuận. Lý Kiệt sẽ đến Trường Kinh doanh Haas, còn Tô Minh Ngọc thì như ý nguyện nhận được giấy báo nhập học của Trường Kinh doanh Stanford.
+
+Đại học Stanford tọa lạc tại thành phố Palo Alto, phía nam Vùng Vịnh San Francisco, bang California, Hoa Kỳ. Trường Kinh doanh Haas cũng nằm trong Vùng Vịnh San Francisco, nhưng tọa lạc tại thành phố Berkeley. Mặc dù hai trường không cùng một thành phố, nhưng khoảng cách chỉ chưa đến 50 dặm Anh, quy đổi ra kilômét khoảng hơn 70 km, chỉ mất một giờ lái xe là có thể đến nơi.
+
+Lý Kiệt trước khi ra nước ngoài đã ủy thác người quen thuê nhà ở gần Đại học Stanford. Thung lũng Silicon đại danh đỉnh đỉnh nằm ngay tại đây, điều này cũng khiến giá nhà đất khu vực lân cận tăng cao. Lý Kiệt thuê một căn biệt thự liền kề bình thường, tiền thuê hàng tháng khoảng 5000 đô la. Giá thuê nhà quanh Đại học Stanford đứng thứ hai về độ đắt đỏ trong số các trường đại học trên toàn nước Mỹ, nguyên nhân chủ yếu vẫn là do Thung lũng Silicon.
+
+Tuy nhiên, số tiền này đối với Lý Kiệt mà nói không đáng là gì, chỉ là sau này mỗi ngày đi học đều phải tốn một giờ lái xe. Lý Kiệt định trước tiên cứ thử một thời gian xem sao, hắn học tập chủ yếu vẫn là dựa vào tự học. Sở dĩ không chọn một vị trí ở giữa, chủ yếu là vì Đại học Stanford nằm liền kề Thung lũng Silicon.
+
+Google, Facebook, Intel, Cisco, Apple, Nvidia, giáp cốt văn, Yahoo và các công ty nổi danh thế giới khác đều tọa lạc tại Thung lũng Silicon. Đây là vương quốc của ngành công nghiệp điện tử và máy tính. Vốn đầu tư mạo hiểm của khu vực này chiếm một phần ba tổng số vốn đầu tư mạo hiểm trên toàn nước Mỹ, đồng thời mỗi năm nơi đây đều sản sinh ra một lượng lớn các ông trùm Internet mới nổi.
+
+Lý Kiệt không có ý định thường trú tại Hoa Kỳ, nhưng thời gian du học cũng không thể lãng phí. Hắn đã chọn xong dự án, một ứng dụng sau này sẽ nổi tiếng khắp nước Mỹ, Snapchat, tức là tính năng "xem xong liền đốt".
+
+Công năng chủ yếu nhất của Snapchat chính là tất cả các bức hình đều có vòng đời từ 1 đến 10 giây. Sau khi người dùng chụp hình và gửi cho bạn bè, những bức hình này sẽ tự động bị hủy theo thời gian đã được người dùng cài đặt trước. Hơn nữa, nếu phía nhận cố gắng chụp màn hình trong thời gian này, người dùng sẽ nhận được thông báo.
+
+Ứng dụng "xem xong liền đốt" này có công năng đơn nhất nhưng lại nổi tiếng một cách không thể tin được. Nguyên nhân căn bản truy cứu là vì nó nắm bắt được tâm lý của mọi người muốn chia sẻ một số nội dung nhạy cảm, nhưng lại không muốn bị ràng buộc. Sau khi gửi đi, nội dung sẽ biến mất tức thì, không để lại dấu vết trên mạng, giảm bớt áp lực và căng thẳng do nội dung bị ghi lại mãi mãi.
+
+Sở dĩ Lý Kiệt lựa chọn ứng dụng này chủ yếu là vì các doanh nghiệp Internet tăng giá trị nhanh, dễ dàng rút tiền mặt. Các doanh nghiệp Internet muốn lớn mạnh thì việc huy động vốn là không thể tránh khỏi. Mặc dù hoàn toàn có thể dùng tiền của mình, nhưng huy động vốn không chỉ đơn thuần là để gây quỹ, mà hơn nữa còn là vì các nguồn lực phía sau nhà đầu tư. Đơn độc chiến đấu rất khó để nổi bật giữa một loạt đối thủ cạnh tranh, đôi khi việc từ bỏ một chút lợi ích thích hợp ngược lại sẽ thu được nhiều hơn.
+
+Ở chủ thế giới, ứng dụng này được phát triển bởi hai sinh viên của Đại học Stanford. Hai người họ trong giai đoạn đầu khởi nghiệp không có đủ vốn, vòng gọi vốn hạt giống chỉ có 500 ngàn đô la Mỹ.
+
+Vốn đầu tư mạo hiểm thông thường có thể chia thành vòng hạt giống, vòng thiên thần, A, B, C, D.. PE cho đến IPO. IPO cũng chính là niêm yết trên sàn chứng khoán. Các vòng gọi vốn này không nhất định là tăng dần một cách nghiêm ngặt, cũng có trường hợp bỏ qua một vòng gọi vốn nào đó.
+
+Tỉ như, một số nhà sáng lập có vốn hùng hậu sẽ trực tiếp bỏ qua vòng hạt giống, vòng thiên thần, mà trực tiếp bắt đầu vòng PREA. Vòng gọi vốn PREA có nghĩa là số vốn chưa đạt tiêu chuẩn vòng A trong ngành nhưng số tiền gọi vốn lại lớn hơn vòng thiên thần.
+
+Hai sinh viên này khi mới khởi nghiệp trực tiếp nhận được vốn từ vòng hạt giống chỉ có thể nói lên một điều; họ không có tiền hoặc họ chỉ có tính chất thử nghiệm, ôm thái độ thử xem sao. Dù sao thì tiền dùng là của nhà đầu tư chứ không phải mình, lỗ thì cứ lỗ thôi. Thông thường, những nhà sáng lập có thực lực tài chính mạnh sẽ không đi nhận vòng hạt giống, bởi vì vòng hạt giống nhận được ít tiền nhưng lại phải nhượng lại rất nhiều cổ phần.
+
+Lý Kiệt thì không có phiền não này. Hắn hôm nay thân gia đã hơn mười tỷ, trong đó phần lớn đến từ cuộc khủng hoảng tài chính đó. Mặc dù đại bộ phận tiền đều đã đầu tư vào thị trường tài chính, nhưng mấy chục triệu còn lại cũng đủ để hắn duy trì một doanh nghiệp khởi nghiệp. Số tiền chi tiêu sau này sẽ là tiền của nhà đầu tư. Hắn sẽ chọn thời điểm thích hợp để rút tiền mặt từ một phần cổ phần, sau đó yên lặng chờ đợi công ty IPO.
+
+Dự án này hắn chuẩn bị tìm kiếm một đối tác ở Thung lũng Silicon, bởi vì nếu chỉ có hắn là người sáng lập, sau này sẽ không tiện cho hắn rút tiền mặt rời đi. Nhà đầu tư vừa nhìn thấy người sáng lập như ngươi còn không coi trọng dự án của mình, chỉ toàn nghĩ đến việc rút tiền mặt rời đi, thì ai còn dám đầu tư theo chứ.
+
+Không chỉ vậy, đây cũng là sự thỏa hiệp không thể không làm. Mặc dù Hoa Kỳ tự xưng là dân chủ, nhưng tính bài ngoại vẫn khá đậm đặc. Muốn chân chính thâm nhập vào vòng tròn này thì thiếu không được một người dẫn đường. Còn về việc cụ thể nên chọn ai, Lý Kiệt tạm thời vẫn chưa nghĩ kỹ, còn phải đến hiện trường quan sát một hai. Tuy nhiên, chức vụ CTO (Giám đốc công nghệ) của công ty này hắn đã nghĩ kỹ rồi, cứ để Tô Minh Triết đảm nhiệm.
+
+Tô Minh Triết dù sao cũng là cao tài sinh tốt nghiệp Stanford. Trong nguyên tác, để làm nổi bật xung đột kịch tính, đã cố ý kìm hãm năng lực chuyên môn của hắn. Một sinh viên tốt nghiệp Stanford đã làm việc mười năm thì làm sao cũng không thể có mức lương hàng năm là 120 ngàn đô la Mỹ được.
+
+Chuyện Tô Minh Ngọc đã nhắc tới trong điện thoại trước đó chính là, đến Hoa Kỳ đến cùng muốn hay không liên hệ với đại ca của nàng. Vấn đề này là do Lý Kiệt đưa ra. Trong lòng nàng Tô Minh Ngọc khẳng định là muốn gặp đại ca, dù sao Tô Minh Triết chính là thần tượng tinh thần của nàng thời đi học.
+
+Lý Kiệt cũng chuẩn bị nhân cơ hội này tiếp xúc Tô Minh Triết, khởi động kế hoạch đại cải tạo Tô Minh Triết. Vì Tô Minh Triết có thể thuận lợi tốt nghiệp Stanford, vậy thì năng lực chuyên môn của hắn khẳng định là không có vấn đề. Trong nguyên tác, việc hắn sống không được tốt có lẽ chỉ có thể dùng tính cách để giải thích. Cải tạo Tô Minh Triết là một trong những mục đích chủ yếu của Lý Kiệt khi ra nước ngoài. Việc đi học, khởi nghiệp chẳng qua là tiện tay làm, tất cả những điều này đều là một mắt xích trong kế hoạch cứu vớt Tô Minh Ngọc.
+
+Hiện tại tính cách của Tô Minh Ngọc so với nguyên tác đã cởi mở hơn nhiều, nhưng Lý Kiệt biết nút thắt trong lòng nàng vẫn chưa được tháo gỡ. Tô gia vẫn luôn là một khối bệnh trong lòng nàng.
+
+Vừa vào cửa nhà, Lý Kiệt đã ngửi thấy từng đợt mùi thơm từ phòng bếp truyền đến; "Minh Ngọc, ta về rồi!"
+
+Tài nấu nướng của Tô Minh Ngọc là do Lý Kiệt dạy. Về phương diện nấu ăn, nàng vẫn có chút thiên phú, đại khái kế thừa ba bốn phần bản lĩnh của Lý Kiệt, nhưng những món nàng biết làm lại không nhiều, chỉ có vài món đó thôi.
+
+Lý Kiệt đi đến nhà bếp, vừa giúp bưng thức ăn vừa nói; "Minh Ngọc, nàng đã nghĩ kỹ rồi sao?"
+
+Tô Minh Ngọc gật đầu; "Ừm, nghĩ kỹ rồi. Lần trước chàng nói đúng, dù sao hai chúng ta đều chưa từng ra nước ngoài. Đại ca của ta đã ở bên đó nhiều năm như vậy, khẳng định sẽ hiểu rõ tình hình địa phương hơn chúng ta."
+
+Lý Kiệt thần sắc hài lòng gật đầu, không uổng phí một phen công phu của mình. Tô Minh Triết chính là nhân vật trọng yếu để hòa giải mâu thuẫn nội bộ Tô gia. Không có sự can dự của hắn, muốn tháo gỡ nút thắt chết này của Tô gia e rằng sẽ phiền phức hơn nhiều.
+
+Sau bữa cơm, hai người ôm nhau trên ghế sofa xem phim. Cả người Tô Minh Ngọc đều treo trên người Lý Kiệt, đưa tay không ngừng gãi phần eo của hắn. Lý Kiệt vỗ tay của nàng, cúi đầu nhìn thoáng qua, khóe miệng lộ ra một nụ cười gian xảo.
+
+"Sao? Còn chưa đến buổi tối mà đã không thể chờ đợi được nữa rồi à?"

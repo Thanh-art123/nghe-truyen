@@ -1,0 +1,115 @@
+Chương 80: Nước sôi muốn làm sao đốt
+
+Chương 80; Nước sôi muốn làm sao đốt
+
+Muốn bắt đầu nấu nước, Frederick trong thư phòng bận rộn không biết bao lâu, phát hiện có rất nhiều bố trí trước nhiệm vụ không có giải quyết.
+
+Đầu tiên, nấu nước được xác nhận hơi nước áp lực, đồng hồ đo áp suất làm ra tới rồi sao?
+
+Còn tốt hắn đời trước đối đồng hồ đo áp suất quen thuộc, vẽ một cái đồng hồ đo áp suất ống Bourdon nguyên lý đồ giao cho Omet bên kia đi giải quyết.
+
+Nhưng mà, khổ nạn vừa mới bắt đầu.
+
+Frederick lựa chọn lấy 20~30 mã lực động cơ hơi nước xem như mục tiêu, lấy bên trong giá trị 25 mã lực, bởi vì trước mắt ma pháp máy pittông công suất tại 5~10 mã lực, nhất định phải lấy càng lớn công suất cùng nó dịch ra sinh thái vị.
+
+Thực tiễn cho thấy, trước mắt đại bộ phận máy móc cái này công suất đã đủ rồi, càng lớn công suất máy móc liền cần cao hơn vận động tốc độ, cái này liền sẽ dẫn đến giải nhiệt càng thêm khó khăn, tiêu vào làm lạnh bên trên năng lượng cũng sẽ càng nhiều, chỉnh thể hiệu suất cũng liền càng thấp.
+
+Cho nên Frederick quyết định, ma pháp máy pittông tại thấp công suất khu phát triển, động cơ hơi nước công suất hướng lớn đi.
+
+Xác định phát ra công suất, tiếp xuống bắt đầu tiến hành tính toán.
+
+Do động cơ hơi nước kết cấu cùng vật lý tri thức có thể được lý luận phát ra công suất công thức
+
+P=2×N×L×(PiD ∕ 4)×P ∕ (75×60)
+
+Thức bên trong
+
+P —— phát ra công suất mã lực
+
+N —— động cơ hơi nước vận tốc quay chuyển số ∕ phân
+
+L —— píttông hành trình gạo
+
+D —— píttông đường kính centimet
+
+P —— hơi nước áp lực kilôgam ∕ centimet
+
+Do công thức không khó coi ra, nếu như muốn thu nhỏ động cơ hơi nước thể lực, hơi nước áp lực nhất định phải gia tăng.
+
+Dựa vào "Ta suy nghĩ" xác định píttông đường kính cùng hành trình, tiếp xuống cần xác định vận tốc quay, "Ta suy nghĩ" xi lanh đơn động cơ hơi nước việc nhét tốc độ tuyến V là 2~ 3 mét ∕ giây, có thể được công thức
+
+N=60V ∕ 2L chuyển số ∕ phân
+
+Sau đó có thể tính toán ra nồi hơi hơi nước áp lực, muốn so động cơ hơi nước áp lực công việc cao một chút.
+
+Sau đó Frederick đầu muốn nổ, hắn không tiếp xúc qua nồi hơi thiết kế, đối nồi hơi kết cấu chỉ có đại khái nhận biết, hơi nước đường ống tuyển hình sử dụng tốc độ chảy pháp cùng ép hàng pháp càng là căn bản chưa nghe nói qua.
+
+Hắn chỉ có thể tiếp tục phát động "Ta suy nghĩ chi lực" trước làm được lại nói, sau đó chậm rãi đổi.
+
+Tại nồi hơi nguồn năng lượng bên trên, Frederick không chút do dự lựa chọn sử dụng ma pháp nguồn năng lượng, đây là nghĩ rồi thật lâu mới ra kết luận.
+
+Đầu năm nay than đá khai thác vẫn là rất lạc hậu, xưởng nấu luyện liền đã ăn hết Wesson lĩnh toàn bộ nhập khẩu số định mức, lại nấu nước sợ rằng không có nhiều như vậy than đá.
+
+Dùng ma tinh thì không giống, nó ưu điểm lớn nhất chính là có thể lợi dụng trong giới tự nhiên ma pháp nguyên tố cho mình nạp năng lượng, không khí thải bài phóng, màu lục bảo vệ môi trường không ô nhiễm.
+
+Làm nóng ma pháp trận có thể hoàn toàn đặt trong nước, toả ra nhiệt lượng bị xung quanh nước hoàn toàn hấp thu, không giống đốt than đá như thế hơi khói bên trong còn có không ít nhiệt lượng không có bị lợi dụng.
+
+Đồng thời sử dụng ma pháp nguồn năng lượng còn có cái ưu điểm, dễ dàng khống chế hỏa hầu.
+
+Làm nóng ma pháp trận ma pháp mạch kín có thể cùng đồng hồ đo áp suất, mực nước kế tương liên, có thể làm được áp lực không đủ mở lửa mạnh, áp lực quá lớn giảm lửa, áp lực bình thường giữ nhiệt, nước không đủ tự động đóng áp tránh thiêu khô.
+
+Sau đó Frederick lại gặp được một vấn đề, hơi nước van, vòi nước những này còn phải bắt đầu lại từ đầu.
+
+Tên đã trên dây, hắn không quản được nhiều như vậy, không còn đã tốt muốn tốt hơn, thuận tiện đem chế tác đinh ốc cùng đai ốc máy cán đùn ren, máy cán nguội ren máy tiện ren cơ đều "Ta suy nghĩ" ra tới, đinh ốc đường kính, nguyên thủy hình tam giác cao độ cùng kẽ răng ấn lên đời sử dụng phục chế tới, cực hạn tính năng liền làm phá hư tính thí nghiệm đi.
+
+Cũng may hắn đương thời làm qua một đoạn thời gian lắp đặt công trình, đối với mấy cái này tương đối quen thuộc.
+
+Có những này máy móc, làm ra hết thời gian van hẳn là không thành vấn đề, cái khác van làm được vậy không khó.
+
+Vì không nhường động cơ hơi nước biến thành tự bạo xe tải, nồi hơi cùng xi lanh cần đầy đủ rắn chắc, bởi vậy vách tường dày nhất định phải đầy đủ, nhưng lại không thể lãng phí vật liệu.
+
+Cái này liền cần thông qua đại lượng thí nghiệm thu hoạch số liệu, sau đó kết hợp vật liệu cơ học đẩy ngã ra tương quan công thức.
+
+Nếu không, không có lý luận chỉ đạo, muốn sản xuất càng lớn công suất động cơ hơi nước chỉ có thể một lần nữa "Ta suy nghĩ" một lần.
+
+Frederick bỏ ra không biết bao nhiêu cái ngày đêm đến tiến hành tính toán mới cuối cùng xác định bên dưới các loại số liệu.
+
+Đài này ma pháp động cơ hơi nước xi lanh đường kính 140㎜ píttông hành trình 230 milimét, vận tốc quay 300 chuyển ∕ phút, suy xét đến các loại hao tổn năng lượng, muốn đạt tới 25 mã lực đoán chừng phải sử dụng vượt qua 10 cái áp suất không khí hơi nước.
+
+Lúc này Victor đại chủ giáo tìm đến pha lê đám thợ thủ công đến rồi, Frederick bỏ ra một ngày thời gian từ công tượng bên trong chọn cái dẫn đầu chủ trì pha lê công xưởng kiến thiết, đồng thời phê chuẩn Wesson lĩnh các bộ môn cải cách phương án, tiếp xuống bắt đầu thiết kế từng cái bộ kiện cùng xác định chế tạo công nghệ.
+
+Nồi hơi chủ dùng thép tấm cuốn thành, mối hàn liền đơn giản, từ Wessonburg đại học bên trong bắt cái Hỏa hệ ma pháp chơi trượt tới làm việc.
+
+Hai đầu hình bán cầu bộ phận dùng thép tấm đặt ở khuôn đúc bên trong tôi luyện, nồi hơi hai đầu cần thường xuyên mở ra kiểm tra tu sửa ma pháp trận, mép bích liền thuận tay điểm ra đến, cùng sử dụng chì làm bịt kín vòng.
+
+Xilanh chủ thể đúc ra đến sau ở trên khuôn đúc tiến hành thích hợp tôi luyện khứ trừ phần rỗng chờ tì vết, tiếp lấy dùng máy tiện gia công ngoại bộ hình dạng cùng dùng máy khoan đối nội thân tiến hành tinh gia công.
+
+Píttông trực tiếp đúc kim loại, sau đó dùng máy tiện gia công ngoại hình, bên trong xoắn ốc lỗ cùng lắp đặt bịt kín vòng rãnh mương, đường kính so xi lanh nhỏ 1㎜.
+
+Bịt kín vòng gia công đơn giản, nhưng là đối vật liệu tính năng yêu cầu cao, không thể quá cứng mài đi xi lanh, co dãn không thể quá lớn cũng không thể quá nhỏ, điểm này liền giao cho nhân sĩ chuyên nghiệp xử lý.
+
+Píttông cùng cần píttông thông qua píttông bên trong lỗ vân xoắn ốc cùng cán một mặt vân xoắn ốc kết nối, tại hai bên dùng đai ốc kẹp chặt, giội lên chì bịt kín cũng cố định đai ốc để phòng buông lỏng.
+
+Trượt van khống chế xi lanh bên trong hơi nước cho khí cùng thoát khí, thông qua liên cán khống chế qua lại di động, để hơi nước phân biệt tiến vào xi lanh bên trong píttông hai bên lấy thôi động píttông lặp đi lặp lại vận động, cũng để khí thải thông qua mở ra thông đạo bài xuất.
+
+Cái này linh kiện cần thời gian dài lặp đi lặp lại vận động, đối bịt kín tính có yêu cầu, khó mà thường xuyên thay đổi, thế là tiếp xúc mặt hay dùng đồng đến chế tác.
+
+Xi lanh hai đầu cùng nồi hơi một dạng dùng mép bích cùng chì bịt kín vòng kết nối, nhưng là một đầu có việc nhét cán xuyên qua, cái này liền cần lắp đặt lấp văn kiện tại bảo đảm cần píttông vận động lúc không nhường hơi nước tiết lộ.
+
+Nguyên liệu bổ sung không có quá nhiều lựa chọn, hắn gọi đến Basf hỏi nửa ngày, cuối cùng lựa chọn một loại bỏ thêm chất phụ gia chịu nhiệt độ cao chịu mài mòn Slime mềm nhựa cây bọc vòng sắt phương án.
+
+Còn dư lại liền đơn giản, dùng tại ma pháp máy pittông bên trên đầu chữ thập, thanh truyền chính, bánh đà cùng trục cong các loại bộ kiện đều có thể trực tiếp dùng tại động cơ hơi nước bên trên.
+
+Chủ yếu bộ kiện thiết kế xong, kế tiếp là đường ống cùng các loại phụ kiện thiết kế.
+
+Đầu tiên là khống chế nồi hơi hướng động cơ hơi nước cung cấp hơi nước van khí, hắn tại trống hơi bên trong thiết kế một cái dùng ma pháp cơ bắp khống chế hết thời gian van, không làm việc thời điểm giống đầu ngón tay một dạng chặn lấy đường ống, bắt đầu làm việc lúc buông ra, cũng không biết được hay không.
+
+Tiếp theo là đỉnh chóp van an toàn, nó cùng nồi áp suất thoát khí van một cái nguyên lý, bình thường tại trọng lực tác dụng dưới chặn lấy cái ống, áp lực đạt tới thời điểm nguy hiểm liền bị đẩy ra thoát khí.
+
+Mặt bên cũng có van an toàn, tại thấp nhất mực nước phía dưới, dùng chì chặn lấy, làm nóng ma pháp trận ma pháp mạch kín từ nơi đó trải qua, làm nước thấp hơn nó cắt nồi hơi bên trong tiếp tục làm nóng chì liền sẽ nóng chảy, bài xuất hơi nước cũng chặt đứt ma pháp mạch kín.
+
+Bánh xe cũng không có thể thiếu, không phải đồ chơi lớn như vậy không ai mang nổi.
+
+Cuối cùng là đem những này đồ vật chỉnh hợp lên, nồi hơi nằm ngang ở phía dưới, động cơ hơi nước lắp đặt tại phía trên của nó, lại thêm một cái đập hơi nước ống khói, một đài ma pháp máy hơi nước vừa ra đời.
+
+Lúc này Frederick không nhịn được đang nghĩ, gia hỏa này đã có bánh xe, vì sao bánh xe không dứt khoát trực tiếp cùng bánh đà nối liền, sẽ ở bánh trước thêm cái chuyển hướng khí, phía sau thêm cái phòng điều khiển, một cỗ máy kéo liền thành rồi.

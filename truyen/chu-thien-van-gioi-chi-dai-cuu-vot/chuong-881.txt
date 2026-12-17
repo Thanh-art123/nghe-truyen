@@ -1,0 +1,15 @@
+Chương 884: 整理下大綱
+
+13"$Sreact.suspense"
+14I[10912,["881","static/chunks/8817782e84983b8eae4.js","231","static/chunks/231deb014c4fb57fde3.js","835","static/chunks/835415d0796d95cde2e.js","653","static/chunks/653cb9bc0ee9d70f20d.js","184","static/chunks/1849b11d7933af01b46.js","911","static/chunks/9113bb0fdb39ba74c29.js","243","static/chunks/app/truyen/%5Bslug%5D/%5Bchapter%5D/page04a3a1c561feed60.js"],"BailoutToCSR"]
+15I[26848,["881","static/chunks/8817782e84983b8eae4.js","231","static/chunks/231deb014c4fb57fde3.js","835","static/chunks/835415d0796d95cde2e.js","653","static/chunks/653cb9bc0ee9d70f20d.js","184","static/chunks/1849b11d7933af01b46.js","911","static/chunks/9113bb0fdb39ba74c29.js","243","static/chunks/app/truyen/%5Bslug%5D/%5Bchapter%5D/page04a3a1c561feed60.js"],"default"]
+5["$","main",null,{"children"["$","$13",null,{"fallback"null,"children"["$","$L14",null,{"reason""next/dynamic","children"["$","$L15",null,{"content""Chương; Vô Đề
+
+Sửa sang lại đại cương.
+
+Quyển trước kết thúc quá vội vàng, đại cương của quyển mới vẫn chưa chuẩn bị xong. Phó bản mới là bộ phim truyền hình vừa mới kết thúc 《Ba Mươi Mà Thôi》. Tác giảkun trước đó đã nghĩ đến ba tuyến, lần lượt là Trần Dữ, Hứa Huyễn Sơn, Lương Chấn Hiền. Cho ta ngẫm lại xem đến cùng nên cắt vào từ ai thì tốt.
+
+Mặt khác, cảm tạ sự ủng hộ tiền thưởng của các bạn đọc dưới đây. Cảm ơn, sự ủng hộ của các ngươi mãi mãi là động lực để ta sáng tác.
+
+Đầu Heo Dư Sinh Tái Kiến, zjsyct, Tủ Sách Thích Thất Thần, Ca Ca Của Chim Cánh Cụt, Thuần Dương Ai Chủ, Tiểu Chuẩn Gia, Cô Hồng Đã Cao Cử Phi, Đừng Nó, Bạn đọc 151021111801338, Ngũ Pháp Ngô Thiên, Phòng Nhỏ Vỏ Sò, Phó Tin Tức, Đơn Đao Lữ Đại, Bạn đọc 20190514215745470, Bạn đọc 150715110314413, Bạn đọc
+ (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r'a58ffde0a9a0107d',t'MTc5NDQyODM2NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdncgi/challengeplatform/scripts/jsd/main.js?ray=a58ffde0a9a0107d',a=document.createElement('script');a.src=o?new URL(u,o).hrefu;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();

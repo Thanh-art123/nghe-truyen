@@ -1,0 +1,217 @@
+Chương 434: Galilei
+
+Chương 434; Galilei
+
+Phía trên con số vô cùng có ý tứ, nó có tự mình miêu tả đặc thù.
+
+Đổi mà nói chi, những thứ này con số có được tự mình miêu tả đặc điểm.
+
+Terra học thuật giới truyền lưu lấy một câu nói như vậy; "Nếu như ta chỉ có một tiếng đồng hồ đến cứu vớt Terra, ta sẽ hoa năm mười lăm phút đến định nghĩa vấn đề, chỉ dùng năm phút đồng hồ đến tìm kiếm phương án giải quyết."
+
+Một cái hợp cách học thuật nhà nghiên cứu, đối với vấn đề giải quyết phương pháp luận đều vô cùng coi trọng, đặc biệt là tại định nghĩa vấn đề cùng chính xác lý giải vấn đề tầm quan trọng.
+
+Mà những lời này cũng đặc biệt dùng thích hợp tại hiện nay Terra tất cả Kỳ Thuật Sư.
+
+Tại hiện nay Terra, phả hệ network, trí kho cùng hiện [AI] toàn diện khuếch tán cục diện dưới; Nói xảy ra vấn đề, như thế nào tốt hơn nói xảy ra vấn đề, sẽ so sánh thì thế nào rất nhanh tiện lợi giải quyết vấn đề còn muốn đến hơi trọng yếu hơn.
+
+Tại kỳ thuật lĩnh vực, phả hệ sức sản xuất bộc phát đã vượt qua cá nhân hạn độ tưởng tượng.
+
+Vấn đề đưa ra so với vấn đề giải quyết đến hơi trọng yếu hơn, cái này là kỹ thuật nơi mang đến cách tân.
+
+Vì vậy, muốn lý giải cánh cửa bên trên con số hàm nghĩa, chuyện thứ nhất đương nhiên là giới định định nghĩa.
+
+Kể trên con số là có thể lý giải là; "Tự mình miêu tả số" .
+
+Tự mình miêu tả số, tên như ý nghĩa, tức một loại có thể đi qua con số bản thân miêu tả này con số bản thân đặc thù con số.
+
+Dùng một câu khái quát loại này đi qua con số bản thân đến miêu tả bản thân đặc thù, tức; Cái số này trong mỗi một cái con số bên trên số đều là này con số trị số nơi xuất hiện số lần. (con số từ 0 bắt đầu mà tính, từ trái đến phải dùng cái này suy ra)
+
+Hạ Tu nhạy cảm phát giác được phía trên con số đặc điểm, những thứ này con số mỗi đơn thể con số đều có thể chuẩn xác mà miêu tả này mấy quyển thân đặc thù. Thay đổi lớn thân thể nói, tại một cái tự mình miêu tả số ở bên trong, mỗi vị bên trên con số biểu thị này con số tại này số trong xuất hiện số lần.
+
+Cũng tỷ như cái này tổ con số; 1210
+
+Thứ 0 vị bên trên con số là 1, có nghĩa là con số 0 tại toàn bộ số trong xuất hiện 1 lần.
+
+Thứ 1 vị bên trên con số là 2, có nghĩa là con số 1 tại toàn bộ số trong xuất hiện 2 lần.
+
+Thứ 2 vị bên trên con số là 1, có nghĩa là con số 2 tại toàn bộ số trong xuất hiện 1 lần.
+
+Thứ 3 vị bên trên con số là 0, có nghĩa là con số 3 tại toàn bộ số trong xuất hiện 0 lần.
+
+Thứ 0 vị con số =1, vì vậy 0 liền chỉ có một lần ( "1" 210); thứ 1 vị con số =2, vì vậy 1 cái số này liền xuất hiện 2 lần (1 "2" 10) dùng cái này suy ra, thứ 2 vị bên trên con số là 1, vì vậy 2 chỉ xuất hiện 1 lần (12 "1" 0) mà thứ 3 vị con số là 0, vì vậy đại biểu cho nó tại số nguyên cái đo đếm xuất hiện là 0.
+
+Tống bên trên, 1 cái 0, 2 cái 1, 1 cái 2, 0 cái 3, bắt lấy dựa theo tự mình miêu tả đặc thù sắp xếp tốt là được rồi.
+
+Vì vậy, hiện tại [ Vitruvian người cánh cửa ] bên trên con số bỏ thêm vào nhất định phải phù hợp tự mình miêu tả đếm được đặc điểm. phía trên con số khóa rãnh vị bên trên biểu hiện con số là; 32████0.
+
+Thứ 0 vị bên trên con số vì 3, cái này đại biểu cái này tổ con số đem có 3 cái 0, mà cánh cửa bên trên đã thấy được một cái "0" vì vậy còn có hai cái vị trí là "0" .
+
+Thứ 1 vị bên trên con số vì 2, cái này đại biểu cho cái này tổ con số đem có 2 cái 1.
+
+Cuối cùng một vị bên trên con số là 0; Cái này cho thấy "6" tại con số trong không có xuất hiện.
+
+Bởi vì đã biết rõ thứ 0 vị cùng thứ 1 vị con số, Hạ Tu đã có thể xác định còn dư lại bốn vị trong bao hàm hai cái "0" cùng hai cái "1" .
+
+Đồng thời, hắn có thể bài trừ "6" xuất hiện, bởi vậy còn lại con số chỉ có thể là "2" "3" "4" cùng "5" .
+
+Căn cứ từ ta miêu tả đếm được tính chất, những thứ này con số xuất hiện số lần nhất định phải cùng bọn họ tại con số bên trong vị trí lẫn nhau xứng đôi.
+
+Hiện tại có thể trực tiếp phân tích còn lại vị trí
+
+Nếu như "2" tại con số trong xuất hiện, tức nhất định phải xuất hiện hai lần. Nhưng cánh cửa bên trên chỉ có một 2, vì vậy "2" chỉ xuất hiện một lần.
+
+"3" nhiều nhất xuất hiện một lần, bởi vì vị thứ ba đã là một cái mặt khác con số.
+
+"4" cùng "5" bởi vì tại cái số này trong không có khả năng có bốn cái hoặc năm cái đếm chữ 4 hoặc 5, vì vậy bọn họ sẽ không xuất hiện.
+
+Vì vậy, đáp án chỉ có một!
+
+Bôi đen bộ phận chỉ có thể là "1100" bởi vì nó thỏa mãn tất cả điều kiện.
+
+Vì vậy nguyên vẹn con số là "3211000" .
+
+Tại suy đoán ra đáp án sau đó, Hạ Tu liền trực tiếp bắt đầu bắt đầu chuyển động [ Vitruvian người cánh cửa ] bên trên con số khóa.
+
+Mà lên kể ra suy đoán quá trình đặt ở vĩ mô bên trên thời gian chừng mực bên trên, liền một phút đồng hồ đều không có quá khứ, vì vậy Hạ Tu đột nhiên chuyển động con số rãnh đã hù đến một vị đang tại hết sức chăm chú nhìn chằm chằm vào [[ Vitruvian người ] bức họa truyền kỳ thợ săn.
+
+"Ngươi đang làm cái gì! ?"
+
+Nguyên bản hết sức chăm chú quan sát đến cánh cửa Bazin nghe được âm thanh, quay đầu lại ngưng mắt nhìn.
+
+Sau đó, trên mặt của hắn liền bò đầy khủng hoảng.
+
+Hắn vẻ mặt kinh dị nhìn chăm chú lên Thiên Quốc thứ tư Cầm Kiếm Người, ánh mắt của hắn chăm chú mà nhìn chằm chằm vào phía trước chuyển động cánh cửa.
+
+Tại Bazin nhìn chăm chú, thanh niên tóc vàng ngón tay nhẹ nhàng linh hoạt mà tại con số rãnh bên trên hoạt động, hắn tựa hồ đối với cái này nhìn như nan giải bí ẩn chút nào đều không úy kỵ.
+
+Mỗi chuyển động một lần, một cái số lượng đã bị chuẩn xác mà định vị tại khoảng trắng bên trên, dần dần hình thành một cái bốn con số, thanh niên tóc vàng thao tác đến như thế nhanh chóng mà tự tin, dường như hắn đã biết được mật mã.
+
+Bazin sở dĩ cảm thấy khủng hoảng, là vì cái số này khóa chỉ có ba lượt nếm thử cơ hội.
+
+Một khi vượt qua nếm thử số lần, khóa sẽ vĩnh cửu tính mà khóa kín, dẫn đến bọn hắn vô pháp tiến sau khi nhập môn không gian.
+
+Đối với ở hiện tại Bazin mà nói, Vụ Hải quốc gia manh mối cùng chân tướng so với tính mạng của hắn còn trọng yếu hơn.
+
+Nhân tạo hòn đảo bị hải dương Cự thú phá hủy, đồng bạn của mình từng cái một bị xâm nhập ăn mòn, chết thảm ở trước mặt mình, mà vốn hẳn nên bị bản thân bảo hộ nhân dân khách tử tha hương, mà bản thân rồi lại "Sống tạm" xuống.
+
+Hắn nếu như sống sót, sẽ vì tất cả người bị chết tìm tìm một công bằng.
+
+Đối mặt với Bazin kinh dị,
+
+Thanh niên tóc vàng biểu lộ bình tĩnh như trước, dường như hắn đối với phán đoán của mình tin tưởng không nghi ngờ. Tại
+
+Đưa vào cái cuối cùng con số về sau, hắn nhẹ nhàng nhấn xuống xác nhận khóa.
+
+Bazin ngừng lại rồi hô hấp, khẩn trương chờ đợi lấy kết quả.
+
+Một tiếng rất nhỏ "Cùm cụp" tiếng vang lên, đóng cửa được thành công cởi bỏ.
+
+Bazin trên mặt lộ ra khó có thể tin biểu lộ, hắn hầu như không thể tin được hết thảy trước mắt.
+
+Thanh niên tóc vàng tức quay đầu, đối với Bazin lộ ra một cái mỉm cười, hắn đưa tay phải ra ngón trỏ nhẹ nhàng gõ huyệt Thái Dương, vừa cười vừa nói
+
+"Nhờ cậy, Thiên Quốc thiên sứ cũng không phải mãng tử, chúng ta đều dựa vào đầu ăn cơm đấy."
+
+"" Bazin nội tâm trong nháy mắt không nói gì.
+
+Những lời này từ Thiên Quốc thiên sứ trong miệng nói ra, hắn như thế nào nghe như thế nào không được tự nhiên, nhưng là, hắn hiện tại lại phản bác không được.
+
+Một cỗ dị thường vi diệu suy nghĩ nghẹn trong lòng của hắn, nhường hắn cảm giác có chút khó chịu.
+
+"Rời đi, để cho chúng ta nhìn xem Pedro Miegel Seth đến cùng đang làm cái gì đồ vật."
+
+Hạ Tu đẩy cửa ra phi, hướng về phía còn chưa kịp phản ứng Bazin nói một tiếng, sau đó, hắn liền trước tiên nhấc chân cất bước đi vào cửa phi bên trong.
+
+Bazin lập tức từ ngây người trong kịp phản ứng, hắn nhìn thấy thanh niên tóc vàng tỉ lệ trước đi vào, liền lập tức đào ra bản thân kỳ thuật tay súng, kích phát tốt dự định dự chế kỳ thuật đạn sau đó, hắn cũng đi theo rảo bước tiến lên cánh cửa bên trong.
+
+***********
+
+Tại một gian tràn ngập âm u bầu không khí trong phòng thí nghiệm, trong không khí tràn ngập một loại trầm trọng mà thần bí khí tức.
+
+Phòng thí nghiệm trên vách tường khảm nạm lấy bóng đèn lúc sáng lúc tối, lóe ra không ổn định hào quang, làm cho này giữa phòng thí nghiệm kiến tạo ra một loại quỷ dị mà không an bầu không khí.
+
+Ánh sáng tại mỗi một lần thời gian lập lòe bắn ra ra thật dài bóng mờ, khiến cho toàn bộ không gian lộ ra càng thêm u ám cùng áp lực.
+
+Ô..ô..n..g ——
+
+Một đạo đặc thù cánh cửa đột nhiên từ hư không trong hiện lên, sau đó, cánh cửa mở ra, tóc vàng mắt vàng tuấn lãng thanh niên từ trong đi ra.
+
+Làm Hạ Tu từ [ Vitruvian người cánh cửa ] trong đi sau khi đi ra, hắn mũi thở vô thức hơi nhíu, trong không khí tràn ngập một loại mùi đặc thù.
+
+Đứng mũi chịu sào nghe thấy được đúng là một loại đặc biệt mà lại gay mũi mùi, đó là Formalin mùi vị, cái này cỗ mùi cùng trong không khí mặt khác mùi vị hỗn hợp, như rất nhỏ kim loại lạnh hương cùng máy móc dầu trơn vi diệu khí tức, cùng chung cấu thành một loại làm cho người khắc sâu ấn tượng hoàn cảnh bầu không khí.
+
+Hạ Tu màu vàng kim con mắt nhịn không được đánh giá trước mắt phòng thí nghiệm.
+
+Tại đây lóe lên dưới ánh đèn, sắp xếp lấy từng dãy hình tròn sinh vật tồn trữ dụng cụ, mỗi dụng cụ đều tràn đầy thanh tịnh màu xanh lá dinh dưỡng dịch thể.
+
+Những thứ này dụng cụ trong lẳng lặng nổi lơ lửng đấy, là một loại kỳ dị sinh vật.
+
+Bọn họ thân thể thon dài, trong suốt làn da tại dinh dưỡng dịch thể trong lộ ra càng thêm rõ ràng, mơ hồ có thể thấy được bọn họ tinh tế tỉ mỉ cơ bắp hoa văn hòa hoãn chậm lưu động huyết dịch.
+
+Những sinh vật này bên ngoài thân bị đâm vào từng đám cây tỏa ra số liệu ánh huỳnh quang mạng lưới.
+
+Mạng lưới một mặt kết nối lấy phòng thí nghiệm phức tạp thiết bị, một chỗ khác thật sâu cắm vào sinh vật trong cơ thể. Những thứ này mạng lưới tại dưới ánh đèn phát ra u lam hào quang, làm cho người ta một loại khoa học kỹ thuật cùng sinh mệnh đan vào tương lai cảm giác.
+
+Tại phòng thí nghiệm trong góc, các loại thiết bị cùng giám sát và điều khiển thiết bị lẳng lặng hoạt động, trên màn hình nhúc nhích phức tạp số liệu cùng biểu đồ, ghi chép những sinh vật này sinh mệnh hoạt động cùng thí nghiệm quá trình.
+
+【 Miegel Seth chi mộ 】
+
+Một cái dễ làm người khác chú ý dị thường từ ngữ xuất hiện ở màn hình trên nhất hạng mục.
+
+Ô..ô..n..g ——
+
+Bazin thân ảnh cũng theo sát phía sau xuất hiện ở cái này tên là [ Miegel Seth chi mộ ] âm lãnh phòng thí nghiệm ở trong.
+
+"Nơi này là?" Bazin nắm chặt trong tay [ hắc đàn mộc ] cùng [ bạch tượng nha ] ánh mắt của hắn rất nhanh đã bị trong phòng thí nghiệm từng dãy kỳ lạ dụng cụ hấp dẫn rồi.
+
+【 rốt cuộc, rốt cuộc có sống Terra nhân loại đi tới nơi này! 】
+
+【 kỳ thuật tay súng, ngươi là [ Săn Bắn Chi Sảnh ] thợ săn! ! ! 】
+
+【 Pedro cầu viện tín hiệu rút cuộc thành công phát ra đến Terra —— 】
+
+Mừng rỡ như điên thanh âm tại trong phòng thí nghiệm đột ngột vang lên.
+
+Thanh âm này đặc biệt mà kỳ dị, đã hữu cơ giới lạnh lùng cùng bén nhọn, lại dung hợp sinh vật ấm áp cùng vận luật.
+
+Nó phảng phất là một loại điện tử hợp thành sóng âm, xuyên thấu qua số liệu đường ống truyền thâu, trở nên càng thêm thâm trầm mà có cảm nhận.
+
+Bazin lập tức nắm hai súng đối với phát ra âm thanh thủy tinh dụng cụ, hắn nghiến răng nghiến lợi thanh âm cũng lập tức vang lên.
+
+"Chết tiệt dị loại, quả nhiên là các ngươi! Chính là ngươi nhóm làm hại [ cây cọ thụ nhân tạo căn cứ ] bị trực tiếp phá hủy, làm hại trong căn cứ tất cả mọi người trực tiếp táng thân đáy biển! ! !"
+
+Giờ phút này tìm được phá hủy nhân công căn cứ hung phạm Bazin lộ ra là như thế giận không kìm được, bất quá hắn cũng không có bị phẫn nộ triệt để choáng váng đầu óc, từ hắn chỉ là rút súng gầm lên mà không phải trực tiếp rút súng bắn phá điểm này có thể nhìn ra được.
+
+Hạ Tu gặp Bazin lý trí vẫn còn, cũng không có tiếp qua nhiều can thiệp, bọn hắn thật vất vả tìm được [ Vụ Hải quốc gia sự kiện ] chính thức manh mối, tự nhiên là không thể tại cái gì tình báo còn không có được dưới tình huống trực tiếp đem đối phương cho sụp đổ rồi.
+
+【 xem ra chúng ta tín hiệu cầu cứu tin tức vẫn bị những người kia cho bắt bắt được, bọn hắn quả nhiên như ý đồ Pedro khi còn sống phỏng đoán đồng dạng, đem chúng ta tín hiệu cầu cứu trở thành mồi câu, ta ở đây cảm thấy hết sức xin lỗi, nhưng là, chúng ta cũng không hối hận làm như vậy.
+
+Đối với chúng ta mà nói, đối mặt những cái kia đáng ghét cùng không biết sinh vật, chúng ta muốn mau sớm đạt được tường tận tình báo, giải cấu cùng phân tích là sự chọn lựa tốt nhất, mà giải cấu cùng phân tích những cái kia tồn tại, luôn luôn muốn trả giá điểm hi sinh —— 】
+
+". . . Vì vậy các ngươi vì những thứ này, hời hợt mà giết chết đồng loại của ta."
+
+Bazin hai con ngươi giờ phút này bị băng sương nơi bao bọc, mà một bên Thiên Quốc thứ tư Cầm Kiếm Người thì là nhận thức nghiêm túc thật sự bắt đầu đánh giá đến tràn ngập dinh dưỡng dịch thể dụng cụ bên trên, tên kia vì [ Miegel Seth ] Dị tộc.
+
+Cái kia phát ra đã không nhân loại ngôn ngữ, cũng không hoàn toàn đúng máy móc tạp âm sinh vật chính yên tĩnh nằm ở lớn nhất một cái hình tròn sinh vật tồn trữ dụng cụ trong.
+
+[ Miegel Seth ] bên ngoài xen vào loài rắn cùng loài cá giữa, thân dài khoảng một đến ba thước, thân thể thon dài mà lại hình giọt nước, thể hiện ra một loại thủy sinh động vật đặc hữu ưu nhã. Khiến người chú mục nhất chính là, loại sinh vật này thân thể hầu như hoàn toàn trong suốt, chỉ có làm ánh sáng lấy đặc biệt góc độ chiếu xạ thời gian, mới có thể mơ hồ thấy nó tinh tế tỉ mỉ cơ bắp hoa văn hòa hoãn chậm lưu động huyết dịch.
+
+Đầu của nó tương đối dài nhỏ, ánh mắt sáng ngời mà nhạy cảm, tựa hồ thời khắc cảnh giác lấy hoàn cảnh chung quanh.
+
+Nó hiện tại ở vào một loại suy yếu trạng thái, nhưng vẫn như thế có thể cảm nhận được trong cơ thể nó ẩn núp sức sống cùng trí tuệ.
+
+Cái này kỳ lạ sinh vật làn da mặt ngoài bị đâm vào vài gốc phát sáng số liệu đường ống, những thứ này đường ống chặt chẽ mà cùng thân thể của nó tương liên, tản ra hơi yếu ánh huỳnh quang.
+
+Dụng cụ bên trong cái này sinh vật cùng kết nối tại trên người nó số liệu đường ống tạo thành tươi sáng rõ nét đối lập, đường ống bên trên tỏa ra số liệu ánh huỳnh quang cùng sinh vật bản thân trong suốt cùng nhu hòa tạo thành một loại quái dị mỹ cảm.
+
+【 xin yên tâm, chúng ta sẽ không lại đối với nhân loại thậm chí những sinh vật khác tạo thành bất cứ uy hiếp gì —— 】
+
+Cái kia sống sót [ Miegel Seth ] như là đã nhận ra Bazin sát ý, vì vậy lên tiếng trấn an nói.
+
+"Các ngươi muốn chết rồi." Nguyên bản giữ im lặng Hạ Tu rồi lại giờ phút này đột nhiên lên tiếng, hắn nhìn qua bị vô số số liệu quản cắm thân thể [ Miegel Seth ] nói ra như vậy có câu không quá may mắn.
+
+【 ánh mắt của ngươi vô cùng sắc bén, đúng vậy, ta, chúng ta nhất tộc sắp triệt triệt để để diệt sạch, ta là [ Miegel Seth ] cuối cùng sinh tồn người, tên của ta tên là Galilei. Đây là Pedro cho ta lấy nhân loại tên, bởi vì chúng ta nhất tộc trước kia cũng không cần biểu tượng tên loại này dùng để phân chia thân thể ký hiệu, bất quá Pedro cùng ta đồng dạng đều là quần thể kẻ phản nghịch, vì vậy ta là chuyện phải làm cũng đã có được một cái tên, mà bây giờ, lấy tư cách [ Miegel Seth ] cái cuối cùng thân thể, ta cũng sắp nghênh đón tiêu vong —— 】
+
+Tên là Galilei Dị tộc tại lúc này bình tĩnh hướng hai vị nhân loại bình tĩnh tuyên cáo tử vong của mình.
+
+(tấu chương xong)

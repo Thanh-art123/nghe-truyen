@@ -1,0 +1,149 @@
+Chương 240: Bị Tư Bản Tố Cục
+
+Ch ư ơ ng 241 b ị t ư b ả n l à m c ụ c
+
+【 Đ ạ t đ ư ợ c nhi ệ m v ụ chi nh á nh; B ị t ư b ả n l à m c ụ c 】
+
+【 Nhi ệ m v ụ n ộ i dung; Đ i ề u tra sinh v ậ t khoa h ọ c k ỹ thu ậ t b ê n trong. 】
+
+【 C á c huynh đ ệ, ta b ị á m to á n, h ạ b ộ, b ị l ừ a, r ơ i v à o b ẫ y r ậ p, b ị t ư b ả n l à m c ụ c h ả o đ i, n à y k ỳ th ậ t l à m ộ t ki ệ n t ù y ý c ó th ể th ấ y đ ư ợ c s ự t ì nh, đ ố i v ớ i đ ê m chi th à nh ng ư ờ i t ớ i n ó i. 】
+
+“ L à m c á i g ì đ â u, Cassandra, nh ư th ế n à o th ấ t th ầ n. ”
+
+“ A? A kh ô ng c ó g ì, ta đ i đ i WC. ”
+
+B ị đ ồ ng s ự k ê u t ê n Cassandra đ ộ t nhi ê n m ộ t c á i gi ậ t m ì nh, l à m ng ư ờ i kh ô ng kh ỏ i ho à i nghi, v ừ a m ớ i thanh â m h ơ i ch ú t l ớ n m ộ t ch ú t nhi, l à c ó th ể đ em n à ng s ợ t ớ i m ứ c nh ả y l ê n.
+
+“ L ạ i th ư ợ ng WC? L à m ơ n đ i l à m hai gi ờ ng ư ơ i th ư ợ ng bao nhi ê u l ầ n WC? ”
+
+“ Ng ư ợ ng ng ù ng sao, ta ra c ử a th ờ i đ i ể m n ư ớ c u ố ng nhi ề u, c ó ch ú t m ắ c ti ể u ”
+
+“ Đ ư ợ c r ồ i đ ư ợ c r ồ i, ta ch í nh l à thu ậ n mi ệ ng v ừ a h ỏ i, ta c ò n c ó th ể qu ả n ng ư ơ i c á i n à y kh ô ng th à nh đ i b á i. ”
+
+Cassandra x ấ u h ổ m à c ư ờ i c ư ờ i, theo sau b ư ớ c nhanh m à đ i ra ch í nh m ì nh ph ò ng l à m vi ệ c, h ư ớ ng WC đ i đ ế n.
+
+Cassandra nh â n duy ê n th ự c h ả o, đ i ngang qua m ỗ i c á i đ ồ ng s ự đ ề u s ẽ c ù ng n à ng nhi ệ t t ì nh m à ch à o h ỏ i m ộ t c á i.
+
+B ì nh th ư ờ ng n ó i, Cassandra đ ề u l à th ẹ n th ù ng m à h ồ i c á i v ấ n an, nh ư ng l ú c n à y đ â y, Cassandra l ạ i l à c ó v ẻ th ậ p ph ầ n kh ẩ n tr ư ơ ng, v ộ i v ộ i v à ng v à ng ch à o h ỏ i qua l ú c sau, li ề n mau ch â n r ờ i đ i.
+
+“ C ô n ư ơ ng n à y chuy ệ n nh ư th ế n à o nhi ”
+
+Cassandra d ị th ư ờ ng h à nh đ ộ ng t ự nhi ê n c ũ ng khi ế n cho kh ô ng í t ng ư ờ i ch ú ý, ch ẳ ng qua nha đ ầ u n à y b ì nh th ư ờ ng bi ể u hi ệ n th ậ t s ự qu á m ứ c đ ơ n thu ầ n v ô h ạ i, c ũ ng kh ô ng c ó ng ư ờ i h ư ớ ng h ư ph ư ơ ng di ệ n t ư ở ng, nhi ề u nh ấ t ch í nh l à cho r ằ ng Cassandra trong nh à ra c á i g ì s ự t ì nh, t â m t ì nh kh ô ng h ả o linh tinh.
+
+H ữ u kinh v ô hi ể m m à t ớ i r ồ i WC, Cassandra gi ố ng nh ư chim s ợ c à nh cong gi ố ng nhau nh ì n nh ì n chung quanh, x á c nh ậ n kh ô ng c ó ng ư ờ i nh ì n đ ế n l ú c sau, m ớ i ti ế n v à o WC c á ch gian, gi ữ c ử a kh ó a tr á i.
+
+Ti ế p theo, n à ng li ề n mu ố n b á t th ô ng đ i ệ n tho ạ i.
+
+Nh ư ng l à l ú c n à y, n à ng l ạ i do d ự m ộ t ch ú t, nh ì n nh ì n WC m ặ t đ ấ t, gi ã y gi ụ a m ộ t l á t sau, m ó c ra v à i mi ế ng kh ă n gi ấ y ph ô tr ê n m ặ t đ ấ t, qu ỳ xu ố ng, n ằ m s ấ p xu ố ng th â n m ì nh, th ậ t c ẩ n th ậ n m à nh ì n nh ì n hai b ê n c á ch gian.
+
+Kh ô ng th ấ y đ ư ợ c hai b ê n c á ch gian c ó ng ư ờ i, Cassandra m ớ i cu ố i c ù ng y ê n l ò ng, b ò l ê n th â n t ớ i, ng ồ i ở tr ê n b ồ n c ầ u, b á t th ô ng đ i ệ n tho ạ i.
+
+“ C á i kia Acous, ng ư ơ i t ớ i r ồ i sao? ”
+
+“ Ta li ề n ở ph ụ c ậ n đ â u. ”
+
+“ H ả o, t ố t y ê u c ầ u ta l à m c á i g ì, ta mu ố n hay kh ô ng đ i gi ú p ng ư ơ i m ở c ử a c ấ m? ”
+
+“ G á c c ổ ng a kh ô ng c ầ n, ta h ẳ n l à kh ô ng c ầ n đ i v à o. ”
+
+“ Kia ”
+
+“ Ng ư ơ i ph ụ c ậ n c ó hay kh ô ng ng ư ơ i c ó th ể đ i v à o ch ủ ph ò ng đ i ề u khi ể n? Đ i b ê n trong d ạ o m ộ t ch ú t t ù y ti ệ n m ộ t c á i l à đ ư ợ c, c á c ng ư ơ i ch í nh m ì nh vi ệ n nghi ê n c ứ u c ũ ng c ó th ể, ch ỉ c ầ n c ó c ơ h ộ i ti ế p nh ậ p t ổ ng kh ố ng l à đ ư ợ c.
+
+“ A? Ta? ”
+
+Cassandra sau l ư ng m ộ t tr ậ n đ ổ m ồ h ô i l ạ nh, t ừ nh ỏ đ ế n l ớ n n à ng li ề n tr ố n h ọ c đ ề u kh ô ng c ó qu á tuy r ằ ng Acous ch ư a n ó i c ụ th ể mu ố n l à m c á i g ì, nh ư ng l à Cassandra bi ế t, kh ẳ ng đ ị nh kh ô ng ph ả i c á i g ì ngoan b ả o b ả o s ẽ l à m chuy ệ n n à y.
+
+“ Th ậ t s ự mu ố n ta đ i sao ”
+
+“ Ta kh ô ng am hi ể u ti ề m h à nh, n ế u ta đ i v à o n ó i, kh ả n ă ng s ẽ c ó m ộ t í t phi ề n to á i đ ừ ng kh ẩ n tr ư ơ ng, c ô n ư ơ ng, ng ư ơ i l à ch í nh th ứ c c ô ng nh â n, l ạ i c á i g ì c ũ ng ch ư a l à m, ch ỉ l à đ i d ạ o m ộ t v ò ng nhi m à th ô i.
+
+“ H ả o đ i c ó th ể hay kh ô ng h ơ i ch ú t ch ờ ta m ộ t ch ú t, ta v ẫ n l à c ó ch ú t kh ẩ n tr ư ơ ng. ”
+
+“ H ả o đ i, h ả o đ i, Cassandra, cho ng ư ơ i đ i ể m nhi th ờ i gian chu ẩ n b ị nh ư ng đ ừ ng l à m cho ta ch ờ l â u l ắ m.
+
+“ Â n â n, ta s ẽ mau ch ó ng. ”
+
+Cassandra c ắ t đ ứ t đ i ệ n tho ạ i, h í t s â u v à i kh ẩ u kh í.
+
+May m ắ n sinh v ậ t khoa h ọ c k ỹ thu ậ t vi ệ n nghi ê n c ứ u WC h ằ ng ng à y c ó kh ô ng kh í t ư ơ i m á t t ề, b ằ ng kh ô ng ch ỉ đ ị nh cay gi ọ ng n ó i.
+
+L à m h ồ i l â u t â m l ý x â y d ự ng sau, Cassandra m ớ i ch ậ m r ì r ì m à m ở c ử a, l à m b ộ d ư ờ ng nh ư kh ô ng c ó vi ệ c g ì m à đ i ra ngo à i.
+
+N à ng đ ã t ư ở ng h ả o ch í nh m ì nh m ụ c đ í ch đ ị a, đ ó ch í nh l à c á c n à ng vi ệ n nghi ê n c ứ u c ơ s ở d ữ li ệ u.
+
+M ỗ i c á i vi ệ n nghi ê n c ứ u t ư li ệ u, đ ề u l à mu ố n ở t ổ ng b ộ n ơ i đ ó t ậ p h ợ p, m ặ t tr ê n c á c đ ạ i l ã o c ầ n ph ả i th ờ i th ờ i kh ắ c kh ắ c bi ế t ph í a d ư ớ i c á c vi ệ n nghi ê n c ứ u c ó hay kh ô ng ở l ư ờ i bi ế ng l ừ a t à i ch í nh.
+
+Cho n ê n h ẳ n l à ph ù h ợ p Acous c ó th ể li ê n th ô ng c ô ng ty ch ủ kh ố ng y ê u c ầ u.
+
+H ơ n n ữ a n à ng th â n l à c á i n à y vi ệ n nghi ê n c ứ u th â m ni ê n nghi ê n c ứ u vi ê n, đ i n ơ i đ ó tra tra t ư li ệ u, c ũ ng l à h ợ p t ì nh h ợ p l ý s ự t ì nh 
+
+H ạ quy ế t t â m l ú c sau, Cassandra li ề n nhanh ch ó ng t ớ i t ư li ệ u th ấ t, r ố t cu ộ c n à ng ở WC đ ã tr ì ho ã n r ấ t nhi ề u th ờ i gian.
+
+Ti ế n v à o t ư li ệ u th ấ t, Cassandra th ấ y đ ư ợ c h ằ ng ng à y ở ch ỗ n à y s ử a sang l ạ i t ư li ệ u nh â n vi ê n c ô ng t á c, c ũ ng l à m ộ t ng ư ờ i ti ể u c ô n ư ơ ng, h ơ n n ữ a v ẫ n l à Cassandra đ ạ i h ọ c b ạ n c ù ng tr ư ờ ng, n à ng nh ớ r õ t ự a h ồ k ê u Alyssa.
+
+Ch ẳ ng qua Cassandra t ừ tr ư ớ c đ ế n nay thi ể n n ộ i h ư ớ ng, l à trong tr ư ờ ng h ọ c n ổ i danh con m ọ t s á ch, cho n ê n c ũ ng kh ô ng c ó c ù ng t ê n n à y b ạ n c ù ng tr ư ờ ng l à m qu á nhi ề u giao l ư u.
+
+B ấ t qu á Alyssa nh ư ng th ậ t ra đ ố i Cassandra r ấ t quen thu ộ c.
+
+“ L ạ i t ớ i tra t ư li ệ u a, Cassandra. ”
+
+“ A? Nga đ ú ng v ậ y, ta c ó ph ả i hay kh ô ng t ớ i qu á th ư ờ ng xuy ê n ”
+
+Cassandra nh ớ r õ, ch í nh m ì nh m ấ y ng à y h ô m tr ư ớ c c ò n v ừ a t ớ i qu á m ộ t chuy ế n, nh ư v ậ y c ó th ể hay kh ô ng c ó v ẻ c ó ch ú t r õ r à ng 
+
+“ C á i g ì th ư ờ ng xuy ê n kh ô ng th ư ờ ng xuy ê n tra t ư li ệ u m à th ô i, v ừ a l ú c ta ở ch ỗ n à y nh à m ch á n, ng ư ơ i nhi ề u t ớ i v à i l ầ n c ù ng ta t â m s ự c ũ ng đ ú ng a. ”
+
+“ Nga ”
+
+Cassandra x ấ u h ổ m à c ư ờ i c ư ờ i, nh ư ng l à kh ô ng qu á y ê n t â m n à ng, v ẫ n l à m ở mi ệ ng gi ả i th í ch n ó i.
+
+“ Tr ư ớ c kia r ấ t nhi ề u t ư li ệ u đ ề u kh ô ng c ầ n tra, đ ề u t ồ n t ạ i Adrian ti ế n s ĩ trong ó c nh ư ng l à g ầ n nh ấ t ti ế n s ĩ h ắ n m ấ t t í ch, ta đ à nh ph ả i ch í nh m ì nh t ớ i tra t ư li ệ u. ”
+
+“ H ả o, ng ư ơ i tra đ i. ”
+
+Alyssa c ư ờ i c ư ờ i, li ề n lo ch í nh m ì nh v ộ i ch í nh m ì nh s ự t ì nh.
+
+Cassandra ng ồ i xu ố ng, ti ế p v à o c ơ s ở d ữ li ệ u, c ũ ng kh ô ng bi ế t n ê n l à m c á i g ì, đ à nh ph ả i l à m ng ồ i, c ấ p Acous n ơ i đ ó đ ã ph á t tin t ứ c.
+
+Tr ê n th ự c t ế, kh ô ng c ầ n ph á t tin t ứ c, Acous b ê n kia nhi c ũ ng đ ã bi ế t Cassandra đ ã v à o ch ỗ.
+
+R ố t cu ộ c T ố ng chi ê u m ỹ c ò n ở tr ê n ng ư ờ i n à ng đ ể l ạ i chu ẩ n b ị ở sau đ â u.
+
+【 Ti ế p nh ậ p c ơ s ở d ữ li ệ u, EX. 】
+
+“ Á o, b ắ t đ ầ u h à nh đ ộ ng! ”
+
+Acous đ em xe m á y ng ừ ng ở vi ệ n nghi ê n c ứ u m ặ t sau h ẻ m nh ỏ, m ộ t b ê n u ố ng s ắ c t ố c ù ng qu ả v ị ph ấ n đ i ề u ph ố i 
+
+N ư ớ c tr á i c â y, m ộ t b ê n ă n khoai l á t.
+
+【 Ha h ả, l ờ i n à y n ó i gi ố ng nh ư l à ng ư ơ i ở h ỗ tr ợ gi ố ng nhau. 】
+
+T ố ng chi ê u m ỹ kh ó ch ị u m à phun t à o m ộ t c â u, Acous đ em kh ô ng khoai l á t t ú i t ù y tay n é m ở m ộ t b ê n nhi, u ố ng l ê n □ n ư ớ c tr á i c â y sau, ợ m ộ t c á i.
+
+“ H ả o đ i, l à m ơ n ng ư ơ i, chi ê u m ỹ. ”
+
+【 H ừ h ừ. 】
+
+Th ô ng qua h ệ th ố ng t ớ i li ê n ti ế p vi ệ n nghi ê n c ứ u c ơ s ở d ữ li ệ u l ú c sau, T ố ng chi ê u m ỹ th ự c nh ẹ nh à ng th ả b í ẩ n m à tra đ ư ợ c sinh v ậ t khoa h ọ c k ỹ thu ậ t t ổ ng b ộ c ơ s ở d ữ li ệ u v ị tr í.
+
+【 Y ê u c ầ u đ i ể m nhi th ờ i gian, EX, d ù sao c ũ ng l à c ô ng ty l ớ n t ử v õ ng, h ắ c nh ậ p l ê n c ó ch ú t phi ề n ph ứ c l à m c á i kia c ô n ư ơ ng nhi ề u đ ã i m ộ t h ồ i m ấ y. 】
+
+“ L à m ơ n, ng ư ơ i c ó th ể hay kh ô ng tay ch â n nhanh nh ẹ n đ i ể m nhi a, chi ê u m ỹ, ta ho à i nghi l à m n à ng nhi ề u ở b ê n trong đ ã i trong ch ố c l á t, ti ể u c ô n ư ơ ng qu ầ n đ ề u đ ế n ư ớ t đ ẫ m. ”
+
+【 N à y ta nh ư ng kh ô ng c ó c á ch, c ù ng l ắ m th ì v ề nh à đ ổ i c á i qu ầ n, d ù sao l ạ i mau mau kh ô ng đ ư ợ c. 】
+
+“ H ả o h ả o h ả o, ng ư ơ i l à l ã o đ ạ i. ”
+
+B ấ t đ ắ c d ĩ, Acous đ à nh ph ả i c ấ p Cassandra tin t ứ c tr ở v ề, l à m n à ng l ạ i ở b ê n trong nhi ề u đ ã i trong ch ố c l á t.
+
+“ Nhi ề u đ ã i trong ch ố c l á t? Đ ã i bao l â u? ”
+
+Cassandra c ả m gi á c ch í nh m ì nh đ ã đ ã t ê r ầ n, nh ì n nh ì n m ộ t b ê n kh ô ng h ề ph á t hi ệ n Alyssa, n à ng kh ô ng kh ỏ i nu ố t nu ố t n ư ớ c mi ế ng.
+
+”
+
+”
+
+7

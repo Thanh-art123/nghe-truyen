@@ -1,0 +1,223 @@
+Chương 3522: Carry toàn trường
+
+Chương 3426; Carry toàn trường
+
+Chương 20; Carry toàn trường
+
+Tí tách!
+
+Tí tách!
+
+Thời gian thong thả trôi qua.
+
+Thuận theo lời kể và viết bảng của Lý Kiệt, không ít nhà toán học đã công nhận phương thức chứng minh của hắn, nhưng toán học là nghiêm cẩn.
+
+Dù cho công nhận, cái cần đưa ra câu hỏi vẫn phải đưa ra câu hỏi.
+
+Một chứng minh hoàn mỹ, sẽ không sợ hãi bất kỳ nghi vấn nào.
+
+Nếu không thể trả lời tất cả nghi vấn hợp lý, vậy thì, chỉ có thể nói rõ một việc.
+
+Luận chứng này tồn tại lỗ thủng!
+
+"Là cố, tồn tại vô cùng nhiều cặp số nguyên tố sinh đôi!"
+
+Một khắc này khi Lý Kiệt thả xuống bút ký tên, hiện trường an tĩnh một hồi.
+
+Tốc độ nói của hắn có chút nhanh, dùng vẫn là tiếng Trung, phiên dịch đồng thời bên cạnh, hơi có chút vụng về, cho nên, một chút người không biết rõ, nghe thấy có chút mơ hồ.
+
+Bất quá, những đại ngưu tinh thông đại số trừu tượng và lĩnh vực lý luận số học kia, cơ bản đều thấy rõ quá trình.
+
+Cho dù ngôn ngữ không thông, cũng không sao.
+
+Biểu đạt bằng ký hiệu toán học, là đủ.
+
+Tí nữa.
+
+Pierre Deligne tiếp lấy micro từ nhân viên làm việc, sau đó lên tiếng hỏi.
+
+"Trần, quá trình luận chứng vừa mới của ngươi, cũng không đưa ra ví dụ cụ thể, xin ngươi đưa ra một ví dụ cụ thể, chứng minh lý thuyết nhóm và trường hữu hạn là như thế nào trợ giúp ngươi."
+
+"Được rồi."
+
+Lý Kiệt khẽ mỉm cười, lại trên đồ trắng một lần nữa viết xuống một chuỗi ví dụ.
+
+"Trước khi chứng minh, trước tiên giả định một nhóm nhân modulo P, P là một số nguyên tố, nhóm nhân là một nhóm hữu hạn."
+
+"Thông qua tính toán theo công thức các nguyên tố trong nhóm này cùng với bậc của chúng, chúng ta liền từ tìm tới một chút cặp số nguyên tố tương quan với P và P+2."
+
+(Loạn xả)
+
+"Cho nên, trong phương trình đa thức của trường hữu hạn, tồn tại giải đặc biệt, mà những giải này lại tương ứng với hình mẫu trong danh sách số nguyên tố."
+
+Nghe xong Lý Kiệt giải thích, Deligne trả lại micro cho nhân viên hội nghị, hành động này cũng bày tỏ, hắn không có vấn đề.
+
+Kỳ thật, hắn cá nhân cảm thấy, luận văn của vị nhà toán học Hoa Hạ này, có thể nói là vô cùng hoàn mỹ.
+
+Nếu không phải vì nghiêm cẩn, hắn có thể trực tiếp dùng danh nghĩa cá nhân tuyên bố, [phỏng đoán số nguyên tố sinh đôi] bị đánh hạ.
+
+Mây đen trên đỉnh số nguyên tố, ít đi một đóa.
+
+Tiếp theo.
+
+Giáo sư {California} đại học Berkeley phân hiệu, nhà toán học nổi danh sáng lập ra lý thuyết thừa số con Vaughn Jones, từ nhân viên hội nghị tiếp lấy micro.
+
+"Xin hỏi, phương pháp chứng minh của ngươi có hay không phù hợp với số nguyên tố vô hạn?"
+
+"Đương nhiên."
+
+Lý Kiệt nói thẳng; "Xin xem đồ trắng thứ năm, ta ở nơi đó đã chứng minh vấn đề này, cảm ơn."
+
+Lời nói xong, Lý Kiệt không tại đối với vấn đề này tiến hành triển khai.
+
+Nghe giảng không nhận chân!
+
+Thất bại!
+
+Lời này vừa ra, hiện trường phát ra một trận tiếng cười, nghe thấy những tiếng cười này, Vaughn Jones chỉ cảm thấy trên khuôn mặt nóng bỏng.
+
+Đáng chết người Hoa Hạ.
+
+Tuyệt đối là cố ý!
+
+Tức giận thì tức giận, thân là người có thể diện, Vaughn Jones cũng không tiện trực tiếp rời đi.
+
+Bất quá.
+
+Sau đó nha, phải muốn tìm người tốt tốt hắc một hắc vị nhà toán học Hoa {quốc} này, cho dù hắn dùng biểu hiện xuất sắc chinh phục những người khác tại chỗ.
+
+Hắn cũng muốn tìm người cùng nhau hắc.
+
+Tốt xấu là một trong những đại ngưu của giới toán học, người đạt giải Fields năm 90, nhân mạch của Vaughn, không thể coi thường.
+
+Thật coi ngoại quốc không có học phiệt?
+
+Thiên hạ quạ đen bình thường đen.
+
+Chỉ cần là có, những cái kia đồ vật đều sẽ tồn tại.
+
+Tí nữa.
+
+Terence Tao tiếp lấy micro, hắn không có truy vấn quá trình luận chứng, trong mắt hắn xem ra, luận chứng của Lý Kiệt, rất hoàn mỹ.
+
+Không cần hỏi lại.
+
+Hắn quan sát vấn đề khác.
+
+"Chào ngươi, Trương Đông Thăng, ta nghĩ hỏi một chút, phương thức chứng minh của ngươi có hay không phù hợp với loại phỏng đoán số nguyên tố khác?"
+
+"Ta nghĩ, phải biết có thể."
+
+Lý Kiệt mỉm cười nói; "Hai công cụ này mặc dù chăm chú vào phỏng đoán số nguyên tố sinh đôi, nhưng ý nghĩa chính hạch tâm của nó là lợi dụng kết cấu đại số để phân tích và mô phỏng phân bộ của số nguyên tố.
+
+Nó phải biết có tính thích ứng bao la hơn.
+
+Ví dụ như phỏng đoán Goldbach."
+
+Nhấc lên việc này, Lý Kiệt điểm đến là dừng.
+
+Quá trình chứng minh của Goldbach, không phải một ngày một đêm có thể làm được, mà không đề cập tới Goldbach, chính là phỏng đoán số nguyên tố sinh đôi muốn có được sự công nhận của giới học thuật, cũng không phải một buổi báo cáo là xong.
+
+Nửa giờ tiếp theo, các học giả có mặt, theo thứ tự nhắm vào quá trình luận chứng triển khai hỏi thăm.
+
+Mặc dù rất nhiều người, vấn đề rất điêu ngoa, nhưng Lý Kiệt toàn bộ hành trình đối đáp trôi chảy.
+
+Hỏi, hỏi, thời gian liền vượt quá tiêu chuẩn.
+
+Nhân viên hội nghị vài lần muốn nhắc nhở, đều bị phó hội trưởng hiệp hội a Mỹ Thụy Tạp ngăn lại.
+
+Không hiểu chuyện.
+
+Như thế nhiều đại lão tại chỗ, có thể ngăn cản được sao?
+
+Vượt giờ thì vượt giờ đi.
+
+Nếu không được buổi báo cáo tiếp theo trì hoãn, hoặc đổi một cái sảnh.
+
+Princeton không có gì nhiều, nhưng những phòng báo cáo giống loại này, xác thật không ít.
+
+..
+
+Ước chừng nửa giờ sau.
+
+Hiện trường cuối cùng an tĩnh lại.
+
+Dưới đài hơn trăm vị nhà toán học, phàm là muốn đưa ra câu hỏi, vậy đều hỏi qua vấn đề.
+
+Không đưa ra câu hỏi?
+
+Có chút là không hiểu, có chút là lo lắng, vạn nhất giống như Vaughn Jones, tại chỗ bị Trương Đông Thăng chửi, đến lúc đó làm sao xong việc?
+
+Từ hỏi đáp phía trước có thể thấy được, vị nhà toán học Hoa Hạ này cũng không phải là cái gì tính tình tốt.
+
+Cái cần chửi thì chửi.
+
+Trừ Vaughn Jones, còn có vài nghé con bị chửi đến không xuống đài được.
+
+Chỗ mấu chốt, nhân gia chiếm lý, không phải loạn chửi.
+
+Mắt thấy hiện trường yên tĩnh vô số, Lý Kiệt mặt mang mỉm cười, giọng điệu nhẹ nhõm nói.
+
+"Tất nhiên không có vấn đề, vậy thì, ta tuyên bố, buổi báo cáo này, chính thức kết thúc!"
+
+Bát!
+
+Bát!
+
+Bát!
+
+Giọng vừa dứt, hàng thứ nhất hiện trường trước hết nhất vang lên một trận tiếng vỗ tay, tiếp theo, tiếng vỗ tay giống như là virus như, cấp tốc khuếch tán.
+
+Từ hàng thứ nhất một mực truyền lại đến hàng cuối cùng.
+
+Bát!
+
+Bát!
+
+Bát!
+
+Các nhà toán học dưới đài, từng cái đều đứng lên, vì Lý Kiệt hiến lên tiếng vỗ tay.
+
+Tiếng vỗ tay này, đã là hiến cho hắn cá nhân.
+
+Cũng là gửi lời chào toán học!
+
+Ngay lúc này, hiện trường chỉ còn lại tiếng vỗ tay, bất luận là các nhà toán học, hay là học sinh của Princeton, đều đem ánh mắt bắn ra trên thân người kia trên đài.
+
+Cho dù những người bị chửi kia, cũng không thể không thừa nhận một việc, phỏng đoán số nguyên tố sinh đôi, có lẽ muốn biến thành định lý.
+
+Định lý Trương thị!
+
+Khu biệt chỉ là vấn đề thời gian sớm muộn.
+
+Một ngày này, có lẽ sẽ rất nhanh, có lẽ sẽ rất chậm, nhưng có một điểm có thể khẳng định, sẽ không quá lâu.
+
+Đại hội nhà toán học quốc tế khóa tiếp theo, vị nhà toán học trẻ tuổi trên đài này, phải biết liền có thể thu được một cái huy chương Fields.
+
+Dưới đài.
+
+Phóng viên của Tân Hoa xã, điên cuồng ấn nút chụp.
+
+Đẹp trai chết tiệt!
+
+Mặc dù hắn không hiểu toán học, nhưng hắn hiểu biểu lộ, những người nước ngoài kia từ ngạo mạn, đến hoài nghi, lại đến biểu lộ tâm phục khẩu phục, đều bị hắn nhìn ra.
+
+Như thế nhiều người đứng dậy vỗ tay.
+
+Đó là lực lượng của trí tuệ.
+
+Ngưu bức!
+
+Một bên, đại ca quay phim cũng trung thành ghi lại tất cả phát sinh tại hiện trường.
+
+Bộ kia máy quay phim, một mực mở.
+
+Trước khi Lý Kiệt lên đài, liền mở, mãi đến bây giờ, nó theo đó vẫn làm việc.
+
+Lát nữa, bọn hắn còn sẽ cùng phóng viên cùng nhau đi phỏng vấn 'Trương Đông Thăng', phỏng vấn có thể hay không phát sóng, đó là một chuyện khác.
+
+Thu thập tài liệu mà.
+
+Chính là như vậy, tận khả năng chụp nhiều, sau đó lại chọn lọc.
+
+(Tấu chương xong)

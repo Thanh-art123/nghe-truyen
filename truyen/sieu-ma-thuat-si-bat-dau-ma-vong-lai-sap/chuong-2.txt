@@ -1,0 +1,173 @@
+Chương 2: Nhân vật tạp
+
+Sangtacviet Dịch.
+
+Vật phẩm này không có tên, cũng chẳng rõ nguồn gốc. Con xúc xắc chỉ là biểu tượng, bản chất của nó là một loại quy tắc siêu phàm hiển hiện.
+
+Cơ sở vận hành là nhân vật tạp, các năng lực khác cần chút hiển thị ký hiệu trên xúc xắc mới có thể kích hoạt.
+
+"Kích hoạt thế nào đây?" An Sắt truy vấn.
+
+Xúc xắc không có bất kỳ phản hồi nào, xem ra nó không có trí thông minh.
+
+"Xem xét nhân vật tạp."
+
+Xúc xắc khẽ run lên, một màn sáng hiện ra trong đầu hắn, chi chít các loại số liệu.
+
+【Tính danh; An Sắt Holl lôi văn】
+
+「Chủng tộc」; Nhân loại Ngân Ngạch á chủng, hình thể trung bình.
+
+「Bối cảnh」; Không.
+
+「Chức nghiệp」; Không.
+
+「Đẳng cấp」; 0.
+
+「Sinh mệnh」; 2/4.
+
+「Hộ giáp đẳng cấp」; 11.
+
+「Trận doanh」; Tuyệt đối trung lập.
+
+「Tín ngưỡng」; Không.
+
+Hạch tâm thuộc tính
+
+【Sức mạnh; 11】
+
+【Nhanh nhẹn; 12】
+
+【Thể chất; 11】
+
+【Trí lực; 12】
+
+【Cảm giác; 13】
+
+【Mị lực; 14】
+
+「Kỹ năng」; Huyền bí +1, Lịch sử +1.
+
+「Ngôn ngữ」; Tiếng Thông Dụng, Nại Sắt Thụy Nhĩ ngữ, Rost khảm ngữ.
+
+「Sở trường」; Không.
+
+「Trang bị」; Thủy tinh pháp khí.
+
+Pháp thuật
+
+「Hí pháp」; Ánh sáng thuật, Đông lạnh xạ tuyến.
+
+Nhanh chóng lướt qua nhân vật tạp một lượt, An Sắt hiểu rõ, đây chính là một bảng số liệu dựa trên quy tắc DND.
+
+"Ngân Ngạch á chủng?"
+
+An Sắt suy nghĩ hồi lâu mới nhớ ra, Ngân Ngạch á chủng hẳn là long huyết á chủng, bắt nguồn từ Ngân Long – loài rồng kim chúc vốn rất thích trà trộn vào thế giới loài người.
+
+Một trong những đặc điểm cơ thể khá phổ biến của chủng tộc này là những đường vân màu bạc lộng lẫy trên tóc, vì thế mới gọi là Ngân Ngạch tộc.
+
+Thông tin này nguyên chủ cũng không rõ, cơ thể cũng chẳng có bất kỳ năng lực pháp thuật nào, có lẽ do huyết mạch đã lâu đời và quá mỏng manh.
+
+Điều này rất phổ biến, thế giới Toril có chủng tộc đông đảo, lai tạp lẫn nhau. Một số chủng tộc có năng lực sinh sản mạnh mẽ đến mức phá vỡ giới hạn giống loài, trải qua bao năm tháng không biết đã sinh ra bao nhiêu loại hỗn huyết kỳ lạ.
+
+Ngoài chủng tộc ra, thuộc tính của nguyên chủ.. thực sự rất yếu!
+
+Trong thiết lập DND, sinh mệnh bình dân là 4 điểm, lục đại thuộc tính vào khoảng 10 điểm. Pháp sư nếu trí lực dưới 10 điểm sẽ mất khả năng thi pháp, dưới 8 điểm gần như là khờ khạo. Trong hầu hết tình huống, thuộc tính nhân vật sẽ không thấp hơn 8.
+
+Thuộc tính của nguyên chủ chỉ mạnh hơn người bình thường một chút, với 12 điểm trí lực mà muốn trở thành pháp sư thì độ khó cực kỳ cao. Pháp sư là nhóm người có IQ cao, độ khó khi nhập chức rất lớn, người bình thường khó mà nhập chức nếu chỉ dựa vào khổ học.
+
+Mị lực 14 điểm chắc là do ảnh hưởng từ chủng tộc.
+
+Cũng may nguyên chủ không phải cái gì cũng tệ, thông qua việc học tập khắc khổ, hắn đã nắm vững thêm hai ngôn ngữ và có chút căn bản về huyền bí cùng lịch sử.
+
+Lúc này, nhân vật tạp lấp lánh không ngừng. An Sắt nhẹ nhàng chạm vào, một giao diện biên tập nhân vật hiện ra, từ trên xuống dưới lần lượt là Khởi nguyên, Bối cảnh, Chủng tộc, Nghề nghiệp và Thuộc tính.
+
+Tuy nhiên, Khởi nguyên và Thuộc tính lại hiển thị màu xám.
+
+"Xem ra bối cảnh, chủng tộc và thuộc tính đều kế thừa từ nguyên chủ, không đổi được." An Sắt có chút thất vọng.
+
+Hắn nhấn vào cột Bối cảnh, nhân vật tạp liền đưa ra nhắc nhở
+
+"Phát hiện ngươi có bối cảnh Quý tộc và Trí giả, ngươi có thể chọn một cái làm xuất thân nhân vật. Lựa chọn này sẽ mang lại giá trị thuộc tính, sở trường và hạng kỹ năng thông thạo cho ngươi."
+
+"À.. chọn một trong hai cũng được."
+
+Hắn lần lượt xem xét, thấy nguồn gốc bối cảnh khá gượng ép. Quý tộc đại khái bắt nguồn từ dòng họ, nhưng bản thân An Sắt không có tước vị, đích thị là một bình dân. Trí giả thì đáng tin hơn, dù sao hắn cũng đã dành nhiều ngày đêm nghiền ngẫm sách vở, tìm hiểu kiến thức đa nguyên thế giới, miễn cưỡng tính là nửa cái học giả. Dù lòng khao khát nhiều hơn, nhưng hiện tại hắn vẫn chỉ là một kẻ học dở.
+
+Quý tộc tăng sức mạnh, trí lực và mị lực, sở trường là "Thành thạo". Trí giả tăng thể chất, trí lực, cảm giác, sở trường là "Ma Pháp Học Đồ".
+
+An Sắt chưa vội chọn mà xem tiếp chủng tộc.
+
+「Chủng tộc」; Nhân loại.
+
+「Sinh vật loại hình」; Loại người.
+
+「Hình thể」; Cỡ trung.
+
+「Đặc chất」
+
+Giá trị thuộc tính tăng thêm; Tự chọn hai hạng thuộc tính khác nhau, mỗi hạng +1.
+
+Kỹ năng; Ngươi nhận được một hạng tự chọn kỹ năng thông thạo.
+
+Đa tài đa nghệ; Ngươi nhận được một hạng tự chọn khởi nguyên sở trường.
+
+"Hai điểm thuộc tính, một sở trường, ba kỹ năng." An Sắt nhướng mày, trong lòng phấn chấn.
+
+Sau khi nhập chức, bối cảnh và chủng tộc có thể giúp hắn tăng 5 điểm thuộc tính và hai sở trường, coi như cũng không tệ.
+
+Cuối cùng, hắn mở mục lựa chọn nghề nghiệp, 13 biểu tượng hiện ra.
+
+Dã man nhân (Sức mạnh), Chiến sĩ (Sức mạnh hoặc nhanh nhẹn), Thánh vũ sĩ (Sức mạnh hoặc mị lực).
+
+Mục sư (Cảm giác), Druid (Cảm giác), Võ tăng (Nhanh nhẹn hoặc cảm giác).
+
+Du hiệp (Nhanh nhẹn hoặc cảm giác), Người du đãng (Nhanh nhẹn).
+
+Thuật sĩ (Mị lực), Ma Khế Sư (Mị lực), Ngâm du thi nhân (Mị lực).
+
+Pháp sư (Trí lực), Kỳ Giới Sư (Trí lực).
+
+Đây đều là chủ chức nghiệp, sau khi nhập chức còn có thể lựa chọn vô số Tử Chức. Mỗi nghề nghiệp có chủ thuộc tính khác nhau, đa phần đều có năng lực thi pháp. Nhưng những kẻ được gọi là người thi pháp thực thụ chỉ có Pháp sư, Thuật sĩ, Mục sư, Druid, Ngâm du thi nhân; họ có thể nắm giữ 9 vòng pháp thuật ở cấp 17.
+
+"Tại sao các nghề nghiệp này lại bị phủ một lớp màu đỏ thẫm đậm nhạt khác nhau thế này?" An Sắt khẽ nhíu mày, lòng dấy lên dự cảm không lành.
+
+Hắn dùng ý niệm chạm vào nghề nghiệp Pháp sư đang đỏ đến chuyển đen, lập tức hai dòng nhắc nhở hiện lên
+
+"Ma võng hỗn loạn, nguyên thủy ma lực bạo động không kiểm soát được, hãy cẩn thận khi thi pháp!"
+
+"Thuộc tính trí lực tiên thiên của nhân vật quá thấp, hãy cẩn thận lựa chọn!"
+
+Dòng thứ nhất hắn đã đoán trước, "hỗn loạn" là từ chính xác nhất, ma võng có lẽ chưa sụp đổ hoàn toàn vì phía xa chiến trường vẫn còn ánh sáng pháp thuật lập lòe. Dòng thứ hai thì có chút đả thương lòng người. Trí lực thấp là điểm yếu, nếu như có thể tự do phân bổ thuộc tính như trong trò chơi, chỉ cần cấp 1 là có thể đưa thuộc tính chính lên trên 16, đáng tiếc là hắn không có điểm dư thừa.
+
+Trong DND, mỗi 4 cấp mới được chọn một sở trường hoặc 2 điểm thuộc tính. Nếu thuộc tính ban đầu quá thấp, chỉ có thể từ bỏ sở trường quý giá, khiến giới hạn sức mạnh giảm mạnh.
+
+"Xem ra ma võng gây ảnh hưởng lớn nhất lên Pháp sư." An Sắt thầm nghĩ.
+
+Sự rung chuyển của ma võng không làm khó được những pháp sư trí tuệ siêu việt, nhưng với pháp sư phổ thông thì thảm rồi, chỉ có thể dựa vào ảo thuật để sống qua ngày.
+
+Vì không thể chọn Pháp sư, hắn đành đổi nghề khác. Bây giờ hắn cần một nghề nghiệp giúp mình thoát khỏi cái hố sâu này ngay từ cấp 1, không cần quan tâm đến tương lai. DND cho phép kiêm chức vô hạn, chỉ cần đạt chuẩn thuộc tính là được, cùng lắm thì cấp 2 sẽ kiêm chức nghề khác.
+
+"Chỉ có thể leo lên thôi!" Hắn ngẩng đầu nhìn vách đá và thác nước cao mấy chục mét, lòng dấy lên sự cấp bách; "Trước khi nơi này sụp đổ hoàn toàn."
+
+Nếu rơi xuống vùng đất u ám, dù không chết vì rơi, hắn cũng sẽ bị lũ sinh vật dưới mặt đất bao vây. Chức nghiệp giả có khả năng vận động rất mạnh, nhưng chỉ dựa vào cơ thể thì độ nguy hiểm cực cao, tốt nhất vẫn là dùng pháp thuật bảo mệnh như Pháp sư chi thủ, Vũ lạc thuật, Nhảy vọt thuật..
+
+"Ưu tiên người thi pháp, tốt nhất nên chữa trị vết thương trên đùi." An Sắt nhìn cái chân phải đang chết lặng mà tính toán.
+
+Hắn chạm vào nghề Mục sư đang hiện màu xám; "Vô tín giả không thể nhập chức Mục sư!"
+
+An Sắt bất lực, bây giờ muốn có tín ngưỡng thì đã muộn. Pháp thuật Mục sư đến từ thần linh, nếu bị phát hiện thì hậu quả rất nghiêm trọng.
+
+Hắn xem xét một vòng, các nghề thi pháp đều bị phủ lớp hồng quang bất tường. Ngâm du thi nhân và Druid đỏ dữ dội, Ma Khế Sư và Thuật sĩ thì nhạt hơn. Ma Khế Sư còn gọi là Tà thuật sư, mượn sức mạnh từ tông chủ, thiên sứ, yêu tinh chí cao, ác ma.. nghe thôi đã thấy bất an, nên để sang một bên.
+
+Hắn nhấn vào nghề Thuật sĩ, thông tin liên quan hiện ra
+
+"Cự long ban ân, đứa trẻ sinh ra đúng lúc Thụ tinh, hoặc bị sét đánh trúng lúc trời quang mây tạnh đều có thể kích hoạt thiên phú Thuật sĩ."
+
+"Lễ vật thần linh, phơi nhiễm dưới ma pháp kỳ dị ở vị diện khác, hoặc thoáng nhìn thấy nguyên lý thực tế cũng có thể khiến một kẻ trở thành Thuật sĩ."
+
+"Thuật sĩ không cần học ma pháp, ma lực nguyên thủy sôi trào chính là một phần bẩm sinh của họ."
+
+Điều khiến An Sắt bất ngờ là Thuật sĩ cấp 1 có thể chọn [Thuật pháp khởi nguyên] (Tử chức nghiệp); Nhiễu sóng tâm trí, Lữ giới thuật pháp, Long tộc thuật pháp, Cuồng dã ma pháp, Thần thánh chi hồn, U ảnh ma pháp, Phong bạo thuật pháp.
+
+Tuy nhiên, trong 7 Tử chức này thì có tới 5 cái là màu xám!

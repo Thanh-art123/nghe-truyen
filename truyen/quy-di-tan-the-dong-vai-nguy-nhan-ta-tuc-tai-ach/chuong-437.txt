@@ -1,0 +1,173 @@
+Chương 437: Khoa học biên giới (3)
+
+Chương 437; Khoa học biên giới (3)
+
+"Kết quả không đúng."
+
+Hoàng Kiến so sánh một cái chính mình tính ra kết quả, cùng với trên màn ảnh máy tính biểu thị kết quả.
+
+Cả hai có rõ rệt khác biệt, gần như hoàn toàn là đi ngược lại.
+
+Đây không phải là có khả năng dùng sai sót, hoặc là phép tính vấn đề có khả năng giải thích.
+
+Hắn sử dụng tính toán quá trình tuy có khác biệt, nhưng trên bản chất nên là chờ hiệu quả.
+
+"Chẳng lẽ là hệ nhị phân vấn đề?"
+
+Hoàng Kiến lo lắng lấy; "Hệ nhị phân tại biểu đạt một chút trị số thời điểm không đủ chính xác. . ."
+
+"Nhưng phép tính bên trên đã cân nhắc, hơn nữa lẩn tránh phương diện này vấn đề."
+
+"Hoặc là CPU thiết kế bên trong BUG?"
+
+Phía trước cùng Vương Thành thảo luận thời điểm, Vương Thành nói cho hắn, có đôi khi logic mạch điện thiết kế bên trên BUG, sẽ dẫn đến đang vận hành một số code, hoặc chấp hành một số tính toán thời điểm xảy ra vấn đề.
+
+Có thể vấn đề xuất hiện bên trong, liền đã bao hàm chuyển vận sai lầm kết quả.
+
+Bất quá, trường hợp này có thể thông qua thay đổi phần cứng đến bài tra. . .
+
+Chỉ là đổi mấy máy tính, được đến kết quả vẫn không có biến hóa.
+
+Hắn lại lặp đi lặp lại chứng thực chính mình tính toán kết quả, xác định chính mình tính toán không có sai lầm.
+
+Dù cho sử dụng máy tính phương pháp tính toán, cũng vẫn có thể tính ra kết quả giống nhau.
+
+"Khẳng định là máy tính vấn đề đi. . ."
+
+Liên quan tới vấn đề này, hắn cũng đi tìm lão sư cùng những bạn học khác đi nghiệm chứng qua, ngoại trừ một số người nhìn không hiểu hắn tính toán quá trình, những người khác xuất hiện lại hắn kết quả tính toán.
+
+"Lần này ngươi luận văn chẳng phải có sao?"
+
+Lão sư hết sức cao hứng; "Đây là tại chỗ trong máy tính tồn tại logic lỗ thủng, chỉ cần tiến một bước nghiệm chứng chỗ sơ hở này rộng rãi tính, bên trên đỉnh san là ổn."
+
+Những bạn học khác đều mười phần ghen tị.
+
+Đỉnh san a, bọn hắn những này làm học thuật, ai không muốn đỉnh đầu san?
+
+Nhưng đây không phải là tùy tiện có thể phát, đại bộ phận người tựa như Vương Thành, dựa vào nhị tam lưu tập san, xoát xoát số lượng, xoát xoát trích dẫn mấy mà thôi.
+
+Đương nhiên, cái này cũng ghen tị không tới.
+
+Càng là tuyến đầu nghiên cứu, đối với thiên phú yêu cầu liền càng cao. Tại tất cả mọi người cố gắng dưới tình huống, cố gắng tác dụng đã không có lớn như vậy, dựa vào chính là đột nhiên thông suốt.
+
+Ngược lại là Hoàng Kiến không có kích động như vậy.
+
+"Vấn đề là ta không tìm được nguyên nhân." Hắn nói ra; "Trên lý luận, logic mạch điện xuất hiện lại tính toán của ta trình tự, hơn nữa bọn họ vận hành bên trong cũng không có xảy ra vấn đề."
+
+"Khẳng định là mạch điện thiết kế vấn đề. . ." Lão sư suy nghĩ một chút nói ra; "Ta tại Chip thiết kế phương diện có mấy cái bằng hữu, để bọn hắn giúp ngươi tìm xem?"
+
+"Ừm. . . Bọn hắn có lẽ tìm không ra nguyên nhân." Hoàng Kiến nói ra; "Ta dùng mấy loại khác biệt cơ cấu máy xử lý, bọn họ đều phải ra đồng dạng kết luận. Logic mạch điện vấn đề, không nên sẽ như vậy nhất trí tái hiện."
+
+Có khả năng ổn định tái hiện, bản thân cái này đã nói lên, đây là một cái hiện tượng, mà không phải BUG.
+
+Dù cho đồng dạng là càng tầng dưới chót vấn đề, đi ngang qua khác biệt cơ cấu xử lý sau đó, nên sẽ không hiện ra ổn định như vậy.
+
+Hắn nhìn xem xung quanh, sư huynh đệ của mình nhóm vẫn đắm chìm tại "Chúng ta bên trong ra đại ngưu" rung động cùng trong vui sướng.
+
+"Lão bản." Hắn nói với lão sư; "Ta có một ý tưởng, ân. . ."
+
+Hắn nhìn xung quanh một cái xung quanh.
+
+"Các ngươi đi ra ngoài trước."
+
+Lão sư hiểu ý. Chờ người khác đều rời đi về sau, Hoàng Kiến tiếp tục mở miệng.
+
+"Ta nghĩ, cái này có thể hay không cùng người ý thức chủ quan có quan hệ."
+
+"Hiệu ứng quan sát?" Lão sư trầm ngâm; "Ngươi nghĩ đến điểm này, có nhất định đạo lý, nhưng nó không nên xuất hiện tại toán học bên trong. . ."
+
+Toán học nên là nghiêm cẩn, khách quan, không làm người mà thay đổi.
+
+"Chúng ta cùng chương trình khác nhau, đã rất nhỏ." Hoàng Kiến nói ra; "Ta khoảng thời gian này sử dụng hiện tại tương đối lưu hành AI công cụ, bọn họ thông qua tính toán có khả năng bắt chước được nhân loại phản ứng, thậm chí có thể so với người bình thường biểu hiện càng tốt hơn."
+
+"Nếu như nói nhân loại cùng bọn họ khác biệt, ta nghĩ chính là ý thức tự chủ." Hắn tiếp tục nói; "Có ý thức tự chủ, mới có hiệu ứng quan sát. Bởi vì là người tính toán ra đến, cho nên mới sẽ cùng chương trình tính toán kết quả có chênh lệch."
+
+Loại này khác biệt nơi phát ra, ngay tại ở người bản thân.
+
+"Ngừng ngừng dừng." Lão sư vung vung tay; "Không muốn hướng cái phương hướng này nghĩ, suy nghĩ nhiều sẽ bị vây khốn."
+
+Hướng cái phương hướng này suy xét đi xuống, rất dễ dàng tuột dốc đến —— toàn bộ thế giới đều là thần hoặc tiên thiết kế tốt, chúng ta chỉ cần nghe theo bọn hắn an bài liền tốt.
+
+Đây là nhất dùng ít sức suy xét phương hướng, cũng là rất nhiều tông giáo căn cơ.
+
+Nhưng đây không phải là một cái nhà nghiên cứu thái độ. Xem như nhà nghiên cứu nhất định phải tin tưởng, tất cả đều nhất định sẽ có một cái giải thích.
+
+Nếu như không có tìm tới lời giải thích này, có thể có thật nhiều chủng nguyên nhân, nhưng quyết không thể đơn giản có khuynh hướng chủ nghĩa duy tâm.
+
+"Ngươi trước tiên có thể đem phát hiện này phát ra ngoài." Lão sư nói nói; "Đến mức muốn nhận định đây là hiệu ứng quan sát ảnh hưởng. . ."
+
+"Tốt nhất vẫn là lại tìm mấy cái ví dụ tương tự."
+
+. . .
+
+"Có nhiều như vậy trích dẫn a."
+
+Hoàng Kiến kiểm tra một hồi chính mình luận văn trích dẫn mấy, trong lòng không có cái gì gợn sóng.
+
+Cách hắn phát ra thiên kia gây nên cực lớn tiếng vọng luận văn, đã có một đoạn thời gian.
+
+Trong khoảng thời gian này, hắn lại tìm đến mấy cái có tình huống tương tự tính toán quá trình, nhưng giới giáo dục phổ biến cho rằng, loại này vấn đề là nguồn gốc từ trước mắt máy tính tầng dưới chót thiết kế.
+
+Tại tại chỗ hệ nhị phân trong máy tính, có một chút tự nhiên thiếu hụt. Những này thiếu hụt tại rất nhiều thời điểm đều ngầm thừa nhận tồn tại, hơn nữa sẽ tại hệ thống thiết kế cùng phần mềm thiết kế bên trong dự đoán lẩn tránh.
+
+"Nói ta chỉ là phát hiện một cái cần lẩn tránh thiếu hụt. . ."
+
+Hoàng Kiến lật xem một lượt người khác luận văn, đại khái hiểu rõ nội dung trong đó.
+
+Tuyệt đại bộ phận cho là hắn phát hiện rất có ý nghĩa, nhưng trong đó hơn phân nửa cảm thấy, đây chỉ là hệ thống máy tính đang phát triển một đóa mây đen mà thôi.
+
+"Bất quá, cũng có một số người coi như có ánh mắt."
+
+Cũng có một số người cho rằng, khả năng này sẽ phá hư hiện đại máy tính căn cơ —— mà cái sau lại là xã hội hiện đại trọng yếu cơ sở.
+
+Bọn hắn cho rằng, khẳng định sẽ có người sử dụng cái này phép tính, dẫn đến máy tính tại rất nhiều trường hợp chuyển vận sai lầm kết quả.
+
+"Nếu quả thật chính là hiệu ứng quan sát đâu?"
+
+Hoàng Kiến nghĩ đến, "Nếu quả thật chính là như thế. . ."
+
+Bỗng nhiên hắn có mặt khác một cái ý nghĩ.
+
+"Tìm tới. Thật khó tìm a. . ."
+
+Ý nghĩ này là bỗng nhiên xuất hiện.
+
+Hoàng Kiến rất nhanh ý thức được, đây không phải là hắn ý nghĩ —— cái kia tựa hồ là có người, đang nói chuyện với hắn.
+
+Hắn sợ hãi đứng lên, bốn phía đảo mắt.
+
+Không có người. Đây là chính hắn ký túc xá, chỉ có chính hắn ở.
+
+"Đừng hoảng hốt đừng hoảng hốt, ta không phải cái gì người xấu." Lại một cái ý nghĩ xông ra; "Ta chỉ là đến nói cho ngươi, ngươi nghiên cứu không thể tiếp tục nữa."
+
+"Ta là tinh thần phân liệt sao?"
+
+Hoàng Kiến trong lòng nghĩ.
+
+Chẳng lẽ là vì mâu thuẫn ý nghĩ, dẫn đến tinh thần phân liệt?
+
+Tựa hồ còn thật có ý tứ. . .
+
+"Ngươi không có tinh thần phân liệt. . . Tính toán, nói như vậy quả thật có chút giống như là tinh thần phân liệt."
+
+Một người đột ngột xuất hiện tại Hoàng Kiến trước mặt. Nhưng người này bộ dáng Diệp Khai cũng không có thấy rõ ràng.
+
+Hắn biết, vậy khẳng định là cái cuối cùng Tiên Nhân ——
+
+Dù cho tại trong trí nhớ thời gian điểm, hắn khẳng định không có thành tiên.
+
+Đó chính là thế giới mảnh vỡ hóa phía sau màn tồn tại.
+
+"Ngươi trước không nên hỏi ta là ai. Ta muốn nói cho ngươi chính là —— mặc dù ta không thể hiểu ngươi phép tính, nhưng ngươi xác thực phát hiện một cái rất lớn lỗ thủng, ngươi suy nghĩ hiệu ứng quan sát, cũng xác thực có. Cho nên, ngươi không thể lại tiếp tục nghiên cứu một chút đi."
+
+"Vì cái gì?"
+
+"Bởi vì tiến thêm một bước về phía trước, chính là ngươi không thể nắm giữ đồ vật."
+
+Người kia nói —— hoặc là nói, hắn muốn nói.
+
+"Hiệu ứng quan sát, chính là khoa học biên giới. Sau lưng của nó, không phải khoa học có khả năng giải thích đồ vật."
+
+Tầng tầng lớp lớp sương mù xám bắt đầu hiện lên.
+
+Ký ức kết thúc.

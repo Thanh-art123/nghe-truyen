@@ -1,0 +1,38 @@
+Chương 751: 感謝單章
+
+13"$Sreact.suspense"
+14I[10912,["881","static/chunks/8817782e84983b8eae4.js","231","static/chunks/231deb014c4fb57fde3.js","835","static/chunks/835415d0796d95cde2e.js","653","static/chunks/653cb9bc0ee9d70f20d.js","184","static/chunks/1849b11d7933af01b46.js","911","static/chunks/9113bb0fdb39ba74c29.js","243","static/chunks/app/truyen/%5Bslug%5D/%5Bchapter%5D/page04a3a1c561feed60.js"],"BailoutToCSR"]
+15I[26848,["881","static/chunks/8817782e84983b8eae4.js","231","static/chunks/231deb014c4fb57fde3.js","835","static/chunks/835415d0796d95cde2e.js","653","static/chunks/653cb9bc0ee9d70f20d.js","184","static/chunks/1849b11d7933af01b46.js","911","static/chunks/9113bb0fdb39ba74c29.js","243","static/chunks/app/truyen/%5Bslug%5D/%5Bchapter%5D/page04a3a1c561feed60.js"],"default"]
+16T74e,Chương; Lời cảm ơn
+
+Tiểu tinh tinh cũng biết việc ra chương mới vào tháng năm không được như mong đợi, khoảng thời gian này nhiều nhân tố dồn vào nhau, thực sự không thể rảnh rang chuyên tâm viết truyện.
+
+Ở đây xin gửi lời xin lỗi đến mọi người!
+
+Ngoài ra, ta xin lập một lời hứa, vào tháng sáu ta sẽ cố gắng cập nhật thêm một chút.
+
+↖(^ω^)↗
+
+Chưa đầy nửa tiếng nữa là tháng năm kết thúc, ta xin chúc mọi người sớm có một ngày lễ vui vẻ!
+
+Còn như, tại sao lại chúc mọi người vui vẻ?
+
+Chẳng phải có câu nói rằng, nam nhân chí tử đều là thiếu niên sao, ngày mai đương nhiên là ngày lễ của mọi người rồi.
+
+Điểm quan trọng nhất, xin cảm ơn sự ủng hộ tặng thưởng của các bạn đọc dưới đây (xếp hạng không phân biệt trước sau, được kéo vào bảng biểu và xếp theo chữ cái).
+
+earthandsoon
+
+saynol
+
+XuTao9066
+
+zjsyct
+
+Bắc Đẩu Thiên Toàn
+
+Bạn đọc Phật hệ
+
+Tua vít màu đỏ<
+ 
+(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r'a58ff5d1aa6c7eb7',t'MTc5NDQyODAzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdncgi/challengeplatform/scripts/jsd/main.js?ray=a58ff5d1aa6c7eb7',a=document.createElement('script');a.src=o?new URL(u,o).hrefu;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();

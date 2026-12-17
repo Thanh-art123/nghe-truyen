@@ -1,0 +1,115 @@
+Chương 123: Mật thất: Bút ký cùng Yellow Sign
+
+Chương 123; Mật thất; Bút ký cùng Yellow Sign
+
+"Ngươi không phải. . . " Trương Hằng Phong muốn nói lại thôi.
+
+Trông thấy Hà Khắc Khâm trực tiếp đưa tay cầm qua tờ giấy lúc, Trương Hằng Phong liền muốn nhả rãnh "Ngươi không phải có bệnh thích sạch sẽ sao" nhưng nghĩ đến Hà Khắc Khâm câu kia "Mọi người giống như chú ý chuyện riêng của ta" hắn vẫn là gắng gượng đem nửa câu nói sau nuốt trở vào.
+
+Hà Khắc Khâm làm như không nghe thấy, đem tờ giấy buông xuống.
+
+Hắn cầm tờ giấy tư thế có một chút quái dị, chỉ dùng tay đầu ngón tay bưng cầm tờ giấy một góc, tựa hồ bàn tay không cách nào hoàn toàn mở ra.
+
+"Số tự mô tả, một loại có thể thông qua con số bản thân miêu tả con số trên tự thân đặc thù con số. " Hà Khắc Khâm giải thích nói; "Ta đã từng gặp được cùng loại câu đố, bởi vậy lúc này mới có thể rất nhanh nghĩ đến."
+
+Trương Hằng Phong nhìn một chút con số, vò đầu nói
+
+"Nó làm sao miêu tả tự thân đặc thù?"
+
+Hà Khắc Khâm bình tĩnh nói
+
+"Ngươi nhìn, con số thứ nhất là 2101.
+
+"Nó vị thứ nhất con số là miêu tả chuỗi chữ số này bên trong '1' xuất hiện số lượng. Chuỗi chữ số này bên trong '1' hết thảy xuất hiện hai lần, bởi vậy nó vị thứ nhất con số liền là '2' .
+
+"Nó vị thứ hai con số là miêu tả chuỗi chữ số này bên trong '2' xuất hiện số lượng, bởi vì '2' chỉ xuất hiện một lần, cho nên nó vị thứ hai con số là '1' .
+
+"Cứ thế mà suy ra, thẳng đến vị cuối cùng con số, nó miêu tả chính là chuỗi chữ số này bên trong '0' xuất hiện số lần."
+
+Trương Hằng Phong nghe được cái hiểu cái không, nhìn về phía con số thứ hai.
+
+.
+
+"Nha. . . Thứ 1 vị 2 đại biểu chuỗi chữ số này bên trong có 2 cái 1, thứ 2 vị 1 đại biểu chuỗi chữ số này bên trong có 1 cái 2, thứ 3 vị 1 đại biểu chuỗi chữ số này bên trong có 1 cái 3. . . " Trương Hằng Phong vỗ đầu một cái."Ta đã hiểu, thì ra là thế!"
+
+"Nó mỗi một vị con số đều đại biểu cái này một vị trí con số tại toàn bộ số bên trong xuất hiện số lần. " Liễu Như Vân như có điều suy nghĩ tổng kết nói."Vị cuối cùng con số thì đại biểu 0 cái số này tại toàn bộ số bên trong xuất hiện số lần."
+
+"Đúng là như thế. " Hà Khắc Khâm gật đầu nói."Mà mười con số số tự mô tả, chỉ có một cái."
+
+Tất cả mọi người nhìn về phía hắn.
+
+"Đầu tiên, bởi vì mỗi một vị con số đều đại biểu con số trên xuất hiện số lần, cho nên đem những chữ số này tăng theo cấp số cộng, kết quả chính là cái số này tổng chữ số. " Hà Khắc Khâm nói rõ ràng kết luận.
+
+2101 là bốn chữ số, bốn số lượng chữ tăng theo cấp số cộng kết quả là 4; là bảy chữ số, bảy cái con số tăng theo cấp số cộng kết quả là 7.
+
+Mà két sắt mật mã là mười con số, bởi vậy tất cả con số tăng theo cấp số cộng kết quả nhất định là 10.
+
+"Cái này cũng mang ý nghĩa, cái này mười con số bên trong, 6, 7, 8, 9 cái này bốn số lượng chữ nhiều nhất xuất hiện một cái. " Hà Khắc Khâm chắc chắn nói."Mà lại sẽ chỉ xuất hiện một lần."
+
+Nếu không, một khi cái này bốn số lượng chữ xuất hiện bất luận cái gì hai cái hoặc hai lần, cuối cùng mười cái con số tăng theo cấp số cộng kết quả là vượt qua 10.
+
+"Một cái khác kết luận là. " Liễu Như Vân mỉm cười phụ họa nói."Cái này mười con số đại đa số chữ đều là 0."
+
+Nếu không mười cái con số tăng theo cấp số cộng kết quả cũng sẽ vượt qua 10.
+
+Hà Khắc Khâm gật đầu nói
+
+"Hai cái kết luận kết hợp lại, 6, 7, 8, 9 bên trong xuất hiện lại vẻn vẹn xuất hiện một lần mấy cái chữ kia, liền đại biểu cho 0 số lượng."
+
+Suy tính đến một bước này, mặc dù cũng có thể tiếp tục chỉnh lý ăn khớp, nhưng trực tiếp phân loại hội thảo càng thêm đơn giản.
+
+Trước giả thiết con số bên trong có 6, như vậy đồng dạng, con số bên trong còn sẽ có sáu cái 0.
+
+Còn lại ba số lượng trong chữ, rất dễ dàng suy đoán ra kết quả là 2, 1, 1.
+
+Sau cùng kết luận là; .
+
+2 cái 1, 1 cái 2, 1 cái 6, cùng 6 cái 0.
+
+Đem mật mã đưa vào về sau, két sắt mở ra.
+
+Bên trong là một bản ố vàng phát hạt bút ký cùng một chồng vẽ đầy huyết sắc đường cong màu vàng phù lục.
+
+Trương Hằng Phong mở ra bút ký, bên trong chữ viết viết ngoáy, mang theo đại lượng xoá và sửa cùng xóa họa, không khó coi ra bút ký chủ nhân viết xuống những văn tự này lúc phức tạp tâm tình.
+
+Trương Hằng Phong miễn cưỡng nhận ra một đoạn có thể thấy rõ hoàn chỉnh đoạn
+
+"Ta không nên đi lật quyển sách kia, hiện tại ta triệt để không cách nào thoát thân. Giết chết nó biện pháp bị ta thích đáng đảm bảo tại trong mật thất, nhưng là ta thật có thể hạ sát thủ sao?"
+
+"Mật thất? " Liễu Như Vân hiếu kỳ nói.
+
+"Không biết nó đang nói cái gì. " Trương Hằng Phong lắc đầu, tiếp tục về sau lật.
+
+"Dagon. Ta gọi nó Dagon. " bút ký viết."Nó là The King in Yellow tôi tớ, địch nhân là của ta. Ta tuyệt sẽ không hướng nó khuất phục. Nhưng muốn giết chết nó, ta nhất định phải mượn dùng The King in Yellow lực lượng. Ta có thể làm được sao?"
+
+"Dagon. . . " Liễu Như Vân thì thầm một lần.
+
+Những người khác không có gì phản ứng, Trương Hằng Phong tiếp tục lật giấy.
+
+"Dagon để mắt tới ta, đại lượng đến từ vực sâu hàn khí bao phủ ta. Ta làm ra đại lượng phù lục, ta xưng là 'Yellow Sign' chỉ có nó mới có thể để cho ta tạm thời tránh cho Dagon ảnh hưởng. " bút ký bên trong văn tự hợp quy tắc một chút."Nhưng Yellow Sign sẽ ở Dagon ảnh hưởng dưới đánh mất lực lượng, ta yêu cầu chế tạo càng nhiều."
+
+"Nó nói có thể hay không liền là bên cạnh cái này chồng phù lục? " Liễu Như Vân nhìn xem tủ sắt kia một chồng giấy vàng.
+
+"Có khả năng. " Trương Hằng Phong gật gật đầu, tiếp tục xem bút ký.
+
+Bút ký ghi chép nói
+
+"Ta không cách nào cam đoan mình có thể giết chết Dagon. Ta không sợ chết, nhưng ta nhất định phải cân nhắc đồ đệ của ta nhóm an toàn. Ta làm ra đại lượng phù lục, lưu tại Tàng Kinh Các trong tủ bảo hiểm. Cứ như vậy, nếu như ta không thành công giết chết Dagon, bọn hắn còn có thể dựa vào Yellow Sign thoát đi đạo quán.
+
+"Đáng tiếc là, ta nguyên bản làm ra 68 mai Yellow Sign, nhưng từ ta phòng ở đi vào Tàng Kinh Các, liền đã tiêu hao 23 mai, chỉ còn lại 45 mai.
+
+"Mà lại ta cảm nhận được một loại không tầm thường tầm mắt chú ý, quả nhiên duy nhất một lần mang theo quá nhiều Yellow Sign sẽ mang đến bất hạnh. Cam đoan an toàn tình huống dưới, đồng thời mang theo số lượng tốt nhất đừng vượt qua 15 mai.
+
+"15 mai đầy đủ bọn hắn rời đi đạo quan, còn lại liền chuẩn bị bất cứ tình huống nào đi.
+
+"An bài tốt hết thảy về sau, ta liền muốn bắt đầu chuẩn bị giết chết Dagon. Ta quyết định tại gian phòng của mình mật thất động thủ, nơi đó có đủ để giết chết Dagon tất cả đạo cụ."
+
+Cái này một đoạn lớn chữ chồng chất cùng một chỗ, Trương Hằng Phong niệm xong bộ phận này về sau, lại sau này lật vài tờ.
+
+"Đằng sau còn có. " Trương Hằng Phong sắc mặt chần chờ, đem bút ký dựng thẳng lên đến biểu hiện ra cho mọi người.
+
+Phía sau vài trang là mảng lớn trống không, chỉ ở mỗi trang ở giữa tái diễn cùng một câu nói
+
+"Ta không hạ thủ được!"
+
+========================================================================================

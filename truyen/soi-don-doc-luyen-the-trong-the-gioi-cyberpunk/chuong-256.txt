@@ -1,0 +1,153 @@
+Chương 256: Đại Công Ti Offer
+
+Ch ư ơ ng 257 c ô ng ty l ớ n offer
+
+Nh à n t ì nh nh ã tr í m à nh ì n quy ề n t á i Victor, nghe đ ư ợ c đ ộ ng t ĩ nh li ề n quay đ ầ u t ớ i.
+
+“ Â n? Ng ư ơ i nh ư ng c ó m ộ t đ o ạ n th ờ i gian kh ô ng l ạ i đ â y. ”
+
+Victor á nh m ắ t đ ầ u ti ê n li ề n th ấ y đ ư ợ c Acous trong tay ô m c á i r ư ơ ng, nh ư ng ch ư a t ừ ng c ó đ ể ý nhi ề u, c ò n t ư ở ng r ằ ng Acous l ạ i l à t ừ n ơ i n à o thu đ ư ợ c ngh ĩ a th ể, chu ẩ n b ị đ ế n h ắ n n ơ i n à y ra tay đ â u.
+
+“ G ầ n nh ấ t s ự t ì nh nh ư ng nhi ề u, ch ờ l á t n ữ a c ù ng ng ư ơ i h ả o h ả o n ó i n ó i ta t ớ i t ì m ng ư ơ i l à c ó vi ệ c nhi. ”
+
+Acous đ em c á i r ư ơ ng đ ặ t ở tr ê n m ặ t đ ấ t, Victor t ò m ò m à đ i qua đ i.
+
+Nh ư ng m à, Acous v ừ a m ở ra c á i r ư ơ ng, á nh v à o mi m ắ t l ạ i l à m ộ t ng ư ờ i cu ộ n tr ò n c ô n ư ơ ng.
+
+“ Ng ọ a t à o?! ”
+
+A nha! H ã i ch ế t ta l ặ c!
+
+Victor đ ộ t nhi ê n ng ẩ ng đ ầ u l ê n, v ẻ m ặ t kinh ng ạ c m à nh ì n v ề ph í a Acous, đ ầ y m ặ t vi ế t khi ế p s ợ, h ì nh nh ư l à đ ang n ó i li ề n ng ư ơ i c ũ ng b ắ t đ ầ u l à m n à y đ ư ợ c r ồ i sao?
+
+“ Đ ừ ng hi ể u l ầ m, đ â y l à ta c ứ u ra ng ư ờ i. ”
+
+Acous v ộ i v à ng gi ả i th í ch n ó i.
+
+“ Li ề n c ù ng Martinez th á i th á i kh ô ng sai bi ệ t l ắ m ”
+
+“ Ng ô ”
+
+“ Đ ư ợ c r ồ i, tr ư ớ c đ ừ ng n ó i n à y đ ó, n ó i ra th ì r ấ t d à i a, ng ư ơ i tr ư ớ c nh ì n xem t ì nh hu ố ng c ủ a n à ng l ạ i n ó i. ”
+
+Acous đ em Cassandra ô m ra t ớ i, đ ặ t ở gi ả i ph ẫ u gh ế.
+
+Cassandra nh ư c ũ ng ủ th ậ t s ự ch ế t, n ế u kh ô ng ph ả i ng ự c ở ph ậ p ph ồ ng, Acous đ ề u cho r ằ ng n à ng th ậ t s ự ng ỏ m c ủ t ỏ i.
+
+D ọ c theo đ ư ờ ng đ i lang b ạ t k ỳ h ồ, đ i ngang qua khu d â n ngh è o khi ầ m ĩ, đ ề u kh ô ng c ó ả nh h ư ở ng đ ế n n à ng gi ấ c ng ủ s â u, Acous ho à i nghi n à ng c ó ph ả i hay kh ô ng khoa h ọ c k ỹ thu ậ t th ư ợ ng nhi ề u, th â n th ể ra đ i ể m nhi v ấ n đ ề.
+
+“ H à nh, ta đ ế n xem. ”
+
+Xu ấ t ph á t t ừ đ ố i Acous t í n nhi ệ m, Victor c ũ ng kh ô ng c ó h ỏ i nhi ề u, r ử a r ử a tay l ú c sau, li ề n b ắ t đ ầ u h ỗ tr ợ ki ể m tra Cassandra t ì nh hu ố ng.
+
+“ C ô n ư ơ ng n à y c ũ ng l à t ừ phu qu é t đ ư ờ ng n ơ i đ ó c ứ u ra? ”
+
+Victor m ộ t b ê n nhi chu ẩ n b ị, m ộ t b ê n nhi c ù ng Acous t á n g ẫ u.
+
+“ Kh ô ng, đ ả o kh ô ng ph ả i phu qu é t đ ư ờ ng b ấ t qu á l à m s ự t ì nh c ũ ng kh ô ng k é m nhi, l à sinh v ậ t khoa h ọ c k ỹ thu ậ t. ”
+
+“ Sinh v ậ t khoa h ọ c k ỹ thu ậ t? ”
+
+Victor s ử ng s ố t, h ơ i h ơ i xoay chuy ể n đ ầ u, l ạ i chi ế t tr ở v ề, ti ế p theo chu ẩ n b ị đ ồ v ậ t.
+
+“ Ng ư ơ i nh ư th ế n à o ch ọ c ph ả i b ọ n h ọ? B ọ n h ọ đ á m kia ng ư ờ i nh ư ng kh ô ng c ó nh ì n qua nh ư v ậ y b ổ n ph ậ n, mu ố n ta xem, b ọ n h ọ c ó l ẽ mu ố n so hoang b ả n c ò n n ế u kh ô ng d ễ ch ọ c. ”
+
+“ Nh ư th ế n à o? Ng ư ơ i th ự c hi ể u bi ế t sinh v ậ t khoa h ọ c k ỹ thu ậ t? ”
+
+“ T ừ ng c ó m ộ t đ o ạ n s â u xa. ”
+
+Victor ch ỉ ch ỉ ph í a sau m á y t í nh.
+
+“ H ộ p th ư c ò n t ồ n b ọ n h ọ qu ấ y r ầ y tin ng ắ n đ â u, mu ố n thuy ế t ph ụ c ta đ i sinh v ậ t khoa h ọ c k ỹ thu ậ t c ô ng t á c ”
+
+“ D ự a, sinh v ậ t khoa h ọ c k ỹ thu ậ t t ự m ì nh m ờ i ng ư ơ i? Cho ng ư ơ i đ i n ơ i đ ó c ô ng t á c? C ơ h ộ i nh ư v ậ y ng ư ơ i c ư nhi ê n kh ô ng c ầ n? ”
+
+Acous ra v ẻ kinh ng ạ c m à tr ê u ch ọ c n ó i, tr ê n th ự c t ế Victor t í nh t ì nh h ắ n c ũ ng l à hi ể u đ ư ợ c th ự c, ch í nh m ì nh c ũ ng ch í nh m ắ t ki ế n th ứ c qu á sinh v ậ t khoa h ọ c k ỹ thu ậ t ch â n th ậ t b ộ m ặ t, đ ố i Victor l ự a ch ọ n c ũ ng kh ô ng t í nh ngo à i ý mu ố n.
+
+H ắ n t ư ơ ng đ ố i ngo à i ý mu ố n ch í nh l à, Victor nguy ê n lai c ó nh ư th ế l ợ i h ạ i? Ngay c ả sinh v ậ t khoa h ọ c k ỹ thu ậ t lo ạ i n à y s ố m ộ t s ố hai đ ạ i tr à ng đ ề u t ự m ì nh ph á t offer?
+
+“ Lo ạ i đ ị a ph ư ơ ng kia, ta ng ẫ m l ạ i đ ề u ph ạ m gh ê t ở m trong c ơ th ể c ó r ấ t nhi ề u d ư ợ c v ậ t? ”
+
+“ Đ ú ng v ậ y. ”
+
+“ Â n ki ể m tra r ồ i m ộ t ch ú t, h ẳ n l à kh ô ng quan tr ọ ng, xem ra c ô n ư ơ ng n à y l à c á i g ì quan tr ọ ng t à i li ệ u ”, d ù ng d ư ợ c v ậ t đ ề u th ự c nhu h ò a, s ẽ kh ô ng đ ố i th â n th ể t ạ o th à nh qu á l ớ n ả nh h ư ở ng. ”
+
+Victor đ ứ ng l ê n, đ i h ư ớ ng m ộ t b ê n d ư ợ c qu ầ y, chuy ể n n ử a ng à y sau, m ớ i c ầ m m ộ t c â y ố ng ti ê m đ ã đ i t ớ i.
+
+“ Nhi ề u cho n à ng trung ho à m ộ t ch ú t d ư ợ c v ậ t, h ẳ n l à l à c ó th ể t ỉ nh l ạ i. ”
+
+Đ em d ư ợ c ti ê m v à o ti ế n Cassandra trong c ơ th ể, ch ờ đ ợ i d ư ợ c v ậ t c ó hi ệ u l ự c th ờ i đ i ể m, Victor li ề n ng ồ i ở m ộ t b ê n, h ư ớ ng Acous hi ể u bi ế t c à ng nhi ề u s ự t ì nh.
+
+“ Cassandra, c ô n ư ơ ng n à y t ê n, l à sinh v ậ t khoa h ọ c k ỹ thu ậ t c ô ng nh â n, đ ế n n ỗ i n à ng nh ư th ế n à o bi ế n th à nh nh ư v ậ y sao n ó i ra th ì r ấ t d à i. ”
+
+Acous đ ơ n gi ả n m à k ế t h ợ p m ộ t ch ú t hi ệ n t ạ i đ ã bi ế t tin t ứ c, l ạ i c ă n c ứ ch í nh m ì nh suy đ o á n th ê m m ắ m th ê m mu ố i m ộ t phen.
+
+Tr ư ớ c m ắ t t ớ i xem, sinh v ậ t khoa h ọ c k ỹ thu ậ t l à c ù ng tr ú c th ô n Ng ũ Lang c ó c á i g ì giao d ị ch, hi ể n nhi ê n tr ú c th ô n Ng ũ Lang trong tay c ó đ ư ợ c linh h ồ n s á t th ủ quy ề n h ạ n, m à linh h ồ n s á t th ủ, ch í nh l à hoang b ả n t ậ p đ o à n th ậ p ph ầ n n ổ i danh chi ế n l ư ợ c t í nh v ũ kh í, gi ố ng sinh v ậ t khoa h ọ c k ỹ thu ậ t lo ạ i n à y th ậ m ch í y ê u c ầ u d ự a v à o ti ế n □ hoang b ả n ch ế th ứ c v ũ kh í t ă ng l ê n s ứ c chi ế n đ ấ u c ô ng ty t ớ i n ó i, qu ả th ự c l à ch ả y n ư ớ c d ã i ba th ư ớ c.
+
+Tr ú c th ô n Ng ũ Lang h ẳ n l à nh ư ợ ng l ạ i b ộ ph ậ n linh h ồ n s á t th ủ s ử d ụ ng quy ề n, d ù ng đ ể đ ổ i l ấ y sinh v ậ t khoa h ọ c k ỹ thu ậ t tr ợ gi ú p n ộ i dung t ự nhi ê n ch í nh l à v ậ n d ụ ng sinh v ậ t khoa h ọ c k ỹ thu ậ t n ă ng l ư ợ ng, t ì m ki ế m th í ch h ợ p ch ị u t ả i vi ế t c ó hoang b ả n Tam Lang linh h ồ n ấ n k ý relic tinh phi ế n th â n th ể.
+
+Ngay t ừ đ ầ u sinh v ậ t khoa h ọ c k ỹ thu ậ t c ò n kh ô ng c ó đ em tay du ỗ i đ ế n ng ư ờ i m ộ t nh à n ơ i đ ó, l ầ n đ ầ u ti ê n v ậ n chuy ể n “ H à ng h ó a ”, đ ề u l à t ừ d â n gian v ơ v é t t ớ i, l ú c sau đ ó l à Acous t ậ p k í ch.
+
+B ị đ ả k í ch sinh v ậ t khoa h ọ c k ỹ thu ậ t, b ấ t đ ắ c d ĩ đ à nh ph ả i đ ố i c ô ng ty b ê n trong ph ù h ợ p đ i ề u ki ệ n ng ư ờ i xu ố ng tay, Cassandra đ ó l à m ộ t trong s ố đ ó.
+
+Nguy ê n b ả n h ắ n c ò n c ó ch ú t k ỳ qu á i Cassandra nh ư th ế n à o s ẽ b ị mang đ i, nh ì n đ ế n c á i kia quan s á t trong ph ò ng “ R ầ m r ộ ”, Acous đ ã c ó th ể minh b ạ ch.
+
+H ắ n xem qua Cassandra ki ể m tra s ứ c kho ẻ b á o c á o, r ấ t c ó ấ n t ư ợ ng, m ặ t tr ê n hoa tr ứ danh r ấ t nhi ề u m à u xanh l ụ c d ò s ố.
+
+“ Nghe t ớ i c ò n qu á i kh ú c chi ế t, b ấ t qu á ta nh ư th ế n à o m ộ t ch ú t đ ề u kh ô ng ngo à i ý mu ố n đ â u? ”
+
+Tuy r ằ ng Acous n ó i s ự t ì nh th ậ p ph ầ n kinh th ế h ã i t ụ c, nh ư ng l à đ ã ở đ ê m chi th à nh sinh s ố ng h ơ n ph â n n ử a đ ờ i Victor l ạ i kh ô ng c ó c ỡ n à o ngo à i ý mu ố n.
+
+“ C ô ng ty ng ư ờ i, l à m ra c á i g ì chuy ệ n n à y ta đ ề u kh ô ng k ỳ qu á i. ”
+
+“ Â n h ừ, th â m bi ể u nh ậ n đ ồ ng. ”
+
+Victor c ù ng Acous l ạ i đ ợ i h ơ n n ử a ng à y, Acous đ ả o c ò n kh ô ng c ó nh ư th ế n à o, Victor l ạ i l à h ợ p v ớ i nh ì n r ấ t nhi ề u l ầ n đ ồ ng h ồ th ư ợ ng bi ể u hi ệ n th ờ i gian.
+
+“ Â n?
+
+”
+
+“ X ả y ra chuy ệ n g ì sao? ”
+
+“ C ô n ư ơ ng n à y nh ư th ế n à o c ò n kh ô ng c ó t ỉ nh? D ư ợ c hi ệ u h ẳ n l à qua m ớ i đ ú ng. ”
+
+Victor đ ứ ng l ê n, đ em Cassandra đ ầ u b ẻ b ẻ, nh ì n k ỹ xem n à ng th ầ n kinh ng ắ t l ờ i, t ự a h ồ kh ô ng c ó g ì v ấ n đ ề.
+
+“ Ta ph ả i ki ể m tra m ộ t ch ú t n à ng ngh ĩ a th ể, c ó l ẽ l à n ơ i n à y đ ã ch ị u c á i g ì ả nh h ư ở ng. ”
+
+Acous t ự gi á c m à đ ứ ng d ậ y, c ấ p Victor tr á nh ra v ị tr í.
+
+Tr ả i qua h ơ n m ư ờ i ph ú t ki ể m tra, Victor c ấ p ra ki ể m tra k ế t qu ả.
+
+“ Xem ra l à n à ng th ầ n kinh ti ế p l ờ i n ơ i n à y c ó ch ú t đ ư ờ ng ng ắ n, xem ra l à đ ã ch ị u c á i g ì b ị th ư ơ ng. ”
+
+Acous nghe v ậ y m à y m ộ t ch ọ n, trong đ ầ u n ó i.
+
+“ Chi ê u m ỹ, ng ư ơ i l à m chuy ệ n t ố t? ”
+
+【 C á i g ì? C ù ng ta c ó c á i g ì quan h ệ? 】
+
+“ Ta c ả m th ấ y ph ỏ ng ch ừ ng l à ng ư ơ i l ú c tr ư ớ c c ù ng sinh v ậ t khoa h ọ c k ỹ thu ậ t ng ư ờ i ph â n cao th ấ p th ờ i đ i ể m ”
+
+Acous c à ng ngh ĩ c à ng c ả m th ấ y kh ả n ă ng, r ố t cu ộ c hai b ê n đ á nh gi á đ ị a ph ư ơ ng, li ề n ở Cassandra trong ó c, r ấ t kh ó kh ô ng t ạ o th à nh c á i g ì ả nh h ư ở ng.
+
+【 S ẽ kh ô ng ta th ự c ô n nhu h ả o đ i? 】
+
+T ố ng chi ê u m ỹ c ũ ng c ó ch ú t ch ộ t d ạ, n à ng c ũ ng kh ô ng bi ế t c ó ph ả i hay kh ô ng ch í nh m ì nh nguy ê n nh â n, b ả n n ă ng th ề th ố t ph ủ nh ậ n.
+
+Acous c ũ ng ch ư a t ừ ng c ó nhi ề u tr á ch c ứ T ố ng chi ê u m ỹ, m à l à h ỏ i Victor.
+
+“ Kia n à ng nh ư v ậ y, c ò n c ó th ể ch ữ a kh ỏ i sao? ”
+
+“ H ẳ n l à c ó th ể, nh ư ng l à n à y b ị th ư ơ ng t ự a h ồ c ó ch ú t th ờ i gian, c ó hay kh ô ng c á i g ì di ch ứ ng, ta nh ư ng kh ô ng x á c đ ị nh. ”
+
+“ Kh ô ng c ó vi ệ c g ì, l ã o duy, ng ư ơ i t ậ n l ự c li ề n h ả o. ”
+
+Victor g ậ t g ậ t đ ầ u, theo sau đ em gi ả i ph ẫ u gh ế ch ậ m r ã i ph ó ng b ì nh, m ộ t l ầ n n ữ a r ử a r ử a tay, đ em tay b ộ x ư ơ ng v ỏ ngo à i trang b ị mang l ê n, chu ẩ n b ị ti ế n h à nh gi ả i ph ẫ u.
+
+Victor đ ộ ng t á c th ự c nhanh nh ẹ n, tuy r ằ ng h ắ n lu ô n l à n ó i ch í nh m ì nh gi à r ồ i, tay kh ả n ă ng s ẽ ph á t run.
+
+Nh ư ng li ề n Acous ch ứ ng ki ế n, Victor tay ổ n đ ế n qu ả th ự c nh ư l à m ộ t c á i m á y m ó c, Acous c ả m th ấ y cho d ù l à ch í nh m ì nh n ắ m th ư ơ ng khi tay, đ ề u kh ô ng nh ấ t đ ị nh c ó h ắ n v ữ ng ch ắ c.
+
+,

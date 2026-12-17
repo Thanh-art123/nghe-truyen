@@ -1,0 +1,86 @@
+Chương 49. Băng yêu ôn nhu
+
+Chương 49; Băng yêu ôn nhu
+Đặc án tổ dự cảm đến xâu này mật mã sẽ trở thành phá án mấu chốt, Lương giáo sư dự định triệu tập quốc nội mật mã chuyên gia tiến hành phá dịch.
+Bao Trảm nói; Không cần mời chuyên gia gì, ta cùng Tiểu Mi tỷ không sai biệt lắm có thể hoàn thành.
+Lương giáo sư nói; Ngươi có lòng tin như vậy?
+Bao Trảm nói; Rất hiển nhiên, nếu như Mao lão sư muốn ám chỉ hung thủ là ai, chắc chắn sẽ không đem mật mã thiết trí thái phức tạp quá khó khăn. Thiết trí mật mã nguyên nhân, hẳn là phòng bị người khác trong lúc vô tình thấy, cho nên mật mã hẳn rất dễ dàng phá giải.
+Họa Long hỏi Tô Mi; Ngươi sẽ phá dịch mật mã sao?
+Tô Mi nói; Dĩ nhiên, phá giải ngươi thẻ tín dụng mật mã dễ như trở bàn tay, nước ngoài có máy tính cao thủ còn có thể để cho tự động thủ khoản cơ ói tiền.
+Bao Trảm trước kiểm tra một chút tờ giấy này, không có phát hiện ẩn hình mặc thủy, châm đâm lỗ nhỏ cùng với mẫu tự lõm vào, có thể loại bỏ những thứ này ẩn núp mã hóa phương pháp. Phá giải mật mã cần phải tìm được chính xác đường tắt, Tô Mi dùng máy tính nếm trước thử Vigenère cipher Phương Trận, ma trận các loại phức tạp mật mã, định tìm tới chuỗi chữ số này sở đối ứng suy luận, nhưng là không có giải mã thành công.
+Bao Trảm nhắc nhở nói; Tiểu Mi tỷ, khác cân nhắc phức tạp nhất, sẽ dùng đơn giản nhất thử một chút.
+Tô Mi nói; Máy tính giỏi chính là phức tạp vận toán (operation) đơn giản, tự mình nghĩ là được.
+Bao Trảm nhìn kia chuỗi chữ số nói; Tối con số nhỏ là 1, tối con số lớn là 26, cái này có phải hay không một cái ám chỉ?
+Tô Mi suy nghĩ một chút, nói; Có phải hay không là
+Bao Trảm cùng Tô Mi bật thốt lên; Kiểu chữ tiếng Anh!
+26 cái kiểu chữ tiếng Anh, dựa theo thứ tự, đối ứng như sau
+ab CDef Ghijklmnopqrs Tuvwxyz
+1234 567 8 9 1011 1213 1415 1617 1819 202 1222 324 252 6
+1 đối ứng a, 2 đối ứng b, này loại thôi
+Xâu này mật mã —— 2 3 1147 1021 268 1147 1981 231 5 —— thì trở thành
+wan Gju Zhan Gshawo
+Loại trừ mật mã chia nhỏ số hiệu chính là; wan Gju Zhan Gshawo.
+Như vậy thì một mực nhưng, sau đó dựa theo ghép vần thói quen đi đọc, chính là "Vương cục trưởng giết ta" .
+Đặc án tổ thất kinh, bọn họ thứ nhất nghĩ đến chính là Vương Lệnh Quân cục trưởng. Đặc án tổ bốn vị thành viên không thể tin được, cái này ở lão bách tính trong lòng đức cao vọng trọng cục trưởng chẳng lẽ sẽ cùng án này có liên quan? Đặc án tổ ở Sâm Lâm công cộng an toàn chuyên gia đồn công an vào ở đêm hôm đó, cái kia lưu lại Huyết thủ ấn thần bí nhân có phải hay không là Vương cục trưởng, hoặc là hắn phái đi? Nhưng là như vậy lại nói không thông, bởi vì đặc án tổ chính là Vương Lệnh Quân cục trưởng mời tới, Vương cục trưởng không có lý do gì lại đi đe dọa uy hiếp đặc án tổ.
+Vụ án chuyển tiếp đột ngột, đặc án tổ ở trong phòng họp không nói một lời, bầu không khí có chút trầm muộn.
+Tô Mi muốn hướng Bạch Cảnh Ngọc bí mật báo cáo, nhưng mình lại cảm thấy không ổn.
+Bao Trảm nói; "wan Gju Zhan G" có thể hay không là tên một người?
+Họa Long nói; Vương cư chương, vương hoa cúc ngọc chương, có thể tổ hợp thành không ít người danh đây.
+Lương giáo sư nói; Ta minh bạch, trừ Vương Lệnh Quân cục trưởng bên ngoài, khẳng định còn có còn lại họ Vương cục trưởng.
+Lúc này, Vương Lệnh Quân cùng Đường phụ tá đi vào phòng họp, Lương giáo sư đem mật mã phá dịch kết quả thẳng thắn nói cho Vương Lệnh Quân, Vương Lệnh Quân cũng rất giật mình, hắn nhớ đến một người —— thị giáo dục cục Vương cục trưởng. Bảy tên Thái họ nam hài ly kỳ chết, cục giáo dục Vương cục trưởng cũng nhiều lần hỏi vụ án, hắn cũng biết đặc án tổ hành tung, hơn nữa, ở đêm hôm đó cũng cho Đường phụ tá gọi điện thoại.
+Vương Lệnh Quân nói; Ta ngược lại thật ra nhận biết cái này Vương cục trưởng, hắn ái nhân cũng là giáo ủy, hai vợ chồng người ở hệ thống giáo dục quyền cao chức trọng.
+Đường phụ tá nói; Ta nghe nói, lão hai cái cũng bệnh.
+Vương Lệnh Quân nói; Chúng ta đây vừa vặn mượn cơ hội này đi thăm hạ bọn họ.
+Vương cục trưởng cùng ái nhân tham gia xong một trận lễ truy điệu sau khi thì phải kỳ quái bệnh, vợ chồng hai người cũng miệng méo mắt lác, còn chảy nước miếng. Có người nói bọn họ là trúng tà, trải qua thầy thuốc kiểm tra, Vương cục trưởng là trúng gió, hắn ái nhân mắc mặt tê liệt.
+Vương cục trưởng vóc người mập mạp, trúng gió lúc miệng méo mắt lác, chảy nước miếng, ngón tay tạo thành móng gà hình.
+Cục trưởng ái nhân mặt cũng nghiêng về một bên, người nhà phát hiện, nàng cặp mắt đờ đẫn, con ngươi không cách nào chuyển động, nhìn đồ vật lúc muốn chuyển nhích người, ánh mắt trực câu câu, phi thường dọa người. Mặt tê liệt là một loại thường xảy ra dịch bệnh người mắc bệnh bộ mặt thường thường ngay cả cơ bản nhất nhấc lông mi, nhắm mắt, cổ miệng các loại động tác đều không cách nào hoàn thành.
+Vương cục trưởng trung rất nhanh thì phong chữa khỏi, nhưng là vừa kiểm tra ra hắn mắc có bệnh ở động mạch tim.
+Cục trưởng ái nhân trí nhớ hạ xuống, thường thường thất lạc vật phẩm, không nhớ được người khác tên họ, đây là già chứng si ngốc triệu chứng.
+Vương cục trưởng cùng ái nhân cũng vào ở cán bộ cao cấp viện dưỡng bệnh, viện dưỡng bệnh dụng cụ sang trọng, y tế tài nghệ nhất lưu toàn quốc, tọa lạc tại phong cảnh danh lam thắng cảnh khu, có núi lâm, sân cỏ, suối nước nóng cùng hồ, phong cảnh xinh đẹp, cảnh sắc dễ chịu. Loại này cán bộ cao cấp viện dưỡng bệnh cửa cấm vệ sâm nghiêm, có lính tuần phòng đứng gác. Trừ cán bộ ra, còn có một ít đặc thù nghề nhân viên, có thể vào ở nơi này bệnh nhân, cũng sẽ bị liệt là trọng điểm y tế bảo kiện chiếu cố đối tượng, kỳ tiền chữa bệnh theo như cấp bậc nhất định thanh toán hoặc trợ cấp.
+Vương Lệnh Quân, Đường phụ tá, đặc án tổ đoàn người xe chạy tới viện dưỡng bệnh, trong viện có y tá đỡ bệnh nhân tản bộ, còn có bệnh nhân ở ven hồ câu cá, lúc này chính là hoàng hôn, Vãn Hà Mãn Thiên (Ánh nắng chiều đầy trời) ánh tà dương như máu.
+Vương Lệnh Quân cùng Đường phụ tá đi liên lạc viện trưởng, yêu cầu viện phương phối hợp cảnh sát lập tức mở ra đối với Vương cục trưởng điều tra công việc.
+Đặc án tổ bốn người hỏi thăm được chủ trị phòng thầy thuốc làm việc, muốn từ mặt bên trước hiểu một chút Vương cục trưởng vợ chồng tình huống. Cửa phòng làm việc không có khóa trái, đặc án tổ đẩy cửa vào, thầy thuốc đang ngồi ở trước bàn làm việc tập trung tinh thần nhìn máy tính, có người đi vào, hắn cuống quít đóng lại màn ảnh, hỏi các ngươi là ai, thế nào không gõ cửa liền đi vào?
+Họa Long lượng một chút giấy chứng nhận nói; pol. ice, tìm ngươi giải chút chuyện?
+Thầy thuốc kinh ngạc hỏi chuyện gì?
+Lương giáo sư nói; Liên quan tới cục giáo dục Vương cục trưởng cùng hắn yêu nhân tình huống.
+Thầy thuốc nói; Nha, ta là bọn hắn bác sĩ chính, bất quá bây giờ
+Đặc án tổ chú ý tới người bác sĩ này chân một mực ở run rẩy, thần sắc cũng có chút hốt hoảng.
+Thầy thuốc lúng túng giải thích nói; Ta có run chân thói quen, từ nhỏ đã có, đổi không, chỉ cần ngồi, sẽ không kìm lòng được run chân, trong phòng làm việc thái nhỏ hẹp, chúng ta đi tiếp đãi phòng đi.
+Run chân thầy thuốc đứng lên, dẫn đặc án tổ đi ra phía ngoài, Bao Trảm ngửi được trên người hắn có một cổ phấn rôm mùi vị, cái này làm cho Bao Trảm cảm thấy rất kỳ quái. Mọi người rời phòng làm việc, run chân thầy thuốc đang muốn quan môn thời điểm, trong máy vi tính đột nhiên truyền tới một thanh âm quái dị
+Ta cho ngươi mặc thượng tiểu Hồng giày có được hay không, ngươi phải ngoan nha.
+Đặc án tổ bốn người nghe rõ rõ ràng ràng, đây là run chân thầy thuốc thanh âm. Run chân thầy thuốc sắc mặt trắng bệch, vọt vào môn muốn đóng lại máy tính, Bao Trảm cùng Họa Long ý thức được người này phi thường khả nghi, chạy tới níu lại hắn. Tô Mi mở ra màn ảnh, trong hình xuất hiện làm người ta rợn cả tóc gáy vạn phần chán ghét một màn, đây là run chân thầy thuốc tự quay video.
+Trong hình, hắn đang ở cho trên giường một cụ đồng thi mặc vào hồng giầy.
+Này là đồng thi chính là Thái Tiểu Khê!
+Tiểu cô nương thi thể thượng còn mặc bạch phục quần xanh cực ngắn quần áo thủy thủ, cạp váy trên có màu đỏ nơ con bướm, trên tay đeo hồng bên trưởng bao tay. Run chân thầy thuốc tựa sát nữ thi gương mặt, ôn nhu nói; Ta cho ngươi mặc thượng quần áo thủy thủ, đây là Nhật Bản học sinh nỉ đồng phục, ta muốn đem ngươi ăn mặc Sailor Moon, ngươi sẽ thành thân ấy ư, đại biểu trăng sáng giết chết ta đi, ta đã cho ngươi điên đảo tâm thần, được rồi, ngươi lại đang ** ta, ta muốn đụng ngã ngươi, không thể hướng mẫu thân nói u
+Cái này run chân thầy thuốc là một cái yêu thi thích người, đặc án tổ cảm thấy cực sự khiếp sợ, lập tức đem hắn bắt giữ. Những thứ kia tự quay hình ảnh nhìn thấy giật mình, Vương Lệnh Quân cùng Đường phụ tá chỉ liếc mắt nhìn, liền nghiêng đầu qua. Bao Trảm cùng Họa Long lập tức đi run chân thầy thuốc trụ sở tìm Thái Tiểu Khê thi thể, Tô Mi đối với run chân thầy thuốc máy tính tiến hành cặn kẽ kiểm tra, từ trong có thể thấy được tên biến thái này người trong lòng chặng đường.
+Run chân thầy thuốc đã ly dị, sau đó nói một người bạn gái, bạn gái ở trên mạng phát quá như vậy một cái thiệp
+Vốn là đâu rồi, ta bạn trai là một cái rất người bình thường a.
+Chúng ta lần đầu tiên cũng rất bình thường.
+Nhưng là đến lần thứ hai thời điểm, hắn nhưng phải yêu cầu ta mặc vào thi thể, còn nói cái gì như vậy càng chơi vui, xui xẻo tử ta à, nhưng ta là rất yêu hắn a, cho nên lúc đó cực không tình nguyện đáp ứng.
+Ai biết ác mộng vừa mới bắt đầu, sau này mỗi lần chuyện phòng the hắn đều muốn ta mặc vào nữ thi, 555 555 55, hơn nữa ở trong toàn bộ quá trình chỉ cần ta hơi chút động một cái, hắn sẽ rất tức giận dáng vẻ đối với ta rống giận, hắn là cái thầy thuốc, có thể diện công việc, bình thường không phải như vậy tử a, bây giờ ta đang dùng hắn trong phòng làm việc trong máy vi tính lưới.
+Thật hy vọng buổi tối không nên đến tới. Buổi tối, ta lo lắng, ta bạn trai để cho ta giả bộ người chết a.
+Như vậy thời gian ta thật được không, bản thân ta là rất thoải mái rất thoải mái, nhưng là cảm giác khó chịu chết.
+Hắn đến cùng phải hay không yêu thi đây?
+Ngoài ra, ta tại hắn trong máy vi tính còn phát hiện rất nhiều chán ghét hình.
+Bởi vì chuyện này, run chân thầy thuốc cùng bạn gái chia tay. Tô Mi từ máy tính mua trên nết trong ghi chép phát hiện cái này yêu thi thích người mua qua búp bê bơm hơi, còn tự quay quá sử dụng búp bê bơm hơi video.
+Tự quay thời điểm, run chân thầy thuốc mang một cái mặt nạ, không thấy được hắn mặt, hắn ở tự quay trong giảng giải
+Giấy bọc rương xin đừng tùy ý ném loạn, giữ gìn kỹ, bởi vì ngày sau nếu như muốn đưa trở về nguyên hán kiểm tu hư hại cơ phận các loại thời điểm đều cần dùng đến. Rốt cuộc có thể bắt đầu sao? NO! Như vậy nóng lòng thì không được nha, đầu tiên, muốn nhịn được, đối với oa oa tiến hành đi dầu, kiểm tra một chút chuyên chở trong quá trình có hay không hư hại. Đi dầu là vì sử oa oa thân thể mềm mại, bởi vì theo thời gian tăng trưởng, oa oa mặt ngoài sẽ có ra dầu hiện tượng, vì vậy, mỗi tuần cho oa oa giặt rửa một lần tắm đi dầu là phải.
+Bây giờ có thể yêu yêu sao?
+Không, bây giờ con mắt phải đi dầu, đi dầu, tắm, tắm.
+Sau khi tắm xong, phải cho oa oa toàn thân phấn thơm.
+Dùng phổ thông trẻ sơ sinh bột, phấn rôm liền có thể. Như vậy còn có thể để cho oa oa tản mát ra mê người mùi thơm, sau đó dùng khăn lông ướt đem oa oa trên người bột lau sạch. Những bước này nhất định phải làm cẩn thận, bởi vì quan hệ đến oa oa màu sắc cùng với thư thích trình độ, để cho thân thể nhìn qua mềm mại trong suốt. Các loại oa oa khô ráo sau này, lại đánh một lần bột, giữ thân thể khô ráo, tiếp đó, ngươi biết
+Run chân thầy thuốc cảnh sát đối với nói búp bê bơm hơi đã không thể mang đến cho hắn thỏa mãn, sau đó liền chán nản. Hắn tại chức nghiệp trong kiếp sống, tiếp xúc qua số lớn thi thể, nhưng mà đều là một ít người lớn tuổi, da thịt liên quan mặt nhăn, không có mỹ cảm. Hắn càng ngày càng yêu cầu một cụ thiếu nữ thi thể, cái ý niệm này để cho hắn nổi điên, hắn cung khai chính mình đào mộ phần trộm cắp nữ thi phạm tội trải qua.
+Làm qua buổi tối, hắn đối với nữ thi làm đơn giản một chút phòng hủ xử lý, ngày thứ hai, mua rất nhiều quần áo xinh đẹp.
+Hắn cho nữ thi lên một cái tên, Sailor Moon, đây là Nhật Bản hoạt hình trung thiếu nữ xinh đẹp, càng nhiều lúc hắn thân mật gọi nàng; Con thỏ nhỏ. Dùng video tự quay là vì ghi chép xuống trân quý hình ảnh, hắn biết nữ thi cũng không thể giữ thời gian rất lâu. Tự quay video trung, hắn đối với nữ thi nói chuyện, cùng với một ít mớ tựa như lầm bầm lầu bầu cũng đủ để chứng minh hắn mê luyến trình độ. Trích như sau
+Con thỏ nhỏ thiếu nữ xinh đẹp, ngươi tới đến nhà ngày thứ nhất, trên mặt tựa hồ lộ ra tịch mịch dáng vẻ, có phải hay không ta không có chăm sóc kỹ ngươi duyên cớ? Ngươi tay nhỏ băng băng lạnh, như vậy đi, ta làm một hồi phong phú bữa tiệc lớn, con thỏ nhỏ, loại nào là ngươi thích ăn? Không cần khách khí, nơi này đã là nhà ngươi a. Ăn xong, ta đi làm, ngươi phải ngoan ngoãn ở nhà chờ ta nha.
+Con thỏ nhỏ, ở buổi trưa dưới ánh mặt trời cùng ngươi đồng thời tựa sát, đây là một loại hạnh phúc dường nào cảm giác.
+Nhé, không cẩn thận cúi đầu thấy con thỏ nhỏ ngực.
+Con thỏ nhỏ chân thật là thon dài, chẳng qua là nhìn chân cũng rất hưng phấn. Màu đen kia ** ** có thể làm bao nhiêu người điên đảo tâm thần! Mặc vào này tơ lụa áo dài, con thỏ nhỏ, ta bảo đảm ngươi so với bất kỳ nữ nhân nào cũng mỹ lệ! Con thỏ nhỏ, ta cõng qua đi, được, ta đáp ứng, ta không nhìn, ngươi thay xong gọi ta. Cái gì, con thỏ nhỏ, ngươi không giải được, vậy cũng tốt, ta đến giúp ngươi, đây là ngươi cho ta xem nha.
+Tha thứ ta, con thỏ nhỏ thiếu nữ xinh đẹp, cái này đồ lót ta cũng không giải được!
+Rốt cuộc thay đồ lót mới, con thỏ nhỏ, sau này phải học chính mình mặc quần áo nha. Con thỏ nhỏ, ngươi xem, vô luận cái dạng gì y phục mặc ở trên thân thể ngươi đều là như vậy gợi cảm mỹ lệ. Cờ này bào, nó, có thể, thật, là, tia, chất " a.
+Tịch mịch con thỏ nhỏ, ngươi mái tóc tản ra thoang thoảng, để cho ta mê ly, tối nay chúng ta làm bạn đi! Ngươi mệt mỏi, ngủ đi, bảo bối!
+Trời sáng, con thỏ nhỏ, tối hôm qua ngươi ngủ có ngon không? Đang suy nghĩ gì đâu rồi, có phải hay không ta tối hôm qua động tác quá lớn ngươi không vui?
+Con thỏ nhỏ, không nên dùng như vậy ưu thương ánh mắt xem ta, ta sẽ giống ma một loại bị ngươi **. Ngươi là đang kêu gọi ta sao? Ở ngươi kia cô độc lạnh giá trong nội tâm, có hay không cần ta tới ấm áp? Nha, con thỏ nhỏ, ngươi vĩnh viễn là còn trẻ như vậy, mà ta sẽ từ từ già yếu, chỉ có ngươi mới đáng giá ta cả đời Tư thủ.
+Con thỏ nhỏ, nhìn ngươi bóng lưng gầy yếu, lòng ta bể được tuyệt vọng, quên mất toàn bộ phiền não, hội trường chúng ta sương Tư thủ.
+Con thỏ nhỏ, đừng nữa u buồn được không? Lộ ra nụ cười nhàn nhạt, nhưng là tại sao phía sau luôn là ẩn tàng một vẻ ưu buồn?
+Con thỏ nhỏ, ngươi biết không, ngươi sẽ là ta vĩnh viễn, nhìn ngươi, cứ như vậy yêu ngươi, ngươi là ta kiếp trước thê tử sao?
