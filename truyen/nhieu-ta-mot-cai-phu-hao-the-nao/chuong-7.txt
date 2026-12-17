@@ -1,0 +1,241 @@
+Chương 7 người trong cuộc (4. 9k)
+
+Chương 7 người trong cuộc (4. 9k)
+
+Du Hưng không có lập tức lắng nghe Lưu Uyển Anh đề nghị.
+
+Hắn trước tiên đem trên bàn chén dĩa thu thập xong, lại trấn an sư nương hơi bất an tâm tình, lại từ trong túi đào một khối sữa tươi đường cho tiểu sư muội, cuối cùng mới rót hai ly trà. 1
+
+"Anh tỷ, uống trà." Du Hưng lễ phép đem ly trà đưa tới Lưu Uyển Anh trước mặt. 
+
+"Trà này không trắng uống." Lưu Uyển Anh không có khách khí, cười nói, "Du Hưng, ta xem ngươi không giống có linh cảm, nhưng ngươi học được mấy năm nay y, bỗng nhiên đổi đường có phải hay không quá đáng tiếc ?"
+
+Du Hưng gặp sư nương lĩnh lấy tiểu sư muội đi căn phòng nghỉ trưa, hắn khẽ lắc đầu, uống một hớp trà, thở dài nói; "Ta có nỗi khổ tâm, học y không cứu được chính ta." 
+
+Hắn không nghĩ triển khai cái đề tài này, đặt ly trà xuống, ngẩng đầu đưa mắt nhìn Lưu Uyển Anh, dò hỏi; "Anh tỷ, nói thật, ngươi cảm thấy chúng ta hạng mục cần thiết phải chú ý gì đó ?"
+
+"Du Hưng, ta mới vừa rồi nhớ lại xuống ngươi nghĩ làm việc, ngươi còn nhắc tới không làm đảm bảo tuyên truyền, loại này đánh cuộc với nhau quả thật có chút đảm bảo ý ha." Lưu Uyển Anh đối có khổ hay không trung đề tài cũng không có hứng thú.
+
+Nàng này một hồi suy nghĩ không có nhàn rỗi, ngữ tốc khá nhanh giả thiết đạo; "Nếu là án đảm bảo để tính, một phần đơn đặt hàng 500 khối, bảo đảm phí chính là 500, định giá chi phí dẫn đầu tính 20% đi, chỉ bảo đảm phí không sai biệt lắm chính là a, 417." 
+
+"Sản phẩm hối đoái là 999 đóa hoa hồng, hắn coi là bảo đảm ngạch, coi như 300 0 đồng tiền."
+
+"Định giá chi phí dẫn đầu 20% định giá lãi suất trong ngành sản xuất thường dùng 3. 5%."
+
+Lưu Uyển Anh suy tính hỏi một câu; "A, nếu là đảm bảo mà nói, tốt nhất lại thêm cái kết thúc thời hạn, ba năm đến vài năm tương đối khá ? Ngươi cảm thấy cách mỗi một năm, một đôi tình lữ kết hôn xác suất hội hạ xuống bao nhiêu ?"
+
+"Ba năm đến mười năm đi, trong thời gian này chỉ cần kết hôn đều có thể đem ra hối đoái." Du Hưng cho số lượng chữ, "Bình thường thời gian càng lâu càng khó kết hôn, coi như thứ 4 năm kết hôn xác suất là thứ 3 năm 80% đi, phía sau cứ thế mà suy ra."
+
+"Nếu là dạng này tính mà nói, ngươi cái này sản phẩm mô hình bên trong năm thứ ba kết hôn xác suất" Lưu Uyển Anh tiện tay móc ra chất nữ quyển bài tập, ở phía trên nhóm liệt công thức, thử nghiệm nhìn một chút cái này mô hình loại kém ba năm kết hôn xác suất.
+
+—— giả thiết thứ 3 năm kết hôn xác suất là k, thứ 4 năm là k* 0. 8, thứ 5 năm là k* 0. 8^2, thứ 1 0 năm là k* 0. 8^ 72
+
+—— chỉ bảo đảm phí = bảo đảm ngạch ×(thứ 3 năm kết hôn xác suất /(1+ định giá lãi suất)^ 3+ thứ 4 năm kết hôn xác suất /(1+ định giá lãi suất)^4+ + thứ 1 0 năm kết hôn xác suất /(1+ định giá lãi suất)^ 10)
+
+—— 417 = 300 0 *(K/ 1. 0 35^ 3+K* 0. 8/ 1. 0 35^4+ k* 0. 8^ 7/ 1. 0 35^ 10)
+
+—— a, có thể dùng chờ so với mấy nhóm cầu hòa công thức, đầu hạng là K/ 1. 0 35^ 3, công so với là 0. 8, hạng số là 8
+
+—— cũng liền có thể tính đi ra, K≈ 3. 7% 
+
+Du Hưng tựu gặp Lưu Uyển Anh tại tiểu học quyển bài tập lên bá bá bá viết, lại móc ra máy tính thuần thục tính toán, cuối cùng cho ra câu trả lời. 
+
+Hắn ngơ ngác nhìn phía trên tính toán qua trình, từ trong thâm tâm hỏi; "Anh tỷ, tỷ, ngươi đến cùng là làm cái gì mà ?"
+
+"Làm thâu tóm tư vấn mà, tính những thứ này còn rất thú vị ha." Lưu Uyển Anh học hắn giọng điệu, mỉm cười đạo, "Nếu quả thật dựa theo đảm bảo hạng mục để tính, ngươi như vậy con số thiết trí là đem khách hàng thực hiện cao nhất xác suất dựa theo 3. 7% tới dự đoán, chặt chặt, thật là có cỗ chuyên viên thống kê bảo hiểm ở sau lưng làm việc cảm giác, nhìn còn rất hợp lý."
+
+Du Hưng rất khó không đúng người thông minh bảo trì kính ý.
+
+Lưu Uyển Anh bỏ lại bút, thu hồi trên mặt nụ cười, nghiêm túc nói; "Ta xem ngươi suy tính rất nhiều phương diện, loại nghiệp vụ này số tiền thiết trí cũng giống là cẩn thận suy nghĩ qua, ừ, ngươi là một người thông minh, lại sớm tại chú ý hồng tuyến, này thật cố gắng khó được."
+
+"Thế nhưng, ta đã thấy cũng nghe qua không ít làm công ty người tài, như cái gì trực tiêu, bán hàng đa cấp, tài chính bàn, Bàng thị trò lừa bịp, những thứ này, ngươi cảm thấy những thứ kia thông minh tuyệt đỉnh người sẽ không rõ ràng hồng tuyến mạo hiểm sao? Bọn họ sẽ không làm biện pháp né tránh sao?"
+
+"Ngươi cảm thấy bọn họ dùng những khi này sẽ không nghĩ tới chỉ là kích thích sức sống sao? Chỉ là tạm thời dùng một chút không ?"
+
+"Trên đời này thông minh quá nhiều người!"
+
+"Chân chính đến khó khăn thời điểm, công ty đồng nghiệp khuyên, bên người bằng hữu nói, làm bán hàng đa cấp làm tài chính vỗ ngực bảo đảm, những người thông minh này thì không khỏi không dùng, thì không khỏi không ôm may mắn tâm lý lần nữa thử nghiệm, cuối cùng lõm sâu trong đó." 
+
+"Cho nên a, cách ngôn nói thật hay, thông minh quá sẽ bị thông minh hại!"
+
+Lưu Uyển Anh lắc đầu cảm thán; "Có lúc, thành công xác thực yêu cầu một chút may mắn."
+
+Nàng lại nghiêng đầu đi xem Du Hưng người nam này đại, chỉ thấy hắn mặt trầm như sắt, trong đôi mắt không chút do dự nào.
+
+Du Hưng chú ý tới Lưu Uyển Anh rất nhỏ động tác, chậm rãi tán dương; "Anh tỷ nhìn chuyện thật là thông suốt."
+
+"Người đứng xem sáng suốt thôi." Lưu Uyển Anh đè ép ép trong lòng tiểu kinh ngạc, một lần nữa cười tủm tỉm nói, "Người tại trong cục ý tưởng trạng thái đều không giống nhau, cho nên mới không cẩn thận sẽ vào trong cục cảnh sát."
+
+"Đây là Anh tỷ đối với ta thứ nhất thành thật khuyên sao?" Du Hưng cho là đây là trước trong lời nói "Đi sai bước nhầm" kéo dài kiểu đề nghị.
+
+"Không, những thứ này chẳng qua là ta cảm khái." Lưu Uyển Anh thanh âm trở nên có chút yên lặng, "Ta đề nghị thứ nhất là, vừa mới bắt đầu cũng liền thôi, nếu như ngươi thật có thể vận chuyển, thừa dịp còn sớm rời đi Kim Lăng cái thành phố này."
+
+Du Hưng ngẩn ra, đây là chưa từng nghĩ tới sự tình.
+
+Lưu Uyển Anh ung dung giải thích nghi ngờ; "Kim Lăng sao, lục triều cố đô, cái thành phố này a không phải nói hắn không được, nhưng ngươi có lúc đi lão thành khu đi dạo một chút, rượu thuốc lá thu về cửa tiệm hơi nhiều." 
+
+Lời này lộ ra khá là ý vị thâm trường.
+
+Du Hưng gần như giây biết, Kim Lăng cái thành phố này rất có lịch sử, một ít thời điểm làm việc phong cách cũng lịch sử. 
+
+"Ta nhớ ngươi thật muốn làm cái này, cũng sẽ không xa cầu đem sở hữu có thể tiếp xúc được khách hàng đều kéo vào chứ ? Nghiệp vụ này đã định trước chỉ có thể thử nghiệm đem một phần nhỏ đối cái này có hứng thú khách hàng chuyển hóa tới." Lưu Uyển Anh đổi một phương thức diễn tả, "Nếu như vậy, giống như nghiệp vụ này, công ty của các ngươi sao không cũng tìm một càng có thể tiếp nhận mới mẻ đồ vật thành thị đây?"
+
+Nàng nhắc nhở; "Nếu không, vốn là không có gì, đối thủ cạnh tranh hướng cái nào bộ môn đâm một cái, khả năng cũng có cái gì, bất đồng địa phương làm việc phong cách cùng tiếp nhận trình độ đều không giống nhau." 
+
+Giang hồ hiểm ác, phòng là không phòng ?
+
+Du Hưng trong nháy mắt nghĩ đến rất nhiều trường hợp, hắn chân thành một lần nữa rót một chén trà, đứng dậy dâng trà đạo; "Anh tỷ, đề nghị này thực dụng." 
+
+Lưu Uyển Anh cười khanh khách nhấp một hớp nhỏ trà, không có vòng vo; "Này đề nghị thứ hai, các ngươi có thể tại Hương Giang một lần nữa ghi danh cái công ty, không phải ta tại Hương Giang làm việc cứ như vậy nói, mà là liền khách quan tình huống biểu hiện đến xem, gặp phải tình huống ngoài ý muốn may ra có dùng."
+
+Du Hưng rất khó bất kính chén thứ hai trà, lần này hơi chút trêu đùa chút ít; "Anh tỷ, ta muốn là có tiền, về sau miệng ngươi hồng ta toàn bao!" 
+
+Lưu Uyển Anh môi đỏ mọng tựa như cười mà không phải cười; "Ta đây mong mỏi ngươi sớm một chút có tiền, sau đó chạy đi chuyên quỹ đối quỹ tỷ vung tay lên, này trong tủ ta bao trọn."
+
+Du Hưng gặp vị này thật có tầm mắt, tuân theo có thể nhiều đào một điểm trái cây khô tựu nhiều đào một điểm nguyên tắc, ân cần ngã ly thứ ba trà; "Anh tỷ, vì ngày hôm đó sớm một chút đến, xin ngươi hãy chỉ điểm nhiều hơn."
+
+"Ta không có gì hay chỉ điểm, ta cũng chỉ là lý luận suông, chân chính có thể làm ra được hay không, thực tế thi hành lại có vấn đề gì, kia đều xem các ngươi." Lưu Uyển Anh khẽ lắc đầu, nhưng chỉ hơi trầm ngâm, vẫn là nói, "Hạng mục này tương đối mới mẻ, ngươi khách hàng đoàn thể không phải yêu cầu phí sức lực thuyết phục người, mà là có thể thử nghiệm đồ chơi mới mẻ."
+
+"Kết hôn ngày ấy, 999 đóa hoa hồng bố trí đến hiện trường, suy nghĩ một chút liền lãng mạn, ngươi cái này cung cấp tiêu phí xung động chính là suy nghĩ một chút liền lãng mạn ."
+
+"Giống như người ra ngoài du lịch, vui sướng nhất thời điểm không phải chân chính ra ngoài chơi đùa, mà là du lịch trước kế hoạch thời gian."
+
+"Người yêu kết hôn sao, chiếc nhẫn kim cương đắt không ? Tới tay liền mất giá." 
+
+"Ảnh áo cưới cần phải chụp sao? Chụp xong đa số nơi quy tụ đều là nhét vào đáy giường." 
+
+"999 đóa hoa hồng bố trí hiện trường có cần không ?"
+
+Lưu Uyển Anh cười khanh khách nói; "Ha, muốn chính là một khắc kia cảm giác, cảm giác này bán ngươi 500 khối, đắt không ?" 
+
+Du Hưng giơ ngón tay cái lên, nói đến vị.
+
+"Hạng mục này có nhất định không gian tưởng tượng, nhưng là chính là nhất định rồi." Lưu Uyển Anh vuốt vuốt lọn tóc, thanh âm chuyển thành Bình Đạm, ánh mắt cũng biến thành sắc bén, "Nếu như đem nó làm một công ty nòng cốt nghiệp vụ, ta cho là rất nhanh hội gặp phải chúng ta lúc trước nói bình cảnh, sẽ có một cái đầu nhập cùng tăng trưởng vấn đề, thế nhưng, nếu như hắn làm một gia đã có nòng cốt nghiệp vụ công ty đệ nhị hoặc là thứ ba tăng trưởng đường cong, bất kể chi phí vẫn là tiền cảnh đều đã bất đồng."
+
+Du Hưng do dự nhìn Lưu Uyển Anh.
+
+Lưu Uyển Anh đối với hắn nháy mắt mấy cái.
+
+"Anh tỷ đề nghị là nếu như có thể làm được kích thước, có thể đem hắn bán cho" Du Hưng tính toán ý tứ, vừa muốn hiện trên thị trường tình huống, tiếp tục nói, "Bán cho Thế Kỷ tốt duyên, bách hợp võng loại hình ?"
+
+Thế Kỷ tốt duyên cùng bách hợp võng đều là tình yêu và hôn nhân trang web, bây giờ cũng đều thành lập đến mấy năm, tồn tại không tệ kích thước, nòng cốt nghiệp vụ chính là làm bà mai.
+
+" Không sai, còn có cái trân ái võng, bọn họ chính là cái này thị trường tiền tam." Lưu Uyển Anh bổ sung một cái công ty, cười nói, "Tình yêu và hôn nhân thị trường khẳng định so với ngươi cái này phân chia tỉ mỉ đơn độc tiểu đường đua còn mạnh hơn nhiều, nhưng chúng nó nòng cốt nghiệp vụ tăng trưởng chậm lại sau đó nhất định yêu cầu mở ra mới tăng thêm dài một chút, cũng tự nhiên muốn tại tình yêu và hôn nhân trên dưới du bỏ công sức." 
+
+Nàng nói liên tục; "Giống như ta mới vừa nói, các ngươi đơn làm cái này thuộc về làm nhiều công ít, nhưng đổi bọn họ làm, bản thân có nòng cốt nghiệp vụ, nhân thủ cùng đoàn đội đều là có sẵn, đó chính là làm ít công to rồi."
+
+Du Hưng bỗng nhiên nghĩ đến trước ở trên bàn cơm nói chuyện, "Dễ dàng phục khắc, không có cửa hạm" chẳng lẽ nàng mới vừa rồi cân nhắc thì có một điểm này sao?
+
+Hắn từ từ gật đầu, cũng không bài xích cũng không cảm thấy chính mình bây giờ tình trạng có tư cách bài xích bán công ty, nhưng lại chậm rãi nói; "Sợ rằng còn muốn đề phòng bọn họ cạnh tranh, so sánh chúng ta, bọn họ hiển nhiên càng có thể để cho khách hàng yên tâm."
+
+Hoa hồng thực hiện cần thời gian, một công ty mới ba năm sau còn có thể tại sao?
+
+Thế Kỷ tốt duyên, bách hợp võng, trân ái võng, bọn họ lại chống đỡ ba năm xác suất hiển nhiên lớn hơn.
+
+Đồng thời, lúc trước chỗ trò chuyện hạng mục này sở hữu ưu khuyết điểm đặt ở này Tam gia trên người, ưu điểm đều là khuếch đại, khuyết điểm đều là thu nhỏ lại.
+
+Du Hưng nghĩ đến khả năng xuất hiện tiềm ẩn đối thủ cùng khách hàng, tâm tư lại một lần có chút bay xa, nếu như có thể bán, là không phải có thể mở rộng phạm vi, Tencent có QQ tú có mạng lưới tình nhân, hắn bằng vào to lớn lưu lượng là không phải có thể hạ xuống đơn giá lại tăng gia doanh thu
+
+Alibaba đây? Hắn đối loại này tiểu loại xã giao có thể có hứng thú sao?
+
+Thịt muỗi cũng là thịt đi.
+
+NetEase tựa hồ đã làm qua tình yêu và hôn nhân nghiệp vụ, cũng không kỳ quái, lão bản cũng có thể đi chăn heo. 
+
+Du Hưng trong lúc nhất thời mơ tưởng viển vông, rất khó không muốn thi lo đến những thứ kia vang danh xa gần mạng lưới công ty, bọn họ rất nhiều năm sau hoặc sáng hoặc tối xúc giác đã khắp các ngành các nghề.
+
+"Như thế ? Không bỏ được à?" Lưu Uyển Anh gặp mặt tiền nhân không trả lời, cho ra rất tự nhiên phán đoán, lại thật lòng nói một câu, "Thấy tốt thì lấy, vẫn tốt hơn cuối cùng chạy trốn, chúng ta người bình thường cũng không phải nhất định phải kiếm bao nhiêu ức, điều này có thể đem một cái hạng mục làm tốt, đã rất thành công, đủ ngươi từ từ tiêu xài."
+
+Du Hưng cảm nhận được vị này thành tâm khuyên nhủ, trong lòng khá là cảm kích, ngoài miệng nói; "Không phải, Anh tỷ, ta chỉ là đang nghĩ, nếu như lấy phương thức như vậy làm mục tiêu, chúng ta khả năng còn cần gia tăng một ít quảng bá, phương pháp làm việc cùng mục tiêu cũng phải sửa đổi." 
+
+"Đó chính là ngươi vị này người sáng lập yêu cầu suy tính, dù sao, thật sự không được thì tiếp tục làm thầy thuốc chứ, tóm lại" Lưu Uyển Anh lần đầu gặp mặt cũng đã nói rất nhiều, mặc dù có xem ở anh ruột trên mặt, nhưng là có một bộ phận nhân tố là nhìn thấy mà thèm.
+
+Không phải sở hữu gây dựng sự nghiệp người đều logic rõ ràng, cân nhắc chu đáo, đương nhiên, đây cũng không có nghĩa là cái khác phong cách gây dựng sự nghiệp người lại không thể thành công, nhưng cùng người trước trao đổi luôn là tương đối khoái trá.
+
+Lưu Uyển Anh nói câu; "Không muốn phạm tội, Du đồng học."
+
+Du Hưng bất đắc dĩ cười một tiếng; "Ta thật không có suy nghĩ chạy trốn."
+
+"Ân ân, tin tưởng ngươi, vậy thì" Lưu Uyển Anh sảng khoái nói, "Chúc ngươi nhiều may mắn, Du lão bản." 
+
+Du Hưng nghe trước đây sau hai cái gọi, trong lòng trong lúc nhất thời cũng rất có ba động, hắn như cũ đưa ra chính mình yêu cầu quá đáng; "Anh tỷ, ta chỉ là hôm nay gặp mặt như vậy nhấc lên, ngươi liền phân tích ra nhiều như vậy, quả thực rất lợi hại, ngươi nguyện ý tới theo chúng ta cùng nhau làm cái này sao? Bất kể quyết sách vẫn là cổ quyền, tùy ngươi nói."
+
+Lưu Uyển Anh cũng không có ngoài ý muốn nghe đến như vậy mời, cười tủm tỉm cự tuyệt nói; "Không được, ta đối như vậy hạng mục không có hứng thú, hơn nữa, các ngươi chính là làm, này cỗ quyền giá trị sao có ta tiền lương nhiều không ?"
+
+Nàng nhún vai một cái, mang trên mặt ranh mãnh nụ cười.
+
+Rất hiển nhiên, Lưu Uyển Anh làm việc thu vào rất phong phú.
+
+Du Hưng "ừ" một tiếng, nhanh chóng tiếp tục nói; "Cái kia Anh tỷ, ngươi tiền lương nhiều như vậy, có thể mượn ta đếm tiền sao? Ta đây thiếu chút nữa ghi danh công ty tiền."
+
+Lưu Uyển Anh; "
+
+Cái này sẽ không mới thật sự là yêu cầu quá đáng chứ ?
+
+Vừa mới cái kia mời là vì vay tiền đánh yểm trợ ?
+
+Chờ chút
+
+Nàng tức giận nói; "Ghi danh công ty tiền ? Các ngươi liền công ty đều không ghi danh đây? Ghi danh công ty có thể xài bao nhiêu tiền ?"
+
+"Còn kém ba chục ngàn." Du Hưng đón Lưu Uyển Anh ánh mắt, "Mượn ta hai mươi lăm ngàn cũng được." 
+
+Hắn gặp vị sư cô này không nói lời nào, nhanh chóng sửa đổi tiền mượn; "Hai chục ngàn, nếu không, mười ngàn Bát mười ngàn "
+
+"Vốn chính là một việc muốn há mồm chờ sung rụng làm ăn, ngươi đây cũng là ngược lại phù hợp." Lưu Uyển Anh tận lực cho chính diện đánh giá, lại cự tuyệt nói, "Không cho mượn."
+
+Du Hưng không có sinh khí, chỉ là có chút tiếc nuối nói; "Anh tỷ, ngươi bỏ lỡ một lần không tệ hồi báo, dù sao không nhiều, chúng ta có thể tính ngươi đầu tư, thật, Anh tỷ."
+
+"Không cho mượn không cho mượn." Lưu Uyển Anh nhắc lại quyết định, lại cười nói, "Ta đối đầu tư các ngươi không có hứng thú, thế nhưng, ta ngược lại có thể coi các ngươi nhóm đầu tiên khách hàng." 
+
+Du Hưng lập tức nhiệt tình hỏi; "Anh tỷ, là hôn lễ đầu tư tuyệt đối là đáng giá, người khác là ba năm, Anh tỷ tại một năm sau đó tùy thời có thể tìm ta hối đoái, 999 đóa hoa hồng còn có thể thăng cấp làm 1001 đóa."
+
+"Ta cho ngươi thật lòng đề nghị, ngươi tựu nhiều đưa ta hai đóa ?" Lưu Uyển Anh mắt liếc tận lực phóng đại nam đại.
+
+"Nếu không tại sao nói là đồ tốt đây, chỉ bỏ thêm hai đóa." Du Hưng nghiêm túc nói, "Nhưng đừng xem này hai đóa, tiền thưởng cũng tốt ngàn dặm chọn một sao." 
+
+"Ta bây giờ rất khuynh hướng ngươi có thể thành công." Lưu Uyển Anh dở khóc dở cười, "Ta liền không cho mình đầu, giúp ta các bằng hữu tới đặt, đều dựa theo ngươi vừa mới cái kia điều kiện, một năm sau kết hôn tùy thời hối đoái 1001 đóa hoa hồng."
+
+Du Hưng không chút do dự đồng ý nói; "Hảo hảo! Anh tỷ, xuống mấy đơn ?"
+
+Lưu Uyển Anh nhẹ nhõm nói; "Liền xuống 20 đơn, chuẩn bị xong một năm sau đã có người tới thực hiện."
+
+Du Hưng đào bút, vừa muốn viết tay hợp đồng, bỗng nhiên ý thức được này 20 đơn tổng giới đúng là mình mới vừa rồi cuối cùng nói vay tiền con số —— mười ngàn nguyên chỉnh.
+
+"Sợ trả tiền mặt không được ?" Lưu Uyển Anh trong đôi mắt mang theo nụ cười, "Ta cũng có chút hiếu kỳ, một cái học y học được vài năm chợt muốn gây dựng sự nghiệp người đến cùng có thể hay không cuối cùng đem đồ vật trả tiền mặt rồi."
+
+Du Hưng khẽ gật đầu, không có khách khí nữa, vung bút tại tiểu sư muội tiểu học quyển bài tập thượng thư viết nhất thức hai phần hợp đồng, nhưng ghi rõ là 21 phần đơn đặt hàng.
+
+Lưu Uyển Anh nhận lấy giấy trắng mực đen, nhìn thấy phía trên con số.
+
+Du Hưng nghiêm mặt nói; "Anh tỷ, khai trương đại hạ giá, coi như ta đưa ngươi một đơn."
+
+Lưu Uyển Anh ký hai phần hợp đồng chữ, vừa cười đem chính mình phần này còn kẹp ở chất nữ trong sách bài tập. 
+
+"Anh tỷ, ta còn có một cái thỉnh cầu." Du Hưng không tính tặng không.
+
+Lưu Uyển Anh thật sự không nhịn được liếc mắt.
+
+Du Hưng phảng phất không nhìn thấy cái biểu tình này, nhờ giúp đỡ nói; "Anh tỷ tại Hương Giang làm việc, có hay không có thể giúp một tay ghi danh công ty bằng hữu, tiền liền từ ngươi xuống đơn tiền bên trong chụp, còn lại lại chuyển ta thẻ." 
+
+Lưu Uyển Anh; "
+
+Nàng nhìn chằm chằm trước mặt nam nhân nhìn mười giây đồng hồ, giơ ngón tay cái lên; "Được, ngươi là cái này!"
+
+Du Hưng còn không có đáp lại chỉ nghe thấy cửa thư phòng mở lại bị đột nhiên đóng lại thanh âm, sau đó tựu gặp lão sư Lưu Cảnh Vinh nổi giận đùng đùng từ bên trong đi ra, lại chạy thẳng tới đại môn mà đi. 
+
+Lưu Cảnh Vinh trừng mắt một cái đại đệ tử, không nói gì, trực tiếp rời đi.
+
+Du Hưng có chút không tìm được manh mối, không biết sư đệ là thành công hay là thất bại rồi, lập tức nhìn thấy nước mắt lưng tròng Chung Chí Lăng theo trong thư phòng từ từ dời ra tới.
+
+"Hưng Ca, lão sư phải cho ta mẫu thân gọi điện thoại" Chung Chí Lăng hai ngày này nước mắt luôn là không quá chịu khống chế, cùng lão sư ngửa bài đến cuối cùng phải bị mời gia trưởng, trong lòng lại hoảng lại sợ.
+
+Lưu Uyển Anh nhìn một màn này, nghiêng đầu hỏi; "Ta bây giờ hủy bỏ nhóm kia đơn đặt hàng, có thể không ?"
+
+Du Hưng nói năng có khí phách; "Giấy trắng mực đen, bút rơi không hối hận!"
+
+Nhưng sư đệ luôn là như vậy cũng không được a
+
+Ba mươi ngày đếm ngược đã bắt đầu rồi, còn phải siêng năng làm việc đây
+
+Du Hưng suy nghĩ nhất chuyển, nghĩ tới một cái có lẽ sẽ thập phần thích hợp chủ ý.
