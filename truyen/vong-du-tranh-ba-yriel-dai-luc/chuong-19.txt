@@ -1,0 +1,439 @@
+Chương 19: Trở về. Tình hình lãnh địa.
+
+Mùa đông tại Seval vô cùng khủng khiếp, khi cái lạnh vừa đến, thì đoàn người Trần Văn Lâm chỉ còn cách Thôn Markham khoảng nửa ngày đi đường nếu như không có ngựa, còn có ngựa mà nói, chỉ mất khoảng một tiếng thôi. Nhưng trong thời gian một tiếng ngắn ngủi đó, chiếc hồ rộng lớn phía đông Thôn Markham đã bị đóng băng hoàn toàn, trên mặt hồ là một lớp băng cứng dày tầm nửa mét, đủ để đoàn người bọn hắn băng qua mặt hồ mà không gặp nguy hiểm gì.
+
+ 
+
+ Có vẻ như thời tiết quá lạnh, nên đám thú rừng ở khu rừng phía đông đã biến mất gần như hoàn toàn, kể cả những con chiến mã mà Trần Văn Lâm mang về cũng cảm thấy bất an, khó chịu với thời tiết cắt da cắt thịt này. 
+
+ 
+
+ Trần Văn Lâm cũng cảm thấy rất khó chịu, quả thật là quá lạnh, chắc là Bắc Cực cũng chỉ lạnh đến mức này là cùng. Còn Bùi Phương Thảo thì ngồi co ro bên trong xe ngựa than
+
+ 
+
+ Lạnh quá, bạn có cách nào làm cho bớt lạnh không?
+
+ 
+
+ Trần Văn Lâm cũng chịu thua, không lẽ ôm nhau cho đỡ lạnh, mặc dù muốn ôm lắm, nhưng hắn cũng không dám nói ý nghĩ này ra, mà động viên
+
+ 
+
+ Cố lên, gần tới rồi, chỉ cần vượt qua mặt hồ này là đến rồi. Khoảng 1 Kilomet nữa thôi.
+
+ 
+
+ Tuyết rơi dày đến nỗi, tầm nhìn hầu như chỉ được khoảng 10 mét trở xuống, gió thì lạnh lẽo vô cùng. Mặc dù biết rằng Thôn Markham ngay trước mắt không xa, còn cách không đến 1 Kilomet là đến, nhưng mà vẫn không thể nhìn thấy bằng mắt thường.
+
+ 
+
+ Chỉ vài phút sau, đoàn người Trần Văn Lâm đã vào bên trong Thôn Markham, người dân nhìn thấy liền hô lên
+
+ 
+
+ Lãnh Chúa Markham về rồi, Lãnh Chúa đại nhân về rồi.
+
+ 
+
+ 
+
+ Vừa về đến lãnh địa của mình, Trần Văn Lâm liền chờ không kịp mở miệng nói
+
+ 
+
+ Nhanh nhóm lửa trại sưởi ấm đàn ngựa, chia ra canh gác đàn ngựa, đây là chiến mã dành cho Kỵ Binh của chúng ta đó.
+
+ 
+
+ Nói xong, Trần Văn Lâm liền mở bảng thông tin lãnh địa ra xem xét
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Danh hào; Đệ Nhất Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Loại; Thôn trang cấp 2.
+
+ 
+
+ Vị trí; Đồng bằng Izs.
+
+ 
+
+ Tính năng đặc biệt; Thu hút 60 nạn dân mỗi ngày.
+
+ 
+
+ Cư Dân; 1513.
+
+ 
+
+ Quân đội; 200 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn thịnh; 6221/10000 (Dựa theo số cư dân, kiến trúc. Khi đạt đến độ phồn thịnh yêu cầu, được phép nâng lên cấp độ lãnh địa tiếp theo).
+
+ 
+
+ Vật liệu; 
+
+ + 2164890 Đơn vị lương thực trắng.
+
+ + 568200 Đơn vị gỗ trắng.
+
+ + 157000 Đơn vị đá trắng.
+
+ + 60000 Đơn vị kim loại.
+
+ + 35000 Đơn vị vải.
+
+ + Tiền; 3570 Vàng 0 Bạc 0 Đồng.
+
+ 
+
+ Kiến trúc; 
+
+ + Sảnh Chính; Số lượng hiện có; 1.
+
+ 
+
+ + Nhà Cư Dân; Số lượng hiện có ; 200.
+
+ 
+
+ + Lửa Trại; Số lượng hiện có ; 50
+
+ 
+
+ + Nhà Kho cấp 4; Số lượng hiện có 20. Mỗi loại vật liệu chứa được 200000 mỗi kho.
+
+ 
+
+ + Kho vũ khí; Số lượng hiện có; 2.
+
+ 
+
+ + Lò mổ; Số lượng hiện có; 5
+
+ 
+
+ + Bếp lửa; Số lượng hiện có; 5.
+
+ 
+
+ + Tiệm mộc; Số lượng hiện có; 10.
+
+ 
+
+ + Lò rèn; Số lượng hiện có10
+
+ 
+
+ + Tiệm may; Số lượng hiện có; 10
+
+ 
+
+ + Xưởng luyện kim; Số lượng hiện có; 5.
+
+ 
+
+ + Xưởng dệt vải; Số lượng hiện có; 5.
+
+ 
+
+ + Chuồng ngựa; mỗi chuồng chứa được 50 con ngựa. Số lượng hiện có; 30.
+
+ 
+
+ + Doanh Trại Bộ Binh; Số lượng hiện có; 1.
+
+ 
+
+ Vì quá lạnh, Trần Văn Lâm và Bùi Phương Thảo tiến vào Sảnh Chính sưởi ấm, đồng thời ra lệnh cho chín vị binh sĩ đầu tiên đến đó gặp mặt, hắn có chuyện cần bàn giao.
+
+ 
+
+ 
+
+ Hiện tại lương thực đã lên đến hơn 2 triệu đơn vị, đầy đủ nuôi sống hơn 15000 người sống qua bốn tháng mùa đông khắc nghiệt, vật liệu gỗ cũng dư thừa để xây thêm nhà dân và duy trì lửa sưởi ấm.
+
+ 
+
+ Chỉ một lúc sau, chín vị binh sĩ kia đã đến chào Trần Văn Lâm
+
+ 
+
+ Lãnh Chúa đại nhân.
+
+ 
+
+ Trần Văn Lâm gật đầu ra hiệu bọn họ ngồi xuống rồi chỉ Bùi Phương Thảo nói
+
+ 
+
+ Đây là Helen Zilch, phụ tá của ta. Từ giờ, cô ấy cũng sẽ là người chịu trách nhiệm việc quản lý lãnh địa.
+
+ 
+
+ Trần Văn Lâm nói tiếp
+
+ 
+
+ Hiện tại ta mang về 600 chiến mã, 1000 bộ giáp cao cấp. Các ngươi mỗi người lĩnh 40 chiến mã và 40 bộ giáp mới. Hiện tại mỗi người nhận về đội mình thêm 10 người, sau này mỗi ngày nhận thêm 1 người, trong vòng một tháng sau mỗi người thành lập một đội Kỵ Binh 40 người. Số lượng binh lính còn lại, sẽ do Helen chọn ra một người trong đó làm đội trưởng Bộ Binh, Bộ Binh vẫn mặc giáp do lãnh địa chế tạo. Có vấn đề gì không?
+
+ 
+
+ Chín vị binh sĩ đồng loạt nói
+
+ 
+
+ Không, thưa Lãnh Chúa đại nhân.
+
+ 
+
+ Trần Văn Lâm quay sang Bùi Phương Thảo nói
+
+ 
+
+ Bạn có vấn đề gì không?
+
+ 
+
+ Bùi Phương Thảo lắc đầu nói
+
+ 
+
+ Không có vấn đề gì, nhưng từ những tài liệu mà mình nhận từ bạn thì mình nghĩ. Với lần phân chia này, một tháng sau chúng ta sẽ có 360 Kỵ Binh và 110 Bộ Binh. Nhưng mình nghĩ mỗi ngày nên bổ sung thêm 10 Bộ Binh nữa, ngoài ra, toàn bộ 100 thợ săn hiện tại nên chuyển chức thăng cấp lên thành Cung Binh. Còn đội thợ săn mới chúng ta sẽ bổ sung thêm trong bốn tháng tới, dù sao thì hiện tại là mùa đông, không có thú rừng để săn.
+
+ 
+
+ Trần Văn Lâm nghe thấy cũng thích hợp liền gật đầu nói
+
+ 
+
+ Vậy là một tháng sau ta sẽ có 360 Kỵ Binh, 410 Bộ Binh và 100 Cung Binh. Ân, nên xây thêm doanh trại Bộ Binh và doanh trại Cung Binh. Ngoài ra, tăng thêm 10 lò rèn nữa. Helen, việc này do bạn phụ trách chọn nơi đặt doanh trại và dựng lò rèn. Ngoài ra, bạn cần lập kế hoạch để trong mùa đông, chúng ta vẫn có thể khai thác gỗ, đá, kim loại, vải, vàng như bình thường. Mùa đông vẫn có nạn dân xuất hiện đó. Chúng ta cần chuẩn bị đầy đủ Nhà Cư Dân cho họ.
+
+ 
+
+ Bùi Phương Thảo gật đầu nói
+
+ 
+
+ Mình tính rồi, mỗi ngày 60 nạn dân, cứ theo mức độ phát triển như hiện tại, thì còn khoảng 15 ngày nữa, là Thôn Markham chúng ta sẽ trở thành Thôn cấp 3. Khi đó số lượng nạn dân đến mỗi ngày là 80 người. Trong bốn tháng mùa đông này, sẽ có thêm 9300 cư dân. Thêm vào hiện tại có 1500 cư dân, tổng cộng sẽ là 10800 cư dân. Chúng ta hiện tại có 200 Nhà Cư Dân cấp 1, chỉ cần xây thêm 50 Nhà Cư Dân nữa, rồi toàn nộ nâng lên Nhà Cư Dân cấp 3, là đủ cho 12500 người ở rồi. Mà đúng rồi, mình đề nghị ngay lập tức xây Lâu Đài Lãnh Chúa, bây giờ lãnh địa cũng không thiếu tài nguyên và nhân lực, Lâu Đài Lãnh Chúa vừa giúp gia tăng dân tâm, vừa thể hiện thân phận Lãnh Chúa của bạn.
+
+ 
+
+ 
+
+ Trần Văn Lâm cũng không phản đối
+
+ 
+
+ Được, nói chung bây giờ mình sẽ để lại khoảng 70% công việc quản lý lãnh địa cho bạn. Mấy cái đó bạn tự quyết định. À, mình sẽ nhượng 30% điểm kinh nghiệm săn giết quái vật từ những binh sĩ cho bạn. Đợi mùa đông qua, cấp bậc của bạn sẽ tăng lên nhiều. Bạn ở đây làm quen lãnh địa nhé, mình đi gặp Agatha Maskin đây.
+
+ 
+
+ Ừ, bạn đi đi. Mình còn nhiều thứ cần lập kế hoạch thêm.
+
+ 
+
+ Trần Văn Lâm thấy Bùi Phương Thảo thực sự rất tâm huyết với công việc quản lý này, suy tính nhiều việc còn kỹ và có năng lực hơn hắn, nhượng lại cho nàng làm là điều tốt nhất, vừa giúp hắn có thời gian làm việc khác, vừa có thời gian để tập luyện cho độ thành thục của các kỹ năng tăng lên cao. 
+
+ 
+
+ Hiện tại hắn đã lên đến cấp 19, vẫn đứng đầu "Bảng Xếp Hạng Cấp Bậc Nhân Vật", nhưng vẫn là gà mờ Cung Thủ, còn chưa bắn ra một mũi tên nào, nghe thì đúng là buồn cười, nhưng đó là sự thật. Kinh nghiệm mà hắn kiếm được toàn bộ đều đến từ việc săn giết thú rừng của binh sĩ và thợ săn, hắn không cần động tay một tí nào.
+
+ 
+
+ Nhưng nếu như không bỏ công tập luyện kỹ năng, gia tăng khả năng chiến đấu, thì cho dù ở ngoài thế giới thực được buff rất nhiều sức mạnh đến từ Yriel thế giới, mà không có kinh nghiệm chiến đấu, thì cuối cùng cũng chỉ là gà mờ mà thôi, làm sao thoát nổi sự săn đuổi của các tập đoàn kia.
+
+ 
+
+ Đây cũng là vì sao, cho dù mạo hiểm hắn cũng muốn tìm một người trợ giúp mình quản lý lãnh địa, tìm được một người vừa tin tưởng được, vừa có năng lực như Bùi Phương Thảo làm cho hắn cực kỳ yên tâm.
+
+ 
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 19.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật; 
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ 
+
+ *Cung Gỗ (Trắng); Sát thương vật lý; 5.
+
+ 
+
+ *Mũi tên (Trắng); Sát thương vật lý ; 2. Số lượng; 200.
+
+ 
+
+ *Áo Giáp Nhẹ (Trắng); Phòng Thủ Vật Lý; 1. Sinh Lực; 50.
+
+ 
+
+ *Quần Vải Thường (Trắng); Phòng thủ vật lý ; 0. Sinh lực; 10.
+
+ 
+
+ *Bao Tay Da Sói; Tốc độ tấn công vật lý gia tăng; 0.05/S
+
+ 
+
+ Giày Vải Thường; Tốc độ di chuyển tăng; 10.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã cộng thêm thuộc tính của trang bị)
+
+ 
+
+ Sinh Lực; 620 (+20)
+
+ Pháp Lực; 280 (+10)
+
+ Thể Lực; 460 (+20)
+
+ Công kích vật lý; 108 (+5)
+
+ Công kích phép thuật; 41 (+2)
+
+ Phòng thủ vật lý; 20 (+1)
+
+ Phòng thủ phép thuật; 20 (+1)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 2.1/S (+0.1)
+
+ Hồi pháp lực; 1.9/S (+0.1)
+
+ Hồi thể lực; 2.8/S (+0.1)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 0
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 160 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 710 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 0.55/S
+
+ Tốc độ tấn phép thuật; 0.1/S
+
+ 
+
+ *Kỹ năng*
+
+ 
+
+ 
+
+ Bắn tên đánh thường; Cấp Mở; Lv1. Sát thương; 100% Sát thương vật lý (+20%). Phạm vi 100m (+1m). Thành thục; 0/100 (+100%). Tiêu hao; 5 thể lực, 1 mũi tên. Thời gian Cooldown; 0 S.
+
+ 
+
+ Liên Hoàn Tiễn Buff; Cấp mở; Lv1. Tốc độ tấn công vật lý tăng; 500% (+50%). Thành thục; 0/100 (+100%). Tiêu hao; 30 (+10) pháp lực. Thời gian Cooldown; 300 S ( 10). Tồn Tại; 5 S (+1).
+
+ 
+
+ Băng Tiễn Kích Hoạt; Cấp mở; Lv1. Sát thương; 100% Sát thương vậy lý (+20%) cộng thêm 50% Sát thương phép thuật (+10%). Thành thục; 0/100 (+100%). Tiêu hao; 5 Thể lực, 10 (+5) Pháp Lực, 1 Mũi tên. Hiệu ứng; Đóng băng 5 S (+1 S), sau đó làm giảm tốc độ di chuyển của mục tiêu; 10% (+2) Tốc độ chạy trong 5S(+1). Với Tinh Anh, Đầu Mục hiệu ứng giảm còn 20%. Boss hiệu ứng giảm còn 10%. Thời gian Cooldown CD; 100 S 1 S.
+
+ 
+
+ Hỏa Tiễn Kích Hoạt; Cấp mở; Lv1. Sát thương; 100% Sát thương vật lý (+20%) cộng thêm 100% Sát thương phép thuật (+50%). Thành thục; 0/100 (+100%).Tiêu hao; 5 thể lực , 10 (+5) Pháp lực. Hiệu ứng; Thiêu Đốt 5S, mỗi giây Sát thương tương đương 20% (+5%) Sát thương phép thuật. Thời gian Cooldown CD; 100S 1.
+
+ 
+
+ Tiễn trận Kích Hoạt; Cấp mở; lv10. Sát thương; 50% Sát thương vật lý (+10%) mỗi mũi tên. Mô Tả; Bắn một loạt tên về phía trước mặt trong phạm vi 30m, hình vòng cung 45 độ, chia làm 9 hàng, mỗi hàng 10 (+1) mũi tên. Thành thục; 0/100 (+100%). Tiêu hao; 100 Thể lực, 50 (+5) Pháp lực , 90 (+9) mũi tên. Thời gian Cooldown; 600S 20S.
+
+ 
+
+ Thần tiễn thủ Tỉ Lệ; Mỗi khi tấn công bằng Bắn Tên có 5% Tỉ lệ xuất hiện. Tăng 30% (+10%) tốc độ tấn công, Bạo kích gia tăng 5% (+1%), bỏ qua né tránh 5% (+1%), bỏ qua phòng thủ vật lý 5 (+1). Thành thục; 0/100 (+100%).
+
+ 
+
+ * Hành trang*
+
+ 
+
+ Vật phẩm
+
+ 
+
+ +Mũi tên (Trắng), số lượng 200; Vật phẩm tiêu hao khi bắn tên. Sát thương vật lý; 2.
+
+ 
+
+ + Dao găm thép (Trắng), số lượng 1; Vũ khí phụ, dùng cho cận chiến. Sát thương vật lý; 3.
+
+ 
+
+ + Tiền bạc; 15 Vàng 45 Bạc 27 Đồng.

@@ -1,0 +1,361 @@
+Chương 171: Bị lỗi lần thứ hai.
+
+*Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Danh Hiệu
+
+ + Đệ Nhất Lãnh Chúa. Hiệu ứng; tăng khả năng thu hút nạn dân.
+
+ + The First Crusader; Tăng 15% thuộc tính cơ bản.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Thần Cung Thủ.
+
+ 
+
+ *Level; 100.
+
+ 
+
+ *Thang kinh nghiệm; 0.01%
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?). Dragon Slayer.
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ + Thánh Vương Cung phẩm chất vàng hai sao đã khắc Soul Gem.
+
+ + The Vopal's Outfit (Bộ giáp của Vopal); Phẩm chất cam ba sao.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (chưa tính trang bị cộng thêm)
+
+ 
+
+ Sinh Lực; 2800 (+40)
+
+ Pháp Lực; 1350(+20)
+
+ Thể Lực; 2500 (+40)
+
+ Công kích vật lý; 630 (+10)
+
+ Công kích phép thuật; 250 (+4)
+
+ Phòng thủ vật lý; 125 (+2)
+
+ Phòng thủ phép thuật; 125 (+2)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 12.6/S (+0.2)
+
+ Hồi pháp lực; 12/S (+0.2)
+
+ Hồi thể lực; 15/S (+0.2)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 0
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 300 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 1200 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 4/S
+
+ Tốc độ tấn phép thuật; 1/S
+
+ 
+
+ (PS; cái chưa tính trang bị này là giúp các bác so sánh, có Vàng Thần Chưởng nó sẽ khác biệt như thế nào v)
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã tính thêm thuộc tính trang bị)
+
+ 
+
+ Sinh Lực; 14800 (+40)
+
+ Pháp Lực; 6500(+20)
+
+ Thể Lực; 20000 (+40)
+
+ Công kích vật lý; 1890 (+10)
+
+ Công kích phép thuật; 700 (+4)
+
+ Phòng thủ vật lý; 550 (+2)
+
+ Phòng thủ phép thuật; 550 (+2)
+
+ Bỏ qua phòng thủ vật lý; 250
+
+ Bỏ qua phòng thủ phép thuật; 250
+
+ Hồi sinh lực; 32.6/S (+0.2)
+
+ Hồi pháp lực; 18/S (+0.2)
+
+ Hồi thể lực; 40/S (+0.2)
+
+ Né tránh; 12%
+
+ Bỏ qua né tránh; 12%
+
+ Bạo kích; 15%
+
+ May mắn; 8%
+
+ Tốc độ di chuyển; 500 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 3100 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 6/S
+
+ Tốc độ tấn phép thuật; 1.5/S
+
+ 
+
+ 
+
+ *Kỹ năng*
+
+ 
+
+ (..)
+
+ 
+
+ Kỹ năng Thần Cung Thủ; Mũi Tên Phép Thuật. Sở hữu khi trở thành Thần Cung Thủ. Tiêu hao pháp lực; 10. Tiêu hao thể lực; 5. Sát thương; 300% Sát Thương Phép Thuật.
+
+ 
+
+ Kỹ năng cấp 100; Ăn hiếp kẻ yếu; Đối với những sinh vật dưới cấp 100, khi tấn công vào bản thân sẽ giảm 50% sát thương.
+
+ 
+
+ 
+
+ 
+
+ Trần Văn Lâm tra kỹ càng thông tin cá nhân của mình, mới thấy một món vũ khí phẩm chất vàng như Thần Vương Cung kinh khủng thế nào.
+
+ 
+
+ Thần Vương Cung không những tăng hơn một nghìn sát thương vật lý, bốn trăm sát thương phép thuật, mà còn tăng thêm các chỉ số như bỏ qua phòng thủ vật lý, bỏ qua phòng thủ phép thuật, bạo kích, bỏ qua né tránh, tốc độ tấn công vật lý. Ngoài ra, nó còn sở hữu hiệu ứng ẩn; Khi tấn công vào sinh vật sở hữu cấp bậc cao hơn bản thân, nhưng không cao gấp đôi, thì có hai mươi phần trăm kích hoạt hiệu ứng; Sát Tiễn.
+
+ 
+
+ Hiệu ứng Sát Tiễn; Tăng 200% sát thương đòn tấn công.
+
+ 
+
+ Đòn tấn công, chứ không phải là sát thương vật lý, hai thứ khác nhau. Phải nói rằng, sát thương đòn tấn công bao gồm cả sát thương vật lý bên trong.
+
+ 
+
+ Ví dụ như đòn tấn công sử dụng kỹ năng Hỏa Tiễn có cả sát thương vật lý lẫn sát thương phép thuật.
+
+ 
+
+ Nếu như dùng kỹ năng Sát Thần Tiễn, kỹ năng tăng rất nhiều sát thương vật lý vào mũi tên, đồng thời may mắn kích hoạt hiệu ứng Sát Tiễn. Hai cái Sát này đi với nhau, thì đúng là đáng sợ.
+
+ 
+
+ Làm cho Trần Văn Lâm có phần bất ngờ, đó chính là bản thân hắn lại bị lỗi thêm một lần nữa.
+
+ 
+
+ Lần trước, khi bị lỗi trong lúc tạo nhân vật, đã giúp hắn sở hữu thân phận Jake Markham.
+
+ 
+
+ Còn lần này, cũng là một lỗi không hề kém cạnh.
+
+ 
+
+ Đó chính là Trần Văn Lâm hắn có thể mang cả trang bị, kỹ năng trong Yriel thế giới ra ngoài Thiên Tinh.
+
+ 
+
+ Những Người Chơi khác, cho dù đạt cấp một trăm, cũng chỉ mang được thuộc tính cơ bản ra ngoài, không thể mang theo thuộc tính trang bị, kỹ năng.
+
+ 
+
+ Nhưng Trần Văn Lâm hắn thì khác. Thời điểm hiện tại, hắn trong Yriel thế giới, và hắn tại Thiên Tinh có thực lực tương đương nhau. Chỉ hi vọng, Thần không nhận ra lỗi này, hoặc cũng có thể là Thần đã nhận ra, nhưng không thèm để ý đến.
+
+ 
+
+ Thế nào cũng được, Trần Văn Lâm chi hi vọng lỗi này có thể tồn tại vĩnh viễn.
+
+ 
+
+ 
+
+ Thân phận của Đệ Nhất Lãnh Chúa, hạng một Bảng Xếp Hạng Cấp Bậc Nhân Vật, Lãnh Chúa của Thị Trấn Markham, .. sau khi Trần Văn Lâm đồng ý công bố thân phận, đã được tiết lộ ra toàn thế giới.
+
+ 
+
+ Rất nhanh chóng, những tờ báo lớn, những thám tử, phóng viên nhanh chóng công bố "Trần Văn Lâm", hay "Jake Markham" là người thế nào, lai lịch ra sao, bao nhiêu tuổi, đang ở đâu, bla bla. Phải nói rằng, xâm phạm quyền riêng tư một cách trầm trọng.
+
+ 
+
+ Trần Văn Lâm, sinh năm 1912, giới tính nam, là người mang quốc tịch Đại Nam, cha mẹ không rõ, trong giấy căn cước công dân không có phần thông tin về cha mẹ.
+
+ 
+
+ Trần Văn Lâm bắt đầu nghề nghiệp game thủ vào năm mười bốn tuổi, đến mười lăm tuổi được Phạm Tiến Khoa nhận vào làm thực tập sinh của đội tuyển Marza một đội tuyển chuyên về các dòng game chiến thuật thời gian thực RTS.
+
+ 
+
+ Sau năm năm luyện tập trong Marza, Trần Văn Lâm kết thúc cuộc đời tuyển thủ chuyên nghiệp trên ghế dự bị. 
+
+ 
+
+ Từ năm hai mươi mốt đến năm hai mươi ba tuổi, Trần Văn Lâm là một người không có nghề nghiệp ổn định, kiếm tiền từ việc cày game, hoặc làm quản trị viên fanpage cho một vài tựa game rác.
+
+ 
+
+ Đến năm Trần Văn Lâm hai mươi ba tuổi, thì Thần công bố Yriel thế giới. Từ đó, Jake Markham trong truyền thuyết xuất hiện.
+
+ 
+
+ 
+
+ Trần Văn Lâm đọc qua mấy bài báo, nói thật hắn cũng rất tò mò, rốt cuộc người ta viết gì về mình.
+
+ 
+
+ Ban đầu, quả thật không sai một chút nào, ít nhất là đến năm hắn hai mươi ba tuổi, kể cả ngày tháng diễn ra sự việc, Trần Văn Lâm căn bản là đã quên mất. Nhưng đám nhà báo này vẫn tìm ra được kỹ càng, không trật một ly.
+
+ 
+
+ Nhưng từ khi Trần Văn Lâm hắn trở thành Jake Markham, thì liên tục những câu chuyện hư cấu được biên ra.
+
+ 
+
+ Nào là Trần Văn Lâm hắn tiêu diệt cả một toán cướp, cứu được công chúa Hilda Septim con gái duy nhất của Quốc Vương Florentino Septim. Từ đó, hắn được ban thưởng một tấm lệnh bài Lãnh Chúa, kiến tạo lãnh địa.
+
+ 
+
+ Rồi nào là Trần Văn Lâm hắn dẫn theo ba mươi binh sĩ, đánh bại cả một đội quân Light Elve, bảo vệ yên bình cho Thôn Markham khi đó.
+
+ 
+
+ Hay như chuyện Trần Văn Lâm trở thành anh hùng cứu mỹ nhân, cứu hai chị em nữ thần của Bang Hội Thăng Long, chính là Mai Thanh Huyền và Mai Hiểu Tuyết. Từ đó chiếm được ưu ái của hai vị nữ thần, kết thân với Bang Hội Thăng Long. 
+
+ 
+
+ Thậm chí, còn kết luận rằng, không lâu nữa, Trần Văn Lâm sẽ trở thành con rể của Bang Hội Thăng Long. Đúng là vô lý.
+
+ 
+
+ Anh hùng cứu mỹ nhân thì đúng là có, nhưng rõ ràng chỉ có một mình Mai Hiểu Tuyết, căn bản không có mặt Mai Thanh Huyền tại đó.
+
+ 
+
+ Còn nữ thần ưu ái, rõ ràng hai cô nàng họ Mai kia ưu ái Iris Volkirha, chứ không phải Trần Văn Lâm hắn.
+
+ 
+
+ Xàm nhất, có tờ báo còn nói rằng Trần Văn Lâm là một tên cuồng Lolita. Trong nhà nuôi một Lolita ngây thơ, để sau này giở trò. Hiệp hội bảo vệ trẻ vị thành niên quan ngại sâu sắc vấn đề này.
+
+ 
+
+ Đúng là vớ vẩn, nuôi một Lolita thì có, nhưng không có chuyện giở trò vớ vẩn kia. Không ngực không mông, làm bậy thì có cảm giác gì chứ? Thà đi tìm công chúa Summer Tiber còn hơn.
+
+ 
+
+ Tất nhiên không thiếu chuyện Lãnh Chúa Trần Văn Lâm giả làm vệ sĩ, bị một thanh niên của Bang Hội Đại Nghĩ khinh thường và cái kết. 
+
+ 
+
+ Cái kết làm sao? Tất nhiên là đi gặp bác sĩ răng hàm mặt rồi.
+
+ 
+
+ Mà rõ ràng hắn không giả làm vệ sĩ.
+
+ 
+
+ Càng đọc nhiều, Trần Văn Lâm càng cảm thấy đám người này quá quắt, chỉ còn thiếu nước hắn thích mặc quần lót màu gì nữa thôi.
+
+ 
+
+ 
+
+ Việc Trần Văn Lâm là thân phận thật của Jake Markham được công bố, làm cho người của Hoa Bắc Đế Quốc vô cùng tức giận. Bọn họ vẫn không quên việc mười nghìn thành viên Bang Hội Thiên Ân bị giết trong một đêm, rồi đến cái chết của người thân những thành viên kia. Hai việc này, bọn họ vẫn nhớ rất rõ.
+
+ 
+
+ Mặc dù chuyện này đã bị Thần đè xuống, nhưng người dân Hoa Bắc Đế Quốc vẫn không quên được, họ vẫn còn nhớ rất rõ, họ vẫn cho rằng Jake Markham chính là hung thủ, là kẻ lên kế hoạch. 
+
+ 
+
+ Hiện tại, đã rõ Jake Markham là Trần Văn Lâm. Người dân Hoa Bắc Đế Quốc yêu cầu Thiên Triều ra tay trừng phạt Trần Văn Lâm nói riêng, và quốc gia Đại Nam nói chung. Báo thù cho Vương Hạ Quân, cùng Bang Hội Thiên Ân.
+
+ 
+
+ Người dùng mạng Hoa Bắc Đế Quốc liên tục tràn sang các website của quốc gia Đại Nam làm phiền, chửi rủa, yêu cầu giao Trần Văn Lâm cho Thiên Triều bọn họ xử lý.
+
+ 
+
+ Nhưng mặc cho đám người kia chửi rủa, quốc gia Đại Nam vẫn chắc nịch một câu; Không có chứng cứ chỉ ra việc, Trần Văn Lâm là người hại chết mười nghìn thành viên Bang Hội Thiên Ân.
+
+ 
+
+ Đùa sao? Thần không cho phép dùng vũ khí nóng, thì ai có thể bắt được Trần Văn Lâm, dùng tay không bắt, ngươi chán sống chắc?
+
+ 
+
+ Website chính phủ, yêu cầu dùng pháp luật không được. Người dùng mạng của Hoa Bắc Đế Quốc lại nhảy vào website của các Bang Hội thuộc Liên Minh Bang Hội Đại Nam spam, nhất là Bang Hội Thăng Long.
+
+ 
+
+ Thậm chí, quốc gia Đại Nam không chịu được phiền, phải thực thi cấm toàn bộ IP đến từ Hoa Bắc Đế Quốc.

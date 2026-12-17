@@ -1,0 +1,57 @@
+Chương 647. Bốn chữ, 370 ngàn
+
+Chương 647; Bốn chữ, 370 ngàn
+Cái gọi là Weibo vấn đáp là Weibo năm ngoái đẩy ra một cái công năng, bất luận kẻ nào đều có thể thông qua thanh toán nhất định phí tổn thỉnh cầu Weibo bên trên blog trả lời mình xách xảy ra vấn đề.
+Bất quá, cụ thể muốn thanh toán bao nhiêu phí tổn, cuối cùng có thể hay không lấy được được bản thân hài lòng đáp án, đều là không nhất định.
+Đặt câu hỏi quy tắc là, đặt câu hỏi người lấy 1~ 9999 ở giữa giá cả hướng blog đặt câu hỏi, blog nếu như không trả lời, thì kim ngạch trả về. Nếu như trả lời, liền có thể thu hoạch được phần này tiền. Mà hắn giọng nói trả lời nội dung thì hội trên Weibo vĩnh cửu giữ lại, cung cấp những người khác vây xem.
+Hậu nhân đang suy nghĩ vây xem nghe đài vấn đề này, chỉ phải hao phí một khối tiền là có thể.
+Đương nhiên, toàn bộ quá trình bên trong tiền hội khấu trừ 10% bình đài phí phục vụ, mà đến tiếp sau vây xem sinh ra phí tổn đem hội từ blog cùng đặt câu hỏi người bình điểm.
+Trước đó đã từng có người tốn hao 3000 khối tiền hướng một vị internet Đại Ngưu đặt câu hỏi một vấn đề, mà vị này Đại Ngưu vậy tận tâm tận lực địa giải đáp. Đầu này trả lời cuối cùng thu hoạch được vượt qua 8000 lần vây xem, nói cách khác, vị này đặt câu hỏi người không chỉ có không có thua thiệt tiền, ngược lại còn lừa một chút.
+Cái này vấn đáp hình thức cao nhất định giá là 9999 nguyên, cũng có một chút vấn đề giá cả đạt đến cái số này, hơn hết phần lớn đều là nội bộ nhân viên dùng để làm mánh lới. Trên thực tế sử dụng chức năng này người cũng không tính đặc biệt nhiều, tuyệt đại đa số người vẫn là căn cứ một loại vây xem tâm tính.
+Tại Weibo vấn đáp bên trên hướng Trần Mạch đặt câu hỏi cũng là lựa chọn một trong, hơn hết cực kỳ nhiều người chơi đều đối đề nghị này biểu thị không ủng hộ.
+"Anh em, ngươi dự định ra bao nhiêu tiền để Trần Mạch trả lời ngươi vấn đề a? Hắn trở tay vứt cho ngươi gấp đôi được không?"
+"Chính là, Trần Mạch có tiền như vậy, hắn hội thiếu bài thi số tiền này sao?"
+"Trần Mạch nếu như nói hươu nói vượn đâu, tiền kia không phải mất trắng? Cái này vấn đáp bên trên, nhưng có không ít người đều đang dùng loại phương thức này lừa gạt tiền a."
+Hơn hết vậy có người cảm thấy phương pháp này có thể đi.
+"Ta cảm thấy không nhất định a, chỉ là đáp một vấn đề liền có thể cầm mấy ngàn khối tiền lời nói, Trần Mạch đáng giá cùng tiền không qua được sao? Với lại Trần Mạch lúc đầu vậy hội trên Weibo cùng người chơi lẫn nhau động một cái, hiện tại đã có thể ảnh hưởng lẫn nhau, tác động qua lại lại có thể lấy tiền, há không đẹp quá thay?"
+"Trần Mạch cũng không phải dừng bút, động động miệng liền có thể nhiều mấy ngàn khối tiền có cái gì chỗ xấu a? Ta cảm thấy đám thổ hào có thể thử một chút."
+Cái này thiếp mời rất nhanh liền đưa tới rất nhiều người vây xem, thật là có không ít thổ hào tại kích động.
+Dù sao Lôi Đình giải trí ở trong nước cũng coi là đỉnh tiêm trò chơi đại hán, ở trong nước có số lớn người chơi, cái này bên trong thổ hào người chơi vậy tuyệt đối không ít.
+Kết quả thật có một tên thổ hào trên Weibo giống Trần Mạch đặt câu hỏi, với lại giá trị lại là cao nhất 9999 khối tiền!
+Mà xách hỏi vấn đề là; "Trần Mạch, ngươi tiếp theo khoản trò chơi là cái gì?"
+Tại mọi người cảm khái người ngốc nhiều tiền đồng thời, vậy nhao nhao hiện lên vây xem tâm tư, Trần Mạch đến cùng hội không có trả lời vấn đề này đâu?
+"Tùy tiện nói hai câu liền có thể thu được một vạn khối tiền, oa, tiền này quả thực là cùng gió lớn thổi tới như thế, hâm mộ a!"
+Rất nhiều người đều đang nói thổ hào người ngốc nhiều tiền, nhưng trên thực tế thổ hào vậy có mình dự định, bởi vì đạo này đề khẳng định sẽ bị rất nhiều người vây xem, chỉ cần hơn hai vạn người vây xem, cái này thổ hào liền có thể hồi vốn, nếu như lại nhiều lời nói, cái kia chính là thuần lừa.
+Lấy Trần Mạch lực ảnh hưởng, chỉ là 20 ngàn vây xem còn làm không được a?
+..
+Đợi một ngày, không có động tĩnh.
+Rất nhiều người đều có chút thất vọng, chẳng lẽ Trần Mạch thật chướng mắt cái này một vạn khối tiền? Có vẻ giống như hoàn toàn thờ ơ đâu?
+Hơn hết ngày hôm sau, Trần Mạch vậy mà thật trả lời, mà từ giọng nói lúc dài nhìn lại, câu trả lời này vậy mà chỉ có ngắn ngủi hai giây!
+Cực kỳ nhiều người chơi đều sợ ngây người, cái quỷ gì, Trần Mạch vậy mà thật trả lời!
+Nhưng là vì cái gì chỉ có hai giây? Đây cũng quá qua loa đi?
+Ngươi tốt xấu nhiều kéo vài câu, nhiều giới thiệu một chút mình trò chơi, để thổ hào số tiền này xài đáng giá một điểm a!
+Cái tin tức này đi ra về sau, số lớn người chơi đều tại trả tiền xem xét, muốn nghe xem Trần Mạch trả lời. Dù sao vây xem một cái vậy không quý, chỉ cần hoa một khối tiền là được rồi.
+Kết quả cái này hai giây trả lời nội dung vô cùng đơn giản, chỉ có bốn chữ.
+"PlayerUnknown's Battlegrounds."
+Cực kỳ nhiều người chơi nghe xong, mặt đều tái rồi..
+Cái này mẹ nó trong nháy mắt nhớ lại trước đó âm ảnh a!
+Câu trả lời này vừa ra tới, người chơi diễn đàn đều vỡ tổ!
+"Cái quỷ gì, Trần Mạch lại muốn làm (Getting Over)? Không phải liền là cái kia vung mạnh đại chuy trò chơi sao?"
+"Có ý tứ gì a, muốn làm (Getting Over) làm phần tiếp theo? Chẳng lẽ nói lần này là VR bản vung mạnh đại chuy?"
+"Ta thiên a, não bổ một cái tràng cảnh này, quả thực là họa đẹp không nhìn a! Toàn 3D tràng cảnh, có thể từ bất cứ phương hướng nào leo núi, có con đường khác nhau lựa chọn, thất bại một lần rơi xuống chân núi, làm lại từ đầu.. Đây cũng quá ma tính đi!"
+"Có ý tứ gì? Ngược người chơi một lần còn chưa đủ, còn muốn ngược lần thứ hai? Trần Mạch đây là được run S ép buộc chứng sao? Đầu tiên là (Dark Souls) hiện tại lại phải ra (Getting Over) làm phần tiếp theo! Ngươi thành thành thật thật ra một chút (Prototype) như thế để cho người ta thoải mái trò chơi tốt bao nhiêu a!"
+Các người chơi toàn đều nổ, dù sao (Getting Over) cái tên này thật sự là cho quá nhiều người chơi lưu xuống âm ảnh, bây giờ nghe nói Trần Mạch lại phải khai phát làm phần tiếp theo, các người chơi đều hỏng mất.
+Nếu như là cái khác trò chơi cũng được, ngươi mẹ nó làm loại này hố cha trò chơi có ý gì? Lại nói, bây giờ cách người ngu còn sớm đây a!
+Vậy có rất nhiều người hoài nghi đầu này trả lời tính chân thực, nhưng đây chính là Trần Mạch Weibo trả lời, với lại từ thanh âm bên trên để phán đoán, liền là Trần Mạch thanh âm.
+Về phần Trần Mạch hội không hội cố ý gạt người, tuyệt đại đa số người chơi cảm thấy không có khả năng này, Trần Mạch hiện tại cũng coi là trong nước siêu một đường nhà thiết kế, đáng giá vì loại chuyện nhỏ nhặt này lừa gạt người chơi sao?
+Huống chi, đặt câu hỏi người vẫn là bỏ ra tiền!
+Cực kỳ nhiều người chơi đều hỏng mất, đợi tới đợi lui, còn tưởng rằng là cái gì ngưu bức ầm ầm đại tác, kết quả lại là (Getting Over) làm phần tiếp theo, ngược người hố cha trò chơi!
+Cái này chênh lệch thực sự quá lớn, cho tới tuyệt đại đa số người chơi đều là kêu rên một mảnh..
+Tuy nói mọi người đã biết đáp án, nhưng đầu này trả lời vẫn là không ngừng địa bị người vây xem.
+Tại ngắn ngủi trong vòng hai ngày, đầu này Weibo đã bị phát hơn 5000 lần, có 32 ngàn nhiều bình luận cùng 65 ngàn nhiều một chút tán, mà toàn bộ trả lời bị vây xem số lần thì là đạt đến phát rồ 370 ngàn lần!
+Các người chơi đều kinh hãi, ta dựa vào, cái này là bao nhiêu tiền a?!
+Cái kia đặt câu hỏi thổ hào mình đều kinh hãi, lúc đầu hắn cảm thấy nếu như đáp án này có thể bị vây xem 20 ngàn lần lời nói, mình liền có thể thỏa thỏa hồi vốn, kết quả bây giờ lại bị vây xem 370 ngàn lần?!
+Cái này cũng liền mang ý nghĩa cái này thổ hào cái gì cũng không làm, liền chỉ toàn lừa mấy chục ngàn khối tiền..
+Cực kỳ nhiều người chơi đều nhao nhao đấm ngực dậm chân; "Ai nha, nếu là ta lúc ấy móc ra một vạn khối tiền tới mời Trần Mạch trả lời vấn đề này liền tốt, trực tiếp thuần lừa mấy chục ngàn a!"
+Nhưng là hiện đang hối hận cũng vô ích, bởi vì đã có thổ hào đặt câu hỏi qua, vấn đề thứ nhất mọi người hội cầu cái mới mẻ vây xem, phía sau vấn đề mọi người thật chưa chắc lại dùng tiền nhìn.
+(Xin hãy vote 910 điểm đánh giá chất lượng cuối chương ủng hộ conver. Cảm ơn.)

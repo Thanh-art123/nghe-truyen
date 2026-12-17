@@ -1,0 +1,58 @@
+Chương 3. Tự mang Du Hí Kho Tư Liệu
+
+Chương 3; Tự mang Du Hí Kho Tư Liệu
+Dự định chính thức bắt đầu trải nghiệm Du Hí Tương Phi đầu tiên là kiểm tra một hồi Tự Thân Thuộc Tính.
+Tính Danh; Thảo Thượng Phi
+Đẳng cấp; 0
+Chức Nghiệp; Sơ Tâm Giả
+Phụ Trợ Chức Nghiệp; Không
+EXP; 0/100
+HP; 110/110
+Ma Pháp giá trị; 100/100
+Vật Lý Công Kích; 10+1
+Ma Pháp Công Kích; 10
+Vật Lý Phòng Ngự; 5+1
+Ma Pháp Phòng Ngự; 5
+Lực Lượng; 10 (ảnh hưởng Nhân Vật Vật Lý Công Kích mạnh yếu, Nhân Tộc Lực Công Kích Trưởng Thành 1. 0, sơ Tâm Giả Chức Nghiệp Lực Công Kích Trưởng Thành 1. 0)
+Nhanh Nhẹn; 10 (ảnh hưởng Nhân Vật Công Kích Tốc Độ, Tốc Độ Di Chuyển, sự linh hoạt, Nhân Tộc Nhanh Nhẹn Trưởng Thành 1. 0, sơ Tâm Giả Chức Nghiệp Nhanh Nhẹn Trưởng Thành 1. 0)
+Thể Chất; 11 ảnh hưởng Nhân Vật HP cùng Lực Phòng Ngự Vật Lý, Nhân Tộc Sinh Mệnh Trưởng Thành 10, Nhân Tộc Phòng Ngự Trưởng Thành 0. 5, sơ Tâm Giả Chức Nghiệp Sinh Mệnh Trưởng Thành 1. 0, sơ Tâm Giả Chức Nghiệp Phòng Ngự Trưởng Thành 1. 0)
+Trí Lực; 10 (ảnh hưởng Nhân Vật Ma Pháp Công Kích cùng Ma Pháp Phòng Ngự, Nhân Tộc Ma Pháp Công Kích lực Trưởng Thành 1. 0, Nhân Tộc Ma Pháp Phòng Ngự Trưởng Thành 1. 0, sơ Tâm Giả Chức Nghiệp Ma Pháp Công Kích Trưởng Thành 1. 0, sơ Tâm Giả Chức Nghiệp Ma Pháp Phòng Ngự Trưởng Thành 1. 0)
+Tinh Thần; 12 (ảnh hưởng Nhân Vật Sinh Mệnh cùng Ma Pháp tốc độ khôi phục cùng với Kỹ Năng độ thành thạo tăng lên Tốc Độ, không phải trạng thái chiến đấu mỗi điểm Tinh Thần có thể mỗi năm giây Khôi Phục một điểm HP cùng Ma Pháp giá trị, trạng thái chiến đấu, mỗi điểm Tinh Thần mỗi năm giây có thể khôi phục 0.
+1 HP cùng Ma Pháp giá trị! Sơ Tâm Giả Chức Nghiệp Trưởng Thành không!)
+Kỹ Năng; Hiểu ý Nhất Kích.
+Hiểu ý Nhất Kích; Lập tức Công Kích Đối Thủ, tạo thành 120% thương tổn, cũng tăng lên Bạo Kích suất 10% kéo dài mười giây, làm lạnh năm giây. (này Kỹ Năng chỉ hạn sơ Tâm Giả sử dụng, chuyển chức sau sắp biến mất.)
+Tiêu Chuẩn nhân loại Tân Thủ Người chơi, trên người hai cái Hệ Thống phụ tặng Trang Bị, Tân Thủ Mộc Kiếm cùng Tân Thủ Bố Y, hai trang bị đã tự động mặc vào, tăng lên một điểm Lực Công Kích cùng một điểm Lực Phòng Ngự, hiệu quả hầu như cùng không có như thế.
+Tân Thủ thôn bên trong đúng quy đúng củ, liền Tương Phi khá là am hiểu chơi cũng không có tìm ra cái gì vật mới mẻ đến, tổng cộng liền mười hai cái NPC, có thể tìm chín cái Nhiệm Vụ, coi như là người chơi khác lần lượt từng cái hỏi một vòng cũng có thể tìm toàn bộ.
+"Vĩ Đại Mạo Hiểm Giả a! Ngươi rốt cục đến rồi! Chúng ta Nhà Hàng nguyên liệu nấu ăn dùng hết, ngươi có thể giúp ta thu thập thập phần thịt gà sao? Ta sẽ cho ngươi thù lao!"
+"Vĩ Đại Mạo Hiểm Giả a! Ngươi rốt cục đến rồi! Chúng ta may sang da lông dùng hết, ngươi có thể giúp ta thu thập thập phần da hươu sao? Ta sẽ cho ngươi thù lao!"
+"Vĩ Đại Mạo Hiểm Giả a! Ngươi rốt cục đến rồi! Chúng ta Dược Điếm Thảo Dược dùng hết, ngươi có thể giúp ta thu thập thập phần Thạch Nam Thảo sao? Ta sẽ cho ngươi thù lao!"
+..
+"Ai! Xem ra chủ yếu Đối Thủ vẫn là người chơi khác a!" Tương Phi thở dài, hiện tại Tân Thủ thôn vấn đề không phải Nhiệm Vụ khó làm, mà là nhiều người quái ít, hầu như chỉ có quét mới một cái Tiểu Quái, thì có bốn, năm cái Người chơi đuổi tới Quần Ẩu, muốn tập hợp Nhiệm Vụ Vật Phẩm không phải là chuyện đơn giản.
+Thật vất vả tìm tới một cái không có bị người khác phát hiện Tiểu Quái, khi (làm) Tương Phi đưa ánh mắt khóa chặt ở này Tiểu Quái trên người thời điểm, chuyện quái dị phát sinh rồi!
+Lô Hoa con gà (Dã Thú, quái bình thường)
+Đẳng cấp; 1
+HP; 50
+Lực Công Kích; 2
+Kỹ Năng; Không
+Ghi chú; Tân Thủ thôn Sơ Cấp Quái Vật, độ nguy hiểm cực thấp, liên quan đến Nhiệm Vụ (thu thập thịt gà) tuyên bố người; Lão Bản Nhà Hàng!
+"Khe nằm! Đây là tình huống thế nào, tin tức này cũng quá tỉ mỉ chứ?" Tương Phi kinh ngạc nhìn trước mắt nhắc nhở cột, trước thông qua những cách khác, Tương Phi cũng không phải đối với (Ánh sáng bình minh) không biết gì cả, căn cứ Quan Phương Tin Tức, trong game là có Điều Tra loại Kỹ Năng, không có loại kỹ năng này Người chơi, chỉ có thể nhìn thấy tên Quái Vật, Đẳng Cấp còn có HP tỉ lệ phần trăm, tin tức của hắn căn bản không thể nào thấy được!
+Nhưng là chính mình không chỉ có thể nhìn thấy này quái tin tức cặn kẽ, thậm chí ngay cả cái này quái dính đến nhiệm vụ gì, Nhiệm Vụ là ai tuyên bố đều có thể nhìn thấy, chuyện này quả thật chính là tự mang Du Hí kho số liệu a! Vì lẽ đó Tương Phi dưới ánh mắt Ý Thức liền nhìn về phía trên tay cái viên này Thần Kỳ chiếc nhẫn!
+"Vù!" Chiếc nhẫn hơi tỏa ra một trận Ngân Quang, phảng phất là hô ứng Tương Phi suy đoán như thế!
+"Món đồ này sẽ không là cái phần mềm hack chứ?" Tương Phi ở trong lòng lầm bầm lầu bầu suy đoán nói.
+"Quên đi, không nghĩ ra liền không muốn rồi! Giết quái lên level!" Tương Phi là cái Tiêu Chuẩn Nhạc Thiên phái, hết thảy không nghĩ ra sự tình sẽ ném ra sau đầu! Vì lẽ đó sự chú ý của hắn rất nhanh sẽ chuyển đến giết quái lên level lên!
+"Keng! Ngươi đánh giết Lô Hoa con gà, thu được Kinh Nghiệm 2 điểm, Nhiệm Vụ Vật Phẩm thịt gà một phần!" Ở (Ánh sáng bình minh) bên trong Nhiệm Vụ Vật Phẩm sẽ tự động phân phối đến nhân vật Ba lô, thế nhưng Trang Bị hoặc là còn lại Chiến Lợi Phẩm cần Người chơi chính mình đi nhặt, có rơi xuống Chiến Lợi Phẩm Quái Vật Thi Thể sẽ có Thiểm Quang nhắc nhở.
+Bất quá Tương Phi Vận Khí hiển nhiên không có tốt như vậy, cái này thật vất vả cướp được Lô Hoa con gà rõ ràng không đủ ra sức, cũng không có Thiểm Quang dấu hiệu, hiển nhiên không có rơi xuống Chiến Lợi Phẩm, bất quá Học Tập vặt hái Kỹ Năng ngược lại có thể thu được một ít thịt gà loại Tài Liệu, cái này thịt gà cùng Nhiệm Vụ Vật Phẩm thịt gà là hai chuyện khác nhau, một cái là NPC cần Nhiệm Vụ Vật Phẩm, một cái là nấu nướng Chức Nghiệp cần nguyên liệu nấu ăn.
+Thật vất vả mới cướp được một con quái vật, Tương Phi đương nhiên sẽ không Lãng Phí, lúc này sử dụng vặt hái Kỹ Năng, skill này Thôn Trưởng sẽ Miễn Phí dạy cho Người chơi.
+"Keng! Ngươi thông qua vặt hái, thu được mỹ vị thịt gà một phần!"
+Đem nguyên liệu nấu ăn thu vào Ba lô sau khi, Tương Phi bắt đầu rồi hắn ở (Ánh sáng bình minh) bên trong Chinh Chiến cuộc đời!
+..
+"Keng! Chúc mừng player Thảo Thượng Phi Đẳng Cấp tăng lên tới 1! Hết thảy Thuộc Tính +2!"
+Theo Hệ Thống tiếng nhắc nhở, Tương Phi hài lòng đồng thời cũng bĩu môi một cái, sớm biết này không phải là mộng cảnh, chính mình cũng sẽ không lên như thế một cái xui xẻo Tên, thế nhưng muốn xóa nick luyện lại, cần một tuần làm lạnh Thời Gian, Tương Phi cũng không muốn liền như thế Lãng Phí, vì lẽ đó tuy rằng nghe Tên khá là như Phi Tặc, thế nhưng cũng là nhịn!
+Ở (Ánh sáng bình minh) ở trong, Thập Cấp trước đây Thuộc Tính điểm là bình quân phân phối, mỗi đẳng cấp tổng cộng mười Thuộc Tính điểm, năm hạng Cơ Bản Thuộc Tính các thêm hai điểm, các loại (chờ) từ Thập Nhất Cấp bắt đầu, mười Thuộc Tính điểm sẽ chia làm hai bộ phần, trong đó năm giờ bình quân phân phối, năm giờ giao cho Người chơi tự chủ phân phối.
+"Giết a!" Thăng Cấp sau khi Động Lực càng đủ Tương Phi vẫy tay bên trong Mộc Kiếm hướng về một bên thỏ rừng giết đi..
+"Keng! Ngươi giết chết thỏ rừng, thu được EXP 5 điểm, thu được Nhiệm Vụ Vật Phẩm May Mắn thỏ trảo một cái!"
+"Keng! Ngươi thông qua vặt hái, thu được mỹ vị thịt thỏ một phần!"
+..
+Rất nhanh, hai giờ đi qua, Tương Phi Đẳng Cấp đã tăng lên tới Tứ Cấp, trên người Trang Bị cũng có nhiều một cái tổn hại Bố Giáp quần, để Tự Thân Phòng Ngự lần thứ hai tăng lên một điểm.
+Lúc này Tương Phi cái kia Hệ Thống mua phát Tiêu Chuẩn Ba lô đã sớm đầy, rất nhiều thứ đều bị hắn Di Động đến Thần Bí Giới Chỉ cung cấp Không Gian bên trong, chỉ có điều chiếc nhẫn này khiến dùng rất bất tiện, Tương Phi không thể Trực Tiếp kiếm lấy đồ vật, bởi vì khi (làm) Hệ Thống Ba lô đầy sau khi, Tương Phi kiếm lấy Vật Phẩm thời điểm sẽ nhắc nhở Ba lô đã đầy, chỉ có thể tay động đem đen bọc đồ vật bên trong chuyển đến Giới Chỉ ở trong, thông qua nữa Ba lô nhặt.
+Vì lẽ đó để cho tiện thu được Nhiệm Vụ Vật Phẩm, Tương Phi trong túi đeo lưng chỉ gửi Nhiệm Vụ Vật Phẩm, còn lại nguyên liệu nấu ăn cùng ra sức Cửa Hàng rác rưởi đều chuyển đến Giới Chỉ ở trong

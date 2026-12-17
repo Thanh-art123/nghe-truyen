@@ -1,0 +1,547 @@
+Chương 8: Thành lập lãnh địa.
+
+Mấy binh sĩ nói là nửa ngày di chuyển là có thể đến vùng đất mà họ tìm ra, nhưng đó là dựa theo tốc độ của họ. Còn đoàn người gồm 148 người này, tính thêm cả hắn là 149 người di chuyển khá chậm chạp. Vừa phải đẩy xe chở lương thực, dựng trại nghỉ ngơi trên đường, ban đêm không được phép di chuyển . Trần Văn Lâm thấy có lẽ cũng phải mất ba bốn ngày nữa mới có thể đến đích được.
+
+ 
+
+ Giữa trưa, khi đoàn người đang nghỉ ngơi tạm khoảng 2 tiếng, Trần Văn Lâm liền dẫn theo năm binh lính và ba mươi người dân đi theo hắn cày cấp. Lính là để giết quái, còn dân là để thu thập và mang lương thực trở về, bổ sung thêm nguồn cung cấp lương thực.
+
+ 
+
+ Do trên đường đã được mấy binh sĩ kia thăm dò qua, nên chỉ mười phút sau, đám người Trần Văn Lâm đã đến khu vực sinh sống của một bầy thú. Đây là một bầy Nai Sừng Tấm, mấy con nai này khá là to, mỗiTr phải nặng tới 300 Kilogram.
+
+ 
+
+ Đếm sơ qua, số lượng Nai Sừng Tấm này vào khoảng 20 con.
+
+ 
+
+ Xem xét thông tin, Trần Văn Lâm liền cảm thấy vui vẻ.
+
+ 
+
+ *Thông tin*
+
+ 
+
+ Nai Sừng Tấm. 
+
+ 
+
+ Cấp độ; 12
+
+ 
+
+ Lương thực; 60 đơn vị (Trắng)
+
+ 
+
+ Sinh lực; 700
+
+ 
+
+ Chú thích; sẽ nổi giận khi bị tấn công.
+
+ 
+
+ Trần Văn Lâm liền ra lệnh năm vị binh sĩ tiến lên chém giết.
+
+ 
+
+ Mấy con Nai Sừng Tấm này mặc dù to lớn, nhưng so với mấy vị binh sĩ trang bị màu Lục thì vẫn không là thứ gì. Chỉ vài nhát kiếm, một con Nai Sừng Tấm liền bị chém gục, đàn của nó nhìn thấy, liền tức giận lao lên. 19 con lao lên cùng lúc, năm vị binh sĩ mặc dù hơi vất vả, nhưng vẫn có thể đối phó được.
+
+ 
+
+ Chúc mừng bạn nhận được 65 điểm kinh nghiệm.
+
+ 
+
+ Chúc mừng bạn nhận được 65 điểm kinh nghiệm.
+
+ 
+
+ Chúc mừng bạn nhận được 65 điểm kinh nghiệm.
+
+ 
+
+ Chúc mừng bạn nhận được 65 điểm kinh nghiệm.
+
+ 
+
+ Đợi binh lính giải quyết xong đám Nai Sừng Tấm, Trần Văn Lâm liền ra lệnh dân thường tiến lên mang xác chúng về, còn hắn thì kiểm tra thông tin cá nhân.
+
+ 
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 6.
+
+ 
+
+ *Thang kinh nghiệm; 2500/3200.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật; 
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ 
+
+ *Cung Gỗ (Trắng); Sát thương vật lý; 5.
+
+ 
+
+ *Mũi tên (Trắng); Sát thương vật lý ; 2. Số lượng; 200.
+
+ 
+
+ *Áo Giáp Nhẹ (Trắng); Phòng Thủ Vật Lý; 1. Sinh Lực; 50.
+
+ 
+
+ *Quần Vải Thường (Trắng); Phòng thủ vật lý ; 0. Sinh lực; 10.
+
+ 
+
+ *Bao Tay Da Sói; Tốc độ tấn công vật lý gia tăng; 0.05/S
+
+ 
+
+ Giày Vải Thường; Tốc độ di chuyển tăng; 10.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã cộng thêm thuộc tính của trang bị)
+
+ 
+
+ Sinh Lực; 360 (+20)
+
+ Pháp Lực; 150 (+10)
+
+ Thể Lực; 200 (+20)
+
+ Công kích vật lý; 42 (+5)
+
+ Công kích phép thuật; 15 (+2)
+
+ Phòng thủ vật lý; 7 (+1)
+
+ Phòng thủ phép thuật; 7 (+1)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 0.8/S (+0.1)
+
+ Hồi pháp lực; 0.6/S (+0.1)
+
+ Hồi thể lực; 2.5/S (+0.1)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 160 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 710 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 0.55/S
+
+ Tốc độ tấn phép thuật; 0.1/S
+
+ 
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Cư Dân; 148.
+
+ 
+
+ Quân đội; 9 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn hoa; 0.
+
+ 
+
+ Vật liệu; 2352 Đơn vị lương thực trắng.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Cấp vẫn giữ nguyên, nhưng thanh kinh nghiệm đã tăng từ 1200 lên đến 2500, chỉ còn 700 điểm kinh nghiệm nữa là hắn sẽ lên cấp 7. Còn về lãnh địa, không có gì thay đổi, trừ việc lương thực đã tăng lên 2352 đơn vị. Chỉ riêng 20 con Nai Sừng Tấm này, đã mang về tới 1200 đơn vị lương thực, một số lượng không hề nhỏ.
+
+ 
+
+ Cứ như thế liên tục bốn ngày, khi đặt chân đến khu vực bình nguyên mà bốn vị binh sĩ kia tìm ra. Trần Văn Lâm nhân vật đã thay đổi rất lớn
+
+ 
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 6.
+
+ 
+
+ *Thang kinh nghiệm; 1300/3200.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật; 
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ 
+
+ *Cung Gỗ (Trắng); Sát thương vật lý; 5.
+
+ 
+
+ *Mũi tên (Trắng); Sát thương vật lý ; 2. Số lượng; 200.
+
+ 
+
+ *Áo Giáp Nhẹ (Trắng); Phòng Thủ Vật Lý; 1. Sinh Lực; 50.
+
+ 
+
+ *Quần Vải Thường (Trắng); Phòng thủ vật lý ; 0. Sinh lực; 10.
+
+ 
+
+ *Bao Tay Da Sói; Tốc độ tấn công vật lý gia tăng; 0.05/S
+
+ 
+
+ Giày Vải Thường; Tốc độ di chuyển tăng; 10.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã cộng thêm thuộc tính của trang bị)
+
+ 
+
+ Sinh Lực; 400 (+20)
+
+ Pháp Lực; 170 (+10)
+
+ Thể Lực; 240 (+20)
+
+ Công kích vật lý; 52 (+5)
+
+ Công kích phép thuật; 19 (+2)
+
+ Phòng thủ vật lý; 9 (+1)
+
+ Phòng thủ phép thuật; 9 (+1)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 1/S (+0.1)
+
+ Hồi pháp lực; 0.8/S (+0.1)
+
+ Hồi thể lực; 2.7/S (+0.1)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 0
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 160 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 710 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 0.55/S
+
+ Tốc độ tấn phép thuật; 0.1/S
+
+ 
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Cư Dân; 148.
+
+ 
+
+ Quân đội; 9 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn hoa; 0.
+
+ 
+
+ Vật liệu; 6708 Đơn vị lương thực trắng.
+
+ 
+
+ 
+
+ Nhìn cảnh vật xung quang, Trần Văn Lâm thấy rất giống như những gì binh sĩ miêu tả, một vùng đồng cỏ khá rộng lớn, chiều dài mỗi bên vào khoảng 30 Kilomet, tức là đây là một vùng đồng cỏ rộng xấp xỉ 1000 Kilomet vuông. Vô cùng bằng phẳng, có một dòng sông dẫn nước vào hồ nước rộng lớn.
+
+ 
+
+ Nếu như muốn miêu tả, thì những cánh rừng bao phủ phía tây, phía nam và một phần phía đông của đồng cỏ. Hồ nước lớn này thì bao lại một phần phía đông, còn nằm ở phía bắc của đồng cỏ, nơi xa xa có thể nhìn thấy một rặng núi đá khổng lồ đứng sừng sững, ở đó rất có thể có các loại mỏ đá, kim loại, khoáng sản,..
+
+ 
+
+ Hồ nước ở phía đông của đồng cỏ cũng rất lớn, có lẽ diện tích mặt nước phải lên đến 50 Kilomet vuông, cạnh nằm sát đồng cỏ dài tầm 15 Kilomet, từ bờ này sang bờ bên kia hồ nước thì hơn 3 Kilomet. Nhìn xa xa, có thể thấy một dòng nước lớn từ dãy núi đá phía bắc chảy xuống hồ nước.
+
+ 
+
+ Còn bên kia bờ, cũng là một cánh rừng thưa bao phủ, đó hẳn là nơi thích hợp săn bắn, có nhiều dã thú là binh sĩ nói.
+
+ 
+
+ Xa xa trên đồng cỏ, Trần Văn Lâm còn nhìn thấy lác đác vài đàn Voi Mammuth, hoặc linh dương hoặc trâu rừng. Số lượng cũng không nhiều, phân tán xung quanh đồng cỏ, chủ yếu là tụ tập bên bờ dòng sông chảy ngang qua đồng cỏ.
+
+ 
+
+ Hình dung những thứ này trong đầu, Trần Văn Lâm không khỏi cảm thán, đúng là vô cùng thích hợp cho việc xây dựng lãnh địa. Đồng cỏ lớn có thể dùng để xây dựng kiến trúc hoặc trồng trọt lương thực. Núi đá là nguồn thu khoáng sản. Rừng bao bọc xung quanh là nguồn thu gỗ. Hồ nước và sông ngòi là nguồn cung thủy sản. Quả thật không thiếu thứ gì.
+
+ 
+
+ Trần Văn Lâm chọn một điểm cách bờ hồ khoảng 500 mét, sau đó lấy lệnh bài kiến tạo lãnh địa ra niệm
+
+ 
+
+ Bắt đầu thành lập lãnh địa.
+
+ 
+
+ Hệ thống trò chơi ngay lập tức trả lời
+
+ 
+
+ Bạn có chắc chắn sử dụng lệnh bài kiến tạo lãnh địa Tím để thành lập lãnh địa tại nơi này?
+
+ 
+
+ Chắc chắn.
+
+ 
+
+ Kiến tạo lãnh địa thành công.
+
+ 
+
+ 
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Loại; Thôn trang cấp 1.
+
+ 
+
+ Vị trí; Đồng bằng Izs.
+
+ 
+
+ Tính năng đặc biệt; Thu hút 30 nạn dân gia nhập mỗi ngày.
+
+ 
+
+ Cư Dân; 148.
+
+ 
+
+ Quân đội; 9 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn thịnh; 15.5/2000 (Dựa theo số cư dân, kiến trúc. Khi đạt đến độ phồn thịnh yêu cầu, được phép nâng lên cấp độ lãnh địa tiếp theo).
+
+ 
+
+ Vật liệu; 6708 Đơn vị lương thực trắng.
+
+ 
+
+ Kiến trúc; Không.
+
+ 
+
+ 
+
+ 
+
+ Trần Văn Lâm cũng không ngay lập tức kiến tạo Lâu Đài Lãnh Chúa, mặc dù đây là kiến trúc cơ bản của lãnh địa, Lâu Đài Lãnh Chúa cấp 1 thậm chí còn tăng tới 500 điểm phồn hoa cho lãnh địa, nhưng mà xây dựng cũng cực kỳ tốn kém.
+
+ 
+
+ Lâu Đài Lãnh Chúa tốn hai loại vật liệu xây dựng đó là Gỗ Đá lên tới 1000 đơn vị, còn Kim Loại và Vải tốn 50 đơn vị mỗi loại. Mà bây giờ, thì hắn không có gì trong tay.
+
+ 
+
+ Gỗ và Đá thì còn có thể khai thác thủ công được, còn Vải thì cần phải xây dựng Xưởng Dệt trước. Kim Loại cũng vậy, cần xây dựng Xưởng Luyện Kim trước, khai thác quặng Kim Loại về, rồi thông qua Xưởng Luyện Kim thu về vật liệu Kim Loại. Cực kỳ phiền phức.
+
+ 
+
+ Chưa kể đến việc, cần 20 người dân xây dựng, tốn tới 10 ngày để hoàn thành. Tiền công mỗi người một ngày lên tới 1 Đồng. Tính ra, chỉ riêng tiền công đã cần đến 2 Bạc. Một lượng tiền không hề nhỏ.
+
+ 
+
+ Nên Trần Văn Lâm không có ý định xây Lâu Đài Lãnh Chúa trước. Hơn nữa cũng không cần thiết cho hoàn cảnh hiện tại.
+
+ 
+
+ Cần thiết đầu tiên là Nhà Cư Dân; Ở được 10 người, tăng 5 điểm phồn hoa mỗi căn nhà. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu tốn; 50 Gỗ, 10 Đá, 10 Đồng.
+
+ 
+
+ Lửa Trại; Tăng cảm giác an toàn, xua đuổi dã thú xung quanh. Tăng 5 điểm phồn hoa. Xây dựng cần 1 người, cần 30 phút để hoàn thành. Tiêu hao; 10 Gỗ, 1 Đá. Thời gian tồn tại; 12 Giờ.
+
+ 
+
+ Nhà kho; Chứa vật liệu, cấp 1 chứa được tối đa mỗi loại vật liệu 10.000 đơn vị. Tăng 100 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 500 Gỗ, 100 Đá, 5 Đồng.
+
+ 
+
+ Nhưng mà vì chưa có bất kỳ vật liệu gì, muốn xây cũng chẳng được. Nên Trần Văn Lâm liền ra lệnh dựng trại tạm thời tại chỗ, hắn phái 2 binh sĩ dẫn theo 40 người dân tiến về dãy núi đá phía xa để khai thác đá, ở trình độ hiện tại, mỗi người dân sẽ mất 10 phút để khai thác một đơn vị vật liệu Gỗ, 20 phút để khai thác 1 đơn vị vật liệu đá, và 30 phút để khai thác 1 đơn vị vật liệu quặng Kim Loại.
+
+ 
+
+ 40 người dân mang theo thức ăn, đồ đạc, lều vải, có thêm 2 binh sĩ bảo vệ tiến về núi đá. 40 người này tạm thời sẽ trường kỳ ở lại khu núi đá, nếu như khai thác 1 ngày 8 tiếng, thì 40 người có thể khai thác được 960 đơn vị vật liệu Đá trong một ngày. Tất nhiên, còn cần 5 người để vẩn chuyển lương thực, nhu yếu phẩm đến mỏ, và vận chuyển vật liệu về.
+
+ 
+
+ Tiếp tục điều 2 binh sĩ, 60 người dân tiền về khu rừng bên cạnh khai thác gỗ thời giam dài. 60 người, mỗi ngày có thể khai thác 2880 vật liệu Gỗ. Cũng cần 5 người làm công tác vận chuyển vật liệu, cung cấp lương thực.
+
+ 
+
+ Xong xuôi việc chia tổ khai thác vật liệu, bên người Trần Văn Lâm chỉ còn 27 người dân, và 5 binh sĩ.

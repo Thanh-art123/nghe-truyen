@@ -1,0 +1,76 @@
+Chương 462. Hoạt tính thủy ba
+
+Chương 462; Hoạt tính thủy ba
+"Phần tài liệu này rất quý giá, C2 A144, giằng co ba hạt nhân bức vẽ, Tâm Linh Cảm Ứng hoạt tính sóng, còn có cái khác một đống tư liệu, thật to phong phú tư liệu của ta dự trữ."
+"Có lẽ ta hẳn là đem hoạt tính sóng ánh sáng tư liệu giao dịch ra ngoài, trợ giúp Hàn Thủ Thành bọn họ ở tiêu diệt Trùng Chiến Sĩ trong gia tăng phòng ngự, phía Đông chiến khu sớm muộn sẽ nghiên cứu ra vũ khí nấm bí mật.. Không được, bọn họ chỉ là đối phó một hạt nhân Trùng Chiến Sĩ, hai hạt nhân Trùng Chiến Sĩ, mà ta xuất thủ đối phó ba hạt nhân Trùng Chiến Sĩ, bốn hạt nhân Trùng Chiến Sĩ."
+"Không có áp lực chiến trường, bọn họ có khả năng sau lưng phản bội, mưu đồ bí mật ta Thiết Hạch!"
+"Không thể không đề phòng!"
+"Hoạt tính sóng ánh sáng bí mật, là ta gần đây một lá bài tẩy!"
+"Ta ở phía Đông chiến khu tiền tiết kiệm, đầy đủ thanh toán tư liệu phí tổn."
+Tự hỏi thỏa đáng, Thẩm Thông bắt đầu vùi đầu nghiên cứu.
+Nhoáng một cái, thời gian ba ngày quá khứ.
+Dưới sự chỉ huy của Hàn Thủ Thành, lâm thời thành lập sát trùng đội, ở Tế Mưu Đại địa khu bốn phía xuất động, thăm dò rõ ràng Trùng Chiến Sĩ tình huống cơ bản.
+Hứa Vân bị Thẩm Thông phục kích sau, sống chết không rõ, không ít Trùng Chiến Sĩ trốn trở về, lưu thủ ở Trùng Chiến Sĩ nước cộng hoà bốn hạt nhân Trùng Chiến Sĩ, Trương Kiêu cùng Vương Sảng, cũng không có trước tới cứu viện Hứa Vân.
+Trái lại, bọn họ vững chắc Trùng Quốc đồng thời, bắt đầu nội đấu lên tới.
+Trương Kiêu cùng Vương Sảng đồng thời tự phong Tổng thống, từng người dẫn dắt một đám Trùng Chiến Sĩ, ở Tồ Lai trấn Ma Cô Thành giằng co. Bất quá bọn họ cũng biết bảo trì sinh lực, không có ra tay đánh nhau, mà là áp dụng đấu võ phương thức. Trương Kiêu cùng Vương Sảng, kế hoạch trước phái ra thủ hạ so tài, sau cùng lại hai người so tài.
+Ai giành thắng lợi, người đó là Trùng Quốc tân nhiệm Tổng thống.
+Mỹ kỳ danh viết —— tranh cử.
+Biết được Hứa Vân xảy ra chuyện tin tức, FC thành phố thị trưởng Lương Vĩ Long, Đại Vấn Khẩu bộ lạc tù trưởng Sa Diệc Trang, ngo ngoe muốn động, dự định tấn công Ma Cô Thành, thay thế Trùng Quốc địa vị.
+Cũng chính là hắn hai cái bốn hạt nhân Trùng Chiến Sĩ uy hiếp, Trương Kiêu cùng Vương Sảng mới không dám thật hạ tử thủ, bọn họ đều biết, trò đùa trẻ con còn có thể tiếp tục thống trị Ma Cô Thành, chết thật một phương, khẳng định sẽ bị Lương Vĩ Long cùng Sa Diệc Trang thừa cơ mà vào.
+Ma Cô Thành sức hấp dẫn, quá lớn.
+Đến nỗi một tên khác bốn hạt nhân Trùng Chiến Sĩ, Tân Thái sân bóng Đỗ Quân, thì có chút nôn nóng bất an.
+Hắn phái ra làm nhiệm vụ thủ hạ, toàn bộ đều kéo dài thời hạn chưa về.
+Đây là Hàn Thủ Thành kế hoạch, đối với Trùng Quốc, FC thành phố Đại Vấn Khẩu chỉ giám thị không can thiệp, mà đối với Tân Thái sân bóng, thì chủ yếu cắt đứt đối ngoại liên lạc, phòng ngừa Đỗ Quân phát giác tình huống có thay đổi. Tương lai hàng đầu tiễu trừ đối tượng, liền là khoảng cách Tây Hải công viên cũng không xa, cùng thuộc tại Liên Hoa Sơn ốc đảo trong phạm vi Tân Thái sân bóng.
+Đến đây.
+Sát trùng đội tiền kỳ nhiệm vụ viên mãn hoàn thành, tiếp một giai đoạn liền là cắt đứt mấy cái Trùng Chiến Sĩ thế lực tầm đó liên hệ, bắt đầu là nhất sau tiễu trừ hành động làm chuẩn bị.
+..
+Sát trùng đội bận rộn tại diệt sâu hành động.
+Thẩm Thông ba ngày này, cũng không có nhàn rỗi, hai tên bị gieo trồng ngụy Trùng Hạch Kim nhân, cùng Phan Hoa một đạo bị đưa tới. Nghiêm ngặt nói đến, ba người bọn họ cũng không có cái gì sai lầm lớn, chỉ là bị Hứa Vân bức hiếp, còn chưa nguy cơ khu quần cư an toàn. Nhưng ở bọn họ bị lây nhiễm ngụy Trùng Hạch không lên báo, bản thân cũng đã là một loại tội.
+"Hoàng lão bản, Hoàng lão bản, van cầu ngươi tha ta một mạng, ta là bị buộc a!" Hai tên vào người bị đưa tới sau, lập tức đối với Thẩm Thông kêu rên không thôi.
+Cầu xin tha thứ.
+Chỉ có Phan Hoa không nói tiếng nào.
+Lúc đó bị phát hiện sau, hắn đối mặt trước tới bắt hắn Miêu Hoa Phượng, không có phản kháng, chỉ là rất bình tĩnh tiếp thu; "Ta thật xin lỗi mọi người, tùy ý các ngươi xử trí.. Hồ Diễm là vô tội hi vọng các ngươi có thể giúp ta chiếu cố tốt nàng."
+Miêu Hoa Phượng thật dài thở dài; "Ai, lão Phan, đây không phải là lỗi của ngươi. Hảo hảo phối hợp Hồ tư lệnh, Hồ Diễm ta sẽ đợi nàng giống như người nhà đồng dạng chiếu cố."
+"Cảm ơn ngươi, tốn phượng."
+Không có lão bà ràng buộc, lại được biết phía Đông chiến khu đã trước tới cứu viện, ở đưa tới Thẩm Thông nơi này sau, Phan Hoa trừ ý chí có chút tinh thần sa sút, không có phản kháng cùng cầu xin thương xót, chỉ là nghiêm túc phối hợp Thẩm Thông các hạng nghiên cứu.
+Thời gian ba ngày bên trong, Thẩm Thông cuối cùng ở Hứa Vân, Phan Hoa đám người phối hợp xuống, giải mã Trùng Hạch bí mật.
+Trùng Hạch bí mật không cẩn thận phân rõ, rất khó phát hiện.
+Nhưng có Trùng Hạch, Trùng Hạch mẫu thể, ngụy Trùng Hạch, Trùng Chiến Sĩ, đĩa Petri, Tiến Hóa giả các loại nguyên vật liệu, nghĩ muốn giải khai cũng liền không khó.
+Kiểm tra một phen Phan Hoa đã ngày càng héo rút thân thể, Thẩm Thông lắc đầu nói; "Ngụy Trùng Hạch đã ăn mòn thân thể của ngươi, trong thân thể ký sinh đại lượng giới mãn biến dị thân thể, khóa lại hoạt tính đối với thân thể ngươi kích thích, cho dù có trùng huyết nuôi nấng, ngươi cũng sống không quá nửa tháng, hiện tại ngươi đại khái còn có năm ngày thời gian có thể sống."
+"Ta kỳ thật đã sống mệt mỏi." Hình tiêu cốt lập Phan Hoa, ánh mắt rất bình tĩnh.
+Thẩm Thông đem cố định hắn tứ chi thanh thép cởi ra, ra hiệu hắn có thể lên tới; "Thời gian ba ngày này, biểu hiện của ngươi tốt đẹp, xét thấy ngươi hiện tại đã không có sức chiến đấu, ta cho phép ngươi rời khỏi. Bất quá máu của ngươi y nguyên có tính lây nhiễm, sát trùng đội sẽ giám thị ngươi, phòng ngừa ngươi lây nhiễm người khác."
+Cho dù là tiếp thu hiện thực Phan Hoa, cũng không nhịn được lộ ra vẻ mong đợi; "Cảm ơn Hồ tư lệnh, mời Hồ tư lệnh yên tâm, ta chỉ cần có thể thấy Hồ Diễm một mặt liền tốt."
+Phan Hoa bị sát trùng đội đội viên áp giải rời khỏi.
+Hộ tống rời đi, còn có hai cỗ Kim nhân thi thể, cái kia hai tên Kim nhân, thể chất không được, chịu bất quá ngụy Trùng Hạch dinh dưỡng hấp thu, đã chết rồi.
+Đồng thời chết đi còn có theo Hứa Vân cùng một chỗ bắt tới Trùng Chiến Sĩ, hắn dự định thừa dịp Thẩm Thông chưa chuẩn bị thời điểm, dùng dao mổ tập kích Thẩm Thông. Nhưng ở Thẩm Thông Thiên Nhãn phía dưới, không chỗ che thân, huống chi đây còn là ở tổ kiến xe kéo bên trong, hết thảy đều ở Thẩm Thông cảm tri bên trong.
+Trùng Chiến Sĩ chết đi.
+Chỉ còn lại Hứa Vân vẫn còn sống, mất đi một đôi tay cùng một cái chân, con hàng này trước một ngày còn sinh vô khả luyến, hiện tại đã không nỡ chết rồi.
+Nhưng cuối cùng vẫn là bị Thẩm Thông giết chết.
+"Trùng Hạch mẫu thể, ngụy Trùng Hạch, liền khiến Trùng Hạch bí mật, theo lấy các ngươi cùng một chỗ vùi lấp." Thẩm Thông đem Hứa Vân thi thể đốt cháy, nhìn lấy ngọn lửa phần phật nhảy lên, trong lòng có việc lớn đã thành giải thoát cùng nhẹ nhõm, "Hoạt tính thủy ba bí mật, ta một người nắm giữ liền đầy đủ."
+Hoạt tính thủy ba.
+Đây chính là Thẩm Thông giải mã ra tới Trùng Hạch bí mật chân chính.
+Hắn trước đây một mực cho là Trùng Hạch là không cách nào lợi dụng hoạt tính nhưng kết quả cực kỳ khác sai, Trùng Hạch tăng lên Trùng Chiến Sĩ tố chất thân thể, y nguyên là dựa vào hoạt tính.
+Vậy liền liên quan đến giới mãn biến dị thân thể, chỗ sẵn có đặc biệt hoạt tính sóng.
+Trước đó nghiên cứu vũ khí nấm, dựa vào chính là nhọn, tròn, dài, bẹp bốn loại nấm bào tử hoạt tính sóng, mà Trùng Hạch, thì có ba loại bất đồng hoạt tính sóng.
+Ấu sinh kỳ hạn giới mãn biến dị thân thể, là một loại hoạt tính sóng; thành thục kỳ giới mãn biến dị thân thể, là một loại hoạt tính sóng; già yếu giới mãn biến dị thân thể, là một loại hoạt tính sóng.
+Nếu như nói nấm bào tử bột phấn hoạt tính sóng, là hiện ra thẳng tắp giới tính sóng dài hình thức.
+Như vậy giới mãn biến dị thân thể hoạt tính sóng, liền là hiện ra sóng nước đồng dạng sóng ngang hình thức, loại công việc này giới tính sóng, hầu như không cách nào truyền bá ra ngoài. Đặc biệt là khi ba loại bất đồng tần suất sóng ngang, chồng chất cùng một chỗ thời điểm, tựa như là đã khóa lại, đem hoạt tính sóng một mực khóa lại, chỉ ở giới mãn biến dị thân thể chung quanh gợn sóng.
+Bị Thẩm Thông mệnh danh là "Hoạt tính thủy ba".
+Cùng một cái Trùng Hạch giới mãn biến dị thân thể ba loại giai đoạn sinh trưởng, phát tán ra sóng ngang, tạo thành một cái ổn định hình tam giác hệ thống.
+Đem hoạt tính chỗ có được năng lượng, toàn bộ đều khóa ở Cái hình tam giác này hệ thống bên trong.
+Khi mới vừa mới lây nhiễm giới mãn biến dị thân thể, ở đĩa Petri trong thân thể sinh trưởng, hình thành có thể ổn định sản xuất ba loại hoạt tính sóng cá thể tập hợp, liền là Trùng Hạch thành thục thời điểm.
+Cấy ghép đến ký chủ bên trong, bắt đầu thành lập ổn định hình tam giác hệ thống, do đó theo lấy mao mạch mạch máu trải rộng ký chủ toàn thân, ngày càng lớn mạnh, chỉ cần thân thể không bài xích, tất cả hoạt tính năng lượng, liền có thể bị khóa ở trong cơ thể con người, biến tướng đạt đến tăng lên tố chất thân thể hiệu quả, trở thành Trùng Chiến Sĩ.
+Trùng Chiến Sĩ bắt đầu cấy ghép quả thứ hai Trùng Hạch.
+Nếu như hai viên Trùng Hạch tầm đó hoạt tính sóng, khác biệt giới tính quá lớn, không cách nào duy trì lấy ổn định hình tam giác hệ thống, liền sẽ xung đột tan vỡ. Hoặc là một cái Trùng Hạch chết, hoặc là hai cái Trùng Hạch cùng chết, hoặc là liền ký chủ cùng chết.
+Ba cái Trùng Hạch ký sinh, yêu cầu càng cao.
+Nhưng một khi ký sinh thành công, liền sẽ đạt được càng thêm ổn định hình tam giác hệ thống, khoá chết hoạt tính, khiến cho năng lượng không tiết ra ngoài, tăng lên càng cao tố chất thân thể.
+Hứa Vân ngụy Trùng Hạch ký sinh, liền là ở bồi dưỡng tương đồng hoạt tính sóng Trùng Hạch.
+Những thứ này khoá chết hoạt tính sóng, biến thành phi thường ổn định kết cấu, cho dù là hoạt tính sóng ánh sáng công kích, cũng vô pháp phá hư trong đó kết cấu, giống như là tính trơ nguyên tố đồng dạng.
+Cho nên vũ khí nấm đối với Trùng Chiến Sĩ không có hiệu quả.
+"Lẫn nhau so sánh mô phỏng sinh trưởng nấm bào tử hoạt tính sóng, phá hư hoạt tính sóng ánh sáng cân bằng, tiêu trừ trong đó tính ăn mòn. Hoạt tính thủy ba hiển nhiên hiệu quả càng tốt, đặc biệt là một khi hoạt tính thủy ba khóa lại hoạt tính, căn bản không cần tiêu hao càng nhiều hoạt tính để chống đỡ hoạt tính sóng ánh sáng, đây là một lần vất vả suốt đời nhàn nhã phòng ngự."
+Duỗi ra Địa Ngục Thực Trang cánh tay, Thẩm Thông bắt đầu mô phỏng sinh vật hoạt tính thủy ba.
+Ba loại hình thức hoạt tính sóng hỗn hợp, Thẩm Thông tạm thời còn không có biện pháp toàn bộ mô phỏng sinh vật. Hắn có thể làm liền là hướng dẫn Địa Ngục Thực Trang, không ngừng mà thay đổi hoạt tính dạng sóng kiểu, luân phiên mô phỏng sinh vật, sau đó khiến lưu lại hoạt tính sóng cùng tân sinh hoạt tính sóng, lẫn nhau hỗn hợp.
+Hình thành ngắn ngủi hoạt tính thủy ba.
+Một khi thuần thục, hoạt tính sóng tự phát hoán đổi, nói không chắc thật có thể tại Địa Ngục Thực Trang tầng ngoài, hình thành khóa lại hoạt tính năng lượng tầng phòng ngự.
+Chân chính giáp bảo vệ tầng!
+Ánh mắt bay xa, Thẩm Thông không biết nghĩ đến cái gì; "Hoạt tính sóng ánh sáng trong nháy mắt bộc phát.. Hoạt tính thủy ba vững chắc khoá chết.."

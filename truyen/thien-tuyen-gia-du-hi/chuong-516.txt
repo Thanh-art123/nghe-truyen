@@ -1,0 +1,44 @@
+Chương 516. Đang thi đấu quy tắc
+
+Chương 516; Đang thi đấu quy tắc
+Ngày thứ hai, thiên đạo công bố cuộc thi xếp hạng đang thi đấu quy tắc.
+Đang thi đấu hết thảy có 300 người dự thi, là khiêu chiến thi đấu chế độ thi đấu, bài vị thấp người có thể khiêu chiến bài vị cao người, bài vị cao người không thể khiêu chiến bài vị thấp người.
+Thí dụ như, thứ 201 300 danh, có thể khiêu chiến 200 101 danh. Thứ 200 101 danh người dự thi, có tư cách khiêu chiến Mình trước một vị đến 51 danh tất cả người dự thi, thứ 10051 danh người dự thi, cao nhất có thể khiêu chiến xếp tại thứ 11 vị người dự thi, thứ 5011 vị người dự thi, thì Có tư cách Khiêu chiến Nhân Hùng bảng đứng đầu bảng!
+trên lý luận đến nói, chỉ cần thực lực của ngươi đủ mạnh, nhiều nhất chỉ cần 4 lần cuộc thi xếp hạng, liền có thể nhất cử đoạt giải nhất, trở thành khoa này Nhân Hùng bảng đứng đầu bảng!
+Chỉ là loại tình huống này, cực ít phát sinh, nhìn chung số 793 căn cứ tân tiến lịch sử, còn chưa hề phát sinh qua.
+Đang thi đấu sau khi bắt đầu, những người dự thi liền có thể tại thứ tự của mình trước đó, chọn lựa mình 'Ngưỡng mộ trong lòng' đối thủ, tiếp theo đối với mình lựa chọn định đối thủ khởi xướng khiêu chiến, khiêu chiến phương có được lựa chọn 'Chiến đấu sân bãi' quyền lợi, khiêu chiến thành công, thì có thể chiếm cứ đối thủ thứ tự, khiêu chiến thất bại, thì bài vị thứ tự không thay đổi.
+Nhằm vào giống nhau đối thủ, chỉ có một lần khởi xướng khiêu chiến quyền lợi.
+Một khi khiêu chiến thành công, bài vị thứ tự trao đổi về sau, bị người khiêu chiến sẽ có được một lần phản kích quyền, đang phản kích lúc, bị người khiêu chiến đem có được lựa chọn 'Chiến đấu sân bãi' quyền hạn, phản kích thành công, thì có thể thành công đoạt lại thứ tự của mình.
+Mỗi trận khiêu chiến thi đấu, tiếp tục thời gian là 10 phút, chiến đấu kết thúc về sau, chiến đấu song phương đem có được 30 phút thời gian nghỉ ngơi, tại cái này 30 phút trong thời gian nghỉ ngơi bất kỳ người nào đều không thể đối nó khởi xướng khiêu chiến.
+Làm nào đó một vị người dự thi, bị mấy tên người dự thi đồng thời khiêu chiến lúc, thừa nhận làm bài vị thứ tự trước nhất người, thu hoạch được tư cách khiêu chiến, bị người khiêu chiến không có quyền cự tuyệt người khiêu chiến.
+Làm nào đó một vị người dự thi, bị người khởi xướng khiêu chiến lúc, người dự thi này lại vừa lúc tại khiêu chiến thứ tự trước người dự thi, một khi khiêu chiến của hắn có hiệu lực, thu hoạch được tư cách khiêu chiến, thiên đạo sẽ ưu tiên chấp hành khiêu chiến của hắn thi đấu.
+Thí dụ như; Trương Tam đứng hàng Nhân Hùng bảng thứ 150 danh, bị xếp tại Nhân Hùng bảng thứ 160 danh Lý Tứ khiêu chiến, mà hắn vừa lúc lại tại khiêu chiến Nhân Hùng bảng thứ 140 danh Vương Nhị, như vậy, thiên đạo sẽ ưu tiên chấp hành Trương Tam khiêu chiến, sẽ Trương Tam cùng Vương Nhị đưa vào sân thi đấu, Lý Tứ khiêu chiến coi là mất đi hiệu lực, như hắn còn muốn đi khiêu chiến Trương Tam, cũng chỉ có thể chờ tranh tài kết thúc, 30 phút 'Làm lạnh thời gian' đi qua, lại đi khiêu chiến.
+Đang thi đấu mặc dù chỉ có 300 vị người dự thi, nhưng tranh tài tiếp tục thời gian, lại so thi đấu tiếp tục thời gian càng dài, trọn vẹn dài đến 3 ngày!
+Tại cái này 3 ngày thời gian bên trong, người dự thi có thể đối xếp tại mình trước đó đối thủ nhóm, lần lượt khởi xướng khiêu chiến, lần lượt xung kích cực hạn của mình, hoặc là đến hạng cao hơn, đạt được vô song vinh quang, hoặc bị người dồn xuống Nhân Hùng bảng, ảm đạm rời trận.
+3 ngày thời gian vừa đến, tranh tài kết thúc về sau, cuối cùng thứ tự sẽ bị dừng lại, sau đó bị thiên đạo công bố ra, đến lúc đó, xếp hạng phía trước 200 danh trong vòng người, chính là khóa mới Nhân Hùng bảng cường giả!
+Về phần 200 danh bên ngoài thiên tuyển giả, làm kẻ thất bại bọn hắn, thì không có cái này vinh hạnh đặc biệt, bọn hắn chỉ có thể ảm đạm rời đi cái này sân khấu, biến thành phụ trợ hoa tươi lá xanh.
+Về phần khóa mới Nhân Hùng bảng các cường giả, trừ vô thượng vinh quang bên ngoài, còn đem có được thực tế chỗ tốt.
+Một, chỉ có đứng hàng Nhân Hùng bảng người, mới có tư cách hướng thiên đạo xin nhân vương thí luyện, không phải Nhân Hùng bảng cường giả, là không có tư cách này.
+Hai, đứng hàng Nhân Hùng bảng người, ở sau đó 1 năm thời gian bên trong, mỗi một tháng, đều sẽ đạt được một bút thiên cơ điểm số.
+Cái gọi là thiên cơ điểm số, là thiên đạo trong căn cứ, một loại so thiên đạo điểm tích lũy, quyền hạn đặc biệt điểm số càng thêm trân quý 'Tiền tệ' sử dụng thiên cơ điểm số, có thể theo Thiên Đạo chỗ ấy mua được một chút cực trân quý vật phẩm, thí dụ như trữ vật giới chỉ, thí dụ như Phù Không tàu cao tốc, liền thuộc loại này.
+Thiên cơ điểm số, là dựa theo Nhân Hùng bảng xếp hạng đến phát ra, xếp hạng càng cao, mỗi tháng theo Thiên Đạo chỗ ấy lấy được thiên cơ điểm số liền càng nhiều.
+Nhân Hùng bảng xếp tại thứ 200 vị thiên tuyển giả, mỗi tháng chỉ có thể đạt được 100 cơ sở thiên cơ điểm số.
+Về sau, mỗi tiến vào 1 vị, có thiên cơ điểm số, liền gia tăng 1 điểm, cũng chính là, Nhân Hùng bảng đứng đầu bảng cơ sở thiên cơ điểm số, là 299 điểm.
+Trừ cơ sở thiên cơ điểm số bên ngoài, Nhân Hùng bảng xếp tại thứ 100 danh trở lên người, đem có được ngoài định mức thiên cơ điểm số.
+100 51 vị, ngoài định mức thiên cơ điểm số là 100, 50 11 vị, ngoài định mức thiên cơ điểm số là 200, 10 vị 4 vị, ngoài định mức thiên cơ điểm số là 300.
+Nhân Hùng bảng thứ 3 vị, ngoài định mức thiên cơ điểm số là 400, Nhân Hùng bảng thứ 2 vị, ngoài định mức thiên cơ điểm số là 600, Nhân Hùng bảng đứng đầu bảng, ngoài định mức thiên cơ điểm số là 900 điểm!
+Cũng chính là nói, xếp tại Nhân Hùng bảng cuối cùng thiên tuyển giả, mỗi tháng chỉ có thể đạt được 100 điểm thiên cơ điểm số, mà xếp ở vị trí thứ nhất Nhân Hùng bảng đứng đầu bảng, mỗi tháng sẽ đạt được 1199 điểm thiên cơ điểm số!
+Đứng đầu bảng cùng chót bảng ở giữa chênh lệch, đạt đến 10 lần trở lên!
+Trở lên những quy tắc này, cũng như giới trước, cũng không có biến hóa gì, Tân Du đối với cái này sớm đã thuộc nằm lòng.
+Thừa dịp còn có chút thời gian, Tân Du trừ thường ngày luyện tập phi kiếm, tu luyện Ngưng Nguyên Đạo Giáp bên ngoài, còn nếm thử cùng Tiểu Hồng Long phối hợp tác chiến.
+Dù sao, đang thi đấu sau khi bắt đầu, làm hắn Linh thú, Tiểu Hồng Long cũng sẽ theo hắn đi ra trận.
+Hai ngày thời gian giao lưu cùng huấn luyện xuống tới, hắn cùng Tiểu Hồng Long ở giữa, cũng coi như được là phối hợp ăn ý.
+Có lẽ là bởi vì niên kỷ còn nhỏ, đang ở tại nhanh chóng lớn thân thể thời kì, lại có lẽ là Tân Du giá cao mua về những cái kia Hỏa hệ linh quả tạo nên tác dụng, cũng hoặc cả hai cùng có đủ cả, tại cái này ngắn ngủi không đến 1 tháng bên trong, Tiểu Hồng Long thực lực so với tại Ira Ray Ze thời điểm, không ngờ có tiến bộ rõ ràng.
+Tân Du đối với cái này, cũng cảm thấy mười phần mừng rỡ, Tiểu Hồng Long thực lực càng mạnh, hắn tại lần này bài vị tranh bá thi đấu bên trong, liền có thể thu hoạch được càng cao thứ tự.
+Chớp mắt, thi đấu kết thúc về sau 3 ngày thời gian, cũng đã trôi qua.
+Một ngày này sáng sớm, số 793 căn cứ tân tiến bên trong, trung tâm quảng trường chỗ, to lớn Huyền Hoàng chi cầu pho tượng vẫn như cũ hùng vĩ nguy nga, Huyền Hoàng chi cầu pho tượng bên cạnh, cái kia ít hơn một chút Long kỵ sĩ pho tượng, đã biến mất không thấy.
+300 danh đạt được bài vị tranh bá thi đấu đang thi đấu tư cách cường đại thiên tuyển giả, tề tụ nơi này!
+Một mảnh màu vàng kim nhạt màn sáng, đem toàn bộ quảng trường bao phủ tại trong đó, trừ cái này 300 danh thu hoạch được đang thi đấu tư cách thiên tuyển giả bên ngoài, trong căn cứ còn lại thiên tuyển giả, bị màn ánh sáng này ngăn trở tại bên ngoài, không cách nào tiến vào bên trong, chỉ có thể đứng tại ngoài sân rộng xem náo nhiệt.
+Dù là như thế, ngoài sân rộng vẫn như cũ là người ta tấp nập, có mười mấy vạn thiên tuyển giả tụ tập ở đây, làm người xem, quan sát lần này bài vị tranh bá thi đấu.
+Ngoài sân rộng trên đường phố, lâu trong phòng, thậm chí là công trình kiến trúc tầng cao nhất, đều đứng đầy thiên tuyển giả, chúng thiên tuyển giả nhóm nghị luận ầm ĩ, cũng đang thảo luận lần này Nhân Hùng bảng, sẽ có như thế nào biến động.
+Trong đó, bị đám người nói về nhiều nhất một cái tên, chính là Tân Du!

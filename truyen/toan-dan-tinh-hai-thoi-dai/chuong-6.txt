@@ -1,0 +1,177 @@
+Chương 06: Phi toa kỹ càng thuộc tính (cầu truy đọc)
+
+Chương 06; Phi toa kỹ càng thuộc tính (cầu truy đọc)
+
+Ánh mắt vẫn như cũ dừng lại tại cơ sở bộ kiện một cột, dưới mắt U Năng phi toa hoàn toàn là một chiếc bạch bản thuyền, cái khác mấy hạng cũng không có gì đẹp mắt.
+
+Cũng tỷ như nói đặc thù bộ kiện cái kia một cột, vừa dung hợp Tân Hỏa Phi Hạm ban đầu đặc thù bộ kiện cái rãnh đều là hai cái, chỉ có đến tiếp sau U Năng phi toa thăng cấp, cái này cái rãnh số lượng mới có thể gia tăng.
+
+Đương nhiên, căn cứ Tân Hỏa chi chủng phẩm chất khác biệt, đến tiếp sau cái rãnh gia tăng số lượng cũng không giống, Tân Hỏa chi chủng phẩm chất càng cao, cái rãnh gia tăng số lượng tự nhiên càng nhiều.
+
+Đây cũng là Tân Hỏa nhân loại văn minh sở dĩ như vậy coi trọng Tân Hỏa chi chủng phẩm chất một cái khác mấu chốt nguyên nhân, nó không chỉ có quyết định Tân Hỏa Phi Hạm cường hóa hạn mức cao nhất, cũng quyết định cùng giai Tân Hỏa Phi Hạm ở giữa chiến lực mạnh yếu.
+
+Thử nghĩ nghĩ, đồng dạng là đẳng cấp lv10 Tân Hỏa Phi Hạm, màu trắng hỏa chủng Phi Hạm có khả năng trang bị đặc thù bộ kiện khả năng có 10 chủng, mà không màu hỏa chủng phi toa nhiều nhất đều chỉ có thể có 6 cái đặc thù bộ kiện cái rãnh, gần như gấp hai chênh lệch, trong đó chiến lực mạnh yếu là khó mà so sánh với.
+
+Ánh mắt tụ vào, rất nhanh những này module kỹ càng thuộc tính từng cái hiển hiện.
+
+U Năng chủ pháo lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 10/ phát (U Năng điểm)
+
+Uy năng; 11
+
+Bổ sung năng lượng; 5 S; giảm xóc; 10 S
+
+Thăng cấp cần thiết; 1 sợi lơ lửng lục bản nguyên (linh giai) 100 U Năng điểm.
+
+..
+
+U Năng phó pháo lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 1/ phát (U Năng điểm)
+
+Uy năng; 1.1
+
+Không cần giảm xóc cùng bổ sung năng lượng
+
+Thăng cấp cần thiết; 100 U Năng điểm
+
+..
+
+Thân hạm bọc thép lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 1/ S(U Năng điểm)
+
+Phòng hộ; 11
+
+Thăng cấp cần thiết; 1 sợi lơ lửng lục bản nguyên (linh giai) 100 U Năng điểm, 1 tấn tinh thiết.
+
+..
+
+U Năng động cơ lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 1/ S(U Năng điểm)
+
+Cung cấp năng lượng; 10/ S(U Năng điểm)
+
+Quá tải sau giảm xóc; 30 phút đồng hồ
+
+U Năng ao; 1000 điểm (có thể chứa đựng 1000 điểm U Năng)
+
+Thăng cấp cần thiết; 1 sợi lơ lửng lục bản nguyên (linh giai) 100 U Năng điểm, 5 mai sinh mệnh Nguyên Hạch (linh giai).
+
+..
+
+U Năng hộ thuẫn lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 3/ S(U Năng điểm)
+
+Phòng hộ; 11
+
+Hộ thuẫn giá trị; 110/110
+
+Bổ sung năng lượng; 30 S; quá tải sau giảm xóc; 1 giờ
+
+Thăng cấp cần thiết; 1 sợi lơ lửng lục bản nguyên (linh giai) 100 U Năng điểm, 5 mai sinh mệnh Nguyên Hạch (linh giai)
+
+..
+
+Tuần Không Lôi Đạt lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 1/ S(U Năng điểm)
+
+Phạm vi dò xét; 1 quang giây
+
+Độ chính xác; 10
+
+Thăng cấp cần thiết; 1 sợi lơ lửng lục bản nguyên (linh giai) 100 U Năng điểm.
+
+..
+
+U Năng tu luyện đài lv0
+
+Phẩm chất; Không màu
+
+Tiêu hao; 2/ S(U Năng điểm)
+
+Tu luyện tăng thêm; 2 lần (200%){ vẻn vẹn đối linh giai sinh mạng thể hữu hiệu }
+
+Thăng cấp cần thiết; 5 sợi lơ lửng lục bản nguyên (linh giai) 10 mai sinh mệnh Nguyên Hạch (linh giai)
+
+Đem các bộ kiện số liệu đều xem xét một lần về sau, Tống Trì cũng không dừng lại thêm, những này cũng chỉ là cơ sở số liệu mà thôi, tại dĩ vãng học tập trung cơ bản đều có nâng lên, duy nhất nhường hắn chú ý, là cuối cùng cái kia U Năng tu luyện đài.
+
+Cái này bộ kiện với tư cách Tân Hỏa Phi Hạm hạch tâm bộ kiện một trong, nó cũng là Tân Hỏa nhân loại văn minh là người nào người đều chấp nhất tại có được một chiếc độc thuộc về tự thân Tân Hỏa Phi Hạm nguyên nhân căn bản.
+
+Bốc lên nguy hiểm tính mạng thăm dò rộng lớn vô ngần dị vực Tinh Hải, mục đích cuối cùng nhất là vì cái gì?
+
+Chẳng lẽ đơn thuần chính là vì cưỡi ngựa xem hoa hưởng thụ dị vực phong tình? Dĩ nhiên không phải.. Chèo chống Tân Hỏa công dân thăm dò tinh thần, cho tới bây giờ đều là dị trong tinh vực những cái kia thiên hình vạn trạng trân quý tài nguyên.
+
+Như vậy vấn đề tới, cướp đoạt cùng thu thập những tài nguyên này mục đích cuối cùng nhất lại là vì cái gì đâu?
+
+Chỉ là dùng để cường hóa Tân Hỏa Phi Hạm? Kỳ thật cũng không phải, hoặc là nói không hoàn toàn là, cường hóa Tân Hỏa Phi Hạm là tất nhiên, nhưng đây chỉ là mặt ngoài, cuối cùng, tất cả Tân Hỏa Phi Hạm hạm trưởng theo đuổi, chính là tự thân sinh mệnh cấp độ thăng hoa.
+
+Nói thẳng thắn hơn, kỳ thật chính là trường sinh, vì để cho chính mình sống càng lâu.
+
+Mọi người đều biết, đạo dẫn thuật tu luyện tới đẳng cấp cao, là có thể gây nên sinh mệnh cấp độ lột xác, mà mỗi một lần sinh mệnh lột xác, người tu luyện tuổi thọ liền sẽ đến tới trình độ nhất định tăng lên.
+
+Nhưng mà đạo dẫn thuật đẳng cấp càng cao, tu luyện độ khó cũng càng phát ra kinh khủng, muốn dẫn phát lần thứ nhất sinh mệnh cấp độ lột xác cũng khó như lên trời, chớ nói chi là đến tiếp sau nhiều lần sinh mệnh thăng hoa.
+
+Bất quá vấn đề này, lại có thể bị mỗi chiếc Tân Hỏa Phi Hạm chỗ khóa lại toà kia U Năng tu luyện đài giải quyết tốt đẹp.
+
+U Năng tu luyện đài có thể cực lớn xúc tiến U Năng đạo dẫn thuật tu luyện, nhường tất cả Tân Hỏa Phi Hạm hạm trưởng lấy gấp đôi, gấp ba, thậm chí càng bội số lớn hơn đếm được tốc độ tu luyện đến đề thăng đạo dẫn thuật đẳng cấp, từ đó một lần lại một lần dẫn phát tự thân sinh mệnh cấp độ lột xác.
+
+Mà Tân Hỏa Phi Hạm cường hóa đẳng cấp càng cao, nó chỗ khóa lại U Năng tu luyện đài hiệu quả cũng càng tốt.
+
+Cho nên truy cứu nguyên nhân, một đám Tân Hỏa hạm trưởng chú ý cũng không phải là Tân Hỏa Phi Hạm bản thân cường hóa, mà là Phi Hạm phía trên bị thêm vào toà này U Năng tu luyện đài.
+
+Nhìn xem U Năng phi toa bên trên toà này U Năng tu luyện đài, Tống Trì đột nhiên nghĩ đến khư trong thành phố toà kia tất cả thuộc tính tu luyện thất, nó đối U Năng tu luyện tăng thêm, tựa như là 400% trọn vẹn là trước mắt tu luyện đài gấp hai.
+
+Trước đó sự chú ý của hắn cơ bản đều bị toà kia "Siêu viễn trình cổng không gian ngẫu nhiên đưa lên đài" hấp dẫn, còn không có quá mức để ý, hiện đang hồi tưởng lại đến, trong lòng của hắn vừa đè xuống đi kích động lại lần nữa giống như thủy triều dâng lên.
+
+Bởi vì hắn biết rõ điều này có ý vị gì.
+
+Mang ý nghĩa ngày sau chính mình U Năng đạo dẫn thuật tốc độ tu luyện, đem viễn siêu cùng giai Tân Hỏa Phi Hạm hạm trưởng.
+
+Mang ý nghĩa hắn sẽ có càng cao hơn tỷ lệ tăng lên sinh mệnh tự thân sinh mệnh cấp độ, thu hoạch càng nhiều tuổi thọ.
+
+Cũng mang ý nghĩa cho dù đến tiếp sau chính mình chiếc này Tân Hỏa Phi Hạm không có thể đem hỏa chủng phẩm chất tăng lên đi lên, cũng sẽ không đối cá nhân hắn tu hành có một chút ảnh hưởng.
+
+Đương nhiên, lời tuy là nói như vậy, nhưng là không phải vạn bất đắc dĩ, Tống Trì cũng sẽ không buông tha cho chính mình Tân Hỏa Phi Hạm, dù sao khư thị đến tiếp sau cường hóa, đưa vào thương phẩm chờ, cũng phải cần đại bút tài nguyên, dựa vào mỗi tháng một lần khư thị giao dịch nhưng còn thiếu rất nhiều.
+
+Hơn nữa khư thị bản thân cũng không có quá cường đại hỏa lực chèo chống, không giống Tân Hỏa Phi Hạm, cường hóa tới trình độ nhất định về sau, một hạm trấn áp nguyên một tòa Tinh Hải lơ lửng lục đều không nói chơi.
+
+Nghĩ đến nơi này, Tống Trì rất nhanh liền sơ bộ quy hoạch xuất ra chính mình đến tiếp sau phát triển kế hoạch.
+
+Lấy khư thị làm gốc, Tân Hỏa Phi Hạm làm phụ, một người càng tốt hơn càng nhanh phụ trợ sinh mệnh cấp độ lột xác, một người cung cấp tương lai hỏa lực chèo chống, song phương kề vai sát cánh, hai không tướng lầm.
+
+Làm rõ cái này cơ bản chủ thứ quan hệ về sau, Tống Trì đem lực chú ý chuyển dời đến U Năng phi toa cường hóa phía trên.
+
+Ngày mai sẽ là lần thứ nhất dị tinh vực thăm dò, mặc dù là phúc lợi thăm dò, nhưng là nên tiến hành cường hóa vẫn là phải, cẩn thận chạy được vạn năm thuyền, đạo lý này Tống Trì vẫn là hiểu được.
+
+Mi tâm u quang lóe lên, thuộc về "Lửa quỳ binh tượng cây" đặc thù bộ kiện đoàn kia quang hoa bị từ Tân Hỏa tổ khiếu trung lấy ra ngoài.
+
+Sau đó bị Tống Trì trang bị tại U Năng phi toa chỉ có hai cái đặc thù bộ kiện cái rãnh trong đó một người bên trên, rất nhanh nó thuộc tính hiển hiện.
+
+Lửa quỳ binh tượng cây lv0
+
+Phẩm chất; Màu trắng
+
+Tiêu hao; 50/ cỗ (U Năng điểm)
+
+Hiệu quả; Lửa quỳ binh tượng (triệu hoán mười bộ đẳng cấp lv0 lửa quỳ binh tượng, binh tượng bất tử, nhưng một mực tồn tại, một khi tử vong, yêu cầu 24 giờ sau mới có thể một lần nữa triệu hoán. )
+
+Thăng cấp cần thiết; 5 sợi lơ lửng lục bản nguyên (linh giai) 500 U Năng điểm.
+
+(tấu chương xong)

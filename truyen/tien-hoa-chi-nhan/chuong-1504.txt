@@ -1,0 +1,63 @@
+Chương 1504. Quét hình cùng tự hủy quyền hạn
+
+Chương 1504; Quét hình cùng tự hủy quyền hạn
+Lồng phòng hộ bản thân có một cái nhỏ công năng, đó chính là ngăn cách cái khác tiến hóa người.
+Tiến hóa người có vũ trụ sinh vật tính chất đặc biệt, có thể ở vũ trụ bên trong lang thang.
+Nếu như không có lồng phòng hộ, như vậy có cực kỳ hơi nhỏ xác suất, vũ trụ lang thang người đến đến Bạch Hoàng lĩnh, là có thể thông suốt tiến nhập.
+Đương nhiên này loại xác suất so với lưu tinh đập trúng còn thì nhỏ hơn nhiều.
+Sau đó, Bạch Hiểu Văn hiểu được càng nhiều liên quan với lãnh địa đại trận sự tình.
+Đáng giá một nói là, lãnh địa đại trận cùng lồng phòng hộ, cũng không là một chuyện.
+Lãnh địa lồng phòng hộ, chỉ là căn cứ vào lãnh địa đại trận mà sinh ra tầng thứ nhất bảo vệ.
+Nếu như có kẻ địch công phá lồng phòng hộ, bước vào Bạch Hoàng lĩnh bên trong lãnh thổ phía sau, liền sẽ thừa nhận lãnh địa đại trận suy yếu.
+Bạch Hoàng lĩnh ngũ hành đại trận, hiện nay là cấp một đại trận, có "Ngũ hành nghịch chuyển" cùng "Ngũ hành thuận chuyển" này hai cái cấp một trận pháp uy năng.
+Ngũ hành nghịch chuyển, là nghịch chuyển một khu vực nào đó ngũ hành, dùng bên trong khu vực có sinh linh bị thương, khỏe mạnh giá trị cùng điểm linh lực hạn mức tối đa rơi xuống 10%. Chỉ cần ở ngũ hành đại trận trong phạm vi (cũng chính là Bạch Hoàng lĩnh phạm vi) nên mặt trái hiệu quả liền sẽ vẫn tồn tại.
+Ngũ hành thuận chuyển, thì lại hoàn toàn ngược lại, là để bên trong khu vực có sinh linh, khỏe mạnh giá trị, điểm linh lực hạn mức tối đa tăng cường 10%.
+Này hai cái cấp một trận pháp uy năng, có thể đối với Bạch Hoàng lĩnh tùy ý khu vực phát động, điều này là bởi vì ngũ hành đại trận bản thân là một môn trung quy trung củ trận pháp, không có rõ ràng ưu thế, cũng không có rõ ràng đoản bản gây nên.
+Nhất chính nhất phản, hai cái cấp một trận pháp uy năng hiệu quả vẫn có chút khả quan, mặc dù không có nghịch chuyển chiến cuộc then chốt tác dụng, nhưng đối với phòng thủ một phương vẫn cứ có rất lớn lợi tốt.
+Biết rõ lãnh địa lồng phòng hộ, ngũ hành đại trận uy năng phía sau, Bạch Hiểu Văn trọng điểm tuần tra trước lấy được ba cái nhắc nhở.
+Đầu tiên là "Vũ trụ quét hình quyền hạn" Bạch Hiểu Văn có thể thông qua lãnh địa cột mốc biên giới, đối với vũ trụ tiến hành quét hình, thu được bị quét hình đến tất cả tinh thể tọa độ. Đương nhiên là có kích thước nhất định tinh thể, cự ly càng xa quét xem độ chính xác liền càng thấp.
+Bạch Hiểu Văn tuần tra một hồi, quét xem đường kính cùng lãnh chúa có quan hệ, Bạch Hiểu Văn bây giờ có thể quét hình chắc là chín triệu km, nhận được tọa độ tặng lại thời gian dài nhất ước chừng là 8. 6 giây.
+Đừng tưởng rằng cái này cự ly rất dài, cũng chính là chắc là hai mươi lăm cái tháng cự ly, hoặc là Địa cầu đến Hỏa Tinh khoảng cách một phần sáu mà thôi. Đang động triếp lấy ngàn tỉ năm ánh sáng làm đơn vị vũ trụ bên trong, thật là cực kỳ ngắn nhỏ.
+Này quét qua tô quyền hạn, trước mắt mà nói chỗ dùng lớn nhất là, xác định Địa cầu vị trí tọa độ.
+Mọi người đều biết Địa cầu là một viên hành tinh, quay chung quanh mặt trời quay quanh, một năm có thể lượn quanh mặt trời một tuần. Này một quay quanh quỹ tích, ở Tinh Liên bên trong được gọi là "Sao quỹ".
+Địa cầu tọa độ, là không ngừng di động.
+Mà Tinh Liên rất nhiều lãnh địa, đều là trôi nổi trên Địa cầu sao quỹ phụ cận từng cái từng cái "Đảo biệt lập" cơ bản sẽ không di động, vì lẽ đó Tinh Liên lãnh địa tọa độ cố định.
+Tinh Liên lãnh địa, muốn mở ra đi về Địa cầu cửa truyền tống, nhất định phải bắt được Địa cầu tọa độ, đối với cái này loại hiện tại biến động tọa độ, chỉ có thể thông qua quét hình thu được.
+Lấy Bạch Hoàng lĩnh làm thí dụ, cùng Địa cầu câu thông phương pháp duy nhất, chính là trên Địa cầu quay quanh đến Bạch Hoàng lĩnh phụ cận sao quỹ thời gian, mở ra vũ trụ quét hình quyền hạn, quét hình đến Địa cầu tọa độ, sau đó mở ra truyền tống.
+Cơ hội này, một quả địa cầu năm chỉ có một lần.
+Dựa theo Địa cầu công chuyển tốc độ. Mỗi giây gần 30 km để tính, từ tiếp cận đến thoát cách Bạch Hoàng lĩnh quét hình hữu hiệu phạm vi, chỉ cần ba ngày.
+Từ Bạch Hoàng lĩnh xuất phát, truyền tống đến Địa cầu tiến hóa người, chỉ có thể ở Địa cầu vượt qua ba ngày, sau đó nhất định phải trở về. Nếu không, hoặc là trăn trở thông qua cái khác lãnh địa, hoặc là sẽ chờ thời gian một năm, Địa cầu lần thứ hai quay quanh đến Bạch Hoàng lĩnh phụ cận sao quỹ.
+Dùng thông tục lời nói, Địa cầu giống như là một chiếc loại cực lớn quang khách xe, quay quanh sao quỹ là nó hoàn thành mạng lưới.
+Mà phân bố ở đây chút hoàn thành tuyến trên đường Tinh Liên lãnh địa, liền giống với là từng cái từng cái quang cảnh.
+Ở nào đó một cái quang cảnh, muốn leo lên xe ngắm cảnh chào hàng đồ ăn vặt tiểu thương, nhất định phải ở xe ngắm cảnh chạy khỏi nên quang cảnh trước khoảng cách, hoàn thành lên xe, bán, xuống xe toàn bộ thao tác, trở lại quang cảnh.
+Không phải vậy bị xe ngắm cảnh lôi đi liền bi kịch, hoặc là tại hạ một người quang cảnh xuống xe, nghĩ biện pháp quay lại đến, hoặc là chờ xe ngắm cảnh lượn quanh thành một vòng, trở lại cái này quang cảnh sau lại xuống xe. Quá trình này không phải là miễn phí, hơn nữa tương đương phiền phức.
+Đối với tiểu thương tới nói, cảnh khu đương nhiên là càng lớn càng tốt. Cảnh khu to nhỏ, kỳ thực chính là lãnh địa vũ trụ quét hình phạm vi.
+Quét hình phạm vi càng lớn, liền mang ý nghĩa trên Địa cầu "Nghỉ phép" thời gian càng đầy đủ.
+Có lẽ có người ta nói, có thể hướng về cái khác lãnh địa "Mua tọa độ" hoặc là dựa theo thời gian, tính toán Địa cầu hiện tại tọa độ a. Chỉ cần có tọa độ, là có thể truyền tống.
+Mua tọa độ ý nghĩ ngược lại còn có chút có thể được, nhưng Tinh Liên các đại lãnh địa giữa câu thông, cũng không có như vậy thuận tiện, ngoại trừ Lam Tinh lãnh chúa đám, giống như tiến hóa người tin tức đều so sánh bế tắc.
+Mà Lam Tinh lãnh chúa đám.. Rất nhiều lãnh chúa nhiều năm lặn dưới nước, coi như là đám bên trong sống động lãnh chúa, cũng có thể ngươi tìm hắn thời điểm, hắn một hai tháng đều không ở. Đây là chuyện thường xảy ra, tỷ như Linh Giới thăm dò thời gian liền vô pháp liên tiếp Lam Tinh lãnh chúa đám.
+Tính toán tọa độ liền càng không đáng tin cậy, ai có thể bảo đảm Địa cầu công chuyển sao quỹ, giống như là toán học mô hình giống như vừa khớp? Thiên văn học đơn vị hạ, một tia chênh lệch tiếp theo là mấy trăm ngàn hơn triệu km.
+Trước đây Tinh Liên từng có tiền lệ, cái kia dựa vào tính toán tọa độ, cái thứ nhất tiến hành truyền tống dũng giả, đến bây giờ còn không có tin tức đây.
+(không trách vừa ngũ hành đại trận thành hình thời điểm, ta hướng về nhìn bốn phía, không nhìn thấy Địa cầu tung tích.)
+Bạch Hiểu Văn trong lòng bừng tỉnh dâng lên một tia hiểu ra. Bọn họ lên cấp, thu được lãnh địa thời điểm, nên cũng đã từ Địa cầu thoát cách. Hiện tại cách bọn họ lên cấp, đã qua bốn mươi ngày tả hữu, Địa cầu sớm liền chạy hơn một ức cây số.
+Ngoài ra, mở ra vũ trụ quét hình quyền hạn, còn có một cái tai hại, đó chính là ở ngươi ở quét hình Địa cầu thời điểm, ngươi lãnh địa tọa độ, cũng sẽ bị trong phạm vi nhất định cái khác lãnh địa nhận biết.
+Quét hình hình thức, giống như là mở một cái mạnh tín hiệu nguyên, hướng ra phía ngoài phát sinh tín hiệu, sau đó tiếp thu tặng lại.
+Thứ này cũng ngang với là hướng về vũ trụ bên trong hô to "Ta ở đây". Không có nhất định thực lực cứ làm như vậy, tất nhiên sẽ bại lộ lãnh địa tọa độ.
+(tạm thời không thể mở vũ trụ quét hình hình thức. Hơn nữa hiện trên Địa cầu đã thoát rời quét hình phạm vi, cách chúng ta càng ngày càng xa, bản thân cũng không cần thiết mở.. Đợi đến mười tháng qua đi, Địa cầu cách chúng ta càng ngày càng gần, nhanh muốn đi vào quét hình phạm vi thời điểm lại nói.)
+Phía sau còn có lãnh địa sáp nhập quyền hạn, lãnh địa tự hủy quyền hạn.
+Sáp nhập, chính là ở đối phương lãnh chúa đồng ý dưới tình huống, đem đối phương lãnh địa cột mốc biên giới nuốt chửng, đem địa bàn của đối phương nhập vào chính mình lãnh địa bên trong.
+Điểm này Bạch Hiểu Văn không dùng được, tạm thời không cần quan tâm.
+So sánh để hắn cảm giác hứng thú là "Tự hủy quyền hạn". Hắn tuần tra một hồi.
+Linh Giới quy tắc nhắc nhở; "Lãnh địa tự hủy quyền hạn, chỉ có lãnh chúa mới có thể phát động, phá hủy lãnh địa phòng hộ đại trận ngọn nguồn linh lực, làm nổ ngươi lãnh địa cột mốc biên giới, trong khoảng thời gian ngắn dùng lãnh địa tự bạo, hóa thành bụi bặm vũ trụ."
+Bạch Hiểu Văn lập tức hỏi dò; "Lãnh địa tự bạo uy lực, tương đương với bao nhiêu tinh uy lực?"
+Linh Giới quy tắc nhắc nhở; "Tương đương với lĩnh diện tích đất đai (đơn vị; Vạn công khoảnh) đem lấy lĩnh nồng độ linh khí."
+Bạch Hiểu Văn yên lặng tính toán một chút, lấy Bạch Hoàng lĩnh làm thí dụ, ước chừng là 20 triệu hécta. Nồng độ linh khí cấp ba, như vậy tự bạo thời điểm uy lực chính là 6000 tinh?
+Ai ya, uy lực này, quả thực so với đạn hạt nhân còn muốn đạn hạt nhân. Muốn biết Kenneth lãnh chúa chỉ huy mấy chục con bị hỗn độn hiến tế cường hóa mãnh hỏa nguyên tố, ở nguyên tố "Gió" quân đội bổ trợ hạ, đồng thời tự bạo, đẩy trời cũng là mấy trăm tinh uy lực, nhưng ở lão Chung đám người xem ra, đã là có thể đối với Hạ Phong lãnh chúa tạo thành trọng thương thậm chí uy hiếp sinh mạng uy lực.
+Bạch Hiểu Văn lại hỏi; "Tự bạo có hiệu lực thời gian đại khái bao lâu?"
+Linh Giới quy tắc nhắc nhở; "Thấp nhất 10 giây. Lĩnh diện tích đất đai càng lớn, tự bạo thời gian càng chậm."
+Bạch Hiểu Văn khẽ cau mày, không có trong nháy mắt nổ tung lời, lực uy hiếp liền không lớn lắm.
+Nếu như là trong nháy mắt nổ tung, thì cho nhỏ yếu lãnh chúa một cái đồng quy vu tận uy hiếp.
+Ngẫm lại xem, kẻ địch muốn chiếm đoạt lãnh địa, như vậy đánh vỡ lồng phòng hộ phía sau, thế tất yếu phái ra cường lực quân đội đổ bộ. Tự bạo bên dưới, có thể để đối phương đại quân đồng thời hóa thành tro tàn, còn có thể để đối phương cái gì đều không vớt được.
+Nhưng bây giờ, tự bạo có lùi lại thời gian, liền để đối phương quân đội có cơ hội rút lui.
+Bạch Hiểu Văn hơi lắc đầu, Linh Giới quy tắc tuy rằng nghiêng về để lãnh địa giao lưu hợp tác, nhưng cũng không phải là nhỏ yếu lãnh chúa cha mẹ, khẳng định sẽ không hết sức làm ra nhiều lắm thiên vị nhỏ yếu lãnh chúa hành vi, tình huống như vậy đổ cũng bình thường.
+Chỉ có tự mình cố gắng mới là vương đạo, dựa vào tự bạo uy hiếp người, chung quy trên không được tiền đặt cược. Từ chỗ tốt nghĩ, sau đó Bạch Hoàng lĩnh trở nên mạnh mẽ, trở thành "Tiến công phương" tình huống này thì có lợi hơn nhiều.

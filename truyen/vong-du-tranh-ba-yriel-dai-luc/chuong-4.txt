@@ -1,0 +1,493 @@
+Chương 4: Tạo nhân vật ngoài ý muốn.
+
+Yriel thế giới cho phép con người tham gia vào bốn tộc loài chính; Nhân Loại, Orc, Night Elve và Light Elve.
+
+ 
+
+ Mỗi tộc loài đều có ưu điểm và nhược điểm riêng.
+
+ 
+
+ Chức nghiệp chia ra làm bốn hệ chính; Cung Thủ, Chiến Sĩ, Hiệp Khách và Pháp Sư.
+
+ 
+
+ Hệ Chiến Sĩ thì chia ra làm ba chức nghiệp khác nhau; Quang Minh Thánh Kỵ Sĩ, Cuồng Chiến Sĩ và Thuẫn Chiến Sĩ.
+
+ 
+
+ Hệ Hiệp Khách cũng như Chiến Sĩ, cũng chia ra làm ba chức nghiệp; Kiếm Sĩ, Võ Sư và Sát Thủ.
+
+ 
+
+ Hệ Pháp Sư đồng dạng cũng chia làm ba chức nghiệp; Quang Minh Pháp Sư, Hắc Ám Pháp Sư và Nguyên Tố Pháp Sư.
+
+ 
+
+ Riêng hệ Cung Thủ, thì chỉ có một chức nghiệp Cung Thủ mà thôi.
+
+ 
+
+ Nên, con người có thể lựa chọn một trong bốn tộc loài, mười chức nghiệp khác nhau.
+
+ 
+
+ Như đã nói ở trên, mỗi tộc loài đều có ưu điểm và nhược điểm riêng.
+
+ 
+
+ Nhân Loại, không có ưu thế về chỉ số thuộc tính, nhưng có thể lựa chọn trở thành theo bất kỳ chức nghiệp nào cũng được. Hơn nữa, Nhân Loại được tùy ý chọn một trong tám vùng đất của Yriel đại lục làm điểm xuất phát.
+
+ 
+
+ Night Elve và Light Elve thời xa xưa thực chất là cùng một tộc loài, nên ưu điểm và nhược điểm khá giống nhau; đồng dạng máu yếu, pháp lực cao, tốc độ cao. Hai tộc loài này đều chỉ có thể chọn hệ Pháp Sư, chức nghiệp Kiếm Sĩ, Cung Thủ và Sát Thủ. Thích hợp làm Cung Thủ và Pháp Sư.
+
+ 
+
+ Nhưng lựa chọn điểm xuất phát thì khác nhau, Night Elve được lựa chọn hai vùng Civic và Mountwind. Light Elve là ba vùng High Grand, Hoorfell và Seval. 
+
+ 
+
+ Orc thì ngược lại với hai bộ tộc Night Elve và Light Elve. Máu, phòng ngự, thể lực, lực tấn công đều rất cao. Nhưng pháp lực vô cùng thấp. Orc chỉ có thể chọn chức nghiệp Cuồng Chiến Sĩ, chức nghiệp Thuẫn Chiến Sĩ , chức nghiệp Kiếm Sĩ và chức nghiệp Võ Sư. Có thể nói là lựa chọn ít phong phú nhất. Orc chỉ có thể lựa chọn một trong ba vùng phía nam Vizcer, Ezcer và Akeza làm điểm xuất phát.
+
+ 
+
+ Xem kỹ hết các thông tin này, Trần Văn Lâm cảm thấy có lẽ lựa chọn Night Elve, Light Elve hoặc Orc thì ban đầu cày cấp có lẽ sẽ dễ dàng hơn. Nhưng trong thâm tâm của hắn, Nhân Loại vẫn là lựa chọn hàng đầu, đơn giản vì hắn cũng là nhân loại.
+
+ 
+
+ Giọng nói dễ nghe một lần nữa vang lên bên tai Trần Văn Lâm
+
+ 
+
+ Xin mời lựa chọn danh tính.
+
+ 
+
+ Trần Văn Lâm nghĩ đến sự quan trọng của Yriel, liền không muốn dùng tên thật, nghĩ một hồi liền nói
+
+ 
+
+ Markham Lâm.
+
+ 
+
+ Giọng nói kia lại vang lên
+
+ 
+
+ Lựa chọn danh tính thành công. Mời lựa chọn tộc loài, chức nghiệp, khu vực xuất hiện. 
+
+ 
+
+ Lần này thì không mất nhiều thời gian, Trần Văn Lâm liền nói
+
+ 
+
+ Nhân Loại. Chức nghiệp Nguyên Tố Pháp Sư. Khu vực phía đông Mountwind. 
+
+ 
+
+ Tinh. Đã hoàn thành, bạn muốn sử dụng hình dáng thật hay hình dáng giả.
+
+ 
+
+ Hình dạng giả.
+
+ 
+
+ Đã ngẫu nhiên dựa theo hình dáng thật để tạo ra hình dáng giả. Bắt đầu thiết lập nhân vật.
+
+ 
+
+ Khu vực Mountwind thiết lập thành công. Tộc loài Nhân Loại thiết lập thành công. Chức nghiệp Nguyên Tố Pháp Sư thiết lập thành công. Đang chuẩn bị thiết lập thuộc tính nhân vật.
+
+ 
+
+ Thuộc tính nhân vật tải về 1%
+
+ 
+
+ Thuộc tính nhân vật tải về 5%
+
+ 
+
+ Thuộc tính nhân vật tải về 10%
+
+ 
+
+ Thuộc tính nhân vật tải về 20%
+
+ 
+
+ Thuộc tính nhân vật tải về 50%
+
+ 
+
+ Thuộc tính nhân vật tải về 99%
+
+ 
+
+ Tinh. Nhận thấy có yếu tố nguy hiểm không xác định, tạo Nhân Vật thất bại.
+
+ 
+
+ Cái gì, Trần Văn Lâm trợn mắt kinh ngạc, sao lại có yếu tố nguy hiểm gì ở đây. Đang lúc hắn lo lắng không vào được Yriel thế giới. Thì dọng nói kia lại một lần nữa vang lên
+
+ 
+
+ 
+
+ Đang tạo lại nhân vật. Tạo nhân vật mới thành công. Tiến vào Yriel đại lục khu vực Seval. 
+
+ 
+
+ Hả? Sao lại là Seval? Không phải hắn đã chọn Mountwind sao?
+
+ 
+
+ Trần Văn Lâm chưa kịp hỏi nhiều, liền cảm thấy vô cùng chóng mặt, cảnh vật xung quanh thay đổi. Hắn thấy mình đang ngồi trên một chiếc xe ngựa, khá bình thường, không rộng lớn hay xa hoa gì. Đường đi cũng rất xóc nảy, nghĩ nghĩ, hắn vội vàng niệm; Kiểm tra thông tin nhân vật. Hắn quả thật thấy có gì đó không ổn lắm.
+
+ 
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 1.
+
+ 
+
+ *Thang kinh nghiệm; 0/100.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật; 
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ 
+
+ *Cung Gỗ (Trắng); Sát thương vật lý; 5.
+
+ 
+
+ *Mũi tên (Trắng); Sát thương vật lý ; 2. Số lượng; 200.
+
+ 
+
+ *Áo Giáp Nhẹ (Trắng); Phòng Thủ Vật Lý; 1. Sinh Lực; 50.
+
+ 
+
+ *Quần Vải Thường (Trắng); Phòng thủ vật lý ; 0. Sinh lực; 10.
+
+ 
+
+ *Bao Tay Da Sói; Tốc độ tấn công vật lý gia tăng; 0.05/S
+
+ 
+
+ Giày Vải Thường; Tốc độ di chuyển tăng; 10.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã cộng thêm thuộc tính của trang bị)
+
+ 
+
+ Sinh Lực; 260 (+20)
+
+ Pháp Lực; 50 (+10)
+
+ Thể Lực; 100 (+20)
+
+ Công kích vật lý; 17 (+5)
+
+ Công kích phép thuật; 5 (+2)
+
+ Phòng thủ vật lý; 2 (+1(
+
+ Phòng thủ phép thuật; 2 (+1)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 0.3/S (+0.1)
+
+ Hồi pháp lực; 0.1/S (+0.1)
+
+ Hồi thể lực; 2/S (+1)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 0
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 160 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 710 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 0.55/S
+
+ Tốc độ tấn phép thuật; 0.1/S
+
+ 
+
+ (Chú thích; Mấy số + trong dấu ngoặc tròn(+) là chỉ số tăng lên mỗi khi lên một cấp. Ví dụ như; Sát thương vật lý 10 (+5) tức là mỗi khi tăng một cấp, sát thương vật lý sẽ tăng năm điểm)
+
+ 
+
+ 
+
+ *Kỹ năng*
+
+ 
+
+ 
+
+ Bắn tên đánh thường; Cấp Mở; Lv1. Sát thương; 100% Sát thương vật lý (+20%). Phạm vi 100m (+1m). Thành thục; 0/100 (+100%). Tiêu hao; 5 thể lực, 1 mũi tên. Thời gian Cooldown; 0 S.
+
+ 
+
+ Liên Hoàn Tiễn Buff; Cấp mở; Lv1. Tốc độ tấn công vật lý tăng; 500% (+50%). Thành thục; 0/100 (+100%). Tiêu hao; 30 (+10) pháp lực. Thời gian Cooldown; 300 S ( 10). Tồn Tại; 5 S (+1).
+
+ 
+
+ Băng Tiễn Kích Hoạt; Cấp mở; Lv1. Sát thương; 100% Sát thương vậy lý (+20%) cộng thêm 50% Sát thương phép thuật (+10%). Tiêu hao; 5 Thể lực, 10 (+5) Pháp Lực, 1 Mũi tên. Hiệu ứng; Đóng băng 5 S (+1 S), sau đó làm giảm tốc độ di chuyển của mục tiêu; 10% (+2) Tốc độ chạy trong 5S(+1). Với Tinh Anh, Đầu Mục hiệu ứng giảm còn 20%. Boss hiệu ứng giảm còn 10%. Thời gian Cooldown CD; 100 S 1 S.
+
+ 
+
+ Hỏa Tiễn Kích Hoạt; Cấp mở; Lv1. Sát thương; 100% Sát thương vật lý (+20%) cộng thêm 100% Sát thương phép thuật (+50%). Tiêu hao; 5 thể lực , 10 (+5) Pháp lực. Hiệu ứng; Thiêu Đốt 5S, mỗi giây Sát thương tương đương 20% (+5%) Sát thương phép thuật. Thời gian Cooldown CD; 100S 1.
+
+ 
+
+ * Hành trang*
+
+ 
+
+ Vật phẩm
+
+ 
+
+ +Lệnh bài kiến tạo lãnh địa (Tím), số lượng 1; Có thể dùng để kiến tạo lãnh địa, kích hoạt chức nghiệp ẩn; Lãnh Chúa.
+
+ 
+
+ +Mũi tên (Trắng), số lượng 200; Vật phẩm tiêu hao khi bắn tên. Sát thương vật lý; 2.
+
+ 
+
+ + Dao găm thép (Trắng), số lượng 1; Vũ khí phụ, dùng cho cận chiến. Sát thương vật lý; 3.
+
+ 
+
+ + Tiền bạc; 0 Vàng 55 Bạc 27 Đồng.
+
+ 
+
+ Tỉ lệ quy đổi; 1 Vàng tương đương 100 Bạc. 1 Bạc tương đương 100 Đồng.
+
+ 
+
+ Màu phẩm chất vật phẩm, trang bị, nguyên liệu
+
+ 
+
+ 1; Trắng
+
+ 
+
+ 2; Lục. Chia ra làm ba cấp Lục, Lục 1 và Lục 2
+
+ 
+
+ 3; Lam; Chia ra làm bốn cấp Lam, Lam 1, Lam 2 Và Lam 3.
+
+ 
+
+ 4; Tím, Cam, Vàng, Đỏ tương tự Lam.
+
+ 
+
+ Tỉ lệ quy đổi nguyên liệu
+
+ 
+
+ 1 Đơn vị Lục tương đương 100 đơn vị Trắng.
+
+ 
+
+ 1 Đơn vị Lục 1 tương đương 2 đơn vị Lục.
+
+ 
+
+ 1 Đơn vị Lục 2 tương đương 2 đơn vị Lục 1.
+
+ 
+
+ 1 Đơn vị Lam tương đương 100 đơn vị Lục 2.
+
+ 
+
+ Cứ thế tiếp tục.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Kiểm tra đống thông tin này xong, Trần Văn Lâm không khỏi kinh ngạc, rõ ràng là hắn chọn nghề nghiệp là Nguyên Tố Pháp Sư, nhưng bây giờ lại trở thành Cung Thủ. Đây chính là chức nghiệp mà hắn muốn né nhất. Như giới thiệu, Cung Thủ cần khả năng bắn cung thật của người chơi, mới có thể bắn chính xác được. Hệ Pháp Sư cũng là hệ đánh xa, nhưng kỹ năng sử dụng dễ hơn nhiều. Ngoài ra, Cung Thủ còn tiêu hao mũi tên. Khá là mệt mỏi.
+
+ 
+
+ Nhưng có lẽ hắn cũng được đền bù không ít, một cái lệnh bài kiến tạo lãnh địa cấp Tím.
+
+ 
+
+ Vật phẩm tại Yriel thế giới chia ra từ Trắng Lục Lam Tím Cam Vàng Đỏ.
+
+ 
+
+ Đồ cấp Tím, có thể nói là cực kỳ cao ở thời gian đầu. Ngoài ra, còn có sẵn 55 Bạc.
+
+ 
+
+ Hơn nữa, Trần Văn Lâm hắn bây giờ không đơn giản chỉ là một người chơi bình thường. Thân phận của hắn bây giờ gọi là Jake Markham, con thứ hai của một Lãnh Chúa nhỏ. Vùng đất của cha hắn nằm ở khu vực Seval phía bắc, cư dân sinh sống trong lãnh thổ này đại khái trên dưới mười nghìn người, binh lính cũng có năm trăm người.
+
+ 
+
+ Nhưng khoảng một tuần trước, lãnh địa bị một đội quân năm nghìn Light Elve tấn công. Lãnh địa chết gần hết.
+
+ 
+
+ Jake Markham và một số lượng nhỏ thoát đi được. Hiện tại đi theo hắn chỉ còn tổng cộng là 148 người, trong đó có chín binh sĩ.
+
+ 
+
+ Chính nhờ thân phận này, Trần Văn Lâm hắn mới có được lệnh bài kiến tạo lãnh địa. Hơn nữa, thân phận của hắn vừa là Người Chơi, vừa là Người Bản Địa. Làm Người Bản Địa, sẽ có nhiều cơ hội tương tác với NPC nhiều hơn, nhờ đó có được nhiều lợi thế hơn.
+
+ 
+
+ Người Chơi, cũng chính là người trên Thiên Tinh tham gia vào Yriel thế giới. Ban đầu sẽ được Thần bảo vệ, chỉ xuất hiện ở những khu vực nhất định, có NPC bảo vệ, độ nguy hiểm cũng thấp, cấp độ nhân vật thấp hơn 10, sẽ không được rời khỏi khu vực này. Nếu hiểu, thì có thể xem như Khu Vực Tân Thủ.
+
+ 
+
+ Nhưng mà Người Chơi cũng bị một số giới hạn nhất định, rất khó được những nhân vật lớn thuộc Yriel thế giới chào đón, trừ những NPC được Thần giao cho nhiệm vụ nhất định. 
+
+ 
+
+ Việc có cả hai thân phận như Trần Văn Lâm, thì có thể hưởng được không ít ích lợi.
+
+ 
+
+ Mặc dù Trần Văn Lâm hiện tại không được ở Khu Vực Tân Thủ như những Người Chơi khác, nhưng hắn có thứ còn tốt hơn. Đó chính là 148 dân, trong đó còn có chín binh sĩ, xuất phát so với người khác quả thật cao hơn khá nhiều.
+
+ 
+
+ Nhưng điều tốt nhất, đó chính là lệnh bài kiến tạo lãnh địa cấp Tím. Chỉ cần tìm nơi lập lãnh địa trở lại, là mỗi ngày tấm lệnh bài này có thể giúp hắn thu hút ba mươi nạn dân gia nhập lãnh địa. Các bang hội bên ngoài tốn không ít tiền tài để thu hút nhân lực về phía mình, xây dựng bang hội, còn hắn thì ngày nào cũng có miễn phí mười người gia nhập.
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Cư Dân; 148.
+
+ 
+
+ Quân đội; 9 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn hoa; 0.
+
+ 
+
+ Vật liệu; 1000 Đơn vị lương thực trắng.
+
+ 
+
+ Lãnh địa; 0 Kilomet Vuông (Đã bị phá hủy, hiện đang trong tình trạng mất đất. Chú ý; Nếu trong vòng 14 ngày kể từ khi mất lãnh địa, nếu không lập lại lãnh địa mới, thì Cư Dân sẽ rời đi, trở thành Nạn Dân. Còn lại 7 ngày.)
+
+ 
+
+ Tình trạng; Cư dân bất ổn.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Có lệnh bài kiến tạo lãnh địa, có cư dân, có binh lính, có thân phận. Trần Văn Lâm cảm thấy nếu cố gắng, chưa chắc không thể so được với những bang hội cỡ nhỏ. Chỉ cần có thể sánh ngang một bang hội cỡ nhỏ, là đủ để không lo lắng về vấn đề kinh tế.
+
+ 
+
+ Càng nghĩ, Trần Văn Lâm càng cảm thấy mình thật may mắn. Nếu không phải là lúc tạo nhân vật gặp lỗi, thì hắn đã không có được khởi đầu khá tốt như hiện tại. 
+
+ 
+
+ Không gặp lỗi, thì Trần Văn Lâm hắn cũng chỉ có thể như rất nhiều Người Chơi khác. Xuất hiện ở Khu Vực Tân Thủ, làm nhiệm vụ, cày cấp, gia nhập một bang hội nào đó, dựa vào kỹ năng chơi game của mình, cố gắng giành lấy một vị trí không tệ.
+
+ 
+
+ Làm sao so được với hiện tại, thân phận của hắn là Lãnh Chúa. Mặc dù chỉ là Lãnh Chúa mất đất, nhưng có còn hơn không.

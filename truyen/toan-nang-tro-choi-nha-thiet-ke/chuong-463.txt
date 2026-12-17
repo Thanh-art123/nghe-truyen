@@ -1,0 +1,49 @@
+Chương 458. Trí tuệ nhân tạo?
+
+Chương 458; Trí tuệ nhân tạo?
+"Cái này sao có thể? Cái này hữu hiệu thao tác chiếm so.. Không phải nhân loại a!" Goph vậy cả kinh nói.
+Hiển nhiên, từ apm trên số liệu đến xem, cái này origin tốc độ tay rất nhanh, nhưng còn không có thoát cách nhân loại tốc độ tay phạm trù, trên cơ bản Trần Mạch cùng goph mấy cao thủ này vậy đều có thể đạt tới cái này apm.
+Nhưng là hữu hiệu thao tác chiếm so 98? Số liệu này liền cực kỳ không bình thường!
+Cái gọi là hữu hiệu thao tác, là chỉ một chút có ý nghĩa thực tế thao tác. Tỉ như mắt sáng xác thực phải kích con chuột di động, biên đội, đá ra đội ngũ, công kích, phóng thích kỹ năng các loại.
+Mà vô hiệu thao tác, thì là không có ý nghĩa nhiều lần di động, lặp lại biên đội, nhiều lần đánh F1 loại này không hội đối với cục diện chiến đấu sinh ra quá nhiều ảnh hưởng thao tác.
+Bình thường cao thủ có thể duy trì tương đối cao apm, thậm chí đại quy mô chiến đấu lúc apm max trị số có thể đạt tới 600, 700, cái này bên trong đều trộn lẫn lấy đại lượng vô hiệu thao tác, loại này vô hiệu thao tác cũng không phải nói những cao thủ vì xoát apm giá trị, chủ yếu là vì để cho tay mình tương đối nóng, thông qua loại này nhìn như không có ý nghĩa thao tác tới bảo trì tay mình nhanh có thể duy trì tại một cái tương đối cao trình độ.
+Trên thực tế, đại bộ phận điểm apm đạt tới 300 tả hữu người chơi đều có thể trở thành (Warcraft) tuyển thủ chuyên nghiệp, cái này cũng đại biểu cho rts trò chơi cần thiết apm một cái tương đối cao trình độ; đạt tới 400 lời nói, trên cơ bản liền là đại thần tiêu chuẩn.
+Mà cái này 400 apm bên trong, khả năng chỉ có 60 đến 70 là hữu hiệu thao tác, với lại đối với cực kỳ nhiều người chơi tới nói, apm càng cao, vô hiệu thao tác cũng càng nhiều.
+Cho dù là Trần Mạch, đang chơi (Warcraft) thời điểm cũng sẽ có một chút vô hiệu thao tác, chỉ có thể nói đây là bị giới hạn nhân thể cơ năng cực hạn, tốc độ tay lại nhanh người, cũng phải thông qua một chút lặp lại thao tác tới bảo trì tay mình cảm giác.
+Nhưng là origin vậy mà có thể bảo trì apm đồng đều giá trị 400 tả hữu đồng thời, hữu hiệu thao tác chiếm so còn có thể đạt tới 98?
+Nói cách khác, hắn trên thực tế thao tác mảnh so Trần Mạch còn muốn tốt hơn!
+Cái này cực kỳ không khoa học!
+Trần Mạch nhìn một chút đám người; "Cho nên, cái này origin có khả năng, là cái AI."
+"Làm sao có thể?" Trâu Trác phản ứng đầu tiên là không thể tưởng tượng nổi, " (Warcraft) bên trong điên cuồng máy tính, người chơi già dặn kinh nghiệm nhóm cũng có thể tùy tiện ngược, nhưng mà này còn là máy tính thu hoạch được ngoài định mức mỏ vàng điều kiện tiên quyết. Cái này AI làm sao có thể hội lợi hại như vậy?"
+Goph vậy gật gật đầu; "Đúng vậy a, cái này origin thật nhìn không ra là máy tính, hắn thao tác, chiến thuật ý đồ đều cùng nhân loại không có gì khác biệt. Có phải hay không là một loại nào đó hack?"
+Trâu Trác sững sờ; "Hack?"
+Goph gật gật đầu; "Đúng, hack, cũng chính là phụ trợ chương trình. Nói thí dụ như, cái này origin vốn chính là cái mỹ phục cao thủ, chỉ là thao tác không có tốt như vậy, hiện tại có có thể tự động kéo binh loại này hoàn toàn mới hack, người khác hợp nhất, cho nên thực lực mới có phi tốc tăng lên."
+Trần Mạch lắc đầu; "Có một chút ta muốn cường điệu một cái. Nơi này tính ra tới hữu hiệu thao tác chiếm so 98, là dựa theo ta thiết kế một cái đánh giá tiêu chuẩn mà tính. Nói thí dụ như, tại 0. 5 giây bên trong, hướng cùng một cái đơn vị gửi đi hai lần di động hoặc mệnh lệnh công kích là thuộc về lặp lại thao tác, vô hiệu thao tác."
+"Nhưng là, cái này đánh giá tiêu chuẩn là nhằm vào người bình thường, người chơi bình thường. Người bình thường không có khả năng tại 0. 5 giây hướng nội cùng một đơn vị phát ra hai lần hữu hiệu chỉ lệnh, nhưng là nếu như là AI đâu?"
+Goph nhíu mày; "Ngươi là ý nói.."
+Trần Mạch nhẹ gật đầu; "Ân, rất có thể tại origin xem ra, hắn lần này thao tác cũng không phải là vô hiệu thao tác, chỉ bất quá nó tại 0. 5 giây bên trong cải biến chiến thuật ý đồ cũng trực tiếp làm ra thao tác mà thôi."
+"Nói cách khác, tại origin mình xem ra, nó hữu hiệu thao tác có thể là 100."
+Nghe đến đó, goph minh bạch, ở đây những người khác vậy minh bạch.
+Hiển nhiên, cái này origin không thể nào là người chơi khác bật hack, mở kịch bản gốc đánh ra đến, bởi vì chỉ cần người chơi còn tại thao tác, liền khẳng định hội sinh ra vô hiệu thao tác, cái dạng gì cao thủ đều không cách nào tránh khỏi.
+Nói cách khác, cái này origin vô cùng có khả năng liền là một cái hoàn toàn máy tính chương trình, là AI, là trí tuệ nhân tạo.
+Trâu Trác như cũ có chút không dám tin tưởng.
+Không chỉ là hắn, ở đây những người khác vậy đều có chút không dám tin tưởng.
+Bởi vì rất nhiều người cảm thấy, khoảng cách trí tuệ nhân tạo chinh phục rts trò chơi còn có rất dài rất dài khoảng cách.
+Không nghĩ tới, vậy mà tới đột nhiên như vậy!
+Tại origin đồng thời đăng đỉnh Hàn phục, Âu phục ngày hôm sau, trên internet đối với origin nhiệt độ vậy đã bắt đầu từ (Warcraft) người chơi quần thể bên trong lan tràn tới rất nhiều người chơi khác quần thể bên trong.
+Chuyện này đã trở thành cùng tháng một cái đại tin tức, nhanh chóng hướng cái kia chút người chơi khác quần thể khuếch tán.
+Bởi vì origin lần này ngược là Hàn phục cùng Âu phục, hai cái này Server thế nhưng là công nhận cường giả như mây, với lại có thật nhiều mạnh phi thường tuyển thủ chuyên nghiệp, origin vẫn như cũ có thể bảo trì toàn thắng đăng đỉnh, đây quả thực thật là đáng sợ.
+Nói cách khác, origin trước mắt thực lực đã siêu việt Hàn phục, Âu phục những nghề nghiệp này đám tuyển thủ!
+Diễn đàn bên trên, không chỉ có là (Warcraft) các người chơi, liền ngay cả rất nhiều cái khác pc trò chơi người chơi thậm chí một chút vr trò chơi các người chơi, vậy cũng đang thảo luận lấy cái này cao thủ thần bí origin, thảo luận hắn tại (Warcraft) bên trong làm ra một hệ liệt không thể tưởng tượng thao tác.
+"Nghe nói không? (Warcraft) gần nhất ra cái siêu cấp cao thủ a!"
+"A? rts trò chơi đều lạnh, còn cao thủ? Hiện tại thế nhưng là ta (LOL) thiên hạ!"
+"Mẹ nó, tay tàn người chơi còn kiêu ngạo lên? Luận thi đấu tính (Warcraft) xong bạo ngươi (LOL)!"
+".. Làm sao mở ra khinh bỉ liên? Lần đầu gặp cùng một công ty hai trò chơi còn có thể chiến bắt đầu, đều mẹ nó là Trần Mạch làm, các ngươi tại cái này tranh cái gì đâu?"
+"Đi, lạc đề lạc đề, lần này là đang thảo luận origin a, không quan tâm đồng học tranh thủ thời gian trơn trượt rời đi, đừng tại đây ngột ngạt."
+"Ta xem origin thu hình lại, cảm giác giống như lại trở lại (Warcraft) mới ra thời điểm Trần Mạch tàn phá bừa bãi thang trời tràng cảnh a! Như thế hoa thức đồ sát, với lại thao tác là thật mảnh, cảm giác chính diện vô địch a!"
+"Làm một tên thang trời 3000 điểm tuyển thủ, ta cảm thấy origin so Trần Mạch mảnh thao tác lợi hại hơn, nhất là hắn đánh mỹ phục cái kia mấy trận, có cục thậm chí có thể làm được một người lính đều bất tử, quá biến thái!"
+"Đi, vậy cũng là hành hạ người mới cục, không có gì để nói nhiều. Muốn nói thưởng thức tính khẳng định vẫn là Trần Mạch càng mạnh a, Trần Mạch lúc ấy là cầm ngẫu nhiên chủng tộc quét ngang quốc phục, cái này origin liền hội cái Tinh Linh tộc a."
+"Ta thế nào cảm giác đó là cái bật hack tuyển thủ đâu? Trước đó silent ta liền hoài nghi đây có phải hay không là cái trí tuệ nhân tạo, cũng may Trần Mạch tự mình đã chứng minh cái này là mình. Nhưng là, Trần Mạch thao tác tiêu chuẩn đã là nhân loại cực hạn đi? Cái này origin thao tác so Trần Mạch còn biến thái, cái này sao có thể a?"
+"Ta cũng thấy. Với lại cái này origin là mỹ phục đi ra, mỹ phục có thể có mấy cái rts trò chơi cao thủ a? Hơn phân nửa là có cái gì hắc khoa kỹ."
+"Đúng, ta cảm thấy cái này origin cũng nên lộ diện a? Đăng đỉnh mỹ phục, lại đăng đỉnh Hàn phục cùng Âu phục, cái này nếu là ta lời nói sớm liền không nhịn được đi ra thổi ngưu bức, làm sao có thể còn không có tiếng tăm gì, không có động tĩnh?"
+(Xin hãy vote 910 điểm đánh giá chất lượng cuối chương ủng hộ conver. Cảm ơn.)

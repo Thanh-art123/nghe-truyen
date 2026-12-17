@@ -1,0 +1,335 @@
+Chương 24: Kỹ năng cấp 20.
+
+Sau trận chiến vừa rồi, không chỉ Bùi Phương Thảo mà cả Trần Văn Lâm hắn cũng tăng từ cấp 19 lên 20, lại có thêm vài kỹ năng nữa, Trần Văn Lâm thật sự rất chờ mong.
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 20.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; 
+
+ 
+
+ *Sủng vật; 
+
+ 
+
+ 
+
+ 
+
+ *Trang bị*
+
+ 
+
+ *Cung Gỗ (Trắng); Sát thương vật lý; 5.
+
+ 
+
+ *Mũi tên (Trắng); Sát thương vật lý ; 2. Số lượng; 200.
+
+ 
+
+ *Áo Giáp Nhẹ (Trắng); Phòng Thủ Vật Lý; 1. Sinh Lực; 50.
+
+ 
+
+ *Quần Vải Thường (Trắng); Phòng thủ vật lý ; 0. Sinh lực; 10.
+
+ 
+
+ *Bao Tay Da Sói; Tốc độ tấn công vật lý gia tăng; 0.05/S
+
+ 
+
+ Giày Vải Thường; Tốc độ di chuyển tăng; 10.
+
+ 
+
+ 
+
+ *Thuộc Tính Nhân Vật* (Đã cộng thêm thuộc tính của trang bị)
+
+ 
+
+ Sinh Lực; 640 (+20)
+
+ Pháp Lực; 290 (+10)
+
+ Thể Lực; 480 (+20)
+
+ Công kích vật lý; 113 (+5)
+
+ Công kích phép thuật; 43 (+2)
+
+ Phòng thủ vật lý; 21 (+1)
+
+ Phòng thủ phép thuật; 21 (+1)
+
+ Bỏ qua phòng thủ vật lý; 0
+
+ Bỏ qua phòng thủ phép thuật; 0
+
+ Hồi sinh lực; 2.2/S (+0.1)
+
+ Hồi pháp lực; 2/S (+0.1)
+
+ Hồi thể lực; 2.9/S (+0.1)
+
+ Né tránh; 0
+
+ Bỏ qua né tránh; 0
+
+ Bạo kích; 0
+
+ May mắn; 0
+
+ Tốc độ di chuyển; 160 ( 1000 = 10m/s)
+
+ Di chuyển nhanh; 710 ( hao 10TL/S)
+
+ Tốc độ tấn công vật lý; 0.55/S
+
+ Tốc độ tấn phép thuật; 0.1/S
+
+ 
+
+ *Kỹ năng*
+
+ 
+
+ 
+
+ Bắn tên đánh thường; Cấp Mở; Lv1. Cấp kỹ năng; 6. Sát thương; 200% Sát thương vật lý (+20%). Phạm vi 105m (+1m). Thành thục; 592/3200 (+100%). Tiêu hao; 5 thể lực, 1 mũi tên. Thời gian Cooldown; 0 S.
+
+ 
+
+ Liên Hoàn Tiễn Buff; Cấp mở; Lv1. Cấp kỹ năng; 2. Tốc độ tấn công vật lý tăng; 550% (+50%). Thành thục; 32/200 (+100%). Tiêu hao; 40 (+10) pháp lực. Thời gian Cooldown; 290 S ( 10). Tồn Tại; 6 S (+1).
+
+ 
+
+ Băng Tiễn Kích Hoạt; Cấp mở; Lv1. Cấp kỹ năng; 2. Sát thương; 120% Sát thương vậy lý (+20%) cộng thêm 60% Sát thương phép thuật (+10%). Thành thục; 87/200(+100%). Tiêu hao; 5 Thể lực, 15 (+5) Pháp Lực, 1 Mũi tên. Hiệu ứng; Đóng băng 6 S (+1 S), sau đó làm giảm tốc độ di chuyển của mục tiêu; 12% (+2) Tốc độ chạy trong 6S (+1). Với Tinh Anh, Đầu Mục hiệu ứng giảm còn 20%. Boss hiệu ứng giảm còn 10%. Thời gian Cooldown CD; 99 S 1 S.
+
+ 
+
+ Hỏa Tiễn Kích Hoạt; Cấp mở; Lv1. Cấp kỹ năng; 2. Sát thương; 120% Sát thương vật lý (+20%) cộng thêm 150% Sát thương phép thuật (+50%). Thành thục; 121/200 (+100%).Tiêu hao; 5 thể lực , 15 (+5) Pháp lực. Hiệu ứng; Thiêu Đốt 5S, mỗi giây Sát thương tương đương 25% (+5%) Sát thương phép thuật. Thời gian Cooldown CD; 99 S 1.
+
+ 
+
+ Tiễn trận Kích Hoạt; Cấp mở; lv10. Cấp kỹ năng; 2. Sát thương; 60% Sát thương vật lý (+10%) mỗi mũi tên. Mô Tả; Bắn một loạt tên về phía trước mặt trong phạm vi 30m, hình vòng cung 45 độ, chia làm 9 hàng, mỗi hàng 10 (+1) mũi tên. Thành thục; 3/200 (+100%). Tiêu hao; 100 Thể lực, 55 (+5) Pháp lực , 99 (+9) mũi tên. Thời gian Cooldown; 580 S 20 S.
+
+ 
+
+ Thần tiễn thủ Tỉ Lệ; Cấp mở; Lv 10. Cấp kỹ năng; 2. Mỗi khi tấn công bằng Bắn Tên có 5% Tỉ lệ xuất hiện. Tăng 40% (+10%) tốc độ tấn công, Bạo kích gia tăng 6% (+1%), bỏ qua né tránh 6% (+1%), bỏ qua phòng thủ vật lý 6 (+1). Thành thục; 23/200 (+100%).
+
+ 
+
+ Khát Máu Phụ trợ; Cấp mở; 20. Cấp kỹ năng; không có. Hiệu ứng; Mỗi khi mất 3% máu, tăng 1% tốc độ tấn công và 1% tỉ lệ bạo kích. 
+
+ 
+
+ Mắt Đại Bàng Kích hoạt ; Cấp mở; 20. Cấp kỹ năng; 1. Hiệu Ứng; Khoảng cách sử dụng Bắn tên tăng lên 500m (+ 5m). Thành thục; 0/100. Tiêu hao; 100 Pháp Lực (+10). Tồn tại; 5 (+ 0.5). Thời gian hồi Cooldown; 1000S (10S).
+
+ 
+
+ Lướt Ngược Kích hoạt; Cấp mở; 20. Cấp kỹ năng; 1. Hiệu ứng; Lướt ngược về phía sau 10m (+ 1). Thành thục; 0/100. Tiêu hao; 30 (+5) Thể lực, 20 ( + 5)PL. Thời gian hồi Cooldown; 100(5).
+
+ 
+
+ Truy Sát Kích hoạt; Cấp mở; 20. Cấp kỹ năng; 1. Hiệu ứng; Gia Tăng 10% Sát thương vật lý ( + 1%), 50 (+ 5) tốc độ di chuyển. Thành thục; 0/100. Tiêu hao; 30 Pháp lực ( +5). Tồn tại; 20S. Thời gian hồi Cooldown; 200S ( 5S).
+
+ 
+
+ * Hành trang*
+
+ 
+
+ Vật phẩm
+
+ 
+
+ +Mũi tên (Trắng), số lượng 2000; Vật phẩm tiêu hao khi bắn tên. Sát thương vật lý; 2.
+
+ 
+
+ + Dao găm thép (Trắng), số lượng 1; Vũ khí phụ, dùng cho cận chiến. Sát thương vật lý; 3.
+
+ 
+
+ + Tiền bạc; 10 Vàng 45 Bạc 27 Đồng.
+
+ 
+
+ 
+
+ 
+
+ Lên đến cấp 20, Trần Văn Lâm có thể nhận 20% sức mạnh của nhân vật đưa về thế giới thực, vượt trội hoàn toàn so với những Người Chơi còn lại. Ngoài ra, hắn còn có thêm bốn kỹ năng khá là thực dụng, cực kỳ có lợi trong việc một đấu một hoặc chạy trốn; Khát Máu, Mắt Đại Bàng, Lướt Ngược, Truy Sát.
+
+ 
+
+ Những kỹ năng này toàn bộ đều cộng thẳng vào chỉ số thuộc tính của nhân vật.
+
+ 
+
+ Trần Văn Lâm thử bật kỹ năng Mắt Đại Bàng lên, liền thấy tầm nhìn bản thân tăng lên rất nhiều, cách 500 mét, hắn có thể nhìn rõ cả một con ruồi. Khoảng cách quan sát thậm chí tăng lên được vài Kilomet.
+
+ 
+
+ Nhìn thấy những bộ xác sói chồng chất lên xe, được đội vận chuyển đẩy về thôn, Trần Văn Lâm liền nói
+
+ 
+
+ Kêu Lò Mổ lấy lông sói, đưa cho Tiệm May làm áo khoác lông sói. Cũng có thể chống đỡ cái lạnh.
+
+ 
+
+ 
+
+ Trần Văn Lâm nghĩ về việc tăng cấp của mình, hắn thấy không thể ở lại lãnh địa trong mùa đông này. Hắn cần đi ra ngoài giết quái tăng cấp, mùa đông đến, cả khu Seval gần như tê liệt, hoạt động săn bắn không thể hoạt động, thành ra hắn cấp bậc của hắn cũng sẽ rớt thấp lại so với những Người Chơi khác. Bốn tháng, khoảng thời gian này đủ để phát sinh biến hóa nghiêng trời lệch đất.
+
+ 
+
+ Trần Văn Lâm liền tìm đến Bùi Phương Thảo nói
+
+ 
+
+ Bây giờ mình muốn dẫn chín đội Kỵ Binh rời đi lãnh địa tìm chỗ cày cấp. Bạn ở lãnh địa nhớ tăng cường gia tăng Kỵ Binh bảo vệ lãnh địa.
+
+ 
+
+ Bùi Phương Thảo gật đầu
+
+ 
+
+ Ừ, mỗi ngày mình sẽ tuyển thêm 10 Kỵ Binh. Mà mình đã sắp xếp tuyến đường đến chỗ mấy khu mỏ và rừng cây rồi. Ngày mai là lãnh địa có thể tiếp tục khai thác tài nguyên, tích trữ chuẩn bị cho mùa xuân bạo phát phát triển.
+
+ 
+
+ Trần Văn Lâm nhắc nhở nàng
+
+ 
+
+ An toàn là trên hết nha.
+
+ 
+
+ Bùi Phương Thảo nói
+
+ 
+
+ Mình sắp xếp lửa trại trên đường rồi, có sẵn tài liệu để xây lửa trại mỗi khi hết, không lo về vấn đề cái lạnh đâu. Bạn cứ đi đi, lãnh địa mình sẽ quản lý tốt. Đúng rồi, mình nghe đội trinh thám nói theo chân núi ở hướng bắc, đi sát chân núi về phía nam khoảng hai ngày.
+
+ Ở đó có một hang động tồn tại bộ lạc Goblin. Mình định ngay khi hết mùa đông, sẽ dẫn binh đến đó tiêu diệt. Bây giờ bạn đến đó thăm dò thử xem.
+
+ 
+
+ Trần Văn Lâm gật đầu
+
+ 
+
+ Được, bạn sắp xếp hộ mình lương thực cho 100 người dùng trong hai tháng.
+
+ 
+
+ 
+
+ Thế giới thực, hết tám giờ.
+
+ 
+
+ Trần Văn Lâm đưa cho huấn luyện viên Võ Thu Huyền địa chỉ của nhà kho đã được hắn cải tạo trở thành nơi tập luyện bắn tên, còn hắn thì đã đứng đó đợi sẵn.
+
+ 
+
+ 
+
+ Đúng là chỉ cần chi tiền ra, nhà kho đã được cải tạo vô cùng tốt chỉ sau một ngày. Lưới thép được bọc phía bên trong tường, để tránh mũi tên cắm vào tường thép của kho. Ở phần giữa nhà kho, đặt hai chiếc máy phát banh Tennis tự động, một thùng to toàn banh Tennis. Nhà kho rất sâu, dài tới 120 mét, mấy tấm bia ngắm bắn được xếp theo các khoảng cách 30 mét, 40 mét, 60 mét, 80 mét, và 100 mét. Mấy đồ vật như quạt gió, máy phun mưa nhân tạo được cất trong thùng gỗ, khi nào cần dùng có thể mang ra. Trên tường còn có 5 cây cung kiểu Cung Thợ Săn bằng gỗ, mỗi cây có lực kéo khác nhau, mấy túi tên cũng treo chi chít trên tường.
+
+ 
+
+ Trần Văn Lâm cũng không phải đợi lâu, không tới mười phút sau Võ Thu Huyền đã đến nhà kho. Vẫn kiểu đồ thể thao nhẹ nhàng, lần này Võ Thu Huyền còn mang theo bản thảo, bao tay để tránh bị thương khi dùng cung nhiều lần, còn cả một cây cung mà nàng chuyên dùng nữa.
+
+ 
+
+ Trần Văn Lâm tiến đến chào hỏi rồi nói
+
+ 
+
+ Chị huấn luyện viên, em cải tạo nhà kho này hợp chứ?
+
+ 
+
+ Võ Thu Huyền gật đầu cảm khái
+
+ 
+
+ Đúng là người có tiền, thế này là tốt lắm rồi. Ở mấy nơi huấn luyện bắn cung khác, cho dù có nhiều học viên, thì điều kiện cũng không bằng chỗ này của cậu đâu.
+
+ 
+
+ Nói xong Võ Thu Huyền đưa bản thảo trên tay cho hắn rồi nói tiếp
+
+ 
+
+ Cái này là lý thuyết, cậu mang về đọc sau. Bắn cung, thực tế áp dụng vẫn là tốt nhất. Chúng ta cũng bắt đầu thôi, cậu thuê chị bằng rất nhiều tiền, chị cũng không muốn làm mất thời gian của cậu đâu. Cậu chọn một cây cung phù hợp với một túi mũi tên đi, rồi chúng ta bắt đầu. Đúng rồi, đây là bao tay chuyên dụng, nhớ đeo vào, nếu không muốn rách ngón tay.
+
+ 
+
+ 
+
+ Trần Văn Lâm đeo bao tay vào, rồi chọn loại cung tầm nặng, cần lực kéo khá mạnh, trong Yriel thế giới hắn đã đạt cấp 20, nên cho dù có không đi tập luyện thể hình, thì lực lượng của hắn vẫn cao hơn những lực sĩ hàng đầu thế giới hiện tại. Võ Thu Huyền thấy cây cung hắn chọn, trong miệng chậc chậc tán thán
+
+ 
+
+ Cậu chọn loại cung đó à, cần lực tay khỏe lắm đó.
+
+ 
+
+ Trần Văn Lâm lắp một mũi tên vào, kéo dây cung nhắm vào tấm bia cách hắn 30 mét rồi bắn. Trúng mục tiêu, nhưng cách hồng tâm vẫn rất xa.
+
+ 
+
+ Trần Văn Lâm thấy kỹ năng bắn cung của mình cũng gia tăng kha khá, dù sao hắn cũng đã bắn hàng nghìn mũi tên tại Yriel thế giới, cho dù có là một con khỉ, bắn nhiều tên như thế, cũng sẽ giỏi hơn. Nói gì là hắn.
+
+ 
+
+ Võ Thu Huyền nhìn tấm bia nói
+
+ 
+
+ Cậu bắn cũng tốt đấy, lực tay rất mạnh, mũi tên này mà bắn vào người, chắc là xuyên luôn cơ thể, không đùa được đâu. Nhưng mà, khi bắn cậu không cần quá căng thẳng, thả lỏng tâm tình và cơ bắp, thở ra rồi bắn cung. Tạm thời cứ tập như vậy đi đã. Tư thế đứng của cậu thì đúng rồi. Nhớ phải thả lỏng và thở ra nhẹ khi thả dây cung.
+
+ 
+
+ Trần Văn Lâm gật đầu thực hiện lại, lần này tốt hơn một chút, lần thứ ba hắn thậm chí bắn trúng khu 8 điểm, so với trước kia tốt hơn rất nhiều. Sau mỗi lần bắn, Võ Thu Huyền đều điều chỉnh và đưa ra lời khuyên cho hắn.

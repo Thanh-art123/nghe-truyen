@@ -1,0 +1,49 @@
+Chương 203. Đầu não phong bạo
+
+Chương 203; Đầu não phong bạo
+Trong phòng họp, Tô Cẩn Du cùng mấy cái khác (Don't Starve) hạng mục thành viên đang tại triển khai đầu não phong bạo, suy nghĩ liên quan tới cái trò chơi này một chút niềm vui thú.
+"Dựa theo cửa hàng trưởng nhắc nhở, đây là một cái trò chơi sinh tồn, đúng không? Như vậy, tất cả thiết lập đều hẳn là quay chung quanh sinh tồn tới tạo dựng."
+"Mấu chốt nhất hai cái nhân tố, theo thứ tự là ủng hộ sinh tồn các hạng vật tư, cùng uy hiếp sinh tồn các loại mặt trái nhân tố."
+"Cụ thể hẳn là có cái gì dạng vật tư, cái dạng gì mặt trái nhân tố đâu. Liên nghĩ một hồi thế giới hiện thực, nhiệt độ, khí hậu, quái vật, đồ ăn.. Cái này chút đều có thể trở thành nội dung trò chơi."
+"Nói cách khác, trò chơi này hạch tâm niềm vui thú ở chỗ, người chơi thao túng nhân vật chính, tại một cái hoàn toàn xa lạ thế giới sinh tồn được. Hắn nhất định phải thăm dò toàn bộ địa đồ không ngừng sưu tập vật tư, lợi dụng vật tư đối kháng các loại uy hiếp sinh tồn mặt trái nhân tố."
+"Ân, cân nhắc đến loại trình độ này lời nói, cái kia trò chơi này hình thức ban đầu đã có, với lại cái này nội hạch vậy cũng không tệ lắm, nhìn còn chơi vui hơn."
+"Như vậy tiếp xuống liền là một chút cụ thể thiết kế. Người chơi cần một ít trị số trực quan cảm thụ đến chính hắn sinh tồn trạng thái. Tỉ như đơn giản nhất ví dụ, HP."
+"Nhận quái vật công kích, bị đông cứng, bị hỏa thiêu các loại trạng thái lúc, người chơi HP liền sau đó hàng, hạ xuống vì 0 lúc liền sẽ chết, trò chơi kết thúc."
+"Trừ cái đó ra còn có cái gì đâu? Trò chơi này tên là (Don't Starve) hiển nhiên cửa hàng trưởng còn hi vọng chúng ta thanh đói khát giá trị cái này thuộc tính thêm vào. Người chơi nhất định phải tìm kiếm đồ ăn, nếu như chịu đói, đồng dạng hội chậm chạp giảm xuống khỏe mạnh giá trị, có lẽ còn có thể giảm xuống tốc độ di chuyển loại hình."
+"Nhìn như vậy bắt đầu, mục tiêu rất rõ ràng."
+"Bất quá còn có thiếu hụt, luôn cảm giác tại hai cái này nhân tố bên ngoài, còn thiếu chút gì."
+"Đúng, hai cái nhân tố không đủ phong phú. Tỉ như, trời mưa, hạ tuyết, mưa đá, nóng bức loại khí trời này, tại trong hiện thực khẳng định sẽ đối với người sinh ra ảnh hưởng. Nhưng là ở trong game làm sao thể hiện đâu? Trời mưa liền mất máu? Hoặc là trời mưa liền chụp đói khát giá trị? Cảm giác rất không hợp lý."
+"Với lại, chỉ có hai cái thuộc tính lời nói, sẽ cho người cảm thấy nhân vật này cũng không phải là cái sống sờ sờ người, mà là chỉ biết ăn uống cùng với người giả, sẽ phi thường không có đại nhập cảm."
+"Đúng vậy a, tựa như là hẳn là có một loại khác thuộc tính.."
+Mọi người chính tự hỏi, Trần Mạch tiến đến.
+"Lại thêm vào một loại thuộc tính, trị số tinh thần." Trần Mạch nói ra.
+Tô Cẩn Du hai mắt tỏa sáng; "Trị số tinh thần? Dùng để biểu hiện người chơi trạng thái tinh thần?"
+Trần Mạch gật gật đầu; "Đúng, khí trời ác liệt cùng một chút hỏng bét sự kiện sẽ khiến người chơi trị số tinh thần hạ xuống, đồng dạng, trị số tinh thần cũng có thể thông qua một chút đạo cụ đến hồi phục."
+"Trị số tinh thần xuống đến 0 về sau, nhân vật liền hội lâm vào tinh thần sụp đổ trạng thái, lúc này hắn sẽ bắt đầu xuất hiện ảo giác, toàn bộ thế giới sắc điệu bắt đầu biến hóa, đồng thời xuất hiện một chút cùng loại với ác mộng quái vật bắt đầu công kích hắn."
+"Nếu như người chơi có thể đánh bại ác mộng, liền có thể khôi phục nhất định trị số tinh thần. Nếu như người chơi bị ác mộng giết, như vậy thì trò chơi kết thúc."
+Tô Cẩn Du suy nghĩ một chút; "Cái này thiết kế tốt! Cứ như vậy, đói khát giá trị, khỏe mạnh giá trị, trị số tinh thần, cái này ba loại thuộc tính trên cơ bản có thể rất tốt mặt đất hiện nhân vật trạng thái. Oa, cửa hàng trưởng vẫn là lợi hại a."
+Trần Mạch cười cười; "Kỳ thật không có gì, các ngươi nghĩ nhiều nữa một đoạn thời gian khẳng định cũng có thể nghĩ ra được, cái này trên cơ bản là cái tất nhiên xuất hiện thiết kế."
+Tô Cẩn Du nói ra; "Cửa hàng trưởng a, ngươi vậy cùng chúng ta cùng một chỗ đầu não phong bạo đi, ta suy nghĩ một cái phát hiện, (Don't Starve) trò chơi này thật là có rất nhiều có ý tứ địa phương, thật tốt phong phú một cái thiết lập lời nói, khẳng định là một cái rất tuyệt trò chơi!"
+Trần Mạch liếc mắt; "Nói nhảm, trò chơi này nếu như không có ý nghĩa lời nói ta để cho các ngươi làm làm gì. Độc lập hoàn thành làm việc, trò chơi này là cho các ngươi khai thác mạch suy nghĩ dùng, đừng cứ mãi cái gì đều trông cậy vào tay ta nắm tay địa giáo."
+Tô Cẩn Du nhếch miệng; "Ngao."
+Trần Mạch lời nói xoay chuyển, hời hợt nói ra; "Đế Triều giải trí bên kia chuẩn bị làm VR bản loại (Diablo) trò chơi."
+Tô Cẩn Du sửng sốt một chút,
+Lập tức kinh ngạc nói; "A? Lúc nào? Vậy làm sao bây giờ? Cửa hàng trưởng ngươi làm sao không có chút nào sốt ruột a?"
+Trần Mạch hướng trên ghế nhích lại gần; "Gấp làm gì a, người ta làm là VR trò chơi, ta sốt ruột, hiện tại vậy không làm được a."
+Tô Cẩn Du gấp nói; "Vậy làm sao bây giờ? Đế Triều giải trí những người này vậy thật là, liền biết đạo văn chúng ta ý tưởng!"
+Trần Mạch ra hiệu nàng an tâm chớ vội; "Không có việc gì, ngươi trước bình tĩnh một điểm. (Diablo) loại này đề tài có thể hay không đổi thành VR cái này còn khó nói, rất có thể muốn tiêu tốn rất nhiều thời gian lấp hố trải đường, nhanh nhất nhanh nhất cũng phải một năm mới có thể làm đi ra."
+Tô Cẩn Du nói ra; "Cái kia, cửa hàng trưởng chúng ta nhanh gia tốc đi, thời gian nửa năm làm đơn giản VR trò chơi thử nghiệm, lại thời gian nửa năm thanh (Diablo) đổi thành VR trò chơi!"
+Trần Mạch không biết nói gì; "Suy nghĩ nhiều, coi như đánh máu gà vậy không làm được nhanh như vậy a. Không có việc gì, ta nói với các ngươi chuyện này chính là cho các ngươi đề tỉnh một câu, (Don't Starve) tiến độ tốt nhất lại thêm mau một chút, bởi vì ta muốn dùng trò chơi này thăm dò một cái các người chơi phản ứng."
+"Phía sau làm trò chơi gì, ta đều có tương ứng khai phát kế hoạch, khả năng cũng chính là trình tự bên trên hơi hơi điều chỉnh một chút. Hiện tại liền vì cùng Đế Triều giải trí cùng chết, xáo trộn chúng ta bố trí phi thường không sáng suốt."
+"Ta kế hoạch là, (Don't Starve) tại 2 tháng sau thượng tuyến, cũng chính là tháng 9 ngọn nguồn. Đương nhiên, đây là ban sơ phiên bản, sau khi lên mạng còn phải căn cứ người chơi phản hồi gia tăng rất nhiều mới nội dung, mở ra các loại MOD cung cấp người chơi tự do phát huy."
+" (đoạt hồn chi liêm) tại 3 tháng sau nghiên cứu phát minh hoàn tất, lại dự lưu hai đến ba vòng khảo thí, cũng chính là 11 giữa tháng tuần thượng tuyến. Cái này về sau, (Diablo) liền tạm thời thả một chút."
+"Đến 11 tháng, (Don't Starve) bên này thu thập người chơi phản hồi không sai biệt lắm, tất cả mọi người liền đều rảnh tay, chuẩn bị một cái VR trò chơi, cùng Đế Triều giải trí mới trò chơi đi tranh một cái."
+"Tốt!" Tô Cẩn Du vỗ tay nói ra, "Vậy ta đây bên cạnh vậy tăng tốc một cái tiến độ, tranh thủ sớm một chút thanh (Don't Starve) DEMO làm được, mọi người cùng nhau tham mưu một chút."
+Trần Mạch gật gật đầu; "Ân, bất quá cũng không cần quá gấp, 2 tháng phi thường dư dả, phải bảo đảm khối lượng."
+..
+Liên quan tới (Don't Starve) trò chơi này.
+Nó thành công đã không cần lắm lời, bất luận là tại lượng tiêu thụ hay là tại danh tiếng bên trên, nó đều là một cái có thể viết nhập kinh điển độc lập trò chơi.
+Trần Mạch sở dĩ lựa chọn trò chơi này cho mọi người luyện tập, ngoại trừ cân nhắc đến trò chơi này thích hợp phát tán tư duy bên ngoài, cũng là vì hơi thăm dò một cái cái thế giới này người chơi, đối với cát hộp trò chơi tiếp nhận trình độ.
+Cái gọi là cát hộp trò chơi, là từ sa bàn trò chơi diễn biến mà tới một loại trò chơi loại hình, thường thường địa đồ khá lớn, nguyên tố khá nhiều, độ tự do cao, sáng tạo tính cường. Sáng tạo tính là loại trò chơi này hạch tâm cách chơi, cũng chính là cho phép người chơi lợi dụng trong trò chơi cung cấp vật chế tạo ra mình muốn đồ vật.
+Cái thế giới này cũng có một chút độ tự do rất cao trò chơi, nhưng theo Trần Mạch, bọn chúng cũng không tính là đặc biệt thành công cát hộp trò chơi.
+(Xin hãy vote 910 điểm đánh giá chất lượng cuối chương ủng hộ conver. Cảm ơn.)

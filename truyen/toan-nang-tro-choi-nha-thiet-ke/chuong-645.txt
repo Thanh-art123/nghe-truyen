@@ -1,0 +1,46 @@
+Chương 642. Càng thêm hoàn thiện động tác hệ thống
+
+Chương 642; Càng thêm hoàn thiện động tác hệ thống
+Về phần rất nhiều người cảm thấy "Đại đào sát hình thức" khó mà đến được nơi thanh nhã, rất nhiều FPS đại hán khinh thường ở lại làm.. Hiển nhiên đây cũng là lời nói vô căn cứ.
+Không chỉ là trong nước trò chơi công ty tại tranh nhau bắt chước, nước ngoài đại hán cũng tương tự đều tại học tập đại đào sát hình thức.
+EA thủ tịch chấp hành quan Andrew tán thưởng (PlayerUnknown's Battlegrounds) vì nghiệp giới rót vào máu mới, đối (PlayerUnknown's Battlegrounds) nghiên cứu phát minh đoàn đội phi thường tán thưởng. Đồng thời hắn còn biểu thị, tương lai (chiến địa) trong trò chơi có lẽ sẽ có cùng loại đại đào sát hình thức.
+Ubisoft CEO Yves Guillemot ở công ty tài vụ hội nghị qua điện thoại lần trước ứng tương quan vấn đề lúc vậy biểu thị, trước mắt đại đào sát trò chơi là một loại phi thường thú vị trò chơi cách chơi, bọn họ cũng có thể là trong tương lai trò chơi DLC bên trong đẩy ra loại mô thức này.
+Liền cái này chút kinh điển FPS đại hán đều đối (PlayerUnknown's Battlegrounds) coi trọng như vậy, cũng có thể nhìn ra loại mô thức này chưa từng có thành công.
+..
+Đối với Trần Mạch mà nói, (PlayerUnknown's Battlegrounds) là trước mắt tính so sánh giá cả cao nhất một trò chơi, nhất là làm một cái VR trò chơi, nó tài nguyên lượng phi thường có thể khống chế.
+Từ máy chơi game chế đi lên nói, (PlayerUnknown's Battlegrounds) chính là do 100 tên người chơi nhảy dù nhảy dù đến đảo hoang mỗi một góc, tay không tấc sắt tìm kiếm vũ khí, cỗ xe cùng vật tư, cũng sinh tồn đến cuối cùng.
+(PlayerUnknown's Battlegrounds) trúng đạn giới rất nhiều, có gần ba mươi loại, nhưng còn tại Trần Mạch nhưng trong phạm vi chịu đựng.
+Về phần các loại đạo cụ, tái cụ, tại rất nhiều FPS trong trò chơi kỳ thật vậy đều đã làm qua rất nhiều, đơn giản là nhiều một ít hoa văn.
+Lớn nhất chỗ khó tại khắp cả bản đồ phục hiện.
+Không giống với (LOL) (PlayerUnknown's Battlegrounds) bản đồ cũng không phải có thể học bằng cách nhớ nhớ kỹ. Toàn bộ bản đồ lớn nhỏ là 64 cây số vuông, trong địa đồ vừa có các loại địa hình phức tạp cùng kiến trúc, có thể nói tuyệt đại đa số lượng công việc đều tại tấm bản đồ này bên trên.
+Cũng may Trần Mạch kiếp trước đang chơi trò chơi này thời điểm vậy chuyên môn đi tìm một chút tư liệu, một chút như là s vsvr trên website vậy có toàn bộ bản đồ toàn cảnh, lợi dụng ký ức chiếu lại dược thủy hẳn là có thể trở lại như cũ đến không sai biệt lắm.
+Cho dù có một chút sai lầm vậy không quan hệ, Trần Mạch hiện tại hoàn toàn có thể dựa vào chính mình cửa khẩu năng lực đi bù đắp.
+Đương nhiên, coi như hoàn toàn không nhớ nổi vậy không quan hệ, cửa khẩu thiết kế loại vật này là có thể dựa vào thời gian mài đi ra, tại thiết kế mạch suy nghĩ cùng cơ sở quy tắc đã phi thường rõ ràng điều kiện tiên quyết, đơn giản liền là địa hình làm sao vẽ điểm, phòng ở làm sao bày, tài nguyên làm sao xoát vấn đề.
+Tiếp theo là liên quan tới trò chơi một chút cơ sở thiết lập.
+Đang động làm phương diện, (PlayerUnknown's Battlegrounds) mang có nhất định sinh tồn tính chất, cho nên động tác tất nhiên so truyền thống FPS trò chơi muốn phong phú một chút, thậm chí bao gồm tả hữu nghiêng đầu, leo tường các loại động tác.
+Đối với VR trò chơi mà nói, Trần Mạch cân nhắc gia nhập càng nhiều động tác, để người chơi trải nghiệm càng thêm tiếp cận tình huống thật.
+Một mặt là gia nhập "Tìm kiếm công sự che chắn" thao tác, lúc này người chơi đem lưng tựa cũng kề sát công sự che chắn, đồng thời có thể tùy thời nhô ra công sự che chắn tiến hành xạ kích, xạ kích sau khi hoàn thành tự động trở lại "Nương tựa công sự che chắn" trạng thái.
+(tại GTA5 cùng (Uncharted) bên trong đều có cùng loại thao tác hình thức.)
+Khác một mặt là gia nhập "Bắn không ngắm" thao tác. Khi người chơi trốn ở công sự che chắn sau lại không nguyện ý thò đầu ra tiến hành chính xác xạ kích lúc, có thể sử dụng bắn không ngắm, tức khẩu súng chi ngả vào công sự che chắn bên ngoài tiến hành xạ kích. Đương nhiên, dưới loại tình huống này xạ kích độ chính xác hội trên diện rộng hạ xuống.
+Ngoài ra, còn có thể gia nhập "Báng súng công kích" thao tác, khi người chơi cùng địch nhân khoảng cách rất gần lúc, có thể sứ dùng báng súng đánh địch nhân, đối với địch nhân tạo thành một cái tương đối ngắn tạm bị choáng hiệu quả cùng chút ít tổn thương.
+Đang di động phương diện, tiến một bước tăng cường "Leo lên hệ thống" cho phép người chơi bò lên trên một chút dốc đứng hoặc là phòng ốc vách tường. Nhưng leo lên hệ thống quá trình bên trong người chơi đem toàn bộ hành trình ở vào thu thương trạng thái, với lại rơi xuống lúc hội dựa theo độ cao nhận rơi xuống tổn thương. Leo lên lúc còn sẽ có thể lực hạn chế, một khi thể lực hao hết thì hội rơi xuống.
+Với lại, cũng không phải là chỗ có địa phương đều có thể bò, chỉ có một ít thổ chất tương đối xốp dốc núi cùng tồn tại leo lên gắng sức điểm phòng ốc vách tường mới có thể bò.
+Hiển nhiên, loại này leo lên hệ thống là vì để người chơi có thể lựa chọn càng nhiều lộ tuyến, là một loại cao phong hiểm, cao ích lợi hành vi.
+Ngoài ra, người chơi đem thu hoạch được càng đánh nữa hơn thuật động tác, tỉ như lăn lộn, bay nhào các loại, cái này chút thao tác đồng dạng hội tiêu hao người chơi thể lực hệ thống, với lại có nhất định bên trong đưa CD, chỉ có thể ở thời khắc mấu chốt sử dụng.
+Những động tác này có thể phối hợp vật lý động cơ có hiệu lực, tỷ như người chơi bị phá phiến lựu đạn bạo tạc bắn bay, hoặc là từ chỗ cao ngã xuống lúc, có thể thông qua chấp hành lăn lộn động tác tới lẩn tránh nhất định rơi xuống tổn thương, đồng thời điều chỉnh tự thân vị trí.
+Từ chạy tái cụ bên trong nhảy xuống lúc lăn lộn cũng có thể lẩn tránh nhất định tổn thương, nhưng nếu như tốc độ quá nhanh lời nói vẫn là hội quải điệu.
+Ngoài ra, trong trò chơi vậy hội tiếp tục sử dụng một chút kinh điển thiết lập, tỉ như người chơi áp dụng khác biệt tư thế (đứng, ngồi xổm, nằm sấp) lúc súng ống sức giật khác biệt, đạn phi hành sẽ có hạ xuống các loại.
+Xét đến cùng, cải biến mắt chủ yếu là hai cái.
+Một là để trong trò chơi chiến cuộc tình huống càng thêm phức tạp, để cái kia chút ưa thích động não người chơi có càng nhiều chiến thắng sách lược; mặt khác thì là làm cho cả trò chơi càng thêm gần sát tại chân thực chiến đấu, chí ít tại địch nhân trước phát hiện ngươi thời điểm, còn có thể thông qua lăn lộn tìm công sự che chắn tùy thời phản kích.
+Mà đang thẩm vấn hạch phương diện, kỳ thật vậy không có vấn đề gì lớn.
+Không nói đến thế giới song song cùng kiếp trước chính sách các phương diện cũng khác nhau, các hạng thẩm tra muốn càng rộng rãi, Trần Mạch lại là vinh dự uỷ viên, liền (Prototype) đều qua thẩm, huống chi (PlayerUnknown's Battlegrounds); khác một phương diện, coi như thẻ xét duyệt, đơn giản cũng chính là thay cái đóng gói mà thôi, thanh cố sự bối cảnh cải thành mô phỏng huấn luyện quân sự, thuận tiện tại bắt đầu thời điểm nói rõ một chút trong trò chơi đều là giả lập cũng sẽ không chết người là được rồi.
+Thực sự không được còn có thể ở trong game kéo cái hoành phi, viết lên "Cố gắng huấn luyện, bảo vệ quốc gia, nỗ lực phấn đấu, không ngừng tiến thủ" loại hình quảng cáo, muốn làm sao bao liền làm sao bao, dù sao đột xuất một cái chính năng lượng..
+Đương nhiên, Trần Mạch vậy không cần thiết cố ý đi chuyến lôi, (PlayerUnknown's Battlegrounds) cố sự bối cảnh vẫn như cũ là thiết lập ở một tòa đảo hoang bên trên, mà các loại nhân vật mô hình cũng là có toàn thế giới các chủng tộc, các nơi khu nhân vật đặc thù, dùng hết khả năng làm nhạt trò chơi này bối cảnh.
+..
+Rất nhanh, trò chơi thiết kế khái niệm bản thảo viết xong, thông lệ mở hội giảng giải vòng.
+Nhìn ra được, ở đây tất cả mọi người đều phi thường chờ mong, dù sao đây là Trần Mạch tại năm mới muốn làm thứ một trò chơi, ai đều đoán không được Trần Mạch rốt cuộc muốn làm gì.
+Dựa theo tuyệt đại đa số người suy đoán, Trần Mạch hẳn là hội kéo dài (Dark Souls) cùng (Super Mario? Odyssey) mạch suy nghĩ, lấy càng thêm lớn tràng diện làm kinh điển làm chủ. Dù sao vừa cầm tới TGN hàng năm trò chơi, hiện tại Trần Mạch hành trình là tinh thần Đại Hải, kiếm tiền đã là thứ yếu mục tiêu.
+Trần Mạch mỉm cười nhìn xem mọi người, lúc này hình chiếu trên màn hình còn không có cho thấy khái niệm bản thảo; "Tiếp xuống chúng ta chủ yếu nghiên cứu phát minh nhiệm vụ là, (PlayerUnknown's Battlegrounds)."
+Mọi người tại đây sững sờ.
+Tiền Côn yếu ớt địa hỏi; "Ách, cửa hàng trưởng, (Getting Over).. Chúng ta không phải đã đã làm sao? Muốn ra làm phần tiếp theo?"
+(Xin hãy vote 910 điểm đánh giá chất lượng cuối chương ủng hộ conver. Cảm ơn.)

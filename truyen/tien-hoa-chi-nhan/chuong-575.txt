@@ -1,0 +1,97 @@
+Chương 575. Phục khắc
+
+Chương 575; Phục khắc (2 hợp 1)
+Toàn trường tiếng hoan hô qua đi, dẫn chương trình Hạ Khả giới thiệu một chút trận chung kết quy tắc.
+Trận chung kết năm người, mỗi người sẽ chế tác một bình dược tề. Lần này, chế tác dược tề liền không có phạm vi hạn chế, có thể chế tác 2 giai dược tề, đẳng cấp càng cao càng tốt.
+Ở dược tề chế tạo xong phía sau, năm bình dược tề liền làm năm đạo đề thi. Mỗi một đề giá trị 100 tích phân.
+Năm tên nhà bào chế thuốc cần muốn tuyển chọn một bình cái khác dược tề, cũng khởi xướng khiêu chiến. Hoặc là, chế ra tên vật phẩm tương đồng, thế nhưng độ tinh khiết cao hơn dược tề; hoặc là chế ra đẳng cấp cao hơn dược tề.
+Có thể làm được, coi như là khiêu chiến thành công, có thể hái 100 tích phân. Bằng không, coi là khiêu chiến thất bại khiêu chiến thất bại không có trừng phạt, nhưng khiêu chiến người liền mất đi lần thứ hai khiêu chiến nên dược tề cơ hội.
+Mỗi cái nhà bào chế thuốc nắm giữ 100 điểm mới bắt đầu tích phân. Dược tề bị người khác công phá lời, ở cuối cùng kết toán thời gian, nhà bào chế thuốc bản thân muốn thừa nhận tích phân giảm phân nửa trừng phạt. Nếu như đến cuối cùng dược tề đều không có bị công phá, thì lại cuối cùng tích phân tăng gấp đôi.
+Dẫn chương trình Hạ Khả còn bổ sung một chút, đã bị "Công phá" dược tề, thì không cách nào lần thứ hai bị khiêu chiến.
+Trận chung kết chỉ có một vòng. Nếu như cuối cùng tích phân xuất hiện tương đồng tình huống, thì lại từ đại hội bình ủy năm vị lão tư cách dược tề đại sư, tổng hợp trọng tài ra cùng phân nhà bào chế thuốc ưu khuyết.
+Bạch Hiểu Văn đã biết rồi quy tắc. Hắn cũng biết Hoàng Tuyên tại sao có tự tin như vậy, cũng không sợ đắc tội thân là đại hội bình ủy một trong Dương Hảo Cổ đại sư ở vòng chung kết bên trong, bình ủy mặc dù có trọng tài nhà bào chế thuốc thứ tự quyền lực, nhưng chỉ giới hạn ở điểm tương đồng dưới tình huống. Hoàng Tuyên nếu như tích phân duy nhất tối cao, vậy thì căn bản không sợ bình ủy có cái gì vấn đề.
+Bạch Hiểu Văn lấy ra dược liệu. Ở hắn lấy ra phần thứ nhất dược liệu cao cấp thời gian, Linh Giới quy tắc nhắc nhở tin tức truyền đến
+"Ngươi đang thử nghiệm chế tác 2 giai luyện kim dược tề, thuộc về bảo mật tin tức phạm trù, mật cấp vì là 0."
+"Như tiết lộ tin tức, ngươi đem thừa nhận level 0 trừng phạt, khấu trừ tương ứng Linh Năng điểm."
+"Có đồng ý hay không che đậy chế dược quá trình? Như ý, thì lại ngươi chế dược quá trình đem được bảo vệ, chỉ có đồng dạng biết được phương pháp phối chế cùng phối chế bước đi người mới có thể có thể thấy được."
+Bạch Hiểu Văn lựa chọn đồng ý. Hắn chế dược trên đài, nổi lên một tầng bạch quang nhàn nhạt. Ngoại giới người chỉ có thể lờ mờ nhìn đến Bạch Hiểu Văn hai tay động tác, cũng không thế nào phán đoán hắn sử dụng dược liệu hoặc liều dùng, đối với chế dược bước đi, cũng nhìn không rõ ràng.
+Này là Linh Giới quy tắc đối với "Bảo mật tin tức" bảo vệ.
+Bạch Hiểu Văn nhẹ nhẹ thở ra một hơi.
+Những dược liệu này, đều là Bạch Hiểu Văn lợi dụng nhìn rõ thiên phú, trước đó ước lượng tốt đẹp. Chỉ phải dựa theo Dương đại sư dạy bước đi, có nề nếp phối chế, có thể có được cùng Dương đại sư gần như hiệu lực 2 giai dược tề. Nếu như gia nhập một ít chính xác tự do cắt số lượng, độ tinh khiết thậm chí sẽ vượt qua Dương đại sư.
+Vì lẽ đó, Bạch Hiểu Văn cũng không sốt sắng. Trận chung kết chế dược thời gian dài hạn chế là hai giờ, hắn có đầy đủ thời gian, cũng không vội ở chế tác.
+Bạch Hiểu Văn ánh mắt nhìn về phía số 1 chế dược đài Hoàng Tuyên.
+Lúc này Hoàng Tuyên, chính đang xử lý dược liệu. Hắn tinh thần cảm ứng cũng hết sức nhạy bén, ở Bạch Hiểu Văn nhìn kỹ hắn một giây phía sau liền nghiêng mặt sang bên đến.
+"Hừ."
+Hoàng Tuyên trong lỗ mũi hừ một tiếng, hắn chế dược trên đài đồng dạng lập loè bạch quang.
+"Nhìn ngươi bộ kia vẻ hiếu kỳ, liền nói thật cho ngươi biết đi. Ta muốn chế tác dược tề tên là bạch hoa, là 2 giai 6 cấp.." Hoàng Tuyên mang trên mặt nắm chắc phần thắng nụ cười, "Đừng uổng phí sức lực, này từ lâu vượt ra khỏi năng lực của ngươi phạm trù."
+Hoàng Tuyên tự tin như vậy, chủ yếu là đối với Linh Giới quy tắc cung cấp bảo vệ có lòng tin. Bạch Hiểu Văn không biết Bạch Hoa dược tề phương pháp phối chế cùng quá trình chế tạo, thì không cách nào nhìn thấu tầng kia mỏng manh màn sáng, dĩ nhiên là không tồn tại cái gọi là lâm trường ăn trộm.
+Bạch Hiểu Văn không nói gì. Mắt trái của hắn, nhưng là hơi lóe lên một đạo màu đỏ ánh sáng, sau đó bị Bạch Hiểu Văn không để lại dấu vết đè lại.
+"Ngươi nỗ lực nhìn rõ bảo mật tin tức. Nên bảo mật tin tức chịu đến quy tắc che đậy, nhìn rõ vô pháp có hiệu lực.."
+"Không biết nhân tố quấy rầy, số liệu hỗn loạn bên trong.."
+"Bởi không biết nhân tố quấy rầy, cần khấu trừ 10000 Linh Năng điểm. Có đồng ý hay không?"
+Bạch Hiểu Văn nhẹ nhàng thở một hơi. Chống lại Linh Giới quy tắc, trả giá thực tại không thấp.
+Ở Bạch Hiểu Văn tầm nhìn bên trong, Hoàng Tuyên chế dược trên đài ánh sáng đã biến mất. Hắn cầm lên mỗi một phần dược liệu, đều ở nhìn rõ bên dưới, bị Bạch Hiểu Văn nhìn ra.
+"Nhập Mộng Diệp, Phất Lan Chi Căn, Bạch Ngọc Thụ Quả.."
+Hoàng Tuyên chế dược bước đi, cũng là từng bước một in vào Bạch Hiểu Văn đầu óc.
+Đối với Hoàng Tuyên "Bạch Hoa dược tề" phương pháp phối chế, Bạch Hiểu Văn đích xác không có học được, nhưng hắn vẫn có thể dùng nhìn rõ đem phục khắc ra.
+Dương Hảo Cổ đại sư giáo huấn, tựa hồ một lần nữa vang vọng bên tai bờ.
+"Dược lý tri thức, đối với ngươi mà nói cũng rất trọng yếu. Ngươi là ta đã thấy duy nhất có thể nhìn thấu dược liệu hữu hiệu thành phần, chính xác đo nhà bào chế thuốc. Nắm giữ đầy đủ dược lý, ngươi mới có thể ở những người khác chế dược trên căn bản, tăng cường hoặc là giảm thiểu thích hợp phân lượng, chế ra độ tinh khiết cao hơn dược tề đến."
+"Ta vừa biểu diễn cho ngươi đông lạnh thuốc nước quá trình chế tạo. Ta phát huy vẫn tính là bình thường, độ tinh khiết 85% tả hữu. Kết hợp ngươi này hai ngày học, ngươi một lần nữa chế tác một lần. Ta đối với yêu cầu của ngươi là, độ tinh khiết vượt qua 85%."
+..
+Hoàng Tuyên tiến nhập chế dược trạng thái phía sau phi thường chăm chú, Bạch Hiểu Văn nhìn kỹ, hắn giống như chưa tỉnh.
+Bất quá, bên ngoài sân cái khác khán giả, đều thấy được Bạch Hiểu Văn trừng trừng ánh mắt, cảm thấy rất kỳ quái, nghị luận sôi nổi.
+Khán giả nhìn chế dược trên đài động tác chỉ là mơ hồ, bất quá đối với năm tên trận chung kết tuyển thủ tướng mạo nhưng là thấy rõ ràng.
+"Cái kia số 2 chế dược đài nhà bào chế thuốc, có vẻ như gọi Bạch Hiểu Văn chứ? Hắn thật giống lòi cái dốt ra, những người khác đều ở chế tác 2 giai dược tề, hắn một cái tân đinh e sợ rất khó nắm giữ 2 giai phương pháp phối chế.. Cái kia chế dược trên đài ánh sáng, sợ là giả bộ giả vờ giả vịt nha."
+"Này cũng bình thường, dược phát ủy phái như thế cái người mới trên trường, thật sự là quá trò đùa."
+Lý Thục Nghi đám người tai bên trong nghe được phụ cận nhà bào chế thuốc nghị luận, trong lòng đều có chút lo lắng.
+"Đội trưởng làm sao là lạ? Thời gian đều qua nửa giờ, còn đang ngó chừng Hoàng Tuyên.. Mau mau động thủ a." Trần Quốc Uy nhỏ giọng nói.
+Hướng Huy nheo mắt lại, hỏi Lý Thục Nghi; "Bạch Hiểu Văn trước đã có làm hay không 2 cấp dược tề?"
+Lý Thục Nghi lắc đầu.
+"Vậy hắn sẽ hay không làm?"
+Lý Thục Nghi lần thứ hai lắc đầu; "Hẳn là sẽ không.. Hiện tại chỉ có thể hi vọng, Hiểu Văn tiếp thu Dương lão lâm thời đặc huấn ba ngày, có thể học được 2 giai phương pháp phối chế."
+Mọi người cùng nhau gật đầu. Nhìn vòng chung kết trận chiến, chỉ bằng cấp 1 dược tề là tuyệt đối không thể nhận được đệ nhất.
+Nhìn đến Bạch Hiểu Văn liên tục nhìn chằm chằm vào Hoàng Tuyên không nhúc nhích, đại đa số người ở hiếu kỳ nghị luận qua đi, cũng thì thôi, dồn dập xoay qua chỗ khác, đưa mắt tập trung ở số 3 chế dược đài, nước Mỹ mỹ nữ nhà bào chế thuốc Monica trên người, cái này lớn con gái lay động thí tề bình động tác, sao cứ như vậy gợi cảm đây..
+Thật tròn bình thử thuốc, tốt trắng nước thuốc, thật là lớn cốc chịu nóng..
+Đoạn này chế tác dược tề không trường kỳ, kỳ thực hết sức thử thách chủ trì công lực của người ta. Cũng may ban tổ chức đã sớm chuẩn bị, liên hợp ccav đài truyền hình, chuẩn bị một ngăn hồ sơ liên quan với dược tề học lịch sử phát triển tiết mục, ở trên màn ảnh lớn truyền phát tin.
+Thời gian từng giây từng phút trôi qua, còn lại 45 phút.
+Hoàng Tuyên thở phào một hơi, đi qua hơn một giờ chăm chú phối chế, hắn rốt cục làm ra chai này "Bạch Hoa dược tề" cấp bậc cao tới 2 giai 6 cấp!
+Hoàng Tuyên nhìn khắp bốn phía, ánh mắt của hắn trước hết rơi vào số 5 chế dược đài, Chu Tử Vọng trên người.
+Bạch quang ngăn cản, Hoàng Tuyên không cách nào thấy rõ rõ Chu Tử Vọng chế biến dược tề quá trình. Này đại biểu một chút, Chu Tử Vọng chuẩn bị dược tề phương pháp phối chế, là Hoàng Tuyên không biết.
+"Con mọt sách này còn thật có một bộ.." Hoàng Tuyên có chút thận trọng, không biết đối phương phương pháp phối chế, mang ý nghĩa ở sơ qua khiêu chiến bên trong, chỉ có thể chế tác đẳng cấp cao hơn dược tề mới có thể thủ thắng. Mà 2 giai 6 cấp, đã là Hoàng Tuyên cực hạn.
+Bất quá, Hoàng Tuyên tuyệt không tin Chu Tử Vọng cũng đạt tới chế tác 2 giai 6 cấp dược tề trình độ. So với Chu Tử Vọng bác học, kỳ thực tế thao tác năng lực là cái uy hiếp, mà sức tính toán cũng không bằng chính mình..
+Hoàng Tuyên tầm mắt, quét qua số 3 nước Mỹ tuyển thủ Monica, số 4 âu liên tuyển thủ ai bố trí nạp. Khóe miệng của hắn lộ ra mỉm cười, hai người này phối chế dược tề lúc che đậy bảo vệ ánh sáng, vô pháp đối với hắn tạo thành trở ngại, hắn nhận ra hai người chế luyện dược tề.
+"Cường hiệu núi lửa nước thuốc, còn có long tức thuốc nước.. Hừ hừ hừ, hoàn toàn ở ta nắm giữ bên trong."
+Cuối cùng, Hoàng Tuyên ánh mắt rơi vào số 2 đài, Bạch Hiểu Văn trên người.
+Hắn hơi sững sờ, Bạch Hiểu Văn lại còn chưa có bắt đầu động thủ, mà là con mắt nhìn chằm chằm bên này.
+Hoàng Tuyên theo Bạch Hiểu Văn tầm mắt, ánh mắt rơi vào chính mình vừa chế ra thành phẩm Bạch Hoa dược tề trên.
+"Ha ha.. Muốn xem liền xem đi. Ngược lại nhìn một bình thành phẩm, ngươi cũng không học được bất luận là đồ vật gì. Phỏng chừng lấy tầm mắt của ngươi, rất hiếm thấy quá 2 giai vật phẩm chứ?" Hoàng Tuyên nói thầm trong lòng, "Còn có bốn hơn mười phút, ta nhìn ngươi làm sao bây giờ.."
+Cái này ý nghĩ vẫn không có xẹt qua, Bạch Hiểu Văn đã quay về Hoàng Tuyên nở nụ cười, sau đó xoay người, bắt đầu động thủ.
+Hoàng Tuyên khóe miệng cười gằn hình ảnh ngắt quãng, hắn bỗng nhiên phát hiện, con mắt của chính mình lại thấy không rõ lắm Bạch Hiểu Văn chế dược quá trình!
+"Lại là ta không biết 2 giai phương pháp phối chế?! Không thể, coi như Dương Hảo Cổ lâm thời dạy cho ngươi 2 giai phương pháp phối chế, cũng tuyệt đối không thể vượt qua kiến thức của ta phạm trù.."
+Phong thủy luân chuyển, hiện tại đến phiên Hoàng Tuyên nhìn chòng chọc Bạch Hiểu Văn động tác. Liên tưởng đến đấu loại lúc cấp 1 level 10 hoàn mỹ dược tề, Hoàng Tuyên trong lòng dâng lên một loại cảm giác không ổn.
+Bạch Hiểu Văn động tác rất nhanh.
+Đầu óc của hắn bên trong, đã sớm đem Dương Hảo Cổ quá trình chế tạo phục khắc hạ xuống. Mà Bạch Hiểu Văn trước đó ước lượng qua dược liệu, có hiệu thành phần hạt căn bản, cùng Dương Hảo Cổ đương thời sử dụng dược liệu ẩn chứa hữu hiệu thành phần hạt căn bản, là cơ bản thích hợp.
+Nói cách khác, Bạch Hiểu Văn chỉ phải giữ vững cùng trong đầu Dương Hảo Cổ nhất trí trong hành động, là có thể chế biến ra cùng Dương Hảo Cổ độ tinh khiết cực kỳ xấp xỉ dược tề đến.
+Nhưng sự thực còn không chỉ như thế, nếu như là mạnh nhớ phương pháp phối chế, cũng không tốn Bạch Hiểu Văn ba ngày. Hắn được sự giúp đỡ của Dương Hảo Cổ, đối với này một phương pháp phối chế tiến hành rồi thích hợp hơi điều động, dùng các bộ phân dược liệu hữu hiệu thành phần kết hợp so với hợp lý hơn.
+Đứng ở Dương Hảo Cổ trên bả vai, Bạch Hiểu Văn có thể chế biến ra độ tinh khiết cao hơn dược tề.
+Nhìn đến Bạch Hiểu Văn như đi bộ nhàn nhã phối chế dược tề, không có lộ ra mật thiết quan sát, khẩn trương suy tư, rườm rà tính toán vẻ mặt, Hoàng Tuyên nội tâm, cảm giác không ổn càng ngày càng nặng. Cứ theo tốc độ này, Bạch Hiểu Văn ở trong thời gian quy định, hoàn toàn có thể chế ra bình kia dược tề.
+"Thất bại thất bại thất bại.." Hoàng Tuyên tâm trong lặng lẽ vẽ tiểu nhân nguyền rủa.
+Nhưng mà mãi cho đến thời gian kết thúc tiếng chuông vang lên, Hoàng Tuyên mong đợi "Bạch Hiểu Văn chế dược thất bại" sự kiện, từ đầu đến cuối không có phát sinh..
+"Tốt, đã đến giờ.. Chúng ta nhìn đến, năm vị thanh niên dược tề đại sư, cũng đã thành công chế ra dược tề, toàn bộ là một lần thành công, cho thấy bọn họ xác thật dược tề học nội công."
+"Hiện tại, bắt đầu chúng ta khẩn trương tích phân khiêu chiến phân đoạn."
+Bạch Hiểu Văn chờ năm người chế dược đài mặt bên, dịch tinh bình màn sáng lên, mặt trên hiện ra một cái to lớn con số 100.
+"Đón lấy đem thông qua rút thăm, quyết định khởi xướng khiêu chiến nhà bào chế thuốc trình tự. Các tuyển thủ cũng có thể tạm thời đẩy sau khiêu chiến, cho chính mình càng sung túc thời gian chuẩn bị."
+Rút thăm kết quả biểu hiện ở trên màn ảnh lớn.
+Bạch Hiểu Văn rút được cái thứ nhất.
+"Ta lựa chọn chậm lại khiêu chiến." Bạch Hiểu Văn nhấc tay ra hiệu.
+Trường bên trong vang lên một trận thật thấp tiếng kinh hô.
+Người chọn đầu tiên chiến nhà bào chế thuốc là rất chiếm tiện nghi, có thể từ còn lại bốn bình dược tề bên trong, lựa chọn chính mình chắc chắn nhất một bình khởi xướng khiêu chiến, gia tăng thật lớn khiêu chiến tỷ lệ thành công. Dựa theo quy tắc, bị "Công phá" dược tề thì không cách nào lần thứ hai bị khiêu chiến, càng đến phía sau, khiêu chiến thì càng khó.
+Bạch Hiểu Văn đánh vào cái thứ nhất, hắn lựa chọn chậm lại khiêu chiến lời, liền muốn xếp hạng cuối cùng một cái.
+Bình ủy chỗ ngồi ngồi Dương Hảo Cổ, sờ sờ lưa thưa chòm râu.
+Người khác khả năng không rõ ràng nguyên nhân, nhưng Dương Hảo Cổ nhưng là rõ ràng trong lòng. Bạch Hiểu Văn cần thời gian, hồi ức Hoàng Tuyên chế dược quá trình, cũng căn cứ dược liệu hữu hiệu thành phần kết hợp so với, cùng với Hoàng Tuyên chế dược bước đi tiến hành hơi điều động.
+Làm một ví dụ, dược liệu a cùng dược liệu b, hữu hiệu thành phần tốt nhất kết hợp so với là 5050, hai người sẽ đầy đủ phản ứng không có bất kỳ dư thừa thành phần.
+Nhưng là bởi vì dược liệu niên đại, sinh, phẩm tướng các loại nguyên nhân, không có nhà bào chế thuốc có thể tinh chuẩn nắm chặt được 5050 tỉ lệ, có lẽ là 4951.. Nhiều hơn 2 điểm là thuộc ở tạp chất, cần nhà bào chế thuốc tự do cắt số lượng đến cứu vãn, tỷ như nhiều chế biến 10 giây, hoặc là tăng thêm một ít mới dược liệu tiến hành trung hòa..
+Này loại tự do cắt số lượng, có thể hữu hiệu, cũng có thể vô hiệu, cùng nhà bào chế thuốc tri thức mặt, sức quan sát, sức tính toán đều có quan hệ. Nhưng coi như có thể cứu vãn một ít sai lệch, cũng không bằng vừa bắt đầu chính là 5050 chính xác kết hợp so với càng tốt hơn.
+Bạch Hiểu Văn toàn bộ hành trình xem xong rồi Hoàng Tuyên chế dược quá trình, hắn hiện tại đã không phải là dược tề học Tiểu Bạch rồi, đối với Hoàng Tuyên chọn lựa một ít tự do cắt số lượng bước đi, vẫn có thể xem hiểu. Hắn hiện tại cần thời gian, châm đối với mấy cái này tự do cắt số lượng bước đi tiến hành ngược lại, cân nhắc ra càng thêm hoàn thiện hữu hiệu thành phần kết hợp so với.
+Bạch Hiểu Văn căn bản không có ý định khiêu chiến cái khác nhà bào chế thuốc, hắn cũng không có năng lực này.. Có thể ghi nhớ Hoàng Tuyên một người phối chế quá trình, đã hết sức không dễ dàng.
+Bạch Hiểu Văn theo sau khiêu chiến, quyền lựa chọn liền hoãn lại đến rồi liên minh châu Âu tuyển thủ, Ebna Betan trên người, phía sau theo thứ tự là Chu Tử Vọng, Milijian lớn con gái Monica Gray. Nguyên bản xếp hạng thứ năm Hoàng Tuyên, cũng xếp hạng Bạch Hiểu Văn phía trước, thuận vị thứ tư.

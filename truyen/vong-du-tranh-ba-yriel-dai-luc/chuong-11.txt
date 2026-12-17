@@ -1,0 +1,277 @@
+Chương 11: Phát hiện mỏ Vàng.
+
+Đã 14 ngày từ khi Thần cho phép đăng nhập vào Yriel thế giới. Tức là Trần Văn Lâm thành lập lãnh địa cũng đã được 9 ngày, Thôn Markham của hắn cũng đã thay đổi rất nhiều. Cư dân đã tăng lên rất nhiều, lên đến 553 người. Cũng đã có sơ sơ số lượng kiến trúc, ngoài ra, độ phồn hoa cần để lên Thôn cấp 2 cũng sắp đủ.
+
+ 
+
+ Chỉ cần lên đến Thôn cấp 2, là hắn có thể xây Xưởng Luyện Kim và Xưởng Dệt Vải.
+
+ 
+
+ Thật sự mà nói thì số lượng binh sĩ của lãnh địa quá ít, chỉ có 9 binh sĩ. Trong khi đó, số lượng cư dân tổng số lên tới 553 người. Chênh lệch cực kỳ lớn. Nhưng vì không có Xưởng Luyện Kim, lãnh địa không thể sản xuất ra vật liệu Kim Loại, nên thành ra cho dù có Lò Rèn thì cũng không thể sản xuất ra vũ khí. Còn về phần áo giáp, cho dù có Kim Loại, nhưng nếu không có Vải hỗ trợ, thì cũng không thể tạo ra áo giáp.
+
+ 
+
+ *Thông tin lãnh địa*
+
+ 
+
+ Tên; Markham Lãnh Địa.
+
+ 
+
+ Danh hào; Đệ Nhất Lãnh Địa.
+
+ 
+
+ Lãnh Chúa; Jake Markham.
+
+ 
+
+ Loại; Thôn trang cấp 1.
+
+ 
+
+ Vị trí; Đồng bằng Izs.
+
+ 
+
+ Tính năng đặc biệt; Thu hút 45 nạn dân mỗi ngày.
+
+ 
+
+ Cư Dân; 553.
+
+ 
+
+ Quân đội; 9 Bộ binh. 0 Cung thủ. 0 Kỵ binh.
+
+ 
+
+ Phồn thịnh; 1709/2000 (Dựa theo số cư dân, kiến trúc. Khi đạt đến độ phồn thịnh yêu cầu, được phép nâng lên cấp độ lãnh địa tiếp theo).
+
+ 
+
+ Vật liệu; 
+
+ + 87408 Đơn vị lương thực trắng.
+
+ + 46800 Đơn vị gỗ trắng.
+
+ + 11375 Đơn vị đá trắng.
+
+ + 0 Đơn vị kim loại.
+
+ + 0 Đơn vị vải.
+
+ 
+
+ Kiến trúc; 
+
+ + Nhà Cư Dân; Ở được 10 người, tăng 5 điểm phồn hoa mỗi căn nhà. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu tốn; 50 Gỗ, 10 Đá, 10 Đồng. Số lượng hiện có; 70.
+
+ 
+
+ + Lửa Trại; Tăng cảm giác an toàn, xua đuổi dã thú xung quanh. Tăng 5 điểm phồn hoa. Xây dựng cần 1 người, cần 30 phút để hoàn thành. Tiêu hao; 10 Gỗ, 1 Đá. Thời gian tồn tại; 12 Giờ. Số lượng hiện có; 5.
+
+ 
+
+ + Nhà kho; Chứa vật liệu, cấp 1 chứa được tối đa mỗi loại vật liệu 10.000 đơn vị. Tăng 100 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 500 Gỗ, 100 Đá, 5 Đồng. Số lượng hiện có; 10
+
+ 
+
+ + Lò mổ; Nơi chế biến thịt động vật thành lương thực. Tăng 20 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 100 Gỗ, 20 Đá, 5 Đồng. Số lượng hiện có; 5
+
+ 
+
+ + Bếp lửa; Nơi chế biến thức ăn, giúp đồ ăn ngon hơn. Tăng 20 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 100 Gỗ, 20 Đá, 5 Đồng. Số lượng hiện có; 5.
+
+ 
+
+ + Tiệm mộc; Nơi chế tạo đồ vật bằng gỗ. Tăng 20 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 100 Gỗ, 20 Đá, 5 Đồng. Số lượng hiện có; 5.
+
+ 
+
+ 
+
+ Hiện tại trên lãnh địa của hắn đang có 200 người khai thác gỗ, 150 người khai thác đá, 50 người xây dựng, 19 người làm việc trong lò mổ, 20 người canh giữ kiến trúc lãnh địa, 20 đánh cá, 35 người làm nhiệm vụ vận chuyển, 10 người làm trong bếp, 10 người làm trong tiệm mộc. Còn 30 người còn lại, đi theo mấy vị binh sĩ hỗ trợ săn thú rừng.
+
+ 
+
+ Các vật liệu như Đá, Gỗ, Lương Thực hiện tại đều khá dư giả. Nên Trần Văn Lâm quyết định cần nhanh chóng tăng lên Thôn cấp 2.
+
+ 
+
+ Sau một hồi kiểm tra, Trần Văn Lâm quyết định sẽ xây thêm 10 Lò rèn, tăng được 200 điểm phồn hoa, mặc dù tạm thời chưa sử dụng được. Ngoài ra, hắn còn muốn tăng cấp Kho lên nữa. Chỉ cần hoàn thành hai hạng mục này, là sẽ đủ điểm phồn hoa cần nâng cấp lãnh địa.
+
+ 
+
+ + Lò Rèn; Nơi rèn công cụ, vũ khí sắt. Tăng 20 điểm phồn hoa. Xây dựng cần 5 người, cần 1 ngày để hoàn thành. Tiêu hao; 100 Gỗ, 20 Đá, 5 Đồng. Số lượng hiện có; 5
+
+ 
+
+ + Nhà Kho; Chứa vật liệu, cấp 2 chứa được tối đa mỗi loại vật liệu 50.000 đơn vị. Tăng thêm 200 điểm phồn hoa (cấp 1 là 100, 2 là 200, cộng lại 300). Xây dựng cần 10 người, cần 1 ngày để hoàn thành. Tiêu hao; 3000 Gỗ, 1000 Đá, 10 Đồng.
+
+ 
+
+ 
+
+ Đã quyết định thì không do dự nữa, Trần Văn Lâm ngay lập tức ra lệnh cho những người làm nhiệm vụ xây dựng bắt đầu xây Lò Rèn và nâng cấp nhà kho.
+
+ 
+
+ 
+
+ 
+
+ Cũng đã 9 ngày kể từ khi 3 loại bảng xếp hạng được lập ra, Trần Văn Lâm mới cảm thấy luyện cấp ở đây lâu kinh khủng, hắn nhờ vào binh sĩ liên tục luyện cấp, nhưng mới chỉ lên tới cấp 14, còn những Người Chơi khác, cho dù là siêu nhân Edgar Winter cũng chỉ là cấp 12 mà thôi, so với hắn kém rất xa. Có lẽ đây sẽ là một trò chơi lâu dài, đòi hỏi tính kiên nhẫn, từ từ từng bước tiến lên. Không có kiểu vèo một cái, chỉ vài tháng đã cày full cấp, như thế thì đúng là không xứng đáng làm trò chơi do Thần tạo ra.
+
+ 
+
+ 
+
+ 
+
+ *Thông tin nhân vật*
+
+ 
+
+ *Tên thật; Trần Văn Lâm.
+
+ 
+
+ *Tên ingame; Jake Markham.
+
+ 
+
+ *Danh Hào; Đệ Nhất Lãnh Chúa.
+
+ 
+
+ *Giới tính; Nam.
+
+ 
+
+ *Tộc; Nhân Loại.
+
+ 
+
+ *Chức nghiệp; Cung Thủ.
+
+ 
+
+ *Level; 14.
+
+ 
+
+ *Thang kinh nghiệm; 26300/256000.
+
+ 
+
+ *Chức nghiệp ẩn; Lãnh Chúa (?).
+
+ 
+
+ *Thú cưỡi; không.
+
+ 
+
+ *Sủng vật; không
+
+ 
+
+ 
+
+ Vì đã lên đến tận cấp 14, nên Trần Văn Lâm đang có ý định ra ngoài tập luyện bắn cung một chút, dù sao, là một Cung Thủ mà lại không biết cách bắn cung, thì đúng là trò cười. Khi hắn vừa đi ra khỏi lãnh địa, bỗng nhiên thấy một bĩnh sĩ thường xuyên bảo vệ khu vực gần dãy núi đá chạy tới nói gấp
+
+ 
+
+ Thưa Markham đại nhân, chúng tôi phát hiện mỏ Vàng.
+
+ 
+
+ Hả? Trần Văn Lâm vô cùng sửng sốt, không ngờ lại tìm được mỏ Vàng, hiện tại hắn đang thiếu tiền, chỗ tiền còn lại cũng không duy trì được lâu, mà nơi này thì khá hẻo lánh, có lẽ phải đi rất xa mới tìm được một chỗ có thành trì nhân loại, chỉ có giao dịch tại đó mới có thể có thêm tiền.
+
+ 
+
+ Nhưng hiện tại có mỏ Vàng, thì mọi chuyện dễ dàng hơn nhiều. Trần Văn Lâm không kịp chờ đợi liền nói
+
+ 
+
+ Ở chỗ nào, dẫn ta đi xem.
+
+ 
+
+ Binh sĩ kia vội đáp
+
+ 
+
+ Vâng thưa đại nhân. Thật ra thì cũng cách khu mỏ đá không xa lắm. Gần đó cũng phát hiện thêm một mỏ sắt khá lớn.
+
+ 
+
+ Không lâu sau đó, Trần Văn Lâm đi theo vị binh sĩ kia đến một vùng trũng nằm ở dưới chân núi đá, chỗ này cũng khá gần thác nước chảy từ trên núi xuống hồ nước.
+
+ 
+
+ Ở chỗ này, Trần Văn Lâm có thể dễ dàng nhận ra, lớp đá sỏi còn lẫn vào không ít những mảnh Vàng nhỏ, hoặc thậm chí là thấy rõ một mẩu Vàng bám trên cục sỏi. Khai thác Vàng ở nơi này không khó lắm, không cần vất vả như khai thác Kim Loại, người dân hoàn toàn có thể tự làm ra hệ thống đãi vàng vụn từ gỗ là có thể thu hoạch được Vàng, nhất là kiểu mỏ Vàng lộ thiên như thế này, thì khai thác lại càng dễ dàng.
+
+ 
+
+ Trần Văn Lâm quay sang dặn binh sĩ
+
+ 
+
+ Điều 20 người khai thác gỗ đến đây đãi vàng. Sau đó mỗi ngày thêm 5 người. Đạt đến 50 người thì dừng, không cần bổ sung. Còn nữa, người vận chuyển đá tiện thể cũng qua đây vận chuyển vàng luôn. Ngươi và một binh sĩ nữa làm nhiệm vụ canh gác, mỏ Vàng này vô cùng quan trọng, không được để xảy ra sự cố gì. Rõ chứ?
+
+ 
+
+ Binh sĩ kia vội vàng trả lời
+
+ 
+
+ Rõ thưa ngài!
+
+ 
+
+ Trần Văn Lâm nghĩ một chút rồi dặn thêm
+
+ 
+
+ Bây giờ ngươi đi sắp xếp, tiện thể báo cho bên khai thác đá, cử 20 người chuyển sang khai thác sắt, mỗi ngày bổ sung thêm 5 người, tới 200 người thì dừng lại. Cần thực hiện ngay. 
+
+ 
+
+ Trần Văn Lâm lúc này cảm thấy mình cực kỳ may mắn, và cũng vô cùng hạnh phúc. Mỏ Vàng này vô cùng lớn, cho dù hắn không phải chuyên gia, thì cũng có thể cảm nhận được mỏ Vàng lộ thiên này chứa nhiều Vàng thế nào. Trên mặt đã thấy nhiều Vàng như vậy, thì đào sâu xuỗng dưới, chắc chắn sẽ càng nhiều. Mỏ Vàng này xuất hiện chả khác gì đưa than sưởi ấm trong ngày tuyết rơi, xây dựng lãnh địa cần tiền, rất nhiều tiền. Hiện tại thì tiêu hao tiền có vẻ không tốn bao nhiêu, cũng vì lãnh địa mới lập. Nhưng nếu thành lập lâu dài, sẽ khác rất nhiều. Muốn dân tâm ổn định, không bất mãn với Lãnh Chúa, thì phải trả tiền công cho họ. Hiện tại lãnh địa mới được kiến thiết trở lại, ai cũng muốn để lãnh địa phát triển ổn định, nên sẽ không nhắc đến vấn đề tiền công, nhưng khi mà lãnh địa ổn định trở lại, tiền công là điều không thể thiếu. Bọn họ là Cư Dân, không phải là Nô Lệ, nên việc làm cho Lãnh Chúa, thì nhận tiền công từ Lãnh Chúa là điều hiển nhiên.
+
+ 
+
+ Nghĩ tới đây, Trần Văn Lâm vội vàng quay trở về lãnh địa, gặp vị binh sĩ đang canh gác ở đây dặn
+
+ 
+
+ Từ giờ, ta phong ngươi làm người quản lý nhân công. Ngay khi khai thác Vàng thành công, liền áp dụng chế độ trả tiền công cho những người làm thuê cho Lãnh Chúa.
+
+ 
+
+ Binh sĩ kia vội vàng cảm ơn rồi hỏi
+
+ 
+
+ Thưa Lãnh Chúa đại nhân, tiền lương áp dụng thế nào ạ?
+
+ 
+
+ Nghĩ nghĩ một chút, cảm thấy hơi mệt nhọc, Trần Văn Lâm liền nói
+
+ 
+
+ Chỉ cần là làm việc, từ khai thác, vận chuyển, hay canh giữ, đều được 1 Đồng mỗi ngày. Ngoài ra, lương thực hiện tại không phát miễn phí, 1 Đồng sẽ mua được 10 đơn vị Lương Thực. Tốt lắm, cứ như vậy mà thực hiện.
+
+ 
+
+ Người dân ở Seval cho Trần Văn Lâm cảm giác rất ngay thẳng, do khí hậu phương bắc lạnh giá, nên họ cũng rất cao lớn, khỏe mạnh. Một người đàn ông bình thường, không cần là chiến binh, cũng có thể dễ dàng đánh bại một con sói xám. Ở đây họ thờ phụng Thần Chiến Tranh Zeta, một trong những Trinity. Tính cách ngay thẳng, thường xuyên sử dụng nắm đấm để giải quyết mâu thuẫn, là những gì nói về tộc Nerz vùng Seval.
+
+ 
+
+ Về phần Binh Sĩ, họ càng đề cao tinh thần trung thực, trung thành với chủ nhân của mình, nhất là sự kính trọng của họ dành cho Lãnh Chúa. Nên Trần Văn Lâm cũng không có gì lo lắng khi giao cho binh sĩ việc trông coi mỏ Vàng, hoặc là quản lý tiền công của người dân. Sẽ không có chuyện họ gian lận. Nó không đơn giản chỉ ở tính cách, mà giống như tín ngưỡng vậy. Không được phép làm điều gì tổn hại đến Lãnh Chúa.
