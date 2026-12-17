@@ -1,0 +1,47 @@
+Chương 526. Cự nhân tàu lượn
+
+Chương 526; Cự nhân tàu lượn
+dfs 230 tàu lượn, là một loại cỡ nhỏ tàu lượn, nó hình thể cùng một khung máy bay chiến đấu không sai biệt lắm, có thể vận tải hơn mười người Chiến Sĩ, đại khái 2 tấn tải trọng lượng, cho nên, một lần hành động bên trong, phải vận dụng đại lượng loại này tàu lượn mới được.
+Mà bây giờ tàu lượn, thể tích bên trên, phải lớn ra một đoạn đến, đơn giản tựa như là một cái cự đại Hán bảo đồng dạng, to mọng bụng, lại như là một đầu mang thai hươu cái đồng dạng.
+me 321 "Cự nhân" tàu lượn, từ đầu phi cơ bên trên nhìn, cùng hậu thế siêu cấp máy bay trực thăng không sai biệt lắm.
+Nó lấy một cái trường 11 mét, rộng 15 mét, cao 32 mét rương hình khoang chứa hàng làm trung tâm, phía trước đầu phi cơ là có thể hướng hai bên mở ra vỏ sò hình khoang chứa hàng môn, có thể trực tiếp chứa vào thể tích lớn hàng hóa. Điểm ấy, cùng hậu thế cỡ lớn máy bay vận tải rất giống.
+Vì thuận tiện cỗ xe ra vào, khoang chứa hàng để trần cách mặt đất rất thấp cũng thiết kế đặc thù đường dốc. Đồng thời khoang chứa hàng để trần dùng kiên cố xương khung tăng cường, nhưng gánh chịu 22 tấn hàng hóa.
+Khoang chứa hàng sàn nhà diện tích ước 40 mét vuông, toàn bộ khoang chứa hàng dung tích đạt 108 mét khối. Ở chính giữa đoạn thiết kế thêm phụ trợ tấm ngăn về sau, nhưng vận chuyển 200 tên võ trang đầy đủ binh sĩ.
+Có thể nói, toàn bộ máy bay, đều là lấy cái này kho hàng làm trung tâm triển khai, tại khoang chứa hàng phía trên là một căn ống thép mối hàn n hình cấu tạo kim loại cánh Đại Lương, dùng làm bằng gỗ cánh sườn bảo trì nó cánh hình.
+Tướng so với cái kia trò trẻ con tàu lượn, loại này tàu lượn, đã so rất nhiều quốc gia nhất máy bay lớn còn càng lớn hơn!
+Có thể nói, cái này tàu lượn, là chuyên môn vì trèo lên Lục Anh nước làm chuẩn bị, hiện tại chỉ là lần đầu tiên thí nghiệm.
+Tại xâm lấn Bỉ trong chiến tranh, cũng không có sử dụng loại này tàu lượn, bởi vì không thích hợp, chỉ có tiểu xảo tàu lượn, mới có thể chuẩn xác địa hạ xuống cứ điểm đỉnh chóp, cầu lớn bên cạnh, loại này hạng nặng tàu lượn không thích hợp, đồng thời vậy không cần thiết.
+Khi mở ra kho hàng thời điểm, chỉ cần thấy được bên trong chiếc kia uy phong lẫm liệt xe tăng, liền biết thật không cần thiết.
+Loại này tàu lượn tải trọng 22 tấn, đương nhiên là vì vận chuyển chủ chiến xe tăng nghiên cứu chế tạo!
+Lính dù, chỉ có thể mang theo vũ khí hạng nhẹ trang bị, trên chiến trường, là tương đương bị động, nếu như bọn họ có chủ chiến xe tăng lời nói, cái kia lại khác biệt!
+Bởi vì tải trọng lượng có hạn, tàu lượn cũng không có mang theo bốn mười tấn báo đen 3 xe tăng, mà là 20 tấn báo đen 2 xe tăng, cái này chút xe tăng còn có một số tồn kho, đều trang bị đến Skow ngươi tư bên trong bộ đội đặc chủng bên trong, hết thảy hai mười chiếc, có nhóm này xe tăng, bọn họ liền có thể kiên trì đầy đủ thời gian!
+Xe tăng chiếm cứ kho hàng đại bộ phận dung tích, bị xảo diệu cố định lại, mà tại kho hàng một nửa khác bên trong, ở giữa đều là bọn họ đơn binh trang bị, 75 mm pháo không giật, chỉnh tề địa đặt ở trong rương, đồng dạng cố định trên sàn nhà, mà Chiến Sĩ, thì cưỡi tại hai bên trong không gian.
+Chở khách nhân số cũng không nhiều một khung tàu lượn, chỉ chở khách 50 tên Chiến Sĩ, mà cái này hai mười khung tàu lượn, chở khách một ngàn tên Chiến Sĩ, bọn họ chính là đám đầu tiên đổ bộ Brest nhân viên, bọn họ phải dựa vào những trang bị này, kiên trì đến đến tiếp sau bộ đội đến.
+Mà khác một phương diện, muốn đem cái này chút tàu lượn dẫn dắt đi, cũng là không dễ dàng, ở đời sau trong lịch sử, nước Đức công trình sư không thể không vắt hết óc, muốn ra các loại biện pháp tới.
+Tỉ như, đầu tiên là sử dụng ba khung máy bay vận tải dẫn dắt, kết quả phát hiện, tính nguy hiểm quá cao, đơn giản liền là không trung xiếc đi dây a!
+Về sau, lại đổi dùng hai khung he 111 máy bay tới dẫn dắt, vì để tránh cho nguy hiểm, dứt khoát trực tiếp đem hai khung máy bay từ giữa đó liều nhận, tại song phi cơ cánh chỗ tiếp hợp gia tăng một đài ngoài định mức động cơ, hình thành he 111z loại này đặc biệt máy bay, mới xem như giải quyết dẫn dắt nan đề.
+Cũng may hiện tại đã không có vấn đề gì, nước Đức đã có tiên tiến châu tế máy bay ném bom, Junkers ju 290 máy bay ném bom, loại này tiên tiến bốn động cơ cỡ lớn máy bay ném bom, hoàn toàn là có thể dẫn dắt me 321 tàu lượn.
+Hiện tại, chính là như vậy tràng cảnh, hai mười khung Juncker 290 máy bay ném bom, đã vào chỗ, bọn chúng đằng sau, dẫn dắt cồng kềnh me 321 tàu lượn chuẩn bị lên không.
+Làm một cái hạng nặng tàu lượn. 321 hết thảy có năm tên đội bay thành viên, nó bên trong phi hành viên 1 tên, sĩ quan truyền tin 1 tên, chở khách chỉ huy viên 1 tên, tay súng máy 2 tên. Trên máy cố định vũ khí vì đầu phi cơ khoang chứa hàng trên cửa bộ tả hữu duỗi ra 9 mm mg 15 súng máy.
+Hiện tại, phi công cũng đang khẩn trương tiến hành lấy trước khi cất cánh công tác chuẩn bị, mặc dù chiếc máy bay này không có động cơ, nhưng là tại cất cánh thời điểm, vậy nhất định phải mượn nhờ ngoại lực mới được.
+"Hoàn thành trước khi cất cánh chuẩn bị, có thể cất cánh." Phi công hô.
+"00 số 1, có thể cất cánh." Sĩ quan truyền tin tại vô tuyến điện bên trong hô.
+Lập tức, phía trước Juncker 290, bốn đài động cơ mã lực toàn bộ triển khai, cánh quạt đang điên cuồng chuyển động, thôi động cái này khung cỡ lớn máy bay ném bom tại trên đường chạy trượt chạy.
+Đi theo, lóe sáng ánh lửa, chiếu sáng tất cả mọi người con mắt.
+me 321 thân máy bay hai bên, trói chặt bốn cái nâng lên hỏa tiễn, hiện tại, cái này bốn cái nâng lên hỏa tiễn, cùng một chỗ châm lửa! Nóng bỏng hỏa diễm, chiếu sáng toàn bộ đường băng.
+Juncker 290 nếu như kéo lấy cái này khung tàu lượn cất cánh lời nói, cần trọn vẹn một ngàn năm trăm mét đường băng, vì có thể thoải mái hơn địa bay lên, cho nên nó nhất định phải mượn nhờ nâng lên hỏa tiễn.
+Cái này đồng thời cũng là Messesian công ty sớm nhất hỏa tiễn nâng lên máy bay.
+Theo nâng lên hỏa tiễn châm lửa, phía trước máy bay ném bom, lập tức liền nhẹ nhõm không ít, khoảng chừng trượt chạy hơn tám trăm mét, liền dẫn dắt tàu lượn, đằng không mà lên, tiến nhập trong bóng tối!
+Ở phía sau, thứ hai khung Juncker 290, đã muốn chuẩn bị bay lên.
+Một khung, tiếp một chút.
+Reinhardt liền đứng tại đường băng một mặt, nhìn xem bộ đội xuất chinh, liền như là một thanh ra khỏi vỏ kiếm, đâm về người Pháp trái tim.
+"Úc, không!" Đột nhiên, trên đường chạy người lớn tiếng hô.
+Chỉ gặp một khung me 321 tàu lượn, tại cất cánh thời điểm, chỉ có bên trái nâng lên hỏa tiễn châm lửa, phía bên phải nâng lên hỏa tiễn thế mà ngoài ý muốn mất linh!
+Dạng này, đưa đến tàu lượn lệch hàng, nó hướng về bên phải lệch! Đồng thời, phản tác dụng tác phẩm tâm huyết dùng tại dây kéo bên trên, mắt thấy cùng phía trước dẫn dắt cơ yếu đụng phải!
+Trong lúc nguy cấp, tàu lượn phi công, nhấn nút, phía trước dẫn dắt câu thoát ly.
+Bỏ rơi bao phục, phía trước Juncker 290 lập tức liền dễ dàng, hướng về phía trước tuột tường một đoạn, nhanh chóng cất cánh, mà phía sau tàu lượn, cuồn cuộn lấy hướng về một bên trượt, vọt tới một bên mặt cỏ bên trong.
+Xe cứu hỏa, xe cứu thương, nhanh chóng hướng về mặt cỏ bên kia mà đi, bên này, quan chỉ huy thanh âm vẫn như cũ kiên định; "Tiếp tục cất cánh!"
+Đây chính là chiến tranh, không thể e ngại bất kỳ nguy hiểm nào! Cho dù là người trước mặt ngược lại xuống, đằng sau, cũng phải tiếp lấy xông về phía trước!
+Bên kia, ánh lửa đã dấy lên, làm bằng gỗ kết cấu, vải bạt được da tàu lượn, đã bị đốt, mà bên này, vẫn tại cất cánh!
+Làm bộ đội đặc chủng, mỗi một thiên, đều phải làm cho tốt chết chuẩn bị, vì Germany, cam nguyện chịu chết!
+(Xin hãy vote 910 điểm đánh giá chất lượng cuối chương ủng hộ conver. Cảm ơn.)

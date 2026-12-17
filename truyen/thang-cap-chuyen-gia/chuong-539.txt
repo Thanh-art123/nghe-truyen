@@ -1,0 +1,77 @@
+Chương 537. Adt sắp xếp
+
+Chương 537; Adt sắp xếp
+Lần này chiếm lĩnh chiến tranh phá hủy Tinh Linh tộc cùng Ải Nhân tộc vừa mới hưng dựng lên trụ sở.
+Ở chiến tranh sau khi kết thúc, Tinh Linh tộc cùng Ải Nhân tộc lại bắt đầu lại từ đầu kiến tạo nổi lên chính mình chỗ ở. Còn con số khổng lồ Ottos thực thể, Hoa Vân thì đưa chúng nó sắp xếp ở Bagnell lãnh địa bên trong đầm lầy khu vực bên trong.
+Hoa Vân ngồi ở hội nghị trong đại sảnh, xoa xoa huyệt Thái Dương.
+Tinh Linh tộc cùng Ải Nhân tộc lãnh địa khởi công xây dựng, lực ma xử lý, còn có Bagnell lãnh địa bên trong chủng tộc thành tâm cống hiến sức lực. Từng kiện sự chất thành một đống cần Hoa Vân xử lý, này không khỏi làm hắn cảm thấy đau đầu.
+Bagnell muốn đi chinh phục lãnh địa bên trong chủng tộc, vì lẽ đó những việc này chỉ có thể giao cho Hoa Vân đến xử lý.
+May là, bên cạnh còn có Adt ở. Tuy rằng Adt đối với chuyện xử lý còn có chút mới lạ, nhưng Hoa Vân nhận ra được Adt ở xử lý một số vấn đề trên có hắn đặc biệt kiến giải.
+Hoa Vân không nghĩ tới, Adt lại còn là một cái tốt quản lý nhân tài.
+Lãnh địa chỉ có thống lĩnh là còn thiếu rất nhiều, lấy Bagnell tính cách, là lại phải đi xử lý những kia vụn vặt sự. Vì lẽ đó, Hoa Vân liền dự định bồi dưỡng Adt, giúp Bagnell xử lý lãnh địa bên trong vấn đề. Làm Hoa Vân đem ý nghĩ này nói cho Bagnell thời điểm, Bagnell liền do dự đều không có do dự liền đồng ý.
+"Adt! Bôn Lôi chạy đi đâu rồi?"
+Hết bận sự tình sau khi, Hoa Vân lúc này mới nhớ tới chừng mấy ngày chưa thấy Bôn Lôi.
+"Ngày hôm trước còn nhìn thấy bôn Lôi đại ca ở, hai ngày nay liền không có gặp lại được nó." Adt lắc lắc đầu.
+"Bôn Lôi đại ca?"
+Hoa Vân nhất thời có chút dở khóc dở cười. Adt lại gọi Bôn Lôi là đại ca, lấy Bôn Lôi cá tính, Hoa Vân suy đoán nên Bôn Lôi ép buộc Adt la như vậy.
+Hoa Vân cũng chỉ là thuận miệng như thế vừa hỏi mà thôi, cũng không có đem Bôn Lôi biến mất hai ngày sự để ở trong lòng. Bôn Lôi yêu thích chạy ở bên ngoài cũng không phải một lần hai lần, dài nhất ghi chép nửa tháng không có trở về cũng là bình thường.
+Cạch cạch! Môn đột nhiên vang lên.
+"Đi vào!"
+Sophia đẩy cửa phòng ra, vội vàng nói; "Thống lĩnh đại nhân! Liệt Hỏa Quỷ thủ lĩnh Bisad muốn gặp ngài."
+Liệt Hỏa Quỷ thủ lĩnh Bisad, nó tới làm cái gì?
+Hoa Vân cùng Adt hai mặt nhìn nhau.
+Trước lúc này Ottos thực thể tìm khắp nơi cả tòa Đức Tát Khoa sơn mạch, cuối cùng tìm tới hai cái mật đạo, trong đó một cái là từ Đức Tát Khoa sơn mạch bắc bộ chân núi đi về đỉnh núi, mà mặt khác một cái nhưng là từ Đức Tát Khoa sơn mạch đỉnh chóp đi về ngoài một cái sơn mạch.
+Chiếm lĩnh chiến tranh mới vừa kết thúc, Hoa Vân liền để Ottos thực thể đi tìm qua, vẫn là không tìm được Liệt Hỏa Quỷ môn cùng Lục Linh thánh tộc người. Hoa Vân suy đoán, Liệt Hỏa Quỷ môn cùng Lục Linh thánh tộc người đã sớm trốn xa.
+Vào lúc này, Liệt Hỏa Quỷ lại vòng trở lại làm cái gì?
+Hoa Vân đáy lòng cảm thấy hết sức kỳ quái, đã chạy trốn Liệt Hỏa Quỷ lại lần nữa hồi tới làm cái gì?
+"Để hắn đi vào!" Hoa Vân vung tay xuống.
+"Phải!"
+Sophia ở trả lời thời khắc, lén lút liếc Hoa Vân một chút, chợt liền đưa mắt cấp tốc thu hồi. Người đàn ông này đã trở thành thống lĩnh.. Trước đây quen biết hắn thời điểm, hắn mới chỉ là một tên Khống Thần giai cường giả mà thôi.
+Sophia trong đầu không khỏi hiện ra nhìn thấy Hoa Vân từng hình ảnh, độc chọn ám hắc chi thành cụ Phong liệp thủ đoàn, sau khi bị thụ ma mang đi. Nguyên bản còn tưởng rằng Hoa Vân chết chắc rồi, lại không nghĩ rằng Hoa Vân không chỉ không có chuyện gì, hơn nữa còn thu phục 10 vạn thụ ma. Tiếp theo, chính là đại chiến Hải tộc đại quân, đồng thời còn ở bước ngoặt nguy hiểm đột phá thực lực giới hạn, đạt đến thống lĩnh thực lực.
+Hiện tại, càng là thu phục trăm vạn Ottos thực thể, đánh bại lực ma quân đoàn, cũng đang cùng Cương Nhận đối kháng bên trong, thu được lợi ích lớn nhất. Thần bí Hoa Vân, đều là đang không ngừng sáng tạo kinh hỉ. Mỗi khi mọi người cũng bắt đầu lúc tuyệt vọng, Hoa Vân nhưng luôn có thể ngăn cơn sóng dữ. Bất tri bất giác, Sophia cánh cửa lòng bên trong gieo xuống một viên không tên hạt giống.
+"Sophia?"
+"Hả? Thực sự là xin lỗi, ta lập tức đi để Bisad đi vào."
+Sophia ngẩn ra, lúc này mới ý thức được mình còn có chính sự không có làm. Nói xong, nàng lập tức đi ra ngoài phòng.
+Sau đó, một tên cả người da dẻ nam tử đi vào.
+Hình dạng có chút mơ hồ, bất quá xem tên nam tử này trên người đặc thù, hẳn là Liệt Hỏa Quỷ thủ lĩnh Bisad không sai rồi.
+Ngoại trừ Bisad bên ngoài, còn có một cái khác người quen cũng tới. Lục Linh thánh tộc tộc trưởng —— Bullock. Chỉ có điều, hiện tại Bullock dáng dấp có chút chật vật, bởi vì hắn là bị Bisad lôi đi tới.
+Bullock ngẩng đầu lên, vừa thấy được Hoa Vân, cấp tốc cúi đầu, cả người không tự chủ được run rẩy lên.
+"Liệt Hỏa Quỷ bộ tộc tộc trưởng đương nhiệm Bisad gặp thống lĩnh đại nhân!" Đem Bullock đầu đè xuống đất, Bisad quỳ một chân xuống đất, quay về Hoa Vân cung kính được rồi cái đại lễ.
+"Đứng lên đi!" Hoa Vân nhàn nhạt nhấc lên tay.
+"Tạ thống lĩnh đại nhân!" Bisad có chút mừng rỡ đứng lên, sau đó đối với Hoa Vân nói rằng; "Thống lĩnh đại nhân! Thuộc hạ lần này tới là muốn nhờ vả Bagnell thống lĩnh đại nhân."
+"Nhờ vả?" Hoa Vân đứng lên, trên dưới quét lượng dưới Bisad.
+"Đúng! Bisad nguyện suất lĩnh Liệt Hỏa Quỷ bộ tộc hết thảy tộc nhân làm thống lĩnh đại nhân cùng Bagnell đại nhân cống hiến." Bisad nói tới chỗ này, chỉ vào trên đất Bullock đối với Hoa Vân nói rằng; "Cái này lễ vật đại biểu thuộc hạ quyết tâm, không biết thống lĩnh đại nhân có hài lòng hay không?"
+Nhìn không dám ngẩng đầu Bullock, còn có một mặt quyến rũ Bisad, Hoa Vân đã rõ ràng Bisad ý đồ đến.
+Hoa Vân gõ gõ bàn, nhạt tiếng nói; "Thoả mãn! Tại sao không hài lòng?"
+"Thống lĩnh đại nhân thoả mãn, là thuộc hạ vinh hạnh.."
+"Ngươi lễ vật ta rất hài lòng, cho tới ngươi muốn nương nhờ vào Bagnell sự, ta không cách nào làm chủ, chuyện này đến các loại (chờ) Bagnell thống lĩnh trở về ra quyết định sau. Ngươi trước tiên mang ngươi bộ tộc rời khỏi, các loại (chờ) có tin tức sau đó, ta lại phái người đi thông báo ngươi." Hoa Vân đánh gãy Bisad.
+"Thống lĩnh đại nhân! Ta.."
+"Không cần nhiều lời, đi ra ngoài đi. Còn có, đem Bullock giao cho ngoài cửa thủ vệ." Hoa Vân không kiên nhẫn vung tay xuống.
+"Vâng.."
+Bisad vẻ mặt đau khổ, xoay người kéo đáng thương Bullock lùi ra.
+Adt nhìn theo Bisad rời khỏi, đáy lòng tràn đầy nghi hoặc, không khỏi nhìn Hoa Vân một chút. Há miệng, cuối cùng vẫn là không có hỏi lên.
+"Adt! Có vấn đề gì, ngươi liền hỏi đi."
+"Đại nhân! Adt không hiểu, Liệt Hỏa Quỷ bộ tộc thực lực không tầm thường, tại sao đại nhân ngươi không nhân cơ hội đưa chúng nó cho nhận lấy đến? Nếu là Cương Nhận thống lĩnh phát hiện bị lừa rồi, lại tiến hành một lần chiếm lĩnh chiến tranh, chúng ta cũng có người có thể chống đối a?"
+Theo Adt, Bagnell mấy ngày nay chiêu mộ mấy chục chủng tộc, gộp lại cũng không có Liệt Hỏa Quỷ thực lực mạnh. Nếu như có thể thu đến Liệt Hỏa Quỷ này một bộ tộc, Bagnell lãnh địa chủng tộc thực lực chí ít sẽ tăng lên một cái cấp độ.
+"Thu! Đương nhiên muốn thu, bất quá không phải hiện tại." Hoa Vân ý tứ sâu xa cười cợt.
+"Không phải hiện tại?" Adt vẫn như cũ không hiểu.
+"Ngươi có biết vì sao Liệt Hỏa Quỷ sẽ ở hiện tại đến gia nhập chúng ta lãnh địa sao?" Hoa Vân hỏi ngược một câu.
+"Không biết!" Adt thành thật lắc lắc đầu.
+Hoa Vân giải thích; "Bởi vì ở Cương Nhận lãnh địa bên trong đã không có Liệt Hỏa Quỷ đất dung thân, nếu như ngươi thân là một người thống lĩnh, sẽ bỏ qua cho một cái tóm chính mình tiền thù lao, nhưng cũng không làm việc chủng tộc sao? Vào lần này chiếm lĩnh trong chiến tranh, Cương Nhận tổn thất to lớn nhất, hắn đáy lòng khẳng định kìm nén một đám lửa. Lực ma đã bị chúng ta bắt được, Cương Nhận không cách nào cầm lực ma hả giận, chỉ có thể đem khí xuất hiện ở Liệt Hỏa Quỷ trên người. Mà Liệt Hỏa Quỷ cũng không phải đứa ngốc, chúng nó biết lần này chiếm lĩnh chiến tranh sau khi, là không có cách nào ở Cương Nhận lãnh địa nội sinh tích trữ, cho nên mới tìm chúng ta."
+Kinh Hoa Vân như thế một giải thích, Adt bỗng nhiên tỉnh ngộ nói; "Ồ.. Hóa ra là như vậy. Nếu đàn này Liệt Hỏa Quỷ như thế đáng ghét, là Hà đại nhân ngài vẫn là có ý định muốn thu lại chúng nó?"
+"Những này Liệt Hỏa Quỷ nhưng là một đám mạnh mẽ gia hỏa, đưa chúng nó chắp tay tặng người, không phải quá đáng tiếc?"
+"Adt vẫn là không rõ ràng lắm!"
+"Liệt Hỏa Quỷ là phản bội Cương Nhận không sai, nhưng cũng không nhất định biểu thị chúng nó chính là vĩnh viễn người phản bội. Cho nên ta hiện tại không thu chúng nó, là muốn cho chúng nó biết làm người phản bội kết cục. Cương Nhận sẽ không bỏ qua cho chúng, nhất định sẽ phái người tới đối phó chúng nó. Chờ chúng nó hấp thụ đầy đủ giáo huấn, khắc sâu ấn tượng sau khi chúng ta lại nhận lấy chúng nó. Nói như vậy.." Hoa Vân nói tới chỗ này, không có tiếp tục nói thêm gì nữa.
+Adt đôi mắt sáng ngời, đỡ lấy Hoa Vân bổ sung xuống; "Liệt Hỏa Quỷ không chỉ sẽ cảm kích chúng ta, cũng sẽ đối với chúng ta càng thêm khăng khăng một mực. Có giáo huấn sau khi, chúng nó sẽ không dễ dàng phản bội. Lại thêm vào ân cứu mạng, chúng nó cũng sẽ không ở sau đó chiếm lĩnh trong chiến tranh lười biếng."
+"Ừm! Không sai!"
+Hoa Vân khen ngợi gật gật đầu. Adt đầu óc xác thực linh hoạt, một điểm liền thông. Nếu như thuộc hạ nhiều hơn chút như Adt nhân tài như vậy, Hoa Vân nhưng là ung dung hơn nhiều.
+Hoa Vân sau đó nói rằng; "Adt! Chuyện này giao cho ngươi tự mình đi làm, 100 tên Chimera kỵ sĩ cùng 50 vạn Ottos thực thể, còn có cái khác thu nạp chủng tộc giao tất cả cho ngươi đi chỉ huy. UU đọc sách (www. uukanshu. com) cho tới dùng như thế nào chúng nó, liền xem chính ngươi."
+"Ta? Đại nhân ngài để ta làm chuyện này.."
+Adt sững sờ. Khi nghe đến 100 tên Chimera kỵ sĩ cùng 50 vạn Ottos thực thể, còn có cái khác thu nạp chủng tộc giao tất cả cho hắn sau, hắn càng là dại ra ở tại chỗ.
+Đây cơ hồ tương đương với lãnh địa bên trong một nửa binh lực, Hoa Vân lại giao cho hắn. Adt chưa từng nghĩ tới, chính mình sẽ có thống ngự nhiều như vậy binh lực một ngày. Hắn mơ ước lớn nhất, chính là ở Hoa Vân bên người làm được lắm tùy tùng mà thôi.
+"Đại nhân! Vạn vạn không được, ta chỉ là tùy tùng mà thôi, chuyện này ta e sợ không làm được.." Adt liên tục xua tay.
+"Đừng tìm ta nói không làm được. Ngươi nếu muốn muốn thân phận của ngươi bây giờ, ngươi không phải một cái đơn giản tùy tùng. Ngươi là ta Hoa Vân tùy tùng, nhớ kỹ, ngươi là thống lĩnh tùy tùng. Hiểu chưa? Nếu như ngươi không làm được, vậy ngươi cũng không xứng làm ta tùy tùng." Hoa Vân biến sắc.
+Không xứng làm tùy tùng..
+Adt sợ nhất chính là câu nói này, theo Hoa Vân thân phận ngày càng tăng lên, hắn vẫn lo lắng chính mình sẽ bị Hoa Vân cho vứt bỏ. Lấy Hoa Vân thân phận bây giờ, chỉ cần hắn đưa tay một hô, muốn làm hắn tùy tùng người khẳng định là đếm không xuể.
+Hoa Vân biết rõ, cũng không phải Adt năng lực không được, mà là Adt tính cách nhu nhược, này cùng Adt từ nhỏ ở Tragg bộ lạc lớn lên có quan hệ. Vì lẽ đó, Hoa Vân không thể không bức một cái Adt.
+Dù sao, Hoa Vân không thể vẫn luôn chờ ở vực sâu bên trong quản lý Bagnell lãnh địa bên trong chủng tộc, mà Bagnell bản thân cũng lười đi quản lý. Vì lẽ đó, Hoa Vân liền chọn lựa Adt. Ở năng lực phương diện, Adt không có bất kỳ vấn đề gì. Thậm chí ở xử lý vụn vặt sự tình trên, so với Hoa Vân mạnh hơn nhiều lắm. Chỉ là Adt tính cách nhu nhược, làm việc sợ hết chỗ nọ đến chỗ kia. Muốn giải quyết Adt thiên tính vấn đề, cái kia chính là thả hắn đứng ở địa vị cao trên đi xử lý sự tình. Các loại (chờ) Adt chậm rãi thích ứng sau đó, xử lý lãnh địa bên trong sự tình nhất định sẽ thành thạo điêu luyện.
