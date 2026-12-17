@@ -1,0 +1,129 @@
+Chương 200: Một tầng tên là CYZ hiệu ứng mây đen (2)
+
+Chương 200; Một tầng tên là CYZ hiệu ứng mây đen (2)
+
+Tiếp đó, trừ CYZ hiệu ứng "Không thể cắt giảm tính chất" hoặc có lẽ là "Cố định tính chất" Phát hiện.
+
+TDD chân chính làm cho người duy trì chính mình thời gian tuyến ổn định nguyên lý liền tại sau này trong nghiên cứu bị phát hiện.
+
+Dù sao, chỉ dựa vào nhìn một chút trên tay TDD kim đồng hồ vị trí, liền có thể duy trì chính mình tại 【 Tuần hoàn 】 bên trong cá thể thời gian tuyến ổn định ——
+
+Vô luận như thế nào nghĩ, cái này đều thực tại là rất kỳ quái.
+
+Hơn nữa, tất nhiên CYZ hiệu ứng có thể khiến người ý thức được chính mình thời gian tuyến vấn đề đồng thời duy trì ổn định, như vậy vì cái gì TDD lúc sử dụng dài sẽ cùng người sử dụng CS giá trị cao thấp có liên quan?
+
+"Quả nhiên tự sự học bộ đám người kia sai!" 
+
+"Ta liền nói làm sao có thể dựa vào như vậy một điểm CYZ hiệu ứng liền có thể đối kháng thời gian tuyến thiết lập lại hiệu ứng." 
+
+"TDD vận hành mấu chốt ở chỗ lợi dụng CYZ hiệu ứng đối với CS giá trị, cũng chính là người đeo ý thức ngăn cách tính chất." 
+
+Cái này rất dễ lý giải, đối với đeo TDD hành động thành viên, cũng không phải CYZ hiệu ứng trợ giúp bọn hắn đối kháng song thời gian tuyến bản thân.
+
+Mà là CYZ hiệu ứng xem như một cái người đeo bản thân ý thức cùng ngoại giới sự vật qua lại một cái "Ghi chép khí".
+
+Nó đem người đeo ý thức độc lập đi ra, tiếp đó căn cứ vào hắn "Siêu thời gian tuyến " Tùy thời đem hắn bắn ra đến chính xác thời gian tuyến, hoặc có lẽ là liên minh ghi chép thời gian tuyến bên trong.
+
+"Cho nên, người đeo trạng thái một khi cùng xem như ghi chép khí TDD ghi chép trạng thái không phù hợp, hắn CS giá trị liền sẽ không bị lập tức đồng bộ, CYZ hiệu ứng sẽ tính toán đem hắn đồng bộ đến cái tiếp theo RSI giá trị ổn định thời gian khu vực." 
+
+"Cuối cùng đạt tới tại hắn chủ quan góc nhìn xem ra, thời gian tuyến duy trì ổn định kết quả." 
+
+Nói thực ra, cái này kết luận thế nhưng là hoàn toàn ra khỏi nghiên cứu tầng đoán trước.
+
+Tại đối với thi hành tầng kết luận hồi báo bên trên, liễu nhiên nâng một cái rất hình tượng ví dụ.
+
+"Để cho ta nhóm đem thời gian tuyến thật xem như tuyến tính chất đến đối đãi, như vậy cá thể thời gian tuyến kéo dài, liền giống như hắn cầm lấy một cái cọng lông đoàn một mực đi lên phía trước, sau lưng lưu lại tuyến chính là hắn lịch sử quỹ tích." 
+
+"Tuần hoàn cùng thiết lập lại liền giống hắn muốn đi lên phía trước lúc, đột nhiên phát hiện trên đất bằng nhiều một cái hố, bình thường tới nói, hắn duy nhất có thể làm chính là rơi vào trong hố lại bò lên." 
+
+"Chúng ta đều biết, Conan vũ trụ thời gian tuyến tiến lên là dựa theo tiết điểm tới lưu trữ, cái này ‘Hố’ liền tương đương với lưu trữ điểm." 
+
+"Tiếp đó, trên lý luận, rơi vào trong hố người này liền bên trên không tới." 
+
+"Lúc này song thời gian tuyến liền sẽ nhân lúc cháy nhà mà đi hôi của, nó sẽ trợ giúp rơi vào 【 Tuần hoàn 】 người leo đi lên, nhưng mà nó sẽ xách một cái yêu cầu." 
+
+Đã có thi hành tầng nghị viên phản ứng qua tới.
+
+"Bọn chúng sẽ muốn cầu ngươi dùng tới bọn chúng cung cấp mới cọng lông đoàn, đối với a?" 
+
+"Là như thế này," Liễu nhiên gật gật đầu, "Hơn nữa rõ ràng tất cả cá thể thời gian tuyến đều có chính mình kéo dài bản năng, lưu tại trong hố liền mang ý nghĩa từ bỏ tương lai." 
+
+"Bởi vậy, 【 Tuần hoàn 】 tạo thành thời gian tuyến hỗn loạn, cái gọi là mùa đông tại mùa hè đằng sau liền hoàn toàn không cần lo lắng, thậm chí hôm qua vào ngày mai hôm trước cũng là như thế." 
+
+"Chỉ cần ly khai ‘Hố’ thời điểm, người nắm giữ trong tay cọng lông đoàn bị đổi thành càng thêm ‘Hợp lý’ giây mới đoàn liền đi." 
+
+"Mà xem như ‘Ghi chép khí’ TDD tác dụng cũng liền rất sáng tỏ." 
+
+"Nó sẽ tại đáy hố người kia tiếp nhận song thời gian tuyến đưa qua tới ‘Giây mới đoàn ’ tại hắn trèo lên trên thời điểm, cho cái kia giây mới đoàn ‘Cao cấp ’." 
+
+"Đem hắn đi qua 【 Lịch sử tiến trình 】 y nguyên không thay đổi sang băng đến mới thời gian tuyến bên trên, để nó có tính liên tục." 
+
+"Dạng này chờ hắn một lần nữa trở lại trên mặt đất lúc, trong tay hắn dây móc vẫn là tương đương tại ban sơ cái kia." 
+
+—— Cái này cũng là TDD sử dụng thời gian cùng CS giá trị móc nối nguyên nhân.
+
+"CS giá trị liền giống như người này từ ‘Đáy hố’ bò tới mặt đất cần thiết ‘Thể lực ’ 【 Tuần hoàn 】 cùng 【 Thiết lập lại 】 thời gian hoặc trình độ liền giống như là ‘Hố’ lớn nhỏ cùng sâu cạn." 
+
+"Nếu như người này bò không bên trên ‘Hố ’ như vậy TDD lại như thế nào sang băng cũng không có dùng, hắn chỉ có thể mượn nhờ song thời gian tuyến trợ giúp, mà tại hắn leo lên ‘Hố’ sau, biểu hiện ra tới chính là hắn vẫn là bị thiết lập lại." 
+
+"Mà 【 Kudo Shinichi 】 tiềm thức ba động, hoặc có lẽ là nhìn chăm chú, cùng hắn nói là một cái ‘Hố ’ càng giống là ‘Hắc động ’ cái này cũng liền biểu hiện ra những cái kia đặc khiển đội viên cơ hồ là trong nháy mắt, không có bất luận cái gì giãy dụa liền bị ‘Hợp lý hoá’ nguyên nhân." 
+
+"Ta minh bạch." 
+
+Một tên thi hành tầng nghị viên gật gật đầu, tiếp đó hắn đối với trong văn kiện bị đặc biệt đánh dấu đi ra cái kia "Mới đặc tính" Đưa ra nghi vấn
+
+"Ngươi nói ở trong đó mấu chốt nhất kỳ thực là CYZ hiệu ứng ‘Cố định tính chất ’?" 
+
+"Là !" 
+
+Tương lai CYZ hiệu ứng sở nghiên cứu sở trưởng, liễu nhiên lúc đó liền kích động đứng lên.
+
+"Một cái ghi chép khí cần có nhất đặc điểm là cái gì? Không thể sửa đổi cùng với tính ổn định!" 
+
+"Chúng ta xác nhận, CYZ hiệu ứng là vĩnh viễn sẽ không tiêu thất ! Nó cố định tồn tại! Hơn nữa tại tồn tại đồng thời, liền để họ sử dụng người bởi vì cố định tính chất mà có duy nhất tính chất!" 
+
+"Những cái kia CYZ hiệu ứng cùng hắn nói là tiêu thất, càng không bằng nói là đem cái kia đoạn 【 Lịch sử tiến trình 】 neo chắc tại đi qua!" 
+
+Lần này hình chiếu đi ra thí nghiệm thiết kế liền có một chút phức tạp.
+
+Cuối cùng tới nói, CYZ sở nghiên cứu phân biệt sử dụng thời gian tinh thể cùng CYZ hiệu ứng phân biệt đối với 【 Tuần hoàn 】 bên trong cùng một chuyện tiến hành quan hệ ——
+
+Tỉ như đem Conan đến trường sẽ đi ngang qua hai cái cây, phân biệt dùng thời gian tinh thể cùng CYZ hiệu ứng tham dự thiết bị đem hắn chặt ngã.
+
+"Thời gian tinh thể cái kia một tổ tại 【 Tuần hoàn 】 kết thúc sau trực tiếp bị khôi phục, mà CYZ hiệu ứng cái kia một tổ không có, 【 Thực tế thời gian tuyến 】 không thể không đối nó ‘Hợp lý hoá ’ một lần nữa dời chỗ trồng một khỏa qua tới." 
+
+Lúc đó, liễu nhiên âm thanh đều tại phát run.
+
+"Ý vị này... Ý vị này..." 
+
+"Ý vị này chỉ cần chúng ta có đầy đủ CYZ hiệu ứng, thậm chí có thể... Thậm chí có thể phản qua tới tính toán đem song thời gian tuyến mỗi một cái thời khắc đều giao phó cố định tính chất!" 
+
+"Dạng này 【 Tuần hoàn 】 liền trực tiếp bị cưỡng ép kết thúc !" 
+
+Bất quá rõ ràng hiện tại là làm không được, thi hành tầng cuối cùng chỉ có thể đem hắn xếp vào một cái tương lai được tuyển chọn phương án.
+
+...
+
+Mà theo nghiên cứu tiến thêm một bước cùng với liên minh phát triển ——
+
+Tỉ như tại thời gian tuyến đảo ngược tạo thành ba tên liên minh thành viên rơi ra vũ trụ sau, hắn "Vượt vũ trụ tính" Liền nhận được nghiệm chứng.
+
+Sau đó tại đối với Xích Ma pháp phát hiện, thì nghiệm chứng hắn vạn dùng tính chất, hay là một loại nào đó tăng cường hiệu dụng "Thôi hóa tính chất".
+
+Còn có, tại đối với tiến sĩ Agasa cùng Mori Ran "Phá thiết lập" Quá trình trong nghiên cứu, cùng với nhất là mấu chốt, đối với Kuroba Kaito cùng Koizumi Akako quyết liệt quá trình trong nghiên cứu.
+
+Sở nghiên cứu lại phát hiện hắn mới quan hệ tính chất.
+
+Thậm chí cái này cái gọi là "Khả năng quan hệ tính chất" liền bắt đầu mang theo nhất định duy tâm tính chất ——
+
+Thậm chí CYZ hiệu ứng sở nghiên cứu đều không xác định nên gọi làm "Ý thức quan hệ tính chất" vẫn là cái gọi là "Khả năng ( Kịch bản ) quan hệ tính chất".
+
+Đối mặt CYZ hiệu ứng sở nghiên cứu nghiên cứu viên, lúc đó, tiến sĩ Agasa liền có chút khó xử gãi đầu một cái, hắn cũng không rõ ràng đến cùng nên như thế nào hình dung loại cảm giác này.
+
+"Nếu như để cho ta đánh một cái hình tượng ví dụ tới nói lời nói." 
+
+"Liền tựa như ta phát minh thất bại chuyện này, kỳ thực cái này rất bình thường, ngươi suy nghĩ một chút, cái nào nhà phát minh không có trải qua hàng trăm hàng ngàn lần thất bại đâu?" 
+
+"Nhưng mà liền giống như lúc nào cũng có người tại trong đầu nhắc nhở ngươi, nói cho ngươi trong đó một lần thất bại rất dị thường một dạng, chính là... Chính là..." 
+
+"A! Đối với !" Tiến sĩ Agasa vỗ tay một cái tâm, "Chính là một loại rất khó chịu, thường xuyên quên, tiếp đó nhớ lại cảm giác!"

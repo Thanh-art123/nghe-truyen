@@ -1,0 +1,147 @@
+Chương 12: TDD—— Tuyến thời gian biến động thiết bị đo lường
+
+Chương 12; TDD—— Tuyến thời gian biến động thiết bị đo lường
+
+Lâm Thăng cũng không có nghĩ tới sự tình sẽ như thế thuận lợi.
+
+Chẳng lẽ là bởi vì chính mình bị chia làm "Nhân vật phản diện" Trong trận doanh dẫn đến chính mình tại thiết lập trụ sở dưới đất hoặc phòng thí nghiệm thu được một ít tăng thêm sao?
+
+Hết thảy đều khởi nguyên từ Lâm Thăng tại nội tâm quyết định ngày thứ hai.
+
+Tại một ngày trước, cái kia trầm mặc cả một buổi chiều toàn bộ buổi tối, Lâm Thăng đều tại vì xây dựng một cái tổ chức làm kế hoạch.
+
+Liền giống kiếp trước mọi người đem Conan thế giới bên trong đối kháng song phương xưng là "Phe đỏ" Cùng "Phe đen" Một dạng.
+
+Hắn đem chính mình muốn thiết lập tổ chức xưng là "Phe xám" mà cái này tổ chức là Lâm Thăng dùng lý giải thế giới này hết thảy chỗ cổ quái điểm xuất phát.
+
+Liền tỉ như nói, sáng sớm ngày hôm sau hắn nhìn thấy hiện tượng.
+
+Lâm Thăng sẽ không quên làm hắn rời giường đi tới trước cửa sổ lúc nhìn thấy cảnh tượng —— hôm qua những cái kia bao phủ trong làn áo bạc cây tùng, vậy mà tại trong vòng một đêm liền cành lá rậm rạp, xanh biêng biếc.
+
+Tiếp đó lại một cái thời gian tuần hoàn bắt đầu, cùng trên máy bay khác biệt điểm là, lần này tuần hoàn là mùa.
+
+Lâm Thăng rất nhanh liền ý thức được phát sinh sự tình gì, cố sự sự kiện tuyến hiện tại đại khái phát triển đến 《 Thám tử lừng danh Conan 》 đệ nhất tụ tập phát sinh thời điểm.
+
+Cũng chính là Ran cùng Kudo Shinichi đi tới cái kia cái gọi là nhiệt đới công viên, đồng thời tại chứng kiến cùng một chỗ hoàn toàn vi phạm vật lý học "Tàu lượn siêu tốc hung sát án" Sau, từ Vodka cùng đàn rượu hai người đem "Kudo Shinichi " Chính thức chuyển hóa làm "Thân thể thu nhỏ đầu não nhưng như cũ linh hoạt" Thám tử lừng danh Conan.
+
+Nhưng liền giống trên máy bay Lâm Thăng đối mặt một dạng, tạp cái này bug hắn đồng dạng cần trải qua "Thực tế thời gian tuyến".
+
+Cũng chính là từ phổ thông người qua đường góc nhìn mà nói, thực tế thời gian tuyến sẽ phát triển tiếp cận 3 tháng thời gian.
+
+Thậm chí cân nhắc đến "Vụ án tiết điểm" Tính chất nhảy nhót, khoảng thời gian này còn khả năng càng lâu.
+
+Cái này khiến Lâm Thăng hoàn toàn có đầy đủ thời gian tới thiết lập một cái tổ chức, một cái cũng không thuộc về phe đỏ cũng không thuộc về phe đen tổ chức ——
+
+CYZ liên minh.
+
+Lâm Thăng nguyên bản định để cái này tổ chức gọi là "Người xuyên việt liên minh" nhưng ngay sau đó hắn liền nghĩ đến cái này danh tự khả năng mang đến tin tức tiết lộ vấn đề.
+
+Dù sao người xuyên việt cái này khái niệm tại đủ loại khoa huyễn trong tác phẩm cũng không hiếm thấy.
+
+Cho nên cuối cùng hắn lấy người xuyên việt chữ đầu, tại những người khác xem ra, cái này tổ chức gọi Celestial Yonder Zenith (CYZ) cũng chính là "Trên đường chân trời".
+
+Chỉ dùng một ngày thời gian, không mang theo mặc cả Lâm Thăng liền trực tiếp từ chỗ khác trong tay người tiếp nhận một cái gần như phá sản, hoặc tài chính không đủ dưới mặt đất căn cứ nghiên cứu xem như tổ chức xây dựng bắt đầu.
+
+Đến nỗi vì cái gì cái này phòng thí nghiệm được trước một đời chủ nhân thiết trí tại dưới mặt đất mà không phải trên mặt đất.
+
+Lâm Thăng một điểm cũng không cảm thấy kỳ quái.
+
+Bằng không thì những cái kia khắp nơi có thể thấy được hàng cấm, những cái kia như bánh kẹo một dạng khắp nơi có thể thấy được xyanua, những cái kia đủ để nổ rớt cao ốc thuốc nổ, nguy hiểm cơ quan cạm bẫy cùng súng đạn là như thế nào lưu đi ra ?
+
+Cân nhắc đến tại Nhật Bản cái này "Cấm địa" cái này điên cuồng nhà khoa học ( Tuyệt đối không phải chỉ tiến sĩ Agasa ) nhà hóa học hoặc kỹ sư vừa nắm một bó to quốc độ, nói nhiều đều là nước mắt a!
+
+Mà tại kinh nghiệm "Một tháng" Nghiên cứu phát triển sau, Lâm Thăng đang tại chuẩn bị nghiệm chứng một tháng đến nay thành quả.
+
+Một cái trọng yếu máy nguyên hình.
+
+Hắn hiện tại liền chỗ tại liên minh cái nào đó trong phòng thí nghiệm dưới đất.
+
+Đây là một cái thuần bạch sắc gian phòng, liền giống như muốn biểu hiện nó hoàn toàn cùng ngoại giới cách ly khai một dạng, vách tường, trần nhà cùng mặt đất đều bị che kín lấy không có khe hở hút âm tài liệu.
+
+Tại gian phòng trung ương, một cái 5x5x5 mét kiếng chống đạn phòng thí nghiệm giống một cái trong suốt hình lập phương yên tĩnh đứng sừng sững lấy.
+
+Pha lê bề mặt sáng bóng trơn trượt đến gần như mặt kính, mỗi một mặt đều nạm màu đỏ đèn báo hiệu, tại đều đều khoảng cách thời gian bên trong lấp lóe, bất luận cái gì ngoài ý muốn đều sẽ xúc động nó cảnh báo, để bên ngoài an phòng nhân viên đệ nhất thời gian tới trước trợ giúp.
+
+Mà Lâm Thăng hiện tại liền ngồi tại gian phòng trung ương nhất một cái gỗ hồ đào chế tác trên ghế.
+
+Ngắm nhìn bốn phía, camera liền cùng cái kia chút màu đỏ đèn báo hiệu một dạng, phân tán tại trần nhà, sàn nhà cùng tứ phía vách tường ——
+
+Mỗi một cái góc độ đều bao trùm không có chút nào góc chết, camera hồng ngoại đèn chỉ thị cùng cái kia chút đèn báo hiệu một dạng lập loè im lặng cảnh cáo hắn.
+
+Tại sát vách khác một cái trong phòng, 3 cái người mặc đồ trắng nghiên cứu viên nhìn chằm chằm màn hình phía trên nhảy lên con số.
+
+Đây là tại chứng kiến Lâm Thăng hướng bọn hắn bày ra "Gián tiếp chứng cứ" Sau, bọn hắn lần thứ nhất nghiệm chứng căn cứ vào Lâm Thăng đưa ra cơ sở lý luận thiết kế ra máy nguyên hình.
+
+"Boss, thí nghiệm giai đoạn chuẩn bị đã kết thúc." Âm thanh từ hệ thống phát thanh truyền đến Lâm Thăng trong lỗ tai.
+
+Tại nhận được Lâm Thăng gật đầu đồng ý sau, hai tổ tiểu đội thành viên đem đủ loại kiểu dáng đồng hồ cẩn thận vận tiến trong phòng —— Đồng hồ điện tử, đồng hồ cơ, con số máy bấm giờ...
+
+Lâm Thăng thậm chí còn chứng kiến đồng hồ cát, nước chuông cùng trọng lực đồng hồ quả lắc, hắn có thể rõ ràng mà nghe được những cái này đồng hồ tí tách âm thanh, cùng với những cái kia đồng hồ cát cùng nước chuông bắt đầu tính giờ âm thanh.
+
+Những cái này trắc lúc công cụ bị chính xác, hai hai so sánh bày phóng, chỉ do tầng kia kiếng chống đạn đem bọn nó khoảng cách ra.
+
+Trong phòng duy nhất không có so sánh tổ tính giờ công cụ chỉ có Lâm Thăng trên tay mang theo máy nguyên hình —— Một khối đồng hồ đeo tay.
+
+Một khối có cực kỳ đơn giản thiết kế, thậm chí có thể nói là siêu thoát truyền thống ý nghĩa bên trên "Bày tỏ".
+
+Không có dư thừa tiêu chí hoặc cái nút, toàn bộ mặt đồng hồ tựa như một mảnh thiên nhiên hình thành Hắc Diệu Thạch, đen đến thâm thúy, mặt đồng hồ nhất cạnh ngoài ôm trọn lấy một vòng ngân sắc kim loại, để cả khối bày tỏ thoạt nhìn càng giống là một kiện tác phẩm nghệ thuật mà không phải là công cụ.
+
+Không có bánh răng, pin hoặc bất luận cái gì truyền lực ý nghĩa bên trên hệ thống động lực.
+
+Không có bất luận cái gì máy móc bộ phận, mặt đồng hồ bên trên cũng không có màn hình điện tử hoặc bất luận cái gì biểu thị thời gian con số hoặc khắc độ, trừ sáu cái dài nhỏ, khác biệt hình dạng cùng màu sắc kim đồng hồ.
+
+Nhưng khi Lâm Thăng giơ cổ tay lên lúc, hắn biết đây chỉ là hắn ảo giác, nhưng hắn thậm chí có thể cảm nhận được mặt đồng hồ truyền đến nhỏ bé nhiệt độ.
+
+Không giống những cái kia phổ thông đồng hồ đeo tay băng lãnh, mà là có một loại ấm áp cảm giác, liền giống như bản thân nó là một cái di động tồn tại.
+
+Làm Lâm Thăng cúi đầu nhìn kỹ lúc, hắn mơ hồ có thể thấy được một đoạn minh văn, tại tia sáng chiết xạ phía dưới biểu hiện tại ngân sắc kim loại biên giới.
+
+"Time flows, but is never fixed.
+
+It bends to those who dare." ( thời gian di động, nhưng lại chưa bao giờ cố định; Nó sẽ hướng có can đảm khiêu chiến nó người cúi đầu.)
+
+"Timeline Distortion Detector" 
+
+Thời gian tuyến biến động thiết bị đo lường, hoặc tên gọi tắt "TDD" chính là Lâm Thăng 1 vừa mới trên tay mang theo đồ vật.
+
+Nó cũng là Lâm Thăng chân chính phá giải cái này Conan thế giới cái thứ nhất câu đố thành quả.
+
+Đây hết thảy đều bắt nguồn từ Lâm Thăng "Lừa gạt" Tới những cái kia nghiên cứu viên cùng nhà khoa học.
+
+Chân chính nhất lưu, đỉnh tiêm học giả chỉ dùng giống tiền loại này tục vật mua chuộc khả năng cơ hồ không có, trước tiên không đề cập tới các đại công ty tập đoàn thậm chí quốc gia đưa ra vấn đề đãi ngộ, rất nhiều thiết bị đều không phải là chỉ dựa vào tiền có thể giải quyết.
+
+Hơn nữa đối diện thả hay là không thả người cũng là một cái vấn đề.
+
+Cũng may Lâm Thăng vừa vặn có thể đưa ra trên thế giới tất cả tổ chức thậm chí quốc gia cũng đều mua không nổi thiết bị cùng tài liệu, mà hắn cho ra khóa đề nghiên cứu cũng vừa vặn là dễ dàng nhất bị xem nhẹ xem nhẹ.
+
+Lý luận vật lý.
+
+Lại chính xác một điểm, thời không kết cấu phương diện lý luận vật lý.
+
+Lại lại chính xác một chút, nghiên cứu thời gian tuyến bản thân.
+
+Liền cùng Lâm Thăng đoán trước một dạng, hắn chỉ cần hướng những cái kia khát vọng đột phá cùng chân tướng nghiên cứu viên gửi ra một phong thư mời, bọn hắn liền sẽ ngoan ngoãn dựa theo trong thư nói tới như thế, nghe lời chính mình đi máy bay đến Tokyo tới.
+
+Tiếp đó dựa theo trong thư nói tới, tại những người khác không chú ý thời điểm âm thầm đi đến một ít không có giám sát địa phương, tiếp đó bị bịt kín con mắt "Mời" Đến chỗ này Tokyo dưới mặt đất trong sở nghiên cứu tới.
+
+Lâm Thăng tin rất ngắn rất đơn giản.
+
+"Ta tin tưởng ngài chỉ cần tính toán hí hoáy một chút cái kia đồng hồ cát liền sẽ minh bạch, nhắc nhở từ rất đơn giản, thời gian... Nếu như ngài thật nghĩ rõ ràng lời nói, thỉnh tại nhìn thấy phong thư này sau..." 
+
+Trọng yếu là chính mình theo tin bổ sung đồ vật ——
+
+Cái kia bị chính mình nếm thử dùng người xuyên việt hiệu ứng ảnh hưởng, chỉ có nửa cái ngón út lớn nhỏ đồng hồ cát.
+
+Đương nhiên, vì phòng ngừa để lộ bí mật, Lâm Thăng chuyên môn khảo nghiệm qua cái kia hỗn loạn, thời gian bành trướng cùng co vào đồng thời phát sinh đồng hồ cát kéo dài thời gian, bảo đảm cái này lớn nhỏ phía dưới đồng hồ cát vẻn vẹn tại "Thực tế thời gian tuyến" Nhiều nhất kéo dài ba ngày liền sẽ bị sửa đổi bình thường.
+
+Tóm lại, mặc dù mười mấy học giả lưu lại như là "Vật lý học không tồn tại " Dạng này tờ giấy ( Lâm Thăng cố ý dặn dò ) tiếp đó đồng thời đột nhiên tiêu tan gây nên rất lớn phong ba.
+
+Nhưng tại hơn một tháng thời gian sau vẫn là dần dần lắng lại.
+
+Lâm Thăng phí như thế lớn kình thu hoạch cũng không chỉ chỉ là một chút phức tạp phỏng đoán cùng lý luận.
+
+Trọng yếu nhất là, Bạch Tử Thần, một cái trẻ tuổi mà giàu có cảm xúc mạnh mẽ nghiên cứu viên, tính sáng tạo mà đưa ra thời gian tuyến biến động thiết bị đo lường thiết kế lý niệm.
+
+Thậm chí hoàn thành máy nguyên hình thiết kế chế tác.
+
+Hiện tại, chính là tại một tháng khổ cực "Làm việc" Sau thu hoạch trái cây thời điểm.

@@ -1,0 +1,131 @@
+Chương 261: Độc lập phần mềm hệ thống
+
+Chương 261; Độc lập phần mềm hệ thống
+
+“Mouri thám tử, trước đây chính là xã trưởng tư nhân gian phòng.”
+
+Hạnh Vận Thảo Sơn Trang, vàng son lộng lẫy Đông Diệp đại hạ nhà hành chính tầng bên trong, bí thư Daisuke Ozawa mang theo Mouri một đoàn người hướng phía trước đi đến.
+
+“A rống, các ngươi nơi này sửa sang thật đúng là xa hoa a.”
+
+“Ha ha, Thừa Mông khích lệ, chúng ta đến nơi này chính là xã...”
+
+“Kanako tiểu thư!”
+
+Đám người vừa dừng ở một cánh trước của phòng, bên cạnh trong hành lang lại đột nhiên vang lên một thanh âm, một vị tuổi trẻ nữ tính bước nhanh chạy tới.
+
+“Rốt cuộc tìm được ngươi ! Trước đó ngươi xin nhờ ta làm cái kia phần mềm đã hoàn thành nha! Kanako tiểu thư ngươi hiện tại có cần phải tới dùng thử một chút?”
+
+Nữ tính nhìn tựa hồ là nhập chức còn sớm, nàng hoàn toàn không thấy đứng ở phía trước Daisuke Ozawa, trực tiếp chạy đến đám người hậu phương Shimazaki Kanako trước người.
+
+Nhìn xem nàng, Shimazaki Kanako trên mặt có chút mê mang, “cái kia, không có ý tứ, xin hỏi ngươi là?”
+
+“Ai? Kanako tiểu thư?” Nữ tính ngây ngẩn cả người, nụ cười trên mặt đột nhiên đọng lại một chút.
+
+“A, Kanako tiểu thư trí nhớ của nàng ra một vài vấn đề.” Mouri Kogoro giải thích một chút.
+
+“Mất trí nhớ ? Thật hay giả?” Nữ tính hiển nhiên thật bất ngờ, nhưng rất nhanh nàng liền điều chỉnh tốt biểu lộ, vừa cười vừa nói
+
+“Thôi, tính toán, cái này không trọng yếu... Kanako tiểu thư! Mặc kệ như thế nào hiện tại trước hết để cho ta cho ngươi lắp đặt phần mềm này đi! Xin đem điện thoại di động của ngươi cho ta!”
+
+Nhìn, cái này tựa hồ là một vị rất cường thế nữ tính.
+
+“Ai? Điện thoại?” Shimazaki Kanako nghe vậy ở trên người sờ lên, thật đúng là từ áo khoác trong túi lấy ra một bộ điện thoại.
+
+“Tốt! Lập tức liền tốt!”
+
+Tiếp nhận điện thoại, chen vào một cái nhỏ U cuộn, nữ tính nhanh chóng ở trên màn ảnh thao tác một chút, nửa phút đồng hồ sau, nàng liền đem điện thoại trả lại cho Shimazaki Kanako.
+
+“Đương đương! Hoàn thành! Cứ như vậy, cái này nhân viên phần mềm quản lý liền lắp đặt đi!”
+
+“Nhân viên phần mềm quản lý?”
+
+“Ân! Chính là chúng ta dựa theo Kanako tiểu thư yêu cầu thiết kế một cái đặc thù phụ trợ quản lý phần mềm, nó là dùng đặc thù kỹ thuật duy trì, chẳng những có chính mình server, hơn nữa còn độc lập với Hạnh Vận Thảo Sơn Trang nội bộ mạng lưới hệ thống.
+
+Dù sao Hạnh Vận Thảo Sơn Trang lớn như vậy, không chỉ có là vì có thể càng hiệu suất cao hơn vì mọi người mang đến thoải mái dễ chịu phục vụ, đồng thời cũng là vì ứng đối đột phát thiên tai, thiết kế loại nhân viên này nội bộ phần mềm quản lý cũng là rất có cần thiết a!
+
+Đương nhiên, phần mềm này mới vừa vặn làm tốt, công năng cũng còn rất đơn sơ, cũng không biết sẽ có hay không có cái gì chương trình BUG...”
+
+【 Độc lập với Hạnh Vận Thảo Sơn Trang nội bộ mạng lưới sao... 】
+
+Liếc mắt bên cạnh còn có chút mê mang Shimazaki Kanako, Conan bỗng nhiên mở miệng, đem điện thoại di động của mình đưa cho trước mắt nữ tính, manh manh đát nói
+
+“Ấy ấy! Tỷ tỷ xinh đẹp! Có thể hay không cũng cho ta giả bộ một chút phần mềm này a?”
+
+“Ai? Cái này...”
+
+“Ta cũng muốn hỗ trợ kiểm tra một chút phần mềm này, có được hay không vậy ～ tỷ tỷ xinh đẹp ～”
+
+“Ngô, tiểu gia hỏa miệng thật đúng là ngọt... Thôi, nếu đều bị như thế xin nhờ vậy liền đáp ứng ngươi lạc!”
+
+Nữ tính cười mỉm tiếp nhận điện thoại di động của hắn, lốp bốp mấy lần, cũng tương tự cho Conan điện thoại lắp đặt phần mềm này.
+
+“Dù sao phần mềm này cũng chỉ có thể tại Hạnh Vận Thảo Sơn Trang phạm vi bên trong mới có thể sử dụng, mà lại hiện tại cũng vẫn là khảo thí bản, các loại chính thức bản thời điểm ta tái thiết đưa một chút, để nhân viên nhất định phải nghiệm chứng đăng ký mới có thể sử dụng là có thể...
+
+Tốt, giải quyết, không có chuyện gì khác lời nói vậy trước tiên đi ! Cụ thể sử dụng nói rõ chính các ngươi nhìn giáo trình liền tốt! Kanako tiểu thư, nếu như đối phần mềm đến tiếp sau sửa chữa còn có cái gì yêu cầu nói, có thể tùy thời tới tìm ta!”
+
+Nói xong, nữ nhân trẻ tuổi phất phất tay, liền bước nhanh rời đi.
+
+“Shimazaki Kanako.”
+
+Mà lúc trước một mực trầm mặc không có lên tiếng Daisuke Ozawa, thì tại lúc này nhìn về hướng Shimazaki Kanako.
+
+“Nàng nói phần mềm này là chuyện gì xảy ra? Ta trước đó làm sao đều không có nghe nói qua?”
+
+“Cái này, thật có lỗi, ta cũng không rõ lắm...” Shimazaki Kanako lắc đầu.
+
+Chính mình là lúc nào tìm người làm phần mềm này... Nàng là thật không nhớ rõ.
+
+Nhìn Daisuke Ozawa phản ứng, tựa hồ Moriyama công ty xã trưởng cũng không rõ ràng chuyện này?
+
+“Hừ, đến lúc đó chính ngươi hướng xã trưởng giải thích đi thôi.”
+
+Hừ lạnh một tiếng, Daisuke Ozawa không có hỏi nhiều nữa, hắn mở cửa, mang theo đám người đi vào gian phòng.
+
+“Xã trưởng, quấy rầy... Ân?”
+
+Mở cửa sau, trong phòng không có một ai.
+
+“Xã trưởng tiên sinh giống như không tại a.” Mouri Kogoro hai tay bỏ vào túi, đem trong phòng quét một lần.
+
+“Có phải hay không có việc rời đi?”
+
+“Đúng là có loại khả năng này, bất quá có chút kỳ quái a, xã trưởng dĩ vãng không ở công ty cũng không tại gian phòng thời điểm, bình thường đều sẽ sớm cho ta biết mới đối...”
+
+“Ân, đây là cái gì?”
+
+Đúng lúc này, chẳng biết lúc nào đi đến trước bàn làm việc Conan, cầm lên trên mặt bàn máy tính cái khác một tờ giấy.
+
+“Bây giờ lập tức đến dân tộc Thuỷ quán, ta đem ngươi muốn nhất đồ vật cho ngươi... Tờ giấy này, chẳng lẽ là cho Moriyama xã trưởng sao?”
+
+Nhìn thấy tờ giấy này, Conan trong lòng loại cảm giác bất an kia càng ngày càng nặng.
+
+“Để cho ta nhìn xem.” Daisuke Ozawa vội vàng đi tới, cầm lấy tờ giấy nhìn thoáng qua.
+
+Trên tờ giấy nội dung là đóng dấu mà không phải viết tay, bởi vậy không cách nào từ trên chữ viết tiến hành phân biệt.
+
+“Ta không có ấn tượng.” Đem tờ giấy lật qua lật lại nhìn thoáng qua, Daisuke Ozawa lắc lắc đầu nói; “Tờ giấy này ta trước đó chưa từng gặp qua, đến cùng là lúc nào để ở chỗ này ?”
+
+“Dân tộc Thuỷ quán?” Mouri Kogoro cũng tiến lên trước nhìn thoáng qua, nói ra; “Thôi, làm gì muốn nhiều như vậy? Nếu đều nói rồi tại dân tộc Thuỷ quán lời nói, vậy chúng ta trực tiếp đi qua nhìn xem không phải tốt sao?”
+
+“Cũng là đâu.” Đứng tại Mouri Ran bên cạnh Suzuki Sonoko nhẹ gật đầu, “đến sau này ta cũng còn không có đi dân tộc Thuỷ quán nhìn qua đâu, vừa vặn liền cùng một chỗ đi?”
+
+“Cái này... Cũng tốt.” Suy tư một hồi, Daisuke Ozawa gật đầu đồng ý, lập tức lấy điện thoại di động ra, nói ra; “Bất quá, chờ ta đánh trước điện thoại hướng xã trưởng hỏi thăm một chút, không phải vậy nếu như xã trưởng vừa lúc ở trao đổi chuyện trọng yếu lời nói... Ai?”
+
+“Thế nào?” Trước tiên chú ý tới dị thường của hắn, Conan liền vội vàng hỏi.
+
+“Kỳ quái.” Daisuke Ozawa cầm điện thoại di động của mình dùng sức quăng hai lần, nghi ngờ nói; “Làm sao đột nhiên không tín hiệu ?”
+
+“...”
+
+Cùng một thời gian, Nam Diệp Đại Hạ trong phòng nghỉ, Shimizu Shizu cùng Suzuki Ayako đang ngồi ở cùng một chỗ, nhìn xem trong tay kịch bản.
+
+Tuy nói hai người tại đến Hạnh Vận Thảo Sơn Trang sau, lập tức liền bị nơi này đài truyền hình nhân viên công tác mời tới tham gia phỏng vấn tiết mục, nhưng bởi vì trước mắt phòng truyền hình bên trong còn có mặt khác đang tiếp thụ phỏng vấn người, cho nên hai người trước hết được an bài ở chỗ này tạm thời nghỉ ngơi, thuận tiện quen thuộc sau đó phỏng vấn nội dung.
+
+Tiện thể nhấc lên, nghe nói hiện tại đang bị phỏng vấn chính là một đôi học sinh cấp ba nam nữ, trong đó một vị còn giống như là thám tử, dáng dấp rất đen, còn thao lấy một ngụm giọng Kansai.
+
+“Shizu, ta vừa mới nhìn thấy Sonoko gửi tới tin nhắn, Mouri tiên sinh bọn hắn đã đến.”
+
+Thả ra trong tay kịch bản, Suzuki Ayako đi lòng vòng có chút đau nhức cổ, bỗng nhiên nói ra.
+
+(﹃)

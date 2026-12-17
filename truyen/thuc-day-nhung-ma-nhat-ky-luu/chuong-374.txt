@@ -1,0 +1,129 @@
+Chương 278: Phối đôi cơ chế
+
+Chương 278; Phối đôi cơ chế
+
+【Paper Shuffle】
+
+Xen vào nhàm chán cùng không tẻ nhạt khảo thí ở giữa phối đôi khảo thí.
+
+Bởi vì là lấy học sinh nhất là bổn phận ‘Ngành học khảo thí’ xem như hạch tâm, cho nên nó rất nhàm chán.
+
+Lại bởi vì sáp nhập vào có chút những quy tắc khác, cho nên nó có lẽ không có nhàm chán như vậy.
+
+Nhưng đây đều là so ra mà nói.
+
+Ít nhất đối với đã hoàn thành gần như niên cấp phương diện thống trị một năm A ban tới nói.
+
+Dạng này khảo thí, rất nhàm chán.
+
+Giống như thể thao festival lúc làm như vậy thao túng thi kết quả là có thể.
+
+Thi quy tắc rất đơn giản, 8 môn khoa mục, mỗi khoa 50 đạo đề, max điểm 100 điểm.
+
+Lấy lớp học làm đơn vị, ra một bộ đề, hướng các lớp khác khởi xướng tiến công, bị tấn công lớp học sẽ tại lần sau trong cuộc thi sử dụng bộ này bài thi khảo thí.
+
+Tiến công cùng phòng thủ đều so đấu một lần tổng điểm, kẻ thất bại trừ điểm năm mươi, người thắng thêm điểm năm mươi, cộng lại chính là một trăm.
+
+Mặc dù liều mạng điểm phân hai lần, nhưng không có gì bất ngờ xảy ra chỉ cần thắng một lần mặc kệ là tiến công vẫn là phòng thủ đều có thể thắng lợi, cho nên coi như trực tiếp thêm giảm một trăm cũng không quan hệ.
+
+Có thể tự chủ lựa chọn muốn tấn công lớp học, mà một khi lặp lại liền đem rút thăm quyết định đến cùng ai đánh ai.
+
+Ra đề mục cùng đạt được còn có Class Points thêm tính toán quy tắc chỉ những thứ này, càng quan trọng chính là còn lại quy tắc.
+
+Phối đôi cơ chế.
+
+Học sinh ở giữa hai hai phối đôi, căn cứ vào lần trước thi kết quả, không có nói rõ điều kiện, nhưng Asakusa Toru rất rõ ràng là điểm số kém giá trị, lấy một cái điểm cao nhất cùng một cái thấp nhất phân tổ thành một đội, từ cao xuống thấp, max điểm cùng thấp nhất điểm, mãi cho đến trung vị đếm cùng trung vị đếm.
+
+Lần này tồn tại hai loại không thể kiểm tra thất bại điểm số, một cái chính là cố định tuyến hợp lệ, sáu mươi điểm, nhưng cũng không cưỡng chế yêu cầu tất cả mọi người thi được sáu mươi, mà là tiểu tổ hai người cộng lại hết thảy sáu mươi, đơn khoa hạng mục hai người tổng điểm không đến sáu mươi phán định là thất bại, nhưng kể cả chỉ có một phương lấy được sáu mươi điểm thành tích, cũng sẽ không xuất hiện vấn đề.
+
+Một cái khác chính là tổng điểm, tổng điểm sẽ căn cứ phối đôi bàn bạc điểm số mà định ra, bây giờ tạm thời còn không có đưa ra tuyến hợp lệ, tại những năm qua cái này tuyến hợp lệ ước là 700 điểm.
+
+Tức 700/1600.
+
+Nếu như là năm nay D ban mà nói, sẽ có được 692 điểm tiêu chuẩn này.
+
+Không khó đoán ra, tham khảo tiêu chuẩn là gì.
+
+Trường học ưa thích sử dụng trị số từ trước đến nay đều bình thường tới cực điểm, rõ ràng số điểm này lại là Kōdo Ikusei Kōtō Gakkō Trường Cao Trung Nâng Cao tuyến hợp lệ, tức điểm trung bình một nửa tăng theo cấp số cộng, là vì điểm trung bình.
+
+... Ngươi nói là cái gì D ban tiêu chuẩn lại là 692, chẳng lẽ bọn hắn điểm trung bình có thể lên tám mươi?
+
+Ngạch.
+
+Cái kia hẳn là liền đơn thuần chỉ là điểm trung bình, mặc dù bình thường tới nói bọn hắn mức trung bình ít nhất cũng có một sáu mươi, bất quá cân nhắc đến lần này là đối địch lớp học ra đề mục hơi hàng vừa giảm... Không đúng, cân nhắc tới trường học sớm dùng tiểu khảo xác định phối đôi danh sách, nếu như là tiểu khảo số điểm mức trung bình cái kia có lẽ liền hợp lý.
+
+Dù sao mặc kệ nói thế nào nếu như muốn khống chế tổ đội danh sách, tiểu khảo điểm trung bình liền không có có thể đến năm mươi điểm.
+
+Không phải tất cả mọi người đều có thể tại max điểm khoảng này khống chế tốt chính mình phân số.
+
+Những năm qua tựa hồ thường xuyên sẽ xuất hiện một đến hai cái phối đôi tiểu tổ nghỉ học.
+
+Nhưng năm nay chắc chắn không giống nhau.
+
+Năm nay chính xác không giống nhau.
+
+Ra đề mục việc làm từ Asakusa Toru một tay hoàn thành, nói đúng ra là từ cá nhân hắn trợ lý Amasawa tiểu thư một tay hoàn thành.
+
+Mặc dù ở trong giấc mộng tựa hồ muốn vì hắn đẩy nhanh tốc độ điểm ấy ít nhiều có chút bi thảm, nhưng muốn chút tốt, nàng có thể có được ban thưởng.
+
+Cũng không biết đến cùng là tại ban thưởng ai.
+
+Tiện thể nhấc lên, bởi vì sớm xuất hiện tại trước khi thi chuyển ban người, Sakura Airi tại thể thao festival sau khi kết thúc bị chuyển đến A ban.
+
+Vốn là bởi vì vừa vặn trong tay có nhiều tiền, Asakusa Toru dự định thuận tay đem Karuizawa Kei cũng quay tới.
+
+Bất quá nàng tựa hồ cũng không tính từ bỏ mình tại D ban thành lập được quan hệ vị lưới, mặc dù cũng sớm đã công bố cùng Hirata Yousuke chia tay tin tức, nhưng có lẽ là bởi vì.
+
+Cho nên C ban cùng D ban riêng phần mình xuất hiện nhân số là lạ đếm được Đặc Thù Tình Huống.
+
+Vì thế, trường học thoáng vì trường hợp đặc biệt làm an bài, ở vào trung vị đếm được học sinh đem đơn độc tạo thành một tổ, hắn điểm số của hắn sẽ gấp bội xử lý.
+
+Bởi vì sớm đúng BC hai ban tiến hành thông tri, cho nên chỉ tên khiêu chiến lớp học cũng không có xảy ra vấn đề.
+
+Ryūen không có gây sự dự định, mà Sakayanagi, tiểu ALICE còn tại bị để đặt.
+
+Cho nên, liền kết quả mà nói.
+
+A ban cùng D ban lẫn nhau chỉ tên, B ban cùng C ban lẫn nhau chỉ tên.
+
+Kỳ thực liền kết quả mà nói, coi như để D ban đều bởi vì khảo thí thôi học cũng không quan hệ.
+
+Nhưng trở ngại cái này phối đôi cơ chế, nếu như muốn nghỉ học đi thấp điểm tiểu tổ, không thể tránh khỏi sẽ mang lên điểm cao học sinh.
+
+Cũng chính là thấp kém hao tài sẽ kèm thêm trách nhiệm liên lụy chất lượng tốt hao tài.
+
+Liền xem như muốn thanh lý cặn bã, cũng không cần thiết tại trận thi này tiến hành.
+
+Bởi vậy, mặc dù thật đáng tiếc, nhưng lần này đặc biệt khảo thí sẽ vẻn vẹn chỉ là dựa vào không điểm D ban đơn phương từ trường học hao tiếp theo trăm Class Points đặc biệt khảo thí.
+
+Không có bất kỳ cái gì bất ngờ, dựa theo kế hoạch, năm nhất nghênh đón tháng mười hai.
+
+... không đúng, tựa hồ cũng không phải hoàn toàn không có ngoài ý muốn.
+
+Có một việc, một kiện hắn thậm chí kém chút, không, phải nói đã quên đi sự tình.
+
+Để phát sinh ngoài ý muốn.
+
+Không phải A ban cùng D ban 【Paper Shuffle】 xảy ra vấn đề gì, D ban không có náo ý đồ xấu quyền hạn.
+
+Xảy ra vấn đề, là B ban.
+
+Nói đúng ra, là lúc trước tại quyển nhật ký rút đến đồng thời thiết trí xuống cái kia ‘'chưa đặt tên'’ thân phận.
+
+Lúc đó hắn tiện tay đem cái thân phận này lớp học thiết trí ở nguyên A trong ban, nguyên bản dự định là đang ăn điểm tiền trợ cấp đồng thời vui đùa tính chất lại cho chính mình mặc lên một tầng áo lót.
+
+Nếu có cần có thể dùng tầng thân phận này tới chơi điểm chơi vui, mặc kệ là làm bộ làm sau lưng tra không ra chính thể người thần bí tới chơi chút câu đố vẫn là dùng cái thân phận này cùng người khác đơn độc phát chút gì tin tức tựa hồ cũng là không sai lựa chọn.
+
+Nhưng tiếc nuối là, theo thời gian trôi qua, Asakusa Toru phát hiện cái thân phận này ẩn nấp là ẩn núp, nhưng ở định vị bên trên bao nhiêu cùng quyển nhật ký có chút nặng hợp.
+
+Có thể làm không ngoài chính là kịch thấu cùng nhắc nhở các loại không quan trọng sự tình.
+
+Cho nên mặc dù ngay từ đầu thật cao hứng, nhưng cuối cùng bao nhiêu cũng là để ở một bên.
+
+Lần gần đây nhất dùng, vẫn là tại đảo không người bên trên, bởi vì không thể quang minh chính đại mang lên chính mình cá nhân điện thoại, cho nên lùi lại mà cầu việc khác dùng cái này điện thoại làm điện thoại di động chơi.
+
+Nhưng ở 【Paper Shuffle】 trận thi này tiến hành thời điểm, nói đúng ra hẳn là phối đôi danh sách đi ra ngoài một khắc này.
+
+Cùng ‘'chưa đặt tên'’ tương quan lời đồn đại liền bỗng nhiên trong trường học truyền lên.
+
+Lấy ‘Chuyện lạ’ hình thức.
