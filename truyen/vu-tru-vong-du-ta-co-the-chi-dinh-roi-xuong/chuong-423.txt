@@ -1,0 +1,89 @@
+Chương 423. Lục Không 30 Cấp Bảng
+
+Chương 423; Lục Không 30 Cấp Bảng
+Tiến trò chơi sau, Lục Không nhìn một chút mình bây giờ bảng thuộc tính.
+【 tính danh 】; Lục Không
+【 chủng tộc 】; Ngân Hà Hệ loại người loại
+【 thân phận 】; Đại Vũ Thành Cao giai quý tộc
+【 chức nghiệp 】; Huyết Chi Chiến Đế
+【 mô bản 】; Thánh Linh
+【 đẳng cấp 】; 30
+【 xưng hào 】
+【 chòm Orion thứ nhất tân tinh 】
+【 tiểu ác ma Đồ Sát Giả 】
+【 Truyền Thuyết Hội Trường 】
+【 Vô Thượng Vương Giả 】
+【 Cao giai quý tộc 】
+【 Thiếu Niên Thánh Linh 】
+【 Siêu Việt Giả (duy nhất) 】
+【 lực lượng 】; 92965
+【 sức chịu đựng 】; 86565
+【 nhanh nhẹn 】; 40565
+【 Trí Lực 】; 25565
+【 kỹ năng 】
+【 phân giải 】 【 Trọng kích (max cấp) 】 【 Chiến ý (max cấp) 】 【 Hoành Tảo (max cấp) 】 【 công kích (max cấp) 】 【 Đại Kiếm Tinh Thông (max cấp) 】 【 Dã Man Trọng Kích (max cấp) 】 【 Đồng Bì Thiết Cốt (max cấp) 】 【 Thuận Phách Trảm (max cấp) 】 【 Tam Trọng Trảm (max cấp) 】 【 Chiến Sĩ Chi Tâm (max cấp) 】 【 Huyết Chi Khát Vọng (max cấp) 】 【 sắt thép ý chí (max cấp) 】 【 Khí trảm (max cấp) 】 【 nổi giận (max cấp) 】 【 Huyết Tinh Xung Phong (max cấp) 】 【 Titan Chi Thể (max cấp) 】 【 Phản kích (max cấp) 】 【 Trọng Nham Trảm (max cấp) 】 【 Lôi Đình Nộ Kích (max cấp) 】 【 Thị Huyết Đả Kích (max cấp) 】 【 Khí Huyết Cường Hóa (max cấp) 】 【 phá hoại (max cấp) 】 【 Tinh Hồng Chi Thuẫn (max cấp) 【 Liệt Diễm Trọng Kích (max cấp) 】 【 Liệt Địa Trảm (max cấp) 】 【 Cương Thiết Toàn Phong (max cấp) 】 【 Tinh Hồng Chiến Khí (max cấp) 】 【 đi nhanh bước (max cấp) 】 【 Tinh Hồng Chi Nhãn (max cấp) 】 【 Đại Địa Chấn Kích (max cấp) 】 【 Đồ Sát Giả Chi Tâm (max cấp) 】 【 Tinh Hồng Chiến Thể (max cấp) 】
+【 cao cấp lực lượng tăng cường (max cấp) 】; Kỹ năng bị động, tăng lên 4000 điểm lực lượng, đồng thời ngoài định mức tăng lên 50% lực lượng trị.
+【 cao cấp sức chịu đựng tăng cường (max cấp) 】; Kỹ năng bị động, tăng lên 4000 điểm sức chịu đựng, đồng thời ngoài định mức tăng lên 50% sức chịu đựng trị.
+【 cao cấp nhanh nhẹn tăng cường (max cấp) 】; Kỹ năng bị động, tăng lên 4000 điểm nhanh nhẹn, đồng thời ngoài định mức tăng lên 50% nhanh nhẹn trị.
+【 cao cấp Trí Lực tăng cường (max cấp) 】; Kỹ năng bị động, tăng lên 4000 điểm Trí Lực, đồng thời ngoài định mức tăng lên 50% Trí Lực trị.
+【 chiến tranh khát vọng (max cấp) 】; Kỹ năng bị động, tiến vào chiến đấu sau, mỗi giây tăng lên 20% tổn thương, nhiều nhất tăng lên 1000%.
+【 Vong Hồn Trọng Kích (max cấp) 】; Một lần phát động ẩn chứa tử vong chi lực cuồng bạo công kích, tạo thành 10000% tổn thương, đồng thời làm mục tiêu bị vong hồn quấn quanh, toàn thuộc tính giảm xuống 50% duy trì liên tục sáu giây, thời gian cooldown mười giây.
+【 chiến tranh gào thét (max cấp) 】; Phát ra một tiếng điếc tai nhức óc chiến rống, tăng lên tự thân 1500% tổn thương, duy trì liên tục thời gian 1 phút, thời gian cooldown 3 phút.
+【 Thương Bạch Bá Thể (max cấp) 】; Bị động, lực lượng +1000% sức chịu đựng +2000% bị thương tổn giảm bớt 500000 điểm
+【 Chiến Tranh Luật Động (max cấp) 】; Kỹ năng bị động, xem như chiến tranh Đế Hoàng, trên chiến trường, Huyết Chi Chiến Đế có thể cảm nhận được chiến tranh rung động, mỗi có một cái phe bạn đơn vị, tăng lên 20 điểm toàn thuộc tính, hạn mức cao nhất là 100000 điểm. Mỗi có một cái địch quân đơn vị, thu hoạch được 400 điểm cố định giảm tổn thương, hạn mức cao nhất là 4000000 điểm.
+【 Trảm Tinh (max cấp) 】; Vung vẩy vũ khí, một lần phát động đủ để vỡ nát tinh thần công kích! Đối mục tiêu tạo thành 22000% tổn thương, đồng thời tại sau này ngoài định mức làm mục tiêu nhận 200% chân thực tổn thương, duy trì liên tục bốn giây, thời gian cooldown hai mươi giây.
+【 Thánh Huyết Thuẫn (max cấp) 】; Trong cơ thể Huyết Chi Chiến Đế chiến tranh chi huyết thiêu đốt, ngưng tụ thành kiên cố vô cùng hộ thuẫn, giảm bớt 2000000 điểm cố định tổn thương, đồng thời tăng lên tự thân 150% phòng ngự. Duy trì liên tục thời gian hai mươi giây, thời gian cooldown ba mươi giây.
+【 Toái Nham Trảm (đẳng cấp 8) 】; Hướng mục tiêu một lần phát động lực phá hoại cực mạnh công kích, tạo thành 18000% tổn thương, nếu như chỗ mục tiêu tại hóa đá trạng thái, thì tạo thành tổn thương gấp bội. Thời gian cooldown mười lăm giây.
+【 Thánh Huyết Trảm (đẳng cấp 8) 】; Trong cơ thể Huyết Chi Chiến Đế chiến tranh chi huyết bạo phát lực lượng, một lần phát động vô cùng cường đại công kích! Đối mục tiêu tạo thành 10000% tổn thương, cũng lại đạt được 30% hút máu hiệu quả, duy trì liên tục thời gian ba giây, thời gian cooldown mười hai giây.
+【 Thánh Huyết Thiểm (đẳng cấp 9) 】; Trong cơ thể Huyết Chi Chiến Đế chiến tranh chi huyết bạo phát lực lượng, tăng lên 450% tốc độ di chuyển. Duy trì liên tục thời gian mười giây, thời gian cooldown ba mươi giây
+【 siêu tốc tái sinh (đẳng cấp 8) 】; Kỹ năng bị động, sức chịu đựng +2200% mỗi giây khôi phục 8% sinh mệnh hạn mức cao nhất HP.
+【 trang bị 】
+【 tiên tổ che chở chiến nón trụ (Thánh Vật) 】; Tỏa giáp mũ giáp, phòng ngự +14000, lực lượng +2100, sức chịu đựng +2100, hút máu +15% bị thương tổn giảm bớt 20000 điểm, sức chịu đựng +2000.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+Tiên tổ che chở trang phục (2/8); Bị thương tổn giảm bớt 50000 điểm
+Tiên tổ che chở trang phục (4/8); Nhận hiệu quả trị liệu tăng lên 100%
+Tiên tổ che chở trang phục (6/8); Sức chịu đựng +5000
+Tiên tổ che chở trang phục (8/8); Titan chi lực; Sử dụng sau toàn thuộc tính tăng lên 700% bị thương tổn giảm bớt 200000 điểm, duy trì liên tục thời gian ba mươi phút, thời gian cooldown hai mươi bốn giờ.
+【 tiên tổ che chở chiến giáp (Thánh Vật) 】; Tỏa giáp, phòng ngự +18000, lực lượng +2300, sức chịu đựng +2100, tổn thương +150% bị thương tổn giảm bớt 25000 điểm, lực lượng +2200.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở miếng lót vai (Thánh Vật) 】; Tỏa giáp miếng lót vai, phòng ngự +14500, lực lượng +2100, sức chịu đựng +2200, bị thương tổn giảm bớt 20000 điểm, tổn thương +100% bạo kích tỉ lệ +30%.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở hộ thủ (Thánh Vật) 】; Tỏa giáp hộ thủ, phòng ngự +14000, lực lượng +2000, sức chịu đựng +2000, bị thương tổn giảm bớt 15000 điểm, bạo kích tỉ lệ +30% phòng ngự +60%.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở hộ oản (Thánh Vật) 】; Tỏa giáp hộ oản, phòng ngự +14000, lực lượng +2000, sức chịu đựng +2000, bị thương tổn giảm bớt 15000 điểm, sức chịu đựng +2000, tổn thương +100%.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở đai lưng (Thánh Vật) 】; Tỏa giáp đai lưng, phòng ngự +14500, lực lượng +2100, sức chịu đựng +2100, bị thương tổn giảm bớt 20000 điểm, phòng ngự +80% sức chịu đựng +2000.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở hộ thối (Thánh Vật) 】; Tỏa giáp hộ thối, phòng ngự +15000, lực lượng +2200, sức chịu đựng +2200, bị thương tổn giảm bớt 25000 điểm, hút máu +10% tổn thương +100%
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở giày chiến (Thánh Vật) 】; Tỏa giáp giày chiến, phòng ngự +15000, lực lượng +2100, sức chịu đựng +2000, bị thương tổn giảm bớt 20000 điểm, tốc độ di chuyển +20% không nhìn mục tiêu 20% phòng ngự
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 tiên tổ che chở áo choàng (Thánh Vật) 】; Tỏa giáp áo choàng; Phòng ngự +14000, lực lượng +2000, sức chịu đựng +2200, bị thương tổn giảm bớt 15000 điểm, bạo kích tổn thương +50% lực lượng +2000.
+Giới thiệu; Đây là Neyland tiên tổ lưu lại che chở, ẩn chứa người khổng lồ Titan một tia lực lượng cường đại.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm 7 cấp
+【 ánh sáng chi kích (Bán Thần khí) 】; Trọng kiếm, công kích +50100, lực lượng +10000, sức chịu đựng +9000, tổn thương +450% lực lượng +9000, công kích có tỷ lệ nhất định đối mục tiêu khởi xướng một vệt ánh sáng diệu đả kích, tạo thành 10000% tổn thương.
+Trang bị điều kiện; 30 cấp, 12000 điểm lực lượng, 12000 điểm sức chịu đựng, Chiến Sĩ Chi Tâm max cấp.
+【 liệp sát giả chi nhãn (Thánh Vật) 】; Dây chuyền, lực lượng +2200, sức chịu đựng +2000, giảm bớt mục tiêu 20% phòng ngự, tổn thương +150%
+Chú; Nó đến từ xảo trá mà khát máu liệp sát giả.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng.
+【 băng lãnh Sát Lục chi trảo (Thánh Vật) 】; Trang sức, lực lượng +4000, tổn thương +100% xem nhẹ mục tiêu 10% phòng ngự.
+Trang bị nhu cầu; 30 cấp, 8000 điểm lực lượng, Chiến Sĩ Chi Tâm 7 cấp
+【 Thiên Nộ (Bán Thần khí) 】; Trang sức, lực lượng +8000, sức chịu đựng +8000, nhanh nhẹn +8000, tổn thương +300% phòng ngự +200% thu hoạch được kỹ năng Thiên Nộ; Sử dụng sau, tổn thương +1000% duy trì liên tục thời gian ba mươi giây, thời gian cooldown ba mươi phút.
+Trang bị nhu cầu; 30 cấp, 12000 điểm lực lượng, 12000 điểm sức chịu đựng, 12000 điểm nhanh nhẹn, Chiến Sĩ Chi Tâm max cấp.
+【 Vĩnh Dạ chi ca (Bán Thần khí) 】; Giới chỉ, lực lượng +9000, sức chịu đựng +10000, nhanh nhẹn +5000, tốc độ công kích +100% tổn thương +200% thu hoạch được kỹ năng Vĩnh Dạ chi ca; Sử dụng sau, mục tiêu toàn thuộc tính hạ xuống 20% duy trì liên tục thời gian 1 phút, thời gian cooldown ba mươi phút.
+Chú; Nghe đồn giới chỉ thuộc về dạ chi nữ thần, nếu như ngươi đầy đủ may mắn, có lẽ có thể tại bên trong giới chỉ nghe được dạ chi nữ thần tiếng ca.
+Trang bị nhu cầu; 30 cấp, 13000 điểm lực lượng, 13000 điểm sức chịu đựng, 10000 điểm nhanh nhẹn, Chiến Sĩ Chi Tâm max cấp.
+【 lợi trảo chi kích (Thánh Vật) 】; Giới chỉ, lực lượng +2000, sức chịu đựng +2000, nhanh nhẹn +2000, tốc độ công kích +40% tổn thương +100%.
+Chú; Ẩn chứa trong đó Hủ Trảo Ma lực lượng đáng sợ cùng một vị lạc đường người cuồng loạn ý chí.
+Trang bị nhu cầu; 30 cấp, 5000 điểm lực lượng, 5000 điểm sức chịu đựng.
+【 thiên phú 】; Rơi xuống vật chỉ định (loạn mã); Ngài có thể nhìn thấy quái vật rơi xuống liệt biểu, đồng thời có thể chỉ định rơi xuống liệt biểu bên trong vật phẩm.
+【 quy tắc 】; Điểm kích xem xét tường tình
+【 tiến vào trò chơi 】; Là / không

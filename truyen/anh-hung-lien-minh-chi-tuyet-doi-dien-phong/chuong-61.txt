@@ -1,0 +1,113 @@
+Chương 61: Khổ bức người đá
+
+"Cầu mưa, này Riven có hay không kỹ xảo có thể thủ tiêu Q skill sau diêu?" Huyễn nguyên đội trưởng cũng đang thán phục, ngược lại nhìn về phía chính nhìn chằm chằm màn hình cầu mưa, hỏi.
+
+ "Có là có, nhưng ta từng thử rất nhiều thứ, ngày hôm nay có thể ngày mai không hẳn cũng được, sau khi liền không luyện tập, tăng nhanh QA tốc độ quá cần trạng thái cùng cảm giác, hơn nữa coi như là ta QA tối thuận thời điểm, cũng không có hắn nhanh như vậy." Cầu mưa gãi đầu một cái, một bộ rất dáng vẻ khổ não.
+
+ Bình thường hắn chơi Riven thỉnh thoảng sẽ sản sinh một loại cảm giác như vậy, cái kia chính là chính mình QA biến nhanh hơn, nhưng mỗi khi hắn hết sức đi luyện thời điểm, loại cảm giác đó lại biến mất, phi thường kỳ quái, hắn có lúc rất nỗ lực đi tóm lấy cái cảm giác này, nhưng đến cuối cùng đều là không bắt được.
+
+ Đến cuối cùng, hắn cảm thấy loại cảm giác đó là cầu không được, chỉ có thể thuận theo tự nhiên, mà hiện tại, tuốt tiên sinh bộ này QA vì hắn mở ra một cánh cửa.
+
+ Hắn gắt gao nắm lấy vật gì đó!
+
+ "Nói cách khác, cái kỹ xảo này then chốt ở chỗ thủ tiêu sau diêu, đúng không?" Huyễn nguyên trầm ngâm nói, nếu này không phải bug, vậy chỉ có thể là kỹ xảo.
+
+ "Là như vậy!" Cầu mưa không chắc chắn lắm gật đầu.
+
+ Trên lý thuyết là như vậy, nhưng trên thực tế có phải như vậy hay không hắn cũng nói không chừng, đương nhiên tuốt tiên sinh này QA nếu như chỉ là đơn thuần thông qua thủ tiêu sau diêu liền có thể thực hiện, hắn luyện tập nhiều hơn cũng tương tự có thể làm được.
+
+ "Ngươi cũng đừng ủ rũ, cái kỹ xảo này toàn thế giới lại không phải chỉ có ngươi không biết, e sợ cũng chỉ có này tuốt tiên sinh tự mình biết, quay đầu lại ngươi luyện tập nhiều hơn thủ tiêu sau diêu, thực sự không được chúng ta đi lĩnh giáo tuốt tiên sinh cũng được." Huyễn nguyên mỉm cười gật đầu.
+
+ Trò chơi này mới vừa vừa bắt đầu tuốt tiên sinh liền thể hiện rồi như thế trâu bò kỹ xảo, này một ván cuối cùng cũng coi như không có bạch xem.
+
+ "Ừm!" Cầu mưa mất tập trung gật đầu, hắn hiện tại có chút không thể chờ đợi được nữa đã nghĩ ở một bên tìm máy vi tính thử một lần, cuối cùng ngẫm lại, vẫn là có ý định trước tiên đem này một ván xem xong nói sau đi.
+
+ . . .
+
+ Tề dự đại học trong phòng huấn luyện.
+
+ Một đám đội viên ở cảm thấy rất ngờ vực qua đi, ngây ngốc nhìn chằm chằm cái kia đột nhiên bạo phát, cuồng mãnh như hổ Riven, Riven cái kia trôi chảy đến mức tận cùng động tác, còn như gió cuốn mây tan bình thường xẹt qua người đá cứng rắn thân thể, mang theo từng mảng từng mảng huyết hoa, Malphite khỏe mạnh lượng máu cấp tốc bị đè thấp.
+
+ "Giời ạ đây là cái gì thao tác!"
+
+ "So với nguyên một Riven còn nhanh hơn, không phải không thừa nhận nguyên một Riven cùng này tuốt tiên sinh so sánh, quả thực chính là quy thỏ thi chạy, giời ạ này thao tác điếu nổ ngày."
+
+ "Đây là làm thế nào đến?"
+
+ "Nghe nói có chút phụ trợ phần mềm có thể làm được tương tự động tác, tỷ như biển hiệu giây thiết kim bài, đức lai văn tiếp đao, lẽ nào Riven QA cũng đi ra?"
+
+ "Ngươi ngốc a, phàm là là phụ trợ có thể làm được động tác, đều là đã mở phát ra, ngươi gặp ai Riven QA nhanh như vậy, còn phụ trợ đây!"
+
+ "Cái này chẳng lẽ là bug?"
+
+ ". . ."
+
+ "Ai, Riven còn có thể như thế chơi!" Giật mình qua đi, nguyên một thở dài, hắn luôn luôn đều cảm giác mình Riven đã rất trâu bò, nhưng hiện tại xem ra, tựa hồ cũng không phải chuyện như vậy.
+
+ "Có điều thật giống giết không chết người đá, này Riven sẽ không mang toàn bộ đều là công tốc phù văn đi, không phải vậy phát ra làm sao như thế thấp, QA vẫn như thế nhanh?"
+
+ "Thật giống là như thế sự việc!"
+
+ "Chớ ngu, ngươi dùng Riven thử xem toàn bộ dùng công tốc phù văn xem ngươi cấp một có hay không hơn tám mươi lực công kích, hơn nữa tảng đá kia ra chính là nhiều lan thuẫn, nhiều lan thuẫn tự mang giảm thương, Malphite có thể không ngạnh à!"
+
+ ". . ."
+
+ Bọn họ thảo luận vẫn chưa xong, liền phát hiện Malphite mang theo Riven thiêu đốt sau này triệt hồi, vừa nhìn Malphite cái kia HP, chắc chắn phải chết, từng cái từng cái có chút nghi ngờ không thôi lên.
+
+ "Ta không thấy rõ, tảng đá kia chết như thế nào?"
+
+ "Thiêu đốt thiêu chết!"
+
+ "Phí lời!"
+
+ "Là bị Riven khiêu đánh chém phi thêm phổ công cùng thiêu đốt điểm chết!"
+
+ "Phí lời , ta nghĩ hỏi chính là Riven đánh bay là đánh như thế nào ở Malphite trên người, nếu như không có đánh bay, Riven căn bản liền đánh không chết người đá."
+
+ "Chà chà, còn tốc độ phản ứng thật là đáng sợ!"
+
+ ". . ."
+
+ Riven này một làn sóng thao tác, có thể nói là lượng mù một đám tề dự đại học đội giáo viên đội viên mắt chó, từng cái từng cái khiếp sợ khen không dứt miệng, bọn họ gặp nguyên một Riven cùng rất nhiều đội giáo viên thành viên SOLO quá, nhưng này tuốt tiên sinh Riven hoàn toàn quét mới bọn họ đối với Riven cái này anh hùng lý giải.
+
+ Riven, còn có thể như thế chơi!
+
+ Mà không chỉ là phú hoa kinh mậu cùng tề dự đại học đội giáo viên đang thán phục , tương tự đang quan chiến này cuộc so tài hữu nghị cái khác bốn trường đại học đội giáo viên cũng đang thán phục.
+
+ . . .
+
+ Riven ở đem người đá ép ra kinh nghiệm khu sau khi liền bắt đầu khống tuyến, binh tuyến bị cáo rất chết, trong thời gian ngắn là không thể đẩy quá khứ, mà Malphite tuy rằng có truyền tống, nhưng tiền trên người liền một cái bố giáp đều ra không nổi, bây giờ đi về rất chịu thiệt.
+
+ Nếu không muốn trở lại, hắn cũng không muốn liền binh tuyến kinh nghiệm đều ăn không được, mấy lần nỗ lực tới gần binh tuyến sượt kinh nghiệm, nhưng đều bị Riven đi vị dọa trở lại, Riven dù sao không phải cái khác anh hùng, Q cùng E bốn đẳng cấp di cùng cực cao bạo phát, đủ khiến người đá chạy được xa đến đâu thì chạy.
+
+ Ngay ở Malphite không biết nên làm thế nào cho phải thời điểm, đội trưởng âm thanh truyền đến, "Ta đến rồi!"
+
+ Jarvan IV chính gánh trùng kích chậm rãi từ hồng BUFF hướng về ra đi cản, để người đá hạnh phúc muốn rơi lệ, "Đội trưởng, ngươi trước tiên ngồi xổm để ta phát dục một hồi."
+
+ "Ừm!" Vũ thần không thể làm gì khác hơn là gật đầu, cấp ba Jarvan IV thêm vào cấp một người đá, căn bản liền đánh không lại cấp bốn Riven, chớ nói chi là một QA như vậy mãnh liệt Riven.
+
+ Có thể không chút khách khí nói, cấp một người đá đối với cấp bốn Riven mà nói cùng một tên lính quèn không kém là bao nhiêu, Jarvan IV hiện tại đi tới thì tương đương với cùng Riven một mình đấu, trên người chỉ có một cái đi rừng đao Jarvan IV cùng phát dục không sai Riven một mình đấu, cái kia thuần túy là muốn chết.
+
+ Chỉ cần hắn đem EQ hai liền giao đi, một khi Riven phản đánh, hắn khả năng muốn giao đi thoáng hiện mới có thể thoát thân, vì lẽ đó lần này hắn đến ra đi chỉ là vì trợ giúp Malphite phát dục.
+
+ Chỉ đến thế mà thôi!
+
+ Jarvan IV đến tuy rằng không có gì lực uy hiếp, nhưng cũng làm cho Malphite sức lực mười phần, súy bắt tay cánh tay dựa vào hướng về binh tuyến, Riven thấy thế liền biết Jarvan IV đến rồi, nhưng cũng không hề rời đi, vẫn ở khống binh tuyến.
+
+ Malphite mới vừa lên trước vài bước, lại bị Riven đi vị dọa trở lại, Jarvan IV không thể làm gì khác hơn là thò đầu ra, ở đường sông trên đi dạo, thật giống như ở nói cho Riven; Ta ở này, ta không giết ngươi, ngươi mau chóng rời đi!
+
+ Có điều Riven căn bản liền không để ý đến hắn, một cấp ba Jarvan IV mà thôi, cấp một Malphite hắn hoàn toàn có thể không nhìn, hai người này dám đi lên hắn liền dám đem bọn họ đều tịch thu.
+
+ "Không nhìn Jarvan IV, đây mới gọi là nam nhân!"
+
+ "Riven, nữ!"
+
+ "Phong thần, nam!"
+
+ "Jarvan IV đến rồi vô dụng, phong thần Riven mãnh như hổ, cấp một Malphite một Q thêm một lần phổ công mới miễn cưỡng xoá sạch Riven E, lấy phong thần thao tác, Jarvan IV cùng Malphite rất khó đánh thắng được, một không tốt còn khả năng đưa song giết."
+
+ ". . ."
+
+ Jarvan IV xuất hiện cũng không có khiến Riven lùi lại, nên bù đao còn ở bù đao, nên khống tuyến cũng còn ở khống tuyến, mà tình cảnh này dẫn tới vây xem mọi người kinh ngạc thốt lên không ngớt.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

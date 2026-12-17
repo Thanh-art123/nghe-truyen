@@ -1,0 +1,237 @@
+Chương 07:: Thuộc tính
+
+Tần Vũ còn chưa kịp tra xem nghề nghiệp kỹ năng, vì vậy không có gấp đi tổ đội, mà là tìm một chỗ yên tĩnh ngồi xuống.
+ 
+ Mở ra nhân vật bảng.
+ 
+ Điểm kích kỹ năng tình hình cụ thể và tỉ mỉ, nhìn.
+ 
+ « kỹ năng quan sát »
+ 
+ « súng ống tinh thông »
+ 
+ « xạ kích tinh thông »
+ 
+ « ném tinh thông »
+ 
+ « kỹ năng 1; « xẻng »(1 level )
+ 
+ Kỹ năng miêu tả; Vật lý kỹ năng, thể thuật, về phía trước tiến hành xẻng, tạo thành 200% lực công kích vật lý thương tổn.
+ 
+ Thời gian colddown 60 giây, tiêu hao lam lượng 30 điểm. »
+ 
+ « kỹ năng 2; « ngân đạn »(1 level )
+ 
+ Kỹ năng miêu tả; Ma pháp kỹ năng, phóng thích phía sau vũ khí chuyên chở 10 phát ngân đạn, ngân đạn kèm theo Quang Thuộc Tính công kích, mỗi khỏa ngân đạn tạo thành 200% lực công kích ma pháp thương tổn, phụ gia 20% thuộc tính thương tổn.
+ 
+ Thời gian colddown 60 giây, tiêu hao lam lượng 30 điểm. »
+ 
+ « kỹ năng 3; « mini Tự Bạo Giả »(1 level )
+ 
+ Kỹ năng miêu tả; Ma pháp kỹ năng, phóng thích một viên có thể tự động truy tung địch nhân mini Tự Bạo Giả, làm nổ phía sau trong phạm vi tạo thành 400% lực công kích ma pháp thương tổn.
+ 
+ Thời gian colddown 60 giây, tiêu hao lam lượng 30 điểm. »
+ 
+ « kỹ năng 4; « Gatling súng máy »(1 level )
+ 
+ Kỹ năng miêu tả; Vật lý kỹ năng, sử dụng Gatling súng máy cấp tốc phóng ra 100 quả đạn xạ kích địch nhân, mỗi quả đạn tạo thành 20% lực công kích vật lý thương tổn.
+ 
+ Thời gian colddown 60 giây, tiêu hao lam lượng 30 điểm. »
+ 
+ Hiện nay tổng cộng giải tỏa 4 cái xạ thủ kỹ năng căn bản.
+ 
+ Có vật để ý kỹ năng, cũng có ma pháp kỹ năng.
+ 
+ Phân biệt đối ứng xạ thủ hai lần chuyển chức bốn phương tám hướng.
+ 
+ Dạo Chơi Xạ Thủ, đạn Dược Sư, súng pháo sư, cơ giới sư.
+ 
+ 4 cái kỹ năng căn bản trung.
+ 
+ « xẻng » là thuộc về Dạo Chơi Xạ Thủ dốc lòng kỹ năng.
+ 
+ « ngân đạn » là đạn dược chuyên gia dốc lòng kỹ năng.
+ 
+ « mini Tự Bạo Giả » là cơ giới sư dốc lòng kỹ năng.
+ 
+ « Gatling súng máy » lại là súng pháo sư dốc lòng kỹ năng.
+ 
+ Đang không có tiến hành chuyển chức phía trước, những kỹ năng này cũng có thể học.
+ 
+ Chỉ bất quá đẳng cấp tồn tại hạn mức cao nhất, lại uy lực cũng không lớn.
+ 
+ 4 cái kỹ năng, thời gian colddown đều là 60 giây, hao tổn lam 30 điểm.
+ 
+ Đây là vốn có thời gian colddown cùng hao tổn lam.
+ 
+ Nếu là ở « vô hạn hỏa lực » thiên phú hiệu quả gia trì sau đó.
+ 
+ Những kỹ năng này thời gian colddown sẽ biến thành 6 giây, hao tổn lam 3 điểm.
+ 
+ Tần Vũ sở hữu « vô hạn hỏa lực » thiên phú, người khác một phút đồng hồ có thể phóng thích một lần kỹ năng, hắn một phút đồng hồ có thể phóng thích mười lần.
+ 
+ Cái này liền là phi thường rõ ràng lại ưu thế thật lớn.
+ 
+ Xem xong rồi chính mình kỹ năng.
+ 
+ Tần Vũ tiếp lấy tra nhìn mình trang bị bảng.
+ 
+ Thanh trang bị tổng cộng có 12 ô.
+ 
+ Chia ra làm
+ 
+ Vũ khí.
+ 
+ Áo.
+ 
+ Miếng lót vai.
+ 
+ Quần.
+ 
+ Đai lưng.
+ 
+ Giày.
+ 
+ Dây chuyền.
+ 
+ Thủ trạc.
+ 
+ Nhẫn.
+ 
+ Phụ trợ trang bị.
+ 
+ Ma pháp thạch.
+ 
+ Danh xưng.
+ 
+ Lúc này, Tần Vũ trong khung trang bị, chỉ có mặc vào vũ khí.
+ 
+ Đồ phòng ngự cùng đồ trang sức đều không có.
+ 
+ Bất quá, vũ khí là nhất phẩm cấp thấp đồ trắng, đẳng cấp là 1 level.
+ 
+ Sở dĩ, hắn thuộc tính cũng không nhiều.
+ 
+ Xem xong rồi trang bị bảng, mở ra bảng skills, có thể chứng kiến.
+ 
+ « lực lượng; 15 »
+ 
+ « trí lực; 13 »
+ 
+ « thể lực; 12 »
+ 
+ « tinh thần; 10 »
+ 
+ « lượng máu; 1200 »
+ 
+ « lam lượng; 651 »
+ 
+ « vật lý công kích lực; 321 »
+ 
+ « Ma Pháp công kích lực; 290 »
+ 
+ « vật lý tỉ lệ bạo kích; 20% »
+ 
+ « ma pháp tỉ lệ bạo kích; 20% »
+ 
+ « tốc độ công kích; 21% »
+ 
+ « phóng thích tốc độ; 19% »
+ 
+ « tốc độ di động; 22% »
+ 
+ « phòng ngự vật lý; 301 »
+ 
+ « phòng ngự ma pháp; 389 »
+ 
+ « kháng tính; 0 »
+ 
+ « khiêng dị thường; 0 »
+ 
+ « Băng Thuộc Tính cường hóa; 0 »
+ 
+ « hỏa thuộc tính cường hóa; 0 »
+ 
+ « Quang Thuộc Tính cường hóa; 0 »
+ 
+ « Ám Thuộc Tính cường hóa; 0 »
+ 
+ Thuộc tính hạng mục rất nhiều, nhưng trên thực tế cũng không phức tạp.
+ 
+ Tất cả chức nghiệp, thuộc tính hạng mục đều là giống nhau.
+ 
+ Lực lượng, có thể tăng thêm vật lý công kích lực cùng vật lý kỹ năng thương tổn, là vật lý Dps chủ yếu tăng lên thuộc tính.
+ 
+ Trí lực, có thể tăng thêm Ma Pháp công kích lực cùng ma pháp kỹ năng thương tổn, là ma pháp Dps chủ yếu tăng lên thuộc tính.
+ 
+ Thể lực, có thể tăng thêm Hp cùng lực phòng ngự, là xe tăng hình phụ trợ chức nghiệp chủ yếu tăng lên thuộc tính.
+ 
+ Tinh thần, có thể đề thăng lam lượng cùng bộ phận kỹ năng cường độ, là phụ trợ chức nghiệp chủ yếu tăng lên thuộc tính.
+ 
+ Vật lý công kích lực, danh như ý nghĩa.
+ 
+ Ma Pháp công kích lực, danh như ý nghĩa.
+ 
+ Vật lý tỉ lệ bạo kích, danh như ý nghĩa.
+ 
+ Ma pháp tỉ lệ bạo kích, danh như ý nghĩa.
+ 
+ Tốc độ công kích, phóng thích tốc độ, tốc độ di động, danh như ý nghĩa, tăng lên càng nhiều, tốc độ cũng liền càng nhanh.
+ 
+ Tốc độ cùng lực công kích giống nhau, hết sức trọng yếu, dù sao thiên hạ võ công, duy khoái bất phá.
+ 
+ Phòng ngự vật lý, là ngăn cản vật lý thương tổn lúc năng lực phòng ngự, lực phòng ngự càng cao, có khả năng ngăn cản vật lý công kích càng cao.
+ 
+ Phòng ngự ma pháp giống như vậy.
+ 
+ Kháng tính, lại là chống lại các loại thuộc tính công kích.
+ 
+ Thí dụ như kháng băng năng lực, Kháng Hỏa năng lực, chờ (các loại).
+ 
+ Khiêng dị thường, lại là chống lại các loại dị thường trạng thái.
+ 
+ Thí dụ như, trúng độc, mê muội, xuất huyết, chờ (các loại).
+ 
+ Thuộc tính cường hóa giá trị, làm công kích kèm theo thuộc tính công kích thời gian, cái này trị số càng cao, phụ gia thuộc tính thương tổn thì sẽ càng nhiều.
+ 
+ Đương chúc tính cường hóa giá trị chồng chất tới trình độ nhất định lúc, phụ gia thương tổn thậm chí biết gấp bội.
+ 
+ Vô luận là vật lý Dps chức nghiệp, vẫn là ma pháp Dps chức nghiệp, đại bộ phận đều sẽ nỗ lực đi đề thăng một hạng thuộc tính thuộc tính giá trị.
+ 
+ Tần Vũ hiện nay mới(chỉ có) 1 level, nhưng lại không có mặc trang bị, sở dĩ các hạng thuộc tính vô cùng thấp, chỉ là cao hơn người bình thường một điểm mà thôi.
+ 
+ Thậm chí rất nhiều hạng đều là 0.
+ 
+ Nhìn một hồi, hắn liền tắt đi bảng skills, không có tiếp tục nhìn nữa.
+ 
+ Ban đầu thuộc tính, xác thực không có có gì để nhìn.
+ 
+ Lúc này.
+ 
+ Có đồng học tìm được rồi Tần Vũ.
+ 
+ Là ba gã phía trước đối với hắn phi thường ngưỡng mộ nữ đồng học.
+ 
+ Mỗi người dáng dấp xinh đẹp như hoa, không phải ít trong lòng người Nữ Thần.
+ 
+ Một người trong đó là Cách Đấu Gia, một người là Thánh Chức Giả, một người là Thích Khách.
+ 
+ Vừa lúc thiếu một cái viễn trình Dps.
+ 
+ Vì vậy các nàng liền tìm được rồi Tần Vũ.
+ 
+ Tần Vũ tuy là bị mọi người cho rằng là phế thiên phú.
+ 
+ Nhưng các nàng xem ở Tần Vũ lớn lên, không có ghét bỏ Tần Vũ, chủ động tìm tới.
+ 
+ "Tần Vũ, ngươi chọn xong đội ngũ sao? Không có mà nói, theo chúng ta cùng nhau a, chúng ta vừa lúc tam khuyết một!" Cầm đầu Trương Hoa Tĩnh nói rằng.
+ 
+ "Chúng ta bắp đùi rất to, có thể mang ngươi!"
+ 
+ "Cũng không cần cầu ngươi làm cái gì, chỉ cần đi theo chúng ta hỗn là được."
+ 
+ "Làm đội ngũ chúng ta bình hoa, cái này là đủ rồi!"
+ 
+ "Có ngươi ở đây, chúng ta cày phó bản thời điểm, tâm tình sẽ rất không sai!"
+ 
+ "Như thế nào đây? Tần Vũ, bằng lòng chúng ta mời a!".

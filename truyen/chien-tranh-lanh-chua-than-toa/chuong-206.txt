@@ -1,0 +1,116 @@
+Chương 206. Quy tắc cấp thiên phú
+
+Chương 206; Quy tắc cấp thiên phú
+Không gian bản nguyên pháp tắc LV1; Nắm giữ không gian pháp tắc bản nguyên, thu hoạch được trở xuống loại pháp thuật.
+Truyền kỳ thoáng hiện *50; Không cần bất kỳ động tác gì thoáng hiện đến ánh mắt chiếu tới bất luận cái gì địa điểm.
+Truyền kỳ truyền tống *50; Truyền tống đến bất luận cái gì lưu lại tọa độ địa điểm, có thể là tín đồ, bộ hạ, hoặc huyết duệ là tọa độ, có thể xuyên qua bùn đất cùng kết giới, không thể vượt vị diện.
+Truyền kỳ Không Gian Chi Môn *10; Tại vị diện khác biệt xây dựng một cái Không Gian Chi Môn, có thể là tín đồ của mình, bộ hạ cùng huyết duệ là tọa độ, thực hiện vượt vị diện truyền tống.
+Truyền kỳ không gian khóa *50; Cấm chỉ truyền kỳ, cùng trở xuống mục tiêu sử dụng bất luận cái gì không gian loại pháp thuật cùng vật phẩm.
+Truyền kỳ lưỡi đao không gian *50; Phát xạ một đạo rộng nhất không cao hơn 50 m Không Gian Lợi Nhận cắt chém mục tiêu, uy lực tương đương với truyền kỳ pháp thuật.
+Truyền kỳ không gian giam cầm *30; Sáng tạo một cái độc lập thứ nguyên không gian, giam cầm mục tiêu.
+Truyền kỳ không gian trục xuất *30; Ngón tay giữa định mục tiêu hoặc phạm vi lớn bên trong mục tiêu từ trước mắt vị diện bên trong ném đến vị diện bên ngoài hỗn loạn hư không, không cách nào trục xuất mạnh hơn mình tồn tại.
+Truyền kỳ không gian triệu hồi *30; Đem trục xuất mục tiêu một lần nữa triệu hồi, cũng có thể đem tín đồ của mình, bộ lạc hoặc huyết duệ triệu hồi bên cạnh mình, cần mục tiêu hưởng ứng.
+Truyền kỳ không gian xuyên toa; Thủy tổ Không Gian Cự Long có thể tự do xé rách không gian tiến vào Âm Ảnh Vị Diện, Ête vị diện, hoặc trước mắt vị diện phụ thuộc vị diện cùng cấp độ càng sâu vị diện, đồng thời công kích của hắn cũng có thể xuyên thấu không gian thương tới cấp độ càng sâu vị diện mục tiêu.
+Quần thể không gian khóa *3; Có thể đồng thời giam cầm 1000* 1000 m phạm vi bên trong địch nhân, hiệu quả cùng cấp truyền kỳ không gian giam cầm.
+Quần thể không gian trục xuất *3; Có thể đồng thời trục xuất 1000* 1000 m phạm vi bên trong yếu hơn mình mục tiêu, hiệu quả ngang nhau truyền kỳ không gian trục xuất.
+Không gian tọa độ *100; Tùy ý chỉ định một vị trí nào đó là thủ hạ cùng minh hữu truyền tống tọa độ.
+Không gian giới vực vòng xoáy *10; Tại chỉ định 5000*5000 mét phạm vi bên trong trong không gian triệu hoán vô số trước mắt đẳng cấp lưỡi đao không gian cắt chém địch nhân, đơn Không Gian Lợi Nhận uy lực thất hoàn.
+Không gian dẫn dắt vòng xoáy *1; Tùy ý chỉ định mục tiêu hoặc địa điểm, làm không gian sụp đổ chìm xuống hình thành một cái lực hút kỳ điểm, hấp dẫn nhiều nhất bán kính 50 cây số phạm vi bên trong hết thảy lâm vào lực hút kỳ điểm.
+Không gian vỡ vụn *3; Đem mảng lớn không gian đánh nát, đồ vật bên trong bị cuốn vào hư không bên trong.
+Vị diện cắt chém *3; Có thể đem một mảnh vị diện cắt đi.
+Không Gian Tĩnh Chỉ *3; Đem nhiều nhất đồng đẳng với tự thân không gian lực trường phạm vi bên trong Không Gian Tĩnh Chỉ bất kỳ cái gì cấp độ thấp hơn tự thân tồn tại không cách nào động đậy, cao hơn tự thân cấp độ giảm xuống 50% tốc độ.
+Tuyệt đối lực trường; Sáng tạo một đạo ngăn cản bất kỳ thương tổn gì tuyệt đối lực trường.
+Vị diện chôn vùi; Đem một cái vị diện hủy diệt, cần năng lượng to lớn cùng thời gian dài chuẩn bị.
+Sáng tạo vị diện; Tiêu hao năng lượng to lớn, sáng tạo một cái vị diện.
+Không gian nắm giữ; Tiêu hao năng lượng, có thể tự do nắm giữ không gian.
+Không gian lực trường (pháp tắc); Không gian Thủy tổ Cổ Long nắm giữ không gian bản nguyên chi lực.
+Hiệu quả một; Lấy tự thân làm trung tâm bán kính 10 cây số phạm vi bên trong cấm chỉ bất cứ địch nhân nào —— thoáng hiện, truyền tống, triệu hoán, phi hành, cùng bất luận cái gì không gian tương quan hành vi.
+Hiệu quả hai; Lấy tự thân làm trung tâm bán kính 10 cây số phạm vi bên trong quân đội bạn mỗi một giờ thu hoạch được —— thoáng hiện *30, truyền tống * 15, phi hành *10, triệu hoán số lượng *5.
+Lần này tấn thăng, lúc đầu thiên phú cùng sở trường đều có chỗ điều chỉnh, càng cường lực hơn mới thiên phú trực tiếp bao trùm lúc đầu rất nhiều thiên phú.
+Tỉ như nguyên lai các loại hoàn mỹ tái sinh, các loại giảm tổn thương các loại sở trường cũng không có biến mất, mà là đại bộ phận sát nhập tại Thủy tổ Cổ Long pháp tắc thân rồng bên trong, lại so lấy trước càng thêm cường đại.
+Không có sát nhập cũng biến thành mới sở trường.
+Năng lượng miễn dịch (pháp tắc); Miễn dịch tất cả cùng Thủy tổ Cổ Long cấp độ ngang nhau năng lượng tổn thương cùng hiệu quả, vượt qua cấp độ tổn thương cùng hiệu quả suy yếu 75%.
+Miễn dịch tất cả năng lượng loại hình, bất luận hỏa diễm, băng sương, thiểm điện, ám ảnh, kịch độc, sóng âm các loại đều tính.
+Vĩnh hằng tự do (pháp tắc); Miễn dịch hết thảy hạn chế.
+Cái này không cần giải thích, giảm tốc, giam cầm, trục xuất, quấn quanh các loại cũng vô hiệu.
+Thứ nguyên Long Lân (pháp tắc); Thủy tổ Cổ Long nắm giữ không gian bản nguyên pháp tắc, mỗi mảnh Long Lân nội sinh thành một cái vi hình vị diện, có thể hấp thu nhất định lượng tổn thương.
+Thứ nguyên thân rồng (pháp tắc); Thủy tổ Cổ Long nắm giữ không gian bản nguyên pháp tắc, trong cơ thể có được một cái đường kính 1000 cây số thứ nguyên không gian, có thể chứa đựng vạn vật, thu nạp hậu duệ linh hồn.
+Không Gian Long hơi thở (pháp tắc); Sơ lược
+Trở lên là lần này sau khi tấn thăng sở trường biến hóa, không chỉ có vốn có năng lực toàn diện tăng lên, còn tăng lên rất nhiều năng lực mới.
+Mấu chốt nhất vẫn là tất cả năng lực từ lúc đầu Thánh Vực hoặc siêu phàm biến thành hiện tại truyền kỳ cùng pháp tắc, ý vị này năng lực bản chất thuế biến.
+Dù là năng lực giống nhau, nhưng một cái uy lực chỉ tương đương với lục hoàn pháp thuật, một cái khác uy lực tương đương với truyền kỳ pháp thuật, chênh lệch liền lớn đến khủng khiếp.
+Tất cả năng lực uy lực cũng không cố định, mà là cùng Thủy tổ Cổ Long thực lực móc treo, hắn càng mạnh, những năng lực này uy lực sẽ càng lớn.
+Thủy tổ Cổ Long hoàn toàn thể thực lực tăng trưởng tốc độ sẽ phi thường nhanh, bởi vì lúc này vừa thuế biến, một thân huyết mạch vẫn còn phóng thích bên trong, thực lực sẽ một mực liên tục không ngừng tăng trưởng, dù là cái gì cũng không làm, cũng sẽ lấy mỗi ngày tại hiện hữu thực lực cơ sở trên 10% tốc độ tăng trưởng.
+Tương đương với hôm nay chiến lực 100, ngày mai chiến lực 110, hậu thiên là 110 +10% như thế tăng lên.
+Loại này nhanh chóng tăng lên sẽ kéo dài một đoạn thời gian rất dài, thẳng đến đạt tới mức nhất định sau mới có thể chậm rãi chậm dần.
+Trở lên là Lý Thanh lần này tấn thăng truyền kỳ sau huyết mạch cùng không gian pháp tắc biến hóa, nhưng không phải tất cả biến hóa.
+Theo Thủy tổ Cổ Long tiến hóa thành hoàn toàn thể, đối không gian bản nguyên pháp tắc bắt đầu chính thức nắm giữ, ý vị này Lý Thanh đã tại bắt đầu tiếp xúc không gian bản nguyên pháp tắc, cũng chính là Cổ Thần con đường đã đối với hắn mở ra.
+Tại hắn thuế biến một khắc này bắt đầu, hắn liền đã tại tiếp xúc toàn bộ Hỗn Độn Hư Hải tầng dưới chót cơ sở không gian pháp tắc.
+Lúc này ở hắn thần hồn bên trong, đã có khí tức huyền ảo tại hội tụ.
+Lý Thanh trong lòng rõ ràng, đây là tại cấu trúc không gian thần chức.
+Tại thời gian kế tiếp hắn cần không ngừng tiếp xúc tầng dưới chót cơ sở không gian pháp tắc, không ngừng dùng thần lực tăng tốc không gian pháp tắc ngưng tụ.
+Đến cuối cùng hoàn thành thần chức ngưng tụ về sau, tức là có thể chuẩn bị cuối cùng phong thần công việc, tấn thăng một tôn Cổ Thần.
+Một bước này cần thời gian cùng thần lực nhiều ít có quan hệ, thần lực nhiều, ngưng tụ tốc độ tự nhiên càng nhanh.
+Đáng nhắc tới chính là, lúc này hắn ngoại trừ ngưng tụ không gian thần chức, còn có thể ngưng tụ Cự Long cùng Bán Long Nhân, Khủng Long cái này ba cái thần chức.
+Chính hắn là Thủy tổ Cổ Long, Không Gian Long tộc người sáng tạo, trời sinh có được Cự Long cùng Bán Long Nhân hai cái thần chức.
+Mà Khủng Long thần chức thì cùng hắn bây giờ có được tín đồ có quan hệ.
+Thần chức ngưng tụ luôn luôn đều là cùng tự thân hành vi có quan hệ, muốn cái gì thần chức, hành vi khuynh hướng phương diện đó thì sẽ lại càng dễ ngưng tụ phương diện kia thần chức.
+Tỉ như muốn giết chóc cái này cường đại thần chức, tại truyền kỳ về sau Bán Thần trong lúc đó điên cuồng giết chóc, thì càng dễ dàng tiếp xúc đến cái này thần chức.
+Đương nhiên, đây là lý luận phương pháp, trên thực tế vẫn là rất khó, càng cường đại thần chức càng khó trực tiếp nắm giữ.
+Đến từ Cố Thiên Cổ cho Lý Thanh truyền thâu Chân Thần phương diện tư liệu biểu hiện, Bán Thần ngay từ đầu nghĩ ngưng tụ cường đại thần chức tỉ lệ thấp đến đáng thương, dường như rất nhỏ khả năng.
+Biện pháp tốt nhất vẫn là trước nắm giữ muốn lấy được cường đại thần chức thuộc hạ thần chức.
+Tỉ như Quang Minh thần chức thuộc hạ có tịnh hóa, thần thánh các loại thuộc hạ thần chức, trước nắm giữ một cái dễ dàng, sẽ chậm chậm nghĩ biện pháp thu hoạch cái khác thần chức, cuối cùng hợp thành Quang Minh thần chức.
+Phương diện này tạm thời không cần trông cậy vào, tối thiểu trong vòng mười năm không cần trông cậy vào có thể thành công ngưng tụ ra không gian thần chức.
+Hiện tại chiến lực chủ yếu vẫn là dựa vào Thủy tổ Cổ Long bản thân thực lực cường đại.
+Bất quá lại đáng nhắc tới chính là, lần này tấn thăng thuế biến, không biết có phải hay không là tiếp xúc đến không gian bản nguyên pháp tắc nguyên nhân, hắn trong bàn tay vũ trụ lại bắt đầu chữa trị, hiện tại đang đứng ở chữa trị bên trong, đoán chừng không bao lâu lại có thể chữa trị một chút.
+Lúc này Thủy tổ Cổ Long xòe hai cánh tiếp cận hai ngàn mét, đầu đuôi hơn hai ngàn mét, mọi cử động có thể dẫn động không gian biến hóa.
+Miệng rồng hợp lại, đè xuống lực lượng vượt qua Bán Thần Đồ Đằng tưởng tượng.
+Mỗi kiên trì một giây, đều cần tiêu hao gần trăm thần lực.
+Hạ Chí Hòa hiện tại chứa đựng thần lực cũng không phải là rất nhiều, tại vừa rồi luân phiên đại chiến liền đã tổn thất rất lớn một bộ phận, còn thừa thần lực lại không ngừng xung kích muốn chống ra miệng rồng chạy ra.
+Nhưng không chỉ có không thể chạy ra, ngược lại tiêu hao lượng lớn thần lực.
+Lúc này hạ chí sống lần nữa nhớ lại lúc trước bị Lý Thanh cắn một cái rơi một nửa thân thể hình tượng, dù là Bán Thần ý chí kiên định, cũng không tự chủ được sinh ra một tia sợ hãi.
+"Oanh!"
+Lần nữa thần lực bộc phát đem miệng rồng chống ra một tia khe hở, hắn lớn tiếng gào thét
+"Cổ lợi kia vòng, nhanh tới cứu chủ nhân của các ngươi!"
+Nhưng mà không có trả lời, lúc này kia bốn đầu truyền kỳ Đồ Đằng đã sớm chạy.
+Làm thú loại, bọn hắn đối nguy hiểm mẫn cảm nhất, làm Cổ Long hiện thân một khắc này, cho bọn hắn xung kích là Hạ Chí Hòa khó có thể tưởng tượng, lúc ấy bọn hắn liền đã rời khỏi Long Chi Quốc.
+Làm Hạ Chí Hòa cùng Cổ Long chính diện giao chiến, bị dễ như trở bàn tay áp chế, cho tới bây giờ thôn phệ, bọn hắn càng là sớm liền chạy đến xa xa.
+Cho nên khi hắn sau cùng thần lực bộc phát cầu cứu thời khắc, không có bất kỳ cái gì đáp lại, bao quát bị hắn điểm hóa cái kia Bạo Long nhân thủ lĩnh.
+Không nên trách bọn hắn khiếp đảm, thật sự là lúc này Lý Thanh quá mức không hợp thói thường, đối thổ dân phàm vật tới nói, giương cánh hai cây số, chiều cao hai cây số trở lên là khái niệm gì?
+Tương đương với một cái thành thị giống như khổng lồ Cổ Long tại đỉnh đầu của mình, mà lại mang thời khắc tản ra làm người hít thở không thông long uy.
+Cái này khiến bọn hắn làm sao cứu? Làm sao dám cứu?
+Không nhìn trong miệng còn tại giãy dụa tiểu côn trùng, Lý Thanh cũng không phải là cực kỳ để ý chỉ là một cái thủ hạ bại tướng, huống chi còn là một cái không hoàn chỉnh Bán Thần.
+Lúc này Hạ Chí Hòa cũng không phải là đỉnh phong, lấy trước bản thân phong ấn cấp độ bị Lý Thanh cắn một cái rơi một nửa thần khu liền đã không viên mãn.
+Hiện tại mặc dù đã khôi phục một nửa thân thể, nhưng khôi phục một nửa thân thể chỉ là xác phàm, cũng không phải là cùng nửa người trên giống nhau như đúc thần khu, cái này cần tiêu thời gian rất lâu cùng thần lực chậm rãi chuyển hóa.
+Cho nên hắn hiện tại chỉ có thể thuộc về một cái bán thành phẩm, có thể lợi dụng thần lực phát huy ra nửa thần lực lượng, nhưng cũng không phải là chân chính Bán Thần.
+Đương nhiên, không hoàn chỉnh Bán Thần cũng là Bán Thần, sở dĩ biểu hiện được như thế kéo hông, chủ yếu vẫn là lúc này Thủy tổ Cổ Long hoàn toàn thể quá biến thái.
+Hoàn toàn thể sau hắn một thân năng lực ngay cả Chân Thần đều có thể bắt đầu ảnh hưởng, đối không gian nắm giữ cấm chỉ bất luận cái gì không gian tương quan năng lực, cái này dẫn đến hắn bất luận thoáng hiện truyền tống vẫn là triệu hoán đều không dùng đến, hoàn toàn phiêu dật không nổi, chỉ có thể chính diện liều mạng.
+Mà kết quả.
+Không đến một phút đồng hồ, miệng rồng bên trong đã không còn thần lực bộc phát, theo răng động vật hoá thạch vừa đi vừa về cắt chém, kim sắc thần huyết nhuộm đỏ dữ tợn Cổ Long răng động vật hoá thạch.
+Một ngụm đem nhai nát Bán Thần thôn phệ, Cổ Long chậm rãi cúi đầu xuống, che khuất bầu trời Long Dực nhẹ nhàng huy động, lấy hình thể không tương xứng nhẹ nhàng hướng chân trời phóng đi, ở giữa liên tục lấp lóe, lóe lên chính là hơn mười cây số.
+Không gian theo hắn lướt qua mà vặn vẹo, nhìn tơ lụa vô cùng, tuyệt không hiển vụng về.
+Rất mau tới đến hơn bốn mươi cây số bên ngoài, lúc này vẫn còn khổng lồ liên quân phía sau, phía dưới lít nha lít nhít Khủng Long nhân giống gợn sóng đồng dạng nằm xuống dưới, một đầu gần trăm mét cao, hơn ba trăm mét dáng dấp truyền kỳ cức long ngay tại đám người bên trong điên cuồng chạy trốn, không biết bao nhiêu Khủng Long nhân bị giẫm thành thịt nát.
+Đồng thời tại cách nơi này không đủ hai mươi km thành địa phương xa khác hai đầu truyền kỳ cự thú cũng đang trốn đi, duy nhất có thể phi hành đầu kia truyền kỳ Phong Thần Dực Long chạy nhanh nhất, đã bay ra trên trăm cây số bên ngoài.
+Cổ Long xuất hiện tại truyền kỳ cức long đỉnh đầu, một đôi cự trảo đè xuống, to lớn cức long ngăn chặn sợ hãi, quay đầu liền là cắn một cái bên dưới.
+Nhưng mà cự trảo không tránh không né mặc kệ cắn vồ xuống, cứng rắn vô cùng long trảo trực tiếp chụp nhập cức long thật dày chất sừng bên trong, sinh sinh nhấc lên một đầu hơn ba trăm mét dài cao trăm mét cự thú bay lên không trung.
+Mở ra vừa mới chết một cái Bán Thần miệng rồng cắn một cái bên dưới.
+Một tiếng Răng rắc tiếng vang, cức long tiếng kêu thảm thiết đau đớn chỉ kéo dài một cái chớp mắt liền đột nhiên ngừng lại, sau đó một bộ không có đầu lâu thi thể từ trên trời giáng xuống.
+"Oanh!"
+Tựa như thiên thạch rơi xuống, to lớn thi thể đánh tới hướng mặt đất, đả kích cường liệt sóng đem mặt đất mảng lớn rừng cây xông ngược lại.
+Tiếng kêu thảm thiết đau đớn làm mấy chục cây số bên ngoài mấy con khác truyền kỳ cự thú toàn thân run lên, sau đó chạy càng nhanh.
+Nhưng mặt đất chạy cái nào chạy qua không trung, hai lần lấp lóe liền chạy tới một đầu truyền kỳ bạo long đỉnh đầu đáp xuống.
+Nhưng mà không đợi hắn duỗi ra long trảo, kia bạo long vậy mà nằm xuống, xoay người lại lộ ra mình cái bụng, trong miệng cũng phát ra cầu xin tha thứ tiếng nghẹn ngào.
+Khổng lồ Cổ Long từ truyền kỳ bạo long phía trên lướt qua, mãnh liệt cuồng phong thổi đến một đầu truyền kỳ bạo long vậy mà tại phát run.
+Thiếu nghiêng Cổ Long lượn quanh một vòng xuất hiện tại truyền kỳ bạo long phía trên, con ngươi màu vàng óng nhìn chằm chằm nó một chút, miệng phun một Xuyến Long ngữ.
+Truyền kỳ bạo long liền vội vàng xoay người nằm xuống, không ngừng phát ra tiếng gầm.
+Sau đó Cổ Long đằng không mà lên, truyền kỳ bạo long một lần nữa đứng lên, quay đầu nhìn về phía đầy khắp núi đồi Khủng Long nhân, nện bước bước chân nặng nề đi hướng Long Chi Quốc phương hướng.
+Mà lúc này Lý Thanh đã gặp phải con thứ hai truyền kỳ cự thú, là một đầu cực kì hiếm thấy Tam Giác Long.
+Gia hỏa này đã không phải là phổ thông Tam Giác Long, tấn thăng truyền kỳ sau huyết mạch đạt được nhảy lên, đầu liền là một cái to lớn công thành đụng đầu, thật dày bọc thép dù là Cổ Long một móng vuốt vỗ xuống đều không có làm hỏng.
+Bất quá cũng cứ như vậy, làm Lý Thanh nghiêm túc, một chưởng đem mấy trăm mét Tam Giác Long đập đến cất cánh, thứ hai trảo muốn mở ngực mổ bụng thời khắc, đầu này truyền kỳ Tam Giác Long ngoan ngoãn lộ ra cái bụng đầu hàng.
+Liên tục hàng phục hai đầu truyền kỳ cự thú, Cổ Long giương cánh bay cao, liên tục lấp lóe đuổi kịp mấy trăm cây số bên ngoài đầu kia Phong Thần Dực Long.
+Phong Thần Dực Long có thể khống chế phong lực, tốc độ thật nhanh.
+Nhưng không nhanh bằng nắm giữ không gian chi lực Cổ Long, liên tục nhảy ra hiện tại Phong Thần Dực Long đỉnh đầu, một cước đem Phong Thần Dực Long đá ra.
+Phong Thần Dực Long thể phách tức không sánh bằng bạo long cũng không sánh bằng Tam Giác Long, làm phi hành ưu thế không tại, đầu hàng tốc độ so bạo long nhanh hơn.
+Cũng là may mắn Lý Thanh biểu hiện ra so với bọn hắn còn muốn cuồng bạo, thú loại càng có khuynh hướng thần phục cái khác cường đại hơn thú loại.
+Thủy tổ Cổ Long có thể tuỳ tiện nghiền ép thu phục những này truyền kỳ cự thú, đổi thành một cái khác truyền kỳ cường giả gần như không có khả năng để bọn chúng thần phục.
+(tấu chương xong)

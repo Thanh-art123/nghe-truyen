@@ -1,0 +1,83 @@
+Chương 219. Vòng đầu tiên
+
+Chương 219; Vòng đầu tiên
+Tiếng ca nối thẳng vòng thứ nhất sàng chọn quy tắc là 5+10+75~80.
+Nguyên Lâm có hai phần danh ngạch quyền hạn, phần thứ nhất là trực tiếp tiến vào tiếng ca sân khấu năm cái, phần này quyền hạn sẽ một mực lưu đến một vòng cuối cùng.
+Phần thứ hai quyền hạn là mỗi vòng có thể lưu lại 10 phần, tiến vào vòng tiếp theo sàng chọn.
+5 phần +10 phần, lại thêm Đa Ngu người xem tuyển ra 75 phần đến 80 phần đến phiếu cao nhất, tổng cộng là chín mươi phần, cũng chính là sẽ có chín mươi dẫn chương trình tiến vào vòng thứ hai.
+Kết quả rất nhanh dựa theo số hiệu công bố, vòng thứ nhất cụ thể số hiệu đại biểu người chỉ thông tri người ứng cử, không công bố ra ngoài, đây là vì vòng tiếp theo vòng sau nữa tính công bình, thẳng đến cuối cùng chỉ còn lại 26 người thời điểm, danh sách mới có thể công khai.
+..
+Đa Ngu trực tiếp bình đài bắt đầu dùng hoàn toàn mới sàng chọn quy tắc bỏ phiếu chế độ, bởi vì mỗi cái báo danh tiếng ca dẫn chương trình khẳng định biết mình hát là cái nào một phần, có vận khí tốt tùy tiện ấn mở một phần số hiệu vừa lúc là mình, liền có thể bỏ phiếu.
+Cho nên, nếu như một khi phát hiện dẫn chương trình thông qua trực tiếp ở giữa các phương thức bỏ phiếu hoặc là số phiếu đột nhiên dị thường, sẽ khóa chặt số liệu, nghiêm trọng người trực tiếp đào thải ra khỏi cục.
+Đêm đó Đa Ngu trực tiếp ở giữa, xử lý mười lệ thông qua trực tiếp phương thức bỏ phiếu người ứng cử, để rất nhiều người xem bao quát ngoại giới ánh mắt đều cảm thấy Đa Ngu tại công Bình Hải tuyển chọn thành ý.
+.. Phùng Đề Mạc trực tiếp ở giữa.
+Mấy cái quản lý bất động sản cùng siêu quản phát mưa đạn hỏi, "Manh Đề Mạc, ngươi làm sao không có chút nào sốt ruột? Sợ không phải biết mình muốn bị đào thải a?"
+"Vẫn là biết mình khẳng định là 4 phần có 1?"
+"Hay là nói, manh Đề Mạc không sợ hãi."
+Phùng Đề Mạc nhìn xem mưa đạn cười cười, "Tự tin Đề Mạc xưa nay không lo lắng những này, đào thải cũng không có gì, tài nghệ không bằng người, tâm bình tĩnh liền tốt."
+"Ô ô u!"
+Trực tiếp ở giữa mưa đạn liền ba chữ này tẩy thành dấu hiệu đồng dạng xoát bình phong.
+Đồng dạng một màn phát sinh ở mấy cái danh khí lớn nhất đồng thời báo danh tiếng ca trực tiếp thời gian, tỉ như Phong Tiểu Tranh, tỉ như Hà Ngộ.
+Hà Ngộ tại Lục An lực nâng dưới, dựa vào bản thân mình ưu tú tài hoa, cùng tại tổng sẽ mang lại cho một số người an tĩnh dân dao, fan hâm mộ ủng độn cũng cực kỳ cao, mỗi lần phát sóng đều là gần 8 vạn người xem quan sát.
+Mặc dù không so được Đấu Ngư, gấu trúc những cái kia tùy tiện vừa mở truyền bá liền mấy chục vạn dẫn chương trình,
+Nhưng làm một manh tân chủ truyền bá, đã rất tốt.
+Dù sao, Đa Ngu bình đài nhân khí hàng thật giá thật!
+Đồng dạng bị hỏi đến cái đề tài này Hà Ngộ là trả lời như vậy, "Quy tắc là ước thúc, cũng là một loại công bằng, làm gì tận lực phá hư loại này công bằng mà bị đào thải đâu?"
+Hà Ngộ cũng không có nắm chắc trực tiếp cầm tới kia một phần tư đạo sư chiến đội danh ngạch, nhưng nàng vẫn có niềm tin có thể leo lên tiếng ca sân khấu.
+Niềm tin này có Lục An ủng hộ ở bên trong, cũng có đối bản thân tài hoa tự tin.
+.. Phong Tiểu Tranh trực tiếp ở giữa, "Bản cô nương mưu đồ một năm, lần này làm gì cũng phải lên đài hiến về xấu, ngày mai ta liền đi trong miếu thắp hương, cầu thần bái Phật."
+"Cô nương quả thực là nữ thần trải qua!" Giang sơn vì gối
+"Trên lầu nói có lý!"
+.. Chu Nhị Kha trực tiếp ở giữa.
+"Hai kha tiểu tiên nữ không sợ hãi!"
+"Tiên nữ sợ cái gì!"
+"Không tồn tại!"
+..
+Cũng là ở thời điểm này, đã sớm biết tiếng ca đào thải bắt đầu tiến trình Lục An ấn mở Đa Ngu trực tiếp.
+Cái thứ nhất tiến liền là Phùng Đề Mạc trực tiếp ở giữa, "Ô ô u, tự tin Đề Mạc, ta muốn làm cái đại hắc màn, vòng thứ nhất liền đào thải ngươi! Để ngươi tự tin!"
+Lúc ấy nhìn thấy mưa đạn người xem cùng Phùng Đề Mạc liền cười, an đại quan nhân cái này lời hoàn toàn không có tâm bệnh.
+Sau đó
+【 an đại quan nhân 】 đưa cho 【 Phùng Đề Mạc 】 phi thuyền X249.
+"Đây là đền bù!"
+Đầu này mưa đạn vừa ra, lại thêm cái số này rất có điểm như vậy cái ý tứ, Phùng Đề Mạc không làm, "An đại quan nhân, không mang theo như thế lạm dụng chức quyền!"
+"250 giảm 1, Khụ khụ khụ ~ "
+"Manh Đề Mạc tranh thủ thời gian khóc một chút!"
+"Ai, đời này cũng không thể không nhìn trực tiếp, lễ vật lại tặng không nổi, ngay cả trang bức đều không có các ngươi những đại lão này trang tốt, cũng chỉ có thể mỗi ngày nhìn an cha nện tiền duy trì sinh hoạt bộ dạng này."
+"666, trên lầu lời nói này đến ta trong tâm khảm."
+"An cha mỗi lần trang bức đều chống đỡ ta cả đời tiền lương!"
+"Động một chút thì là mấy đời!"
+Lục An rất ít nặng bên này nhẹ bên kia, những này bởi vì hắn mà đến Đa Ngu dẫn chương trình, hắn sẽ dùng phương thức của mình nghiêng tài nguyên, không thể nghi ngờ, tặng quà là cực tốt tài nguyên.
+Rất phúc hậu.
+Từ Phùng Đề Mạc trực tiếp ở giữa rời đi về sau, Lục An đi Chu Nhị Kha trực tiếp ở giữa, đổi một cái sáo lộ đùa giỡn, để Chu Nhị Kha cùng nàng đám fan hâm mộ cùng nhau biểu thị an đại quan nhân sáo lộ sâu, ta muốn về nông thôn.
+Chu Nhị Kha càng là kiều hừ nói, " an đại quan nhân, ngươi đi ngươi đi, đi nhanh lên, bản tiên nữ muốn bị ngươi tức chết!"
+Thế là Lục An đưa 251 cái phi thuyền sau rời đi.
+Phong Tiểu Tranh nơi này trung quy trung củ, không có sáo lộ, ngược lại là buông lời ủng hộ.
+"Tiểu Tranh, ta ủng hộ ngươi, cầm xuống một phần tư! Đến lúc đó cho ngươi móc 666!"
+【 an đại quan nhân 】 đưa cho 【 Phong Tiểu Tranh 】 phi thuyền X300.
+Phong Tiểu Tranh cười tủm tỉm nói nói, " ai nha, an cha cho nhiều lắm, cô nương tùy tiện.. Khục ~ tùy tiện nghĩ."
+Cuối cùng chỉ còn lại một cái duy nhất Lục An chưa từng gặp qua chân nhân dẫn chương trình Hà Ngộ, đây là thuần túy bởi vì thanh âm hấp dẫn hắn dẫn chương trình. Trùng sinh chi đạo diễn nhân sinh
+Thậm chí bởi vì cái này phát động hệ thống ngẫu nhiên nhiệm vụ, để Hà Ngộ trực tiếp tiến vào đạo sư chiến đội là ổn thỏa nhất hoàn thành nhiệm vụ phương thức.
+Cho nên Lục An từ đầu tới đuôi đều cờ xí tươi sáng ủng hộ Hà Ngộ cầm xuống một phần tư.
+Lục An trong lòng là có phổ, tại Đa Ngu nghiêm khắc quy tắc khống chế dưới, có thể cầm xuống bốn cái đạo sư chiến đội danh ngạch đại khái sẽ là hắn đi mấy cái này trực tiếp ở giữa dẫn chương trình.
+Tuy nói sẽ còn từ đạo sư làm cuối cùng xác nhận, nhưng Đa Ngu trực tiếp bình đài ý kiến, hoặc nhiều hoặc ít cũng sẽ ảnh hưởng đạo sư phán đoán, lại một cái, mấy người kia thanh âm cũng không thể được tuyển chọn, vậy liền thật ra đại hắc mã.
+"Cố lên!" Lục An chỉ ở Hà Ngộ trực tiếp ở giữa phát đầu cố lên mưa đạn.
+Hai người tự mình cũng từng có giao lưu, nhưng, giữa người và người cuối cùng sẽ thân sơ hữu biệt, cho nên, Lục An cùng Hà Ngộ ở giữa cũng không có như vậy quen thuộc.
+【 an đại quan nhân 】 đưa cho 【 Hà Ngộ 】 phi thuyền X300.
+Lục An cố ý tiêu hao ngày thứ hai hạn mức, dùng để sóng, này lại còn thừa lại 900 vạn không có tiêu phí xong, đi công ích + phẩm loại.
+..
+Bởi vì tối nay là tiếng ca hậu tuyển đào thải bắt đầu ngày đầu tiên, có chút khách mời dẫn chương trình không có đi công ích + phẩm loại trực tiếp, tỉ như Đề Mạc cùng hai kha các nàng bốn cái liền không có đi.
+Cho nên, đương điện thoại trí năng ấn mở công ích + phẩm loại thời điểm, chỉ có chút ít mấy cái trực tiếp ở giữa phát sóng.
+Lâm Vũ cùng Trần Nhất Phát mấy người cũng bởi vì riêng phần mình sự tình không có phát sóng, một cái duy nhất tại phát sóng quen biết dẫn chương trình là nữ lưu 66.
+Đây cũng là Lục An không có offline gặp qua chân nhân dẫn chương trình một trong, "66, chào buổi tối."
+Nữ lưu 66 bản khoa cùng nghiên cứu sinh phân biệt tốt nghiệp ở China hai chỗ nổi danh nhất đại học, tuyệt đối học bá, EQ cũng phi thường ra sức.
+Cùng Trần Nhất Phát tự mình quan hệ phi thường tốt hai người bị dân mạng gọi đùa vì 'Thạch Trần Đại Hải' bởi vì nữ lưu bản họ Thạch, thạch Trần Đại Hải còn có chuyên môn áp phích.
+Lục An tiến trực tiếp ở giữa, liền các loại chào hỏi, hắn cũng rất lễ phép phát đầu mưa đạn, "Đại Chu con dân, các ngươi tốt."
+Sau đó mở cái trò đùa, "66, thạch Trần Đại Hải đâu?"
+Trực tiếp ở giữa người xem liền cười, mưa đạn xoát đến bay lên, nữ lưu cười nói, " u, an đại quan nhân cũng đã được nghe nói thạch Trần Đại Hải?"
+Lễ vật đi một đợt về sau, Lục An lượt đi dạo công ích + phẩm loại tất cả phát sóng trực tiếp ở giữa, hoặc nhiều hoặc ít đều đưa lễ vật, tiêu phí xong 2 ngàn vạn, sau đó hạ tuyến.
+Sáng ngày thứ hai, Lục An nhận được Trần Lạc Nhạn điện thoại.
+"Lục tổng, nhân dân danh nghĩa hơ khô thẻ tre đưa thẩm."
+Lục An cười, hắn dự cảm đến một sóng lớn nhân khí giá trị muốn tới, bộ này chú định sẽ lửa lượt China phim truyền hình, mang tới nhân khí giá trị có thể nghĩ.
+Nhưng mà..
+
+Cầu Nguyệt Phiếu...Cầu Tiên Đậu....^.^...... Coverted by ܨღ๖ۣۜHuyền✫๖ۣۜLinh, xin đánh giá 9 10 cuối mỗi chương để converter có động lực làm việc.Tks......

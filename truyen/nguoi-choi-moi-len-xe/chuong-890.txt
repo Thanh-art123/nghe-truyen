@@ -1,0 +1,73 @@
+Chương 890: C171 lần đoàn tàu
+
+Chương 890; C171 lần đoàn tàu
+
+Đi trước mặt khác lỗ sâu điểm đoàn tàu cùng dĩ vãng đoàn tàu khác nhau khá lớn.
+
+Đầu tiên là đoàn tàu toa xe nội dung biến nhiều, tỷ như trước kia chỉ có hành khách toa xe cùng phòng ăn, hiện tại trừ này hai người bên ngoài, còn có đơn độc hưu nhàn phòng, người chơi có thể dùng tiền đi vào giết thời gian, phòng ăn cũng từ một cái thay đổi càng vì ba cái.
+
+Tiếp theo là toa xe, trước kia nhiều là hai mươi tư tòa, hiện tại biến thành một cái toa xe mười hai cái tiểu gian phòng, dựa vào bốn cái giác, trung gian là một cái công cộng phòng khách, có cái bàn chờ vật, cung mười hai người tiêu khiển không có vấn đề.
+
+Trước sau cửa xe đóng mở phương thức còn cùng phía trước đồng dạng, trước mặt toa xe có thể trực tiếp mở ra đằng sau toa xe cửa, nhưng đằng sau toa xe nếu như muốn tiến vào trước mặt toa xe, thì yêu cầu nhấn chuông cửa.
+
+Cuối cùng là đoàn tàu bên ngoài xem. Phía trước đoàn tàu tả hữu cùng phía trên chọn dùng trong suốt tài liệu, bất quá trước sau toa xe cửa ngăn cách dùng là mờ đục tài liệu, chỉ có thể thông qua trung gian cửa sổ xem đến trung gian quá độ toa xe cùng trước sau toa xe cửa, hiện tại xe bên trong trừ một ít hằng ngày vật dụng cùng trang trí vật, sở hữu xe vách tường, bao quát gian phòng, toilet vách tường đều đổi thành trong suốt tài liệu, bất quá toilet cùng gian phòng có thể thông qua đóng mở vụ hóa, trước sau cửa xe cũng đổi thành hướng hai bên co vào cửa tự động.
+
+Dù sao cũng phải xem xuống tới, chỉnh chiếc đoàn tàu càng có khoa học kỹ thuật cảm, điểm đồ ăn sử dụng hình chiếu bình phong, mang thức ăn lên sử dụng tự động lơ lửng người máy, hành khách có thể lựa chọn tại toa xe bên trong hoặc giả phòng ăn dùng cơm, phòng ăn đã không còn ngạch cửa.
+
+Thừa vụ viên bình thường lưu lại tại nghỉ ngơi phòng, có đặc thù yêu cầu có thể gọi, nhưng người khác có thể hay không làm liền là khác một hồi sự tình, bọn họ không hề đơn độc thông đạo, tới lui đều là đi toa xe bên trong, bất quá mới tăng một cái đầu bếp biểu diễn hạng mục.
+
+Theo lý thường đương nhiên, chỉnh chiếc đoàn tàu đều trở nên càng khoan càng dài, Từ Hoạch nhìn hướng xe vách bên trên di động tiêu chí, hắn hiện tại ở vào C171 lần đoàn tàu thứ mười sáu toa xe.
+
+Cùng hắn tại cùng một cái nhà ga lên xe chỉ có một danh người chơi, đi lên lúc sau cùng toa xe chỉ thấy được ba danh người chơi, còn có một cái vẫn luôn đợi tại gian phòng bên trong.
+
+Cùng Từ Hoạch cùng một chỗ lên xe kia danh người chơi cũng hẳn là vừa mới thăng cấp, đi lên sau đi trước động quan sát qua toa xe bên trong bố trí, Từ Hoạch cũng không che giấu chính mình là tân nhân, tại ngắn nhất thời gian bên trong hiểu biết đoàn tàu biến hóa.
+
+Cùng là tân nhân, hai người lẫn nhau gật đầu chào hỏi, cũng không báo cho tên họ.
+
+Tại bên ngoài nghỉ ngơi hai nam một nữ, kia danh tóc ngắn nữ người chơi chỉ ở ban đầu đánh giá quá bọn họ một chút liền chuyên môn xoát sơn phòng ăn thực đơn —— đoàn tàu bên trên có thể cung cấp đồ ăn nhiều đến mấy trăm đạo.
+
+Hai danh nam người chơi, bên trong một cái đối cửa sổ mà ngồi, tựa hồ tại thưởng thức bên ngoài cảnh sắc, hắn bên chân ngồi xổm một chỉ máy móc cẩu.
+
+Một cái khác là độc nhãn, mù mắt trái bên trên lạc một cái vòng tròn đồ án, hắn đối hai cái tân nhân chẳng thèm ngó tới, con mắt thỉnh thoảng hướng tóc ngắn nữ người chơi kia một bên nghiêng mắt nhìn.
+
+C cấp người chơi tiến hóa suất đồng dạng đều có thể đạt đến 50% cảm quan cũng càng thêm nhạy cảm, nữ người chơi nhất bắt đầu liền chú ý đến độc nhãn ánh mắt, nhưng vẫn luôn không có phát tác, đợi nàng thông qua đầu cuối điểm hảo đồ ăn nâng lên đầu lúc, một bả có chừng người khoan cự kiếm liền hướng độc nhãn bay đi, nàng người theo sát phía sau vọt lên, làm độc nhãn dùng phòng ngự đạo cụ chống đỡ kiếm lúc, nàng cũng bắt lấy chuôi kiếm, cánh tay quét ngang liền đem kiếm quét ngang đi ra ngoài!
+
+Độc nhãn người chơi cũng không tưởng tượng bên trong như vậy dễ đối phó, hắn tại quần áo bên trên một phách, sáu khối bàn tay đại hình lục giác kim loại vật liền tự động liên tiếp thành một cái khá lớn hộ thuẫn, lông tóc không thương ngăn trở kiếm kích.
+
+Mà tóc ngắn nữ người chơi mượn lực vọt lên, tự không trung một cái liên kích đánh về phía độc nhãn khác một bên, nàng giày hẳn là một cái đạo cụ, đá ra lúc mũi nhọn hiện ra tiểu phạm vi sóng xung kích!
+
+Độc nhãn lập tức dựng thẳng lên cánh tay phải ngăn cản, hắn cánh tay bên trên trói có phòng ngự đạo cụ, bất quá trực tiếp tiếp xúc cũng không có hoàn toàn tá điệu nữ người chơi lực, cho dù đứng được thật xa cũng có thể xem đến hắn cánh tay bên trên cơ bắp chấn động khởi tới, sau đó độc nhãn lui ra phía sau mấy bước kéo dài khoảng cách, mặt không đổi sắc nói; "Xem ngươi hai mắt mà thôi, không cần đến giết người đi?"
+
+Nữ người chơi cũng không có dây dưa với hắn "Xem hai mắt" cùng "Giết người" chi gian hay không hẳn là có tất nhiên nhân quả quan hệ, mà là đơn giản thô bạo nói; "Giết người còn muốn lý do? Lão nương đơn thuần nhìn ngươi không vừa mắt mà thôi."
+
+Độc nhãn nheo lại còn lại kia cái mắt, "Xem ngươi là cái nữ nhân mới khiến cho ngươi một tay, đừng không biết tốt xấu."
+
+Nữ người chơi cười lạnh một tiếng, lấy ra cái con quay ném xuống đất; "Một người thông đạo!"
+
+Từ Hoạch bên cạnh nhường, cúi đầu vừa thấy, mặt đất xuất hiện một điều hơi mờ đường đi, chỉ có rộng một mét, chính đối toa xe cửa trước sau, nữ người chơi cùng độc nhãn vừa vặn ở vào này điều "Một người thông đạo" bên trong, tả hữu không gian ngăn cách, nữ người chơi giơ lên loại cực lớn trường kiếm hướng độc nhãn đầu vỗ xuống, tại đối phương lại một lần nữa phòng ngự sau, cách không sử dụng đạo cụ đem đá ra toa xe.
+
+Toa xe bên trong cửa là toàn tự động, trước tiên cảm ứng đến có người tới gần, làm độc nhãn thông suốt bay đi ra ngoài, đồng thời xúc động mười bảy toa xe, hai bên cửa khép mở chi tế, mười bảy toa xe có hai danh người chơi dính vào cửa ra vào, mà trước mặt tóc ngắn nữ người chơi cũng rời đi mười sáu toa xe tiến vào quá độ toa xe.
+
+Hai người thật đánh nhau.
+
+Thường ngày tại đoàn tàu bên trên, người chơi nhóm đều sẽ phòng ngừa tại vạn chúng nhìn trừng trừng hạ động thủ, thứ nhất là dễ dàng bại lộ chính mình át chủ bài, hai là đánh thua đánh thắng đều có thể bị thương, tiếp theo trở thành mặt khác người chơi con mồi, nhưng C cấp người chơi hiển nhiên không có này cái lo lắng.
+
+Xem khởi tới một lát cũng không sẽ ra kết quả, Từ Hoạch tại cửa trước mua sắm một cái gian phòng —— không sai, toa xe bên trong đơn độc phòng là muốn thu tiền, năm ngàn bạch sao một đêm thượng.
+
+Gian phòng bên trong chỉ có giường cùng bàn đọc sách, không tính rộng rãi, nhưng cũng cung người thư thư phục phục ngủ, không có mở ra vụ hóa công năng thời điểm trong ngoài đều có thể xem đến đối diện.
+
+Từ Hoạch mở ra vụ hóa ngăn cách bên ngoài tầm mắt, bất quá vẫn là có thể nghe phía bên ngoài thanh âm.
+
+Tại mép giường ngồi xuống, hắn mở ra cá nhân bảng, chuẩn bị thăng cấp đạo cụ.
+
+Này lần thông quan có hai lần đạo cụ sáp nhập thăng cấp, tăng thêm này cái nguyệt vốn dĩ còn có một lần, tổng cộng ba lần sáp nhập thăng cấp cơ hội, hắn tính toán đều dùng.
+
+Có thể thăng cấp đạo cụ không thiếu, Từ Hoạch có khuynh hướng viễn trình công kích cùng truy tung hai cái phương mặt.
+
+Hắn trước mắt dùng nơi khá lớn viễn trình công kích đạo cụ có hai kiện, một cái là "Tiên hồng kiếm" một cái là "V Fanshawe gây án công cụ" "Tiên hồng kiếm" là đặc thù đạo cụ, đặc thù đạo cụ bình thường không thể sáp nhập thăng cấp, nhưng C cấp người chơi mở thông đạo cụ thăng cấp quyền hạn có thể bỏ tiền ra càng đổi càng tốt, "V Fanshawe gây án công cụ" thì có thể cùng D cấp đạo cụ "Bạo phá mỹ cảm" sáp nhập thăng cấp thành một cái C cấp đạo cụ.
+
+Bật lửa có thể bao trùm phạm vi rộng, nhưng có thể đốt đồ vật không nhiều, đặc biệt là tại người chơi nhóm đều dùng tới cao khoa học kỹ thuật phòng hộ phục hoặc giả đạo cụ phòng hộ phục lúc sau, "Bạo phá mỹ cảm" có thể có nhằm vào tính địa bạo tạc, nhưng thực tế dùng thượng địa phương cũng không nhiều, rất khó thiết thực nhằm vào đến người chơi trên người.
+
+Này hai kiện đạo cụ tại người chơi đẳng cấp tăng lên sau, đều càng thích hợp tại sinh hoạt tràng cảnh, đốt đốt đồ vật hoặc giả làm làm bạo phá, bất quá này không có nghĩa là chúng nó không chỗ hữu dụng, tại nhân lực không thể bằng địa phương, này ngược lại là hai cái không sai đạo cụ.
+
+( bản chương xong )

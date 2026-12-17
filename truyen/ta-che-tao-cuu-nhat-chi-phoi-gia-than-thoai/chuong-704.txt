@@ -1,0 +1,76 @@
+Chương 704. Đếm số
+
+Chương 704; Đếm số
+Lão Gia Tử nói một câu xúc động không phải đơn thuần bởi vì thấy được trò chơi hình ảnh.
+Mà là chỉnh thể không khí.
+【 Chiêu hồn đêm 】 thời điểm, bởi vì thân ở bế tắc trong phòng, mà lại cái kia Bạo Vũ sơn trang kỳ thật cũng coi là lệch hiện đại lối kiến trúc, cho nên Lão Gia Tử chỉ cảm thấy đi tới cổ xưa trong phòng thăm dò, việc khác sau phân tích, cảm thấy người đều là có não bổ năng lực nhiều khi hắn thô sơ giản lược nhìn thoáng qua liền chính mình não bổ còn lại hình ảnh, cho nên mới sẽ lộ ra chân thực.
+Tựa như rất nhiều trò chơi, nếu như là thành thị bối cảnh, tỉ như xe đua hoặc là chiến tranh đề tài, hình ảnh liền sẽ phi thường chân thực, bởi vì có hiện thực làm vật tham khảo, đỉnh cấp chất lượng ảnh thậm chí có thể đạt tới dĩ giả loạn chân tình trạng.
+Cho nên, mọi người đánh giá một trò chơi động cơ hiệu quả, hoặc là một cái tổ chế tác trình độ, phần lớn sẽ lấy những cái kia không phải hiện thực vật phẩm xây mô hình topic làm tham khảo.
+Bởi vậy trên mạng một mực có như thế một chút thuyết pháp, chân chính muốn nhìn 【 Thần Tinh 】 hình ảnh, còn phải nhìn chân chính huyễn tưởng đề tài.
+Nhưng bây giờ, cái này ô trọc mùi hôi nước bùn, cái kia che đậy ánh nắng đại thụ che trời, trước mắt cái này hồng y kỵ sĩ pha tạp lại lóe ánh sáng áo giáp, là chân thật như vậy, như vậy có thể đụng tay đến.
+Lão Gia Tử chơi qua vô số kỳ huyễn đề tài trò chơi, có đôi khi cưỡi ngựa mà rong ruổi tại lụi bại thôn trang ở giữa, có đôi khi đi bộ dạo chơi tại tuyết trắng mênh mang đỉnh núi, còn có thời điểm đưa thân vào khí thế bàng bạc tòa thành màu trắng bên trong, có thể bất kỳ một cái nào, hiện tại cũng so ra kém hắn giờ phút này thấy.
+Vũng bùn kia đều mang cho hắn rung động thật lớn.
+“Đều ngoan ngoãn đứng vững, ta kiểm lại một chút nhân số.”
+Brown nhìn xem từ trong vũng bùn bò ra tới mấy trăm người, có chút không có sức kêu ầm lên.
+Nếu không phải trước đó Lục Bán cùng hắn giải thích qua những người này đều là Lục Bán triệu hoán tới khả năng Brown hiện tại liền muốn làm trận nước tiểu một quần .
+Ngay từ đầu, Brown còn có chút lo lắng những này triệu hoán tới dã man nhân biết hay không chính mình nói lời nói, có hay không cơ bản thường thức cùng tố chất.
+Thế nhưng là khi bọn hắn chỉ tốn mười mấy giây liền sắp xếp ra một cái xen vào nhau tinh tế phương trận đội ngũ lúc, Brown trợn tròn mắt.
+Hắn hiển nhiên không biết những này được triệu hoán tới “dã man nhân” tại lúc còn trẻ đều trải qua huấn luyện quân sự, muốn nói xếp hàng bày trận, vậy không có người so những người này càng hiểu tiểu toái bộ động là có ý gì .
+“Một hai.Người hơi nhiều, các ngươi có thể tự mình cho một con số sao?”
+Brown vốn định tự mình số, nhưng cân nhắc đến tại mấy trăm người trước mặt bẻ ngón tay đầu tràng cảnh tựa hồ hơi có vẻ xấu hổ, cho nên hắn quyết định để bọn hắn chính mình đếm xem.
+Sau một khắc, Brown liền sợ ngây người.
+Chỉ gặp ở vào đội ngũ bên phải nhất người bỗng nhiên đứng vững, hô to một tiếng.
+“Một!”
+Sau đó nhìn về phía người bên cạnh, cái kia bị nhìn người cũng lập tức báo cái “hai” sau đó một đường về sau truyền.
+Đợi đến một trận hàng đều nhanh muốn báo xong, Lão Gia Tử nghĩ nghĩ, cảm thấy đây là chính mình cơ hội biểu hiện, loại trò chơi này, cùng NPC giữ gìn mối quan hệ khẳng định không có chỗ xấu.
+Hắn cấp tốc tiến hành tính toán, các loại cái cuối cùng đếm số người im tiếng, Lão Gia Tử lập tức kêu lên.
+“Báo cáo, thực đến 346 người!”
+“.Không sai, ngươi đi ra, phụ trách quản lý một chút bọn hắn.”
+Brown chần chờ một lát, cảm thấy người này hẳn là vẫn rất linh hoạt liền để hắn phụ trách quản chế những người này.
+Bọn hắn đều từ vũng bùn đi ra, hẳn là lẫn nhau ở giữa tốt hơn câu thông đi?
+Brown có chút lo sợ bất an.
+Lão Gia Tử hành vi cũng làm cho chung quanh các người chơi giật mình.
+Lúc đầu vô ý thức xếp hàng thời điểm, mọi người vẫn còn một loại mộng bức cùng thích ứng hoàn cảnh trong quá trình, tựa như vừa mới xuyên qua tới người mới.
+Có thể Lão Gia Tử một tiếng lập tức để bọn hắn ý thức được, đây là trò chơi a!
+Đây chính là võng du.
+Có thể cùng NPC giữ gìn mối quan hệ, khẳng định sẽ có rất nhiều ích lợi, ngươi nhìn, gia hỏa này chẳng phải biến thành người lãnh đạo của bọn họ, nói không chừng còn có thể phát động cái gì nhiệm vụ ẩn tàng hoặc là kịch bản đâu.
+Rất nhiều người đầu óc vẫn còn thời đại trước trong trò chơi, chờ lấy NPC giao cho mình nhiệm vụ.
+Có thể đây là giả lập hiện thực mở ra thế giới trò chơi, chính mình không đi chủ động tìm, tại sao có thể có thu hoạch đâu?
+“Kỵ sĩ đại nhân, chúng ta bây giờ phải làm gì?”
+Lão Gia Tử dựa theo chính mình chơi cùng loại trò chơi thói quen, cân nhắc một chút từ ngữ hỏi thăm.
+“Chúng ta về trên thị trấn, rừng rậm này rất nguy hiểm, các ngươi không nên cách ta quá xa.”
+Brown trả lời, đồng thời cũng rất hài lòng người này thái độ.
+Kỵ sĩ đại nhân, nghe nhiều sảng khoái.
+Hắn quay đầu ngựa lại, dẫn đội tiến lên, bên cạnh mấy tên người mặc áo giáp màu bạc kỵ sĩ cũng hộ vệ tại một nhóm người này bên cạnh.
+Lão Gia Tử đi ở trước nhất, hắn rất ngạc nhiên chung quanh nơi này.
+Dựa theo kỵ sĩ kia nói, nơi này hẳn là Dạ Chi Quốc rừng rậm đen .
+Dạ Chi Quốc sẽ có ma triều, đó là vô số quái vật tập kích tuyệt vọng tràng cảnh, chẳng lẽ trò chơi này chủ tuyến chính là đối kháng ma triều?
+Lão Gia Tử muốn đưa tay đi đụng vào một chút chung quanh cây cối, còn không chờ hắn đưa tay, liền nghe đến phía sau phát ra một trận huyên náo.
+Hắn quay đầu nhìn lại, phát hiện là có cái không an phận người chơi chạy trốn.
+Lão Gia Tử sững sờ, lập tức cũng rất nhanh lý giải.
+Nếu là mở ra thế giới trò chơi, cái kia kỳ thật hoàn toàn không có hạn chế các người chơi làm cái gì.
+Có người khả năng tại ven đường hái quả táo, một đường liền bò tới núi tuyết còn không có phát động ban đầu kịch bản, cũng có người chu du thế giới, võ trang đầy đủ trở về mới đánh cái thứ nhất boss, tự do chính là trò chơi giọng chính.
+Cái kia người chơi đoán chừng chính là muốn nhìn một chút rừng rậm này là đơn thuần topic, hay là thật có thể thăm dò không gian.
+“Nguy hiểm, a cái này, hắn không sợ chết sao?”
+Brown vô ý thức muốn gọi ở hắn, nhưng lại nhớ tới Lục Bán nói, những này “người chơi” là đặc thù sinh vật triệu hồi, chết cũng sẽ phục sinh liền có chút hiếu kỳ.
+Chỉ gặp người kia hướng phía rừng rậm chỗ sâu chạy, rất nhanh liền chui vào trong bóng ma.
+Brown chờ đợi thêm vài phút đồng hồ, bỗng nhiên, vũng bùn kia toát ra bong bóng, một bàn tay từ trong vũng bùn đưa ra ngoài, dọa đến Brown rùng mình một cái.
+Vừa rồi chạy trốn người kia từ trong vũng bùn leo ra, có thể trên mặt nhưng không có sợ hãi cùng mê mang, ngược lại là cực đoan hưng phấn.
+“Các huynh đệ, không có không khí tường, ngọa tào, quá ngưu bức không có không khí tường, tùy tiện chạy, nhưng là ta chạy đến một nửa liền bị một cây cây mây trượt chân, sau đó một đóa hoa trực tiếp ăn của ta, ngọa tào, quá mẹ nhà hắn đau đớn, nhưng là tốt ngưu bức a!”
+Hắn kích động đối với những người khác nói ra.
+“?”
+Brown thực sự không thể nào hiểu được, vì cái gì người này bị ma vật giết chết còn như thế kích động cùng hưng phấn, thật giống như vừa rồi hắn gặp phải không phải cái gì doạ người ác thú, mà là gặp rủi ro công chúa bình thường.
+Nghe được người này, những người khác cũng kích động, làm cho Brown nhất thời có chút bận tâm.
+Mặc dù những người này giống như có thể chết mà phục sinh, nhưng cứ như vậy một mực tại nơi này tốn thời gian cũng không tốt lắm, nói không chừng những quái vật kia đến lúc đó liền thuận hương vị đi tìm đến, đến lúc đó chính mình cũng không có biện pháp quản những người này.
+Ngay tại Brown thời điểm do dự, Lão Gia Tử phát ra thanh âm.
+“Các vị, ta cảm thấy, chúng ta tốt nhất chạy trước một chút chủ tuyến, không phải vậy liền hiện tại trang bị này đi tìm Dã Quái chắc là phải bị lặp đi lặp lại chà đạp, mà lại, tân thủ giáo trình cũng còn không có, chúng ta hay là đi trước đi xem đi.”
+Nghe được Lão Gia Tử lời nói, mọi người nhao nhao biểu thị đồng ý.
+Khảo thí trọng yếu nhất chính là tiến lên độ, về phần loại kia không làm việc đàng hoàng thăm dò, đợi đến chính thức đem bán đằng sau đi làm cũng không thành vấn đề.
+Rất nhanh, đội ngũ lại đứng thật chỉnh tề, chờ đợi Brown đến dẫn đường.
+“???”
+Brown nghe bọn hắn thảo luận, một cái từ nghe không hiểu.
+Cái gì chủ tuyến, cái gì tân thủ giáo trình, đây đều là cái gì cùng cái gì a?
+Bất quá, những này “người chơi” giống như không chuẩn bị chạy loạn ?
+Vậy nhưng quá tốt rồi.
+Brown nghĩ đến, hắn hắng giọng một cái, nói ra.
+“Ta mang các ngươi đi gặp nam tước đại nhân, đều đi theo.”
