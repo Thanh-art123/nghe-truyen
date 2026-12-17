@@ -1,0 +1,78 @@
+Chương 257. Làm hắn! (1)
+
+Chương 257; Làm hắn! 
+Bóng đêm dần dần sâu.
+Gió đêm thổi tới An Lăng bờ sông, phất khởi bờ sông hai bên cỏ cây, mang theo tươi mát khí vị, lướt qua thành khu, tràn ngập tại màn đêm bên trong.
+Lâm Giang phủ thượng, ba mươi lâu, đèn đuốc sáng trưng.
+"Hân Hân, giúp ta pha ly mao tiêm." Lâm Xuyên phòng nghỉ bên ngoài gọi một tiếng, tối nay, khả năng là một trận kéo dài ác chiến, cho nên, trước tiên pha ly trà, tỉnh tỉnh thần.
+"Chủ tịch, lập tức tới."
+Tiểu bà chủ nhà mặc đồ ngủ, theo phòng bên trong đi ra, nghiêm túc cấp Lâm Xuyên phao khởi mao tiêm, sau đó cầm vào phòng, đặt tại Lâm Xuyên mặt bàn bên trên.
+Buổi sáng, Lâm Xuyên tại xử lý 720 công ty sự vụ.
+Buổi chiều lúc, hắn lại đi An Lăng phòng thí nghiệm, chế tác "Kiểu mới thượng nghiện tính dược phẩm".
+Buổi tối còn cùng Dư Khả Khả xã giao đi.
+Đến mức Trương Hân Hân đi vào phòng, xem đến hắn màn hình máy vi tính thượng lại là tràn đầy dấu hiệu, trong lòng một trận tâm đau; "Chủ tịch, ta cấp ngươi ấn một chút đi."
+Lâm Xuyên một khuỷu tay khởi giữ ấm ly, ngửi một cái mao tiêm thanh hương, khác một cái tay bắt tiểu bà chủ nhà tay nhỏ, cười nói; "Ta còn hảo, bất quá tối nay lâm thời có chút việc, cho nên, ngươi nghỉ ngơi trước đi."
+"Hảo, nghe ngươi." Tiểu bà chủ nhà chu chu miệng.
+Tiểu bà chủ nhà sau khi đi ra khỏi phòng.
+Lâm Xuyên tiếp tục chuyên chú tại màn hình máy vi tính thượng.
+Này lúc, ở xa Bắc Hùng An Khả Lâm Na, đã đem "Quốc tế diễn đàn mặt đất bên dưới thế giới" quyền hạn, chuyển giao cho hắn.
+Quốc tế diễn đàn là một cái toàn cầu mở ra hình trạm xe điểm, cũng không thiết có an ninh mạng phòng hộ, cũng không có người sẽ chuyên môn đi công kích nó.
+Mà An Khả Lâm Na tại quốc tế diễn đàn thượng khai phát ra tới "Mặt đất bên dưới thế giới" thực tế bên trên tương đương ở quốc tế diễn đàn tử đứng, yêu cầu đơn độc đi thiết trí mạng lưới phòng hộ.
+Mỗi một cái tử trang web, đều có thể đơn độc tồn tại.
+Bởi vậy, tỷ như hiện tại "Mặt đất bên dưới thế giới" chịu đến công kích, khác tử đứng (bản quyền) là sẽ không nhận ảnh hưởng.
+Nó vận hành hình thức, chủ đánh một cái trung lập.
+Lâm Xuyên thu hoạch trang web quyền hạn lúc sau, liền lập tức mở ra hành động.
+Hắn ánh mắt lạc tại màn hình máy vi tính thượng, mặt trên biểu hiện ra "Mặt đất bên dưới thế giới" trang web hậu trường số liệu.
+"XSS công kích."
+Lâm Xuyên nhướng mày, liền nhìn ra đối phương công kích phương thức.
+XSS công kích, cũng liền là vượt đứng kịch bản gốc công kích.
+Nó là chỉ thông qua tại trang web thượng rót vào ác ý kịch bản gốc dấu hiệu, lấy thu hoạch trang web mẫn cảm tin tức, hoặc giả chấp hành mặt khác ác ý thao tác.
+Này cũng không là đơn nhất kịch bản gốc dấu hiệu, Lâm Xuyên đối mặt XSS công kích, muốn so phổ thông ác ý rót vào dấu hiệu, nhiều đến nhiều.
+Một khi số lượng đạt đến nhất định trình độ, như vậy liền sẽ sản sinh chất lượng.
+Tựa như là DDOS công kích đồng dạng, lợi dụng nhiều cái máy tính hoặc mạng lưới tiết điểm, đồng thời hướng mục tiêu phục vụ khí gửi đi đại lượng vô hiệu hoặc quá tải thỉnh cầu, từ đó quấy nhiễu chính là đến ngăn chặn bình thường mạng lưới thông tin, lệnh phục vụ khí tê liệt.
+Kỹ thuật cao siêu hacker, thì sẽ thừa dịp phục vụ khí tê liệt đến khôi phục này đoạn thời cơ, xâm nhập trang web, tại trang web bên trong muốn làm gì thì làm.
+Bất quá, Lâm Xuyên làm vì 720 an ninh mạng công ty sáng lập người, thể nghiệm qua "Thế giới đỉnh cấp hacker" giả lập nhân sinh, đối mặt này dạng tình trạng, tự nhiên là không chút hoang mang.
+Thậm chí, hắn đều không cần đánh dấu hiệu.
+Hắn tiếp vào 720 công ty nghiên cứu phát minh siêu cấp tường lửa.
+Bất quá, Lâm Xuyên chỉ mở ra siêu cấp tường lửa phổ thông đề phòng hình thức.
+Này mục đích, là làm cho đối phương cho rằng, bọn họ có thể công phá này cái tường lửa, hấp dẫn bọn họ tiếp tục công kích.
+Vì An Khả Lâm Na ngược dòng tìm hiểu công kích IP nơi phát ra tranh thủ thời gian.
+"Thần tượng, trang web bị công kích, khả năng siêu phụ tải đóng lại."
+An Khả Lâm Na phát tới tin tức.
+Lâm Xuyên cười cười, trả lời; "Là ta bảo hộ tính đóng lại, đối này bên trong dùng hộ tin tức, trang web tư liệu, tiến hành bảo hộ."
+"Vậy là tốt rồi."
+"Hiện tại bọn họ vẫn tại tiến hành XSS công kích, đồng thời phụ lấy "Văn kiện thượng truyền lỗ thủng" này loại phương thức, đối chúng ta trang web phục vụ khí tiến hành công kích." Lâm Xuyên sắc mặt bình tĩnh, tay bên trong đoan một ly mao tiêm, nhấp một miếng.
+Văn kiện thượng truyền lỗ thủng, chỉ là công kích người ác ý thượng truyền văn kiện đến mục tiêu phục vụ khí thượng, lấy này đó văn kiện làm ván nhảy, rót vào dấu hiệu, chấp hành chỉ lệnh mới, hoặc giả mặt khác ác ý thao tác.
+Chuyên nghiệp hacker, cho dù trang web đóng lại, bọn họ vẫn cứ có thể đối phục vụ khí tiến hành công kích, thông qua bóp méo phục vụ khí số liệu, để đạt tới bọn họ mục đích.
+"Ta lập tức tiến hành định vị."
+Bắc Hùng, HK công tác phòng bên trong, An Khả Lâm Na lập tức mở ra "Kaspersky" mạng lưới công kích thời gian thực giám sát bản đồ.
+Tại này bên trong, có thể theo dõi đến toàn cầu phạm vi bên trong hacker nhóm chi gian công kích lẫn nhau phạm vi cùng công kích tần suất chờ, còn có thể phân biệt ra được bất đồng công kích phương thức.
+An Khả Lâm Na làm vì Bắc Hùng HK hacker tổ chức thành viên, đối với "Kaspersky" thao tác, cùng với mạng lưới công kích truy tung định vị, rất là quen thuộc.
+Lập tức, nàng truy tung liền bắt đầu!
+Nửa giờ sau.
+Nàng rốt cuộc cẩn thận thăm dò, theo đông đảo giả lập IP bên trong, truy tung đến công kích chân chính người.
+—— tới tự Đông Nam Á.
+"Hacker chi thần, là Morgan tập đoàn!" An Khả Lâm Na lập tức đối này cái IP tiến hành phân tích, cho ra một cái kết luận.
+"Morgan tập đoàn?"
+Lâm Xuyên nghe được này cái tên, nhíu mày.
+Hắn tại ám võng thượng nhiều lần nghe nói quá này cái tên, nhưng là, Morgan tập đoàn cụ thể làm cái gì nghiệp vụ, hắn cũng không là đặc biệt rõ ràng.
+An Khả Lâm Na giải thích nói; "Morgan tập đoàn, là làm xám đen sản nghiệp to lớn đại vật, nó kinh doanh phạm vi bao quát thượng nghiện tính dược phẩm, quân hỏa, rửa tiền từ từ, thuộc hạ có được đại lượng hacker cùng sát thủ, còn có không ít công nhân quét đường."
+Lâm Xuyên tròng mắt hơi chấn.
+Này là một nhà chuyên nghiệp mà bàng đại xám đen thế lực!
+Có điểm khó làm!
+"Chúng ta "Mặt đất bên dưới thế giới" bản khối, cùng Morgan tập đoàn có xung đột sao?" Lâm Xuyên nghĩ nghĩ, hỏi nói.
+Mặt đất bên dưới thế giới bản khối, này bên trong có "Hacker vương quốc" cùng "Hắc băng" hai cái khu vực, đều là ghi chép hai bản tiểu thuyết bên trong tương quan mấu chốt tính kỹ thuật, cùng với đại lượng độc giả thảo luận.
+Theo lý mà nói, không nên cùng Morgan tập đoàn có xung đột.
+"Lý luận thượng không có xung đột."
+An Khả Lâm Na trầm tư một chút, cũng gật gật đầu, "Có khả năng Morgan tập đoàn xem trúng "Mặt đất bên dưới thế giới" này cái bản khối, nghĩ muốn đối này tiến hành khống chế, trừ bỏ này bên trong câu cá nhân viên, bên trong đại lượng dùng hộ, đều có khả năng trở thành bọn họ khách hàng."
+"Có này cái khả năng." Lâm Xuyên nhíu mày.
+"Muốn không cần tiếp tục điều tra, hoặc giả phản kích?" An Khả Lâm Na hỏi nói.
+"Chờ một chút." Lâm Xuyên trả lời.
+"Hảo."
+An Khả Lâm Na cũng nhíu lại lông mày, trắng nõn tinh xảo gương mặt bên trên hiện ra nghi hoặc thần sắc, nàng đối chính mình suy đoán, cũng không có mấy phần chắc chắn.
+Bởi vì, Morgan tập đoàn tại xám đen mảnh đất cắm rễ chi sâu, như là một gốc lão cây dong, phát đạt bộ rễ bao trùm rất rất lớn phạm vi.
+Này là một cái khó có thể tưởng tượng phạm vi.
+Nó, cho dù xem thượng "Quốc tế diễn đàn mặt đất bên dưới bản khối" khách hàng, cũng không nên như thế đại phí chu chương.
+Chính đương An Khả Lâm Na nghi hoặc lúc.
+Nàng đồng bạn gõ gõ nàng công tác phòng cửa, đông đông đông thanh âm truyền vào nàng lỗ tai bên trong.
+(bản chương xong)

@@ -1,0 +1,205 @@
+Chương 0: Chỉ số Nhân vật ( Cập nhật liên tục)
+
+Chương 0; Chỉ số Nhân vật ( Cập nhật liên tục)
+
+Thay vì cập nhập sức mạnh của nhân vật chính theo từng chương, giờ mình tập hợp lại thành 1 chương cho các bạn tiện theo dõi. 
+
+Tên; Jack D. Parker
+
+Tên khác; 'Jack Sparrow'
+
+Danh hiệu; Thất vũ hải 
+
+Lv.109
+
+Cao 1m88
+
+Hp; 15.000
+
+STR(Streng); 580
+
+VIT(Vitality); 750
+
+DEX(Dexterity) 905
+
+INT(Intelligent); 500
+
+WIS(Wisdom); 272
+
+LUK(Luck); 291
+
+Điểm còn lại; 545
+
+Haki vũ trang; Cấp 2. Bắt đầu hiểu cách thức hoạt động. 
+
+Haki quan sát; Cấp 2. Bắt đầu hiểu cách thức hoạt động. 
+
+Bounty; 230.000.000
+
+Các vật phẩm đáng chú ý trong [inventory] 
+
+1, Đống gỗ Adam lấy từ 'Oaken Fist'
+
+2, Rất nhiều tiền. 
+
+3, La bàn của Jack Sparrow.
+
+4, Flame dial, 3 cái Flavor Dial, và 2 cái thunder dial. 
+
+______________________________
+
+Danh sách các [Perk]
+
+1. Adrenalin Rush ( Chọn sau khi đạt mốc 100 STR) 
+
+Vào những thời điểm cần thiết, STR của bạn tạm thời được tăng lên đáng kinh ngạc 70%! Một sức mạnh bùng nổ đủ để khiến kẻ thù phải trả một cái giá đắt. Tuy nhiên, hãy thận trọng trong việc sử dụng, ngoài việc bị giới hạn 3 lần 1 ngày, tác dụng của [Perk] này không bao giờ kéo dài quá vài giây và sẽ tiêu tan nếu mối nguy hiểm trước mắt qua đi.
+
+2. Resilience ( Chọn sau khi đạt mốc 100 VIT) 
+
+Nhiều người trong thế giới 'One Piece' có cơ thể mạnh mẽ đi ngược lại với sự hiểu biết thông thường hoặc thậm chí còn cười nhạo logic. Ở cấp độ cao nhất của những người sở hữu cơ thể phi thường này, họ có thể bị đâm bị đầu độc, hoặc thậm chí bị súng đại bác bắn vào mặt và ko hề hấn gì. Việc lựa chọn [Perk] này sẽ đưa bạn bước vào nấc thang đầu tiên của những cá nhân xuất chúng này. Ngoài ra, mỗi điểm VIT bây giờ sẽ cộng thêm 20hp thay vì 10. 
+
+3, Bullet Time ( Chọn sau khi đạt mốc 100 DEX) 
+
+Di chuyển ở tốc độ cao có ích gì nếu bạn không phản ứng kịp? Chọn [perk] này mở khóa kĩ năng [Bullet Time] làm chậm thời gian lại trong lúc chiến đấu. Ở Lv. (1/30) của [Kỹ năng] này, thời gian bị chậm lại 3%
+
+4, Prodigy's Shadow ( Chọn sau khi đạt mốc 100 INT) 
+
+ Bạn đã bao giờ thấy 1 thiên tài chưa? Không phải là người có năng khiếu đơn giản trong một lĩnh vực nào đó mà là một người có hiểu biết thực sự? Họ xuất sắc trong công việc của họ. Họ thành thạo các kĩ năng khác một cách dễ dàng và thế giới khen ngợi họ hết lời vì điều đó. Đó ko phải là bạn, nhưng với [perk] này bạn có thể đứng thứ 2. Tuy bạn sẽ không được ca tụng là “thiên tài” nhưng không ai có thể phủ nhận rằng tài năng của bạn vượt xa người bình thường. [Perk] này giúp tăng cấp các kĩ năng của bạn nhanh hơn 150%
+
+Lưu ý; Một số [Kỹ năng] nhất định như [Sức chống chịu] hay [Bullet Time] ko chịu tác dụng của [perk] này
+
+5. Path of Discovery; Self ( Chọn sau khi đạt mốc 100 WIS) 
+
+Làm sao bạn có thể hiểu được thế giới nếu bạn thậm chí còn không hiểu chính mình? Một người khôn ngoan nhận ra rằng bất chấp bản chất hay thay đổi của thế giới, chỉ có anh ta mới là người làm chủ cuộc đời của chính bản thân anh ta. Là chúa tể của cơ thể bản thân anh ta. Dù gió có thổi lớn cỡ nào, đại dương khuấy động ra sao, chúng cũng ko thể ngăn anh ta làm chủ bản thân. Từ ngọn tóc tới trái tim, tất cả đều là của anh, do anh điều khiển. 
+
+Khi Jack chọn [Perk] này, Jack đã có thể chủ động sử dụng Adrenalin Rush và tăng thời gian tác dụng của nó. Ngoài ra Jack cũng mở khóa và làm chủ hoàn toàn kĩ năng [Seimei Kikan] 
+
+6, Natural Growth ( Phần thưởng khi đạt tới lv.50) 
+
+Thế giới này có người thông minh, có người mạnh mẽ, có người nhanh nhẹn, có người khôn ngoan. Và trên hết có người ko cần phải cố gắng hết sức để đạt được thứ gì đó. Họ đơn giản chỉ cần thức dậy mỗi buổi sáng và tự nhiên đạt được những thứ mà người khác không đạt được dù có chăm chỉ làm việc suốt nhiều năm liền. Liệu như thế có công bằng? Liệu như thế có đúng? Mà nó có quan trọng không? Bạn có muốn trở thành 1 người như thế? Nếu bạn chọn [Perk] này thì bạn sẽ được lựa chọn giữa STR, VIT, DEX, INT hoặc WIS. Vào mỗi đầu tuần chỉ số bạn chọn sẽ được cộng thêm 10 điểm, ko cần phải làm gì cả ngoại trừ việc thức dậy. 
+
+Jack đã chọn STR cho [Perk] này. Jack ko thể thay đổi sang chỉ số khác. 
+
+7. Spark of Celerity ( Chọn sau khi đạt mốc 500DEX) 
+
+Ngay cả những sức mạnh mạnh nhất trong vũ trụ cũng có thể yếu đi đáng kể nếu bị kéo dài ra khỏi ranh giới của Omniverse. Sức mạnh đó trở nên yếu đuối. Nhưng điều này không có nghĩa là chúng hoàn toàn biến mất. Speed Force tồn tại rất yếu trong thế giới One Piece. Nó làm một mảnh vụn. Tuy nhiên, dù chỉ có 1 mảnh thì nó vẫn có sức mạnh. Sở hữu [Perk] này sẽ biến bạn trở thành speedster duy nhất ở One Piece. Cứ sáu giờ một lần, trong 40 giây, bạn có thể tăng DEX của bản thân lên 315%
+
+Khi Jack gặp nhân vật hài hước 'Tomato Gang' của Oda, anh ta tiết lộ rằng chính anh ta đã đưa Jack tới đây và bản thân anh ta tới từ DC. [Perk] này giúp anh ta nhớ về nguồn gốc của chính mình. 
+
+ 8, Berserker's Blood ( Chọn sau khi đạt mốc 500 STR) 
+
+Đoạn mô tả không được đưa ra trong câu chuyện. Jack mô tả rút gọn như sau
+
+ 1) Nhận lại 1% STR cho mỗi 1%Hp mất đi trong lúc chiến đấu
+
+ 2) Lượng Streng nhận được ko bị biến mất bởi [hồi phục] 
+
+3) Miễn là tiếp tục chiến đấu, thì theo lý thuyết lượng Streng có thể cộng là vô hạn
+
+4) Sau khi thoát khỏi trạng thái chiến đấu, phải mất 10 phút thì lượng Streng mới quay về mức bình thường. 
+
+9. Enemy of the Gods ( Chọn sau khi đạt mốc 100 LUK) 
+
+Cơ thể của người dùng sẽ được hiệu chỉnh lại để cho phép tích hợp tốt hơn với các hệ thống địa phương 
+
+Khi chọn [Perk] này, Jack nhận được thông báo rằng anh ấy trở thành 'Jack D. Parker.' Tác dụng đầy đủ của [perk] này vẫn là bí ẩn. 
+
+10, Resilience II; Built Different ( Chọn sau khi đạt mốc 500 VIT) 
+
+Ở cấp đầu tiên của [Perk] này, bạn đã có được một vài đặc điểm sinh học khác với người thường. Với bản nâng cấp này, bạn sẽ leo thêm 1 nấc và bước vào vương quốc của những kẻ quái dị. Vũ khí dưới một chất lượng nhất định sẽ gãy nếu đụng vào làn da của bạn. Xương của đối thủ sẽ rung lên như kiểu chúng bị đập vào sắt thép. Ngay cả sức mạnh nguyên tố cũng sẽ gặp khó khăn trong việc gây tổn thương tới bạn. Thêm vào đó những đòn tấn công gây ra sát thương nhỏ hơn 5% tổng lượng máu của bạn sẽ ko làm ảnh hưởng tới bạn. Tất cả các đòn tấn công dạng nổ, dựa trên năng lượng và nguyên tố hiểu quả sẽ bị giảm đi 50% 
+
+Lưu ý; Khả năng của [Perk] này mang tính chất cộng dồn chứ ko nhân lên khi kết hợp với các kỹ thuật phòng thủ khác như [Tekkai] và [Tekkai Kenpo].
+
+Điều đó có nghĩa là nó giống như hai lớp lá chắn xếp chồng lên nhau.
+
+11. Oftentimes Better, ( Chọn sau khi đạt mốc 500 INT) 
+
+Chính bạn đã tự nhận bản thân là "Jack of all Trades. Master of none." Nhưng mà đôi khi biết mỗi thứ 1 ítvẫn hơn là chỉ biết chuyên sâu về 1 lĩnh vực. Tại sao lại ko nhỉ? Sau khi chọn [Perk] này, bạn chỉ định 1 [kĩ năng] trong số các [kĩ năng] được quyền chọn. Mỗi tuần 1 lần, miễn là cấp độ của [Kỹ năng] bạn chọn thấp hơn [INT hiện tại của bạn ÷25] thì [kĩ năng] đó sẽ được tăng cấp. 
+
+Lưu ý 1; Do đã chọn [Perk] [Prodigy's Shadow] kĩ năng bạn chọn sẽ được thăng 3 level thay vì 1. 
+
+Lưu ý 2 ; Không giống như [Perk] [Natural Growth] bạn có thể thay đổi kĩ năng được chọn để tăng level. 
+
+Những [Kĩ năng] được hưởng [Perk] này như sau ; [Giải phẫu] [Buôn bán] [Thông thạo vũ khí có lưỡi] [nghề mộc] [nấu ăn] [Sơ cứu] [hoa tiêu] [Lái thuyền] [Theo dõi] [Cybernetics] [Chiến đấu bằng tay không] và [Động vật học].
+
+12. Cooldown Reduction [Được chọn ở mốc lv.100]
+
+Bạn có phải là người thiếu kiên nhẫn? Việc chờ đợi khiến bạn khó chịu? Phải chăng tốt hơn nếu chúng.. luôn ở đó? Vâng, có thể với một chút mài dũa. Chọn [Perk] này sẽ làm thay đổi tất cả [Perk] hiện tại và tương lai. Mỗi khi có [perk] được kích hoạt, thời gian hồi chiêu của nó sẽ giảm vĩnh viễn 0,05%. Có thể giảm thời gian chờ xuống bằng 0. 
+
+Chỉ là đừng để bị đối thủ bắt gặp khi bạn đang spam chiêu thức vô tội vạ. 
+
+Lưu ý; Tại thời điểm hiện tại, [Perk] được hưởng lợi từ [Perk] này là [Adrenalin Rush] và [Spark of Celerity]. Ngoài ra [Natural Growth] và [Oftentimes Better,] sẽ kích hoạt sau mỗi 3,5 ngày thay vì 1 tuần. 
+
+____________________________
+
+Danh sách [Kỹ năng] liên quan
+
+Bullet Time Lv. (13/30)
+
+ Khả năng cảm nhận thời gian chậm hơn khi chiến đấu. Chậm lại hiện ở mức 37,5%.
+
+Trước đây Jack đã suy đoán rằng [Kỹ năng] này cuối cùng sẽ bắt đầu có hiệu quả giảm dần. Điều này đã được chứng minh là đúng khi sau khi vượt qua mốc lv(10/30) mỗi level chỉ giảm đi 2,5% thay vì 3%
+
+Sức chống chịu Lv. (16/30) 
+
+Cơ thể của bạn có khả năng chống chịu tổn thương từ các nguồn sát thương vật lý. Mức chống chịu hiên tại ; 45%
+
+Jack trước đây đã suy đoán rằng [Kỹ năng] này cuối cùng sẽ bắt đầu có hiệu quả giảm dần. Điều này đã được chứng minh là đúng khi sau khi vượt qua level (10/30) từ 3% 1 cấp xuống 2,5%
+
+Thông thạo vũ khí có lưỡi; Lv. (28/150)
+
+Khả năng sử dụng kiếm, dao, giáo hoặc bất kỳ vũ khí sắc bén nào một cách thành thạo. 
+
+Bắn súng. Lv10/10 
+
+Khả năng sử dụng súng lục, súng trường, và đại bác cầm tay.
+
+Hồi phục 
+
+Tốc độ phục hồi thương tổn tự nhiên của Jack. Nó bắt đầu ở mức 0,1% mỗi phút. Nhận thêm 0,1% ở mức Lv. 25. Nhận thêm 0,2% ở Lv. 50. Nhận thêm 0,3% ở Lv. 75. Nhận thêm 0,4% ở Lv. 100. Nhận được con số khổng lồ 4,0% khi mở khóa [Seimei Kikan]. Tổng cộng 5.1% mỗi phút, Làm Jack có thể đi từ cửa từ tới lúc đầy lại thanh máu trong vòng dưới 20 phút.
+
+Chiến đấu tay không (Tekkai Kenpo) Lv. (27/50) 
+
+Kết hợp khả năng chiến đấu bản năng bằng tay không với tuyệt kĩ lục thức; [Tekkai].
+
+Lưu ý; Ở cấp độ hiện tại, khả năng phòng thủ của Tekkai giảm còn 54% 
+
+Lưu ý 2; Ở cấp độ hiện tại, DEX của bạn giảm đi 46% khi cố gắng di chuyển với [Tekkai] được duy trì.
+
+Thức thứ 1 trong lục thức (Soru) Lv. MAX
+
+Thức thứ 2 trong lục thức (Tekkai) Lv. MAX
+
+Thức thứ 3 trong lục thức (Geppo) Lv. MAX
+
+Thức thứ 4 trong lục thức (Rankyaku) Lv. MAX
+
+Thức thứ 5 trong lục thức (Kamie) Lv. MAX
+
+Thức thứ 6 trong lục thức (Shigan) Lv. MAX
+
+Thức bí mật trong lục thức Rokuogan Lv. MAX
+
+Đòn tấn công bí mật và tối thượng của lục thức chỉ được biết đến bởi những người đã hoàn thành việc làm chủ lục thức. Bằng cách đặt cả hai nắm đấm trước mục tiêu, người dùng có thể sử dụng đồng thời kĩ thuật của cả sáu tuyệt kĩ để giải phóng một làn sóng xung kích tập trung gây sát thương nội tạng lớn.
+
+Sát thương từ chiêu thức này luôn bằng 1,5x [STR + VIT + DEX + INT + WIS]
+
+Sát thương từ chiêu thức này bỏ qua các biện pháp phòng thủ thông thường và ko thể giảm bớt bằng cách thông thường. 
+
+Seimei Kikan Lv. MAX
+
+[Kỹ năng] này là một dạng Phản hồi sinh học tiên tiến cho phép người dùng kiểm soát có ý thức nhiều khía cạnh thường không tự nguyện của cơ thể họ.
+
+Cung cấp cho người sở hữu khả năng ' Kháng lại sức nóng và cái lạnh' 
+
+Cung cấp cho người sở hữu 'Kháng độc và độc tố'.
+
+Cung cấp cho người sở hữu kích hoạt [Adrenalin Rush] theo cách chủ động và tăng thời gian tác dụng của nó. 
+
+ +4% vào kĩ năng [hồi phục]
+
+________________________________ 
+
+Kĩ năng khác 
+
+Jack cũng có một số kỹ năng không liên quan đến chiến đấu như [Giải phẫu] [Buôn bán] [Nấu ăn] [Cybernetics] [Sơ cứu] [Hoa tiêu] [Lái tàu] [ Nghề mộc] [Theo dõi] [Huấn luyện] [Động vật học] và những kĩ năng khác mà Jack thỉnh thoảng sử dụng. Ko có kĩ năng nào ở cấp độ tối đa và thời gian chúng được sử dụng khá lẻ tẻ
