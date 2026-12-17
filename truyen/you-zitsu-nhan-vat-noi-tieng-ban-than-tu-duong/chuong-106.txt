@@ -1,0 +1,90 @@
+Chương 106. Paper-shuffle, ta đối với ra đề mục hiểu sơ một hai
+
+chương 106; papershuffle, ta đối với ra đề mục hiểu sơ một hai
+cao độ dục thành học sinh năm thứ nhất, tại thứ hai học kỳ chung kinh nghiệm hai trận đặc biệt khảo thí.
+Một cái là khảo sát lớp học chỉnh thể năng lực vận động Sports Festival.
+Một cái khác nhưng là khảo sát lớp học chỉnh thể năng lực học tập papershuffle.
+Cái sau quy tắc cuộc thi đơn giản khái quát, chính là yêu cầu mỗi cái lớp học đều phải lựa chọn một cái đối thủ phát động tiến công, vì đó chế tác thi đề mục.
+Đợi đến sau khi kiểm tra kết thúc, nếu như mình ban tổng điểm cao hơn đối phương lớp học, như vậy thì coi là tiến công thành công, lớp mình tăng thêm 50 lớp học Điểm Số, đối phương lớp học giảm bớt 50 lớp học Điểm Số.
+Nếu như tình huống ngược lại, lớp mình tổng điểm thấp hơn đối phương lớp học, đó chính là tiến công thất bại, lớp mình giảm bớt 50 lớp học Điểm Số, đối phương lớp học tăng thêm 50 Điểm Số.
+Chẳng hạn như.
+Nếu là a ban tiến công d ban, hơn nữa tiến công thành công, như vậy a ban liền sẽ tăng thêm 50 lớp học Điểm Số, d ban nhưng là giảm bớt 50 lớp học Điểm Số.
+Nếu là a ban tiến công d ban, d ban cũng tiến công a ban mà nói, nếu như a ban thắng lợi, như vậy a ban liền sẽ tăng thêm 100 Điểm Số, d ban nhưng là sẽ giảm bớt 100 Điểm Số.
+Một cái lớp học chỉ có thể một lần phát động tiến công, cũng chỉ có thể bị tiến công một lần.
+Nếu là có lớp học bị nhiều cái lớp học tuyển thành tiến công đối tượng, như vậy nhân viên nhà trường liền sẽ sử dụng ngẫu nhiên phương thức rút thăm, chỉ tuyển ra một cái lớp học phát động tiến công, các lớp khác chỉ có thể tìm ngoài ra đối thủ.
+“Lão sư đề cử đại gia đi tiến công c ban a.”
+Trên giảng đài.
+a ban chủ nhiệm lớp Hoshinomiya Chie thanh âm êm dịu mà đề nghị.
+Bây giờ c ban là Hirata Yōsuke, Ayanokōji Kiyotaka bọn người chỗ lớp học, cũng chính là lúc đầu d ban.
+Tại học tập thành tích phương diện, cái lớp này chính là niên cấp kém nhất trình độ.
+Lựa chọn hướng cái lớp này khởi xướng tiến công, trăm phần trăm có thể lấy được thắng lợi.
+“Chính xác, nếu là muốn ổn định cầm tới số điểm mà nói, hướng c ban phát động tiến công là ổn thỏa nhất lựa chọn.”
+Nghe được lão sư, ngồi tại chỗ Kanzaki Ryūji hơi hơi nhíu mày suy tư, cảm thấy lão sư vô cùng có đạo lý.
+Nếu như lần này là từ hắn tới Lãnh đạo ban cấp mà nói, nhất định sẽ đem tấn công đối tượng ưu tiên lựa chọn vì c ban.
+Chỉ có điều...
+Kanzaki Ryūji nghiêng đầu sang chỗ khác, đi theo lớp học những người khác cùng nhau đem tầm mắt đặt ở trong phòng học cái nào đó thiếu niên trên thân.
+Lần này đặc biệt khảo thí, vẫn là từ Kitano Hitori đến mang lĩnh ban cấp.
+Muốn tuyển chọn cái nào đối thủ, lớp học sau đó muốn chọn lựa hành động.
+a ban toàn bộ đều phải nghe theo chỉ huy của hắn.
+Cảm nhận được tầm mắt của mọi người, Kitano Hitori biết bây giờ giờ đến phiên mình nói chuyện.
+“Sayo chan chúng ta bây giờ cùng b ban chênh lệch là bao nhiêu điểm?” Kitano cũng không có trước tiên nói ra muốn tiến công lớp học, ngược lại là trước tiên hướng lân cận ngồi thiếu nữ đưa ra vấn đề.
+Andō Sayo hơi sững sờ, “Tựa như là 296 điểm.”
+Trước mắt, a ban lớp học Điểm Số là 1220, b ban Điểm Số nhưng là 924.
+Chỉ là trải qua ba trận đặc biệt khảo thí.
+Nguyên bản Điểm Số tương cận hai cái lớp học, trong nháy mắt liền có gần tới 300 điểm chênh lệch.
+“Nếu như chúng ta cùng b ban lẫn nhau tiến công, cuối cùng a ban lấy được thắng lợi, cái kia hai cái lớp học chênh lệch lại biến thành bao nhiêu?” Kitano Hitori tiếp tục hỏi.
+“Ách...” Andō Sayo hồi tưởng lại mới vừa nghe được quy tắc, sau đó nói, “Nếu như ta không có lý giải sai lầm, hẳn là sẽ biến thành 496 điểm.”
+Gần tới 500 điểm!
+Nói xong.
+Thiếu nữ nội tâm có chút kích động.
+Trừ nàng bên ngoài, liền trong lớp những người khác đều cảm thấy chỗ ngực có chút xao động.
+Nếu là có thể lấy được thắng lợi, liền có thể đem b ban chênh lệch kéo ra đến 500 điểm!
+Bất quá, lớp học còn có người duy trì tỉnh táo.
+“Kitano, có thể quá mạo hiểm hay không?” Kanzaki Ryūji kịp thời giội lấy nước lạnh, “b ban thành tích học tập là toàn khoá đứng đầu nhất, muốn đang thi thành tích bên trên chiến thắng bọn hắn, cũng không phải chuyện dễ dàng.”
+Cứ việc chiến thắng sau có thể đem chênh lệch kéo ra đến gần tới 500 điểm.
+Nhưng nếu như thất bại, hai ban chênh lệch liền sẽ thu nhỏ thành 96 điểm, một lần nữa trở lại rất nguy hiểm con số.
+“Ryūji, chúng ta cùng b ban làm không phải cùng một phần bài thi.” Kitano Hitori khẽ cười nói.
+Tại lần này papershuffle bên trong, chính là phe tấn công cho bị phe tấn công ra đề mục hình thức.
+Nếu là a ban cùng b ban lẫn nhau tiến công, vậy thì chính là a ban cho b ban ra đề mục, b ban cho a ban ra đề mục.
+Trường học đối với học sinh ra đề mục chỉ có hai cái yêu cầu.
+1.
+Không thể siêu cương
+2.
+Đề mục nhất định phải có thể làm được
+Đang thỏa mãn hai cái điều kiện này tình huống phía dưới, đề mục vô luận ra chính là khó khăn vẫn là đơn giản, nhân viên nhà trường cũng sẽ không hỏi đến.
+Dùng khoa trương ví dụ tới nói, dù là cho đối phương ra đề mục đơn giản đến tất cả đều là một cộng một tương đương với mấy cũng sẽ không có vấn đề.
+“Ngươi là chỉ chúng ta có thể tại phương diện ra đề mục độ khó vượt qua b ban sao?” Kanzaki Ryūji rất nhanh liền hiểu rồi thiếu niên ý tứ.
+Nếu là a ban cho b ban đề mục khó hơn nhiều, như vậy cho dù ở phương diện thành tích học tập a ban không bằng b ban, nhưng vẫn là có cơ hội tại đặc biệt trong cuộc thi chiến thắng đối thủ.
+“Ta đối với ra đề mục hiểu sơ một hai.” Kitano Hitori khẽ cười nói.
+Nắm giữ kỹ năng 【 Hiểu sơ một hai 】 hắn, tại phương diện ra nan đề cũng sẽ có được lấy thế giới đỉnh cấp chuyên gia tiêu chuẩn.
+Lấy có người đạt tiêu chuẩn lấy làm hổ thẹn, lấy khó khăn khóc học sinh vẻ vang.
+Cát quân thấy đều phải cam bái hạ phong.
+“... Như vậy sao?” Kanzaki Ryūji hơi khẽ cau mày, vẫn còn có chút không có lòng tin.
+Nhưng hắn không tiếp tục tiếp tục hỏi tiếp.
+Lần này đặc biệt khảo thí để cho Kitano Hitori toàn quyền phụ trách.
+Kanzaki có khả năng làm chỉ là thích hợp phát biểu cái nhìn của mình, mà không phải một mực mà phản đối.
+Chỉ mong Kitano Hitori ra đề mục, thật sự có thể làm khó b ban học sinh a.
+“Tiểu Hitori, ngươi nhất định phải lựa chọn tiến công a ban sao?” Trên bục giảng Hoshinomiya Chie nháy đôi mắt đẹp, “Lão sư vẫn cảm thấy tiến công c ban càng thêm chắc chắn a.”
+“Xác định.” Kitano Hitori khẽ gật đầu, sau đó ở trong lòng đối với chủ nhiệm lớp hành vi liếc mắt.
+Hoshinomiya Chie đề nghị nghe vào dường như là đang vì lớp học suy nghĩ.
+Nhưng trên thực tế, đây là xuất từ bản thân nàng tư dục.
+Nàng chính là muốn tiếp tục nhằm vào Chabashira Sae lãnh đạo lớp học, cho nên mới suy nghĩ lừa gạt bạn cùng lớp hướng c ban khởi xướng tiến công.
+Kitano Hitori tự nhiên là không để mình bị đẩy vòng vòng, kiên trì muốn tại papershuffle bên trong tiến công b ban.
+“Nhân viên nhà trường tại cuối tuần khảo sát nhỏ phía trước, mới chính thức thụ lí lớp học chọn lựa tiến công đối tượng hạng mục công việc.” Hoshinomiya Chie lông mày cụp xuống, gương mặt xinh đẹp nhìn có chút thất vọng, đôi mắt tội nghiệp nhìn về phía dưới đài thiếu niên, “Trước đó, tùy thời cũng có thể sửa đổi a.”
+Nàng còn không có từ bỏ lừa gạt bạn cùng lớp tiến công c ban.
+Đáng tiếc, Kitano Hitori chung quy là không có thay đổi ý kiến, Hoshinomiya Chie cũng chỉ có thể thất vọng trở lại phòng chăm sóc sức khỏe, tiếp tục đi làm phòng chăm sóc sức khỏe lão sư.
+“Kitano đồng học, chúng ta thật có thể thắng b ban sao?”
+Tại lão sư sau khi rời đi, ngồi ở bên cạnh Andō Sayo vẫn còn có chút lo lắng hỏi.
+Cứ việc tại lần trước Sports Festival bên trong chiến thắng b ban, thế nhưng chỉ là tại phương diện vận động lấy được thắng lợi, hơn nữa còn phải nhờ vào Kitano Hitori cá nhân vượt xa bình thường phát huy, còn có Ryūen Kakeru cùng Sakayanagi hỗ trợ đâm lưng mới lấy được thắng lợi.
+Nhưng lúc này không giống ngày xưa.
+b ban bây giờ đã trở thành Sakayanagi độc đoán, sẽ lại không xuất hiện đâm lưng hiện tượng.
+Lại thêm papershuffle khảo sát là lớp học chỉnh thể thành tích học tập, coi như Kitano Hitori biểu thị chính mình sẽ đem đề mục ra rất nhiều khó khăn, cũng không chắc chắn có thể lệnh b ban học sinh thi so a ban càng kém.
+bạn cùng lớp đối với trực tiếp cùng b ban tiến hành đấu sự tình, trong lòng vẫn là không có một thực chất nhi.
+Nghe được thiếu nữ tra hỏi, Kitano Hitori thần sắc hơi kinh ngạc.
+Khá lắm.
+Đây là muốn hắn bạo điển sao?
+Muốn thật nói ra câu nói này, thắng thế thì không có gì, thua liền trực tiếp thành lao bước.
+Nhưng... Giống như cũng có thể mang đến số lớn lưu lượng?
+Đang do dự nửa phần sau.
+Kitano Hitori cuối cùng vẫn lựa chọn làm ra cùng vị kia vô địch Chú Thuật Sư giống nhau trả lời.
+“Sẽ thắng a.”
