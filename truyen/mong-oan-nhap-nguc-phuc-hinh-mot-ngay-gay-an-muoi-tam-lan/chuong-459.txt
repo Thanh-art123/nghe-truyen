@@ -1,0 +1,229 @@
+Chương 459: Không biết có thể hay không mở
+
+Mạch điện bên trên giăng đầy điện tử nguyên kiện, trong đó có một cái cầu dao điện, dùng cho khống chế cửa thang máy chốt mở. 
+
+Cái này cầu dao điện loại hình là Omron LY2, ngạch định dòng điện 10A, sử dụng tuổi thọ 10 vạn lần. 
+
+Nhấn nút thang máy mỗi ngày chốt mở cửa năm trăm lần tính toán, cái này cầu dao điện hẳn là có thể dùng 200 ngày. 
+
+Nhưng khách sạn thang máy sử dụng tần suất cao hơn, mỗi ngày chốt mở cửa vượt qua tám trăm lần. 
+
+Tăng thêm gần nhất ba tháng du lịch mùa thịnh vượng, lưu lượng khách lớn, thang máy gần như không ngừng vận chuyển. 
+
+Cái này cầu dao điện thực tế sử dụng số lần đã vượt qua thiết kế tuổi thọ. 
+
+Cầu dao điện nội bộ sự tiếp xúc, tại vô số lần khép mở bên trong, mặt ngoài đã hình thành một tầng oxi hoá màng. 
+
+Oxi hoá màng sẽ gia tăng tiếp xúc điện trở, dẫn đến sự tiếp xúc phát nhiệt. 
+
+Phát nhiệt sẽ gia tốc oxi hoá, hình thành tuần hoàn ác tính. 
+
+Hiện tại, cái này cầu dao điện còn có thể công việc bình thường. 
+
+Nhưng nó tuổi thọ đã tiến vào đếm ngược. 
+
+Lâm Mặc ý chí tập trung. 
+
+【 Sử dụng năng lực; Ngoài ý muốn chế tạo. 】
+
+【 Mục tiêu một; Khách sạn cao khu 3 hào thang máy, bảng điều khiển chính bên trên cửa khống cầu dao điện sự tiếp xúc. 】
+
+【 Sự kiện; Dẫn dụ sự tiếp xúc oxi hoá màng tại hạ một vòng thang máy khởi động lúc sinh ra cục bộ nhiệt độ cao, dẫn đến sự tiếp xúc kim loại nóng chảy dính liền. Dính liền sau, cửa thang máy sẽ tại mở cửa trạng thái dưới không cách nào đóng lại, hoặc đóng lại trạng thái dưới không cách nào mở ra. 】
+
+【 Mục tiêu hai; Giếng thang máy đạo dưới đáy, giảm xóc khí cái khác hạn vị chốt mở. 】
+
+Nên hạn vị chốt mở dùng cho kiểm tra đo lường thang máy phải chăng đến tầng dưới chót, khi thang máy kiệu sương chạm đến giảm xóc khí lúc, hạn vị chốt mở sẽ hướng hệ thống điều khiển gửi đi tín hiệu, chặt đứt chuyến về mạch điện. 
+
+Hạn vị chốt mở sự tiếp xúc là thường bế hình, dựa vào một cây lò xo bảo trì tiếp xúc. Lò xo chất liệu là inox, đã sử dụng tám năm, kim loại mệt nhọc dẫn đến lực đàn hồi hạ xuống. 
+
+【 Sự kiện; Thúc đẩy lò xo tại hạ một vòng trùng kích lúc bởi vì mệt nhọc đứt gãy. Đứt gãy sau sự tiếp xúc không cách nào trở lại vị trí cũ, hệ thống điều khiển không thu được tầng dưới chót tín hiệu, thang máy đem không nhìn tầng dưới chót tiếp tục chuyến về, cho đến va chạm giảm xóc khí dưới đáy. 】
+
+Hai cái trục trặc đơn độc phát sinh lúc, cũng sẽ không trí mạng. 
+
+Cửa khống cầu dao điện dính liền, thang máy sẽ khốn người, nhưng nhân viên cứu viện có thể mở ra cửa. 
+
+Hạn vị chốt mở mất đi hiệu lực, thang máy sẽ xông đáy, nhưng tốc độ rất chậm, có giảm xóc khí bảo hộ. 
+
+Nhưng khi cả hai đồng thời phát sinh ——
+
+Thang máy vây ở tầng dưới chót cùng đất hố ở giữa, cửa mở không ra, hệ thống điều khiển nghĩ lầm còn tại vận hành bên trong, sẽ không phát động dừng. 
+
+Khang Minh Nghĩa sẽ được vây ở hắc ám trong thang máy. 
+
+Mà giếng thang máy đạo dưới đáy, có một chỗ Lâm Mặc phát hiện chi tiết ——
+
+Thoát nước bơm. 
+
+Khách sạn ga ra tầng ngầm thoát nước bơm lắp đặt tại giếng thang máy đạo bên cạnh bên cạnh phòng thiết bị bên trong. Bộ kia máy bơm nước công suất bảy điểm 5000 ngói, dùng cho vào mùa mưa bài xuất nhà để xe nước đọng. Mấy ngày gần đây nhất Long Thành ngay cả hàng mưa to, ga ra tầng ngầm nước đọng nghiêm trọng, thoát nước bơm tiếp tục vận chuyển. 
+
+Thoát nước bơm dây sạc điện từ phòng thiết bị dẫn xuất, xuôi theo vách tường trải, trải qua giếng thang máy đạo ngoại bên cạnh cáp điện khung cầu. Cáp điện khung cầu sắt tấm che bởi vì lâu năm rỉ sét, biên giới nhếch lên, vừa vặn chống đỡ tại giếng thang máy đạo trên vách tường. 
+
+Thang máy xông đáy lúc, kiệu sương chấn động kịch liệt sẽ truyền lại đến đường giếng vách tường. 
+
+Vách tường chấn động sẽ truyền đến cáp điện khung cầu. 
+
+Nhếch lên sắt tấm che sẽ đâm xuyên trên vách tường cây kia thoát nước bơm dây sạc điện cách biệt tầng. 
+
+Hỏa tuyến cùng số không tuyến tiếp xúc. 
+
+Chập mạch. 
+
+Hỏa hoa. 
+
+Thoát nước bơm môtơ điện tại chập mạch trong nháy mắt sinh ra đảo ngược điện thế, dòng điện chảy ngược, dẫn dầu nhiên liệu sơn tầng cùng phụ cận tạp vật. 
+
+Hỏa thế sẽ dọc theo cáp điện khung cầu lan tràn. 
+
+Giếng thang máy đạo dưới đáy, bình thường âm u ẩm ướt, nhưng cáp điện khung cầu phía trên chính là đường ống thông gió. Đường ống thông gió giữ ấm tầng là dễ cháy cao su tố bọt biển, một khi bị nhen lửa, hỏa thế sẽ nhanh chóng lan tràn lên phía trên. 
+
+Mà thang máy kiệu sương, bị vây ở tầng dưới chót cùng địa khanh ở giữa. 
+
+Cửa mở không ra. 
+
+Khang Minh Nghĩa ở bên trong. 
+
+【 Tiêu hao săn tội giá trị; 1500 điểm. 】
+
+Ba cái dự thiết hoàn thành. 
+
+Cửa khống cầu dao điện, hạn vị chốt mở, cáp điện khung cầu. 
+
+Một cái là thang máy hệ thống điều khiển, một cái là an toàn bảo hộ trang bị, một cái là bên ngoài thiết bị. 
+
+Ba cái ở giữa, do Khang Minh Nghĩa bản nhân hành trình thời gian cùng thang máy vận hành trạng thái kết nối. 
+
+Chín giờ sáng ba mươi điểm. 
+
+Khang Minh Nghĩa tại khách sạn phòng ăn ăn điểm tâm xong, về đến phòng. 
+
+A Khôn cùng A Lai đã đợi ở phòng khách. 
+
+“Khang ca, xe chuẩn bị tốt, mười điểm xuất phát.”
+
+Khang Minh Nghĩa gật đầu, đi vào phòng ngủ thay quần áo. 
+
+Hắn thay đổi một kiện màu xanh đậm âu phục, áo sơ mi trắng, buộc lên cà vạt. Đối với tấm gương chiếu chiếu, tóc một tia bất loạn, khí sắc rất tốt. 
+
+Hắn thỏa mãn gật gật đầu, đi ra phòng ngủ. 
+
+“Đi.”
+
+Ba người đi ra ngoài, đi hướng giữa thang máy. 
+
+Trong hành lang phủ lên đất dày thảm, tiếng bước chân bị hút đi. Treo trên tường tranh trừu tượng, cách mỗi năm mét một chiếc đèn áp tường. 
+
+Đi đến giữa thang máy cửa ra vào, A Khôn đè xuống chuyến về cái nút. 
+
+Cửa thang máy phía trên biểu hiện; Hai bộ thang máy ngay tại ngược lên, một bộ dừng ở hai mươi ba tầng, một bộ từ một tầng đi lên. 
+
+Đợi nửa phút, từ một tầng đi lên cái kia bộ tới trước. 
+
+Cửa thang máy mở ra, bên trong không có một ai. 
+
+Ba người đi vào. 
+
+A Khôn đè xuống 1 lâu. 
+
+Cửa thang máy chậm rãi đóng lại. 
+
+Bắt đầu chuyến về. 
+
+Khang Minh Nghĩa tựa ở kiệu sương trên vách, lấy điện thoại cầm tay ra nhìn tin tức. 
+
+A Khôn cùng A Lai đứng tại hắn hai bên, ánh mắt nhìn chằm chằm tầng lầu biểu hiện. 
+
+18, 17, 16... 
+
+Số lượng bình ổn nhảy lên. 
+
+Khang Minh Nghĩa xoát lấy tin tức, bỗng nhiên ngón tay dừng lại. 
+
+Trên màn hình là một đầu đẩy đưa; “Long Thành cảnh sát thông báo; Gần đây nhiều nảy lòng tham bên ngoài tử vong sự kiện đồng đều hệ độc lập sự cố, bài trừ liên quan tính...”
+
+Hắn nhìn chằm chằm hàng chữ kia nhìn mấy giây. 
+
+Sau đó tắt điện thoại di động, nhét vào túi. 
+
+Thang máy tiếp tục chuyến về. 
+
+11, 10, 9... 
+
+Đột nhiên, kiệu sương rất nhỏ chấn động một cái. 
+
+Tầng lầu biểu hiện ngừng. 
+
+Dừng ở 8. 
+
+Khang Minh Nghĩa ngẩng đầu. 
+
+Thang máy ngừng. 
+
+Cửa không có mở. 
+
+Hắn nhìn về phía A Khôn. 
+
+A Khôn tiến lên, ấn mở cửa. 
+
+Không có phản ứng. 
+
+Lại theo. 
+
+Hay là không có phản ứng. 
+
+A Khôn nhíu mày, ấn báo động khóa. 
+
+Báo động chuông reo mười mấy giây, không ai đáp lại. 
+
+A Lai lấy điện thoại cầm tay ra, không tín hiệu. 
+
+Khang Minh Nghĩa đứng tại chỗ, nhìn chằm chằm cái kia phiến đóng chặt cửa thang máy. 
+
+3 giây. 
+
+5 giây. 
+
+Mười giây. 
+
+Cửa không có mở. 
+
+Hắn nhớ tới tối hôm qua tin tức kia. 
+
+Liên tục nhiều nảy lòng tham bên ngoài tử vong. 
+
+Hiện tại hắn vây ở trong thang máy. 
+
+Hắn hít sâu một hơi, ép buộc chính mình tỉnh táo. 
+
+“Theo cái kia cấp cứu điện thoại.” Hắn chỉ vào cấp cứu cái nút. 
+
+A Khôn ấn xuống. 
+
+Bên trong truyền đến chói tai dòng điện âm thanh, sau đó là âm thanh bận. 
+
+Không ai tiếp. 
+
+Khang Minh Nghĩa trong lòng bàn tay bắt đầu xuất mồ hôi. 
+
+Hắn nhớ tới chính mình qua tay cái kia hơn ba ngàn người. 
+
+Những người kia bị cất vào thùng đựng hàng thời điểm, cũng là đen như vậy tối, oi bức, không biết muốn đi đâu mà. 
+
+Hắn cho tới bây giờ không nghĩ tới chính mình cũng sẽ vây ở một cái không gian bịt kín bên trong. 
+
+Khác biệt chính là, thùng đựng hàng biết lái, sẽ tới mục đích. 
+
+Cái này thang máy, không biết có thể hay không mở. 
+
+Thời gian từng giây từng phút trôi qua. 
+
+Trong thang máy khẩn cấp chiếu sáng lóe lên, trắng bệch ánh sáng để mỗi người mặt cũng giống như phủ một tầng sương. 
+
+Khang Minh Nghĩa nhìn đồng hồ tay một chút. 
+
+Bị nhốt mười lăm phút. 
+
+Hắn ấn năm lần cấp cứu cái nút, đánh ba lần điện thoại báo cảnh sát, tất cả đều không ai tiếp. 
+
+A Khôn bắt đầu phá cửa. 
+
+Dùng nắm đấm nện, dùng chân đạp.

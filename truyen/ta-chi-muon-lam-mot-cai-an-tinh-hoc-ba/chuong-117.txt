@@ -1,0 +1,100 @@
+Chương 118: Chu Đại Chủy công lực
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+Dựa theo 《 số học phân tích 》 chương trình dạy học biên bài, chắc là trước nói mấy nhóm cực hạn, hàm số cực hạn, sau đó tiến vào Leibniz cùng Lạc nhất định đạt lĩnh vực, cũng chính là đạo cân nhắc cùng vi phân.
+
+ Sau Taylor cùng Lê mạn lên sàn, Taylor công thức, Lê mạn điểm tích lũy đem xuyên qua toàn bộ mấy phần, thậm chí còn số học người làm việc toàn bộ nghề nghiệp kiếp sống.
+
+ Trở lên là mấy phần i dạy học nội dung.
+
+ Dưới tình huống bình thường, là như vầy.
+
+ Rất rõ ràng, Lỗ giáo sư cũng không án bình thường sáo lộ đi.
+
+ Nhị trọng điểm tích lũy, tam trọng điểm tích lũy, n trọng điểm tích lũy tính toán, cùng với loại thứ hai mặt cong điểm tích lũy, định hướng lưu hình trên bên ngoài vi phân hình thức điểm tích lũy chờ khái niệm, là mấy phần ii dạy học nội dung.
+
+ Nói tóm lại Lỗ giáo sư không có rập theo bộ giáo dục chương trình dạy học, hắn có chính mình một bộ dạy học phương án, Yến đại lại không về bộ giáo dục quản, trường đại học này trực tiếp thuộc về trung ương quản.
+
+ Tại 30 năm khóa đề nghiên cứu cùng dạy học trong, Lỗ giáo sư lục lọi ra được một bộ được hữu hiệu dạy học hệ thống, hắn cũng không xằng bậy, hắn là Yến đại chính giáo thụ, cầm lấy thưởng.
+
+ Theo Thẩm Kỳ, Lỗ giáo sư ít nhất là số học 8 cấp trở lên trình độ, loại này số học tinh anh làm sao có thể làm bậy đây?
+
+ Thẩm Kỳ thích Lỗ giáo sư dạy học phong cách, đúng vậy không sai, thầy trò trong lúc đó, bạn cùng trường trong lúc đó, nên thâm nhập chuyển động cùng nhau, va chạm kịch liệt chắc chắn sinh ra không phải là phản ứng, thẳng tới linh hồn giao lưu nổi lên học thuật thành quả bùng nổ.
+
+ Lỗ giáo sư lấy đề là dẫn, thông qua đề mục để cho học sinh tốt hơn lý giải mấy phần phương pháp tính toán, lý luận khái niệm, liên quan kỹ xảo.
+
+ Đề thứ nhất tính toán trọng điểm tích lũy, ngành toán học, khoa học cùng công trình tính toán hệ hai vị trưởng lớp thể hiện ra các từ thực lực, Lỗ giáo sư tỏ vẻ công nhận.
+
+ Lỗ giáo sư tiếp tục chính mình dạy học phong cách, hắn lại ra đề, tính toán cực hạn
+
+ lim[x → 0](e^x+e^2x+.. e^nx )1/x/n
+
+ "Đề thứ nhất là ngành toán học hoàn thành giải đáp, khoa học cùng công trình tính toán hệ tiến hành bổ sung, cung cấp mới cách tính cùng ý nghĩ. Như thế đề thứ hai, mời khoa học cùng công trình tính toán hệ phái viên lên đài cầu cực hạn." Lỗ giáo sư nói đến.
+
+ "Ta tới." Thiệu ngày ngày nhấc tay.
+
+ "Lại là ngươi Thiệu ngày ngày? Khoa học cùng công trình tính toán hệ những bạn học khác, liền không có suy nghĩ gì?" Lỗ giáo sư hỏi.
+
+ "Không có ý nghĩ không có ý nghĩ, hắn đưa hắn tới ." Những bạn học khác đề cử Thiệu thiên Thiên lớp trưởng lên đài vì ban làm vẻ vang, vì hệ thêm thải.
+
+ "Được rồi, Thiệu ngày ngày liền Thiệu ngày ngày, ngươi tới." Lỗ giáo sư không có chọn.
+
+ Thiệu ngày ngày lên đài, quét quét quét thuần thục hoàn thành tính toán, hắn cười híp mắt nhìn về dưới đài, tính trước kỹ càng.
+
+ "Đối với Thiệu ngày ngày cực hạn tính toán, mời ngành toán học bạn học phê bình." Lỗ giáo sư nhìn lấy Thẩm Kỳ phương hướng.
+
+ Ngành toán học chặt chẽ đoàn kết tại lấy Thẩm Kỳ đồng chí làm trụ cột trung ương chung quanh, bọn họ ban người đều ngồi ở một nhóm, trừ hàng sau Âu Diệp cùng Chu Vũ An.
+
+ "Ta nói trước đi." Thẩm Kỳ khởi đầu, "Thiệu ngày ngày tính toán hoàn toàn chính xác, đáp án của ta giống như hắn."
+
+ "Ồ." Lỗ giáo sư gật đầu một cái, mong đợi Thẩm Kỳ tiếp tục phân tích bình luận.
+
+ Thẩm Kỳ; "Ta nói xong."
+
+ Lỗ giáo sư; "Không còn?"
+
+ Thẩm Kỳ giải thích đến; "Cực hạn loại chuyện này, đem câu trả lời tính toán ra làm cho, quá trình đều là biến thành thủ tục quen thuộc , ta tin tưởng các vị bạn học nhìn một chút liền có thể hiểu được, ta liền không? ? Sách rồi."
+
+ "Gật liên tục đánh giá đều lười phải cho, xem thường chúng ta thiên Thiên lớp trưởng à?" Khoa học cùng công trình tính toán hệ học sinh đối với Thẩm Kỳ rất có phê bình kín đáo.
+
+ "Như vậy a, cái kia Thiệu ngày ngày ngươi đi xuống đi, kế của ngươi tính chính xác." Lỗ giáo sư tôn trọng câu trả lời của Thẩm Kỳ.
+
+ Thiệu ngày ngày xuống đài, đi ngang qua Thẩm Kỳ chỗ ngồi thời điểm phát ra tiếng cười; "Ha ha."
+
+ Thẩm Kỳ mỉm cười lại; "Ha ha ha." Nhiều hơn ngươi một cái a, về khí thế áp chế ngươi.
+
+ Thứ ba đề, lại là tính toán cực hạn, nhị trọng cực hạn.
+
+ Lần này đến phiên ngành toán học phái viên, Thẩm Kỳ quay đầu tìm Chu Vũ An, hắn dùng ánh mắt hướng Chu Vũ An truyền đạt một cái ý tứ; Chu Vũ An, cái này đề ngươi trên, cực hạn đơn giản như vậy ý tứ, do ta ra mặt giải quyết không quá thích hợp.
+
+ Chu Vũ An hiểu ý, hắn lên đài giải quyết cái này nhị trọng cực hạn vấn đề.
+
+ Căn cứ thông lệ, Chu Vũ An xuống trước khi đi muốn phân tích một cái ý nghĩ của mình, đem thành công của mình kinh nghiệm đầy đủ cùng hưởng cho cân nhắc viện quảng đại bạn học, mọi người cùng nhau giao lưu tham khảo, có là đổi chi không là thêm miễn, chung nhau tiến bộ tập thể thăng hoa.
+
+ Chu Vũ An cùng Thẩm Kỳ một cái phòng ngủ, tại thường ngày học tập trong cuộc sống, Chu Vũ An cũng lưu tâm, hắn từ trên người Thẩm Kỳ học trộm được một chút số học kỹ xảo, miệng lưỡi lưu loát phân tích đến; "Thân ái các bạn học, các ngươi biết không, cầu nhị trọng cực hạn so với cầu nhất nguyên hàm số cực hạn muốn khó khăn rất nhiều, hai người quả thật là chính là khác nhau trời vực."
+
+ "Tại sao niết? Bởi vì nhất nguyên hàm số định nghĩa vực là thật trục trên điểm tập, cầu cực hạn chỉ cần xem xét theo hai cái trái phải phương hướng tới gần tình huống."
+
+ "Mà hai nguyên tố hàm số định nghĩa vực là tọa độ trên bình diện điểm tập, nói cách khác, cầu nhị trọng cực hạn nhất định phải xem xét theo tùy ý phương hướng tới gần đường đi.."
+
+ Lỗ giáo sư nổi giận; "Chu Vũ An, nói điểm chính! Mọi người thời gian rất quý giá, đừng ở chỗ này cho ta vác sách giáo khoa!"
+
+ "Được được được, đừng có gấp Lỗ giáo sư, lập tức đến trọng điểm bộ vị." Chu Vũ An không hoảng hốt cũng không nóng nảy, hắn không nhanh không chậm tiếp tục nói; "Các bạn học, các ngươi biết không, tính toán nhị trọng cực hạn tổng cộng có mấy loại(khác nhau) đường tắt? Ta học nghệ không tinh, trước mắt chỉ nắm giữ năm loại tính toán đường tắt, loại thứ nhất, lợi dụng định nghĩa tính toán nhị trọng cực hạn, đơn giản nhất cũng dễ dàng nhất bị lỗi."
+
+ "Loại thứ hai, lợi dụng tam giác đổi nguyên pháp tính toán nhị trọng cực hạn.."
+
+ "Loại thứ ba, lợi dụng hàm số liên tục tính tính toán nhị trọng cực hạn.."
+
+ "Loại thứ tư, lợi dụng nhất nguyên hàm số trọng yếu cực hạn tư tưởng cầu nhị trọng cực hạn, nơi này ta muốn trọng điểm giải thích cái này loại thứ tư cách tính, cái này cũng là của ta hạch tâm cách tính, vận dụng đến tấm bảng đen cái này nhị trọng cực hạn đề cầu giải trong."
+
+ "Đầu tiên, ta muốn trình bày chính là, lợi dụng nhất nguyên hàm số trọng yếu cực hạn tư tưởng cầu nhị trọng cực hạn, nòng cốt của nó mấu chốt là.."
+
+ biu!
+
+ Lỗ giáo sư một chưởng vỗ tại trên tường, chấn tấm bảng đen lay động; "Chu Vũ An, ta sẽ cho ngươi 20 giây! Rõ ràng ba câu nói liền có thể giải thích rõ ràng nhị trọng cực hạn cách tính, tiểu tử ngươi cho ta? ? Bên trong đi sách suốt năm phút! Chu Vũ An ngươi thuộc cái gì ?"
+
+ Ai, Thẩm Kỳ im lặng nhìn ra ngoài cửa sổ, thở dài. Chu Vũ An quá đạp ngựa ma kỷ, vốn là hắn tính cái này nhị trọng cực hạn coi là rất 6, cái phương pháp này là ta dạy hắn, hắn tú không sai, đã cho ta bảy tám phần chân truyền, vào lúc này nhất không câu chấp cách làm là dùng một câu nói trình bày hạch tâm ý nghĩ, sau đó trâu bò hò hét xuống đài, cũng coi như có thể toàn điểm ép cách.
+
+ Có thể Chu Vũ An ngược lại tốt, ma ma tức tức cùng một cô nàng công dã tràng a huynh đệ, làm một chút ép cách cũng không có, thậm chí còn có điểm lo, trên thế giới này đại đa số nữ nhân đều không có ngươi Chu Đại Chủy nói nhảm nhiều.. Thẩm Kỳ nắm quyền chống cằm, không thể làm gì trông về phía xa ngoài cửa sổ không khí.
+
+ Cùng lúc đó, hàng sau Âu Diệp làm ra cùng Thẩm Kỳ tương tự chống cằm động tác, ai, nàng cũng thở dài, không biết nội tâm của nàng hoạt động là cái gì.

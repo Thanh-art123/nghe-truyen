@@ -1,0 +1,32 @@
+Chương 147: Công Việc Bữa Ăn
+
+147 chương công việc bữa ăn
+ Thẩm Kỳ ném trước bốn bài luận văn, chuyên gia giám khảo ý kiến cơ bản giống nhau; "Tác giả ngươi nói rất đúng, ngươi viết rất tốt, nhưng không được hoàn mỹ chính là XXXX. . . Đương nhiên, khuyết điểm không che lấp được ưu điểm, hi vọng ngươi có thể chỉnh sửa."
+ Trước bốn bài luận văn thẩm bản thảo người đều có đặc điểm, có người viết mấy trang giấy giám khảo ý kiến, có người liền viết một hai câu. Nhưng truyền lại cho Thẩm Kỳ có ý tứ là đồng dạng, hai chữ, tiểu tu.
+ Mặc kệ thẩm bản thảo người viết vài trang giấy vẫn là một câu giám khảo ý kiến, bọn hắn cuối cùng đều sẽ nói cho luận văn tác giả hai chữ, đại tu or tiểu tu.
+ Có thẩm bản thảo người viết vài trang giấy thậm chí mười mấy trang, mấy chục trang giấy giám khảo đề nghị, có khả năng cuối cùng nói cho tác giả chính là, tiểu tu liền tốt. Loại tình huống này là có, thẩm bản thảo người giám khảo ý kiến sửa sang một chút, đều có thể lại viết bài luận văn mới. Có thể gặp phải loại này thẩm bản thảo người, luận văn tác giả là may mắn.
+ Có thẩm bản thảo người chỉ viết một câu, thuần túy văn tự miêu tả, không chứa bất luận cái gì toán học tư thế hoặc ký hiệu, cuối cùng nói cho tác giả có thể là; Đại tu.
+ Gặp phải loại này một câu + đại tu thẩm bản thảo người, 90% ở trên luận văn tác giả sẽ tước vũ khí đầu hàng, xã hội xã hội không thể trêu vào, làm phiền đại lão, rút lui.
+ Thẩm Kỳ tiểu tu trước bốn bài luận văn, a, trong đó liên hợp kí tên một phần là Âu Diệp tiểu tu.
+ Nhưng mà, thiên thứ năm luận văn, cũng là phức tạp nhất một phần, « tuyến tính bất đẳng thức ước thúc nghĩa rộng không phải tuyến tính bổ sung vấn đề phân tích », thẩm bản thảo người ý kiến có thể quy nạp vì một câu; "Đại tu!"
+ Căn cứ vào nghĩa rộng bổ sung vấn đề tạo thành nửa bóng loáng hệ phương trình nghĩa rộng nhã nhưng so sánh ma trận, tìm ra một cái mang thỏa cầu ước thúc tuyến tính hóa hai lần mô hình, là Thẩm Kỳ hạch tâm luận thuật Logic.
+ Quay chung quanh cái này hạch tâm Logic, Thẩm Kỳ hoàn thành 15 trang luận văn.
+ Thẩm bản thảo người cầm khác biệt quan điểm, hắn hoặc nàng cho rằng F, g; Χ? R^n→R^n liên tục có thể hơi, Χ bao hàm n duy bất đẳng thức ước thúc tập, lợi dụng tới gần Newton pháp cùng nghĩa rộng mô phỏng Newton pháp không liên quan đến chỉnh thể thu liễm tính.
+ Rất rõ ràng, thẩm bản thảo người quan điểm cùng Thẩm Kỳ Logic là trái ngược.
+ Đến nỗi ai đúng ai sai, Thẩm Kỳ cho là hắn đúng.
+ Thẩm Kỳ cũng không biết thẩm bản thảo người là ai, là cái nào trường đại học hoặc nghiên cứu cơ cấu toán học chuyên gia, tại đơn mù quá trình dưới, Thẩm Kỳ chỉ nhận biết biên tập.
+ Kỳ thật cũng không có cùng biên tập đã gặp mặt cùng uống qua trà cái gì, nơi này nhận biết chỉ còn lại ở chỗ trên internet, trong bưu kiện.
+ « toán học đạo báo » biên tập gọi Hứa Duy Ny, Thẩm Kỳ liền biết cái tên như vậy, nhìn danh tự có lẽ là vị nữ biên tập.
+ Đối với thẩm bản thảo người đại tu giám khảo ý kiến, Thẩm Kỳ đương nhiên là có ý nghĩ.
+ Vì viết « tuyến tính bất đẳng thức ước thúc nghĩa rộng không phải tuyến tính bổ sung vấn đề phân tích » bản này luận văn, Thẩm Kỳ kém chút tẩu hỏa nhập ma, hiện tại ngươi nói cho ta, ta làm trên cơ bản là vô dụng công, đại tu? Không, ta Thẩm Kỳ không phục!
+ Không phục?
+ Vậy liền giảng đạo lý.
+ Lấy lý phục người.
+ Thẩm Kỳ tại laptop bên trong mới xây một cái LaTeX văn kiện, bắt đầu đánh chữ, viết toán học tư thế, dựa vào văn tự nói rõ.
+ Việc hắn muốn làm rất rõ ràng, chứng minh chính mình luận thuật Logic chính xác, cũng vạch thẩm bản thảo người giám khảo ý kiến bên trong Logic sai lầm. 
+ ▽Φ(x)=V^TH(x)=▽F(x)(A(x)i)H(x)+▽g(x)(B(x)i)H(x)
+ Nơi đây A(x) cùng B(x) thỏa mãn thức (7) góc đối trận.
+ Cân nhắc vectơ (A(x)i)H(x), do cấu tạo có biết, nó thứ I cái phân lượng không phải số không đồng giá tại Hi(x)0.
+ Tức phía dưới tình huống bên trong có một đầu thỏa mãn
+ (1)Fi(x)0 lại gi(x)0
+ (2)Fi(x)=0 lại gi(x)

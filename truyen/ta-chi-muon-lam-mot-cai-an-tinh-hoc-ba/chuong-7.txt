@@ -1,0 +1,126 @@
+Chương 7 ta sẽ nhìn một chút, không nói lời nào
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+Làm thành một tên chủ nhiệm lớp, Trương Vạn Bang là nghi ngờ, đây là cái đó mê mệt trò chơi, không học vấn không nghề nghiệp học cặn bã Thẩm Kỳ sao?
+
+ Làm thành một tên số học lão sư, Trương Vạn Bang là mừng rỡ, bởi vì học sinh của hắn đang cùng hắn tham khảo Cayley cùng Weierstrass.
+
+ Lần này tham khảo kéo dài ước chừng mười phút, trên căn bản là Trương Vạn Bang đặt câu hỏi, Thẩm Kỳ trả lời.
+
+ "Chúng ta phổ biến cho là Cayley là ma trận bàn về người sáng lập, Cayley có một cái suy luận là, hai cái ma trận tích số có thể vì số không, mà không cần trong đó có một cái là số không, chỉ cần một trong số đó là không định . Thẩm Kỳ, ngươi cho là cái này suy luận có chính xác hay không?"
+
+ "Thật ra thì Cayley sai lầm rồi, cái này suy luận là sai lầm, hai cái ma trận đều phải là không định mới được. Ta chỉ biết kết luận, Trương lão sư ngươi muốn ta cho ra chứng minh nói, tài nghệ của ta có hạn không làm được."
+
+ "Weierstrass sớm nhất lấy được bó buộc A+λB tiêu chuẩn hình, Thẩm Kỳ ngươi như thế nào để ý giải cái này bó buộc tiêu chuẩn hình?"
+
+ "Nơi này A cùng B không nhất định là cân đối, nhưng phục tùng A+λB tuyệt đối đáng giá không hằng bằng không điều kiện."
+
+ "Không sai, như thế nó định lý đảo đến từ Sylvestre, do Weierstrass tiến hành chứng minh, ta nhớ không lầm, chúng ta niên đại đó cao Đại tài liệu giảng dạy liên quan với cái này định lý đảo liền viết một câu nói, ngươi biết những lời này sao?"
+
+ "Ta.. Ta không biết a!"
+
+ "Cái này định lý đảo nói, như A+λB định thức cùng A' +λB' định thức sơ đẳng nhân tử nhất trí, là có thể tìm được một đôi tuyến tính biến đổi đồng thời đem A biến thành đến A', đem B biến thành đến B', Thẩm Kỳ ngươi như thế nào để ý giải cái này định lý đảo?"
+
+ "Ta.. Ta không hiểu được.."
+
+ "Cao Đại đối với học sinh trung học phổ thông mà nói quả thật quá mức trừu tượng, nhưng Thẩm Kỳ ngươi có thể tự học đến tài nghệ này, ta là mừng rỡ."
+
+ "Cayley hoặc là Weierstrass, ma trận đại số hoặc là các loại định thức, vài ba lời khó mà cùng ngươi nói rõ ràng." Trương Vạn Bang tiện tay rút ra một tấm A4 giấy trắng, viết xuống mấy hàng số học ký hiệu, sau đó đem giấy trắng đưa cho Thẩm Kỳ; "Có thể làm bao nhiêu làm bao nhiêu, ngày mai vào lúc này, tới phòng làm việc tìm ta."
+
+ Thẩm Kỳ nhận lấy giấy trắng, phát hiện phía trên viết năm đạo số học đề, xem ra Trương lão sư muốn tiến một bước khảo nghiệm chính mình.
+
+ "Được, Trương lão sư ngày mai gặp." Thẩm Kỳ cùng Trương Vạn Bang nói lời từ biệt, rời đi phòng giáo sư làm việc.
+
+ Trở lại lớp mười một (2) ban phòng học, Thẩm Kỳ bắt đầu đánh chiếm Trương Vạn Bang ra đề thi.
+
+ Đề thứ nhất, chứng Minh Kha tây thi Ngõa Tỳ bất đẳng thức; XXXXXX(một cái điện thoại di động không cách nào biểu hiện số học tư thế), cũng cho ra ngang bằng thành lập điều kiện.
+
+ Cái này đề không tính là quá khó khăn, 《 Cao Đẳng Đại Số 》 cấp độ nhập môn chứng minh đề, thi là bên trong tích không gian khái niệm.
+
+ Thẩm Kỳ rất nhanh hoàn thành chứng minh, tại trên tờ giấy trắng viết ra chứng minh quá trình.
+
+ Hệ thống; "Kí chủ giải đề thành công, khen thưởng 2 điểm điểm tích lũy học bá."
+
+ "Yo a, 2 điểm điểm tích lũy học bá." Thẩm Kỳ hiện tại làm trường cấp 3 số học đề đã không lấy được điểm tích lũy học bá rồi, nhưng là làm lớn học số học đề có thể lấy được điểm tích lũy học bá.
+
+ Cùng lúc đó, giáo sư văn chương đi vào phòng học, cái này tiết là ngữ văn giờ học.
+
+ Thẩm Kỳ trong lòng không suy nghĩ bất cứ chuyện gì khác phá giải Trương Vạn Bang số học đề, hắn không có nghiêm túc nghe ngữ văn giờ học, tinh lực của người ta dù sao cũng có hạn, khó mà nhất tâm nhị dụng.
+
+ Trương Vạn Bang ra đề thi thứ hai là cầu giải một cái phương trình bậc nhất tổ, yêu cầu tổng hợp vận dụng Gauss tiêu nguyên pháp cùng tăng rộng rãi ma trận tính chất, độ khó có tăng lên.
+
+ Thẩm Kỳ tại quá trình giải đề trong đã gặp một chút chướng ngại, đối với phương trình bậc nhất tổ áp dụng sơ đẳng biến đổi, tương đương với đối với tăng rộng rãi ma trận áp dụng được biến đổi.
+
+ Phương trình tổ → tăng rộng rãi ma trận
+
+ Tăng rộng rãi ma trận → phương trình tổ
+
+ Đem thứ nhất phương trình trong x1 hạng đánh tan
+
+ Như thế tăng rộng rãi ma trận hàng thứ ba phát sinh biến đổi
+
+ Đem cái thứ 2 phương trình 4 gấp đôi đến cái thứ 3 phương trình trên, đánh tan cái thứ 3 phương trình trong x2 hạng, lấy được một bậc thang hình phương trình tổ
+
+ Như thế tăng rộng rãi ma trận cũng muốn biến đổi vì..
+
+ "Ánh mắt hoa đẹp a.." Thẩm Kỳ tại phương trình bậc nhất tổ cùng đối ứng tăng rộng rãi ma trận trong lúc đó qua lại hoán đổi,
+
+ Cắt đến hắn hoài nghi nhân sinh.
+
+ Thẩm Kỳ kiên trì đến cùng cưỡng ép giải đề, quá trình là phi thường thống khổ , nhưng khẽ cắn răng qua đạo khảm này nha, thu hoạch là gấp bội khoái cảm.
+
+ Hao tốn ngay ngắn một cái tiết ngữ văn giờ học thời gian, đốt chết vô số tế bào não, Thẩm Kỳ rốt cuộc cầu giải ra Trương Vạn Bang ra đề thi thứ hai.
+
+ "Kí chủ giải đề thành công, khen thưởng 5 điểm điểm tích lũy học bá."
+
+ Nguyên bản ngữ văn giờ học có thể cầm đến 1 điểm điểm tích lũy học bá, nhưng Thẩm Kỳ không có nghiêm túc nghe giảng, cho nên cái này tiết ngữ văn giờ học đối với điểm tích lũy học bá độ cống hiến vì 0.
+
+ Thật ra thì cũng không cái gọi là, bởi vì Thẩm Kỳ tại ngữ văn trong lớp phá giải hai đạo số học đề, thu hoạch 7 điểm điểm tích lũy học bá.
+
+ "Làm hai đạo số học đề giống như là hơn bảy tiết ngữ văn giờ học, làm 200 nói sinh viên số học đề.. Liền như vậy, trước nghỉ một lát." Trong giờ học lúc nghỉ ngơi phân, Thẩm Kỳ theo trong bọc sách lấy ra 《 Cao Đẳng Đại Số 》, ôn lại ngành toán học các sinh viên đại học bài chuyên ngành trình.
+
+ Ngành toán học sinh viên đại học năm thứ nhất có tam môn tất tu cơ sở giờ học, là 《 Cao Đẳng Đại Số 》, 《 số học phân tích 》, 《 hình học giải tích 》.
+
+ Trong đó dù sao đơn giản nhất là giải mấy, có thể lý giải là trường cấp 3 mặt phẳng hình học giải tích lập thể bản.
+
+ Theo trừu tượng trình độ mà nói, khó khăn nhất là cao Đại. Theo tính toán lượng đi lên nói, khó khăn nhất là mấy phần.
+
+ Về phần sau này thật biến thành hàm số, hiện lên hàm phân tích, Hình học tôpô , thiên vi phân phương trình, vi phân bao nhiêu, đại số bao nhiêu chia đều chi, có ai bản lĩnh ai đi nghiên cứu, ai không có bản lĩnh ai liền rớt tín chỉ.
+
+ "Ồ, Thẩm Kỳ, ngươi nhìn chính là sách gì?" Ngồi cùng bàn Trần Hiểu Đình chú ý tới, Thẩm Kỳ đang nhìn một quyển kỳ quái sách.
+
+ "Cao Đại." Thẩm Kỳ đem 《 Cao Đẳng Đại Số 》 khép lại, đẩy tới Trần Hiểu Đình mặt bàn.
+
+ Trần Hiểu Đình nhìn thấy mặt bìa liền trợn tròn mắt; "Cao đẳng đại số, toàn bộ ngày chế trường cao đẳng số học tài liệu giảng dạy, chuyện này.. Đây là sinh viên sách học?"
+
+ "Đúng." Thẩm Kỳ gật đầu một cái.
+
+ "Ta sẽ nhìn một chút, không nói lời nào." Trần Hiểu Đình tính cách tượng trưng lật vài tờ, toại đem 《 Cao Đẳng Đại Số 》 trả lại Thẩm Kỳ; "Chẳng lẽ ngươi Max điểm bí tịch, chính là quyển này 《 Cao Đẳng Đại Số 》?"
+
+ "Cũng không phải là, quyển sách này đối với tăng lên trường cấp 3 số học thành tích không có trực tiếp trợ giúp."
+
+ "Vậy ngươi nghiên cứu nó làm gì?"
+
+ "Cao Đại cung cấp là một loại trừu tượng suy nghĩ logic, nói nó hữu dụng đi nó rất hữu dụng, nói nó không có gì trứng dùng đi nó không đáng giá một đồng." Tại vô cùng khổng lồ số học trước mặt, Thẩm Kỳ còn là một cái học đồ, số học cuối cùng ý nghĩa là cái gì, Thẩm Kỳ cũng không nói rõ ràng, hắn lấy chính mình lý giải phương thức tiến hành tìm tòi.
+
+ "Thật là thâm ảo bộ dáng, nhưng không liên quan với ta, ta lần này số học khảo sát mới thi 85 phân, thật hối hận phân đến lý khoa ban." Trần Hiểu Đình toán lý hóa sinh thành tích đều rất bình thường, nàng dựa vào ngữ văn, tiếng Anh kéo điểm phân, miễn cưỡng duy trì tổng điểm xếp hạng tại trong không chuồn cấp bậc.
+
+ Lúc này trường học radio bắt đầu phát ra vận động viên khúc quân hành, trong giờ học làm thời gian đến.
+
+ "Đi thôi, làm làm đi." Thẩm Kỳ đứng dậy, bắt chuyện Trần Hiểu Đình cùng nhau xuống lầu.
+
+ Trần Hiểu Đình che lấy bụng cười cười xấu hổ; "Thân thể khó chịu, hôm nay không làm làm."
+
+ Nha, kinh nguyệt tới rồi, cái kia quả thật không thể làm làm, hoạt bát dễ dàng xảy ra chuyện. Thẩm Kỳ nghe nói qua kinh nguyệt đủ loại lời đồn đãi, hiện tại học sinh trung học phổ thông cái gì đều hiểu; "Cái kia ngươi nghỉ ngơi cho khỏe, cần gì liền nói với ta."
+
+ "Thật ra thì cũng không có gì đáng ngại, ngươi đi nhanh làm làm đi." Mặt của Trần Hiểu Đình đỏ, cô gái nhu cầu sao được nói cho các ngươi biết nam sinh?
+
+ Mấy phút bên trong, trường học đại trên bãi tập tập kết hơn ngàn danh học sinh, bọn họ theo lớp cấp xếp thành hàng hàng.
+
+ Nam Cảng cấp hai lịch sử lâu đời, do yêu nước cách mạng nhân sĩ thành lập với dân quốc thời kỳ, hiệu trưởng nghiêm khắc chấp hành "Thể phách cường kiện, cân bằng phát triển, hữu giáo vô loại, đối xử bình đẳng" cơ bản phương châm, chẳng phân biệt được nhanh chậm ban, tăng cường học sinh khí lực cùng công chính năng lượng giáo dục là hiệu trưởng đối với xã hội cam kết.
+
+ Thứ chín bộ tập thể dục theo đài kết thúc sau, Thẩm Kỳ ở lại trên bãi tập, kế tiếp là khóa thể dục.
+
+ Đối với phần lớn nam sinh mà nói, trên khóa thể dục là hạnh phúc nhất thời gian, là nặng nề việc học sau khi khó được điều hòa.
+
+ Nam Cảng cấp hai hiệu trưởng thực hiện "Thể phách cường kiện, cân bằng phát triển" cam kết, khóa thể dục đem một mực cất giữ đến lớp mười hai trên, mà tại có trường cấp 3, khóa thể dục tại lớp mười một giai đoạn liền bị phế trừ.

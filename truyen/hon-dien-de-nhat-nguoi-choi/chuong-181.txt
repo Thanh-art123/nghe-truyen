@@ -1,0 +1,353 @@
+Chương 181 : Bài viết mới của Bách Hiểu Sinh; Tương lai của "Đấu Phá"!
+
+Chương 181 ; Bài viết mới của Bách Hiểu Sinh; Tương lai của "Đấu Phá"!
+
+Hôm qua, "Bách Hiểu Sinh" chủ thớt nổi tiếng trên diễn đàn đã đăng một bài viết hướng dẫn.
+
+Bài viết hướng dẫn này giải thích chi tiết về nghiên cứu của ông ta đối với Thiên Thú Vương tứ giai, và lý do tại sao sau khi phiên bản 1.2 hoạt động lâu như vậy, vẫn chưa có thông báo first kill Thiên Thú Vương tứ giai.
+
+Trong bài viết hướng dẫn, Bách Hiểu Sinh đưa ra ba yếu tố chính
+
+Thiên Thú Vương tứ giai về cơ bản đều ở trong rừng sâu núi thẳm, rất khó tìm.
+
+Bảng thuộc tính của Thiên Thú Vương tứ giai, khiến cho ngay cả Đại Đấu Sư cấp cao cũng rất khó gây ra sát thương hiệu quả.
+
+AI!
+
+Đặc biệt là điều thứ hai và thứ ba.
+
+Bách Hiểu Sinh đã dùng bảy ngàn chữ để phân tích cụ thể.
+
+Hơn nữa, điều thứ hai và thứ ba cũng có mối liên hệ rất sâu sắc.
+
+Trước đây, phương pháp chính mà người chơi dùng để tiêu diệt Bách Thú Vương, Thiên Thú Vương, chính là chiến thuật biển người.
+
+Ngay cả cao thủ số một Đấu Phá "Dương Nhất Đao" trong phiên bản đầu tiên của game, khi giành được first kill Bách Thú Vương nhị giai, cũng là dựa vào việc một lượng lớn người chơi ở Vân Sương Thành tiêu hao gần hết HP của Bách Thú Vương nhị giai, sau đó mới đến bổ đao.
+
+Cho nên, các công hội lớn có ưu thế rất rõ ràng trong việc tiêu diệt boss.
+
+Nhưng ưu thế này khi đối mặt với ma thú tứ giai, lại bị suy yếu rõ rệt.
+
+Thiên Diệu công ty hiện tại đang dốc toàn lực vận hành Đấu Phá, chỉ riêng server Trung Quốc, đã xây dựng ba mươi siêu máy chủ, AI vận hành game "Nữ Oa" được tùy chỉnh sâu, có sức mạnh tính toán đáng sợ đến mức khó có thể diễn tả bằng con số.
+
+Cho nên, "hệ thống AI" của Đấu Phá được làm rất tỉ mỉ.
+
+Thậm chí có thể phân bổ sức mạnh tính toán của AI cho từng NPC và ma thú dựa theo thân phận, địa vị, thực lực và các tình huống khác nhau!
+
+Đây cũng là lý do tại sao rất nhiều người chơi khi giao tiếp với NPC, phát hiện hành vi của NPC gần như không khác gì so với người bình thường.
+
+Mà sau khi ma thú bước vào tứ giai, việc phân bổ sức mạnh tính toán của AI cũng được tăng lên rõ rệt.
+
+Trực tiếp nhất chính là rất nhiều người chơi khi lập đội cày quái, một số ma thú tứ giai cấp bậc tinh nhuệ, sau khi bị thương sẽ lựa chọn chạy trốn!
+
+Mà trí tuệ của Thiên Thú Vương tứ giai có lẽ vẫn không bằng loài người có nền văn hóa hàng nghìn năm.
+
+Nhưng cũng tuyệt đối là biết趨吉避凶 (tìm lành tránh dữ)!
+
+Đánh lại được, thì đánh.
+
+Đánh không lại, thì chạy!
+
+Nếu như công hội lớn muốn vây giết Thiên Thú Vương tứ giai, vậy thì vấn đề đầu tiên phải đối mặt chính là ngăn chặn Thiên Thú Vương tứ giai chạy trốn.
+
+Nhưng bảng thuộc tính khủng bố của Thiên Thú Vương tứ giai, lại là thứ mà bất kỳ người chơi nào hiện tại cũng không thể nào cản được!
+
+Khi viết đoạn này, Bách Hiểu Sinh đã đặc biệt thêm một câu trong ngoặc đơn; (Ngoại trừ Dương Nhất Đao!)
+
+Mà câu nói cuối cùng của Bách Hiểu Sinh trong bài viết, có lẽ mới là tinh túy thực sự của bài viết này
+
+Chỉ bằng bài viết hướng dẫn này, hy vọng có thể nhắc nhở mọi người chơi.
+
+Với tư cách là ông lớn hàng đầu thế giới trong ngành game, Thiên Diệu công ty dám bỏ ra toàn bộ tích lũy của mình trong nhiều thập kỷ vào game "Đấu Phá".
+
+AI và logic cơ bản của Đấu Phá, tuyệt đối là đang cố gắng mô phỏng thế giới huyền huyễn chân thực nhất có thể.
+
+Hiện tại đã là giai đoạn giữa và cuối của phiên bản 1.2, người chơi cũng đã vượt qua giai đoạn thích ứng ban đầu.
+
+Có thể dự đoán rằng, rất nhiều cách chơi vốn rất hiệu quả trong game online truyền thống, sẽ dần dần mất đi hiệu quả theo sự thay đổi của các phiên bản.
+
+Mục tiêu trong tương lai của "Đấu Phá" nhất định là "thế giới huyền huyễn" chân thực nhất có thể!
+
+Bài viết hướng dẫn này chắc chắn đã được rất nhiều người chơi công nhận.
+
+Đương nhiên, cũng được Kim Sơn Kháo và Diệp Tùy Phong công nhận!
+
+Lúc này, Kim Sơn Kháo và Diệp Tùy Phong đang dẫn theo tám thành viên nòng cốt có chiến lực cao nhất trong công hội, xuất phát từ cổng bắc của Gia Mã Thánh Thành, tiến về Ma Thú Sơn Mạch.
+
+Diệp Tùy Phong nói; "Bách Hiểu Sinh này cũng có chút bản lĩnh, phân tích cũng gần giống với chúng ta."
+
+Kim Sơn Kháo khinh thường; "Hắn ta cũng chỉ có thể dựa vào dữ liệu trên bảng thuộc tính để phân tích mà thôi, chúng ta đã vượt qua hắn ta rất nhiều rồi!"
+
+Hiệp Vương Phủ đã phát hiện ra một con Thiên Thú Vương tứ giai ở một nơi nào đó trong Ma Thú Sơn Mạch khoảng tám ngày trước (thời gian trong game).
+
+Dùng một ngày để tiêu diệt tất cả đàn em của Thiên Thú Vương đó trong khu vực.
+
+Ma thú cần thời gian để làm mới.
+
+Cho nên Kim Sơn Kháo chỉ nghỉ ngơi một ngày, ngày hôm sau liền dẫn theo tất cả người chơi của Hiệp Vương Phủ đến đó một lần nữa.
+
+Hiệp Vương Phủ sau khi đến Gia Mã Thánh Thành, đã phát triển rất tốt.
+
+Do người chơi có thể trực tiếp đến Gia Mã Thánh Thành ở phiên bản hiện tại, phần lớn đều là những người đã tích lũy được rất nhiều cống hiến trong các thế lực NPC ở các thành trì của Gia Mã đế quốc.
+
+Những người chơi này, đều đang đi đầu phiên bản, cấp bậc và trang bị đều cao hơn người chơi top 1 một bậc.
+
+Phúc lợi của Hiệp Vương Phủ rất tốt, vì vậy cũng có rất nhiều người chơi muốn gia nhập.
+
+Kim Sơn Kháo đã nâng cao điều kiện tuyển dụng, sau một khoảng thời gian phát triển, số lượng người chơi của Hiệp Vương Phủ đã gần đạt đến tám trăm người!
+
+Hơn nữa, cấp bậc về cơ bản đều là Tứ tinh Đại Đấu Sư trở lên!
+
+Tuyệt đối là đội quân tinh nhuệ!
+
+Hơn nữa, Kim Sơn Kháo hiện tại cũng đã đột phá đến cấp bậc Đấu Linh.
+
+Còn Diệp Tùy Phong lại càng dựa vào truyền thừa công pháp mà hắn ta có được vào cuối phiên bản trước, chuyên tâm tu luyện ở Vân Lam Tông, không chỉ cấp bậc đã đạt đến Nhị tinh Đấu Linh, mà các loại đấu kỹ, trang bị cũng đã được thay mới.
+
+Thậm chí còn lấy được Thú Phong tứ giai!
+
+Diệp Tùy Phong thậm chí còn tự tin rằng lần sau gặp Dương Thiện, có thể đánh với Dương Thiện ba trăm hiệp!
+
+Có hai đại Đấu Linh kiềm chế, cộng thêm các loại độc dược, đạo cụ, và sự oanh tạc đấu khí liên tục của gần tám trăm Đại Đấu Sư cấp cao.
+
+Cho dù là Thiên Thú Vương tứ giai có bảng thuộc tính mạnh mẽ, cũng chỉ có con đường chết!
+
+Nhưng hành động vây giết của Hiệp Vương Phủ lại không thuận lợi.
+
+Vây giết ba lần, mỗi lần vừa mới vây quanh, Thiên Thú Vương liền liều mạng xông ra một con đường máu để chạy trốn.
+
+Sau khi liên tục phân tích và tổng kết, Kim Sơn Kháo đã nghĩ ra một phương pháp
+
+Tiêu hao theo từng đợt!
+
+Mỗi lần chỉ cử hai mươi người, hơn nữa còn phải chuẩn bị sẵn sàng thủ đoạn bộc phát mạnh nhất của mình, bất chấp tất cả, lao vào tấn công Thiên Thú Vương!
+
+Tuy rằng thể chất của ma thú rất mạnh, sẽ dần dần hồi phục HP theo thời gian.
+
+Nhưng tốc độ hồi phục này chắc chắn không thể nào đuổi kịp các đợt tấn công liên tiếp của người chơi Hiệp Vương Phủ.
+
+Tuy rằng phương pháp này có chút tốn kém, về cơ bản là toàn bộ công hội, mỗi người đều bị giảm một sao.
+
+Nhưng vì first kill Thiên Thú Vương tứ giai, tất cả đều đáng giá!
+
+Kim Sơn Kháo nắm chặt tay
+
+"Lần này, Hiệp Vương Phủ chúng ta sẽ trở thành công hội duy nhất có thông báo toàn server ngoài Dương Thiện! Nổi danh toàn server!"
+
+【Ting! Thông báo toàn server; Chúc mừng người chơi "Dương Thiện" first kill Thiên Thú Vương tứ giai! Thưởng tự do linh căn +5, kinh mạch +20, ngộ tính +4, phúc duyên +4!】
+
+Kim Sơn Kháo; "Mẹ kiếp! Đệt!"
+
+Diệp Tùy Phong cũng ngơ ngác
+
+"Không phải chứ, sao lại là hắn ta nữa? Không có lý nào!"
+
+Diệp Tùy Phong rất tự tin với chiến lực hiện tại của mình.
+
+Hắn ta cho rằng, cho dù Dương Thiện vẫn mạnh hơn hắn ta, thì cũng chỉ mạnh hơn một chút mà thôi.
+
+Đúng là Dương Thiện đã mở công ty giải trí ảo, nhưng hắn không hề thành lập công hội, chỉ đơn thuần là ký hợp đồng với một số người chơi mạnh mà thôi.
+
+Thậm chí hiện tại cũng chỉ công bố hai người chơi hàng đầu là Triêu Bát Phương và Chu Thiên Bồng.
+
+Cho nên, theo lý thuyết, Dương Thiện nhiều nhất cũng chỉ dẫn theo Triêu Bát Phương và Chu Thiên Bồng cùng ra tay.
+
+Ba người chơi, có thể đánh lại được tám trăm người của Hiệp Vương Phủ sao?
+
+Nói đùa à?
+
+Diệp Tùy Phong; "Lão đại, chúng ta phải làm sao? Vẫn tiếp tục xử lý Thiên Thú Vương này sao?"
+
+Kim Sơn Kháo hít sâu một hơi, cố gắng bình tĩnh lại
+
+"Tiếp tục, phần lớn người chơi trong công hội đều đã bị giảm một sao rồi, đã trả giá quá lớn rồi, cho dù không có thông báo toàn server, cũng phải lấy phần thưởng rơi ra của Thiên Thú Vương này để bù lỗ!"
+
+Kim Sơn Kháo mở khung chat, chuẩn bị hỏi thăm Dương Thiện.
+
+Dù sao hai bên cũng đã giao dịch với nhau không ít lần, Dương Thiện hẳn là sẽ tiết lộ một chút kinh nghiệm.
+
+Sau khi nói chuyện một hồi, Dương Thiện đã đưa ra câu trả lời
+
+"Kim lão ca, nếu huynh không ngại, thì ta sẽ để Triêu Bát Phương và Chu Thiên Bồng đến đó một chuyến."
+
+Kim Sơn Kháo; "Ngươi cho rằng chúng ta không giải quyết được?"
+
+Dương Thiện; "Ta đã xem bảng thuộc tính Thiên Thú Vương mà huynh gửi, đến lúc đó, các ngươi chắc chắn sẽ phải đối mặt với bí kỹ của Thiên Thú Vương, cho dù Diệp Tùy Phong có thể né tránh, thì huynh hẳn là cũng không né được, tám tên Cửu tinh Đại Đấu Sư còn lại, nói thật lòng, vô dụng."
+
+"Tuy rằng HP của Thiên Thú Vương này chỉ còn lại 40% nhưng nếu các ngươi không thể xử lý nó trong một lượt, vậy thì rất có khả năng nó sẽ chạy trốn."
+
+Kim Sơn Kháo suy nghĩ một chút, đáp
+
+"Phí ra tay là bao nhiêu?"
+
+Dương Thiện; "Chúng ta đều là người quen cũ rồi, không cần phí ra tay, cứ chia theo tỷ lệ đóng góp tiêu diệt là được. Nếu huynh muốn phần thưởng rơi ra, thì bù tiền cho bọn họ là được."
+
+Kim Sơn Kháo; "Được, vậy thì đa tạ Dương lão đệ!"
+
+Dương Thiện; "Kim lão ca khách sáo rồi, có thời gian thì cùng nhau ăn cơm!"
+
+Sau khi tắt tin nhắn của Kim Sơn Kháo, Dương Thiện lập tức @ Triêu Bát Phương và Chu Thiên Bồng trong nhóm chat
+
+"Kiếm thêm thu nhập rồi!"
+
+Thiên Thú Vương tứ giai ở giai đoạn này rất khó tìm.
+
+Triêu Bát Phương và Chu Thiên Bồng đã tìm rất lâu cũng không tìm thấy.
+
+Đương nhiên, nếu tìm thấy, chỉ dựa vào hai người bọn họ, cũng không xử lý được.
+
+Nhưng hiện tại, Hiệp Vương Phủ muốn tiêu diệt boss, đi theo kiếm chút, cũng có thể kiếm được mười mấy, hai mươi vạn.
+
+Thật là một chuyện tốt!
+
+Dương Thiện còn có thể nhận được 10% thu nhập của hai người bọn họ.
+
+Thật là một chuyện tốt!
+
+Triêu Bát Phương; "Được! Đại thần, bọn ta đi ngay!"
+
+Chu Thiên Bồng; "Đang đau đầu vì khó tìm được ma thú để gây sự, cày quái tinh nhuệ đến mức sắp nôn rồi, cuối cùng cũng có cá lớn rồi!"
+
+Tô Ức Đường; "Ưm ưm ưm, thêm thu nhập! Thêm thu nhập từ Thiên Thú Vương tứ giai, ta cũng muốn đi."
+
+Chu Thiên Bồng; "Tô mỹ nữ, hay là chúng ta đổi chỗ cho nhau? Ta đến Hắc Giác Vực? Ngươi đi theo đại thần, hai người tiêu diệt Thiên Thú Vương tứ giai, ngươi kiếm được không nhiều hơn bọn ta sao?"
+
+Tô Ức Đường; "Không được, ta cũng đã góp sức tiêu diệt nó mà!"
+
+Dương Thiện thuận tay gửi ảnh chụp màn hình thông tin tiêu diệt của mình vào nhóm chat.
+
+Triêu Bát Phương; "Hửm? Sao đại thần chỉ có 32% tỷ lệ đóng góp?"
+
+Dương Thiện; "Tô Ức Đường 68% ta đương nhiên chỉ có 32%."
+
+Triêu Bát Phương; "Cái gì? Cái gì? Ta không tin! Tô nữ hiệp đã mạnh hơn ngươi rồi sao?"
+
+Chu Thiên Bồng; "Dương ca, ngươi sẽ không phải là cố ý photoshop con số chứ?"
+
+Dương Thiện; "Photoshop cái rắm, tuy rằng quá trình tiêu diệt có chút ngoài ý muốn, nhưng chiến lực của Tô Ức Đường thật sự cao hơn các ngươi một bậc, gửi ảnh chụp màn hình cho các ngươi, là để kích thích các ngươi!"
+
+Triêu Bát Phương; "Hiện tại ta chỉ muốn biết đại thần ngươi và Tô Ức Đường solo, tỷ lệ chiến thắng là bao nhiêu?"
+
+Tô Ức Đường; "Triêu Bát Phương, ngươi hơi ngốc thì phải, biệt danh của ông chủ chúng ta là gì?"
+
+Triêu Bát Phương; "Dương Nhất Đao chứ gì."
+
+Dương Thiện; "Triêu Bát Phương, tiền thưởng tháng này của ngươi bị trừ!"
+
+Chu Thiên Bồng; "Ha ha ha ha, Bát Phương, ngươi thật sự là muốn cười chết ta!"
+
+Tô Ức Đường; "Sửa lại một chút, biệt danh của ông chủ là "Nhất Đao Chân Quân" chém ta đương nhiên chỉ dùng một đao."
+
+Câu này của Tô Ức Đường thật sự không hề tâng bốc Dương Thiện.
+
+Đấu kỹ thân pháp cực kỳ quý giá, thân pháp hiện tại của Tô Ức Đường là thân pháp Huyền giai cấp thấp có chữ tím.
+
+Kém hơn "Lôi Linh Thiểm" của Dương Thiện một bậc.
+
+Quan trọng nhất là, "Lôi Linh Thiểm" có thể tăng cường tốc độ rất cao trong thời gian ngắn, hơn nữa còn có thêm sát thương.
+
+Thủ đoạn mạnh nhất hiện tại của Tô Ức Đường, đấu kỹ Địa giai cấp thấp "Phong Cực Âm" theo lý thuyết, có thể trực tiếp giết chết Dương Thiện trong một đòn.
+
+Nhưng chiêu này cần rất nhiều thời gian chuẩn bị.
+
+Đủ để Dương Thiện giết chết nàng ta mười mấy lần!
+
+Cho nên, nếu thật sự đánh nhau, nếu như Dương Thiện muốn ra oai, thật sự có thể đợi sau khi tích lũy bảy tầng đao thế, một đao giết chết Tô Ức Đường!
+
+Sau khi tắt khung chat, Tô Ức Đường hỏi
+
+"Ông chủ, tiếp theo chúng ta sẽ làm gì?"
+
+Dương Thiện; "Cô có ý kiến gì không?"
+
+Tô Ức Đường cảm thấy, Dương Thiện ông chủ này thật sự rất tốt, rất tôn trọng ý kiến của nhân viên.
+
+Mà Dương Thiện chỉ đơn thuần là cảm thấy cố gắng không can thiệp vào kế hoạch của những nhân viên này, để tránh ảnh hưởng quá lớn đến sự phát triển của bọn họ.
+
+Đương nhiên, nếu như xác định là sự can thiệp tốt, vậy thì Dương Thiện đương nhiên sẽ lên tiếng.
+
+Cũng giống như Triêu Bát Phương và Chu Thiên Bồng, cứ để bọn họ tự mình hoạt động ở Gia Mã Thánh Thành là được rồi, thỉnh thoảng tìm cho bọn họ chút việc làm thêm để kiếm tiền.
+
+Tô Ức Đường; "Ta tạm thời không có ý kiến gì, có lẽ sẽ tiếp tục ở lại La Sát Môn, còn Già Nam Học Viện bên kia, sau này xem tình hình, có lẽ sẽ đến báo danh, có lẽ sẽ không đến, luôn cảm thấy cuộc sống ở học viện không phù hợp lắm với ta."
+
+Dương Thiện; "Ừm, vậy cũng được, vừa hay gần đây ta cũng định hoạt động ở Hắc Giác Vực."
+
+Tô Ức Đường sáng mắt lên; "Vậy thì ta lại có thể đi nhờ xe của ông chủ rồi!"
+
+Dương Thiện; "Tốt nhất cô thật sự chỉ là nói đi nhờ xe."
+
+Tô Ức Đường che trán
+
+"Ưm, ta ghét những ngày tháng hiểu ý nhau như vậy."
+
+Dương Thiện; "Ngày thường xem không ít thứ đen tối nhỉ?"
+
+Tô Ức Đường; "Đâu có, ta chỉ là lướt web nhiều quá thôi, haiz, kỳ thực ta vẫn là một đóa hoa trắng tinh khôi.."
+
+Dương Thiện; "Vừa đi vừa nói, quay về La Sát Thành."
+
+Tô Ức Đường; "Hửm? Ông chủ, ngươi cũng đến La Sát Thành sao?"
+
+Dương Thiện; "Ừm, ở lại La Sát Thành một thời gian, có lẽ sẽ đợi một người."
+
+Tô Ức Đường giả vờ tức giận
+
+"Ai vậy? Lại có mặt mũi lớn như vậy, để ông chủ chúng ta phải vất vả chờ đợi!"
+
+Dương Thiện; "Tiêu Huân Nhi."
+
+Tô Ức Đường; ".."
+
+Dương Thiện đến La Sát Thành vì hai lý do.
+
+Một là vì lâu chủ Tiếp Huyết Lâu gần đây sẽ đến phân đà La Sát Thành để thị sát.
+
+Hai là vì Tô Ức Đường hiện tại chủ yếu là đang tích lũy tài nguyên của La Sát Môn.
+
+Cho nên, trước khi rời khỏi Già Nam Học Viện, Dương Thiện cũng đã nói chuyện này với Tiêu Huân Nhi.
+
+Nếu như Tiêu Huân Nhi gần đây có nhu cầu, có thể đến La Sát Thành tìm hắn.
+
+Nhưng cũng chỉ là một suy nghĩ mà thôi.
+
+Còn về việc Tiêu Huân Nhi rốt cuộc sẽ làm như thế nào, thì chỉ có nàng ta mới biết.
+
+Dương Thiện chỉ có thể làm tốt những gì mình có thể làm mà thôi.
+
+Nếu như đến cuối phiên bản 1.2, Tiêu Huân Nhi vẫn chưa đến, Dương Thiện sẽ lựa chọn đến Nội Viện thăm Tiêu Huân Nhi, sau đó lên đường quay về Gia Mã đế quốc.
+
+Cuối phiên bản 1.2, Thanh Vân Hội sẽ hoàn toàn lộ diện.
+
+Các thế lực hàng đầu ở Gia Mã đế quốc sẽ chính thức khai chiến với Thanh Vân Hội.
+
+Đến lúc đó, các phân đà của Thanh Vân Hội sẽ bị người chơi tấn công.
+
+Linh hồn lực của Dương Thiện hiện tại đã đạt đến Phàm Cảnh đại viên mãn.
+
+Có thể dự đoán rằng, sự xuất hiện của một lượng lớn thương vong, sẽ khiến hiệu suất thu thập linh hồn của Thanh Vân Hội tăng lên rất nhiều!
+
+Ấn Hồn Châu, Dương Thiện nhất định phải có được!
+
+Nếu như có thể nâng cao linh hồn lực lên Linh Cảnh ở phiên bản này, thì sẽ rất có ích cho việc phát triển sau này.
+
+Trở về La Sát Môn, Tô Ức Đường xách đầu lâu bằng nhựa đi giao nhiệm vụ.
+
+Dương Thiện không cần đầu lâu bằng nhựa nữa.
+
+Hiện tại, hắn không chỉ là sát thủ Kim bài của Tiếp Huyết Lâu, mà còn là Hồn Sứ dự bị của Hồn Điện!
+
+Linh hồn trong lệnh bài, chính là bằng chứng tiêu diệt tốt nhất.
+
+Trong phân đà La Sát Thành, La Sát đang xử lý资料 (tư liệu) nhân sự trong khoảng thời gian này.
+
+Là một tổ chức sát thủ, tỷ lệ tổn thất nhân sự của Tiếp Huyết Lâu vô cùng cao.
+
+Đặc biệt là gần đây, mâu thuẫn giữa các thế lực ở Hắc Giác Vực ngày càng gay gắt, Tiếp Huyết Lâu nhận được rất nhiều đơn hàng, cũng khiến rất nhiều thành viên chết trong lúc làm nhiệm vụ.
+
+Thậm chí còn có vài sát thủ Kim bài cũng vì vậy mà chết!
+
+Xét thấy tình hình trên, Dương Thiện cảm thấy, gần đây hắn lại có thể nhận thêm một số nhiệm vụ ám sát!
+
+La Sát đột nhiên ngẩng đầu lên, nhìn thấy Dương Thiện, liền mỉm cười
+
+"Ồ, Trình Ác, đã lâu không gặp!"

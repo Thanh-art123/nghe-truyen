@@ -1,0 +1,181 @@
+Chương 437: Tình huống không ổn!
+
+Chương 437; Tình huống không ổn!
+
+Lục Hành đã bỏ đi dạo bước, cả người giống bùn nhão một dạng ngồi phịch ở khu nghỉ ngơi trên ghế sa lon, hai mắt vô thần mà nhìn chằm chằm vào trần nhà. 
+
+Lâm Thiển ngồi tại hắn cách đó không xa, Trần Mạch vẫn như cũ như cái trung thành vệ sĩ, trực tiếp ngồi tại bên cạnh của nàng. 
+
+Trên mặt cô bé, đã nhìn không ra biểu tình gì, chỉ có chăm chú giảo cùng một chỗ hai tay, bại lộ nội tâm của nàng dày vò. 
+
+Ngô Kính viện trưởng cùng Vương Khải Niên giáo sư, cũng đã hiển lộ ra vẻ mệt mỏi, dựa vào ghế, nhắm mắt dưỡng thần. 
+
+Chỉ có Lâm Mặc cùng Chu Tự Bạch, còn giống hai tôn pho tượng một dạng, đứng tại đó mặt to lớn tường pha lê trước, không nhúc nhích. 
+
+Phảng phất đi qua mấy cái thế kỷ lâu như vậy. 
+
+“Đích! Đích! Đích!”
+
+Một trận còi báo động chói tai, không có dấu hiệu nào phá vỡ phòng thí nghiệm tĩnh mịch! 
+
+Tất cả mọi người, đều trong nháy mắt bị bừng tỉnh! 
+
+Lục Hành một phát cá chép nhảy từ trên ghế salon bắn lên. 
+
+Ngô Kính viện trưởng cùng Vương Khải Niên giáo sư vậy bỗng nhiên mở mắt. 
+
+Phòng pha lê bên trong, Cao Dương trước mặt màn ảnh chính bên trên, nhảy ra một cái tiên hồng cảnh cáo khung. 
+
+【ERROR; Sector Block 73458B Unreadable Data】
+
+【WARNING; CRC Check Failed.
+
+Data Stream Interrupted.】
+
+Trên màn hình cái kia phi tốc nhấp nhô thác nước dấu hiệu, trong nháy mắt đình chỉ. 
+
+Cây kia đại biểu cho hi vọng thanh tiến độ, cũng gắt gao cắm ở 32.17% vị trí, không động đậy được nữa. 
+
+Trí mạng nhất là, cái kia đạo màu xanh lá chùm laser, bắt đầu không quy luật lấp lóe, giống một viên lúc nào cũng có thể sẽ dập tắt ánh nến. 
+
+“Thế nào?!” Lục Hành cái thứ nhất nghẹn ngào kêu lên, “xảy ra chuyện gì? Có phải hay không muốn nổ?”
+
+“Im miệng!”
+
+Chu Tự Bạch gầm nhẹ một tiếng, sắc mặt trước nay chưa có ngưng trọng. 
+
+Ngô Kính sắc mặt của viện trưởng, vậy triệt để trầm xuống. “Là xấu đạo... Chuyện lo lắng nhất, hay là phát sinh .”
+
+“Hỏng đạo?” Lục Hành ngây ngẩn cả người. 
+
+“Chính là disc bên trên một khối khu vực, bởi vì vật lý va chạm, dẫn đến mặt ngoài từ chất môi giới tróc ra hư hại.” Vương Khải Niên giáo sư thanh âm mang theo vẻ run rẩy, “khối khu vực kia số liệu, là thần tiên vậy đọc không ra ngoài!”
+
+Phòng pha lê bên trong. 
+
+Cao Dương lông mày, đã vặn thành một cái chữ xuyên. 
+
+Ngón tay của hắn tại trên màn hình giả lập cực nhanh thao tác, thử nhiều loại khác biệt đọc đến phép tính, ý đồ nhảy qua mảnh này hư hao khu vực. 
+
+Nhưng mỗi một lần nếm thử, cuối cùng đều là thất bại. 
+
+Cái kia tiên hồng cảnh cáo khung, giống một cái dữ tợn chế giễu, gắt gao đính tại trong màn hình. 
+
+“Mẹ nó!”
+
+Cao Dương thấp giọng mắng một câu. 
+
+“Tình huống không ổn.”
+
+Cao Dương ngón tay, như cùng ở tại trên phím đàn vũ đạo. 
+
+Hắn không tiếp tục đi xem cái kia chướng mắt màu đỏ cảnh cáo khung, mà là trực tiếp điều ra tầng dưới chót nhất thập lục tiến chế Editor. 
+
+Trên màn hình, lít nha lít nhít “0” cùng “1” bị thay thế thành càng thêm trực quan “00 FF 7A E3...” Tổ hợp. 
+
+“Hắn đang làm gì?” Lục Hành nhịn không được lại hỏi. 
+
+Lần này, không ai lại rống hắn. 
+
+Bởi vì tất cả mọi người muốn biết đáp án. 
+
+“Hắn tại... Dùng tay bổ mã.” Chu Tự Bạch trong thanh âm, mang theo một tia khó có thể tin rung động. 
+
+“Dùng tay bổ mã?” Hồ Đào không hiểu ra sao, “đó là cái gì?”
+
+“Ổ cứng bên trên mỗi một số lượng theo khối, tại tồn trữ lúc, cũng sẽ ở cuối cùng kèm theo một cái CRC kiểm tra mã.” Chu Tự Bạch khó khăn giải thích, “đọc đến lúc, máy tính hội một lần nữa tính toán một lần số liệu khối, cùng cuối cùng kiểm tra mã so sánh. Nếu như nhất trí, đã nói lên số liệu không có vấn đề. Nếu như không nhất trí, chính là vừa rồi loại tình huống kia, CRC Check Failed, số liệu hư hao.”
+
+“Mà Cao sư huynh hiện tại làm ...” Chu Tự Bạch nhìn xem phòng pha lê bên trong cái kia chuyên chú bóng lưng, hầu kết trên dưới bỗng nhúc nhích qua một cái. 
+
+“Hắn từ bỏ để máy móc tự động kiểm tra.”
+
+Tất cả mọi người bị Chu Tự Bạch giải thích gây kinh hãi. 
+
+Dùng người não, đi lấp bổ đến hàng vạn mà tính hệ nhị phân số liệu? 
+
+Đây cũng không phải là kỹ thuật. 
+
+Đây là thần kỹ! 
+
+Cao Dương trên trán, rịn ra mồ hôi mịn. 
+
+Cặp mắt của hắn gắt gao nhìn chằm chằm màn hình, trong con mắt phản chiếu lấy phi tốc nhấp nhô dấu hiệu lưu. 
+
+Ngón tay của hắn nhanh đến mức cơ hồ xuất hiện tàn ảnh. 
+
+Nhảy qua, phân tích, thôi diễn, bổ khuyết, kiểm tra... 
+
+Mười phút đồng hồ. 
+
+Ròng rã mười phút đồng hồ. 
+
+Cao Dương không nhúc nhích, chỉ còn lại có ngón tay đang điên cuồng đánh. 
+
+Người bên ngoài, liền hô hấp đều quên . 
+
+Rốt cục. 
+
+Cao Dương nặng nề mà nhấn xuống cái cuối cùng khóa. 
+
+“Ông ——”
+
+Cây kia lấp loé không yên màu xanh lá chùm laser, đột nhiên ổn định lại! 
+
+Màn ảnh chính bên trên, cái kia dữ tợn màu đỏ cảnh cáo khung, biến mất! 
+
+Thay vào đó, là một nhóm màu xanh lá nhắc nhở. 
+
+【CRCCheckBypassed.ForcedReadingEnabled.】
+
+（ Kiểm tra đã vòng qua, cưỡng chế đọc đến đã nổi lên động. ）
+
+Cây kia dừng lại thật lâu thanh tiến độ, tại ngắn ngủi dừng lại sau, bỗng nhiên hướng về phía trước nhảy một ô nhỏ! 
+
+Từ 32.17% biến thành 32.18%! 
+
+Nó... Lại động! 
+
+“Ngọa tào!”
+
+Lần này, Lục Hành kêu sợ hãi, rốt cuộc không ai ngăn cản. 
+
+“Động! Động!” Hồ Đào vậy kích động đến kém chút nhảy dựng lên. 
+
+Ngô Kính viện trưởng cùng Vương Khải Niên giáo sư liếc nhau, đều từ đối phương trong mắt thấy được như trút được gánh nặng vui sướng cùng thật sâu rung động. 
+
+Thành! 
+
+Cao Dương tựa lưng vào ghế ngồi, thật dài phun ra một hơi. 
+
+Hắn lấy mắt kiếng xuống, vuốt vuốt chua xót con mắt, trên mặt lộ ra một tia mỏi mệt nhưng vui sướng dáng tươi cười. 
+
+Thành. 
+
+Hắn nhìn trên màn ảnh một lần nữa chậm chạp trèo lên thanh tiến độ, trong lòng một tảng đá lớn ầm vang rơi xuống đất. 
+
+Sau mười mấy phút, Cao Dương chưa từng bụi trong phòng đi ra. 
+
+Hắn cởi màu trắng Vô Trần phục, trên thân món kia đơn giản Tshirt đã bị ướt đẫm mồ hôi, áp sát vào trên lưng. Hắn không có nhìn bất luận kẻ nào, đi thẳng tới khu nghỉ ngơi, cầm lấy một bình nước khoáng, vặn ra cái nắp, “rầm rầm” liền rót hết hơn phân nửa bình. 
+
+Lạnh buốt chất lỏng thuận yết hầu trượt xuống, xua tán đi ngực khô nóng cùng mỏi mệt. 
+
+“Cao sư huynh, ngưu bức!” Lục Hành cái thứ nhất xông tới, mặt mũi tràn đầy sùng bái, bộ dáng kia so nhìn thấy cha ruột còn thân hơn. 
+
+Hồ Đào theo sát phía sau, trong tay còn cầm một bao khoai tây chiên; “Cao lớn thần! Xin nhận ta cúi đầu! Ngài còn thiếu bưng trà đưa nước không? Ta miễn phí!”
+
+Cao Dương bị cái này hai tên dở hơi nhiệt tình khiến cho có chút chân tay luống cuống, hắn chỉ là khoát tay áo, đem trống một nửa bình nước suối khoáng bỏ lên trên bàn. 
+
+“Cơ bản ổn định.” Cổ họng của hắn hơi khô câm, “khó khăn nhất khảm đã qua, sau đó chính là mài nước công phu, chờ lấy là được.”
+
+Lâm Mặc cùng Chu Tự Bạch đi tới. 
+
+“Vất vả sư huynh.” Chu Tự Bạch nói. 
+
+“Không có việc gì.” Cao Dương lắc đầu. 
+
+“Hiện tại tiến độ là 40% nhiều, dự tính còn bao lâu nữa?” Lâm Mặc hỏi vấn đề mấu chốt nhất. 
+
+Cao Dương nhìn thoáng qua trên tường đồng hồ điện tử. 
+
+“Thuận lợi, ba giờ sáng trước đó, hẳn là có thể hoàn thành toàn bộ số liệu đọc đến. Nhưng là đọc đến xong, còn cần gây dựng lại và giải mã, vậy cũng cần thời gian.”
+
+Hắn cấp ra một cái tương đối đánh giá sơ qua.

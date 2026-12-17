@@ -1,0 +1,142 @@
+Chương 100: Đang trang bức trên đường ổn trong có vào
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+"Từ trước, ta không có lựa chọn khác. Hiện tại, ta chỉ muốn làm một cái an tĩnh học bá." Thẩm Kỳ phát ra từ phế phủ khuynh thuật đến.
+
+ "Ngươi liền an tĩnh trang bức đi, Thẩm Kỳ đại lão!" Nam sinh lau khô nước mắt không khóc rồi, nam nhi làm tự cường, hắn hỏi; "Đúng rồi, ngươi lần này lý luận kiểm tra bao nhiêu điểm?"
+
+ "280."
+
+ "Ta.. Ta đã nghiêm trọng khó chịu.. Ta muốn tố cáo ngươi, Thẩm Kỳ!" Nam sinh một quyền đập ở bên cạnh trên cây to.
+
+ "Mời không nên như vậy, bằng hữu của ta." Thẩm Kỳ đứng lên, xoay người chuẩn bị rời đi.
+
+ "Chờ một chút đại lão!" Nam sinh bắt lại cánh tay của Thẩm Kỳ, đặc biệt khát vọng nói đến; "Trên người của ngươi mang bút chưa? Ngày hôm qua thi bút."
+
+ Thẩm Kỳ trong túi liền có một cây viết, mới vừa rồi viết biểu thời điểm Mục Dung cho hắn , Mục Dung quên cầm đi.
+
+ "Cho, đưa ngươi rồi." Thẩm Kỳ lấy ra thủy tính bút, chuyển cho nam sinh.
+
+ "Cảm ơn đại lão!" Nam sinh nhận lấy Thẩm Kỳ bút, đảo qua xu thế suy sụp; "Thần bút nơi tay, kiểm tra không lo! Thẩm Kỳ đại lão, chúc ngươi đang trang bức trên đường ổn trong có vào, sớm ngày lên cấp Yến đại một đời mới ép vương!"
+
+ Ngày kế, CPhO thí nghiệm phân đoạn đang tiến hành.
+
+ Thí nghiệm đề 80 phân, lý luận đề 280 phân.
+
+ Thí nghiệm + lý luận chính là lần này quốc quyết tổng thành tích.
+
+ Thẩm Kỳ tại ngày trước lý luận trong cuộc thi cầm đến Max điểm 280, hôm nay thí nghiệm phân đoạn chỉ cần không đáng sai lầm cấp thấp, hắn tổng điểm sẽ tiến vào một cái khá cao khu gian.
+
+ Ngày hôm qua gặp vị kia Tô Hàng cấp hai tuyển thủ tại sao khóc đây, bởi vì lý luận của hắn phân chỉ lấy đến 172 phân, coi như thí nghiệm lấy được Max điểm 80, hắn tổng điểm cũng không khả năng so với Thẩm Kỳ lý luận phân cao hơn.
+
+ Lý luận kiểm tra dĩ nhiên là quốc quyết màn diễn quan trọng, nhưng thí nghiệm đề cũng không thể buông lỏng.
+
+ Tất cả tuyển thủ chia làm hai tốp, buổi sáng kiểm tra khều một cái, buổi chiều kiểm tra khều một cái, buổi sáng buổi chiều thí nghiệm đề đều là điện học thí nghiệm, đề mục có chút khác nhau nhưng độ khó khăn tương tự.
+
+ Thẩm Kỳ rút được ký là buổi chiều làm thí nghiệm đề.
+
+ Giám khảo nhân viên phát ra dụng cụ thí nghiệm cùng dụng cụ là
+
+ Chảy ròng ổn áp nguồn điện (power supply) 1 đài, con số thức vạn dùng biểu 2 con, điện vị khí 2 con, điện trở chuẩn rương 1 con, chảy ròng kiểm lưu tính toán 1 đài, hằng ôn nước tắm nồi 1 đài, đợi đo bóng hai cực một cái, nhưng lập trình máy tính 1 đài, dây dẫn một số.
+
+ Thí nghiệm yêu cầu là
+
+ Căn cứ đứng yên dụng cụ thí nghiệm thiết kế một cái thí nghiệm, chính xác đo lường t=27℃ thời điểm bóng hai cực đang hướng vôn ampe đặc tính. Giòng điện thay đổi phạm vi vì 0. 51000μA, yêu cầu đo lường không dưới 20 bộ số liệu.
+
+ Cùng với, vẽ ra bản vẽ mạch điện, nói rõ thí nghiệm nguyên lý, viết ra thí nghiệm bước, thiết kế tờ đơn ghi chép thí nghiệm số liệu. Còn muốn vẽ ra bóng hai cực đang hướng vôn ampe đặc tính đường cong, cho ra hướng ngược lại bão hòa giòng điện I0, lý tưởng nhân tử n.
+
+ Nếu như hoàn thành phía trên thuật bước, lấy được chính xác kết quả, vẫn chưa xong, phía dưới mời tiếp tục
+
+ Làm bóng hai cực trong giòng điện hằng định thời điểm, thiết lập bóng hai cực giòng điện theo thứ tự là 5μA, 15μA, 20μA, thử xác định điện áp cùng nhiệt độ quan hệ, suy luận xuất hiện ở độ không tuyệt đối thời điểm bóng hai cực điện áp Vg(0), cũng phân tích bất đồng hằng định giòng điện dưới điều kiện, lấy được độ không tuyệt đối thời điểm bóng hai cực đang hướng kết điện áp đặc điểm cùng với sinh ra nguyên nhân.
+
+ Trở lên chính là thí nghiệm bài thi trên giấy cấp cho đề làm yêu cầu.
+
+ Cái này thí nghiệm đề không khó, nhưng 80 phân cũng không dễ dàng như vậy cầm toàn bộ, trừ viết tại bài thi giấy bước cùng kết quả cần phải bảo đảm độ chuẩn xác ở ngoài, tuyển thủ thật hạnh kiểm vì cũng coi như tại tỷ số hoặc trừ điểm hạng mục trong.
+
+ Lão sư giám khảo ở trong phòng thí nghiệm tuần tra, ghi chép các tuyển thủ thật hạnh kiểm vì, một chọi một trành phòng là không làm được, không có như thế nhiều lão sư giám khảo. Liền là một vị lão sư giám khảo nhìn chăm chú vào chung quanh vài tên tuyển thủ, cho nên hôm nay thí nghiệm phân đoạn chia làm buổi sáng, buổi chiều hai trận, đối với tuyển thủ tiến hành phân luồng.
+
+ Thẩm Kỳ ở dưới sự chỉ đạo của Mục Dung thật làm qua, luyện qua điện học thí nghiệm.
+
+ Đấu bán kết thí nghiệm đề cũng là điện học, trận chung kết vẫn là.
+
+ Bởi vì điện học dụng cụ thí nghiệm đơn giản dễ có,
+
+ Tại chỗ liền có thể nghiệm chứng thí nghiệm kết quả, dễ dàng cho thiết lập vì thi đua thí nghiệm.
+
+ Các tuyển thủ nhân viên một đài máy gia tốc hạt, Trung Hoa vật lý sẽ cũng không cái năng lực này cùng tài lực tổ chức nha, Trung Hoa vật lý sẽ trụ sở chính liền một đài máy gia tốc hạt, vẫn là đồ xài rồi.
+
+ Thẩm Kỳ đầu tiên lợi dụng điện cầu pháp vẽ ra đo lường bản vẽ mạch điện, tiếp theo thiết lập nước tắm nồi nhiệt độ vì 27 độ.
+
+ Vỗ bản vẽ mạch điện kết nối mạch điện, điều chỉnh điện vị khí ban đầu giá trị, khiến cho phân ép mạch điện phát ra điện áp vì 0, thiết lập điện trở rương trị giá là 1 vạn Ω, kiểm lưu tính toán héo tàn.
+
+ Làm xong những thứ này cơ bản thí nghiệm công tác chuẩn bị, Thẩm Kỳ kết nối nguồn điện (power supply), từ từ điều chỉnh điện vị khí, khiến cho ampe kế số ghi gia tăng.
+
+ Tiếp tục điều chỉnh, lặp đi lặp lại điều chỉnh điện vị khí cùng điện trở rương, khiến cho điện cầu đang thiết lập điện áp giá trị nằm ở thăng bằng.
+
+ Sau đó Thẩm Kỳ tại bài thi trên giấy vẽ ra ghi chép tờ đơn, ghi chép số liệu.
+
+ Điện áp 0. 430V, giòng điện 0. 52μA
+
+ Điện áp 0. 441V, giòng điện 0. 77μA
+
+ Ghi chép 20 bộ số liệu, Thẩm Kỳ căn cứ những số liệu này vẽ ra bóng hai cực đang hướng vôn ampe đặc tính đường cong, tính toán ra hướng ngược lại bão hòa giòng điện I0=3. 397×10^14A, cùng với lý tưởng nhân tử n=1. 001.
+
+ Cái này thí nghiệm thứ nhất phần nhỏ hoàn thành.
+
+ Thẳng đến nơi này, đều là học sinh trung học phổ thông cần phải nắm giữ cơ sở điện học thí nghiệm thao tác, cùng số liệu ghi chép, xử lý, tính toán cơ bản năng lực.
+
+ Cho nên thí nghiệm phân đoạn không kéo ra điểm số, đừng nói vật cạnh tuyển thủ rồi, thông thường học sinh trung học phổ thông, vật lý thành tích cũng tạm được, năng lực động thủ cũng tạm được cái loại này, làm xong quốc quyết thí nghiệm đề thứ nhất phần nhỏ cũng không thành vấn đề.
+
+ Bộ phận thứ hai muốn nhỏ phiền toái một chút.
+
+ Suy luận xuất hiện ở độ không tuyệt đối thời điểm bóng hai cực điện áp Vg(0), phân tích bất đồng hằng định giòng điện dưới điều kiện, lấy được độ không tuyệt đối thời điểm bóng hai cực đang hướng kết điện áp đặc điểm cùng với sinh ra nguyên nhân, đây thật ra là cái lý luận suy luận đề kế toán.
+
+ CPhO kiểm tra tới kiểm tra đi, nói trắng ra là chính là kiểm tra tri thức lí luận.
+
+ Trải qua lý luận suy luận tính toán, Thẩm Kỳ cho ra Vg(0) tại đến gần vô hạn độ không tuyệt đối thời điểm giá trị vì 1. 225V, 1. 233V, 1. 244V, cái này ba cái điện áp giá trị phân biệt đối ứng 5μA, 10μA cùng 15μA giòng điện giá trị.
+
+ Thí nghiệm phân đoạn đến đây kết thúc.
+
+ Bao gồm Thẩm Kỳ ở bên trong, rất nhiều tuyển thủ đều thuận lợi hoàn thành thí nghiệm cùng bài thi.
+
+ Thí nghiệm đề điểm số tại ngay hôm đó liền công bố ra ngoài.
+
+ Không có một vị tuyển thủ cầm đến 80 phân thí nghiệm đề Max điểm, điểm cao nhất là 79. 5 phân. 
+
+ Tại thật làm động tác cái này phân đoạn, mỗi vị tuyển thủ ít nhiều gì đều bị khấu trừ một chút điểm số.
+
+ Đây là chuyện không có cách nào khác, thật làm động tác vừa không có tiêu chuẩn tư thế, không ai dám bảo đảm chính mình mỗi một chỗ chi tiết tận thiện tận mỹ.
+
+ Thẩm Kỳ thí nghiệm điểm số cầm đến 77 phân, bị khấu trừ 3 phân. Hắn có thể tiếp nhận cái kết quả này.
+
+ Thí nghiệm điểm số đi ra rồi, có nghĩa là năm nay CPhO quốc quyết tổng điểm đã định.
+
+ Trung Hoa vật lý sẽ công bố các tuyển thủ tổng điểm xếp hạng
+
+ 1, Thẩm Kỳ (Nam Cảng cấp hai), 357 phân
+
+ 2, Đường mộng kỳ (dài Quận trung học), 35 2.5 phân
+
+ 3, Tô tiểu liệt (Hoa sư một trường trung học phụ thuộc), 352 phân
+
+ 4, Lư Hòe thả lỏng (Tô Hàng cấp hai), 350. 5 phân
+
+ 5, Mã Tử tân (nhã lễ trung học), 349 phân
+
+ 5, Hàn Huyền Sách (Thạch gia thôn cấp hai), 349 phân
+
+ 7, Kim âm thanh mạnh mẽ (đặc khu trung học), 348. 5 phân
+
+ 200, từng Luna (đông bắc bồi dưỡng nhân tài trường học), 112 phân.
+
+ Tổng điểm thành tích chỉ công bố đến trước 200 tên, trong đó 50 vị trí đầu đạt được cả nước nhất đẳng thưởng, 51200 tên đạt được cả nước giải nhì, 201412 danh đô là tam đẳng tưởng.
+
+ Quốc gia kim bài phân số vạch đến 282 phân, tức xếp hạng thứ 50 vị người tuyển thủ kia điểm số.
+
+ Quốc gia tập huấn đội điểm số vạch đến 298 phân, tức xếp hạng thứ 40 vị người tuyển thủ kia điểm số.
+
+ Bụi bậm lắng xuống, có 50 vị tuyển thủ đạt được quốc một tức kim bài, trong đó bài danh phía trên 40 vị kim bài tuyển thủ trúng tuyển vật cạnh quốc gia tập huấn đội.
+
+ Cùng vãng giới một dạng, xếp hạng trước 50 vị tuyển thủ trên căn bản đều đến từ quốc nội vật cạnh mạnh mẽ giáo, môn học thi đua mạnh mẽ giáo.
+
+ Trừ xếp hạng thứ nhất Thẩm Kỳ.

@@ -1,0 +1,154 @@
+Chương 43: Hành trình mới
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+"Vu Lỗi, nếu như cái này cộng ách phương trình tính thái giống nhau với v=Ulogr+V, lại U cùng V tại khu vực R bên trong là liên tục , như thế U(ε, ζ) tương đương với bao nhiêu?"
+
+ Toán Olympic đội tuyển Quốc Gia tập huấn ngày thứ ba, Lưu cán sự cầm khăn lau bảng gõ một cái tấm bảng đen, hôm nay đến phiên hắn nói đại số, hắn là phụ trách đại số huấn luyện viên.
+
+ "Chờ với.. 1?" Đội viên Vu Lỗi không có cái gì phấn khích trả lời.
+
+ "Tại sao suy nghĩ lâu như vậy!" Lưu cán sự trách mắng đến, "Vu Lỗi, ta thật không biết ngươi là thế nào trúng tuyển quốc gia tập huấn đội ? Được, U(ε, ζ)=1, ta đây đem (ε, ζ) bao vây tại một cái tròn trịa viên bên trong, lại đem nó theo điểm tích lũy khu vực loại bỏ đi ra, vì vậy đương thời tròn co rúc lại đến (ε, ζ) thời điểm, do nghĩa rộng Green định lý được?"
+
+ "Được được được.. Được được được?" Vu Lỗi trố mắt nghẹn họng, hắn nói chuyện run lẩy bẩy.
+
+ "Ngu xuẩn!" Lưu cán sự rống to đến, hắn hỏi tới; "Đến cái gì?"
+
+ Vu Lỗi; "Được được được.. Được được được.."
+
+ "Được rồi, ngươi ngồi xuống đi, ngươi tài nghệ này đi đến quốc tế sân so tài chỉ có thể mất mặt." Lưu cán sự thất vọng lắc đầu một cái.
+
+ Vu Lỗi ngồi xuống, một mặt si ngốc, còn đang nhỏ giọng run run; "Được được được.. Đắc đắc.."
+
+ "Này." Thẩm Kỳ không đành lòng thở dài, xong rồi, người anh em này điên rồi.
+
+ "Chu Vũ An!" Lưu cán sự lại điểm một vị đội viên tên.
+
+ Chu Vũ An khẩn trương đứng lên.
+
+ Lưu cán sự đặt câu hỏi; "Tiếp nối đề, nếu như hàm số v là Green hàm số, như thế đem v tại R tại biên giới vì 0 điều kiện kèm theo đến Green hàm số định nghĩa trong đi, như thế có thể được cái gì?"
+
+ Chu Vũ An vò đầu bứt tai, trăm nghĩ không thể lý giải.
+
+ "Chu Vũ An, ta hỏi ngươi có thể được cái gì!" Lưu cán sự tức giận gào thét.
+
+ Chu Vũ An do khẩn trương đến sợ hãi, cuối cùng càng cười quỷ dị lên; "Ha ha."
+
+ "Đến cái gì?" Mặt của Lưu cán sự trầm xuống.
+
+ "Ha ha, ha ha ha." Chu Vũ An cười ngây ngô.
+
+ "Được rồi, ngươi ngồi xuống đi, toán Olympic đội tuyển Quốc Gia lấy ngươi lấy làm hổ thẹn." Lưu cán sự vừa tức vừa bất đắc dĩ.
+
+ Chu Vũ An ngồi xuống, cực kỳ giống hương thôn trong phim ảnh cửa thôn vị kia kẻ ngu si; "Ha ha, ha ha, ha ha ha."
+
+ "Này." Thẩm Kỳ không đành lòng nhìn thẳng, xong rồi, lại ngốc rơi một cái. Lưu cán sự thật sự là lòng dạ ác độc, một tiết đại số lớp huấn luyện làm điên một cái đội viên, cả ngốc một cái. Cái này con mịa nó là trại huấn luyện vẫn là trại tập trung?
+
+ "Tức chết ta rồi.. Ta.. Ta.. Đợi lát nữa, ta uống chút thuốc." Lưu cán sự trong lòng mơ hồ đau, hắn vội vàng lấy ra chai thuốc, dập đầu một viên đảm bảo tâm hoàn.
+
+ "Ta người này không thể kích động, không thể tức giận, không thể bị kích thích, các vị kiêu tử, ta cầu cầu các ngươi rồi, chúng ta có thể cạnh tranh giọng sao?" Lưu cán sự giận không cạnh tranh, đổi dùng phép khích tướng.
+
+ Quét quét quét!
+
+ Lưu cán sự cầm lên phấn viết tại trên bảng đen viết thoăn thoắt, viết cái kế tiếp mới tư thế.
+
+ "Ai có thể nói cho ta biết, như thế nào đem cái này cấp hai phương trình dùng đơn giản nhất phương thức hữu hiệu, biến đổi làm một cấp? Biết xin giơ tay?" Lưu cán sự không lại đơn độc điểm vị nào đội viên tên, mà là mặt hướng toàn thể đội viên đặt câu hỏi.
+
+ Năm giây trôi qua rồi, không người nhấc tay.
+
+ "Một đám.. Ngu xuẩn!" Lưu cán sự mở ra bầy chế giễu hình thức.
+
+ Mười giây trôi qua rồi, Thẩm Kỳ nhấc tay.
+
+ "Thẩm Kỳ?" Lưu cán sự thấy Thẩm Kỳ trước tiên nhấc tay, nói đến; "Thẩm Kỳ ngươi trước chờ một chút."
+
+ Lại dập đầu một viên đảm bảo tâm hoàn, Lưu cán sự cả người đều buông lỏng; "Thẩm Kỳ ngươi nói đi, hoặc là đi lên viết cũng được."
+
+ "Ta viết đi." Thẩm Kỳ đi lên giảng đài, cầm lên nửa đoạn phấn viết viết.
+
+ Làm ax^mdx^p=y^ndy^p2d^2y
+
+ Làm như sau tính toán
+
+ Đến dy/dx
+
+ Cố định hằng số α
+
+ Từ đó đánh tan chỉ số nhân tử..
+
+ Biến đổi nữa z=dv/dt
+
+ Đem cấp hai phương trình hóa thành một cấp
+
+ Giải tất
+
+ Thẩm Kỳ giải đáp hoàn tất,
+
+ Phấn viết nhẹ nhàng bỏ vào tấm bảng đen cái máng, trở về được vị trí ngồi xuống.
+
+ "Đắc đắc.. Đã lấy được!" Một mực "Được được được" Vu Lỗi ánh mắt sáng lên, khôi phục thái độ bình thường.
+
+ "Ha ha.. Ha ha, nhé a, còn có thể như vậy chuyển hóa!" Chu Vũ An không lại cười ngây ngô, hắn theo Thẩm Kỳ giải đáp trong thu hoạch dẫn dắt.
+
+ "Không sai, Thẩm Kỳ đầu óc của bạn học rất nhạy quang." Lưu cán sự dù sao uống thuốc , có chống trả, hắn đối với Thẩm Kỳ đại gia tán thưởng, chưa từng xuất hiện bất kỳ trái tim khó chịu.
+
+ Cái này tiết đại số lớp huấn luyện rốt cuộc lên xong, không có đội viên tái phát điên đờ đẫn.
+
+ Ăn cơm trưa thời điểm, Vu Lỗi, Chu Vũ An một trái một phải bảo vệ tại Thẩm Kỳ hai bên.
+
+ "Thẩm Kỳ có thể a, dù sao cũng là quốc quyết kim bài tuyển thủ, vô cùng cường đại." Vu Lỗi nói đến.
+
+ "Không chỉ là kim bài, vẫn là Max điểm." Chu Vũ An bổ sung đến.
+
+ Thẩm Kỳ không kiêu Ngạo cũng không quá đáng khiêm tốn; "Tạm được, hai ngươi đây, khóa này quốc quyết sao không có thấy các ngươi?"
+
+ Vu Lỗi; "Ta là thông qua số học tinh anh ly trúng tuyển tập huấn đội ."
+
+ Chu Vũ An; "Ta tham gia là trí tuệ ly, cầm hạng nhất."
+
+ "Ồ, Vu Lỗi cũng là số học tinh anh ly hạng nhất chứ?" Thẩm Kỳ hỏi.
+
+ "Đúng thế." Vu Lỗi gật đầu một cái, "Nhưng số học tinh anh ly cùng trí tuệ ly cấp bậc đều không thể cùng cân nhắc liên quốc quyết so sánh, Thẩm Kỳ ngươi khối này quốc quyết Max điểm kim bài hàm kim lượng cao nhất."
+
+ Trung Quốc đất rộng vật nhiều diện tích lãnh thổ bát ngát, nhiều người như vậy cay sao học thêm sinh, thời cấp ba số học thi đua cũng không phải là chỉ có cân nhắc liên.
+
+ Nếu như cân nhắc liên kết với Liên Hiệp Anh cấp bậc Top League, như thế số học tinh anh ly cùng trí tuệ ly là thuộc về Bundesliga, hạng nhất pháp cấp bậc này, cấp bậc hơi hơi thấp một chút.
+
+ Đến từ mỗi cái thi đấu vòng tròn hạng nhất tập hợp ở chung một chỗ, hợp thành chi này toán Olympic quốc gia tập huấn đội. 
+
+ "Lại nói quốc gia tập huấn đội loại huấn luyện này phương thức tương đối biến thái a, đây cũng chính là đột kích huấn luyện 15 ngày, nếu như kéo dài đến 1 tháng, ta cảm thấy không có ai có thể sống rời đi trại huấn luyện." Thẩm Kỳ phi thường không thích đội tuyển Quốc Gia loại này tập huấn hình thức, nhưng vì tranh thủ một cái IMO vị trí, hắn lựa chọn nhẫn nại.
+
+ "Hy vọng hết thảy sớm kết thúc một chút." Vu Lỗi lộ vẻ có chút mệt mỏi.
+
+ "Ta cũng thế." Chu Vũ An đồng bệnh tương liên.
+
+ "Tới đều tới, chúng ta vẫn là đến giữ vững đến cuối cùng." Thẩm Kỳ bới(lột) miệng cơm trắng.
+
+ Ngắn ngủi nghỉ trưa kết thúc sau, buổi chiều tiến hành là xác suất bàn về lớp huấn luyện.
+
+ Sau đó buổi tối tiến hành mỗi ngày theo thông lệ khảo sát.
+
+ Khảo sát chính là kiểm tra, mỗi ngày lớp huấn luyện sau, mỗi vị đội viên làm một phần bài thi, Max điểm là 100 điểm.
+
+ Liền kiểm tra ba ngày, Thẩm Kỳ lấy 297 phân xếp hạng toàn bộ trong đội viên thứ nhất.
+
+ Hắn rốt cuộc thất thủ một lần, tại ngày hôm qua trong khảo nghiệm bị trừ đi 3 phân, không có lấy đến Max điểm.
+
+ Kế tiếp một tuần lễ, lại có hai vị đội viên rời đội.
+
+ Một cái là thân thể có vấn đề, một cái khác là tâm lý có vấn đề.
+
+ Còn lại 17 vị đội viên đang kiên trì.
+
+ Trong quá khứ 10 lần trong khảo nghiệm, Thẩm Kỳ lấy 985 phân tổng điểm tiếp tục lĩnh chạy.
+
+ Thẩm Kỳ phát hiện cầm Max điểm càng ngày càng khó, càng đi về phía sau khảo sát độ khó càng cao, huấn luyện viên môn luôn có thể chọn điểm khuyết điểm chụp hắn mấy phần.
+
+ Rốt cuộc, kỳ hạn 15 ngày cường hóa huấn luyện kết thúc, giữ vững đến sau cùng đội viên còn lại 14 người.
+
+ Ở nơi này 14 người trong, lấy khảo sát tổng điểm cao nhất sáu người trúng tuyển toán Olympic đội tuyển Quốc Gia chính thức danh sách.
+
+ Tên của Thẩm Kỳ tại trong danh sách.
+
+ Ngày 23 tháng 7, Trung Quốc toán Olympic thi đua đội một nhóm hơn mười người thừa ngồi máy bay bay đi Anh quốc.
+
+ Mới khiêu chiến sắp đến, Thẩm Kỳ đã chuẩn bị xong.

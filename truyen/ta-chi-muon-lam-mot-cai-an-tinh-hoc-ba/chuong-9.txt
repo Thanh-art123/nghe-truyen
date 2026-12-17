@@ -1,0 +1,285 @@
+Chương 9 học tập khiến người vui vẻ
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+Một trận bóng rổ để cho Thẩm Kỳ, Từ Duệ hòa hảo như lúc ban đầu, hai người ở trường học món ăn bán lẻ cửa hàng bên ngoài uống quá ướp lạnh cocacola, thoải mái.
+
+ Trở lại phòng học sau, Từ Duệ không lại thần thái phấn chấn, chất mật ngang ngược biến mất không thấy gì nữa, thay vào đó là thờ ơ vô tình.
+
+ Thẩm Kỳ không có quên Trương Vạn Bang để lại cho hắn số học đề, còn kém ba đề chưa phá giải, cái này ba đề độ khó tiến một bước càng sâu, yêu cầu tổng hợp vận dụng Frobenius ma trận trật khái niệm, Laplace định lý, Cramer pháp tắc, cùng với phó bên trong Diệp cùng Poincaré đến tiếp sau này nói lên suy luận, cái này liên quan đến vô hạn cấp ma trận lý luận hệ thống.
+
+ Cao Đại mặc dù trừu tượng, lại dù sao cũng là ngành toán học vào môn học, cho dù không cách nào hoàn toàn lý giải những thứ kia trừu tượng khái niệm, dựa vào học bằng cách nhớ cũng có thể miễn cưỡng đi theo sáo lộ đi.
+
+ Thẩm Kỳ rất cật lực đi theo sáo lộ đi, một mực làm đến tối 10 điểm, rốt cuộc hoàn thành sau ba đề giải đáp.
+
+ Buổi sáng ngày kế, Thẩm Kỳ đi tới phòng làm việc của Trương Vạn Bang, đem bài thi giấy giao cho Trương Vạn Bang.
+
+ "Xem ra ngươi đã gặp một chút chướng ngại." Trương Vạn Bang nhận lấy bài thi giấy nhanh chóng xem, Thẩm Kỳ gặp phải chướng ngại nằm trong dự liệu của hắn.
+
+ "Đúng vậy Trương lão sư, nếu ma trận là từ định thức diễn sinh mà tới, như thế bốn nguyên đếm tới đáy có quỷ gì dùng? Ta nghĩ một buổi tối đều không có suy nghĩ ra, thật ra thì sau ba đề ta là mù mờ ."
+
+ "Ta là tiên học toán học ứng dụng sau đó chuyển sư phạm, ta cũng là đến năm thứ hai đại học mới suy nghĩ ra cái vấn đề này, Thẩm Kỳ ngươi trước trở về phòng học đi, buổi trưa rồi hãy tới tìm ta. Ngoài ra ta nhất định phải nhắc nhở ngươi, không nên đem toàn bộ tinh lực đều đặt ở số học trên, ngữ văn ngươi liền không học? Tiếng Anh ngươi cũng không cần? Ta là ngươi số học lão sư, cũng là ngươi chủ nhiệm lớp, ta có thể rất có trách nhiệm nói cho ngươi biết, thi vào trường cao đẳng sẽ không chỉ kiểm tra số học một môn học."
+
+ "Ồ nha, biết rồi."
+
+ Thẩm Kỳ trở lại phòng học, lấy ra 《 Cao Đẳng Đại Số 》 tiếp tục nghiên cứu, ngữ văn giờ học lại không nghe giảng.
+
+ "Mê mệt số học ta đây không cách nào tự kềm chế, làm sao phá?"
+
+ Buổi trưa sau khi tan học, Thẩm Kỳ lần nữa đi tới phòng làm việc của Trương Vạn Bang.
+
+ Trương Vạn Bang cho hắn hai tờ giấy, một tấm là ngày hôm qua năm đạo đề phê duyệt, khác trên một tờ giấy trắng viết mới năm đạo đề.
+
+ Thẩm Kỳ ăn cơm trưa xong, bắt đầu nghiên cứu cái này hai phần đề mục.
+
+ Ngày hôm qua năm đạo đề, Trương Vạn Bang tiến hành phê duyệt, cũng tại bài thi giấy chỗ hổng lưu lại chú thích
+
+ "Mặc dù nhìn bề ngoài số học chẳng qua chỉ là một loại ngôn ngữ hoặc công cụ, nhưng nó đại đa số sinh động khái niệm có thể đối với mới tư tưởng lĩnh vực cung cấp chìa khóa."
+
+ "Mà hàng ngũ thức cùng ma trận là hoàn toàn là số học ngôn ngữ trên cải cách, Thẩm Kỳ ngươi nhất định phải sâu khắc biết được điểm này, mới có thể tại đại số trên có tư cách."
+
+ "Thứ ba đề, ngươi sai lầm hiểu Frobenius đặc thù phương trình, nhớ kỹ, nhỏ nhất đa thức tức ma trận thật sự thỏa mãn số lần thấp nhất đa thức, có duy nhất tính."
+
+ "Thứ tư đề, f(λ)=(λλ1)^k1(λλ2)^k2.. (λλi)^ki, ta không có chính mắt thấy ngươi quá trình giải đề, nhưng ta có thể nói rất khẳng định, ngươi tại rập khuông một cách máy móc như ngươi làm tiêu chuẩn hình."
+
+ "Bất quá ngươi có thể rập khuông một cách máy móc ra câu trả lời chính xác, chứng minh ngươi thật sự có tài, ít nhất ngươi hiểu được tìm tòi sáo lộ, nhưng con đường cũ này không phải là đơn giản nhất sáo lộ."
+
+ "Mà số học ý nghĩa là dùng đơn giản nhất hiệu suất cao nhất phương thức, giải quyết nhất vấn đề phức tạp."
+
+ "Hiện tại ta cho ngươi biết như ngươi làm tiêu chuẩn hình đơn giản nhất sáo lộ , khiến cho J=XXXX.."
+
+ Trương Vạn Bang tại bài thi giấy chú giải là hắn trọn đời sở học tinh hoa tinh luyện, hắn dùng có hạn số trang giải thích cốt lõi nhất số học tư tưởng cùng kỹ xảo, hắn tại chỉ điểm Thẩm Kỳ.
+
+ Trong sách giáo khoa không cách nào học được những thứ này, ít nhất không bằng Trương Vạn Bang chú giải như vậy cụ thể, như vậy tập trung, như vậy có nhằm vào tính.
+
+ Thẩm Kỳ giây biết, quấy nhiễu hắn hơn một tuần lễ bình cảnh trong nháy mắt đột phá; "Thì ra là như vậy, thì ra là như vậy a! Trương lão sư viết tất cả đều là tinh hoa, được ích lợi không nhỏ!"
+
+ Hệ thống dần hiện ra một hàng chữ viết; "Kí chủ tại số học chuyên nghiệp lĩnh vực lấy được cao nhân chỉ điểm,
+
+ Lĩnh ngộ mới chuyên nghiệp kỹ xảo, điểm tích lũy học bá +100."
+
+ "100 điểm! Cay sao nhiều!" Thẩm Kỳ hưng phấn nhảy cỡn lên, Trương lão sư ngươi là cao nhân a, ngươi dạy ta kiến thức, giúp ta quét điểm tích lũy học bá, thiên ngôn vạn ngữ quy nạp vì bốn chữ chính là; Sư ân như núi.
+
+ Thẩm Kỳ hấp thu tiêu hóa ngày hôm qua năm đạo đề, đem phần này "Mật quyển" số thứ tự là "Nội sam 1", cất giấu vào trong bọc sách.
+
+ Tiếp theo Thẩm Kỳ bắt đầu nghiên cứu "Nội sam 2", tức Trương Vạn Bang hôm nay ra 5 đề.
+
+ Số học cùng các khoa học tự nhiên không giống nhau, cái môn này môn học không cách nào thông quá thực nghiệm thiết bị tới nghiệm chứng lý luận giả thiết.
+
+ Số học thí nghiệm chủ yếu dựa vào não bổ, tại đầy đủ nhìn rõ lý giải đủ loại lý luận, khái niệm sau, thông qua suy luận, chứng minh, giả thiết các loại phương thức tăng lên độ thành thạo.
+
+ Sau hai tuần lễ Thẩm Kỳ thường ngày là, mỗi sáng sớm cùng buổi trưa các đi phòng làm việc của Trương Vạn Bang một lần, giao nhận "Nội sam" .
+
+ Đối với Thẩm Kỳ mà nói, Trương Vạn Bang có hai cái thân phận, tại trong lớp Trương Vạn Bang là một gã thông thường số học giáo sư, hắn giảng giải trường cấp 3 số học điểm kiến thức.
+
+ Lớp ở ngoài Trương Vạn Bang là chỉ điểm Thẩm Kỳ "Cao nhân", hắn truyền bá cấp độ càng sâu số học kiến thức.
+
+ "Kí chủ nghiêm túc nghe giảng một tiết tiết học Vật Lý, điểm tích lũy học bá +1."
+
+ "Kí chủ không có nghiêm túc nghe giảng ngữ văn giờ học, điểm tích lũy học bá +0. Nhưng kí chủ tại ngữ văn trong lớp phá giải một đạo số học đề, điểm tích lũy học bá +5."
+
+ "Kí chủ tiến hành 1 giờ chạy bộ, chơi bóng chờ rèn luyện thể dục, điểm tích lũy học bá +1."
+
+ "Kí chủ tại số học chuyên nghiệp lĩnh vực lấy được cao nhân chỉ điểm, lĩnh ngộ mới chuyên nghiệp kỹ xảo, điểm tích lũy học bá +100."
+
+ "Kí chủ tự học 《 số học phân tích 》3 giờ, điểm tích lũy học bá +10."
+
+ Thẩm Kỳ thời gian xếp hàng rất vẹn toàn, hắn mỗi ngày ổn định thu nhập 120~130 điểm điểm tích lũy học bá.
+
+ Trong đó độ cống hiến lớn nhất cừ đạo là "Tại số học chuyên nghiệp lĩnh vực lấy được cao nhân chỉ điểm", tức Thẩm Kỳ cùng Trương Vạn Bang trong lúc đó ngoài giờ học chuyển động cùng nhau.
+
+ Trương Vạn Bang tại trong lớp giảng giải trường cấp 3 số học, đã không cách nào cho Thẩm Kỳ cung cấp dù là 1 điểm điểm tích lũy học bá.
+
+ Nhưng ở càng chuyên nghiệp số học lĩnh vực, Trương Vạn Bang mỗi ngày ổn định cung cấp 100 điểm điểm tích lũy học bá cho Thẩm Kỳ.
+
+ Tại "Thầy trò hình thức" dưới sự dẫn động, Thẩm Kỳ số học năng lực thực chiến tăng thêm một bước, hắn "Nội sam" series đã cất giấu đến "Nội sam 15", phạm vi nghiên cứu phát triển đến không chừng điểm tích lũy, phó bên trong Diệp cấp số, đôi Diệp xoay tròn đôi mặt cong, thỏa mặt cầu các lĩnh vực, bao trùm cao Đại, mấy phần, giải mấy chờ mấy cái chi nhánh, Thẩm Kỳ hiện tại đi tham gia ngành toán học năm thứ nhất đại học năm thứ hai đại học chuyên nghiệp kiểm tra, hẳn là cũng sẽ không rớt tín chỉ.
+
+ Tháng 4 phần đối với Thẩm Kỳ mà nói là tiến bộ thần tốc một tháng.
+
+ Đến ngày 20 tháng 4, Thẩm Kỳ toàn 4205 điểm điểm tích lũy học bá; "Rốt cuộc, lại có thể thăng cấp."
+
+ Số học cấp 2 thăng số học cấp 3, yêu cầu 3000 điểm điểm tích lũy học bá.
+
+ "Hệ thống, ta muốn thăng cấp, số học chỉ tiêu lên tới cấp 3."
+
+ "Trừ 3000 điểm điểm tích lũy học bá, kí chủ số học chỉ tiêu thăng làm cấp 3."
+
+ Cấp 2 cùng cấp 3 đều bị hệ thống định nghĩa là lên cấp cấp, có thể lý giải là sơ cấp lên cấp, trung cấp lên cấp.
+
+ Kí chủ, Thẩm Kỳ
+
+ Tuổi tác, 17
+
+ 1, số học cấp 3 (0/5000)
+
+ 2, thể dục 1 cấp (0/1000)
+
+ 3, ngữ văn 0 cấp (0/100)
+
+ 3, tiếng Anh 0 cấp (0/100)
+
+ 3, vật lý 0 cấp (0/100)
+
+ 3, hóa học 0 cấp (0/100)
+
+ 3, sinh vật 0 cấp (0/100)
+
+ 3, lịch sử 0 cấp (0/100)
+
+ 3, địa lý 0 cấp (0/100)
+
+ 3, chính trị 0 cấp (0/100)
+
+ Còn lại điểm tích lũy học bá; 1205
+
+ Hệ thống tiến hành môn học xếp hạng, Thẩm Kỳ số học chỉ tiêu lấy cấp 3 xa xa dẫn trước, thể dục chỉ tiêu lấy 1 cấp đứng hàng thứ hai, còn lại bát môn môn học đều là 0 cấp cùng nhóm thứ ba.
+
+ Số học cấp 3 thăng 5 cấp, tổng cộng yêu cầu 1 vạn 5 ngàn điểm điểm tích lũy học bá.
+
+ Thẩm Kỳ mỗi ngày ổn định thu nhập 100+ điểm tích lũy học bá, 1 vạn 5 ngàn điểm điểm tích lũy học bá tại nhưng đoán được thời điểm tức có thể được.
+
+ Bấm ngón tay tính toán, chậm nhất là 4 tháng sau, Thẩm Kỳ liền có thể toàn đến 1 vạn 5 ngàn điểm điểm tích lũy học bá, tốt nghiệp trung học trước nhất định có thể đem số học trước tiên đập phải 5 cấp.
+
+Chương 10giữa kỳ khảo thí
+
+Người đăng; ⊹⊱ Vô♓Vô ⊰⊹
+Tư tưởng bọc quần áo không có lớn như vậy, Thẩm Kỳ phân ra một chút xíu tinh lực tăng lên một cái môn học khác.
+
+ Ngày mai sẽ là giữa kỳ khảo thí, ngữ cân nhắc anh, lý hoá sinh tất cả đều kiểm tra, dựa hết vào số học một môn cũng không đủ nha.
+
+ Toán lý hóa không ở riêng, ta liền số học thành tích tốt, cái khác lý khoa môn học thành tích không lên nổi, cái này không khoa học nha, dễ dàng đưa tới hoài nghi. Thẩm Kỳ lấy ra 300 điểm điểm tích lũy học bá, đầu tư vật lý, hóa học, sinh vật tam môn môn học.
+
+ "Trừ 100 điểm điểm tích lũy học bá, kí chủ vật lý chỉ tiêu do 0 cấp thăng làm 1 cấp."
+
+ "Trừ 100 điểm điểm tích lũy học bá, kí chủ hóa học chỉ tiêu do 0 cấp thăng làm 1 cấp."
+
+ "Trừ 100 điểm điểm tích lũy học bá, kí chủ sinh vật chỉ tiêu do 0 cấp thăng làm 1 cấp."
+
+ Kí chủ, Thẩm Kỳ
+
+ Tuổi tác, 17
+
+ 1, số học cấp 3 (0/5000)
+
+ 2, thể dục 1 cấp (0/1000)
+
+ 2, vật lý 1 cấp (0/1000)
+
+ 2, hóa học 1 cấp (0/1000)
+
+ 2, sinh vật 1 cấp (0/1000)
+
+ 3, ngữ văn 0 cấp (0/100)
+
+ 3, tiếng Anh 0 cấp (0/100)
+
+ 3, lịch sử 0 cấp (0/100)
+
+ 3, địa lý 0 cấp (0/100)
+
+ 3, chính trị 0 cấp (0/100)
+
+ Còn lại điểm tích lũy học bá; 905
+
+ Thẩm Kỳ môn học xếp hạng phát sinh biến hóa, số học vẫn chiếm đoạt thứ nhất ngai vàng, vật lý, hóa học, sinh vật tam môn môn học tập thể tăng lên đến thứ hai.
+
+ Còn còn lại hơn 900 điểm tích lũy học bá, đem ngữ văn, tiếng Anh cưỡng ép đập phải 1 cấp cũng là có thể, nhưng Thẩm Kỳ không có làm như thế. Gần đây hắn có tại nghiêm túc nghe giảng vật lý, hóa học cùng sinh vật, ngữ văn cùng tiếng Anh cơ bản không để ý.
+
+ Làm người vẫn là phải nghiêm cẩn một chút, lấy số học kéo theo lý hoá sinh, một bộ phận lý khoa môn học trước giàu lên, cuối cùng thực hiện chung nhau giàu có, tại chân thật trong xã hội đây là hợp tình hợp lý .
+
+ Ngữ văn cùng tiếng Anh lại là một cái khác lĩnh vực, qua một thời gian ngắn nói sau đi.
+
+ Thẩm Kỳ tại nhà mình phòng ngủ lên xong tự học buổi tối sau, đi tới phòng khách nhìn một hồi Liên Hiệp Anh buông lỏng một chút.
+
+ Mười giờ tối rồi, cha mẹ của Thẩm Kỳ đều không về nhà, đủ vội vàng.
+
+ Mẹ hôm nay tại bệnh viện giá trị muộn ban, cha phỏng chừng lại đi uống rượu xã giao, cũng không dễ dàng.
+
+ "Manchester United ổn định a, chúng ta có thể thắng!"
+
+ Nhìn lấy Liên Hiệp Anh phát sóng trực tiếp, Thẩm Kỳ gấp nhảy cỡn lên, hắn là Manchester United Fan, mà Manchester United cái này vòng tại sân khách bị Liverpool đánh cho thành chó.
+
+ Thẩm Kỳ đối với thể dục là cảm thấy hứng thú, hắn thập đại môn học ngầm thừa nhận chỉ tiêu trong, duy nhất 1 cấp chính là thể dục.
+
+ Đang lúc này trong nhà mở cửa, Thẩm Chí Sơn mang theo mùi rượu về nhà.
+
+ "Thẩm Kỳ ngươi đang làm gì?" Thẩm Chí Sơn đem âu phục áo khoác tùy ý ném ở trên ghế sa lon, phi thường mất hứng.
+
+ "Nhìn.. Nhìn Liên Hiệp Anh a." Thẩm Kỳ lộ vẻ thấp thỏm.
+
+ "Ồ, Liên Hiệp Anh." Thẩm Chí Sơn cởi xuống giây nịt da, đùng đùng quăng mấy cái.
+
+ "Alô, Trầm lão bản, không cho đối với người chưa thành niên áp dụng nhà bạo, đây là phạm luật!" Thẩm Kỳ vội vàng tắt đi TV, sợ bị đánh.
+
+ "Ngươi sắp giữa kỳ khảo thí rồi, nhìn cái gì Liên Hiệp Anh? Ngươi thành tích học tập kém như vậy, cha không dạy con chi qua, là ta không có giáo dục tốt ngươi, cho nên hôm nay ta nhất định phải thật tốt giáo dục ngươi."
+
+ Đùng đùng, Thẩm Chí Sơn lại quăng mấy cái giây nịt da, hắn đã từng đi lính, làm qua công chức, hiện tại làm lão bản, tính Gerry quân nhân đặc thù khó mà xóa đi, con trai không nghe lời vậy thì phải đánh.
+
+ "Chờ qua mấy ngày giữa kỳ khảo thí kết thúc, ngươi lại quyết định có gọi hay không ta, được không?" Thẩm Kỳ số học khảo sát kiểm tra toàn phần sự tình không có nói với cha mẹ, hắn nghĩ nghẹn cái đại chiêu, tại giữa kỳ khảo thí thời điểm cho cha mẹ một cái kinh hỉ, dù sao giữa kỳ khảo thí loại này tính tổng hợp kỳ thi cuối năm so với theo Đường khảo sát ép cách cao hơn.
+
+ "Lớp mười một trên kỳ thi cuối, ngươi tổng điểm xếp hạng bao nhiêu vị?"
+
+ "Cả lớp thứ 47 vị."
+
+ "Lớp các ngươi bao nhiêu người?"
+
+ "48 người."
+
+ "Có tiền đồ,
+
+ Cả lớp thứ hai đếm ngược. Thẩm Kỳ, ta là nói phải trái người, lần này giữa kỳ khảo thí, chỉ cần ngươi có thể thi được cả lớp 40 tên bên trong, ta chẳng những sẽ không đánh ngươi, ngược lại sẽ cho ngươi khen thưởng. Ngươi không phải là muốn mới nhất khoản điện thoại di động sao? Ngươi không phải là muốn Laptop Apple sao? Ta đều mua cho ngươi, ta hy vọng nhìn thấy tiến bộ của ngươi, mà tiến bộ cùng khen thưởng yêu cầu chính ngươi tranh thủ."
+
+ "Cha, nói chắc chắn?"
+
+ "Nói nhảm, ta Thẩm Chí Sơn cho tới bây giờ nói được là làm được. Nhưng Thẩm Kỳ ngươi thành tích học tập vẫn là trên không đi, vậy cũng đừng đọc cái gì sách rồi, ta cùng chiến hữu cũ chào hỏi, đưa ngươi đi bộ đội làm lính, ngươi loại này lạc đường thanh thiếu niên nên đưa đi bộ đội rèn luyện."
+
+ "Ta không muốn làm lính a! Ta là muốn trở thành Vua Hải Tặc.. Nha không đúng, ta là muốn trở thành mạnh nhất học phách nam nhân!" Thẩm Kỳ mới không muốn đi làm lính.
+
+ "Học bá? Ngươi muốn có thể trở thành học bá, muốn cái gì ta mua cho ngươi cái gì, hai tay(secondhand) xe tăng ta đều có thể cho ngươi làm một chiếc." Thẩm Chí Sơn uống rượu, ít nhiều có điểm khoác lác ép thành phần.
+
+ "Ba, ta dầu gì là người có học, buôn lậu quân hỏa là muốn thua hình sự trách nhiệm.. Hai tay(secondhand) xe tăng đối với ta mà nói cũng không phải là mới vừa cần, ta 18 tuổi sinh nhật ngày ấy, nếu không ngươi đưa chiếc xe cho ta, phi độ là được. Từ Duệ cũng biết lái xe rồi, nhà bọn họ xe chính là phi độ . Dĩ nhiên rồi, không có xe của ngươi treo, ngươi dù sao chạy MercedesBenz ."
+
+ "Phi độ? Ngươi nếu có thể thi được cả lớp số một, ta mua chiếc hoàn toàn mới MercedesBenz đưa ngươi."
+
+ "Cái kia mùa hè này ta đi báo cái giá giáo, trước học, học được sang năm tràn đầy 18 tuổi vừa vặn lĩnh bằng lái." Hiện tại thanh thiếu niên từ nhỏ đã tiếp xúc xe hơi, Thẩm Kỳ rất hâm mộ biết lái xe Từ Duệ, Từ Duệ so với hắn đại 10 tháng, đã đầy 18 tròn tuổi cầm bằng lái.
+
+ "Vù vù.." Thẩm Chí Sơn men rượu lên đầu, nằm trên ghế sa lon ngủ thiếp đi.
+
+ "Này này Trầm lão bản, nói một chút đến hoàn toàn mới MercedesBenz ngươi liền tiến vào giấc ngủ hình thức, như vậy thật tốt sao?" Thẩm Kỳ hết ý kiến, cha hắn người này thưởng phạt phân minh, có quân nhân thiết huyết khí chất, khuyết điểm duy nhất chính là yêu khoác lác ép.
+
+ Ngày 21 tháng 4, thứ hai, Nam Cảng cấp hai cao năm thứ hai nghênh đón giữa kỳ khảo thí.
+
+ Tám cái lý khoa ban kiểm tra môn học là ngữ văn, số học, tiếng Anh, vật lý, hóa học, sinh vật. 
+
+ Ba cái văn khoa ban kiểm tra môn học là ngữ văn, số học, tiếng Anh, lịch sử, địa lý, chính trị.
+
+ Trước nhất bắt đầu thi chính là ngữ văn.
+
+ Thẩm Kỳ bình thường phát huy, tại hai giờ rưỡi kiểm tra trong thời gian viết đầy ngữ văn bài thi.
+
+ Ngữ văn là lấy người Trung Quốc tiếng mẹ đẻ làm trụ cột thiết trí một môn học, trừ phi là mù chữ, nếu không không tồn tại sẽ cùng sẽ không câu chuyện.
+
+ Thẩm Kỳ tạm không tại ngữ văn chỉ tiêu trên đầu tư dù là 1 điểm điểm tích lũy học bá, hắn dựa vào ngữ cảm hoàn thành đáp quyển, có thể kiểm tra bao nhiêu điểm nhìn Thiên Ý đi.
+
+ Buổi chiều kiểm tra môn học là số học, đây là Thẩm Kỳ sở trường nhất cường hạng.
+
+ Hình học không gian, sinα cùng với tanβ đối với Thẩm Kỳ mà nói giống như trò trẻ con, hắn nhắm mắt lại đều có thể viết ra câu trả lời chính xác.
+
+ Chỉ tốn thời gian 37 phút, Thẩm Kỳ hoàn thành bài thi số học bài thi.
+
+ Mà quy định kiểm tra thời gian là hai giờ.
+
+ Thẩm Kỳ trước thời hạn 1 cái nhiều giờ nộp bài thi, giám khảo là Trương Vạn Bang.
+
+ "Cái này cái đề bài không phải là Trương lão sư ra chứ? Cũng quá đơn giản, Low đến ta muốn báo cảnh sát." Thẩm Kỳ nộp bài thi sau nhỏ giọng thầm thì đến.
+
+ "Ngươi lập tức cút cho ta ra trường thi, đừng ảnh hưởng những bạn học khác đáp quyển!" Trương Vạn Bang thấp giọng khiển trách, phần này bài thi số học phần lớn đề mục là hắn ra , hắn là lớp mười một số học tổ tổ trưởng.
+
+ Thẩm Kỳ rất nghe lời của Trương Vạn Bang, lập tức cút ra khỏi trường thi.
+
+ Trương Vạn Bang lộ ra không dễ dàng phát giác mỉm cười, Thẩm Kỳ tại số học trên tiến bộ lấy bao nhiêu tốc độ tăng trưởng, trường cấp 3 số học đề với hắn mà nói quả thật quá Low.
+
+ Thứ ba, buổi sáng kiểm tra tiếng Anh, buổi chiều kiểm tra vật lý.
+
+ Thứ tư, buổi sáng kiểm tra hóa học, buổi chiều thí sinh vật.
+
+ Cái này tứ môn khoa mục kiểm tra, Thẩm Kỳ đàng hoàng ngốc đến nộp bài thi tiếng chuông reo lên mới rời trường thi, nghĩ trang bức một cái đi lại cảm giác lực bất tòng tâm, 0 cấp 1 cấp cùng cấp 2 cấp 3 thực chiến chênh lệch khá lớn.
