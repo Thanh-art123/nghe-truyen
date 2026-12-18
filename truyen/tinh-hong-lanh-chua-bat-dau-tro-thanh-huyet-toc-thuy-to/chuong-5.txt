@@ -1,0 +1,94 @@
+Chương 04: Phát triển mới ý nghĩ
+
+Lý Ngang nhìn đối phương như thế si mê, có chút dở khóc dở cười, không đánh gãy Erin, ánh mắt nhìn về phía phía sau Huyết Tộc chiến sĩ.
+Còn lại hai cái tiểu đội Huyết Tộc liền tất cả đều là binh chủng, cùng Erin kia hoa lệ thuộc tính so ra đơn giản rất nhiều.
+Vampire chiến sĩ
+【 đẳng cấp 】; Cấp 5
+【 HP 】; 100%
+【 thuộc tính đặc biệt 】; Sĩ khí (0), may mắn (0), ý chí (0)
+【 tiềm lực 】; Tinh anh (đẳng cấp hạn mức cao nhất cấp 8) lực lượng gia tăng 20%.
+【 kỹ năng 】; Tụ lực giận chém (cấp D, ngắn ngủi tụ lực về sau, bộc phát ra gấp đôi tổn thương, thời gian cooldown; 1 phút đồng hồ. )
+Nhanh chóng công kích (cấp D, 5 giây bên trong liên tục chém ra 10 đao, đối cùng một mục tiêu tạo thành 10% ngoài định mức tổn thương, thời gian cooldown 3 phút đồng hồ. )
+【 chủng tộc thiên phú 】; 1, đêm tối sủng nhi, thân ở hắc ám bên trong, tự thân thuộc tính tăng lên 20%.
+2, Máu Tươi Thịnh Yến (có được sinh mệnh ăn cắp đặc tính, mỗi lần công kích, tạo thành 10% tổn thương đem khôi phục thành tự thân sinh mệnh, đồng thời nhưng hút máu tươi khôi phục nhanh chóng thương thế, hạn chế; Đối vong linh máy móc loại sinh mệnh vô hiệu. )
+3, siêu phàm lực lượng (Huyết Tộc thân thể ẩn giấu đi vượt quá tưởng tượng lực lượng, từ cấp 1 bắt đầu , đẳng cấp mỗi lên cao cấp 1, lực lượng tăng lên 10%, trước mắt tăng lên; 50%)
+【 trang bị 】; Phổ thông giáp da, trường kiếm bình thường
+【 giới thiệu 】; Huyết Tộc bên trong thường gặp binh chủng, nhưng lực lượng của bọn chúng tuyệt đối không yếu.
+Tinh anh tiềm lực, cấp 5 binh chủng. . .
+Lý Ngang nhìn mấy lần về sau, ánh mắt tại thuộc tính đặc biệt một cột dừng lại.
+【 thuộc tính đặc biệt 】 bổ sung ba cái đặc tính theo thứ tự là sĩ khí, may mắn, ý chí.
+Sĩ khí, quyết định một chi quân đội trước mắt trạng thái như thế nào, sĩ khí hạn mức cao nhất là 10 điểm.
+Tại đạt tới 3 điểm lúc có thể phát động bậc một trạng thái, tạo thành tổn thương tăng lên 10%, 5 điểm phát động 2 cấp đặc tính —— tổn thương tăng lên 20%, 7 điểm phát động 3 cấp đặc tính tổn thương tăng lên 30%, 9 điểm phát động 4 giai tổn thương tăng lên 40%, 10 điểm là đủ số, phát động 5 giai đặc tính tổn thương tăng lên 50%.
+Phi thường hữu dụng một cái đặc tính.
+May mắn cùng sĩ khí tính toán đồng dạng, 3 điểm phát động bậc một trạng thái, có 10% tỉ lệ tạo thành gấp đôi tổn thương, 5 điểm phát động bậc hai 15% tỉ lệ, 7 điểm 3 cấp 20%, 9 điểm 4 giai 25%, 10 điểm đủ số ——5 giai đặc tính, có 30% tỉ lệ tạo thành gấp đôi tổn thương.
+Cái này thuộc tính bá đạo giống vậy, một chi quân đội nếu như may mắn có thể đạt tới max trị số, tại 30% tỉ lệ có thể tạo thành gấp đôi tổn thương tình huống dưới, kia chuyển vận có thể tăng lên không chỉ một cấp bậc mà thôi.
+Cái cuối cùng thuộc tính đặc biệt là ý chí, không giống với trước hai cái thuộc tính, ý chí max trị số là 30 điểm.
+5 điểm phát động bậc một trạng thái, nhận khống chế thời gian giảm bớt 10%, tinh thần loại ma pháp tổn thương giảm bớt 20%.
+10 điểm phát động bậc hai trạng thái, nhận khống chế thời gian giảm bớt 20%, tinh thần loại ma pháp tổn thương giảm bớt 20%.
+15 điểm phát động bậc ba —— thụ khống chế, tinh thần tổn thương hai hạng giảm bớt 30%, 20 điểm phát động bậc 4 —— hai hạng giảm bớt 40%, 25 điểm phát động 5 giai —— hai hạng giảm bớt 50%.
+Ngoài ra, đạt tới 30 điểm đủ số, sẽ còn thu hoạch được cực kì đặc thù thuộc tính —— siêu phàm ý chí, nhận khống chế thời gian giảm bớt 90%, tinh thần loại ma pháp tổn thương giảm bớt 90%.
+So với sĩ khí cùng may mắn, ý chí đủ số lúc thuộc tính càng cường đại hơn.
+Nhưng 30 điểm hạn mức cao nhất, muốn đủ số cũng không phải chuyện dễ dàng.
+Thậm chí cái này ba cái thuộc tính đặc biệt, muốn có được đều tương đối khó khăn.
+Căn cứ nguyên thân ký ức, chỉ có anh hùng cùng đẳng cấp cao binh chủng, mới có thể trực tiếp có được cái này ba cái đặc tính, cấp thấp binh chủng lúc bình thường đều vì số không.
+Tinh anh cấp bậc Vampire chiến sĩ, hiển nhiên không phải đẳng cấp cao binh chủng, tất cả đều treo đứng không.
+Bất quá đáng nhắc tới chính là, cái này ba cái thuộc tính đặc biệt, cũng có thể bị động tăng lên.
+Tăng lên phương thức nhiều mặt, thường thấy nhất chính là —— anh hùng tự thân chiến lược kỹ năng, có thể trực tiếp tăng lên nào đó hạng thuộc tính.
+Ngoài ra một ít cường đại chiến lược trang bị cũng có thể gia tăng những này thuộc tính, một chút đặc biệt người thi pháp phóng ra tăng thêm ma pháp đồng dạng có thể tạo được hiệu quả.
+Bởi vì không có vật tham chiếu, Lý Ngang tạm thời không cách nào phán đoán chuẩn xác Vampire chiến sĩ cái này binh chủng sức chiến đấu.
+Mặc dù thuộc tính đặc biệt treo đứng không, nhưng tuyệt đối không phải thái kê.
+Lý Ngang dưới tầm mắt dời, tại chủng tộc thiên phú một cột dừng lại một lát.
+Hắn, Erin cùng những này Vampire chiến sĩ đều có giống nhau ba cái thiên phú —— Hắc Dạ Chi Tử, Máu Tươi Thịnh Yến, siêu phàm lực lượng.
+Offical Website giới thiệu —— « vận mệnh chi hoàn » bên trong chủng tộc có cao thấp phân biệt giàu nghèo, hắn khác nhau ngay tại ở chủng tộc thiên phú mạnh yếu nhiều ít.
+Loại kém chủng tộc, không có chủng tộc thiên phú.
+Phổ thông chủng tộc, có được một chủng tộc thiên phú, trung cấp chủng tộc có được hai cái, đẳng cấp cao chủng tộc thì có được ba cái thiên phú.
+Đẳng cấp cao chủng tộc phía trên, là cực kì thưa thớt hoàng kim chủng tộc —— có được trọn vẹn 4 cái chủng tộc thiên phú.
+Cường đại Cự Long, liền là đại biểu trong đó.
+Huyết Tộc làm đẳng cấp cao chủng tộc, mặc dù so ra kém hoàng kim chủng tộc, nhưng so với phổ thông chủng tộc trời sinh liền nhiều hơn hai cái thiên phú.
+Cái này thả tại chiến đấu lực phương diện, sẽ xuất hiện rõ rệt chênh lệch.
+Lý Ngang suy nghĩ đến tận đây, tâm tình có chút thư sướng.
+Huyết Tộc là hắn căn cơ, đẳng cấp cao chủng tộc tiềm lực, đại biểu cho tương lai tràn ngập vô hạn khả năng.
+Bất quá cùng chủng tộc ở giữa, cùng một cái thiên phú cũng có được thuộc tính trên chênh lệch.
+Hắn chủng tộc thiên phú —— đêm tối sủng nhi có thể gia tăng 50% thuộc tính, Erin là 30%, Vampire chiến sĩ là 20%.
+Máu Tươi Thịnh Yến bổ sung hút máu đặc tính, hắn là 30%, Erin là 20%, binh chủng là 10%.
+Siêu phàm lực lượng, hắn tăng lên cấp 1 gia tăng 30%, Erin là 20%, binh chủng thì là 10%.
+Chênh lệch hiển nhiên không nhỏ.
+Nhưng nói tóm lại, tại một thân thuộc tính tăng thêm về sau, Vampire chiến sĩ sức chiến đấu tuyệt đối không yếu.
+Ngay tại suy tư lúc, Lý Ngang lại cảm thấy đến đùi bị ôm sát mấy phần, cúi đầu nhìn xem Erin còn không buông tay không khỏi dở khóc dở cười.
+Sờ lên đầu của đối phương.
+"Đứng lên đi."
+Erin nghe vậy, lúc này mới lưu luyến không rời đem đầu từ chôn sâu đùi rút ra.
+Thân cận Thủy tổ huyết mạch, cái loại cảm giác này nhưng quá mỹ diệu, linh hồn của nàng đều tại nhảy cẫng.
+Thậm chí nàng có loại cảm giác, nếu như thời gian dài ở tại Lý Ngang bên người, nàng huyết mạch đều sẽ tiếp tục thuần hóa, tương lai thậm chí có cơ hội tấn thăng đến cấp bậc cao hơn. . .
+Lý Ngang không nói thêm cái gì, lực chú ý một lần nữa phóng tới lãnh địa của mình bên trên.
+« vận mệnh chi hoàn » là lãnh chúa trò chơi, lãnh địa mới là sinh tồn phát triển căn cơ.
+Hắn tự thân đủ mạnh, Huyết Tộc cũng tiềm lực vô hạn, nhưng làm căn cơ Phi Hồng Chi Thành phát triển được liền cực kỳ bình thường.
+Mặc in dù đã có được mấy thứ kiến trúc, không còn là trống rỗng.
+Nhưng ngẫm lại, Phi Hồng Chi Thành thế nhưng là phát triển mười năm thời gian!
+Không phải hai ba tháng, là mười năm. . .
+Thời gian khá dài như vậy, lãnh địa bên trong kiến trúc nhưng vẫn là một bàn tay đều có thể đếm được.
+Lý Ngang chỉ thu được một bộ phận mảnh vỡ kí ức, hắn không biết Phi Hồng Chi Thành trước đó là như thế nào làm quyết sách.
+Nhưng bất kể nói thế nào, lấy hiện trạng mà nói, Phi Hồng Chi Thành ban đầu phát triển sách lược thất bại cực kỳ triệt để.
+Phi Hồng Chi Thành chỗ hắc ám hoang nguyên → phía đông Long Tích sơn mạch bên trong, một tòa độ cao so với mặt biển độ cao vượt qua 3000 mét cao sơn đính bộ.
+Toà này cao sơn đính bộ có một khối to lớn lõm, tạo thành một mảnh đường kính 50 cây số rộng lớn bồn địa.
+Huyết Tộc liền nghỉ lại tại đây.
+Phi Hồng Chi Thành hướng ← phía tây phi hành 300 cây số, mới có thể rời đi Long Tích sơn mạch.
+Đối với một cái thế lực mà nói, giao thông không tiện lợi, là to lớn nhược điểm.
+Nhưng hiện thực lại là, đây là Phi Hồng Chi Thành không thể thay thế ưu thế ——
+Bởi vì Huyết Tộc có được năng lực phi hành!
+Núi cao cách trở, có thể để cho Phi Hồng Chi Thành không bị bên ngoài uy hiếp, có thể an tâm phát triển.
+Huyết Tộc năng lực phi hành, lại có thể đền bù cùng ngoại giới giao thông không tiện nhược điểm.
+Cả hai kết hợp xuống tới, Phi Hồng Chi Thành nguyên bản cũng không tính tốt vị trí địa lý, biến thành được trời ưu ái.
+Tại một cái hỗn loạn mà nguy hiểm thế giới, có thể có được một cái an toàn, có thể yên tâm phát triển lãnh địa, không thể nghi ngờ là trời ban đồ vật.
+Đây là nhiều ít người tha thiết ước mơ cũng không chiếm được bảo địa.
+Ngoài ra, Huyết Tộc mặc dù e ngại mặt trời, nhưng hắc ám bình nguyên cả ngày bị mây đen bao phủ, là Huyết Tộc thỏa thỏa sân nhà.
+Một ngày hai mươi bốn giờ đều có thể hoạt động, không nhận bất luận cái gì hạn chế.
+Mà Huyết Tộc mỗi ngày chỉ cần hai đến ba giờ thời gian giấc ngủ thời gian liền có thể khôi phục đỉnh phong, đây chính là siêu cường sức lao động.
+Nhưng, lại là cái gì cũng không có lợi dụng.
+Không chỉ có như thế, nguyên thân mỗi lần thiếu đồ ăn mới ra ngoài đánh một đợt săn, thiếu tư nguyên mới ra ngoài đoạt một đợt, đối Phi Hồng Chi Thành không có bất kỳ cái gì lâu dài quy hoạch cùng an bài.
+Chỉ là đơn thuần đem lãnh địa xem như tránh né ngoại giới uy hiếp hang ổ.
+Các loại tăng theo cấp số cộng, cái này khiến Lý Ngang có loại phung phí của trời cảm giác.
+Thân ở phúc bên trong không biết phúc a, cho hắn tại loại này tuyệt đối an toàn lãnh địa phát triển mười năm, chỉ sợ Erin mộng đều thực hiện một nửa.
+Để hắn không nói gì lấy đúng là, loại này bày nát hệ phát triển sách lược, Erin còn vẫn như cũ cố gắng muốn đem Phi Hồng Chi Thành lớn mạnh. . . Cô nàng ngốc này.
+Lý Ngang bình phục lại tâm tình về sau, ánh mắt nhìn về phía Erin cùng một đám Vampire chiến sĩ, chậm rãi nói.
+"Huyết Tộc, nên làm ra cải biến, quá khứ phát triển hình thức, chúng ta muốn triệt để vứt bỏ rơi."

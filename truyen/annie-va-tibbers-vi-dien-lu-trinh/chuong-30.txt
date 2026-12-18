@@ -1,0 +1,239 @@
+Chương 30: Đạt thành thành tựu mới: One arm bandit sát thủ!
+
+Lại là New York trung tâm Manhattan Central Park, ngày hôm nay Annie trường học tổ chức khóa ngoại hoạt động, hai chiếc đại tá xe mang theo mấy người các nàng ban đồng cấp học sinh đến nơi này, công viên quản lý mới còn cố ý vẽ ra một khối đơn độc bãi cỏ cung Julia học viên các học sinh sử dụng.
+
+ 
+
+ Ngày hôm nay Mayen phụ trách chương trình học chính là mang theo các học sinh ở trong công viên chơi! Không có sai! Xế chiều hôm nay, các học sinh hết thảy chương trình học chính là chơi! Mayen lão sư cho rằng, chơi đùa cũng có thể nuôi dưỡng các học sinh động thủ cùng thực tiễn năng lực! Hơn nữa thông qua ở trong công viên chơi đùa, không chỉ có thể để các học sinh thu được thích hợp rèn luyện, công viên ưu dị hoàn cảnh cũng có thể làm cho các học sinh bước đầu địa tiếp xúc thiên nhiên, yêu thích thiên nhiên!
+
+ 
+
+ Theo Mayen, các học sinh không nên cả ngày chờ ở trường viên hoặc là trong phòng học, nhiều tới chơi chơi, tiếp xúc nhiều hô hấp bên ngoài không khí mới mẻ cũng có thể đối với các học sinh cả người khỏe mạnh có lợi ích to lớn.
+
+ 
+
+ "Ừ! Thượng Đế! Annie! Ta cho rằng ngươi có thể trước tiên xuống sân nghỉ ngơi một hồi! Nhìn ngươi, mệt muốn chết rồi đi!" Vừa bắt đầu Mayen ở công viên trên sân cỏ thả hai cái giản tiện khung thành, sau đó làm cho nàng lớp các học sinh chia làm hai tổ tiến hành hữu nghị thi đấu!
+
+ 
+
+ Mayen cho rằng, đây đầy đủ các học sinh làm hao mòn thật một quãng thời gian, sau đó nàng còn có thể nhân cơ hội lén lút nghỉ ngơi một hồi. Nhưng mà hiện thực nhưng cho nàng tàn khốc một đòn! Không để cho nàng đến không sớm gián đoạn chính mình lén lút nghỉ ngơi 20 phút dự định!
+
+ 
+
+ Bởi vì Mayen phát hiện, bất luận Annie ở đây trên vị trí nào! Bất luận trước mặt nàng có mấy cái đối thủ ở ngăn cản! Chỉ cần bóng đá đến Annie dưới chân, nàng luôn có thể lấy các loại xảo quyệt góc độ đem bóng đá vào khung thành bên trong! Ngay ở vừa, Annie lần thứ hai dễ dàng đá tiến vào thứ tám cái bóng sau, Mayen không thể không gián đoạn thi đấu, cũng uyển chuyển yêu cầu Annie xuống sân nghỉ ngơi một hồi!
+
+ 
+
+ Nàng không được không làm như vậy, bởi vì Annie các đối thủ đều sắp tan vỡ! Ở liên tục bỏ vào nhiều như vậy cái bóng sau khi, tên mập thủ môn Jack Harper oan ức mà hầu như đều muốn khóc lên!
+
+ 
+
+ Loại này nghiêng về một phía thi đấu căn bản không ở Mayen kế hoạch bên trong! Chuyện này đối với nửa kia bọn nhỏ tới nói phi thường không công bằng! Lại như thế chơi tiếp, thậm chí có thể ở tại bọn hắn tâm linh nhỏ yếu bên trong lưu lại không tốt bóng tối! Cho nên nàng nhất định phải đứng ra điều chỉnh, cũng đúng lúc địa đem Annie đổi đi.
+
+ 
+
+ Hừ hừ! Cái này gọi là bóng đá vận động không một chút nào chơi vui! Hoàn toàn không có tính khiêu chiến a! Thực sự là quá đơn giản!
+
+ 
+
+ Bởi bị đá quá tốt mà sớm bị triệt thay xuống sân Annie ngồi ở công viên bàn đu dây trên, từ trong bọc sách lấy ra một bình nước, một bên uống một bên đắc ý nhìn giữa trường những bạn học khác môn, bọn họ ở Annie xuống sân sau mới có thể bắt đầu rồi bình thường thi đấu, hiện tại chính đang truy đuổi bóng đá, ngươi tới ta đi nỗ lực phấn đấu.
+
+ 
+
+ Chủ nhân của ta nha! Nếu như ngài đá bóng thời điểm không cần phép thuật dẫn dắt bóng đá, ngài vừa ý nghĩ có lẽ sẽ càng có có sức thuyết phục một điểm! Tibbers đã sớm không nhìn nổi! Cùng bạn học chơi đùa mà thôi! Cho tới như vậy tích cực sao? Ngài đều nhìn, cái kia mập Jak đều phải bị ngài làm khóc!
+
+ 
+
+ Ngươi là không biết! Tibbers! Ta vừa chính là cố ý! Cái kia tên béo đáng chết ngày hôm trước lại tố cáo ta một trạng! Ta đương nhiên phải cố gắng địa trừng phạt hắn một hồi! Uống xong nước sau Annie mau mau ba ấm nước nhét vào trở lại, một lần nữa đem túi sách buộc chặt, nàng hiện tại mới không muốn cùng Tibbers thảo luận những thứ này.
+
+ 
+
+ "Annie! Ngươi vừa bị đá thật tốt!" Nhìn thấy Annie xuống sân, một cái tóc vàng lolita ngay đầu tiên bên trong tiến tới.
+
+ 
+
+ Đây là Angelina Roberts, từ khi Annie ở nàng bữa tiệc sinh nhật trình diễn tấu một khúc sau khi, nàng hãy cùng Annie thành bằng hữu tốt nhất! Lúc đi học, hầu như đều là cùng Annie như hình với bóng.
+
+ 
+
+ "A ha ~! Cảm tạ!" Annie có điểm lạ thật không tiện, dù sao nàng dùng phép thuật làm tệ! Có điều phép thuật cũng coi như là năng lực của nàng một trong, dựa vào năng lực của chính mình thắng lợi, này cũng không tính là dối trá! Đúng không?
+
+ 
+
+ "Như vậy, Annie, ngươi có thể tìm thời gian lại cho ta đạn một khúc sao? Ta cùng ba ba rất muốn tiếp tục nghe một lần!" Angelina dùng sức đá một hồi thảm cỏ, để bàn đu dây đãng lên. Sau đó quay đầu dùng chờ đợi mắt to nhìn Annie.
+
+ 
+
+ Tiểu cô nương này hầu như mỗi ngày đến trường lúc đều muốn tới đối phó như vậy một hai lần! Mỗi lần cũng là muốn cầu tiếp tục nghe một lần Annie diễn tấu! Có điều Annie biết, tăng thêm phép thuật nhạc khúc nghe có thêm sau khi là sẽ làm người nghiện! Hơn nữa đối với người rất nguy! Đặc biệt những người tâm có lo lắng hoặc là cần tìm kiếm tâm linh ký thác người! Vì lẽ đó Annie cũng không còn cho Angelina đạn quá! Dù cho nàng đối phó bao nhiêu lần cũng không được!
+
+ 
+
+ "Ai! Angelina, ta không thể mỗi ngày đi nhà ngươi cho các ngươi diễn tấu a!" Quả nhiên! Lại tới nữa rồi! Annie liền biết sẽ là như vậy.
+
+ 
+
+ "Nhưng là. . . . , nhưng là ta thật sự rất muốn tiếp tục nghe một lần đây!" Tiểu cô nương nghe vậy thất vọng thấp phía dưới. Angelina kỳ thực cũng biết yêu cầu của chính mình thật giống có từng điểm từng điểm quá đáng, mỗi ngày đều muốn quấn quít lấy Annie, nhưng là nàng thật sự thật sự quá muốn nghe! Dù cho là một lần cuối cùng cũng được!
+
+ 
+
+ "Như vậy đi! Ta dạy cho ngươi nha!" Annie cảm thấy không thể lại như thế bị nàng dây dưa xuống, nhất định phải nhất lao vĩnh dật giải quyết vấn đề!
+
+ 
+
+ "Dạy ta? Nhưng là ta sẽ không đạn hạc cầm a! Ta chỉ có thể đàn dương cầm. . ."
+
+ 
+
+ Nghe được Annie muốn dạy mình, Angelina đầu tiên là sửng sốt một chút, vừa định cao hứng, rồi lại lập tức uể oải hạ xuống! Bởi vì nàng đột nhiên nhớ tới bản thân nàng cũng sẽ không hạc cầm! Nàng cũng từng đã nếm thử, nhưng mà nàng ở hạc cầm trên cũng chẳng có bao nhiêu thiên phú, hạc cầm biểu diễn đối với nàng mà nói đúng là quá khó khăn!
+
+ 
+
+ "Đàn dương cầm cũng có thể nha! Chỉ cần ngươi diễn tấu thời điểm như vậy!" Annie yên lặng niệm một đoạn thần chú, ngón tay hướng về Angelina trên gáy như vậy một điểm, liền đem rèn luyện ma lực minh tưởng phương pháp cùng ma lực ứng dụng với diễn tấu cơ sở phương pháp một mạch truyền thụ cho Angelina!
+
+ 
+
+ Đương nhiên, những người phương pháp cũng không phải Annie từng hai lần sử dụng tới cường lực mê hoặc ma âm, nàng cho Angelina chỉ là một ít sẽ không với thân thể người sản sinh nguy hại hí kịch nhỏ pháp mà thôi! Càng nhiều vẻn vẹn là phép thuật âm nhạc lý luận cơ sở! Thế nhưng những này cũng đã rất đáng gờm!
+
+ 
+
+ "A! Ồ? Này? Này? Như vậy là có thể? !" Angelina cũng không thể lý giải Annie trực tiếp ở trong đầu của nàng truyền thụ nàng những kiến thức này ý vị như thế nào, cùng với tương lai những này sẽ cho nàng mang đến thế nào thành tựu!
+
+ 
+
+ Thậm chí ngay cả Annie chính mình cũng không nghĩ tới, nàng ngày hôm nay tùy ý làm chuyện này, dĩ nhiên gặp vì tương lai Marvel thế giới tạo nên một vị khiến kẻ địch nghe tiếng biến sắc siêu cấp nữ anh hùng! Một vị sở trường với âm nhạc, lại bị thế người coi là Thượng Đế tiếng nữ anh hùng; Linh hồn người trình diễn Angelina! Đương nhiên, đây là mặt khác một cái cố sự!
+
+ 
+
+ "Annie, thật thần kỳ a! Ngươi đến tột cùng là làm thế nào đến? Cái cảm giác này thật kỳ quái!" Angelina còn ở tinh tế lĩnh hội chính mình trong đầu đột nhiên thêm ra đến tri thức.
+
+ 
+
+ "Đây là hai người bí mật nha! Ngươi cũng không nên nói với bất kỳ ai!"
+
+ 
+
+ "Được rồi! Ta bảo đảm sẽ không nói cho bất luận người nào! Bao quát ba ba ta!" Angelina dùng sức gật gật đầu, còn duỗi ra ngón út cùng Annie lôi ngoắc ngoắc.
+
+ 
+
+ "Cái kia liền nói rõ! Chỉ cần ngươi kiên trì rèn luyện ra ma lực! Liền có thể bắn ra giống ta như vậy từ khúc!" Thực sự là quá tuyệt! Annie hài lòng nở nụ cười! Nếu như vậy, liền không cần lo lắng Angelina lại quấn quít lấy chính mình cho nàng diễn tấu chứ? Hoàn mỹ!
+
+ 
+
+ "Ồ? Angelina! Bên kia cái kia là món đồ gì?" Động viên xong Angelina sau, Annie nhìn thấy bãi cỏ bên cạnh cái kia loại cỡ lớn nhà như thế đồ vật, hiện tại cũng không có thiếu người tập hợp ở nơi đó.
+
+ 
+
+ "Ồ! Cái kia là món đồ chơi đầu tệ cơ rồi! Chỉ cần tập trung vào một đôla Mỹ tiền xu là có thể trảo một lần!" Angelina theo Annie chỉ vào phương hướng nhìn lại, nàng đương nhiên biết đó là cái gì.
+
+ 
+
+ "Thật giống chơi rất vui dáng vẻ đây! Nhanh! Angelina! Chúng ta cũng đi chơi một chút!" Nghe được là có thể đồ chơi, Annie ánh mắt sáng lên, vác lên túi sách cầm lấy Angelina tay liền từ bàn đu dây trên nhảy xuống, trực tiếp hướng về cái kia loại cỡ lớn món đồ chơi đầu tệ cơ chạy đi!
+
+ 
+
+ "Angelina! Ngươi có hay không tiền xu? Đem ra cho ta, ta giúp ngươi trảo mấy cái món đồ chơi!" Annie ở một bên nhìn một hồi người khác là làm sao chơi sau khi, lập tức liền học được! Nàng không thể chờ đợi được nữa muốn muốn đích thân chơi một chút! Có điều nàng không có một đôla Mỹ tiền xu, đồng vàng đúng là có! Thế nhưng đồng vàng độ dày khẳng định là nhét không tiến vào cái kia lỗ nhỏ!
+
+ 
+
+ "Có a! Có điều ta cũng chỉ còn ba cái!" Angelina tội nghiệp địa từ trong túi tiền móc ra còn sót lại ba viên một đôla Mỹ tiền xu! Kỳ thực nàng đã vừa mới chơi đùa mấy lần, có điều rất đáng tiếc, một cái đều không có bắt được!
+
+ 
+
+ "Chỉ có ba cái a? Được rồi! Nói mau! Ngươi coi trọng cái nào? Ta giúp ngươi trảo!" Annie đoạt lấy Angelina tiền tiêu vặt, sau đó không thể chờ đợi được nữa đứng ở một cái thao tác thai trước nhét vào một cái đi vào.
+
+ 
+
+ "Ta muốn cái kia! !" Angelina chỉ vào cái kia to lớn nhất Teddy thú nhồi bông món đồ chơi, khối này đầu đầy đủ cao hơn Angelina nửa cái đầu!
+
+ 
+
+ "Được! Ngươi nhìn ta đi!" Annie hưng phấn lắc cần điều khiển, một cái cánh tay máy chậm rãi di quá khứ, sau đó thân hạ xuống một phát bắt được đại Teddy, cũng từ từ tóm lấy! Nhưng mà rất đáng tiếc chính là, mới lên cao không tới hai khoảng mười centimet, cái kia món đồ chơi liền rớt xuống! Lần này vồ lấy đã xem như là thất bại! Một đôla Mỹ không gặp!
+
+ 
+
+ "Ồ? Sao có thể có chuyện đó!"
+
+ 
+
+ Rõ ràng bắt được! Như thế còn có thể ngã xuống? Annie sửng sốt một hồi, không tin tà nàng lần thứ hai nhét vào một cái tiền xu. Lần này nàng càng càng cẩn thận địa thao tác! Ngươi phải biết, Annie nhưng là liền QuinJet đều sẽ mở! Làm sao có khả năng gặp chơi không được cái này món đồ chơi cơ? Hoàn toàn không tồn tại!
+
+ 
+
+ Lần thứ hai vồ lấy rõ ràng so với lần thứ nhất đáng tin hơn nhiều, đại Teddy món đồ chơi bị máy móc trảo nắm lấy sau, từ từ trở về di động, Annie biết, chỉ cần đem nó ném đến trong xuất khẩu, cái này món đồ chơi chính là các nàng!
+
+ 
+
+ "Ồ? ! Chuyện này tuyệt đối không có khả năng!" Annie lớn tiếng kêu lên sợ hãi!
+
+ 
+
+ Bởi vì vừa ở Teddy sắp sửa bị nàng ném vào lối ra ; mở miệng lúc, cái kia máy móc trảo dĩ nhiên liền tự động buông ra! Không sai! Nó chính là tự động buông ra! Annie có thể bảo đảm! Nàng thao tác không có bất kỳ sai lầm nào, có thể một mực cái kia móng vuốt liền như vậy tự động buông ra! Này căn bản không gạt được Annie pháp sư siêu cấp nhận biết! Hóa ra là như vậy! Cái này cơ khí lại vẫn gặp chính mình dối trá! ! !
+
+ 
+
+ "Annie, nếu không chúng ta liền không muốn chơi chứ?" Một bên Angelina khổ sở đều sắp khóc! Nếu như tính luôn bản thân nàng vừa chơi đùa, ngày hôm nay nàng đã bị cái này cơ khí ăn nàng vài đôla Mỹ tiền tiêu vặt! Hiện tại liền còn lại Annie trong tay cuối cùng một viên!
+
+ 
+
+ "Hừ hừ! Yên tâm đi! Angelina! Ta nhất định sẽ giúp ngươi đem cái kia đại Teddy bắt được! Ta bảo đảm! !" Annie quả thực muốn khí nở nụ cười! Này cơ khí dĩ nhiên cùng với nàng chơi dối trá? Nàng nhất định sẽ làm cho nó đẹp đẽ!
+
+ 
+
+ Annie nói xong, không đợi Angelina từ chối, vội vàng đem cuối cùng một viên tiền xu nhét tiến vào, sau đó sẽ thứ thao túng nổi lên cơ khí, ở móng vuốt lần thứ hai nắm lấy Teddy sau, Annie âm thầm đối với món đồ chơi dùng một cái cường lực dính trệ thuật, lợi dụng phép thuật đem đại Teddy vững vàng mà dính ở trên móng vuốt! Sau đó bắt đầu hướng về phương hướng lối ra di động.
+
+ 
+
+ Đúng như dự đoán, ở móng vuốt sắp sửa đến lối ra ; mở miệng thời điểm, nó dĩ nhiên lại nhỏ bé không thể nhận ra tự động buông ra một tí tẹo như thế, nếu không là Annie phép thuật ở tạo tác dụng, đại TeddyBear món đồ chơi nhất định đã sớm rơi xuống chứ? Hừ hừ! Quả nhiên gặp dối trá đây! Annie âm thầm đắc ý, cái này cơ khí chiêu số đã bị nàng nhìn thấu! !
+
+ 
+
+ Rốt cục, ở Angelina sùng bái cùng ánh mắt hưng phấn bên trong, Annie thành công đem nàng tha thiết ước mơ đồ chơi lớn TeddyBear nhét vào trong ngực của nàng!
+
+ 
+
+ "Này! Các ngươi còn có ai muốn món đồ chơi sao? Ta miễn phí giúp các ngươi trảo nha! Thua coi như ta!" Annie quyết định cẩn thận mà trừng phạt cái này cơ khí, nàng muốn đem nó món đồ chơi hết thảy trảo quang! Đỡ phải để nó trở lại lừa người! Cho nên nàng xoay người lớn tiếng mà hướng về chính đang đá bóng các bạn học hô.
+
+ 
+
+ . . .
+
+ 
+
+ "Này! Pitt! Học sinh của ta môn đây?" Mayen lão sư vừa đi lấy ít đồ, không nghĩ tới khi nàng khi trở về nhưng không nhìn thấy học sinh của nàng, nàng kinh ngạc đồng thời, không khỏi chất vấn nổi lên phụ trách trông giữ học sinh an ninh trường học Pitt!
+
+ 
+
+ "Ầy! Ở bên kia đây!" Bảo an không ngần ngại chút nào địa gặm một trong tay hotdog, mới ra hiệu Mayen lão sư nhìn về phía món đồ chơi cơ bên kia! Hắn chỗ ngồi mặt sau cũng đè lên một cái mới tinh món đồ chơi thú nhồi bông chó con, đó là Annie vừa vì hắn trảo! Chỉ bỏ ra một đôla Mỹ! Thực sự là quá có lời! Hắn dự định lấy về đưa cho hắn tiểu nhi tử!
+
+ 
+
+ "Ừ! Thượng Đế a! Sao có thể có chuyện đó?"
+
+ 
+
+ Mayen lại một lần nữa hoài nghi con mắt của chính mình! Học sinh của nàng môn dĩ nhiên người trong tay người đều cầm món đồ chơi, chính vô cùng phấn khởi đang món đồ chơi cơ bên hoan hô! Mỗi người bọn họ trong tay đều có ít nhất một cái món đồ chơi! Có mấy người thậm chí còn có hai cái! Nhiều nhất phải kể tới tiểu bàn Jak! Hắn hai cái tay không chỉ có các nắm một cái, khuỷu tay bên trong còn mang theo hai cái! Cười đến miệng đều nứt ra rồi!
+
+ 
+
+ Mayen hoàn toàn không thể tin được đây là thật sự! Lúc nào lừa gạt tiền món đồ chơi cơ tốt như vậy bắt được? Sau đó nàng cũng do dự một chút, chính mình có muốn hay không cũng đi vì là trong nhà ba tuổi con gái làm hai cái đây?
+
+ 
+
+ "Alo? Ông chủ sao? Là dáng dấp như vậy! Đặt ở trong công viên món đồ chơi cơ thật giống ra trục trặc! Ngài tối liền lập tức phái người đến sửa chữa một hồi! Đúng! Không sai! Ngài không nữa nhanh lên một chút, nó liền muốn bị thanh hết rồi!" Ở loại cỡ lớn món đồ chơi cơ một bên khác, một cái công nhân viên chính trốn ở góc không người bên trong, gấp đến độ đầu đầy mồ hôi địa cho ông chủ gọi điện thoại.
+
+ 
+
+ . . .
+
+ 
+
+ Vui sướng thời gian đều là ngắn ngủi! Thời gian một cái nháy mắt, Annie khóa ngoại hoạt động sắp đến hồi kết thúc, Mayen lão sư thổi lên nàng tiểu tiếu tử, Annie cùng các bạn học bắt đầu vòng vo trạm thành một loạt, đương nhiên, còn có trong tay các nàng các loại món đồ chơi! Các nàng bây giờ chuẩn bị tan học, ngồi xe về trường học!
+
+ 
+
+ "Các bạn học! Ngày hôm nay. . ." Mayen lời mới vừa mở miệng, đột nhiên một trận phòng không cảnh báo vang vọng toàn bộ New York! Trong công viên nhàn nhã giải trí đám người cũng từng cái từng cái mờ mịt đứng lên nhìn bốn phía, không hiểu đến tột cùng phát sinh cái gì!
+
+ 
+
+ . . . .
