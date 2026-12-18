@@ -1,0 +1,83 @@
+Chương 21: Mỹ thuật cùng âm nhạc
+
+Mạo hiểm hình thức thiết lập tốt về sau, Trần Mạch tiếp tục đem tinh lực vùi đầu vào trò chơi nhỏ, tìm ra lời giải hình thức, sinh tồn hình thức những này những thứ khác cách chơi đi lên.
+
+ Đã có mạo hiểm hình thức tích lũy, những này mặt khác hình thức tương đối dễ dàng, hoàn toàn là việc tốn thể lực, Trần Mạch cũng không cần như trước kia liều mạng như thế rồi, vừa làm bên cạnh chơi, lại dùng không đến thời gian một tuần đem mặt khác hình thức cũng đều làm tốt.
+
+ Thiền cảnh hoa viên, sách tranh, thành tựu cùng cửa hàng các loại công năng thì càng đơn giản, ba ngày liền hoàn thành.
+
+ Trần Mạch cuối cùng lại tốn 3 ngày thời gian khảo nghiệm một chút, đem mạo hiểm hình thức toàn bộ thông một lần, lại nhìn một chút những thứ khác hình thức có hay không không biết bug, sửa đổi mấy cái chi tiết.
+
+ Đến tận đây, Trần Mạch trên căn bản là chẳng phân biệt được ngày đêm làm, dùng hơn một tháng thời gian, cuối cùng là đem 《 Plant vs Zombie 》 chủ thể bộ phận cho làm được.
+
+ Ở kiếp trước, 《 Plant vs Zombie 》 trò chơi này là do một cái thiết kế sư, một cái mỹ thuật, một cái âm nhạc, một cái lập trình viên hao tốn 3 năm thời gian làm được, bất quá, ở trong đó tuyệt đại đa số thời gian đều là đang không ngừng sửa đổi xếp đặt thiết kế phương án cùng ưu hóa người sử dụng thể nghiệm, không ngừng mà đánh bóng, mới làm ra như vậy một cái tinh phẩm game.
+
+ Đối với Trần Mạch mà nói, hắn không cần thiết viết code, cũng không cần tiến hành quá nhiều trị số điều động ưu, càng không cần tìm linh cảm, sửa xếp đặt thiết kế, hoàn toàn rập khuôn, cũng bỏ ra một tháng thời gian, đủ để chứng minh game khai phát cũng không phải người bình thường nghĩ đơn giản như vậy.
+
+ Bất quá, cái này cũng chưa hết thành.
+
+ Hiện tại game, cách chơi trên cơ bản hoàn chỉnh, nhưng mỹ thuật tài nguyên đều là dùng phần mềm biên tập bên trên miễn phí thay thế tài nguyên, họa phong nghiêm trọng không thống nhất, rất nhiều mô hình cùng nguyên họa lớn nhỏ cũng không thích hợp, thoạt nhìn giống như là một tòa núi rác thải, dùng vô cùng thê thảm để hình dung cũng không đủ.
+
+ Hơn nữa, toàn bộ game không có bất kỳ âm nhạc, âm thanh, chơi hoàn toàn không có bất kỳ khẩn trương không khí, lúc chiến đấu đả kích cảm giác cũng cơ hồ là 0.
+
+ Trần Mạch thời gian kế tiếp, chính là muốn đem mỹ thuật phẩm chất cùng âm nhạc phẩm chất tăng lên tới kiếp trước tiêu chuẩn.
+
+ Cũng may những thực vật kia cùng Zombie hình tượng Trần Mạch đều đã nhớ kỹ, trên máy vi tính đều tồn lấy sơ đồ phác thảo, tiếp xuống công tác chính là muốn bổ xong. Bất quá quá trình này là tương đối thống khổ đấy, Trần Mạch phải toàn bộ hành trình vẽ tay, còn muốn tự mình điều động làm.
+
+ Hơn bốn mươi loại thực vật, hơn hai mươi loại Zombie, hơn nữa mỗi loại thực vật cùng Zombie đều có động tác của mình, cái lượng này không nhỏ.
+
+ Bất quá cũng may những thực vật này cùng Zombie nguyên họa đều tương đối đơn giản, nhất là rất nhiều Zombie bộ dạng cũng có thể phục dùng, cho nên cũng không tính quá nhiều.
+
+ Trần Mạch hiện tại nguyên họa trình độ không cao, bất quá dù sao trò chơi này họa phong tương đối nghiêng phim hoạt hình, đường cong cùng phối màu cũng không quá phức tạp, cho nên Trần Mạch còn có thể ứng phó được đến.
+
+ Đương nhiên, Trần Mạch cũng có thể dùng tiền tìm người đến làm, nhưng Trần Mạch còn muốn cùng những thứ khác họa sĩ giải thích cặn kẽ nhu cầu của mình, huống chi làm được đồ đạc Trần Mạch không nhất định thoả mãn, cho nên hắn suy nghĩ một chút, còn là cắn răng một cái, tự mình cũng làm.
+
+ Bình quân xuống, Trần Mạch một ngày có thể hoàn thành một loại thực vật cùng một loại Zombie, hơn nữa giới diện, loading đồ vân.. vân tài nguyên, Trần Mạch tổng cộng bỏ ra gần nửa tháng, mới đem tất cả mỹ thuật tài nguyên giải quyết cho.
+
+ Về sau là âm nhạc, âm thanh.
+
+ Trần Mạch ăn hết sách kỹ năng về sau, âm nhạc âm thanh kỹ năng bây giờ là 10 điểm, muốn nói tự mình từ không chế tác khẳng định không có khả năng, nhưng chỉ chỉ là hoàn nguyên kinh điển nhạc nền còn là không khó.
+
+ 《 Plant vs Zombie 》 nhạc nền cũng thuộc về kinh điển nhạc nền, rất nhiều giai điệu cho tới bây giờ Trần Mạch còn nhớ rõ rõ rõ ràng ràng, tuy nhiên không thể làm đến trăm phần trăm hoàn nguyên, nhưng ít ra có thể làm được rất giống.
+
+ Bất quá, một ít so sánh ít lưu ý cách chơi cùng hệ thống nhạc nền, Trần Mạch liền nhớ không rất rõ.
+
+ Tân thủ dẫn đạo, chuẩn bị giới diện, kinh điển tình cảnh, đêm tối tình cảnh, boss chiến trường cảnh, thiền cảnh hoa viên. . . Mấy cái này kinh điển nhạc nền, Trần Mạch trên cơ bản cũng đều có thể hồi ức được đi ra , dựa theo kiếp trước giai điệu đơn giản hợp thành mấy cái nhạc nền, trên cơ bản có thể làm được rất giống.
+
+ Về phần không quá quan trọng nhạc nền, Trần Mạch đành phải đang biên tập khí bên trong tìm một ít hưu nhàn game miễn phí tài nguyên cho bổ sung rồi. Hắn tìm đều là một ít phong cách so sánh tới gần, cho nên cũng không tính quá không khỏe.
+
+ Về phần âm thanh, Trần Mạch cũng chỉ có thể đang biên tập khí bên trong tìm, bất quá cũng may, phần mềm biên tập bên trong có rộng lượng âm thanh, chỉ cần chịu được nhức hết cả bi, luôn có thể tìm được không sai biệt lắm.
+
+ Âm nhạc thêm âm thanh lại tốn Trần Mạch hai tuần thời gian, cuối cùng là trên cơ bản đã hài lòng.
+
+ Trần Mạch lại khảo nghiệm một tuần nhiều, nhiều lần chơi một chút, đem một vài tự mình cảm thấy chỗ không ổn lại điều khiển tinh vi một phen, cuối cùng, trò chơi này xem như chính thức nghiên cứu phát minh xong rồi, tính gộp lại thời gian sử dụng hơn ba tháng.
+
+ Trần Mạch đem đã kiểm tra xong game đóng gói, sau cùng gói cài đặt lớn nhỏ là 127m, so kiếp trước muốn lớn hơn một chút, bất quá cũng không sao cả rồi, cái này tài nguyên lượng đối với thế giới song song game ngành sản xuất mà nói đã coi như là rất nhỏ.
+
+ Trần Mạch vì trò chơi này chuẩn bị hai cái bình đài gói cài đặt, pc bình đài cùng điện thoại cũng có thể download lắp đặt, tài khoản số liệu cũng có thể liên hệ, cũng có đơn giản bài danh công năng.
+
+ Một bước cuối cùng, tựu là về người chơi dùng cái gì tài khoản đăng nhập vấn đề.
+
+ Trần Mạch trên cơ bản không có làm nhiều cân nhắc, trực tiếp lựa chọn sử dụng công ty mình chính thức tài khoản, thì ra là "Lôi Đình Du Hí giấy thông hành" .
+
+ Kỳ thật Trần Mạch còn có lựa chọn khác, hắn có thể nhường người sử dụng liên quan xã giao bình đài tài khoản, hoặc là sử dụng Đế Triều Du Hí bình đài tài khoản.
+
+ Đế Triều Interactive Entertainment là trong nước lớn nhất nhà cung cấp cùng nghiên cứu phát minh thương, đại đa số người chơi đều có Đế Triều Du Hí bình đài tài khoản.
+
+ Hơn nữa, Đế Triều Interactive Entertainment cũng cho phép mặt khác game dùng tự mình bình đài tài khoản liên quan đăng nhập, rất nhiều thiết kế sư ngại phiền toái, đều là trực tiếp dùng Đế Triều Du Hí bình đài tài khoản.
+
+ Nếu như dùng cái này tài khoản đăng nhập mà nói, đối với người chơi là phi thường thuận tiện đấy, Trần Mạch trò chơi này liền có thể đạt được càng nhiều nữa người sử dụng.
+
+ Rất nhiều người chơi là chẳng muốn một lần nữa đăng kí giấy thông hành, nghiệm chứng điện thoại cùng thẻ ID đấy, thậm chí một bước này đều có thể sẽ tạo thành người chơi xói mòn.
+
+ Nhưng là Trần Mạch hay là quyết định sử dụng "Lôi Đình Du Hí giấy thông hành", dù là hi sinh một ít người sử dụng lượng cũng ở đây không tiếc.
+
+ Nguyên nhân rất đơn giản, bất luận là liên quan xã giao bình đài tài khoản, còn là sử dụng Đế Triều Du Hí bình đài tài khoản, Trần Mạch cũng là muốn bị quản chế tại người đấy, dù là Đế Triều Du Hí bình đài một phân tiền cũng không lợi nhuận, đối với Trần Mạch mà nói cũng là thiệt thòi đấy.
+
+ Những người chơi này số liệu là một bút phi thường quý giá tài phú, về sau Trần Mạch còn muốn nghiên cứu phát minh rất nhiều trò chơi, hắn sớm muộn cùng với những này lũng đoạn nhà cung cấp khai chiến, thà làm được một nửa lại vạch mặt, còn không bằng ngay từ đầu cũng không muốn dính dáng quá nhiều.
+
+ Game làm xong, tạm thời vẫn không thể treo ở ứng dụng cửa hàng đi lên.
+
+ Bởi vì Trần Mạch không dám xác định thế giới song song người chơi, khẩu vị hay không còn cùng kiếp trước, nếu có phân biệt, như vậy trò chơi này hay là muốn tiến hành một ít điều chỉnh mới được.
+
+ Trần Mạch đem 《 Plant vs Zombie 》 lắp đặt đến trải nghiệm điếm máy vi tính cùng trên điện thoại di động, chuẩn bị xem trước một chút các người chơi phản ứng, rồi quyết định trò chơi này đến tiếp sau mở rộng sách lược.

@@ -1,0 +1,101 @@
+Chương 281: Kỹ càng thiết lập
+
+Trần Mạch tại viết 《 League of Legends xếp đặt thiết kế khái niệm bản thảo 》, đại khái chia làm bốn bộ phận.
+
+ Bộ phận thứ nhất, trò chơi hạch tâm niềm vui thú cùng trụ cột quy tắc.
+
+ Bộ phận thứ hai, địa đồ thiết lập cùng trò chơi cơ chế.
+
+ Bộ phận thứ ba, anh hùng thiết lập.
+
+ Bộ phận thứ tư, triệu hồi sư tương quan thiết lập cùng cái khác.
+
+ Kỳ thật MOBA loại trò chơi trò chơi nguyên hình rất đơn giản, tựu là tại một tấm bản đồ bên trên đánh tới đánh lui, không giống RPG cùng loại mạo hiểm trò chơi như vậy, cần chế tác rất nhiều cửa ải.
+
+ Nhưng MOBA trò chơi tại trò chơi cơ chế cùng cân bằng tính phương diện là phi thường phức tạp đấy, theo xuất hiện đến nóng nảy, trò chơi cơ chế không ngừng hoàn thiện, mới cuối cùng nhường MOBA trò chơi trở thành toàn thế giới được hoan nghênh nhất PC trò chơi loại hình.
+
+ Trước mắt Trần Mạch đã định xếp đặt thiết kế sơ thảo đại khái như sau.
+
+ Trò chơi cơ chế phương diện, cởi mở người máy, xứng đôi, bài vị, đại loạn đấu bốn loại hình thức game.
+
+ Người chơi phải tiến hành tân thủ dạy học cũng thông qua người máy huấn luyện thăng cấp đến cấp 3 sau mới có thể đi vào đi xứng đôi hình thức.
+
+ Mà cuộc thi xếp hạng thì cần muốn người chơi chí ít có bốn anh hùng độ thành thạo đạt tới thông thạo cấp mới có thể tham gia.
+
+ Có hảo hữu cùng thương thành hệ thống, tại hảo hữu trong hệ thống có thể đang xem cuộc chiến người chơi khác, mà thương thành hệ thống thì là mua sắm các loại skin cùng mặt khác nạp tiền mua đồ.
+
+ Tại triệu hồi sư tương quan thiết lập phương diện, người chơi có thể xem xét tự mình thi đấu kỷ lục, đẳng cấp, có thể xem xét anh hùng của mình danh sách, thiên phú, triệu hồi sư kỹ năng cùng trang bị đợi nội dung trò chơi.
+
+ Đẳng cấp chọn dùng kinh điển đẳng cấp xếp đặt thiết kế, thanh đồng đến vương giả.
+
+ Anh hùng danh sách phương diện, mỗi cái anh hùng đều sẽ có "Độ thành thạo" khái niệm, chỉ có độ thành thạo đạt tới nhất định giá trị, mới có thể sử dụng đến đánh bài vị.
+
+ Trước mắt quy hoạch ở bên trong, độ thành thạo chia làm 6 cấp bậc, theo thứ tự là học đồ, nhập môn, thông thạo, chuyên gia, đại sư, tông sư.
+
+ Người chơi tại khác biệt hình thức trong tiến hành trò chơi, sẽ tăng lên trước mắt anh hùng độ thành thạo, với tư cách một loại hạn chế.
+
+ Chỉ có độ thành thạo đạt tới nhập môn anh hùng mới có thể sử dụng đến đánh xứng đôi, đạt tới thông thạo mới có thể sử dụng đến đánh cuộc thi xếp hạng . Còn cao hơn chuyên gia, đại sư, tông sư. . . Thì là dùng để chứa ép.
+
+ Triệu hồi sư kỹ năng phương diện, như trước là so sánh thường dùng chạy nhanh, trị liệu, bình chướng, suy yếu, truyền tống, thoáng hiện, tinh lọc, nhen nhóm, khiển trách. Tại đại loạn đấu trong sẽ có dấu hiệu (nện tuyết cầu) hòa thanh tích thuật.
+
+ Trang bị liền tương đối phức tạp , chờ nghiên cứu phát minh trong quá trình chậm rãi nghiên cứu, bất quá một ít so sánh kinh điển trang bị ví dụ như mũ, băng trượng, đồng hồ cát vân.. vân đều sẽ có, bị thủ tiêu mất minh hỏa cũng có thể cân nhắc thêm trở về.
+
+ Tại địa đồ phương diện, vẫn cứ chọn dùng kinh điển Summoner's Rift, bất quá tiếp tục sử dụng S6 địa đồ cơ chế, bao quát các loại bạo liệt trái cây, xem bói trái cây, nguyên tố long đổi mới vân vân.
+
+ Những này mới tăng địa đồ cơ chế sẽ để cho toàn bộ địa đồ cách chơi nhiều hết mức dạng hóa, hơn nữa gia tăng lên rất nhiều ngẫu nhiên tính niềm vui thú, nhường các người chơi tại tranh đoạt địa đồ tài nguyên trong quá trình tăng nhanh trò chơi tiết tấu.
+
+ Đồng thời, Trần Mạch cân nhắc hơi suy yếu mắt vị trí tại trong trò chơi tác dụng, bao quát nâng cao mắt giá cả, cắt giảm mắt tiếp tục thời gian, đề cao sắp xếp mắt lấy được tiền lời, gia tăng tương tự "Quỷ kế chi sương mù" đạo cụ.
+
+ Bởi vì 《 Liên Minh Huyền Thoại 》 bên trong sáo lộ tương đối cố hóa, mà tầm mắt tác dụng lại cực kỳ trọng yếu, cho nên tại cao đoan ván cục cùng chức nghiệp trong thi đấu, tầm mắt áp chế nhường trò chơi biến thành phi thường nhàm chán, nhường trò chơi tới một mức độ nào đó đã mất đi linh tính, dã lộ gần như không có khả năng lại đạt được thắng lợi.
+
+ Mà Trần Mạch muốn là càng nhiều nữa mới sáo lộ cùng càng thêm hí kịch tính thi đấu hiệu quả, mà không phải là cái nào đó đội ngũ nương tựa theo cơ giới hoá huấn luyện thành lập lên lâu dài thống trị vương triều.
+
+ Còn có tựu là trọng yếu nhất anh hùng phương diện, Trần Mạch sẽ không dựa theo 《 Liên Minh Huyền Thoại 》 nguyên bản trình tự đi chế tác anh hùng, mà là căn cứ từ mình cần điều chỉnh từng cái anh hùng chế tác trình tự.
+
+ Tại trò chơi cái thứ nhất phiên bản, Trần Mạch tính toán ra 25 cái tả hữu anh hùng, đến tiếp sau sẽ lấy mỗi 2 tuần một cái mới anh hùng tiến độ đến chế tác, cam đoan người chơi tươi cảm giác đồng thời, lại có cái quá trình tiến lên tuần tự, để bọn hắn không đến mức thoáng cái tiếp xúc quá nhiều anh hùng hoàn toàn mộng bức.
+
+ . . .
+
+ Viết xong khái niệm bản thảo, Trần Mạch đem tất cả mọi người gọi tới họp.
+
+ Giới thiệu sơ lược một chút 《 Liên Minh Huyền Thoại 》 cơ bản thiết lập về sau, trên cơ bản phần lớn người đều hiểu được Trần Mạch xếp đặt thiết kế ý đồ.
+
+ Dù sao có Trừng Hải 3C cùng Clash of Gods hai cái này trò chơi nguyên hình tại, tất cả mọi người có thể đại khái não bổ ra 《 Liên Minh Huyền Thoại 》 chế tác sau khi hoàn thành cuối cùng trạng thái, chỉ là đối với trò chơi này được hoan nghênh trình độ cùng lợi nhuận năng lực có một ít nghi vấn.
+
+ Tiền Côn hỏi; "Ách, điếm trưởng, trò chơi này hoàn toàn miễn phí, không bán bất luận cái gì chiến lực, liền anh hùng cũng tất cả đều tặng không, cái kia lợi nhuận phương diện chỉ dựa vào skin có thể chống lên được tới sao?"
+
+ Những người khác cũng đều có đồng dạng nghi vấn.
+
+ Trong này phần lớn người cũng biết Trừng Hải 3C cùng Clash of Gods loại trò chơi này loại hình, nhưng chúng nó dù sao cũng là 《 Warcraft 》 bên trong địa đồ, hoàn toàn không có bất kỳ lợi nhuận năng lực.
+
+ Như thế nào bắt nó chuyển hóa làm một cái hoàn chỉnh trò chơi, cái này không chỉ là ga đang suy nghĩ vấn đề, cũng là Trần Mạch đoàn đội chủ sáng nhóm đang suy nghĩ vấn đề.
+
+ Nếu như dựa theo truyền thống trò chơi chế tác thói quen, phương thức cao nhất nhất định là mua đứt + nạp tiền mua đồ, trước tiên ở mua sắm trò chơi thời điểm tạp một chút, ít nhất thông qua bán lượng tiêu thụ thu hồi chế tác chi phí, tựa như lúc ấy đem bán 《 Warcraft 》 đồng dạng.
+
+ Hoàn toàn dựa vào skin thu phí, cái này tại mọi người xem tới là một loại phi thường mạo hiểm hành vi, vạn nhất số người chơi lượng không nhiều đủ, bọn hắn lại không mua skin làm sao bây giờ đâu này?
+
+ Trần Mạch giải thích nói; "Về điểm này, mọi người phải hiểu rõ 《 Liên Minh Huyền Thoại 》 trò chơi này mục tiêu. Nó cùng 《 Warcraft 》 không đồng dạng, 《 Warcraft 》 là nhằm vào RTS người chơi bầy chế tác trò chơi, cái quần thể này tại toàn bộ người chơi quần thể trong vốn là còn hơi nhỏ nhiều, cho nên chỉ có thể thông qua bán lượng tiêu thụ phương thức chèo chống trò chơi thu nhập."
+
+ "Nhưng là, 《 Liên Minh Huyền Thoại 》 bất đồng. Đây là một loại hoàn toàn mới trò chơi loại hình, mục tiêu của nó, là toàn bộ người chơi quần thể."
+
+ Tất cả mọi người đều cả kinh, toàn bộ người chơi quần thể?
+
+ Cái này không khỏi có chút quá khoa trương đi?
+
+ Là ý nói, đến lúc đó bất kể là chơi RPG còn là chơi FPS đấy, đều sẽ ưa thích 《 Liên Minh Huyền Thoại 》 trò chơi này?
+
+ Tất cả mọi người đều có điểm không tin.
+
+ Đương nhiên, từ đối với lão bản tôn trọng, cùng với đối với tiền thưởng quyến luyến, tất cả mọi người bày ra một bộ "Đúng đúng đúng, ngươi nói đều đối với" biểu lộ.
+
+ Trần Mạch cười cười, lơ đễnh.
+
+ Xác thực, tại MOBA trò chơi mới xuất hiện thời điểm, chỉ có số người cực ít có thể chứng kiến sau lưng nó tiềm lực, thậm chí liền một ít công ty lớn bên trong tinh phẩm trò chơi người chế tác, cũng đều không có đối với nó tiền cảnh hình thành chính xác nhận thức.
+
+ Nếu không IceFrog cùng Blizzard cũng sẽ không mỗi người một ngả rồi.
+
+ Đối với 《 Liên Minh Huyền Thoại 》 đến tiếp sau phát triển quy hoạch, Trần Mạch cũng không muốn nói được quá nhiều. Dù sao thời cơ còn không có thành thục, nói nhiều rồi giống như là đang khoác lác, rót canh gà, hoàn toàn không cần như thế.
+
+ Rót canh gà đó là nghèo b lão bản mới có thể làm sự tình, Trần Mạch hiện tại hoàn toàn có thể dùng tiền mua được hết thảy nhân viên trung thành cùng công tác nhiệt tình.
+
+ Trần Mạch nhìn nhìn mọi người; "Nếu như mọi người không có gì nghi ngờ, vậy thì bắt đầu công tác đi. Cái thứ nhất phiên bản nghiên cứu phát minh kỳ là ba tháng, chúng ta muốn tại tết âm lịch trước làm ra mới bắt đầu nhất 《 Liên Minh Huyền Thoại 》 phiên bản, bao quát 25 anh hùng toàn bộ hoàn thành."

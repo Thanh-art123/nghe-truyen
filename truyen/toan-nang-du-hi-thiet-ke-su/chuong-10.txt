@@ -1,0 +1,77 @@
+Chương 9: Độ cao đánh giá
+
+Khưu Hằng Dương sẽ không để ý , chờ khán giả tiếng cười dẹp loạn rồi, mới tiếp tục nói; "Một vấn đề cuối cùng, gameover trên tấm hình quảng cáo lan."
+
+ "Rất nhiều chưa nhập môn game thiết kế sư nhóm đều có một vấn đề, tựu là không coi trọng game lợi nhuận phương thức, tại xếp đặt thiết kế mới bắt đầu hoàn toàn không có cân nhắc đi vào."
+
+ "Ví dụ như 《 thợ săn đảo 》 trò chơi này, thì ra là lần này tên thứ hai tác phẩm. Bản thân nó là một cái tương đối thành thục mạo hiểm game, nhưng là, người thiết kế đồng dạng không có cân nhắc lợi nhuận phương thức, cái này trong mắt của ta là một loại khuyết điểm."
+
+ "Cũng không phải nói, cúi đầu không lên tiếng thiết kế ra một cái game, ngươi liền thành công rồi. Tựa như điện ảnh, ngươi điện ảnh cho điểm rất cao, nhưng là chiếu phim sau phòng bán vé thảm đạm, cái này cũng chưa tính là thành công."
+
+ "Nếu như ngươi không có cân nhắc đặc thù lợi nhuận phương thức, như vậy trò chơi của ngươi cũng chỉ có thể treo ở ứng dụng trên thị trường, theo một cái so sánh bình thường định giá theo như phần tiêu thụ."
+
+ "Chúng ta giả thiết, 《 thợ săn đảo 》 trò chơi này giá bán là mười đồng tiền, trước mắt có 330 cái đề cử, chúng ta lại giả thiết cái này 330 nhân trung 80% đều nguyện ý vì trò chơi này trả tiền —— cái tỷ lệ này đã rất cao —— như vậy 《 thợ săn đảo 》 lợi nhuận tựu là 2640 khối."
+
+ "Hồi quay đầu lại, chúng ta lại nhìn 《 Flappy Bird 》. Nếu như nó cũng lựa chọn theo như nhân số mua sắm trả tiền, ta đây có thể khẳng định, nó sẽ trở thành một cái phi thường thất bại sản phẩm."
+
+ "Nhưng là rất hiển nhiên người thiết kế cân nhắc đến điểm này, hắn đem 《 Flappy Bird 》 lợi nhuận phương thức thiết lập là download miễn phí, quảng cáo vị thu phí, vậy thì phi thường cao minh rồi, hơn nữa cùng trò chơi này bản thân đặc tính phi thường phù hợp."
+
+ "Các vị người chơi tổng game thời gian là 349 tiếng đồng hồ, chúng ta giả thiết bình quân mỗi 10 giây sẽ tử vong một lần —— cái này giá trị đã hơi cao rồi, phần lớn người liền ba giây đồng hồ đều kiên trì không được đi."
+
+ "Như vậy, các vị người chơi tổng số lượng tử vong là 125640 lần, cho nên, đang thử chơi trong vòng một giờ, trò chơi này tổng cộng bắn ra 12 vạn lần quảng cáo."
+
+ "Hơn nữa, mọi người chú ý, những này quảng cáo đưa lên mục tiêu là rất rõ ràng đấy, bởi vì mê 《 Flappy Bird 》 trò chơi này nhất định là game điện thoại người sử dụng, hơn nữa là chất lượng tương đối cao người sử dụng, bởi vì có thể kiên trì xuống đều là rất có kiên nhẫn người chơi."
+
+ "Cho nên, nếu như ta là mặt khác một cái game điện thoại người thiết kế, ta sẽ cân nhắc đi mua cái này quảng cáo vị. Chúng ta giả thiết 《 Flappy Bird 》 mỗi 30 lần quảng cáo hội hấp dẫn một cái người chơi, mà mỗi mười cái chân thật người chơi sẽ sinh ra một lần tiêu phí. Như vậy, ta tại 《 Flappy Bird 》 bên trên đưa lên quảng cáo tiền lời, là đạt được 418. 8 lần tiêu phí."
+
+ "Nếu như mỗi lần tiêu phí là 10 đồng, như vậy ta tại 《 Flappy Bird 》 bên trên đưa lên quảng cáo tiền lời tựu là 4188 đồng, ta ít nhất sẽ nguyện ý đầu nhập 3000 đồng tới mua cái này quảng cáo vị —— cái này đã vượt qua《 thợ săn đảo 》."
+
+ "Còn có một điểm mời mọi người chú ý. 《 thợ săn đảo 》 chọn dùng đơn lần mua sắm phương thức, ưa thích loại này game người chơi vốn lại ít, hơn nữa mua qua sẽ không lại mua lần thứ hai, cho nên nó đến tiếp sau lợi nhuận năng lực thật là yếu đến."
+
+ "Nhưng là Flappy Bird, bởi vì nó có virus bình thường mạnh khuếch tán đặc tính, nó người sử dụng rất có thể sẽ bày biện ra bạo tạc thức tăng trưởng, hơn nữa, quảng cáo vị hoàn toàn có thể định kỳ thay đổi, tháng này bán cho ta, tháng sau bán cho hắn, bởi như vậy, game đến tiếp sau lợi nhuận là có nhất định bảo đảm đấy."
+
+ "Cho nên, 《 Flappy Bird 》 cùng 《 thợ săn đảo 》 cái này hai trò chơi lợi nhuận năng lực, kỳ thật chênh lệch vô cùng vô cùng lớn!"
+
+ "Ở trên cái này khi nào, đều là ta cho rằng Flappy Bird trò chơi này có thể thành công nhân tố. Mấu chốt nhất một điểm, tác giả đem những này tất cả điểm đều dung hợp lại với nhau, trên cơ bản làm đúng từng cái quyết định, đây là để cho ta kinh ngạc nhất!"
+
+ "Nói thật, nếu như cho ta 6 MB tài nguyên, để cho ta làm một cái có thể tại lợi nhuận năng lực bên trên siêu việt 《 Flappy Bird 》 game, ta chỉ có thể nói, ta là làm không được đấy."
+
+ "Ta lời bình đã xong, người chủ trì."
+
+ Khưu Hằng Dương đóng kín microphone, ra hiệu người chủ trì có thể tiếp tục tiếp theo khâu rồi.
+
+ Khán giả đều có điểm nói không ra lời, cái này thổi trúng cũng quá đáng đi à nha?
+
+ Cho hắn 6 MB tài nguyên đều làm không được loại trình độ này? Đây chẳng phải là nói cái tác giả này trình độ đã so game thiết kế sư cấp B cao hơn? Buôn bán thổi phồng cũng muốn dựa theo cơ bản pháp a?
+
+ Bất quá, Khưu Hằng Dương nói có lý có theo, hơn nữa phân tích rất thấu triệt, rất nhiều người xem theo Khưu Hằng Dương mạch suy nghĩ suy nghĩ một chút, xác thực, 《 Flappy Bird 》 trò chơi này nhìn như đơn giản, trên thực tế chi tiết rất nhiều!
+
+ Hiển nhiên, cái này số 7 thiết kế sư từ vừa mới bắt đầu liền hoạch định xong trò chơi này các mặt, vừa phải tự làm khổ + mạng lưới liên lạc khoe khoang + quảng cáo vị lợi nhuận, đây đúng là một cái độ hoàn thành phi thường cao game, hơn nữa quả thật có thể kiếm tiền!
+
+ Tục ngữ nói, trong nghề xem môn đạo, Khưu Hằng Dương điểm này bình luận, đại bộ phận người xem cũng đều cảm thấy 《 Flappy Bird 》 trò chơi này vô cùng không đơn giản.
+
+ Trần Mạch vặn ra bình nước suối khoáng uống một ngụm, không khỏi nhìn nhiều Khưu Hằng Dương hai mắt.
+
+ Kỳ thật, Khưu Hằng Dương về quảng cáo vị lợi nhuận một ít số liệu trên căn bản là tự mình não bổ đấy, hiển nhiên, hắn không có xâm nhập nghiên cứu qua phương diện này số liệu, cái này cũng nói rõ thời đại này thiết kế sư đối với phương diện này căn bản không coi trọng.
+
+ Dựa theo kiếp trước số liệu mà nói, 《 Flappy Bird 》 download lượng vượt qua 50 triệu, tác giả nguyễn cáp đông mỗi ngày đều có thể thông qua bên trong đưa quảng cáo nhập trướng 5 vạn đôla, thì ra là gần 300 ngàn đồng.
+
+ Mà dựa theo ngay lúc đó banner quảng cáo tiêu chuẩn, mỗi nghìn lần biểu hiện ra quảng cáo thu nhập gần kề 0.15 đôla tả hữu, đại khái tương đương với một đồng. Nói cách khác, kiếp trước 《 Flappy Bird 》 mỗi ngày đều hội triển lãm bày ra hơn ba tỷ lần đích quảng cáo.
+
+ Nếu như dựa theo mỗi nghìn lần 1 đồng đến tính toán, Trần Mạch chế tác 《 Flappy Bird 》 biểu hiện ra 12 vạn lần quảng cáo, đại khái tương đương với 120 đồng mà thôi.
+
+ Dù là đổi thành quý hơn một ít đồ trang trí quảng cáo, tăng lên gấp mười lần, cũng mới 1200 đồng, Khưu Hằng Dương hiển nhiên là đánh giá cao.
+
+ Bất quá, Khưu Hằng Dương có một chút nói đúng, tựu là trò chơi này ưu thế lớn nhất ở chỗ bạo tạc thức khuếch tán tốc độ, nhất là Trần Mạch vì nó gia tăng lên mạng lưới liên lạc cùng bài danh công năng về sau, nó khuếch tán tốc độ sẽ tăng lên thêm một bước, đây mới là nó cam đoan lợi nhuận năng lực căn bản.
+
+ Bất quá, Trần Mạch nhất định là sẽ không đi uốn nắn Khưu Hằng Dương thuyết pháp đấy, hắn hiện tại vụng trộm vui cười cũng không kịp.
+
+ Trần Mạch trong nội tâm rất rõ ràng, có Khưu Hằng Dương bỏ công như vậy cho mình trạm đài, lần này xếp đặt thiết kế giải thi đấu quán quân nắm chắc rồi.
+
+ Hơn nữa, Khưu Hằng Dương chỉ là thử chơi một giờ, liền có thể phân tích ra nhiều đồ như vậy, thậm chí liền đại khái thu nhập đều tính ra đến rồi, cái này theo Trần Mạch cũng là phi thường yêu nghiệt cấp độ biểu hiện, nếu như cùng mặt khác cái khác ban giám khảo so sánh, hiển nhiên Khưu Hằng Dương trình độ có thể đem Sử Hoa Triết cùng Lâm Hải đều đè xuống đất ma sát.
+
+ Cái thế giới này vẫn có thiên tài, không hoàn toàn là Sử Hoa Triết loại này ngồi ăn rồi chờ chết tài trí bình thường.
+
+ Sử Hoa Triết sắc mặt khó coi, Khưu Hằng Dương cái này một trận phân tích, trên cơ bản chẳng khác gì là tại ở trước mặt quất mặt của hắn, trong nội tâm có thể dễ chịu sao?
+
+ Hai cái này ban giám khảo, một cái đem 《 Flappy Bird 》 bỡn cợt không đáng một đồng, cái khác bắt nó nâng lên trời, hiển nhiên trong hai người đầu chỉ có một người là chính xác đấy, mà bây giờ đại bộ phận người xem hiển nhiên là đứng tại Khưu Hằng Dương bên này.

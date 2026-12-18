@@ -1,0 +1,181 @@
+Chương 273: 3dfx vây quét
+
+Chương 273; 3dfx vây quét
+
+Tháng 2 năm 1999, San Jose, phố Bắc Đệ Nhất.
+
+Nơi này đứng sừng sững lấy card đồ họa đế quốc bá chủ.. 3dfx Interactive tổng bộ đại lâu. Ở chính giữa đại sảnh, to lớn Voodoo, tiêu chí lóe ra neon màu tím tia sáng, đó là vô số trò chơi người chơi trong lòng đồ đằng. Lúc này 3dfx chiếm cứ toàn cầu cao đoan card đồ họa thị trường 85% số lượng, bọn hắn đặc biệt tiếp lời Glide là tất cả trò chơi developer nhất định phải quỳ lạy thánh kinh.
+
+Tầng cao nhất trong phòng họp, thuốc xi gà sương mù lượn lờ.
+
+3dfx CEO Gregg Ballard chính đem hai chân vểnh lên tại trên bàn hội nghị, cầm trong tay một phần vừa mới đưa tới 《 San Jose thủy tinh báo 》. Trang đầu đầu đề thình lình viết《 phương Đông tiền đặt cược; Thần bí Trung Quốc tư bản bơm tiền NVIDIA 》.
+
+"Ha ha ha ha!"
+
+Ballard phát ra một trận khinh miệt điên cuồng cười, đem báo chí vò thành một cục, giống ném rổ ném vào nơi hẻo lánh thùng rác.
+
+"Cái kia mặc áo khoác da Hoàng Nhân Huân có phải hay không điên rồi? Tìm cái hoàn toàn không hiểu kỹ thuật Trung Quốc nhà giàu mới nổi làm chỗ dựa?"
+
+"Nghe nói cái kia gọi Lâm Hạo người Trung Quốc cho bọn hắn sản lượng hứa hẹn." Tiêu thụ phó tổng giám đốc cười lạnh nói, "Nhưng hắn khả năng không biết, tại cái này ngành nghề, chỉ có sản lượng vô dụng. Không có con đường, không có trò chơi ủng hộ, NVIDIA Chip chính là một đống phế silic."
+
+Ballard hít một hơi xì gà, ánh mắt trở nên âm tàn.
+
+"Đã bọn hắn muốn chơi, vậy thì bồi bọn hắn chơi đùa. Truyền mệnh lệnh của ta xuống dưới."
+
+"Báo tin tất cả phần cứng điểm nhà phân phối.. Đế minh, sáng tạo cái mới khoa học kỹ thuật, Elsa. Nếu như ai dám tại cái sau quý kệ hàng bên trên bày ra NVIDIA mới card đồ họa 3dfx đem lập tức đình chỉ hướng bọn hắn cung ứng, Voodoo3 Chip."
+
+"Lại thông báo các đại nhóm làm game, nhất là bạo tuyết cùng id Software.
+
+Nếu như bọn hắn nhằm vào NVIDIA Chip làm ưu hóa, về sau cũng đừng nghĩ dùng chúng ta Glide tiếp lời."
+
+"Ta muốn phong kín con đường của bọn hắn."
+
+Ballard phun ra một ngụm khói đặc, biểu lộ dữ tợn.
+
+"Để cái kia người Trung Quốc 50 triệu đô la Mỹ, nát tại trong kho hàng."
+
+...
+
+Ba ngày sau.
+
+NVIDIA tổng bộ.
+
+Nguyên bản bởi vì thu hoạch được đầu tư bỏ vốn mà tăng cao sĩ khí, giờ phút này như bị giội cho một chậu nitơ lỏng, trong nháy mắt đông kết.
+
+Hoàng Nhân Huân táo bạo trong phòng làm việc đi qua đi lại, chuông điện thoại liên tiếp, mỗi một cái đều là tin tức xấu.
+
+"Cái gì? Đế minh muốn hủy bỏ đơn đặt hàng? Phí bồi thường vi phạm hợp đồng bọn hắn chiếu đền? Đáng chết!"
+
+"Elsa cũng không làm? Bởi vì 3dfx uy hiếp đoạn cung cấp?"
+
+Hoàng Nhân Huân bỗng nhiên quăng điện thoại, thống khổ nắm lấy đầu tóc.
+
+"Quá độc ác... Đây là hai chọn một. Điểm nhà phân phối không thể tách rời Voodoo, bọn hắn chỉ có thể hi sinh chúng ta."
+
+Không có con đường, Chip tạo ra ra bán cho ai? Bán cho tiệm ve chai sao?
+
+Đúng lúc này, cửa phòng làm việc bị đẩy ra.
+
+Lâm Hạo đi đến. Hắn vẫn là một thân trang phục bình thường, trong tay còn cầm một chén Starbucks cà phê, phảng phất căn bản cảm giác không thấy trong phòng tuyệt vọng bầu không khí.
+
+"Làm sao vậy, áo da khách? Sắc mặt khó coi như vậy." Lâm Hạo tùy ý ngồi ở trên ghế sa lon.
+
+"Chúng ta bị phong sát." Hoàng Nhân Huân thanh âm khàn khàn 3dfx đối con đường thương hạ tối hậu thư. Đường bị của chúng ta phá hỏng."
+
+"Liền cái này?"
+
+Lâm Hạo nhíu lông mày, uống một ngụm cà phê.
+
+"Vàng, suy nghĩ của ngươi còn dừng lại tại 'Đem card đồ họa bán cho người chơi' cấp độ này bên trên. Đó là bán lẻ thị trường, là đầu nhỏ."
+
+"Chân chính card đồ họa xuất hàng đầu to ở đâu?"
+
+Lâm Hạo duỗi ra ngón tay, chỉ chỉ ngoài cửa sổ cái kia chút to lớn PC nhà sản xuất biển quảng cáo.
+
+"Là OEM( nguyên thủy thiết bị chế tạo thương). Là Dell, là Compaq, là HP, là, Gateway...
+
+"Thế nhưng là..." Hoàng Nhân Huân cười gượng, "Cái này chút PC cự đầu càng bợ đỡ. Bọn hắn chỉ nhận thị trường tỷ lệ chiếm lĩnh, hiện tại tất cả đều là 3dfx thiên hạ, bọn hắn căn bản không để ý đến chúng ta."
+
+"Trước kia không để ý tới, là bởi vì các ngươi không có thẻ đánh bạc."
+
+Lâm Hạo để cà phê xuống chén, ánh mắt đột nhiên trở nên sắc bén.
+
+"Nhưng bây giờ, thẻ đánh bạc trong tay ta."
+
+"Vàng, ngươi biết đối với Dell loại này PC nhà sản xuất tới nói, cái gì đồ vật mẫn cảm nhất sao?"
+
+"Tính năng?"
+
+"Sai. Là chi phí."
+
+Lâm Hạo xuất ra một đài điện thoại vệ tinh, bấm một cái mã số. Đó là Daesung Electronics chất bán dẫn phòng kinh doanh tổng giám đốc đường dây riêng.
+
+"Uy, là ta."
+
+Lâm Hạo thanh âm bình tĩnh, lại mang theo uy nghiêm không thể kháng cự.
+
+"Tuyên bố số một thông cáo."
+
+"Từ tháng sau lên, Daesung Electronics cùng Đông Á chất bán dẫn liên minh sản xuất tất cả bộ nhớ, lộ ra tồn hạt tròn, đối toàn cầu PC nhà sản xuất thực hành 'Cầu thang định giá'."
+
+"A loại hộ khách, hưởng thụ giảm còn 80% ưu đãi, cũng ưu tiên cung hóa."
+
+"B loại hộ khách, giá gốc, lịch sắp xếp trì hoãn ba vòng."
+
+"Trở thành A loại hộ khách điều kiện chỉ có một cái."
+
+Lâm Hạo nhìn thoáng qua trợn mắt hốc mồm Hoàng Nhân Huân, đối điện thoại gằn từng chữ nói ra
+
+"Máy vi tính của bọn họ mainboard card đồ họa cái rãnh, nhất định phải vừa phối NVIDIA tiêu chuẩn. Đồng thời trong bọn hắn mẫu mã cao cấp bên trong, nhất định phải gắn sẵn NVIDIA card đồ họa."
+
+"Nói cho Dell cùng Compaq mua sắm phó tổng giám đốc, nếu như không đáp ứng, bọn hắn hạ cái quý bộ nhớ mua sắm chi phí, đem lên trướng 20%."
+
+Cúp điện thoại.
+
+Lâm Hạo nhìn xem Hoàng Nhân Huân.
+
+"Tại cái này lợi nhuận mỏng như lưỡi dao PC lắp ráp ngành nghề, 20% bộ nhớ chi phí dâng lên, đủ để cho Dell báo cáo tài chính từ lợi nhuận biến thành hao tổn."
+
+"Ngươi cảm thấy, vì bảo vệ 3dfx cái này cái gọi là bá chủ, bọn hắn nguyện ý hàng năm dùng nhiều mấy trăm triệu đô la Mỹ mua bộ nhớ sao?"
+
+Hoàng Nhân Huân há to miệng, nửa ngày không thể chọn.
+
+Đó căn bản không phải card đồ họa chiến tranh.
+
+Đây là giảm chiều không gian đả kích. Lâm Hạo là dùng toàn bộ Đông Á chất bán dẫn chuỗi cung ứng, đi bắt cóc nước Mỹ PC cự đầu, cưỡng ép đem NVIDIA nhét vào bọn hắn thùng máy bên trong.
+
+...
+
+Một tuần sau.
+
+3dfx tổng bộ.
+
+Trước đó tiếng cười điên cuồng biến mất, thay vào đó là hoàn toàn tĩnh mịch cùng khủng hoảng.
+
+CEO Ballard nhìn xem trong tay báo cáo tài chính, tay tại run rẩy kịch liệt.
+
+"Chuyện gì xảy ra?! Vì sao a lộ ra của chúng ta tồn mua sắm chi phí tăng 30%?!" Ballard gầm thét lên, "Daesung Electronics điên rồi sao?"
+
+"Không chỉ là tăng giá..." Chuỗi cung ứng chủ quản mồ hôi nhễ nhại, "Daesung Electronics nói sản lượng khẩn trương, lộ ra của chúng ta tồn hạt tròn bị kéo dài thời hạn giao phó. Nếu như không có lộ ra tồn, Voodoo3 căn bản tạo không ra!"
+
+"Còn có..." Tiêu thụ chủ quản run rẩy đưa lên một phần fax, "Dell, Compaq, Gateway... Ngày hôm qua đồng thời phát tới thư tín, yêu cầu cắt giảm hạ cái quý 3dfx card đồ họa mua sắm lượng."
+
+"Vì sao a?!"
+
+"Bởi vì... Bởi vì bọn hắn muốn đổi NVIDIA thẻ." Tiêu thụ chủ quản nhanh khóc, "Nghe nói chỉ cần dùng NVIDIA, Daesung Electronics liền cho bọn hắn bộ nhớ bớt hai mươi phần trăm. Cái kia chút PC nhà sản xuất tính toán một khoản, đổi đi chúng ta có thể mỗi máy tính tiết kiệm 15 đô la Mỹ chi phí."
+
+"15 đô la Mỹ... Tại PC ngành nghề đó là thiên văn số tự a!"
+
+Ballard tê liệt trên ghế ngồi, xì gà rơi trên mặt đất nóng xuyên qua thảm.
+
+Hắn rốt cuộc rõ ràng phát sinh cái gì.
+
+Hắn cho là mình tại phong tỏa NVIDIA con đường.
+
+Thật tình không biết, cái kia người Trung Quốc trực tiếp vòng qua phòng tuyến của hắn, chặt đứt hắn lương đạo, còn đem hắn khách hàng lớn toàn bộ xúi giục.
+
+Cái kia bị hắn cười nhạo "Không hiểu kỹ thuật kim chủ" căn bản không có cùng hắn so kỹ thuật.
+
+Người ta so chính là.. Nắm đấm của ai lớn hơn.
+
+...
+
+Cùng thời khắc đó, San Jose.
+
+Hoàng Nhân Huân nhìn xem vừa mới ký Dell cùng Compaq kếch xù đơn đặt hàng, kích động đến khoa tay múa chân.
+
+"Lão bản! Thành! Dell vừa mới tuyên bố, đời sau XPS series đem toàn tuyến chở khách chúng ta TNT2 card đồ họa!"
+
+Lâm Hạo đứng tại phía trước cửa sổ, nhìn phía xa 3dfx cao ốc phương hướng.
+
+"Đây chỉ là bắt đầu."
+
+Lâm Hạo lạnh nhạt nói.
+
+"Vàng, da của ngươi áo lấy lòng sao?"
+
+"Cuối tuần họp báo, ngươi muốn giẫm lên 3dfx thi thể, nói cho toàn thế giới."
+
+"Một thời đại mới, bắt đầu."
+
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)

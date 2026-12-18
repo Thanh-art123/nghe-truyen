@@ -1,0 +1,253 @@
+Chương 271: Áo da khách khốn cảnh
+
+Chương 271; Áo da khách khốn cảnh
+
+Tháng 1 năm 1999, San Jose.
+
+So với San Francisco văn nghệ cùng Menlo Park phú quý, San Jose càng giống là Silicon Valley phòng nồi hơi.
+
+Nơi này tràn đầy công trình sư mồ hôi, mạnh mạch điện hương vị, cùng vô số cái thâu đêm suốt sáng giấc mơ.
+
+Ở vào đường lớn Alameda bên cạnh một nhà nhà hàng Danny bên trong, chính là cơm trưa giờ cao điểm.
+
+Trong không khí tràn ngập nổ cọng khoai tây đầy mỡ vị cùng giá rẻ cà phê cháy cay đắng.
+
+Đây là Silicon Valley nổi danh nhất xóm nghèo thức lập nghiệp căn cứ.
+
+Trong góc một tấm thẻ màu đỏ chỗ ngồi, ba nam nhân chính vây quanh một đài laptop mặt mày ủ rũ. Chất trên bàn đầy ăn thừa hamburger chứa giấy cùng sớm đã làm lạnh cà phê.
+
+Ngồi tại ở giữa nam nhân kia, năm nay ba mươi sáu tuổi. Hắn mặc một bộ có chút hư hại màu đen áo khoác da, mang theo một bộ kính mắt gọng vàng, chân tóc mặc dù coi như cứng chắc, nhưng cặp kia che kín tia máu trong mắt, lộ ra không che giấu được lo nghĩ cùng mỏi mệt.
+
+Hoàng Nhân Huân.
+
+Nhà này tên là NVIDIA công ty nhỏ liên hợp người sáng lập kiêm CEO.
+
+Hắn lúc này, còn không có tương lai cái kia AI giáo phụ nở mày nở mặt, ngược lại càng giống là một cái tùy thời chuẩn bị chạy trốn quản đốc.
+
+"Vẫn là đánh không thông sao?"
+
+Hoàng Nhân Huân nhìn chằm chằm bên người liên hợp người sáng lập Christopher, thanh âm khàn khàn giống như là nuốt một nắm cát.
+
+Christopher bất đắc dĩ khép lại cái kia bộ giống cục gạch điện thoại di động Motorola, tuyệt vọng lắc đầu.
+
+"Đài Loan bên kia hồi phục. Morris Trương thư ký nói, sản lượng đã xếp tới sang năm tháng sáu. Bọn hắn hiện tại dây chuyền sản xuất toàn thua hà vận chuyển, ưu tiên cung ứng cái kia chút khách hàng lớn."
+
+"Đáng chết khách hàng lớn!"
+
+Hoàng Nhân Huân phẫn nộ nện bàn một cái, chấn động đến trên bàn sốt cà chua cái bình nhảy một cái.
+
+"ATI, S3, còn có cái kia đáng chết 3dfx
+
+Bọn hắn đem tinh tròn nhà máy sản lượng toàn bao! Liền một khối silic phiến cũng không lưu lại cho chúng ta!"
+
+Cái này mới là NVIDIA gặp phải lớn nhất nguy cơ.
+
+Cũng không phải là kỹ thuật không được. Trên thực tế, bọn hắn vừa mới thiết kế ra một cái danh hiệu vì NV10 mang tính cách mạng Chip. Hoàng Nhân Huân tin tưởng vững chắc, cái này Chip một khi ra mắt, đem hoàn toàn thay đổi đồ hình xử lý định nghĩa, hắn thậm chí nghĩ kỹ tên, gọi GPU
+
+Nhưng là, không có sản lượng.
+
+Chip thiết kế đến hoàn mỹ đến đâu, nếu như không thể tại tinh tròn trong xưởng biến thành vật thật, cái kia chính là một đống không có chút giá trị dấu hiệu.
+
+Hiện tại NVIDIA, tựa như là một cái cầm trong tay vũ khí hạt nhân bản vẽ, lại liền một khối sắt cũng mua không được tên ăn mày.
+
+"Lão Hoàng, nếu như không nhanh chóng cầm tới sản lượng,NV10 cũng chỉ có thể dừng lại tại trên giấy."
+
+Một vị khác đối tác Curtis đẩy một cái mắt kính, chỉ vào trên màn ảnh máy vi tính báo cáo tài chính, ngữ khí trầm trọng.
+
+"Đời trước của chúng ta sản phẩm NV1 triệt để thất bại, RIVA 128 mặc dù giúp chúng ta trở về một ngụm máu, nhưng đó là thấp kém thị trường. Hiện tại 3dfx Voodoo3 lập tức liền muốn ban bố, đó là chân chính quái vật. Nếu như chúng ta không thể trong ba tháng xuất ra đối chiếu sản phẩm, mắt xích tài chính liền gãy mất."
+
+"Đến lúc đó, chúng ta chỉ có thể xin phá sản thanh toán."
+
+Phá sản.
+
+Cái từ này giống một thanh đao nhọn, hung hăng đâm vào Hoàng Nhân Huân trong lòng.
+
+Hắn nhìn về phía ngoài cửa sổ. Đối diện một khối to lớn trên biển quảng cáo, chính treo 3dfx tuyên truyền áp phích. Câu kia trứ danh lời quảng cáo "So powerful, it 's kind of ridiculous" ( cường đại đến không hợp thói thường) phảng phất là đang cười nhạo sự bất lực của hắn.
+
+Hiện tại 3dfx là card đồ họa thị trường tuyệt đối bá chủ, chiếm cứ 85% cao đoan thị trường số định mức. Bọn hắn tại họp báo bên trên thậm chí lười nhác xách NVIDIA tên, bởi vì trong mắt bọn hắn, NVIDIA chỉ là cái làm thấp kém thẻ tạp bài quân.
+
+"Không thể phá sinh..."
+
+Hoàng Nhân Huân cắn răng, ngón tay gắt gao móc lấy áo khoác da biên giới.
+
+"Chúng ta thật vất vả mới sống sót. Ta không cam tâm."
+
+"Nếu không thử lại lấy liên lạc một chút Đài Loan cái khác làm thay nhà máy? Điện báo? Hoặc là đặc cách chất bán dẫn?" Christopher đề nghị.
+
+"Vô dụng." Hoàng Nhân Huân thống khổ nhắm mắt lại, "NV10 chế trình yêu cầu quá cao, chỉ có đài tích khoa điện công nghệ có thể làm. Cái khác nhà máy làm ra lương phẩm suất liền 10% cũng chưa tới, đó là tự sát."
+
+Tử cục.
+
+Hoặc là chờ chết, nhìn xem 3dfx thôn phệ thị trường.
+
+Hoặc là bởi vì không có sản lượng, cầm bản vẽ chết đói.
+
+Ngay tại đây làm cho người hít thở không thông tuyệt vọng bầu không khí bên trong.
+
+Đinh linh linh.
+
+Nhà hàng cổng chuông gió vang lên.
+
+Một người mặc màu xám áo len tuổi trẻ châu Á nam tử đi đến. Phía sau hắn đi theo một cái vóc người khôi ngô bảo tiêu, loại tổ hợp này tại cái này nhà giá rẻ trong nhà ăn lộ ra không hợp nhau.
+
+Nam tử trẻ tuổi nhìn chung quanh một vòng, ánh mắt tinh chuẩn khóa chặt trong góc Hoàng Nhân Huân.
+
+Hắn trực tiếp đi tới.
+
+"Nơi này có người ngồi sao?"
+
+Lâm Hạo chỉ chỉ Hoàng Nhân Huân đối diện không vị, mỉm cười hỏi.
+
+Hoàng Nhân Huân tâm tình chính bực bội, cũng không ngẩng đầu phất phất tay; "Xin lỗi, chúng ta tại mở hội. Cái này cũng không dư thừa cái ghế."
+
+"Nếu như là đến chào hàng bảo hiểm, mời đi sát vách." Christopher cũng không kiên nhẫn nói ra.
+
+"Ta không bán bảo hiểm."
+
+Lâm Hạo cũng không hề rời đi, ngược lại phối hợp kéo qua bên cạnh một cái ghế ngồi xuống. A Tuấn thì giống một tòa tháp sắt chặn lại lối đi nhỏ, ngăn cách chung quanh thanh âm huyên náo.
+
+"Ta là tới tặng than."
+
+Lâm Hạo nhìn vẻ mặt kinh ngạc Hoàng Nhân Huân, ánh mắt rơi vào hắn món kia mang tính tiêu chí áo khoác da bên trên.
+
+"Hoàng tiên sinh, nghe nói ngươi NV10 thiết kế rất tuyệt, nhưng là tại Đài Loan bên kia đụng phải cái đinh?"
+
+Câu nói này vừa ra, trên bàn ba cái NVIDIA người sáng lập trong nháy mắt cảnh giác lên.
+
+"Ngươi là ai?" Hoàng Nhân Huân bỗng nhiên ngẩng đầu, ánh mắt sắc bén, "Làm sao ngươi biết NV10?
+
+Đây là công ty cơ mật tối cao!"
+
+"Tại cái này Silicon Valley, không có bí mật."
+
+Lâm Hạo đưa tay chào hỏi nhân viên phục vụ; "Đến hai chén Cocacola, nhiều hơn băng. Mặt khác, cho bàn này thêm một phần cỡ lớn nhất cọng khoai tây, ta mời khách."
+
+Hắn quay đầu, nhìn xem như lâm đại địch Hoàng Nhân Huân, từ trong ngực móc ra một tấm danh thiếp, nhẹ nhàng đẩy lên đầy mỡ trên mặt bàn.
+
+Trên danh thiếp không có rực rỡ danh hiệu, chỉ có một nhóm ngắn gọn tiếng Anh
+
+Lâm Hạo
+
+Tư bản Trật Tự Mới người sáng lập
+
+Chủ tịch liên minh chất bán dẫn Đông Á
+
+"Đông Á chất bán dẫn liên minh?" Hoàng Nhân Huân nhìn xem cái này xa lạ danh hiệu, cau mày, "Chưa nghe nói qua."
+
+"Ngươi rất nhanh liền sẽ nghe nói."
+
+Lâm Hạo uống một ngụm nhân viên phục vụ bưng lên băng Cocacola, chỉ chỉ phương Đông.
+
+"Ngay tại đầu tuần, ta vừa mới chỉnh hợp Hàn Quốc Daesung Electronics cùng Nhật Bản Nissin Electronics Co. Ltd."
+
+"Nói cách khác, toàn cầu 60% bộ nhớ sản lượng, 70% chất cản quang cung ứng, đều tại khống chế của ta phía dưới."
+
+Hoàng Nhân Huân con ngươi có chút co vào. Hắn là làm phần cứng, đương nhiên biết điều này có ý vị gì. Bộ nhớ cùng chất cản quang, đó là chất bán dẫn sản nghiệp huyết dịch cùng lương thực.
+
+"Vậy thì thế nào?" Hoàng Nhân Huân y nguyên duy trì cảnh giác, "Cái này cùng chúng ta có quan hệ gì? Chúng ta thiếu chính là tinh tròn làm thay sản lượng, không phải bộ nhớ."
+
+"Thật không quan hệ sao?"
+
+Lâm Hạo cười cười, thân thể nghiêng về phía trước, thanh âm giảm thấp xuống một chút.
+
+"Đài tích điện sở dĩ không cho ngươi lịch sắp xếp, là bởi vì bọn hắn sản lượng bị khách hàng lớn chiếm hết."
+
+"Nhưng là, tinh tròn nhà máy khởi công là cần chất cản quang."
+
+"Nếu như..."
+
+Lâm Hạo ánh mắt trở nên nghiền ngẫm lên.
+
+"Nếu như Đài Loan bên kia tinh tròn nhà máy phát hiện, bọn hắn cao đoan chất cản quang cung ứng đột nhiên trở nên 'Khẩn trương' trừ phi bọn hắn ưu tiên hàng sinh một nhà gọi công ty NVIDIA đơn đặt hàng... Bằng không liền sẽ đoạn cung cấp."
+
+"Ngươi cảm thấy, Morris trương sẽ làm sao chọn?"
+
+Oanh!
+
+Hoàng Nhân Huân chỉ cảm thấy nổ trong đầu vang lên một tiếng sét.
+
+Hắn khó có thể tin mà nhìn trước mắt cái này người trẻ tuổi đến quá phận nam nhân. Đây là uy hiếp trắng trợn, là lợi dụng chuỗi cung ứng thượng du độc quyền địa vị, đi bức bách hạ du làm thay nhà máy đi vào khuôn khổ.
+
+Đây quả thực là... Quá lưu manh.
+
+Nhưng cũng quá hữu hiệu.
+
+"Ngươi... Ngươi có thể khống chế đài tích điện lịch sắp xếp?" Hoàng Nhân Huân thanh âm đang run rẩy, đó là người chết chìm bắt lấy rơm rạ kích động.
+
+"Ta không thể khống chế bọn hắn."
+
+Lâm Hạo nhún vai.
+
+"Nhưng ta có thể khống chế bọn hắn nguyên vật liệu."
+
+"Với lại, ta không chỉ có thể giải quyết sản lượng."
+
+Lâm Hạo duỗi ra hai ngón tay.
+
+"Card đồ họa cần lộ ra tồn. Hiện tại lộ ra tồn giá cả quá mắc, đó là 3dfx ưu thế, bởi vì bọn hắn mua sắm số lượng nhiều."
+
+"Nhưng ta có thể hứa hẹn, Daesung Electronics sẽ vì ngươi cung cấp vô hạn lượng đỉnh cấp lộ ra tồn hạt tròn. Giá cả so 3dfx cầm tới còn thấp hơn 30%."
+
+"Có sản lượng, có giá rẻ lộ ra tồn."
+
+Lâm Hạo nhìn xem Hoàng Nhân Huân, tựa như nhìn xem một vị sắp đăng cơ quốc vương.
+
+"Ngươi có thể tạo ra cái kia gọi GPU đồ vật."
+
+"Sau đó đem cái kia ngạo mạn 3dfx triệt để đưa vào phần mộ."
+
+Giờ khắc này, Hoàng Nhân Huân nghe được mình tim đập loạn thanh âm.
+
+Sản lượng quyền ưu tiên.
+
+Giá rẻ lộ ra tồn.
+
+Đây chẳng phải là hắn tha thiết ước mơ hai cái thượng phương bảo kiếm sao?
+
+"Điều kiện đâu?"
+
+Hoàng Nhân Huân hít sâu một hơi, ép buộc mình tỉnh táo lại. Thiên hạ không có cơm trưa miễn phí, cái này tự xưng Đông Á chi vương nam nhân, khẩu vị nhất định rất lớn.
+
+"Ngươi muốn bao nhiêu cổ phần? 50%? Vẫn là cổ phần khống chế?"
+
+"Không."
+
+Lâm Hạo lắc đầu.
+
+"Ta đối khống chế một nhà kiên cường công ty công nghệ không hứng thú, đó là việc của ngươi."
+
+"Ta muốn 40% cổ phần."
+
+"Cùng..."
+
+Lâm Hạo chỉ chỉ Hoàng Nhân Huân.
+
+"Trong tương lai trong hai mươi năm, vô luận NVIDIA phát triển tới trình độ nào, dù là biến thành vạn ức đô la Mỹ cự đầu."
+
+"Các ngươi tất cả Chip, tất cả tính lực, nhất định phải ưu tiên cung ứng cho ta minh hữu."
+
+"Ai?" Hoàng Nhân Huân hỏi.
+
+"Một nhà gọi Google công ty. Có lẽ về sau còn có cái khác."
+
+Lâm Hạo đứng người lên, đối Hoàng Nhân Huân đưa tay ra.
+
+"Thế nào, áo da khách?"
+
+"Tiếp tục ở chỗ này ăn lạnh cọng khoai tây, chờ lấy phá sản."
+
+"Vẫn là cầm ta vé vào cửa, đi đem cái này đáng chết cựu thế giới nổ cái vỡ nát?"
+
+Hoàng Nhân Huân nhìn xem cái tay kia.
+
+Hắn lại nhìn một chút ngoài cửa sổ khối kia to lớn 3dfx biển quảng cáo.
+
+Nháy mắt kia, hắn trong mắt mỏi mệt biến mất, thay vào đó, là một loại dân cờ bạc điên cuồng cùng dã tâm.
+
+Hắn bỗng nhiên đứng lên, cầm thật chặt Lâm Hạo tay.
+
+"Thành giao."
+
+"Lão bản, cọng khoai tây nhớ kỹ thêm sốt cà chua."
+
+(Giấy Trắng; Chúc đạo hữu luôn vui vẻ bên những người đạo hữu yêu quý.)
