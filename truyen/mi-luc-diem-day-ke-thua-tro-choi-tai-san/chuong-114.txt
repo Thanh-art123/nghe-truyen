@@ -1,0 +1,102 @@
+Chương 114: Cố vấn kỹ thuật, CTO
+
+2023 năm 5 nguyệt 8 ngày, thứ hai, tinh, 1226℃.
+Lâm Kim cao ốc, cẩm tú thương mại, tài nguyên nhân lực & Hành chính văn phòng.
+"Đúng vậy, Nhậm đổng! Đường Tống bản thân rõ ràng cự tuyệt chúng ta mời, ta đã đem lương một năm thượng điều đến cực hạn. Kỳ quyền khích lệ cũng đề cập tới, đối phương hoàn toàn không có hứng thú."
+"Ngay lúc đó giảm biên chế. Là Trần tổng giám cùng Lý tổng câu thông sau quyết định, đương nhiên, dù sao chỉ là một cái phổ thông khai phát, ta thì cũng đồng ý."
+"Đúng là vấn đề của ta, đối với bộ phận kỹ thuật nhân viên tình huống giải không rõ ràng."
+"Tốt, ta hiểu rồi."
+Từ Lâm cúp điện thoại, sắc mặt vô cùng khó coi.
+Vốn cho là chuyện này theo Đường Tống nhiều lần cự tuyệt, hẳn là sẽ đến này là ngừng.
+Nhiều nhất chính là qua tay chuyện này người ăn chút liên lụy, một lần nữa chọn lựa CTO, chẳng mấy chốc sẽ lắng lại.
+Không nghĩ tới ban giám đốc để ý như vậy.
+Đầu tuần năm thành dựng lên công tác tiểu tổ, cùng kỹ thuật Chi Trì Bộ toàn thể nhân viên tiến hành nói chuyện.
+Tuần này ngày đầu tiên đi làm, tổng giám đốc Phùng Trung Bình, chủ tịch Nhậm Hội Ninh lần lượt cho nàng gọi điện thoại tới, ngữ khí vô cùng nghiêm túc.
+Trước đây một vài vấn đề đã lần lượt bại lộ ra, tỉ như SCM hệ thống khai phát, Đường Tống trình độ kỹ thuật, gặp không công bằng.
+Từ Lâm liếm liếm đôi môi khô khốc, sắc mặt hơi trắng bệch, nàng có một loại trực giác, có thể thật muốn xảy ra chuyện.
+Mỉm cười tư bản cũng không phải con cừu nhỏ, mà là một đầu chân chính mãnh hổ, nhân sự, tài vụ hai cái trọng yếu bộ môn, bọn hắn chưa hẳn không có thay người dự định.
+Bây giờ có tốt như vậy mượn cớ, chính mình đứng mũi chịu sào.
+Ngồi ở trong góc Điền Tĩnh thè lưỡi, có chút thất vọng.
+Đường Tống cũng thật là, về công ty làm CTO thật tốt.
+Tiết sau trong khoảng thời gian này, công ty biến hóa rất lớn, một đoàn đay rối.
+Nàng cái này tiền lương chủ quản mỗi ngày vội vàng muốn chết, hôm qua còn đang làm thêm giờ, căn bản không rảnh tìm Đường Tống Học ghita.
+Bất quá nàng ngược lại là cố ý mua một cái, quay đầu chờ trong nhà không có người, có thể để hắn đến nhà mình chơi, thuận tiện dạy mình chỉ pháp.
+Nghĩ tới đây, nàng cắn môi một cái, cảm giác trong lòng ngứa một chút.
+Lung lay đầu, đem những cái kia loạn thất bát tao ý niệm dứt bỏ.
+Điền Tĩnh cầm điện thoại di động lên, mở ra WeChat.
+Trước tiên cho Đường Tống phát cái tin, nói ra kỹ thuật Chi Trì Bộ tình trạng trước mắt.
+Tiếp lấy lại mở ra náo nhiệt"Lần thứ hai vẻ đẹp"Group chat.
+Đại lão Tình Tình đang tại giảng thuật chính mình gần nhất động thái.
+Mình tại vì nhà kia công ty trang phục cung cấp pháp luật viện trợ quá trình bên trong, nhận lấy công ty cao quản quấy rối cùng truy cầu, giấu ở sau lưng chính là nữ nhân kia, còn chụp mấy bức bọn hắn cùng nhau ăn cơm, uống rượu ảnh chụp.
+Hắn tổng giám đốc tình nhân dưới cơn nóng giận, trực tiếp thu mua nhà kia công ty trang phục cổ phần, trở thành đại cổ đông, để cho vị kia cao quản quỳ xuống đất cầu xin tha thứ.
+Bất quá ở trong quá trình này, giữa bọn hắn cũng xảy ra kịch liệt tranh cãi.
+Tổng giám đốc thậm chí tuyên bố muốn để nàng luật sở đóng cửa, để cho Tình Tình ngoan ngoãn làm một mình hắn sủng vật.
+Nhìn thấy như thế ly kỳ khúc chiết kinh nghiệm, Điền Tĩnh con mắt lóe sáng lấp lánh.
+Bắt đầu ở trong đám đi theo bày mưu tính kế đứng lên.
+Mặc dù tại phương diện tình cảm là thái kê, nhưng nàng liền yêu góp loại này náo nhiệt.
+"Đông đông đông "Cửa phòng làm việc bị gõ vang.
+Điền Tĩnh vội vàng ngồi nghiêm chỉnh, cẩn thận tỉ mỉ nhìn xem trên máy tính Excel văn kiện.
+Ngay sau đó, chủ tịch trợ lý đi đến, nói,"Từ tổng giám, 10 giờ tổ chức cấp lãnh đạo hội nghị, ngay tại phòng họp lớn, làm ơn nhất định có mặt."
+Từ Lâm giật mình trong lòng, lập tức nói,"Tốt, ta chuẩn bị một chút."
+"Ong ong ong "Điện thoại điên cuồng chấn động.
+Đường Tống hướng các đồng nghiệp báo cho biết một chút, quay người đi ra phòng họp.
+Tiếp thông điện thoại.
+Đối diện truyền đến một đạo có chút quen thuộc trung niên giọng nam, ngữ khí vô cùng nhiệt tình,"Uy, là Đường Tống đúng không. Ha ha, ta là Phùng Trung Bình."
+"Ngươi tốt, Phùng tổng."Đường Tống con mắt mở to chút, trên mặt lộ ra kinh ngạc thần sắc.
+Đối với vị này cẩm tú thương mại CEO, hắn ấn tượng rất không tệ.
+40 nhiều tuổi du học về thạc sĩ, từng có nhiều năm hải ngoại kinh nghiệm làm việc, mỗi ngày tinh lực dồi dào, danh xứng với thực cuồng công việc, cẩm tú thương mại hảo đãi ngộ cũng là hắn nhậm chức sau mới kéo lên.
+Danh tiếng rất tốt, là một vị vô cùng xứng chức tổng giám đốc.
+Phùng Trung Bình ngữ khí thân thiết nói,"Đường Tống, liên quan tới phía trước SCM hệ thống, cùng với Trần Vân mạnh chuyện, ta đã hiểu rõ rõ ràng. Vô cùng xin lỗi nhường ngươi chịu đến không công bình như vậy đối đãi, chuyện này công ty sẽ xử lý tốt. Ta cũng thay công ty nói với ngươi âm thanh thật xin lỗi."
+"Cảm tạ Phùng tổng, cẩm tú thương mại là một nhà hảo công ty, ta một mực mang lòng cảm kích."Bản thân hắn đối với cẩm tú thương mại là không có bất kỳ cái gì ý kiến.
+Nhân tính hóa quản lý, công việc ổn định, không tệ tiền lương đãi ngộ.
+"Vậy là tốt rồi, lần này điện thoại cho ngươi, kỳ thực là muốn mời ngươi đảm nhiệm công ty cố vấn kỹ thuật, kiêm chức CTO, tiền lương dựa theo chính thức nhân viên thi hành."Phùng Trung Bình dừng lại một chút, chờ Đường Tống tiêu hóa hắn mà nói, tiếp tục nói,"Trần Vân mạnh không tuân theo qui chế xí nghiệp của công ty, trước mắt cũng tại đi rời chức quá trình. Chúng ta sẽ vì kỹ thuật ủng hộ sự nghiệp bộ một lần nữa thông báo tuyển dụng một vị tổng thanh tra, ngươi chỉ cần phụ trách chưởng khống đại phương hướng liền có thể."
+Đường Tống ngẩn người, lại là một phần kiêm chức?
+Bất quá cái này cái gọi là cố vấn kỹ thuật rõ ràng chính là treo cái tên, dù sao có chuyên môn tổng thanh tra phụ trách cụ thể nghiệp vụ.
+Đãi ngộ tốt như vậy, như thế thái quá điều kiện, trăm phần trăm là mỉm cười tư bản phát lực, bức bách ban giám đốc làm ra thỏa hiệp.
+Nói không chừng còn là kim thư ký thụ ý.
+Nghĩ nghĩ, Đường Tống nói,"Tốt Phùng tổng, ta đồng ý đảm nhiệm công ty cố vấn kỹ thuật."
+Bây giờ mỉm cười tư bản là công ty cổ đông, miễn cưỡng cũng coi như là xí nghiệp của mình, chiếm chút tiện nghi cũng không có gì.
+Phùng Trung Bình đối với cái này tựa hồ cũng chẳng suy nghĩ gì nữa, ôn thanh nói,"Vậy trước tiên dạng này, chờ ngươi có rảnh rỗi tới công ty ký tên hợp đồng.
+Còn có tân nhiệm tổng thanh tra ứng cử viên, trước mắt chúng ta đã ủy Tod tụ nhân hợp tiến hành thông báo tuyển dụng.
+Ngươi xí nghiệp hòm thư đã một lần nữa kích hoạt, người ứng cử tin tức sẽ đồng bộ phát đến ngươi trong hộp thư, có ý kiến tùy thời có thể nói ra."
+"Tốt, cảm tạ Phùng tổng, gặp lại."
+"Gặp lại."
+Cúp điện thoại, Đường Tống lắc đầu cười khẽ, quay người trở lại phòng họp,"Đến đây đi, chúng ta tiếp tục họp."
+Cao Mộng Đình đem PPT lật đến trang kế tiếp, nói,"Chủ bá trợ lý Hà Lệ Đình, năm nay 23 tuổi, có 2 năm kinh nghiệm làm việc, dáng người nhan trị điều kiện rất không tệ, ngẫu nhiên cũng biết xuất kính làm phó truyền bá, năng lực phản ứng mạnh, am hiểu điều tiết trực tiếp bầu không khí."
+Giới thiệu xong vị cuối cùng người ứng cử, Cao Mộng Đình nói,"Phía trên 6 tên, chính là sướng mây truyền thông nữ trang loại mắt tổ toàn bộ thành viên, trước mắt bác mới anh duệ đã cùng bọn hắn đạt tới hiệp nghị, xác định sẽ toàn bộ nhậm chức."
+Đường Tống nhìn xem đoàn đội danh sách, cười nói,"Đều rất không tệ, có như thế một cái thành thục mang hàng đoàn đội, chúng ta trực tiếp hẳn là rất nhanh liền có thể đi lên quỹ đạo."
+Cao Mộng Đình có chút rầu rĩ nói,"Bây giờ vấn đề duy nhất chính là rời chức thời gian, ngoại trừ vận doanh Lưu Nhân Kiệt đã rời chức, những người khác có thể sẽ bị sướng mây truyền thông cứng rắn kéo lấy."
+Trực tiếp đào nhân gia cả một cái đoàn đội, công ty lãnh đạo nhất định sẽ có tính khí, làm không tốt liền sẽ kéo 1 cái nguyệt lại thả người.
+"Không việc gì, tin tưởng bác mới anh duệ!"Đường Tống ngữ khí chắc chắn nói,"Bọn hắn nói có thể tuần này thông báo tuyển dụng đầy đủ, kia tuyệt đối không có vấn đề."
+Nhìn xem Đường Tống bộ dáng tự tin, Cao Mộng Đình cũng nhẹ nhàng thở ra, đối với mình đối tác, nàng trăm phần trăm tín nhiệm.
+Cẩm tú thương mại.
+Hội nghị cấp cao sau khi kết thúc, 3 đầu thông tri xuất hiện tại các công nhân viên xí nghiệp trong hộp thư.
+Người vượn lực tư nguyên bộ tổng thanh tra từ lâm, điều nhiệm tài nguyên nhân lực kế hoạch cùng phát triển bộ chủ quản, tân nhiệm tổng thanh tra ngày mai nhậm chức.
+Nguyên kỹ thuật Chi Trì Bộ tổng thanh tra Trần Vân mạnh đã rời chức, tân nhiệm kỹ thuật ủng hộ sự nghiệp bộ quản lý cuối tuần nhậm chức.
+đường tống chính thức đảm nhiệm công ty cố vấn kỹ thuật, kiêm nhiệm CTO, toàn diện phụ trách công ty kỹ thuật đoàn đội.
+Tài nguyên nhân lực & Hành chính văn phòng.
+Từ lâm thất hồn lạc phách ngồi ở trên vị trí công tác, cảm giác chính mình trở thành tư bản đánh cờ ở giữa con rơi, gặp phải tai bay vạ gió.
+Lưu Tuệ Tuệ con mắt lấp lóe, vội vàng cấp Đường Tống phát đầu WeChat, chúc mừng hắn thăng chức tăng lương, đảm nhiệm CTO.
+Điền Tĩnh cố nén không có"Ha ha"Cười ra tiếng, trong đầu đã không nhịn được bắt đầu suy nghĩ miên man.
+Kỹ thuật Chi Trì Bộ chỗ văn phòng khu.
+Đỗ Thiếu Khải nhe răng trợn mắt, đứng ngồi không yên, cảm giác như nhật cẩu, làm sao đều không nghĩ tới sự tình sẽ phát triển đến một bước này.
+Chuyện cho tới bây giờ, chỉ có thể rời chức hoặc điều cương.
+Tiếp tục tại kỹ thuật Chi Trì Bộ đợi, nói không chừng ngày mai"đoàng"Một chút, thu đến cái mới nhu cầu, độc lập khai phát một cái taobao lưới.
+Bây giờ cẩm tú thương mại sắp cất cánh, bao nhiêu cổ đông, cao quản muốn đi bên trong nhét người, còn có Điền Tĩnh cái này bạch phú mỹ chờ lấy hắn truy, rời chức thật sự không cam tâm.
+Còn lại chỉ có thể điều cương, chính mình cô phụ là phụ trách con đường nghiệp vụ phó tổng giám đốc, chức vị so Đường Tống cái này kiêm chức CTO cao hơn một cái tầng cấp, chỉ cần mình điều chỉnh đến con đường bộ nghiệp vụ, chắc hẳn hắn cũng lấy chính mình không có cách nào.
+Hồ Minh Lệ sắc mặt ửng hồng, kích động toàn thân run rẩy, giống như là đạt đến cái nào đó đỉnh điểm tựa như.
+Trực tiếp giơ điện thoại di động lên, đem các đồng nghiệp phản ứng chụp lại, chia sẻ cho Đường Tống,"Đường tổng, xem như ngươi tuyệt đối thân tín, ta sẽ giúp ngươi giám sát toàn bộ đoàn thể. Vẫn còn ấm mềm bên này, ngươi yên tâm, có cái gì tình báo ta sẽ lập tức chia sẻ cho ngươi."
+Phát xong tin tức, lại đem bưu kiện Screenshots đến khuê mật trong đám.
+Nhắn lại nói,"@ Tráng tráng, Đường Tống không được rồi! Bây giờ trở thành công ty của chúng ta CTO, ta đại lãnh đạo, lương một năm 50 vạn khởi bộ."
+Phía trước mặc dù biết Đường Tống trong nhà có tiền, mở 40 vạn xe BMW, chính mình lập nghiệp, nhưng rung động còn kém rất rất xa 25 tuổi công ty cao quản.
+Cẩm tú thương mại là Yến thành trang phục nghề nghiệp long đầu, theo mỉm cười vốn liếng gia nhập vào, Đường Tống tương lai bất khả hạn lượng.
+【 Trương Tử Kỳ,"25 tuổi CTO, điều kiện gia đình hảo, lại cao lại soái, cái này đã xem như trong người bình thường trần nhà, @ Tráng tráng, ngươi thực sự là gặp vận may, ta muốn chua chết được."】.
+【 Trương Tử Kỳ,"Cẩu phú quý chớ quên đi, tỷ muội tương lai liền dựa vào ngươi bảo bọc."】.
+Hồ Minh Lệ cắn răng trả lời,"Tráng tráng ngươi cũng đừng quên, hắn là ta giới thiệu cho ngươi! Các ngươi đối với ta phụ trách!"
+Lập tức 28 tuổi nàng, vừa lúc là đến lúc lập gia đình vừa dục tuổi tác, vẫn là tầng dưới chót kỹ thuật cương vị, về sau tìm việc làm sẽ đặc biệt khó khăn.
+Mà nàng lại không có năng lực cùng quan hệ xoay nòng lý cương vị, vẫn luôn rất lo nghĩ.
+Cùng nàng đồng dạng lo âu còn có niên linh không sai biệt lắm mềm mại cùng Trương Tử Kỳ hai cái này khuê mật.
+Bây giờ hy vọng đang ở trước mắt, sao có thể không kích động.
+"Leng keng "
+【 Mềm mại,"Ta về nhà thay quần áo khác."】.
+, Tấu chương xong,

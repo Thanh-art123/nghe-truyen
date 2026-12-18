@@ -1,0 +1,63 @@
+Chương 4. Thành lập nhân vật (3)
+
+Chương 04; Thành lập nhân vật (hạ)
+Chỉ là thật nhìn xem sáu đại thuộc tính, Triệu Húc lại không khỏi nhức đầu.
+Toàn bộ buổi chiều, hắn đã sớm trong đầu cấu tứ qua vô số thuộc tính phân phối hình tượng, ngược lại là nghề nghiệp lộ tuyến hắn rất nhanh liền xác định.
+Đã từng hắn, tỉnh tỉnh mê mê mới vào trò chơi thời điểm, hắn đồng học vì để cho hắn nhanh chóng vào tay, đề cử cho hắn chính là Chiến Sĩ loại nghề nghiệp này, nhập môn độ khó thấp nhất, huấn luyện thời gian ngắn nhất.
+Bình thường vài giờ đến một ngày liền có thể xuất sư.
+Mà sử dụng pháp thuật Pháp Sư, Mục Sư những nghề nghiệp này, rất nhiều Player ngay từ đầu liền kẹt tại học tập pháp thuật quá trình, thậm chí Chiến Sĩ lên tới cấp 2, đều có Pháp Sư Player còn chưa hoàn thành pháp sư học đồ huấn luyện.
+Tương đương với một mực kẹt tại tân thủ quá trình nơi đó.
+Chỉ là sau đó xuyên qua đến chân thực Arthur thế giới, Triệu Húc mới chậm rãi biết, cái này thời đại, có thể thi pháp, mới là có nói quyền.
+Pháp thuật cấp bậc có thể tới trong truyền thuyết cấp chín, đó mới là có quyền biểu quyết, nói năng có khí phách loại kia.
+Nghề nghiệp chiến sĩ đến cuối cùng, so với pháp gia cùng mục gia, cùng tạp binh cũng không kém là bao nhiêu.
+Bởi vậy Triệu Húc rất kiên định hắn muốn tuyển Pháp Sư, dù là hắn bởi vậy không có cách nào theo kiếp trước Chiến Sĩ kinh nghiệm, cái kia cũng không thèm quan tâm.
+Nếu như hắn cái này tài khoản đúng là song tinh anh nghề nghiệp, vậy hắn nghề thứ hai, cũng chỉ sẽ tuyển Mục Sư.
+Hắn chính là muốn tại pháp thuật trên con đường này đi đến cùng, bởi vì hắn ở phía sau đến mạo hiểm kinh lịch bên trong, đã từng gặp qua quá nhiều pháp thuật là chân lý hiện tượng.
+Chỉ là Pháp Sư thi pháp mấu chốt thuộc tính là trí lực, Mục Sư thi pháp mấu chốt thuộc tính là cảm giác.
+Cái này tất nhiên dẫn đến thuộc tính phân tán, kiếp trước những cái kia tận sức tại Pháp Sư Player, trí lực thuộc tính không nói 17, 18 điểm, 16 điểm tối thiểu vẫn là muốn cam đoan.
+Nếu là hắn dám đồng thời đem trí lực cảm giác thuộc tính đều nện vào 18 điểm, cái kia 32 điểm mua tại chỗ liền phải xài hết.
+Nếu là đều tăng lên tới 16 điểm, thì phải tốn hao 20 điểm mua, đồng dạng đại giới không ít.
+Bởi vì dạng này 12 điểm mua dù là điểm trung bình cho bốn cái thuộc tính, cái khác thuộc tính cũng mới từ 8 điểm tăng lên tới 11 điểm, liền điều chỉnh giá trị đều vớt không lên.
+Arthur tất cả liên quan đến mô hình tính toán tham số, mỗi khi cần điều động thuộc tính giá trị, đều là áp dụng thuộc tính điều chỉnh giá trị
+Thuộc tính điều chỉnh giá trị chính là thuộc tính giá trị giảm đi 10 kém, lại chia cho 2.
+Tỉ như 10 điểm lực lượng, như vậy lực lượng điều chỉnh giá trị tự nhiên là 0, 12 lực lượng, điều chỉnh giá trị thì là 1.
+Mà nơi này nhất hố địa phương, chính là số lẻ sẽ không thường bỏ, cũng chính là 11 lực lượng, điều chỉnh giá trị vẫn như cũ là 0.
+Nhưng là một khi có 12 lực lượng, như vậy lực lượng điều chỉnh giá trị là +1, thì sẽ vì lực công kích mang đến +1, cũng chính là nhất trực quan tuyến tính công kích xác suất thành công lên cao 5%.
+Bởi vậy, tại đại đa số người ban đầu thuộc tính cũng sẽ không rất nhanh biến động dưới tình huống, 11, 13, 15 loại này thuộc tính giá trị, trên thực tế cùng 10, 12, 14 tại tính toán tham số bên trên là đồng dạng, cái này tại sơ kỳ liền sẽ tương đối thua thiệt.
+Bất quá Triệu Húc vẫn như cũ muốn cân nhắc muốn hay không thiết lập số lẻ thuộc tính giá trị
+Bởi vì mỗi cấp 4 liền có thể thu hoạch được một lần thuộc tính giá trị tăng lên, lúc này liền có thể đem số lẻ thuộc tính giá trị đề thăng làm số chẵn.
+Trí lực chỉ điểm mua đến 17 thuộc tính giá trị, đợi đến cấp 4 lại đề thăng thuộc tính, thì trực tiếp 18 điểm trí lực.
+Dạng này liền có thể tại sơ kỳ tiết kiệm 3 điểm điểm mua, không cần phải nhắc tới lên tới 18 thuộc tính giá trị, từ đó đặt ở khác thuộc tính, chỉ cần không có vượt qua 14 thuộc tính giá trị, cái kia trên cơ bản đều là 1 điểm mua đổi 1 thuộc tính có lời mua bán, 3 điểm mua chính là 3 điểm thuộc tính.
+Triệu Húc kiếp trước cũng nghe qua, những pháp sư kia, trên cơ bản thăng cấp lấy được điểm thuộc tính, đều là nện vào trí lực bên trên, sẽ không còn có ý khác.
+Hắn trước mắt khốn cảnh chính là, hắn dù là nhìn thấy khảo thí tài khoản điều khoản, biết hắn đây là khảo thí tài khoản, nhưng cũng vẫn như cũ không có cách nào xác định hắn trước mắt cái này tài khoản thật là song tinh anh tài khoản.
+Hắn tại xác nhận bản thân là song tinh anh tài khoản trước đó, hắn liền phải trước quyết định thuộc tính phân phối.
+Mà thuần Pháp Sư cùng Pháp Mục song tu, cũng chính là thần ảo song tu,
+Tại điểm thuộc tính phân phối là không giống.
+Một khi phía sau hắn tài khoản không phải song tinh anh tài khoản, vậy hắn liền phải cân nhắc thoáng cái cái này tài khoản khảo thí nội dung còn có đáng giá hay không đến hắn chơi tiếp tục.
+Sớm tại giữa trưa Triệu Húc liền làm tốt dự bị thủ đoạn, mua 599 xa hoa bản.
+Chỉ cần hắn đêm mai trước 24 giờ đăng lục, hắn vẫn như cũ có thể hưởng thụ 32 điểm mua.
+Đối mặt cái này lựa chọn khốn cảnh, Triệu Húc thoáng nhíu nhíu mày, lập tức cắn răng, thôi, lớn không được liền một lần nữa mở mới số.
+Kiểm tra này tài khoản, đương nhiên phải hướng tỉ lệ lợi ích cao nhất phương hướng đi cược.
+Lập tức Triệu Húc lập tức liền phân phối lên điểm thuộc tính tới.
+Lực lượng không tốn phí điểm mua, vẫn như cũ bảo trì 8 thuộc tính giá trị, mặc dù hắn gặp qua tự thân tác chiến cũng rất hung hãn Chiến Mục, bất quá đồng thời cũng là Pháp Sư hắn khẳng định một mực thi pháp, cũng không động tác đi công kích, cho nên trực tiếp liền một tuốt đến cùng.
+Nhanh nhẹn thì tốn hao 5 điểm mua tăng lên tới 13 thuộc tính giá trị, thuộc tính này liên quan đến trước công, phòng ngự cùng phản xạ miễn trừ, Triệu Húc hay là rất cho mặt mũi.
+Thể chất, Triệu Húc kiếp trước Chiến Sĩ chính là lực thể song 16, hắn biết rõ bản thân nhiều lần có thể sống sót, chính là dựa vào cái này +3 thể chất điều chỉnh giá trị thêm ra đến cái kia mấy điểm HP, bởi vậy hắn rất kiên định tốn hao 6 điểm mua, tăng lên tới 14 thuộc tính, cái này thể chất tại Pháp Sư quần thể, cũng coi như hợp cách. Thậm chí nói đến, hắn +2 thể chất điều chỉnh giá trị, liền so với người bình thường 10 thuộc tính +0 điều chỉnh giá trị còn mạnh lên hai cái cấp bậc.
+Trí lực, Triệu Húc không có gì để nói nhiều, pháp thuật miễn trừ độ khó cùng ngoài định mức chỗ pháp thuật đều từ nó quyết định, Triệu Húc cho tốn hao 10 điểm mua, tăng lên tới16 thuộc tính. Nó vào hôm nay hiểu công việc Pháp Sư quần thể bên trong, khẳng định không cao lắm, nhưng là đối với chúng sinh Pháp Sư quần thể, cũng hoàn toàn nói còn nghe được.
+Cảm giác, Triệu Húc thì là do dự một chút, chỉ phí 6 điểm mua tăng lên tới14 thuộc tính.
+Ngược lại là mị lực cái này không đáng chú ý thuộc tính, hắn cũng tốn phí 5 điểm mua tăng lên tới 13 thuộc tính.
+Cuối cùng Triệu Húc thuộc tính như sau
+Lực lượng; 8(1)
+Nhanh nhẹn; 13(+1)
+Thể chất; 14(+2)
+Trí lực; 16(+3)
+Cảm giác; 14(+2)
+Mị lực; 13(+1)
+Nhìn xem bản thân cuối cùng giao diện thuộc tính, nhất là trong dấu ngoặc điều chỉnh giá trị, Triệu Húc trầm mặc sau đó, liền trực tiếp xác nhận.
+Cứ việc mị lực tại sau khi xuyên việt, thật sẽ ảnh hưởng mỗi người bề ngoài khí chất, cùng người khác đối đãi độ hảo cảm của mình.
+Nhưng là đối với cầu mệnh quan trọng Triệu Húc, cái này đều không phải quyết định yếu tố, sau khi xuyên việt Arthur, cho dù là hắn loại này có nghề nghiệp đẳng cấp Mạo Hiểm Giả, đều trôi qua bấp bênh, chớ nói chi là người bình thường.
+Dùng hủy dung đại giới đổi lấy sống sót, Triệu Húc cũng sẽ không do dự, chớ nói chi là bề ngoài loại này.
+Chân chính để hắn quyết định đem phân phối cho cảm giác điểm mua chuyển di cho mị lực, là bởi vì hắn mơ hồ nghe qua một vị nào đó Đại Thần thuyết pháp, mị lực thuộc tính đối với Mục Sư mà nói, có không giống bình thường ý nghĩa.
+Kiếp trước đối với pháp hệ nghề nghiệp hoàn toàn người ngoài ngành, không biết ý nghĩa này ý vị như thế nào, nhưng hắn cuối cùng tại thuộc tính phân phối bên trên lựa chọn tin tưởng cái kia thuyết pháp.
+"Đông, đông, đông. . ."
+Nguyên bản trầm tĩnh sáng sinh điện đường, tại hắn phân phối xong thuộc tính về sau, truyền đến tiếng chuông du dương, quanh quẩn tại toàn bộ khu vực bên trong.
+"Mời Player đạp lên thang trời, chuẩn bị tiến hành nghề nghiệp lựa chọn."
