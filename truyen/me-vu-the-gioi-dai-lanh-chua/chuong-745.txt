@@ -1,0 +1,131 @@
+Chương 739. Tiến giai về sau
+
+Chương 739; Tiến giai về sau
+"Người chơi; Địch Phong.
+Số hiệu; 12345678
+Đẳng cấp; 7
+Kinh nghiệm; (600/1100)
+Thuộc tính; Lực lượng; 12 (lực lượng chiến sĩ; Lực lượng tăng lên để ngươi sức chiến đấu trở nên càng mạnh, lực lượng của ngươi thuộc tính ngoài định mức gia tăng một điểm.)
+Thể chất; 12 (ngoan cường sinh mệnh lực; Thân thể cường kiện, để ngươi có tràn đầy sinh mệnh, sinh mệnh lực của ngươi cùng sinh mệnh tốc độ khôi phục được đến tăng lên.
+Người chơi HP ngoài định mức gia tăng 10% sinh mệnh hồi phục tốc độ tăng lên 10%.)
+Nhanh nhẹn; 8+1
+Tinh thần; 15 (tinh thần tăng phúc; Tinh thần của ngươi càng thêm cường đại. Hiệu quả; Tinh thần +1.)
+Mị lực; 6
+Bóng đen đấu khí; 1000/1000
+Huyết mạch; Nhân loại bình thường.
+Nghề nghiệp; Bóng đen đầm lầy kỵ sĩ; Nắm giữ ám ảnh lực lượng đầm lầy kỵ sĩ, có thể thuần thục vận dụng bóng tối, thủy, thổ thuộc tính đều hỗn hợp đấu khí, bộc phát ra các loại năng lực kỳ lạ.
+Công pháp; Công pháp; Cơ sở kỵ sĩ hô hấp pháp; (3/3) chung ba tầng, mỗi một tầng gia tăng một điểm thuộc tính cơ sở. Thể chất +2, lực lượng +1.
+Bóng đen đầm lầy kỵ sĩ hô hấp pháp; (1/9) khí hậu thuộc tính kỵ sĩ hô hấp pháp, có thể tăng lên kỵ sĩ khí hậu thuộc tính đấu khí. Nên hô hấp pháp vì tiến giai hô hấp pháp, có thể một đường thẳng tới thần minh cấp độ.
+Kỵ sĩ hô hấp pháp tổng cộng Cửu giai, mỗi Nhất giai tiến giai đều cần tương ứng thuộc tính đạo cụ. Đang hấp thu đạo cụ lực lượng, có thể đột phá, đồng thời thu hoạch được tương ứng tăng lên.
+Kỹ năng; Kỵ sĩ đấu khí; Có được siêu phàm lực lượng, có thể khống chế tự thân đấu khí. Kỵ sĩ trong đấu khí ẩn chứa Thổ thuộc tính cùng Thủy thuộc tính, có siêu phàm năng lực.
+Liên trảm, gai nhọn, ngủ say, cuồng bạo xé rách.
+Bóng tối không gian; Ngươi có được một cái bóng tối không gian làm thân thể của mình một bộ phận, ngươi có thể đem toàn bộ bóng tối không gian vung chi như cánh tay.
+Ám lưu cuồn cuộn; Tiêu hao đấu khí, để tự thân sinh mệnh lực cấp tốc khôi phục, thương thế gia tốc khép lại, đồng thời tại thân thể chung quanh hình thành một tầng bóng tối thuộc tính hộ thuẫn.
+Ám Nham sa y; Tiêu hao đấu khí, chế tạo ra một tầng đấu khí sa y, ngăn cản tự thân tiếp nhận tổn thương, đồng thời bắn ngược bộ phận tổn thương.
+Cuồn cuộn ám nước; Trảm kích bổ sung Thủy thuộc tính năng lượng ba động, bao trùm địch nhân, để cho địch nhân cảm giác đạo ở trong nước chiến đấu, có đụng vào tỉ lệ để mục tiêu chết chìm cùng đâm mù.
+Sức sống trái tim; Bị động, sinh mệnh +5% thể lực +5% sinh mệnh tốc độ khôi phục +5%.
+Trang bị; Tro tàn kỵ sĩ kiếm, Tấn Mãnh Long giáp chân, lực lượng giáp tay, bụi đen chiến giáp.
+Đạo cụ; Tuyền Thủy chi nguyên, Thanh Thạch Nham Mẫu."
+Lần này tiến giai, để Địch Phong thực lực bản thân biên độ lớn tăng lên, sức chiến đấu đã là bằng được cấp mười trở lên hai lần tiến giai người chơi.
+Trừ bỏ thuộc tính tăng lên, Địch Phong bóng tối không gian cũng là một cái cực kì năng lực cường hãn.
+Đầu tiên, Địch Phong có thể đem thân thể của mình trốn vào bóng tối trong không gian, đồng thời tiêu hao cực kì thưa thớt, tựa như là hô hấp.
+Đồng thời, bởi vì bóng tối không gian bản thân không phải hiện thực không gian, Địch Phong tại bóng tối trong không gian, có thể chứ bóng tối không gian xuyên thấu vách tường, từ đó tại mặt bóng tối tiến tới vào bịt kín không gian nội bộ, xuyên qua vách tường.
+Mà lại, Địch Phong còn có thể đem địch nhân kéo vào chính mình bóng tối không gian, chỉ cần địch nhân không có phá hư không gian năng lực, như vậy liền sẽ bị vây chết tại bóng tối không gian.
+Đồng thời, bóng tối không gian bản thân có bóng tối thuộc tính, cùng thế giới hiện thực bóng tối liên hệ, Địch Phong tiến vào bóng tối trong không gian, có thể tại trong bóng tối xuyên qua, theo cái khác có bóng tối địa phương rời đi.
+Địch Phong còn có thể đem chính mình bóng tối không gian hình chiếu đến thế giới hiện thực, hình thành một cái bóng tối lĩnh vực, tại cái này lâm thời lĩnh vực bên trong, Địch Phong có thể làm được tùy ý xuyên qua, đồng thời đối với địch nhân tiến hành áp chế.
+Bóng tối không gian tự mang Nhược Thủy vết nứt không gian hỗn hợp năng lượng cũng bị Địch Phong điều động, bày ra nguyên tố cạm bẫy, hình thành đối với địch nhân vây giết.
+"Cái này thật là một cái gần như hoàn mỹ năng lực."
+Địch Phong đang bế quan trong phòng ngốc trọn vẹn ba ngày thời gian, đem chính mình bóng tối không gian năng lực một chút xíu khai phát đi ra, các loại thần kỳ năng lực để Địch Phong càng ngày càng hưng phấn.
+Năng lực như vậy, lại phối hợp Địch Phong bản thân liền tương đối cường đại thuộc tính, có thể nói tại ngang cấp chính là vô địch người chơi.
+"Tiếp xuống, tại nắm giữ mấy cái chiến kỹ, như vậy lực chiến đấu của ta liền hoàn thiện."
+Bởi vì tự thân thuộc tính nhiều một cái bóng tối thuộc tính, Địch Phong trước đó khai phát rất nhiều kỵ sĩ chiến kỹ, nhưng bây giờ đều có chút không phù hợp, cần lần nữa tiến hành điều chỉnh.
+Nhưng điều chỉnh như vậy, Địch Phong bản thể tại thu được hóa thân tin tức về sau, chỉ dùng rất ngắn thời gian, liền khai phát đi ra một loạt đầy đủ Địch Phong dùng đến Thần cấp kỵ sĩ chiến kỹ.
+Mà bây giờ, có đủ thực lực, Địch Phong đối với kỵ sĩ chiến kỹ học tập nắm giữ trở nên càng thêm cấp tốc. Hướng cục điều tra thỉnh cầu nghỉ ngơi, trong vòng một tháng sau đó trong thời gian, Địch Phong một mực tại học tập kỵ sĩ chiến kỹ.
+Mượn nhờ thân thể cường hãn tố chất, một cái tiếp một cái kỵ sĩ chiến kỹ bị nắm giữ.
+"Đấu khí trảm; Tiêu hao đấu khí, tại trảm kích bên trong rót vào đấu khí, hình thành to lớn trảm kích."
+"Bóng tối gai nhọn; Lưỡi kiếm hướng về phía trước, đột nhiên bộc phát ra có thể xuyên qua nham thạch như lợi kiếm khí."
+"Vững như thành vách tường; Đại lượng đấu khí ở trước mặt ngưng kết, hình thành nặng nề như tường thành phòng ngự năng lượng "
+"Bóng tối chậm chạp; Triệu hoán bóng tối ra đối thủ đến, Địch Phong mở miệng nói "
+"Nham trảm; Chiến kỹ vì Nham thuộc tính đánh ngất xuyên thấu tổn thương."
+"Bóng đen đầm lầy; Đấu khí khuếch tán, tại tự thân bốn phía hình thành bóng đen đầm lầy lĩnh vực, để bốn phía địch nhân lâm vào trong đó. Nên chiến kỹ cùng bóng tối không gian phối hợp, uy lực có thể gấp bội điệp gia."
+Một tháng nắm giữ nhiều cái kỵ sĩ chiến kỹ, dạng này nghề nghiệp kỹ năng, nếu như là sách kỹ năng học tập, một quyển sách liền cần một hai ngàn thậm chí là cao hơn giáng lâm điểm.
+Tại tháng này cuối cùng một ngày, Địch Phong mới từ phòng bế quan đi ra, đi tới đội ngũ tập hợp phòng bế quan bên trong, lúc này đội ngũ, trừ bỏ nguyên bản bốn người, còn có phần phối đến ba cái người mới.
+Lúc này, ba cái người mới mới vừa vặn hoàn thành một cái giáng lâm nhiệm vụ, vẫn là không có bao nhiêu thực lực.
+Bất quá, sói xám cùng nhanh chóng Ảnh cũng đều hoàn thành riêng phần mình tiến giai nhiệm vụ.
+Sói xám nhiều một cái cùng chính mình sủng thú đồng bạn dung hợp đồng hóa kỹ năng, có thể hóa thân thành người sói, bộc phát ra lực chiến đấu mạnh mẽ.
+Mà nhanh chóng Ảnh, bản thân đối với Phong nguyên tố khống chế mạnh hơn, đơn thể tổn thương biên độ lớn tăng lên.
+Đây chính là hai người đối với tiến giai trong nhiệm vụ hoàn thành cường hóa, trừ bỏ mạnh hữu lực kỹ năng, hai người riêng phần mình đều chiếm được nhất định thuộc tính tăng lên, sức chiến đấu trên phạm vi lớn tăng cường.
+"Rất tốt, các ngươi đều thuận lợi hoàn thành tiến giai nhiệm vụ." James nhìn xem Địch Phong, nhanh chóng Ảnh, tro Lang Tam người, cười nói.
+"Ba vị này là tiểu đội chúng ta người mới, thợ săn, nham thạch, rừng cây thợ săn."
+"Các ngươi tốt."
+Lẫn nhau giới thiệu một chút, rất nhanh, nhiệm vụ bắt đầu.
+Lần này, James tiểu đội có năm vị cấp năm trở lên người chơi, đồng thời Địch Phong hiện tại là cấp bảy người chơi, sánh vai bàn thạch cùng James, đi tới đội ngũ tuyến đầu.
+Đội ngũ sức chiến đấu tăng cường, tiếp xuống giáng lâm nhiệm vụ cũng trình độ nhất định tăng cường.
+Khi lại một lần nữa đi tới giáng lâm thế giới về sau, hoàn cảnh bốn phía biến thành một tòa ba tầng nham thạch tháp canh, tại tháp canh bốn phía, là một mảnh rừng rậm liếc mắt nhìn không thấy bờ cảnh.
+Chỉ có tháp canh hậu phương, có một đầu đường nhỏ xâm nhập rừng rậm.
+Vẻn vẹn theo cái này trong hoàn cảnh, đám người nhìn không ra cái gì, nhưng ngay lúc đó, tại mỗi người trên giao diện thuộc tính, nhiệm vụ nhắc nhở truyền đến, thông qua nhiệm vụ này nhắc nhở, đám người hiểu rõ lần này tình huống.
+"Nhiệm vụ chính tuyến; Rừng rậm tháp canh.
+Nhiệm vụ giới thiệu; Đây là một cái ở vào um tùm chỗ rừng sâu tháp canh, là đối kháng rừng rậm sinh vật tiền tuyến, sinh hoạt tại chỗ rừng sâu các sinh vật tập kích.
+Nhiệm vụ yêu cầu; Tại tháp canh thủ vững mười ngày, cho đến viện quân đuổi tới.
+Nhiệm vụ thời gian; Mười ngày.
+Nhiệm vụ ban thưởng; 200 điểm kinh nghiệm, 600 giáng lâm điểm.
+Thất bại trừng phạt; Điểm thuộc tính ngẫu nhiên khấu trừ năm điểm."
+"Nhiệm vụ chi nhánh; Phồn Mậu chi thú thợ săn. Nhiệm vụ giới thiệu; Tại cái này trong rừng rậm có đại lượng nhiễm um tùm chi mẫu lực lượng mãnh thú.
+Nhiệm vụ yêu cầu; Chém giết Phồn Mậu chi thú.
+Nhiệm vụ ban thưởng; Căn cứ Phồn Mậu chi thú thực lực thu hoạch được nhất định kinh nghiệm, giáng lâm điểm. Có tỉ lệ thu hoạch được trang bị, đạo cụ chờ."
+"Ở trong này thủ vững mười ngày."
+Giờ khắc này, tiểu đội tất cả mọi người nhìn xem rừng rậm này hoàn cảnh, tiếp xuống áp lực, nhất định là tương đối lớn.
+Um tùm chi mẫu, một cái mới vĩ đại chi chủ danh hiệu, vĩ đại như vậy chi chủ danh hiệu tại nhiệm vụ này bên trong đều sẽ liên quan đến, để Địch Phong đối với cái này giáng lâm trò chơi tầng sâu tình huống càng thêm hiếu kì.
+Mà bây giờ, khi nhìn đến nhiệm vụ về sau, Địch Phong nhìn xem nhiệm vụ chi nhánh, trong lòng có mục đích.
+Dựa vào hoàn thành nhiệm vụ chính tuyến, cái kia một chút xíu ban thưởng, còn chưa đủ Địch Phong trả nợ, muốn tại một cái nhiệm vụ trong thế giới đại lượng thu hoạch được ban thưởng, liền nhất định phải săn giết càng nhiều Phồn Mậu chi thú.
+Chỉ có dạng này, Địch Phong mới có thể có đầy đủ giáng lâm điểm trả nợ, còn có đủ mua một kiện Tam giai bóng tối thuộc tính tài liệu, hoàn thành chính mình hô hấp pháp tầng thứ hai tiến giai.
+Đó cũng là hơn ngàn giáng lâm điểm.
+"Trước nhìn một chút cái này trạm gác đi, dựa theo nhiệm vụ nhắc nhở, chúng ta chỉ cần ở trong này trông coi, cái kia Phồn Mậu chi thú cũng trở về tìm chúng ta."
+James đầu tiên mở miệng đạo.
+"Được."
+Một số người tiến vào tháp canh, toàn bộ tháp canh là một cái ba tầng tháp lâu, mỗi một tầng độ cao tại ba mét. Chỉnh thể kiến trúc vật liệu vì đá xanh đầu, mười phần nặng nề cùng kiên cố, đại môn cũng là một cái bọc sắt đại môn.
+Cửa sổ có ngón cái thô cây sắt tạo thành hàng rào, hơn nữa còn là hai tầng.
+Mà tại tháp canh nội bộ, có nhiều cái phòng trống, chiến trường tại hơn 200 bình. Chỉnh thể đến nói, cũng là một cái kiên cố pháo đài.
+Một đoàn người tham quan về sau, tiểu đội riêng phần mình lựa chọn một căn phòng, tiểu đội bảy người mỗi người đều có thể lựa chọn một căn phòng.
+Đem toàn bộ tháp canh tham quan một lần, tất cả mọi người tại lầu một đại sảnh tập hợp, James nói đến.
+"Hiện tại cái này tháp canh coi là một cái kiên cố công sự phòng ngự, bất quá chúng ta không biết Phồn Mậu chi thú thực lực, dạng này tháp canh đánh thắng được hay không còn là một vấn đề.
+Hiện tại, thừa dịp cái kia Phồn Mậu chi thú còn chưa có xuất hiện, tất cả mọi người có ý nghĩ gì không có."
+"Ta thực lực bây giờ tăng lên rất nhiều, đồng thời có thoát thân kỹ năng, hiện tại ta muốn một người đi trong rừng rậm xem xét một chút, chủ động tìm kiếm cái kia Phồn Mậu chi thú nhìn xem, làm cái điều tra."
+"Kỵ sĩ."
+Tại Địch Phong một bên, sói xám nói tiếp.
+"Một mình ngươi có thể chứ, có cần hay không phối hợp."
+"Đa tạ."
+Địch Phong hướng về sói xám cười cười, giải thích.
+"Ta thoát thân kỹ năng chỉ có thể đối với chính ta sử dụng, nếu như chúng ta nhiều người, thật gặp được nguy hiểm không tốt cùng một chỗ rút lui."
+Nói, Địch Phong một tay duỗi ra, ở trước mắt tất cả mọi người, Địch Phong đầu này cánh tay cứ như vậy biến mất, phảng phất là không tồn tại.
+Chỉ có Địch Phong cánh tay một đoạn có một tầng ẩn ẩn bóng tối đang lưu động.
+"Cái này, rất lợi hại."
+"Đây là làm sao làm được."
+"Xem ra kỵ sĩ ngươi thu hoạch được một cái không được năng lực."
+Địch Phong chiêu này triệt để là chấn nhiếp đến các đội hữu, nhìn xem Địch Phong cái này thần kỳ biến mất thuật, tất cả mọi người đối với Địch Phong có thể hay không đào tẩu không còn có một điểm nghi vấn.
+Bất quá Địch Phong năng lực này thuộc về là Địch Phong chính mình tư ẩn, nếu như Địch Phong không chủ động nói, những người khác cũng không tiện nghe ngóng.
+Nhưng Địch Phong tại hiện ra chính mình bóng tối không gian lúc, còn là đại khái miêu tả một chút liên quan tới bóng tối không gian năng lực, có thể ẩn tàng thân thể, tiến hành cự ly ngắn bóng tối truyền thuyết cùng chứa đồ năng lực.
+Chỉ là Địch Phong miêu tả năng lực như vậy, cũng làm cho các đội hữu một trận ao ước.
+Tương đối Địch Phong bóng tối không gian, James tiến giai cường hóa là James trang bị chi thư, bàn thạch là chỉnh thể phòng ngự tăng lên.
+Tính nhắm vào rất mạnh, nhưng không giống như là Địch Phong dạng này khó lường. Đương nhiên, Địch Phong bóng tối không gian cũng trước trước sau sau tốn hao Địch Phong hơn vạn giáng lâm điểm, lớn như thế tiêu hao người chơi căn bản là tích lũy không ra.
+"Tốt, như vậy kỵ sĩ ngươi cứ dựa theo ngươi ý nghĩ đi thôi, có vấn đề gì kênh đội ngũ liên hệ."
+Cuối cùng, James mở miệng nói.
+"Tháp canh tạm thời có chúng ta trông coi, ngươi đi điều tra một chút Phồn Mậu chi thú tình huống."
+"Tốt, nơi này liền giao cho ngươi, ta đi một chút liền về."
+Rời đi tháp canh, Địch Phong tiến vào trong rừng rậm.
+Lần này, có bóng tối không gian lật tẩy, Địch Phong cứ như vậy trắng trợn ở trong rừng rậm ghé qua, tại xâm nhập rừng rậm ước chừng hai cây số về sau, bốn phía rừng rậm trở nên có chút vặn vẹo.
+Nguyên bản hẳn là thẳng tắp thân cây trở nên thiên kì bách quái, tựa như là hài đồng vẽ xấu, quanh co khúc khuỷu, tùy ý chồng chất.
+Đồng thời, Địch Phong còn chứng kiến, một cái rễ cây mọc ra hai viên vặn vẹo cùng một chỗ thân cây. Còn có ở trên mặt đất giống như là cổng vòm thân cây vân vân.
+Quỷ dị như vậy rừng rậm, đủ để chứng minh tiếp xuống đối thủ cũng mười phần quỷ dị.
+"Um tùm chi mẫu, xem ra không giống như là đứng đắn gì thần."
+"Rống."
+Ngay tại Địch Phong chính mình chửi bậy um tùm chi mẫu lúc, trong rừng rậm, một trận tiếng thú gào truyền đến, rất nhanh, ở trước mặt Địch Phong, mấy đầu Phồn Mậu chi thú xuất hiện ở trước mặt của Địch Phong.
+"Đây chính là Phồn Mậu chi thú, quả nhiên là kì lạ."
+Ở trước mắt Địch Phong, Phồn Mậu chi thú bản thân là các loại dã thú ngoại hình, nhưng là những dã thú này đều có nguyên hình mấy lần lớn nhỏ.
+Tại những động vật này trên thân, từng cây rễ cây quấn quanh, còn có vặn vẹo nhánh cây cùng lá cây, thực vật cùng thân động vật thân hòa làm một thể, hình thành từng đầu Phồn Mậu chi thú.
+"Phồn Mậu chi thú; Khiêu chiến đẳng cấp 6."
+"Phồn Mậu chi thú; Khiêu chiến đẳng cấp 6."
+"Phồn Mậu chi thú; Khiêu chiến đẳng cấp 7."
+Lúc này ở trước mắt Địch Phong cái này ba đầu Phồn Mậu chi thú, một đầu hươu hình, hai đầu thỏ hình.
+Tại thông qua chính mình điều tra kỹ năng điều tra đến những này Phồn Mậu chi thú thuộc tính về sau, Địch Phong ngay lập tức đem chính mình điều tra đến thuộc tính gửi đi đến kênh đội ngũ.
+"Tiếp xuống, liền để ta thử một lần lực chiến đấu của các ngươi." Địch Phong cầm ra một thanh kỵ sĩ kiếm, thấp giọng nói.

@@ -1,0 +1,117 @@
+Chương 735. Tiến giai nhiệm vụ
+
+Chương 735; Tiến giai nhiệm vụ
+Tiến giai nhiệm vụ, tên như ý nghĩa, chính là người chơi tại nhất định giai đoạn muốn tiếp tục tăng lên nhất định muốn phát triển một cái nhiệm vụ.
+Tiến giai nhiệm vụ, chỉ có thể có một người tham dự, nhưng tại nhiệm vụ bên trong, lại có thể là nhiều người nhiệm vụ, cũng có thể là một mình nhiệm vụ.
+Nếu như tiến giai nhiệm vụ hoàn thành, liền có thể thu hoạch được tăng lên, mở ra từ trên thân hạn. Đối với các người chơi đến nói, cấp năm xem như một cái cấp bậc.
+Mà tại nhiệm vụ bên trong, nếu như không có hoàn thành, tiến giai thất bại, nhưng không có cái gì trừng phạt, chỉ là lần tiếp theo giáng lâm trong nhiệm vụ, nhất định phải chấp hành một lần độ khó đẳng cấp tương đối cao giáng lâm nhiệm vụ.
+Tại hoàn thành cái này độ khó tương đối cao nhiệm vụ về sau, một vị này người chơi liền có thể tiếp tục tiến hành một lần tiến giai nhiệm vụ. Nếu như lần này tiến giai nhiệm vụ vẫn chưa hoàn thành, như vậy sẽ còn chấp hành một lần độ khó tương đối cao nhiệm vụ, về sau tiếp tục một lần tiến giai nhiệm vụ.
+Như thế lặp lại, hoặc là người chơi chết tại giáng lâm trong nhiệm vụ, hoặc là hoàn thành tiến giai nhiệm vụ, tiếp tục trở nên càng mạnh.
+Mà tiếp giáng lâm trò chơi mục đích đúng là để người chơi trở nên càng cường đại. Phía trước cấp năm bên trong không có góp nhặt đủ đầy đủ nội tình người chơi có thể tại tiến giai nhiệm vụ thất bại về sau, tại bình thường giáng lâm trong nhiệm vụ tiếp tục góp nhặt chính mình nội tình.
+Căn cứ Địch Phong có thể hiểu đến tình báo, tại cái này tiến giai bên trong, có rất nhiều người chơi bởi vì nội tình không đủ, sẽ chủ động từ bỏ lần thứ nhất tiến giai nhiệm vụ. Mà cục điều tra bên trong cao nhất một lần ghi chép là liên tục năm lần nhiệm vụ về sau, mới tiến giai đến nhiệm vụ.
+Bất quá Địch Phong cũng không cần dạng này, Địch Phong thực lực bây giờ, chỉ cần làm từng bước, liền có thể cấp tốc tăng lên. Đạt tới cao hơn cấp bậc, thăm dò giáng lâm trò chơi cấp độ sâu bí mật.
+Làm Địch Phong tại một gian đơn độc phòng bế quan bên trong, Địch Phong chuẩn bị kỹ càng, sau một khắc, Địch Phong biến mất ngay tại chỗ.
+Làm cảnh sắc trước mắt phát sinh biến hóa, Địch Phong đi tới giáng lâm trong thế giới.
+Lúc này, hiện ra ở trước mắt Địch Phong, là một mảnh núi rừng, bốn phía đều là cao lớn cây cối, che đậy ánh nắng, làm cho cả rừng rậm trở nên râm mát.
+Trong tầm mắt chỗ, đều là cây cối, bất quá rất nhanh, Địch Phong liền phát hiện không thích hợp, như thế rừng rậm tươi tốt bên trong, không có bất luận cái gì côn trùng kêu vang cùng tiếng chim hót.
+Phảng phất là bốn phía bị ngăn cách sinh vật, hoàn toàn yên tĩnh. Tại lúc này, một trận gió thổi qua, lít nha lít nhít lá cây hoa hoa tác hưởng, theo gió rung động, theo núi rừng một bên thổi lên một phương hướng khác.
+Nhưng vào lúc này, Địch Phong trên giao diện thuộc tính, lần này nhiệm vụ nhắc nhở cũng theo đó truyền đến.
+"Tiến giai nhiệm vụ; Bóng tối phía dưới.
+Nhiệm vụ giới thiệu; Ở cái thế giới này, trong bóng tối tựa hồ là tồn tại cái gì.
+Nhiệm vụ chính tuyến, vòng thứ nhất; Thoát đi cái này một mảnh rừng rậm.
+Nhiệm vụ thời gian; Hai ngày.
+Nhiệm vụ ban thưởng; 100 giáng lâm điểm, vòng thứ hai nhiệm vụ mở ra.
+Thất bại; Tiến giai nhiệm vụ thất bại, rời đi nên thế giới.
+Chú thích; Người chơi một mình tiến hành nhiệm vụ, thu hoạch được lâm thời kỹ năng, điều tra."
+"Hô, bắt đầu."
+Làm nhiệm vụ này nhắc nhở vừa xuất hiện, Địch Phong hít sâu một hơi, điều chỉnh tâm tính cảm xúc, ánh mắt trở nên sắc bén, nhìn bốn phía.
+Khi nhiệm vụ xuất hiện một khắc này, Địch Phong cũng phát hiện hoàn cảnh bốn phía phát sinh một chút xíu biến hóa, phảng phất là những vùng rừng rậm kia trở nên càng thêm âm u.
+Địch Phong đi tới trên một thân cây, hai tay đào cây, hai ba lần đi tới trên ngọn cây, lúc này, chính là sáng sớm, Địch Phong ngửa đầu nhìn lại, chỗ mặt trời mọc làm một tọa độ.
+Sau đó, Địch Phong ánh mắt hướng về nhìn bốn phía, trong tầm mắt, đều là một mảnh rừng rậm, liếc mắt nhìn không thấy bờ cảnh.
+"Nhiệm vụ là yêu cầu ta hai ngày thời gian thoát đi cái này một mảnh rừng rậm, như vậy liền chứng minh nơi này có những người uy hiếp ta, mà như thế lớn rừng rậm, không thể nào là kéo dài vô hạn, bằng không, tốc độ của ta không thể rời đi cái này một mảnh rừng rậm."
+Theo trên sách xuống tới, Địch Phong hướng về phương đông thẳng tắp tiến lên. Một đường toàn thân vũ khí trang bị mang theo, cảnh giác bốn phía, tùy thời chuẩn bị chiến đấu.
+Một mực đi đường, trong tay kỵ sĩ kiếm chặt đứt bốn phía cản đường rừng cây cùng cỏ dại, tại bên trong vùng rừng rậm này mở ra một con đường đến.
+Cứ như vậy một đường tiến lên, cho đến giữa trưa, Địch Phong mới là tìm tới một chỗ nghỉ ngơi. Qua loa ăn cơm xong, Địch Phong liền tiếp tục lên đường.
+Cái này nửa ngày tiến lên, Địch Phong không có gặp được uy hiếp, nhưng là cũng phát hiện cái này một mảnh rừng rậm chỗ quái dị.
+Tại trên rừng cây, Địch Phong còn có thể cảm giác được tự nhiên khí tức cùng ánh mặt trời ấm áp. Nhưng là đi trong rừng rậm, Địch Phong chỉ có thể cảm giác được một trận râm mát, bốn phía tia sáng hơi u ám.
+Đồng thời, như thế một mảnh rừng rậm, Địch Phong không có phát hiện bất luận cái gì một đầu động vật, trùng chim cũng không có nhìn thấy một cái, phim chính rừng rậm phảng phất là một mảnh yên lặng Tử Vực.
+"Rừng rậm này không bình thường, mà nhiệm vụ giới thiệu, là tại bóng tối phía dưới, tồn tại cái gì."
+Địch Phong một bên đi đường, một bên suy tư nhiệm vụ giới thiệu, mặc dù chỉ có một chút xíu như vậy tin tức, nhưng đủ để cho người ta một loại mơ màng không gian.
+Địch Phong cái thứ nhất suy nghĩ, chính là bốn phía trong rừng cây bóng tối, bất quá ở trên đường, Địch Phong cẩn thận tra xét, cũng không có phát hiện cái gì, những cái kia chỉ là phổ thông bóng tối, tia sáng vừa chiếu liền cái gì cũng không có.
+Kể từ đó, cái manh mối này liền đoạn mất, nhưng là, cái thế giới này nhất định là cùng bóng tối có quan hệ, chỉ là hiện tại chính mình sưu tập đến manh mối còn chưa đủ thôi.
+Dạng này tiến lên thời gian một ngày, ban đêm rất nhanh giáng lâm, mất đi yếu ớt ánh nắng, trong rừng rậm trở nên hắc ám, cơ hồ là đưa tay không thấy được năm ngón.
+Như thế đen nhánh rừng rậm, Địch Phong một mình đứng ở chỗ này, lộ ra vô cùng kiềm chế, phảng phất là thế giới chỉ có chính mình.
+Thế là, Địch Phong chặt xuống một cái cây, chẻ củi nhóm lửa đống lửa, phóng hỏa chiếu sáng sáng bốn phía, Địch Phong mới tìm được một chỗ ngồi xuống.
+Nhưng rất nhanh, Địch Phong phát hiện trong rừng rậm không thích hợp, chính mình đống lửa sáng ngời hướng ra phía ngoài kéo dài, nhưng rất mệt mỏi liền biến mất, ngọn lửa kia tia sáng hướng về bốn phía khuếch tán, phảng phất là bị thôn phệ, chỉ là chiếu sáng ngắn ngủi không gian.
+"Không thể nghỉ ngơi."
+Giờ này khắc này, Địch Phong cấp tốc làm ra quyết định, trận đầu nhiệm vụ thời gian chỉ có hai ngày thời gian, mình bây giờ thực lực, hai ngày chiến đấu không ngủ là không có vấn đề gì.
+Một tay quơ lấy một cái thiêu đốt gậy gỗ, chế tạo một cái bó đuốc, Địch Phong chuẩn bị tiếp tục đi tới.
+Nhưng ngay lúc này, Địch Phong bỗng nhiên cảm giác được sau lưng một trận tiếng gió rít gào. Tại bên trong vùng rừng rậm này, tự nhiên không thể nào là đơn giản Phong, kinh nghiệm chiến đấu phong phú Địch Phong ngay lập tức liền cảm giác được, đây chính là địch tập.
+Lộn một cái, Địch Phong rời đi nguyên lai đứng vị trí, ánh mắt hướng về cái hướng kia nhìn lại, chỉ thấy một đầu toàn thân màu xám đen đường vân sói hoang đang đứng tại Địch Phong vừa xuống dạo qua địa phương.
+"Bóng tối sói; Khiêu chiến đẳng cấp 6
+Thuộc tính; Lực lượng; 7
+Thể chất; 6
+Nhanh nhẹn; 6
+Tinh thần; 4
+Mị lực; 3
+Giới thiệu; Đây là một đầu có thể vận dụng bóng tối lực lượng sói hoang, trước đây không lâu, nó vẫn chỉ là trong rừng rậm phổ thông một viên.
+Kỹ năng; Bóng tối xuyên qua; Tiêu hao thể lực, tự thân có thể tiến vào bóng tối, xuyên qua một mảnh bóng râm.
+Bóng tối nhảy vọt; Tiêu hao bộ phận thể lực, có thể ở trong bóng tối cấp tốc xuyên qua một khoảng cách.
+Bóng tối ẩn tàng; Thân thể tiến vào trong bóng tối, không cách nào bị phát giác.
+Cắn xé, đánh giết, bôn tập, công kích, săn bắn."
+"Đây là, bóng tối."
+Nhìn xem cái này một đầu đột nhiên xuất hiện bóng tối sói, nhìn xem cái này một đầu quái vật giới thiệu, Địch Phong cấp tốc rõ ràng bóng tối ý tứ.
+"Một đầu bị bóng tối ăn mòn động vật, biến thành có thể sử dụng bóng tối lực lượng siêu phàm sinh vật, ở trong đó nhất định là có tình huống."
+"Bất quá." Né tránh cái này một đầu bóng tối sói tập kích, Địch Phong thấy rõ ràng thuộc tính về sau, có chút ngoài ý muốn.
+"Đây chính là truy sát ta sinh vật sao, nếu như là dạng này trình độ, ta tựa hồ là không có tránh né cần thiết."
+Trước mắt cái này một đầu bóng tối sói, xem ra thực tế là quá yếu. Tương đối hiện tại Địch Phong thực lực đến nói, cũng chính là nhanh nhẹn vượt qua Địch Phong nhược điểm.
+"Như vậy, đi chết đi."
+Một bước tiến lên, Địch Phong cấp tốc tới gần bóng tối sói, cái này một đầu bóng tối sói cũng lộ ra hung tính, hướng về Địch Phong đánh tới.
+Một kiếm, gọn gàng, cái này một đầu bóng tối sói bị tại chỗ chém giết.
+Hất lên trên thân kiếm vết máu, Địch Phong ánh mắt nhìn về phía dưới chân bóng tối xác sói thể.
+"Gào ——."
+"Gào ——."
+Tại chém giết cái này một đầu bóng tối sói, Địch Phong bốn phía trong bóng tối, một tiếng tiếp theo một tiếng tru lên xuất hiện, liên tiếp, giờ khắc này, Địch Phong bị một đám bóng tối sói bao vây lại.
+"Quả nhiên không có đơn giản như vậy, như vậy ta ngược lại muốn xem xem, các ngươi có bao nhiêu."
+Địch Phong bốn phía, từng đầu bóng tối sói ẩn hiện, rất nhanh, số lượng liền đạt tới trên trăm đầu nhiều, nhưng Địch Phong ánh mắt đảo qua, phát hiện đây đều là khiêu chiến đẳng cấp bốn, năm sinh vật, chính mình chém giết cái này một đầu bóng tối sói hay là muốn mạnh một chút.
+Kể từ đó, mặc dù những này bóng tối sói số lượng nhiều, nhưng vào lúc này Địch Phong trước mặt, không đáng kể chút nào.
+Một kiếm một cái, tại cùng bóng tối sói trong hỗn chiến, Địch Phong cấp tốc chém giết nhào lên bóng tối sói, chỉ là hơn mười phần có về sau, ở dưới chân Địch Phong, liền có hơn 200 đầu bóng tối sói thi thể.
+"Kết thúc."
+Chiến đấu kịch liệt, để Địch Phong hơi thở hổn hển, thời gian dài chiến đấu, đối với Địch Phong không có tạo thành uy hiếp gì, nhưng vẫn là tiêu hao một chút thể lực.
+Chiến đấu kết thúc vài phút, Địch Phong tự thân cường đại năng lực khôi phục để chính mình khôi phục lại trạng thái đỉnh phong.
+"Số lượng này, đối phó tiến giai người chơi đã là sống không nổi, cũng chính là gặp được ta, cũng không thể ta tiến giai nhiệm vụ muốn so Ngũ giai nhiệm vụ khó rất nhiều đi."
+Tại lúc này, tại Địch Phong trên giao diện thuộc tính, xuất hiện nhiệm vụ mới nhắc nhở.
+"Người chơi vượt mức hoàn thành nhiệm vụ, chém giết săn đuổi mục tiêu, bóng tối đàn sói. Vòng thứ nhất nhiệm vụ hoàn thành, thu hoạch được ban thưởng 100 giáng lâm điểm, vòng thứ hai nhiệm vụ mở ra."
+"Bởi vì người chơi vượt mức hoàn thành nhiệm vụ, thu hoạch được khen thưởng thêm, bóng tối la bàn."
+"Bóng tối la bàn; Nhị giai, rót vào năng lượng, có thể khởi động bóng tối la bàn, la bàn có thể tìm kiếm phụ cận bóng tối năng lượng hội tụ địa điểm.
+Chú thích; Nên đạo cụ chỉ có thể tại lần này giáng lâm trong thế giới sử dụng."
+"Nhiệm vụ chính tuyến, vòng thứ hai; Dò xét.
+Nhiệm vụ giới thiệu; Ở ngoài rừng rậm từ một tòa thành nhỏ, tại gần nhất thời gian, trong thành nhỏ phát sinh một chút biến hóa.
+Nhiệm vụ yêu cầu; Tiến về cái kia một tòa thành thị, tìm kiếm manh mối trọng yếu. (0/3)
+Nhiệm vụ thời gian; 3 ngày.
+Nhiệm vụ ban thưởng; 100 điểm kinh nghiệm, 200 giáng lâm điểm.
+Nhiệm vụ thất bại; Người chơi tiến giai nhiệm vụ thất bại, rời đi thế giới."
+"Đến."
+Bởi vì vòng thứ nhất nhiệm vụ thế mà là vượt mức hoàn thành, người chơi là tại bóng tối đàn sói truy sát bên trong thoát đi rừng rậm, nhưng Địch Phong lại là phương pháp trái ngược, đem là một đám hơn 200 đầu bóng tối sói chém giết hầu như không còn.
+Kể từ đó, Địch Phong tòa ưu dị biểu hiện, để Địch Phong thu hoạch được một cái có thể tại lần này thế giới sử dụng đạo cụ, đồng thời vốn là chính mình tìm kiếm mục tiêu, cũng biến thành nhiệm vụ cho ra nhắc nhở, để Địch Phong chính mình đi qua, không cần đang tìm kiếm.
+"Như vậy, nghỉ ngơi một đêm, ngày thứ hai tại xuất phát."
+Địch Phong đem từng thớt bóng tối da sói lột bỏ đến, đánh trói đưa vào chính mình người chơi trong ba lô. Sau đó Địch Phong nướng hai khối bóng tối thịt sói nếm một chút, phát hiện loại này siêu phàm sinh vật đều thịt cũng không ăn ngon.
+Tại một cây đại thụ đỉnh nghỉ ngơi một đêm, sáng sớm hôm sau, Địch Phong tiếp tục xuất phát, căn cứ nhiệm vụ nhắc nhở, chỉ dùng nửa ngày thời gian, liền đi tới cái này một tòa thành nhỏ.
+Toàn bộ thành thị, tên là trong rừng thành, tên như ý nghĩa, chính là một tòa ở trong rừng rậm xây dựng thành thị. Thành thị thông hướng ngoại giới con đường chỉ có một đầu, bất quá là một đầu phiến đá xếp thành rộng lớn con đường.
+Thành thị bên ngoài, là lấp kín độ dày tại năm mét, độ cao tại mười mét đất đá tường thành, tường thành chỉnh thể vì hình vuông, bên cạnh lớn lên gây nên vì một cây số.
+Ở trong thành thị, một dòng sông nhỏ xuyên thành mà qua, là thành nhỏ trọng yếu nguồn nước.
+Toàn bộ trong thành thị có ước chừng ba vạn nhân khẩu, tại thành thị này bên trong, dựa vào bốn phía vật liệu gỗ, một chút nhỏ tài nguyên khoáng sản cùng trong rừng rậm vật tư sinh hoạt.
+Địch Phong lặng yên chui vào trong thành thị, trên đường phố đi, tại Địch Phong cảm giác bén nhạy xuống, nghe trên đường phố người bình thường nói chuyện, rất nhanh liền hiểu rõ đến trong thành thị cơ bản tin tức.
+Trong rừng thành, là lệ thuộc vào một cái vương quốc, cái vương quốc này một bên là mênh mông vô bờ bao la rừng rậm. Quốc gia này cần mở mới sinh tồn thổ địa, đồng thời trong rừng rậm có rất nhiều tài nguyên.
+Kể từ đó, một tòa thành thị ngay tại trong rừng rậm đột ngột từ mặt đất mọc lên, làm vương quốc khai thác rừng rậm một cái tiền đồn.
+Theo vương quốc đối với rừng rậm khai thác cường độ tăng lớn, tiền đồn biến thành thôn trấn, lại biến thành một tòa thành nhỏ, trở thành bây giờ trong rừng thành.
+Tại thành thị bốn phía, còn có bao nhiêu cái rừng rậm trấn nhỏ, cùng một chút thôn xóm những này thôn trấn lệ thuộc vào trong rừng thành, trở thành một cái vương quốc một cái địa khu.
+Lúc này, trong thành thị các cư dân tại an cư lạc nghiệp, tựa hồ là không có gì thay đổi.
+Nhưng Địch Phong lúc này vòng thứ hai nhiệm vụ nhắc nhở, chính là để Địch Phong ở trong thành thị tìm kiếm được ba đầu manh mối, kể từ đó, tại cái này bình tĩnh thành thị phía dưới, nhất định là đang phát sinh cái gì.
+"Như vậy, nên như thế nào tìm kiếm."
+Địch Phong đi tại một đầu vắng vẻ trong hẻm nhỏ, suy tư, nghĩ đến chính mình thu hoạch được cái này tại lần này nhiệm vụ có thể sử dụng đạo cụ, bóng tối la bàn.
+Cầm ra la bàn, toàn bộ la bàn có lớn cỡ bàn tay, hình tròn, vì đá hoa cương chất liệu, tại mâm tròn bên trên, khắc hoạ từng đầu từng đầu này màu xám đen không quy luật đường vân. Tại đường vân trung ương, có một ngón tay châm, lúc này cái này kim đồng hồ bởi vì không có năng lượng, không nhúc nhích.
+"Như vậy, ta tới thử một lần."
+Địch Phong trong tay đấu khí rót vào, sau một khắc, được đến năng lượng bóng tối la bàn bắt đầu xoay tròn, rất nhanh, la bàn kim đồng hồ ổn định lại, chỉ vào một cái phương hướng.
+"Như vậy, ta đến muốn đi nhìn xem, cái này kim đồng hồ chỉ hướng chính là cái gì."
+Một tay kéo lấy la bàn, Địch Phong toàn thân bao trùm tại cũ nát trường bào xuống, cấp tốc ở trong thành nhỏ ghé qua, hướng về kim đồng hồ chỉ hướng phương hướng tiến lên.

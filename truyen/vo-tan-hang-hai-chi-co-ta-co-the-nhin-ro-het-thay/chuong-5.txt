@@ -1,0 +1,117 @@
+Chương 5. Thuyền thăng cấp phương thức
+
+Chương 005. Thuyền thăng cấp phương thức
+【 thông cáo 】 sau khi xem xong, chỉ còn lại sau cùng 【 tin tức 】 chức năng.
+Ninh Phong không chút do dự đem nó ấn mở,
+Xem xét ——
+【 tin tức 】 bên trong chỗ biểu hiện ra tin tức, ngược lại là vô cùng trực quan.
+【 tin tức 】
+Thuyền số hiệu; 1
+Thành viên nhân số; 2
+Thành viên 1 tin tức
+Tính danh; Ninh Phong
+Tuổi tác; 20
+Ăn no độ; 75% (ăn no độ liên tục 3 ngày thấp hơn 1% lúc, thỉnh cầu người sống tự giác nhảy xuống biển, biển bên trong mát mẻ, thi thể không dễ dàng thối.)
+Vệ sinh giá trị; 80%
+Thành viên 2 tin tức
+Tính danh; An Vũ Rừng
+Tuổi tác; 19
+Ăn no độ; 80%
+Vệ sinh giá trị; 90%
+Thuyền đẳng cấp; lv1 bè gỗ nhỏ (0/5000)
+Thuyền nhà kho; Không có gì tư 【 điểm kích tiến vào nhà kho 】
+Thuyền cho điểm; 10
+Ngày mai có thể lấy được lấy thuyền kinh nghiệm; 16 (thuyền viên 1, 2 ăn no độ đồng đều giá trị; 7 7.5, thuyền viên 1, 2 vệ sinh đồng đều giá trị; 85, thuyền cho điểm; 10)
+Kinh nghiệm thu hoạch quy tắc
+Thuyền mỗi ngày có thể đạt được cùng thuyền cho điểm đối ứng điểm số kinh nghiệm.
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị 1%50% thu hoạch được 1 điểm kinh nghiệm;
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị 51%70% thu hoạch được 2 điểm kinh nghiệm;
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị 71%90% thu hoạch được 3 điểm kinh nghiệm;
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị 91%95% thu hoạch được 5 điểm kinh nghiệm;
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị 95% thu hoạch được 10 điểm kinh nghiệm;
+Trên thuyền thành viên ăn no độ / vệ sinh giá trị đồng đều giá trị liên tục 3 ngày 95% lên, về sau mỗi ngày thu hoạch được 50 điểm kinh nghiệm, gián đoạn sau một lần nữa tính theo thời gian.
+【 ấm áp nhắc nhở 】
+1. Làm thuyền thành viên nhân số ≥2 lúc, mời cam đoan tất cả thành viên trị số chênh lệch tại 10% trong vòng, nếu không thì áp dụng trị số thấp nhất thành viên số liệu.
+2. Vệ sinh giá trị là căn cứ cầu sinh người ăn mặc sạch sẽ độ, thân thể sạch sẽ độ đến tiến hành bình phán. (tóc không đặt vào cho điểm tiêu chuẩn)
+(cân nhắc đến giai đoạn trước điều kiện có hạn, dùng nước biển cọ rửa mà sinh ra hải dương mảnh vụn, cặn bã cùng sương muối tạm sẽ không đặt vào vệ sinh giá trị bình phán tiêu chuẩn bên trong.)
+【 cải tạo thuyền 】
+Đem tin tức giao diện tư liệu sau khi xem xong, tận cùng dưới đáy 【 cải tạo thuyền 】 nút bấm, thành công đưa tới Ninh Phong chú ý.
+Chiếu nói như vậy,
+Thuyền ngoại trừ tích lũy kinh nghiệm thăng cấp bên ngoài, còn có thể ngoài định mức cải tạo?
+Nghĩ đến cái này, Ninh Phong lập tức ấn mở 【 cải tạo thuyền 】
+Giao diện lần nữa phát sinh biến hóa.
+Cải tạo thuyền
+Thuyền loại hình; Bè gỗ nhỏ
+Nhưng cải tạo phạm vi; Bè gỗ diện tích
+Thuyền diện tích; 10 M² (2 M*5 M)
+【 tăng thêm vật liệu (cây trúc) 】 (mỗi mười cái chiều dài lớn hơn 2 M cây trúc, có thể gia tăng bè gỗ 1 M² diện tích.)
+(một khi cải tạo, không cách nào phục hồi như cũ, thuyền thăng cấp về sau, cải tạo vật liệu tổng thể không trả về!)
+Thấy thế,
+Ninh Phong cực kỳ vui mừng!
+Lúc đầu, hắn còn lo lắng bè gỗ nhỏ diện tích quá nhỏ, lúc ngủ hơi xê dịch hạ thân thể liền rơi vào biển bên trong đâu.
+Đã ngoại trừ thăng cấp thuyền bên ngoài, còn có thể thông qua cải tạo thuyền mở rộng diện tích, vậy hắn liền không có gì đáng lo lắng.
+Hiện tại hệ thống công năng đã hiểu rõ không sai biệt lắm,
+Coi như có kế hoạch gì, cũng chỉ có chờ ngày mai đăng lục hải đảo lại nói.
+Thế là,
+Ninh Phong ngược lại là cảm thấy là thời điểm lột An Vũ Rừng tất chân đi bán!
+Nghĩ đến cái này, hắn vô ý thức quay đầu phủi mắt An Vũ Rừng.
+Ai ngờ,
+An Vũ Rừng đúng lúc cũng nhìn về phía hắn.
+Chỉ có thể nói nữ nhân giác quan thứ sáu vẫn là láu lỉnh.
+Hai người chỉ là liếc nhau một cái, An Vũ Rừng tựa hồ minh bạch Ninh Phong ý đồ, cảnh giác hỏi; "Ngươi.. Ngươi muốn làm cái gì!"
+"Ta có thể làm cái gì a." Ninh Phong cười nhạt nói, " chúng ta không phải đã nói rồi sao? Trí nhớ công việc ta làm, còn lại sự tình ngươi đến."
+"Hiện tại hàng hải hệ thống ta tìm tòi rõ ràng, chân ngươi trên tất chân cũng nên giao đi ra rồi hả?"
+An Vũ Rừng nàng mặc dù vừa mới liền đã đáp ứng những này, nhưng thật đến loại thời điểm này, nàng trong lòng tự nhiên vẫn còn có chút không tình nguyện.
+Nàng có chút đổi ý nói; "Cái kia.. Không phải vẫn là thôi đi? Tất chân coi như xấu, ta rửa cũng có thể mặc."
+Đối với cái này, Ninh Phong tự nhiên là không chịu.
+Thật vất vả có thể có cơ hội dẫn trước những người khác một điểm, hắn nhưng không muốn bỏ qua cơ hội lần này.
+"Xin nhờ! Hiện tại là cầu sinh, không phải dưỡng sinh, tất chân loại này có cũng được mà không có cũng không sao đồ vật, có cái gì tốt lưu niệm?"
+"Mà lại, vừa mới ta thế nhưng là nhìn hệ thống, chúng ta thuyền muốn thăng cấp nhanh chóng, chúng ta ăn no độ cùng vệ sinh giá trị đều rất trọng yếu."
+"Dưới mắt, chúng ta đổi nhiều một chút vật tư, liền có thể tận khả năng đề cao ăn no độ."
+"Mà quần áo lời nói, mặc càng ít, thanh lý bắt đầu cũng liền càng thuận tiện, cứ như vậy vệ sinh giá trị hẳn là cũng tốt hơn chưởng khống."
+"Cũng đừng quên, vô luận là ăn no độ vẫn là vệ sinh giá trị, đều là lấy hai chúng ta đồng đều giá trị."
+"Nếu như bởi vì ngươi, kéo xuống giá trị trung bình, ta cũng không để ý đem ngươi đạp xuống thuyền."
+"Là cầu sinh trọng yếu, vẫn là tất chân trọng yếu chính ngươi tuyển đi."
+Lần này, An Vũ Rừng không có lý do phản bác.
+Vừa mới Ninh Phong nhìn hệ thống màn hình lúc, nàng cũng đứng ở phía sau lườm vài lần.
+Biết Ninh Phong nói đều là sự thật,
+Nếu là nghĩ ở cái thế giới này thật tốt sinh hoạt.
+Thuyền khẳng định phải thăng cấp.
+Vô luận là ăn no độ vẫn là vệ sinh giá trị đều cực kỳ trọng yếu.
+Vì một đôi tất chân, ảnh hưởng cầu sinh tiến độ, đích thật là tính không ra sự tình.
+Mà lại,
+An Vũ Rừng cũng không nghi ngờ Ninh Phong nói câu kia đưa nàng đạp xuống thuyền là giả.
+Hỗn đản này, đoán chừng thật làm ra loại chuyện này!
+Mặc dù, nàng không sợ chết, nhưng vậy cũng giới hạn trong nàng bị vũ nhục chà đạp lúc.
+Hiện tại nàng sống thật tốt, nhưng không muốn bởi vì một đôi tất chân mà mất mạng.
+Dưới mắt,
+Sáng suốt nhất quyết định, chỉ có đem tất chân dâng lên..
+"Được, ta thoát."
+Cắn răng quyết định về sau, An Vũ Rừng liền ngồi ở bè gỗ bên trên, chuẩn bị thoát tất chân.
+Nhưng nàng chân trái vừa mới giơ lên, liền phát hiện Ninh Phong hỗn đản này, hai mắt không có hảo ý liếc trộm giữa hai chân nàng.
+Trên mặt nàng là trong nháy mắt phun lên một vòng đỏ ửng, thẹn quá hoá giận, "Ngươi cái này chết biến thái! Nhìn làm sao!"
+"Khụ khụ khụ ~" Ninh Phong bị phát hiện về sau, ngược lại là mặt không đỏ tim không đập, chỉ là không biết xấu hổ không biết thẹn cười cười; "Thế nào? Không đi bờ biển bơi qua lặn sao?"
+"Người ta bikini đều như thường cho ta nhìn, ta chỉ là nhìn một chút ngươi màu đen quần lót viền tơ mà thôi, có cái gì quá không được!"
+"Ngươi câm miệng cho ta! Chết biến thái!"
+Gặp Ninh Phong hỗn đản này, vậy mà còn không biết xấu hổ nói thẳng ra, An Vũ Rừng lại là giận mắng một tiếng.
+Chợt, nàng liền trực tiếp xoay người qua, đưa lưng về phía hắn thoát lên tất chân.
+Nàng dám thề, nàng liền chưa từng thấy Ninh Phong loại này không muốn mặt còn biến thái nam nhân.
+Làm sao hiện tại tiến vào thế giới này, nàng cũng coi là thân bất do kỷ.
+Nếu không phải cân nhắc đến bên người có cái nam nhân, tại cầu sinh quá trình trung năng thuận tiện rất nhiều,
+Nàng hận không thể hiện tại liền đem cái này chết biến thái cho đạp xuống thuyền!
+Sau đó, sợ Ninh Phong cái này không muốn mặt nam nhân, còn sẽ tìm cơ hội nhìn lén.
+An Vũ Rừng thoát tất chân tốc độ trực tiếp thêm nhanh thêm mấy phần,
+Chỉ là mấy giây, tất chân liền bị triệt để cởi.
+Trong nháy mắt một đôi như tuyết ngó sen giống như tiêm mảnh đùi ngọc liền hiện ra.
+Về phần Ninh Phong,
+Hắn mặc dù nhìn không thấy An Vũ Rừng dưới váy xuân quang,
+Nhưng bởi vì hắn là đứng đấy, An Vũ Rừng là đang ngồi nguyên nhân,
+Cho dù An Vũ Rừng đưa lưng về phía hắn, hắn ngược lại là vẫn như cũ thấy rõ An Vũ Rừng thoát tất chân quá trình này.
+Sách ——
+Không thể không nói, nữ nhân này chân quả thật đẹp mắt.
+Nhất là tất chân cởi trong nháy mắt đó,
+Ninh Phong chỉ cảm thấy một màn này cực kỳ giống hắn lột vỏ chuối lúc dáng vẻ.
+Chuối tiêu cố nhiên là tốt hoa quả, nhưng chuối tiêu tinh túy tự nhiên vẫn là bị vỏ chuối bao vây ở chuối tiêu nhương.
+An Vũ Rừng bây giờ, cho Ninh Phong liền là loại cảm giác này.
+Nàng xuyên chỉ đen lúc, có thể nhìn ra chân của nàng rất xinh đẹp, nhưng chỉ có lui đi tầng này bao khỏa, mới có thể chân chính để người cảm nhận được nàng chân kinh diễm.
+(tác giả ta là hiểu ví von a?)

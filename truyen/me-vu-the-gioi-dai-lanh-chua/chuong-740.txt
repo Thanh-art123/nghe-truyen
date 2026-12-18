@@ -1,0 +1,121 @@
+Chương 734. Chiến hậu tổng kết
+
+Chương 734; Chiến hậu tổng kết
+"Người chơi hoàn thành nhiệm vụ chính tuyến, hiệp trợ phá hủy huyết tế tiết điểm, kết thúc huyết tế. Bắt đầu tiến hành nhiệm vụ kết toán."
+"Hoàn thành nhiệm vụ chính tuyến, thu hoạch được 300 điểm kinh nghiệm, 1000 giáng lâm điểm, lập tức Nhị giai đạo cụ, thủy chi bảo châu."
+"Thủy chi bảo châu; Nhị giai, ẩn chứa khổng lồ tinh khiết năng lượng bảo châu, có thể làm thi pháp tài liệu, cũng có thể làm trang bị tài liệu sử dụng."
+"Chém giết Nhị giai sa đọa người chơi, thu hoạch được 100 điểm kinh nghiệm, 400 giáng lâm điểm. Thu hoạch được ngẫu nhiên vật phẩm, tro tàn song nhận."
+"Chém giết Nhất giai người chơi, 100 điểm kinh nghiệm, 200 giáng lâm điểm. Thu hoạch được ngẫu nhiên vật phẩm, sách kỹ năng; Cuồng bạo xé rách."
+"Chém giết Nhất giai sa đọa người chơi, căn cứ chiến đấu cống hiến, thu hoạch được 50 kinh nghiệm, thu hoạch được ngẫu nhiên ban thưởng; Tro tàn bụi."
+"Chém giết Nhất giai người chơi, thu hoạch được 100 điểm kinh nghiệm, 200 giáng lâm điểm. Thu hoạch được ngẫu nhiên vật phẩm, tinh cương trường kiếm."
+"Tinh cương trường kiếm; Nhất giai.
+Trang bị kỹ năng; Sắc bén; Phá giáp +1."
+"Chém giết Nhất giai người chơi, thu hoạch được 100 điểm kinh nghiệm, 200 giáng lâm điểm, thu hoạch được ngẫu nhiên vật phẩm, trọng thương thuốc."
+"Trọng thương thuốc; Nhất giai, sử dụng về sau, khôi phục một nửa HP."
+"Chém giết Nhị giai người chơi, thu hoạch được 200 điểm kinh nghiệm, 400 giáng lâm điểm, thu hoạch được ngẫu nhiên vật phẩm, Long điểu trứng."
+"Long điểu trứng; Nhị giai, đến từ giáng lâm thế giới một loại long huyết sinh vật, thành niên thể hình giương cánh vượt qua hai mươi mét, là một loại cỡ lớn loài chim."
+"Chém giết Nhị giai người chơi, thu hoạch được 200 điểm kinh nghiệm, 400 giáng lâm điểm, thu hoạch được ngẫu nhiên vật phẩm, Nham long vảy."
+"Nham long vảy; Nhị giai, đến từ sinh hoạt ở trên mặt đất Nham long, ẩn chứa nồng đậm Nham năng lượng nguyên tố."
+"Chém giết Nhị giai người chơi, thu hoạch được 300 điểm kinh nghiệm, 800 giáng lâm điểm, thu hoạch được ngẫu nhiên vật phẩm, thuần túy tro tàn kết tinh."
+"Thuần túy tro tàn kết tinh; Nhị giai, ẩn chứa đại lượng thuần túy tro tàn năng lượng."
+"Người chơi chém giết bụi đen tro tàn người, thu hoạch được ban thưởng; 400 điểm kinh nghiệm, 1000 giáng lâm điểm."
+"Thu hoạch được vật phẩm, Hắc chi trần, bụi đen chiến giáp."
+Tại Địch Phong bên này, theo nhiệm vụ kết thúc, đến chậm nhiệm vụ nhắc nhở xuất hiện tại Địch Phong bên người, đầu tiên, chính là một hạng lại một hạng chém giết.
+Rất nhiều sa đọa người chơi chết ở trong tay của Địch Phong, còn có một cái tro tàn thân thuộc, để Địch Phong kiếm được cái đầy bồn đầy bát.
+Làm từng mục một thu vào liệt kê ra đến, cuối cùng tổng kết, cái kia to lớn trị số còn có chất đầy ba lô đạo cụ cùng trang bị, để Địch Phong tâm tình vui vẻ.
+"Người chơi tổng cộng thu hoạch được 1850 điểm kinh nghiệm, 4600 giáng lâm điểm."
+"Người chơi đẳng cấp tăng lên đến cấp năm, thu hoạch được một điểm điểm thuộc tính."
+"Người chơi đẳng cấp đạt tới cấp năm, kế tiếp giáng lâm nhiệm vụ sẽ là tiến giai nhiệm vụ, hoàn thành tiến giai nhiệm vụ về sau mới có thể tiếp tục tăng lên."
+"Người chơi dư thừa điểm kinh nghiệm tiến hành chứa đựng, tại hoàn thành tiến giai nhiệm vụ về sau tiếp tục tăng lên."
+"Hô."
+1,850 điểm kinh nghiệm, trừ bỏ thăng cấp tiêu hao 50 điểm, có 1,800 điểm kinh nghiệm liền bị bảo tồn lại, chỉ cần chờ đến Địch Phong hoàn thành tiến giai nhiệm vụ, liền có thể tiếp tục thăng cấp.
+Mà cái kia hơn bốn nghìn giáng lâm điểm, đối với Địch Phong đến nói, càng là một số lớn thu vào. Đầy đủ Địch Phong thay đổi một chút trên thân trang bị.
+Đầu tiên, đẳng cấp tăng lên, thu hoạch được một điểm mới điểm thuộc tính, lúc này, đối với điểm này điểm thuộc tính, Địch Phong có ba phương hướng tăng thêm.
+Một cái là lực lượng, chỉ cần gia tăng một điểm, Địch Phong cơ sở lực lượng liền có thể đột phá mười điểm, kể từ đó, Địch Phong liền có thể thu hoạch được một cái ngoài định mức thuộc tính tăng thêm, đối với Địch Phong thực lực tăng lên to lớn.
+Mà cái thứ hai phương hướng là tinh thần.
+Lần chiến đấu này, Địch Phong tòa lực lượng cùng thể chất đều tại cùng cấp bậc bên trong thuộc về phi thường cao, một hai cái giáng lâm thế giới không tăng thêm cũng không có vấn đề gì.
+Nhưng là mình tinh thần thuộc tính cao, Địch Phong ngủ say kỹ năng liền có thể tốt hơn đối với địch nhân thi triển, lần này thế giới hiện thực trong nhiệm vụ, Địch Phong chính là dựa vào ngủ say chém giết bụi đen tro tàn người cái này cường địch.
+Đến nỗi cái cuối cùng phương hướng, thì là nhanh nhẹn.
+Lần này liên tục không ngừng chiến đấu để Địch Phong phát hiện, chính mình nhanh nhẹn thuộc tính tại đông đảo thuộc tính bên trong thuộc về là nhược điểm, tại đơn đả độc đấu lúc, nhanh nhẹn chỉ có năm điểm, sẽ bị địch nhân chơi diều, chạy trốn cũng chạy không thoát.
+Bởi vậy, Địch Phong cần thiết tăng lên một chút chính mình nhanh nhẹn thuộc tính.
+Bất quá ba phương hướng đều là Địch Phong cần thiết, điểm thuộc tính chỉ có một điểm, như thế mấu chốt điểm thuộc tính, Địch Phong cân nhắc lại tác về sau, đem điểm này điểm thuộc tính tăng lên tới lực lượng phía trên.
+Lần tiếp theo thế giới nhiệm vụ là tiến giai nhiệm vụ, lực lượng gia tăng có thể làm cho Địch Phong thu hoạch được càng nhiều tăng thêm, là tác dụng lớn nhất.
+Đến nỗi tinh thần cùng nhanh nhẹn, đợi đến đến tiếp sau thăng cấp về sau đang tiến hành tăng thêm. Dù sao Địch Phong thế nhưng là góp nhặt 1,800 điểm kinh nghiệm. Tiếp xuống tiến giai nhiệm vụ còn có thể thu hoạch được mới điểm kinh nghiệm.
+Đến lúc đó, đầy đủ Địch Phong dùng một lần tăng lên hai ba cấp.
+Làm đem điểm này điểm thuộc tính tăng thêm ở trên thuộc tính, Địch Phong lực lượng đột phá mười điểm, Địch Phong cảm giác được tự thân lực lượng tại mãnh liệt tăng lên đồng thời, một cái nhắc nhở truyền đến.
+"Người chơi lực lượng thuộc tính tăng lên đến mười điểm, thu hoạch được ngoài định mức tăng thêm, theo trở xuống bốn cái tăng thêm bên trong tuyển chọn một cái."
+"Lực lượng chiến sĩ; Lực lượng tăng lên để ngươi sức chiến đấu trở nên càng mạnh, lực lượng của ngươi thuộc tính ngoài định mức gia tăng một điểm."
+"Gân cốt chiến sĩ; Thân thể dựa vào toàn trấn gân cốt thịt kéo theo, gân cốt cường tráng kéo theo toàn thân trưởng thành, thân thể của ngươi trở nên càng thêm cường tráng.
+Ngươi thể chất gia tăng lực lượng một phần mười."
+"Tính bùng nổ chiến sĩ; Lực lượng cường đại để ngươi càng thêm. Ngươi bộc phát được tăng lên, tiêu hao nhất định thể lực, tăng lên 10% lực lượng."
+"Tính ổn định chiến sĩ; Lực lượng của ngươi tăng lên, để ngươi đối với lực lượng khống chế càng xâm nhập thêm. Đối với lực lượng khống chế tăng lên."
+Bốn cái ngoài định mức tăng thêm xuất hiện, để Địch Phong đích thật là thật tốt suy tư một lát.
+Đầu tiên, lực lượng tăng lên, bản thân liền là đại biểu cho Địch Phong muốn tiếp tục gia tăng lực công kích của chính mình. Mà hô hấp của mình pháp tiến giai, cũng có thể kéo theo tự thân thuộc tính tăng trưởng.
+Kể từ đó, cái thứ hai tuyển hạng liền có thể từ bỏ. Mà chủ động bộc phát kỹ năng, không thích hợp Địch Phong phương thức chiến đấu, cái thứ ba tuyển hạng cũng bị Địch Phong từ bỏ.
+Về sau, Địch Phong nhìn xem đệ nhất cùng cái thứ tư tuyển hạng, đối với lực lượng khống chế, Địch Phong tự mang Địch Phong kinh nghiệm chiến đấu, không cần.
+Kể từ đó, chỉ có cái thứ nhất tuyển hạng, lực lượng ngoài định mức gia tăng một điểm.
+Kể từ đó, mười một giờ lực lượng, lại thêm Địch Phong tự thân đấu khí bộc phát, có thể nói, Địch Phong tại dưới mười cấp trong người chơi đã là rất ít có địch nhân.
+"Ta chọn một."
+"Người chơi thu hoạch được tăng thêm, lực lượng chiến sĩ, lực lượng thuộc tính ngoài định mức tăng lên một điểm."
+Làm cái nhắc nhở này xuất hiện, Địch Phong tòa lực lượng biến thành mười một giờ, đồng thời, Địch Phong cảm giác được toàn thân cao thấp, một cỗ lực lượng ngay tại tuôn ra, lực lượng tăng lên để Địch Phong cảm giác được chính mình phảng phất là có thể giơ lên một tòa phòng ốc. Bất quá Địch Phong rất rõ ràng nhận thức đến đây chính là lực lượng bạo tăng mang đến giả tạo cảm giác, đối với này, Địch Phong rất có kinh nghiệm. Hoạt động một chút thân thể, cái này một cỗ bạo tăng lực lượng liền bị Địch Phong thích ứng, bị Địch Phong vung chi như cánh tay.
+Điểm thuộc tính thêm xong, Địch Phong lực lượng tăng lên.
+Tiếp xuống chính là Địch Phong lần này nhiệm vụ thu hoạch được trang bị cùng đạo cụ.
+Những đạo cụ này bên trong, để Địch Phong cảm thấy cao hứng chính là, hô hấp của mình pháp tầng thứ hai tiến giai tài liệu có, thủy chi bảo châu, còn có Nham long vảy, khí hậu thuộc tính tài liệu góp đủ, hơn nữa còn đều là Nhị giai bên trong tương đối mạnh.
+Chỉ chờ tới lúc hô hấp của mình pháp đạt tới tầng thứ hai viên mãn, chính mình liền có thể lập tức tiến giai, cấp tốc tăng lên thực lực bản thân, để chính mình trở nên càng mạnh.
+Mà cái khác trang bị, có thể sử dụng, Địch Phong cũng đều chính mình sử dụng.
+Tỉ như nói, cái kia kỹ năng cuồng bạo xé rách, có thể nói là gia tăng Địch Phong công kích mình một cái không sai kỹ năng.
+Còn có Địch Phong thu hoạch bụi đen chiến giáp, để Địch Phong thay thế trên người mình giáp da. Đến nỗi thay thế đến giáp da, bị Địch Phong bảo tồn lại, đợi đến tự mình làm xong tiến giai nhiệm vụ về sau, tiến về công cộng thế giới đi bán ra.
+Đến nỗi cái khác đạo cụ, thuốc trị thương Địch Phong cần, Long điểu trứng, cùng Địch Phong phương thức chiến đấu không xứng đôi, khi tu luyện tới kỵ sĩ hô hấp pháp sáu tầng về sau, Địch Phong liền có thể làm được đấu khí hóa cánh, chính mình phi hành.
+Bởi vậy cái này tọa kỵ sủng vật còn là bán ra đổi lấy giáng lâm điểm tốt nhất, mà cái kia hai kiện chính mình không dùng đến vũ khí, cũng là cùng nhau bán ra, đổi lấy giáng lâm điểm.
+Trừ cái đó ra, còn có cái kia thuần túy tro tàn kết tinh.
+Dạng này tài liệu, đối với tro tàn thân thuộc, hoặc là những cái kia tro tàn tín đồ đến nói, đây chính là bảo vật, có thể tăng lên thực lực bản thân.
+Nhưng là đối với người chơi đến nói, cũng không có tác dụng gì, hấp thu tro tàn lực lượng còn dễ dàng bị chuyển tro tàn ô nhiễm, gây nên tro tàn chi chủ chú ý.
+Bất quá trong người chơi, có một chút rèn đúc người chơi có thể đem cái này tài liệu rèn đúc thành trang bị, để tro tàn năng lượng dung nhập vũ khí, kể từ đó, một kiện ẩn chứa vĩ đại chi chủ lực lượng vũ khí, nhất định là cực kì ưu tú.
+Bởi vậy, Địch Phong nghe James nói qua, những này cùng vĩ đại chi chủ có quan hệ tài liệu, ở trên thị trường giá trị còn là rất cao.
+Mà Địch Phong trong tay, còn có một kiếm tro tàn bụi, có thể dùng đến cường hóa vũ khí, Địch Phong không có chút do dự nào, đối với chính mình kỵ sĩ kiếm tiến hành cường hóa.
+Làm Địch Phong cầm ra tro tàn bụi dung nhập vũ khí, Địch Phong trong tay kỵ sĩ kiếm trên lưỡi kiếm, xuất hiện từng đầu nhỏ xíu màu trắng xanh đường vân. Những này đường vân tụ tập tại lưỡi kiếm dưới đáy, như là nhánh cây đường vân hướng lưỡi kiếm kéo dài, có mấy đầu kéo dài chí kiếm lưỡi đao.
+Theo trong tay kỵ sĩ kiếm đại biến bộ dáng, kỵ sĩ kiếm thuộc tính cũng nhận được trình độ nhất định tăng lên.
+"Tro tàn kỵ sĩ kiếm; Nhị giai.
+Trang bị yêu cầu; Lực lượng; 8. Thể chất; 8.
+Trang bị kỹ năng; Kiên cố; Thân kiếm cùng với kiên cố, có thể kháng trụ to lớn xung kích.
+Sắc bén; Tạo thành tổn thương tăng lên 10%.
+Phụ thuộc kỹ năng; Ngủ say ăn mòn; Mục tiêu công kích lúc, có tỉ lệ đối với mục tiêu thực hiện trạng thái ngủ say. Nên trạng thái căn cứ song phương tinh thần thuộc tính tiến hành phán định.
+Tại mục tiêu rơi vào trạng thái ngủ say về sau, ngủ say sẽ bổ sung tro tàn lực lượng tiến vào ngủ mơ, có nhất định xác suất để hắn lâm vào trong mộng, không cách nào thức tỉnh."
+Cả thanh kỵ sĩ kiếm phát sinh biến hóa, theo nguyên bản tinh cương kỵ sĩ kiếm biến thành tro tàn kỵ sĩ kiếm, kỵ sĩ kiếm trang bị yêu cầu đề cao.
+Nhưng tự thân mang kỹ năng được đến tăng cường, vẻn vẹn là kỵ sĩ kiếm bên trên ngủ say kỹ năng, liền có thể để cho địch nhân bị ngủ say ăn mòn, để cho địch nhân lại càng dễ trúng chiêu, cũng càng thêm dễ dàng bị ô nhiễm.
+Kể từ đó, Địch Phong mở miệng nói công kích không chỉ là bởi vì lực lượng tăng lên trở nên cường đại, hơn nữa còn bởi vì kỵ sĩ kiếm trở nên càng thêm quỷ dị, để người khó lòng phòng bị.
+Lúc này, tất cả thuộc tính tăng lên về sau, Địch Phong đối với tự thân nhu cầu liền không có nhiều như vậy.
+Ở sau đó trong thời gian, Địch Phong không cần làm nhiệm vụ, đem chính mình mấy món trang bị cùng không dùng đến đạo cụ để đội trưởng hỗ trợ bán ra, thu hoạch được 1,500 giáng lâm điểm về sau, Địch Phong vẫn đợi đến thời gian đến.
+Lần này, không chỉ là Địch Phong, nhanh chóng Ảnh, sói xám cũng đều bởi vì nhiệm vụ lần này thu hoạch tăng lên tới cấp năm.
+Bởi vậy, hai người cũng đều cần làm tiến giai nhiệm vụ, kể từ đó, đội ngũ chỉ còn lại bàn thạch cùng học giả hai người.
+Bất quá lần này thế giới hiện thực giáng lâm nhiệm vụ, để cục điều tra gia tăng hơn ba trăm vị người mới người chơi, cũng đều là có tố chất, đối với quốc gia trung thành quân nhân.
+Kể từ đó, James tiểu đội liền thừa dịp lần này thời gian, phân phối đến ba cái người mới người chơi, từ bàn thạch cùng học giả mang làm nhiệm vụ.
+Tại dưỡng thương cái này hơn mười ngày trong thời gian, Địch Phong mỗi một ngày không ngừng tu luyện hô hấp pháp. Hơn mười ngày thời gian, tại tự thân cường đại tốc độ khôi phục xuống, để thương thế của mình khôi phục.
+Đồng thời hô hấp pháp lần nữa tăng lên, căn cứ Địch Phong đoán chừng, chỉ cần một tháng, Địch Phong liền có thể đến hô hấp pháp tầng thứ hai, chuẩn bị xuống một lần tăng lên.
+Đồng thời, Địch Phong tu luyện được một cái kỵ sĩ mới chiến kỹ.
+"Cuồn cuộn chi thủy; Trảm kích bổ sung Thủy thuộc tính năng lượng ba động, bao trùm địch nhân, để cho địch nhân cảm giác đạo ở trong nước chiến đấu, có nhất định tỉ lệ để mục tiêu chết chìm."
+Mà lúc này, tại cái này tiến giai nhiệm vụ trước đó, Địch Phong có thể nói đến một cái đỉnh phong mới.
+"Người chơi; Địch Phong.
+Số hiệu; 12345678
+Đẳng cấp; 5
+Kinh nghiệm; (500/500). Chứa đựng kinh nghiệm; 1800
+Thuộc tính; Lực lượng; 11 (lực lượng chiến sĩ; Lực lượng tăng lên để ngươi sức chiến đấu trở nên càng mạnh, lực lượng của ngươi thuộc tính ngoài định mức gia tăng một điểm.)
+Thể chất; 11 (ngoan cường sinh mệnh lực; Thân thể cường kiện, để ngươi có tràn đầy sinh mệnh, sinh mệnh lực của ngươi cùng sinh mệnh tốc độ khôi phục được đến tăng lên.
+Người chơi HP ngoài định mức gia tăng 10% sinh mệnh hồi phục tốc độ tăng lên 10%.)
+Nhanh nhẹn; 6+1
+Tinh thần; 8
+Mị lực; 5
+Đấu khí; 200/200
+Huyết mạch; Nhân loại bình thường.
+Nghề nghiệp; Kỵ sĩ nghề nghiệp; Nắm giữ kỵ sĩ đấu khí nghề nghiệp. Nhất giai kỵ sĩ; Đã là đi vào kỵ sĩ con đường, trở thành một tên chính thức kỵ sĩ.
+Công pháp; Công pháp; Cơ sở kỵ sĩ hô hấp pháp; (3/3) chung ba tầng, mỗi một tầng gia tăng một điểm thuộc tính cơ sở. Thể chất +2, lực lượng +1.
+Đầm lầy kỵ sĩ hô hấp pháp; (1/9) khí hậu thuộc tính kỵ sĩ hô hấp pháp, có thể tăng lên kỵ sĩ khí hậu thuộc tính đấu khí. Nên hô hấp pháp vì tiến giai hô hấp pháp, có thể một đường thẳng tới thần minh cấp độ.
+Kỵ sĩ hô hấp pháp tổng cộng Cửu giai, mỗi Nhất giai tiến giai đều cần tương ứng thuộc tính đạo cụ. Đang hấp thu đạo cụ lực lượng, có thể đột phá, đồng thời thu hoạch được tương ứng tăng lên.
+Kỹ năng; Kỵ sĩ đấu khí; Có được siêu phàm lực lượng, có thể khống chế tự thân đấu khí. Kỵ sĩ trong đấu khí ẩn chứa Thổ thuộc tính cùng Thủy thuộc tính, có siêu phàm năng lực.
+Liên trảm, gai nhọn, ngủ say.
+Dòng nước cuồn cuộn, Nham chi sa y, cuồn cuộn chi thủy.
+Sức sống trái tim; Bị động, sinh mệnh +5% thể lực +5% sinh mệnh tốc độ khôi phục +5%.
+Trang bị; Tro tàn kỵ sĩ kiếm, Tấn Mãnh Long giáp chân, lực lượng giáp tay, bụi đen chiến giáp.
+Đạo cụ; Thuần thủy bảo châu, Nham long vảy, thuần túy tro tàn kết tinh, trọng thương thuốc, Hắc chi trần.
+Giáng lâm điểm; 6100."
+Lúc này Địch Phong cái này một thân thuộc tính, viễn siêu cấp năm người chơi.

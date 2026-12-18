@@ -1,0 +1,221 @@
+Chương 120: Kỹ thuật đoán tạo
+
+Chương 120; Kỹ thuật đoán tạo
+
+Ngày hôm sau, Giáo Tông Điện.
+
+Diệp Tịch Thuỷ nhìn tờ giấy trong tay Thế Hoa đưa cho thì suy tư không 5 phút, sau đó gật đầu nói.
+
+"Cơ Giáp về cơ bản là hình người Hồn Đạo Khí, thứ này lúc trước ta từng ở Thánh Linh Giáo cùng Minh Đức Đường nhìn qua nên cũng hiểu rõ được cấu tạo hoạt động của nó. Bây giờ tái tạo lại thì cũng không có bất kỳ khó khăn gì."
+
+"Nhưng đó chỉ là Cơ Giáp cấp thấp. Còn Cơ Giáp cấp cao cùng Đấu Khải mà thiếu gia nói với ta lại có phẩm chất cao hơn nhiều so với những gì ta biết, nên trước mắt có một vấn đề phát sinh."
+
+"Là tài liệu để chế tạo, đúng chứ?" Thế Hoa tất nhiên là biết vấn đề quan trọng nhất là ở đâu.
+
+..
+
+Cơ Giáp được chia làm 5 loại cấp bậc theo màu của Hồn Hoàn là Bạch Hoàng Tử Hắc Hồng.
+
+Bạch cấp Cơ Giáp có thể gọi là Cơ Sở Cơ Giáp, chỉ yêu cầu người bình thường điều khiển, có khả năng tăng phúc đến năng lực của Đại Hồn Sư. Do khả năng chiến đấu không cao nên chỉ 
+
+thường dùng trong dân dụng để bảo trị an thành thị..
+
+Hoàng cấp Cơ Giáp có thể gọi là Chế Thức Cơ Giáp, yêu cầu người điều khiển có tu vi Đại Hồn Sư trở lên, có khả năng tăng phúc đến năng lực của Hồn Tông. Thường được dùng cho quân đội phổ thông.
+
+Tử cấp Cơ Giáp có thể gọi là Cao Cấp Cơ Giáp, yêu cầu người điều khiển có tu vi Hồn Tông trở lên, có khả năng tăng phúc đến năng lực của Hồn Đế. Bình thường là tự thân chế tác nên phù hợp với Vũ Hồn của người điều khiển hơn.
+
+Hắc cấp Cơ Giáp thì có thể gọi là Siêu Cấp Cơ Giáp, yêu cầu người điều khiển có tu vi Hồn Đế trở lên, có khả năng tăng phúc đến năng lực của Hồn Đấu La. Mọi thứ từ tài liệu, thiết kế đến chế tác đều mang thiên hướng cá nhân duy nhất, người điều khiển như có thêm một bộ phận cơ thể nữa. Mỗi một cái Hắc cấp Cơ Giáp cả đời chỉ có một chủ, dù là chủ nhân chết đi cũng không có ai sử dụng được.
+
+Hồng cấp Cơ Giáp thì cũng đã có thể gọi là Thần cấp Cơ Giáp, yêu cầu người điều khiển có tu vi Hồn Đấu La trở lên, có khả năng tăng phúc đến năng lực của Siêu Cấp Đấu La. Nhưng Cơ Giáp này phải tự thân rèn đúc lên, tự thân đem khí huyết cùng Vũ Hồn dung hợp vào trong Cơ Giáp để tạo ra hệ thống sinh mệnh cho Cơ Giáp nên số lượng rất hiếm hoi.
+
+..
+
+Đấu Khải thì được chia thành 6 cấp bậc, từ nhất tự Đấu Khải đến lục tự Đấu Khải, phẩm chất cũng được chia thành 6 màu là Bạch Hoàng Tử Hắc Hồng Kim (Thần cấp).
+
+Nhất tự Đấu Khải bình thường đều được cấu tạo từ các linh kiện làm từ kim loại được Thiên Đoán, hiệu suất có thể so với Bạch cấp Hoàng cấp Cơ Giáp nên phẩm chất của Đấu Khải lúc này cũng thường là Bạch Cấp cùng Hoàng cấp. Tốt nhất dành cho Hồn Sư có tu vi Hồn Tông (tăng phúc thành Hồn Đế) đến Hồn Vương (tăng phúc thành Hồn Thánh).
+
+Nhị tự Đấu Khải là kim loại Linh Đoán, đến cấp độ này mới được thực sự được gọi là Đấu Khải. Dành cho Hồn Sư có tu vi Hồn Đế (tăng phúc thành Hồn Đấu La) đến Hồn Thánh (tăng phúc thành Phong Hào Đấu La, tối đa 94 cấp).phẩm chất Hoàng cấp đến Tử cấp
+
+Tam tự Đấu Khải là kim loại Hồn Đoán, phẩm chất Tử cấp, dành cho Hồn Sư có tu vi Hồn Đấu La (tăng phúc thành 95 cấp Phong Hào Đấu La) đến Phong Hào Đấu La (dưới 95 cấp tăng phúc thành 98 cấp Phong Hào Đấu La).
+
+Tứ tự Đấu Khải là Thần Đoán kim loại, phẩm chất Hắc cấp, danh vì Bán Thần Chi Khải. dưới 95 cấp tăng phúc thành 99 cấp, từ 95 đến 98 cấp tăng phúc thành 99.5 cấp, 99 cấp Cực Hạn 
+
+Đấu La tăng phúc thành Thần cấp (100 cấp 109 cấp) cường giả.
+
+Còn về ngũ tự cùng lục tự Đấu Khải thì đừng nói là bình thường Hồn Sư, cho dù là Cực Hạn Đấu La cũng không thể nào thể tạo ra. Chỉ khi nào một vị Thần cấp cường giả dùng Thần Thức cùng Thần Lực đến ôn dưỡng thì Đấu Khải mới có thể đến được cấp độ này, phẩm chất theo thứ tự là Hồng cấp cùng Kim cấp.
+
+..
+
+Mà ở giai đoạn của Đấu La Đại Lục hiện tại cao lắm cũng chỉ có thể tạo ra nhất tự Đấu Khải cơ bản nhất, chứ đừng nói những giai đoạn cao hơn.
+
+Diệp Tịch Thuỷ gật đầu.
+
+"Thiếu gia nói không sai, yêu cầu về kim loại cho nhị tự Đấu Khải là phải có được linh tính cùng sinh mệnh của bản thân mới có thể dung nhập vào cơ thể Hồn Sư được. Nhưng muốn làm điều này thì ngoại trừ Sinh Linh Chi Kim ra thì bất kỳ kim loại nào cũng không làm được, bởi trình độ hiện tại của Đoán Tạo Sư chưa thực sự chạm đến mức đó được."
+
+Thế Hoa gật đầu, điều này hắn cũng đã từng nghĩ đến.
+
+Phải biết Đoán Tạo Sư ở thời điểm bây giờ có địa vị cực kỳ thấp, so với nông dân cũng chỉ hơn một điểm, nên không phải là một nghề nghiệp quá được nhiều Hồn Sư ưa chuộng.
+
+Sự eo hẹp về kinh tế cùng sự thiếu thốn về nhân tài khiến cho ngành rèn đúc của cả Đấu La Đại Lục chỉ có thể chậm chạp chạm mà phát triển đến ngưỡng của Bách Đoán cùng Thiên Đoán, đến tận tương lai 1 vạn năm sau khi Hồn Đạo Khí từ Nhật Nguyệt Đại Lục dung nhập vào Đấu La Đại Lục mà phát triển thì nghề rèn đúc mới có sự khởi sắc rõ ràng hơn.
+
+Nhưng đỉnh điểm là khi thuỷ tổ của Đấu Khải Băng Cực Chiến Thần Giáp mà Hoắc Vũ Hạo tạo ra gây được tiếng vang lớn thì Đoán Tạo Sư mới bắt đầu tạo ra được truyền kỳ của bản thân trên cả Đấu La Tinh này, rồi mãi đến sau thêm 1 vạn năm phát triển nữa thì mới có thể tạo ra được những bộ Đấu Khải hoàn thiện đầu tiên.
+
+Nên cũng vì vậy kỹ thuật rèn đúc để làm cho kim loại thăng hoa về cả chất lượng, sinh mệnh hay linh hồn như Linh Đoán, Hồn Đoán hay Thần Đoán cũng là kỹ năng của 2 vạn năm sau, nên nói hiện tại không theo kịp cũng không có gì là lạ.
+
+Thế Hoa nghĩ một hồi thì nói với Diệp Tịch Thuỷ.
+
+"Diệp tỷ, ngươi trước mắt hãy tạo giúp ta một cái Hoàng cấp Cơ Giáp cùng một cái nhất tự Đấu Khải, chúng ta sẽ tìm cách cải tiến những phần khác trước."
+
+"Còn vấn đề kim loại ta sẽ qua chỗ của Lực chi nhất tộc một chuyến để xem họ có cách nào hay không."
+
+Trước mặt Diệp Tịch Thuỷ có thể tạo ra hai thứ này thì Thế Hoa cứ yêu cầu tạo ra trước rồi tính tiếp.
+
+"Tuân mệnh thiếu gia." Diệp Tịch Thuỷ cung kính nói.
+
+Hoàng cấp Cơ Giáp cùng nhất tự Đấu Khải suy cho cùng cũng chỉ là một cái cấp 5 Hồn Đạo Khí mà thôi, nên với một cái 10 cấp Hồn Đạo Sư mà nói cũng chỉ là chuyện nhỏ mà thôi.
+
+Thế Hoa cùng Diệp Tịch Thuỷ cáo từ xong thì rời khỏi Giáo Tông Điện, bắt một chuyến xe mà tới chỗ của Lực chi nhất tộc.
+
+..
+
+Phía cực Tây, khu vực gần ven ranh giới của Vũ Hồn Thành.
+
+Khác với những khu vực sầm uất sôi động khác của Hồn Sư thánh địa, khu vực này không có sự xuất hiện dày đặc của các công trình xa hoa hay dòng người nhộn nhịp, mà thay vào đó là những hàng trúc xanh mướt đang bị những lớp tuyết trắng xoá bao phủ dọc thân thể của mình.
+
+Thế Hoa từ cửa sổ nhìn ra ngoài chỉ thấy ngoài tuyết và tre ra thì cũng chỉ một vài biển báo chỉ dẫn nơi đây là tài sản tư nhân của Lực chi nhất tộc.
+
+Nơi này trước đây từng được tính toán để xây dựng nơi rèn đúc vũ khí cho quân đội của Vũ Hồn Điện, nhưng về sau được Vũ Hồn Điện đưa cho Lực chi nhất tộc làm khu vực sinh sống.
+
+Mặc dù nơi này xung quanh trống vắng nhưng Lực chi nhất tộc lại đối với nơi này cực kỳ hài lòng.
+
+Tộc nhân của bọn họ chủ yếu đều theo con đường Đoán Tạo Sư nên thường xuyên phải chế tác kim loại. Mà công việc này rất ồn ào, những tiếng gõ búa sẽ vang vọng ra khắp nơi xung quanh, đôi lúc sẽ làm phiền cư dân xung quanh.
+
+Nhưng ở đây thì khác, khi những tiếng búa gõ xuống sẽ bị những hàng trúc tự nhiên này hấp thụ không lan ra ngoài. Hơn nữa khu vực này cực kỳ rộng rãi, đủ để bọn hắn mở rộng quy mô của nơi ở so với lúc ở Băng Phong Thành lên đến tận 2 lần, nên không có gì để bất mãn.
+
+"Cộc, cộc, cộc.."
+
+"Ngưu.." Xích Thiết Man Ngưu đang đi trên đất tuyết hống nhẹ một cái sau đó dừng lại, hiển nhiên là đã đến chỗ cần đến.
+
+Xa phu nhảy xuống xe, mở cửa ra rồi hơi khom người nói.
+
+"Bẩm Đông Quân thiếu gia, chúng ta đã đến Lực chi nhất tộc."
+
+Thế Hoa lúc này đi xuống xe, ngay chính diện bên cạnh xa phu ra thù chính là nhìn thấy thân hình to lớn của Thái Thản.
+
+"Lão nô gặp lại Đông Quân công tử." Thái Thản ngay lập tức khom người.
+
+Thế Hoa trước khi thâm nhập vào trong khu vực này thì tộc nhân đã báo cho hắn rằng Thế Hoa đến nên mới tự thân ra đây.
+
+"Thái Thản tiền bối không cần đa lễ. Chuyện trước mặt tương đối quan trọng, chúng ta vào trước được chứ?"
+
+Thế Hoa vô ý thức nhìn cánh tay trái vốn đã gãy từ trước của Thái Thản nay đã được thay thế bằng một cánh tay bằng kim loại màu đen.
+
+Cái này là Hồn Đạo Khí mà Thế Hoa yêu cầu Diệp Tịch Thuỷ làm ra sau khi Thái Thản cho tộc nhân chuyển đến Vũ Hồn Thành.
+
+Cả cánh tay được làm bằng Minh Thiết được Thiên Đoán kết hợp với cả trăm loại trận văn khác nhau ở bên trong, hơn nữa còn lấy một khối Hồn Cốt có niên hạn 2 vạn năm làm hạch tâm nên phẩm chất đã đạt đến 8 cấp Hồn Đạo Khí.
+
+Tuy nói không phải là một cánh tay thật, nhưng so với cánh tay thật không kém bao nhiêu.
+
+..
+
+Khu vực rèn đúc của Lực chi nhất tộc là một công trình bằng đá lớn, bên trong là hàng trăm tiếng búa đập theo tiết tấu, hoả diễm từ lò nung phía trung tâm thì như một con quỷ muốn nuốt sạch mọi phôi kim loại được đưa, bên ngoài băng tuyết cũng nhiệt khí xung thiên làm tan chảy, khiến nơi này không khác gì một cái hoả ngục giữa mùa đông giá rét.
+
+Mà ở khu vực rèn đúc riêng của Thái Thản, Thế Hoa cùng Thái Thản đang bàn bạc về vấn đề đoán tạo vấn đề của Linh Đoán cùng Hồn Đoán, còn Thần Đoán trước mắt còn quá xa vời nên chưa đề cập đến.
+
+Thái Thản nghe xong thì suy ngẫm một lúc, từ bên trong Hồn Đạo Khí của bản thân lấy ra một cái cuốn ghi chú dày như cả cái từ điển, nói.
+
+"Công tử hẳn là cũng biết giai thoại về cách tạo ra kỹ thuật Thiên Đoán a."
+
+"Tất nhiên." Thế Hoa gật đầu.
+
+Tổ tiên của Lực chi nhất tộc Thái Sâm (Tyson) vào 300 năm trước khi lúc còn trẻ có từng thực hiện Bách Đoán với một khối Trầm Ngân. Khi hắn gõ đến búa thứ một trăm thì đến khi tạp chất bên trong khối Trầm Ngân đó mới hoàn toàn bị loại bỏ, mà cũng tại lúc này thì một kỳ tích đã xảy ra.
+
+Hắn như nghe được âm thanh của miếng Trầm Ngân đó, nghe hiểu được nó muốn hắn gõ vào đâu và dùng lực như thế nào.
+
+Lúc đầu hắn nghĩ là hắn điên rồi, nhưng cái khối Trầm Ngân đó như phát ra ma âm cứ văng vẳng trong đầu của hắn khiến hắn không khỏi làm theo.
+
+Từng nhát búa bổ xuống, khối Trầm Ngân trước vốn đã nhỏ hơn sau khi Bách Đoán nay lại tiếp tục nhỏ hơn nữa, nhưng hoa văn trở nên dày đặc, ánh hào quang màu nó lúc này chơi sáng như sao trời, khiến cho cả khu vực rèn đúc đều phủ lên một màu bạc trắng.
+
+Cuối cùng khi nhát búa thứ một nghìn hạ xuống, Thái Sâm đã hoàn thành khối kim loại được Thiên Đoán đầu tiên trong lịch sử.
+
+Đó cũng là cách mà kỹ thuật Thiên Đoán được khai sinh, cũng khiến cho Thái Sâm trở thành Thần Tượng đầu tiên của Đấu La Đại Lục.
+
+Trong quá khứ những thợ rèn cao cấp nhất cũng chỉ có thể hoàn thành Bách Đoán để hoàn toàn loại bỏ tạp chất của kim loại, mà Thiên Đoán của Thái Sâm lại có thể khiến phẩm chất của kim loại thăng hoa, hơn nữa còn khai sinh một chút tia sinh mệnh yếu ớt bên trong kim loại.
+
+Thái Thản gật đầu, sau đó tay vuốt lên cuốn ghi chú mà nói.
+
+"Khi kỹ thuật của Thiên Đoán được tổ tiên công khai, ngành rèn đúc của cả đại lục được một phen cách mạng dậy sống. Mà tổ tiên của chúng ta được người đời gọi là đệ nhất Đoán Tạo Sư, đệ nhất Thần Tượng, cũng là người lập ra tiêu chuẩn, rằng chỉ những người nào thành thạo cả kỹ thuật Bách Đoán cùng Thiên Đoán thì mới được gọi là Thần Tượng." 
+
+"Nhưng ít ai biết rằng về sau tổ tiên của chúng ta vẫn cố gắng tạo tìm cách tạo ra phôi kim loại có phẩm chất cao cấp hơn, bởi hắn tin tưởng rằng tia sinh mệnh trong kim loại kia vẫn có thể thăng hoa hơn được nữa."
+
+"Nhưng hơn 5 thập kỷ tìm kiếm, hàng cả trăm tấn kim loại đã được tôi luyện, cả triệu lần đập búa đã được thực hiên nhưng cuối cùng tổ tiên vẫn không thể nào đột phá được đến cảnh giới tiếp theo."
+
+Nói xong thì Thái Thản đặt quyển ghi chú kia lên bàn, nói.
+
+"Trước khi chết, tổ tiên đã để lại những kinh nghiệm trên con đường đột phá cảnh giới cao hơn Thiên Đoán cho thế hệ sau. Từ đó đến giờ cũng đã gần 300 năm, tuy bọn ta đã thành thục áp dụng kỹ thuật Thiên Đoán được cho hầu như tất cả các chủng kim loại trên đại lục này nhưng cái cảnh giới mà tổ tiên nhắc đến, chúng ta vẫn chưa tìm kiếm được đầu mối." 
+
+Thái Thản cuối cùng đưa quyển ghi chú vừa dày vừa nặng kia cho Thế Hoa.
+
+"Nếu công tử có hứng thú thì hãy có thể đem về nghiên cứu thử." 
+
+Thế Hoa nhìn trước mặt cuốn ghi chú.
+
+Cuồn ghi chú nay được bao phủ bằng một lớp da Hồn Thú màu nâu dày dặn, những trang giấy bên trong cũng ngả sang vàng, các góc sách cũng có vết bạc màu trong thấy.
+
+Cái này rõ ràng là đồ cổ a, không phải là thứ này rất quý giá sao?
+
+"Ngạch, cái này hẳn không phải vật gia truyền a? Ta nhận lấy thì không sao chứ?"
+
+Thái Thản nghe vậy thì cười ha hả mà nói.
+
+"Ha ha ha, cái này là ghi chú theo lão nô nhiều năm, do lão nô tay tay chân bạo lực, giữ gìn không tốt nên mới như vậy. Nếu như công tử không chê thì hoàn toàn có thể lấy đi."
+
+Thế Hoa nghe vậy thì kinh ngạc nhìn về phía Thái Thản.
+
+Phải biết ghi chú của một Thần Tượng không chỉ đơn giản là một bản chú thích như vậy, cái này là ghi lại kinh nghiệm cùng lĩnh ngộ cả đời của một Đoán Tạo Sư từ lúc chập chững đến lúc đạt đến trình độ Thần Tượng, là chén cơm của một gia đình bình thường cũng chỉ truyền cho người trong nhà mà thôi.
+
+"Công tử cũng không cần kinh ngạc nhìn ta như vậy, công tử giúp gia tộc bọn ta tiếp cận với Hồn Đạo Khí, hơn nữa còn giúp tôn nhi của ta Thái Long phục dụng Tiên Thảo mà mở rộng tiền đồ, đây còn là chưa nói đến cánh tay này. Ân huệ này lão phu cả đời trả không hết, chỉ là một quyển ghi chú không thấm vào đâu."
+
+"Hơn nữa tuy cuốn ghi chú này đã đi theo ta từ rất lâu, nhưng cũng đã từ lâu ta đã chẳng còn bất kỳ lĩnh ngộ nào để ghi vào đó. Nhưng nếu như công tử may mắn tìm kiếm được mấu chốt đột phá bên trong quyển ghi chú này thì coi như ta cũng đóng góp được một phần sức mạnh." 
+
+Thái Thản cả đời làm Đoán Tạo Sư, hắn nhìn được phẩm chất của kim loại thì tất nhiên cũng nhìn được phẩm chất của một con người.
+
+Thái Thản khi nhận lấy Hồn Đạo Khí từ Giáo Tông Điện cũng cảm nhận được tay nghề rèn đúc của Thế Hoa bên trong đó. Phải biết ở độ tuổi của Thế Hoa mà nói, Thái Thản cũng chẳng được bằng một nửa tạo nghệ của hắn, nên thiên phú của Thế Hoa không phải là bàn cãi.
+
+Kết hợp với tầm nhìn của Thế Hoa, Thái Thản mới đưa cho hắn quyển ghi chú này với hi vọng hắn có thể làm nên kỳ tích.
+
+Hắn với Thái Nặc cũng không có bất kỳ trông chờ nào.
+
+Dù sao nhi tử trong mắt hắn hiện tại thật sự không có chút tiền đồ nào, liền Hồn Vương cách đây hai năm mới đột phá. Cứ cái tiến độ này thì cả đời cao nhất cũng là Hồn Thánh, hơn nữa tu vi rất nhanh sẽ bị Thái Long đuổi kịp.
+
+Hơn nữa nội dung bên trong hắn cũng đều nhớ rõ mồn một, nên cho Thế Hoa cũng coi như không mất cái gì.
+
+Thế Hoa nghe vậy thì cũng chỉ cười nhạt, từ Tử Hà Dung Mặc Lệ lấy ra một cuốn ghi chú nói.
+
+"Trong đây cũng là ghi chú cùng lĩnh ngộ của ta trên phương diện Hồn Đạo Khí. Tuy không quý bằng ghi chú của tiền bối, nhưng ta bây giờ tốt xấu cũng là một cái cấp 6 Hồn Đạo Sư, ta nghĩ với tiền bối cùng tộc nhân của Lực chi nhất tộc vẫn có sự giúp đỡ."
+
+Thái Thản tuy là Hồn Đấu La nhưng bây giờ cũng chỉ mới là cấp 5 Hồn Sư. 
+
+Cái này là một phần là do thiên phú của hắn ở mảng này không được tốt lắm, thứ hai là thiếu sự chỉ bảo, phần lớn cũng là do kinh nghiệm từ trước cùng tự học mà thành tài.
+
+Mà ở mảng này thôi cũng khiến cho Thế Hoa cực kỳ thưởng thức, người ham học như vậy ở độ tuổi này cũng không nhiều.
+
+Hơn nữa đây cũng coi như là trao đổi cho ghi chú của Thái Thản.
+
+Người kính ta một thước thì ta cũng kính người một thước, coi như là có qua có lại.
+
+Thái Thản nhìn thấy tập ghi chú trước mặt thì cũng không khỏi có chút tâm động, phải biết hắn bị kẹt ở cấp 5 Hồn Đạo Sư này cũng đã được gần 1 năm, vẫn luôn đang tìm kiếm cơ hội đột phá.
+
+Nhưng lý trí cuối cùng vẫn hạ bệ được dục vọng của bản thân, Thái Thản lắc đầu nói.
+
+"Ta đưa bản ghi chú này cho công tử cũng là trách nhiệm của ta, chứ không phải vì bất kỳ mục đích nào khác, xin công tử thu lại."
+
+Thế Hoa nghe vậy cũng không nhiều lời, ghi chú của hắn cứ để ở trên bàn, còn ghi chú của Thái Thản thì được thu vào Hồn Đạo Khí.
+
+"Thái Thản tiền bối, ghi chú của ngươi ta nhận vào, còn ghi chú của ta ngươi cứ nhận lấy."
+
+"Đây là mệnh lệnh của ta."
+
+Thái Thản nghe ngữ khí của Thế Hoa thì sững sờ, sau đó là mỉm cười mà cung kính nói.
+
+"Lão nô nhận mệnh."
