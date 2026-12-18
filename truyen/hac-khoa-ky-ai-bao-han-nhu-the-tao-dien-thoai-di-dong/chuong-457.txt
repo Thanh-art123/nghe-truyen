@@ -1,0 +1,171 @@
+Chương 457: Thiết kế bên trong Kỳ Lân 800 series Chip
+
+Chương 457; Thiết kế bên trong Kỳ Lân 800 series Chip
+
+Tại đem MIUI đoàn đội bàn giao cho Kim Phàm về sau, Hồng Phong liền bị Lôi Tuấn điều đi ra, phụ trách điện thoại nghiệp vụ.
+
+Đồng dạng xem như Tiểu Mễ kết hợp người sáng lập, Hồng Phong không những hiểu phần mềm kỹ thuật, đối thị trường nắm chắc, sản phẩm nắm chắc cũng là nhất lưu.
+
+Bằng không thì cũng thành không được Tiểu Mễ kết hợp người sáng lập.
+
+“Đầu năm sau Tiểu Mễ 6 cùng Tiểu Mễ 6 Pro, ngươi cùng Vạn Cường nhất định phải làm tốt marketing.”
+
+“Tiểu Mễ xung kích cao cấp liền nhìn bước này!”
+
+Lôi Tuấn lòng tin tràn đầy nói.
+
+“Lôi tổng yên tâm, ta gần nhất một mực tại cùng phần cứng khai phá đoàn đội giao lưu.”
+
+“Có Snapdragon 835 gia trì, tin tưởng chúng ta mét 6 nhất định sẽ là một khoản thành công mô hình.”
+
+“835 viên này máy xử lý, cùng ngày trước Qualcomm máy xử lý so, quả thực đều không thể tin được là một công ty thiết kế, có thể hao tổn so hoàn mỹ, tính năng hoàn mỹ, chế trình công nghệ càng là hoàn mỹ.”
+
+Hồng Phong liên tiếp dùng ba cái hoàn mỹ đến hình dung cái này Chip, đủ để thấy cái này Qualcomm 835 là bao nhiêu ưu tú.
+
+“Nắm chặt thời gian, sang năm chúng ta muốn toàn cầu thủ phát viên này 10nm chế trình máy xử lý.”
+
+“Đánh không lại Hồng Tinh ta còn không đánh lại ngươi Hoa Uy ov?”
+
+Kỳ thật trong lòng Lôi Tuấn còn có một cái nghi hoặc chính là, Hồng Tinh đây là cùng 14nm chế trình máy xử lý làm lên?
+
+Tam Tinh tại tháng sau cuối tháng liền có thể sản xuất hàng loạt 10nm máy xử lý, Hồng Tinh vì sao còn ôm lấy bọn hắn 14nm?
+
+Cấp thấp C series là 14nm coi như xong, Tuyệt Ảnh là 14nm, Lăng Tiêu S6 cũng là 14nm.
+
+Hồng Tinh đây là muốn cùng chết 14nm chế trình a.
+
+Vẫn là nói bọn họ Chip thiết kế năng lực gặp bình cảnh, không cách nào đột phá 14nm?
+
+Kỳ thật không riêng Hồng Tinh tại “cùng chết”14nm chế trình, còn có một cái công ty cũng tại cùng chết.
+
+Chỉ bất quá đám bọn hắn cắn chính là 16nm, còn không bằng Hồng Tinh 14nm đâu.
+
+Cái này công ty chính là Hoa Uy.
+
+Hoa Uy kế hoạch tại tháng này cuối tháng công bố Kỳ Lân 960 viên này máy xử lý, sau đó tại tháng sau, cũng chính là 11 tháng thông báo chở khách 960 thủ khoản mô hình —— Hoa Uy Mate 9 series.
+
+Cùng Hồng Tinh khác biệt chính là, Hồng Tinh 10nm chế trình Chip đã thiết kế xong xuôi, chỉ bất quá bị giới hạn làm thay xưởng, không có cách nào sản xuất hàng loạt.
+
+Tam Tinh sản lượng cho Qualcomm cùng Thủy Quả, Đài Khôn Điện 10nm công nghệ còn chưa thành thục, nghĩ sản xuất hàng loạt tối thiểu muốn chờ đến sang năm 5 tháng về sau.
+
+Mà Hoa Uy đâu, bọn họ 10nm Chip còn tại thiết kế bên trong.
+
+“Ta nói Tiểu Triệu, ngươi cũng đừng đánh 960 chủ ý, các ngươi không phải có cái 710 dùng sao?” Vu Thừa Bắc nhìn thấy Triệu Minh đi vào liền đau cả đầu.
+
+Không cần nghĩ, khẳng định lại là tìm đến mình muốn 960.
+
+“Ai nói là đến muốn 960.”
+
+“960 không cần, ta dùng cái 950 còn không được?”
+
+Triệu Minh lời nói trực tiếp để Vu Thừa Bắc sửng sốt, người này lúc nào dễ nói chuyện như vậy?
+
+“Ngươi xác định không phải đến muốn 960?”
+
+“Ta xác định!”
+
+“Ta muốn 960 làm gì, 950 liền đủ, giá cả lại tiện nghi.”
+
+Vu Thừa Bắc suy nghĩ một chút cũng là, so với sắp ban bố 960,950 công nghệ càng thêm thành thục, đại lượng sinh sản phía sau chi phí cũng chậm lại, ngược lại là rất thích hợp Xướng Ngoạn chi phí hiệu quả lộ tuyến.
+
+Ngươi khoan hãy nói, Xướng Ngoạn năm nay phát triển quả thật không tệ, hết hạn đến cuối tháng mười, xuất hàng lượng liền đạt tới 1800 vạn đài.
+
+Ở trong đó có Tiểu Mễ Tiểu Mễ 5 không góp sức nguyên nhân, cũng có Hồng Tinh tại ngàn nguyên trên máy không có đầy đủ sản phẩm, để Xướng Ngoạn trực tiếp nhặt cái rò.
+
+Năm nay bắt đầu điên cuồng xuất hàng.
+
+Giống Xướng Ngoạn 7, Xướng Ngoạn V8, đều ngắm chuẩn 1599—1999 giá cả này.
+
+Tại giá cả này phía trên chỉ có một cái Tiểu Mễ 5 bản tiêu chuẩn, một cái Hồng Tinh Thiểm Diệu k hệ liệt.
+
+“Ngươi đến chính là cho ta nói cái này?”
+
+“Không có chuyện gì khác?” Vu Thừa Bắc có thể là biết Triệu Minh người này, Xướng Ngoạn thương hiệu độc lập phía sau, tăng thêm lần kia Xướng Ngoạn ma thuật bị chính mình cướp đi, người này là không có việc gì tuyệt không đến cửa.
+
+“Hắc hắc, bao nhiêu cũng có chút.”
+
+“Có việc nói thẳng.”
+
+“Vậy ta liền nói thẳng!” Triệu Minh đổi một bộ mặt, nghiến răng nghiến lợi, “Lão Vu ngươi cùng đi với ta Chip bên kia.”
+
+“Mẹ nó cái này 710 là cái gì đồ chơi!”
+
+“Đừng nói cùng Hồng Tinh Lăng Tiêu C series so, liền Qualcomm 625 cũng không sánh bằng.”
+
+“Thậm chí Phát ca đều có thể đi lên ép chúng ta một đầu!”
+
+“Cái này để ta bán thế nào?!”
+
+Nghe lấy Triệu Minh lên án, Vu Thừa Bắc trực tiếp che mặt.
+
+Cái này cũng không có cách nào, Chip thiết kế đoàn đội nhiệm vụ cùng hạng mục là có định số, chủ yếu trọng tâm đều đặt ở 9 hệ liệt phía trên, 7 hệ có thể làm ra đến cũng không tệ rồi.
+
+Cái này Triệu Minh còn chọn tới.
+
+Có chọn sao?
+
+“Lão Triệu, ngươi trước chớ nổi giận, công ty hiện tại trạng thái ngươi không phải không biết.”
+
+“Cao cấp cơ hội Hoa Uy nhãn hiệu mới miễn cưỡng dừng chân, Hải Ti bên kia khẳng định là muốn ưu tiên làm 9 hệ.”
+
+“Không có đầy đủ lợi nhuận báo đáp, Hải Ti cũng đầy đủ nhân viên tại đi mở mang một khoản trung cấp Chip.”
+
+Vu Thừa Bắc tận tình thuyết phục Triệu Minh.
+
+Đồng thời hắn cũng buồn bực, Hải Ti đoàn đội so Hồng Tinh bán dẫn đoàn đội thực lực có lẽ hiếu thắng a, làm sao Hồng Tinh liền những người kia còn có thể một bên làm Tuyệt Ảnh cái này siêu cấp Chip, một bên làm cấp thấp C series.
+
+Vấn đề là cũng đều làm rất tốt.
+
+Lăng Tiêu c tính năng, công hao, cùng Qualcomm 625 đều ngang nhau, thậm chí bằng vào cơ cấu ưu thế, tại tính năng mặt trên còn có một điểm nhỏ dẫn trước.
+
+“Vu tổng, ngươi nhất định phải cùng đi với ta.”
+
+“Chúng ta trung cấp cần một khoản tính năng đủ mạnh, công hao đầy đủ thấp Chip, không phải vậy tại ngàn nguyên cơ hội trăm nguyên cơ hội thị trường, Xướng Ngoạn căn bản là không có cách nào đặt chân.”
+
+“Trừ phi tổng bộ đem chúng ta Xướng Ngoạn triệt để độc lập đi ra, ta cũng dùng Qualcomm 625!”
+
+Cuối cùng, không có biện pháp Vu Thừa Bắc, vẫn là cùng Triệu Minh cùng đi một chuyến HiSilicon bán dẫn bộ môn.
+
+Được đến trả lời chắc chắn cũng để cho Triệu Minh hết sức hài lòng.
+
+Theo mấy khoản Chip thành công, HiSilicon bán dẫn đối mới nhất chế trình Chip thiết kế cũng càng muốn sao được vậy.
+
+Kỳ Lân 970, Kỳ Lân 800, đều là áp dụng 10 nano chế trình.
+
+Theo HiSilicon bán dẫn người phụ trách thuyết pháp chính là, tại tính năng cùng công hao phía trên tuyệt đối sẽ có bay vọt về chất.
+
+Đặc biệt là tổng thể npu về sau, có thần kinh mạng lưới gia trì bên dưới, tính toán lực, trí năng hóa trình độ, tuyệt đối có thể đuổi kịp, thậm chí vượt qua hiện nay thê đội thứ nhất.
+
+Đương nhiên, cái này Chip hiện tại là không có.
+
+Nhanh nhất cũng muốn chờ đến sang năm cuối năm.
+
+Tiền cảnh là tốt đẹp.
+
+Hiện tại là không có.
+
+Ngươi Triệu Minh vẫn là đàng hoàng dùng 710 cùng 950 a.
+
+So với CPU, GPU vẫn luôn là Hoa Uy yếu thế vị trí, không có đầy đủ giải nhiệt năng lực cùng điều hành năng lực, cũng không thể một mặt đi đối GPU hạch tâm mấy.
+
+Mà chia nhỏ thị trường, đặc biệt là trò chơi điện thoại thị trường, nhìn xem Phá Quân, Trảm Tinh tại cái kia diễu võ giương oai, Vu Thừa Bắc không gấp là giả dối.
+
+Các ngươi hai nhà không phải có cái gì CPUTurbo, GPUTurbo sao, Hoa Uy không có kế hoạch ra chuyên môn trò chơi điện thoại, nhưng cái này hình thức game cùng Turbo nhất định phải có.
+
+GPU tính năng không đủ không có việc gì.
+
+Cái này còn không có một cái tổ truyền kỹ năng nha.
+
+Triệu Minh trước khi đi, nói với Vu Thừa Bắc, “Lão Vu, ngươi cùng Thủy Quả đặt ở cùng một cái tháng mở buổi họp báo, có chút không quá sáng suốt.”
+
+“Không, đây là cơ hội tuyệt hảo, chúng ta Hoa Uy muốn để người tiêu dùng biết, tại sản phẩm lực cùng nhãn hiệu lực cái này một khối, là không thua bởi Hồng Tinh cùng Thủy Quả.”
+
+“Cùng Thủy Quả cùng nhau mở buổi họp báo là một cái cơ hội tuyệt hảo.”
+
+“Ta Vu Thừa Bắc chính là muốn nhìn thẳng vào Thủy Quả.”
+
+Lắc đầu, Triệu Minh không nói gì.
+
+Muốn trở thành liền cao cấp, chính là muốn đạp lên Thủy Quả, đạp lên Hồng Tinh, đương nhiên, cái này cũng cần một chút xíu marketing trợ giúp.
+
+Ví dụ như……

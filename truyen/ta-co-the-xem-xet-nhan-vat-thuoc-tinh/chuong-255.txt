@@ -1,0 +1,95 @@
+Chương 255: Ẩn viết thuật
+
+"Được, hỏi cũng hỏi không.' 
+Hạ Húc cũng ý thức được điểm này, có chút bất đắc dĩ.
+Sự tình quay tới quay lui tựa hồ lại về tới nguyên điểm.
+Tìm tới Phan Long cha hắn blog đúng là một loại thu hoạch, nhưng bây giờ con đường duy nhất tựa hồ vẫn là chỉ có bức ảnh.
+"Có phải hay không là một loại nào đó ẩn viết thuật?"
+Lần nữa rơi vào suy nghĩ một lát, Hà Khánh đột nhiên đưa ra đề nghị.
+Ẩn viết thuật, tên như ý nghĩa chính là ẩn tàng viết nhập một loại nào đó tin tức phương thức, đem một loại nào đó thông tin giấu ở khác đồng dạng sự vật bên trong.
+Không giống với mã hóa thông tin cùng mật mã học các loại, ẩn viết thuật không chỉ chỉ là không đồng ý bên thứ ba biết rõ câu thông nội dung, mà là phải vào một bước, ẩn tàng Đang tiến hành câu thông chuyện này bản thân.
+"Các ngươi các loại, ta nghiệm chứng một cái."
+Mạnh Bác Siêu đạt được nhắc nhở, đem blog giao diện bên trong bức ảnh kia download xuống.
+Hắn đầu tiên là nếm thử tính dùng phương thức đơn giản nhất, đem bức ảnh sửa đổi thành TXT văn bản cách thức hoặc là RAR các loại áp súc loại văn bản nhìn xem có hay không lợi dụng loại này cách thức chuyển đổi đến ẩn tàng một ít nội dung và văn kiện.
+Tại không có đạt được thu hoạch sau hắn lại lần lượt nếm thử trống canh một phức tạp một chút phương thức, đám người cũng lẳng lặng chờ đợi hắn kết quả.
+"Tựa hồ xác thực có khả năng vận dụng LSB ẩn viết, RGB giá trị thấp nhất hữu hiệu vị bên trong 0 giá trị xuất hiện xác suất quá cao."
+Qua một trận, Mạnh Bác Siêu tinh thần phấn chấn lên tiếng.
+"Có ý tứ gì?"
+Phan Long bị những này quấn miệng chuyên ngành danh từ làm cho không hiểu ra sao, nhất là lo lắng việc này hắn vội vàng truy vấn lên tiếng.
+"LSB là một loại ẩn viết phương thức, cũng chính là thấp nhất hữu hiệu vị viết tắt.
+Bình thường bức ảnh từ pixel cấu thành, pixel lại là lấy R, G, B ba cái giá trị cũng đã là đỏ xanh lam ba loại thông đạo nhan sắc tiến hành ghi chép, tương đương Vu Tam nguyên sắc, từ RGB giá trị liền có thể cấu thành tùy ý nhan sắc.
+Mà RGB giá trị lại là lấy 0 255 số lượng biểu thị, số lượng trong máy tính lại là lấy số nhị phân chứa đựng, chúng ta thường dùng thuật toán là đến số lượng mười liền tiến vào một vị, số nhị phân tên như ý nghĩa chính là nhị tiến một, đơn giản lý giải chính là tất cả trị số cũng dùng có quy luật 0 cùng 1 tiến hành ghi chép biểu đạt.
+LSB ẩn viết chính là tại số nhị phân trị số thấp nhất hữu hiệu vị tiến hành sửa chữa, đem thấp nhất hữu hiệu vị 0 đổi thành 1, hoặc là đem 1 đổi thành 0, số nhị phân trị số cải biến sau sẽ tạo thành RGB giá trị biến hóa, nhưng chỉ là cùng với nhỏ bé biến hóa, mắt thường gần như không có khả năng phân biệt ra được khác biệt. . ."
+Như thế rất tốt, một đoạn lớn hơn quấn ý niệm phổ cập khoa học theo Mạnh Bác Siêu trong miệng thốt ra, một tầng bộ một tầng, có thể xưng nước Nga sáo oa. 
+"Ngừng, ức hiếp ta không hiểu máy tính đúng không, nói thẳng kết luận."
+Dương Bác Văn có chút nhức đầu kêu dừng Mạnh Bác Siêu.
+"Tốt a, đơn giản điểm tới nói, như thường bức ảnh pixel số liệu bên trong thấp nhất hữu hiệu vị 0 cùng 1 xuất hiện xác suất là tiếp cận ngang hàng, nhưng tấm hình này 0 giá trị xuất hiện xác suất trên phạm vi lớn vượt chỉ tiêu, rất có thể là có người tiến hành cải biến."
+Mạnh Bác Siêu hậm hực dừng lại khoe khoang, đơn giản nói; "Loại này cải biến mắt thường phân rõ không đi công tác dị, nhưng làm theo đặc biệt quy luật liền có thể ẩn tàng viết nhập thông tin, mà những này quy luật cũng là có sẵn, Sofware Developer bên trong có rất nhiều thông dụng ký tự mã hóa biểu, khác biệt số lượng liền có thể đại biểu khác biệt chữ cái thậm chí chữ Hán."
+"Cho nên ngươi có thể phá giải bên trong ẩn tàng thông tin?"
+Hà Khánh nói trúng tim đen mà hỏi.
+"Trên lý luận là như thế này, mã hóa biểu liền kia mấy loại, so sánh một cái liền có thể tìm ra quy luật, nhưng vấn đề là ta không biết rõ bị cải biến pixel điểm là nào, vừa rồi ta đã thử qua, cũng không phải là theo đầu đuôi pixel tiến hành quy luật cải biến."
+Mạnh Bác Siêu có chút lúng túng cười ngượng ngùng.
+Hiện tại tình huống là hắn biết rõ bên trong ẩn giấu đi một ít chữ nghĩa thông tin, nhưng lại không biết rõ nào là ẩn tàng thông tin.
+Dù sao pixel giá trị cũng là dùng số lượng biểu thị, cùng ký tự mã hóa biểu so sánh sau kết quả không nhất định chính là bị viết nhập ẩn tàng thông tin.
+Đơn giản để hình dung, cũng tỷ như một bài giấu đầu thơ hoặc là giấu đuôi thơ, nếu như biết rõ là giấu đầu giấu đuôi tự nhiên có thể một cái nhìn ra giấu đi.
+Nhưng nếu là không có quy luật chút nào núp ở bên trong vậy liền rất khó đã nhìn ra, trừ phi làm rõ ràng quy luật hoặc là từng cái đi tổ từ nếm thử.
+"Đây không phải có sẵn so sánh tổ à."
+Hạ Húc cầm lấy đặt ở cặp công văn phía trên tấm kia thực thể chụp ảnh chung ném tới Mạnh Bác Siêu notebook khóa trên bàn.
+Mạnh Bác Siêu có chừng nhiều đắc ý quên hình, im lặng phủi Hạ Húc một cái; "Cái này lại không phải bức ảnh số liệu, lại quay phim hoặc là quét hình tấm hình này cũng sẽ sinh ra quang ám khác biệt, quay phim thiết bị càng là sẽ lần nữa tạo thành ngẫu nhiên thực chất táo, căn bản không có khả năng đạt được đồng dạng Nguyên Thủy chữ số hình ảnh."
+"Vậy ta nếu có thể làm ra Nguyên Thủy chữ số bức ảnh đây?"
+Hạ Húc một mặt ngoạn vị chau lên lông mày.
+"Vậy ta đem notebook ăn."
+Mạnh Bác Siêu vỗ vỗ cái bụng phì của mình.
+"Ha ha, có thể có thể, ta làm chứng kiến, nếu không lại mở cái cuộn thế nào, muốn hay không đặt cược?"
+Hà Khánh lúc này ồn ào.
+Hạ Húc cười híp mắt nói; "Ta ngược lại thật ra không ngại, nếu không liền cược các ngươi một tháng tiền lương đi, các ngươi thắng tiền lương gấp đôi, ta thắng các ngươi cuối tháng này củi toàn bộ khấu trừ."
+"Lão bản, theo cá nhân ý chí trên ta thế nhưng là ủng hộ ngươi, nhưng ngươi trực tiếp như vậy đem ta gom vào mặt đối lập. . ."
+Hà Khánh một mặt đau lòng nhức óc, lập tức trong nháy mắt lại chuyển hóa làm không che giấu được mặt mày hớn hở; "Cái này coi như không thể trách ta không ủng hộ ngươi a."
+"Đương nhiên, không trách ngươi, còn có người muốn tham gia sao?"
+Hạ Húc ngoạn vị nhìn về phía Dương Bác Văn cùng Phan Long, về phần Mạnh Bác Siêu, tự nhiên là ngầm thừa nhận tham gia.
+"Hắc hắc, không cá cược không cá cược, lão Dương ta là có gia thất người, tiền lương được nộp, không đánh cược nổi, bất quá ta trên tinh thần vẫn là ủng hộ và tin tưởng lão bản ngươi."
+Dương Bác Văn mười điểm quỷ tinh lặng lẽ cười từ chối nhã nhặn.
+Làm sớm nhất đi theo Hạ Húc tồn tại, hắn có thể biết rõ nhà mình lão bản năng lực, hơn biết rõ hắn tin tức linh thông mà lại không bao giờ làm chuyện không có nắm chắc.
+"Ta liền không cá cược đi. . ."
+Phan Long cũng cười ngượng ngùng cự tuyệt.
+Sở dĩ như thế, thứ nhất là Hạ Húc cái này hai ngày lưu lại cao đại thượng hình tượng cho phép, thứ hai thì có chút xấu hổ mở miệng —— không có tiền.
+Hắn cũng không phải nơi này nhân viên, nhưng vừa mới hắn thuận miệng nghe ngóng một cái, Dương Bác Văn những người này ánh sáng không kiếm sống bạch chơi lương tạm cũng hai vạn khởi bước, hắn sao có thể có nhiều như vậy tiền dùng để đánh cược.
+"Ta, ta cũng tin tưởng ngươi."
+Đường Ấu Hinh mặc dù không có tham dự, nhưng cũng nhu nhu lên tiếng tỏ thái độ.
+Ân, thật đáng yêu, không hổ là nhà ta tiểu Bạch Hoa.
+Mà Hạ Húc tự nhiên cũng sẽ không để tiểu Bạch Hoa thất vọng, một lần nữa đưa tay cầm lấy Mạnh Bác Siêu notebook trên bức ảnh, mỉm cười mà nói; "Luận những này chuyên ngành kỹ thuật ta không có khả năng cùng các ngươi so, đem tấm hình này trở lại như cũ thành Nguyên Thủy chữ số phim ảnh ta xác thực không có biện pháp."
+Lời này đằng sau rõ ràng là theo chân một cái Nhưng là.
+"Nhưng là, các ngươi có hay không nghĩ tới, Phan Long cha hắn tại blog hình ảnh bên trong lưu lại ẩn viết thư hơi thở vốn là vì tiến hành bí mật câu thông, nói đúng ra là vì đặc biệt người chuyên môn lưu lại thông tin, đã như vậy, kia khẳng định là có lưu giải mã phương thức."
+Hạ Húc lần này lời nói quả thật làm cho rơi vào tư duy ngõ cụt mấy người mở ra mạch suy nghĩ, nhưng rất nhanh bọn hắn liền ý thức được vấn đề bản chất cũng không có thay đổi, Mạnh Bác Siêu nói thẳng; "Thế nhưng là lão bản, ta cũng biết rõ có giải mã phương thức, nhưng vấn đề là giải mã phương thức là cái gì? Ở đâu?"
+"Ta nói cái này chỉ là muốn nói cho các ngươi, cái này giải mã phương thức tất nhiên tồn tại, mà lại chính là Phan Long cha hắn, nói đúng ra là lưu lại ẩn viết thư hơi thở người lưu lại."
+Hạ Húc cười cười, giơ lên trong tay bức ảnh giương lên; "Về phần giải mã phương thức, chẳng phải đang cái này sao?"
+"Tại cái này?"
+Lần này tất cả mọi người bị triệt để quấn choáng.
+Bởi vì vấn đề vẫn là không có cải biến, bọn hắn hiện tại chính là cầm tấm hình này không thể nào vào tay a.
+Hợp lấy lượn quanh bảy tám vòng cuối cùng vẫn là trở về nguyên điểm? Đặt rắn ngậm đuôi đây?
+Gặp đây, Hạ Húc chỉ có thể bất đắc dĩ tiếp tục giải thích; "Các ngươi không thể chỉ nhìn chằm chằm tấm hình này, tấm hình này trên thực tế chỉ là một cái nhắc nhở, để cho người ta biết được có tấm hình này tồn tại.
+Trên thực tế giải mã mấu chốt cần thay cái tư duy góc độ, tỉ như tấm hình này là thế nào tới? Khẳng định cần máy ảnh kỹ thuật số quay phim a? Khẳng định cần hướng ấn đóng dấu a?"
+"Đúng a."
+Một bên Dương Bác Văn trong nháy mắt đốn ngộ, không khỏi vỗ án tán dương; "Trọng điểm là bức ảnh nơi phát ra, quay tấm hình này khẳng định phải thiết bị, mà lại niên đại xa xưa còn như thế rõ ràng, những cái kia già nua cơ có thể quay không được, khẳng định là dùng trước kia dụng cụ chuyên nghiệp quay."
+"Không sai."
+Hạ Húc cười nhẹ gật đầu; "Cho nên máy ảnh bên trong hẳn là có Nguyên Thủy chữ số phim ảnh, mà Phan Long cha hắn đã nhất định lưu lại giải mã phương thức, kia máy ảnh khẳng định vẫn còn, máy ảnh bên trong Nguyên Thủy phim ảnh cũng nhất định bảo lưu lấy.
+Về phần giữ lại địa phương cũng rõ ràng, trương này đưa đến nhắc nhở tác dụng bức ảnh đặt ở Phan Long trong nhà, như vậy có khả năng nhất cầm tới bức ảnh cũng chỉ có Phan Long cùng hắn người nhà, máy ảnh hoặc là dành trước chữ số phim ảnh tất nhiên lưu tại bọn hắn kia, lại hoặc là tại cọ rửa đóng dấu tấm hình này đường tắt."
+"Ngọa tào, lão bản ngươi đơn giản thần."
+Đám người trong nháy mắt rộng mở trong sáng, lập tức đem ánh mắt cùng nhau nhìn về phía Phan Long.
+"Trong nhà của ta giống như xác thực có cái kiểu cũ máy ảnh kỹ thuật số, bất quá ta chưa bao giờ dùng qua, lúc còn nhỏ không hiểu, lớn đồ chơi kia đã sớm không có điện tắt máy tại tủ thực chất hít bụi."
+Phan Long minh bạch bọn hắn ý tứ, tự mình thần sắc cũng có chút hưng phấn kích động, nhớ lại nói.
+"Vậy ngươi còn ở lại chỗ này chờ cái gì, nhanh đi về cầm a."
+Mạnh Bác Siêu thúc giục.
+"Nhìn không ra ngươi vẫn rất lòng nhiệt tình a, bất quá đừng quên, tiền đặt cược cũng không thể quỵt nợ, tháng này hai ngươi tiền lương ta cũng không phát."
+Hạ Húc cười tủm tỉm nhắc nhở. 
+Mạnh Bác Siêu; ". . .'
+"Lão bản, ta sai rồi, khác khấu trừ ta tiền lương được không, ta là vô tội a, rõ ràng là ngươi chủ động đem ta gom vào trại địch, ta là thân ở trại địch lòng đang hán a ~ "
+Kinh nhắc nhở ý thức được cái này một gốc rạ Hà Khánh trong nháy mắt muốn khóc không ra nước mắt.
+"Ha ha a, đáng đời.' 
+Dương Bác Văn lập tức cười trên nỗi đau của người khác.
+Nhìn xem các ngươi thua thiệt tiền, đơn giản so chính ta kiếm tiền còn sảng khoái a.
+"Lão bản nương, hỗ trợ nói một chút lời hữu ích thôi ~ '
+So với Hà Khánh, Mạnh Bác Siêu ngược lại là thanh tỉnh nhận thức đến tự mình cứu tinh là ai, trông mong nhìn về phía Đường Ấu Hinh.
+Đáng tiếc, Tiểu Đường đồng học nhãn thần lơ lửng liếc về phía cạnh bên, giả không nghe thấy.
+╭ (╯^╰)╮ hừ hừ, bảo ngươi không tin tưởng hắn, hiện tại còn nhớ ta cầu tình, nghĩ hay lắm.
+Ta cũng là rất hẹp hòi tốt.

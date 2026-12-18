@@ -1,0 +1,179 @@
+Chương 1016: Tất cả đều là BUG
+
+Phùng Vũ đơn giản xây một cái hào, vừa lên đến, cũng là không mặc quần áo. Bất quá nhân vật cũng không có quá rõ ràng, cũng chỉ có thể nhìn cái đại khái thôi, bộ vị mấu chốt vẫn là cái gì cũng nhìn không ra.
+
+ 
+
+ Phùng Vũ lấy tay điểm điểm màn ảnh máy vi tính; "Các ngươi là dự định đem trò chơi này hạn chế người chơi tuổi tác sao? Mặc kệ là nam hào vẫn là nữ hào, hết thảy yêu cầu có nội y!"
+
+ 
+
+ Choi hùng bĩu môi, sự tình thật nhiều, trò chơi này, chẳng lẽ còn có tiểu hài tử chơi sao? Lại nói, dạng này không phải hấp dẫn hơn người a. Bất quá đây cũng không phải là cái vấn đề lớn gì, bọn họ Lập Trình Viên có lẽ một ngày đều dùng không, liền có thể giải quyết.
+
+ 
+
+ "Có trò chơi quản lý nhân viên sao? Cho ta người này vật thăng Hạ Cấp."
+
+ 
+
+ Choi hùng vẫy tay một cái, một cái Lập Trình Viên tới, mở ra mặt khác một máy tính, sau đó giao dịch cho Phùng Vũ một trang bị, Phùng Vũ mặc vào về sau, tùy tiện chặt một con gà, liền thăng 10 cấp, đồng thời trong ba lô còn ra hiện một ngàn vạn kim tệ.
+
+ 
+
+ "Ngươi, xây cái hào, không phải nói trò chơi này có giao dịch công năng sao?"
+
+ 
+
+ Lập Trình Viên sững sờ một chút, trò chơi này công năng, có người theo vị này siêu cấp phú hào nói qua sao? Hắn làm sao biết có giao dịch công năng?
+
+ 
+
+ Bất quá hắn vẫn là lập tức xây một cái Nội Trắc tiểu hào, đứng ở Phùng Vũ đối diện.
+
+ 
+
+ Phùng Vũ đem trên thân tiền vàng bắt đầu hướng mặt đất ném, cái kia Lập Trình Viên lập tức hô; "Giao dịch muốn mặt đối mặt, không phải ném xuống đất, dạng này sẽ bị người khác nhặt được."
+
+ 
+
+ Ông chí kiên cho Phùng Vũ phiên dịch qua đi, Phùng Vũ trắng cái kia Lập Trình Viên liếc một chút, cái này hắn đương nhiên biết, bất quá hắn hiện tại là vì để trong túi đeo lưng tiền vàng số lượng, trở thành 1000001, cái số này.. Có thể là phi thường có ma lực.
+
+ 
+
+ Phùng Vũ khống chế nhân vật chạy đến cái kia Lập Trình Viên tiểu hào trước mặt, điểm mở giao dịch cửa sổ.
+
+ 
+
+ Vung ngươi một mặt máu muốn cùng ngươi tiến hành giao dịch, có đồng ý hay không?
+
+ 
+
+ Lập Trình Viên đương nhiên đồng ý, vì biểu thị, hắn còn tại giao dịch khung phòng trên một chiếc nhẫn, về phần Phùng Vũ cái kia hào tên, hắn liền làm như không nhìn thấy. Phùng Vũ lập nick thời điểm, bọn họ thật nhiều người khóe miệng đều không ngừng run rẩy, nhưng lại không dám nói gì.
+
+ 
+
+ Đem 1000000 tiền vàng đặt ở giao dịch khung , sau đó tại giao dịch khung tiền tài khung , Phùng Vũ đưa vào 1000001 cái số này, điểm kích xác định.
+
+ 
+
+ Bắn ra một cái khung chat, trong hành trang tiền vàng không thể vì 0, mà đối phương nhìn thấy khung chat bên trên, biểu hiện lại là 1000000 tiền vàng, điểm kích giao dịch về sau, đối phương đặt ở giao dịch khung giới chỉ đã đến Phùng Vũ nhân vật trong ba lô, mà Phùng Vũ giao dịch tiền vàng, cũng bời vì hệ thống BUG, trở lại tự mình cõng trong bọc, hắn tương đương với không dùng tiền, mà mua được trang bị!
+
+ 
+
+ Phùng Vũ dùng lực vỗ bàn một cái; "Loại này nhược trí BUG, các ngươi Lập Trình Viên cũng không phát hiện sao? Dạng này về sau không phải hội sinh sôi rất nhiều không tốn tiền lừa gạt trang bị? Vậy ai sẽ còn dám dùng tiền tài tới mua trang bị?"
+
+ 
+
+ Choi hùng sắc mặt âm trầm, chỉ cái kia thủ tịch Lập Trình Viên liền bắt đầu răn dạy, cũng khuyên bảo đối phương, nhất định phải lập tức chữa trị cái này BUG, muốn tốc độ nhanh nhất!
+
+ 
+
+ Phùng Vũ khoát khoát tay; "Trò chơi này mấy cái địa đồ a, địa đồ ở giữa là thế nào phân? Server là tách ra sao? Nếu như vừa lúc đứng tại hai cái địa đồ chỗ giao giới, sẽ phát sinh cái gì?"
+
+ 
+
+ Choi hùng trừng to mắt, quay đầu nhìn về phía một cái khác Lập Trình Viên. Cái kia Lập Trình Viên bỗng nhiên cảm giác đặc biệt nóng, trên ót chảy ra mồ hôi rịn.
+
+ 
+
+ "Các ngươi chưa làm qua thí nghiệm? Một cái trò chơi, làm như thế thô ráp coi như, liền cơ bản trắc thí đều chưa làm qua sao? Dạng này còn muốn lấy đẩy hướng thị trường đâu? Quy Điền, những này đều nhớ kỹ."
+
+ 
+
+ Quy Điền Chính Hùng lập tức sắp xếp người nhớ kỹ, sau đó xem thường nhìn lấy Choi hùng, các ngươi không phải thổi các ngươi trò chơi đến cỡ nào được chứ, trình tự thiết kế cỡ nào hoàn mỹ, lúc này mới nhiều một hồi a, lão bản tìm đến nhiều như vậy BUG!
+
+ 
+
+ "Có lẽ không có vấn đề gì đâu?" Một cái khác Lập Trình Viên kiên trì nói ra.
+
+ 
+
+ "Thật sao? Này đi thử một chút giao dịch công năng đi."
+
+ 
+
+ Hai cái địa đồ, là hai cái Server vận hành, mà lúc này, liền xuất hiện truyền kỳ tiền kỳ một cái khác BUG, cũng là qua giới xoát!
+
+ 
+
+ Beach thành cùng độc xà sơn cốc vừa đi vừa về đi, đem bên trong túi đeo lưng tất cả mọi thứ, bao quát trên thân đồ vật, giao dịch cho đối diện vừa vặn đứng tại đối diện một nhân vật, sau đó logout, đi lên nữa, sẽ xuất hiện phía trước một Server, mà trong ba lô đồ,vật, hội có một ít lưu lại, mà đối phương trong bọc, làm theo toàn bộ đều có, dạng này liền có thể đem một trang bị, biến thành hai kiện!
+
+ 
+
+ Phùng Vũ dùng tay chỉ màn ảnh máy vi tính, đau lòng nhức óc nói ra; "Đây chính là các ngươi thí nghiệm qua giao dịch công năng? Một trang bị, biến thành hai kiện, vậy có phải hay không chỉ cần có một kiện tốt trang bị xuất hiện, liền lập tức có thể làm cho tất cả mọi người đều trang bị bên trên? Này trang bị tỉ lệ rơi đồ còn có ý gì? Trang bị giá trị nên như thế nào thể hiện?"
+
+ 
+
+ "Cái này.. Cái này.." Cái kia Lập Trình Viên ấp úng nửa ngày, một câu đều không nói ra.
+
+ 
+
+ Choi hùng thật nghĩ đem cái chương trình này viên bóp chết, ngươi TM không có khảo nghiệm qua cứ việc nói thẳng a, không phải nói khảo nghiệm qua. Hiện tại tốt, bị đối phương bắt lấy BUG, đây không phải lộ ra cho chúng ta Trắc Thí Nhân Viên căn bản chính là lừa gạt a!
+
+ 
+
+ Phùng Vũ lắc đầu, quay đầu lại hướng lấy Quy Điền Chính Hùng nói ra; "Nhớ kỹ, bọn họ Lập Trình Viên ưa thích lừa trên gạt dưới, khuyết thiếu đạo đức nghề nghiệp."
+
+ 
+
+ Sau đó Phùng Vũ khống chế nhân vật chạy đến ban ngày môn, trong ba lô tiền vàng, đúng lúc là 100 2000, đến ban ngày môn nhà kho buộc chặt vàng thỏi, kết quả lấy ra một cục vàng thỏi về sau, tiền vàng số lượng cũng không có giảm bớt, Phùng Vũ một phút đồng hồ thời gian, xoát đi ra cả cái túi đeo lưng vàng thỏi, sau đó ném xuống đất, tiếp tục xoát.
+
+ 
+
+ Phùng Vũ quay đầu nhìn lấy Choi hùng; "Thế nào, vàng thỏi là miễn phí cho sao? Cái kia còn cày tiền tệ làm gì? Trực tiếp tới lấy tiền liền tốt a."
+
+ 
+
+ Choi hùng quay người lại, bắt lấy hạng tại sau lưng một cái khác Lập Trình Viên; "Ngươi lập tức qua cho ta giải quyết vấn đề này, giải quyết không, ngươi cũng không cần đến!"
+
+ 
+
+ Phùng Vũ ngẩng đầu một cái, Quy Điền Chính Hùng lần này không cần Phùng Vũ nói, liền lớn tiếng phân phó cấp dưới; "Nhớ kỹ, BUG lỗ thủng quá nhiều, Lập Trình Viên kỹ thuật không đáng tin cậy."
+
+ 
+
+ Khi phiên dịch đem Quy Điền Chính Hùng câu nói này phiên dịch ra đến về sau, Choi hùng sắc mặt trở nên càng thêm đen!
+
+ 
+
+ Chuyện gì xảy ra, trò chơi này rõ ràng đi qua mấy chục tên Lập Trình Viên Nội Trắc qua, bọn họ cũng không phát hiện những vấn đề này, vì cái gì cái này Phùng Vũ tùy tiện làm một làm, liền phát hiện nhiều như vậy BUG?
+
+ 
+
+ Chẳng lẽ nói những này BUG là một vị nào đó Lập Trình Viên phát hiện, cũng không có theo công ty báo cáo sao? Nhưng là không thể nào a, nhiều như vậy, nếu như là người nào phát hiện , dựa theo công ty khen thưởng cơ chế, hắn hẳn là có thể cầm tới không ít tiền thưởng, trước đó không ai cùng hắn báo cáo qua a!
+
+ 
+
+ "Các ngươi cái này Server sẽ có một cái lưu giữ bàn thời gian a? Ngươi chuẩn bị một chút, ta tại thời gian này tiến hành giao dịch, sẽ phát sinh cái gì đâu?" Phùng Vũ cười tủm tỉm hỏi.
+
+ 
+
+ Khi Phùng Vũ biểu thị sau khi hoàn thành, phát hiện hai người trong ba lô, xuất hiện đồng dạng trang bị.
+
+ 
+
+ "Không có khả năng, trong này nhất định có một cái là giả, không thể dùng."
+
+ 
+
+ Phùng Vũ gật gật đầu; "Dạng này a, vậy các ngươi là thông qua trang bị dấu hiệu tiến hành phân biệt đúng không? Nếu như ta không cần, mà chính là cầm lấy đi thăng cấp đâu? Hai cái trang bị dấu hiệu liền khác biệt a? Vậy có phải hay không, hai cái trang bị liền đều là thật?"
+
+ 
+
+ Lập Trình Viên mắt trợn tròn, vấn đề này, lúc trước hắn cho tới bây giờ không có cân nhắc qua.
+
+ 
+
+ Phùng Vũ đứng lên; "Cái này mới bao nhiêu lớn một hồi a, liền phát hiện nhiều như vậy lỗ thủng, Quy Điền, đây chính là ngươi nói một cái rất không tệ trò chơi? Cái này cái gì phá trò chơi a!"
+
+ 
+
+ Phá trò chơi..
+
+ 
+
+ Choi hùng há hốc mồm, muốn phản bác, lại phát hiện hắn thật vô pháp phản bác. Nhiều như vậy lỗ thủng, bị người ngắn như vậy thời gian tùy tiện liền phát hiện, đổi lại là bọn họ, cũng sẽ cho rằng là phá trò chơi a?
+
+ 
+
+ Công ty này, còn có thể bán ra qua sao?

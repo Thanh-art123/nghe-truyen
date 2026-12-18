@@ -1,0 +1,151 @@
+Chương 17: Tìm kiếm bug
+
+Chương 17; Tìm kiếm bug
+
+Ngô Bình bưng hoa quả khi trở về, vừa hay nhìn thấy Tô Viễn cùng Tống Hiểu Hạ tại nhìn ảnh chụp.
+
+Nàng đem cắt gọn hoa quả nhẹ nhàng đặt ở trên bàn trà, cũng đưa tới ôn hòa nở nụ cười nói; “Tấm hình này kỳ thực chụp không tốt lắm.”
+
+Hai người nghi hoặc nhìn nàng, Ngô Bình lại đưa tay chỉ một chút ảnh chụp, giải thích nói, “ở giữa một khối này trống không nhiều lắm, hơn nữa cảm giác con mắt của ta lúc nào cũng xuống chút nữa nghiêng mắt nhìn...”
+
+“Xác thực.” Tô Viễn nhẹ gật đầu, sau đó trực tiếp đi thẳng vào vấn đề hỏi, “a di, ngài nhận biết Mao Hậu Vọng a?”
+
+Đèn đỉnh đầu ánh sáng đột nhiên lấp lóe một chút, bầu không khí trong nháy mắt ngưng đọng.
+
+Ngô Bình nụ cười cứng ở trên mặt, Tống Hiểu Hạ cũng có chút trương lên miệng kinh ngạc nhìn Tô Viễn.
+
+Nàng không nghĩ tới Tô Viễn hội cái kia sao trực tiếp.
+
+Qua một hồi lâu, Ngô Bình mới đứng thẳng người, “ban ngày có một chiếc điện thoại đánh tới, cũng đã hỏi ta vấn đề này.”
+
+“Nhưng a di thật sự không biết cái này gọi Mao Hậu Vọng người, hắn là lớp các ngươi đồng học a?”
+
+Ngô Bình biểu tình trên mặt từ đầu đến cuối cũng không có cái gì biến hóa, trên mặt một mực mang theo ôn hòa mỉm cười.
+
+Tô Viễn ánh mắt có chút trầm xuống, hắn trông thấy tay của Ngô Bình một mực tại có chút run rẩy.
+
+Hơn nữa nàng nói trắng ra thiên có người gọi qua điện thoại... Là mười ban đồng học a?
+
+Thế nhưng là chính mình rõ ràng hỏi qua người trong lớp, hẳn là không có ai biết Mao Hậu Vọng nhà điện thoại của bên trong mới đúng...
+
+Một thời gian nghĩ không ra đầu mối, Tô Viễn lắc đầu không còn xoắn xuýt vấn đề này; “Không có chuyện gì a di, ta tùy tiện hỏi một chút.”
+
+“A...” Biểu tình của Ngô Bình rõ ràng không quan tâm, tựa hồ Mao Hậu Vọng ba chữ này cho nàng mang đến rất lớn xung kích.
+
+Tô Viễn đem đầu tiến đến Tống Hiểu Hạ bên tai, thấp giọng nói; “Ở trong này cùng nàng nói chuyện phiếm.”
+
+“Tốt.” Tống Hiểu Hạ nghiêm túc gật đầu.
+
+Tô Viễn đứng lên, “a di, phòng vệ sinh ở nơi nào?”
+
+Ngô Bình hơi lấy lại tinh thần; “Ta dẫn ngươi đi a...”
+
+“Không cần a di, chúng ta ở nơi này trò chuyện một chút a, ta đều rất lâu không tới làm khách.” Tống Hiểu Hạ giữ chặt Ngô Bình, đồng thời đưa tay cho Tô Viễn chỉ một chút nhà vệ sinh phương hướng.
+
+“Ngươi cũng biết mình rất lâu không có tới nha, ngươi Mao thúc thúc thường xuyên đi công tác không ở nhà, ta một người nhàm chán vô cùng đâu, ngươi cũng không biết đến bồi bồi a di.”
+
+Tống Hiểu Hạ ở phòng khách cùng Ngô Bình nói chuyện phiếm, Tô Viễn đi tới phòng vệ sinh.
+
+Mở đèn lên ánh sáng, Tô Viễn ánh mắt trong nháy mắt bị trên bồn rửa tay ba bộ đồ rửa mặt hấp dẫn.
+
+Hắn cầm lấy trong đó một bộ cốc bàn chải đánh răng.
+
+“Cái này không có tiêu thất sao...”
+
+Chẳng lẽ là chỉ có có thể chứng minh thân phận đồ vật mới có thể tiêu thất a?
+
+Đây coi như là tìm được thứ nhất bug.
+
+Tô Viễn đi ra phòng vệ sinh, lặng lẽ nhìn một mắt phòng khách.
+
+Trong phòng khách, Ngô Bình đang thân thiết lôi kéo tay của Tống Hiểu Hạ, hai người cười cười nói nói, nhìn qua tựa như một đôi chân chính mẫu nữ một dạng.
+
+Tô Viễn không có ra ngoài, mà là rón rén lại hướng đi trong một phòng khác.
+
+Mặc dù ở khác nhân gia bên trong đi dạo lung tung xoay loạn không tốt lắm, nhưng đặc thù thời kì cũng chỉ có thể đặc thù đối đãi.
+
+Dù sao đây là liên quan đến sinh tử đại sự.
+
+Tô Viễn mở ra trước chính là cách phòng vệ sinh gần nhất một gian phòng.
+
+Gian phòng bên trong sạch sẽ gọn gàng, có một cái bàn trang điểm, trên đầu giường phương treo trên vách tường Mao Hậu Vọng phụ mẫu hình kết hôn.
+
+“Căn này hẳn là phòng ngủ chính...”
+
+Tô Viễn nhẹ nhàng khép cửa phòng lại, tiếp tục hướng đi phía dưới một cái phòng.
+
+Mở ra thứ hai phiến cửa phòng, vẻn vẹn một cái, Tô Viễn đã nhận định đây là phòng của Mao Hậu Vọng.
+
+Bởi vì đây là một gian cực kỳ căn phòng quỷ dị!
+
+Gian phòng trên vách tường rậm rạp chằng chịt dán đầy trống không giấy trắng, còn có mấy trương nhân vật Anime áp phích.
+
+Trừ cái đó ra, còn có một tủ sách, giường chiếu, cùng tủ quần áo.
+
+Tô Viễn đi trước đến trước bàn sách, trên mặt bàn đồng dạng phủ lên mấy tờ trống giấy trắng, còn có mấy cái tay của Vua Hải Tặc xử lý.
+
+Những thứ này giấy trắng trước kia cũng đều là Mao Hậu Vọng họa tác, chỉ là bởi vì dấu vết của hắn đều biến mất, mới đưa đến những thứ này đều biến thành giấy trắng.
+
+Tô Viễn mở ra bàn đọc sách ngăn kéo, bên trong để một bản quyển nhật ký, còn có một bản album ảnh.
+
+Trong quyển nhật ký có khóa, Tô Viễn cầm trên tay tùy ý hí hoáy một phiên, liền nhẹ nhàng trả về chỗ cũ.
+
+Ngược lại bên trong chắc chắn cũng là trống rỗng.
+
+Chỉ là không nghĩ tới giống Mao Hậu Vọng như thế tục tằng người cũng sẽ có thói quen viết nhật ký...
+
+Càng thêm lệnh Tô Viễn để ý là cái kia quyển Album.
+
+Hắn đánh mở album ảnh, chỉ là tùy tiện lật nhìn mấy lần, liền cảm giác cả người lông tơ đều bắt đầu dựng ngược lên.
+
+Tô Viễn đem album ảnh cầm ở trong tay, tiếp tục hướng tủ quần áo đi đến.
+
+“Ca, ngươi bộ dáng bây giờ có điểm giống xông vào đừng nhân gia bên trong, không có hảo ý kẻ trộm a.” Muội muội tung bay ở bên người của Tô Viễn, sâu kín nói.
+
+“Đi một bên chơi!” Tô Viễn giơ lên album ảnh, tại trên đầu của nàng hung hăng tới một chút, đồng thời duỗi ra một cái tay khác mở ra tủ quần áo.
+
+Nhưng khi tủ quần áo được mở ra trong nháy mắt, hắn lại là có chút sững sờ.
+
+Bên trong rỗng tuếch.
+
+Kỳ quái.
+
+Quần áo lót những thứ này cũng đều biến mất a?
+
+Nhưng nếu như nói sẽ biến mất đồ vật, cũng là có thể chứng minh thân phận, cái kia trên quần áo cũng không có viết tên a.
+
+Tô Viễn lại quay người nhìn một mắt giường chiếu.
+
+Gối đầu, đệm chăn những thứ này đều còn tại.
+
+Cái kia biến mất tiêu chuẩn đến tột cùng là cái gì đâu?
+
+...
+
+Phòng khách.
+
+Ngô Bình lôi kéo tay của Tống Hiểu Hạ, nóng bỏng hàn huyên; “Ta lần thứ nhất nhìn thấy ngươi thời điểm, liền nói đứa nhỏ này mắt to mắt hai mí, làn da lại trắng, trưởng thành nhất định là một mỹ nhân bại hoại, hiện tại nhìn, quả nhiên càng ngày càng đẹp.”
+
+“Cảm tạ a di... Ngài mới xinh đẹp đâu, nhìn giống như tỷ tỷ của ta như thế...” Tống Hiểu Hạ một bên không đếm xỉa tới đáp lại, vừa dùng dư quang lặng lẽ nhìn ra xa phòng vệ sinh phương hướng.
+
+Nàng biết Tô Viễn nhất định là đi tìm đầu mối, chỉ là đi thời gian hơi có chút lâu.
+
+Dù sao đây là tại đừng nhân gia, bị phát hiện xem như kẻ trộm sẽ không tốt.
+
+“Ngươi đứa nhỏ này sạch nói mò! Ta đều cùng mẹ ngươi một cái số tuổi người, cái gì có xinh đẹp hay không...” Ngô Bình ngữ khí nghe vào giống như là đang trách cứ, nhưng kỳ thật trong lòng trong bụng nở hoa.
+
+Tiếp theo, nàng lại tiếp tục nói, “đúng Hiểu Hạ, hôm nay giống như không phải cuối tuần a, ngươi là thế nào đi ra ngoài? Trường học các ngươi giống như quản vô cùng nghiêm a, cái kia cửa vệ càng là khó nói vô cùng...”
+
+“A di!” Tống Hiểu Hạ cắt đứt Ngô Bình, ánh mắt trong nháy mắt biến nghiêm túc; “A di, ngươi đối chúng ta trường học rất quen thuộc a? Còn nhận biết chúng ta môn vệ đại gia sao?”
+
+Ngô Bình nghe vậy trực tiếp mộng; “Ta...”
+
+Nhìn xem trên mặt hắn mê mang cùng vẻ suy tư, Tống Hiểu Hạ cảm giác trong lòng hàn ý nhất thời.
+
+Nếu như không có người hướng Ngô Bình đưa ra những vấn đề này lời nói, nàng có phải hay không mãi mãi cũng sẽ không hướng về những phương diện này tự hỏi?
+
+Giống như là ý thức mền bên trên một tầng mê vụ, lại giống như trong trò chơi được thiết lập tốt chương trình NPC.
+
+Cái kia sao nếu quả thật như Tô Viễn đoán cái kia dạng, giống như vậy sự kiện linh dị không chỉ một lên...
+
+Cái kia cái này thế giới bên trên, đã lặng lẽ biến mất bao nhiêu người?
