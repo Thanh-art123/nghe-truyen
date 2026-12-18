@@ -1,0 +1,73 @@
+Chương 704: Tranh cử ưu thế tìm kiếm ngoại viện
+
+Nghe xong Nick Fury đối với mình kế hoạch kỹ càng giảng thuật, Tony Stark lớn nhất cảm tưởng liền là hoang đường. Mà hắn sở dĩ sẽ cho rằng như vậy, nguyên nhân chủ yếu nhất liền là trong kế hoạch này phần quan trọng nhất, cái kia chính là để hắn trở thành nước Mỹ tân nhiệm Tổng Thống.
+
+ Nói một lời chân thật, Tony đối với mình cho tới bây giờ đều là đánh giá khá cao, mặc kệ là thương nhân, hoa hoa công tử hay vẫn là cái gì siêu anh hùng, hắn đều cho là mình hoàn toàn có thể đảm nhiệm loại thân phận này. Nhưng là, Tổng Thống? Hắn ngay cả không chút suy nghĩ qua vấn đề này. Hoặc nói, hắn dứt khoát liền không cho là mình có thể đóng vai dạng này một vai.
+
+ Hắn thấy, liền là trước mặt mình cái này ngồi tại trên xe lăn gia hỏa đều so với chính mình thích hợp hơn một chút. Cho nên hắn cơ hồ là lập tức liền đối với hắn phát ra nghi vấn.
+
+ "Tại sao là ta? Ta cũng không cho là mình sẽ là một cái thích hợp Tổng Thống. Liền xem như ngươi đi lên đều so ta phù hợp. Bàn về những cái kia chính trị thủ đoạn, ta cũng không cho rằng mình lại so với ngươi thuần thục hơn. Mà lại, nếu như ngươi là lo lắng tổng tuyển cử vấn đề, cái này căn bản liền không tất yếu. Ta hoàn toàn có thể dùng thế lực của mình thay ngươi chế tạo đầy đủ dư luận, nước Mỹ cái thứ hai trên xe lăn Tổng Thống, cái này mánh lới đầy đủ ngươi lừa gạt đến đầy đủ phiếu bầu."
+
+ Có chút mỉa mai, nhưng là cũng là như nói tình hình thực tế. Tony nghi vấn có thể nói là cắt vào yếu hại. Nhưng là đối với hắn loại này nghi hoặc, Nick Fury lại là có đầy đủ giải thích.
+
+ "Tại sao có ngươi, ta cũng suy nghĩ qua vấn đề này. Nhưng là tại ta cẩn thận suy nghĩ qua đi, ta phát hiện vị trí này thật đúng là không phải ngươi không thể mới được."
+
+ "Đầu tiên, là bởi vì chúng ta hiện tại chỗ thân ở phức tạp tình huống. Nếu như nói nước Mỹ vẫn là ban đầu cái dáng vẻ kia lời nói, ngươi nguyện ý làm ta bỏ vốn người thay ta tạo nên thanh thế, kéo lấy phiếu bầu. Ta nhất định sẽ rất hoan nghênh. Nhưng là hiện tại, cách làm này đã không có bất kỳ ý nghĩa gì."
+
+ "Ngươi cho rằng coi ngươi công bố những cái kia ta cung cấp những tin tình báo kia về sau, chính phủ của chúng ta tuyển cử còn có thể tiến hành tiếp sao? Phải biết bất luận là Đảng Cộng Hòa hay vẫn là Đảng Dân Chủ, đều ít nhất có người bình thường thân hãm trong đó. Hơn nữa còn đều là những đảng kia trong phái nhân vật trọng yếu. Nói một cách khác, trong tay ngươi lời đồn xấu một khi bị công bố ra ngoài, hai cái này đảng phái ngay lập tức sẽ bị phân chia đến không nhận tín nhiệm trong danh sách đen. Tại hiện tại loại này quốc dân bạo động tình huống dưới, bọn chúng cơ hồ liền không lại có bất kỳ chấp chính khả năng. Như vậy nói cách khác, chúng ta chỗ ỷ lại tuyển cử chế độ, liền đã trở thành vứt bỏ phẩm."
+
+ "Nhân dân không còn sẽ giống như trước, tại chúng ta chỗ phân ra tới người ứng cử vòng tròn bên trong chọn lựa kia cá biệt, mình nhìn thuận mắt gia hỏa. Bọn hắn thậm chí sẽ đem phiếu bầu ném cho mình, hoặc bên cạnh mình người nào đó. Ngươi có thể tưởng tượng loại kia chỉ là vị trí phiếu bầu đều vượt qua ức kế tuyển cử sẽ là một cái thế nào to lớn công trình sao? Cho dù là quốc gia chúng ta nhất là phú cường thời điểm, đều không nhất định có thể làm được loại vấn đề này, chứ đừng nói là hiện ngay tại lúc này."
+
+ "Ta vẫn không hiểu, tại sao có ta?" Nghe nhiều đồ như vậy, cảm giác mình đã bắt lấy trọng điểm, nhưng lại làm sao cũng nghĩ không rõ lắm Tony có chút bực bội phất phất tay, không kiên nhẫn đối Nick Fury nói ra."Trực tiếp cho ta nói nguyên nhân, ta không muốn nghe đến những cái kia dư thừa nói nhảm!"
+
+ "Ngươi cái này vội vàng xao động mao bệnh cần phải sửa lại một chút, Tony!" Thở dài, Nick Fury hay vẫn là đàng hoàng hồi đáp."Nguyên nhân chân chính có hai cái."
+
+ "Thứ nhất, danh tiếng của ngươi. Tại chính phủ của chúng ta cùng đảng phái hoàn toàn thất tín với hắn quốc dân thời điểm, cũng liền cho rằng lấy chúng ta muốn tuyển chọn mới người lãnh đạo quốc gia lời nói, nhất định phải để phần lớn công chúng gật đầu mới được. Mà bọn hắn sẽ hướng người nào gật đầu đâu? Có lẽ là cái nào đó buôn bán cự tử, có lẽ là cái nào đó quen thuộc chính khách, thậm chí có thể là cái nào nổi tiếng minh tinh. Nhưng là, bất luận là người kia, đều tất nhiên phải có cái này đầy đủ vang dội danh khí mới được. Mà ngươi, Tony. Danh tiếng của ngươi tuyệt đối là trong này vang dội nhất một cái."
+
+ "Ngươi là buôn bán cự tử, trong tay xí nghiệp cơ hồ là nước Mỹ kiêu ngạo. Mà lại ngươi hay vẫn là cái hoa hoa công tử, Time Magazine cùng đường viền báo nhỏ bên trên đều có ngươi tin tức. Trọng yếu nhất chính là, ngươi hay vẫn là cái siêu anh hùng. Một cái đã từng bảo vệ bọn hắn, đồng thời còn vạch trần chính phủ mặt nạ chân chính anh hùng. Những điều kiện này chung vào một chỗ, đủ để cho ngươi có được vang dội nhất danh khí, thắng được nhiều người nhất tán đồng. Mà giống người như ta lại khác biệt, nếu như ta đứng ra. Nói không chừng những người kia liền sẽ nói, hắc, cái này tên chột là từ đâu xuất hiện, hắn là đến giả vờ giả vịt sao?"
+
+ Thoảng qua tự giễu một cái, Nick Fury liền nói tiếp.
+
+ "Thứ hai, thì là thân phận của ngươi. Tony Stark, dạng này một cái thân phận đủ để cho chúng ta tín nhiệm, cũng đủ làm cho rất nhiều quan hệ hoà hoãn lại. Không nói những cái khác, liền nói ngươi cùng người kia bằng hữu quan hệ, cũng đủ để cho chúng ta giải quyết hết lập tức nghiêm trọng nhất một vấn đề đến từ dị nhân trả thù vấn đề."
+
+ "Mà lại, ngươi cái thân phận này còn có một cái giá trị, cái kia chính là có thể làm cho chúng ta kiên định tin tưởng ngươi. Ở thời điểm này, tại cái này toàn bộ nước Mỹ đều đã trở thành một cái làm loạn vũ hội mặt nạ thời điểm, nói thật, ta cơ hồ là sẽ không ai tin tưởng cả. Bởi vì ta căn bản không xác định, người kia sẽ không phải là Hydra chôn xuống một con cờ. Nhưng là, Tony! Ngươi làm Howard nhi tử, ta tin tưởng ngươi tuyệt đối không thể nào là Hydra người, cũng bởi vì Howard đã từng bị Hydra người ám hại điểm này, ngươi liền không khả năng gia nhập bọn hắn."
+
+ "Hydra đã trở thành quốc gia này, thế giới này tà ác nhất một thế lực. Không ở chỗ lực lượng của bọn hắn, mà là ở bọn hắn âm độc cùng giảo hoạt. Ngươi cũng thấy đấy, nó đối âm mưu quỷ kế sử dụng để quốc gia này đều nhiều lần lâm sụp đổ. Mà đây vẫn chỉ là nó một cái đầu mà thôi. Cho nên, muốn cứu vớt quốc gia này, chúng ta nhất định phải cầm cái tà ác tổ chức xem như đại địch mà đối đãi. Mà muốn đối phó dạng này một cái giảo hoạt, giỏi về sử dụng âm mưu quỷ kế tổ chức, chúng ta nhất định phải tin được lẫn nhau mới được. Đây cũng là tương lai, chúng ta tái tạo quốc gia chức năng cơ quan nhân tố trọng yếu, chúng ta quyết không thể như hôm nay dạng này, bị Hydra ăn mòn đến loại tình trạng này."
+
+ Bị người nhấc lên cha mình chết, Tony đầu tiên là sững sờ, sau đó liền trầm mặc.
+
+ Kiên cố nhất tòa thành đều là từ nội bộ bị dẫn đầu công phá. Đạo lý này Tony vô cùng minh bạch, mà lại liền xem như hắn không rõ, phát sinh ở sự thật trước mắt cũng có thể để hắn lý giải câu nói này đạo lý. Lớn như vậy một quốc gia, một cái cơ hồ là mạnh nhất trên thế giới lớn quốc độ, liền là tại dạng này một đám gia hỏa từng bước xâm chiếm phía dưới, biến thành hôm nay cái bộ dáng này. Loại tình hình này, đủ để cho bất luận kẻ nào sinh lòng run rẩy, lấy đó mà làm gương.
+
+ Cho nên, đối với Nick Fury thuyết pháp, hắn cũng là nhận đồng. Cam đoan mới nhân viên chính phủ thân phận trong sạch, sẽ là phòng ngừa đồng thời đối phó Hydra một cái trọng yếu cử động. Mà muốn thực hành dạng này cử động, như vậy rất trọng yếu một cái tiền đề chính là, trong bọn họ nhất định phải có người thành vì quốc gia người lãnh đạo.
+
+ Nhìn như vậy đến, hắn tựa hồ liền đã trở thành một cái lẽ ra việc đáng làm thì phải làm tồn tại. Mà lại, mới chính phủ nếu như là lấy Hydra là chủ yếu đối địch mục tiêu, như vậy bất luận là về công về tư, hắn đều không có bất kỳ cái gì lý do cự tuyệt. Nhưng là, nói cho cùng, hắn vẫn còn có chút không quá tự tin.
+
+ "Ngươi nói những này ta đều hiểu, nhưng là ta thật không có nắm chắc được tuyển nhân vật này. Liền xem như ta có ngươi cung cấp những tài liệu kia, liền xem như ta mấy cái này thân phận có thể đưa đến tác dụng nhất định. Nhưng là cái này tựa hồ cũng cũng không thể cam đoan, ta liền có thể được tuyển tân Tổng Thống đi. Ta luôn cảm giác, ngươi kế hoạch này còn thiếu thiếu chút gì!"
+
+ Có thể như thế suy nghĩ, như vậy cơ hồ cũng đã là nói, Tony tiếp nhận Nick Fury kế hoạch. Mà nghe được hắn nói như vậy, bất luận là Nick Fury hay vẫn là Coulson đều lộ ra vui mừng.
+
+ Cho nên, đối mặt cái nghi vấn này thời điểm. Coulson lập tức liền nói ra.
+
+ "Vấn đề này chúng ta cũng cân nhắc qua, mà liên quan tới giải quyết cái vấn đề này phương pháp, chúng ta có dạng này một cái ý nghĩ."
+
+ "Có lẽ, ta nói là có lẽ, ngươi hẳn là đi hướng bạn tốt của ngươi tìm kiếm một chút cần thiết trợ giúp!"
+
+ "Bạn tốt của ta?" Nghe được cái từ này, Tony đầu tiên là nghi ngờ một cái, sau đó mới thật sâu khóa lại lông mày, nhìn về phía nói ra câu nói này Coulson."Ngươi nói là Chu Dịch?"
+
+ "Đúng vậy, liền là vị tiên sinh này. Hoặc, để cho chúng ta nói hiểu rõ một chút. Liền là vị này đương thời thần linh bệ hạ."
+
+ Phi thường trực tiếp gật gật đầu, Coulson bắt đầu lấy càng trực tiếp phương thức giải thích.
+
+ "Vừa mới chúng ta chỗ đề cập hết thảy phương án đều nhiều nhất chỉ có thể để ngươi có một nửa tỷ lệ đến thu hoạch được mới tổng tuyển cử. Dù sao, địch nhân của chúng ta không có khả năng cứ như vậy nhìn xem ngươi cái này cờ xí tươi sáng đối thủ chiếm cứ bọn hắn thật vất vả bày ra bàn cờ. Bất luận là lấy ác liệt thủ đoạn quấy nhiễu ám hại ngươi, hay vẫn là đề cử ra một cái mới nhân tuyển đến tham dự cạnh tranh, đây đều là một kiện phi thường có khả năng sự tình. Mà lại, lấy bọn hắn thế lực to lớn tới nói, làm như vậy xác xuất thành công thậm chí còn ở trên chúng ta."
+
+ "Ở thời điểm này, chúng ta không thể không thừa nhận, chúng ta thế lực trong tay đã ở vào hạ phong. Cho nên, chúng ta nhất định phải có một cái cường đại ngoại lực đến to lớn trợ giúp mới được. Mà bàn về cường đại cùng quyền nói chuyện, trên cái thế giới này còn có cái gì so vị kia thần linh bệ hạ thích hợp hơn đâu?"
+
+ "Chỉ cần ngươi có thể thu được vị kia bệ hạ duy trì, như vậy thì có thể thu hoạch được tất cả thờ phụng tín đồ của hắn duy trì. Phải biết, theo hắn hai lần hiện ra thuộc về thần linh vĩ lực về sau, quốc gia này, thậm chí toàn bộ thế giới phía trên, đều có càng ngày càng nhiều tín đồ bắt đầu trở thành hắn người ủng hộ. Từ tình huống hiện tại đến xem, con số này là tuyệt đối to lớn."
+
+ "Mà lại, có ủng hộ của hắn. Ngươi liền sẽ có được đại bộ phận quân đội duy trì. Bởi vì theo hắn kết thúc trận này buồn cười chiến tranh, đã có càng ngày càng người tới tin tưởng, hắn là đại biểu cho chiến tranh cùng thắng lợi thần linh. Hiện tại cơ hồ đã không có bất kỳ cái gì quân nhân có can đảm đem họng súng của mình nhắm ngay vị này tồn tại, nhất là chúng ta quân nhân. Theo những cái kia được phóng thích tù binh bắt đầu tuyên truyền lên hắn vĩ lực, quân đội của chúng ta đã không sai biệt lắm hoàn toàn bắt đầu thờ phụng lên hắn tồn tại. Cho nên, nhìn từ góc độ này, đạt được ủng hộ của hắn phi thường trọng yếu. Bởi vì chúng ta có thể đem nắm lấy mấu chốt nhất lực lượng."
+
+ "Mà cuối cùng, có hắn duy trì còn có thể giải quyết rơi một cái đại phiền toái. Đến từ dị nhân phiền phức, bất kể nói thế nào, chúng ta cùng dị nhân quan hệ đều đã là càng ngày càng cứng. Hiện tại chúng ta không có bất kỳ cái gì tinh lực, cũng không có năng lực đến ứng phó dị nhân trả thù. Đã dạng này, như vậy chúng ta cũng chỉ có một lựa chọn. Cái kia chính là cầu hoà, thông qua hắn đi cầu hòa, để cho chúng ta một lần nữa chữa trị tốt hòa thuận quan hệ. Đây mới thật sự là trọng điểm. Ta tin tưởng, hiện tại toàn bộ nước Mỹ, chỉ sợ đều sẽ không có người nguyện ý lại cùng dị nhân có bất kỳ xung đột, ngươi nói có đúng hay không!"
+
+ Trầm mặc, vẫn như cũ là trầm mặc. Mà thẳng đến hồi lâu sau, Tony mới hạ quyết tâm.
+
+ "Ta biết nên làm như thế nào!"

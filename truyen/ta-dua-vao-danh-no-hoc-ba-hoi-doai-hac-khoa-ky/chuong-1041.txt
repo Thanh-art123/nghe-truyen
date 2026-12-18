@@ -1,0 +1,101 @@
+Chương 1041: Hủy Đi Đèn Đường Vận Chuyển
+
+Chương 1041; Hủy Đi Đèn Đường Vận Chuyển
+
+“Không, nó học xong lười biếng, trực tiếp tại trong kho số liệu sáng lập một cái tân công thức, từ 1 thêm đến 100, kết quả là 5050, sau đó nó không coi là, mỗi lần đều từ trong kho số liệu trích dẫn đáp án, từng lần từng lần một chép câu trả lời.”
+
+Vương tướng quân nói một chút cười lên.
+
+Tống Hà cùng Tương Hiểu Đồng giật mình, khó mà đánh giá.
+
+“Cái này…… Ngược lại là thật biết lười biếng, nhưng đây coi là chuyện tốt hay là chuyện xấu?” Tống Hà do dự.
+
+“Vấn đề này ta cũng đã hỏi Chiết Đại đoàn đội, Chiết Đại đoàn đội có chút lúng túng, hiện trường điều chỉnh thử, không cho phép nó chỗ tựa lưng đáp án tới ứng phó đề mục, yêu cầu nó mỗi lần đều phải tự mình tính.” Vương tướng quân tiếp tục giảng.
+
+“Có cái này dẫn đạo sau đó, loại não máy tính quả nhiên bắt đầu muốn những biện pháp khác tiết tỉnh tính toán trình tự, mới đầu nó đem toàn bộ biểu thức số học đoạn thành hai nửa, phân biệt ghi nhớ nửa đoạn trước cùng nửa đoạn sau đáp án, tại mỗi lần tính toán lúc trực tiếp đem tư thế rả thành hai nửa, lại chia đừng trích dẫn đáp án phía sau tăng theo cấp số cộng.”
+
+“Thông minh một chút xíu, nhưng trên bản chất vẫn là cõng đáp án gian lận.” Tống Hà cười.
+
+“Đối, Chiết Đại đoàn đội lần nữa điều chỉnh thử, trực tiếp chuyển đổi thức.” Vương tướng quân gật đầu.
+
+“Ban đầu không phải từ 1 thêm đến 100 đi, đổi thành từ 2 thêm đến 101, từ 3 thêm đến 102, cứ thế mà suy ra, mỗi lần đều lui về sau sắp xếp một vài.”
+
+“Loại não máy tính chỉ có thể cắm đầu tính toán, tính tính, nó nếm thử làm cục bộ ưu hóa, đem toàn bộ biểu thức số học dùng dấu móc phân chia thành rất nhiều tiểu tổ, mỗi tiểu tổ bao hàm mười cái liền nhau con số, tiếp đó thành công tại mười con số tiểu tổ bên trong, thực hiện đầu đuôi tương gia phép tính.”
+
+“Tỉ như 101 + 102 một mực thêm đến 110 tiểu tổ, nó học xong đem 101 cùng 110 cộng lại tạo thành thứ nhất 211, lại đem 102 cùng 109 cộng lại tạo thành cái thứ hai 211, cuối cùng trực tiếp nhân với năm cái 211, đạt được tổ này đếm được kết quả 1055.”
+
+“Nó trước tiên tính như vậy hơn bốn trăm lần, đột nhiên bắt đầu hủy đi tiểu tổ dấu móc, trước tiên đem 10 số lượng tiểu tổ dấu móc mở rộng đến 20 số lượng tiểu tổ, cuối cùng tất cả dấu móc trực tiếp bỏ đi, nhiều lần thi hành đầu đuôi tăng theo cấp số cộng.”
+
+“Một bước cuối cùng tổng kết công thức đặc biệt khó khăn.” Vương tướng quân nói, “cuối cùng mười hai giờ, loại não máy tính tổng kết ra đẳng cấp dãy số cầu hoà công thức, Sn=n/2 (a1 + an)!”
+
+“Kế tiếp lại cho nó ngẫu nhiên ra đẳng cấp dãy số đề, nó hội trước tiên cấp tốc phán định chỗ có viết số phải chăng đẳng cấp, phát giác là, lập tức bộ công thức một bước ra đáp án!”
+
+Tống Hà cùng Tương Hiểu Đồng đối mặt, hai sư đồ cái này là thực sự có chút rung động.
+
+Mười hai giờ tổng kết ra đẳng cấp dãy số công thức, bực này Toán Học ngộ tính, có thể giết chết không ít nhân loại học sinh trung tiểu học!
+
+“Ngoại trừ đẳng cấp dãy số cầu hoà, còn khảo thí nó khác Toán Học vấn đề sao?” Tống Hà hỏi.
+
+“Đương nhiên trắc, phía trước một mực dùng đang số nguyên đẳng cấp dãy số để nó tính toán, rất nhanh lại đem biểu thức số học đổi được số âm cùng điểm số lĩnh vực.” Vương tướng quân nói.
+
+“Nó phán định tính toán đối tượng thay đổi, không có trực tiếp bộ công thức, mà là làm nghiệm chứng tính toán, trước tiên theo trình tự thêm vào một lần, lại bộ công thức tính toán một lần, xác nhận hai bên đáp án như thế, liên tục mấy lần về sau, nó lại bắt đầu yên tâm to gan tại số âm điểm số lĩnh vực bộ công thức.”
+
+“Nhưng kế tiếp hai cái khảo thí nó lộ ra rất vụng về.” Vương tướng quân lời nói xoay chuyển.
+
+“Trắc bọn nó so sánh cân nhắc liệt, nó hoàn toàn mộng, mười mấy tiếng không có tổng kết ra công thức tới, chỉ có thể vụng về từng bước một tính toán.”
+
+“Lại trắc nó hình học chứng minh đề, sơ trung toàn bộ các loại hình tam giác loại kia độ khó, nó chứng minh trình tự sơ hở trăm chỗ, tạm thời không có ăn khớp nghiêm cẩn chứng minh, chạy mười mấy tiếng không có khởi sắc.”
+
+Vương tướng quân cười cười, “ta cảm thấy hiệu quả rất tuyệt, đoán chừng nó cũng có thể tổng kết các loại so sánh cân nhắc liệt công thức cùng chứng minh đơn giản hình học đề, chỉ là cần thời gian, cần số liệu khổng lồ lượng uy một uy mới có thể trưởng thành, tiềm lực so hiện hữu máy tính còn mạnh hơn nhiều!”
+
+“Chính xác, tiềm lực cực lớn, tốn thời gian hoa số liệu bồi dưỡng một chút, mở rộng siêu tính toán quy mô, không chừng mấy năm sau nó có thể nếm thử giải chứng nhận đơn giản một chút Toán Học phỏng đoán.” Tống Hà nhẹ nhàng hít sâu một hơi.
+
+“Cho các ngươi…… Tạo thành áp lực?” Vương tướng quân cười nói.
+
+Hai sư đồ hai mặt nhìn nhau, sắc mặt biến thành diệu.
+
+“Tướng Quân, ta vốn là dự định miệng này một chút, nhưng Chiết Đại cái này loại não máy tính…… Quả thật có chút đồ vật, ta liền không miệng hưng phấn rồi.” Tống Hà sức mạnh không đủ cười cười.
+
+“Chúng ta không biết có thể hay không mạnh hơn bọn họ, phải xem hải quái thần kinh Hệ Thống có thể hay không mang đến cho chúng ta dẫn dắt.” Tương Hiểu Đồng nói.
+
+Vương tướng quân cao giọng cười to, “hai vị khiêm tốn, ta tin tưởng các ngươi phảng phất não máy tính, cuối cùng khẳng định so với Chiết Đại loại não máy tính mạnh!”
+
+……
+
+Chạng vạng tối, mưa nhỏ tí tách tí tách.
+
+Đen nhánh xe con chạy chậm rãi, Vương tướng quân ngồi ghế lái, hai sư đồ ngồi ở phía sau.
+
+Chạy đến giao lộ, liền thấy mấy chiếc thi công Cơ Giới dừng ở ven đường, Diane toàn bộ mũ các công nhân đang bận hủy đi đèn xanh đèn đỏ, không phải chỉ hủy đi đèn, liền đèn đỡ cùng một chỗ hủy đi.
+
+Lái tự động hình thức giải trừ, Vương tướng quân nắm chặt tay lái, tự mình lái xe.
+
+Có cảnh sát giao thông tại giao lộ người chỉ huy giao thông, chờ chốc lát phía sau xe tử cất bước thông qua giao lộ, hướng phía trước mở một đoạn, lại nhìn thấy mấy chiếc cực lớn thi công đậu xe tại ven đường, đang đội mưa dỡ bỏ trên đường hết mana thực chất nhầm lẫn đại lộ bài.
+
+“Đoạn đường này tới, như thế nào cũng là hủy đi đèn xanh đèn đỏ hủy đi cột mốc đường?” Tống Hà hiếu kì.
+
+“Vì vận hải quái a!” Vương tướng quân nói, “cột mốc đường như thế thấp, không hủy đi đi như thế nào hải quái xe?”
+
+Tống Hà trợn tròn con mắt, Tương Hiểu Đồng cũng có chút kinh ngạc.
+
+Vương tướng quân từ kính chiếu hậu nhìn thấy biểu tình hai người, nhẹ nhàng nở nụ cười, “trang hải quái tăng áp lực ống đường kính tám mét, dài hai mươi mét, đặt ngang ở trên xe nằm vận, tăng thêm bánh xe độ cao cũng sẽ đụng phải đèn xanh đèn đỏ.”
+
+“Thực sự là huy động nhân lực a!” Tống Hà thổn thức, “ta nghĩ tới cổ đại cho Hoàng đế vận chúc thọ cự thạch, dọc theo đường đi đại đội nhân mã tùy hành, không ngừng đốn cây mở đường, hổ thẹn hổ thẹn, ta muốn cho hải quân nghiên cứu khoa học tàu ngầm góp tiền!”
+
+“Lúc này mới cái nào đến đâu? Đại kiện vận chuyển hủy đi đèn xanh đèn đỏ cột mốc đường là thao tác thông thường!”
+
+“Ta hồi nhỏ ở công nghiệp thành thị, thường xuyên tại ven đường nhìn đại kiện vận chuyển, nhà máy vận loại cực lớn thiết bị, cái gì bốn trăm tấn máy biến thế, hai ngàn tấn hóa học phân ly tháp, tua bin gió phiến lá, cũng là hoành phách cả con đường quái vật khổng lồ.”
+
+“Xe chuyển vận mười mấy cái bánh xe hơn một trăm mét dài, há lại chỉ có từng đó đèn xanh đèn đỏ, liền cao tốc trạm thu phí đều phải lâm thời hủy đi nhường đường.” Vương tướng quân nói, mắt quét qua màn hình, “tới, chúng ta vân..vân!”
+
+Hắn đánh tay lái, xe nhẹ nhàng dừng sát ở ven đường.
+
+Trên mặt đường rất nhanh náo nhiệt lên, đầu tiên là xe gắn máy cơ động đội mưa đi qua, ngay sau đó cảnh xe mở đường, đằng sau đi theo bích lục xe cho quân đội.
+
+Bỏ ra mười mấy phút, toàn bộ quốc lộ linh hoạt làn xe thanh không, chỉ còn dư một chút cưỡi xe đạp xe điện người đi đường tại không phải linh hoạt làn xe vội vàng đi qua, tò mò nhìn quanh.
+
+Tống Hà đưa cổ hướng về sau xe cửa sổ nhìn, Hứa Cửu, cuối đường một cái quái vật khổng lồ chậm rãi tiến vào!
+
+“Ngọa tào, lớn như vậy?!” Tống Hà rung động.
+
+“Dọa người.” Tương Hiểu Đồng cũng đổi sắc mặt.

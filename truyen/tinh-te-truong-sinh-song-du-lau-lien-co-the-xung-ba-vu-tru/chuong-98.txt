@@ -1,0 +1,117 @@
+Chương 091: Ma trận cùng không gian đi thuyền
+
+Chương 091; Ma trận cùng không gian đi thuyền
+
+Vũ trụ lữ hành mười phần dài dằng dặc.
+
+Từ khi có lần thứ nhất sau khi trao đổi, Nghiêm Hạ cùng mới giao lưu liền gần như không có đình chỉ.
+
+Bất luận cái gì tiếp thu kiến thức mới quá trình đều là kỳ nhạc vô tận, mới có thể từ Nghiêm Hạ nơi này hấp thu cao đẳng văn minh tri thức, mà Nghiêm Hạ cũng có thể tham khảo Quang Dực Tộc văn minh cấp thấp văn minh một chút kết quả.
+
+Những này kết quả bởi vì bản thân cấp độ khá thấp, cánh cửa cũng không giống hiện tại Liên bang Văn minh khoa học cao như vậy, cho nên cũng làm cho Nghiêm Hạ dễ hiểu hơn.
+
+"Tê ~ các ngươi Liên bang Văn minh nhân loại văn minh lại có ma trận cường đại như vậy toán học công cụ?"
+
+Nghiêm Hạ đem thư phòng mở ra cho mới.
+
+Hắn cũng không sợ mới ăn cắp những kiến thức này.
+
+Đầu tiên là mới hoàn toàn bị hắn chưởng khống, lại thứ nhì là, những kiến thức này muốn khống chế thật không phải bình thường sinh mệnh năng đủ làm đến, nơi này tùy tiện một quyển sách muốn ăn thấu đều cần thời gian mấy chục năm, huống chi toàn bộ thư viện nắm giữ 165,285 quyển sách.
+
+Học trộm?
+
+Cái kia cũng muốn nhìn hiểu mới được.
+
+Có đôi khi một cái nho nhỏ công thức muốn lý giải đều cần mấy năm, thậm chí một cái nên lĩnh vực học giả cả đời thời gian.
+
+Lý thuyết ma trận chính là một trong số đó, nó là một cái toán học bên trên công cụ, một cái phương trình bậc một thức, cũng có thể đem hiểu thành một cái dùng cho tính toán bảng biểu.
+
+Phương trình bậc một thức tại trong nhân loại văn minh rất sớm liền bắt đầu sử dụng, sau đó Arthur Cayley nhằm vào phương pháp khử Gauss tiến hành nghiên cứu, dùng mấy khối phép nhân đối phương pháp khử Gauss tiến hành đơn giản hóa, cuối cùng tại 1,858 năm ban bố 《 Kỷ Yếu Lý Thuyết Ma Trận 》 luận văn bên trong mệnh danh loại này mấy khối, đem gọi là ma trận.
+
+Ma trận xem như toán học công cụ cũng tại mạch điện học, cơ học, quang học cùng lượng tử vật lý bên trong rộng rãi sử dụng, cái này có thể nói là một cái "Vạn năng thức công cụ" .
+
+Mới vì đó mê muội, một chút rơi vào trong đó.
+
+"Ma trận tại toán học bên trên tiện lợi quả thực đến hoàn mỹ cấp độ, chúng ta văn minh quen thuộc lợi dụng phức tạp phương pháp tiến hành tính toán."
+
+"Chúng ta cho rằng phức tạp tính toán có thể cam đoan tính toán chính xác độ, lại sáng tỏ quá trình của nó lấy tại sai lầm thời điểm tìm tới sai lầm điểm, chưa hề sử dụng qua đơn giản như vậy công cụ."
+
+"Chúng ta sai, giản hóa công cụ có khả năng tăng lên rất nhiều hiệu suất, như nắm giữ ma trận, ta nghĩ chúng ta văn minh cũng không đến mức lưu lại tại 1.3 cấp."
+
+Nó như được đến món đồ chơi mới hài tử bắt đầu lợi dụng ma trận tiến hành một loạt tính toán.
+
+Để Nghiêm Hạ không nghĩ tới chính là, nó rất nhanh liền đem tính toán kéo dài đến không gian bên trên.
+
+không gian tại toán học lĩnh vực cũng gọi là không gian con tuyến tính hoặc là không gian vector, chủ yếu là vì nghiên cứu có dây tính không gian tính chất đồ vật, đem đặt ở ma trận bên trong đơn giản hóa bọn họ.
+
+Không gian con tuyến tính cũng không phải là vật lý bên trên không gian, mà là toán học bên trên phương trình.
+
+Đơn giản lý giải đến nói chính là đem có dây tính không gian tính chất đồ vật nhưng có thể là một cây bút cũng có thể là một con mèo hoặc là một con chó, đem những vật này đơn giản hóa đến cùng một phương diện tiến hành phân tích, ví dụ như bút cùng mèo, chó đều là từ nguyên tử tạo thành.
+
+Không gian con tuyến tính xem như ma trận nội dung một trong, cũng là một loại giản hóa quá trình.
+
+Nếu là tìm tòi nghiên cứu nhân loại khoa học, tựa hồ cũng một mực tại thăm dò đem một cái nào đó phức tạp đồ vật đơn giản hóa đến cơ bản nhất cơ cấu, để 11+ 11= 22 đơn giản hóa thành 11 cái 1+ 1= 2 công thức, tương tự với đây.
+
+Vừa nhìn thấy không gian, Nghiêm Hạ liền nghĩ đến vật lý phương diện không gian.
+
+Cái này không gian cũng có thể gọi là Á không gian, nó là không gian phản vật chất cùng không gian vật chất dương ngăn trở giới.
+
+Đang không gian phản vật chất đến từ thuyết tương đối.
+
+Cái này một hạng lý luận cho rằng, có một cái cùng chúng ta không gian vũ trụ ngược lại không gian phản vật chất, phản vật chất sẽ tồn tại ở không gian phản vật chất bên trong, cái này không gian phản vật chất cùng chúng ta vật chất không gian vật lý quy tắc khác biệt, thậm chí là ngược lại.
+
+Nếu như nói tại trong không gian vật chất dương tốc độ ánh sáng là hạn mức cao nhất, như vậy không gian phản vật chất bên trong tốc độ ánh sáng chính là hạn cuối.
+
+Phản không gian thời gian khả năng là bất động hoặc chảy ngược nhưng có thể là không gian bốn chiều. (không gian bốn chiều cũng không phải là không gian 4 chiều, không hề bao hàm thời gian, nơi này bốn chiều cũng không phải không gian bên trên nắm giữ bốn chiều độ không gian, mà là một cái khác không gian ba chiều)
+
+Chính không gian là vô cùng lớn, mà phản không gian thì là vô cùng bé.
+
+Những này đặc tính đều mười phần có nghiên cứu tính, cũng là một hạng đã từng Ella thăm dò Tachyon lúc nghiên cứu phương hướng.
+
+Nếu là muốn tìm tới Tachyon, có hay không cần phải đi phát hiện không gian phản vật chất đâu?
+
+Thế nhưng Ella nghiên cứu ra Tachyon không hề tại phản không gian bên trong, mà là tại không gian CalabiYau bên trong, cũng chính là tại cái khác chiều không gian thời không bên trong.
+
+Cho nên bây giờ Ella cũng tại nghiên cứu, không gian phản vật chất có hay không như không gian CalabiYau giống nhau là co rúc ở thang đo Planck bên trong.
+
+cùng không gian CalabiYau có tồn tại hay không điểm giống nhau, có lẽ nói không gian CalabiYau có hay không bao hàm không gian phản vật chất.
+
+Hiện tại Ella cũng không tìm tới không gian phản vật chất tồn tại chứng cứ, mặc dù bọn hắn đã sớm lợi dụng phản vật chất, nhưng những này phản vật chất đều là thông qua hạt căn bản va chạm sinh ra, mà không phải từ không gian phản vật chất thu thập.
+
+Tất cả những thứ này đều là không biết.
+
+Nếu có thể tìm tòi nghiên cứu cái này, như vậy về sau bọn hắn tại liên lạc Tachyon lĩnh vực thượng tướng lần thứ hai tiến bộ.
+
+Không những như vậy, nếu là chứng thực đang không gian phản vật chất tồn tại, như vậy liền có thể lợi dụng đang không gian phản vật chất thực hiện mặt khác một hạng kỹ thuật có thể phát triển.
+
+Làm trái phải thế giới vật chất chạm vào nhau chế tạo thời không cong, bọn hắn liền có thể tiến vào không gian, tại không gian bên trong đi thuyền.
+
+Cái này cũng có thể gọi là Du hành á không gian.
+
+Có thể đem tưởng tượng thành, nguyên bản không gian tại chạm vào nhau bên trong biến thành một cái hình cầu, nguyên bản phi thuyền tại hình cầu mặt ngoài đi thuyền, mà Du hành á không gian chính là tiến vào hình cầu nội bộ.
+
+Hình cầu nội bộ đi thuyền khẳng định so với hình cầu mặt ngoài đi thuyền khoảng cách muốn ngắn, từ đó liền có thể thực hiện vượt tốc độ ánh sáng.
+
+Bất quá hạng kỹ thuật này phát triển còn cần càng nhiều luận chứng.
+
+Nếu là có hạng kỹ thuật này, như vậy tại khoa học kỹ thuật bên trên Liên bang Văn minh liền có thể hướng về văn minh cấp 3 tiến hành thăm dò.
+
+Bất quá chính Nghiêm Hạ không hề xem trọng.
+
+Bởi vì muốn thực hiện Á không gian lữ hành cần có năng lượng quá lớn.
+
+Mặc dù trái phải vật chất chôn vùi cũng có thể chế tạo nhất định thời không cong, nhưng lấy hiện tại Liên bang Văn minh chế tạo lớn nhất trái phải vật chất chôn vùi pháo đến nói, thả ra luôn có thể lượng tại tính toán bên trong cũng liền có thể dùng 1g vật chất tiến lên 1 trắc mét khoảng cách.
+
+Muốn chế tạo loại này thời không cong sử dụng năng lượng kỳ thật cũng không nhiều, 100kg phản vật chất có lẽ liền có thể thành công.
+
+Nhưng chế tạo cùng duy trì là hai khái niệm, liền như là tại hạt căn bản đụng nhau bên trong cũng có thể chế tạo siêu vi loại hình lỗ đen, nhưng muốn duy trì những này lỗ đen cần có năng lượng liền cần tại nguyên bản cơ số thượng thừa lấy vạn ức, ức ức lần.
+
+Muốn duy trì phi thuyền tại trong Á không gian đi thuyền muốn tạo ra không gian độ cong, độ cong càng lớn đi thuyền tốc độ càng nhanh.
+
+Mà duy trì loại này độ cong cần có năng lượng cùng độ cong phi thuyền một dạng, chỉ có đem toàn bộ vũ trụ tất cả năng lượng xem như dự trữ mới có thể thực hiện.
+
+Nghiêm Hạ cũng không dám tiếp tục suy nghĩ.
+
+Lúc này Ella bỗng nhiên xuất hiện tại Nghiêm Hạ trước mặt.
+
+"Nghiêm Hạ, trải qua nghiên cứu phát minh, tàu Thiên Cung đã thực hiện giọt lệ Rupert năng lượng phòng hộ kỹ thuật, phòng hộ năng lực là hiện tại chúng ta năng lượng thuẫn 271 lần, khuyết điểm duy nhất chính là tính ổn định. . ."

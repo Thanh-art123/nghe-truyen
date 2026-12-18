@@ -1,0 +1,163 @@
+Chương 137:: Navier - Stokes phương trình phân tích giải
+
+Chương 137; Navier Stokes phương trình phân tích giải
+
+Hôm sau buổi sáng.
+
+“Đây là tứ đại người của xí nghiệp mới viện trợ danh sách, tổng cộng có 859 vị kỹ sư.” Mạnh Thu Nhan đi tới Lục An văn phòng, đem một cái USB cùng một phần văn kiện bằng giấy đặt ở trên bàn làm việc của hắn,
+
+U trong mâm số liệu là 820 nhiều vị cốt cán kỹ sư tin tức, nhân viên quá nhiều cho nên kỹ thuật số hóa copy đến USB bên trong, mà văn kiện bằng giấy bên trong có 30 nhiều vị đỉnh cấp chuyên gia lý lịch tin tức.
+
+Lục An cầm văn kiện lên tài liệu mở ra xem, hắn rất nhanh chú ý tới mấy cái ngoại quốc gương mặt chân dung lớn.
+
+Lý lịch tin tức biểu hiện đều là trước kia quốc gia làm “Song dẫn” Công trình nhân tài, nguyên quán cũng là Ô Khắc Lan người, nhưng bây giờ đã là hoa quốc tịch, hơn nữa người nhà của bọn hắn cũng tại Hoa quốc định cư mười mấy năm, có thể yên tâm phân công.
+
+Những chuyên gia này còn có một cái mấu chốt nhất lý lịch, cũng là phía trước tô ngay cả thời đại hàng không vũ trụ thể hệ bồi dưỡng ra được thế giới đỉnh cấp chuyên gia.
+
+Andrew Novikov vị này cấp Thế Giới kết cấu động lực học chuyên gia, trong tài liệu viết hắn am hiểu kết cấu động lực học, vật liệu tổng hợp thiết kế, đứt gãy cơ học, cực đoan hoàn cảnh tài liệu các loại.
+
+Nhưng người nào có thể nghĩ đến hai mươi năm trước hắn tại Ô Khắc Lan lúc, vậy mà một trận luân lạc tới trở thành tài xế xe taxi.
+
+Một vị khác gọi Demetrius Bolshoi ô chuyên gia thảm hại hơn, lúc đó một trận quẫn bách đến nhận việc điểm chết đói, vẫn là dựa vào đến từ Hoa quốc tại ô nhân viên công tác cung cấp 300 USD vượt qua nan quan.
+
+Lão Tô khi còn tại thế, Bolshoi chính là một vị kinh nghiệm phong phú hàng không vũ trụ phóng ra tràng thao tác quan chỉ huy, hắn lúc đó quản lý cỡ lớn phóng ra tràng thường ngày vận hành cùng nhiều lần trọng đại phóng ra nhiệm vụ.
+
+Sở trường phóng ra tràng hệ thống công trình, hỏa tiễn thao tác quá trình, nhiên liệu phóng xử lý cùng gia chú, cỡ lớn máy móc thao tác, nhiệm vụ trung tâm khống chế quản lý các loại.
+
+Từ lúc lão Tô phân gia sau, Bolshoi tại Ô Khắc Lan trở thành công nhân vệ sinh.
+
+Những cái kia đã từng hàng thiên giới nổi tiếng cấp Thế Giới lão chuyên gia, vào niên đại đó đồng thời có kỹ thuật cao siêu cùng thấp nhất địa vị xã hội.
+
+Lục An nhìn thấy những tài liệu này tin tức, cũng không nhịn được thổn thức cảm thán; “Cái này Nhị Mao quả nhiên là phung phí của trời, cái này một số người để cho bọn hắn đi tạo hàng không mẫu hạm, tạo máy bay, tạo hỏa tiễn đều có thể làm vô cùng xuất sắc, nhưng mà để cho bọn hắn đi thanh tẩy bể bơi, làm thanh lý, bọn hắn có thể ngay cả đồ lau nhà cũng không biết dùng cái nào căn.”
+
+Lúc đó, toàn thế giới đều biết những chuyên gia này là vô giới chi bảo, toàn thế giới đều tại cướp người, duy chỉ có Nhị Mao chính mình không biết, khi đó căn bản không có người nhớ kỹ bọn hắn từng là thế giới hàng thiên giới nhân tài kiệt xuất, những chuyên gia này vì sinh kế không thể không bán đi phòng ở, một trận trở nên không nhà để về.
+
+Đến nay Nhị Mao cũng vẫn như cũ không trân quý, rất nhiều xí nghiệp gần như đóng cửa, mặc kệ tự sinh tự diệt.
+
+Tỷ như đâm bá la nóng môtơ tây cưỡi nhà máy tổn thất chừng 85% Đơn đặt hàng, mấy ngàn tên kỹ sư bị đuổi việc, Maca La Phu phương nam máy móc xưởng chế tạo từng là hắn lớn nhất hỏa tiễn cùng công nghiệp vũ trụ xí nghiệp, nhưng nên nhà máy trước mắt đã đổi thành một ngày một tuần đi làm, cũng tại sập tiệm biên giới.
+
+Giờ này ngày này, Bolshoi những thứ này lão chuyên gia đã dần dần nhàn tản xuống, qua lên về hưu sinh hoạt.
+
+Quốc gia một phương diện xuất phát từ quan tâm để cho bọn hắn về hưu dưỡng lão, một mặt khác là dần dần bắt đầu dùng mình người, qua nhiều năm như thế đã học được bản lĩnh.
+
+Bất quá giống Bolshoi những thứ này về hưu lão các chuyên gia kỳ thực rất buồn rầu, đi tới Hoa quốc ăn ngon uống ngon cơ thể lần hảo, bọn hắn là vẫn muốn tiếp tục tại nhất tuyến vì sự nghiệp phát sáng nóng lên.
+
+Đối với bọn hắn những người này mà nói, có thể tiếp tục xử lí yêu quý việc làm sự nghiệp so với cái gì đều trọng yếu.
+
+Bây giờ Tinh giới động lực hàng thiên công ty thành lập, quốc gia suy nghĩ vừa vặn có thể cho những thứ này nhàn tản xuống chuyên gia tìm lớp học, cái kia liền đi Tinh giới động lực hàng thiên đi làm a.
+
+Novikov Bolshoi những thứ này lão các chuyên gia biết được lại có lớp học, lão các chuyên gia rất vui vẻ, không nói hai lời sẽ đồng ý.
+
+Lớp này có thể quá nguyện ý lên, có thể tiếp tục xử lí yêu quý việc làm, bọn hắn là thực sự không cần tiền lương đều được.
+
+Bây giờ, Lục An xem xong tài liệu rất là hài lòng; “Có cái này 800 nhiều người gia nhập liên minh, Tinh giới động lực hàng thiên chủ yếu ngành nghiên cứu khoa học liền có thể cấp tốc kéo lên, không ra 3 tháng công ty liền có thể đi vận chuyển bình thường đứng lên, chính là nhân tài còn chưa đủ nhiều.”
+
+Mạnh Thu Nhan nói; “Mấy người này mới là tứ đại xí nghiệp điều tạm tới, chờ Tinh giới động lực nhân tài đội ngũ thể hệ tạo dựng lên, bọn hắn còn phải trở về đơn vị cũ, bọn hắn ở công ty đãi ngộ theo chính thức nhân viên cho sao?”
+
+Nghe vậy, Lục An không chút do dự nói; “Tới đều tới rồi khẳng định muốn tận khả năng làm cho những này người tự nguyện lưu lại, đãi ngộ thì càng muốn theo chính thức nhân viên cho, muốn lưu người, chân thành mới là tất sát kỹ.”
+
+Nhất là trong văn kiện bằng giấy 30 nhiều người, Lục An nhìn lý lịch của bọn họ tin tức là phi thường hài lòng, cái này là thực sự viện trợ hàng thật giá thật đỉnh tiêm nhân tài, mỗi một vị cũng là ít nhất phó tổng sư cấp bậc đỉnh cấp chuyên gia.
+
+Cuối cùng, Lục An từ trong chọn lựa bảy vị đỉnh cấp chuyên gia.
+
+Bọn hắn theo thứ tự là Vương Thiết Quân, Lữ Minh, Chu Trí hùng, Trình Thư Cường, Ngô Quang Dụ Demetrius Bolshoi cùng Andrew Novikov .
+
+Căn cứ vào cái này bảy vị chuyên gia sở trường lĩnh vực, phân biệt để cho bọn hắn đảm nhiệm Tinh giới động lực hàng thiên bảy đại hạch tâm bộ môn người phụ trách.
+
+“Nhớ một chút, bảy bộ môn người phụ trách làm như sau an bài.”
+
+Lục An mắt liếc Mạnh Thu Nhan nói
+
+“Hệ thống phản lực bộ người phụ trách Vương Thiết Quân; Kết cấu cùng tài liệu công trình bộ người phụ trách Novikov ; Phóng ra cùng mặt đất hệ thống bộ người phụ trách Bolshoi; Điều khiển hướng dẫn cùng khống chế bộ người phụ trách Trình Thư Cường; Hàng không điện tử cùng hệ điện tử thống bộ người phụ trách Chu Trí hùng; An toàn cùng nhiệm vụ Bảo Chướng Bộ người phụ trách Lữ Minh.”
+
+Mạnh Thu Nhan dần dần ghi chép chuẩn bị quên hảo, hỏi; “Sáu người này cho cái gì trách nhiệm cấp đãi ngộ?”
+
+Lục An lời ít mà ý nhiều; “Đều cho phó tổng sư trách nhiệm cấp, 7500 vạn lương một năm.”
+
+Những thứ này đỉnh cấp chuyên gia kỳ thực đối với tiền lương cũng không mẫn cảm, bọn hắn đã không tồn tại vấn đề kinh tế.
+
+Bất quá đây là hai chuyện khác nhau, lương một năm chắc chắn là muốn cho đúng chỗ, bọn hắn muốn cảm thấy quá nhiều tiền đều có thể chính mình quyên ra ngoài.
+
+Lục An nghĩ nghĩ nói; “Nhiệm vụ cùng hệ thống tổng thể bộ người phụ trách Ngô Quang Dụ trách nhiệm cấp thủ tịch tổng sư.”
+
+Ngô Quang Dụ một vị công huân cao đỉnh cấp chuyên gia, lý lịch viết hắn đảm nhiệm nhiều cái hỏa tiễn hình hào tổng sư, tính cách trầm ổn, kinh nghiệm phong phú, có uy vọng cũng giỏi về lắng nghe, nắm giữ toàn cục tầm mắt cùng trác tuyệt câu thông năng lực cân đối, có thể tại cá tính khác xa bộ môn ở giữa hòa giải, khắc sâu lý giải hàng không vũ trụ công trình tính chất phức tạp.
+
+Hắn cũng là một vị đỉnh cấp kỹ thuật chuyên gia, sở trường hệ thống công trình toàn bộ sinh mệnh chu kỳ quản lý, nhu cầu công trình, tiếp lời khống chế, kỹ thuật Phong Hiểm phân biệt cùng hoà dịu, hệ thống cấp thiết lập mô hình cùng mô phỏng chân thật, vượt lĩnh vực kỹ thuật cân đối.
+
+Nhiệm vụ cùng hệ thống tổng thể bộ cũng là trong bảy bộ môn trọng yếu nhất một cái bộ môn, hắn hạch tâm chức trách là định nghĩa cả tiễn hệ thống cơ cấu cùng tầng cao nhất nhu cầu, đồng thời phân giải đến mỗi người chia hệ thống, quản lý tất cả phân hệ thống ở giữa vật lý, điện khí, số liệu tiếp lời, tiến hành hệ thống cấp cân nhắc phân tích, chủ đạo mấu chốt thiết kế giám khảo cùng kỹ thuật chỗ khó công quan.
+
+Đây là hỏa tiễn kỹ thuật người phụ trách tối cao, ở công ty người cầm lái tức Lục An chế định dàn khung bên trong, nắm giữ cuối cùng kỹ thuật quyền quyết định, cho nên cho trên cùng trách nhiệm cấp thủ tịch tổng sư.
+
+Đem Tinh giới động lực hàng thiên bảy đại hạch tâm ngành người phụ trách đã định, Lục An lần nữa xem một phen xác nhận không sai, chợt ngửa ra sau lưng tựa ghế làm việc, nhìn về phía Mạnh Thu Nhan cười nói
+
+“Ta phụ trách điểm tướng, điểm binh sự tình giao cho những thứ này đại tướng đi làm, mặt khác 850 nhiều vị kỹ sư đi cái nào bộ môn phù hợp, để cho cái này bảy vị người phụ trách thương lượng đi, trong văn kiện còn lại những chuyên gia kia, đi cái nào bộ môn để cho chính bọn hắn chọn.”
+
+Dừng một chút, Lục An nói bổ sung; “Cái khác 800 nhiều người xác nhận trách nhiệm cấp đãi ngộ, cuối cùng thống nhất báo lên ta ký tên phê chuẩn.”
+
+Mạnh Thu Nhan; “Hảo.”
+
+...
+
+Những ngày tiếp theo, Tinh giới động lực hàng thiên các hạng sự nghi đều tại có thứ tự tiến lên.
+
+Tương quan đèn xanh cơ hồ là ứng mở mở hết, công ty mặc dù vừa thành lập, nhưng đây không phải một nhà thông thường mới sáng tạo công ty.
+
+Tinh giới động lực hàng thiên điểm xuất phát chính là cái khác dân doanh thương nghiệp hàng không vũ trụ công ty điểm kết thúc, thu được quốc nội đứng đầu nhất hàng không vũ trụ tài nguyên ủng hộ.
+
+Nhưng cùng lúc đó, Tinh giới động lực hàng thiên cũng gánh vác cực lớn sứ mệnh cùng nhiệm vụ, là muốn đột phá Hàng Thiên lĩnh vực trên trần nhà hạn.
+
+Cái khác thương nghiệp hàng không vũ trụ công ty có thể không được, nhưng Tinh giới động lực hàng thiên nhất thiết phải đi.
+
+Cái khác đồng hành là hâm mộ lại không hâm mộ, hâm mộ là trông mà thèm Tinh giới động lực hàng thiên lấy được đỉnh cấp tài nguyên ưu tiên, không hâm mộ là “Nhất thiết phải đi” Ba chữ này mang tới áp lực thật sự là quá mẹ nó lớn.
+
+Người sáng suốt đều biết, nếu như Tinh giới động lực hàng thiên tương lai không ra thành tích, chất vấn, công kích, trào phúng sẽ như như bài sơn đảo hải đánh tới.
+
+So sánh dưới, những người đồng hành cảm thấy cái này đệ nhất, không tranh cũng được.
+
+Đại thụ phía dưới cũng tốt hóng mát, Tinh giới động lực hàng thiên nếu là có thể đem thương nghiệp hàng không vũ trụ thời đại mở ra cục diện, theo ở phía sau húp chút nước cũng không tệ, ít nhất không cần tiếp nhận áp lực lớn như vậy cùng trách nhiệm.
+
+Tinh giới động lực hàng thiên tổng bộ định tại Gia Ninh Thị, cho nên phải đến bên này việc làm.
+
+Tạm thời làm việc tổng bộ, nghiên cứu phát minh cao ốc đều trực tiếp mua một tòa có sẵn, Gia Ninh Thị phương diện là một đường đèn xanh.
+
+Tinh giới động lực hàng thiên Tân Tổng Bộ xây dựng kế hoạch đã sớm đứng hàng nhật trình, tại Hà Đông khu bắt lại một khối 500 mẫu dùng địa, Ngô Hoành Sinh đánh nhịp tốc độ ánh sáng nhóm, hơn nữa còn là linh chi phí cầm địa, chính là lấy lại tiền đều huyết kiếm lời.
+
+Những chuyện này, Lục An chỉ cần đánh nhịp quyết sách, không cần tự thân đi làm, dưới tay có người thi hành.
+
+...
+
+Trong nhà biệt thự lầu hai.
+
+Ở trong đó một gian diện tích lớn nhất trong phòng, có mấy khối cỡ lớn song diện bạch bản, phía trên viết đầy công thức ký hiệu.
+
+Lục An tan tầm về nhà liền đi đến phòng này, bây giờ hắn đang tại trên một khối trong đó bạch bản múa bút thành văn mà viết.
+
+Hắn đang bắt tay giải quyết “Năm thiên niên kỷ bảy đại đề khó số học” Bên trong một cái, này đối Tinh giới động lực hàng thiên cực kỳ trọng yếu, giải quyết cái này toán học nan đề, lập tức có thể vì Tinh giới động lực phát triển tăng tốc siêu cấp gấp bội.
+
+Mạnh Thu Nhan cũng ở nơi đây, nàng đứng ở một bên nhìn xem Lục An suy luận công thức không khỏi nhíu mày; “Tốt a, ta bây giờ đã hoàn toàn xem không hiểu.”
+
+Nàng kỳ thực cũng là một vị chân tài thực học cao tài sinh, ở trường trong lúc đó liền tu bốn môn chuyên nghiệp, trong đó liền bao quát khoa học máy tính, số liệu thống kê, lại thành tích mười phần ưu dị.
+
+Nhưng bây giờ, nhìn trên bạch bản này nội dung tựa như xem thiên thư đồng dạng.
+
+Lục An cũng không quay đầu lại cười nói; “Ngươi xem không hiểu không có việc gì, ta có thể xem hiểu là được.”
+
+Sau một lúc lâu, tháng đầu thu như có điều suy nghĩ nói; “Theo ta được biết, cứ việc Navier Stokes phương trình tại trên toán học tồn tại phân tích giải, nhưng chỉ giới hạn trong vô cùng đặc thù đơn giản hoá điều kiện.”
+
+Mạnh Thu Nhan ngược lại nhìn về phía Lục An; “Đối với số đông thực tế lưu động, nhất là phức tạp ba chiều di động, nước chảy xiết chờ, trước mắt chưa phát hiện phân tích giải, giới giáo dục phổ biến cho rằng có thể không tồn tại dùng sơ đẳng hàm số hoặc thông thường đặc thù hàm số bày tỏ phân tích giải.”
+
+Navier Stokes phương trình khó cầu như vậy giải, hết thảy đều bắt nguồn từ nước chảy xiết vấn đề.
+
+Mà nước chảy xiết cái vấn đề cho nên khó cầu giải chính là ở nó di động tính chất cực không ổn định, tùy thời tùy chỗ đều tại biến hóa lại khó mà dự đoán.
+
+Đây là một cái điển hình hỗn độn hệ thống, tam thể vấn đề đều chỉ có thể ngồi tiểu hài bàn kia.
+
+Nói đơn giản, nước chảy xiết sẽ không ngừng sinh ra lốc xoáy, lốc xoáy lại sẽ chia ra thành càng nhiều tiểu lốc xoáy, tiếp đó lớn lốc xoáy còn không ngừng sinh ra, tuần hoàn qua lại.
+
+Muốn chính xác miêu tả mỗi cái lốc xoáy vận động quỹ tích gần như không có khả năng, bất quá tại đối mặt rất nhiều lốc xoáy lúc, cũng không cần nghiên cứu mỗi cái lốc xoáy vận động, chỉ cần tính toán bình quân vận động liền có thể, mặc dù độ chính xác không cao, nhưng hiệu suất rất cao.
+
+Cái này cũng là dự báo thời tiết chỉ có thể dự đoán, không thể chính xác tính toán nguyên nhân.
+
+Hiện tại liên quan tới nước chảy xiết chờ thể lưu nghiên cứu phương thức, cơ bản đều là tính ra, mà tính ra dùng đến phương trình chính là đại danh đỉnh đỉnh Navier Stokes phương trình.
+
+...

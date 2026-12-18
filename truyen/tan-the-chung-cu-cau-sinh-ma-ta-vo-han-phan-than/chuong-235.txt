@@ -1,0 +1,193 @@
+Chương 144: Dẫn xuất nhân viên quản lý (1)
+
+Chương 144; Dẫn xuất nhân viên quản lý (1)
+
+Hiển nhiên không có khả năng.
+
+Trương Tấn Thiên nếu có thể nắm giữ vận mệnh loại năng lực, lại nơi nào còn đến nỗi kiêng kị Vương Linh Linh.
+
+Mà lại hắn cũng nói, đây là cái trí nhớ trò chơi.
+
+Nói cách khác, đến thay cái mạch suy nghĩ.
+
+Thông thường mạch suy nghĩ, chính là mỗi người mở rương tìm tới chính mình hào xác suất là 1/2, thế là năm mươi người chính là (1/2)^50.
+
+Đây là một cái gần như không có khả năng phát sinh xác suất.
+
+Cái mạch suy nghĩ này bên trong, lấy người vì chủ thể, tiến hành50 lần độc lập ngẫu nhiên sự kiện.
+
+Càng nhiều người, một phần hai lần phương càng nhiều, xác suất liền sẽ càng nhỏ.
+
+Cho nên đẩy ngược một chút, cái xác suất này sở dĩ nhỏ, là bởi vì "Nhân số nhiều" .
+
+Như vậy có phương pháp gì không, có thể tránh "Nhân số nhiều" đưa đến xác suất nhỏ đâu?
+
+Vừa nghĩ như thế, tự nhiên mà vậy, liền có thể đem lực chú ý chuyển tới 100 cái rương bên trên.
+
+Người là quá ngẫu nhiên lượng biến đổi.
+
+Nhưng 100 cái rương là cố định.
+
+Nếu như đem "Người mở rương" mạch suy nghĩ, chuyển biến thành "Cái rương bị mở" đâu?
+
+100 cái rương. . .
+
+Căn cứ toàn sắp xếp công thức, tổng cộng có 100! (100 giai thừa, tức 100*99*98*. . . *3*2*1) loại phương thức sắp xếp.
+
+Con số này, khá là khổng lồ.
+
+Nhưng nếu như tiếp tục thuận cái mạch suy nghĩ này. . .
+
+Có thể hay không tìm tới một loại đặc biệt mở rương phương thức.
+
+Khiến cho cái kia 100 giai thừa cái rương sắp xếp phương án bên trong. . .
+
+Có tương đương một bộ phận sắp xếp phương án, có thể thỏa mãn 50 người tìm tới dãy số 【 thông quan 】?
+
+Như vậy, cái vấn đề này mạch suy nghĩ, liền biến thành tìm kiếm mở rương quy luật.
+
+Dùng một loại cố định mở rương quy luật, đi thỏa mãn 100 giai thừa cái sắp xếp bên trong, tận khả năng nhiều sắp xếp.
+
+Đi đến một bước này, nhìn qua còn là rất khó.
+
+Dù sao 100 giai thừa, vẫn như cũ là cái tương đương con số kinh khủng.
+
+Nhưng kỳ thật học sinh tiểu học cũng có thể nghĩ ra được ——
+
+Big data vấn đề, hoàn toàn có thể chuyển hóa thành con số nhỏ theo, từ đó đạt được quy luật, lại đi đẩy big data.
+
+Tỉ như 1 thêm đến 10000, dĩ nhiên không phải trực tiếp thêm.
+
+Mà là có thể thông qua 1 thêm đến 5, 1 thêm đến 10, loại này con số nhỏ theo bên trong quy luật, được đến Gauss cầu hoà công thức.
+
+Cho nên cái vấn đề này bên trong, có lẽ cũng có thể đem 100 cái rương 50 người, đơn giản hoá thành 10 cái rương 5 người.
+
+Chỉ cần có thể tìm ra mở rương quy luật.
+
+Đạt được giống cầu hoà công thức, một cái xác thực mở rương quy luật đối ứng xác suất công thức.
+
+Như vậy đối ứng đến 100 cái rương 50 người, có thể cầu ra xác suất.
+
+Giang Diệp trong lòng, nghĩ đến dạng này một cái giải đề mạch suy nghĩ.
+
+Chỉ là thật phải tìm ra xác thực mở rương phương thức cùng xác suất quy luật, chỉ sợ còn cần không ít thời gian đi suy tính.
+
+Mà Trương Tấn Thiên lúc này, trực tiếp cho hắn công bố đáp án
+
+"Kỳ thật rất đơn giản —— "
+
+"100 cái rương sắp xếp tình huống là cố định."
+
+"Cho nên chỉ cần dùng cố định mở rương quy luật, liền có thể làm cho tất cả mọi người tìm tới dãy số xác suất cao hơn."
+
+"Chúng ta 50 người, đều là dùng cùng một loại mở rương phương thức —— "
+
+"Tỉ như giả định mã số của ta là X, cần tại 100 cái rương bên trong, tìm kiếm X dãy số."
+
+"Như vậy sau khi vào phòng, ta trước mở ra đánh số là X cái rương, bên trong chứa dãy số là X1."
+
+"Nếu như X1 không phải là X, như vậy ta tiếp tục đi mở đánh số là X1 cái rương."
+
+"X1 trong rương dãy số, vì X2."
+
+"Nếu như X2 cũng không đợi tại X, như vậy ta đi mở đánh số là X2 cái rương."
+
+"X2 trong rương dãy số, vì X3."
+
+"Nếu như X3 cũng không đợi tại X, như vậy ta tiếp tục đi mở đánh số là X3 cái rương. . ."
+
+"Dựa theo dạng này quy luật, ta sớm muộn sẽ tìm được tương đương X Xn, cũng chính là ta cần dãy số."
+
+"Mà cái này 'n' liền đại biểu ta mở rương số lần."
+
+"Nói cách khác, nếu như cái này n≤50, ta liền có thể tại quy định 50 lần mở rương cơ hội bên trong, tìm tới mã số của ta."
+
+"Thu hoạch được người 【 thông quan 】."
+
+"Mà nếu như n lớn hơn 50, thì đại biểu ta không tìm được mã số của ta, kết quả là 【 không thông quan 】."
+
+"100 cái rương là cố định lại."
+
+"Thông qua loại này cố định phương thức tìm kiếm dãy số, có 50 lần n không lớn hơn 50 xác suất, chính là chúng ta toàn viên 【 thông quan 】 xác suất."
+
+"Mà cái xác suất này, tiếp cận một phần ba."
+
+"Mặc dù vẫn như cũ không cao, nhưng so với một phần hai 50 lần phương, đã tính rất cao."
+
+Giang Diệp đã nghĩ đến trò chơi này là thông qua cố định mở rương quy luật tăng lên toàn viên thông quan xác suất, thế là nghe tới hắn nói cái này mở rương phương thức thời điểm, cũng cảm thấy có đạo lý.
+
+Chỉ là đằng sau nghe tới hắn liền xác suất đều tính ra đến, liền nhịn không được hỏi
+
+"Cái xác suất này ngươi tính thế nào đi ra?"
+
+Trương Tấn Thiên thanh âm ẩn ẩn mang lên mỉm cười
+
+"Ta không có tính, ta xem qua cái trò chơi này phân tích."
+
+". . ."
+
+Giang Diệp im lặng.
+
+Trương Tấn Thiên có chút không kềm được trực tiếp cười ra tiếng
+
+"Ha ha ha ha. . . Cho nên ta cũng là may mắn, vừa vặn nhìn qua cái trò chơi này, trực tiếp liền biết chơi như thế nào."
+
+Tốt a.
+
+Kỳ thật coi như không biết, nhưng chỉ cần có đầy đủ thời gian, hẳn là cũng có thể đẩy ra một cái mở rương quy luật.
+
+Người hiện đại phần lớn táo bạo, cũng không có chuyên chú suy nghĩ một vấn đề thời gian.
+
+Nhưng Trương Tấn Thiên là học sinh cấp ba.
+
+Có câu nói rất hay, cao trung là một người tri thức phong phú nhất một đoạn thời gian.
+
+Thường xuyên trường thi bên trên một tòa chính là 2 giờ.
+
+2 giờ, giải nhiều như vậy đề.
+
+Mà bây giờ, cứ như vậy một đạo đề.
+
+Chỉ cần nguyện ý đầu nhập thời gian cùng tinh lực, kỳ thật cũng có thể dựa vào chính mình nghĩ ra được.
+
+Giang Diệp cũng không có xoắn xuýt, lại tiếp tục hỏi
+
+"Tiếp cận một phần ba xác suất, ngươi là một lần liền hoàn thành rồi?"
+
+Trương Tấn Thiên lúc này thu liễm chút ý cười, ngữ khí vừa bất đắc dĩ
+
+"Không có đâu, chúng ta 50 cái tù phạm, hết thảy chơi3 lần, mới thông quan cái trò chơi này."
+
+"Mà lại không phải loại kia thất bại trực tiếp lại đến, mà là sau khi thất bại, chúng ta tiếp tục tốt đẹp biểu hiện 3 ngày, tài năng lần nữa thu hoạch được chơi cái trò chơi này cơ hội. . ."
+
+Hắn nói đến đây, Giang Diệp lại chen miệng nói
+
+"3 ngày lại 3 ngày, ngươi tại chuyên môn bản bên trong dạo chơi một thời gian, phải có hơn mười ngày a?"
+
+"Không chỉ đâu, đoán chừng nhanh có 20 ngày." Trương Tấn Thiên biết Giang Diệp đang suy nghĩ gì, trực tiếp tỏ thái độ nói, "Mà ta theo chuyên môn bản đi ra thời điểm, thời gian chỉ mới qua 20 phút."
+
+"Hiển nhiên, chuyên môn bản bên trong thời gian, cùng trong chung cư tốc độ chảy không giống."
+
+"Ta trở lại chung cư lại hồi tưởng thời điểm, cũng rất rõ ràng cảm giác được —— "
+
+"Lúc ấy trong phó bản, trong tù biểu hiện tốt đẹp đoạn thời gian kia, liền giống bị theo tiến nhanh khóa, trôi qua đặc biệt nhanh."
+
+"Đoạn ký ức kia, hiện tại tại đầu óc ta, cũng giống cưỡi ngựa xem hoa đồng dạng."
+
+Giang Diệp được đến tin tức này, tâm tình liền có chút nặng nề.
+
+Dù sao, chiếu thuyết pháp này, Trương Tấn Thiên tương đương tiến vào chuyên môn bản 20 phút liền đi ra.
+
+Nhưng bây giờ, bản thể của hắn, lâu như vậy còn chưa có đi ra. . .
+
+Mà lại, về sau thêm vào phân thân, cũng không biết đến cùng có hay không giúp một tay. . .
+
+Nghĩ như vậy, hắn liền không chuẩn bị lại chậm trễ thời gian.
+
+Tâm niệm vừa động, liền lại hướng không biết ẩn nấp ở nơi nào Trương Tấn Thiên nói
+
+"Ngươi chủ động chia sẻ chuyên môn bản ân tình, ta ghi lại. Bất quá bây giờ, còn có một việc muốn hỏi ngươi."
+
+Chỉ là tìm hiểu tin tức lời nói, Trương Tấn Thiên tự nhiên không kiêng kị; "Ngươi hỏi."
+
+"Ngươi biết chúng ta chung cư nhân viên quản lý, hiện tại là tại tầng 1 đại sảnh sao?"

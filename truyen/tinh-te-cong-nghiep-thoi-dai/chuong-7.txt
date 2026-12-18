@@ -1,0 +1,119 @@
+Chương 7: dịch tối ưu hóa gien
+
+"Đó là đương nhiên ~ "
+
+ Lão đầu một bộ đương nhiên gật đầu.
+
+ "Ngươi nhìn một chút loài người các ngươi phát triển lịch sử, theo văn minh cùng khoa học kỹ thuật phát triển trình độ không ngừng đề cao, người địa cầu các ngươi loại tuổi thọ bắt đầu trên phạm vi lớn tăng trưởng."
+
+ "Lấy các ngươi Hoa Hạ tới nói, ở cổ đại lúc, người bình quân tuổi thọ không có cao hơn 35 tuổi, thế nhưng là đến thế kỷ 21, Hoa Hạ hiện tại bình quân mỗi người tuổi thọ đạt đến 76 tuổi, toàn cầu bình quân mỗi người tuổi thọ cao nhất quốc gia là Nhật Bản đạt đến 84 tuổi."
+
+ "Tuổi thọ cũng là cân nhắc một cái văn minh phát triển trình độ trọng yếu chỉ tiêu!"
+
+ Nghe đến đó thời điểm, Tần Nghị cũng là gật gật đầu, Liên hiệp quốc khai phá kế hoạch hàng năm đều sẽ công bố một cái toàn cầu phát triển chỉ số, trong đó có rất nhiều chỉ tiêu, kinh tế, bình quân mỗi người được giáo dục trình độ, bình quân mỗi người tuổi thọ các loại đều là trong đó trọng yếu nhất mấy hạng chỉ tiêu.
+
+ Bình thường mà nói, bình quân mỗi người tuổi thọ càng cao quốc gia cùng khu vực, phát triển chỉ số liền càng cao, trái lại thì càng thấp, Âu Mỹ quốc gia phát đạt chỉ số trên cơ bản đều ở hàng đầu, mà Châu Phi địa khu quốc gia trên cơ bản đều ở cuối xe, những khu vực này bình quân mỗi người tuổi thọ phi thường thấp, số rất ít khu vực bình quân mỗi người tuổi thọ thậm chí vẻn vẹn chỉ có không đến 50 tuổi.
+
+ "Một cái văn minh bình quân mỗi người tuổi thọ dài ngắn, trực tiếp quyết định cái văn minh này có thể phát triển độ cao cùng giới hạn, phải biết khoa học kỹ thuật càng phát triển về sau, nó liền càng lộn xộn phức tạp, nếu như tuổi thọ quá ngắn, rất có thể ngươi liền tiền nhân nghiên cứu ra được đồ vật cũng còn không có học xong, ngươi liền đã gần đất xa trời."
+
+ "Lấy các ngươi hiện tại Hoa Hạ tới nói, bình quân mỗi người tuổi thọ 76 tuổi, phía trước 20 tuổi còn không có đại học tốt nghiệp, lại đọc cái thạc sĩ tiến sĩ, trên cơ bản liền đến 30 tuổi, lúc này đang đứng ở đỉnh phong nhất thời kỳ vàng son, đến 60 tuổi tầm đó, gần như có 30 năm tốt nhất thời kì."
+
+ "Thế nhưng là một khi đến 60 tuổi, người thân thể tố chất đường thẳng hạ xuống, hơn nữa đại não biến chất, ở cường độ cao nghiên cứu khoa học công tác bên trong, có thể làm ra cống hiến liền càng ngày càng ít."
+
+ "Cái này còn vẻn vẹn chỉ là cấp 1 văn minh giai đoạn, một khi tiến vào cấp 2 văn minh giai đoạn, khoa học kỹ thuật cùng tri thức còn biết lần nữa nổ lớn, đến lúc đó cần tốn hao nhiều thời gian hơn dùng để học tập, mà bình quân mỗi người tuổi thọ không có kéo dài, ý vị này nhất Hoàng Kim đoạn thời gian liền muốn rút ngắn thật nhiều."
+
+ "Đến lúc đó muốn theo cấp 2 văn minh phát triển đến cấp 3 văn minh cần thời gian liền sẽ càng dài, càng khó, cho dù là có thể tiến vào cấp 3 văn minh, muốn lại tiến vào cấp 4 văn minh, cái kia trên cơ bản đều là chuyện không thể nào."
+
+ Lão đầu dường như hóa thân thành một cái lão sư, nói về cái này một khối cũng đến là thao thao bất tuyệt, giống như đứng tại cự nhân trên bờ vai, thấy rõ văn minh phát triển con đường phía trước.
+
+ Nghe đến đó, Tần Nghị suy tư hồi lâu sau cũng không thể không gật đầu tán đồng lão đầu quan niệm, hiện đại khoa học kỹ thuật phát triển càng ngày càng thay đổi nhỏ, cũng càng ngày càng chuyên nghiệp hóa, ở trong đó một nguyên nhân rất quan trọng liền là tri thức cùng khoa học kỹ thuật nổ lớn, một người tinh lực có hạn, rất khó ở nhiều cái trong lĩnh vực cũng có cống hiến kiệt xuất.
+
+ Cho nên lựa chọn nhiều cái ngành học tiến hành nghiên cứu, còn không bằng chuyên môn lựa chọn một cái thay đổi nhỏ lĩnh vực, tại lĩnh vực này bên trong không ngừng phát triển, xâm nhập.
+
+ Đương nhiên từ xưa đến nay đều không thiếu khuyết thiên tài, có chút ngưu nhân cho dù là ở nhiều cái lĩnh vực cũng đồng dạng vô cùng kiệt xuất, nhưng là loại người này dù sao cũng là số ít, phần lớn người kỳ thật lẫn nhau ở giữa chênh lệch cũng rất nhỏ.
+
+ "Một cái khác hạn chế văn minh phát triển chỗ liền là đại não khai phá trình độ, lấy các ngươi địa cầu nhân loại tới nói, trong đại não thần kinh đồng số lượng đại khái ở 86 tỷ 100 tỷ ở giữa, chân chính khai phá sử dụng ra tỉ lệ vẻn vẹn chỉ có vài con số, đại khái là là 6% 8% ở giữa."
+
+ "Thế kỷ trước khoa học gia vĩ đại nhất một trong Einstein, đầu óc của hắn cũng vẻn vẹn chỉ là khai phá 15% khoảng chừng, thế nhưng là hắn nghiên cứu ra thuyết tương đối, là hiện đại vật lý học phát triển làm ra trọng yếu cống hiến."
+
+ "Từ nơi này, chúng ta liền hẳn phải biết đại não khai thác tầm quan trọng, nghe nói Einstein năng lực học tập vô cùng đáng sợ, đã gặp qua là không quên được cũng không tính là cái gì, ở trên con số vô cùng mẫn cảm, có được cực kỳ cường đại mà đáng sợ tính nhẩm năng lực.
+
+ "
+
+ "Ở trong vũ trụ giữa các vì sao, bình quân mỗi người tuổi thọ, bình quân mỗi người đại não khai phá trình độ đều là cân nhắc một cái văn minh phát triển trình độ trọng yếu chỉ tiêu, bình quân mỗi người tuổi thọ càng dài, đại não khai phá trình độ càng cao văn minh, nó văn minh phát triển trình độ chắc chắn sẽ không kém đến đi đâu."
+
+ Đón lấy, lão đầu lại đem chủ đề chuyển dời đến đại não khai phá trình độ bên trên.
+
+ "Vậy dạng này nói đến, trong vũ trụ cao cấp văn minh công dân chẳng phải là mỗi một cái đều là lão bất tử?"
+
+ Nghe đến đó Tần Nghị nhịn không được bĩu môi, lão nhân này tựa hồ nhìn có chút không nổi người Địa Cầu.
+
+ "Lão bất tử? Về sau ngươi liền sẽ biết."
+
+ Lão đầu cười cười, không thể không đưa nói.
+
+ "Đại não khai phá trình độ cao, năng lực học tập liền vô cùng cường đại, đồng dạng tri thức cùng nội dung, khả năng hắn nhìn một lần liền đã thông hiểu đạo lí, thế nhưng là những người khác lại là tiêu tốn rất nhiều ngày đêm đi học tập y nguyên vẫn là rất khó hiểu."
+
+ "Theo văn minh khoa học kỹ thuật phát triển, khoa học kỹ thuật cùng tri thức càng ngày càng nhiều, cũng càng ngày càng khó, mặc dù có thiên tài, thế nhưng là thiên tài dù sao cũng là số rất ít tồn tại, văn minh cùng khoa học kỹ thuật phát triển cũng không có khả năng nói luôn luôn ỷ lại thiên tài đến thôi động, nói như vậy thật sự là quá chậm, huống chi thiên tài ở trong quá trình trưởng thành cũng có khả năng sẽ từ từ phai mờ tại chúng."
+
+ "Một cái văn minh muốn phát triển, tự nhiên là chỉnh thể trình độ đề cao cùng phát triển, cho nên nhất định phải nghĩ biện pháp đi đề cao chỉnh thể công dân bình quân mỗi người tuổi thọ cùng đại não khai phá trình độ."
+
+ "Thế là ở vô số văn minh vô số nhà khoa học nghiên cứu phía dưới, trong vũ trụ văn minh cũng là chậm rãi nghiên cứu ra được một chút khai phá thân thể cùng đại não kỹ thuật, trong đó trọng yếu nhất một cái sản phẩm liền là dịch tối ưu hóa gien."
+
+ "Dịch tối ưu hóa gien?"
+
+ Tần Nghị nghe xong, ánh mắt lập tức cũng phát sáng lên, thứ này nghe tựa hồ hết sức cao đại thượng.
+
+ "Dịch tối ưu hóa gien có thể chậm rãi cải thiện cơ thể người tố chất thân thể, còn có thể chậm rãi khai phá đại não của con người, từ đó đạt tới đề cao bình quân mỗi người tuổi thọ, đề cao bình quân mỗi người đại não khai phá trình độ mục đích."
+
+ "Đương nhiên cái này dịch tối ưu hóa gien lấy các ngươi địa cầu nhân loại văn minh hiện tại trình độ, các ngươi căn bản là làm không được, muốn chế tạo ra dịch tối ưu hóa gien, cho dù là cấp thấp nhất dịch tối ưu hóa gien, các ngươi sinh vật khoa học kỹ thuật cũng cần đạt tới cấp 2 văn minh tiêu chuẩn."
+
+ "Ngươi cái này nói không phải nói vô ích nha, ta còn tưởng rằng trong tay ngươi liền có dạng này đồ tốt đâu."
+
+ Tần Nghị bĩu môi, lão nhân này tận nói mò một chút không biên giới đồ vật, hiện tại địa cầu văn minh trình độ mới cấp 1, muốn phát triển đến cấp 2 văn minh còn không biết là ngày tháng năm nào sự tình, nói không chừng đến lúc đó chính mình liền đã biến thành một đống đất vàng.
+
+ "Ha ha ~ trong tay của ta đương nhiên là có dịch tối ưu hóa gien, bằng không ta cũng sẽ không đi nói cái này, trong tay của ta đồ tốt cũng là rất nhiều, muốn có được trong tay của ta đồ tốt liền hảo hảo đọc sách, đem các ngươi văn minh trình độ không ngừng đề cao."
+
+ Lão đầu xem xét Tần Nghị biểu lộ, lập tức cười vui vẻ ra, tay khẽ vung, vậy mà nhiều hơn một cái ống nghiệm đồng dạng đồ vật, bên trong chảy xuôi hổ phách bình thường chất lỏng màu xanh biếc.
+
+ "Thật?"
+
+ Tần Nghị nghe xong, ánh mắt nhìn chòng chọc vào cái kia ống nghiệm, nhìn xem bên trong cái kia chất lỏng màu xanh biếc.
+
+ "Không đúng, Khoa Kỹ tháp ở đầu óc của ta bên trong, thứ này làm sao lấy ra?"
+
+ Tiếp theo Tần Nghị tựa hồ nghĩ tới điều gì, lập tức lại cau mày nói.
+
+ "Hắc hắc ~ Khoa Kỹ tháp thế nhưng là vượt qua ngươi tưởng tượng tồn tại, trong này dính đến khoa học kỹ thuật hoàn toàn vượt qua ngươi bây giờ phạm vi hiểu biết, đợi chút nữa ngươi chỉ cần suy nghĩ suy nghĩ một chút, ta liền đem cái này dịch tối ưu hóa gien lấy cho ngươi ra."
+
+ "Lần này cũng là vì cho ngươi đặt nền móng, xem như miễn phí đưa cho ngươi, về sau còn cần đạt được đồ tốt, ngươi nhất định phải cố gắng học tập, nắm giữ càng nhiều khoa học kỹ thuật cùng tri thức mới được."
+
+ Lão đầu cười một cái nói.
+
+ Tần Nghị nghe xong, ý thức trở về hiện thực, trong đầu nghĩ đến dịch tối ưu hóa gien.
+
+ Rất nhanh, ở Tần Nghị trước mặt, một cái ống nghiệm liền xuất hiện ở Tần Nghị trong tay phải, không có một chút ba động cùng dấu hiệu, vô cùng đột ngột, nếu không phải Tần Nghị cũng sớm đã có chỗ chuẩn bị, cả người đều muốn bị giật mình, rất có thể liền sẽ bản năng đem vật cầm trong tay cho trực tiếp ném đi.
+
+ Tần Nghị cầm lấy dịch tối ưu hóa gien cẩn thận nhìn lại, giống như pha lê loại bình thường ngọc thạch, tản ra rung động lòng người hào quang màu xanh lục, mơ hồ ở giữa để Tần Nghị thân thể mỗi một cái tế bào cũng biến xao động, phi thường muốn đưa nó nuốt chửng lấy đi vào.
+
+ "Lão đầu, cái này dịch tối ưu hóa gien làm như thế nào sử dụng?"
+
+ Cầm dịch tối ưu hóa gien, Tần Nghị thậm chí cũng không có cái gì tốt do dự, huống chi lúc này trong thân thể mỗi một cái tế bào cũng đang hướng về mình truyền đạt mãnh liệt tín hiệu, lập tức lập tức sử dụng cái này dịch tối ưu hóa gien.
+
+ "Rất đơn giản, ngươi đem dịch tối ưu hóa gien một đầu nhắm ngay chính mình một cánh tay, nó sẽ tự động tiêm vào đến trong cơ thể của ngươi."
+
+ Trong đầu vang lên lão đầu thanh âm, đồng thời ở Tần Nghị trong đầu tự động xuất hiện một cái video, tận mắt thấy một người đang dạy ngươi nếu như sử dụng cái này dịch tối ưu hóa gien.
+
+ Tần Nghị tay phải bắt được dịch tối ưu hóa gien, đem một đầu nhắm ngay tay trái của mình cánh tay.
+
+ Chỉ thấy trước kia ống nghiệm đồng dạng vật chứa phía trên chậm rãi xuất hiện một cái ống tiêm, ống tiêm nhẹ nhàng cắm vào Tần Nghị cánh tay bên trong, tiếp theo bắt đầu chậm rãi hướng Tần Nghị tiêm vào dịch tối ưu hóa gien.
+
+ "A ~ "
+
+ Tần Nghị cũng không có cảm giác được có một tia đau đớn, ngược lại, theo dịch tối ưu hóa gien chậm rãi tiêm vào đến trong cơ thể, Tần Nghị chỉ cảm thấy toàn thân mình cũng biến thoải mái vô cùng, vô cùng nhẹ nhõm, dễ chịu, đến mức hắn cũng nhịn không được phát ra thư sướng thanh âm.
+
+ Thân thể của mình giống như là khô cạn thật lâu mặt đất, cái này dịch tối ưu hóa gien giống như là một trận mưa lớn, theo nước mưa hạ xuống, trong thân thể mỗi một viên tế bào cũng bắt đầu tham lam hấp thụ dịch tối ưu hóa gien bên trong vật chất, thậm chí ở Tần Nghị tế bào chỗ sâu tuyến lạp thể cũng bắt đầu chậm rãi phát sinh biến hóa.
+
+ "Cảm giác này sảng khoái a ~ "
+
+ Thật lâu, dịch tối ưu hóa gien đã sớm toàn bộ tiến vào Tần Nghị trong cơ thể, ống nghiệm đồng dạng vật chứa lại phi thường đột ngột bị lão đầu cho lấy đi, không có để lại một chút vết tích, Tần Nghị cảm thấy thân thể của mình vô cùng nhẹ, vô cùng thoải mái, đại não dị thường rõ ràng, liền thân một bên thế giới lập tức cũng biến rõ ràng.

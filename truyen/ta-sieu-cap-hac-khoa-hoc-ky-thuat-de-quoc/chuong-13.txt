@@ -1,0 +1,99 @@
+Chương 13: Kỹ thuật ưu hóa máy chủ siêu cấp
+
+Ngày kế, nhóm thứ hai 20 đài máy chủ vận chuyển tới.
+
+Diệp Phàm nhìn xem đem hơn một nửa cái phòng ngầm dưới đất nhét tràn đầy quầy máy chủ, khổ bức thở dài.
+
+Cái này làm cái lão bản thật sự chính là khổ bức, không chỉ mật mã cái gì muốn chính mình làm, chuyện gì đều muốn tự thân làm, mỗi ngày đều muốn ở tại trong công ty tăng ca.
+
+Nhân sinh thật là chật vật a!
+
+Diệp Phàm tại Website, cùng với trên kênh thế giới nhanh chóng biên tập một cái tin tức bảo trì, gởi ra ngoài.
+
+【《 Chư Thần Chi Đỉnh 》 vào khoảng sau 15 phút, tiến hành ngừng máy duy trì, duy trì quá trình 15 phút, lần này duy trì về sau, đem có thể chứa đựng 200 ngàn trở lên player tiến hành trò chơi.】
+
+Tin tức gởi xong sau, Diệp Phàm cầm lấy một cái cuốn sổ nhỏ, không ngừng ở bên trên ghi chép mật mã cùng với ngôn ngữ máy tính phức tạp, đồng thời mở ra cửa chính phòng ngầm dưới đất, nghe bên trong ong ong ong máy chủ quạt gió âm thanh, chau mày.
+
+Cái này một cuốn sách nhỏ, nếu như cầm đi ra ngoài, tuyệt đối sẽ bị dùng ở trong sách giáo khoa chuyên nghiệp máy tính.
+
+Mật mã bên trong ưu hóa quả thực là thiên y vô phùng, đã đạt được đỉnh phong ngôn ngữ máy tính hiện có.
+
+Nhưng là Diệp Phàm cảm thấy như thế vẫn chưa đủ.
+
+Mặc dù lợi dụng kỹ thuật mật mã siêu cấp, Diệp Phàm đã trình độ lớn nhất đem một trăm mười đài máy chủ ưu hóa một lần, giữa các máy chủ trì hoãn đã hạ xuống thấp nhất.
+
+Nhưng mà nếu muốn đem giữa các máy chủ sướng kết hợp lại, làm được tính toán thăng bằng siêu cấp không trì hoãn, điều này hiển nhiên là không đủ.
+
+Tại sao các công ty game lớn, đều không mở ra bản đồ võng du cực lớn?
+
+Cũng là bởi vì vấn đề trì hoãn giữa máy chủ không có giải quyết, lấy kỹ thuật máy chủ đang có tới nói, các công ty game lớn bao gồm kỹ thuật hiện tại của Diệp Phàm, cũng chỉ có thể để cho hai mươi đài máy chủ gánh chịu một tấm bản đồ cỡ lớn.
+
+Diệp Phàm hết khả năng lớn nhất, hai mươi đài máy chủ lúc này tối đa chỉ có thể gánh chịu Kim hoàn thành, lại cộng thêm bản đồ ngoại ô cỡ lớn.
+
+Đừng tưởng rằng bản đồ GTA 5 cũng rất lớn rồi, mỗi một tấm bản đồ cỡ lớn, diện tích đều là hơn gấp mười lần bản đồ GTA 5, cái này cũng chưa tính lên trong thành phố mấy chục ngàn cái NPC vận hành độc lập, cùng với dã ngoại hơn 80 ngàn cái quái rừng.
+
+Nếu như tương lai cởi mở Nguyên Tố Thành khu lớn, tất cả khu lớn toàn bộ dung hợp một chỗ, toàn bộ bản đồ sẽ có nửa cái tỉnh Cảng Đông lớn như vậy.
+
+Máy chủ đang có, là không cách nào vận hành lớn như vậy bản đồ, coi như là cưỡng ép vận hành, cũng chỉ sẽ tạo thành lag player không cách nào dễ dàng tha thứ.
+
+Vì sao lại lag?
+
+Cũng là bởi vì giữa máy chủ trì hoãn quá cao, giữa các máy chủ cỡ lớn tính toán cũng không có rất tốt gánh vác đến trên mỗi một cái máy chủ.
+
+Ví dụ càng trực quan, chính là MediaTek "Một hạch gặp nạn, bảy hạch vây xem".
+
+Giữa máy chủ trì hoãn không giải quyết rơi, coi như Diệp Phàm gia tăng đến một ngàn đài máy chủ, nên thẻ vẫn sẽ thẻ.
+
+Vào lúc này, Diệp Phàm thông qua kỹ thuật mật mã siêu cấp, biên soạn đi ra ngoài bộ trình tự này liền phát huy công dụng rồi.
+
+Bộ trình tự này kêu "Kỹ thuật ưu hóa máy chủ siêu cấp"
+
+Nguyên lý bộ này trình tự, chính là xâu chuỗi máy chủ toàn bộ phòng máy máy chủ, mô phỏng một cái một trăm hạch tâm siêu cấp bộ xử lý, tương tự với siêu máy tính quy mô nhỏ, cường hóa gấp mấy lần năng lực vận toán, xử lý đại quy mô Flops cùng Fixedpoint Operation số liệu.
+
+Ở trên quyển sổ nhỏ ghi chép một chút số liệu sau, Diệp Phàm đem USB cắm vào máy vi tính thiết bị đầu cuối máy chủ, bắt đầu dẫn vào số liệu.
+
+"Bộ trình tự này làm tiếp, liền có thể dùng số ít máy chủ đạt được hiệu quả máy chủ tập trung quy mô lớn, cũng coi là một cái giàu nhân ái Diệp lựa chọn" Diệp Phàm điều khiển máy vi tính, tại sau khi số liệu dẫn vào hoàn tất, tiến hành đổi mới.
+
+Nhấn đổi mới kiện sau, tất cả máy chủ trong nháy mắt tắt máy, quạt gió toàn bộ đóng, lúc này toàn bộ dưới đất trong nháy mắt vô cùng an tĩnh.
+
+Một giây kế, tất cả phục vụ đồng thời sáng lên, máy tản nhiệt âm thanh lại lần nữa vang lên, nhưng so với mới vừa quạt gió âm thanh, nhưng là nhỏ rất nhiều.
+
+Diệp Phàm đơn giản đo thử một chút khả năng tính toán, phát hiện máy chủ đang có, có thể chứa đựng 2 triệu 500 ngàn người đồng thời cùng khu Online chơi đùa.
+
+Nhưng là hạng kỹ thuật này cũng không phải là hoàn mỹ vô khuyết, có một cái khuyết điểm trí mạng.
+
+Hơn 100 đài máy chủ xâu chuỗi trở thành một bộ xử lý hạch tâm cỡ lớn, chỉ cần có một đài máy chủ xuất hiện sai lầm chết máy, toàn bộ máy chủ tập quần liền sẽ đứng máy, tất cả player đều sẽ mất NET.
+
+Vì trình độ lớn nhất tránh loại tình huống này, cho nên Diệp Phàm mới có thể mua mới nhất, máy chủ đắt tiền nhất, đắt đi nữa cũng cần mua, yêu cầu chính là muốn ổn định.
+
+Mỗi một cái siêu cấp đô thị đều sẽ có đặc sắc, nếu như nói Kim hoàn thành, Thủy hoàn thành chờ là một cái thành phố, như vậy Kim hoàn thành chính là một cái tỉnh, tương lai đem sẽ Online càng nhiều tỉnh thị, cuối cùng dung hợp trở thành liên bang đế quốc cả nhân loại đại lục!
+
+Cái này chính là kế hoạch của Diệp Phàm!
+
+Xử lý xong mọi chuyện sau, Diệp Phàm cũng đóng lại cửa chính phòng ngầm dưới đất, bắt đầu tiếp tục tiến hành công tác chuẩn bị phiên bản 1.3.
+
+Dù sao một trò chơi, chính là phải không ngừng đẩy ra mới nội dung, không ngừng hấp dẫn player, mới tốt kiếm được nhiều tiền hơn.
+
+Hai ngày nay nhân số nạp tiền rõ ràng cho thấy thiếu rất nhiều, hiện tại mỗi ngày lợi nhuận, cũng bất quá mới hơn bảy triệu, so với lúc phiên bản 1.2 mới vừa Online, ít đi ba thành.
+
+Tại sao sẽ bộ dáng này đây?
+
+Không phải là bởi vì đám thần hào kia cùng player không nguyện ý nạp tiền rồi, mà là không có đồ vật có thể mua!
+
+Toàn bộ thương thành bất quá mới mười cái hàng hóa, trừ trang phục đại tông sư, cùng với xe thể thao bay từ tính hai cái động không đáy này ở ngoài, thời trang khác đều là làm một cú, dù sao một player không có khả năng mua hai món thời trang giống nhau, lấy thêm đến chỗ giao dịch giảm 20% bán đi.
+
+Cho nên nếu như không vội vàng đẩy ra mới nội dung, hấp dẫn player mới, hắn doanh thu sẽ lại một bước hạ thấp.
+
+Mặc dù có thể dựa vào chỗ giao dịch bơm nước 3% tiền thủ tục đang kéo dài tánh mạng, nhưng là điểm trọng yếu nhất.
+
+Ngươi cam lòng sao?
+
+Nhất định phải kiếm tiền a!
+
+Cho nên Diệp Phàm lại bắt tay bắt đầu khai phá phiên bản 1.3.
+
+Cái này một cái khai phá, lại là gõ mật mã 5 ngày, Diệp Phàm thề, đây tuyệt đối là hắn làm mệt mỏi nhất một công việc, nếu là chính mình còn như vậy chịu đựng đi, nói không chừng sẽ trực tiếp bất ngờ chết rồi.
+
+Xem ra hết thảy đều phải chờ cùng sau khi học được hệ thống version 1.1 lên mạng rồi.
+
+Đến lúc đó hệ thống sẽ mở khóa một chút chức năng mới, còn có thể lên khung (vào VIP) một chút hàng hóa mới, Diệp Phàm ngược lại là hy vọng hệ thống có kỹ thuật một nút gõ code, mặc kệ bao nhiêu điểm tín ngưỡng hắn cũng muốn đổi, dù sao bộ dạng như vậy hắn sẽ phải giải phóng.

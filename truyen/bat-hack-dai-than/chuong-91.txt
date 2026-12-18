@@ -1,0 +1,61 @@
+Chương 91. Vân Phàm cấp 13 thuộc tính
+
+Chương 91; Vân Phàm cấp 13 thuộc tính (không tính làm đổi mới a)
+Nhân vật; Vân Phàm
+Đẳng cấp; 13
+Huyễn Thú; Long Thi Nhi
+Xưng hào; Không
+Danh vọng; 5500
+Kim tệ; 409 kim, 8 ngân tệ, 26 đồng tệ.
+Tam đại cố định thuộc tính; May mắn; 27, mị lực, 27, ngộ tính; 37
+Tứ đại thuộc tính cơ sở; Thể chất 26, tinh thần 25, lực lượng 168, nhanh nhẹn 26,
+Điểm sinh mệnh; 790
+Điểm ma pháp; 440
+Lực công kích; 376
+Ma pháp công kích lực; 25
+Phòng ngự lực; 39
+Tốc độ di chuyển; 26
+Công kích tốc độ; 11
+Trúng đích; 21
+Tỉ lệ bạo kích; 0
+Hỏa hệ kháng tính; 0
+Thủy hệ kháng tính; 0
+Kim hệ kháng tính; 0
+Mộc hệ kháng tính; 0
+Thổ hệ kháng tính; 0
+Phong hệ kháng tính; 0
+Ám hệ kháng tính; 0
+Quang hệ kháng tính; 0
+Lôi hệ kháng tính; 0
+Bảng xếp hạng; Bảng xếp hạng đẳng cấp
+Hạng 1; Đẳng cấp; 13, nghề nghiệp; Kiếm khách, biệt danh; Vân Phàm.
+Người thứ hai; Đẳng cấp; 13, nghề nghiệp; Tu La, biệt danh; Tu La.
+Người thứ ba; Đẳng cấp; 13, nghề nghiệp; Chuyển một cái thích khách, biệt danh; Khuynh Ảnh
+Hạng 4; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái kiếm khách, biệt danh; Dịch Phong
+Hạng 5; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái Hỏa hệ ma pháp sư, biệt danh; Chích Viêm
+Hạng 6; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái Lôi hệ ma pháp sư, biệt danh; Vạn Lý Khuynh Lạc
+Hạng 7; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái cung tiễn thủ, biệt danh; Sậu Phong
+Hạng 8; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái kiếm khách, biệt danh; Tử Vong Chi Tâm
+Hạng 9; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái kiếm khách, biệt danh; Tử Vong Chi Nhãn
+Hạng 10; Đẳng cấp; 10, nghề nghiệp; Chuyển một cái kiếm khách, biệt danh; Thanh Thu Yên Vũ
+Trọng yếu trang bị
+【 Thiên Mệnh huy chương 】; Từ 【 Vĩnh Hằng Chi Tâm 】; Phẩm cấp; Cấm Kỵ Chi Khí, chủ nhân; Vân Phàm, không thể giao dịch, không thể vứt bỏ, không thể rơi xuống, không thể bị bạo, Thiên Lâm thế giới duy nhất Cấm Kỵ Chi Khí, Vĩnh Hằng Thánh Khí phía trên tồn tại, vạn năm trước đó, Thiên Lâm thế giới bạo phát một trận kinh hãi thế tục ngũ tộc chi chiến, thế giới đại loạn, thiên địa tiêu tan, bầu trời bị đánh tan ra một cái to lớn lỗ trống, Vĩnh Hằng Chi Tâm ngay sau đó xuất hiện, lấy tự thân lực lượng cường đại cũng lấy bản thể phong bế tàn phá bầu trời, cứu vãn toàn bộ đại lục, cũng được xưng là cứu thế chi binh, bên trong ẩn chứa để thiên địa làm thần phục lực lượng, toàn thắng trạng thái, một kiếm diệt thế! Thuộc tính; May mắn + mị lực +10, ngộ tính +10, tứ đại cơ bản thuộc tính +20, lực công kích + 100, trước mắt trạng thái; Phong ấn; 1 \ 7
+Kỹ năng; 【 Vĩnh Hằng Chi Quang 】; Vĩnh cửu bị động tính kỹ năng, tất cả công kích cùng kỹ năng, không nhìn phẩm cấp, không nhìn đẳng cấp, 100% trúng đích.
+【 Vĩnh Hằng Chi Tâm 】; Vĩnh cửu bị động tính kỹ năng, tất cả công kích cùng kỹ năng, không nhìn phẩm cấp, không nhìn đẳng cấp, 100% không nhìn đối phương phòng ngự.
+【 Vĩnh Hằng Chi Liên 】; Vĩnh cửu bị động tính kỹ năng, có thể trang bị tùy ý nghề nghiệp trang bị, bao quát Huyễn Thú trang bị.
+【 Vĩnh Hằng Chi Phạt 】; Người chơi thăng cấp cần thiết kinh nghiệm tăng lên 100%.
+【 Vĩnh Hằng Thất Ẩn 】; Vĩnh Hằng Chi Tâm mỗi giải khai một tầng phong ấn, người sử dụng đem thu hoạch được ngoài định mức nghề nghiệp chuyển chức cơ hội, Vĩnh Hằng Thương Khung mở ra.
+【 Thiên Mệnh huy chương 】; Tam Nữ Thần sáng tạo huy chương, thông qua Thông Thần Tháp thí luyện tiến hành rút thưởng, vô luận rút trúng hay không tất nhiên sẽ thu hoạch được, đại biểu cho tượng trưng một loại thân phận. Thuộc tính; Không, đeo sau tại Thiên Huyễn chi thành cảnh nội tiêu phí hết thảy toàn bộ giảm 20% lần thứ nhất tiêu phí đem miễn phí.
+【 Long Thiển Chi Tâm 】; Phẩm cấp; Siêu Thần khí, chủ nhân; Vân Phàm, không thể giao dịch, không thể bị bạo, giới thiệu vắn tắt; Từ Long tộc thiếu nữ Long Thi Nhi biến ảo mà thành Huyễn Binh, cũng thế nắm giữ tự động công kích ý thức, cực kỳ cao quý cùng trân quý, không phải quý nhân không được nắm giữ. Thuộc tính; Công kích + 100, tỉ lệ bạo kích +20% công kích tốc độ + 100% tất cả công kích 100% trúng đích, tất cả công kích đều có thể tạo thành phạm vi hai mét bắn tung tóe hiệu quả (bắn tung tóe; Đối phạm vi bên trong tất cả đơn vị tạo thành cùng cấp phạm vi thương tổn) tất cả công kích đều có 10% tỷ lệ phát động thiêu đốt hiệu quả, tiếp tục năm giây, có thể điệp gia (thiêu đốt; Mỗi giây rơi xuống điểm sinh mệnh. ) trước mắt trạng thái; Chưa đầy, theo chủ nhân đẳng cấp tăng lên mà tăng lên thuộc tính.
+Kỹ năng; 【 Tuyệt Vân Thứ 】; Loại hình; Kiếm khách ban đầu duy nhất kỹ năng, sử dụng yêu cầu; Cấp 0 kiếm khách, hiệu quả; Trong nháy mắt tốc độ bạo tăng, phóng tới ba mét bên trong mặt một người đứng đầu đơn vị, tạo thành 150%* trước mắt lực công kích thương tổn, cũng có 30% tỷ lệ tạo thành một giây hiệu quả gây choáng. Tiêu hao pháp lực giá trị; 20, thời gian colddown; Mười giây. Trước mắt đẳng cấp; 2
+【 Chiến Ý Tăng Vọt 】; Từ 11111 số Tân Thủ Thôn thôn trưởng tự mình sáng tạo cường đại kỹ năng, nắm giữ cực mạnh năng lực phá hoại cùng tăng phúc năng lực làm một thể, có thể tăng lên trên diện rộng tự thân chiến lực, một kiếm, nhất niệm, đều là hủy diệt. Hiệu quả; Chủ động mở ra về sau, lực công kích + 200% công kích tốc độ + 200% tỉ lệ bạo kích +20% tiếp tục mười lăm giây, mở ra sau tiếp tục thời gian bên trong có thể phóng thích một lần Chiến Thần Hoành Tảo, đối phía trước 180 độ phạm vi, năm mét khoảng cách tất cả đơn vị tạo thành 3* trước mắt lực công kích thương tổn, cũng có 50% tỷ lệ bổ sung hai giây hiệu quả gây choáng. Tiêu hao điểm ma pháp; 100, thời gian colddown; Mười phút đồng hồ, trước mắt đẳng cấp; 2, tối cao đẳng cấp
+【 thuật thu nhặt 】; Người chơi ban đầu nghề nghiệp kỹ năng, có thể thu thập khoáng thạch, tinh thạch, Linh dược, Linh thảo hoặc là quái vật trên thân ẩn tàng bảo bối, thu thập xác xuất thành công cùng thuật thu nhặt phẩm cấp cùng được thu thập người có quan hệ. Trước mắt đẳng cấp; 1, có thể 100% thu thập phổ thông vật phẩm, 30% thu thập bạch ngân đồ vật, 10% thu thập hoàng kim đồ vật, 1% thu thập Tiên Linh đồ vật, 1% thu thập Ma Huyền đồ vật, 0% thu thập Thần Hoàng hoặc trở lên đồ vật.
+【 Thiên Địa Long Ngâm 】; Loại hình; Kiếm khách chuyên chúc kỹ năng, sử dụng yêu cầu; Không, từ chí cao nhất tộc Long tộc một vị nào đó siêu cấp cao thủ tại rất nhiều năm trước thân sáng tạo kiếm kỹ, bên trong ẩn chứa vô thượng Long uy, vung vẩy thời khắc, Kim Long múa, lấy niệm vũ kỹ, lấy Long vì thiên địa! Hiệu quả; Múa kiếm chiêu, có thể tùy ý di động, chung quanh thân thể xuất hiện một cái Kim Long hư ảnh, quay chung quanh tự thân xoay tròn ba vòng, mỗi một vòng đối chạm đến tất cả đơn vị tạo thành 2* trước mắt lực công kích thương tổn, phạm vi mười mét, sau cùng một vòng đem tạo thành ngoài định mức hai giây hiệu quả gây choáng, thương tổn có thể bạo kích, tiêu hao pháp lực giá trị; 100, thời gian colddown; Ba mươi giây. Trước mắt đẳng cấp
+Cung tiễn thủ
+【 Bạo Đầu 】; Mãi mãi kỹ năng bị động, tất cả công kích như trúng đích đơn vị đầu, thì tạo thành 200% thương tổn.
+【 Ưng Nhãn 】; Mãi mãi kỹ năng bị động, cung tiễn thủ có được vô cùng nhạy cảm thị giác, tại công kích trạng thái dưới, có thể thấy rõ phạm vi công kích mục tiêu.
+【 Tam Liên Kích 】; Vì cung tiễn tụ lực, đến đón lấy công kích đem liên tục phóng thích ba đạo mưa tên, mỗi đạo mưa tên tạo thành cùng cấp lực công kích thương tổn. Thời gian colddown; Mười giây, tiêu hao pháp lực giá trị; 50,
+Ba lô trang bị; 【 Hôi Lang Vương chiến quần 】; Phẩm cấp; Sắt thép, trang bị yêu cầu; Cấp năm tùy ý cận chiến nghề nghiệp, từ tam tinh Hôi Lang Vương tuôn ra đến Cương Thiết chi khí, có thể cung cấp không ít thuộc tính tăng thêm. Thuộc tính; Điểm sinh mệnh + 100, phòng ngự + 7, nhanh nhẹn +
+【 Địa Ngục Ma Khải 】; Phẩm cấp; Hoàng kim, chưa giám định, không thể làm cho dùng.
+【 Phi Tốc Chiến Ngoa 】; Phẩm cấp; Bạch ngân, chưa giám định, không thể làm cho dùng.
+【 Bồ Đề Tâm 】; Đến từ Thiên Lâm thế giới đã tuyệt tích Thần Thụ Bồ Đề Thần Thụ một khỏa trái cây, cùng Thánh Nộ Hỏa Liên, luân hồi, Bích Tiên Lưu Ly Quả, Vô Tận Thần Hồ chung xưng ngũ đại chung cực ẩn tàng đạo cụ, truyền thuyết Bồ Đề Thần Thụ Bồ Đề Tâm, 30 ngàn năm sinh ra một khỏa, sinh ra sau đem về bay đến người hữu duyên trong tay, có được thế gian tinh khiết nhất lực lượng. Phẩm cấp; Vĩnh Hằng Thánh Diệt. Hiệu quả; Không biết, tìm được Bồ Đề Thần Thụ, tìm về đã từng thai nghén nó cái kia một chi nhánh, hai người gặp gỡ, đem phóng xuất ra Bồ Đề Tâm lực lượng.

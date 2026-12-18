@@ -1,0 +1,114 @@
+Chương 258: Từ nghiên Chip
+
+Cao thông, một nhà tất cả điện thoại công ty đều quấn không mở công ty.
+Dựa vào 3G cùng 4G độc quyền, vung tay lên liền có thể tuỳ tiện rút ra toàn cầu tất cả smartphone 'Cao thông thuế', theo cả máy giá cả đến thu.
+Có thể nói dù là cao thông nằm lấy chuyện gì đều không làm, đều sẽ có liên tục không ngừng tiền thuê đất doanh thu, hiển nhiên Bao Tô Công kiếp sống.
+Hơn nữa ngoại trừ 'Cao thông thuế' bên ngoài, cao thông chính mình tại Chip lĩnh vực cũng có được đặc biệt thành tích, dựa vào ARM công ty trao quyền cơ cấu, đã bắt đầu chính thức đẩy ra 'Kiêu long' hệ liệt Chip.
+Kỳ thật trước kia rất nhiều người đều rất ít nghe qua cao thông Chip, Chip lĩnh vực nhất đại danh đỉnh đỉnh cũng là Intel.
+Sự thật cũng là như thế, Intel X86 tại cá nhân máy tính cùng Server bên trên có ưu thế áp đảo, đơn mai Chip tính lực có thể vượt qua ARM cơ cấu Chip gấp mấy chục lần.
+Nhưng cũng nguyên nhân chính là như thế, X86 Chip công hao cùng phát nhiệt đều là kinh người, nói trắng ra là chính là hao tổn điện cùng giải nhiệt đều rất khoa trương, đây đối với di động bưng tuyệt đối là vấn đề trí mạng.
+Ngẫm lại máy tính cá nhân CPU máy tản nhiệt lớn bao nhiêu đi, liền xem như bản bút ký máy tản nhiệt đều đầy đủ nhường điện thoại biến cục gạch.
+Mà điểm này cương dễ dàng bị ARM cơ cấu đền bù.
+Lại thêm Intel bản thân chiến lược phương hướng xuất hiện vấn đề, cho nên đưa đến smartphone Chip lĩnh vực trực tiếp đã mất đi thị trường.
+Cao thông cũng coi là bắt lấy cơ hội này, bắt đầu đi vào trong đó, xem như nếm được smartphone thời đại ngon ngọt công ty đại biểu.
+Ở đời trước cao thông đầu tiên bốn hạch máy xử lý, 28nm công nghệ APQ8064 máy xử lý đơn thuần chạy phân tính năng bên trên, thậm chí vượt qua hoa quả 5 bên trên máy xử lý.
+Năm ngoái cao thông cũng chính thức đẩy ra kiêu long hệ liệt máy xử lý, nhưng lại bị hoa quả từ nghiên 64 vị A7 vi xử lý 2 nhân ổn ép, mặc dù kiêu long 800 hệ liệt có bốn hạch, nhưng yêu cầu bốn hạch toàn bộ triển khai mới có thể miễn cưỡng sánh vai hoa quả A7 vi xử lý 2 nhân.
+Rút kinh nghiệm xương máu dưới, còn không có từ nghiên 64 vị cơ cấu cao thông cũng một lần bắt đầu dựa vào ARM công bản 64 vị cơ cấu cấp tiến bước vào trong đó, mặc dù sử dụng tân tiến hơn 20nm công nghệ, nhưng làm ra đồ vật lại là có 'Hỏa long' danh hiệu kiêu long 810.
+Máy xử lý đối với nhiệt độ nhu cầu là rất cao, nhiệt độ quá cao sẽ ảnh hưởng máy xử lý bản thân tính năng, tỉ như Intel máy xử lý tính năng cực hạn khảo thí hoàn cảnh thậm chí lựa chọn đổ dịch khí!
+Không ít vật liệu tại dịch khí hạ đều có thể biến thành siêu dẫn..
+Bởi vì kiêu long 810 cực kỳ hỏng bét phát nhiệt quan hệ, tại nhiệt độ cao hạ thực tế tính năng thậm chí còn không bằng nhà mình đời trước máy xử lý, tức thì bị sắp đẩy ra hoa quả 6 từ nghiên A8 máy xử lý treo lên đánh.
+Kỳ thật Umbrella điện thoại áp dụng máy xử lý, vì đầy đủ số lượng lựa chọn chính là cao thông năm ngoái bản kiêu long 801, đơn thuần tính năng tới nói cùng Hán duy Kỳ Lân 930 không sai biệt lắm.
+Lâm thời mua sắm máy xử lý tới nói, còn chỉ có cao thông bên này là lại càng dễ vào tay.
+Bất quá cao thông bây giờ vừa mới hào hứng vội vàng tuyên bố kiêu long 810 cái này thứ nhất khoản 64 vị bốn hạch Chip đem bán, đang đứng ở danh tiếng không hai trình độ, cơ hồ toàn bộ sản lượng đều đập vào kiêu long 810 bên trên, thậm chí dẫn đến mấy năm sau cũng còn có thể nhìn thấy kiêu long 810 máy mới.
+Đối với Umbrella bên này đơn đặt hàng, xác thực có chút chướng mắt.
+Phía trước đều có hợp tác tốt bạn thương, tinh tròn nhà máy sản lượng cũng chỉ có thế, đồng đều không ra bao nhiêu!
+Umbrella mặc dù cùng tứ tinh bên này chào hỏi, có thể giúp một tay làm thay, nhưng cao thông cũng không phải giật dây con rối, có ý nghĩ của mình.
+"A, còn lão nhìn chằm chằm đời trước Chip, cái này Umbrella cũng thật keo kiệt, giá bán cùng hoa quả đối mục tiêu đi."
+Một vị nghiệp vụ viên dập máy Umbrella bên kia tới điện báo về sau, cũng không khỏi mang theo một chút chế nhạo cùng đồng sự nói đến.
+"Bất quá bọn hắn điện thoại cái khác tính năng phương diện rất không tệ."
+"Phương diện khác không sai thì thế nào? Cái này chung quy là điện thoại, máy xử lý mới là trái tim, hơn nữa bọn hắn cũng là muốn giao chúng ta phí độc quyền."
+"Cái kia ngược lại là, không có cái nào cái điện thoại công ty có thể lách qua chúng ta.."
+Không đơn thuần là cao thông nghiệp vụ viên có nói chuyện phiếm đến cái này mới vừa tiến vào điện thoại lĩnh vực lăng đầu thanh, cao thông cao tầng trong văn phòng cũng đang thảo luận.
+"Không muốn đi khởi tố a?'
+CEO hững hờ nhìn xem một số báo cáo, đối với mới ra trận điện thoại công ty, trong mắt bọn hắn chính là thịt mỡ.
+Bất quá cùng loại với hoa quả như vậy phải chờ tới bọn hắn khởi tố mới giao tiền, cao thông cũng là rất nhức đầu.
+"Không cần, bọn hắn giao, tin tức kỳ thật đã phát ngươi bưu kiện."
+"Ừm, bọn hắn tài vụ bảng báo cáo không công khai a? Giao thiếu ai biết? Thông tri bọn hắn một lần, muốn cùng cái khác công ty đối xử như nhau."
+"Bọn hắn không đưa ra thị trường, đây là Umbrella công ty."
+"Umbrella thế nào? Bọn hắn cũng phải giảng đạo lý đi, bọn hắn.."
+Bất quá cuối cùng, cao thông CEO vẫn là ngữ khí chậm chậm nói
+"Thái độ tốt đi một chút, uyển chuyển nhắc nhở một chút."
+"Bọn hắn còn muốn mua Chip."
+"Bán, chúng ta kiêu long 810 sản lượng vẫn là rất nhiều."
+"Bọn hắn muốn đúng 801, trước đó tứ tinh bên kia đồng đều đi ra sản lượng kỳ thật chính là bọn hắn dính liền."
+"Cái gì? Mấy người bọn hắn ý tứ?"
+Ngươi đây không phải kỳ hạm máy sao? Lão mua 801 là có ý gì? Đây là chúng ta đời trước Chip a, đây cũng quá móc đi?
+Hiện tại còn để cho chúng ta dùng mới tăng sản lượng đi ngoài định mức sản xuất đời trước Chip?
+Mặc dù chính bọn hắn cũng biết 810 giải nhiệt cùng công hao có chút vấn đề, nhưng dù sao cũng là thứ nhất khoản 64 vị bốn hạch, dùng vẫn là 20nm công nghệ, giải nhiệt đó là điện thoại nhà máy cần phải giải quyết vấn đề a, quản chúng ta chuyện gì?
+"Chúng ta 801 tồn kho không có nhiều, còn bị cái khác không ít trung bưng điện thoại nhà máy đặt hàng rất nhiều."
+"Vậy liền nói cho bọn hắn 801 không có rồi, 810 muốn hay không, thật vất vả tứ tinh đưa ra sản lượng, khẳng định đúng tạo 810, bọn hắn không hài lòng chính mình lấy về chính mình thiết kế chính mình tạo a, a ~, tứ tinh trống đi sản lượng cho bọn hắn mặt mũi, nhưng cũng là muốn kiếm tiền, không có khả năng một mực trống không."
+"Ngoại trừ chúng ta, xem bọn hắn còn có chỗ nào có thể mua được!"
+Cao thông tại điện thoại lĩnh vực, hoàn toàn chính xác liền là có loại khí phách này.
+Liền ngay cả chính bọn hắn, cũng còn không làm ra 64 vị cơ cấu, dùng vẫn là ARM công bản, bây giờ toàn cầu có thể hoàn thành Chip thiết kế cũng cứ như vậy mấy nhà công ty!
+Muốn hay không!
+Mà Umbrella cũng là nhận được loại này phản hồi.
+Thậm chí có thể nghe được cao thông làm việc bên trong thả ra tiếng gió, 801 nguồn cung cấp khẩn trương, nếu như nhìn chằm chằm vào 801 lời nói, vậy khẳng định là muốn chờ thật lâu, có thể sẽ khó sinh..
+Chính mang theo tiền nhã nhan cùng Lưu Tiểu Khả chơi phiêu lưu Vương Dịch, nghe được Lâm Thi đàn bên này phản hồi tới tin tức cũng là có chút không nói gì.
+"Không phải giúp bọn hắn cân đối bộ phận tứ tinh sản lượng sao? Tứ tinh đặt xuống trọng trách?"
+Đây là Vương Dịch suy đoán, dù sao Umbrella điện thoại tiến vào lĩnh vực đối tứ tinh trùng kích rất lớn.
+"Cũng không có, tứ tinh muốn ỷ vào chúng ta rất nhiều, bọn hắn cai phách lối thời điểm rất phách lối, cai đàng hoàng thời điểm thế nhưng là tương đối đàng hoàng, đúng cao thông chính mình đem cái kia bộ phận điều chỉnh thành 810."
+Nghe được Lâm Thi đàn lời nói, Vương Dịch cũng là có chút không nói gì.
+Nói thật, hiện tại Umbrella đủ bắt mắt, hắn đúng không chuẩn bị nhanh như vậy trực tiếp tiến vào Chip lĩnh vực.
+Bất quá cũng may đoạn thời gian trước Seoul cảm nhiễm bộc phát, nhường Umbrella phát ra 'Ta thật có' lời nói dư uy vẫn còn, cho nên trước làm điểm, ngược lại cũng không phải không được.
+Bị bức đi ra, không có cách nào.
+Chính là đáng tiếc 'Ta thật có' loại đồ chơi này đúng cuối cùng át chủ bài, hiển nhiên không có khả năng thường xuyên thường xuyên lộ diện, sẽ khiến kiêng kị không nói, nói quá nhiều sẽ còn giảm xuống lực uy hiếp, lại không thể tùy tiện cho bọn hắn như thế đến một lần, không phải vậy tương đương với cùng toàn cầu đều náo tách ra.
+Một số thông thường át chủ bài còn phải nhanh lên tăng cường điểm a, bất quá đơn đặt hàng cũng đã hạ, nhiều như vậy trọng tải thuyền, coi như thêm tiền chen ngang, chỉ sợ cũng phải tốn hao ít nhất thời gian một năm.
+Đặc biệt là ba tòa trăm vạn tính bằng tấn bình đài, do Thiết Tam Giác tam phương mỗi một phe làm một tòa, có thể một năm đi ra vậy cũng là tăng giờ làm việc đẩy nhanh tốc độ.
+Vốn đang nói lại cho Umbrella làm lượng khoản mới miễn dịch cầu lòng trắng trứng về sau, chính mình đi cả chiếc du thuyền ra biển bắt cá voi.
+Hiện tại xem ra, vẫn là trước được đem Chip vấn đề cho cứ vậy mà làm.
+"Thiết kế ngươi bên này đã không thành vấn đề a?"
+"Không có vấn đề, ARM công bản 64 vị, bất quá ARM công ty trao quyền cũng không cho phép tiến hành hạch tâm sửa chữa, tưởng phải sửa đổi lời nói đến giao không ít tiền mới được, nếu như thu hoạch được sửa chữa trao quyền lời nói, cũng vẫn có thể tăng lên một số."
+"Không cần, liền công bản cơ cấu thiết kế đi, công nghệ bây giờ có thể đạt tới bao nhiêu?"
+Tứ tinh bên kia có lột về một điểm tinh tròn nhà máy đào thải thiết bị, lại thêm trong nước một số ủng hộ và đã đi ra DUV quang khắc máy, lại hơi chút chỉnh hợp một lần sau 20nm cấp bậc công nghệ vẫn có thể nhanh chóng đạt tới, sang năm đồng bộ đi vào 14nm vấn đề không lớn.
+Bất quá tứ tinh bên kia chở về thiết bị còn cần điều chỉnh thử thời gian, còn không có cách nào lập tức sản xuất, chỉ có thể ra tay trước cho tứ tinh đưa ra sản lượng đến nhanh chóng tạo một số.
+Điện báo bên kia công nghệ đột phá nhận lấy bình cảnh, nhưng bây giờ công nghệ cũng đầy đủ chế tạo, chính nghèo rớt mồng tơi, cũng có thể phát một số quá khứ làm thay.
+Chip thiết kế năng lực nha, rất bình thường a?
+Vốn là nếu như là bình thường Chip, còn ít nhất phải ba đến sáu tháng 'Thử sản xuất' giai đoạn, giai đoạn này cũng có thể xưng là lưu phiến, mục đích đúng là trước chút ít nước chảy hóa chế tạo ra mấy chục khối đi ra dùng để khảo thí, nhìn phải chăng đạt đến yêu cầu.
+Nếu như khảo thí thông qua được liền có thể bắt đầu đại quy mô sản xuất hàng loạt.
+Nếu là có vấn đề, thì còn cần tiến hành một số sửa chữa.
+Chip bản thân kết cấu quá mức phức tạp cùng dày đặc, xảy ra vấn đề đúng tương đối bình thường.
+Bất quá cái này Chip đúng Lâm Thi đàn tiến hành thiết kế, có thể nói chỉ cần tứ tinh công nghệ bên trên thấu hoạt không có trở ngại, thông qua được Lâm Thi đàn mô phỏng sau liền không tồn tại không thông qua vấn đề.
+Cái này có thể giảm mạnh đi thẳng đến sản xuất hàng loạt quá trình cùng thời gian!
+Chip danh tự, trắng sau V1. 0!
+Thay đổi trang phục 'Trắng sau' Chip tính năng không hề nghi ngờ đúng tăng lên, cái kia liền trực tiếp đem cái này một nhóm định nghĩa thành plu S bản, giá cả đồng dạng đối đánh dấu hoa quả là được rồi.
+Cũng không thể tính năng tăng lên giá cả không thay đổi đi, đây đối với sớm mua hộ khách không công bằng.
+Ân, chính là về sau khả năng plu S sản lượng lại so với phổ thông bản cao một chút!
+"Từ nghiên Chip? Ta đi, Umbrella là thật ngưu bức, vô thanh vô tức lại vứt ra cái đại chiêu a."
+"Không tầm thường, thậm chí cái này cũng chính là quan tuyên một lần plu S thông cáo, cũng không có đặc địa nói cái gì, đây chính là lực lượng đi."
+"Làm cái gì plu S a! Van cầu ngươi trước hết để cho ta mua được phổ thông bản a, bằng hữu của ta cũng bắt đầu dùng hồng sau treo « tinh không thế giới »."
+"Cái này không nên tính là hack sao?"
+"Tính sao? Vật lý treo đi, click tinh linh, ai bảo ngươi không có đâu."
+"Thống khổ, ta chỉ có đi đổi hoa quả."
+"Giống như cái khác cũng đều lần lượt đổi mới hồng sau kết nối, mặc dù phương diện khác so ra kém, nhưng tốt xấu đợi đến bản mới đi ra cũng có thể dùng."
+"Umbrella cũng tốt đần a, như vậy bồi dưỡng đối thủ cạnh tranh."
+"Ha ha, Umbrella cũng chính là tất cả trí năng máy phổ thông hình đánh thuế 5%, cấp cao máy rút 10% mà thôi, có thể nằm lấy kiếm tiền vì sao muốn vất vả?"
+"Hơn nữa màn hình, camera cũng đều là bọn hắn a, đừng quên pin cũng đúng a! Nếu như bọn hắn Chip công năng thật là miêu tả như vậy, cái kia Chip cũng có thể xé hạ một đường vết rách."
+"Nói cách khác nó hắn điện thoại di động liền bán tấm bảng?"
+"Vẫn thật là nằm lấy đem tiền kiếm lời?"
+"Khá lắm, chịu phục."
+"Bất quá Umbrella tương quan nghiên cứu phát minh năng lực thật thật mạnh, trước mắt lấy ra 'Trắng sau' tính năng vẻn vẹn nhìn tham số thậm chí muốn vượt qua hoa quả cùng loại hình."
+"Không phải vậy, ngươi cho rằng vì sao kêu 'Umbrella' ?"
+"Mẹ kiếp các ngươi nhanh đi mạng bên ngoài nhìn, choáng rồi, hồng sau điện thoại di động!"
+"Thì thế nào?"
+Chẳng qua hiện nay có đồng bộ phiên dịch về sau, hiểu rõ cũng biến thành tương đối đơn giản, ra ngoài xem xét, lúc này điểm nóng cao nhất chính là TT cái trước tiểu ca tại trên giường bệnh phấn chấn nói hắn tao ngộ.
+"Các huynh đệ, ta bị 'Hồng sau' cứu được một mạng!"
+Một bên nói xong, hắn còn một bên lấy ra điện thoại di động của hắn, chỉ thấy nguyên bản quẳng đều quẳng không hỏng hồng chuẩn bị ở sau máy, lúc này lại đúng hiện đầy một loại rạn nứt cảm giác, thậm chí còn biến hình.
+Nhưng nhìn lấy loại này rạn nứt cùng biến hình, lại không người cho rằng là hồng sau điện thoại di động chất lượng không tốt!
+Bởi vì, trên điện thoại di động khảm nạm lấy một viên đầu đạn, một viên lây dính vết máu đầu đạn!
+Đầu đạn một mực cắm ở trong điện thoại di động. 
+Mà bị xỏ xuyên pin, lúc này cũng không có bạo tạc.
+Sau đó, cái kia trên giường bệnh tiểu ca mới là hướng về phía màn hình nói ra
+"Các huynh đệ, bất hạnh tin tức đúng, ta gãy mất hai cây xương sườn, cho nên hiện tại yêu cầu nằm viện, nhưng may mắn đúng, ta sống tiếp được!"
+"Tạ ơn Umbrella, tạ ơn hồng về sau, tạ ơn điện thoại di động của ta!"
+"Ta sẽ vĩnh viễn đem nó trân giấu đi, lưu truyền xuống, bởi vì nó cứu mạng ta!"
+—— ——

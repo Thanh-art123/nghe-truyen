@@ -1,0 +1,107 @@
+Chương 112: Trò chơi chủ tuyến cùng vũ trụ quy luật
+
+Chương 112; Trò chơi chủ tuyến cùng vũ trụ quy luật
+
+Âu Dương nói đến "Tử vong đếm ngược" mấy chữ này lúc, ngữ khí còn rất ngưng trọng.
+
+Nhưng mà Giang Diệp lúc này nghĩ là ——
+
+Đặc meo? ? ?
+
+Nếu quả thật giống Âu Dương nói như vậy, tận thế chung cư một ngày từ cái gì nguyệt tương chuông khống chế, siêu cấp dài dằng dặc. . .
+
+Như vậy hắn cái kia để người chơi tại kế tiếp cái 0 điểm chết vong bóng đen nguyền rủa, hiệu quả liền giảm bớt đi nhiều a!
+
+Lúc đầu hắn coi là kế tiếp 0 điểm chết vong ý tứ là sống không quá 24 giờ.
+
+Nhưng nếu như là tại tận thế chung cư, kế tiếp 0 điểm đến, quỷ mẹ nó biết muốn chờ bao lâu!
+
+Cái này cái này cái này. . .
+
+Giang Diệp trong lòng, không còn gì để nói!
+
+Bất quá rất nhanh, hắn liền hoàn hồn, mặt không thay đổi nhìn về phía Âu Dương.
+
+"Ý của ngươi là nói —— "
+
+"Bất luận hiện tại ta, có mạnh đến đâu, lại thế nào phách lối, đợi đến tận thế chung cư đi hướng diệt vong ngày ấy, cũng vẫn như cũ sẽ cùng theo tận thế chung cư cùng một chỗ diệt vong."
+
+"Cho nên, chúng ta những này cầu sinh người chơi, theo cái này cái nhìn đại cục nhìn lại, là vận mệnh thể cộng đồng."
+
+"Ngươi muốn dùng cái này làm cơ sở điểm, mời ta hợp tác. . ."
+
+"Để ta và các ngươi những cái kia tiếp xúc qua trò chơi chủ tuyến người chơi cùng một chỗ, đi cải biến tận thế chung cư hủy diệt kết cục?"
+
+Hắn lời nói này phải có đầu không lộn xộn, ngữ khí cũng bình tĩnh hòa khí.
+
+Nhưng Âu Dương có thể rõ ràng cảm giác được, trong đó tâm tình mâu thuẫn.
+
+Hắn ngược lại là không có trực tiếp trả lời cái vấn đề này, mà là đột nhiên hỏi một câu; "Ta nhìn ngươi rất trẻ, hẳn là một cái học sinh? Học qua ngôn ngữ C sao?"
+
+Đề tài này chuyển, Giang Diệp vội vàng không kịp chuẩn bị, nhưng vẫn là khẽ gật đầu
+
+"Mặc dù máy tính khóa lão sư thường xuyên sinh bệnh, không thể không từ số học lão sư dạy thay. . ."
+
+"Nhưng ta xác thực học qua một điểm ngôn ngữ C."
+
+Lời này nghe được Âu Dương hơi kinh ngạc.
+
+Bởi vì theo trong lời nói, hắn rõ ràng nghe ra Giang Diệp có lẽ còn là cái học sinh cấp ba.
+
+Dù sao trong đại học, cơ bản liền sẽ không xuất hiện số học lão sư chiếm lấy máy tính khóa tình huống.
+
+Tương phản, nếu như học chính là máy tính chuyên nghiệp, như vậy ngôn ngữ C mới là môn chuyên ngành, cao đẳng toán học tuyến tính đại số cái gì đều phải đứng sang bên cạnh.
+
+Âu Dương chính là máy tính chuyên nghiệp sinh viên, nghĩ đến Giang Diệp niên kỷ so hắn còn nhỏ, tâm tình thoáng có chút phức tạp.
+
+Lặng im một lát, hắn lại hỏi; "Học qua một điểm, biết int a?"
+
+Giang Diệp gật đầu; "Số liệu loại hình bên trong đều hình số liệu."
+
+Âu Dương; "short?"
+
+Giang Diệp; "Ngắn đều hình."
+
+Âu Dương nhìn hắn xác thực biết, mới lại đi vào chính đề
+
+"Như vậy int cùng short khác nhau?"
+
+Giang Diệp đáp đến vẫn như cũ thông thuận; "Ngắn đều hình chiếm hai chữ tiết, số liệu phạm vi càng nhỏ hơn."
+
+"int số liệu phạm vi?"
+
+Giang Diệp hoàn toàn không hiểu rõ, con hàng này làm sao liền kéo tới ngôn ngữ C.
+
+Nhưng nghĩ đến, trò chơi nha, tóm lại là cùng lập trình có quan hệ, liền còn là cho trả lời
+
+"Ta nhớ được, int là 4 cái Bytes, 32 Bit. Cho nên lấy giá trị phạm vi, phụ phạm vi biên giới là, 2 31 lần phương; chính phạm vi biên giới là, 2 31 lần phương giảm 1."
+
+Âu Dương gật đầu, lại chững chạc đàng hoàng hỏi; "Như vậy nếu như —— "
+
+"int i = 2^31 1; "
+
+"i++ về sau, i giá trị là bao nhiêu?"
+
+Vô cùng đơn giản vấn đề, Giang Diệp trực tiếp đáp; "Tràn ra về sau, tự nhiên biến thành phụ, 2 31 lần phương."
+
+Âu Dương lại gật đầu; "Đúng, ngươi biết tràn ra."
+
+"Trong trò chơi ra BUG thời điểm, cũng sẽ xuất hiện loại này số liệu tràn ra tình huống."
+
+"Làm một cái số liệu, vượt qua lấy giá trị phạm vi, nó liền sẽ theo chính phạm vi biên giới, đột nhiên một chút nhảy đến phụ phạm vi cái kia một đầu."
+
+"Cho nên ở trong thế giới game, một vài lớn đến cực điểm, vượt qua phạm vi thời điểm, nó lại biến thành số âm."
+
+Đến nơi đây, Âu Dương mới có điểm nói đến trò chơi ý tứ.
+
+Giang Diệp chính thuận ý nghĩ của hắn suy tư.
+
+Lại không nghĩ rằng, con hàng này đột nhiên lại thay đổi chủ đề, vội vàng không kịp chuẩn bị lại hỏi câu
+
+"Biết entropy tăng định luật a?"
+
+ 
+
+Thật có lỗi thân thể thực tế không thoải mái, lại xin phép nghỉ một ngày _(з" ∠)_
+
+Ngày mai bồi bổ đi _(з" ∠)_
