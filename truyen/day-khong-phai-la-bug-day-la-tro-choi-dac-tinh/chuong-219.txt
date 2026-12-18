@@ -1,0 +1,147 @@
+Chương 219. Thêm ra tới cửa ải!
+
+Chương 219; Thêm ra tới cửa ải!
+Giang Ninh, Thiên Bá phòng làm việc.
+Trần Bá giống thường ngày, vểnh lên chân bắt chéo hừ phát không biết tên tiểu khúc, thưởng thức lúc trước hắn đi trên thị trường khiển trách món tiền khổng lồ mua được trà nhài.
+Kết quả trà còn không có uống mấy ngụm, tiểu Lục liền hùng hùng hổ hổ đẩy cửa đi đến.
+"Ta nói với ngươi bao nhiêu lần, tiến đến trước đó trước gõ cửa, trước gõ cửa a!"
+Đối với cái này không biết lễ phép, mạnh mẽ đâm tới tiểu Lục, Trần Bá đã chết lặng. Dạy hắn vô số lần vào cửa trước gõ cửa, kết quả một lần môn đều không có gõ qua.
+"Lần sau nhất định gõ cửa!"
+Tiểu Lục trên mặt nhìn không ra mảy may áy náy, chỉ gặp hắn nhanh như chớp ngồi vào Trần Bá đối diện, sau đó mở miệng nói ra; "Bá ca, chúng ta « Tổ Tông thụ » ra Bug.."
+"Úc?!"
+Nghe nói lời ấy, Trần Bá tranh thủ thời gian buông xuống chân bắt chéo, ngồi nghiêm chỉnh nói; "Cái gì tình huống, mau cùng ta nói một chút."
+"Chuyện là như thế này.."
+Tiểu Lục nói ra hắn phát hiện, cùng hắn nhận được người chơi phản hồi ý kiến, kết hợp chính hắn xuất hiện lại khảo thí, làm ra Bug nguồn gốc cùng vấn đề phán đoán.
+"Cùng một xy miệng trục tọa độ hình thành nhiều khỏa Tổ Tông thụ, sẽ xuất hiện mô hình dị thường tăng trưởng Bug?"
+Ngay từ đầu, nghe nói như vậy thời điểm, Trần Bá còn không có biểu tình gì, dù sao hắn thấy, cái này không phải liền là sớm thiết kế tốt một cái cơ chế mà!
+Cái gì dị thường mô hình tăng trưởng?
+Kia rõ ràng là vì để tránh cho Tổ Tông thụ A ngăn trở Tổ Tông thụ B, cho nên dứt khoát không sinh thành cái khác mô hình, mỗi cái xy miệng trục toạ độ chỉ có thể xuất hiện một gốc Tổ Tông thụ hạn chế.
+Lo lắng tiểu Lục nghe không minh bạch, Trần Bá còn cho hắn kiên nhẫn giải thích nói; "Đây không phải là Bug, đây là trò chơi đặc hữu một cái cơ chế."
+« Tổ Tông thụ » là một cái 3D trò chơi.
+Tại trong trò chơi hết thảy có xy miệng ba cái không gian trục toạ độ, trong đó cùng một trục toạ độ vị trí, chỉ có thể tồn tại một gốc Tổ Tông thụ.
+Không chỉ là cùng một vị trí.
+Liền nhau mấy cái ngăn chứa, bởi vì cách quá gần, kỳ thật cũng sẽ tính làm cùng một vị trí, cũng sẽ không xảy ra thành cây thứ hai Tổ Tông thụ.
+Tỉ như nói..
+Tại (x, 1, y, 15, miệng, 3) cái này vị trí, sinh thành một gốc Tổ Tông thụ. Kia lấy x trục x1 làm tâm điểm, bán kính ước hai cái tọa độ cự ly hình tròn phạm vi bên trong, sẽ không còn tạo ra cây thứ hai Tổ Tông thụ.
+Cho nên, (x, 2, y, 15, miệng, 3) cùng (x, 1, y, 15, miệng, 3) mấy cái này vị trí, cũng sẽ bị coi là cùng một vị trí.
+Bởi vì tại cái khu vực này ở giữa, sẽ không xảy ra thành cây thứ hai Tổ Tông thụ, kia sừng sắc tại cái này khu vực nhiều lần tử vong làm sao bây giờ đâu?
+Đáp án là, duy nhất cây kia Tổ Tông thụ, sẽ ở vốn có trên cơ sở thu hoạch được hình thể tăng trưởng, dùng cái này thể hiện ra cùng lúc trước khác nhau.
+"Ta minh bạch cái này cơ chế."
+Tiểu Lục khoát tay áo nói; "Ta nói cho đúng là tại cái này cơ chế trên cơ sở, chỗ đản sinh đặc thù tình huống."
+"Cái này Tổ Tông thụ, có phải hay không chỉ cần một mực chết tại cùng một khu vực, hình thể mô hình liền sẽ vô hạn tăng trưởng?"
+"Vô hạn tăng trưởng? Không biết a!"
+Trần Bá nhíu mày nói.
+Từ khi « toàn cầu tiến hóa » náo ra yêu thiêu thân về sau, hắn hiện tại đối bất luận cái gì "Vô hạn" hai chữ máy chơi game chế đều rất thận trọng, sợ lại làm ra cái gì ghê gớm đồ vật.
+Cái này cơ chế dưới, Tổ Tông thụ hấp thu dinh dưỡng sẽ thu hoạch được trưởng thành, hình thể cũng sẽ hơi gia tăng.
+Nhưng cái này gia tăng là có hạn chế.
+Đạt tới cái này hạn chế về sau, cái này khỏa Tổ Tông thụ liền sẽ nhiều kết một cái quả, sau đó dùng cái này tuần hoàn, thẳng đến trên cây treo đầy quả mới thôi.
+"Vậy ta xem như minh bạch, vấn đề đến tột cùng xảy ra ở đâu.."
+Tiểu Lục bừng tỉnh lớn ngộ đạo; "Hạn chế Tổ Tông thụ trưởng thành quắc giá trị chính là kết quả, có thể cái này khỏa Tổ Tông thụ nếu là không có thể kết quả, vậy liền cùng « một quyền siêu nhân » bên trong kỳ Ngọc lão sư, biến thành vô hạn trưởng thành."
+Không kết quả?
+Hả? Này làm sao sẽ đâu?
+Cái này trò chơi cơ chế chính là nhân vật sau khi chết, sẽ lưu lại một phần đặc biệt di sản, cung cấp về sau đi ngang qua hậu bối tử tôn kế thừa.
+Cái gọi là di sản chính là treo trên Tổ Tông thụ quả, không có quả làm sao có thể? Trừ phi là..
+Trần Bá nghĩ tới điều gì.
+Gặp hắn biểu lộ có chút chần chờ, tiểu Lục gật đầu nói; "Không cần hoài nghi, chính là như ngươi nghĩ, tân thủ cửa ải cái thứ nhất cạm bẫy chỗ!"
+"Ngọa tào.."
+Trần Bá cái trán treo đầy hắc tuyến, cảm giác thông minh của mình nhận lấy vũ nhục.
+Tân thủ cửa ải, đây không phải là cho không kinh nghiệm và phúc lợi sao? Hướng trên bàn phím vung đem gạo, gà đều có thể qua a?
+Cái này còn có người chết, mà lại chết không chỉ một lần, chết vị trí công bằng, đúng lúc là cái thứ nhất cạm bẫy xuất hiện vị trí, đây là người a?
+"Ta cũng cảm thấy không hợp thói thường, bất quá cũng chính là bởi vì không hợp thói thường, mới có thể phát hiện cái này Bug không phải sao?"
+Tiểu Lục giải thích nói; "Hiện tại tình huống là, hắn cái này khỏa Tổ Tông thụ không kết quả, lại hung hăng tăng trưởng hình thể."
+"Mà lại tại tử vong vượt qua một ngàn lần về sau, hắn gặp mới Bug, thẻ thị giác."
+Diêu Mậu gặp phải tình huống, không chỉ là một cái bug, mà là nhiều cái bug điệt gia đưa đến.
+Cái thứ nhất bug chính là Tổ Tông thụ mô hình dị thường tăng trưởng, không có hạn mức cao nhất vấn đề. Cái thứ hai bug chính là sau khi hắn chết, phục sinh thị giác khóa chặt tại Tổ Tông thụ vấn đề.
+"Thị giác khóa chặt tại Tổ Tông thụ?"
+Trần Bá nghe được cái này kỳ quái miêu tả, nhịn không được nhả rãnh nói; "Kia trò chơi chẳng phải là trực tiếp kẹt chết rồi?"
+"Trách thì trách ở chỗ này, trò chơi cũng không có trực tiếp kẹt chết, ngược lại vận hành bình thường xuống dưới. Bởi vì người chơi thị giác bị khóa định tại Tổ Tông thụ về sau, nhân vật chính thụ bảo vẫn có người khống chế, đồng thời còn tại vượt quan.."
+Tiểu Lục trải qua xuất hiện lại thao tác, xác định Diêu Mậu không có gạt người, thật tồn tại loại này tình huống.
+Tức người chơi bị nhốt Tổ Tông thụ, nhân vật vẫn còn có thể tự do hành động, thậm chí giống bình thường đồng dạng đi tiến hành mạo hiểm vượt quan.
+"Đây quả thật là rất kỳ quái.."
+Trần Bá nghe được cái hiện tượng này, phản ứng đầu tiên không phải cảm thấy sợ hãi, mà là cảm thấy chấn kinh.
+Bởi vì « Tổ Tông thụ » không tồn tại cái gọi là máy tính uỷ trị cơ chế, nói cách khác, nhân vật trò chơi chỉ có người chơi mới có thể điều khiển mới đúng.
+Hiện tại người chơi thẻ bug, bị khóa ở Tổ Tông thụ phòng tối không thể động đậy, nhân vật làm sao còn có thể hành động? Cái này không phù hợp lẽ thường a!
+Chẳng lẽ là nháo quỷ?
+Mang tò mò mãnh liệt, Trần Bá mang theo tiểu Lục đi vào trước máy vi tính, lần nữa xuất hiện lại người chơi bị nhốt Tổ Tông thụ, nhân vật nhưng như cũ hành động như lúc ban đầu một màn.
+"Đây không phải là người vì khống chế.."
+Trò chơi tầng dưới chót dấu hiệu, tiểu Lục nhìn không minh bạch, nhưng Trần Bá lại nhìn minh bạch.
+Vấn đề xuất hiện ở cái này khỏa dị thường tăng trưởng hình thể lại không kết quả Tổ Tông thụ lên!
+Tổ Tông thụ dấu hiệu là sắt ngu ngơ hệ thống viết, bản thân tựu mang theo một điểm thần kỳ đặc tính. Bình thường tình huống dưới, sẽ không náo ra cái gì yêu thiêu thân.
+Nhưng khi người chơi tại cùng một cái vị trí tử vong vượt qua một ngàn lần, đem cái này khỏa Tổ Tông thụ bồi dưỡng đến một cái màn ảnh đều chứa không nổi hình thể về sau, cây này rõ ràng phát sinh biến dị.
+Cái này biến dị dẫn đến, Tổ Tông thụ sẽ cướp đoạt người chơi đối với nhân vật chưởng khống quyền.
+Một khi người chơi khống chế nhân vật tử vong, lại lần nữa phục sinh thời khắc, Tổ Tông thụ liền có cực cao xác suất cướp đoạt chưởng khống quyền, sau đó cưỡng ép đổ bộ đánh lớn.
+Đồng dạng đạo lý.
+Làm cái này bị Tổ Tông thụ điều khiển nhân vật chết rồi, sắp phục sinh thời khắc, thị giác bị khóa định tại Tổ Tông thụ bên trong, phảng phất bị cầm tù người chơi, cũng có thể đoạt lại nhân vật quyền khống chế.
+"Đến một lần một lần, một người chơi một lần!"
+Trần Bá giải thích nói; "Ngươi có thể hiểu thành, cái này khỏa Tổ Tông thụ cảm thấy ngươi cực kỳ cải bắp, nó muốn đích thân xuất mã, sau đó ngươi liền bị giam tiến vào phòng tối."
+"Trác!"
+Tiểu Lục đời này đều không có như thế im lặng qua, cái gì gọi là Tổ Tông thụ ghét bỏ hắn đồ ăn, cho nên quyết định thượng đẳng đánh lớn?
+Chỉ là người máy còn xem thường người chơi?
+..
+Bởi vì chuyện đột nhiên xảy ra, rất nhiều người chơi cũng còn không có ý thức được tính nghiêm trọng của vấn đề, chỉ gặp Thiên Bá phòng làm việc đột nhiên ban bố một thì thông cáo.
+Trong thông báo, cảm tạ Diêu Mậu tên này người chơi phản hồi, cũng cấp ra vấn đề hình thành nguyên nhân cùng giải thích.
+"Từ trên tổng hợp lại, làm Tổ Tông thụ bồi dưỡng đạt tới trình độ nhất định, có thể giải khóa người máy uỷ trị hình thức, đây là chúng ta là giải phóng người chơi hai tay, giảm bớt người chơi gánh vác chỗ cố ý thiết kế ẩn tàng cơ chế.."
+Thông cáo cuối cùng một đoạn văn, tất cả mọi người không chút để ý, mọi người để ý chỉ là thông cáo phía trước hai đoạn nói.
+Cái gì đồ chơi?
+Tại cùng một khỏa Tổ Tông thụ phụ cận tử vong vượt qua một ngàn lần, liền có thể giải tỏa cao cấp người máy uỷ trị, tự động vượt quan hình thức?
+Tốt tốt tốt!
+Tổ tông hiển linh đúng không?
+Không qua được quan, tâm tính bắn nổ thời điểm, trực tiếp mời tổ tông thượng đẳng, giải phóng hai tay nằm liền có thể quá quan, cái này có thể quá sung sướng!
+Các người chơi nhao nhao biểu thị, cái này uỷ trị cơ chế tốt, Bá ca đơn giản quá là các người chơi suy nghĩ.
+Mà duy nhất biết rõ nội tình người chơi, cũng chính là trước hết nhất phản hồi vấn đề cho Thiên Bá phòng làm việc Diêu Mậu, cái này một lát lại hoàn toàn cười không nổi.
+Trác!
+Đây coi là cái gì người máy uỷ trị?
+Hai tay xác thực giải phóng, nhưng vấn đề là, đây cũng không phải là hắn chủ động phát khởi uỷ trị a! Mà là cái này Tổ Tông thụ cứng rắn muốn đoạt quyền khống chế, người đồ ăn nghiện còn lớn hơn, cứ thế mà từ trong tay hắn đoạt lấy đi.
+Nói một cách khác, hắn căn bản không muốn tìm người nào cơ uỷ trị, cũng không muốn giải phóng hai tay của mình.
+Nhưng cái này khỏa Tổ Tông thụ quá bá đạo, nhất định phải đoạt quyền khống chế, thế là liền biến thành, hắn cùng Tổ Tông thụ một người chơi một thanh, ai thua ai tiến phòng tối cục diện.
+"Có lầm hay không a?"
+"Ta mua trò chơi, ta tiêu tiền mua trò chơi, tại sao muốn cùng nó một người chơi một thanh a?"
+Diêu Mậu rất hối hận, sớm biết rõ cái này so Tổ Tông thụ nghiện net như thế lớn, hắn liền không nên đi nuôi cái đồ chơi này.
+Lần này tốt.
+Hắn tiêu tiền mua trò chơi, hắn ra phí internet tiền điện, máy tính cũng là chính hắn, kết quả trò chơi chỉ có thể một người chơi một thanh, ai cũng đừng nghĩ trộm đi.
+Tung hoành trò chơi vòng nhiều năm như vậy, Diêu Mậu còn là lần đầu tiên gặp được loại sự tình này.
+Không thể không nói, cái này rất có một loại khi còn bé cùng đồng học chơi Hồn Đấu La lẫn nhau quý hiếm chuôi, sau đó ước pháp tam chương, một người một cái mạng cảm giác.
+"Thật có lỗi, đối với ngài chỗ phản hồi vấn đề, chúng ta ngay tại sưu tập tư liệu cũng kiểm chứng xử lý bên trong, mời kiên nhẫn chờ.."
+Đánh Thiên Bá trò chơi phục vụ khách hàng điện thoại, biết được vấn đề này trong thời gian ngắn, tựa hồ không có khả năng được giải quyết về sau, Diêu Mậu cũng nhận mệnh.
+Chơi a chơi đi!
+Không phải liền là cùng người cơ cùng hưởng trò chơi, một người một cái mạng mà! Dù sao người máy chơi đến đồ ăn, một cái mạng rất nhanh liền chết rồi, nhịn một chút liền đi qua.
+Có thể để Diêu Mậu không nghĩ tới chính là, người máy tốc độ tiến bộ vậy mà như thế nhanh chóng!
+Ngày hôm qua còn đồ ăn đến móc chân, các loại thao tác đơn giản để cho người ta bật cười, kết quả ngày thứ hai liền bình thường, chơi đến cũng rất ra dáng, chết được so với hắn còn muốn muộn.
+"A?"
+Ý thức được phá người máy sẽ còn tiến bộ, thậm chí có khả năng chính siêu việt, so với mình càng trước thông quan trò chơi về sau, Diêu Mậu không kềm được.
+Bại bởi ai cũng không thể thua cho người ta cơ a!
+Không phải truyền đi, đoàn người thấy thế nào hắn? Thân bằng hảo hữu thấy thế nào hắn? Bá ca thấy thế nào hắn?
+Không được, nhất định phải đuổi tại người máy phía trước thông quan cái này trò chơi, tuyệt không thể để Tổ Tông thụ đoạt chạy. Bằng không hắn còn có cái gì mặt mũi, tiếp tục du ngoạn « Tổ Tông thụ » cái này trò chơi?
+"Ai không đúng.."
+Ngay tại Diêu Mậu liều mạng, vì đuổi tại người máy phía trước thông quan mà bạo can thức đêm thời điểm, hắn đột nhiên ý thức được một cái không thích hợp địa phương.
+Tại sao muốn liều mạng như vậy đâu?
+Tổ Tông thụ người máy ý thức muốn thông quan, vậy liền để nó thông quan thôi! Cố gắng cái này trò chơi thông quan, cuộc nháo kịch này cũng liền đình chỉ đâu?
+Đây không phải là không có khả năng!
+Người máy nói cho cùng chỉ là người máy, nếu trò chơi thông quan, đã không có đến tiếp sau cửa ải, vậy nó còn có tất yếu vượt quan sao?
+Nghĩ tới đây, Diêu Mậu lập tức nhẹ nhàng thở ra.
+Không chỉ có là nhẹ nhàng thở ra, thậm chí hắn còn có chút vui thấy kỳ thành ý tứ, bị đoạt đi nhân vật quyền khống chế về sau, cũng không muốn cướp về, mà là yên lặng theo dõi kỳ biến.
+Thích thế nào đi!
+Tổ Tông thụ thượng đẳng đánh lớn vậy liền để nó thượng đẳng đánh lớn, Diêu Mậu ngược lại là muốn nhìn, người này cơ đến tột cùng muốn làm gì?
+Cùng hắn mang đồng dạng ý nghĩ, còn có Thiên Bá phòng làm việc một đoàn người.
+Trần Bá cũng tại khảo thí, Tổ Tông thụ thượng đẳng đánh lớn cường độ, phải chăng có thể thông quan trò chơi? Nếu như có thể, kia thông quan sau sẽ phát sinh cái gì?
+Nếu như không thể, kia lại sẽ phát sinh cái gì? Người này cơ thao tác độ thuần thục sẽ có được tiến hóa sao?
+Đáp án rất khiến người ngoài ý.
+Người chơi không nhúng tay vào, thành thành thật thật ở tại phòng tối tùy ý Tổ Tông thụ phát huy, nó thật đúng là có thể thông quan trò chơi.
+Chỉ bất quá, trò chơi thông quan sau sẽ không bắn ra "Thành tựu" cũng sẽ không xuất hiện thông quan chuyên môn anime, gió êm sóng lặng giống như cái gì đều không có phát sinh đồng dạng.
+Nhưng cái này chỉ là giả tượng!
+Thông qua hậu trường thời gian thực giám sát trò chơi biến hóa Trần Bá phát hiện, làm người máy uỷ trị thông quan trò chơi về sau, trên bản đồ tất cả Tổ Tông thụ đều sẽ biến mất, chỉ lưu lại bởi vì Bug mà hình thể to lớn kia một gốc.
+Sau đó..
+Khiến Trần Bá cùng tiểu Lục ngoác mồm kinh ngạc, khiến ở đây tất cả mọi người yên lặng nghẹn ngào, đủ để chấn kinh toàn bộ trò chơi ngành nghề một màn xuất hiện.
+Lúc đầu chỉ có dự thiết cửa ải « Tổ Tông thụ » cái này trò chơi, vậy mà tại thông quan về sau, xuất hiện mới một quan!
+"Ngọa tào!"
+Trần Bá thề với trời, cái này thêm ra tới một cái cửa ải, thật không phải hắn giở trò quỷ, hắn cũng đã hỏi tiểu Lục, đây không phải là tiểu Lục thiết kế ẩn tàng cửa ải.
+Cái gì Hồn Đấu La dưới nước cửa ải?
+Đánh rắm!
+« Tổ Tông thụ » muốn thật có loại này ẩn tàng cửa ải, cái kia có thể giấu giếm được Trần Bá vị này chủ người chế tác sao?
+Chính vì hắn rõ ràng, trò chơi không tồn tại dạng này ẩn tàng cửa ải, cho nên hắn mới có thể cảm thấy chấn kinh, bởi vì cửa này hoàn toàn là "Thêm ra đến".
+Thêm ra tới ý vị như thế nào?
+Mang ý nghĩa trò chơi phát sinh, liền hắn cái này chủ người chế tác đều không tưởng tượng được biến hóa, vậy mà bắt đầu chính mình diễn sinh mới cửa ải!
+Tốt tốt tốt!
+Cây nhỏ a, ngươi đã là một cái thành thục trò chơi, có thể thử chính mình thôi diễn cửa ải, chính mình đổi mới địa đồ, chính mình nuôi sống chính mình rồi?
+Nghĩ tới đây, Trần Bá cùng tiểu Lục hai mặt nhìn nhau.
+Nếu thật là như vậy, sao còn muốn bọn hắn mấy người này làm gì? Còn cần trò chơi vận doanh giữ gìn đoàn đội sao?

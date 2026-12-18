@@ -1,0 +1,147 @@
+Chương 400: Chương 398: Hoàn mỹ
+
+Trương Thần cất kỹ hiệp nghị bảo mật, nhìn xem Andy Rubin ánh mắt mong đợi mỉm cười; "Đúng vậy, Ma trix muốn khai phát mình hệ điều hành."
+
+ 
+
+ Andy Rubin mặc dù đã có tâm lý mong muốn, nhưng thật nghe được Trương Thần trả lời, vẫn là kinh ngạc nói không ra lời.
+
+ 
+
+ Trương Thần cho Andy Rubin rót một chén trà, bình tĩnh nói; "Không cần kinh ngạc như vậy, hệ điều hành Ma trix một hạng trường kỳ chiến lược. Ma trix công việc bây giờ trọng điểm vẫn tại i tuyên bố bên trên. A, i là chúng ta bây giờ ngay tại khai thác một cái PC, vẫn sẽ áp dụng Windows hệ điều hành."
+
+ 
+
+ "Bởi vậy, ban sơ ban bố phiên bản bên trong, ta hi vọng có thể có một cái trứng màu thức máy ảo hệ thống bên trong khảm tại gắn sẵn Windows trong hệ thống."
+
+ 
+
+ Andy Rubin nghe vậy có chút thất vọng, nếu như vẻn vẹn chỉ là một cái máy ảo hệ thống, không làm to quy mô mở rộng cùng ứng dụng, khai phát ra cùng uNiX netBSD phiên bản cũng liền không có gì khác biệt, vẫn chỉ là một phần nhỏ Nhân đồ chơi mà thôi.
+
+ 
+
+ Trương Thần nhìn thấy Andy Rubin thần sắc, không thể nín được cười cười; "Microsoft khai phát Windows, nổi lên thời gian năm năm, thực tế khai phát chu kỳ cũng vượt qua hai năm. Apple Ma C oS, dùng thời gian càng lâu. Chúng ta bây giờ là từ không tới có, chỉ có thể từng bước một đến, cái này tiểu trứng màu chính là vừa mới bắt đầu."
+
+ 
+
+ Andy Rubin sắc mặt vui mừng, nếu như có thể để hắn làm một cái hệ điều hành nghiên cứu phát minh, dù là chỉ cấp nghiên cứu phát minh kinh phí, không cho tiền lương, đều có thể thương lượng một chút.
+
+ 
+
+ Andy Rubin hưng phấn nói; "Nếu như chỉ là cơ cấu tầng dưới chót hạch tâm, làm thành một cái Khai Nguyên trứng màu, ta hai tháng bên trong liền có thể hoàn thành, đến tiếp sau hệ thống khai phát nếu có đầy đủ nghiên cứu phát minh kinh phí, cũng có thể rất nhanh làm ra tới."
+
+ 
+
+ Trương Thần mỉm cười lắc đầu; "Andy, ngươi hiểu lầm, ta trước đó nói, đây là một bộ thương nghiệp hóa hệ điều hành, sẽ không Khai Nguyên, nhưng chúng ta sẽ mở ra bộ phận APi lấy cớ, cung cấp phe thứ ba cho chúng ta chế tác các loại ứng dụng."
+
+ 
+
+ Andy Rubin lộ ra cực độ thần sắc thất vọng, đại bộ phận cracker trên thân đều có rất mạnh Khai Nguyên (công Khai Nguyên dấu hiệu) cùng tự do phần mềm vận động tinh thần, Andy Rubin cũng không ngoại lệ.
+
+ 
+
+ Tự do phần mềm vận động, từ những năm tám mươi đến hai ngàn năm lần đầu tiên thẳng đều là iT giới không thể bỏ qua lực lượng. Bọn hắn đối phần mềm công ty chỉ buôn bán phần mềm quyền sử dụng mà bất công Khai Nguyên dấu hiệu, cấm chỉ người sử dụng sửa chữa phần mềm hành vi căm thù đến tận xương tuỷ, cho rằng là đối người tự do quyền lợi xâm phạm.
+
+ 
+
+ Đương nhiên, phía sau còn có càng thâm nhập triết học nghiên cứu thảo luận, tại thập niên 90 trung hậu kỳ hôm nay, Khai Nguyên tinh thần cùng tự do phần mềm vận động cơ hồ đã thành rất nhiều cracker tinh thần tín ngưỡng một trong.
+
+ 
+
+ "za Ck, phần mềm lẽ ra là tự do, là công khai, cái này cùng thương nghiệp hóa cũng không mâu thuẫn." Dính đến tín ngưỡng chi tranh, Andy Rubin đương nhiên sẽ không dễ dàng như vậy từ bỏ.
+
+ 
+
+ Trương Thần khoát tay áo; "Andy, ta vô ý tranh luận phần mềm Khai Nguyên Chính Nghĩa tính, nhưng từ ngắn hạn đến xem, thương nghiệp hóa hệ điều hành Khai Nguyên khả năng gần như bằng không, nếu có, cũng sẽ là một cái thất bại tác phẩm."
+
+ 
+
+ Andy Rubin vừa định tranh luận, Trương Thần tiếp tục nói; "Đây là có nguyên nhân, nếu như ngươi nguyện ý nghe, ta có thể nhiều lời một chút."
+
+ 
+
+ "Một cái thương nghiệp hóa hệ điều hành, đầu tiên cần bảo đảm chính là hệ thống tính an toàn . Sử dụng máy vi tính người sử dụng 99. 99% cũng đều không hiểu cái gì là lunix hoặc unix, bọn hắn chỉ biết là, ta mua một đài máy tính, ta cần dùng máy vi tính này an toàn lên mạng, làm việc, chơi game, xem phim, nghe âm nhạc, vận hành bọn hắn cần phần mềm. Đây chính là bọn họ toàn bộ nhu cầu."
+
+ 
+
+ "Nếu như hệ thống Nguyên dấu hiệu toàn bộ công khai, vậy thì tốt, vô luận là ngựa gỗ vẫn là virus, có thể tiến quân thần tốc khống chế cả đài máy tính, người sử dụng thông tin cá nhân cùng tư ẩn đem không còn sót lại chút gì."
+
+ 
+
+ "Nếu như người sử dụng tại trên máy vi tính lên mạng mua đồ, hắn thất bại nhập tín dụng của mình số thẻ mã, ngươi cũng không muốn mình tại ebay bên trên vừa mới đập hai cái laser chỉ thị khí, lại phát hiện mình trong trương mục đã vượt qua tiêu hao hạn mức đúng không?"
+
+ 
+
+ Andy Rubin phản bác; "za Ck, Linux bên trên virus Liên wind ow hạ 1% cũng chưa tới."
+
+ 
+
+ Trương Thần cười cười; "Linux chiếm hữu suất cũng không đến Windows 1%."
+
+ 
+
+ Andy Rubin mặc dù trong lòng không đồng ý Trương Thần đối với mình từ phần mềm cùng Khai Nguyên đánh giá, nhưng cũng không thể không thừa nhận, khẳng định là càng phong bế hệ thống càng an toàn.
+
+ 
+
+ Trương Thần tiếp tục nói; "Tiếp theo, Khai Nguyên về sau, developer chất lượng vàng thau lẫn lộn, nhân phẩm cũng sai lệch quá nhiều. Nói như vậy, Khai Nguyên dấu hiệu developer đạo đức hạn mức cao nhất có thể sẽ so đặc biệt Sofware Developer người Cao, khả năng trình độ kỹ thuật cũng càng Cao, nhưng Khai Nguyên dấu hiệu người sử dụng đạo đức hạn cuối nhất định sẽ so đặc biệt Sofware Developer người thấp, trình độ kỹ thuật cũng càng thấp."
+
+ 
+
+ "Một cái ứng dụng phần mềm hoặc hệ điều hành ưu khuyết, là hắn hạn cuối quyết định, mà không phải hạn mức cao nhất."
+
+ 
+
+ Andy Rubin không khỏi ngẩn ngơ, Trương Thần câu nói này đối với hắn cho tới nay cho rằng Khai Nguyên mới là Chính Nghĩa giá trị quan sinh ra cực đại xung kích.
+
+ 
+
+ "Vẫn chưa xong." Trương Thần tiếp tục nói, "Nếu như nói Khai Nguyên hoặc là tự do phần mềm thiếu hụt, nói một ngày một đêm cũng nói không hết, cho nên ta cuối cùng chỉ nói một điểm; Bởi vì Khai Nguyên khuyết thiếu tổ chức tính, Khai Nguyên người khởi xướng chỉ là một đám thiên tài đám ô hợp."
+
+ 
+
+ "Đám ô hợp trời sinh cùng vĩ đại cái từ này đối lập."
+
+ 
+
+ Oanh một tiếng, tựa như một viên bom tại Andy Rubin trong đầu bạo tạc, đem hắn cho tới nay đã có quan niệm nổ thất linh bát lạc.
+
+ 
+
+ Giờ phút này hắn sớm đã quên muốn lấy thêm chút tiền lương loại chuyện này, tín niệm sụp đổ để hắn đã không cách nào đang suy nghĩ cái khác vấn đề gì.
+
+ 
+
+ "Một cái vĩ đại sản phẩm, tất nhiên là khắc chế, là hoàn mỹ. Mà Khai Nguyên, bởi vì developer không cách nào thu hoạch được kinh tế thù lao, chỉ có thể là một đám kẻ yêu thích tự ngu tự nhạc. Thậm chí những này kẻ yêu thích ở giữa sẽ còn tương hỗ công kích, ngươi thử tưởng tượng, chỉ là BSD trận doanh đến bây giờ đã phân liệt bao nhiêu lần? netBSD, openBSD, freeBSD, trước kia bọn hắn đều có cùng một cái lý tưởng a, vì cái gì không thể tề tâm hợp lực làm ra một cái vĩ đại sản phẩm đâu?"
+
+ 
+
+ "Hiện tại trên thị trường Khai Nguyên, tự do, miễn phí phần mềm rất nhiều, miễn phí hệ điều hành càng nhiều, nhưng vì cái gì không có một nhà có thể đánh bại Windows? Rất đơn giản, bởi vì bọn hắn không có Windows vĩ đại, cũng không có Windows hoàn mỹ."
+
+ 
+
+ "Có thể đánh bại Windows, không phải càng thêm tiện nghi hệ điều hành, cũng không phải càng tự do thao tác hệ thống, mà là càng hoàn mỹ hơn hệ điều hành."
+
+ 
+
+ "Khai Nguyên sẽ không để cho thế giới này tốt đẹp hơn, để thế giới này tốt đẹp hơn chính là càng hoàn mỹ hơn cùng vĩ đại sản phẩm. Truy cầu Khai Nguyên mà xem nhẹ hoàn mỹ, là bỏ gốc lấy ngọn! Đây mới là sai lầm lớn nhất!"
+
+ 
+
+ Trương Thần nói xong một câu cuối cùng, lẳng lặng nhìn Andy Rubin.
+
+ 
+
+ Andy Rubin thất hồn lạc phách nhìn xem Trương Thần, hai mắt vô thần, giống như trong con mắt không có tiêu cự.
+
+ 
+
+ "Không, sẽ không, ngươi nói đều chỉ là Khai Nguyên đang phát triển quá trình bên trong gặp phải vấn đề, một ngày nào đó, chúng ta có thể đem những vấn đề này giải quyết hết. Chỉ có Khai Nguyên tinh thần, mới có thể tụ tập trên thế giới này vĩ đại nhất đầu não, xuất ra vĩ đại nhất sức sáng tạo, làm ra vĩ đại nhất sản phẩm! Đúng vậy, nhất định có thể giải quyết!" Andy Rubin tự lẩm bẩm.
+
+ 
+
+ Trương Thần lẳng lặng mà nhìn xem Andy Rubin, đột nhiên cười cười; "Đương nhiên, đương nhiên sẽ giải quyết, nhưng không phải hiện tại, cũng không phải hiện tại Khai Nguyên vận doanh hình thức."
+
+ 
+
+ Andy Rubin hai mắt tỏa sáng, giống như ngâm nước Nhân bắt lấy cuối cùng một cây rơm rạ; "Ngươi có biện pháp".

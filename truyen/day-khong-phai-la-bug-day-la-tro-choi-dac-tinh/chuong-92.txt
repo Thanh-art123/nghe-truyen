@@ -1,0 +1,61 @@
+Chương 92. Nuôi thả NPC
+
+Chương 92; Nuôi thả NPC
+Ra hỗn, trọng yếu nhất chính là huynh đệ đủ nhiều!
+Toàn bộ Thần Ân đại lục người, hoặc là huynh đệ của ta, hoặc là chính là ta huynh đệ của huynh đệ, chỉ là ma vật, ngươi lấy cái gì cùng ta dũng giả đấu? Có tin ta hay không dao đến một xe lửa hảo huynh đệ, một người một miếng nước bọt chết đuối ngươi?
+Tiểu Lục hồi báo tình huống, đưa tới Trần Bá cực lớn coi trọng, hắn lập tức bò rời giường, mặt cũng không tắm liền tới đến trước máy vi tính xem xét tình huống.
+Quả nhiên.
+Tại dưới điều kiện đặc biệt, NPC cũng có thể công lược NPC, chiêu mộ tùy tùng thậm chí là kết hôn sinh con.
+"Điều kiện đặc biệt" ngoại trừ tiểu Lục nâng lên tặng quà bên ngoài, còn có cái khác phát động phương thức.
+Chỉ cần để hai tên NPC ở giữa độ thiện cảm, từ thân thiện hoặc trung lập đẳng cấp, tăng lên tới đi theo liền có thể phát động. Thiết trí tỉ như, chiêu mộ hai tên NPC đồng đội, dẫn bọn hắn cùng một chỗ cày quái thăng cấp.
+Trong lúc này, ngoại trừ người chơi cùng NPC đồng đội độ thân mật sẽ tăng trưởng bên ngoài, hai tên NPC đồng đội ở giữa cũng sẽ chậm chạp tăng trưởng độ thân mật.
+Tại hai tên NPC đồng đội lẫn nhau độ thân mật đột phá giới hạn về sau, lựa chọn đá rơi xuống một tên NPC đồng đội, giảm xuống người chơi cùng tên này NPC độ thiện cảm, lại nếm thử chiêu mộ, cũng sẽ đạt tới đồng dạng hiệu quả.
+Logic kỳ thật rất đơn giản.
+NPC có hai bộ hảo cảm, một bộ là đối người chơi, một bộ là đối cái khác NPC.
+Dũng giả chiêu mộ NPC Trương Tam là đồng đội, Trương Tam đi theo dũng giả hành động cũng cùng một chỗ chiến đấu.
+Mà NPC Lý Tứ không vừa lòng đi theo dũng giả điều kiện, lại thỏa mãn đi theo Trương Tam điều kiện. Như vậy dũng giả điểm kích chiêu mộ liền sẽ phát sinh "Lý Tứ không tại đội ngũ, lại có thể cùng Trương Tam đi ra chiến" hiện tượng.
+"Không nghĩ tới sẽ có loại này Bug!"
+Vừa uống xong một trà sữa Dương Đống, đi tới nói ra; "Chúng ta tại khảo thí giai đoạn làm sao không có phát hiện, NPC còn có thể chiêu mộ đồng đội đâu?"
+Vấn đề này không tốt giải quyết a!
+Trần Bá vuốt vuốt mi tâm, cảm thấy chuyện này thực sự rất khó giải quyết.
+Cái này cùng tiểu Lục khi trước phát hiện độ thiện cảm Bug có dị khúc đồng công chi diệu, khác biệt chính là, lần trước tiểu Lục phát hiện Bug, căn nguyên ở chỗ chính bọn hắn viết độ thiện cảm chương trình.
+Cho nên sửa chữa bắt đầu coi như đơn giản.
+Nhưng lần này Bug, chủ yếu căn nguyên ở chỗ NPC cùng NPC ở giữa ẩn tàng độ thiện cảm.
+Đây cũng không phải là bọn hắn viết dấu hiệu, mà là hệ thống cung cấp NPC tạo ra chương trình chỗ tự mang một bộ phận nội dung.
+Nói trắng ra là.
+Thiên Bá phòng làm việc làm độ thiện cảm hệ thống, chỉ có thể bao trùm đến NPC cùng người chơi (dũng giả) cái này một bộ phận.
+Về phần NPC cùng NPC ở giữa hảo cảm quan hệ, Thiên Bá phòng làm việc căn bản liền không có viết qua phương diện này dấu hiệu, tất cả đều là chương trình tự động tạo ra.
+"Hỏng, trúng kế!"
+Trần Bá bừng tỉnh đại ngộ, giờ phút này hắn đột nhiên minh bạch, trước đó tiểu Lục phát hiện độ thiện cảm dị thường Bug chỉ là một cái nguỵ trang.
+Chân chính tai họa ở chỗ này đây!
+Có thể cho dù tìm được tội ác đầu nguồn, Trần Bá cũng không có biện pháp quá tốt.
+Dù sao « Thần Ân đại lục » cái này trò chơi có thể chơi tính, bản thân tựu xây dựng ở hệ thống cung cấp NPC tự động tạo ra chương trình bên trên, không có cái chương trình này, đây chính là một cái rác rưởi trò chơi.
+Muốn chữa trị cái này Bug, vậy thì phải vứt bỏ vốn có NPC tạo ra phương án, cải thành cọc gỗ thức ngu dại NPC.
+Như thế thay đổi, vấn đề là đạt được giải quyết, có thể « Thần Ân đại lục » cái này trò chơi cũng phế đi...
+"Không được, đến nghĩ biện pháp khác!"
+Áp đặt khẳng định không được, hệ thống làm ra NPC tạo ra chương trình quá điêu, không có những này nhiều màu nhiều sắc NPC, trò chơi có thể chơi tính trực tiếp hạ xuống mấy cái cấp bậc.
+Buông tay mặc kệ cũng không được.
+Dưới mắt cái này Bug, đã đối trò chơi hoàn cảnh sinh ra cực lớn phá hư.
+Thân là dũng giả người chơi, hô bằng gọi hữu, lợi dụng NPC có thể công lược NPC cơ chế, vơ vét một đám tiểu đệ mã tử tùy ý ức hiếp ma vật.
+Đây là dũng giả sao?
+Biết đến là dũng giả, không biết đến còn tưởng rằng là cái gì không tốt xã hội sức sống tổ chức đây! Nhà ngươi dũng giả đi thảo phạt Ma Vương, chiến trận khiến cho cùng tiến đánh Bình An huyện thành đồng dạng a?
+Không muốn quá không hợp thói thường!
+Mà lại hàng trăm hàng ngàn tên NPC cùng bình phong xuất hiện, đã có người chơi xuất hiện "Trò chơi kẹt chết" tình huống.
+"Phi pháp tổ đội khẳng định không được!"
+Trần Bá Tiên cho cái này khởi sự kiện định tính nói; "Lập tức làm một cái khẩn cấp miếng vá, cấm chỉ bất luận cái gì tình huống dưới, nhân viên chiến đấu vượt qua năm người."
+Cái này sửa chữa là có thể làm được.
+Nhưng dính đến căn bản nhất NPC có thể công hơi NPC cơ chế, vậy liền không dễ tu sửa lại.
+Bất quá Trần Bá đã nghĩ đến biện pháp.
+Nhiều người tiểu đội là Bug, nhưng NPC có thể công hơi NPC, có thể định tính là trò chơi "Ẩn tàng cơ chế" mà!
+Ngoảnh lại người chơi hỏi tới, liền nói đây là bọn hắn « Thần Ân đại lục » ẩn tàng cách chơi. Người chơi không chỉ có sẽ không phun, không chừng sẽ còn khen bọn họ.
+"Thần Ân đại lục, người người đều là dũng giả!"
+Trần Bá làm ra quyết định nói; "Đống ca ngươi đợi chút nữa đi phát cái thông cáo, liền nói chúng ta sau đó sẽ tiến hành một vòng nặng cân cấp trò chơi đổi mới, đẩy ra một bộ hoàn toàn mới cất đặt treo máy cách chơi."
+"Cất đặt treo máy?"
+"Đúng!"
+Trần Bá cũng nghĩ thoáng, đã NPC có thể công hơi NPC vấn đề, căn nguyên ở chỗ hệ thống cung cấp tạo ra chương trình, không cách nào áp đặt.
+Vậy liền đổi một loại mạch suy nghĩ, tại không thay đổi trò chơi tính chất điều kiện tiên quyết, giảm xuống cái này Bug tạo thành ảnh hưởng. Thậm chí để cái này Bug biến thành trò chơi một loại đặc thù ẩn tàng cơ chế, cùng bình thường cách chơi cùng tồn tại.
+Làm sao cùng tồn tại đâu?
+Nuôi thả NPC đồng đội, để chính hắn đi chiêu mộ đồng bạn thảo phạt ma vật, để chính hắn đi chế tạo trang bị thu thập vật liệu.
+Tục xưng treo máy dưỡng thành!
+Đã NPC như thế trí năng, vậy liền cho bọn hắn uỷ quyền, thân là dũng giả người chơi, chỉ cần chú ý tốt chính mình là được rồi.
+"Cái này có thể được không?"

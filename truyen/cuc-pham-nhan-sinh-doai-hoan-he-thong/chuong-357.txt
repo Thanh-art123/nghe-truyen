@@ -1,0 +1,117 @@
+Chương 356: Sơ cấp nhiệm vụ danh sách
+
+***
+
+ Vương Bách xem lướt qua xong hối đoái khu mới tăng thêm nội dung bên trong, đi tới chỗ khu nhiệm vụ, phát hiện chỗ khu nhiệm vụ hệ thống nói rõ cũng có biến hóa.
+
+ Nhiệm vụ danh sách sẽ biểu hiện ba cái nhiệm vụ, mỗi lần có thể đồng thời nhận hai nhiệm vụ, nhiệm vụ nhận sau không được từ bỏ. Danh sách có lúc giới hạn, ở thời hạn bên trong hoàn thành nhiệm vụ có thể thu được ban thưởng, nhiệm vụ như nằm ở chưa nhận trạng thái bị hoàn thành, thì lại sẽ tự động mất đi hiệu lực, không cách nào thu được ban thưởng.
+
+ Nhiệm vụ danh sách vượt quá thời hạn thì lại hết thảy nhiệm vụ tự động mất hiệu quả, nhiệm vụ danh sách sẽ đổi mới (respawn). Danh sách bên trong nhiệm vụ toàn bộ hoàn thành, cũng sẽ tự động đổi mới (respawn). Nếu như tự mình đổi mới (respawn) danh sách, cần tiêu hao 200 điểm tích phân.
+
+ Mới bắt đầu cái kia mỗi lần chỉ có thể tiếp một cái nhiệm vụ điều kiện hà khắc hơi hơi mở rộng một điểm, hiện tại bắt đầu mỗi lần có thể đồng thời tiếp hai nhiệm vụ rồi.
+
+ Lại kiểm tra tối nhiệm vụ mới danh sách. Chỉ thấy danh sách cũng có nho nhỏ biến hóa, quest thưởng điểm trở nên càng cao hơn, danh sách thời hạn cũng thay đổi lâu.
+
+ Nhiệm vụ danh sách thời hạn 90 thiên, nhiệm vụ một; Thu phục lục vĩ thế lực vốn có địa bàn, điểm khen thưởng 300 điểm (đốt).
+
+ Chuyện này nguyên bản là kế hoạch muốn làm, tình báo thu thập cũng đã bàn giao cho Hà Phượng hiệp trợ, xem ra ta ngược lại thật ra chó ngáp phải ruồi. Bất quá hệ thống đại khái phán định chuyện này đối với ta tới nói đã không có gì độ khó đi, vì lẽ đó giả thiết thành khen thưởng ít nhất.
+
+ Nhiệm vụ hai; Đoạt được Hoa Đông Thất Tỉnh Quyền Vương tên gọi, điểm khen thưởng 450 điểm (đốt).
+
+ Nghe được Thất Tỉnh Quyền Vương Giải Đấu Tranh Bá sự tình lúc liền dự liệu được khả năng có nhiệm vụ này, cũng còn tốt lúc đó tiếp nhận rồi Lý Tứ Đạo biếu tặng, nếu không mình còn phải đi đánh Hải Đông Thị võ đài thi đấu, đoạt cái tư cách dự thi, cái kia nhiều phiền phức.
+
+ Bất quá ta cùng Đào San San một cái nữ lưu hạng người đều đánh không lại, tại đây Thất Tỉnh Quyền Vương thi đấu trên đoạt giải nhất e sợ đối với ta tưởng tượng dễ dàng như vậy, khoảng thời gian này ta phải tận lực lại tăng lên thực lực của chính mình.
+
+ Nhiệm vụ ba; Khiến một người phụ nữ đối với mình tốt cảm (giác) độ đạt đến 100, ghi chú; Giới hạn Trần Phán Phán, Kim Hiếu Lệ, Tề Giác Oánh ba chọn một mà thôi, điểm khen thưởng 600 điểm (đốt).
+
+ Ai? Yêu cầu đạt đến 100 điểm (đốt) độ thiện cảm ah. Ta cùng Lệ Lệ cảm tình đã kinh (trải qua) tốt như vậy, nàng đều không phải ta không lấy chồng cũng không quá mới 90, đạt thành 100 cái kia đến thỏa mãn điều kiện gì?
+
+ Phán Phán Hòa Ngọc nhi theo thứ tự là bao nhiêu còn không biết đấy, nếu nhiệm vụ này điểm khen thưởng cao nhất, vậy xem ra đã bị phán định là khó khăn nhất nhiệm vụ.
+
+ Tổng cộng ba cái nhiệm vụ. Nhiệm vụ một cần thời gian, nhiệm vụ hai còn chưa đánh, nhiệm vụ ba khẳng định cũng cần thời gian. Trước tiên nhận nhiệm vụ hai không thể nghi ngờ, nhưng là phối hợp một vẫn là ba đây? Vạn nhất không nhận nhiệm vụ ba, khoảng thời gian này không cẩn thận đem ba cái muội tử một trong hảo cảm độ cho tới 100 rồi, đây chẳng phải là bỏ qua khen thưởng rất đáng tiếc..
+
+ Quay đầu lại tái tưởng cho tốt đi. Đi trước thí luyện. Hôm nay là thứ năm, muốn tiến hành cực hạn nhảy lên thí luyện, hạng mục này độ khó chính là ở bình đài cùng bình đài ở giữa chiều ngang sẽ từ từ tăng lên, lấy này đến không ngừng tôi luyện hắn nhảy đánh lực.
+
+ Hắn bây giờ, ở hạng mục này bên trong miễn cưỡng có thể thu được 30 điểm khen thưởng. Đang thử luyện ở bên trong lấy được khen thưởng sau khi, hắn điểm ngạch trống đã biến thành 26 10 điểm.
+
+ Tính toán chênh lệch thời gian không cần nhiều kết thúc. Vương Bách liền bắt đầu ngồi đợi, chờ chờ, hắn phát hiện ngày hôm nay ở Mộng Cảnh Hệ Thống bên trong đợi thời gian thật giống so với thường ngày muốn lâu một chút, có phải là xảy ra vấn đề gì..
+
+ Cùng với ngồi đợi, không bằng đả tọa luyện công đi, Vương Bách lóe lên ý nghĩ này sau khi, ngồi trên mặt đất. Bắt đầu vận chuyển chân khí luyện công, càng ngoài ý muốn phát xuất hiện ở cái mộng cảnh này trong không gian, chân khí ngưng tụ cùng vận chuyển tốc độ đều so với trên thực tế phải nhanh ra rất nhiều, thậm chí có gấp mười lần nhanh chóng!
+
+ Vương Bách vui mừng, thậm chí không lo nổi hệ thống duy trì thời gian so với thường ngày muốn lâu vấn đề, toàn lực luyện công.
+
+ Khi hắn rời đi mộng cảnh trở lại trên thực tế đi, Vương Bách lập tức hiểu được, hệ thống thăng cấp làm sơ cấp sau khi, thời gian duy trì càng lâu, tương ứng hắn đang thử luyện khu có thể tiến hành thí luyện thời gian cũng càng dài.
+
+ Quá tốt rồi! Sơ cấp hối đoái khu đồ vật tuy rằng không rẻ. Nhưng là có cơ hội thí luyện khu nhiều đợi một thời gian ngắn, đạt được càng cao hơn khen thưởng không phải việc khó, luôn có thể tích góp đến nhiều như vậy điểm.
+
+ Bất quá ở trong giấc mộng luyện công hiệu quả nhanh như vậy, cũng là một kiện khá là hấp dẫn người sự tình đây.
+
+ Vương Bách lập tức nhìn đồng hồ, phát hiện cách mình nằm ngủ thời gian lại chỉ có nửa giờ khoảng chừng ; trái phải.
+
+ Nghĩ lại. Chợt hiểu được, này nhất định cũng là hệ thống thăng cấp về sau hiệu quả, trước đây hắn mỗi lần ở Mộng Cảnh Hệ Thống bên trong chỉ có thể chờ một canh giờ, mà trên thực tế cũng sẽ trôi qua một giờ, hai người nhất trí. Thế nhưng hiện tại, hắn ngày hôm nay ở trong hệ thống đợi hai giờ khoảng chừng ; trái phải, mà trên thực tế lại chỉ trôi qua nửa giờ.
+
+ Hắn bởi vì tiến vào mộng cảnh mà nằm ở không phòng bị trạng thái thời gian rút ngắn rất nhiều rồi, mặc dù không có hoàn toàn giải quyết cái vấn đề này, nhưng ít ra cũng là hơi hơi cải thiện một điểm.
+
+ Vương Bách bình tĩnh lại sau, chăm chú suy tính tới hối đoái còn có nhiệm vụ sự tình đến.
+
+ Cá nhân điểm ngạch trống hiện nay có 2610 phân, Thất Tỉnh Quyền Vương Giải Đấu Tranh Bá đem ở ngày 10 tháng 8 đấu võ, còn có thời gian nửa tháng, này đoạn thời kỳ muốn tích góp đến 3600 phân trình độ e sợ có chút khó, trừ phi có thể đem nhiệm vụ một cùng nhiệm vụ ba trước tiên hoàn thành..
+
+ Mặc kệ thế nào, quay đầu lại trước tiên đem trung cấp quyền thuật đổi lại nói! Tâm pháp điểm có thể chậm rãi tích góp.
+
+ Mặt khác thông qua hệ thống giám định, hắn đã đối với tự thân các hạng thuộc tính có hiểu biết, cũng biết được khiếm khuyết địa phương, nếu mở ra khóa gien, hắn liền muốn thông qua Cường Hóa Hoàn để đền bù những này thiếu hụt, nói thí dụ như tốc độ, nhảy đánh loại hình.
+
+ Vương Bách thầm hạ quyết tâm; Ta liền Hình Ý Môn một cái đệ tử nội môn đều đánh không lại, thực lực này câu nào xem à? Còn muốn khai tông lập phái, đây không phải là để võ lâm nhân sĩ chê cười sao? Thực lực mới là đạo lí quyết định, những chuyện khác cũng có thể gác lại một chút!
+
+ Bất quá, cái kia Nạp Giới đúng là đồ tốt, tốt nhất sớm một chút hối đoái đây..
+
+ Lại nghĩ tới nhiệm vụ phương diện, đem ba nữ một trong hảo cảm độ tăng lên đến 100, chuyện này hẳn không phải là một lần là xong a? Chính là không biết Phán Phán Hòa Ngọc nhi đối với hảo cảm của ta độ theo thứ tự là bao nhiêu, chung quy phải tìm một cái độ thiện cảm đối lập cao hơn một chút hướng dẫn lên mới dễ dàng chứ?
+
+ Còn có cái kia nuôi thành khu đến cùng là chuyện gì xảy ra, làm sao kích hoạt đây?
+
+ Ngày này, Từ Vô Song đã hoàn thành cái kia cục giáo dục chọn mua bộ môn hợp đồng đấu thầu, đồng thời nộp lên. Trình hợp đồng đấu thầu hết hạn ngày là ngày mai, gọi thầu kết quả thì lại sẽ ở thứ Tư tuần sau công bố.
+
+ Nàng nộp lên hợp đồng đấu thầu sau khi liền đi chợ rau mua một chút nguyên liệu nấu ăn, chuẩn bị xế chiều hôm nay lại hầm cách thủy một đại nồi canh xương hầm, cho Vương Bách đưa đi.
+
+ Ai biết mới vừa trở lại Thủy Kiều Cảnh Uyển phòng ở, nàng vừa mở cửa liền thấy Vương Bách ở bên trong, đang ngồi ở trên ghế salông xem ti vi.
+
+ "Ngươi làm sao mở cửa?" Từ Vô Song kinh ngạc không thôi, thầm nghĩ chày gỗ tay cũng có thể nắm chìa khoá mở cửa? Hắn là Mèo máy sao?
+
+ Nàng hỏi một câu, liền thấy Vương Bách giơ nhấc tay sáng một cái, hiển nhiên đã khỏi hẳn.
+
+ Từ Vô Song nhất thời thở phào nhẹ nhõm, thầm nói; "Lại khôi phục được nhanh như vậy, thực sự là tráng cùng ngưu như thế.."
+
+ Nàng đích đích cô cô, trong đầu liền không nhịn được nghĩ đến Vương Bách cùng nàng kịch liệt va chạm lúc tình hình, hai cái chân không khỏi nắm thật chặt, đem đồ vật hướng về trên bàn vừa để xuống, hỏi; "Ăn cơm xong sao? Không ăn ta hiện tại làm cho ngươi."
+
+ "Không cần bận bịu, ta không đói bụng, chính là tới thăm ngươi một chút." Vương Bách quay đầu nói, sau đó nhìn Từ Vô Song, thả ra giám định thuật.
+
+ "Giám định kết thúc, tư liệu như sau; Họ tên; Từ Vô Song, tuổi tác; Hai mươi lăm tuổi, thể chất 4, sức mạnh 3, sự chịu đựng 4, nhảy đánh 3, tốc độ 3, linh hoạt 3, ngộ tính 88, độ thiện cảm 100(sống chết có nhau), trước mặt tâm thái; Không ăn cơm vậy thì ăn ta đi, trước mặt dị thường trạng thái; Không!"
+
+ Không hổ là ta đại lão bà, độ thiện cảm quả đoán là 100 max trị số ah, hơn nữa mới vừa vừa thấy mặt đã đang suy nghĩ rồi.. Vương Bách sâu cảm giác vui mừng, hỏi; "Gần nhất như thế nào, trả giá chuyện tiến hành đến thuận lợi sao?"
+
+ "Tất cả thuận lợi, nhập hàng con đường cơ bản bàn xong xuôi, hợp đồng đấu thầu cũng đã giao lên rồi." Từ Vô Song gật gù, sau đó cùng hắn đơn giản giới thiệu một chút hợp đồng đấu thầu nội dung, chủ yếu là chọn mua danh sách trung phẩm bài lựa chọn, đương nhiên là muốn cùng mặt khác hai nhà đối thủ cạnh tranh thay quyền hàng hiệu dịch ra, bởi vì tương đồng hàng hiệu, bọn họ không có giá cả ưu thế.
+
+ Vương Bách cười khen nàng; "Ngươi cũng thật là có khả năng.. Cái kia mua nhà cùng mua chuyện xe ngươi trù bị đến thế nào rồi? Có muốn hay không ta tìm người giúp ngươi tham mưu một chút?"
+
+ "Xe ta dự định mua một chiếc bảo đến, bây giờ sự nghiệp mới vừa cất bước, nhân gia cũng không biết ta đã kiếm mấy chục triệu, ta không muốn quá lộ liễu." Từ Vô Song nguyên bản dòng dõi có gần trăm vạn, từ chức xuống biển kinh thương, lái một xe hơn mười vạn xe cũng nói còn nghe được. Bằng không mới vừa từ chức hơn một tháng, liền mở hơn triệu xe sang trọng, nhân gia phản ứng đầu tiên không phải là nàng giãy (kiếm được) nhiều tiền, nhất định là nàng bàng người giàu có rồi.
+
+ "Cho tới phòng ở.. Hai tay phòng ta không quá muốn mua, sửa chữa khá là phiền toái, mới building bán hoặc cho thuê chất lượng tốt nhất liền mấy Quảng Lâm Tân Thành Gia Viên, có thể là ở đâu cách trong trấn có chút xa, ngươi tới xem ta liền không tiện.. Vì lẽ đó ta còn có chút không quyết định chắc chắn được."
+
+ "Cũng không có cái gì không tiện, " Vương Bách nói rằng, "Cách khá xa ta có thể lái xe đi nhìn ngươi, chủ yếu là chỗ kia hoàn cảnh như thế nào, thích hợp ở lại sao?"
+
+ Từ Vô Song mỉm cười nói; "Đó còn cần phải nói, Quảng Lâm thành trì mới nhưng là quy hoạch trọng điểm hạng mục, quanh thân phương tiện tiện lợi cực kì, ta không phải với ngươi phân tích quá sao, trong vòng hai, ba năm nơi đó nhất định phải tăng tỉ giá đồng bạc."
+
+ Vương Bách thầm nghĩ cửa hàng mình đã vào tay ; bắt đầu chín giữa, diện tích chung 680 bình mét, lúc đó tập trung vào 8 triệu, hiện tại địa phương kia chính thức bắt đầu phiên giao dịch sau đó, đều giá là 20 ngàn 1m², nói cách khác đảo mắt tăng tỉ giá đồng bạc đến hơn 13 triệu, bất quá những này cửa hàng là cùng Hoàng Văn chia đôi.
+
+ Hiện tại Quảng Lâm Tân Thành Gia Viên phòng ở đã chính thức bắt đầu phiên giao dịch, bất quá vẫn không có lượng lớn cư dân vào ở, vì lẽ đó nơi đó cửa hàng tạm thời không người hỏi thăm.
+
+ "Nếu có thể tăng tỉ giá đồng bạc, vậy thì mua ở nơi đó đi, cũng có thể cho rằng một bút đầu tư, sau đó vạn nhất không muốn ở rồi, lại bán đi." Vương Bách tùy ý nói một câu, sau đó nói, "Vô Song, còn có chuyện ta nghĩ thương lượng với ngươi một thoáng."
+
+ Sau đó hắn liền đem mình kế hoạch đầu tư xây dựng thêm cải tạo Quảng Lâm cô nhi viện sự tình nói ra, làm cho nàng phân tích một chút chuyện này tính khả thi cùng dự toán tập trung vào.
+
+ Từ Vô Song không khỏi lườm hắn một cái, chua xót mà nói ra; "Đây là vì Trần Phán Phán chứ? Ngươi tán gái có thể thật là đại thủ bút.."
+
+ "Cũng không đơn thuần là vì nàng, " Vương Bách nhàn nhạt nở nụ cười, "Cô nhi viện ngươi cũng đi quá, nơi đó hài tử xác thực thật đáng thương, hơn nữa điều kiện cũng thật sự không sao thế, coi như là làm từ thiện đi."
+
+ "Ngươi nghĩ lấy danh nghĩa cá nhân làm chuyện này ta xem là khó, " Từ Vô Song tỉnh táo phân tích nói, "Cô nhi viện là phúc lợi cơ cấu, lệ thuộc vào cục dân chính, chung quy phải chính phủ đến khiên cái này đầu tuyên bố trù tư xây dựng thêm, đến thời điểm ngươi lại quyên tiền. Bất quá số tiền kia có bao nhiêu có thể chân chính chứng thực, vậy thì khó có thể bảo đảm."
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

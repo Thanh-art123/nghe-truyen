@@ -1,0 +1,77 @@
+Chương 84. Trò chơi định giá
+
+Chương 84; Trò chơi định giá
+Bá ca cho tiểu Lục trướng củi quyết định, đạt được phòng làm việc đám người nhất trí ủng hộ.
+Dù sao cái này Bug quá mấu chốt.
+Tiểu Lục đạt được khen ngợi cùng tăng lương cam đoan về sau, lúc này cho đám người biểu diễn một lần Bug sinh ra quá trình, cùng xuất hiện nên Bug logic nguyên lý.
+Đơn giản tới nói.
+Tại « Thần Ân Đại Lục » cái này trong trò chơi, đặc biệt độ thiện cảm cơ chế là người chơi chiêu mộ NPC đồng bạn mấu chốt.
+Khác biệt NPC, đối người chơi đều có không giống nhau ban đầu độ thiện cảm.
+Trong trò chơi quái vật, lúc đầu không có loại này thiết kế, cũng sẽ không có ấn tượng tốt, chỉ cần người chơi tao ngộ quái vật liền sẽ phát động chiến đấu..
+Nhưng phát động chiến đấu sau có thể lựa chọn "Chạy trốn"!
+Bởi vì NPC phần lớn có duy nhất tính, cho nên chạy trốn cơ chế là vì bảo hộ người chơi, tại sắp tao ngộ đoàn diệt thời điểm, lựa chọn chạy trốn bảo tồn sinh lực, sau đó ngóc đầu trở lại.
+Chạy trốn cơ chế không có vấn đề.
+Vấn đề xuất hiện ở người chơi lựa chọn chạy trốn, ly khai chiến đấu về sau, quái vật đại khái sẽ bảo trì 10 giây "Cừu hận thoát ly" trạng thái.
+Đổi một loại thuyết pháp chính là
+Dũng giả mang theo một đám đồng đội thảo phạt quái vật, phát hiện đánh không lại, lựa chọn chạy trốn bảo mệnh về sau, quái vật sẽ không trước tiên đem dũng giả kéo vào chiến đấu.
+Đây cũng là cho người chơi phản ứng thời gian, không phải vừa chạy trốn kết thúc chiến đấu, kết quả vừa ra tới, quái vật cừu hận còn chưa thoát ly lại tiến vào chiến đấu, cái kia còn làm sao chạy trốn?
+"Vấn đề nằm ở chỗ cái này 10 giây cừu hận thoát ly thời gian!"
+Tiểu Lục giải thích nói; "Tại cái này 10 giây bên trong, cừu hận thoát ly quái vật, tại tầng dưới chót logic bên trên, sử dụngNPC trung lập hảo cảm mô bản."
+Hai câu nói khái quát
+Bình thường tình huống dưới, quái vật không thích hợp NPC mô bản, bọn chúng có đơn độc một bộ hành vi logic.
+Nhưng dũng giả chạy trốn, sau khi chiến đấu kết thúc 10 giây, quái vật cừu hận thoát ly trong khoảng thời gian này, vì bớt việc, tầng dưới chót sử dụng chính là NPC trung lập mô bản.
+Tại cái này 10 giây, quái vật liền cùng bình thường "Trung lập NPC" không có khác nhau.
+Cho nên trong khoảng thời gian này, dũng giả là có thể đối quái vật sử dụng lễ vật đến gia tăng độ thiện cảm, mười giây đồng hồ không đủ? Vậy liền tiếp tục chiến đấu, tiếp tục chạy trốn, một mực tuần hoàn quá trình này..
+Làm hảo cảm đạt tới "Đi theo" cấp bậc, lần nữa chạy trốn về sau, quái vật sẽ xuất hiện tại "Có thể chiêu mộ" danh sách đội ngũ bên trong, cũng sẽ không lại phát động chiến đấu.
+Nghe rất phức tạp một cái Bug, bình thường tình huống dưới, không có người chơi phát động.
+Nhưng Trần Bá không dám xem thường thứ tư thiên tai kinh khủng tính, chỉ cần có cái này Bug tại, người chơi nhất định có thể phát động, đồng thời lợi dụng cái này Bug đi công lược Ma Vương.
+Xác suất lại nhỏ, hắn cũng không dám cược.
+Cho nên cái này Bug nhất định phải chữa trị, phòng ngừa trò chơi đem bán về sau, đoàn người đều không làm việc đàng hoàng, chạy tới công lược Ma Vương mà quên đi dũng giả thân phận.
+"Chữa trị cái này Bug cần thay thế tầng dưới chót logic dấu hiệu, đơn giản tới nói, quái vật thoát Ly Cừu hận về sau, không thể tiếp tục tiếp tục sử dụng NPC trung lập mô bản."
+Tiểu Lục cười khổ nói; "Cái này rất tốn thời gian, mà lại đơn độc vì đó viết một đoạn dấu hiệu cũng không đáng đến, cho nên ta nghĩ phương án là thêm mấy hàng dấu hiệu, khóa chặt quái vật độ thiện cảm hạn mức cao nhất giá trị "
+Đây cũng là đồ bớt việc.
+Viết lại tầng dưới chót nhiều phiền phức a, mà lại cũng không có kia tất yếu, dù sao vấn đề này phương án giải quyết có rất nhiều loại.
+Đơn giản nhất một cái phương án, khóa chặt quái vật loại nhân vật độ thiện cảm hạn mức cao nhất là được rồi.
+Dạng này tại cừu hận thoát ly trong lúc đó, dù cho quái vật sử dụngNPC mô bản, vậy cũng không phải bình thường NPC, độ thiện cảm thêm không đi lên.
+"Không không không, nhất định phải viết lại!"
+Trần Bá lắc đầu, biểu thị tiểu Lục phương án giải quyết không đáng tin cậy, vẫn là phải viết lại tầng dưới chót dấu hiệu mới khiến cho người yên tâm.
+Mọi thứ đều sợ vạn nhất!
+Thật vất vả phát hiện mới trò chơi ẩn tàng mầm tai vạ, không đồng nhất thứ tính trừ tận gốc, lựa chọn hồ lộng qua, hắn lo lắng sẽ xuất hiện mới Bug.
+Viết lại liền viết lại đi!
+Mặc dù sẽ lãng phí một chút thời gian, ý nghĩa cũng không phải rất lớn, nhưng ít ra ngăn cản sạch bug biến chủng phục sinh khả năng.
+"Vậy được, nghe ngươi!"
+Bá ca đều nói viết lại dấu hiệu, tiểu Lục tự nhiên không có ý kiến. Dù sao là Bá ca lĩnh lương, hắn nói làm thế nào liền làm như thế đó thôi!
+Thế là tại Trần Bá căn dặn dưới, tiểu Lục cùng Chung Thánh Vĩ bắt đầu đối nên Bug tiến hành chữa trị.
+Về phần cái khác Bug..
+Trần Bá cũng đều nhìn thoáng qua, chính như tiểu Lục miêu tả, xác thực không nghiêm trọng, cơ bản đều là thường gặp vấn đề nhỏ, hơi sửa đổi một chút liền không sao.
+"Chúng ta mới trò chơi rất tuyệt!"
+"So với tiền nhiệm gì một cái trò chơi đều càng hoàn mỹ hơn, ta dám cam đoan, mới trò chơi đem bán sau tuyệt đối sẽ cho mọi người mang đến kinh hỉ.."
+Vượt lên trước thể nghiệm bản còn không có tuyên bố, trò chơi liền đã giải quyết ẩn tàng cực sâu ác tính Bug, cái này khiến Trần Bá rất đắc ý.
+Tại Thiên Bá trò chơi cộng đồng, trả lời một đám người chơi liên quan tới mới trò chơi đặt câu hỏi lúc, hắn thậm chí dùng "Hoàn mỹ vô khuyết" cái từ này để diễn tả mới trò chơi.
+Cái này khiến đoàn người rất giật mình?
+Bá ca đây là uống bao nhiêu, mới dám nói loại này nói nhảm?
+Chẳng lẽ hắn nhanh như vậy liền quên, chăn trâu máy mô phỏng, xào phòng máy mô phỏng cùng card màn hình Đại Đế những này ngoại hiệu là thế nào tới sao?
+"Mỗi lần mới trò chơi tuyên bố trước, Bá ca nói chuyện đều sẽ tương đối cuồng, mọi người lý giải một cái.."
+"Khai phát giai đoạn lời nói hùng hồn, vượt lên trước thử chơi trầm mặc không nói, chính thức tuyên bố hồ ngôn loạn ngữ, Bá ca đúng là dạng này."
+"Bá ca, ngươi lại cho đoàn người mang đến cái gì mới Bug a?"
+"Một đám Tiểu Hắc Tử, nhà ta bồ câu bồ câu làm gì ngươi? Không phải liền là làm trò chơi ra mấy cái Bug nha, có bản lĩnh ngươi đừng đùa.."
+Không tin ta đúng không?
+Nhìn thấy người chơi cộng đồng một nước trào phúng phát biểu, Trần Bá tức giận đến mặt đều đen.
+Hắn thừa nhận, Thiên Bá phòng làm việc trước mấy khoản trò chơi xác thực có dạng này hoặc dạng kia vấn đề, dẫn đến trò chơi cuối cùng đều rời bỏ thiết kế dự tính ban đầu.
+Nhưng đó là hắn sơ ý chủ quan!
+Nếu không phải quá mức qua loa, khảo thí giai đoạn không có đo xảy ra vấn đề, trước mấy khoản trò chơi cũng sẽ không thay đổi thành cái dạng này.
+Không tin thì không tin đi!
+Đợi đến « Thần Ân Đại Lục » chính thức tuyên bố, các người chơi đối với hắn, đối Thiên Bá phòng làm việc cứng nhắc ấn tượng hẳn là có thể thay đổi không ít.
+"Đúng rồi, Bá ca!"
+Gặp Trần Bá ở ngươi chơi cộng đồng cùng người trò chuyện rất này, một bên Chung Thánh Vĩ nhịn không được hỏi; "Đoàn người đều rất quan tâm chúng ta mới trò chơi định giá, ngươi là thế nào nghĩ?"
+"Trò chơi định giá nha.."
+Trần Bá nhướng mày, rơi vào trong trầm tư.
+Vấn đề này, hắn thật đúng là không có chăm chú cân nhắc qua. Dù sao trò chơi định giá, cần cân nhắc nhân tố nhiều lắm, không phải nghĩ xong giá bao nhiêu liền định giá bao nhiêu.
+Phòng làm việc trước mấy khoản trò chơi, chính thức bản định giá theo thứ tự là 18, 25, 50 khối!
+Mới trò chơi thể lượng bày ở nơi này, định giá chắc chắn sẽ không quá thấp, nhưng cuối cùng không phải cái gì cỡ lớn trò chơi, không vừa lòng ba chữ số yêu cầu.
+Tám chín mươi khối quá mắc!
+Định cao như vậy giá cả, mua người khẳng định sẽ biến ít, dù sao rất nhiều người chơi trong lòng đều có một cây cái cân, cảm thấy không có lời liền sẽ không mua sắm.
+Bốn năm mươi khối lại tiện nghi!
+Dù sao « Thần Ân Đại Lục » thật rất dụng tâm, Trần Bá cũng thừa nhận tại cái này trong trò chơi đầu nhập tinh lực lớn hơn « Tinh Không Đại Đế ».
+"68 khối đi!"
+Trần Bá suy tư một chút, tổng hợp cái khác đồng loại trò chơi định giá, cuối cùng làm ra quyết định nói; "Vượt lên trước thể nghiệm bản 57 khối, chính thức bản 68 khối, bổ sung DLC version VIP để nói sau."

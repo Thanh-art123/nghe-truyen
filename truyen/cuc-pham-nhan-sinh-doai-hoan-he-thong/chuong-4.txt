@@ -1,0 +1,81 @@
+Chương 4: Nhiệm vụ danh sách
+
+Xác định bỏ phiếu
+
+ Vương Bách đem điện thoại di động số phát sau khi đi ra ngoài, tựu logout đây tắt máy bắt đầu các loại, chỉ chốc lát sau điện thoại di động liền vang lên, nhận vừa nghe quả nhiên là Kim Hiếu Lệ âm thanh; "Tìm ta có chuyện gì?"
+
+ "Còn có thể có chuyện gì, ngươi mới vừa nói tiết văn hóa tiết mục ngươi có biện pháp, ngươi còn không nói cho ta biết là biện pháp gì đây."
+
+ "Haha, " Kim Hiếu Lệ khẽ cười một tiếng, "Ta có cái này nghĩa vụ sao?"
+
+ "Được rồi, ta hiểu được, ngươi chính là cố làm ra vẻ bí ẩn đây, kỳ thực ngươi cũng không biện pháp gì, vẫn trêu đùa ta."
+
+ "Chớ đi theo ta phép khích tướng, " Kim Hiếu Lệ một thoáng liền đâm xuyên hắn trò vặt, nói rằng, "Nghe, sau khi chuyện thành công ngươi thiếu nợ cá nhân ta tình ah. Ta cho ngươi biết, Lưu Yến bắn ra đến một tay thật tỳ bà, vẫn muốn ở đại gia trước mặt biểu diễn tới, ngươi đi tìm nàng thương lượng một chút, làm cho nàng thay thế ngươi ra cái tài nghệ biểu diễn tiết mục, đây còn không phải là dễ như ăn cháo."
+
+ "Cứ như vậy cái biện pháp ah, " Vương Bách khá là thất vọng nói, "Nói rồi bằng chưa nói, nàng dựa vào cái gì giúp ta, khẳng định đừng đùa."
+
+ "Ngươi không đi thử thí làm sao biết đây, " Kim Hiếu Lệ xúi giục đạo, "Đều với ngươi nói rồi nàng người này yêu khoe khoang, ngươi chỉ muốn hơi chút hứa nàng điểm chỗ tốt, nàng khẳng định biết thời biết thế đáp ứng ngươi, nghe ta không sai."
+
+ "Tại sao ta cảm giác ngươi là kìm nén cái gì xấu đây, " Vương Bách nghi ngờ nói, "Ngươi không phải là sẽ đàn tranh sao, nếu không ngươi giúp ta đi biểu diễn cái tiết mục, coi như ta thiếu nợ ngươi cái ân huệ lớn, kiểu gì?"
+
+ Kim Hiếu Lệ cười ha ha; "Ta nhưng là giúp ngươi nghĩ biện pháp, ngươi nếu như lại trên người ta nhưng là không còn ý tứ ah, ta cho ngươi biết chuyện này ngươi cầu ai cũng không tốt sứ, liền Lưu Yến đi, có tin hay không là tùy ngươi, ta muốn ngủ, ngươi tự suy nghĩ một chút đi."
+
+ Nói xong điện thoại liền ngoẻo rồi, hồi tưởng Kim Hiếu Lệ, Vương Bách luôn cảm thấy là lạ ở chỗ nào, nàng dựa vào cái gì kết luận Lưu Yến chịu giúp hắn đây, lẽ nào Lưu Yến thật sự nghĩ như vậy biểu diễn tỳ bà? Cái kia lúc trước vì sao không xung phong nhận việc đứng ra.
+
+ Suy nghĩ một chút, cảm thấy điều này cũng đúng cái không sai biện pháp, hắn dự định ngày mai tìm Lưu Yến hỏi một chút.
+
+ Tắm xong lên giường ngủ, Vương Bách rất mau vào vào mộng đẹp, lại một lần nữa đi tới cái kia thần kỳ mộng cảnh, lúc này hắn điểm đã là linh, lần trước dùng hết rồi, vì lẽ đó hắn cũng không đi thăm dò xem hối đoái vật, mà là đi tới chỗ khu nhiệm vụ, kiểm tra có cái gì đơn giản nhiệm vụ có thể nhanh chóng thu được điểm.
+
+ Sau đó tại nhiệm vụ khu hắn nhìn thấy nói rõ, nhiệm vụ danh sách sẽ biểu hiện ba cái nhiệm vụ, nhưng mỗi lần chỉ có thể tuyển lựa một người trong đó nhiệm vụ, nhiệm vụ nhận sau không được từ bỏ. Nhiệm vụ danh sách có lúc giới hạn, ở thời hạn bên trong hoàn thành nhiệm vụ có thể thu được ban thưởng, cũng có thể kế tục nhận danh sách bên trong còn lại nhiệm vụ, nhiệm vụ nằm ở chưa nhận trạng thái bị hoàn thành, thì lại sẽ tự động mất đi hiệu lực, không cách nào thu được ban thưởng, nhiệm vụ danh sách vượt quá thời hạn thì lại hết thảy nhiệm vụ tự động mất hiệu quả, nhiệm vụ danh sách sẽ đổi mới (respawn). Ba cái nhiệm vụ toàn bộ hoàn thành, danh sách cũng sẽ tự động đổi mới (respawn), nếu như cưỡng chế đổi mới (respawn) danh sách, cần tiêu hao 100 điểm tích phân.
+
+ Xem xong nói rõ sau khi, Vương Bách liền mở ra của mình phần thứ nhất nhiệm vụ danh sách, danh sách bày ra ở trước mặt hắn sau khi, để hắn không khỏi ngốc trệ xuống, đây là, đây là vì ta độ thân đính tạo nhiệm vụ sao? Hắn vốn đang lo lắng là một chút nguy hiểm hệ số rất cao nhiệm vụ, kết quả hoàn toàn không phải hắn tưởng tượng như vậy, chỉ thấy cái kia danh sách trên nhiệm vụ hầu như đều cùng Vương Bách trường học sinh hoạt có quan hệ.
+
+ Nhiệm vụ danh sách thời hạn 2 8 ngày
+
+ Nhiệm vụ một; Thuyết phục Lưu Yến, Kim Hiếu Lệ cùng mình cộng đồng tham dự tiết văn hóa biểu diễn, quest thưởng 100 điểm, như tiết mục thông qua sơ tuyển, thì lại phụ gia khen thưởng 50 điểm.
+
+ Đây là để Vương Bách cảm giác rất kỳ dị địa phương, hệ thống tựa hồ báo trước đến hắn muốn lên đài biểu diễn, mới có thể đưa ra như thế một cái nhiệm vụ. Nhiệm vụ này thuyết đơn giản cũng không đơn giản, nhưng cũng không phải loại kia nhiệm vụ không thể hoàn thành, mấu chốt là tiết văn hóa biểu diễn còn sót lại 9 ngày, nếu như hắn trong đoạn thời gian này không hoàn thành nhiệm vụ này, chẳng khác nào không công từ bỏ này 150 điểm. Vì lẽ đó, Vương Bách đem nhiệm vụ này xếp vào ưu tiên được tuyển chọn.
+
+ Nhiệm vụ hai; Gia nhập trường học người tình nguyện phục vụ đội, cũng hoàn thành một lần người tình nguyện phục vụ, quest thưởng 100 điểm.
+
+ Nếu không phải nhiệm vụ danh sách bên trong đề cập, Vương Bách cũng không biết trong trường học còn có người tình nguyện phục vụ đội như thế một tổ chức. Nhiệm vụ này nhìn qua cũng không khó, nhưng là lại tồn tại nhất định biến số.
+
+ Nhiệm vụ ba; Ở bên trong trắc nghiệm bên trong đạt được tổng thành tích lớp trước 100 tên, quest thưởng 200 điểm.
+
+ Đây là một hầu như nhiệm vụ không thể hoàn thành, Vương Bách bình thường thành tích ở lớp 200 tên trên dưới, muốn lấy đến như vậy tăng nhanh như gió tiến bộ quá khó khăn, huống chi bên trong trắc nghiệm hẳn là ở ba tuần sau đó liền muốn bắt đầu. Chẳng qua nếu như thời gian cho phép, nhiệm vụ hay là muốn nhận, vạn nhất xuất hiện kỳ tích đây.
+
+ Bởi vì nhiệm vụ một sáng nhận sau đó không được từ bỏ, hoàn thành nhiệm vụ sau đó mới có thể đi tiếp những nhiệm vụ khác, bằng không vượt qua danh sách thời hạn, ba cái nhiệm vụ đều sẽ mất đi hiệu lực, một điểm khen thưởng đều không lấy được, vì lẽ đó đang lựa chọn nhiệm vụ thời điểm, Vương Bách đến tinh tế châm chước một phen.
+
+ Căn cứ khen thưởng bao nhiêu cơ bản có thể phán đoán ra nhiệm vụ độ khó cao thấp, nếu như lựa chọn chắc chắn nhất nhiệm vụ, nhất định là gia nhập người tình nguyện phục vụ đội. Bất quá Vương Bách đối với trường học người tình nguyện phục vụ đội không biết gì cả, đối với sự gia nhập của bọn họ ngưỡng cửa cùng với hoạt động chu kỳ cũng không biết, vạn nhất nhận nhiệm vụ này dẫn đến bỏ qua tiết văn hóa nhiệm vụ, cái kia lãng phí 150 điểm ẩn tại khen thưởng liền thực sự thật là đáng tiếc.
+
+ Nhưng là tiết văn hóa nhiệm vụ yêu cầu thuyết phục hai nữ sinh cùng hắn đồng thời biểu diễn, đây cũng không phải là chuyện dễ dàng, chỉ tồn tại trên lý thuyết khả năng thành công, vạn nhất làm hư rồi, đến thời điểm không thể từ bỏ nhiệm vụ, chỉ có thể trơ mắt nhìn danh sách vượt quá thời hạn, hết thảy nhiệm vụ mất đi hiệu lực, cái kia đến thời điểm chính mình liền người tình nguyện nhiệm vụ cái kia 100 phân đều không kiếm được rồi.
+
+ Cho tới người thứ ba thi giữa kỳ thí nhiệm vụ, Vương Bách đã bỏ qua, tưởng thưởng 200 điểm đối với hắn mà nói lại như lớp trước 100 tên như thế có thể nhìn nhưng không thể chạm.
+
+ Cái gọi là cầu giàu sang từ trong nguy hiểm, Vương Bách suy tính một phen sau khi, cuối cùng vẫn là quyết định bác một cái, trước tiên tiếp tiết văn hóa nhiệm vụ, tận lực đi hoàn thành thuận tiện trong khoảng thời gian này tìm hiểu một thoáng liên quan với người tình nguyện phục vụ đội tin tức.
+
+ Vương Bách nhận nhiệm vụ một sau khi, lại đi hối đoái khu lật xem một lượt có thể đoái đổi item, đồ nơi đó thực sự quá nhiều, từng cái kiểm tra phỏng chừng hắn mấy cái buổi tối đều không nhìn xong, vì lẽ đó lần này hắn chủ yếu là quen thuộc một ít phân loại tra tìm công năng, thuận tiện sau đó chính mình ở trong hệ thống nhanh chóng tra tìm cần hối đoái đồ vật.
+
+ Một lát sau, hắn lại trước mặt mấy lần như thế từ trong mộng tỉnh lại, lúc này hắn nhìn một chút ngoài cửa sổ bóng đêm, đều lười đi thăm dò điện thoại di động, trở mình liền ngủ tiếp.
+
+ Nhận hệ thống nhiệm vụ sau khi, Vương Bách kế hoạch cùng tối hôm qua đã có một chút biến hóa, vốn là hi vọng để Lưu Yến thay thế mình lên đài biểu diễn, mà bây giờ nhưng là muốn thuyết phục Lưu Yến cùng Kim Hiếu Lệ hai người cùng hắn cùng sân khấu diễn xuất, Vương Bách ngầm hạ quyết định, bất luận bỏ ra cái giá gì, mình nhất định muốn đem hai người kia kéo lên đài.
+
+ Sớm tự học thời điểm Kim Hiếu Lệ không ở, đi trường học tòa soạn báo đi họp, Lưu Yến cùng Vương Bách chi gian cách một chỗ ngồi, hắn cũng không tiện tìm nàng nói chuyện. Mãi đến tận làm xong thể dục buổi sáng, Kim Hiếu Lệ trở về sau đó, Vương Bách mới thừa dịp khóa trước nghỉ ngơi nhàn rỗi, tìm tới Kim Hiếu Lệ.
+
+ "Kim xã trưởng, " bởi vì nàng là tòa soạn báo biên tập, trù tính chung phụ trách trường học báo sự vụ, vì lẽ đó trong lớp cho nàng lấy cái bí danh gọi kim xã trưởng, không có nghĩa xấu, xem như là kính xưng, Vương Bách có việc cầu người, tự nhiên ăn nói khép nép chút, ngữ khí nịnh nọt còn lộ ra điểm (đốt) không biết xấu hổ mùi vị, "Tối ngày hôm qua ngươi cho ta ra tốt như vậy một ý kiến, ta thực sự là không biết nên làm sao cảm tạ ngươi."
+
+ Kim Hiếu Lệ thân thể rõ ràng run một cái, cả người lông tơ sẽ sảy ra a, khoát tay một cái nói; "Đình chỉ đình chỉ, ngươi có thể hay không đừng buồn nôn như vậy, còn có ta cảnh cáo ngươi, chớ học thái giám nói chuyện, bình thường một chút, bằng không đừng nói chuyện với ta, ta không chịu được."
+
+ "Khụ khụ, " Vương Bách chính chính cổ họng đạo, "Kỳ thực ta nghĩ xin ngươi sẽ giúp ta cái việc nhỏ."
+
+ "Trước tiên nói nghe một chút, có giúp hay không liền xem bổn cô nương tâm tình." Kim Hiếu Lệ híp dưới con mắt, rất có phong tình cười cười.
+
+ "Ta cùng Lưu Yến thật sự là không thể nói là cái gì giao tình, không giống ngươi cùng với nàng như vậy thân thiết, xin nàng xuống núi giúp đỡ ta thật là không có lượng quá lớn nắm, để tránh tay trắng trở về, có thể hay không vay danh nghĩa của ngươi đem nàng ước đi ra, liền ngày hôm nay sau khi tan học, nhà bà ngoại quán cơm, ta mời các ngươi ăn cơm, đến thời điểm ta đem yêu cầu này nói ra, ngươi sẽ giúp ta gõ cổ vũ, ngươi thấy thế nào?"
+
+ Nghe nói có thể đi ra ngoài ăn chực một bữa, Kim Hiếu Lệ ánh mắt sáng lên, nói rằng; "Tiểu tử ngươi có thể ah, như thế bỏ xuống được tiền vốn, được, này bận bịu ta giúp. Bất quá ngươi có thể chiếm được chuẩn bị sẵn sàng, hai ta cũng sẽ không giúp ngươi tiết kiệm tiền, đến thời điểm ngươi nếu như sẽ không xong nợ, ở lại nơi đó rửa chén bát ta cũng mặc kệ."
+
+ Nàng và Lưu Yến đều là kẻ tham ăn, nhà bà ngoại thức ăn cũng đều ngon miệng, tin tưởng bữa này cơm tối tiêu tốn không ít, cho nên nàng đến sớm cùng Vương Bách chào hỏi, miễn cho đến thời điểm lúng túng.
+
+ Vương Bách cười ha ha, liền nói yên tâm, ngày hôm nay hắn nhưng là làm đủ chuẩn bị, sáng sớm trước khi ra cửa đặc biệt dẫn chút tiền, đã có bị đau nhức làm thịt chuẩn bị tâm lý. Hắn lúc này xem như là đào cái hố nhỏ để Kim Hiếu Lệ tới nhảy vào, có câu nói bắt người tay ngắn, cắn người miệng mềm, hắn trước tiên xin các nàng hai ăn bữa cơm này, lại xin các nàng hỗ trợ cùng sân khấu diễn xuất, tin tưởng đến thời điểm các nàng coi như từ chối cũng sẽ không như vậy vững tâm rồi, dù sao đã bị ân huệ.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

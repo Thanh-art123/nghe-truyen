@@ -1,0 +1,153 @@
+Chương 907: Mô hình thiết lập
+
+Chương 907; Mô hình thiết lập
+
+Đủ điểm; “...”
+
+Hắn biết, đây là một loại khó nói nên lời toán học trực giác, mình tại học cái khác ngành học lúc, ngẫu nhiên cũng sẽ có tương tự trực giác. 
+
+Tựa như một cái âm nhạc thiên tài có thể đang nghe một đoạn giai điệu sau lập tức phân biệt ra được nó phải chăng hài hòa. 
+
+Dĩnh Nhi số này học thiên tài khi nhìn đến một tổ số liệu sau, bản năng cảm nhận được trong đó một loại nào đó hình thức hoặc dị thường. 
+
+Đây không phải thông qua logic suy luận cho ra kết luận, mà là một loại biến thái độ mẫn cảm. 
+
+Đủ điểm hít sâu một hơi, ý thức được Dĩnh Nhi tựa hồ có thể trợ giúp chính mình tìm tới đột phá khẩu. 
+
+Hắn ghi tên vế trên trong minh lưới, tại nhân viên hệ thống quản lý bên trên xin mời một chút làm việc, lại cho Ngô Ngân phát cái bưu kiện, lấy được đồng ý. 
+
+Từ giờ trở đi, công tác của hắn chính là từ những số liệu này bên trong tìm tới quy luật. 
+
+Làm tốt đây hết thảy sau, hắn đối với Dĩnh Nhi nói ra; “Ta tiếp tục ra những số liệu này, nếu như ngươi có tương tự phát hiện phiền phức nói cho ta biết một chút.”
+
+“Đây khả năng sẽ chiếm dùng ngươi thời gian học tập, nhưng đôi này...”
+
+Đủ điểm giọng điệu cứng rắn nói một nửa, Dĩnh Nhi liền rất hiểu chuyện lắc đầu nói; 
+
+“Vẫn luôn là học tập của ta thời gian, chiếm dụng lão sư công việc của ngươi thời gian cùng thời gian nghỉ ngơi. Có thể trợ giúp đến lão sư cùng bộ nghiên cứu các vị lão sư, ta cũng thật cao hứng.”
+
+“Ngươi đây chính là giúp đại ân a!”
+
+Tại Dĩnh Nhi trợ giúp bên dưới, đủ điểm đối với mấy cái này số liệu triển khai càng cẩn thận xử lý. 
+
+Số liệu xử lý bỏ ra một tháng thời gian, nhưng một tháng này chuẩn bị để đủ bắn tỉa hiện đầy đủ quy luật, có thể bắt đầu chuẩn bị xây mô hình . 
+
+Nhưng xây mô hình trong quá trình lại gặp vấn đề, bởi vì rất nhiều tham số hiện tại bọn hắn có thể xác nhận, nhưng thực tế ứng dụng lúc căn bản không có cách nào tính toán. 
+
+Đơn giản tới nói, cần dùng cái này tham số đến tính toán một vài theo, nhưng là cái này tham số cần dùng số liệu này đến xác nhận. 
+
+Cái này kẹt chết . 
+
+Hắn lâm vào trầm tư. 
+
+Dĩnh Nhi ở bên cạnh tiếp tục nhìn chằm chằm số liệu, con mắt của nàng tại khác biệt số lượng tổ ở giữa dao động. 
+
+“Lão sư.”
+
+Nàng lại mở miệng. 
+
+“Nếu như đem nhóm này số liệu mở bình phương, sau đó cùng tổ kia số liệu phóng tới cùng một chỗ nhìn, giống như có chút quan hệ.”
+
+Đủ điểm lập tức điều ra số liệu, làm một cái tán điểm hình. 
+
+Hai tổ bày biện ra rõ ràng tuyến tính quan hệ! 
+
+“Cái này đúng rồi!”
+
+Hắn hưng phấn mà vỗ bàn một cái. 
+
+“Lần này liền có thể thông qua số đã biết theo đến xác định không biết tham số !”
+
+Hắn nhanh chóng hoàn thiện mô hình, sau đó dùng giao nhau nghiệm chứng phương pháp khảo thí mô hình dự đoán năng lực. 
+
+Xác suất trúng; 32.9%
+
+Xác suất này nhìn rất thấp, nhưng đối với gợi ý kế hoạch thí nghiệm tới nói, đã là một cái tương đương xuất sắc dự đoán xác suất trúng . 
+
+Có thể có xác suất này, nói rõ không phải tinh khiết dựa vào trùng hợp. 
+
+Dù sao gợi ý kế hoạch hiện tại thí nghiệm xác suất trúng ngay cả 1% đều không có. 
+
+Đủ điểm không có dừng lại, tiếp tục ưu hóa mô hình. 
+
+Hắn gia nhập một chút phi tuyến tính sửa đổi hạng, suy tính điểm vị trí ở giữa khả năng tồn tại hỗ trợ lẫn nhau, lại chính mình dung hợp hai loại phép tính đến xử lý sự không chắc chắn... 
+
+Dĩnh Nhi thì tiếp tục ở bên cạnh quan sát số liệu, thỉnh thoảng đưa ra phát hiện mới. 
+
+“Mấy cái này tham số nhị giai đạo số có cộng đồng biến hóa xu thế.”
+
+“Nhóm này số liệu tàn kém phân bố không phải ngẫu nhiên khả năng có liên hệ.”
+
+“Cái này so giá trị nếu như lấy đối số, phân bố lại càng tiếp cận chính thái.”
+
+Nàng mỗi một cái quan sát đều rất tinh chuẩn, mặc dù thuyết minh đến không đủ chuyên nghiệp, nhưng luôn có thể chỉ hướng số liệu bên trong những cái kia dễ dàng bị xem nhẹ đặc thù. 
+
+Đủ điểm thì bằng vào vững chắc toán học bản lĩnh cùng uyên bác tri thức mặt, đem Dĩnh Nhi trực giác chuyển hóa làm nghiêm khắc toán học ngôn ngữ, tạo dựng ra càng ngày càng chính xác mô hình. 
+
+Lại là một tháng trôi qua. 
+
+Bọn hắn rốt cục làm ra một cái chân chính có thể đề giao mô hình toán học, xác suất trúng đi vào 35.6% đủ điểm cảm giác đây đã là cực hạn. 
+
+“Hi vọng mô hình này có thể cho gợi ý kế hoạch các đồng chí cung cấp trợ giúp.” Đủ điểm thở dài ra một hơi, tựa lưng vào ghế ngồi. 
+
+Hắn nhìn về phía Dĩnh Nhi, trong mắt tràn đầy tán thưởng. 
+
+“Nếu như không phải ngươi, ta tuyệt đối thành lập không được mô hình này.”
+
+Bị như thế khích lệ, Dĩnh Nhi khuôn mặt nhỏ ửng đỏ, nhỏ giọng nói ra; “Ta chính là cảm thấy những con số kia nhìn không giống nhau lắm...”
+
+Đủ ấn mở cười giỡn nói; “Đó cùng ngươi so, ta chính là cái mù mặt, cảm giác bọn hắn đều như thế.”
+
+Hắn bảo tồn văn kiện, chuẩn bị đem mô hình này tải lên đến mạng nội bộ. 
+
+Ở trên truyền văn kiện thời điểm, hắn không chút do dự tại tác giả cột bên trong viết xuống; Đủ điểm, Tống Dĩnh. 
+
+Sau đó thua lên hai người bọn họ số hiệu. 
+
+“Lão sư...” Dĩnh Nhi có chút bất an; “Ta chỉ là nhìn mấy lần số liệu...”
+
+“Ngươi cống hiến là mang tính then chốt .” Đủ điểm đánh gãy nàng, “khoa học nghiên cứu chính là như vậy, có đôi khi một cái mấu chốt quan sát, thắng qua trăm ngàn lần mù quáng nếm thử.”
+
+“Ngươi hẳn là vì mình làm việc cảm thấy tự hào.”
+
+“Thế nhưng là...” Dĩnh Nhi vẫn có chút sợ hãi. 
+
+Nàng là thật không cảm thấy mình làm cái gì cống hiến, chỉ là ngồi ở bên cạnh nhìn số liệu, thấy cái gì liền nói cái gì. 
+
+Số này học mô hình thành lập mạch suy nghĩ, cùng dùng đến phép tính cùng các loại tham số xác nhận đều là lão sư hoàn thành. 
+
+Đủ điểm đối với Dĩnh Nhi cười cười, click tải lên cái nút. 
+
+Văn kiện bay về phía trong liên minh internet Server, bay về phía cái kia ở trong phòng thí nghiệm đau khổ tìm kiếm câu trả lời Hoắc Đức Hoa, bay về phía gợi ý kế hoạch tương lai. 
+
+Qua một tuần. 
+
+Gợi ý kế hoạch phản hồi tới. 
+
+Sử dụng bọn hắn mô hình, xác suất trúng cao tới 37.3%! 
+
+Phải biết, gợi ý kế hoạch trước đó làm thí nghiệm cơ bản toàn bộ nhờ vận khí, vận khí tốt hơn một trăm lần liền thành công vận khí suýt chút nữa thì làm đến nghìn lần. 
+
+Sử dụng mô hình này, dụng kế tính toán kết quả tiến hành thí nghiệm, thế mà có thể có 37.3% xác suất trúng, hiệu suất này trực tiếp đề cao hơn trăm lần! 
+
+Vì thế, Hoắc Đức Hoa chuyên môn cho Ngô Ngân phát bưu kiện, bưu kiện nội dung rất chính quy, tìm từ cũng rất quy phạm, mặc dù Ngô Ngân im lặng là rất dài. 
+
+Hắn hoàn chỉnh xem hết, tổng kết xuống tới chỉ có một câu. 
+
+Đủ điểm cùng Tống Dĩnh cho ta mượn sử dụng. 
+
+Nói thật ra, Ngô Ngân cũng rất khiếp sợ. 
+
+Hắn thật không nghĩ tới đủ điểm cùng Dĩnh Nhi có thể làm ra lớn như vậy thành quả. 
+
+Lúc trước đủ điểm hướng hắn xin mời lúc, hắn đồng ý cũng không phải bởi vì nhiều tin tưởng đủ điểm, mà là loại này xin mời hắn bình thường đều sẽ đồng ý. 
+
+Còn có Dĩnh Nhi... 
+
+Đủ điểm cho hắn viết một phần báo cáo, từ trong phần báo cáo này hắn hiểu được Dĩnh Nhi tác dụng. 
+
+Chính như đủ điểm nói tới, không có Dĩnh Nhi, hắn không có khả năng thành công thành lập số này học mô hình. 
+
+Bất quá tại hắn khách quan hiểu rõ cả sự kiện sau, hắn cảm thấy rất có ý tứ. 
+
+Đủ điểm cảm thấy công lao đều là Dĩnh Nhi Dĩnh Nhi cảm thấy công lao đều là đủ điểm .

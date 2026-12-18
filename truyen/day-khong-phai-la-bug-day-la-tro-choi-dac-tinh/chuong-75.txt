@@ -1,0 +1,75 @@
+Chương 75. NPC tạo ra
+
+Chương 75; NPC tạo ra
+Trần Bá không tin được hệ thống.
+Chủ yếu là « Tinh Không Đại Đế » thê thảm đau đớn giáo huấn, để hắn thật không dám đem một chút trò chơi hạch tâm chương trình hoặc dấu hiệu, giao cho hệ thống kiếp sau thành ưu hóa.
+Không thể phủ nhận..
+Hệ thống làm tầng dưới chót hạch tâm xác thực rất lợi hại, tỉ như « Tinh Không Đại Đế » máu gà ưu hóa, cho hắn thời gian mười năm cũng không nhất định có thể đem trò chơi ưu hóa đến loại trình độ này.
+Nhưng cũng chính là bởi vì lợi hại, quá mức vượt mức quy định, cho nên trong đó nếu có Bug hoặc là sai lầm, Trần Bá căn bản không có năng lực tiến hành sửa chữa.
+Mà lại, có thời điểm hắn liền hỏi đề xuất hiện ở chỗ nào đều không biết rõ, còn phải dựa vào chơi gia chủ động phát hiện.
+"Lời đầu tiên mình làm một cái.."
+Trần Bá cảm thấy, không thể dưỡng thành ỷ lại hệ thống thói quen xấu. Hệ thống đáng tin coi như xong, vạn nhất hệ thống không đáng tin cậy còn ỷ lại hắn, đây không phải là muốn chết sao?
+NPC tự động tạo ra có một bộ hạch tâm phép tính, hắn tại Trúc Mộng diễn đàn thấy qua một vị nào đó nghiệp giới đại lão phát dạy học thiếp.
+Căn cứ bộ này phép tính, hắn nghĩ chính mình trước làm một cái tạo ra chương trình, nhìn xem hiệu quả thế nào.
+Nếu như có thể có hệ thống cung cấp một nửa trình độ, vậy liền không cân nhắc hệ thống phương án.
+Nếu như thực sự kém rất xa, tạo ra NPC phổ biến mô bản cơ giới hoá nghiêm trọng, mà lại ngu ngơ ngu dại, vậy liền để sắt ngu ngơ hệ thống xuất mã.
+Nghĩ đến liền làm.
+Bỏ ra đại khái thời gian nửa tháng, một mực giày vò đến tết Trung thu đêm trước, « ăn nhờ ở đậu máy mô phỏng » trang trí DLC tuyên bố, Trần Bá mới làm xong NPC tạo ra 1. 0 phiên bản.
+Không thể không nói, hiệu quả rất kém cỏi.
+Bộ này NPC tạo ra logic, dùng đơn giản nhất một câu khái quát, đó chính là "Số lượng nhiều bao ăn no".
+Tạo ra ra NPC nha..
+Đại khái chính là không ít mạng lưới trong trò chơi, người chơi tại chủ thành trên đường cái nhìn thấy những cái kia khắp nơi đi dạo, ngươi ngăn trở đường đi của hắn, hắn sẽ đường vòng NPC bộ dáng.
+Trần Bá ưu hóa một cái.
+Từ 1. 0 phiên bản đổi mới đến 1.2 phiên bản, mới sinh thành NPC, tại phục sức mặc, tướng mạo thân cao, hành động quỹ tích các phương diện, có nhất định tiến bộ.
+Nhưng "Thường ngày hành vi" vẫn là một cái khó mà công phá chỗ khó.
+Trần Bá hi vọng, tại « Thần Ân Đại Lục » cái này trong trò chơi, mỗi một cái NPC đều có chính mình thường ngày sinh hoạt, mà lại phù hợp cố sự bối cảnh.
+Tỉ như trên đường bán hoa quả bán hàng rong, hắn có nhà của mình, hắn buổi sáng đẩy hoa quả đến trong thành rao hàng, có khách hàng xuất hiện liền sẽ làm ra "Giới thiệu hoa quả" cử động, trời sắp tối rồi liền trở lại nhà của mình..
+Hắn không trông cậy vào NPC có bao nhiêu trí năng.
+Lấy hiện tại kỹ thuật, căn bản làm không được để NPC giống như chân nhân đối đáp trôi chảy, hắn chỉ hi vọng những NPC này, có thể có hợp lý thường ngày sinh hoạt quỹ tích.
+Mà không phải một cái NPC, buổi sáng tại thành cửa ra vào lắc lư, buổi chiều tại thành cửa ra vào lắc lư, đến lúc rạng sáng, còn tại thành cửa ra vào lắc lư!
+Đừng cười, chính mình đi trong trò chơi nhìn xem, tuyệt đại đa số trò chơi, mặc kệ máy rời vẫn là võng du, NPC phần lớn là loại này cọc gỗ máy móc..
+Cũng chỉ có số ít chú trọng thể nghiệm cùng đắm chìm cảm giác trò chơi, sẽ cho NPC an bài riêng phần mình hành động quỹ tích cùng thường ngày sinh hoạt.
+Tỉ như « Portia thời gian ».
+Làm một cái mô phỏng kinh doanh loại trò chơi, tại cái này trong trò chơi, NPC hoàn mỹ tuân theo mặt trời mọc thì làm, mặt trời lặn thì nghỉ làm việc và nghỉ ngơi quen thuộc.
+Không chỉ có như thế, bình thường bọn hắn sẽ còn đi phòng ăn ăn cơm, đi bờ sông đi dạo, đi nông trường chiếu cố tiểu kê, tiểu trấn tổ chức hoạt động lúc sẽ còn gom lại cùng một chỗ tham gia náo nhiệt.
+Đây chính là Trần Bá muốn hiệu quả.
+Nhưng như là « Portia thời gian » loại này NPC, cơ bản đều là một người một cái dự thiết phương án. Bởi vì NPC số lượng không nhiều, cho nên tìm chút thời giờ là được rồi.
+Nhưng « Thần Ân Đại Lục » không được.
+Mới trò chơi NPC số lượng thực sự nhiều lắm, cho dù là nhỏ nhất địa đồ, cũng có mấy chục trên trăm cái NPC sinh động trong đó.
+Nếu như mỗi một cái NPC cũng phải làm cho Trần Bá chuyên môn vì đó thiết kế phương án hành động cùng lời kịch đối trắng, công trình kia lượng được nhiều dọa người a?
+Cho nên đại lượng tạo ra là nhất định.
+Không làm đại lượng tạo ra, thuần dựa vào nhân lực đi làm chuyện này, « Thần Ân Đại Lục » khai phát chu kỳ đoán chừng lại so với 3A đại tác còn muốn lâu dài dằng dặc.
+"Bộ này phép tính không quá đi."
+Trần Bá từ bỏ vị kia đại lão phương án, lựa chọn bắt đầu lại từ đầu, dẫn vào đương thời sốt dẻo nhất AI kỹ thuật kiếp sau số tròn lượng to lớn NPC quần thể.
+Hiệu quả hơi tốt một chút.
+Chí ít tại trí tuệ đích trợ giúp dưới, NPC không hội trưởng lấy cùng một khuôn mặt.
+Nhưng hành động quỹ tích mười phần hỗn loạn, thậm chí xuất hiện mười mấy cái NPC bởi vì lộ tuyến trùng điệp, tụ tập nhét chung một chỗ đem đường phá hỏng tình huống..
+2. 0 phiên bản thất bại.
+Trần Bá cũng rất bất đắc dĩ, dựa vào phép tính đại lượng tạo ra NPC hiệu quả quá kém, căn bản không đạt được yêu cầu. Nếu như muốn làm tốt « Thần Ân Đại Lục » cái này trò chơi, thật đúng là thiếu không được hệ thống cung cấp NPC tạo ra hạch tâm dấu hiệu.
+【 trò chơi tên; Thần Ân Đại Lục]
+【 bày ra; 85 (có thể tăng lên)]
+【 chương trình; 80 (có thể tăng lên)]
+【 mỹ thuật; 82 (có thể tăng lên)]
+Hệ thống bảng hoàn toàn như trước đây đơn sơ, giống như là lúc đầu 3G gia viên văn tự mạo hiểm trò chơi, ngoại trừ cơ sở tin tức bên ngoài, cái khác cái gì cũng không nhìn thấy.
+Bất quá Trần Bá đã thành thói quen.
+« Thần Ân Đại Lục » tại từng cái phương diện cũng còn có thể, chí ít không có đặc biệt nghiêm trọng nhược điểm. Mở ra cấp hai menu, có thể nhìn thấy tính nhắm vào tăng lên tuyển hạng, trong đó có NPC tạo ra cùng ưu hóa.
+【 ngay tại tạo ra 1%.. 5%..]
+Chờ đợi thanh tiến độ đi đến về sau, bộ này từ hệ thống cung cấp NPC tạo ra cùng hành động đối Bạch Trình tự, liền thêm năm tiến vào trò chơi công trình văn kiện bên trong.
+Chương trình đạt được đã tăng tới 90!
+Trần Bá thử chạy một cái, hiệu quả làm người vừa lòng, tạo ra ra NPC không chỉ có số lượng nhiều, mà lại mỗi một cái đều rất sống động, có tính cách của mình cùng hành động quỹ tích.
+Tỉ như cái nào đó lưu manh NPC.
+Hắn hành động quỹ tích rất đơn giản, tại trong hẻm nhỏ ăn cướp cái khác NPC, thu hoạch tiền tài sau chạy tới tiệm vũ khí tiêu phí, thu hoạch được tốt hơn vũ khí, sau đó ăn cướp càng nhiều người..
+Cái này rất phù hợp người thiết bối cảnh!
+NPC không chỉ có tính cách khác nhau, có riêng phần mình sinh hoạt hành vi quỹ tích, thậm chí liền đối trắng đều không đồng dạng.
+"Có trí tuệ đích vết tích?"
+Trần Bá nghiên cứu một một lát, cuối cùng ra kết luận, những NPC này đối trắng hỗ động văn bản, nơi phát ra hẳn là trí năng AI căn cứ khác biệt nhân vật thân phận ngẫu nhiên tạo ra đối thoại.
+Khoan hãy nói, thật có ý tứ.
+Tỉ như may vá học đồ, hắn sẽ nói cho người chơi hắn tại tiệm thợ may bên trong nhìn thấy chuyện lý thú, sẽ còn vụng trộm nói cho người chơi, một ít tới làm quần áo phu nhân, dáng vóc có bao nhiêu mê người.
+"Không hổ là hệ thống xuất phẩm!"
+Trần Bá tấm tắc lấy làm kỳ lạ, loại trình độ này NPC, đơn độc mấy cái không có gì, tìm chút thời giờ ai cũng có thể làm ra tới.
+Nhưng không nên quên, đây là chương trình đại lượng hoá sinh thành NPC một trong! Giống như vậy NPC, còn có mấy trăm hơn ngàn cái..
+Có chút Black technology!
+Một hơi làm ra hơn ngàn tính cách khác nhau, tự mang đối trắng lời kịch cùng bối cảnh thân phận, có hợp lý hành động sinh hoạt quỹ tích NPC, độ khó có thể nghĩ.
+Dù sao Trần Bá cảm thấy, nhóm này NPC mô phỏng cảm ứng tả thực trình độ đã rất cao.
+Nếu như « Thần Ân Đại Lục » tất cả đều là loại này NPC, kia mang cho các người chơi đắm chìm cảm giác tuyệt đối rất tuyệt, hạch tâm cách chơi cũng có thể được tối đại hóa tăng cường.
+Dù sao, ai không ưa thích thông minh đồng đội đâu?

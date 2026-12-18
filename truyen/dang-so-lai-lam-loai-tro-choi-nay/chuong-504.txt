@@ -1,0 +1,183 @@
+Chương 426: 330. Toàn thế giới đều rung động (3)
+
+] trên thực tế là một loại cách nói khuếch đại, hiện tại vẫn là năm 1997, dù cho mượn trước tiên tiến vào VGA, cũng không cách nào làm được chân thực mà nhẵn nhụi thân thể mô phỏng.
+ 
+ Chỉ có điều đây, thô ráp cùng tinh tế kỳ thực đều là một cái đối lập từ, xem là đối lập với cái gì mà nói.
+ 
+ Đối lập với thế giới hiện thực mà nói, rất rõ ràng vẫn là rất thô ráp, thế nhưng đây, đối lập với hiện ở thế giới lên các loại 3D trò chơi mà nói, nó không thể nghi ngờ là phi thường tinh tế.
+ 
+ Thậm chí có thể nói tinh tế đến có chút quá mức.
+ 
+ Càng thêm người chân thật thể xây dựng mô hình, càng thêm chân thực mà ánh sáng dìu dịu ảnh hiệu quả. . .
+ 
+ Những thứ này đều là Pokeni ở ( biên cảnh ) này khoản xạ kích trò chơi mặt trên đạt được đột phá.
+ 
+ Lão Hoàng ở phía trên thao thao bất tuyệt giảng giải rất nhiều phần cứng liên quan tri thức, sau đó mới kết thúc chính mình diễn thuyết.
+ 
+ Thật tốt.
+ 
+ Ở hắn rời đi thời điểm hiện trường vang lên dị thường tiếng vỗ tay nhiệt liệt.
+ 
+ "Được rồi, kiện rừng, cảm tạ ngài, cũng cảm tạ NVIDIA, cảm tạ GeForce, chính là bởi vì có thần kỳ như vậy GPU tồn tại, mới có thể làm cho chúng ta ( biên cảnh ) làm được hiện tại cái trình độ này."
+ 
+ Aochigen đem hắn mời xuống, sau đó tiếp nhận đề tài mới vừa rồi nói tiếp đến,
+ 
+ "Lúc đầu "Tức thời quang ảnh" động cơ, thông thường là lấy [ hình hình học mười véctơ lưới ] hình thức để miêu tả trò chơi hình ảnh.
+ 
+ Nhân vật ngoại hình thực tế chính là hơn một một bên thể, bởi vì lẫn lộn [ tuyến ] cái này khá lớn vẽ tranh đơn vị, cho nên khi người chơi thị giác chỉ có nhẹ nhàng biến hóa thời điểm, trò chơi hình ảnh liền rất khó tiến hành chuẩn xác biểu hiện.
+ 
+ Một ít độ lệch chỉ có mấy độ tuyến khả năng vẫn cứ bị hội chế thành trục hoành.
+ 
+ Loại này động cơ bản thân khuyết điểm, trong rất nhiều tình huống sẽ tạo thành nhân vật ngoại hình vặn vẹo cùng đường viền tuyến bẻ gẫy, thất lạc.
+ 
+ Mà ở ( biên cảnh ) bên trong, bởi vì có mới kỹ thuật làm động lực, chúng ta sử dụng cái này hoàn toàn mới, hoàn toàn lấy [ điểm ] làm đơn vị vẽ tranh động cơ."
+ 
+ Aochigen dùng lời nói này nói cho thế nhân ——
+ 
+ Trừ có NVIDIA mạnh mẽ VGA làm phần cứng chống đỡ còn chưa đủ, càng then chốt chính là, Pokeni có chính mình phần mềm kỹ thuật, cũng chính là Pokeni kết cấu động cơ, mới đưa GeForce256 tiềm năng phát huy đến cực đại, mọi người mới có thể nhìn thấy như vậy sinh động mà chân thực trò chơi hiệu quả.
+ 
+ "Chúng ta chọn dùng mới 3D game engine, triệt để ngăn chặn loại hiện tượng này, mức độ lớn nhất đối với vật thể ngoại hình tiến hành chuẩn xác phác hoạ.
+ 
+ Thiếp đồ chất lượng tốt xấu, là cân nhắc một cái trò chơi hình ảnh trình độ cao thấp khác một cái tiêu chuẩn trọng yếu.
+ 
+ Biên cảnh ở phương diện này biểu hiện cũng đồng dạng lấy một ít cách làm mới."
+ 
+ Hắn lui về phía sau một bước, đem màn ảnh lớn vị trí cho nhường lại.
+ 
+ Cùng lúc đó ở ném bình ở trong, ( biên cảnh ) thời gian thực hình ảnh cũng ở biểu hiện.
+ 
+ "Người chơi đem ở trong game nhìn thấy dị thường cẩn thận vật mặt ngoài thân thể hoa văn xử lý; Núi đá nếp nhăn, đất tuyết mịn nhẵn, thác nước sự trơn bóng, cỏ dốc xanh um đều bị miêu tả đến trông rất sống động.
+ 
+ Chúng ta có thể nhìn thấy
+ 
+ Trong game trên sơn nham che kín các loại lồi lõm khe, gia tăng thật lớn người chơi trên thị giác chân thực cảm giác.
+ 
+ Tuyệt đối sẽ không sản sinh đơn giản bóng mờ.
+ 
+ Cao quang xử lý phương pháp dưới giả tạo tảng đá lớn hiệu quả; ngươi tuyệt đối sẽ không đem óng ánh mịn nhẵn đất tuyết lẫn lộn với vải trắng;
+ 
+ Phát tiết mà xuống thác nước sẽ tượng mặt kính như thế chiếu rọi ra hoa mắt ánh sáng lộng lẫy;
+ 
+ Cỏ dốc cũng không còn là một tấm nghiêng xanh giấy.
+ 
+ Nó sẽ hướng về ngươi biểu diễn một loại xoã tung, lông xù cảm xúc. . .
+ 
+ Thiếp đồ hiệu quả tốt xấu một mặt quyết định với trang trí trình độ cao thấp, mặt khác còn phải xem nó 3D khung xương chế tác tình huống.
+ 
+ Nếu như không có tương ứng thực thể, chỉ là đơn giản đem thiếp đồ đặt cần thiết vị trí, như vậy người chơi trên thị giác chân thực cảm giác sẽ giảm mạnh, khả năng tạo thành rất nhiều người không biết nên khóc hay cười tình cảnh.
+ 
+ Ở dĩ vãng rất nhiều 3D trò chơi bối cảnh bên trong, chúng ta thường thường có thể nhìn thấy núi đá, kiến trúc như tranh vẽ trên tường giống như bị [ treo ] ở ven đường, tượng bức ảnh như thế bị đặt tại con đường bên tình cảnh sao?
+ 
+ Này cuối cùng vẫn là trò chơi động cơ không đủ ra sức duyên cớ —— đang cố gắng vẽ hoa văn đồng thời, không cách nào chú ý thiếp đồ khung xương."
+ 
+ Ở đây, Aochigen sử dụng power cái từ này hối, dẫn tới cười phá lên.
+ 
+ Cùng lúc đó, rất nhiều người đều đưa mắt nhìn sang ngày hôm qua cũng bởi vì ( Tomb Raider 2 ) biểu hiện mà dương dương tự đắc Tomb Raider chi phụ, đồng thời cũng là nên trò chơi người chế tác Toby thêm đức trên mặt.
+ 
+ Hiện trường đạo diễn quả thực lòng dạ độc ác, trực tiếp cắt hắn hiện trường vẻ mặt.
+ 
+ Người sau đỏ cả mặt, cũng theo mọi người cùng nhau cười to vỗ tay, thế nhưng đây, nội tâm ở trong chua xót đến một thớt.
+ 
+ Ai có thể nghĩ tới đây, ngày hôm qua mọi người đều còn đem hắn nâng thượng thần đàn, liên tiếp nói khoác Voodoo VGA mạnh bao nhiêu, Tomb Raider 2 hiệu quả tốt bao nhiêu, kết quả ngày thứ hai liền bị người cho nghiền ép.
+ 
+ Hơn nữa là nghiền ép cặn không còn sót lại một chút cặn loại kia.
+ 
+ Hiện tại Toby Jade lại như thằng hề như thế, trên mặt thoạt đỏ thoạt trắng.
+ 
+ Đáng ghét a!
+ 
+ Vì sao lại có Pokeni như vậy về mặt thực lực hoàn toàn không giảng đạo lý công ty game tồn tại?
+ 
+ Rõ ràng năm nay E3 điện tử mở hẳn là chúng ta làm náo động lớn mới đúng, một mực nhưng giết một cái Pokeni đi ra.
+ 
+ Các ngươi đàng hoàng tham gia chính mình Tokyo trò chơi điện tử mở nên thật tốt?
+ 
+ . . .
+ 
+ Aochigen biểu thị ta không phải có ý định muốn đánh ngươi mặt, bởi vì những thứ này đều là ở khai phá trong kế hoạch sự tình, có hay không Voodoo cùng Tomb Raider 2, ( biên cảnh ) cũng là muốn lấy ra biểu diễn.
+ 
+ Chỉ có thể trách ngươi vận khí không được, trực tiếp đụng vào trên lưỡi thương diện.
+ 
+ "Bởi sử dụng hoàn toàn mới vẽ tranh động cơ, ở biên cảnh bên trong, người chơi cũng sẽ không bao giờ nhìn thấy những này ảnh hưởng tâm tình tình cảnh, bày ra đến trước mắt ngươi sẽ là mê người sinh động ba chiều thế giới
+ 
+ Chúng ta có thể từ mặt bên nhìn thấy nham thạch lồi lõm; từ phương hướng khác nhau thưởng thức đạo bàng san sát nhà cao tầng;
+ 
+ Có thể ngưỡng mộ thường xuyên biến hóa góc độ từ đỉnh đầu xẹt qua máy bay. . . Loại này chất lượng thiếp đồ mang cho người ta hưởng thụ rất khó hình dung, nhưng đối với những kia tỉ mỉ người chơi tới nói, nó tuyệt đối sẽ làm ngươi kích động không thôi."
+ 
+ . . .
+ 
+ Hiện trường hết thảy mọi người đã không cách nào ngôn ngữ, chỉ có thể dùng nhìn mà than thở để hình dung.
+ 
+ Ngày hôm nay này một trò chơi thịnh yến, khiến người ta sống mãi khó quên.
+ 
+ "Chúng ta đây là ở chứng kiến lịch sử sao?"
+ 
+ "Có thể ở E3 mặt trên nhìn thấy như thế lợi hại tác phẩm, cảm giác đến đúng rồi đây."
+ 
+ "Thật là đáng sợ, ta ngày hôm qua nhìn thấy Tomb Raider 2 thời điểm cũng đã cảm thấy nó tương đương ghê gớm, ngày hôm nay cùng biên cảnh một đôi so với, ta mới phát hiện chính ta sai đến quá bất hợp lí."
+ 
+ "Không trách trước Aochigen nói, kỹ thuật phát triển được quá nhanh, ngày hôm nay lại đều sẽ chứng kiến cái gì đây? Làm nửa ngày ở chỗ này chờ chúng ta."
+ 
+ "Đúng là chứng kiến kỳ tích, ngẫm lại cũng lạ đáng thương Tomb Raider 2, ngày hôm qua vẫn là đại diện cho tiên tiến nhất máy vi tính kỹ thuật cùng PC trò chơi hình ảnh, ngày hôm nay cũng đã không còn là.
+ 
+ Nhìn thấy biên cảnh hiệu quả sau đó ta cũng đã không muốn lại đi mua Tomb Raider 2."
+ 
+ "Mua vẫn là có thể mua đi, dù sao trò chơi loại hình không giống, Tomb Raider 2 quan trọng nhất chính là chơi tiết lộ a, có thể mở ra các loại cơ quan, rất có cảm giác thành công.
+ 
+ Từ trước mắt hiệu quả đến xem, biên cảnh thật giống càng thích hợp yêu thích bắn nhau loại hình trò chơi người chơi, hai cái lại không xung đột."
+ 
+ "A. . . Cũng không biết Pokeni lúc nào có thể đem bán trò chơi này, nói thật, vừa nãy xem trò chơi biểu thị, ta cũng đã lòng ngứa ngáy đến không xong rồi."
+ 
+ "Ta cũng là, tốt nghĩ thử một lần cảm giác."
+ 
+ Âu Mĩ các người chơi đối với súng ống thật không có năng lực chống cự.
+ 
+ Chỉ là trò chơi ở trong xạ kích hiệu quả, các loại tương tự mà lại không giống súng ống, cùng với làm người huyết thống chạy trương đối chiến, cũng đã nhường vô số các người chơi muốn ngừng mà không được.
+ 
+ . . .
+ 
+ Trên sân khấu, Aochigen chủ động mời ( biên cảnh ) trò chơi chế tác đoàn đội, nhường người chế tác đồng thời cũng là súng ống chi tiết nhỏ điều chỉnh người lý gia ảnh Shawn đến cho mọi người làm biểu thị cùng giảng giải
+ 
+ "Biên cảnh chọn dùng một ítcàng trước tiên tiến vào 3D kỹ thuật.
+ 
+ Trong game thế giới cũng là làm là chân chính không gian ba chiều bị sáng tạo, mà không phải đem nắm giữ độ cao tin tức hai duy bản đồ nhuộm đẫm thành 3D hình vẽ.
+ 
+ Đồng thời, nó cũng tổ hợp cao quang thiếp đồ cùng động thái nguồn sáng, mà không sử dụng qua đi trong game đỉnh điểm trạng thái tĩnh nắng chiếu.
+ 
+ Chúng ta chọn dùng lưu động khống chế phương án, nó sử dụng chuột đến quan sát nhắm vào định hướng, cùng với dùng bàn phím đi tới lùi về sau nghiêng về chuyển. . ."
+ 
+ Theo mặt trên công nhân viên biểu thị, phía dưới hết thảy mọi người nhìn ra trợn mắt ngoác mồm.
+ 
+ Hiện trường ở trong thỉnh thoảng truyền ra tiếng súng.
+ 
+ Biết đến biết đây là đang làm trò chơi biểu thị, không biết còn tưởng rằng sân bãi ở trong phát sinh cái gì chuyện đáng sợ đây.
+ 
+ May là bên ngoài không nghe thấy, không phải vậy vào lúc này khả năng đã có cảnh sát xông tới.
+ 
+ "Oa nha, đây cũng quá có lực xung kích chứ?"
+ 
+ "Mạnh thật trò chơi hình ảnh, tốt chấn động trải nghiệm hiệu quả."
+ 
+ "Thật là đáng sợ, đây là ta có thể có khả năng trò chơi sao?"
+ 
+ "Trò chơi bản thân khả năng không hề quý đi, quý hẳn là cái kia. . ."
+ 
+ Một cái trong đó phóng viên bằng hữu chỉ chỉ hiện trường biểu diễn ra khối này NVIDIA 3D chíp.
+ 
+ Nói đúng ra, gọi là GPU, độc lập VGA.
+ 
+ GeForce256, trên thế giới khối thứ nhất GPU.
+ 
+ Tuy rằng không quá tình nguyện, có điều đã có không ít người sản sinh dự cảm mãnh liệt ——
+ 
+ Chỉ cần ( biên cảnh ) lên giá, như vậy NVIDIA khối này biểu hiện chíp liền muốn bán được bạo.
+ 
+ Cùng trò chơi như thế hừng hực.
+ 
+ Thật đáng sợ, bất luận là NVIDIA phần cứng kỹ thuật năng lực, vẫn là Pokeni phần mềm kỹ thuật năng lực, đều nhường toàn bộ thế giới cảm thấy rung động.
+ 
+ . . .
+ 
+ ——————————————————
+ 
+ (tấu chương xong).

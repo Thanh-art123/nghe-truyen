@@ -1,0 +1,179 @@
+Chương 382: Chương 382: Riva128
+
+Anh Vĩ thông suốt?
+
+ 
+
+ Trương Thần ánh mắt ngưng tụ, điềm nhiên như không có việc gì cười nói; "Ta nghe nói qua các ngươi, các ngươi là làm 3D card màn hình?"
+
+ 
+
+ Châu Á nam tử gật gật đầu; "Đúng, ta gọi Jenson Huang, mấy năm trước cùng mặt khác hai cái đồng sự cùng một chỗ bắt đầu lập nghiệp, chúng ta đã ra khỏi hai khoản card màn hình, có tương đối tốt kỹ thuật tích lũy, gần nhất chúng ta đời thứ ba card màn hình liền muốn ban bố, ta có thể cam đoan tính năng của nó không kém hơn Voodoo."
+
+ 
+
+ Trương Thần cười cười; "Không kém hơn Voodoo? Nói cách khác không thể so với Voodoo Mạnh đi?"
+
+ 
+
+ Jenson Huang vội la lên; "Voodoo chỉ là tại chính bọn hắn GLIDEAPI bên trên vận hành hiệu quả vượt qua ta nhóm, nhưng ở thông dụng OpenGL cùng Dire Ct 3D phương diện, chúng ta đời thứ ba card màn hình các phương diện đều có lòng tin mạnh hơn bọn họ."
+
+ 
+
+ Trương Thần tự nhiên biết Anh Vĩ thông suốt không thể so với Voodoo công ty 3Dfx chênh lệch, thậm chí trong tương lai mấy năm, Anh Vĩ thông suốt sẽ đem thoi thóp 3Dfx triệt để thu mua.
+
+ 
+
+ Trương Thần nâng chén hướng hắn ra hiệu một chút; "Ngươi là người Hoa? Có tiếng Trung danh tự sao?"
+
+ 
+
+ Jenson Huang sững sờ, dùng gập ghềnh tiếng Trung nói; "Có, tên ta là Hoàng Nhân Huân, ta tiếng Trung nói đến không tốt."
+
+ 
+
+ Trương Thần gật gật đầu, quả là thế, suy tính một ít thời gian, NVIDIA vượt thời đại sản phẩm Riva128 hẳn là cũng sắp đẩy ra.
+
+ 
+
+ "Sẽ không nói tiếng Trung không sao, có thể giới thiệu một chút ngươi đối với mình sản phẩm lòng tin bắt nguồn từ chỗ nào sao" Trương Thần bất động thanh sắc nhìn một chút Hoàng Nhân Huân.
+
+ 
+
+ Hoàng Nhân Huân nhãn tình sáng lên, hắn làm hai năm tiêu thụ công việc, sợ nhất chính là hộ khách không hỏi, đã Trương Thần hỏi, vậy thì có cơ hội đem mình card màn hình chào hàng ra ngoài.
+
+ 
+
+ Hoàng Nhân Huân ngữ tốc rất nhanh; "Chúng ta vừa mới nghiên cứu ra NV3 biểu hiện Chip là trước mắt duy nhất 128b IT biểu hiện Chip, có thể thực hiện 100MS bổ sung suất, cái tốc độ này là hiện tại trên thị trường tất cả PC biểu hiện Chip bên trong cao nhất."
+
+ 
+
+ "Đồng thời, chúng ta tham dự Dire CtX tiêu chuẩn chế định, cũng tham dự OpenGL tiêu chuẩn thiết kế, so sánh Voodoo, chúng ta đối trò chơi cùng vẽ bản đồ phần mềm ủng hộ càng thêm rộng khắp."
+
+ 
+
+ "Trọng yếu nhất, chúng ta card màn hình ủng hộ AGP tiếp lời, AGP là intel năm ngoái vừa mới chế định mới đồ hình tiếp lời, số liệu truyền thâu giải thông có thể đạt tới 266M S. Mà chúng ta NV3 Chip, là chân chính ủng hộ APG tổng tuyến Chip, mà không chỉ là đem tiếp lời đổi một chút xong việc."
+
+ 
+
+ Hoàng Nhân Huân khẩu tài rất tốt, không giống với phổ thông dân kỹ thuật, ngược lại rất có thể lắc lư, tại hắn nói khoác bên trong NV3 đã là thiên hạ vô song, nhưng Trương Thần biết, căn cứ vào NV3 Chip Riva128, tại Thành giống hiệu quả bên trên vẫn là không bằng Voodoo.
+
+ 
+
+ Nhưng Trương Thần bản thân liền không định tại iCom bên trên chở khách Voodoo card màn hình, một phương diện chi phí quá cao, một phương diện khác, cùng 3Dfx tiếp xúc về sau, Trương Thần phát hiện này nhà công ty nhanh chóng lụi bại không phải là không có đạo lý.
+
+ 
+
+ Bob Mansfeld cầm tới Jonathan thiết kế yêu cầu về sau, tại đồ hình Chip bộ phận đầu tiên nghĩ đến chính là 3Dfx.
+
+ 
+
+ Nhưng 3Dfx biểu hiện cực kì ngạo mạn, cự tuyệt vì iCom định chế mang đi 2d công năng Voodoo card màn hình, đồng thời cự tuyệt đối Voodoo công bản card màn hình làm ra hình dạng và cấu tạo bên trên cải biến, đồng thời cự tuyệt Bob nói lên đơn độc mua sắm Chip thu hoạch trao quyền một lần nữa thiết kế card màn hình hình dạng và cấu tạo yêu cầu.
+
+ 
+
+ Bởi vì iCom là một thể cơ, toàn bộ linh kiện đều muốn tổng thể tại màn hình bên trong, cho nên áp dụng công bản card màn hình là không thể nào, nhất định phải đối hình dạng và cấu tạo làm ra cải biến mới có thể, Voodoo thái độ từ trên căn bản tuyệt rơi mất iCom sử dụng Voodoo card màn hình khả năng.
+
+ 
+
+ Bob Mansfeld đành phải lại bắt đầu lại từ đầu lựa chọn biểu hiện Chip thương nghiệp cung ứng, tại khảo nghiệm rất nhiều Chip về sau, Bob cho rằng Trident vừa mới đẩy ra 9750 Chip tổ tổng thể độ cùng tính ổn định tối cao, tính năng cũng không kém, đồng thời có thể thu hoạch trao quyền tiến hành OEM, Bob đã quyết định tại đời đầu iCom bên trong, áp dụng Trident Chip.
+
+ 
+
+ Nhìn thấy trước mặt Hoàng Nhân Huân, Trương Thần lại đột nhiên nghĩ đến, n nhà máy ở phía sau đến có thể thành tựu card màn hình nghiệp bá chủ địa vị, giống như chính là đến từ NV3 Chip r IVa 128. Đã cái này sản phẩm có thể ở đời sau lưu lại hiển hách thanh danh, chí ít chứng minh tính năng viễn siêu cùng thế hệ, mà lại không có đi ra cái gì chất lượng vấn đề.
+
+ 
+
+ Trương Thần nghĩ nghĩ; "Nếu như các ngươi Chip tựa như ngươi nói đồng dạng xuất sắc, ta ngược lại thật ra nguyện ý nhìn một chút, nếu như ngày mai ngươi có thời gian, ta sẽ dẫn bên trên chúng ta nhân viên chuyên nghiệp cùng một chỗ đối với các ngươi Chip làm ra bình trắc."
+
+ 
+
+ Hoàng Nhân Huân đại hỉ, hắn không biết Ma trix đến cùng là làm gì, chỉ là suy đoán nhà này mới thành lập công ty hẳn là muốn bước chân PC nghề chế tạo, nếu như có thể đem NV3 đánh vào OEM thị trường, dù chỉ là bán đi hai vạn tấm card màn hình, liền có thể làm dịu hắn phần lớn tài chính áp lực, chí ít có thể để cho nVIDIA sống sót.
+
+ 
+
+ NVIDIA hiện tại tài chính tình trạng vô cùng gấp gáp, NV2 thất bại, không chỉ để Hoàng Nhân Huân tổn thất nặng nề, càng thua thiệt rơi mất thế gia cho hắn để hắn nghiên cứu một đời mới máy chơi game biểu hiện Chip bảy trăm vạn Mĩ kim, có thể nói là mắc nợ từng đống, nếu như NV3 lại không có thể thành công, vậy hắn thật sự cùng đường mạt lộ.
+
+ 
+
+ Hoàng Nhân Huân ảo thuật giống như móc ra một khối card màn hình, "Không cần chờ ngày mai, hiện tại liền có thể!"
+
+ 
+
+ Trương Thần im lặng nhìn xem Hoàng Nhân Huân, cái này ca môn nhi tính tình cũng quá gấp.
+
+ 
+
+ Hoàng Nhân Huân biết, mình dạng này có chút lỗ mãng, nhưng người nào biết qua một đêm ngày mai sẽ phát sinh sự tình gì? Phòng ngừa đêm dài lắm mộng, đối hộ khách thừa thắng xông lên, tại hộ khách còn có dục vọng hiểu rõ thời điểm, dùng hết thảy thủ đoạn để hộ khách sâu hơn giải, đây chính là Hoàng Nhân Huân đối tiêu thụ lý giải.
+
+ 
+
+ Trương Thần đem Bob Mansfeld kêu đến, Bob thấy một lần Hoàng Nhân Huân liền nhíu mày, đem Trương Thần kéo đến một bên thấp giọng nói; "Zack, gia hỏa này ta biết, trước đây ta tại Reiser hình ảnh thời điểm cùng hắn đã từng quen biết. Gia hỏa này miệng lưỡi dẻo quẹo, nói lời căn bản không thể tin, mà lại trước mặt hắn hai khoản sản phẩm cũng đều thất bại, đoán chừng đã không tiếp tục kiên trì được đi."
+
+ 
+
+ Trương Thần cười cười; "Bob, đã hắn mang theo trong người đồ vật, chúng ta không ngại nhìn một chút, nói không chừng thật có kinh hỉ đâu?"
+
+ 
+
+ Bob Mansfeld bất đắc dĩ; "Tốt a, bất quá ta cũng không báo cái gì hi vọng, chúng ta bây giờ trở về công ty?"
+
+ 
+
+ Trương Thần lắc đầu, đem rosew o od trực ban quản lý kêu đến, để hắn chuẩn bị từng đài thức cơ đem đến trong tràng, ngay tại trong tràng làm khảo thí liền tốt.
+
+ 
+
+ Chỉ cần có tiền, rosew o od có thể thỏa mãn ngươi hết thảy nhu cầu, không có qua mười phút, bốn tên nhân viên tạp vụ liền chuyển tới một bộ máy tính để bàn cùng một cái M ode M, cũng dắt qua đến một đầu điện thoại tuyến. Trương Thần nhìn thoáng qua máy tính, thế mà còn là Compaq loại hình mới nhất, vừa mới đẩy ra chưa có 1 tháng thời gian.
+
+ 
+
+ Hoàng Nhân Huân hơi có vẻ khẩn trương đem thùng máy mở ra, nhìn một chút, mainboard đã có AGP cái rãnh, không có cũng không quan hệ, hắn mang theo hai tấm card màn hình, PCI cũng mang theo một trương.
+
+ 
+
+ Chen vào card màn hình, khởi động máy tính, cài driver, khởi động lại, liên tiếp động tác một mạch mà thành, Windows95 trong lúc này biểu hiện bình thường, không có vấn đề gì.
+
+ 
+
+ Bob Mansfeld tiếp thủ bình trắc công việc, hắn từ mình trong email download một cái chỉ có 1 hơn 20 k phần mềm nhỏ.
+
+ 
+
+ "Max trị số 120 vạn cái hình đa giác?" Trị số sau khi chạy ra ngoài, Bob hơi kinh ngạc, "Cái này cùng Voodoo trị số đã rất gần, không, ổn định biểu hiện bên trên, đã vượt qua Voodoo."
+
+ 
+
+ Trương Thần khẽ gật đầu, quả nhiên không sai, khối này card màn hình hẳn là r IVa 128.
+
+ 
+
+ Lúc này chung quanh đã vây tới không ít Ma trix nhân viên, nhìn thấy NV3 Chip biểu hiện, cũng đều tấm tắc lấy làm kỳ lạ.
+
+ 
+
+ Bob chưa từ bỏ ý định, có phân biệt đối NV3 làm phù điểm khảo thí, đơn đồng hồ khảo thí, số liệu băng chuyền rộng khảo thí, cuối cùng, Bob chỉ có thể thừa nhận; "Tốt a, đây là một cái không tệ sản phẩm, nhưng trước mắt còn có không ít Bug, cần lại tiến hành hoàn thiện, không biết là có hay không có thể gặp phải sản phẩm của chúng ta tuyên bố."
+
+ 
+
+ Hoàng Nhân Huân kiệt lực đè nén xuống mình nội tâm kích động; "Bob, ngươi cũng nhìn thấy, hiện tại cái này Chip đã tiếp cận thành công, ngươi nói Bug vấn đề, chúng ta sẽ ở chính thức tuyên bố trước hoàn thành chữa trị công việc. Zack, ngươi cảm thấy thế nào?"
+
+ 
+
+ Trương Thần nhìn một chút Bob, Bob nhún nhún vai; "Nếu như bọn hắn chính thức ban bố sản phẩm tại tính năng bên trên có thể đạt tới giống nhau trình độ, đồng thời tại một tháng bên trong hoàn thành chúng ta khảo thí cùng đặc thù hình dạng và cấu tạo thiết kế, ta không có vấn đề."
+
+ 
+
+ Trương Thần nghĩ nghĩ; "Jensen, nếu như các ngươi có được toàn bộ quyền tài sản tri thức, ta đồng ý cùng các ngươi hợp tác, đem các ngươi hiển Card Set Thành Tiến chúng ta chuẩn bị mới đẩy ra sản phẩm bên trong."
+
+ 
+
+ Hoàng Nhân Huân đại hỉ, vừa định nói cái gì, liền nghe Trương Thần tiếp tục nói; "Bất quá, ta bây giờ nghĩ cùng ngươi đàm mặt khác một cuộc làm ăn, 500 vạn đôla, 40% cổ phần, nếu như ngươi đồng ý, ngày mai là có thể ký kết, trong ba ngày nhóm đầu tiên 150 vạn đôla đầu tư liền có thể tới sổ, ngươi suy tính một chút."
+
+ 
+
+ Hoàng Nhân Huân bờ môi động hai lần, hắn NV3 Chip đã nghiên cứu thành công, chỉ cần thuận lợi đẩy hướng thị trường, tại cái này bằng vào tính năng nói chuyện thời đại, không lo nguồn tiêu thụ, lúc này không có nhất định phải đầu tư bỏ vốn sự tất yếu.
+
+ 
+
+ Mà lại Trương Thần công phu sư tử ngoạm, mặc dù năm trăm vạn đôla không ít, nếu như tại NV3 nghiên cứu phát minh thành công trước, đừng nói 40%, chính là để hắn cùng kia hai cái đối tác đem công ty toàn bộ cổ phần bán hắn đều vui lòng. Nhưng bây giờ mắt nhìn thấy có chuyển cơ, lại làm cho Trương Thần lập tức muốn đi 40% cổ phần, để hắn cảm thấy không quá công bằng.

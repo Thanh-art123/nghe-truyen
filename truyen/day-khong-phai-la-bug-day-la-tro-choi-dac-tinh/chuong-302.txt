@@ -1,0 +1,135 @@
+Chương 302. Làm RPG người chơi, tại NPC trong nhà mở hòm có vấn đề sao?
+
+Chương 302; Làm RPG người chơi, tại NPC trong nhà mở hòm có vấn đề sao?
+Di tốc dị thường bug bị kiểm trắc sau khi ra ngoài, toàn bộ phòng làm việc đều bị giật nảy mình.
+Cũng may, bởi vì phát hiện kịp thời, mà lại nên Bug hình thành nguyên nhân cũng tương đối rõ ràng, cho nên vấn đề giải quyết cũng tương đối đơn giản.
+Trần Bá giải quyết mạch suy nghĩ, không phải đối vốn có trị số cùng dấu hiệu động tay chân, mà là thêm một đầu mới dấu hiệu đi vào.
+Cụ thể cách làm chính là tại trong trò chơi, khóa kín nhân vật "Tốc độ di chuyển" hạn mức cao nhất!
+Cứ như vậy, dù cho Bug y nguyên tồn tại, nhưng trò chơi trị số bị khóa hạn mức cao nhất, kia điệt gia trị số hiệu quả liền sẽ bị vô hiệu hóa, biến tướng giải quyết Bug.
+"Trị ngọn không trị gốc!"
+Tiểu Lục đối với cái này xem thường, vạch làm như vậy có thể sẽ tồn tại không biết tai hoạ ngầm, tốt nhất vẫn là từ trên căn bản giải quyết nên Bug.
+"Phương án tốt nhất, khẳng định là từ căn nguyên trên giải quyết vấn đề, nhưng là.."
+"Thời gian không đợi người a! Muốn từ căn nguyên trên diệt trừ cái này Bug, vậy cần đối rất nhiều đồ vật tiến hành nấu lại, cái này quá lãng phí thời gian."
+Trần Bá lắc đầu nói; "Chỉ cần vấn đề có thể giải quyết, dấu hiệu có thể thuận lợi chạy, vậy liền không có vấn đề gì, về phần ngươi lo lắng sự tình, không phải chúng ta nên cân nhắc."
+Ghi phần mềm là như vậy.
+Một đống nhìn như bảo vệ dấu hiệu, lại có thể thuận lợi vận hành, chẳng lẽ lập trình viên không biết rõ đây là một đống phân núi dấu hiệu sao?
+Hắn biết rõ a!
+Có thể biết rõ về biết rõ, có thời điểm dấu hiệu viết ra, có thể vận hành chính là tốt nhất, về phần đem một đống phân núi dấu hiệu ưu hóa đến hoàn mỹ trạng thái, kia phải tăng gia bao nhiêu lượng công việc?
+Mà lại ngươi dám cam đoan, ưu hóa sau dấu hiệu, thật có thể giống trước đó thuận lợi như vậy vận hành sao?
+Làm trò chơi cũng là dạng này.
+Có thời điểm, trò chơi xuất hiện một cái Bug hoặc vấn đề khác, developer thông dụng phương án giải quyết, cũng không phải là đối lúc đầu dấu hiệu xây một chút bồi bổ, mà là thêm một chuỗi mới dấu hiệu đi vào.
+Ai không biết rõ đẩy ngã làm lại là tốt nhất phương án giải quyết? Có thể hỏi đề ở chỗ, ngươi có nhiều thời gian như vậy, tiền vàng cùng tinh lực sao?
+Lấy trên thị trường tương đối nóng nảy mấy khoản võng du làm thí dụ, CF cùng LOL đều là điển hình "Phân núi dấu hiệu".
+Cái này hai trò chơi như thế lửa, chơi nhiều người như vậy, nhà đầu tư cũng không nghĩ tới đem nó nấu lại trùng tạo, mà là tại phân núi dấu hiệu trên cơ sở, tiếp tục tăng thêm mới bảo vệ dấu hiệu.
+Cho nên đó căn bản không tính là gì đại sự.
+Phân núi dấu hiệu liền phân núi dấu hiệu thôi, chỉ cần trò chơi có thể vận hành, chỉ cần người chơi trò chơi thể nghiệm có bảo hộ, về phần tiềm ẩn tai hoạ ngầm cái gì, nói thật không đáng giá nhắc tới.
+Huống chi..
+Tại phong tỏa trò chơi trị số hạn mức cao nhất điều kiện tiên quyết, Trần Bá cũng không cho rằng, cái này "Trị số điệt gia" Bug sẽ có cái gì tai hoạ ngầm.
+"Tốt a, ngươi nói tính."
+Tiểu Lục gật đầu nói; "Vậy bây giờ vấn đề cũng giải quyết, trò chơi có hay không có thể đem bán mở bán?"
+"Đương nhiên có thể!"
+Mắt nhìn thấy cũng nhanh tháng 12, nếu như còn không đem bán, cái kia còn có muốn hay không qua cái tốt năm?
+Không đợi tiểu Lục tiếp tục truy vấn, Trần Bá liền làm ra bố trí nói; "Cuối tuần sau, trò chơi liền sẽ lên khung Nobug, hơi nước, Wegame, E bảo các loại bình đài, mở ra vượt lên trước dự bán."
+PC bản đi đầu, máy chủ bản trì hoãn.
+Đây là Thiên Bá phòng làm việc một quan sách lược, cũng là một bộ tiêu chuẩn mới trò chơi tuyên bố quá trình.
+Khác biệt duy nhất khả năng ở chỗ, « Onion Man » lần này thật không có làm cái gì tuyên truyền mở rộng, thậm chí đều không có mấy người biết rõ cái này trò chơi, cho nên nhiệt độ sợ rằng sẽ rất thấp rất thấp.
+Không hỏi đến đề không lớn!
+Lúc đầu cái này trò chơi liền không trông cậy vào dựa vào lượng tiêu thụ thu hồi chế tác chi phí, cũng không phải lấy kiếm tiền làm mục đích, mặc kệ bán đi một ngàn vạn phần hoặc là một trăm vạn phần, đối với Trần Bá tới nói đều có thể tiếp nhận.
+Đương nhiên!
+Trần Bá không có cho « Onion Man » làm qua bất luận cái gì tuyên truyền, không có nghĩa là cái này trò chơi thật sự một điểm danh khí cũng không có.
+Tại nguồn tin tức cực lớn, các loại cữu cữu đảng hoành hành Thiên Bá cộng đồng, cũng là ngẫu nhiên có thể nhìn thấy liên quan tới « Onion Man » lẻ tẻ tiếng thảo luận.
+Trừ cái đó ra, nhiều nhà trò chơi truyền thông, cũng chính là thu được Trần Bá đưa tặng « Onion Man »Cdkey truyền thông người, tại đơn giản thử chơi qua về sau, cũng đều phát chuyên đề đưa tin giới thiệu cái này trò chơi.
+Ở trong đó, « trò chơi tinh không » tuyệt đối là nhất ra sức một nhà trò chơi thông tin trang web.
+Tại « Onion Man » chính thức ban bố cùng một ngày, trò chơi tinh không liền tại trang web trên mở ra một cái chuyên khu, cung cấp các người chơi ở đây tìm đọc cơ sở công lược cùng download mua sắm kết nối.
+Cùng lúc đó, nhờ vào cho tới nay quan hệ hợp tác, cứ việc lần này Thiên Bá phòng làm việc cũng không sớm chào hỏi, trò chơi tinh không vẫn là an bài dưới cờ "Kim bài biên tập" Giang Bân sáng tác một thiên thử chơi báo cáo.
+Cái khác trang web, tỷ như nước ngoài Game Detective cũng là như thế.
+Chỉ bất quá, theo sự phát triển của thời đại, những này trò chơi truyền thông cùng trò chơi thông tin trang web lực ảnh hưởng, đã không có lớn như vậy.
+Cho nên bọn hắn tự phát hỗ trợ tuyên truyền một đợt, nhìn như thanh thế to lớn, kì thực đối trò chơi lượng tiêu thụ trợ giúp cực kỳ bé nhỏ.
+Hết hạn đến ngày 12 buổi chiều.
+« Onion Man » toàn bình đài đem bán 6 giờ, tính gộp lại lượng tiêu thụ mới miễn cưỡng đột phá năm vạn phần, đối với "Bạo khoản nhiều lần ra" Thiên Bá phòng làm việc mà nói, cái thành tích này hiển nhiên không đủ lý tưởng.
+..
+"Bá ca mới trò chơi?"
+Vừa mở ra Chưng Khí bình đài, đang định dạo chơi bảng xếp hạng, nhìn xem có cái gì đánh gãy bán hạ giá trò chơi đáng giá vào tay Lương Hiên, đột nhiên thấy được một cái quen thuộc "Nhà đầu tư" danh tự.
+Giang Ninh Thiên Bá trò chơi?
+Đây không phải là khai phát ra « tu chân huyễn tưởng » cùng « Gran Turismo; Tay đua cự phách » các loại nhiều khoản trò chơi công ty sao?
+Lương Hiên nghe nói qua Thiên Bá phòng làm việc, cũng chơi qua bọn hắn trò chơi, biết rõ nhà này công ty, hẳn là trước mắt quốc nội thanh danh vang dội nhất trò chơi công ty.
+Chỉ bất quá.. Bọn hắn ra mới trò chơi, vì cái gì một điểm tiếng gió đều không có truyền ra? Mà lại thành tích này..
+Mắt nhìn trò chơi đánh giá giao diện, chỉ có lẻ tẻ hai ba trăm bình luận nhắn lại, Lương Hiên đơn giản không dám tin tưởng, cái này lại là Thiên Bá phòng làm việc tân tác!
+Cái gì tình huống?
+Thiên Bá phòng làm việc nhân khí cao như vậy, làm sao tân tác như thế ít lưu ý?
+Được rồi, mặc kệ!
+Căn cứ vào « tu chân huyễn tưởng » để lại cho hắn ấn tượng tốt, Lương Hiên vẫn là quả quyết trả tiền mua một phần « Onion Man » thậm chí liền trò chơi là cái gì đề tài đều không thấy.
+Cái này hoàn toàn không cần nhìn a!
+Thiên Bá phòng làm việc trò chơi, không não nhập liền xong việc. Mặc dù « Onion Man » là một cái mới trò chơi, giá gốc 198 nguyên không bất luận cái gì chiết khấu có chút ít quý, nhưng không dễ chơi còn có thể lui khoản mà!
+Trò chơi đều mua, hậu trường bắt đầu download du hí văn kiện, Lương Hiên lúc này mới nhín chút thời gian, xem xét lên « Onion Man » cái này trò chơi giới thiệu cùng người chơi đánh giá.
+"Tại « Onion Man » cái này trong trò chơi, ngài đem đóng vai một tên thân thể cơ năng tồn tại thiếu hụt thanh niên, thể nghiệm không đồng dạng nhân sinh.."
+Trò chơi giới thiệu tương đương giản lược, bất quá nên nói cũng đều nói.
+Mắt nhìn trò chơi phân loại tình huống, Lương Hiên đại khái làm minh bạch. « Onion Man » hẳn là một cái mô phỏng nuôi trở thành chủ, thăm dò mạo hiểm làm phụ mở ra thế giới trò chơi.
+Trò chơi nhân vật chính gọi A Ba có vẻ như là một cái người tàn tật.
+Cách chơi, đại khái là người chơi đóng vai A Ba, tại một cái siêu chân thực trong thế giới game, thông qua các loại phương thức để A Ba đi hướng thành công.
+Trò chơi ủng hộ Online, xem ra sẽ là GTA5 loại kia chiến cuộc chế, nhiều người tổ đội hoàn thành nhiệm vụ không sai biệt lắm.
+Thực cơ hình tượng nhìn xem vẫn được!
+Bình thường trên ý nghĩa, cái này mô phỏng dưỡng thành trò chơi đều sẽ áp dụng loại kia tương đối "Tươi mát đáng yêu" phim hoạt hình họa phong.
+Nhưng « Onion Man » lại không giống bình thường, cái này trò chơi thực cơ hình tượng nhìn xem liền rất có "Tả thực phạm" phủ lên hiệu quả cùng hình tượng biểu hiện lực đuổi sát cấp 3A đại tác.
+Bởi vì trò chơi vừa mới đem bán, cho nên đánh giá nhắn lại khu cũng không có gì có giá trị bình luận, đại bộ phận đều là "Hôm nay là Ngưu Ngưu tiết, điểm tán Ngưu Ngưu dài ra" cùng "Cho hài tử mua, hài tử rất ưa thích" loại này không có ý nghĩa đánh giá.
+Mười mấy phút sau, trò chơi hạ tốt.
+Lương Hiên không kịp chờ đợi mở ra trò chơi, nương theo lấy quen thuộc "Thiên Bá" tay cầm Logo chợt lóe lên, rất nhanh liền tiến vào trò chơi trang chủ mặt.
+Hắn muốn chơi tuyến trên hình thức.
+Nhưng rất đáng tiếc, cũng không biết rõ là Bá ca Thổ Đậu sever lại nổ, hay là hắn nhà mạng lưới ba động rất nghiêm trọng, dù sao thử nhiều lần, từ đầu đến cuối nhắc nhở "Sever kết nối thất bại".
+"Vào không được a!"
+Phàn nàn một câu về sau, Lương Hiên bất đắc dĩ ấn mở máy rời kịch bản hình thức.
+Đã sever kết nối thất bại, không cách nào du ngoạn tuyến trên hình thức, vậy trước tiên đi chơi máy rời, không nói những cái khác trước quen thuộc một cái trò chơi cách chơi cùng thao tác cũng được.
+A Ba, nam, 23 tuổi..
+Mới vừa vào trò chơi, Lương Hiên liền phát hiện nhân vật chính A Ba thu được một cái vĩnh cửu trạng thái —— thính lực chướng ngại!
+Cái này tựa như là ngẫu nhiên rút ra?
+Lương Hiên thử một cái, phát hiện trạng thái này đối trò chơi thể nghiệm tới nói, ảnh hưởng thật đúng là không nhỏ, bởi vì hắn coi như đem trò chơi âm lượng toàn kéo căng, trong tai nghe cũng là "Tĩnh mịch im ắng".
+Nếu không phải cửa sổ trò chơi bắn ra nhắc nhở khung chat, nói cho hắn biết cái này thuộc về tình huống bình thường, hắn kém chút liền coi chính mình tai nghe hỏng.
+Đương nhiên!
+Nghe không được liền nghe không thấy thôi, trò chơi thanh âm cùng trò chơi BGM, giảng đạo lý liền xem như điều thành yên lặng, đoán chừng cũng không có ảnh hưởng quá lớn.
+Lương Hiên là nghĩ như vậy, cũng là cảm thấy như vậy, nhưng khi hắn tràn đầy phấn khởi chạy tới làm tân thủ dẫn đạo nhiệm vụ, phát hiện ngoại trừ nghe không được trò chơi thanh âm bên ngoài, thậm chí ngay cả lời kịch khung chat cũng không có bắn ra về sau, hắn trong nháy mắt con trai phụ ở.
+Không phải..
+Nghe không được trò chơi thanh âm coi như xong, liền trò chơi khung chat cũng không cho, lời kịch đối bạch toàn bộ nhờ đoán, này làm sao chơi a?
+Đặc meo, sẽ không chơi cái trò chơi còn phải học một tay "Môi ngữ giải thích" a?
+Thật sự là rất khó khăn chơi!
+Nhân vật chính A Ba lời kịch sẽ bình thường biểu hiện, nhưng cái khác NPC đối thoại, không có âm thanh cũng không có văn bản khung chat, toàn bộ hành trình chỉ có thể nhìn miệng của hắn khẽ trương khẽ hợp.
+Cái này hoàn toàn không có thể nghiệm a, dù sao ngoại trừ nhân vật chính A Ba "Nói một mình" bên ngoài, đối những người khác nói lời hoàn toàn không biết gì cả, cái kia còn thế nào giải kịch bản?
+Lãnh tri thức!
+Thuận nhiệm vụ quá trình, Lương Hiên tìm được nhiệm vụ NPC, mà nhiệm vụ này NPC có vẻ như nói với nhân vật chính một chuỗi dài lời nói, có thể Lương Hiên bởi vì nghe không được, cũng nhìn không thấy khung chat nguyên nhân, hoàn toàn không biết rõ nhiệm vụ tiến hành đến một bước nào.
+Ngọa tào, thẻ đóng!
+Lương Hiên không biết rõ làm như thế nào đem nhiệm vụ tiến hành tiếp, bởi vì hắn ngay cả nhiệm vụ tin tức đều là kiến thức nửa vời.
+Hắn bên này, chỉ có nhân vật chính nói lời cùng lời bộc bạch tự thuật tin tức, căn cứ những tài liệu này có thể biết được nhiệm vụ bước kế tiếp hình như là để hắn đi tìm tới "Công trường làm việc phụ thân".
+Có thể hỏi đề tới.
+Cha hắn ở đâu cái công trường làm việc a? Hắn lại nên đi chỗ nào tìm hắn? Trò chơi địa đồ làm được như thế lớn, hắn cũng không thể giống con con ruồi không đầu đồng dạng chạy loạn khắp nơi a?
+"Ta đi, đây cũng quá buồn nôn."
+Bây giờ không có biện pháp tốt Lương Hiên, chỉ có thể thúc đẩy đôi chân của mình, tại thành thị phố lớn ngõ nhỏ khắp nơi đi dạo, nhìn xem cái nào NPC đỉnh đầu có dấu chấm than, đến cùng ai mới là A Ba cha hắn.
+Thật đúng là đừng nói, sân chơi cảnh làm được là thật không tệ, tại mới nhất một đời BTX card màn hình gia trì phủ lên dưới, thành thị đường đi liền cùng hiện thực ảnh chụp đồng dạng trở lại như cũ.
+Dạng này có một chỗ tốt!
+Đó chính là tại trong trò chơi đi dạo, sẽ cho người một loại trong hiện thực "Dạo phố" chất mật ảo giác, bởi vì tràng cảnh quá tả thực quá trở lại như cũ, cho nên Lương Hiên một chút cũng không cảm thấy nhàm chán.
+Không chỉ có không tẻ nhạt, thậm chí hắn còn rất hiếu kì, mỗi đi ngang qua một cửa tiệm hoặc là một tòa lâu, hắn đều phải thử một lần có thể hay không đi vào, nếu như có thể vào, vậy liền sẽ cùng thổ phỉ vào thôn đồng dạng lục tung.
+RPG người chơi kinh điển thao tác!
+Xin nhờ, chơi loại này trò chơi, đừng nói đi ngang qua một ngôi nhà, liền xem như ven đường một cái rác rưởi thùng, các người chơi cũng sẽ không bỏ qua, nên lật liền lật, dù sao mất mặt không phải mình sợ cái gì?
+Vạn nhất lật ra cái gì đáng tiền đạo cụ đâu? Hay là tại trong thùng rác lật ra bảo bối đâu?
+Lương Hiên làm thâm niên RPG người chơi, lục tung cái này kỹ năng khẳng định là điểm đầy, đi qua đi ngang qua, mỗi một cái nơi hẻo lánh đều có thể vơ vét đến làm sạch sẽ chỉ toàn.
+Sau đó.. Hắn liền bị bắt!
+Bởi vì « Onion Man » cố sự bối cảnh là hiện đại, khắp nơi đều hiện đầy giám sát, cho nên hắn nhân" trộm cướp" bị nhốt ba năm.
+Trò chơi khác, trong trò chơi tốc độ thời gian trôi qua rất nhanh, khả năng một cái chớp mắt liền đi qua một ngày. Bộ chi nhánh cầm "Điều nhanh" trò chơi, còn có thể mở ra "Tiến nhanh hình thức" tùy tiện theo một cái chính là mấy tháng đi qua.
+Nhưng « Onion Man » thời gian trôi qua tốc độ cũng không nhanh, vừa vặn tương phản, tại mô phỏng dưỡng thành loại trong trò chơi, thời gian này tốc độ chảy thậm chí được xưng tụng "Tốc độ như rùa".
+Bình thường du ngoạn, tối thiểu muốn 10 phút mới có thể vượt qua một ngày!
+Mà Lương Hiên cần ngồi tù ba năm, cũng chính là một ngàn ngày tầm đó ấn thời gian này tốc độ chảy đến tính toán, hắn sẽ tại 182 giờ sau ra ngục, cái này 182 giờ chỉ là "Hiện thực" bên trong 182 giờ.
+Mà lại, logout không đưa vào ngồi tù thời gian, dù sao ngươi cũng rời khỏi trò chơi, lưu trữ khẳng định còn lưu tại rời khỏi một khắc này.
+Lương Hiên; ".."
+Biết được cái này tàn khốc chân tướng về sau, hắn phá phòng.
+Không phải, ca môn hoa 198 mua một cái trò chơi, chơi 1 giờ không đến, kết quả ngươi nói cho ta, cần ngồi đầy 182 giờ lao mới có thể tiếp lấy chơi?
+Thật phía dưới a!
+Đời này không có như thế im lặng qua Lương Hiên, lần thứ nhất cảm nhận được "Mạng lưới không phải ngoài vòng pháp luật chi địa" câu nói này hàm kim lượng.
+Nhà ai trò chơi như thế tả thực?
+Hắn làm một cái RPG người chơi, lục tung cần ngồi xổm ba năm đại lao, cái này hợp lý sao?
+Lại nói..
+Một bên Screenshots chuẩn bị cái chụp tóc bên trên, nhả rãnh chính mình hoa 198 mua vòng tay bạc cùng ba năm bao ăn bao ở gói quà lớn Lương Hiên, một bên lại nghĩ tới một vấn đề khác.
+Cái này trò chơi có thể giảm hình phạt sao?
+Nếu như có thể mà nói, kia có phải hay không cũng không cần mở một cái mới lưu trữ, lại bắt đầu lại từ đầu chơi?
+"Được rồi, vẫn là mở mới ngăn đi!"
+Lắc đầu, Lương Hiên cuối cùng phủ định "Hảo hảo cải tạo tranh thủ giảm hình phạt" ý nghĩ.
+Quá lãng phí thời gian.
+Có kia hảo hảo cải tạo thời gian, ca môn một lần nữa xây một cái lưu trữ không tốt sao?
+Mở mới lưu trữ còn có thể đem thính lực chướng ngại cho đổi mới rơi, có thể nghe được trò chơi giọng nói, nhìn thấy trò chơi đối bạch, vì cái gì không ra mới lưu trữ đâu?

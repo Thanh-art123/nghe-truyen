@@ -1,0 +1,163 @@
+Chương 366: Chương 366: Đầu tư cổ phiếu xào Thành cổ đông
+
+"Ngươi thật phải cho ta nhóm một trăm vạn đôla?" Sergey Brin trừng to mắt kinh ngạc nói.
+
+ 
+
+ Trương Thần bên cạnh ngồi ở trên bàn làm việc, buông lỏng nói; "Không, không phải cho các ngươi một trăm vạn, là ta cầm một trăm vạn ra cùng các ngươi cùng một chỗ vận doanh một công ty."
+
+ 
+
+ Sergey Brin cùng Larry Page liếc nhau, Larry Page lắp bắp nói; "Nếu như ngươi đối Pagerank cảm thấy hứng thú, chúng ta hoàn toàn có thể dùng một trăm vạn Mĩ kim bán cho ngươi."
+
+ 
+
+ Trương Thần cười ha ha nói; "Các ngươi pagerank không đáng tiền, chân chính đáng tiền chính là bọn ngươi hai người, ta không phải đầu tư cho hạng kỹ thuật này, mà là đầu tư cho các ngươi."
+
+ 
+
+ Sergey Brin có chút không phục, "pagerank là hiện tại tốt nhất công cụ tìm kiếm phép tính, làm sao lại không đáng tiền? Không nghĩ tới ngươi cùng Jerry Dương đồng dạng không có ánh mắt."
+
+ 
+
+ Trương Thần ném cho Sergey Brin một phần độc quyền nói rõ; "Các ngươi độc quyền sở dĩ còn không có thu hoạch được thông qua, là bởi vì đã có cùng loại độc quyền, đây là hai tuần trước độc quyền cục vừa mới thông qua một hạng độc quyền, các ngươi nhìn một chút."
+
+ 
+
+ Larry Page cùng Sergey Brin nửa tin nửa ngờ, cầm qua phần này độc quyền nói rõ chăm chú nhìn lại.
+
+ 
+
+ "R obinLi? Giống như nghe nói qua." Sergey Brin nghĩ nghĩ.
+
+ 
+
+ Larry Page cắm đầu nhìn độc quyền nói rõ, đột nhiên sắc mặt biến đổi lớn, Sergey Brin nhìn thấy cơ hữu tốt sắc mặt, cũng chăm chú nhìn lại.
+
+ 
+
+ "Cái này độc quyền xin người ý nghĩ rất vượt mức quy định." Hai người liếc nhau, độc quyền nói rõ sẽ không nói quá kỹ càng, nhưng cũng sẽ trình bày cơ bản nguyên lý, cái này R obin mặc dù sử dụng chính là khác biệt kỹ thuật, nhưng từ đạt tới hiệu quả nhìn, đối phương công cụ tìm kiếm đồng dạng có thể làm được đối kết quả tìm kiếm dựa theo được hoan nghênh trình độ tiến hành bài vị.
+
+ 
+
+ Xung đột nhau.
+
+ 
+
+ Nhưng ngay cả như vậy, hai người cũng không có uể oải, không lọt vào mắt Trương Thần tồn tại, bắt đầu nghiên cứu phần này độc quyền bên trong nâng lên phép tính.
+
+ 
+
+ Thật lâu, Larry Page trên mặt lộ ra thần sắc kiêu ngạo; "Từ độc quyền nói rõ bên trên nhìn, hắn dùng cùng chúng ta không phải một loại phép tính."
+
+ 
+
+ Trương Thần gật đầu; "ESP phải giải quyết là văn kiện cùng lục soát từ mấu chốt tương quan tính. R obin nói lên phương pháp là, ngoại trừ văn kiện bản thân đối từ mấu chốt trích dẫn bên ngoài, còn cần cân nhắc đảo ngược kết nối bên trong từ mấu chốt. Mà các ngươi PageRank là cân nhắc website tầm quan trọng một cái phương pháp, chỉ hướng một cái website kết nối càng nhiều, mà những này kết nối bản thân quyền trọng càng cao, như vậy cái này bị chỉ hướng website tầm quan trọng cùng PageRank liền càng cao. Nhưng vô luận như thế nào, các ngươi đều là từ siêu kết nối phân tích tay tiến hành khai phát, mặc dù sử dụng phép tính khác biệt, nhưng tương tự tính vẫn rất lớn."
+
+ 
+
+ Sergey Brin kỳ quái nhìn xem Trương Thần; "Ngươi có thể xem hiểu chúng ta phép tính?"
+
+ 
+
+ Trương Thần nhíu nhíu mày; "Mặc dù ta không phải Học CS, nhưng cũng coi là toán học kẻ yêu thích, không viết ra được mà tính pháp luật, nghiên cứu một chút có thể xem hiểu vẫn là rất bình thường a?"
+
+ 
+
+ Sergey Brin buông buông tay; "Thật sự là lãng phí, thân là đầu tư công ty lão bản, kỳ thật chỉ cần sẽ mười trong vòng thêm phép trừ là đủ rồi."
+
+ 
+
+ Larry Page nghĩ nghĩ; "Không giống, còn là không giống nhau, đây là hai loại hoàn toàn khác biệt phép tính. Chúng ta là cầu Mark ov chuyển di xác suất ma trận, thông qua thay đổi cầu nên ma trận đứng đầu đặc thù giá trị đồng thời tại ma trận bên trong dẫn vào giảm dần hệ số, tăng lên PageRank phân tích hạn, làm số không liên nhập giao diện cũng có thể có một cái PageRank trị số. Mà đối phương phép tính, xxxxxxx "
+
+ 
+
+ Loại sách này ngốc tử hoàn toàn không có cách nào câu thông, cho tới kỹ thuật liền bắt đầu thao thao bất tuyệt, khó trách Tô Chước Cừ không nguyện ý cùng mình cùng đi gặp bọn họ, đoán chừng là bị phiền thấu.
+
+ 
+
+ Trương Thần ôm ấp hai tay; "Tốt a, tốt a, các ngươi nói đều đúng, nhưng ở thương nghiệp góc độ bên trên, ngươi không thể không thừa nhận, giữa hai bên chênh lệch cũng không lớn."
+
+ 
+
+ Sergey Brin lại bắt đầu tranh luận; "Làm sao có thể chênh lệch không lớn? Ngươi đến cùng xem hiểu không có? Hiệu suất của chúng ta cao hơn được nhiều, dù là có hải lượng số liệu, cũng có thể rất dễ dàng tại song hành dàn khung hạ thực hiện, ba lạp ba lạp lốp bốp. . ."
+
+ 
+
+ Trương Thần bị làm cho đau đầu, khoát khoát tay; "Ngừng ngừng ngừng, ta chỉ là muốn nói cho các ngươi, nếu như ta chỉ là muốn làm một cái thay thế Yahoo lục soát công ty, hoàn toàn có thể Hoa mấy chục vạn Mĩ kim mua xuống cái này độc quyền, sau đó tìm người chuyên nghiệp đến vận doanh, khả năng hai ba năm sau, lại sẽ là một nhà thị giá trị một tỷ đôla công ty."
+
+ 
+
+ Sergey Brin nháy mắt mấy cái, "Vậy ngươi vì cái gì không làm như vậy?"
+
+ 
+
+ Trương Thần nhún nhún vai; "Ngươi không cảm thấy hiện tại Silicon Valley quá nhàm chán sao?"
+
+ 
+
+ "Nhàm chán?" Hai người hai mặt nhìn nhau.
+
+ 
+
+ "Đúng, chính là nhàm chán, tất cả công ty lớn đều là một cái dạng, vô luận là Apple, Yahoo vẫn là AOL, còn bao gồm hiện tại WebVan, trên bản chất đều là truyền thống ngành nghề. Bọn hắn không coi trọng kỹ thuật, cũng không nhìn trọng thương mới, duy nhất xem trọng, chính là làm sao có thể từ người đầu tư trong tay lừa gạt ra tiền nhiều hơn, a, đúng, còn có chính là làm sao có thể lừa gạt càng nhiều phổ thông người sử dụng sử dụng bọn hắn kia như là « vĩnh viễn Batman » đồng dạng vụng về 'Phục vụ', nếu như vậy cũng có thể được xưng là phục vụ nói."
+
+ 
+
+ "Yahoo công cụ tìm kiếm cho tới bây giờ thế mà còn là thủ công tăng thêm, vì thế nuôi bốn mươi người đến thủ công tăng thêm từ mấu chốt, AOL cho đến bây giờ, tựa như một cái cỡ lớn Local Area Network, từ đầu đến cuối sợ đối thủ cạnh tranh có thể cùng hưởng bọn hắn phục vụ . Còn webvan, đây chính là một nhà lừa đảo công ty, Hoa ba trăm triệu Mĩ kim tại toàn đẹp khởi công xây dựng kho lạnh? Chẳng lẽ hắn coi là người đầu tư đều là Star Wars thời kỳ người Liên Xô sao?"
+
+ 
+
+ "Về phần Apple, HP loại này công ty, ta thực sự không hiểu bọn hắn là như thế nào có thể chịu được mình tại trong vài năm càng không ngừng đẩy ra nào không có chút nào ý mới sản phẩm? Tựa hồ bọn hắn tất cả sáng tạo cái mới đều đến từ Moore định luật không có mất đi hiệu lực."
+
+ 
+
+ "Dạng này Silicon Valley, chẳng lẽ không tẻ nhạt sao?"
+
+ 
+
+ "Cho nên, ta vẫn muốn làm một nhà công ty như vậy; Coi trọng kỹ thuật, truy cầu sáng tạo cái mới, có cracker tinh thần, mãi mãi cũng đang theo đuổi tuyến ngoài cùng khoa học kỹ thuật. Ta hi vọng nó có thể trở thành toàn bộ Silicon Valley cọc tiêu, trở thành toàn bộ internet ngành nghề cọc tiêu."
+
+ 
+
+ Larry Page trừng lớn hai mắt, Trương Thần miêu tả này tấm tiền cảnh để hắn cùng Sergey Brin đều cảm xúc bành trướng, lúc trước hắn đi thật nhiều nhà công ty đều phỏng vấn qua, chính là bởi vì đối Silicon Valley công ty lớn thất vọng, hắn mới muốn ở lại trường đương một giảng sư, Trương Thần đối với mấy cái này Silicon Valley công ty lớn đánh giá hoàn toàn nói đến trong lòng bọn họ đi.
+
+ 
+
+ Trương Thần cũng sắp bị mình biểu diễn cảm động, có thể tại Larry Page cùng Sergey Brin trước mặt trang bức, hắn cảm thấy mình đã nhanh thành trang bức Chi Vương.
+
+ 
+
+ Hai người sắc mặt ửng hồng, hô hấp dồn dập, Trương Thần không khỏi có chút dương dương đắc ý, sảng khoái a, quả nhiên trang bức khiến người khoái hoạt.
+
+ 
+
+ Sergey Brin mặc dù bình thường so Larry Page nói nhiều không ít, nhưng quan hệ của hai người bên trong, Larry Page mới là quan hệ chủ đạo người, Larry Page bình phục một chút tâm tình, "Ta gia nhập công ty của ngươi." Quay đầu hỏi Sergey Brin, "Sergey, ngươi đây?"
+
+ 
+
+ Sergey Brin sững sờ, "Ta đương nhiên cũng gia nhập, thú vị như vậy sự tình làm sao lại thiếu đi ta?"
+
+ 
+
+ Trương Thần trong lòng cuồng tiếu, anh hùng thiên hạ vào hết ta cốc bên trong vậy.
+
+ 
+
+ Các loại, bọn hắn vừa mới nói cái gì?
+
+ 
+
+ Gia nhập công ty của ta?
+
+ 
+
+ Trương Thần cứng họng mà nói; "Các ngươi nói cái gì? Gia nhập công ty của ta?"
+
+ 
+
+ Larry Page gật gật đầu, đương nhiên mà nói; "Đúng a, ngươi không phải nói muốn làm một nhà mở ra, bao dung, coi trọng kỹ thuật, có sáng tạo cái mới tinh thần công ty sao?"
+
+ 
+
+ Trương Thần cảm thấy có chút loạn, cái này mẹ nó chuyện gì xảy ra? Xào phòng xào thành chủ thuê nhà, đầu tư cổ phiếu xào thành cổ đông? Ta mẹ nó nếu là đối với mình làm Google có lòng tin, còn tìm các ngươi hai cái này ngốc hàng làm gì?

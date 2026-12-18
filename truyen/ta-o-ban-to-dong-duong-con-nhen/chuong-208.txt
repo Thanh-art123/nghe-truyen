@@ -1,0 +1,235 @@
+Chương 208: Tính toán không bỏ sót
+
+Tề Vụ Phi bắt đầu hoài nghi trước mắt Vô Cơ Tử căn bản không phải chính mình ký ức giả lập ra tới .
+
+ 
+
+ Loại này kịch bản, nằm mộng cũng nghĩ không ra tới.
+
+ 
+
+ Nhưng tổng không có khả năng là sư phụ thật chạy đến Tiên Thí viện máy móc bên trong đến rồi a?
+
+ 
+
+ Chẳng lẽ đây là Tiên Thí viện cố ý thiết kế kiểm tra đề mục, cố ý lấy ban thưởng tới dẫn dụ thí sinh phạm sai lầm?
+
+ 
+
+ Giờ phút này nếu như lòng tin kiên định thí sinh khẳng định sẽ biểu thị chính mình đối với ban thưởng không có hứng thú.
+
+ 
+
+ Nhưng Tề Vụ Phi lại không nghĩ như vậy.
+
+ 
+
+ Ngươi đường đường Tiên Thí viện, khảo cái thử còn muốn câu cá, đây cũng quá ấu trĩ đi!
+
+ 
+
+ Liền xem như câu cá, luôn luôn có mồi câu, đã dùng loại phương thức này tới dụ hoặc ta, như vậy tám thành là có cái này ban thưởng tồn tại, chỉ bất quá sẽ không như vậy mà đơn giản để ngươi được đến.
+
+ 
+
+ Hắn liền nói; "Cho dù đem xác suất tăng lên tới một phần trăm, kia cũng vẫn là rất thấp nha!"
+
+ 
+
+ "Đích thật là có chút thấp." Vô Cơ Tử nói, "Nhưng mà, ta lúc đầu chẳng những nhìn phương án của bọn hắn, còn trộm mấy trương bản vẽ ra tới, lặng lẽ sửa đổi mấy nơi, về sau lại cho đưa trở về, cho nên cái này hệ thống bên trong có một cái che giấu bug."
+
+ 
+
+ "Cái gì bug?"
+
+ 
+
+ "Nếu như ngươi tại kiểm tra phía trước nghiêm túc nghe qua giám khảo tuyên bố quy tắc, vậy ngươi hẳn phải biết, thiên kiếp mô phỏng kiểm tra một khi bắt đầu, ngươi không thể giữa đường bất cứ lúc nào lấy bất luận cái gì phương thức bổ sung ngươi pháp lực, nếu máy móc phát hiện ngươi sử dụng thuốc hoặc là pháp bảo, liền sẽ phán định ngươi gian lận.
+
+ 
+
+ Theo thiên kiếp máy mô phỏng cấu tạo tới nói, nó ngăn cách âm dương, tự thành không gian, theo trên căn bản ngăn chặn theo ngoại bộ thu hoạch năng lượng khả năng. Ở đây ngươi pháp lực sẽ chỉ tiêu hao, không cách nào tự nhiên khôi phục.
+
+ 
+
+ Nhưng tu hành bên trong luôn có một ít phương pháp, đã không cần thuốc cùng phù chú trợ giúp, cũng không cần hấp thu thiên địa linh khí liền có thể ở một mức độ nào đó bổ sung chính mình tiêu hao pháp lực.
+
+ 
+
+ Thiên kiếp mô phỏng hệ thống đầy đủ suy tính các loại tình huống, vì bảo đảm công bằng, nó giả thiết một cái quy tắc, nếu nó phát hiện ngươi pháp lực có khôi phục dấu hiệu, lại không cách nào phán định ngươi tại gian lận, liền sẽ đem trước đó số liệu toàn bộ biến mất, một lần nữa bắt đầu lại kiểm tra.
+
+ 
+
+ Ngươi bây giờ biết cái này bug là cái gì chưa?"
+
+ 
+
+ Tề Vụ Phi trong lòng lập tức lượng qua một tia chớp, mừng rỡ nói
+
+ 
+
+ "Ta hiểu được, chỉ cần ta tại kiểm tra một khắc cuối cùng khôi phục pháp lực, hệ thống liền sẽ khởi động lại, mà mỗi lần khởi động lại lúc sau ta liền muốn từ đầu tới một lần. Mặc dù thành tích cuộc thi là dựa theo một lần cuối cùng hoàn thành kiểm tra kết quả tới thống kê, nhưng hệ thống bên trong ban thưởng chương trình thiết kế xác suất lại là dựa theo ta tham gia kiểm tra số lần mà tính .
+
+ 
+
+ Cứ như vậy chỉ cần khởi động lại số lần nhiều, xác suất liền sẽ không ngừng tăng lên. Hiện tại lấy được thưởng xác suất là một phần trăm, nếu ta làm hệ thống khởi động lại một trăm lần, ta hoàn chỉnh tham gia một trăm lần kiểm tra, là có thể đem xác suất tăng lên tới một trăm phần trăm!"
+
+ 
+
+ Vô Cơ Tử mỉm cười gật đầu; "Ngươi cái ngốc nghếch còn không tính đần."
+
+ 
+
+ Vừa nghe đến câu này mang theo dày đặc khẩu âm lời nói, Tề Vụ Phi đột nhiên cảm thấy không hiểu thân thiết, kém chút nước mắt đến rơi xuống.
+
+ 
+
+ "Sư phụ.."
+
+ 
+
+ Tề Vụ Phi cảm thấy loại này bug cũng đích xác chỉ có chính mình sư phụ có thể nghĩ ra đến, hơn nữa này bug tựa hồ chính là vì hắn đo thân mà làm .
+
+ 
+
+ Muốn sử dụng cái này bug, ngươi đầu tiên đến có một cái có thể giúp ngươi khôi phục pháp lực bảo vật, mà bảo vật này còn có thể lừa qua Thiên Khoa viện cùng Tiên Thí viện tầng tầng kiểm tra, bị ngươi đưa đến thiên kiếp máy mô phỏng bên trong, đồng thời tại thiên kiếp máy mô phỏng ngăn cách âm dương hoàn cảnh hạ còn có thể sử dụng.
+
+ 
+
+ Hắn không biết thiên hạ có bao nhiêu bảo vật như vậy, nhưng số lượng nhất định không nhiều, mà vừa lúc hắn trên cổ liền mang theo một cái.
+
+ 
+
+ Nhưng thẳng đến lúc này, Tề Vụ Phi vẫn như cũ không dám khinh thường.
+
+ 
+
+ Này sẽ sẽ không là Tiên Thí viện vì tìm kiếm loại này bảo bối mà cố ý thiết trí hướng dẫn tính chương trình?
+
+ 
+
+ Hắn nhớ tới Thiên đình ném Chiếu Yêu kính sự tình, không thể không cẩn thận a!
+
+ 
+
+ Nhưng có thể trộm đi Chiếu Yêu kính, như thế nào cũng phải Thiên Tiên trở lên đi!
+
+ 
+
+ Nghe nói Lý Tĩnh cùng Dương Tiễn đồng thời tại tràng, tăng thêm trực nhật Công tào, Nam Thiên môn thủ vệ, cũng không có đem kia trộm tấm gương tặc bắt lại.
+
+ 
+
+ Tại những này tham gia Nhân Tiên kiểm tra thí sinh bên trong tìm Chiếu Yêu kính, tựa như cảnh sát ném đi thương đi vườn trẻ bên trong tìm, quá không hợp lý.
+
+ 
+
+ "Sư phụ, ngươi tại sao lại ở chỗ này?" Tề Vụ Phi hỏi dò.
+
+ 
+
+ Vô Cơ Tử nói; "Ngươi thấy ta cũng không phải là ta chân thân, mà là ta lưu tại máy móc bên trong một tia thần niệm. Ta ở chỗ này chờ ngươi, chính là muốn nói cho ngươi cái này bug."
+
+ 
+
+ Tề Vụ Phi nói; "Không đúng, thiên kiếp máy mô phỏng có rất nhiều đài, làm sao ngươi biết ta dùng cái nào máy? Tổng không có khả năng tại mỗi máy bên trên đều lưu lại một tia thần niệm a?"
+
+ 
+
+ Vô Cơ Tử cười nói; "Đừng quên vi sư nghề cũ, nếu là liền ngươi đi đâu thai cơ tử đều coi không ra, ta còn có thể làm ngươi nhóc con sư phụ?"
+
+ 
+
+ "Nếu là tính ra, vậy ngươi nhất định biết ta giờ phút này trong lòng nghi hoặc cùng lo lắng, ngươi có thể hay không nói một cái không tại ta ký ức bên trong, nhưng là lại có thể để cho ta xác nhận ngài thân phận sự tình đâu?"
+
+ 
+
+ "Ừm, ta liền biết ngươi sẽ đến một chiêu này. Tốt a, ngươi cảm thấy bằng ngươi năng lực cùng Bàn Ti lĩnh thượng trận pháp, thật có thể gánh vác được Hóa Hình đan nghịch thiên chi lực mang đến thiên kiếp?"
+
+ 
+
+ Tề Vụ Phi giật mình trong lòng.
+
+ 
+
+ Thật đúng là a!
+
+ 
+
+ Cuối cùng thành đan một khắc này, hắn rõ ràng cảm thấy không có gì sánh kịp nguy cơ, đã lấy ra hết thảy pháp bảo chuẩn bị ngạnh kháng, cuối cùng nguy cơ lại biến mất.
+
+ 
+
+ "Kia thật là thiên kiếp?"
+
+ 
+
+ "Cái gọi là thiên kiếp, cũng không phải là người tu hành độc hữu. Hết thảy nghịch thiên chuyến đi, đều sẽ tao ngộ thiên phạt. Tu hành như thế, luyện đan cũng là như thế."
+
+ 
+
+ "Nhưng là bây giờ không phải đã không có thiên kiếp sao?"
+
+ 
+
+ "Vô Lượng Công Đức bia đích thật là thăng bằng Thiên đạo, nhưng nó trọng yếu nhất công năng là sử dụng công đức tập trung tới điều tiết lượng kiếp.
+
+ 
+
+ Cái gọi là lượng kiếp, là sinh mệnh bản thân tồn tại đối ứng Thiên đạo sở có nghịch thiên ý nghĩa. Đối với Thiên đạo mà nói, sinh mệnh lẽ ra không nên tồn tại, huống chi còn muốn tu tiên mưu toan trường sinh. Cho nên mỗi qua một đoạn thời gian, sinh mệnh đối với vũ trụ phá hư hình thành phụ năng lượng tích lũy liền sẽ lấy kiếp nạn hình thức buông xuống.
+
+ 
+
+ Lượng kiếp buông xuống, thần tiên khó thoát.
+
+ 
+
+ Vô Lượng Công Đức bia chính là mượn dùng tam giới công đức tới cân bằng Thiên đạo, trì hoãn lượng kiếp buông xuống. Đối với tu hành cá thể, nó chỉ có thể trợ giúp những cái đó giao nộp công đức thuế người trừ khử thiên kiếp, nếu là không có giao nộp qua thuế, Công Đức bia bên trên vô danh hạng người, đã đến giờ, thiên kiếp đồng dạng sẽ tiến đến."
+
+ 
+
+ "Thì ra là thế!"
+
+ 
+
+ Tề Vụ Phi lại không nghi hoặc, quỳ xuống tới dập đầu liền bái.
+
+ 
+
+ "Sư phụ, thật là ngươi! Ngươi bây giờ ở đâu? Đồ nhi rất nhớ ngươi!"
+
+ 
+
+ "Hừ! Ngươi là muốn ta, vẫn là muốn ta lấy đi kia trương bàn?"
+
+ 
+
+ Tề Vụ Phi hắc hắc hắc cười nói; "Đương nhiên là muốn sư phụ. Sư phụ ngài khi nào trở về Hoàng Hoa quan?"
+
+ 
+
+ Vô Cơ Tử nói; "Vi sư còn có chuyện trọng yếu hơn muốn làm, tạm thời sẽ không trở về. Hơn nữa ta trở về đối với ngươi cũng không có cái gì chỗ tốt. Đây là tốt nhất thời đại, cũng là xấu nhất thời đại. Vi sư cũng chỉ có thể giúp ngươi tới đây, về sau phải nhờ vào chính ngươi."
+
+ 
+
+ "Sư phụ, kia đồ nhi kế tiếp nên làm cái gì?"
+
+ 
+
+ "Người sống một đời, đều có mệnh số, có nhiều thứ vi sư cũng coi như không rõ, ngươi cứ dựa theo chính ngươi bản tâm đi làm đi. Từ nay về sau Hoàng Hoa quan chính là ngươi, núi bên trên hết thảy đều từ chính ngươi làm chủ, không cần cân nhắc ta ý nghĩ."
+
+ 
+
+ Sau khi nói đến đây, Vô Cơ Tử thân ảnh bỗng nhiên trở nên phai nhạt.
+
+ 
+
+ Tề Vụ Phi biết sư phụ một tia thần niệm sắp tiêu tán, vội la lên; "Sư phụ, đồ nhi còn có rất nhiều mê hoặc.."
+
+ 
+
+ Hắn nói còn chưa nói xong, Vô Cơ Tử cũng chỉ còn lại có một cái nhàn nhạt hư ảnh. Không trung truyền đến hắn mờ mịt thanh âm
+
+ 
+
+ "Thiên phát sát cơ, di tinh dịch tú, địa phát sát cơ, long xà khởi lục, nhân phát sát cơ, thiên địa phản phục, thiên nhân hợp phát, vạn hóa định cơ.. Đại biến sắp tới, tự giải quyết cho tốt. Nhớ kỹ, ngươi là ngươi, ngày là ngày, ngươi không phải ngày, ngày không phải ngươi, ngày chưa chắc là ngày, ngươi cũng chưa hẳn là ngươi.."
