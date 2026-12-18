@@ -1,0 +1,53 @@
+Chương 209: Tính toán bản chất (hạ)
+
+Dương Lâm ha ha cười cười, nói ra; "Đây là sách vở bên trên về máy vi tính định nghĩa. Nhưng là trong mắt của ta, loại này định nghĩa thật sự là quá mức cứng nhắc rồi. Cái gì gọi là máy vi tính, máy vi tính bản chất chính là một cái bộ cộng (vẻn vẹn sẽ 1+1) cùng một cái máy vận chuyển."
+
+ Mọi người không khỏi hơi sững sờ.
+
+ Dương Lâm nói; "Phép trừ dùng bổ mã thêm, phép nhân nhiều lần tính toán, phép chia chuyển thừa phương pháp, đây là tính toán;8 vị một Bytes, 128 cái ASCII mã, con số là được chữ cái; chữ cái tổ từ đơn từ đơn làm chỉ lệnh, số có thể đại biểu chỉ lệnh cũng có thể đại biểu tính toán bộ kiện, chỉ lệnh có thao tác mã cùng thao tác số, chỉ huy bộ cộng thao tác số, cái này là tổng hợp."
+
+ "Hình vẽ RGB Tam Nguyên sắc 256 tro độ, thanh âm 44. 1kHz thu thập mẫu, chữ Hán hai Bytes unicode. Vì vậy chúng ta thường xuyên nghe được thanh âm tựu biến thành số nhị phân 01 code. Đã có những..này, ta liền có thể dùng vi điều khiển khống chế LED màn hình, ta truyền 1 ngươi tựu sáng, đây là chốt mở. Đem làm ta 128*64 cái tinh thể lỏng cùng một chỗ, đây là 128*64 LCD."
+
+ "Như thế nào sự thật ma trận chữ số mấy chữ này? Như thế nào sử dụng bàn phím quét A cái chữ này mẫu? Như thế nào mở ra WIFI module? Viết như thế nào khu động? Đây đều là ngôn ngữ C đang làm đấy. Cái này là khu động."
+
+ "Khu động đi ra, Processor (bộ vi xử lý) sửa làm sao phân phối thời gian, bộ nhớ như thế nào chiếm dụng, ổ cứng HDD bộ nhớ cache làm sao chia, tiến trình khi nào dùng, bên ngoài thiết khu động xử lý như thế nào, vân..vân, những..này viết xong tựu là giản dị thao tác hệ thống."
+
+ "Màn hình có thể tùy ý cho thấy, âm hưởng có thể tùy ý vang lên, có OS làm tầng dưới chót chèo chống rồi, sau đó ta lại để cho màn hình biểu hiện một bả súng, ta định nghĩa nó vì một cái vật thể, định nghĩa một ít thao tác, ví dụ như bóp cò. Lại định nghĩa một ít nhân vật, tràng cảnh, định nghĩa theo một qui tắc, cái này là CS. Tại đây súng chỉ là một cái súng, ta sẽ không đi quản nó như thế nào vẽ như thế nào lộ ra. Ta chỉ muốn biết hắn là một thứ gì. Ta có thể dùng nó. Cái này là mặt hướng đối tượng lập trình."
+
+ Dương Lâm không nhanh không chậm nói lấy, toàn bộ phòng họp tĩnh được cây kim rơi cũng nghe tiếng, thanh âm của hắn lại phảng phất mang theo một loại kỳ lạ vận luật, mặc dù nói đều là mọi người đều biết một ít trụ cột. Nhưng kết hợp với vừa rồi cái kia phần ma trận ngôn ngữ tư liệu, tất cả mọi người có loại thể hồ quán đỉnh cảm giác. (chả hiểu cái nào cả thiệt là "trụ cột" quá đi =. =)
+
+ Dương Lâm dừng một chút. Tiếp tục nói; "Theo máy vi tính sinh ra đời mới bắt đầu đến bây giờ, chúng ta mà biện thành ghi sở hữu tất cả chương trình tính toán quá trình tựu là đang không ngừng mà làm toán học đề, dù cho cái gọi là biên soạn trò chơi. Thì ra là đem trò chơi quy tắc cùng trò chơi hiệu quả chuyển hóa làm toán học đề."
+
+ "Trên máy vi tính FPS trò chơi bản chất hoạt động tựu là càng không ngừng cầu ba chiều 3D tọa tiêu hệ ở dưới hình đa diện trải qua biến hóa về sau tại 2D mặt bằng bên trên hình chiếu, càng không ngừng phán đoán hơn hai mặt thể phải chăng lẫn nhau trọng điệp. Cùng với càng không ngừng tìm kiếm hai cái đỉnh ở giữa ngắn nhất đường nhỏ, cuối cùng đạt tới lại để cho quái vật vọt tới trước mặt ngươi cắn ngươi một ngụm mục đích. Không ngớt trò chơi như thế, mặt khác Software cũng đều không sai biệt lắm. Từng cái chi tiết, tỉ mĩ đều là nào đó toán học đề. Chúng ta xem mạng lưới *internet trang web đỉnh màu xanh da trời hướng dẫn đầu bối cảnh, tựu là CSS miêu tả một cái xanh nhạt đến xanh đậm thay đổi dần. Thay đổi dần là chuyện gì xảy ra đâu này? Cho ra hai cái con số phân biệt đại biểu hai loại nhan sắc. Cùng với đệ tam cái đo đếm chữ đại biểu một khoảng cách, cầu một loạt nhan sắc trị số cùng với thứ tự, khiến cho cái này đoạn trong khoảng cách hai loại liền nhau nhan sắc ở giữa biến hóa nhỏ nhất."
+
+ "Cho nên nói. Hết thảy lập trình ngôn ngữ cuối cùng đều chỉ có thể làm toán học đề, căn cứ quy định sẵn số liệu, tính ra một cái khác chút ít số liệu, tính ra càng nhiều nữa số liệu, sau đó tồn trữ, gửi đi hoặc là hiện ra tính toán số liệu."
+
+ "Nhưng là đối với trí tuệ nhân tạo mà nói, bên trong rất nhiều có kỹ thuật đều cần dùng đến tùy cơ hội tính toán cùng quyết sách, cái đó và máy vi tính dựa theo trước chương trình làm từng bước vận hành tạo thành mâu thuẫn. Trước mắt chúng ta thường dùng căn cứ vào C/C++ rand các loại hàm số thực hiện tùy cơ hội tính toán quyết sách, đương nhiên cũng có bộ thư viện Boost có thể thực hiện các loại ngụy tùy cơ hội, nhưng những..này hàm số ứng dụng phạm vi phi thường có hạn, thuộc về cực kỳ sơ cấp trí tuệ nhân tạo hàm số ngôn ngữ. Chính là bởi vì như thế, ta một mực đang tự hỏi, có thể hay không xếp đặt thiết kế ra một cái hoàn toàn mới máy vi tính ngôn ngữ, có thể làm cho những cái..kia bình thường lập trình viên cũng có thể xếp đặt thiết kế ra có đủ trí tuệ nhân tạo công năng chương trình, đây chính là ta xếp đặt thiết kế ma trận ngôn ngữ ước nguyện ban đầu."
+
+ "Bởi vậy, tại ma trận ngôn ngữ ở bên trong, ta gia nhập rất nhiều hoàn toàn mới mơ hồ phép tính hàm số, hơn nữa khiến cho máy vi tính tại quyết sách trong quá trình thực hiện cùng loại với mơ hồ quyết sách năng lực. Như vậy trải qua, dù cho bình thường lập trình viên, cũng có thể thông qua ma trận ngôn ngữ hoàn thành trí tuệ nhân tạo Software xếp đặt thiết kế công tác. Càng quan trọng hơn là, cái này ma trận ngôn ngữ khai phát công cụ là vì chúng ta MatrixOS lượng thân đặt hàng đấy, thông qua nó xếp đặt thiết kế chương trình có thể cùng chúng ta MatrixOS thao tác hệ thống hoàn mỹ kiêm dung."
+
+ Dương Lâm một hơi nói xong, bưng lên nước trà uống một ngụm, nhìn xem trong phòng họp mọi người mỉm cười nói; "Tốt rồi, hiện tại mọi người còn có cái gì nghi vấn sao?"
+
+ Mọi người không khỏi hai mặt nhìn nhau, đều có thể chứng kiến từng người trong mắt khiếp sợ vẻ mặt, chẳng ai ngờ rằng, Dương Lâm rõ ràng có thể xếp đặt thiết kế ra như vậy một cái ngôn ngữ đi ra.
+
+ Muốn biết trước khi MatrixOS có thể vẫn luôn là Dương Lâm độc lập hoàn thành đấy, cho tới bây giờ, cái này thao tác hệ thống nội sử dụng phép tính đều nắm giữ ở Dương Lâm trong tay, không có người biết rõ hắn rốt cuộc là như thế nào tại một cái Software bên trên thực hiện cao như thế nhân cách hoá độ đấy.
+
+ Nhưng hiện tại, Dương Lâm lại đem những..này phép tính bí mật công bố ra, hơn nữa độc lập xếp đặt thiết kế ra một cái thành hệ thống máy vi tính ngôn ngữ, cái này đối với toàn bộ máy vi tính sản nghiệp giới, đều có thể nói là một cái mang tính cách mạng sự kiện, ý nghĩa nghĩa không thua gì đẩy ra Mix tập lệnh cùng MatrixOS thao tác hệ thống.
+
+ Càng quan trọng hơn là, đã có như vậy một cái ngôn ngữ, liền bổ túc ma trận chữ số lớn nhất chỗ yếu, từ ngày hôm nay, ma trận chữ số đem nắm giữ trí tuệ nhân tạo trọng yếu nhất kỹ thuật.
+
+ Vô luận cái nào internet công ty, muốn khai phát ra trí tuệ nhân tạo Software, nhất định phải cùng với ma trận chữ số hợp tác.
+
+ Ma trận chữ số đem vì này nhà công ty cung cấp theo tập lệnh, Compiler (trình biên dịch), Chip, thao tác hệ thống lại đến chương trình xếp đặt thiết kế ngôn ngữ phục vụ kiểu hoàng đế.
+
+ Từ nay về sau, trừ phi cái nào đó quốc gia chọn dùng mậu dịch bảo hộ thủ đoạn để đối phó ma trận chữ số, nếu không, không có bất kỳ công ty có thể ngăn ở ma trận chữ số nhất phi trùng thiên bộ pháp, dù cho Microsoft, IBM, Intel liên hợp lại đều không được!
+
+ Trong phòng họp tiếng vỗ tay vang lên, do nhỏ đến lớn, không có người tận lực vỗ tay, cái này thuần túy là mọi người phát ra từ nội tâm một loại cảm xúc bên trên biểu đạt.
+
+ Bọn hắn dùng tiếng vỗ tay hướng Dương Lâm gửi lời chào, người trẻ tuổi này chỉ dùng không đến hai năm thời gian, liền đem một nhà công ty theo một cái nho nhỏ Software công ty, phát triển cho tới bây giờ kéo dài qua internet thượng du dây chuyền sản nghiệp một nhà cỡ lớn công ty.
+
+ Tuy nhiên này nhà công ty còn ở vào ấu sinh kỳ, vô luận vốn liếng vẫn là nhân mạch đều không thể cùng những cái..kia chính thức Cự Đầu chống lại, nhưng mọi người có lý do chờ mong, ma trận chữ số tương lai chính là Apple, Google cái kia một cấp bậc siêu cấp công ty.
+
+ Hơn nữa đối với mọi người đang ngồi người mà nói, có thể cùng Dương Lâm cùng một chỗ cộng đồng khai sáng như vậy một cái truyền kỳ, đối với bọn họ mà nói tựu là vinh hạnh lớn nhất.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

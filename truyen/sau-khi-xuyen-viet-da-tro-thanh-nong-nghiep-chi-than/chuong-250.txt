@@ -1,0 +1,135 @@
+Chương 148: Phá giải giả thuyết Riemann (1)
+
+Chương 148; Phá giải giả thuyết Riemann (1)
+
+Trương Khải nghe thấy Khâu Thành Đồng giáo sư trò chuyện dậy rồi một đạo trên quốc tế còn không có phá giải toán học nan đề —— lãng đạo Sieger 0 điểm suy đoán, không khỏi nhấc lên hứng thú nồng hậu.
+
+Khâu Thành Đồng giáo sư đang cùng các đệ tử nhiệt liệt địa nghiên cứu thảo luận nhìn về lãng đạo Sieger 0 điểm phỏng đoán nghiên cứu ý nghĩ, bọn hắn ngồi xổm trên mặt đất, dùng phấn viết tại trên đất trống tô tô vẽ vẽ, thảo luận đặc biệt khởi kình.
+
+Nhưng mà, Trương Khải Việt nghe việt cảm thấy không thích hợp, lông mày dần dần khóa chặt.
+
+Cuối cùng, hắn nhịn không được mở miệng nói; "Đồi giáo sư, các vị học trưởng học tỷ, ta nghĩ chúng ta nghiên cứu phương hướng có thể có chút lệch lạc."
+
+Tiếng nói của hắn vừa dứt, hiện trường trong nháy mắt yên tĩnh trở lại.
+
+Một lát sau, một tên đệ tử mang theo khinh thường nét mặt nói ra; "Nha, ngươi ngược lại là nói một chút, chúng ta ở đâu lệch? Ngươi có phải hay không Viện Nghiên cứu Toán học tiến sĩ a, có bực này cao kiến?"
+
+Trương Khải thoáng có chút căng thẳng, nhưng vẫn là lấy dũng khí trả lời; "Ta không phải Viện Nghiên cứu Toán học tiến sĩ, ta là năm nay vừa tới Đại học Yến Kinh báo danh sinh viên năm nhất."
+
+Này vừa nói, hiện trường một mảnh xôn xao.
+
+Một người đệ tử khác cười lạnh một tiếng; "Sinh viên năm nhất? Còn là sinh vật học viện? Ngươi có phải hay không cảm thấy mình thiên phú dị bẩm, năng lực tại toán học lĩnh vực chỉ điểm giang sơn?"
+
+Chung quanh các đệ tử sôi nổi phụ họa, các loại châm chọc khiêu khích bên tai không dứt.
+
+Trương Khải không nói, hắn nhìn thoáng qua Khâu Thành Đồng giáo sư, phát hiện giáo sư cũng không có tượng các đệ tử đối với hắn như vậy tỏ vẻ khinh thường, chỉ là mang theo hoài nghi cùng xem kỹ ánh mắt nhìn hắn.
+
+Nhưng này trầm mặc thái độ, ở những người khác nhìn tới, không thể nghi ngờ cũng là không coi trọng Trương Khải biểu hiện.
+
+Trương Khải hít sâu một hơi, nỗ lực để cho mình trấn định lại, nói ra; "Các học trưởng học tỷ, ta biết thân phận của ta bây giờ để mọi người cảm thấy ta không có tư cách tham dự dạng này thảo luận.
+
+Nhưng đối với lãng đạo Sieger 0 điểm suy đoán, ta trong khoảng thời gian này chính mình cũng có một chút nghiên cứu cùng tự hỏi."
+
+"Ha ha, ngươi một sinh học viện tân sinh, nói mình nghiên cứu toán học nan đề, ai tin a?" Một tên đệ tử ngắt lời hắn.
+
+"Ngươi không phải là trong truyền thuyết 'Dân khoa' a?" Còn có một cái đệ tử, ngẩng đầu cảnh giác nhìn hắn.
+
+Trương Khải cắn môi một cái, tiếp tục nói; "Chúng ta vẫn luôn đem trọng điểm đặt ở phức tạp hàm số tính toán cùng lý thuyết suy luận bên trên, không để ý đến một tối vấn đề cơ bản, kia chính là cái này phỏng đoán tiền đề giả thiết là có hay không hoàn toàn hợp lý.
+
+Chúng ta có phải hay không nên lại lần nữa xem kỹ một chút những thứ này giả thiết, mà không phải một vị địa dựa theo hiện hữu ý nghĩ đi đẩy vào."
+
+"Hừ, nói ngược lại là nhẹ nhàng linh hoạt.
+
+Ngươi nghĩ rằng chúng ta không có suy nghĩ qua những thứ này sao?" Lại một tên đệ tử phản bác.
+
+Trương Khải không có lùi bước; "Có lẽ là ta mạo muội, nhưng ta thật sự cảm giác phải chúng ta không thể bị cố hữu tư duy hình thức trói buộc.
+
+Chúng ta nên nếm thử từ khác nhau góc độ đi tự hỏi vấn đề này."
+
+Lúc này, Khâu Thành Đồng giáo sư cuối cùng mở miệng; "Vị bạn học này, ngươi ý nghĩ vô cùng mới lạ, nhưng toán học nghiên cứu không phải chỉ dựa vào nhất thời linh cảm cùng xúc động.
+
+Ngươi có thể có dạng này dũng khí biểu đạt quan điểm của mình đáng giá khẳng định, nhưng muốn xuất ra càng mạnh mẽ hơn chứng cứ hòa luận chứng mới được."
+
+Trương Khải gật đầu một cái; "Giáo sư, ta hiểu rồi.
+
+Nhưng ta hy vọng mọi người có thể cho ta một cơ hội, để cho ta kỹ càng địa trình bày ta ý nghĩ."
+
+Các đệ tử lại là một hồi cười vang; "Ngươi trình bày? Ngươi năng lực trình bày ra vật gì có giá trị?"
+
+Trương Khải không để ý đến bọn hắn chế giễu, đi ra phía trước, cầm lấy một cái phấn viết, tại trên đất trống bắt đầu viết xuống giải đề ý nghĩ cùng một ít kỹ càng luận chứng quá trình.
+
+Tay hắn hơi có chút run rẩy, nhưng ánh mắt lại kiên định lạ thường, một bên viết suy luận công thức, một bên tiến hành giải thích.
+
+Phải biết, Trương Khải thế nhưng người xuyên việt.
+
+Ở kiếp trước hắn rất hiểu rõ, là người Hoa nhà số học Trương Ích Đường phá giải lãng đạo Sieger 0 điểm suy đoán.
+
+Đây là toán học lĩnh vực một cái vấn đề quan trọng, đơn giản mà nói nó là "Giả thuyết Riemann" Nào đó yếu hình thức, mà giả thuyết Riemann là bảy đại thế kỷ toán học nan đề một trong.
+
+Năm 2022 ngày 14 tháng 10, Trương Ích Đường tại tham gia Đại học Bắc Kinh đại New York địa khu đồng học tuyến bên trên giao lưu toạ đàm "Toán học của ta lịch trình" Lúc công khai tỏ vẻ, hắn đã hoàn thành lãng đạo Sieger 0 điểm suy đoán tương quan công việc nghiên cứu.
+
+Hắn sáng tác hơn 100 trang luận văn dự tính tại năm 2022 tháng 11 truyền đến dự sách in trang web bên trên, sau đó tại tạp chí thượng phát biểu.
+
+Nhưng mà mãi đến khi năm 2032, tức Trương Ích Đường phát biểu luận văn 10 năm về sau, quốc tế giới học thuật mới cuối cùng đã chứng minh hắn tính chính xác! Mà kiếp trước Trương Khải viện sĩ cũng là toán học kẻ yêu thích, tự nhiên hiểu được chứng minh phương pháp!
+
+Theo hắn giải thích, ban đầu còn mặt mũi tràn đầy khinh thường các đệ tử dần dần an tĩnh lại, trên mặt nét mặt thì theo trào phúng biến thành hoài nghi, lại đến kinh ngạc.
+
+Trương Khải sau khi nói xong, hiện trường lâm vào ngắn ngủi trầm mặc.
+
+Một lát sau, Khâu Thành Đồng giáo sư đi lên trước, nhìn kỹ một chút trên đất nội dung, lập tức như bị sét đánh, kinh ngạc trợn mắt há hốc mồm!
+
+Chỉ thấy hắn toàn thân run rẩy, miệng há được to đến có thể bỏ vào một quả trứng gà.
+
+"Oh My GOD, thiên tài a, thiên tài! Siêu cấp thiên tài!" Khâu Thành Đồng giáo sư kích động hô lớn, trêu đến một ít xa xa học sinh giáo sư cũng đưa tới ánh mắt kinh ngạc.
+
+Các đệ tử của hắn mặt ngơ ngác, trong đó một vị đệ tử nhịn không được hỏi; "Giáo sư, chuyện này rốt cuộc là như thế nào?"
+
+Khâu Thành Đồng giáo sư kích động đến âm thanh đều có chút biến điệu; "Ta thật là khó tỏ bày tâm tình của ta! Lãng đạo Sieger 0 điểm suy đoán bị hắn phá giải!"
+
+Vừa nói như vậy xong, hiện trường ngay lập tức dẫn tới một mảnh xôn xao.
+
+"Cái này làm sao có khả năng? Hắn chẳng qua là cái sinh viên năm nhất!" Một vị đệ tử khó có thể tin nói, trên mặt viết đầy hoài nghi.
+
+"Đúng vậy a, cái này cũng thật bất khả tư nghị." Một tên đệ tử khác phụ họa, chau mày.
+
+Khâu Thành Đồng giáo sư thấy mọi người không tin, ngay lập tức cầm lấy phấn viết trên mặt đất bắt đầu diễn toán giải thích.
+
+Theo giáo sư từng bước một suy luận, vẻ mặt của mọi người theo ban đầu hoài nghi dần dần trở nên ngưng trọng, lại đến kinh ngạc.
+
+Bản tiểu chương còn chưa xong, xin điểm kích trang kế tiếp đọc tiếp phía sau đặc sắc nội dung!
+
+Chỉ chốc lát sau, Khâu Thành Đồng giáo sư dừng lại trong tay phấn viết, lớn tiếng nói; "Hiện tại các ngươi đã hiểu đi, đây đúng là chính xác giải pháp! Vị bạn học này là hoàn toàn chính xác! Vô cùng chính xác!"
+
+Chung quanh lặng ngắt như tờ, tất cả mọi người bị bất thình lình kết quả chấn kinh đến nói không ra lời.
+
+Có đệ tử mở to hai mắt nhìn, giống như không thể tin được sự thật trước mắt; có đệ tử thì khép chặt đôi môi, lâm vào thật sâu bản thân nghĩ lại.
+
+Khâu Thành Đồng giáo sư kích động lôi kéo Trương Khải tay, không ngừng tán dương; "Đồng học, ngươi là trăm năm có một toán học kỳ tài a! Ta nguyên lai tưởng rằng, giải quyết lãng đạo Sieger 0 điểm suy đoán chí ít còn cần lại chờ đợi mười lăm năm, không ngờ rằng công tác đã bị ngươi hoàn thành!"
+
+Trương Khải khiêm tốn nói ra; "Đồi giáo sư, ta chỉ là tùy tâm mà làm."
+
+Khâu Thành Đồng giáo sư mặt đỏ lên, lớn tiếng nói; "Đồng học, ngươi biết lãng đạo Sieger 0 điểm suy đoán là khái niệm gì sao? Chứng minh suy đoán này lại ý vị như thế nào sao? Mang ý nghĩa ngươi toán học năng lực đã đạt đến Terence Tao trở lên trình độ!"
+
+Lúc này, một vị đệ tử nhịn không được mở miệng nói; "Giáo sư, thế này thì quá mức rồi, hắn sao có thể vượt qua Terence Tao? Terence Tao thế nhưng quốc tế thanh niên nhà số học đệ nhất nhân a."
+
+Khâu Thành Đồng giáo sư quay đầu, nghiêm khắc nhìn kia vị đệ tử; "Các ngươi a, luôn luôn bị cố hữu quan niệm trói buộc.
+
+Vị bạn học này ý nghĩ như thế mới lạ đặc biệt, giải pháp như thế tinh diệu, này chính là thiên tài biểu hiện! Không! Đã không thể dùng thiên tài hình dung, hắn thì là yêu nghiệt!"
+
+Một tên đệ tử khác nhỏ giọng thầm thì nói; "Thế nhưng hắn mới năm nhất, còn là sinh vật học viện."
+
+Khâu Thành Đồng giáo sư trừng mắt liếc hắn một cái; "Vậy thì thế nào? Chân chính tài hoa sẽ không bị ngành học cùng niên cấp có hạn chế!"
+
+Trương Khải cười hắc hắc, nói ra; "Đồi giáo sư, các vị học trưởng học tỷ, ta chỉ là vận khí tốt, nghĩ tới phương pháp này."
+
+Trương Khải thầm nghĩ, ta cũng không thể nói ta là người xuyên việt, nhưng thật ra là vận dụng Trương Ích Đường trí tuệ..
+
+Khâu Thành Đồng giáo sư mở to hai mắt nhìn, "Đồng học, quá độ khiêm tốn chính là kiêu ngạo! Chỉ bằng ngươi có thể giải quyết lãng đạo Sieger 0 điểm suy đoán, tất cả Đại Hạ giới toán học ngươi cũng đủ để phong vương!"
+
+Đúng lúc này, một Khâu Thành Đồng giáo sư đệ tử nhỏ giọng thầm thì; "Có bản lĩnh liền đem giả thuyết Riemann thì cùng nhau đã chứng minh.."
+
+Khâu Thành Đồng giáo sư nghe xong, lập tức giận tím mặt, đối với đệ tử của hắn nổi giận nói; "Không nên nói bậy!"
+
+Phải biết, nếu lãng đạo Sieger 0 điểm suy đoán là giới toán học Hoàng Sơn, như vậy giả thuyết Riemann chính là giới toán học Everest! Khâu Thành Đồng giáo sư thái hiểu rõ suy đoán này tầm quan trọng!
+
+Khâu Thành Đồng giáo sư suy nghĩ trong nháy mắt bay xa, nhớ lại chính mình cùng những người đồng hành nhiều năm qua tại toán học lĩnh vực thăm dò cùng đối với giả thuyết Riemann kính sợ.

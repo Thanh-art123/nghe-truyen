@@ -1,0 +1,69 @@
+Chương 98: Hỗn hợp instruction set
+
+"Cái gì?" Hồ Uy Vũ chấn động, nghi ngờ nói; "Dương tổng, ngươi đây là ý gì?"
+
+ Muốn biết instruction set cùng Compiler (trình biên dịch) là máy vi tính Chip trụ cột, mà một cái hoàn toàn mới máy vi tính Chip có thể không tại trên thị trường lấy được thành công, trụ cột ngay tại ở có thể không kiêm dung trên thị trường đại bộ phận ứng dụng Software.
+
+ Nếu như ngươi liền ứng dụng Software cũng không thể kiêm dung, như vậy tại trên thị trường mở rộng tựu không thể nào nói đến.
+
+ Long tâm trước kia lựa chọn kiêm dung MIPS, hoàn toàn tựu là phạm vào sai lầm như vậy!
+
+ Nguyên bản lần này Hồ Uy Vũ cũng đã quyết định cùng ma trận chữ số cộng đồng khai phát ARM điện thoại Chip rồi, nhưng là Dương Lâm đột nhiên đưa ra độc lập khai phát một cái instruction set, vậy thì vượt quá dự liệu của hắn rồi.
+
+ Đây không phải tự hủy Trường Thành sao?
+
+ Nếu như chọn dùng mới instruction set, cái kia Dương Lâm hao hết tâm tư theo Apple trong tay đạt được APPStore trao quyền còn có cái gì dùng? !
+
+ Không có APPStore trao quyền, ma trận chữ số MatrixOS kết quả tốt nhất thì ra là WindowsPhone kết cục.
+
+ Trên thực tế theo Hồ Uy Vũ, instruction set cũng không phải cái gì ghê gớm đồ vật, nó trên thực tế tựu là một đoạn máy vi tính chỉ lệnh mã hóa tập hợp, máy vi tính sở hữu tất cả thao tác đều là thông qua instruction set đến thực hiện đấy.
+
+ Ma trận chữ số chính mình định nghĩa một bộ instruction set không có bất kỳ thực tế ý nghĩa.
+
+ Chẳng hạn như, ngươi đã có thể dùng "+", "", "*", "/" đến định nghĩa thêm, giảm, thừa, trừ cùng cũng có thể dùng "", "+", "/", "*" đến định nghĩa thêm, giảm, thừa, trừ, đã có thể dùng viết kép chữ Hán "Nhất" đến biểu thị 1, cũng có thể dùng "Một" đến biểu thị 1.
+
+ 1+1=2, loại này thuyết minh phương thức toàn bộ thế giới đều thấy hiểu. Nhưng là nhất + nhất = nhị, cũng chỉ có người TQ mới nhìn không hiểu rồi. Mà ngươi nếu đem "" định nghĩa vì thêm, như vậy nhất nhất = nhị, cũng chỉ có chính ngươi thấy đã hiểu.
+
+ Bởi vì ngươi không cách nào làm cho toàn bộ thế giới người đi theo lối suy nghĩ của ngươi, lại để cho toàn bộ thế giới nhân dân tại hằng ngày toán học tính toán có ích "" đến biểu thị thêm, không cách nào làm cho toàn bộ thế giới trường học sách giáo khoa có ích "" đến biểu thị thêm, không cách nào làm cho đã bị chứng minh toán học công thức cùng định lý có ích "" đến biểu thị thêm.
+
+ Bởi vậy, trọng định nghĩa mới instruction set kỹ thuật bên trên độ khó gần như bằng không. Nước Mỹ cũng một lần cấm đem một mình instruction set xin vì độc quyền. Chỉ có đem làm instruction set cùng thực hiện phương pháp đem kết hợp thời điểm mới được cho phép xin độc quyền.
+
+ Ma trận chữ số nghiên cứu phát minh tự chủ instruction set CPU, tựu như cùng chúng ta tại toán học bên trên buông tha cho truyền thống số Ả Rập chữ mà sử dụng chữ Hán đi chứng minh toán học định lý, tự chủ instruction set cùng số Ả Rập chữ chỉ là tri thức vật dẫn mà không phải là tri thức bản thân, chính thức có giá trị chính là instruction set thực hiện phương pháp cùng được chứng minh toán học định lý.
+
+ Dương Lâm cười cười nói; "Hồ tổng. Ngài trước hãy nghe ta nói, nói thật. Ta cũng không muốn buông tha cho hiện hữu instruction set hệ thống đi xếp đặt thiết kế một cái hoàn toàn mới instruction set, dù sao cái này hoàn toàn tựu là làm mệt mà không có lợi, nhưng là chúng ta muốn khai phát MatrixOS có chút đặc thù. Muốn thực hiện cái này thao tác hệ thống toàn bộ công năng mà nói, hiện hữu instruction set hệ thống chỉ sợ khó có thể làm được. Cho nên ta cũng là có chút bất đắc dĩ. Hy vọng có thể theo CPU tầng dưới chót bắt đầu xếp đặt thiết kế, làm cho có thể lớn nhất hóa mà phát huy ra MatrixOS tính năng. Đương nhiên, mới instruction set cũng là muốn kiêm dung ARM hệ thống. Dù sao Software App Store là chúng ta tránh không được một cái cửa khẩu."
+
+ Hồ Uy Vũ sắc mặt lúc này mới thoáng hòa hoãn một ít, chợt hắn lại nghi ngờ nói; "Dương tổng. Ngươi nói MatrixOS rốt cuộc là một cái cái dạng gì hệ thống, như thế nào còn cần theo tầng dưới chót đi xếp đặt thiết kế một cái mới instruction set?"
+
+ Dương Lâm khẽ mĩm cười nói; "Cái này liên quan đến đến công ty buôn bán cơ mật, hiện tại chỉ sợ vẫn không thể nói. Ta chỉ có thể nói cho ngươi biết. Ta cần kiểu mới instruction set nghiêm khắc trên ý nghĩa mà nói là một cái hỗn hợp instruction set."
+
+ "Hỗn hợp instruction set?"
+
+ Hồ Uy Vũ lông mày thoáng cái nhíu lại.
+
+ Instruction set có thể chia làm phức tạp instruction set CISC, tinh giản instruction set RISC cùng với cực dài instruction set (VLIW).
+
+ Trước mắt trên thị trường máy vi tính Chip chủ yếu dùng phức tạp instruction set cùng tinh giản instruction set làm chủ, cực dài instruction set bởi vì cùng CISC cùng RISC Software App Store không kiêm dung nguyên nhân đã rất hiếm thấy, Intel Itanium, Nvidia Denver đều là hắn đại biểu.
+
+ Mà CISC cùng RISC cả hai ở giữa cạnh tranh đã tiếp tục rất nhiều năm.
+
+ Ví dụ như dùng X86 vì đại biểu phức tạp instruction set từng chỉ lệnh có thể chấp hành một số cấp thấp thao tác. Như là từ trong memory đọc, chứa đựng, cùng tính toán thao tác, toàn bộ tập trung vào chỉ một chỉ lệnh bên trong, chỉ lệnh số lượng nhiều mà phức tạp, chỉ lệnh mã hóa cách thức hỗn loạn, làm cho mã hóa khí phức tạp, dây chuyền sản xuất xếp đặt thiết kế tương đối khó khăn, chỉ lệnh bất định dài cũng mang đến chỉ lệnh xếp hợp lý phương diện thêm vào khiêu chiến, bởi vậy bỏ ra tính năng một cái giá lớn.
+
+ Mà ARM, MIPS vì đại biểu tinh giản instruction set đối với chỉ lệnh số lượng cùng tìm chỉ phương thức đều làm tinh giản, cố định chỉ lệnh chiều dài, thống nhất chỉ lệnh mã hóa cách thức, gia tốc thường dùng chỉ lệnh, dây chuyền sản xuất xếp đặt thiết kế lại càng dễ, bởi vậy hiệu suất cũng càng cao. Có một thời gian ngắn, bởi vì RISC hiệu suất cao tỉ lệ, Intel đang phát triển CISC sản phẩm tuyến đồng thời, cũng từng không thể không nghiên cứu phát minh RISC Processor (bộ vi xử lý).
+
+ Dương Lâm nói; "Hồ tổng, chắc hẳn ngươi cũng biết, hiện tại CISC instruction set đang mở mã giai đoạn bên trên đang tại hướng RISC loại chỉ lệnh chuyển hóa, đem sau đầu dây chuyền sản xuất chuyển đổi thành loại RISC hình thức. Mà theo kỹ thuật phát triển, RISC instruction set cũng đạt tới mấy trăm đầu thậm chí hơn một ngàn đầu, trên thực tế hai cái này tại cuối cùng phát triển trên đường đã trăm sông đổ về một biển rồi. Về phần ta muốn làm đấy, tựu là đẩy ra một cái chính thức dung hợp RICS, CISC cùng với VLIW hỗn hợp instruction set Chip."
+
+ Hồ Uy Vũ nhẹ gật đầu, đối với Dương Lâm mà nói không nói gì cả, hắn suy tư một lát, hỏi; "Dương tổng, nếu như ma trận chữ số cùng trung khoa Long tâm hợp tác, vậy ngươi đối với hợp tác có ý kiến gì không?"
+
+ Dương Lâm nói; "Rất đơn giản, trung khoa Long tâm nếu có ý cùng ma trận chữ số hợp tác, ma trận chữ số có thể bỏ vốn một ức đôla, trung khoa Long tâm bỏ vốn 5000 vạn đôla cùng với kỹ thuật nhập cổ phần, tất cả cầm cổ 50% thành lập một nhà hoàn toàn mới Chip xếp đặt thiết kế công ty, theo tầng dưới chót xếp đặt thiết kế bắt đầu vì MatrixOS chế tạo một cái hoàn toàn mới điện thoại Chip."
+
+ Hồ Uy Vũ sắc mặt khẽ biến đổi, cười khổ nói; "Dương tổng, hùn vốn thành lập công ty không có vấn đề, chỉ là tài chính. . ."
+
+ Hắn có chút xấu hổ.
+
+ Long tâm hai năm qua tại trên thị trường lảo đảo, chỉ có thể miễn cưỡng nuôi sống chính mình, cũng không phải ma trận chữ số lớn như vậy thổ hào, đi đâu đi tìm nhiều tiền như vậy đi.
+
+ Lần này hắn sở dĩ tìm tới tận cửa rồi, còn không phải nhìn trúng ma trận chữ số tài đại khí thô.
+
+ Dương Lâm khẽ mĩm cười nói; "Hồ tổng, trung khoa Long tâm nếu như tài chính bên trên có khó khăn mà nói, ma trận chữ số có thể xuất ra toàn bộ một ức 5000 vạn Đôla, bất quá chúng ta muốn chiếm cổ 70%."
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

@@ -1,0 +1,161 @@
+Chương 173: Thực biến hóa hàm số
+
+". . . Cuối cùng, ta muốn nói Taylor mở ra thức hơn hạng."
+
+"Taylor công thức hơn hạng Rn(x ) có thể viết thành mấy loại bất đồng hình thức."
+
+"Dạ bội kém một bậc hơn hạng; Rn(x )=o[(xx0 )^n]!"
+
+" Schlemmerch Losch hơn hạng; Rn(x )=f^(n+ 1 )[x0+Θ(xx0 )]. . ."
+
+"Joseph Louis Lagrange hơn hạng!"
+
+"AugustinLouis Cauchy hơn hạng!"
+
+"Cùng với cuối cùng, tích phân hơn hạng!"
+
+"Những thứ này hơn Hạng Định nghĩa cùng nội dung, cùng với vận toán (operation) phương thức, các ngươi nhất định phải nhớ kỹ! Kỳ cuối rất có thể sẽ thi được, muôn ngàn lần không thể lười biếng!"
+
+Có liên quan Taylor công thức năm loại hơn hạng, là so với Taylor công thức bản thân càng kinh khủng hơn tồn tại.
+
+Phần lớn trường học, coi như thi được bộ phận này nội dung, cũng chỉ hội thi khảo xét đơn giản nhất Joseph Louis Lagrange hơn hạng.
+
+Nhưng lật khắp Yến đại năm trước cao số kỳ cuối bài thi, liền sẽ phát hiện, Yến đại cao số mệnh đề tổ đám kia lão sư, hoàn toàn chính là phát điên như vậy tồn tại.
+
+Taylor công thức năm loại hơn hạng hình thức, mệnh đề tổ các thầy giáo cũng sẽ không chọn đơn giản nhất Joseph Louis Lagrange hơn hạng ra đề.
+
+Cái gì dạ bội kém một bậc hơn hạng, Schlemmerch Losch hơn hạng, như vậy tài đã ghiền mà!
+
+Bảo đảm giày vò bọn học sinh dục tiên dục tử, muốn ngừng cũng không được.
+
+Đồng thời, đối với các bạn học năng lực hiểu, là một cái cực lớn khiêu chiến.
+
+Chuông tan học vang lên, Cố Luật vừa vặn đem Taylor công thức năm loại hơn hạng hình thức kể xong.
+
+"Hạ tiết khóa làm Taylor công thức củng cố luyện tập đề mục, mọi người sau khi trở về, thật tốt tiêu hóa một chút phương diện này kiến thức. Không hiểu, có thể hỏi đồng học, cũng có thể ở vi tín bầy, hoặc là tới phòng làm việc hỏi ta."
+
+"Tốt lắm, này tiết khóa đến đây, tan lớp!"
+
+Nói xong, Cố Luật xách bao, nhanh chân đi ra phòng học.
+
+Bên trong phòng học, một vị bạn học nữ, sinh không thể yêu đem cằm để ở trên bàn.
+
+"Nhất Phỉ, ngươi làm sao vậy?" Bên cạnh một vị nữ sinh hỏi. 
+
+"Mới vừa rồi Cố lão sư nói Taylor công thức năm loại hình thức, ta nghe không hiểu. Bất quá, ta ta cảm giác yêu cao số lão sư!"
+
+"Lời này hiểu thế nào?"
+
+"Bởi vì ở người yêu trước mặt, chỉ số thông minh cơ bản là số không."
+
+". . ."
+
+Cái này chuyện vớ vẩn, có thể một chút cũng không buồn cười.
+
+. . .
+
+Trở lại phòng làm việc.
+
+Cởi xuống áo khoác, máng lên móc áo.
+
+Bị phòng làm việc lò sưởi bọc ấm áp cảm giác, khiến Cố Luật vô cùng thoải mái.
+
+Từ cửa sổ nhìn ra ngoài, trong sân trường khắp nơi quạnh hiu dấu hiệu.
+
+Quả nhiên, đến mùa đông, ngoại trừ giờ học loại này cần phải hoạt động, ngay cả bọn học sinh đều rất ít đi ra.
+
+Xoa xoa đôi bàn tay, Cố Luật rót ly cà phê, một bên cái miệng nhỏ uống, 1 vừa làm việc.
+
+Soạn bài công việc Cố Luật sớm đã hoàn thành.
+
+Cố Luật bây giờ tiến hành là ngày đó liên quan tới cực nhỏ mô hình cương lĩnh thứ 2 vấn đề luận văn sáng tác.
+
+Bởi vì Cao Sư Huynh cân nhắc đến Cố Luật còn có thường ngày trường học nhiệm vụ.
+
+Cho nên ở cuối cùng sáng tác luận văn khâu, Cố Luật chủ yếu phụ trách bộ phận thứ nhất, cũng chính là có liên quan 3D đại số bụi flip thao tác ở có hạn lần sau kết thúc chứng minh.
+
+Phía sau chiếm cứ 1 nhiều hơn phân nửa số trang Cao duy đại số bụi flip thao tác có hạn lần sau kết thúc chứng minh quá trình, là do Cao Sư Huynh phụ trách sửa sang lại.
+
+Cố Luật bên này chính sửa sang lại, cùng phòng làm việc Thì Lão Sư vội vã đẩy cửa đi tới.
+
+Tầm mắt ở trong phòng làm việc tìm kiếm một phen sau, cuối cùng rơi vào Cố Luật trên người.
+
+Sau đó, thẳng hướng Cố Luật đi tới.
+
+"Cố lão sư, ngày mai buổi sáng ba bốn tiết có rãnh không?" Thì Lão Sư trực tiếp đi thẳng vào vấn đề hỏi.
+
+Cố Luật nghi ngờ ngẩng đầu, tiếp lấy suy tư mấy giây sau, gật đầu một cái, "Đoạn thời gian đó ta không có lớp. Thì Lão Sư, ngươi đây là. . ."
+
+Thì Lão Sư lắc đầu một cái, một bộ khổ não dáng vẻ, "Con của ta trường học muốn mở họp gia trưởng, liền vào ngày mai buổi sáng. Vợ của ta đơn vị yêu cầu nghiêm khắc, quả thực không rút ra được thời gian rảnh, này không chỉ có thể là ta đi mà!"
+
+"Có thể ngày mai buổi sáng ba bốn tiết, ta vừa vặn còn có một tiết khóa, Cố lão sư, có thể hay không thay ta lên trên một bài giảng?" Thì Lão Sư mở miệng cười hỏi.
+
+"Ta?" Cố Luật chỉ chỉ chính mình, có chút không quá tin tưởng cười cười, "Thì Lão Sư, ngươi muốn cho ta đi thay ngươi giờ học?"
+
+Thì Lão Sư dạy là năm thứ ba đại học tuổi tác « thực biến hóa hàm số cùng hiện lên hàm phân tích » , mà Cố Luật dạy là năm thứ nhất đại học « số học phân tích » .
+
+Hoàn toàn là độ khó tầng thứ bất đồng 2 môn học.
+
+Cố Luật hoàn toàn không nghĩ ra Thì Lão Sư làm cho mình một cái mới tới lão sư mới đi thay giờ học lý do.
+
+Là yêu sao?
+
+Là tín nhiệm sao?
+
+Không, chỉ là bởi vì ngày mai có giáo lãnh đạo tiến hành ngẫu nhiên lớp rút ra nghe!
+
+Thì Lão Sư lo lắng cho mình chương trình học bị quất đến, cho nên tới tìm Cố Luật hỗ trợ.
+
+"Cố lão sư, ngươi phụ trách nội dung rất đơn giản, đem Power Point thứ mười ba trang đến thứ 20 trang, dựa theo Power Point bên trên nội dung nói cho bọn hắn, sau đó ta bố trí mười đạo luyện tập đề, đề mục cùng câu trả lời đều ở đây cái USB trong, ngươi giám sát các bạn học đem này mười đạo đề làm, giảng hay không không có vấn đề, đem câu trả lời đối với một chút là được." Thì Lão Sư đem một cái USB đưa cho Cố Luật.
+
+"Chỉ đơn giản như vậy?" Cố Luật nghi ngờ.
+
+" Đúng, chỉ đơn giản như vậy." Thì Lão Sư vỗ vỗ Cố Luật bả vai, "Cố lão sư, đến lúc đó ngươi tùy ý phát huy là được, không cần lo lắng nói sai."
+
+Ngược lại ta sau khi sẽ còn một lần nữa nói một lần.
+
+Thì Lão Sư trong lòng yên lặng bổ sung một câu.
+
+Ngược lại chỉ là vì chống nổi giáo lãnh đạo kiểm tra mà thôi, Thì Lão Sư cũng không có hy vọng xa vời Cố Luật có thể nói giờ học nói có bao nhiêu xuất sắc tuyệt luân.
+
+Thực biến hóa hàm số cùng hiện lên hàm phân tích, vốn là một môn thật khó Giáo sư nội dung.
+
+Không chỉ có bọn học sinh nghe cố hết sức, ngay cả lão sư, vì để cho bọn học sinh có thể lý giải thấu triệt, nói cũng rất cố hết sức. 
+
+Vì chuẩn bị tốt cái từ khóa này, Thì Lão Sư nhưng là phí không ít công phu.
+
+Thì Lão Sư không có kỳ vọng Cố Luật có thể có ở đây không đến 1 ngày bên trong hiểu rõ môn học này, ngày mai trong lớp, chỉ cần dựa theo chính mình cung cấp Power Point cùng luyện tập đề, theo kiểu cũ, chống nổi 2 lớp liền vạn sự đại cát.
+
+Cố Luật bên này, trầm ngâm mấy giây sau, gật đầu một cái, "Được rồi, Thì Lão Sư. Ngày mai ta sẽ dựa theo đi."
+
+Thì Lão Sư sắc mặt vui mừng, "Cố lão sư, ngươi nhưng là giúp ta đại mang. Yên tâm, ngươi nhân tình này ta nhớ kỹ rồi. Sau này gặp phải chuyện gì, có thể giúp nhất định giúp."
+
+Nói xong, Thì Lão Sư khẽ hát rời đi.
+
+Cố Luật cười khổ lắc đầu một cái, đem USB cắm ở trong máy vi tính, mở ra Power Point, từng tờ một liếc nhìn.
+
+Thực biến hóa hàm số cùng hiện lên hàm phân tích, tổng cộng chia làm trên dưới 2 sách.
+
+Thượng sách, chủ yếu nói thực biến hóa hàm số.
+
+Hạ sách, chủ yếu nói hiện lên hàm phân tích.
+
+Bây giờ là năm thứ ba đại học hơn nửa học kỳ, chủ yếu học tập, là thực biến hóa hàm số nội dung.
+
+. . .
+
+Thực biến hóa hàm số.
+
+Đơn giản bốn chữ, nhưng đối với ngành toán học bọn học sinh mà nói, nhưng là ngửi vào táng đảm tồn tại.
+
+Mặc dù cùng phục biến hóa hàm số chỉ kém một chữ, nhưng 2 môn học độ khó, hoàn toàn không ở một cái tầng diện bên trên.
+
+Nếu làm một cái bỏ phiếu, khiến ngành toán học các bạn học bình chọn ra một môn sinh viên chưa tốt nghiệp giai đoạn khó khăn nhất bài chuyên ngành trình.
+
+Thực biến hóa hàm số, tuyệt đối không ra ngoài dự liệu sẽ lấy Cao nhóm đoạt được đứng đầu bảng.
+
+Không có hắn, cũng là bởi vì nó thật sự là quá khó khăn.
+
+Thực biến hóa hàm số học mười lần.
+
+Nhưng mà chính là mười lần đi qua, không học được nhân, như cũ có khối người.

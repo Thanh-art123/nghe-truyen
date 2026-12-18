@@ -1,0 +1,61 @@
+Chương 2046: Văn khoa chó kho số liệu
+
+Chương 2046; Văn khoa chó kho số liệu
+
+Ngoài ra còn có một loại kho số liệu, số liệu Logic tầng cùng quan hệ hình kho số liệu so sánh, tại biểu hiện hình thức bên trên tương đương linh hoạt, chủ yếu có bốn loại hình thức; Một là khóa giá trị mô hình, loại này mô hình tại biểu hiện hình thức bên trên tương đối đơn nhất, nhưng lại có rất mạnh mở rộng tính. Hai là liệt thức mô hình, loại này mô hình so với khóa giá trị mô hình có thể duy trì tương đối số liệu phức tạp, nhưng mở rộng tính tương đối độ chênh lệch. Ba là văn kiện mô hình, loại này mô hình đối với phức tạp số liệu ủng hộ và mở rộng tính đều có rất lớn ưu thế. Bốn là đồ mô hình, loại này mô hình sử dụng tràng cảnh không nhiều, bình thường là căn cứ vào đồ số liệu kết cấu số liệu định chế . Sở dĩ cần dạng này kho số liệu, là bởi vì có chút công việc tràng cảnh đối số liệu kho Logic kết cấu cũng không minh xác, đối với số liệu mở rộng tốc độ cùng mở rộng lượng cũng tương tự cũng không minh xác, nếu là lợi dụng quan hệ hình kho số liệu đến tồn trữ, sẽ tùy thời đứng trước không ổn định hàng ngũ điều chỉnh, tại một cái đã cất giữ có hải lượng số liệu quan hệ hình kho số liệu trong, tùy thời tiến hành liệt thêm bớt, chính là một trận khó khăn thậm chí không cách nào thực hiện tai nạn.
+
+Bởi vậy không phải quan hệ hình kho số liệu, đều là dùng để đối phó cần thuận tiện mở rộng, số liệu lượng cực lớn, tính năng yêu cầu cực cao, có thể dùng tính cực cao, số liệu mô hình linh hoạt ứng dụng tràng cảnh.
+
+Bởi vì cái này kho số liệu tồn trữ số liệu phương thức tương đối ly tán, bởi vậy được xưng không phải quan hệ hình kho số liệu. Bọn chúng cơ bản cũng là vì giải quyết hải lượng số liệu, cao tăng trưởng số liệu thực tế vận dụng vấn đề mà thành, bởi vậy lại bị Chu Chí xưng là "Công khoa chó kho số liệu" .
+
+Không phải quan hệ kho số liệu trong có một loại tương đối đặc thù số liệu khối, kỳ sổ theo Logic tầng là căn cứ vào đồ luận số lượng theo cơ sở số liệu hệ thống quản lý.
+
+Đồ là một tổ điểm cùng bên cạnh tập hợp, "Điểm" biểu thị thực thể, "Bên cạnh" biểu thị thực thể quan hệ giữa. Tại đồ kho số liệu trong, số liệu quan hệ giữa và số liệu bản thân trọng yếu giống vậy, bọn chúng bị làm số liệu một bộ phận tồn trữ .
+
+Dạng này cơ cấu làm đồ kho số liệu có thể nhanh chóng hưởng ứng phức tạp liên quan thẩm tra, bởi vì thực thể quan hệ giữa đã sớm tồn trữ đến kho số liệu trong.
+
+Đồ kho số liệu có thể trực quan đáng nhìn hóa quan hệ, là tồn trữ, thẩm tra, phân tích độ cao lẫn nhau liên số liệu tối ưu biện pháp.
+
+Dạng này số liệu kết cấu trực tiếp tồn trữ tiết điểm ở giữa ỷ lại quan hệ, ngoại trừ đem số liệu líu lo liên làm số liệu một bộ phận đặc thù tiến hành tồn trữ ngoài, tại liên quan bên trên còn có thể Thêm Tags, phương hướng cùng thuộc tính, đây cũng là đồ kho số liệu tại quan hệ thẩm tra bên trên so sánh cái khác loại hình kho số liệu có to lớn tính năng ưu thế nguyên nhân.
+
+Muốn cử một cái ví dụ, điểm đại biểu thực thể hoặc ví dụ thực tế, có thể là nhân viên, xí nghiệp, tài khoản hoặc muốn theo dõi bất luận cái gì hạng mục. Bọn chúng đại khái tương đương với quan hệ kho số liệu bên trong ghi chép, quan hệ hoặc đi, hoặc là văn kiện tồn trữ kho số liệu bên trong văn kiện.
+
+Mà bên cạnh cũng gọi quan hệ, có thể hiểu thành đem tiết điểm liên tiếp đến cái khác tiết điểm tuyến; tỉ như những người này viên thuộc về nhà này xí nghiệp, cái xí nghiệp này mở những này tài khoản vân vân.
+
+Tại thăm dò tiết điểm, thuộc tính cùng bên cạnh kết nối cùng quan hệ nối liền lúc, thường thường sẽ có được không tưởng tượng được giá trị thấy rõ, tỉ như phát hiện xí nghiệp thượng hạ du nhân viên đối xí nghiệp trong nào đó thành viên không bình thường giao dịch, là thuộc về phân tích ra một loại không hợp lý "Bên cạnh" .
+
+Bên cạnh có thể là có hướng cũng có thể là không hướng . Tại không hướng đồ trong liên tiếp hai cái tiết điểm bên cạnh có đơn nhất hàm nghĩa. Tại có hướng đồ trong liên tiếp hai cái khác biệt tiết điểm một bên, căn cứ phương hướng của bọn nó có hàm nghĩa khác nhau.
+
+Tỉ như thành viên gia đình trong, cha cùng tử quan hệ, là thuộc về hai cái tiết điểm xây dựng một đầu một bên, tại hai cái phương hướng bên trên khác biệt hàm nghĩa.
+
+Dạng này một loại kho số liệu đối với xử lý cùng phân tích văn khoa tri thức hệ thống tới nói là thích hợp nhất, bởi vậy Chu Chí quyết tâm muốn phát triển nó, thậm chí trực tiếp đem nó mệnh danh là "Văn khoa chó kho số liệu" .
+
+Nhưng là lý do này kỳ thật nhiều nhất chiếm được một nửa, còn lại một nửa khác, lại là bởi vì đồ kho số liệu đến Chu Chí xuyên qua tới một đời kia, thành thường thấy nhất xã giao mạng lưới số liệu tồn trữ phân tích tốt nhất công cụ, thành tra xảo cùng chiều sâu lượt lịch đại lượng phức tạp lại quan hệ nối liền tiếp số liệu tốt nhất công cụ.
+
+Theo xã giao mạng lưới, điện tử thương vụ cùng tài nguyên kiểm tra chờ lĩnh vực bạo tạc tính chất phát triển, áp dụng đồ hình kho số liệu loại này có thể xử lý phức tạp liên quan tồn trữ kỹ thuật, mà tiến một bước tổ chức tồn trữ, tính toán phân tích đào móc thấp kết cấu hóa lại quan hệ nối liền số liệu trở nên càng hữu hiệu, bởi vậy rất nhanh liền đạt được bồng bột phát triển, đồng thời dọc theo đồ xứng đôi, chữ mấu chốt thẩm tra, đồ phân loại, đồ tụ loại cùng tấp nập tử đồ đào móc cái này năm cái nghiên cứu phương hướng.
+
+Mang tới chỗ tốt, chính là có thể ưu hóa kiểm tra cao tới một tỷ cấp bậc số liệu, cực lớn đề cao số liệu lượt lịch tốc độ cùng lượt lịch tính ổn định, giảm mạnh kiểm soát qua trình bên trong Server áp lực, giảm bớt hệ thống chi tiêu, không nhận số liệu hải lượng tăng trưởng ảnh hưởng, hoàn thành internet thời đại càng quan hệ hình kho số liệu căn bản là không có cách đảm nhiệm công việc.
+
+Bất quá đồ kho số liệu là theo hậu thế phân bố thức tồn trữ, toàn cục theo phân tích, AI kiểm tra chờ cấp cao công cụ cùng một chỗ tiến vào mọi người tầm mắt, bởi vậy dẫn đến rất nhiều người cho rằng đây là một cái mới đồ vật.
+
+Kỳ thật đây là một cái hiểu lầm, tỉ như toàn cục theo toán học lý luận, kỳ thật hoàn thành thời gian là tại bốn mấy năm, hoàn toàn là ngay lúc đó ứng dụng tràng cảnh cùng cứng mềm công cụ đều không thể đem thực hiện mà thôi.
+
+Đồ kho số liệu phát triển kỳ thật cũng có được phi thường dài lịch sử. Sớm tại thập niên sáu mươi, Ibm im S hướng dẫn hình kho số liệu đã ủng hộ cấp độ mô hình cùng cây trạng kết cấu, bất quá hình thức tương đối đặc thù.
+
+Thập niên sáu mươi hậu kỳ, mạng lưới mô hình kho số liệu đã sinh ra, mà lại đã có thể duy trì đồ kết cấu.
+
+coda Syl(số liệu hệ thống ngôn ngữ uỷ ban) tại năm 1959 định nghĩa cobol, năm 1969 định nghĩa mạng lưới kho số liệu ngôn ngữ.
+
+Chỉ bất quá hay là bởi vì phần cứng tính năng không cách nào ủng hộ phức tạp thẩm tra nhu cầu, không có phạm vi lớn mở rộng sử dụng mà thôi.
+
+Tại ba mươi năm thời gian bên trong, đồ kho số liệu kỳ thật một mực tại theo máy tính tính năng không ngừng cải thiện mà tiến hóa phát triển, bất quá bây giờ y nguyên vẫn còn phòng thí nghiệm nghiên cứu giai đoạn, mọi người làm cấp cao học thuật đang chơi, trong lúc nhất thời còn thấy không rõ nó ứng dụng tràng cảnh.
+
+Bởi vậy tại Chu Chí chỉ đạo An Thịnh Cơ Kim dưới cờ tin tức tình báo sở nghiên cứu, liền nhặt được đại lượng để lọt, từ toàn thế giới từng cái sở nghiên cứu, máy tính viện hệ, cỡ lớn tin tức xí nghiệp chờ chỗ, mua hàng rất nhiều quyền tài sản tri thức làm kỹ thuật dự trữ.
+
+Phải chờ tới hai ngàn năm về sau, theo internet thời đại đại lượng liên quan số liệu sinh ra, rdf tài nguyên miêu tả dàn khung tại mạng lưới trao đổi tài nguyên bên trong phổ biến ứng dụng, cùng có acid sự vụ cam đoan đồ kho số liệu xuất hiện, mới có thể để cho đồ số liệu lần nữa về tới lịch sử võ đài trung ương.
+
+Đợi đến lúc kia, có được đồ kho số liệu hạch tâm quyền tài sản tri thức công ty, không hề nghi ngờ sẽ thành thời đại sủng nhi.
+
+Nhưng là mọi thứ đều phải có cái nguyên nhân, cũng chính là tầng dưới chót Logic, nếu là không có một cái phát triển đồ kho số liệu hợp lý mà cường đại bối cảnh ủng hộ, Chu Chí muốn có được Lý Lão Tam lý giải, muốn có được công ty tài nguyên nghiêng, thậm chí đạt được trường học cùng quốc gia đại lực ủng hộ, vậy cơ hồ là khó như lên trời sự tình.
+
+Số lượng thư viện hạng mục này, chính là Chu Chí cho phát triển đồ kho số liệu tìm tới tốt nhất neo điểm.

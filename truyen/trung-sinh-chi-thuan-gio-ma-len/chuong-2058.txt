@@ -1,0 +1,59 @@
+Chương 2071: Dưới thái dương không có cái mới xuất hiện sự tình
+
+Chương 2071; Dưới thái dương không có cái mới xuất hiện sự tình
+
+"Đối nghịch hệ thống còn đem thông qua login chỉ lệnh đến thu thập cùng thẩm tra đối chiếu người sử dụng tài khoản cùng mật mã, nếu như sử dụng một cái mang theo rễ quyền hạn cửa sau mật mã login đến thay thế hệ thống login, người công kích chẳng những có thể lấy thông qua đưa vào thiết lập hảo mật mã liền có thể nhẹ nhõm tiến vào hệ thống, còn có thể đem Biệt Đích người sử dụng đăng lục tin tức đưa cho chính mình."
+
+"Lúc này coi như hệ thống nhân viên quản lý sửa chữa root mật mã hoặc là thanh trừ root mật mã, người công kích vẫn là đồng dạng có thể thông qua root người sử dụng đăng lục hệ thống."
+
+"Quay lại tìm tòi chương trình lúc này không có tác dụng sao?" Chu Chí hỏi; "Tỉ như ifconfig."
+
+Người công kích bình thường khi tiến vào UNIX hệ thống về sau, sẽ tiến hành một loạt động tác công kích, thường thấy nhất phòng bị phương pháp là lắp đặt tìm tòi khí, dùng để thu thập bản cơ hoặc là mạng lưới trong những server khác trọng yếu số liệu. Tại ngầm thừa nhận tình huống dưới, trong hệ thống cũng có một chút hệ thống văn kiện sẽ hệ thống theo dõi công cụ động tác, tỷ như Chu Chí nâng lên ifconfig mệnh lệnh.
+
+"Cho nên, người công kích vì để tránh cho bị phát hiện, đồng thời thuận tiện tự mình tiến hành tìm tòi, liền sẽ nghĩ trăm phương ngàn kế ngay cả ifconfig cùng một chỗ thay thế, thậm chí bao gồm l S, PS, ifconfig, du, find, net Stat chờ thường dùng chỉ lệnh." Mạch Tiểu Miêu nói ra; "Nếu như những văn kiện này đều bị thay thế, như vậy tại hệ thống phương diện sẽ rất khó phát hiện rootcat đã tại trong hệ thống vận hành."
+
+"Hiệp nữ ngươi ra tay thật là hung ác." Chu Chí cầm cái chén cùng Mạch Tiểu Miêu đụng một cái; "Ngươi bây giờ nói vẫn là công kích, chúng ta đang nói như thế nào phòng thủ cùng phản kích."
+
+"Biết thủ đoạn công kích, vậy liền biết như thế nào phòng thủ cùng phản kích a." Mạch Tiểu Miêu nói ra; "Phòng thủ thủ đoạn chính là ngăn chặn lỗ thủng, thiết trí trọng yếu văn kiện hoàn chỉnh tính kiểm tra, tùy thời xem xét phải chăng bị sửa đổi hoặc là bị phá hư qua, định kỳ dùng dành trước chỉ lệnh chương trình đối hệ thống chỉ lệnh chương trình tiến hành thay thế, dạng này coi như hệ thống đã bị rootcat xâm lấn, cũng có thể tùy thời bị xoát rơi."
+
+"Ta hiện tại đã biên soạn đề phòng phần mềm, những thủ đoạn này tập đoàn cũng đã an bài thượng, về phần nói phản kích nha.."
+
+"Đúng thế, vừa mới nói vẫn là phòng thủ, phản kích biện pháp còn không có nhìn thấy."
+
+"Phản kích phương pháp có hai loại, một loại là thể bị động." Mạch Tiểu Miêu Tiếu Đạo; "Người khác vì sao muốn xâm lấn chúng ta hệ thống? Kia tất nhiên là muốn trộm chút vật gì.."
+
+"Tại sao có thể như vậy nói mình đâu? Trộm chữ quá khó nghe, liền nói ra bên ngoài cầm." Chu Chí đùa với Mạch Tiểu Miêu.
+
+Mạch Tiểu Miêu đập hắn một chút; "Dù sao chính là có ý đồ, chúng ta liền có thể thiết kế một chút địa lôi đưa cho bọn họ."
+
+"Đương nhiên cũng không phải lập tức liền phát tác, mà là lưu lại cửa sau cùng chứng cứ, cùng Hacker làm đấu tranh là một cái lâu dài quá trình, không đến đặc thù thời điểm chúng ta sẽ không bại lộ mình đã phản chế bọn hắn, nhiều nhất làm cho đối phương nhìn thấy mình mệt mỏi chặn lọt lưới động, để bọn hắn trước được ý."
+
+"Đây là còn chơi thượng binh pháp." Chu Chí cảm giác mặt trời dưới đáy coi là thật không có cái mới xuất hiện sự tình, cái này công phòng chiến mặc dù đều bỏ vào trên mạng, nhưng là chém giết y nguyên vẫn là nhân tính; "Đây chính là để bọn hắn trộm vài thứ đi, bất quá tại đồ vật bên trong dự đưa bên trên virus hoặc là cửa sau, hoàn thành phản sát?"
+
+"Ừm, đại khái chính là như vậy, mặt khác một loại đó chính là công kích chân chính." Mạch Tiểu Miêu nói ra; "Chỉ cần là đến từ mạng lưới công kích, đều sẽ có đường đi mà theo, vậy chúng ta chỉ cần tìm được đối phương địa chỉ, liền có thể khởi xướng đảo ngược công kích."
+
+"Đương nhiên, phương pháp kỳ thật đều là những phương pháp kia, liền xem ai phát hiện hệ thống lỗ thủng tương đối nhiều mà thôi."
+
+"Lời nói này đến liền có chút tang lương tâm.." Chu Chí Tiếu Đạo; "Tứ Diệp Thảo phát triển cho tới bây giờ, có thể nói đối Microsoft cùng UNIX hai bộ hạch tâm hệ thống quen thuộc trình độ, cơ hồ đều là đỉnh cấp, trước mắt càng là xâm nhập đến Chip cấp, chỉ bất quá rất nhiều thứ không có đối ngoại công khai, chỉ là làm phần mềm diệt virus nội dung kho tại dùng mà thôi. Đừng cho là ta không biết."
+
+Mạch Tiểu Miêu cũng cười, phòng virus phần mềm nghiên cứu phát minh cũng là Tứ Diệp Thảo một cái tương đối lớn lợi nhuận điểm, Cao Minh bác sĩ thường thường cũng là dùng độc cao thủ, phòng virus phần mềm nhà nghiên cứu bản thân cũng đối virus chương trình thay đổi thăng cấp phân loại nghiên cứu phát minh có tương đương hứng thú, lợi dụng trợ giúp Microsoft nghiên cứu phát minh VC cơ hội, Tứ Diệp Thảo đem hệ thống các loại hiệp nghị cùng khống kiện đã sớm nghiên cứu cái ngọn nguồn mà rơi, nắm giữ rất nhiều thậm chí đến bây giờ đều không có để Microsoft biết đến bug, những này bug, tùy thời đều có thể trở thành Tứ Diệp Thảo Tập Đoàn dùng để đối phó người công kích vũ khí.
+
+Đối với UNIX nghiên cứu, Tứ Diệp Thảo thì càng sâu, thậm chí có lấy nội hạch làm cơ sở khai phát tự chủ quyền tài sản tri thức hệ điều hành năng lực, đồng thời còn có thể dựa vào tự thân hệ thống chỉ lệnh tập nghiên cứu ra tương ứng tính lực Chip cùng tính lực thẻ, có thể nói đã là ngành nghề bên trong Đại Ngưu.
+
+Tại nghiên cứu phát minh mình hệ điều hành cùng tính lực thẻ quá trình bên trong, Tứ Diệp Thảo còn tiện thể tạo thành phòng ngự của mình hàng rào, nó đối ngoại bộ mấy lớn trừ Bill Gates ngoài chủ lưu hệ điều hành quen thuộc trình độ, lớn xa hơn ngoại bộ đối Tứ Diệp Thảo hệ điều hành quen thuộc trình độ, đây cũng là nó có thể tại mạng lưới công phòng chiến trong chiếm cứ thiên nhiên ưu thế địa phương.
+
+Mặc dù dạng này công phòng chiến còn chưa có bắt đầu, dù sao hiện tại mạng lưới cũng còn không phải rất phát đạt, rất nhiều phá hư hệ thống hành vi còn không phải đặc biệt có tính nhắm vào, chủ yếu vẫn là thông qua virus áp dụng "Không khác biệt công kích" làm chủ, nhưng là Chu Chí cảm thấy liền cùng hậu thế, như thế thời đại sớm muộn cũng là sẽ tới.
+
+Hai người nhìn xem tú Mỹ Đích non sông tươi đẹp hàn huyên một hồi trời, chủ đề liền quay lại đến Ngô Nhân Trung cùng Sa Mã Nhật Thông trong hôn lễ tới.
+
+Làm vô cùng trọng yếu tân khách, Chu Chí cùng Mạch Tiểu Miêu đã đã mất đi đương phù rể phù dâu tư cách, lần này Ngô Nhân Trung cùng Sa Mã Nhật Thông muốn làm Di tộc hôn lễ, bản thân cũng không có phù rể phù dâu thuyết pháp này, mà gọi là tập đón dâu đội ngũ cùng đưa thân đội ngũ, Chu Chí ngược lại là mò được một cái sống, chụp ảnh, Mạch Tiểu Miêu liền đơn thuần xem náo nhiệt, Chu Chí vì để cho nàng lưu tại bên cạnh mình, nói để nàng làm ánh đèn sư.
+
+Di tộc kết hôn cũng là muốn nhìn hôn kỳ, hôn kỳ căn cứ song phương xuất sinh thời đại cầm tinh, từ Tất Ma đến tuyển định bình thường đều tại hàng năm ngày mùa thu hoạch sau nông nhàn mùa hoàng kim, âm lịch tháng mười một về sau đến năm sau tháng hai trong khoảng thời gian này cử hành.
+
+Thời gian Lão Xích Nhật đã cho bọn hắn chọn tốt, âm lịch tháng giêng lớp 10 là tốt nhất thời gian, ngày đó tinh tượng sẽ có sáu viên tinh cùng mặt trăng thành một đường thẳng song song, Di ngữ bên trong xưng là "Hắn sóng" tiết khí, là tốt nhất hôn kỳ.
+
+Cái này nhìn kỳ thời gian còn muốn kết hợp đính hôn nghi thức, cũng chính là "Lấy điềm báo hợp cưới" Ngô Nhân Trung cùng Sa Mã Nhật Thông hai người trong nhà cũng không thể chăn heo, thế là từ heo trận chọn lấy hai đầu làm nam nữ song phương riêng phần mình một đầu, giết hết sau lấy gan, di quan sát, lấy can đảm trong vắt hoàng, di lớn trực mập vì cát, như di bẩn quăn xoắn thì làm hung, biểu thị không thể xứng đôi.
+
+Mở làm thịt trước đó Ngô Nhân Trung vẫn rất lo lắng sợ heo hỏng đại sự của mình, để Chu Chí cười nghiêng ngả, muốn nói trước kia thả rông phương thức chăn heo, cũng thiếu khuyết vắc xin chờ khoa học thủ đoạn, heo có bệnh hoặc là mang theo ký sinh trùng, kia hoàn toàn khả năng xuất hiện tình huống như vậy, nhưng heo trận heo đều là áp dụng khoa học quản lý thủ đoạn, từng đầu đều khỏe mạnh cực kì, không có khả năng xuất hiện tình huống như vậy.
+
+Quả nhiên, hai đầu lớn heo mập giết hết, tốt nhất đại cát, hiện tại cũng bị kéo đến hai người bờ biển biệt thự tiểu viện mà dự bị đi. (tấu chương xong)

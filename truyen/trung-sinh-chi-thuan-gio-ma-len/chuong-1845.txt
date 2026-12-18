@@ -1,0 +1,71 @@
+Chương 2351: Không thao tác trượt tuyết
+
+Chương 2351; Không thao tác trượt tuyết
+
+Chức năng này có thể đơn giản hoá một chút tính toán, tỉ như Logic bên trên muốn cho một con số nhân với 2 sau đó chuyển vận, tại một số thời khắc đều không cần tính toán, chỉ cần đem những chữ số này chuyển vận xong, lại ở phía sau lấp cái trước nop, để chờ đợi lắp tiếp thu khu tại số lượng sau bởi vậy tự động lấp cái trước 0, liền có thể thực hiện thừa 2 tiến vị mục đích.
+
+Còn có một cái trọng yếu tác dụng, chính là thông qua nop chỉ lệnh có thể sinh ra nhất định trì hoãn công năng.
+
+Mặc dù không có chuyển vận, nhưng là nop chỉ lệnh đồng dạng là cần chiếm dụng máy tính chấp hành thời gian, tăng thêm tuần hoàn số lần, liền có thể tại tương ứng số lần chỉ lệnh chấp hành thời gian, để chương trình trên thực tế thực hiện "Tạm dừng" công năng.
+
+Máy tính tại thi hành chương trình thời điểm, thường xuyên là tại dùng chung giảm xóc trong vùng tồn trữ số liệu, cái này giảm xóc khu thường thường cần thanh không thao tác chờ đợi tổng tuyến khôi phục thành vô số theo vận hành trạng thái, xảo dùng nop chỉ lệnh, liền có thể thực hiện công năng như vậy.
+
+Nhưng mà chính là hữu dụng như vậy một đầu chỉ lệnh, bị người hữu tâm phát hiện mới "Tác dụng" .
+
+Tại hệ điều hành bên trong, chỉ lệnh đưa vào cùng trở về, là thông qua kho tạm đến tiến hành.
+
+Kho tạm đại thể tới nói giống như một cái nhà kho, nhà kho phân mấy cái khu vực, mỗi cái khu vực dùng để cất giữ một đống "Bảng số phòng" dạng này bảng số phòng, tại đơn phiến cơ hệ thống bên trong gọi là "Gửi lại khí" chương trình điều động lúc, phương thức làm việc chính là sát bên đọc đến những này bảng số phòng, đem những này địa chỉ đối ứng gửi lại khí trong nội dung đọc vào đến sạn trong, cuối cùng đem kết quả tính toán cất giữ đến trở về địa chỉ ở trong đi.
+
+Lúc này liền có người nghĩ đến làm chuyện xấu, bởi vì kho tạm nội dung bổ sung là từ vùng đất thấp chỉ hướng cao điểm chỉ tiến hành, cao nhất vị trí chính là kết quả địa chỉ.
+
+Nếu là tại vùng đất thấp chỉ khu, tỉ như lượng biến đổi khu, cho lượng biến đổi bổ sung một cái xảo diệu cấu tạo siêu trường ký tự xuyên, để cái này dài ký tự xuyên vượt qua cao điểm chỉ khu, kỳ thật liền sẽ cầm cái này lượng biến đổi bộ phận sau nội dung, thay thế đi trở về địa chỉ "Bảng số phòng" .
+
+Đem cái này "Bảng số phòng" thiết trí thành một cái nào đó lượng biến đổi địa chỉ, như vậy hiện tại trở về địa chỉ liền biến thành chỉ hướng cái này lượng biến đổi, nếu như cái này lượng biến đổi ở trong thịnh phóng chính là ác ý dấu hiệu, thế là cái này ác ý dấu hiệu liền được thành công đọc đến tiến vào hệ thống bên trong.
+
+Cái này phương thức, gọi là "Kho tạm giảm xóc khu tràn ra" thông qua giảm xóc khu tràn ra, chúng ta có thể thay đổi chương trình vốn có bình thường chấp hành quá trình, đi cải thành chấp hành Hacker chuẩn bị xong ác ý dấu hiệu.
+
+Bộ này thao tác tại Windows hệ thống bên trên dùng một lát một cái chuẩn, cũng là Chu Chí bọn hắn nghiên cứu tường lửa cùng phần mềm diệt virus bảo vệ trọng điểm.
+
+Nhưng là vấn đề này tại unix làm cơ sở hệ thống bên trên lại cũng không tồn tại, bởi vì unix hệ thống đối với kết quả giảm xóc khu địa chỉ phân phối là ngẫu nhiên nói cách khác trở về kết quả địa chỉ cũng không nhất định ngay tại lượng biến đổi địa chỉ đằng sau, có thể bị Hacker tuỳ tiện phỏng đoán đến, đồng thời lợi dụng giảm xóc khu tràn ra công năng tuỳ tiện thay thế.
+
+Tứ Diệp Thảo Tập Đoàn nội bộ hệ thống, kỳ thật sử dụng chính là căn cứ vào unix cơ cấu tự chủ hệ thống, Server bản cos hệ thống.
+
+Bất quá diễn đàn tin tức kỹ thuật bản khối bên trên, có người đưa ra qua một cái phương pháp công kích, đó chính là "no PSled" phiên dịch tới chính là "Không thao tác trượt tuyết" .
+
+Luận văn vạch, mặc dù unix thể hệ kết quả trở về địa chỉ là ngẫu nhiên nhưng là chỉ cần tại thực tế công kích dấu hiệu trước rót vào rất dài nop chỉ lệnh, liền có thể thanh ra một cái rất lớn không gian danh sách tới.
+
+Sau đó vẫn là dùng trước đó giảm xóc khu tràn ra phương thức tiến hành công kích, chỉ cần đem chương trình khống chế lưu chỉ hướng nên danh sách tùy ý một chỗ, chương trình máy đếm từng bước thêm một, thẳng đến đến công kích dấu hiệu tồn tại địa chỉ, cùng chấp hành.
+
+Cái này cùng loại với đem trước một cái nho nhỏ bia ngắm biến thành một cái cự đại tường, trước đó cần đem tiễn bắn trúng bia ngắm mới có thể hoàn thành công kích, hiện tại chỉ cần đem tiễn bắn tới trên tường, tiễn liền sẽ bị tự động đưa đến treo trên tường bia ngắm đi lên.
+
+Từ chương trình chấp hành nhìn lại, cái này rất giống là thông qua trượt tuyết khiêu phương thức, cuối cùng viếng thăm đến trượt tuyết điểm cuối cùng, bởi vậy bị hình tượng xưng là "Không thao tác trượt tuyết" .
+
+Ý nghĩ này từ trên lý luận nhìn là có thể được, nhưng là tại thực tế thao tác trong lại tồn tại rất nhiều nan đề, đầu tiên chính là ngươi phải có tại hệ thống bên trên vận hành ác ý dấu hiệu cơ hội.
+
+Hồ Thiên Vũ bọn hắn trải qua Nữ Oa nhật ký phân tích, phát hiện là lại lần nữa bản Tứ Diệp Thảo trình duyệt bắt đầu trúng chiêu .
+
+Bản mới trình duyệt áp dụng j AVa hạch tâm, vì cổ vũ mọi người nghiên cứu phát minh tính tích cực, Tứ Diệp Thảo Tập Đoàn còn ban bố nghiên cứu phát minh công cụ jdk, bao gồm j AVa vận hành biên dịch hoàn cảnh, cùng một đống j AVa công cụ cùng loại kho, đồng thời đang không ngừng tiến hành mở rộng.
+
+Có cái này, tất cả chương trình kẻ yêu thích đều có thể thiết kế ra một chút khảm vào thức phần mềm, đem khảm vào tại mình trang chủ bên trong, để người khác viếng thăm thời điểm phát hiện "Kinh hỉ" .
+
+Trước kia trình duyệt nhìn thấy website đều là trạng thái tĩnh có cái này khảm vào thức công cụ về sau, liền có thể đem một chút huyễn khốc anime, coi thường nhiều lần, âm nhạc, động thái kiểu chữ hiệu quả khảm vào đến võng hiệt thượng, lấy được hiệu quả đương nhiên là khá kinh người .
+
+Hiện tại diễn đàn bên trên liền treo rất nhiều dùng j AVa khai thác "Phần mềm làn da" cơ hồ người trẻ tuổi thích dùng phần mềm như Tứ Diệp Thảo máy chiếu phim, chụp chụp, phương pháp nhập các loại, đều có công tác tổ đặc biệt khai phát ra các loại loè loẹt làn da tới.
+
+Thậm chí hữu tâm đại công tác tổ, cũng bắt đầu treo lên như Windows, mac cái này cỡ lớn hệ điều hành "Làn da" thay thế chủ đề tới.
+
+Bởi vì j AVa ứng dụng là Tứ Diệp Thảo Công Ti vừa mới đẩy ra nghiên cứu phát minh công cụ, nội bộ công ty lập trình viên hòa luận trong vò chương trình khai phát kẻ yêu thích có độ cao trọng hợp độ cùng gia tăng hợp tác, dưới tình huống như vậy, liền khó tránh khỏi sẽ có người đem ngoại bộ diễn đàn bên trên những cái kia Tool Software, vụng trộm lắp đặt đến đơn vị nội bộ hệ thống đi lên.
+
+Đương nhiên bình thường phần mềm làn da loại này hống người trẻ tuổi vui vẻ nhỏ mánh lới còn dẫn ta sai rồi Tứ Diệp Thảo Tập Đoàn lập trình viên vi phạm công ty chế độ, nhưng là có một cái phi thường thuận tiện j AVa khai thác dấu hiệu biên soạn hoàn cảnh, vậy liền không đồng dạng.
+
+Vị này Hacker chính là như vậy một cao thủ, hắn tại diễn đàn bên trên ban bố một cái tên là Jdknotepad công cụ phần mềm, kỳ thật chính là một cái mười phần thuận tiện dùng cho jdk chương trình khai thác công cụ, tổng thể lập trình viên thích vô cùng tự động sắp xếp dấu hiệu, công năng tra sai, nhiều sắc hàm số đầu đuôi xứng đôi, có thể ẩn trốn chú thích, phiên bản tự động ghi chép chờ phi thường thuận tiện công năng, khoa trương nhất chính là còn có một cái tự động ưu hóa công năng, có thể ở một mức độ nào đó đem chương trình điều chỉnh đến càng ngắn gọn, càng hợp lý, bài bố rõ ràng hơn sáng tỏ, có thể cực cao mà tăng lên lập trình viên j AVa chương trình khai thác công việc hiệu suất.
+
+Sau đó trải qua Hồ Thiên Vũ bí mật điều tra, trong công ty lắp đặt phần mềm này người không phải số ít, tại có chút bộ môn thậm chí thành một cái phổ biến hiện tượng.
+
+Nhưng mà ai cũng không nghĩ tới, có một đoạn ác ý dấu hiệu liền giấu ở phần mềm này tự động ưu hóa công năng ở trong.
+
+Tứ Diệp Thảo Công Ti có nghiêm khắc chế độ quy định, mỗi cái chương trình đều có nhất định kí tên quy phạm, nghiêm ngặt dựa theo iso phần mềm sản phẩm tiêu chuẩn đến chấp hành, mỗi cái chương trình mở đầu đều sẽ có tiêu chuẩn chú thích, cho thấy cái chương trình này danh xưng, tác giả, sở thuộc bộ môn, chương trình phiên bản hào, nhiều lần sửa chữa người, sửa chữa thời gian chờ tin tức.
+
+Cái này Jdknotepad cũng vô cùng tri kỷ, thiết trí dự đưa tuyển hạng, chỉ cần ngươi đem những tin tức này trước đó lấp thành nó quản lý tham số, về sau tại ngươi điều động chương trình khai phát khuôn mẫu thời điểm, sẽ đem những tin tức này đều cho ngươi tại chương trình trong sớm viết xong, lập trình viên liền không cần những này lặp lại tính công việc, trực tiếp tại dấu hiệu khu bắt đầu gõ dấu hiệu là được.
+
+Nhưng mà bọn hắn không có nghĩ tới là, những tin tức này bị Hacker dùng xảo diệu phương thức thu hoạch .

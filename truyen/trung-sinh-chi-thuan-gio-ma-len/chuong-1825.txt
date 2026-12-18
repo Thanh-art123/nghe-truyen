@@ -1,0 +1,65 @@
+Chương 2331: Phần mềm liên minh diễn đàn tứ đại Kim Cương
+
+Chương 2331; Phần mềm liên minh diễn đàn tứ đại Kim Cương
+
+Chu Chí liền có chút náo không rõ, đem cái này phần mềm chủ yếu developer Hồ Thiên Vũ bắt tới hỏi hắn tại sao muốn làm như vậy, chúng ta tân tân khổ khổ làm loại kho, làm mặt hướng đối tượng biến thành, không phải là vì đem phần mềm cửa sổ hóa thêm con chuột hóa, lấy thuận tiện thao tác sao? Hiện tại đây là làm cái nào phá sản đi nghịch thi?
+
+Hồ Thiên Vũ trả lời đơn giản rõ ràng, cái này phiên bản chụp chụp, chính là cho nhóm lập trình viên trang bức dùng chủ đánh một cái Phím tắt thêm chỉ lệnh thao tác, tốc độ nhanh đến bay lên, hiệu suất kỳ cao, đương nhiên điều kiện tiên quyết là ngươi đối chỉ lệnh cùng Phím tắt dị thường quen thuộc.
+
+Hồi tưởng lại đơn vị hơn mấy cái không cần con chuột, chỉ dùng bàn phím liền có thể đem Windows hệ thống chơi đến bay lên đại biến thái, Chu Chí chỉ có thể nắm lỗ mũi nói các ngươi cái này bức quả nhiên là giả bộ tươi mát thoát tục.
+
+Cầm xuống j AVa về sau, Chu Chí yêu cầu đem chụp chụp Server bưng ứng dụng khai phát như tài khoản quản lý, bầy tổ nói chuyện phiếm chờ công năng, giao cho j AVa bình đài để hoàn thành.
+
+Đồng thời cũng đem hãn văn phương pháp nhập cải tạo thành thống nhất j AVa bản.
+
+Bởi vì j AVa cũng là một loại Đa nền tảng lập trình ngôn ngữ, so với c++ có tốt đẹp nhưng cấy ghép tính cùng tính an toàn bên ngoài, còn càng thêm ngắn gọn, có đại lượng thích hợp với mạng lưới loại kho, có nhanh chóng, linh hoạt và dễ dàng khảm vào rất nhiều phong phú công năng cùng ổn định tính năng.
+
+Trừ cái đó ra, Chu Chí còn muốn yêu cầu Mạt Đặc Lý Khắc đoàn đội tiếp tục nghiên cứu phát minh một loại căn cứ vào j AVa, nhưng là càng thêm "Nhẹ lượng cấp" lập trình ngôn ngữ, cái này lập trình ngôn ngữ lớn nhất đặc điểm, chính là một loại đơn giản mà hiệu suất cao kịch bản gốc ngôn ngữ, đồng thời có thể để lập trình kẻ yêu thích nhóm tại Tứ Diệp Thảo diễn đàn bên trên tuyên bố cùng download đại lượng plugin cùng mở rộng phần mềm nhỏ.
+
+Lập trình người có thể thông qua những này plugin cùng phần mềm nhỏ, nhẹ nhõm thực hiện một chút rườm rà lập trình công việc, cái này trên thực tế chính là một trong đó khảm thời gian thực đổi mới diễn đàn plugin khai phát công cụ, thích hợp với trò chơi khai phát, Hệ thống phần mềm nhúng cùng kịch bản gốc mở rộng chờ lĩnh vực, có j AVa bản chụp chụp về sau, cái này công cụ liền có thể dễ cho mọi người tự hành nghiên cứu phát minh căn cứ vào j AVa bản chụp chụp plugin cùng mở rộng chương trình.
+
+Đây là một thiên tài ý nghĩ, để chụp chụp cái này thời gian thực thông tin phần mềm, từ Tứ Diệp Thảo Công Ti một mình khai phát biến thành toàn dân tham dự, cái này vốn là có thụ sinh viên hoan nghênh phần mềm chat lập tức trở nên loè loẹt .
+
+Đầu tiên xuất hiện chính là các loại dùng tại chụp chụp cùng phương pháp nhập bên trên loè loẹt làn da, Chu Chí nghiêm trọng hoài nghi đây là trong công ty mấy cái "Dùng yêu phát điện" cao thủ làm ra, bởi vì cái này bị vừa mới mệnh danh là alpen Stock, ô biểu tượng vì một chi leo núi trượng phần mềm mới tuyên bố tại diễn đàn không bao lâu ấn đạo lý sẽ không có nhiều như vậy thuần thục người sử dụng mới đúng.
+
+Bất quá trải qua kiểm chứng về sau, Chu Chí phát hiện những này làn da bộ đồ thật đúng là không phải Tứ Diệp Thảo Công Ti người nghiên cứu, mà là Tây Kinh Khoa Kỹ Đại Học một cái sử dụng lua kịch bản gốc ngôn ngữ tiểu tổ, phát hiện có thể dùng lua làm alpen Stock plugin, tiến hành "Bộ tiếp khai phát" .
+
+Thế là Chu Chí để Tứ Diệp Thảo Công Ti cùng Tây Kinh Khoa Kỹ Đại Học tiến hành kết nối, hiểu rõ đến lua là Brazil Rio de Janeiro Thiên Chúa giáo Đại Học một cái ba người nghiên cứu phát minh tiểu tổ, tại năm chín mươi ba khai phát ra căn cứ vào tiêu chuẩn c biên soạn tiểu xảo kịch bản gốc ngôn ngữ, thiết kế mục đích đúng là vì biên soạn có thể linh hoạt khảm vào ứng dụng chương trình bên trong nhỏ plugin, từ đó vì ứng dụng chương trình cung cấp linh hoạt mở rộng cùng định chế công năng.
+
+Bởi vì định vị quá đặc thù, bởi vậy nó ngay cả mình loại kho đều không có, không thích hợp làm khai phát độc lập ứng dụng chương trình ngôn ngữ, chỉ thích hợp dùng để biên soạn "Hack" thậm chí chính nó trước mắt đều chỉ thích hợp làm một "Hack" đến vì cỡ lớn khai phát ngôn ngữ phục vụ, nhất có đặc điểm địa phương chính là có một cái j IT hoàn cảnh, có thể cung cấp tại đặc biệt trên bình đài tức thời biên dịch công năng.
+
+Đã lua cùng alpen Stock có thể độ cao vừa phối lại công năng hợp nhau lại càng tăng thêm sức mạnh, Chu Chí liền để An Thịnh Cơ Kim kỹ thuật ngành tình báo trực tiếp đưa nó ip ra mua, cuối cùng định hình sau "Plugin khai phát ngôn ngữ" bị mệnh danh thành alua.
+
+j AVa cùng alua, một chủ bên trong, một chủ ngoài, cả hai cùng một chỗ tạo thành mạng lưới ứng dụng chương trình tốt nhất nghiên cứu phát minh sinh thái.
+
+Hai đại công cụ xuất hiện cùng to lớn người sử dụng quần thể sinh ra, rất nhanh chạm vào tương quan phần mềm phát triển, ích lợi lớn nhất chính là chụp chụp, rất nhiều rất có sáng ý, công năng cường đại "Plugin" bị Tứ Diệp Thảo Công Ti phát hiện giá trị về sau, liền sẽ phái ra thương vụ tiểu tổ đi tìm nghiên cứu phát minh người đem plugin quyền sở hữu mua lại, sau đó tổng thể đến bản mới chụp chụp ở trong đi.
+
+Chụp chụp hội nghị, chính là thông qua phương thức như vậy mua lại .
+
+Tứ Diệp Thảo diễn đàn "Phần mềm liên minh" bản khối, hiện tại có "Tứ đại Kim Cương" làm moderator, bọn hắn đều đến từ Thiên Nam Hải Bắc, nhưng là kỳ thật Chu Chí tại thường ngày nói chuyện phiếm cùng trợ giúp lẫn nhau bên trong, đã biết tên của bọn hắn.
+
+Đều là ở kiếp trước một phát chân chữ số thế giới đều muốn run ba run đại lão, bất quá bây giờ tất cả đều ở vào cất bước giai đoạn, Chu Chí đem bọn hắn gọi đùa vì "Yêu cầu lôi Mã Đinh" .
+
+Yêu cầu Kim Sơn, Lôi Quân, ngựa nhanh chóng đằng, Đinh Lôi, tất cả đều là tiềm lực.
+
+Cái hội nghị này plugin chính là về sau được xưng là "Trung Quốc thứ nhất lập trình viên" yêu cầu Kim Sơn nghiên cứu ra, bởi vì tất cả mọi người cảm thấy so Tứ Diệp Thảo Công Ti hội nghị công năng càng có tác dụng tốt hơn, liền hoa a một khoản tiền đem cái này plugin ra mua, tổng thể vì bản mới chụp chụp hội nghị.
+
+Yêu cầu Kim Sơn lúc đầu tại khai phát w PS, đạt được số tiền kia về sau liền rời đi Thâm Quyến, đi Châu Hải đảm nhiệm Kim Sơn công ty máy vi tính chủ tịch kiêm giám đốc.
+
+Mà Chu Chí có cái này plugin về sau, tổ bầy cùng họp liền càng thêm thuận tiện, thông qua mạng lưới triệu tập làm việc ngoài giờ sinh viên đội ngũ, khảo hạch thu nhận sẽ sử dụng Phương Ngôn, đồng thời đối với văn khoa đồng ruộng khảo sát, Huấn Cổ Học đều có nhất định cơ sở các viện trong trường văn hệ học sinh, thông qua mình đọc chữ thẻ, liền có thể sơ bộ tạo dựng lên Phương Ngôn âm thanh vận cơ sở dữ liệu .
+
+Đương nhiên cái này cơ sở dữ liệu là không đủ các sinh viên đại học còn muốn tại trong ngày nghỉ về Gia Hương tiến hành đồng ruộng điều tra, thông qua đối từ địa phương nghiên cứu, tìm kiếm ra Phương Ngôn "Cổ sớm" cách dùng, đồng thời loại bỏ rơi trong đó thụ hiện đại ngôn ngữ "Ô nhiễm" tận lực trở lại như cũ ra tương đối độc lập "Lúc đầu Phương Ngôn" tới.
+
+Tại trong quá trình này, hẳn là có thể phát hiện rất nhiều đã bị bỏ đi không cần cổ âm thanh, cổ vận, cổ điều tới.
+
+Đợi đến lại đem những này bổ sung đi vào, cái này cơ sở dữ liệu mới tính đầy đủ.
+
+Nhưng đây chỉ là phương pháp tầng mạch suy nghĩ, muốn đem những vật này tồn trữ thuận tiện kiểm tra, thuận tiện lợi dụng, còn cần có một bộ cường đại tin tức kỹ thuật công cụ giúp đỡ ủng hộ.
+
+Đầu tiên chính là dung lượng vấn đề, thanh âm tin tức tồn trữ chiếm dụng mặc dù nhỏ hơn hình ảnh tin tức, nhưng cũng lớn xa hơn văn tự mã hóa.
+
+Tiếp theo là phải giải quyết "Âm thanh vận tương hợp" "Âm điệu tương hợp" mô phỏng, cái này dính đến đem Phương Ngôn đồng ruộng tư liệu tiến hành âm thanh vận cắt phân cùng cắt phân sau một lần nữa tổ hợp vấn đề, cùng cho chúng nó phối hợp âm điệu, lại dùng máy tính tín hiệu mô phỏng xuất phát âm vấn đề.
+
+Đây là cơ bản nhất thu thập, tồn trữ cùng thô ráp nhất ứng dụng, hai năm nghiên cứu sinh giai đoạn có thể hoàn thành những này liền đã không tầm thường về phần càng thêm tinh tế nghiên cứu cùng Trung Cổ Âm thượng cổ âm đẩy mô phỏng, kia là tại những này nền tảng làm chắc về sau mới có thể đi vào làm được "Kiến trúc thượng tầng" .
+
+Bởi vậy hạng mục này, kỳ thật bị phân chia thành kỹ thuật tích lũy cùng tư liệu thu thập hai cái đùi tại hiệp đồng tiến lên.

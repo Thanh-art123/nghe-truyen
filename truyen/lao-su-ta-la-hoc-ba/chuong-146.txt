@@ -1,0 +1,151 @@
+Chương 146: 6 cái công thức
+
+Cố Luật đứng về đến trên bục giảng.
+
+Hắn vén lên áo sơ mi ống tay áo, dùng ngón tay gõ một cái tấm bảng đen, "Mọi người nhìn về phía trước."
+
+"Tất Tề cùng Bạch Dao hai vị này bạn học hai loại giải pháp, mặc dù ý nghĩ bất đồng, nhưng kết quả đều là chính xác." Cố Luật chỉ chỉ trên bảng đen kia rậm rạp chằng chịt số học công thức, mở miệng nói.
+
+"Phía dưới, ta tới cụ thể nói hiểu một chút hai vị này bạn học giải pháp."
+
+"Mọi người xem trước bên trái Tất Tề viết giải đề bước, đây là tương đối thông thường Taylor mở ra kiểu cầu giải phương thức, ưu điểm là hơi đơn giản thô bạo, chỉ cần bộ vào đồ án tiến hành tính toán liền có thể, nhưng khuyết điểm cũng có, đó chính là vận toán (operation) phức tạp, dễ dàng bị lỗi."
+
+"Mà bên phải Bạch Dao đồng học cho ra giải pháp, thật ra thì cũng không khó khăn lắm nghĩ đến, đơn giản mà nói, chính là đem đề trong mắt hàm số, chuyển đổi thành công thức tích phân Poisson hình thức, tiến hành cầu giải tính toán. Vận toán (operation) số lượng sẽ hơi chút ít một chút, nhưng cũng không phải là mỗi một đạo Teite triển khai đề mục đều có thể đổi thành công thức tích phân Poisson hình thức. Vì vậy giải pháp cũng không có đủ phổ biến tính."
+
+Cố Luật cầm lên phấn viết, mang hai cái công thức nhốt chặt, "Tất Tề bạn học giải pháp, đại mao bệnh không có, nhưng vấn đề nhỏ vẫn có mấy giờ. Nói thí dụ như, đang thảo luận |x|< 1 lúc, cái này công thức, còn có cái này công thức, hoàn toàn là không cần phải."
+
+"Bởi vì Taylor cấp số bên trong nhắm nhất trí thu liễm với f(x ), có thể trực tiếp thông qua tính toán ∫(π, 0 )lnx(1θ+x^ 2 )dθ, cho ra kết quả 2ln|x|. Còn có nơi này, trực tiếp mang θ= πt làm lượng biến đổi thay đổi là được, không cần phiền toái như vậy."
+
+Ở Cố Luật tu sửa đổi thay đổi, vốn là hơn hai mươi được giải đáp công thức, bị tinh giản đến mười mấy được.
+
+Hơn nữa, Tất Tề kia vốn là nhìn phức tạp vô cùng bước, trong nháy mắt trở nên đơn giản nói lên.
+
+Đương nhiên, này là đối với những thứ kia nguyên bản là nhìn nửa biết không phải là hiểu đồng học mà nói.
+
+Về phần những thứ kia vốn là mặt đầy mộng ép đồng học, bây giờ là biến đổi ngu dốt vòng.
+
+À? Như vậy thì càng đơn giản hơn ấy ư, không cảm thấy hả!
+
+Ai có thể nói cho ta biết, bước thứ ba công thức rốt cuộc là ý gì?
+
+Sưng làm sao đây, hoàn toàn xem không hiểu sưng làm sao đây?
+
+Ta có phải hay không thì không nên tới Yến đại đọc ngành toán học?
+
+Không ít đồng học hoài nghi tự mình bên trong.
+
+Hoàn toàn mặt đầy ngu dốt vòng Trương Trận Trận đồng học, nhìn một chút bên cạnh một bên nghe một bên liên tục gật đầu Tất Tề, nhìn thêm chút nữa thỉnh thoảng ngẩng đầu nhìn một chút tấm bảng đen, sau đó lại cúi đầu xuống ở trên sổ tay nhanh chóng ghi chép cái gì Mã Chính Hiên, có một loại hoài nghi bọn họ đến cùng phải hay không cùng một loại người cảm giác.
+
+"Các ngươi, có thể nghe hiểu?" Trương Trận Trận buồn bực mở miệng hỏi.
+
+"Rất trụ cột kiến thức hả, tại sao nghe không hiểu à?" Tất Tề trả lời, "Cái này rất khó khăn sao?" 
+
+Trương Trận Trận; ". . ."
+
+Đại lão, quấy rầy!
+
+Mặc dù nói tất cả mọi người trước thời hạn làm chuẩn bị bài.
+
+Nhưng là trước mắt đề thi này, đối với chính người thường mà nói, hơn phân nửa không phải là chỉ dựa vào chuẩn bị bài là có thể xem hiểu cắt ra độ khó tài nghệ đi.
+
+Dùng để coi là kỳ thi cuối áp trục đại đề, Trương Trận Trận đều không cảm thấy chút nào quá đáng.
+
+Có thể là mới vừa, Tất Tề cùng Bạch Dao đều trước sau lên đài đem đề thi này làm đi ra.
+
+Hơn nữa cái quái gì vậy hai người dùng là hai loại bất đồng ý nghĩ, hai loại bất đồng giải pháp.
+
+Hoa thức giải đề đại pháp!
+
+Đây không phải là triển lộ thực lực, mà là đủ để được gọi là huyễn kỹ rồi!
+
+Trương Trận Trận lần nữa hoài nghi bắt nguồn từ ta tới.
+
+Chúng ta. . . Thật sự là cùng một loại người sao?
+
+Đều là yến sinh viên, được khen là học bá vậy tồn tại, tài nghệ cũng phân là Tam Lục Cửu Đẳng.
+
+Hiển nhiên, bọn họ trong lớp, Tất Tề, Bạch Dao, Mã Chính Hiên, là đứng đầu nhất một nhóm.
+
+Đám người còn lại, chỉ có thể nhìn theo bóng lưng.
+
+Nhưng cùng với là học bá, ai lại nguyện cam chịu thua kém người ta.
+
+Ở thấy được Tất Tề mấy người điểm mạnh sau, bên trong lớp không ít đồng học đã thầm hạ quyết tâm, thề phải vượt qua mấy người.
+
+Ngược lại, cách kỳ thi cuối, còn có rất lâu.
+
+Bọn họ có đầy đủ thời gian, tới thực hiện đường ngoằn ngoèo qua mặt xe.
+
+. . .
+
+Cố Luật cũng cân nhắc đến, khả năng chỉ có số rất ít đồng học có thể nghe hiểu hắn giảng giải, vì vậy trực tiếp nhanh chóng mang cuối cùng một đạo đề mục sơ lược.
+
+" Được,
+
+Liên quan tới đề thi này hai loại giải pháp cứ như vậy. Mọi người bây giờ nghe không hiểu không liên quan, nhưng nếu là kỳ cuối thời điểm, như vậy đề mục các vị còn sẽ không làm, ta đây liền muốn tìm bọn các ngươi thật tốt nói một chút rồi." Cố Luật cười nhìn phía dưới mọi người, ánh mắt ôn hòa.
+
+Nhưng phía dưới vẫn là không ít người co rút rụt cổ, sợ hãi gật đầu.
+
+Mới vừa rồi trung học đệ nhị cấp tiến vào đại học bọn họ, hiển nhiên còn chưa từ trung học thời kỳ đối với Vu lão sư sợ hãi bên trong đi ra.
+
+Cố Luật cười một tiếng, cũng không ở ý.
+
+Lão sư đang học sinh trong tâm khảm có uy nghiêm là chuyện tốt, hắn không có tận lực đi yêu cầu mình, nhất định phải cùng bọn học sinh hoà mình.
+
+Ngay tại Cố Luật mở ra bài thi, chuẩn bị bắt đầu giảng bài thời điểm, phía dưới một vị nam đồng học đột nhiên nhấc tay hỏi, "Lão sư, Bạch Dao đồng học cho ra giải pháp, đã là đề thi này lớn nhất giản giải pháp rồi không?"
+
+"Ngươi là nói mới vừa rồi đạo thứ tư đề?" Cố Luật chỉ trên bảng đen còn không có bị lau sạch đề mục.
+
+Nam sinh kia trọng trọng gật đầu, "Không sai."
+
+"Lớn nhất giản giải pháp sao?" Cố Luật cười lắc đầu một cái, trả lời, "Cũng không phải là."
+
+Cố Luật mở miệng, "Đề thi này lớn nhất giản giải pháp, chỉ cần sáu cái công thức!"
+
+Tê ——!
+
+Phía dưới ngược lại hút hơi khí lạnh âm thanh âm vang lên.
+
+Sáu. . . Sáu cái công thức!
+
+Phức tạp như vậy một cái đề mục, chỉ cần sáu cái công thức là có thể giải được?
+
+Đùa giỡn đi!
+
+Các bạn học trợn to hai mắt, khó tin lẫn nhau đối mặt. 
+
+Vốn tưởng rằng, Bạch Dao bạn học kia mười tám cái công thức đã quá tinh giản, nhưng là ở Cố lão sư trong miệng, tựa hồ cũng không đáng nhắc tới.
+
+Sáu cái công thức, có thể làm gì.
+
+Chỉ là một cái hàm số biến hình, điểm tích lũy cầu giải, cái này thì hai cái công thức đi.
+
+Cố lão sư sẽ không ở lừa dối bọn họ đi!
+
+"Lão sư, có thể cùng chúng ta nói một chút sao?" Bạch Dao vụt sáng đến con ngươi, mềm mại nhu thanh âm của.
+
+"Nói một chút ngược lại không thành vấn đề, chính là phỏng chừng, các ngươi khó nói có thể xem hiểu." Cố Luật nhún nhún vai, xoay người ở trên bảng đen viết xuống sáu cái công thức.
+
+( thiết lập G(x ) là đang ở khu vực D bên trong xác định đơn giá trị hàm số, hơn nữa x0∈D, lim G(x ) G(x0 )/xx0 tương đương với có hạn số nhiều α. . . Được, ∫ln(1θ+x^ 2 )dθ= 2πln|x|. )
+
+Sáu cái công thức, một cái không nhiều, không thiếu một cái.
+
+Các bạn học đồng loạt ngẩng đầu nhìn kia sáu cái công thức, mặt đầy mộng ép.
+
+Đây là cái gì? !
+
+Ban đầu Tất Tề cùng Bạch Dao bước, bọn họ thấu hoạt còn có thể xem hiểu một điểm nửa điểm.
+
+Nhưng bây giờ Cố Luật cho ra giải pháp, thật sự là một nhóm công thức cũng xem không hiểu a!
+
+Mỗi một con số phù hiệu, bọn họ ngược lại đều nhận biết.
+
+Nhưng liền cùng một chỗ, cũng chỉ có thể tương cố không nói, ngươi không nhận biết ta, ta đặc biệt sao cũng không nhận biết ngươi.
+
+Không chỉ là những bạn học khác, ngay cả Tất Tề cùng Bạch Dao hai cái này, cũng là hoàn toàn mộng ép trạng thái.
+
+Chỉ có Mã Chính Hiên, sờ lên cằm, nhìn Cố Luật viết xuống bước, có chút cân nhắc.
+
+Trên bục giảng, Cố Luật cười một tiếng, "Các ngươi xem không hiểu cũng bình thường."
+
+"Bởi vì, bên trong dùng đến kiến thức định lý, là « phục biến hóa hàm số » nội dung bên trong." Cố Luật cười ha hả nhìn mọi người dưới đài, "Vậy là các ngươi năm thứ hai đại học mới chịu học tập chương trình học."

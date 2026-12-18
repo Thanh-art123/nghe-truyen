@@ -1,0 +1,89 @@
+Chương 748: Máy tính ngôn ngữ
+
+Chương 748; Máy tính ngôn ngữ
+
+"Có lẽ vẫn là cần tiến hành nhân công can thiệp, nhưng là công việc cường độ đã giảm mạnh, chúng ta có thể thông qua chụp ảnh, quét hình chờ phương thức, đem ít thấy chữ hình ảnh quét vào máy tính, để chương trình đi phân tích nó, cuối cùng đạt được tiêu chuẩn lưới chữ, mã hóa về sau gia nhập vào chữ kho bên trong, đối chữ kho tiến hành mở rộng."
+
+"Muốn thực hiện chức năng này cần phải có mấy cái tiền đề, thứ nhất chính là chữ kho ở trong phải có đầy đủ hàng mẫu, cái này chúng ta đã đã hoàn thành, bởi vì chúng ta hiện tại đã có bốn vạn cái tiêu chuẩn lưới chữ chữ bản thảo."
+
+"Vẫn là cầm « Khang Hi Tự Điển » đến nêu ví dụ, chúng ta trước đem « Khang Hi Tự Điển » bên trên mỗi một cái một chữ độc nhất quét hình đồ quét vào văn tự phân biệt hệ thống, sau đó rút ra kiểu chữ tham số đặc thù, lại đem những này tham số phú cho đã có tiêu chuẩn lưới chữ, để hệ thống tính toán ra căn cứ những này tham số sinh ra 'Hệ thống chữ' ."
+
+"Lấy thêm những này tạo ra 'Hệ thống chữ' cùng 'Quét hình chữ' tiến hành kiểm tra, thông qua bốn vạn cái tiêu chuẩn chữ tạo ra 'Hệ thống chữ' đi nghiệm chứng tham số đại biểu tính, cuối cùng đem tham số điều chỉnh đến tốt nhất."
+
+"Đạt được tham số hệ thống về sau, chúng ta liền có thể đưa nó bọc tại quét hình tiến đến chữ lạ bên trên, cuối cùng được đến « Khang Hi Tự Điển » toàn bộ gần sáu vạn cái một chữ độc nhất tiêu chuẩn lưới chữ, chữ kho liền từ bốn vạn mở rộng đến sáu vạn."
+
+"Cái này mạch suy nghĩ ngược lại là mới lạ, nhưng mà lại cũng là có thể được." Mạch Minh Xuyên gật đầu; "Bất quá vẫn là có vấn đề, chính là tồn trữ cùng tính toán."
+
+"Ta cũng cầm « Khang Hi Tự Điển » đến nêu ví dụ, gần sáu vạn cái một chữ độc nhất, chính là gần sáu vạn tấm hình ảnh, chúng ta liền lấy một trương hình ảnh năm ngàn tỉ đến tính toán, đây chính là 300G không gian, đây cũng quá đáng sợ."
+
+"Kia Vương viện trưởng cảm thấy, cái hệ thống này bao lớn hình ảnh tồn trữ dung lượng, có thể bị tiếp nhận đâu?"
+
+"Một cái G, " Mạch Minh Xuyên thốt ra, nghĩ nghĩ cảm thấy thật sự là có chút khi dễ người; "Nhiều nhất nhiều nhất, hai cái G."
+
+1G là 1024M, hai trăm tấm 5M hình ảnh, hai G chính là 400 tấm.
+
+"Nói cách khác, nếu như dựa theo tiêu chuẩn này, cái hệ thống này có thể một lần đồng thời hoàn thành bốn trăm cái chữ quét hình phân tích cùng thành chữ nhập kho công việc?"
+
+"Cái kia còn đạt được xuyên đi song hành." Lý Hồng Giang đã thượng sáo, bắt đầu suy tư chương trình phương thức làm việc; "Dính đến thời gian chi phí, trường học cũng không có khả năng sẽ có hạn tính toán tài nguyên toàn lấy ra tập chuyện này."
+
+"Vậy chúng ta có thể hay không giống thượng cấp xin giúp đỡ đâu?" Chu Chí hỏi; "Chúng ta trước tiên đem cơ sở công việc làm tốt, sau đó xin cấp quốc gia tính toán tài nguyên để hoàn thành nó, có cơ hội hay không đâu?"
+
+"Quốc gia tài nguyên kia càng khẩn trương, cả nước vô số đơn vị xếp hàng đâu." Mạch Minh Xuyên cười khổ lắc đầu.
+
+Cô Lão nói ra; "Vậy dứt khoát dạng này, chúng ta đem công việc lại tập nhỏ một chút, Trửu Tử nói cái này văn tự phân biệt đảo ngược suy tính lưới chữ chương trình chúng ta trước hoãn một chút, bước đầu tiên trước tập trung tinh lực đem tiêu chuẩn định ra tới."
+
+"Cùng lúc đó, chúng ta bên này, lại đem hiện tại bốn vạn chữ bản thảo khuếch trương đến bảy vạn."
+
+"Tiểu Lý bên kia, nắm chặt trước khai phát ra đọc chữ bản thảo chương trình, chúng ta trước tiên đem bảy vạn chữ bản thảo kỹ thuật số hóa hoàn thành công tác."
+
+"Về sau lại cầm cái này bảy vạn chữ Hán kỹ thuật số hóa thành tựu, đi cùng cái kia thống nhất mã liên minh đàm phán, đồng thời muốn lưu đủ bước kế tiếp tiếp tục phát triển không gian, cố gắng để chúng ta chữ lớn kho trở thành toàn cầu thống nhất tiêu chuẩn."
+
+"Có cái này chữ lớn kho, chúng ta lại chế định ra mấy vóc dáng tập, thỏa mãn trong nước ngoài nước khác biệt ứng dụng tràng cảnh nhu cầu. Đến đây chúng ta bước đầu tiên công việc có phải hay không coi như hoàn thành?"
+
+"Về phần Trửu Tử nói văn tự phân biệt, vậy cũng tương đối quan trọng." Cô Chấn Đạc nói bổ sung; "Cái này thực chúng ta bước kế tiếp làm điển tịch kỹ thuật số hóa Thần khí a!"
+
+Cô Lão không khỏi thở dài một hơi; "Đây không phải tài nguyên có hạn, sợ chưa có xếp hạng sao?"
+
+"Vậy cũng không nhất định." Chu Chí nói ra; "Chúng ta đại khái có thể đem những này mạch suy nghĩ đều cho toàn bộ báo lên, ta rao giá trên trời, đang chờ các bộ và uỷ ban trung ương rơi xuống đất trả tiền, lấy hồ trên đó, đến hồ trong đó mà!"
+
+Các đại lão đều cười vang, cái này Trửu Tử là hiểu các bộ và uỷ ban trung ương, muốn người ta không nắm ngươi, trăm phần trăm thỏa mãn yêu cầu của ngươi, cơ hồ đều là không thể nào, có thể thỏa mãn ngươi năm thành vậy cũng là khai ân.
+
+Bởi vậy không ngại đem bánh bột ngô hoạch lớn một chút, cuối cùng dù là cho chém đứt một nửa, rơi cái nhỏ bánh bột ngô cũng kém không nhiều đủ ăn.
+
+Hôm nay chỉ là một cái nghiên cứu sẽ, xem như thống hợp nhất hạ mạch suy nghĩ, nghiên cứu một chút văn lý khóa ngành học khả năng hợp tác tính, hiện tại có thể đạt được một cái tương đối thống nhất ý kiến, liền đã xem như vượt qua hội nghị mong muốn.
+
+Trong này chủ yếu công lao, vẫn là Chu Chí đã hoàn thành giai đoạn trước công việc.
+
+Lý Hồng Giang liền cầm Chu Chí tay, sốt ruột mà nói; "Nếu không lại nhiều tu một cái tin tức công trình học vị a? Ta nhìn Trửu Tử ngươi mặc dù là học sinh khối văn, nhưng tin tức kỹ thuật cơ sở tốt như vậy, nhiều tu cái học vị không hề có một chút vấn đề."
+
+"Tinh lực thật sự là quá có hạn." Chu Chí chỉ có thể từ chối nhã nhặn Lý Hồng Giang hảo ý; "Bất quá cái kia văn tự phân biệt hệ thống ta là phi thường hứng thú, Lý Giáo Thụ nếu là có hứng thú, ta cũng có thể tham dự nghiên cứu."
+
+"Ngươi đối lập trình quen thuộc không? BASIC hoặc là PASCAL." Đến bây giờ Lý Khai sông tuyệt không tin tưởng Chu Chí sẽ là ngoài nghề.
+
+"Ta quen thuộc hơn ngôn ngữ C." Chu Chí nhớ lại năm đó bị dấu hiệu chi phối sợ hãi.
+
+"C?" Lý Hồng Giang cảm giác mình giống như nhặt được bảo; "Kia UNIX đâu?"
+
+"UNIX cũng vẫn được." Chu Chí hỏi; "Trường học đây là có mới dẫn vào cỡ nhỏ cơ? Có thể vận hành ANSI C cái chủng loại kia?"
+
+Đối với đa số người tới nói, hai người đối thoại tựa như thiên thư.
+
+Máy tính ngôn ngữ cơ bản nhất đương nhiên chính là trực tiếp đối Chip thao tác chỉ lệnh tập, tỷ như sớm nhất khoan giấy mang, trực tiếp chính là số không cùng một tổ hợp.
+
+Loại ngôn ngữ này đối máy tính tới nói trực tiếp nhất, nhưng là đối người tới nói nhất không hữu hảo.
+
+Thế là mọi người liền phát minh một bộ căn cứ vào Chip "Cơ bản chỉ lệnh tập" đây chính là hợp ngữ.
+
+Hợp ngữ đồng dạng vẫn là nhằm vào Chip, nhưng là chí ít có thể để nhân sĩ chuyên nghiệp đọc hiểu trình tự này là muốn để máy móc làm gì.
+
+Nhưng là hợp ngữ có một vấn đề, đó chính là không cách nào cấy ghép, bởi vì nó là nhằm vào nào đó một loại Chip khai thác, đổi được một cái khác loại Chip bên trên, một cái khác loại Chip liền xem không hiểu.
+
+Thế là nhân loại lại nghĩ ra một loại biện pháp, thiết kế ra biên dịch kho khái niệm cùng càng cao hơn một cấp chương trình, đây chính là mặt hướng quá trình lập trình ngôn ngữ, ngôn ngữ C chính là trong đó người nổi bật.
+
+Ngôn ngữ C rất khó, nguyên nhân ngay tại ở nó có hợp ngữ ngắn gọn hiệu suất cao đặc thù, bởi vậy công việc cấp tốc, dấu hiệu chặt chẽ, nhưng đọc tính so hợp ngữ tốt, mấu chốt nhất là dễ dàng điều chỉnh thử, sửa chữa cùng cấy ghép.
+
+Lập trình viên chỉ phụ trách tả dấu hiệu, dấu hiệu viết xong về sau đối tiến hành biên dịch, liền có thể chuyển hóa làm có thể để cho máy tính đọc hiểu số nhị phân dấu hiệu, xưng là "Ứng dụng chương trình" .
+
+Nhằm vào khác biệt Chip loại hình, biên dịch trong kho có khác biệt biên dịch phương thức, có thể đem ngôn ngữ C biên soạn chương trình biên dịch thành có thể tại khác biệt hệ thống bên trên vận hành chương trình.
+
+Cái này giải quyết chương trình cấy ghép vấn đề, để cùng một cái chương trình, đã có thể tại DOS hệ thống bên trong vận dụng, cũng có thể tại Bill Gates hệ thống bên trong vận dụng, còn có thể tại UNIX hệ thống bên trong vận dụng, không cần phân biệt biên soạn ba bộ.

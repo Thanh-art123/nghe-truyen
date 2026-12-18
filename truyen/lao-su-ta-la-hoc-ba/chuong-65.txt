@@ -1,0 +1,165 @@
+Chương 65: Kim An thái
+
+Đề thứ nhất, hoàn toàn đưa điểm đề.
+
+Đề thi này, đối với những thứ kia thi đua Nhược Quốc các đội viên, có lẽ vẫn tồn tại độ khó nhất định.
+
+Nhưng với trước mấy hàng bọn học sinh mà nói, bọn họ toàn bộ đều là tới từ các đại thi đua cường quốc đội viên, làm tự nhiên không có áp lực chút nào.
+
+Khác nhau, không phải là hoàn thành tốc độ mà thôi.
+
+Hao phí càng thiếu thời gian hoàn thành đề thứ nhất, kia liền có thể cầm càng lâu dài đang lúc, tới điều nghiên phía sau hai đề.
+
+Đề thứ nhất; Tìm ra tất cả chính số chẵn đối với m, n≥ 3, khiến cho tồn tại vô cùng nhiều chính số chẵn a, khiến cho (a^m+ A 1 )/(a^n+a^ 2 1 ) là số chẵn.
+
+Tất Tề đồng học sờ lên cằm, trầm ngâm mấy giây sau, trong đầu liền có ý nghĩ.
+
+Nắm bút, đầu ngọn bút một bên bá bá bá ở bản nháp trên giấy xếp hàng công thức, một bên trong miệng nhỏ giọng thì thầm một chuỗi dài người bình thường hoàn toàn nghe không hiểu đồ vật.
+
+"Đầu tiên, có thể xác định một điểm là m≥n, như vậy tiếp đó, yêu cầu cấu tạo hai cái hàm số."
+
+"f(x )=(x^m+x 1 ), G(x )=(x^n+x^ 2 1 ), thiết lập f(x )=r(x ) G(x )+s(x ), r(x ) cùng s(x ) hẳn đều thuộc về cả hệ số đa thức."
+
+"Sau đó, cho nó tới một bổ đề Bézout, cho ra r(x ) cùng s(x ) tồn tại lớn nhất công thừa tố."
+
+" nơi này, trực tiếp tới cái vô cùng xuống dần pháp! Đem phương trình mịch hạ xuống. Lại lợi dụng yêu cầu ra, m= 5, n= 3, như vậy liền chỉ cần chứng minh đối với tùy ý số chẵn a, (a^ 5+ A 1 )/(a^ 3+a^ 2 1 ) đều là số chẵn!"
+
+Mười phút thời gian, Tất Tề hoàn thành bước đầu tiên chuyển hóa.
+
+Gần chắc chắn đề liên quan bên trong m, n giá trị, đem vấn đề chuyển hóa thành một cái chỉ có phổ thông thi vào trường cao đẳng độ khó bất đẳng thức chứng minh đề.
+
+"Có chút khó tin dễ dàng a!"
+
+Thi thời gian hai mươi phút, Tất Tề nhìn bản nháp trên giấy đã bị mình chứng minh đi ra đề thứ nhất, dễ dàng cười cười.
+
+IMO đề mục, cũng không có hắn tưởng tượng kinh khủng như vậy mà!
+
+Như vậy suy nghĩ, Tất Tề tầm mắt rơi vào đạo thứ hai đại số đề.
+
+Mặc dù nhưng đã biết Lagrange số nhân pháp, chính là đề thi này phá đề mấu chốt.
+
+Nhưng cụ thể thôi đạo quá trình, vẫn còn cần Tất Tề tinh tế suy nghĩ chải vuốt.
+
+Bên trong phòng nghỉ ngơi.
+
+Trong hội trường mỗi vị thí sinh mọi cử động bị các nước lĩnh đội môn thu hết vào mắt.
+
+Trước mắt phần lớn thí sinh đều còn ở làm đề thứ nhất.
+
+Cho nên trừ cá biệt thí sinh trở ra, phần lớn thí sinh thần sắc trên mặt cũng còn coi là bình thường, cũng chưa từng xuất hiện cái loại này khổ thù đại hận biểu tình.
+
+Hiển nhiên tiến triển coi như tương đối thuận lợi.
+
+Cái này làm cho không ít huấn luyện viên đồng loạt thở phào.
+
+Thật may chưa từng xuất hiện, bọn họ đội viên, ở đề thứ nhất liền bị kẹp lại Thiên Băng hình ảnh.
+
+"Ồ, đã có người làm xong đề thứ nhất?" Canada lĩnh đội kinh ngạc nói.
+
+"Ở đâu?" Canada lĩnh đội lời này, đưa tới không ít người chú ý.
+
+Dù sao trước mắt mới qua hơn 20 phút, mặc dù đề thứ nhất độ khó không tính là quá cao, nhưng thời gian này điểm liền hoàn thành đáp lại, cái tốc độ này vẫn còn có chút vô cùng nhanh.
+
+"Ở nơi này, các ngươi nhìn!" Canada lĩnh đội chỉ theo dõi trong màn ảnh biểu hiện một đạo thân ảnh.
+
+Mà đạo thân ảnh kia không là người khác, chính là Hoa Quốc đội Tất Tề đồng học.
+
+Từ theo dõi trong màn ảnh có thể mơ hồ thấy, Tất Tề đồng học trên mặt bàn đề thứ nhất sở đối trả lời đề thẻ, đã bị rậm rạp chằng chịt công thức viết đầy.
+
+Tất Tề lúc này, chính đang đối với đề thứ hai, đang thử cuốn lên ngoắc ngoắc vẽ một chút.
+
+Một vị lĩnh đội mở miệng, "Này tựa hồ là Hoa Quốc đội đội viên đi."
+
+Hoa Quốc đội
+
+Mấy người đồng loạt nghiêng đầu, nhìn về phía dựa vào ở trên ghế sa lon,
+
+Hai chân đong đưa chơi đùa điện thoại di động Cố Luật.
+
+Ngồi ở Cố Luật bên người Phác Trường Cừ mặc dù một mực biểu hiện rất bình tĩnh, nhưng kỳ thật đem sự chú ý một mực thả đang theo dõi màn ảnh bên kia.
+
+Mới vừa rồi mấy vị lĩnh đội nói chuyện, Phác Trường Cừ tự nhiên toàn bộ nghe được.
+
+Khi biết được có Hoa Quốc đội viên đã hoàn thành đề thứ nhất đáp lại thời điểm, Phác Trường Cừ toàn bộ tim không khỏi nắm chặt.
+
+Ngay tại Phác Trường Cừ tim nhanh nhảy cổ họng thời điểm, Canada lĩnh đội bên kia lại kinh hô một tiếng.
+
+"Lại có người hoàn thành đề thứ nhất, lần này là Hàn Quốc đội đội viên!"
+
+"Tê ——! Không chỉ là một Hàn Quốc đội viên, mà là có hai cái Hàn Quốc đội viên toàn bộ hoàn thành!"
+
+Hô ——
+
+Đá lớn rơi xuống đất.
+
+Hưởng thụ xong mọi người hâm mộ ánh mắt, Phác Trường Cừ liếc mắt nhìn thần sắc vẫn lạnh nhạt như cũ Cố Luật, mở miệng cười, "Cố lĩnh đội, nhìn tới hay là chúng ta Hàn Quốc đội hơn một chút à?"
+
+"Lại 460 ?" Cố Luật nhún nhún vai, đem màn ảnh trắng xám điện thoại di động để lên bàn, nghiêng đầu nhìn Phác Trường Cừ, " Đúng, ngươi mới vừa nói cái gì tới?"
+
+Phác Trường Cừ; "
+
+Sau đó mười phút, trước sau có thí sinh hoàn thành đề thứ nhất đáp lại.
+
+Nhưng trước mắt hoàn thành đề thứ nhất đáp lại mười hai danh học sinh, toàn bộ ở vào trước hai hàng, thuộc về lần trước IMO đoàn thể xếp hạng thứ sáu quốc gia.
+
+Hàng sau học sinh, một cái hoàn thành đáp lại cũng không có.
+
+Thi đua cường quốc thực lực, vào thời khắc này biểu dương không thể nghi ngờ!
+
+"A, tốc độ nhanh như vậy có ích lợi gì, lại không thể bảo đảm đáp đúng. Hay lại là làm chậm một chút, ổn một chút mới đúng." Một nước nhỏ lĩnh đội giọng ê ẩm mở miệng.
+
+Ngồi ở Tất Tề bên người, vị kia được đặt tên là Kim An thái đội viên, chính là Canada lĩnh đội trong miệng lời muốn nói vị kia kế Tất Tề sau khi, vị thứ hai hoàn thành đề thứ nhất đáp lại Hàn Quốc đội đội viên.
+
+Làm xong đề thứ nhất sau, Kim An thái nhìn một ít thời gian.
+
+Hai mươi lăm phút chung, so với hắn dự đoán nhanh hơn không ít.
+
+Hắn theo bản năng muốn xem một chút những người khác độ tiến triển, bên tay trái vị kia Hàn Quốc đội đồng đội vẫn còn ở bản nháp trên giấy diễn toán, cái này cũng không để cho ý hắn bên ngoài.
+
+Dù sao, vô luận ở huấn luyện cuộc so tài, hay là ở cuộc thi vòng loại bên trong, hắn vẫn luôn ở Hàn Quốc đội sáu gã đội viên bên trong, xếp hạng đệ nhất đệ nhị vị trí.
+
+Mà bên cạnh hắn vị này đồng đội, thường xuyên ở đào thải bên bờ quanh quẩn.
+
+Nghiêng đầu hướng bên phải nhìn lại, hắn nhìn về phía Tất Tề.
+
+Tất Tề đang thi lúc trước câu "Sawadika" thăm hỏi sức khỏe, cho Kim An thái lưu lại rất ấn tượng sâu sắc.
+
+Ánh mắt của hắn nhanh chóng liếc một cái Tất Tề mặt bàn, sau đó trong nháy mắt không đạm định đứng lên.
+
+Đề thứ hai!
+
+Người Trung Quốc này đang làm đề thứ hai!
+
+Bởi vì an vị ở Tất Tề bên người, so với hắn phòng nghỉ ngơi đám kia lĩnh đội đang theo dõi trong màn ảnh thấy rõ ràng rất nhiều.
+
+Từ bài thi bên trên kia bị ngoắc ngoắc vẽ một chút phù hiệu đến xem, vị này người nước Hoa, đã làm đề thi thứ hai con mắt có một đoạn thời gian.
+
+Ta lại không phải là nhanh nhất!
+
+Kim An thái đè nén trong lòng hốt hoảng, nhịn được tầm mắt không nhìn về Tất Tề bên kia.
+
+Hắn rơi ở phía sau, nhưng rơi ở phía sau không phải là quá nhiều.
+
+Lấy thực lực của hắn, dễ dàng đoạt về không thành vấn đề.
+
+Nhưng điều kiện tiên quyết là, muôn ngàn lần không thể hoảng!
+
+Kim An thái nhớ tới tối hôm qua Phác Trường Cừ lĩnh đội đối với chính mình cảnh cáo, hít sâu một hơi, ổn quyết tâm thần, nhìn về phía bài thi bên trên đề thứ hai.
+
+Thời gian liền như vậy như từng giọt từng giọt nước trôi qua.
+
+Bất kể là dưới lầu thi hội trường, hay lại là trên lầu lĩnh đội phòng nghỉ ngơi, không khí khẩn trương đang dần dần tràn ngập.
+
+Thẳng đến thời gian đã tới một giờ thời điểm, hàng sau mới trước sau có đội viên trước sau hoàn thành đề thứ nhất đáp lại.
+
+Mấy vị nước nhỏ huấn luyện viên đồng loạt thở phào.
+
+Nửa giờ kém, miễn cưỡng còn ở tại bọn hắn có thể tiếp nhận trong phạm vi.
+
+Sau đó, chính là xem bọn hắn còn lại ba giờ rưỡi thời gian có thể hay không giải quyết đề thứ hai.
+
+Về phần thứ ba đề
+
+Những thứ kia nước nhỏ lĩnh đội, căn bản không nghĩ tới bọn họ trong đội ngũ sẽ có đội viên có thể làm ra tới.
+
+Có thể đem trước hai đề cũng đối kháng, vậy cũng là đốt nhang!

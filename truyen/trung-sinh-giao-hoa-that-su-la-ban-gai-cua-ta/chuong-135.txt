@@ -1,0 +1,321 @@
+Chương 135: Liền xuống bốn thành
+
+Chương 135; Liền xuống bốn thành
+
+Đề mục khóa chặt.
+
+Đối với đi tới công lôi phương Sư Đại Phụ Trung, bọn họ có hai phút thời gian, quyết định phái vị kia tuyển thủ nghênh chiến.
+
+Đáng nhắc tới chính là, tuy nói thi đấu lôi đài không cho phép chính thức thi đua sinh tham gia.
+
+Nhưng tin tức học môn này, bản thân liền không phải là môn chính. Nguyện ý nghiên cứu người, hoặc nhiều hoặc ít, đều mang điểm thi đua thuộc tính.
+
+Chỉ bất quá.
+
+Trong Lâm An học lập trình đội trình độ, thực tế một lời khó nói hết.
+
+Sư Đại Phụ Trung hơi tốt một chút, nhưng cũng không tốt gì.
+
+—— nói trắng ra, đều là cầm không lộ ra nghiệp dư tuyển thủ, tám lạng nửa cân.
+
+Sư Đại Phụ phương trận bên trong.
+
+Bởi vì người không nhiều, mấy chục cái người, dứt khoát toàn bộ đều ngồi cùng nhau.
+
+Giờ phút này, ánh mắt mọi người, đều gắt gao nhìn chằm chằm trên màn hình lớn khóa chặt đạo kia đề.
+
+【 quy định sẵn n điểm, mỗi điểm có 3D tọa độ (x, y, z) cầu kết nối những này điểm nhỏ nhất tổng đại giới, một bên đại giới là Manhattan khoảng cách (|x1x2|+|y1y2|+|z1z2|) 】
+
+Lập trình đội mấy người, nhìn xong đề mục, cơ hồ là vô ý thức ——
+
+“Tê ——”
+
+Một hàng người, đồng loạt hít vào một ngụm khí lạnh.
+
+Đề mặt ngắn gọn.
+
+Nhưng một cái liền có thể nhìn ra, cùng lúc trước mấy đạo đề, độ khó hoàn toàn không phải một cái cấp bậc.
+
+Cái này đề nghiêng về khảo sát cơ sở cầu luận phép tính MST (đồng thời kiểm tra tập + Kruskal).
+
+Nếu như đề mục định nghĩa, n nhỏ hơn 1000, đạo đề này còn tính là tương đối đơn giản.
+
+Có thể trực tiếp bạo lực cái nâng tất cả hai hai ở giữa Manhattan khoảng cách.
+
+Thế nhưng... Đề mục tiêu chú, n nhỏ hơn 10 năm lần phương.
+
+Cái này mụ hắn làm sao làm?
+
+Thời gian phức tạp độ không được bạo tạc?
+
+Mà còn, mười phút có thể hoàn thành mã hóa, điều chỉnh thử, vận hành, đệ trình sao?
+
+Có thể hay không hạ thủ đều là cái vấn đề lớn.
+
+Thời gian từng giây từng phút trôi qua.
+
+Lão sư dẫn đội nhìn xem học sinh.
+
+Học sinh nhìn xem lão sư.
+
+—— hai mặt nhìn nhau.
+
+Không có người lên tiếng.
+
+Lô Thiên Vũ ngồi tại chỗ, biểu lộ sa sút, dựa lưng vào ghế tựa, ánh mắt có chút tan rã.
+
+Nếu như…… Vừa rồi chính mình nhanh một giây, kết quả có phải là lại khác biệt?
+
+Đáng tiếc.
+
+Không có nếu như.
+
+Cuối cùng, mắt thấy tại hai phút đếm ngược nhanh kết thúc thời điểm.
+
+Sư Đại Phụ Trung bên này chính là chống chọi đẩy một vị trên Đồng học đài.
+
+Bị đẩy lên đi người tuyển thủ kia, sắc mặt rõ ràng hơi trắng bệch.
+
+Hắn đứng lên, điều chỉnh quần áo một chút, có thể trong lòng bàn tay đã sớm tất cả đều là mồ hôi lạnh.
+
+Mặc dù như thế.
+
+Chu Dữ vẫn là đối hắn lộ ra một cái “hữu hảo” lại “ánh mặt trời” nụ cười, đồng thời nắm tay làm cái động viên động tác.
+
+Kết quả không ngoài dự liệu.
+
+Vị kia bị đẩy đi lên ca môn, run run rẩy rẩy nửa ngày, code đều không có viết xong.
+
+Lại một lần nữa.
+
+【 leng keng —— 】
+
+【 1 hào tuyển thủ; Chu Dữ 】
+
+【 Result; Accepted (toàn bộ thông qua) 】
+
+Trong Lâm An học, trận đầu trông coi lôi —— thành công!
+
+Tuy nói ở đây tuyệt đại đa số người không hiểu code, kỳ thật căn bản nghe không hiểu cái gì nhỏ nhất tạo ra cây, cái gì Manhattan khoảng cách.
+
+Nhưng không quan hệ.
+
+Thắng, bọn họ hiểu!
+
+Nhất là loại này, điểm thi đấu cục, tử chiến đến cùng, tìm đường sống trong chỗ chết phản sát!
+
+—— tất cả mọi người hiểu!
+
+Toàn trường, tại ngắn ngủi im lặng về sau, cuối cùng triệt để nổ tung.
+
+Tiếng vỗ tay, tiếng hoan hô, tiếng huýt sáo, lúc trước xếp tới hàng sau, giống như là thủy triều càn quét ra.
+
+Nhưng cùng vừa rồi nhóm bầu không khí kéo theo cái chủng loại kia “đi theo vỗ tay” náo nhiệt khác biệt.
+
+Hiện tại.
+
+Không ít người là thật, phát ra từ nội tâm đang hoan hô.
+
+Trung thực nói, cái này đề đặt ở thi đấu lôi đài, đơn thuần không hợp thói thường.
+
+Manhattan nhỏ nhất tạo ra cây, bản thân liền không phải là thời cấp ba nên đụng độ khó.
+
+—— không gian phân chia, sắp xếp xây một bên, lại thêm Kruskal.
+
+Trên bản chất, là dùng toán học quy tắc, đi áp chế tổ hợp bạo tạc bạo lực cái nâng.
+
+Nhìn như phức tạp, kỳ thật viết bất quá chừng trăm đi.
+
+Đương nhiên, điều kiện tiên quyết là ngươi quét qua.
+
+Cũng chỉ có Chu Dữ cái này trọng sinh treo bức có thể làm được.
+
+Tiếp tục tranh tài.
+
+Chu Dữ vẫn như cũ kéo dài hắn bộ kia —— duy trì liên tục giảm chiều không gian đả kích.
+
+Tiếp tục chọn loại kia khó đến quá mức, hoàn toàn siêu cương, nhưng hắn mà lại kiếp trước liền tin tay nắm đến đề.
+
+Kết quả vẫn như cũ không có gì bất ngờ xảy ra.
+
+Thứ hai vòng trông coi lôi, thành công!
+
+Toàn bộ Hội Báo sảnh, phảng phất bị hắn tiết tấu triệt để mang theo.
+
+Cao trào một đợt nối một đợt, tiếng vỗ tay cùng tiếng hoan hô sóng sau cao hơn sóng trước.
+
+Trông coi lôi, đi tới thứ ba vòng, cũng là một vòng cuối cùng.
+
+Đây là trong Lâm An học điểm thi đấu cục.
+
+Chỉ cần lại cầm xuống một vòng này, tin tức học cái này một điểm liền có thể trực tiếp bỏ vào trong túi.
+
+Mà giờ khắc này, Sư Đại Phụ Trung bên kia.
+
+Hình dung như thế nào bầu không khí đâu?
+
+—— đã tê rần.
+
+Thật đã tê rần.
+
+Có người bắt đầu mắt trợn trắng, có người dứt khoát cúi đầu bày nát.
+
+Thậm chí có mấy cái đội viên, đem đầu chôn ở trong khuỷu tay, bắt đầu bày ra “sinh không thể luyến” tư thái.
+
+“Một vòng cuối cùng……”
+
+Có người nắm mi tâm, cười khổ mà nói
+
+“Ta liền muốn nhìn xem…… Hắn còn có thể lấy ra cái gì kỳ hoa đề mục.”
+
+Chu Dữ ngồi tại tuyển chọn đề trước sân khấu, cười hì hì, liền do dự đều không có do dự,
+
+Ngón tay trượt đi.
+
+Trực tiếp điểm một đạo đề làm liền dài đến vài trang giấy…… Lý giải liền rất khó hiểu, viết càng tốn sức đề mục.
+
+“…… Mụ! Không hợp thói thường.”
+
+Không biết vị kia tuyển thủ cuối cùng nhịn không được, bạo nói tục.
+
+Tranh tài bắt đầu.
+
+Có người trực tiếp bắt đầu viết code.
+
+Có người đang học đề.
+
+Thứ năm phút.
+
+Có người đập đánh máy tốc độ, bắt đầu chậm dần, tựa hồ bắt đầu điều chỉnh thử.
+
+Có người đang học đề.
+
+Thứ tám phút.
+
+Có người màn hình nhảy ra một hàng màu xanh Accepted.
+
+Có người.. Còn tại đọc đề...
+
+Làm đại mạc bày lên lại một lần nữa sáng lên
+
+【 leng keng —— 】
+
+【 1 hào tuyển thủ; Chu Dữ 】
+
+【 Result; Accepted (toàn bộ thông qua) 】
+
+Trọng tài nhấc tay ra hiệu.
+
+Đại mạc bày lên sáng lên; Trong Lâm An học, thứ ba vòng trông coi lôi —— thành công!
+
+Trong Lâm An học đại biểu Chu Dữ, liền xuống bốn thành, cầm dưới đệ nhất phân!
+
+Hội Báo sảnh bầu không khí nháy mắt nổ ra.
+
+Tiếng vỗ tay, tiếng hoan hô, tiếng huýt sáo, gần như muốn đem nóc nhà lật tung.
+
+Đám người sôi trào đến điểm cao nhất.
+
+Giờ khắc này, nghênh đón chân chính tiếng vỗ tay như sấm.
+
+Đại gia nhìn không hiểu code, thế nhưng đại gia nhìn hiểu để ba truy bốn a!
+
+Thật mụ hắn kích thích a!
+
+Trên khán đài.
+
+Vật Lý phương trận bên trong.
+
+Trần Vân Hi một bên vỗ tay, một bên hài lòng gật đầu
+
+“Lợi hại lợi hại. Khởi đầu tốt đẹp trước cầm một điểm, dạng này phía sau cái khác ngành học áp lực cũng không đến mức quá lớn.”
+
+“Là, chúng ta dù sao cũng là sân nhà, bắt đầu thua cũng không quá tốt nhìn.”
+
+“Không nghĩ tới đánh nhau ca viết code lợi hại như vậy đâu... Lâm Vọng Thư, ngươi lại đang cười cái gì?”
+
+“Có sao?”
+
+“Ngươi nếu không chiếu soi gương?”
+
+“Ta không có cười. Trần Vân Hi, ngươi lại nghĩ lừa ta đâu?”
+
+“Ngươi thật đang cười, lần này ta không có lừa ngươi.”
+
+“Trần Vân Hi. Ngươi gần nhất thật tốt kỳ quái, thật là dọa người a.”
+
+“Chớ học ta nói chuyện, lộn xộn công thức đâu ngươi? Còn có, đừng nghĩ cho ta nói sang chuyện khác!”
+
+“...”
+
+Lập trình phương trận bên trong.
+
+Tề Lập Vĩ, cái cằm nhấc đến thật cao.
+
+Bờ môi mím thật chặt, gắt gao kéo căng ở.
+
+Nhưng cái kia lưỡi, vẫn là nhịn không được, thỉnh thoảng liền vạch qua khóe miệng, đem gò má lặng lẽ nâng lên đến một cái.
+
+—— một bộ “ta thật rất thoải mái, nhưng ta cố gắng tại điệu thấp” dáng dấp.
+
+Mà một bên Đàm Tử Hào.
+
+Vẫn như cũ là bộ kia ngưng trọng đến gần như ngưng kết thần sắc.
+
+Nhìn chằm chằm màn hình lớn.
+
+Nhìn chằm chằm tên Chu Dữ.
+
+Nhìn chằm chằm “trông coi lôi thành công” vài cái chữ to.
+
+Trong đầu chỉ có một ý nghĩ lặp đi lặp lại
+
+“…… Hắn ba năm này, đến cùng là thế nào qua?”
+
+Nói như thế nào đây?
+
+Chu Dữ biểu hiện, đã hoàn toàn không tại bọn hắn mong muốn trong trần nhà.
+
+Thậm chí liền “trần nhà” cái từ này, cũng không quá dùng thích hợp.
+
+Đây không phải là trần nhà.
+
+Là mụ hắn Vũ Trụ cấp chân không bầu trời.
+
+Tạp Ngư phương trận.
+
+Nào đó nữ hài đã lệ rơi đầy mặt.
+
+“Y Y, ngươi... Ngươi tại sao lại khóc a!”
+
+Sư Đại Phụ Trung bên này.
+
+Lão sư dẫn đội, trên mặt biểu lộ đã rất vi diệu.
+
+Lập trình đội các học sinh đâu, khóe miệng co quắp lại rút, cuối cùng, chỉ có thể cười khổ thở dài một hơi.
+
+Hàng thứ nhất.
+
+Trương hiệu trưởng vẫn như cũ cười tủm tỉm, hai tay giao chắp trên đầu gối, thanh âm ôn hòa lại không thất lễ tướng mạo
+
+“Ai nha, Từ hiệu trưởng. Ngượng ngùng a, chúng ta trước cầm một điểm.”
+
+Bên kia.
+
+Chu Dữ đã theo diễn thuyết đài đi xuống.
+
+Đi xuống đài cái kia một cái chớp mắt, đèn chiếu, toàn trường tiếng vỗ tay, tựa hồ tất cả đều bị hắn bỏ lại đằng sau.
+
+Hai tay của hắn đút túi, chậm ung dung đi hướng Lập trình phương trận.
+
+Xa xa, Chu Vũ đã đứng dậy.
+
+Người còn chưa đi đến trước mặt, trong tay ngón tay cái đã giơ lên cao cao; “Lão Chu! Quá mạnh!”
+
+“Lớp trưởng, ta đi thôi.” Chu Dữ khẽ cười nói.
+
+Đúng lúc này.
+
+Tề Lập Vĩ lại vội vàng đi tới, đè xuống Chu Dữ.
+
+“Các loại!

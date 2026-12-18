@@ -1,0 +1,153 @@
+Chương 286: Chứng minh xong!
+
+∑(m 1^ 2+m 2^ 2+m 3^ 2≤ x ) 1=4π/ 3x^ 1.5+O(x^ 2/ 3 )!
+
+Cái này công thức không đặc biệt, chính là hình bên trong toàn bộ chút vấn đề làm số vải công thức.
+
+Không ít nhận ra cái này công thức số học gia, trương miệng, cả người lâm vào vô cùng rung động lúc.
+
+"Hình hình bên trong toàn bộ chút vấn đề công thức!" Một vị số học gia hung hăng nuốt nước miếng một cái, đôi mắt là nồng nặc vẻ chấn động.
+
+"Không sai, chính là hình bên trong toàn bộ chút vấn đề làm số vải công thức. Nhưng là hình bên trong toàn bộ chút vấn đề công thức có thể ứng dụng ở phỏng đoán Goldbach nghiên cứu sao?" Một vị khác số học gia tự lẩm bẩm.
+
+"Không biết, " bên cạnh vị kia số học gia lắc đầu một cái, ngẩng đầu nhìn báo cáo trên đài mặt đầy tự tin phong thái Cố Luật, "Bất quá, nhìn Cố Luật tự tin như vậy dáng vẻ, hắn hẳn là nắm chặt mười phần đi."
+
+Vị này số học gia nói không tệ, liên quan tới chờ lau làm cân nhắc phỏng đoán, Cố Luật đúng là có hoàn toàn chắc chắn.
+
+Nếu không, hắn bây giờ cũng sẽ không trạm ở trên đài.
+
+Constantine bên này, ở thấy Cố Luật sử dụng 'Phỏng đoán Goldbach' chuôi này sát khí sau, cả người giống như là bị trong nháy mắt hút hết một dạng tê liệt trên ghế ngồi.
+
+Constantine nếu so với bất luận kẻ nào nhìn càng thấu triệt.
+
+Ở Cố Luật hàng xuất cầu bên trong toàn bộ chút vấn đề công thức sau, Constantine liền trong nháy mắt minh bạch Cố Luật đến tiếp sau này thôi đạo bước hội là cái gì.
+
+Mà vững chắc kiến thức cùng đối với phỏng đoán Goldbach hiểu, khiến Constantine rõ ràng, Cố Luật lựa chọn là một cái con đường chính xác.
+
+Ý vị này, hắn không có cơ hội.
+
+Constantine vốn muốn ở quốc tế số học gia hội sau khi kết thúc, dùng ba tháng đến chừng nửa năm thời gian, hoàn thành phỏng đoán Goldbach một nửa kia chứng minh.
+
+Nhưng đánh chết Constantine cũng sẽ không ngờ tới, Cố Luật hội lấy loại phương thức này, đem nửa đường tiệt hồ.
+
+Điều này cũng tốt, Constantine căn bản không cần phải chờ tới quốc tế số học gia hội kết thúc.
+
+Bởi vì sẽ gặp lại tổ chức trong lúc, phỏng đoán Goldbach một nửa kia liền được chứng minh rồi.
+
+Buồn rầu, tức giận, hối hận
+
+Đủ loại không đồng nhất tâm tình tràn ngập ở Constantine trong đầu.
+
+Báo cáo trên đài. 
+
+Cố Luật mới vừa rồi dùng mười phút chênh lệch thời gian không nhiều trình bày hoàn 1 phần 3 chứng minh quá trình.
+
+Cố Luật cầm lên bên cạnh bàn nước suối, vặn ra uống một hớp, thấm giọng một cái, tiếp lấy tiếp tục báo cáo.
+
+Ba cái dẫn lý, hơn nữa hình bên trong toàn bộ chút vấn đề làm số vải công thức.
+
+Cố Luật lợi dụng cái này bốn cái công thức, kết hợp với trước mặt thôi đạo ra hai cái định lý, tiến hành bước kế tiếp thôi đạo chứng minh.
+
+Từng hàng công thức hiện lên trên bảng đen.
+
+Cố Luật đầu não rõ ràng, lý trí dựa theo trí nhớ tiến hành từng bước một suy luận kín đáo công thức thôi đạo.
+
+Số học là cực kỳ khảo nghiệm một người suy luận thôi đạo cơ học môn học.
+
+Mà họ lấy số luận càng hơn.
+
+Cùng còn lại số học chi nhánh bất đồng, số luận không có quá nhiều lòe loẹt đồ vật.
+
+Số luận bản chất là đối với số chẳn tính chất nghiên cứu, hoặc có lẽ là chuẩn xác hơn một chút, là đối với làm cân nhắc tính chất nghiên cứu.
+
+Rất nhiều người có thể nhận ra được, tại chỗ có số học chi nhánh, số luận lĩnh vực kiến thức lý giải là đơn giản nhất.
+
+Nói thí dụ như Goldbach phỏng đoán, phỏng đoán Goldbach, sinh đôi làm cân nhắc đoán muốn những thứ này, chỉ cần là cái phổ thông cao sinh liền có thể dễ dàng hiểu.
+
+Mà giống như bao nhiêu lĩnh vực Henri Poincare phỏng đoán, BAB phỏng đoán, Hodgkin đoán muốn những thứ này, đừng nói là cao sinh, ngay cả một ít nghiên cứu sinh cũng chưa chắc có thể lý giải nội dung của nó.
+
+Nhưng tương tự, số luận lý giải đơn giản, nhưng nếu muốn ứng dụng, kia đủ để dùng muôn vàn khó khăn để hình dung.
+
+Bởi vì họ liên quan đến rất mạnh suy luận thôi đạo.
+
+Hơn nữa yêu cầu cực kỳ nghiêm cẩn, bởi vì một bước sai, liền từng bước sai.
+
+Chỉ cần một cái nhỏ quá trình bị lỗi, nói thí dụ như coi là sai một cái công thức, ít một chút một chữ mẫu, những thứ này đều là tương đối trí mạng.
+
+Dứt khoát, Cố Luật một mực ở có ý đề cao mình suy luận thôi đạo năng lực.
+
+Bây giờ, ở hệ thống bảng biểu hiện, Cố Luật trinh thám lực đã sớm bước vào 400 quan, đi tới 415 số này giá trị.
+
+Tứ cấp trinh thám lực,
+
+Khiến Cố Luật đang đối mặt phỏng đoán Goldbach như vậy thế giới cấp phỏng đoán lúc, dùng hai ngày nhiều thời gian, cơ hồ không phạm bất kỳ sai lầm nào dưới tình huống thôi đạo hoàn thành.
+
+Muốn phỏng đoán Goldbach là một cái hình học phỏng đoán, Cố Luật chưa chắc có thể ở ngắn ngắn không đến ba ngày bên trong đem chứng minh.
+
+Bởi vì hình học phỏng đoán khảo nghiệm nhất định không gian lực, mà Cố Luật không gian lực thuộc tính cũng không coi là bao nhiêu cao.
+
+Nhưng số luận học bất đồng, số luận học phỏng đoán thuần túy khảo nghiệm trinh thám lực.
+
+Hơn nữa Cố Luật thuộc về một loại linh cảm nhộn nhịp trạng thái.
+
+Hai người Gia Trì hạ, Tài Nhượng Cố Luật có ở đây không đến ba ngày bên trong khó khăn lắm hoàn thành cái này hành động vĩ đại.
+
+Cố Luật trình bày vẫn còn tiếp tục.
+
+Bây giờ Cố Luật nhất loạt đã kể xong một nửa chứng minh quá trình.
+
+Mà cả tràng báo cáo cũng nghênh đón đặc sắc nhất địa phương.
+
+Dưới đài các vị số học gia môn tập trung tinh thần nghe, thỉnh thoảng cúi đầu mang mấu chốt tin tức ở trên sổ tay ghi xuống.
+
+Lần này bởi vì thời gian sung túc, Cố Luật không có tận lực đuổi độ tiến triển, mà là nắm toàn bộ chứng minh quá trình giảng giải rất tỉ mỉ.
+
+Mặc dù cũng không thiếu số học gia suy nghĩ theo không kịp Cố Luật giảng thuật tốc độ.
+
+Nhưng phân tích số luận lĩnh vực một nhóm kia sắp tới trăm vị đứng đầu số học gia, vẫn là có thể miễn cưỡng theo kịp.
+
+Sẽ không xuất hiện giống như hôm qua vậy Cố Luật sau khi nói xong mọi người đồng loạt mộng ép tình huống.
+
+Thời gian ở một chút xíu trôi qua.
+
+Bản là thuộc về cái hội này tràng phân tích số luận số học gia môn, tập trung tinh thần nghiêm túc nghe, có người còn một bên nghe một bên liên tục gật đầu.
+
+Mà lại đây tham gia náo nhiệt còn lại phương hướng số học gia, cũng ở đây kiên trì đến cùng thử đi tìm hiểu.
+
+Dù sao, phỏng đoán Goldbach muốn thật ở Cố Luật thủ hạ được chứng minh, kia vô luận đối số bàn về giới, còn là cả số học giới mà nói, đều là cái mười phần chuyện. 
+
+Nhất định bị ghi lại vào sử sách cái loại này!
+
+Mà coi như chuyện như vậy nhân chứng, bọn họ dĩ nhiên phải biết quý trọng.
+
+Có lẽ ở đem tới, cái này sẽ trở thành bọn họ thổi phồng tư bản cũng khó nói.
+
+Một thế giới cấp bậc phỏng đoán, liền muốn ở tại bọn hắn trước mắt được chứng minh.
+
+Chỉ là muốn suy nghĩ một chút, không số ít học gia liền cả người kích động.
+
+Đáng nhắc tới một điểm là, ở Cố Luật bắt đầu báo cáo sau, không số ít học gia mang cái tin tức này truyền bá ra ngoài.
+
+Vì vậy, ở Cố Luật tiến hành báo cáo quá trình, không ngừng có số học nhà tràn vào phòng hội nghị này.
+
+Cũng liền khiến cho, bây giờ căn này có thể chứa hơn năm trăm người phòng họp, bên trong có chừng sắp tới 800 vị số học gia.
+
+Không chỉ có chỗ ngồi bị ngồi đầy, ngay cả trong hành lang, cũng là bị chiếm hết.
+
+Sắp tới 800 hai mắt quang đồng loạt nhìn chằm chằm Cố Luật.
+
+Bất quá Cố Luật cũng không khẩn trương chút nào cảm giác.
+
+" lợi dụng φ(y )= 1/ 2πi∫(2+i∞, 2i∞ )ydw/w(1+w/(logx )^l )^[ logx]+ 1, có thể được một cái đẳng cấp dãy số, tiếp theo "
+
+Thời gian đã tới phút thứ hai mươi lăm, mà Cố Luật bên này, cũng tiến hành được chứng minh giai đoạn cuối cùng.
+
+Chỉ thấy Cố Luật thở một hơi thật dài, ở trên bảng đen viết hạ dòng cuối cùng công thức.
+
+" như vậy được, tồn tại K, khiến cho K tương đương với tùy ý số chẳn giá trị lúc, đều có do K cái làm mấy tổ trưởng thành đẳng cấp dãy số tồn tại."
+
+"Tức, tồn tại tùy ý chiều dài làm mấy cấp độ hiệu số hàng "
+
+"Phỏng đoán Goldbach thành lập!"
+
+Chứng minh xong!

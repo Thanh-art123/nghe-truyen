@@ -1,0 +1,165 @@
+Chương 340: P vào số chẳn
+
+Ở Nobuyoshi vũ trụ bên trong Teichmüller trong lý luận, có một cái từ thường thường bị nhắc tới.
+
+Đó chính là —— phục hồi như cũ!
+
+Ở Nobuyoshi xây dựng bộ này mới tinh số học hệ thống bên trong, hắn mang đồng thời phụ ở con số trên phép cộng kết cấu cùng phép nhân kết cấu mở ra, mang hai người mỗi người biến hình, sau đó lần nữa phục hồi như cũ.
+
+Nói cách khác, ở Nobuyoshi bộ này hệ thống bên trong, phép cộng đại biểu không còn là phép cộng, phép nhân giống nhau không phải là dùng phép nhân phù hiệu biểu thị.
+
+Làm như vậy, trước từ trên căn bản tiêu giải, sau đó mới phục hồi như cũ, cho dù đối với đã trải qua Trừu Tượng trinh thám sa trường số học gia mà nói, đồng dạng là tương đối kỳ quái.
+
+Mà Nobuyoshi hệ thống, chính hệ với loại này phục hồi như cũ khả thi.
+
+Nếu như hắn hệ thống là chính xác, nếu như hắn phục hồi như cũ là thành công, tướng này mang đến số học bên trong đại số hình học chi nhánh biến cách.
+
+Nói thí dụ như, ABC phỏng đoán chứng minh. Nói thí dụ như, cuối cùng hiểu phép cộng cùng phép nhân quan hệ giữa.
+
+Nobuyoshi ở số học giới địa vị, hội nhảy một cái trở thành cùng chứng minh Fermat đại phỏng đoán Andrew Wiles cùng Henri Poincare phỏng đoán bội Lech mạn cùng một cái cấp bậc.
+
+Nhưng
+
+Nhưng bây giờ, không có bao nhiêu số học gia có thể đọc hiểu hắn chứng minh!
+
+Một bộ mới tinh lý luận hệ thống không bị chủ lưu số học giới sở công nhận, Nobuyoshi làm cho này bộ thể hệ người xây dựng, dĩ nhiên còn chưa đủ để lấy đạt tới truyền lưu thiên cổ trình độ.
+
+Theo tuổi không ngừng tăng lớn, hơn nữa ngoại giới liên quan tới vũ trụ bên trong Teichmüller lý luận tiếng chất vấn càng ngày càng nhiều.
+
+Nobuyoshi rốt cuộc nhẫn nại không được.
+
+Mãnh liệt cảm giác cấp bách, khiến Nobuyoshi từ bỏ tệ quét tự trân ý nghĩ, đáp ứng Clay số học sở nghiên cứu mời, rời núi mở lần này nghiên cứu ban.
+
+Mục đích gì rất đơn giản
+
+Chính là vì khiến nhiều người hơn có thể lý giải hắn bộ này lý luận, cũng dần dần bị chủ lưu số học giới sở công nhận.
+
+Mãnh liệt mù quáng lạc quan, hơn nữa đối với thực lực bản thân tự tin, khiến Nobuyoshi cũng không cảm giác mình bộ này lý luận tồn tại cái gì chỗ sơ hở chỗ.
+
+Sở dĩ không bị chủ lưu số học giới sở công nhận, hay lại là tinh thông phương diện này số học gia không nhiều nguyên nhân.
+
+Bên trong phòng học.
+
+Nghiên cứu giờ học đang tiếp tục.
+
+Nobuyoshi từ lớn nhất trụ cột nhất kết cấu, P vào số chẳn, bắt đầu lại từ đầu trình bày.
+
+p vào số chẳn là cái gì?
+
+Đối với số học gia mà nói mau lẹ nhất dễ hiểu định nghĩa, chính là
+
+Đối với làm cân nhắc p, (Z/p^nZ )n≥ 1 hình chiếu cực hạn.
+
+Cái này đối với toán học nhà mà nói thật là tốt hiểu định nghĩa, nhưng đối với người bình thường giống như Ngoại Tinh ngôn ngữ.
+
+Bất quá, p vào số chẳn dù sao không phức tạp như vậy.
+
+Cử một đơn giản nhất hạt dẻ ~~
+
+Lúc lấy p= 7 lúc, phía dưới mấy cái này cân nhắc đều là p vào số chẳn
+
+000000000000000000 42
+
+302 1104 506 430 233 534 2
+
+12450 12450 12450 12450
+
+(không viết sai, im lặng tuyệt đối chính là ở phía trước )
+
+Mỗi một p vào số chẳn, đều có thể nhìn trưởng thành một chuỗi phía bên trái bên cao vị Duyên Thân tới vô cùng cân nhắc.
+
+Nhưng chúng nó cũng không phải là vô cùng, bọn họ mỗi một cân nhắc đều không giống nhau, mà loại lối viết là có ý nghĩa.
+
+Sau đó, trọng điểm tới!
+
+Ở p vào số chẳn lên, có thể định nghĩa phép cộng cùng phép nhân.
+
+Hơn nữa phương thức kế toán theo chúng ta quen thuộc như thế, từ Đê Vị bắt đầu, sau đó từ từ thêm con số tính toán, giống như là vĩnh viễn làm không xong phép cộng cùng phép nhân.
+
+Phép trừ cùng phép chia giống nhau như vậy định nghĩa.
+
+p vào số chẳn theo chúng ta quen thuộc số chẳn như thế, đều có bốn phép tính vận toán (operation).
+
+Tới đây, Nobuyoshi bộ này lý luận vẫn tính là ở thông thường số học hệ thống cơ cấu bên trong.
+
+Nhưng tiếp theo.
+
+Nobuyoshi nhằm vào P vào số chẳn tiến hành tiến một bước Duyên Thân.
+
+Nobuyoshi dẫn nhập một cái 'Tuyệt đối đáng giá ' khái niệm.
+
+Căn cứ cái này tuyệt đối đáng giá, chúng ta có thể mang toàn bộ p vào số chẳn nhìn trưởng thành một cái không gian, kết cấu của nó do cái này tuyệt đối đáng giá, cũng chính là hai điểm giữa khoảng cách cho ra.
+
+Nhưng đây là một quái dị bên trong không gian, mỗi một hình tam giác đều là duệ giác cân hình tam giác, mà nếu như lấy một cái hình cầu nói, hình cầu bên trong từng cái điểm đều là tâm cầu.
+
+Bởi vì Nobuyoshi phát hiện do p vào số chẳn xây dựng lý luận, vẫn không đủ để bắt hắn lại muốn nghiên cứu chính là cái kia số luận kết cấu.
+
+Cho nên lợi dụng tuyệt đối đáng giá cái này mội khái niệm.
+
+Nobuyoshi thực hiện mang P vào số chẳn biến hình là hơn có phổ biến tính P vào cân nhắc.
+
+Muốn xây dựng vũ trụ bên trong Teichmüller lý luận, cần phải đồng thời dùng đến xa Abel hình học cùng biểu thị bàn về công cụ.
+
+Nhưng mà hai người này hoàn toàn xa lạ, khó mà điều hòa.
+
+Vì điều hoà, Nobuyoshi yêu cầu mang lý luận nền, cũng chính là cơ bản nhất vận toán (operation), rả thành phép cộng cùng phép nhân hai bộ phân, đưa chúng nó tiêu giải là phức tạp hơn biến đổi Trừu Tượng kết cấu.
+
+Sau đó thông qua những thứ này kết cấu chuyển động cùng nhau cùng biến hình lấy được mong muốn tính chất, cuối cùng chứng minh những thứ này kết cấu có thể một lần nữa phục hồi như cũ Thành mỗ loại phép cộng cùng phép nhân.
+
+Đương nhiên, giống như trước mặt nhắc tới, Nobuyoshi bộ này trong lý luận phép cộng cùng phép nhân hoàn toàn thay đổi, không giống thông thường phép cộng cùng phép nhân như vậy căn cứ vào cùng kỹ xảo chữ, mà là như người dưng nước lã.
+
+Cái này đồng dạng là rất nhiều số học gia hiểu khởi Nobuyoshi bộ này lý luận, rất là tối tăm khó hiểu nguyên nhân.
+
+Nobuyoshi vũ trụ bên trong Teichmüller lý luận là căn cứ vào P vào cân nhắc bắt đầu triển khai.
+
+Nhưng p vào mấy quyển thân ở nơi này trong lý luận địa vị, tương đương với thi vào trường cao đẳng số học trúng số tự nhiên, chẳng qua là trụ cột nhất gạch đá.
+
+Liên quan tới P vào đếm luận thuật, ở dài đến 512 trang luận văn bên trong chiếm gần rồi không tới 2 trang số trang.
+
+Bất quá, chỉ là P vào cân nhắc như vậy cơ sở trong cơ sở lý luận, cũng đủ để khuyên lui tới có vinh dự đọc luận văn 90 % số học gia.
+
+Về phần chịu nhịn tính tình mang Nobuyoshi cái này toàn bộ thiên 512 trang luận văn học xong, càng là lác đác không có mấy.
+
+Nobuyoshi trạm đang bục giảng lên, nước miếng văng tung tóe giảng thuật chính mình năm là thế nào linh quang chợt lóe, nắm P vào cân nhắc coi là hắn bộ này mới tinh lý luận cơ thạch.
+
+Mà dưới giảng đài mặt.
+
+Cố Luật là một bên đại não tự động lọc xuống Nobuyoshi trong giọng nói vô dụng tin tức, một bên cúi đầu đọc Nobuyoshi cái này bài luận văn.
+
+Cái này bài luận văn, Cố Luật không phải lần thứ nhất đọc.
+
+Năm đó Cố Luật lần đầu tiên thấy cái này bài luận văn, là đang ở mấy năm trước ở Princeton đọc bác thời điểm.
+
+Lúc đó Cố Luật kiên trì đến cùng gặm hơn 100 trang, liền thật sự là không gặm nổi, bất đắc dĩ buông tha.
+
+Đối với khi đó Cố Luật, Nobuyoshi cái này bài luận văn hay lại là quá mức Trừu Tượng cùng trống rỗng rồi.
+
+Rõ ràng là nhất thiên đại số hình học lĩnh vực văn chương.
+
+Cố Luật nhìn thấy nhưng là Thông Thiên văn tự cùng công thức, ngay cả trương hình học phân phối bên trong ảnh cũng không có.
+
+Nhất định chính là phản nhân loại!
+
+Khi đó Cố Luật trinh thám lực cùng không gian lực thuộc tính giá trị đều rất thấp, dĩ nhiên đối phó không được khó như vậy độ 1 bài luận văn.
+
+Nhưng bây giờ bất đồng rồi.
+
+Cố Luật bây giờ các hạng trị số, ít nhất là khi đó gấp đôi còn nhiều hơn.
+
+Đối mặt Nobuyoshi cái này bài luận văn, không thể nói là nhẹ nhàng thoái mái.
+
+Nhưng đọc biết vẫn là không có nhiều đại vấn đề.
+
+Hơn nữa, mấy năm trước Cố Luật đang học Nobuyoshi kia bài luận văn lúc các loại nghi ngờ, Cố Luật bây giờ có thể từng cái cởi ra.
+
+Trước là sương mù nồng nặc.
+
+Bây giờ Cố Luật nhìn thấy một cái đường bằng phẳng.
+
+Cố Luật 1 vừa nghe Nobuyoshi giảng bài, một bên lần nữa nghiên cứu Nobuyoshi cái này bài luận văn.
+
+Ở lý luận xây dựng lên, Cố Luật đúng là cái này bài luận văn bên trong không tìm được bất kỳ chỗ sơ hở.
+
+Nhưng là
+
+Cố Luật luôn cảm giác có chỗ nào không đúng lắm!

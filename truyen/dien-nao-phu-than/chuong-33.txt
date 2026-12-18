@@ -1,0 +1,91 @@
+Chương 33: Một đêm phất nhanh
+
+Bất quá muốn khai phát như vậy một cái app, cũng không phải Dương Lâm suy nghĩ đơn giản như vậy.
+
+ Android tuy nhiên là từ Linux kernel trên cơ sở khai mở phát ra tới đấy, nhưng là vì thích ứng bất đồng nhà máy hiệu buôn điện thoại sử dụng bất đồng phần cứng nền tảng (Platform), ứng dụng tầng nó chọn dùng chính là vượt qua nền tảng (Platform) JAVA ngôn ngữ biên soạn.
+
+ Mà Apple iOS hệ thống lại dùng Objective ngôn ngữ C biên soạn đấy, chỉ ứng dụng tại iPhone, iPad nền tảng (Platform), tuy nhiên tính năng tải rất kém cỏi, nhưng là do ở nền tảng (Platform) chỉ một, Apple công ty có thể chuyên chú tại iOS hệ thống ưu hóa, đây cũng là Apple điện thoại vì cái gì so Android điện thoại muốn trôi chảy nhiều lắm nguyên nhân căn bản.
+
+ Đối với Dương Lâm mà nói, muốn lại để cho đồng nhất nền tảng (Platform) máy Android trôi chảy vận hành độ khó không lớn, chính thức chỗ khó ở chỗ như thế nào lại để cho Android hệ thống tại bất đồng điện thoại trên nền tảng bảo trì trôi chảy.
+
+ Vì thế, hắn ngoại trừ muốn tinh thông Android hệ thống tầng dưới chót cơ cấu, tinh thông khảm nhập thức Linux Software Development hoàn cảnh dựng cùng với Linux hệ thống phân khởi động quá trình bên ngoài, còn nếu có thể đối với bootloader tiến hành sửa chữa cùng chuyển dời, quen thuộc Linux kịch bản gốc cùng ARM chỉ lệnh tập thể hệ kết cấu, quen thuộc MTK, Qualcomm các loại nền tảng (Platform) khởi động quá trình cùng tương quan khu động điều chỉnh thử các loại.
+
+ Những..này đã liên quan đến đến trụ cột nhất phần cứng vấn đề, cùng hắn trước kia nghiên cứu mã hóa tiết lộ, IP/TCP hiệp nghị, xâm lấn cùng phản xâm lấn các loại khác nhau rất lớn, cho dù hắn hiện tại đã có ma trận hệ thống trợ giúp, rất nhiều thứ hắn cũng muốn học từ đầu.
+
+ Đương nhiên trước đây, hắn muốn đem PC bản 《 Resident Evil; Revelation 》 kết thúc công việc làm việc xong lại nói tiếp.
+
+ . . .
+
+ Ngày 30 Tháng 9 Năm 2012, thứ Hai.
+
+ Tokyo Capcom công ty tổng bộ, xã trưởng văn phòng.
+
+ Hashimoto Hiroki ngồi ở phía sau bàn làm việc, nhìn xem phòng thị trường quản lý Norika Fujiwara nói; "Norika tiểu thư, AG82 tiểu tổ chỗ đó còn không có tin tức sao?"
+
+ Norika Fujiwara có chút lúng túng nói; "Ta đã thúc dục nhiều lần, có thể bọn hắn nói cái này trò chơi chọn dùng một loại hoàn toàn mới mã hóa phương thức, phá giải thật là khó khăn vô cùng, trong thời gian ngắn chỉ sợ. . ."
+
+ Hashimoto Hiroki cau mày nói; "Chẳng lẽ liền AG82 tiểu tổ cũng làm không được sao?"
+
+ Norika Fujiwara cúi đầu, có chút không biết nên nói cái gì cho phải, tìm Hacker tiểu tổ phá giải cái này trò chơi là đề nghị của nàng, có thể chẳng ai ngờ rằng, đại danh đỉnh đỉnh AG82, vậy mà cũng đối cái này trò chơi không có biện pháp.
+
+ AG82 là Nhật Bản một cái trứ danh Hacker đoàn đội, bên trong có mấy cái thế giới nhất lưu Hacker, đặc biệt là AG82 đội trưởng 【 hồng cầu 】, tại trong phạm vi toàn thế giới đều có được không nhỏ danh khí.
+
+ Nhưng là ngày hôm qua nàng cùng 【 hồng cầu 】 liên hệ thời điểm, 【 hồng cầu 】 nói cho nàng biết, bọn hắn tiểu tổ nửa tháng này cơ hồ đem sở hữu tất cả tinh lực đều quăng đến cái này trò chơi lên, nhưng như trước cầm cái này trò chơi số liệu file không có bất kỳ biện pháp nào.
+
+ Theo hắn đang nói, PC bản 《 Resident Evil; Revelation 》 số liệu file chọn dùng một loại cực kỳ kỳ lạ động thái mã hóa phép tính, mật mã sẽ theo thời gian trôi qua không ngừng biến hóa, cơ hồ vô cùng vô tận, căn bản không có quy luật chút nào mà theo.
+
+ 【 hồng cầu 】 thậm chí khích lệ nàng buông tha cho phá giải cái này trò chơi, bởi vì có thể làm ra loại này mã hóa thủ đoạn đoàn đội, sau lưng khẳng định có siêu cấp Hacker tọa trấn, đừng đến lúc đó hồ ly chưa bắt được, ngược lại nhắm trúng một thân vật thể lạ.
+
+ Norika Fujiwara đem 【 hồng cầu 】 nguyên lời nói hướng Hashimoto Hiroki thuật lại một lần, nói ra; "Xã trưởng, ta nghĩ tới chúng ta chỉ sợ chỉ có thể chờ đợi nước Mỹ bên kia điều tra kết quả!"
+
+ Hashimoto Hiroki thở dài nói; "Thật sự không được, cũng chỉ có thể như thế."
+
+ Capcom nước Mỹ công ty đã hướng nước Mỹ cảnh sát báo động, hiện tại còn ở vào điều tra giai đoạn, tại điều tra kết quả ra trước khi đến, Capcom chỉ có thể trơ mắt nhìn đối thủ thông qua cái này trò chơi điên cuồng mà kiếm tiền rồi.
+
+ Đang lúc Hashimoto Hiroki cùng Norika Fujiwara có chút mặt ủ mày chau thời điểm, Onokakukou ôm một đài Laptop vội vã mà xông vào Hashimoto Hiroki văn phòng, lớn tiếng kêu la nói; "Xã trưởng, xã trưởng. . ."
+
+ Hashimoto Hiroki cau mày nói; "Ono kun, chuyện gì xảy ra? Như vậy hoang mang rối loạn nếu đám công nhân nhìn thấy ngươi như vậy thì còn bộ dáng gì nữa!"
+
+ Onokakukou thở dốc một hơi nói; "Xã trưởng, không phải, ngươi. . . Ngươi xem tại đây!"
+
+ Hắn đem Laptop đặt ở Hashimoto Hiroki trước người.
+
+ Laptop bên trên biểu hiện chính là PC bản 《 Resident Evil; Revelation 》 cửa sổ trò chơi, bất quá Hashimoto Hiroki trước tiên bị trong trò chơi bắn ra chính là cái kia đối thoại khung cho hấp dẫn ở.
+
+ "Các vị người chơi các bằng hữu mọi người khỏe, phía dưới hướng mọi người tuyên bố một đầu tin tức, từ ngày hôm nay, bản trò chơi đem đình chỉ phát download kết nối đổi lấy Hoàng Kim viên đạn hoạt động, cùng lúc đó, bản trò chơi cũng đem đình chỉ bất luận cái gì hình thức nghiệm chứng mã bán ra công tác, nguyên lai cấp cho nghiệm chứng mã chỉ có lần đầu nghiệm chứng thời điểm hữu hiệu, đã download nghiệm chứng qua trò chơi thỉnh mọi người đừng đơn giản tháo dỡ, cám ơn mọi người đối bộ trò chơi ủng hộ, gặp lại!"
+
+ Hashimoto Hiroki đem Laptop chuyển hướng Norika Fujiwara, Norika Fujiwara cũng thoáng cái ngây ngẩn cả người.
+
+ Trong văn phòng lập tức yên tĩnh trở lại, ba người hai mặt nhìn nhau, Norika Fujiwara nói; "Xã trưởng, đối phương đây là muốn buông tha cho mở rộng cái này crack trò chơi sao?"
+
+ Onokakukou sờ lên cằm, cau mày nói; "Thật sự là kỳ quái rồi, không biết cái này trò chơi phía sau màn người đầu tư đang giở trò quỷ gì, lúc này mới đẩy ra nửa tháng ah, dùng cái này trò chơi chất lượng, chỉ sợ tiền đầu tư đều không có thu hồi a! Đối phương như thế nào sẽ đơn giản thu tay lại đâu này?"
+
+ Norika Fujiwara nói; "Có lẽ bọn hắn lo lắng bị chúng ta tra được trên đầu?"
+
+ Hashimoto Hiroki cùng Onokakukou liếc nhau một cái, lời này đừng nói bọn hắn, chỉ sợ Norika Fujiwara mình cũng không tin!
+
+ Hashimoto Hiroki trên mặt lộ ra vẻ tươi cười nói; "Bất kể như thế nào, cái này đều tính toán là một chuyện tốt, bất quá kế tiếp điều tra cùng phá giải công tác như trước không thể đình chỉ!"
+
+ "Vâng!"
+
+ . . .
+
+ Giang Thành.
+
+ Dương Lâm chính vẻ mặt tươi cười mà nhìn xem Online Banking tài khoản bên trên tài chính.
+
+ Tại TQ trong nước, Dương Lâm ngân hàng tài khoản bên trên có 240 vạn Nhân Dân Tệ.
+
+ Ngắn ngủn nửa tháng thời gian, hắn tại TQ tựu bán ra 16 vạn bản trò chơi.
+
+ Mà hắn Hoa Kì ngân hàng tài khoản lên, khoảng chừng một trăm chín mươi năm vạn Đôla, Dương Lâm thông qua các loại rửa tiền con đường đem tài chính đi vào chính mình UBS tài khoản thời điểm, đã biến thành một trăm tám mươi năm vạn.
+
+ Cái này cũng ý nghĩa chỉ cần cái này trò chơi tựu vì hắn cống hiến hai trăm hai mươi vạn đôla lợi nhuận.
+
+ Dương Lâm thật sâu hít vào một hơi, tuy nhiên trước đây cũng đã có chỗ mong muốn, nhưng chính thức thu được số tiền kia thời điểm, hắn y nguyên ức chế không nổi nội tâm hưng phấn.
+
+ Đậu xanh rau má, cái này là một đêm phất nhanh (một đêm thì giàu đột ngột) cảm giác ah!
+
+ Hai năm qua tuy nhiên bởi vì chính mình phá giải các loại Software đã kiếm được không ít tiền, nhưng phần lớn đều bị Dương Lâm dùng tại muội muội mình trên người, hắn ngân hàng của mình tài khoản ở bên trong tài chính chưa từng có vượt qua hai mươi vạn. Dương Lâm như thế nào cũng không nghĩ tới, có một ngày chính mình vậy mà sẽ dễ dàng như thế mà trở thành ngàn vạn phú ông.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

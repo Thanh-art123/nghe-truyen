@@ -1,0 +1,85 @@
+Chương 108: Con đường tương lai
+
+Nếu như nói tại MatrixOS xuất hiện trước khi, Dương Lâm cho những người này nhìn hỗn hợp tập lệnh cùng với Compiler (trình biên dịch) xếp đặt thiết kế phương án, bọn hắn trong nội tâm như trước có chút hoài nghi mà nói, như vậy hiện tại, bọn hắn đối với củ tâm Số 1 có thể không lấy được thành công tắc thì tin tưởng vững chắc không nghi ngờ.
+
+ Trên thực tế hỗn hợp tập lệnh cái này khái niệm sớm đã có người đưa ra, nhưng phát triển tốc độ cũng không tính nhanh, ngoại trừ phương diện buôn bán hàng rào bên ngoài, cái khác trọng yếu nguyên nhân tựu là hỗn hợp tập lệnh đối với tập lệnh xếp đặt thiết kế yêu cầu phi thường cao.
+
+ Phức tạp tập lệnh CISC chỉ lệnh hệ thống tương đối phong phú, có chuyên dụng chỉ lệnh để hoàn thành đặc thù công năng.
+
+ Bởi vậy dùng CISC hợp ngữ chương trình đến biên soạn thực hiện đặc thù công năng chương trình lúc, cần thiết bộ nhớ không gian nhỏ bé, biên soạn cũng tương đối dễ dàng, chấp hành hiệu suất cũng tương đối cao.
+
+ Đồng thời bởi vì lúc đầu desktop Software là theo như CISC xếp đặt thiết kế đấy, cũng một mực tiếp tục sử dụng đến bây giờ, nếu như dùng RISC đem không cách nào kiêm dung, đây cũng là vì cái gì hiện tại một ít Processor (bộ vi xử lý) nhà máy hiệu buôn còn một mực tại đi CISC phát triển con đường nguyên nhân.
+
+ Tinh giản tập lệnh RISC người thiết kế nhóm tắc thì chủ yếu đem tinh lực đặt ở những cái..kia thường xuyên sử dụng chỉ lệnh lên, tận lực khiến cho bọn hắn có đơn giản hiệu suất cao đặc sắc, đồng thời đối với tồn trữ thao tác có hạn chế, khiến khống chế đơn giản hóa.
+
+ Bởi vậy RISC Processor (bộ vi xử lý) kết cấu đơn giản, bố cục chặt chẽ, bao hàm ít đơn nguyên mạch điện, diện tích nhỏ, công hao thấp, xếp đặt thiết kế chu kỳ ngắn, dễ dàng chọn dùng mới nhất kỹ thuật.
+
+ Đây cũng là dùng ARM vì đại biểu tinh giản tập lệnh tại điện thoại Chip lĩnh vực có thể lấy được thành công một trong những nguyên nhân.
+
+ Nhưng RISC cũng có không đủ, như nó đối với Compiler (trình biên dịch) yêu cầu tương đối cao, mà lại khả năng xuất hiện kéo dài lúc chờ đợi hiện tượng.
+
+ Bởi vậy tinh giản tập lệnh RISC Compiler (trình biên dịch) nếu có thể phân tích số liệu cùng khống chế lưu, cũng lúc này trên cơ sở điều chỉnh chỉ lệnh chấp hành trình tự, xảo diệu an bài mang đến phức tạp tính.
+
+ Như vậy toàn bộ máy kiểm soát tựu so sánh đơn giản hóa, do đó diện tích, công hao nhỏ đi.
+
+ Mà ưu hóa Compiler (trình biên dịch) xếp đặt thiết kế lại là hạng nhất cực phức tạp mà lại kỹ thuật yêu cầu cao công tác.
+
+ Nếu như từ ứng dụng góc độ mà nói, tinh giản tập lệnh RISC chỉ lệnh hệ thống hoàn toàn chính xác định cùng đặc biệt ứng dụng lĩnh vực có quan hệ, cố RISC càng áp dụng tại chuyên dụng máy móc, mà tập lệnh phức tạp CISC máy móc tắc thì thích hợp hơn tại thông dụng cơ.
+
+ Chuyên dụng hóa xếp đặt thiết kế có thể tại đề cao Hệ thống phần mềm nhúng tính năng đồng thời giảm xuống chế tạo thành phẩm, thông qua cắt giảm cùng ưu hóa thông dụng Processor (bộ vi xử lý) từng cái phương diện để đạt tới lý tưởng tính năng là chuyên dụng hóa xếp đặt thiết kế ưu tiên lựa chọn.
+
+ Từ nơi này đó có thể thấy được kết hợp CISC cùng RISC cả hai ưu thế là sự thật ứng dụng một đại nhu cầu.
+
+ Bởi vậy chính thức CISC/RISC dung hợp, cần tại đây mấy cái phương diện làm ra cân đối, mới có thể đạt tới hiệu suất cao mục đích.
+
+ Mà từ đầu cấu tạo một cái mới tập lệnh. Lại cần cân nhắc đầy đủ hoàn mỹ tính. Cần tương ứng tổng hợp khí các loại.., độ khó có thể nghĩ.
+
+ Bởi vậy, vừa mới bắt đầu Dương Lâm cho bọn hắn nhìn phần dự nghiên báo cáo thời điểm, những người này trong nội tâm còn có chút bồn chồn mà nói. Như vậy trải qua MatrixOS kinh diễm gặt hái, nhưng lại làm cho bọn họ đối với củ tâm Số 1 thành công không còn có bất luận cái gì hoài nghi.
+
+ Đặc biệt là hỗn hợp tập lệnh tại trí tuệ nhân tạo lĩnh vực ưu thế. Theo ý nào đó đã nói Dương Lâm đã mở ra internet sản nghiệp thời đại mới.
+
+ Ngẫm lại cũng có thể lý giải, dù cho củ tâm Số 1 dù thế nào chênh lệch, nhưng là đối với MatrixOS ưu hóa bên trên. Tuyệt đối nếu so với ARM Processor (bộ vi xử lý) tới xuất sắc, mà trải qua Dương Lâm một phen biểu thị sau. Ai cũng nhìn ra được, vô luận là iOS hay là Android, chỉ sợ cũng không phải MatrixOS đối thủ.
+
+ Bởi như vậy. Còn dùng được lấy hoài nghi củ tâm Số 1 tại trên thị trường không cách nào lấy được thành công sao?
+
+ Dương Lâm vì hiện trường tất cả mọi người vẽ lên một cái sâu sắc bánh, khiến cái này tại Chip lĩnh vực thiết kế có phong phú kinh nghiệm kỹ sư nhóm thấy được ma trận chữ số đuổi kịp và vượt qua Intel, Google, Apple những..này vĩ đại công ty ánh rạng đông.
+
+ Muốn biết những người này có thể tại trung khoa Long tâm đã làm nhiều năm như vậy. Trong nội tâm hoặc nhiều hoặc ít (*) đều có một khỏa "TQ tâm" tình tiết, nhưng đi qua hơn mười năm cố gắng, Long tâm như trước đi lại tập tễnh. Cùng nước ngoài Cự Đầu chênh lệch không có có bao nhiêu thu nhỏ lại xu thế, cái này mài đi không ít người ý chí.
+
+ Nhưng hôm nay trận này hội nghị, nhưng lại làm cho bọn họ triệt để giải thoát rồi trong nội tâm tầng kia gông xiềng.
+
+ Trong lúc nhất thời, trong phòng họp các loại kỳ tư diệu tưởng tầng tầng lớp lớp, linh cảm va chạm đã mang đến tư tưởng hỏa hoa, củ tâm Số 1 tổng thể xếp đặt thiết kế tại mọi người thảo luận trong không ngừng hiển lộ hình thức ban đầu.
+
+ Trận này hội nghị theo chín giờ sáng một mực chạy đến chín giờ tối, mọi người cơm trưa, cơm tối tất cả đều là tại trong phòng họp giải quyết đấy, nhưng không ai kêu khổ kêu mệt.
+
+ Cho dù là thói quen Âu Mỹ cái loại này đến giờ tan tầm rời đi Kiều Chấn Vũ, cũng bị những người tuổi trẻ này nhiệt tình cảm nhiễm, cùng bọn họ cùng một chỗ thảo luận xác định phương án.
+
+ Dương Lâm tắc thì nương tựa theo chính mình đối với MatrixOS hệ thống xâm nhập lý giải theo ứng dụng tầng trực tiếp phản hồi đến cùng tầng xếp đặt thiết kế, thỉnh thoảng nói ra một ít khiến người tỉnh ngộ quan điểm, để ở nơi có kỹ sư đều đối với hắn kính nể không thôi.
+
+ Có thể đi theo ông chủ như vậy làm một trận, xác thực là bọn hắn chuyện may mắn.
+
+ Hội nghị một mực tiếp tục đến chín giờ rưỡi tối, mới tại Dương Lâm lần nữa kiên trì dưới chấm dứt.
+
+ Bất quá dù cho từ trong phòng họp đi ra, những người này vẫn còn nói lý ra càng không ngừng thảo luận, vậy thì lại để cho Dương Lâm có chút bất đắc dĩ rồi.
+
+ Trong phòng họp mọi người rất nhanh tán đi, Kiều Chấn Vũ cũng cáo từ ly khai, Dương Lâm nhìn xem như trước tại làm kết thúc công việc công tác Bạch Hoa, có chút không có ý tứ nói; "Tiểu bạch, hôm nay khiến ngươi khổ rồi!"
+
+ Bạch Hoa cười nói; "Đây cũng là một phần của ta công tác ah, ngươi cái này đại lão bản đều không chê mệt mỏi, ta có tư cách gì kêu khổ đấy! Kỳ thật xem các ngươi những..này lý công nam thảo luận thời điểm cũng rất thú vị đấy, không nghĩ tới thường ngày cùng ta nói chuyện đều xấu hổ người, tại thảo luận những..này kỹ thuật vấn đề thời điểm sẽ như vậy sinh động."
+
+ Dương Lâm nở nụ cười, nói ra; "Thế nào, những người này cũng không tệ lắm phải không, có hứng thú hay không theo trong bọn họ tìm bạn trai?"
+
+ Bạch Hoa nao nao, sắc mặt đột nhiên tựu trở nên khó nhìn lại, nói ra; "Lão bản, không có việc gì mà nói ta đi trước!"
+
+ Hào khí lập tức xấu hổ lên.
+
+ Dương Lâm biết rõ mình nói sai lời nói, nói ra; "Vậy được rồi, ngươi trên đường coi chừng!"
+
+ Nhìn qua Bạch Hoa bóng lưng biến mất tại hành lang ở trong chỗ sâu, Dương Lâm lắc đầu, trực tiếp đi công ty dưới mặt đất bãi đỗ xe.
+
+ 10 phút về sau, XC90 chậm rãi theo ma trận chất bán dẫn dưới mặt đất bãi đỗ xe chạy nhanh ra, Dương Lâm vừa đem xe lái đến công ty cửa ra vào, liền chứng kiến một cái có chút đìu hiu thân ảnh đang tại đường cái bên cạnh đợi xe taxi.
+
+ Chỉ là ma trận chất bán dẫn vị trí so sánh hẻo lánh, lại là gần mười giờ đêm, lúc này thời điểm ở đâu còn có cái gì cỗ xe.
+
+ Dương Lâm trong nội tâm khẽ động, thầm mắng mình quá mức sơ ý, ngày xưa Bạch Hoa tại ma trận chữ số đi làm, dù cho đêm khuya một hai giờ cũng không cần lo lắng không xe, nhưng là ma trận chất bán dẫn vị trí so ma trận chữ số hẻo lánh nhiều hơn, lúc này thời điểm muốn đợi đến một chiếc xe taxi, còn không biết muốn tới khi nào!
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

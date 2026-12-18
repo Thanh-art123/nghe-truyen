@@ -1,0 +1,103 @@
+Chương 750: Thật thành
+
+Chương 750; Thật thành
+
+Cơ đọc thẻ áp dụng OCR quang điện đầu thu thập tin tức, một trương đề thẻ bên trên có bốn mươi đạo đề, mỗi đạo đề bốn cái tuyển hạng, hết thảy chính là một trăm sáu mươi cái đợi thu thập khu vực, mà lại khu vực là bất quy tắc.
+
+Lưới chữ khu vực so cơ đọc thẻ đơn giản, vuông vức, bất quá đợi thu thập khu vực có chín trăm cái, độ chính xác muốn so cơ đọc thẻ cao hơn nhiều.
+
+Trừ cái đó ra còn có Biệt Đích kèm theo tin tức cũng cần thu thập, những tin tức này chủ yếu là cho máy tính tiến hành bút họa ngẫu hợp dùng, tỉ như chữ Hán hai, chữ Khải, ngắn khoảng là nhỏ đầu nhọn, dài khoảng ngừng bút đầu, những này tại ngẫu hợp phủ lên lúc, là có khác biệt.
+
+"Ta đã hoàn thành điều chỉnh, phòng máy OCR đầu trọc độ chính xác đủ cao, ta đã điều chỉnh quét hình khu vực cùng lưới số lượng, hiện tại chỉ cần biên dịch thông qua, liền có thể vận hành nhìn xem."
+
+"A?" Học sinh kia lạnh Tiếu Đạo; "Đừng hồ xuy đại khí, còn không có nghe nói qua tả lớn chương trình ai có thể một lần biên dịch thông qua."
+
+Lời còn chưa nói hết, Chu Chí liền đã cực nhanh gõ mấy cái bàn phím, cho máy tính hạ đạt biên dịch mệnh lệnh.
+
+Biên dịch là từng có trình, trên màn hình càng không ngừng bên trên đảo điều chỉnh thử nhật ký, có thể sự thật nhìn thấy biên dịch tiến độ.
+
+Rốt cục, máy tính phát ra "Tích" một tiếng, con trỏ dừng lại tại "compiling Succeeded" này chuỗi ký tự đằng sau.
+
+"Thành.. Thành công?"
+
+"Thật thành công?"
+
+"Vậy mà thành công? !"
+
+Chu Chí sau lưng đã xúm lại một đống học sinh, giữa lẫn nhau đều đang thì thầm nói chuyện.
+
+"Trửu Tử, ngươi ở chỗ nào học cái này?" Lý Hồng Giang cảm thấy khó có thể tin.
+
+Lớn chương trình sửa chữa duy nhất một lần thông qua truyền thuyết không phải là không có qua, năm đó Bỉ Nhĩ Cái Tỳ nắm tiểu đồng bọn đem dấu hiệu đưa đến IBM tổng bộ nghiệm thu, tiểu đồng bọn ở trên máy bay phát hiện dấu hiệu có vấn đề, ngay tại trên máy bay lâm thời sửa chữa, xuống phi cơ đến IBM tổng bộ về sau, đem chương trình đưa vào Server, một lần biên dịch thông qua.
+
+Đây là Microsoft trong lịch sử vô số vĩ đại truyền kỳ cố sự một trong, nhưng là ví dụ như vậy thật không nhiều.
+
+"Liền đơn giản điều chỉnh một chút tham số, sửa đổi quét hình khu vực, che giấu bộ phận không cần chi nhánh chương trình, sửa lại chuyển vận cùng tồn trữ khẩu lệnh.." Chu Chí nói ra; "Chương trình chủ đề kết cấu không nhúc nhích, cho nên.. Không phức tạp."
+
+Chung quanh một đám người hai mặt nhìn nhau, lập trình viên khó khăn nhất công việc, không phải tả mình chương trình, mà là đọc hiểu người khác chương trình.
+
+Đây cũng là ISO hệ thống ở trong đối với chương trình khai phát, vô cùng cường điệu ngày Chí Văn kiện cùng chú thích nguyên nhân, ngươi đến tiêu tốn rất nhiều tinh lực cùng thời gian tại chương trình bên trong làm tốt bút ký, nói cho người khác biết ngươi đoạn này chương trình là làm gì dùng.
+
+Đương nhiên cách làm này tại tồn trữ không gian dị thường khan hiếm hợp lý hạ là tuyệt đối xa xỉ, máy tính mỗi một điểm không gian đều là nhét dấu hiệu dùng, tuyệt không có khả năng lưu cho ngươi tả nhật ký.
+
+Bởi vậy có thể cứ như vậy nhanh thời điểm đọc hiểu chương trình, còn có thể sửa chữa nó, còn có thể duy nhất một lần biên dịch thông qua người, nếu không phải là developer bản nhân, nếu không phải là.. Thiên tài.
+
+"Cha ta đơn vị có một đài máy tính, là cha ta làm liên hợp làm việc nhận trong tỉnh khen ngợi, phát cho phần thuởng của hắn." Chu Chí đã sớm nghĩ kỹ như thế nào tìm từ; "Kết quả máy vi tính kia là đài đồ cũ, hệ thống cũ là UNIX+C, sau đó lại format một khối ra giả DOS."
+
+"Bởi vì ổ cứng nhãn sản phẩm không gian lớn nhỏ cùng hệ thống không gian lớn nhỏ không đều dạng, không gian nghiêm trọng rút lại, tỉnh cục tưởng rằng đài ổ cứng hư mất hai phần ba máy tính, đào thải cho ta cha đơn vị."
+
+"Sau đó liền cho ngươi phát hiện?"
+
+"Đúng thế, ta kiểm traBIOS, làm lại dẫn đạo bàn, liền có thể chơi UNIX+C kia bộ phận."
+
+Vấn đề này còn hơi có chút phức tạp, UNIX cùng DOS là hai bộ khác biệt hệ điều hành, UNIX hệ thống có thể vạch ra một khối phân khu đến tiến hành DOS format, lắp đặt DOS hệ điều hành, nhưng là trái lại thì không được.
+
+Những này cách chơi cho dù là máy tính chuyên nghiệp sinh viên chưa tốt nghiệp cũng không biết, tỉnh cục Công Thương máy tính kỹ thuật viên hơn phân nửa là giữa đường xuất gia đột kích huấn luyện cái chủng loại kia, sợ là càng thêm sẽ không.
+
+Bất quá tỉnh cục không thiếu tiền, không thích hợp liền đào thải cho phía dưới, mình đổi tốt hơn chính là.
+
+Chuyện này là thật, mà lại ở thời đại này thường xuyên phát sinh, Chu Chí ở kiếp trước vừa đi đơn vị, liền đã từng gặp được đơn vị bên trên người sẽ không sơ cấp hóa điều chế giải điều khí, dẫn đến rất nhiều thiết trí qua khác biệt mật mã điều chế giải điều khí không cách nào hoàn thành nắm tay thông tin, bị coi như hư hao thiết bị để qua một bên tại khố phòng tình huống.
+
+Chu Chí đem điều chế giải điều khí sơ cấp hóa qua đi, dùng những này "Xấu thiết bị" hoàn thành đơn vị một nửa mạng lưới dựng, thay đơn vị tiết kiệm đại lượng tài chính, để đơn vị lãnh đạo đối cái này vừa tốt nghiệp sinh viên kinh động như gặp thiên nhân, trực tiếp cho hắn điều phối một bộ phúc lợi nhà ở.
+
+Giống như Anh ngữ, UNIX+C là ở kiếp trước chơi mấy chục năm đồ vật, rất khó quên.
+
+Huống chi cơ đọc thẻ hạch tâm chương trình cũng không phức tạp, Chu Chí rất nhanh liền tìm được tham số bộ phận, hoàn thành sửa chữa, đồng thời duy nhất một lần biên dịch thông qua.
+
+"Mạch Lão, Lý Giáo Thụ, nếu không, chúng ta thử một chút?"
+
+"Thử một chút thử một chút!" Lý Hồng Giang cao hứng bừng bừng mở ra thùng giấy; "Chúng ta quét một trương thử một chút."
+
+Máy đọc thẻ kích thước cùng giấy A4 trương cũng không đồng ý, mặc dù Chu Chí điều chỉnh thử qua, nhưng là phần cứng bản thân liền là không đồng bộ.
+
+Cũng may đọc một cái lưới chữ vẫn là có thể, Chu Chí đem chữ mã giấy tiến hành hai lần gãy đôi, Lý Hồng Giang chỉ đạo học sinh đem máy đọc thẻ ngay cả đọc đọc thẻ công năng quan bế, lại đem gãy điệt hảo chữ mã giấy bỏ vào máy đọc thẻ bên trong.
+
+Đánh xuống chỉ lệnh, máy đọc thẻ bắt đầu chuyển động.
+
+Theo sát lấy, trên màn ảnh máy vi tính xuất hiện một cái khung vuông, ba mươi nhân với ba mươi, sau đó một cái tiểu Quang tiêu bắt đầu từ ô thứ nhất vị trí hướng về sau nhảy lên, nhảy đến một nhóm cuối cùng về sau, lại nhảy trở lại tiếp theo làm được vị trí thứ nhất, lại bắt đầu lại từ đầu.
+
+"Chậm như vậy?" Mạch Minh Xuyên đã kéo một cái ghế ngồi ở Chu Chí bên người.
+
+"Ta cố ý điều chậm như vậy, hiện tại là điều chỉnh thử giám sát giai đoạn nha." Chu Chí nói ra; "Chờ đến chương trình chính thức vận hành là không có một đoạn này, trực tiếp quét hình nhập kho."
+
+Mạch Minh Xuyên nhẹ gật đầu, không nói thêm gì nữa.
+
+Chỉ chốc lát sau, trên màn hình cái thứ nhất được thắp sáng rào cách xuất hiện, theo sát lấy cái thứ hai, cái thứ ba.
+
+"Vậy!" Phòng máy bên trong lập tức hoan hô lên, các học sinh coi như trước đó không biết Chu Chí ở chỗ này làm gì, hiện tại cũng biết.
+
+Đây chính là một cái quét hình chương trình, đem trên tờ giấy kia văn tự quét hình đến hệ thống máy tính bên trong tới.
+
+Bản thân cái này không phải một cái cỡ nào phức tạp chương trình, nhưng nhìn từng cái điểm sáng nhỏ mà ở trên màn ảnh dần dần sáng thành một chữ, chính là như vậy để cho người ta vui vẻ.
+
+Tăng thêm trình tự này là một cái nhìn qua tài cao bên trong thiếu niên độc lập sửa chữa hoàn thành, còn một lần biên dịch thông qua một lần thành công vận hành, càng là trong tay hành gia, càng vượt biết cái này cần có bao nhiêu khó.
+
+Mạch Minh Xuyên ngược lại là đối Chu Chí không có nghi ngờ, thiên tài nha, nhà ai còn không có một hai cái?
+
+Mấu chốt là buổi sáng Chu Chí liên quan tới chữ lớn kho kia một bộ đồ vật đề nghị, nếu như không phải đối tin tức kỹ thuật có nhất định tạo nghệ người, là tuyệt đối xách không ra được.
+
+Trước đó đều không nghĩ ra một cái huyện thành nhỏ thiếu niên làm sao có thể làm được, hiện tại đã biết rõ, đứa nhỏ này đối tin tức kỹ thuật, coi là thật chính là rất quen thuộc.
+
+Rất nhanh, tiểu Quang tiêu đi tới cái cuối cùng rào cách bên trên, một cái tiêu chuẩn lưới "Hòa" chữ, xuất hiện ở trên màn hình.
+
+"Thật xong rồi!" Lý Hồng Giang tại Chu Chí đằng sau 1 cái bờ vai của hắn; "Hảo tiểu tử! Coi là thật lợi hại!"

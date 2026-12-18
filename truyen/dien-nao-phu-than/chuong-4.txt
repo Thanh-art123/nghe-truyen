@@ -1,0 +1,125 @@
+Chương 4: Phục hồi dữ liệu
+
+Dương Lâm hơi sững sờ, trên mặt hiện ra một tia hoài niệm.
+
+ Hắn đại nhị [ĐH năm 2] thời điểm, sư phụ tựu đã từng đề nghị hắn tham gia Robocup, cho rằng dùng hắn lập trình trình độ, muốn tại đoàn đội trong đạt được một chỗ cũng không phải việc khó gì, thông qua loại này cao cấp trận đấu, đối với hắn lập trình kỹ thuật đồng dạng là một rất tốt rèn luyện.
+
+ Chỉ là về sau bởi vì trong nhà biến cố, Dương Lâm không còn có tham gia trận đấu tâm tư, không nghĩ tới ba năm sau, tại Giang Thành đại học điện tử tin tức công trình học chuyên nghiệp muội muội ngược lại tham gia cái này thi đấu sự tình.
+
+ Mấy năm này, theo trí tuệ nhân tạo kỹ thuật phát triển, người máy trận đấu càng ngày càng đã bị mọi người chú ý, Robocup cũng dần dần phổ biến cho nhiều người biết.
+
+ Cùng mặc khắc người máy trận đấu so sánh, Robocup là hạng nhất tổng hợp giáo dục cùng khoa học kỹ thuật quốc tế tính trận đấu, cũng là học thuật thành phần cao nhất thi đấu sự tình.
+
+ Cái này thi đấu sự tình mục tiêu cuối cùng nhất là lại để cho người máy tạo thành đội banh, có thể tại khoảng chừng năm 2050 đánh bại nhân loại cúp vô địch thế giới. (ảo tưởng vãi =))
+
+ Robocup ở bên trong người máy chẳng những liên quan đến trí tuệ nhân tạo, người máy học, còn liên quan đến thông tin, truyền cảm, tinh vi cơ giới cùng phảng sinh tài liệu bao gồm nhiều lĩnh vực tuyến đầu nghiên cứu cùng kỹ thuật, nó càng phản ánh ra một quốc gia tin tức cùng tự động.
+
+ Nhưng là ở trong đó, chân chính hạch tâm hạt nhân chính là người máy khống chế chương trình dấu hiệu.
+
+ Chính là bởi vì như thế, tại bị mất Lam Phượng Hoàng chiến đội mấy tháng tâm huyết kết tinh, cũng khó trách Lâm Thanh Nhã vội vả như thế rồi.
+
+ Muốn biết Giang Thành đại học máy vi tính khoa học cùng kỹ thuật, Kỹ Thuật Truyền Thông, điện tử tin tức công trình các loại chuyên nghiệp tại cả nước bài danh hàng đầu, mấy năm trước đại biểu TQ tại Robocup mô phỏng chân thật tổ trong trận đấu đã lấy được á quân về sau, hàng năm tại Robocup bên trên đều đầu nhập vào món tiền khổng lồ, thậm chí còn vì thế chuyên môn tổ chức Robocup trường học nội trận đấu.
+
+ Dương Dĩnh chỗ Lam Phượng Hoàng chiến đội tham gia chính là nhân cách hoá tổ người máy trận đấu, Lâm Thanh Nhã chính là các nàng lĩnh đội.
+
+ Mục tiêu của các nàng không chỉ có riêng tại trường học nội trong trận đấu đoạt giải nhất, còn hi vọng tại ROBOCUP World Cup trong cũng có thể có chỗ thu hoạch.
+
+ Nhìn xem hai nữ dáng vẻ lo lắng, Dương Lâm nói; "Ta có thể thử xem, bất quá khả năng hôm nay làm không được."
+
+ "Hôm nay làm không được, vì cái gì?"
+
+ Dương Lâm cười khổ nói; "Buổi chiều máy tính không cẩn thận bị ta làm ra hơi có chút vấn đề, bên trong đại bộ phận số liệu đều bị mất, ta hiện tại vừa đem hệ thống ráp lại hoàn tất, một ít trọng yếu công cụ đều muốn một lần nữa biên soạn."
+
+ "Cái kia. . . Được rồi." Dương Dĩnh cùng Lâm Thanh Nhã liếc nhau một cái, không khỏi có chút thất vọng.
+
+ Các nàng đều minh bạch, muốn một lần nữa biên soạn một cái Software, trong thời gian ngắn khẳng định không kịp, xem ra việc này thất bại.
+
+ Dương Dĩnh trong nội tâm thất vọng càng lớn một chút, nàng biết rõ Dương Lâm đối với Lâm Thanh Nhã tâm tư, nguyên bản nghĩ đến mượn lần này cơ hội lại để cho lão ca tại Thanh Nhã tỷ tỷ trước mặt biểu hiện một phen, mới khuyến khích Lâm Thanh Nhã tới tìm Dương Lâm, không nghĩ tới lão ca như vậy không để cho lực (vô dụng =. = ').
+
+ Lâm Thanh Nhã ngược lại nghĩ đến không có nhiều như vậy.
+
+ Trước đây nàng đã ủy thác người quen theo kinh thành tìm phục hồi dữ liệu chuyên gia, nói không chừng hai ngày nữa có thể đến, lần này chỉ có điều thật sự không lay chuyển được Dương Dĩnh mềm giọng nài nỉ, mới tới tìm Dương Lâm thử xem.
+
+ Lâm Thanh Nhã đối với Dương Lâm hiểu rõ phần lớn đều là thông qua Dương Dĩnh thuật lại, ở trong mắt Dương Dĩnh, Dương Lâm phảng phất trở thành dưới đời này ưu tú nhất nam nhân, đặc biệt là Dương Lâm máy vi tính kỹ thuật, tức thì bị Dương Dĩnh kiệt lực tôn sùng.
+
+ Bởi vậy hôm nay Lâm Thanh Nhã tới, thên nữa là đối với Dương Lâm máy vi tính kỹ thuật rất hiếu kỳ.
+
+ Nàng chỉ là muốn nhìn một chút, trước kia ở trước mặt mình bất hiện sơn bất lộ thủy (*không đụng ta thì không biết hàng) Dương Lâm, máy vi tính kỹ thuật đến cùng có bao nhiêu lợi hại, chỉ là không nghĩ tới sẽ như vậy không khéo, nếu là đợi Dương Lâm một lần nữa biên soạn hết Software, chỉ sợ gái trinh nữ đã thành đàn bà rồi.
+
+ Gặp hai người thất lạc bộ dạng, Dương Lâm trong nội tâm cũng có chút ít bất đắc dĩ, hắn đang muốn nói chuyện, trong đầu đột nhiên linh quang lóe lên.
+
+ Không đúng, thiếu chút nữa đã quên rồi, WIN7 hệ thống đã đều chạy đến chính mình trong đại não đi, cái kia nguyên lai chứa đựng tại ổ cứng HDD ở bên trong cái kia chút ít công cụ đâu này? Có thể hay không còn tại đầu óc của mình bên trong?
+
+ Như vậy mà nói, phải hay là không chỉ cần đem trong đại não khôi phục công cụ một lần nữa chuyển dời đến trong máy vi tính, không có thể đối với ổ cứng HDD ở bên trong số liệu một lần nữa khôi phục sao?
+
+ Nghĩ đến đây, Dương Lâm tim lập tức kịch kịch liệt đập mạnh (cơ hội thể hiện đóa), nói ra; "Đợi một chút, ta suy nghĩ, của ta mạng internet ổ cứng HDD trong nói không chừng còn còn có một ít công cụ, ta trước đi xem, nói không chừng hôm nay có thể hoàn thành. Bất quá hiện tại đã nhanh năm giờ, cơm tối. . ."
+
+ Dương Dĩnh con mắt sáng ngời, lập tức nói; "Ca, đi trước bề bộn, cơm tối giao cho ta cùng Thanh Nhã tỷ tỷ là được rồi."
+
+ Dương Lâm đưa ánh mắt chuyển hướng Lâm Thanh Nhã, Lâm Thanh Nhã đưa qua ổ cứng HDD, mỉm cười nói; "Dương Lâm, vậy thì xin nhờ ngươi rồi."
+
+ Nhìn đối phương trong mắt chờ mong, Dương Lâm trùng trùng điệp điệp gật gật đầu.
+
+ . . .
+
+ Dương Lâm trở lại gian phòng, cái kia đài ThinkPad T430 đã hoàn thành ráp lại, hệ thống miếng vá (patch) cũng đã toàn bộ chữa tốt.
+
+ Dương Lâm nghĩ nghĩ, thấp giọng triệu hoán; "Hệ thống mở ra."
+
+ WIN7 desktop lần nữa vô thanh vô tức mà hiện đầy hắn thị giác không gian.
+
+ Dương Lâm nhẹ nhàng nhắm lại trong đó mắt phải, tâm niệm vừa động, thần kỳ một màn xuất hiện, hắn mắt trái hình ảnh dần dần tán đi , có thể một lần nữa chứng kiến gian phòng của mình ở bên trong đích sự vật, mắt phải như trước là trông rất sống động WIN7 desktop.
+
+ "Cái này tựu thuận tiện nhiều hơn."
+
+ Dương Lâm mỉm cười, tâm niệm chuyển động, mắt phải WIN7 desktop lập tức nhảy tới máy vi tính giao diện, thượng diện xuất hiện bốn cái ổ cứng HDD phân khu, trong đó ổ C 45G【100G】, ổ D 183G【300G】, ổ E 244G【300G】, ổ F 289G【300G】.
+
+ 1TB ổ cứng HDD, sử dụng tỉ lệ vượt qua ba phần tư, trong đó ổ D cùng ổ E đều là hắn qua nhiều năm như vậy tự học máy vi tính kỹ thuật tích lũy xuống tư liệu, ổ F thuộc về game Storm Codec, bên trong ra còn có bộ phận kinh điển trò chơi điện ảnh bên ngoài, còn có gần trăm bộ Dương Lâm tỉ mỉ sưu tập đến JAV tình yêu động tác phim nghệ thuật (ghê .
+
+ Với tư cách một cái trưởng thành nam tính, tuy nhiên sinh hoạt áp lực to lớn, bất quá tất yếu sinh lý nhu cầu vẫn phải có, lúc rãnh rỗi, Dương Lâm cũng sẽ xem một thoáng, phát tiết thoáng một phát dư thừa tinh lực.
+
+ Không biết D bản JAV phim tình yêu động tác hiệu quả như thế nào đây?
+
+ Dương Lâm không hiểu chuyển qua như vậy một tia ý niệm, lắc đầu cười khổ, đem ánh mắt tập trung đến ổ D, hình ảnh nhảy chuyển tiến vào về sau, hắn rất nhanh đã tìm được công cụ cặp văn kiện, sau đó ở bên trong đã tìm được một cái rót có phục hồi dữ liệu Tool Software.
+
+ Cái này Software là Dương Lâm cùng hắn sư phụ hợp tác biên soạn đấy, cũng không có ở trên internet truyền lưu, nhưng là Dương Lâm phi thường khẳng định, cái này Software nếu so với trên thị trường truyền lưu cái kia chút ít bình thường phục hồi dữ liệu Software phải cường đại hơn nhiều.
+
+ Đây cũng là hắn có lòng tin đem Lâm Thanh Nhã ổ cứng HDD ở bên trong số liệu một lần nữa khôi phục lại nguyên nhân.
+
+ Dương Lâm đem phần mềm phục hồi dữ liệu Software cặp văn kiện đóng gói, sau đó mở ra trình duyệt, thượng truyền (*upload) đến chính mình một cái mạng internet ổ cứng HDD bên trên.
+
+ Sau đó, Dương Lâm tại trong hiện thực Laptop mở thao tác bắt đầu, đăng nhập mạng internet, rất nhanh sẽ đem vừa mới thông qua đại não hệ thống thượng truyền (*upload) áp súc dưới văn kiện tải xuống, giải áp súc đến ổ cứng HDD trong.
+
+ Toàn bộ quá trình chỉ giằng co không đến năm phút đồng hồ, trực tiếp OK.
+
+ "Ta thật sự là thiên tài!"
+
+ Dương Lâm ha ha cười cười, càng làm đại não hệ thống còn lại mấy cái trọng yếu công cụ cùng với phần mềm diệt virus chuyển dời đến chính mình Laptop trong.
+
+ Đợi cho hết thảy công tác chuẩn bị hoàn thành, Dương Lâm mới tìm đến bên ngoài tiếp thiết bị, đem Lâm Thanh Nhã ổ cứng HDD dùng USB số liệu sợi dây gắn kết đến chính mình trên máy vi tính.
+
+ Leng keng ——
+
+ Ổ cứng HDD biểu hiện đã kết nối.
+
+ Dương Lâm doubleclick tiến vào, bất quá rất nhanh, hắn tựu nhíu mày.
+
+ Lâm Thanh Nhã ổ cứng HDD ở bên trong, tồn phóng rất nhiều lộn xộn hệ thống văn bản tài liệu, còn có một chút chỉ là không có chút ý nghĩa nào loạn chữ văn kiện cùng với trống không văn kiện.
+
+ Rất hiển nhiên, cái này ổ cứng HDD đã bị đọc đã viết vô số lần, mới sẽ xuất hiện hiệu quả như vậy.
+
+ Nói chung, ác ý chương trình tại nhiều lần tuần hoàn phục chế xóa bỏ rác rưởi văn bản tài liệu trước khi, nhất định sẽ đầu tiên xóa bỏ Server bên trên sở hữu tất cả gửi văn bản tài liệu.
+
+ Dương Lâm việc cần làm đấy, tựu là khôi phục lúc này điểm trước khi sở hữu tất cả văn bản tài liệu.
+
+ Cái này đối với Dương Lâm biên soạn cái này chiều sâu khôi phục Software ngược lại không coi vào đâu việc khó, bởi vì nó là căn cứ năm nay vừa mới xuất hiện thời gian trục nghiên cứu kỹ thuật đi ra đấy.
+
+ Đem làm Software khởi động về sau, nó đầu tiên sẽ căn cứ sở hữu tất cả văn bản tài liệu xóa bỏ thời gian thành lập một đầu thời gian trục.
+
+ Bất đồng thời gian điểm xóa bỏ Software cũng không giống nhau, Dương Lâm chỉ cần căn cứ cái này đầu thời gian trục, có thể tìm ra gần đây đại quy mô xóa bỏ văn bản tài liệu cụ thể thời gian, sau đó đem lúc này điểm trước khi văn bản tài liệu một lần nữa khôi phục là được rồi.
+
+ Dương Lâm đem con chuột di động đến chiều sâu khôi phục Software. exe ô biểu tượng lên, doubleclick vận hành.
+
+ Một giây sau, ánh mắt của hắn đột nhiên trợn tròn lên, thất thanh nói; "Tại sao có thể như vậy?"
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

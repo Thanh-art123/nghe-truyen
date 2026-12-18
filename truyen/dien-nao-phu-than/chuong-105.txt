@@ -1,0 +1,73 @@
+Chương 105: Củ tâm Số 1
+
+Nguyên nhân không nói, "Củ tâm Số 1" dự nghiên báo cáo xa xa vượt ra khỏi mọi người lúc trước dự kiến.
+
+ Với tư cách ma trận chất bán dẫn đệ nhất khoản Chip, tại đại đa số người tưởng tượng ở bên trong, "Củ tâm Số 1" hẳn là ARM tập lệnh trên cơ sở tiến hành tự chủ xếp đặt thiết kế.
+
+ Trên thực tế ngay tại một tuần trước, ma trận chữ số còn bỏ ra 1000 vạn Đôla theo ARM công ty trong tay mua mấy trăm đầu ARMv7 chỉ lệnh độc quyền.
+
+ Nhưng là tại đây phần trong báo cáo, "Củ tâm Số 1" tập lệnh cơ hồ cùng ARM không có quan hệ gì, tuy nhiên bên trong còn có bộ phận là ARM chỉ lệnh, nhưng gia nhập đại lượng hoàn toàn mới thiết lập phức tạp chỉ lệnh (CISC) cùng cực dài tập lệnh chỉ lệnh, hơn nữa bọn hắn nhìn ra được, những..này chỉ lệnh rõ ràng đều là nguyên sang [bản gốc] nội dung, có chút khái niệm bọn hắn căn bản chưa có tiếp xúc qua.
+
+ Theo ý nào đó đã nói, đây đã là thoát ly ARM tinh giản tập lệnh kết cấu, hoàn toàn là một bộ hoàn toàn mới tập lệnh hệ thống rồi.
+
+ Mọi người không khỏi hai mặt nhìn nhau, muốn biết Apple cùng Samsung, tuy nhiên cũng là theo ARM mua sắm cơ cấu tầng cấp trao quyền cùng với hạch tâm tầng cấp trao quyền trên cơ sở đẩy ra tự chủ nghiên cứu phát minh Chip đấy, nhưng người ta vẫn là tại ARM hệ thống phía dưới đấy.
+
+ Tại đây đầu tiên muốn minh xác hai khái niệm, cái gì là cơ cấu tầng cấp trao quyền cùng hạch tâm tầng cấp trao quyền (thì ra là cái gọi là ip trao quyền).
+
+ Cơ cấu tầng cấp trao quyền, là chỉ có thể đối với ARM cơ cấu tiến hành trên phạm vi lớn cải tạo, thậm chí có thể đối với ARM tập lệnh tiến hành mở rộng hoặc giảm bớt, Apple chính là một cái rất tốt ví dụ, Apple công ty tại sử dụng ARMv7A cơ cấu trên cơ sở, mở rộng chính mình Apple swift cơ cấu, do đó đẩy ra A6, A7 Chip.
+
+ Mà hạch tâm tầng cấp trao quyền, là chỉ có thể dùng một cái hạch tâm làm cơ sở sau đó tại tăng thêm chính mình bên ngoài thiết, ví dụ như USA RT, GPIO, SPI, ADC vân. . . vân, cuối cùng tạo thành chính mình MCU.
+
+ Samsung TI lấy được ARM công ty cơ cấu trao quyền cùng hạch tâm tầng cấp hạch trao quyền, như vậy ý nghĩa nó có thể tại ARM tập lệnh trên cơ sở căn cứ cần sáng tạo ra bản thân hạch tâm cơ cấu, cũng có thể tăng thêm các loại bên trong bên ngoài thiết ví dụ như thông tin tiếp lời, màn hình khống chế tiếp lời, GPIO vân. . . vân, do đó sản xuất ra bản thân "Processor (bộ vi xử lý) Chip" .
+
+ Như vậy cũng tốt so với ta đã viết một bài báo, ta nói cho giáp, ngươi có thể cầm lấy đi sửa chữa sau sử dụng. Chính là cơ cấu tầng cấp trao quyền. Ta nói cho ất, ngươi có thể tại ngươi văn vẻ trong trích dẫn của ta văn vẻ, chính là hạch tâm cấp trao quyền, ta nói cho Bính. Ngươi chỉ có thể đối với ta văn vẻ tiến hành chuyển phát, không thể sửa đổi. Không thể thêm mắm thêm muối, chính là sử dụng tầng cấp trao quyền.
+
+ Mà ma trận chất bán dẫn, thậm chí liền trích dẫn đều không có. Nó chỉ là tham khảo ARM văn vẻ bên trong bộ phận khái niệm, trung tâm tư tưởng cùng ARM văn vẻ không có nửa xu quan hệ.
+
+ Ma trận chất bán dẫn phó tổng quản lý Hạ Dạ kinh dị nhìn Dương Lâm liếc. Nửa tháng trước Dương Lâm lại để cho hắn đi Nước Anh mua sắm ARM trao quyền thời điểm hắn còn kỳ quái Dương Lâm vì cái gì chỉ làm cho hắn mua mấy trăm đầu ARM chỉ lệnh trao quyền, nhưng lại khai ra 1000 vạn Đôla giá trên trời, muốn biết cái này cũng có thể theo ARM mua được một cái nguyên vẹn Chip xếp đặt thiết kế phương án rồi.
+
+ Nhưng hiện tại. Hắn mơ hồ có chút đã minh bạch.
+
+ Dương Lâm sở dĩ dùng món tiền khổng lồ mua sắm ARM trao quyền, chỉ sợ một phương diện vì cam đoan ngày sau MatrixOS có thể tại Android trên điện thoại di động vận hành. Một phương diện khác thì là tránh cho về sau đã bị ARM bản quyền (copyright) phương diện tranh luận.
+
+ Nhưng là Dương Lâm tại sao phải làm như vậy đâu này?
+
+ Hạ Dạ nhíu nhíu mày.
+
+ Hỗn hợp tập lệnh dẫn phát bạo động chỉ giằng co trong một giây lát, mọi người rất nhanh tiếp tục nhìn xuống.
+
+ Bọn hắn xem tốc độ rất chậm.
+
+ Tuy nhiên phần này báo cáo chỉ có hơn mười trang, nhưng bên trong được xưng tụng là kiến thức tràn đầy. Mỗi một câu, mỗi một đầu khái niệm đằng sau đều liên quan đến đến vô số trụ cột lý luận phương diện nội dung, đại đa số mọi người xem phi thường tốn sức, bộ phận tại Software phương diện trụ cột bạc nhược yếu kém nghiên cứu phát minh nhân viên, thậm chí liền một ít chỉ lệnh cụ thể hàm nghĩa đều không hiểu được.
+
+ Nhưng có một điểm bọn hắn phi thường tinh tường, phần này báo cáo trình độ phi thường cao, bên trong nâng lên rất nhiều trí tưởng tượng khái niệm bọn hắn căn bản văn sở vị văn (*mới nghe lần đầu), nhưng nghĩ lại phía dưới, rồi lại cảm giác thuận lý thành chương.
+
+ Loại cảm giác này bọn hắn đã rất nhiều năm không có thể nghiệm đã qua, tại Chip lĩnh vực thiết kế công tác nhiều năm như vậy, rất nhiều người cũng đã biến thành công trình xếp đặt thiết kế bên trong từng khỏa đinh ốc, tại đoàn đội an bài dưới hoàn thành nhiệm vụ của mình là được, căn bản không cần quá nhiều ý nghĩ khác.
+
+ Mà phần này báo cáo, lại phảng phất vì bọn hắn mở ra một cánh cửa sổ, lại để cho bọn hắn may mắn có thể mắt thấy ngoài cửa sổ một mảnh kia bầu trời.
+
+ Đặc biệt là đến Compiler (trình biên dịch) bộ phận thiết kế phân về sau, loại cảm giác này càng thêm mãnh liệt.
+
+ Compiler (trình biên dịch) đối với một cái Chip tầm quan trọng không thể nghi ngờ.
+
+ Lập trình viên trong biên chế trình thời điểm ghi chính là lập trình ngôn ngữ, nhưng là máy vi tính vận hành thời điểm là máy móc ngôn ngữ, Compiler (trình biên dịch) tựu là đem lập trình viên lập trình ngôn ngữ phiên dịch thành máy móc ngôn ngữ công cụ, mà Compiler (trình biên dịch) tốt xấu cũng phi thường ảnh hưởng một cái máy vi tính cả máy tính năng, ví dụ như SUN tựu đã từng dựa vào đối với Compiler (trình biên dịch) ưu hóa khiến cho CPU spec chạy phân tăng lên 50%, trên diện rộng tăng lên cả máy tính năng cùng người sử dụng thể nghiệm.
+
+ Trước mắt trên quốc tế sử dụng phổ biến nhất hiện Compiler (trình biên dịch) là GCC, nên Compiler (trình biên dịch) đối với X86, ARM, MIPS, Alpha các loại tập lệnh CPU ưu hóa tất cả không giống nhau, đối với thị trường chiếm hữu tỉ lệ cao X86 cùng ARM ưu hóa được tốt hơn, phiên bản cũng so sánh mới (GCC bộ phận code tựu là Intel cung cấp), nhưng đối với Long tâm, thân uy ưu hóa tương đối kém, phiên bản cũng so sánh cũ kỹ.
+
+ Nhưng là phần này trong báo cáo chỗ nâng lên kiểu mới Compiler (trình biên dịch), nhưng lại vì thế trước hỗn hợp tập lệnh lượng thân đính chế mà thành đấy, bên trong có rất nhiều phi thường thú vị nghĩ cách cùng khái niệm, khiến cái này IC kỹ sư nhóm cực kỳ thỏa mãn.
+
+ Rất nhiều người giờ mới hiểu được trước khi công ty tại sao phải cùng bọn họ ký tên giữ bí mật hiệp nghị, chỉ cần phần này báo cáo nội dung bên trong, cũng đủ để dẫn phát toàn bộ thế giới IT sản nghiệp giới rung mạnh. Huống chi bọn hắn còn muốn coi đây là trụ cột đi xếp đặt thiết kế một cái sản phẩm mới rồi.
+
+ Bất tri bất giác, hai giờ trôi qua, trong phòng họp chỉ còn lại có lật giấy lúc ào ào âm thanh cùng tiếng thảo luận.
+
+ Dương Lâm cũng không nóng nảy, chỉ là ngẫu nhiên lại để cho Bạch Hoa đi cho mọi người thêm chút nước, còn lại phần lớn thời gian đều cùng Kiều Chấn Vũ thấp giọng nói chuyện phiếm.
+
+ Mãi cho đến 3h về sau, thấy mọi người xem không sai biệt lắm rồi, Dương Lâm mới cười nói; "Tốt rồi, chắc hẳn phần này báo cáo mọi người cũng đều tiêu hao mà không sai biệt lắm, các ngươi có cái gì đặc biệt nghĩ cách sao?"
+
+ Mọi người ngươi nhìn ta, ta nhìn xem ngươi, không có người nói chuyện.
+
+ Một lát sau, Hạ Dạ nhấc tay nói; "Dương tổng, ta có một vấn đề, chúng ta muốn xếp đặt thiết kế cái này củ tâm Số 1, rốt cuộc là dùng tới làm gì đấy, bình thường thao tác hệ thống chỉ sợ không dùng đến như vậy xếp đặt thiết kế a?"
+
+ Ánh mắt của mọi người ngay ngắn hướng tập trung tại Dương Lâm trên người, cái này không chỉ có là Hạ Dạ nghi vấn, cũng là hiện trường nghi vấn của mọi người.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

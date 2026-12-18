@@ -1,0 +1,71 @@
+Chương 1291: Giá cả
+
+Chương 1291; Giá cả
+
+"Thứ nhất khoản là lưu truyền thông biên giải mã Chip, thiết kế danh hiệu vì mmd1370, tức multi mediea decoder clip viết chữ giản thể, 1370 đại biểu từ thiết kế đến định hình sửa chữa thay đổi số lần."
+
+"Căn cứ thiết kế nhu cầu, cái này Chip cần có mấy hạng đặc tính."
+
+"Đầu tiên là nhiều cách thức ủng hộ, ngoại trừ giải mã truyền thống aac, w AV, c cách thức ngoài ý muốn, còn cần có thể giải mã mp3 cách thức cùng wmp cách thức âm tần văn kiện, loại này nhiều cách thức ủng hộ có thể làm cho người sử dụng có thể càng linh hoạt phát ra khác biệt cách thức âm tần văn kiện, thỏa mãn người sử dụng đa dạng hóa nhu cầu."
+
+"Đây là toàn cầu đệ nhất khoản nhiều cách thức giải mã Chip, mà lại căn cứ nhu cầu trong sách thiết kế lý niệm, chúng ta vì Chip thiết kế ngoại bộ tồn trữ tiếp lời, có thể cùng eeprom cùng phối hợp, thực hiện hiệp nghị thiết kế thêm cùng thăng cấp, nói cách khác, có thể tại tương lai không cần thay đổi phần cứng thiết bị tình huống dưới, giải mã càng nhiều cách thức âm tần văn kiện."
+
+"Cái này Chip cái thứ hai đặc điểm, chính là hiệu suất cao giải mã năng lực; Trong đó đưa phép tính có thể nhanh chóng mà chuẩn xác giải mã trước thuật nhiều loại cách thức âm tần văn kiện, khiến cho người sử dụng có thể nhanh chóng đem văn kiện chuyển hóa làm nhưng phát ra âm tần lưu, thu hoạch được nhanh chóng lại trôi chảy âm tần phát ra thể nghiệm."
+
+"Điểm thứ ba chính là chất lượng tốt âm tần trở lại như cũ, Chip thông qua tiên tiến âm tần giải mã phép tính cùng kỹ thuật, có thể trở lại như cũ cao chất lượng âm tần. Nó có thể trình độ lớn nhất tiêu trừ hoặc giảm bớt áp súc cách thức mang tới âm tần tổn thất, cung cấp gần như không hao tổn âm sắc thể nghiệm. Đối với áp lực thấp co lại so cao chất lượng âm tần văn kiện, thì có thể trở lại như cũ đến càng thêm chân thực tinh tế tỉ mỉ, tràn ngập chi tiết, có thể tăng lên người sử dụng thể nghiệm."
+
+"Điểm thứ tư là hiệu quả xử lý cùng tăng cường, Chip tổng thể hiệu quả máy xử lý, có thể đối âm tần tiến hành cơ bản cân đối, tăng cường, vờn quanh tương đương kết quả xử lý, người sử dụng có thể căn cứ người yêu thích điều chỉnh âm tần âm điệu, âm lượng, giọng thấp chờ tham số."
+
+"Bởi vì nhu cầu trong sách còn nâng lên tận lực loại xách tay, bởi vậy cái này Chip còn cần hai cái thiết kế, một là năng lực kém hao tổn, muốn để thiết bị tại công hao phương diện biểu hiện xuất sắc, cần từ mọi phương diện hữu hiệu quản lý nguồn năng lượng; hai là kháng kiền nhiễu, có thể hữu hiệu che đậy điện từ quấy nhiễu, hoàn cảnh tiếng ồn chờ đối âm tần tín hiệu ảnh hưởng, để thiết bị có thể tại phức tạp hoàn cảnh trong ổn định phát ra, cung cấp rõ ràng, tinh khiết âm sắc."
+
+"Vì tốt hơn đạt tới kể trên yêu cầu, chúng ta ngoại trừ thiết kế mmd1370 làm tiêu chuẩn cơ bản giải mã Chip ngoài, còn thiết kế một cái số mô hình chuyển đổi Chip dac3533 đến tới phối hợp."
+
+"dac chính là số lượng âm tần trình biên dịch viết chữ giản thể?" Chu Chí hỏi.
+
+"Đúng vậy, nếu như nói mmd1370 phụ trách giải đọc, dac3533 liền phụ trách gia công, đối mmd1370 giải đọc ra tới số lượng âm tần chảy đến đi phủ lên cùng hiệu quả xử lý, có thể tăng lên âm tần đắm chìm cảm giác cùng giải trí tính."
+
+"Kỳ thật dac Chip không phải chúng ta sáng tạo, từ năm chín mươi mốt Felip tda1547 bắt đầu, càng về sau ad công ty ad1955, cl công ty c S43xx, ti công ty pcm179x, e SS e S90xx cùng e S90xxpro cùng d Sd179x, Chip rất nhiều."
+
+"Nhưng là chúng ta dac3533, áp dụng chính là an thịnh độc quyền kho cho chúng ta trao quyền mới nhất nghiệp thái thành quả —— Sigmadelta dàn khung, lợi dụng nhiều vị Sigmadelta điều chế khí sản xuất dac3533, có được so trước mắt chủ lưu dac Chip càng lớn động thái phạm vi, nhỏ hơn tiếng ồn cùng sai lệch so, thấp hơn cmo S mạch điện chi phí, lại lại càng dễ tại phiến bên trên gia tăng cái khác xử lý công năng chờ ưu thế."
+
+"Chúng ta có lòng tin, để cái này Chip trở thành cấp cao âm tần thị trường chủ lưu Chip."
+
+"Cũng không thể mù quáng tự tin." Chu Chí hơi Tiếu Đạo; "Căn cứ An Thịnh Cơ Kim quyền tài sản tri thức ti theo dõi, một hạng kiểu mới kỹ thuật lại nhanh sắp chín rồi, đó chính là 'Hiện trường nhưng lập trình cửa trận liệt' cùng 'Phức tạp nhưng lập trình Logic linh kiện chủ chốt' cái này hai hạng kỹ thuật."
+
+"Đương nhiên, cái này hai hạng kỹ thuật kỳ thật chỉ là có thể xóa dân kỹ thuật dac Chip lĩnh vực thể hiện, cùng chúng ta vì mmd1370 dự lưu eeprom tiếp lời mạch suy nghĩ, nhưng thật ra là phi thường tương cận, nhưng là rất rõ ràng người ta hiện tại còn đi tại trước mặt của chúng ta."
+
+"Vâng, bất quá nghe nói an thịnh tại cùng altera công ty tiếp xúc? altera là có được tương đương phong phú fpga cùng cpld độc quyền công ty." Liêu Hồng Tinh nói.
+
+fpga cùng cpld, chính là phía trước nâng lên hai hạng nhưng lập trình kỹ thuật viết chữ giản thể, đây là hai hạng còn không có thực hiện chuyển hóa kỹ thuật, chỉ là đại biểu cho tương lai phương hướng.
+
+"Là ngay tại tiếp xúc." Chu Chí gật đầu; "An thịnh có thu mua altera kế hoạch, bởi vì altera chẳng những có tuyến đầu kỹ thuật, đối với truyền thống dac Chip kỹ thuật cũng mạnh phi thường."
+
+"Bất quá những này là chuyện tương lai, chúng ta vẫn là trò chuyện lập tức đi."
+
+Liên quan tới âm tần giải mã kỹ thuật cũng liên quan đến các mặt, ngoại trừ hạch tâm giải mã Chip tổng số mô hình chuyển đổi Chip ngoài, còn muốn có ít âm nhiều lần tiếp thu Chip.
+
+Liên quan đến module còn bao gồm số lượng âm tần tiếp thu module, độc lập điều chế cùng độc lập số mô hình chuyển đổi module, phiến bên trên phương án giải quyết chờ.
+
+Mấu chốt kỹ thuật thì bao quát song hành chữ số, điều chế thu thập mẫu, số lượng sóng lọc, tiếng ồn chỉnh hình, động thái thiết bị vừa phối, dị bước thu thập mẫu suất chuyển đổi, khóa tướng vòng, lúc cơ run run tiêu trừ, đê giai cấp liên điều chế, tiếng ồn chỉnh hình, thu thập mẫu suất tăng gấp bội khí, tiên tiến phân đoạn dac, số liệu thêm quyền bình quân, tăng thêm uốn nắn, sai lệch đền bù, tiêu chuẩn cơ bản tham khảo điện áp uốn nắn, dòng điện chuyển vận, thấp chuyển vận trở kháng, chênh lệch phân bổ sung chuyển vận, ngoại bộ số lượng sóng lọc, thấp tiếng ồn tuyến tính nguồn điện chờ đủ loại một đống lớn kỹ thuật, thật muốn từng loại giảng kỹ, kia Chu Chí ba ngày ba đêm đều đi không ra gian phòng này.
+
+Cũng may Liêu Hồng Tinh cùng hứa nhìn đình cũng không có cố mà làm, rất nhanh liền đánh cái tổng kết; "Mmd1370 cùng dac3533 cái này hai khoản Chip, tính năng đã vượt qua trước mắt sắp xếp dẫn chân nhiều nhất, giá cả quý nhất, động thái phạm vi nghiệp nội cao nhất AKm công ty soái hạm mới AK2388, lại bổ sung SPdif cùng eeprom tiếp lời, có giải mã nhiều loại mã hóa cách thức năng lực, cho nên tổng hợp tính năng chỉ tiêu, hẳn là trước mắt toàn thế giới ưu tú nhất một cái."
+
+"Mặt khác dac3533 vì tám vị bốn thông đạo dac, áp dụng gấp đôi suất thu thập mẫu, đạt đến 128f S, so trước mắt tất cả dac Chip chỗ áp dụng d Sd64 đồng hồ tinh vi gấp đôi, tính năng đạt được tăng lên cực lớn."
+
+"Nói cách khác chúng ta cái này hai khoản Chip điệp gia tính năng, đã vượt qua AK2388 phân tích năng lực?" Chu Chí hỏi.
+
+Liêu Hồng Tinh cười đến rất tự tin; "Vượt qua nhiều lắm."
+
+"AK2388, hiện tại giá bán là bao nhiêu tiền?"
+
+"Trước mắt dac Chip, căn cứ tính năng khác biệt, giá bán tại tám đôla đến hai mươi tám đôla ở giữa, AK2388 là kỳ hạm sản phẩm, trước mắt giá bán tại hai mươi bốn đôla."
+
+"Cái này còn vẻn vẹn dac Chip giá cả, " hứa nhìn đình nói bổ sung; "Không có bao quát giải mã Chip cùng tiếp thu Chip giá cả."
+
+"Tiếp thu Chip chúng ta có sao?" Chu Chí hỏi; "Nếu là tăng thêm tiếp thu Chip, chúng ta có phải hay không liền nắm giữ máy chiếu phim hoàn toàn tự chủ nghiên cứu phát minh?"
+
+"Tiếp thu Chip không có tại chúng ta quan hệ xã hội trọng điểm ở trong." Hứa nhìn đình nói ra; "Công trình cơ ta dùng chính là Tác Ni r SS2000, bởi vì chúng ta tập đoàn cùng nec quan hệ, Nhật hệ Chip tương đối tốt làm đến."
+
+"Chúng ta cái này hai khoản Chip nếu là sản xuất hàng loạt, giá cả sẽ là bao nhiêu?" Chu Chí trong lòng âm thầm mừng rỡ, hai mươi tám đôla một khối Chip, AKm công ty thu được không là bình thường hắc nha.
+
+"Chúng ta bây giờ có thể đem chi phí khống chế tại hai mươi nguyên một mảnh, nếu là đem mười sáu nhà máy, mười tám nhà máy đều kéo vào, sản lượng mở rộng về sau, xuống đến mười sáu nguyên một mảnh, vấn đề cũng không lớn." Hồ Trường Phong thỏa mãn Tiếu Đạo; "Trửu Tử, 908 công trình cục diện rối rắm, nên tính là sống."

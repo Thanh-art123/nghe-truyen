@@ -1,0 +1,85 @@
+Chương 2421: Hôm nay ta, ngày hôm qua ngươi
+
+Chương 2421; Hôm nay ta, ngày hôm qua ngươi
+
+"Cho thần kinh mạng lưới cung cấp đưa vào vectơ, để nó căn cứ từ mình tham số ma trận chuyển vận đối ứng chuyển vận giá trị, chúng ta đem xưng là trước hướng truyền bá. Dùng toán học ngôn ngữ để diễn tả chính là như vậy."
+
+"Nhớ thứ l tầng thứ I cái thần kinh nguyên kích hoạt trị giá là AI, tham số nhớ vì đi vectơ i, nếu như tầng này có S cái thần kinh nguyên, như vậy tầng này đi vectơ duy số liền có Sl+1 duy.."
+
+"Cái này thêm ra tới 1 là từ đâu mà tới" Chu Chí lại bắt đầu hỏi vấn đề .
+
+"Bởi vì chúng ta muốn thiết trí lệch đưa đơn nguyên. Cho nên tầng này đi vectơ liền sẽ là một cái cự đại ma trận, nó đi là S(l+1) liệt là Sl+1."
+
+"Đây vẫn chỉ là trong đó một tầng, " Chu Chí có chút minh bạch ; "Trước đó ngươi đã nói, loại này mỗi liền nhau hai tầng thần kinh nguyên toàn bộ lẫn nhau liên tiếp phương thức, các ngươi xưng là toàn liên tiếp. Kỳ thật kết quả sau cùng, là thua nhập tầng thông qua không phải tuyến tính kích hoạt hàm số xuyên thấu tất cả ẩn tàng tầng về sau kết quả cuối cùng, nói cách khác, nó là trải qua vô số cái ma trận điệp gia tính toán về sau kết quả, đúng không "
+
+"Không sai biệt lắm có thể hiểu như vậy." Mạch Tiểu Miêu nói ra; "Bất quá cần thiết phải chú ý chính là thần kinh mạng lưới bên trong quyền trọng cùng lệch đưa những này tham số là máy móc mình học tập ra bọn chúng được xưng là mô hình tham số; mà thần kinh mạng lưới hết thảy có mấy tầng, mỗi tầng ẩn tàng tầng có bao nhiêu tiết điểm các loại, những này tham số là dự đoán chỉ định loại này bị dự đoán chỉ định lại tại học tập quá trình bên trong không thay đổi tham số được xưng là siêu tham số."
+
+"Đây vẫn chỉ là đơn chuyển vận tình huống. Nếu như chúng ta phải giải quyết đa nguyên phân loại chuyển vận vấn đề, tính toán kết cấu liền sẽ trở nên càng thêm phức tạp, trở thành trở lên mô hình ma trận lại một lần nữa ma trận điệp gia."
+
+Mạch Tiểu Miêu có chút kích động, lôi kéo Chu Chí tay áo; "Hồi quốc chi trước, ta một mực lo lắng không ai có thể lý giải loại này toán học lý luận ưu việt tính, chỉ bị nó cần hao phí tài nguyên cùng đầu nhập dọa cho đến dừng bước không tiến thêm. Nếu là dựa theo các bộ và uỷ ban trung ương điểm này cấp phát kế hoạch đến xem.. Trửu Tử, thật rất cảm tạ ngươi."
+
+"Nếu là dựa theo cái kia cấp phát kế hoạch đến xem, chỉ sợ lại sẽ thêm một cái tay xoa bom nguyên tử dốc lòng chuyện xưa." Chu Chí nói ra; "Kỳ thật Tống Chủ Nhậm bọn hắn cũng không phải không hiểu, chỉ bất quá.. Ngươi bây giờ cũng là đi thăm hỏi các gia đình qua thật nhiều tiểu bằng hữu người nhà, hẳn là minh bạch hiện tại quốc gia cần dùng tiền địa phương, nhiều lắm."
+
+Đây chính là quốc gia này bây giờ hiện trạng, nói nhiều rồi đều là nước mắt, liền ngay cả Bắc Đẩu hướng dẫn thí nghiệm vệ tinh hệ thống công trình trọng yếu như vậy quốc chi trọng khí, trước lý luận nghiệm chứng giai đoạn, hết thảy hai lần cấp phát, cộng lại mới cho sáu mươi lăm vạn.
+
+"Ừm, Trửu Tử ngươi yên tâm, ta đối với mình mang tới cái này tính toán mô hình là rất có lòng tin, có lý luận bên trên đã nghiệm chứng qua."
+
+"Ngươi có thể nói Hattori ủy cùng viện khoa học đồng ý thành lập phòng thí nghiệm, bản thân liền là mọi người đối ngươi có lòng tin biểu hiện." Chu Chí Tiếu Đạo; "Ngươi cũng không cần lo lắng cái nhìn của ta, mặc dù ta không rõ ngươi những này cao thâm toán học tri thức, nhưng ta đối với ngươi người này có lòng tin, Tiểu Miêu, bạo gan đi làm đi!"
+
+"Ừm!" Mạch Tiểu Miêu gật đầu; "Nhưng là.. Ta có một vấn đề."
+
+"Vấn đề gì "
+
+"Chính là ngươi dạng này luôn hỏi vấn đề, dễ dàng biến thành nói chuyện phiếm, cuối cùng ảnh hưởng đến công việc của ta tiến độ."
+
+"Dạng này a.." Chu Chí sâu kín nói; "Kỳ thật hôm nay ta, chính là ngày hôm qua ngươi.."
+
+"A ha ha ha.."
+
+"Vậy chúng ta dạng này, lập cái quy án." Chu Chí nói ra; "Chúng ta riêng phần mình làm mình công tác thời điểm, trừ phi tất yếu giao lưu, không liên quan tới nhau."
+
+"Tốt, không phải lãng phí đầu tư của ngươi, không lạ có ý tốt ." Mạch Tiểu Miêu Tiếu Đạo.
+
+Những ngày tiếp theo liền tiến vào trạng thái bình thường, Mạch Tiểu Miêu lại tới đây, cảm giác mình trở nên khỏe mạnh mà phong phú, buổi sáng sáu điểm đi theo Chu Chí trước thanh không hệ thống bên trong tối hôm qua lưu lại chờ làm thời; tiếp lấy rèn luyện thân thể, có khi leo núi, có khi chạy chậm, có khi luyện quyền; về sau ăn điểm tâm, lên lớp, buổi chiều thì an bài đi thăm hỏi các gia đình, hoặc là đi các nơi như nghiên cứu khoa học căn cứ, Lục Điện Công địa, gà trận, heo trận tiến hành thăm viếng; hoặc là đi theo Lão Xích Nhật ra ngoài thu thập không phải di; trở về ăn xong cơm tối, bắt đầu thanh không ban ngày lưu lại chờ làm thời, tiếp lấy tiến vào người học tập cùng nghiên cứu, cùng ở một phòng nhưng các việc có liên quan như không tất yếu không liên quan tới nhau khâu.
+
+Bất quá khẩn trương học tập công tác khoảng cách bên trong, cần thiết nghỉ ngơi buông lỏng cũng là cần.
+
+Nghĩ đến Mạch Tiểu Miêu dạng này kiều sinh quán dưỡng tiểu cô nương đi vào điều kiện gian khổ Liên Hợp Hương, Chu Chí liền không khỏi có chút đau lòng.
+
+Đau lòng cũng không có cách nào, nhiều nhất cũng chỉ có thể tại mỹ thực bên trên bù.
+
+Tỉ như đồ nướng, chính là đầy trọng yếu bữa ăn khuya hạng mục.
+
+Lương Sơn Châu mặt trăng là nhất tuyệt, tinh không cũng đẹp đến mức rối tinh rối mù, bởi vậy Chu Chí cùng Mạch Tiểu Miêu hai người, có khi cũng sẽ tăng thêm Ngô Nhân Trung, Lý Lộ, Lương Quang Bình Hòa Lưu Hồng Đào, còn có Hách Xuân Vượng ngẫu nhiên cũng sẽ gia nhập vào, mọi người tại công ty lương thực ở giữa trên quảng trường mang lên bàn nhỏ cùng cái ghế, đem đồ nướng lô trên kệ, một bên đồ nướng, một bên ngắm trăng, một bên nhỏ uống, một bên nói chuyện phiếm.
+
+Người trẻ tuổi cùng một chỗ, các loại không rời đầu chủ đề cũng trò chuyện không hết, hữu nghị cũng tại dạng này bầu không khí bên trong lặng lẽ phát sinh.
+
+Đến cuối tuần, người tuổi trẻ trong đội ngũ lại nhiều nhị vị —— Cát Khắc A Tử cùng Sa Mã Nhật Thông.
+
+Hai người đến thời điểm Chu Chí đang cùng Cát Liệt A Bỉ chế tác dầu thịt, bận tối mày tối mặt.
+
+Phương pháp chế luyện ngược lại là cũng không phức tạp, trước đem lớn Hắc Trư mỡ heo nấu luyện ra.
+
+Sau đó đem ướp gia vị hảo thịt heo dùng thanh thủy thanh phiêu rớt thịt khối mặt ngoài tất cả bám vào vật, nhỏ giọt cho khô trình độ dự bị;
+
+Đem thịt lưng lợn muối xông khói phóng tới mỡ heo trong nồi, dùng đại hỏa nổ chế, đợi thịt heo mặt ngoài biến thành màu vàng về sau, đổi dùng lửa nhỏ chậm nổ, cho đến thịt heo mặt ngoài hiện ra kim hoàng sắc, lại có nồng đậm dầu chiên thịt chế phẩm mùi thơm về sau, đình chỉ làm nóng.
+
+Chuyện cũ trước chuẩn bị xong bình gốm bên trong đổ vào độ cao rượu, châm lửa thiêu đốt diệt khuẩn, đem nổ hảo khối thịt mò vào bình gốm, cùng đem mỡ heo cùng nhau đổ vào bình gốm bên trong, bao phủ khối thịt, tăng thêm cái nắp; cuối cùng đem phong đàn sau cái bình đặt ở cái bóng chỗ cất giữ một mùa đông, về sau liền có thể quà tặng thân hữu, tại vệ sinh, khô ráo, râm mát, thông gió trong khố phòng tường ngăn cách mặt đất nhiệt độ bình thường trữ .
+
+Đây là nhờ vào Lương Sơn địa khu đông xuân khô hạn không giá lạnh, Hạ Thu nhiều mưa không khốc nhiệt khí hậu hoàn cảnh mà đặc hữu mỹ thực, dù là cất giữ một năm trở lên cũng sẽ không biến chất, mà lại mặn nhạt vừa phải, ngoài xốp Trửu Tửn trong mềm, mập mà không ngán, hương nhu vừa miệng, mỹ vị tươi hương.
+
+Nhưng là muốn giống Giáp Xuyên thịt khô như thế cùng ngày hun tốt hôm đó liền có thể ăn đó là không có khả năng, dầu thịt phong vị tại trong bình bên cạnh tối thiểu cần cất giữ một tháng trở lên mới có thể biến hóa.
+
+Bởi vậy vì thỏa mãn Mạch Tiểu Miêu cái này chú mèo ham ăn bức thiết tâm tính, Chu Chí chỉ có lại tập một đạo Giáp Xuyên mỹ thực —— Trư Nhi ba.
+
+Trư Nhi ba là dùng gạo cùng chút ít nhu Mễ Đả phấn vò thành mì vắt, bao bên trên hãm liêu bên trên lồng chưng ra .
+
+Thuần dùng gạo nếp, chưng ra liền sẽ mềm than không thành hình, vậy cũng chỉ có thể vào nồi nấu, liền không thể để cho Trư Nhi ba, chỉ có thể gọi là canh thịt tròn.
+
+Đến Lương Sơn còn cần nhập gia tuỳ tục, thế là Chu Chí lại đem Trư Nhi ba đổi thành mang nhân bánh khổ kiều ba, vừa vặn có chảo dầu, dứt khoát làm thành lớn bầu dục hạch hai đầu nhọn hình dạng, vào nồi dầu chiên.
+
+Hãm liêu chính là dùng nước phát rau khô, làm nấm, đậu phụ khô, bã dầu, thịt vụn, hành hoa, khương mạt, điều chế ra được tại trong chảo dầu nổ thành kim hoàng khổ kiều xác ngoài trở nên vàng và Trửu Tửn sau vớt ra, đã chờ từ sớm ở một bên Mạch Tiểu Miêu đem dùng đũa đẩy ra, một cỗ để cho người ta nghe đều cacbon nước dầu trơn protein thỏa mãn mùi hương đậm đặc liền nhẹ nhàng ra.
+
+"Thơm quá!" Mạch Tiểu Miêu ở một bên đã thèm không được.
+
+"Thơm quá a!" Vừa mới bước vào công ty lương thực Cát Khắc A Tử cùng Sa Mã Nhật Thông cũng ngửi ngửi cái mũi; "Đây cũng là món gì ăn ngon!"

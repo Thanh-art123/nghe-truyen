@@ -1,0 +1,75 @@
+Chương 227: Phép tính
+
+Brian Krzanich sau khi rời đi không bao lâu, Cook, Page, Mark Zuckerberg, Mã Quân, Lý Hồng Ngạn, Mã Hóa Đằng, Phác Tái Viên, Nhậm Chính Phi, Larry Ellison mấy IT đại lão cũng lần lượt tới chơi.
+
+ Bọn hắn chủ yếu vẫn là tới hướng Dương Lâm dò xét ma trận ngôn ngữ tương quan kỹ thuật, hơn nữa tại sau này internet lĩnh vực triển khai càng thêm rộng khắp hợp tác, đối với cái này Dương Lâm tự nhiên cũng vui vẻ tán thành.
+
+ Một mực bận đến gần mười một giờ, Dương Lâm đưa tiễn vị cuối cùng khách nhân về sau, mới lên giường ngủ.
+
+ Cùng lúc đó, ma trận ngôn ngữ tại toàn thế giới nhấc lên gợn sóng cũng biến thành càng ngày càng kịch liệt.
+
+ Tại đêm đó truyền ra «News phát thanh » lên, ban tổ chức một bộ sẽ dùng năm phút đồng hồ thời gian báo cáo lần này internet Hội Nghị Đỉnh Cao hiện trường nội dung, Dương Lâm diễn thuyết tại trong tin tức liền trọn vẹn chiếm cứ gần ba phần nửa thời gian.
+
+ Nước Mỹ CNN đồng dạng không cam lòng lạc hậu, chuyên môn làm đồng thời chuyên đề tiết mục đối với ma trận chữ số đi qua hơn một năm phát triển con đường trải qua tiến hành một phen xem lại, hơn nữa tìm đến tương quan ngành sản xuất chuyên gia, thảo luận ma trận ngôn ngữ ý nghĩa trọng yếu cùng với trí tuệ nhân tạo kỹ thuật đại quy mô mở rộng đối với nhân loại tương lai sản xuất sinh hoạt mang tới cực lớn ý nghĩa.
+
+ Ngày hôm sau, nước Mỹ « The Wall Street Journal », « The New York Times », « Washington Post », Nhật Bản « mặt trời mới mọc tin tức », « Yomiuri Shimbun », Nước Anh « The Times », « Daily Mirror », nước Đức « hình ảnh báo », « thế giới báo », nước Pháp « Châu Âu thời báo », « Le Figaro báo », Australia « Sydney tiên phong tờ báo buổi sáng » mấy quốc tế nổi tiếng báo chí truyền thông cơ hồ đều tại trang đầu đầu đề đưa tin tin tức này.
+
+ Nước Đức « hình ảnh báo » tại toàn bộ trên mặt báo in lên Dương Lâm hình nửa người, hơn nữa hợp với dạng này tiêu đề « người trẻ tuổi này đang tại bằng sức một mình cải biến toàn bộ thế giới »
+
+ Mặt khác truyền thông cũng đồng dạng nhao nhao đưa cho Dương Lâm cực cao đánh giá
+
+ « The New York Times »; "Ma trận ngôn ngữ xuất hiện ý nghĩa internet cách mạng công nghiệp sắp mở ra, Dương Lâm nắm giữ lấy tiến vào tân thế giới cái chìa khóa!"
+
+ « Washington Post »; "Internet thời đại? No, chúng ta sẽ tiến vào trí tuệ nhân tạo thời đại!"
+
+ « thế giới báo »; "Theo 3D đóng dấu kỹ thuật cùng với trí tuệ nhân tạo kỹ thuật mở rộng, trí năng hóa chế tạo thời đại sắp xảy ra."
+
+ « Le Figaro báo »; "Đến từ màu đỏ Trung quốc kẻ khổng lồ, Dương Lâm nói cho chúng ta biết tương lai nên như thế nào tiến lên."
+
+ . . .
+
+ Trên mạng thảo luận cũng không có chút nào hạ nhiệt độ xu thế, diễn đàn, tieba, weibo, Facebook, Twitter, cơ hồ tất cả mọi người ước mơ lấy hạng kỹ thuật này tương lai sẽ cho mình sinh hoạt mang đến biến hóa.
+
+ "Ha ha, mới vừa vào tay một đài Matrix 1 điện thoại, ngồi đợi ma trận chữ số app store upload!"
+
+ "Về sau học ngoại ngữ tuyệt đối phải bi kịch. Các ngươi chẳng lẽ không có nghe nói sao? Ma trận chữ số tại bọn hắn đời sau Matrix 2 trên điện thoại di động muốn bên trong cài trí tuệ nhân tạo giọng nói phiên dịch phục vụ."
+
+ "Đừng nói trí tuệ nhân tạo giọng nói phiên dịch, chỉ sợ xem nước ngoài trang web đều không cần lo lắng vấn đề ngôn ngữ rồi, nghe nói trí tuệ nhân tạo phiên dịch kỹ thuật đã thành thục, tương lai tùy tiện xem quốc gia nào trang web. Có thể trực tiếp đem trên website sở hữu tất cả văn tự đều phiên dịch thành chính mình tiếng mẹ đẻ."
+
+ "Đậu đen rau muống, ta đây nhìn nhiều năm như vậy phim ếch tình yêu tích lũy xuống Nhật ngữ trụ cột chẳng phải là uổng phí rồi!"
+
+ "Trên lầu cao nhân, chờ mong quốc ngữ bản phim ếch tình yêu mau chóng upload!"
+
+ Thảo luận rất nhanh liền bị các đại sư cho lệch ra chủ đề rồi.
+
+ Đương nhiên rồi, tại một ít chuyên nghiệp máy vi tính diễn đàn, càng là nhao nhao ầm ĩ. Rất nhiều lập trình viên đều tại tranh luận dùng một loại hoàn toàn mới ngôn ngữ thực hiện trí tuệ nhân tạo khả năng.
+
+ Ví dụ như tại TT diễn đàn lập trình kỹ thuật khu, liền có bạn trên mạng triển khai tương tự thảo luận.
+
+ Tên kia bạn trên mạng tại chính mình topic bên trên như vậy viết; "Vừa mới nhìn Dương Lâm hôm nay diễn thuyết bản thảo, ta cảm thấy phải hay là không có chút phóng đại rồi? Hiện tại có thể thực hiện trí tuệ nhân tạo phép tính liền có a* phép tính, bầy kiến phép tính, thần kinh mạng lưới *internet, di truyền phép tính các loại.., cho dù Dương Lâm có thể làm được tại MatrixOS hệ điều hành biên soạn bên trên đem những..này phép tính tổng hợp, nhưng những..này phép tính theo trên nguyên lý hoàn toàn bất đồng, phương pháp tính toán cũng không có điểm chung lớn, toán học hình thức cũng rất khó giúp nhau chuyển hóa, cuối cùng xác suất trúng đều không khác mấy, muốn đem những..này phép tính tổng hợp làm ra một cái cái gọi là có thể xếp đặt thiết kế trí tuệ nhân tạo chương trình ngôn ngữ, cái này độ khó cũng quá lớn điểm a?"
+
+ Rất nhanh. Lầu hai đã có người trả lời; "Các ngươi nói Dương Lâm có thể hay không đã tìm được một loại bổn nguyên phép tính , có thể đem kể trên những cái..kia phép tính tổng hợp. Tựa như bộ lọc tuyến tính pha (linearphase filter) xếp đặt thiết kế như vậy , có thể thông qua cuốn gom phương pháp, để phần bên trong phân tích, dây tính vi phân phương trình các loại phương pháp đến xếp đặt thiết kế, nhưng những phương pháp này trên thực tế vô luận theo cảm tính giải thích đến toán học hình thức, cũng có thể giúp nhau chuyển hóa, theo trên bản chất cũng có thể cho rằng chúng là đồng nguyên đấy. Dương Lâm có thể hay không đã tìm được dạng này một loại càng thêm bản chất phép tính, những trí tuệ nhân tạo kia phép tính đã bao hàm đi vào?"
+
+ Lầu ba; "Khả năng này không lớn, a* phép tính, bầy kiến phép tính, di truyền phép tính toàn bộ tổng hợp? Đậu xanh rau má cái này chỉ sợ toàn thế giới nhà số học toàn bộ tập trung lại nghiên cứu cái vài thập niên có lẽ có khả năng làm được."
+
+ Lầu bốn; "Cắt. Một lầu ba chính các ngươi làm không được đừng tưởng rằng người khác đều làm không được, Dương Lâm là người nào, các ngươi muốn nghi vấn Dương Lâm, ít nhất cũng phải đem MatrixOS hệ điều hành nguyên mã toàn bộ phá giải đi ra mới có tư cách nói chuyện!"
+
+ Năm tầng; "Nhìn ra lầu bốn là Dương Lâm não tàn fan. Bất quá nói cũng không phải không có lý, dù sao ma trận chữ số phát triển đến bây giờ, lại có nào một khoản sản phẩm không phải vượt quá chúng ta dự kiến đấy. . ."
+
+ Lầu sáu; "Ta đỉnh lầu bốn, một, lầu ba nghĩ cách vô cùng thông thường, Dương Lâm dám ở loại trường hợp này đem ma trận ngôn ngữ công bố ra, đã nói rõ hắn hoàn toàn chắc chắn. Cho dù hắn không có biện pháp đem a* phép tính, bầy kiến phép tính, di truyền phép tính tổng hợp, cũng khó nói được hắn sẽ làm ra mặt khác một ít hoàn toàn mới phép tính đi ra. . ."
+
+ . . .
+
+ Đêm khuya, kinh thành mỗ trong cư xá.
+
+ An Hân một bên xem tt diễn đàn bài viết bên trong nội dung, một bên chu mỏ nói; "Thôi đi pa ơi.., tiểu tử kia có gì tốt, đáng giá các ngươi như vậy giằng co sao?"
+
+ Ngoài miệng tuy nhiên nói như vậy, nhưng khi nhìn đến phần lớn người đều đang ủng hộ Dương Lâm thời điểm, trên mặt của nàng vẫn là toát ra vẻ mĩm cười, sau đó rất nhanh, nàng lại nghĩ tới buổi sáng hôm đó lúng túng tràng cảnh cùng với cái kia để cho nàng có chút lưu luyến ôn hòa ôm ấp, An Hân trên mặt liền không tự chủ được nhiễm lên tầng một rặng mây đỏ.
+
+ Đã qua một hồi lâu, An Hân mới có hơi tức giận bất bình nói; "Vương bát đản, chiếm được lão nương như vậy đại tiện nghi, cũng không biết cho lão nương gọi điện thoại!"
+
+ An Hân chính nghĩ như vậy, nàng trên bàn chuông điện thoại di động đột nhiên vang lên.
+
+ An Hân cầm điện thoại di động lên nhìn xuống điện thoại gọi đến biểu hiện, hơi sững sờ , ấn xuống nút nghe nói; "Bộ trưởng, đã trễ thế như vậy, tìm ta có chuyện gì?"
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

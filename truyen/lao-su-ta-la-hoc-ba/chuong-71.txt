@@ -1,0 +1,157 @@
+Chương 71: Đi ra ngoài hút điếu thuốc
+
+Hình học phẳng, Sơ Đẳng số luận, đại số, tổ hợp số học.
+
+Này bốn cái lĩnh vực, tổ hợp số học đề là Tất Tề tối không giỏi loại hình.
+
+Tất Tề cũng đã sớm biết một điểm này, cho nên từ tiến vào Đông Lệnh Doanh sau, liền bắt đầu tận lực gia tăng tổ hợp số học loại hình đề mục luyện tập cường độ.
+
+Trước mặt cái này IMO áp trục đề, rất rõ ràng, là một đạo tổ hợp số học bên trong tổ hợp xếp hàng vấn đề.
+
+Tất Tề nếm trước thử sử dụng nguyên tắc khoan dung.
+
+Sau đó phát hiện cũng không thể được, bởi vì cầu thủ chỉ tồn tại chiều cao giữa khác biệt, cũng chưa từng xuất hiện đồng thời xuất hiện.
+
+Kia thử một lần tổ hợp xếp hàng kiến thức.
+
+Thông qua hàng ra tất cả khả năng cầu thủ chiều cao xếp hàng, hệ số nhị thức giá trị, tìm thỏa mãn đề mục điều kiện đá người phương án.
+
+Nhưng mấy phút sau, Tất Tề hay lại là dứt khoát buông tha ý nghĩ này.
+
+Không có gì nguyên nhân, chính là quá phức tạp.
+
+Phức tạp đến phía sau ba giờ, toàn bộ nhào vào đề thi này bên trên, hắn cũng chưa chắc có thể làm xong.
+
+"Nhất định còn có đơn giản hơn giải pháp, để cho ta suy nghĩ một chút, để cho ta suy nghĩ một chút."
+
+Bên trong phòng nghỉ ngơi, Phác Trường Cừ đối với bên người Cố Luật cười cười,
+
+"Cố lĩnh đội, ngươi vị học sinh kia, tựa hồ gặp phải phiền toái a!"
+
+Hôm nay trong cuộc thi, Tất Tề ở phía trước hai đề tốc độ, vẫn là nhất kỵ tuyệt trần.
+
+Hôm nay ba đạo đề mục, độ khó phương diện vốn cũng không có ngày hôm qua đề mục biến thái.
+
+Mọi người ở đây lo âu, Tất Tề sẽ sẽ không tiếp tục dẫn chạy, lần nữa thứ nhất nộp bài thi thời điểm, chẳng ai nghĩ tới, Tất Tề lại đang độ khó không cao thứ sáu đề đứng im.
+
+Hơn nữa một thẻ, chính là hơn mười phút thời gian.
+
+Lúc này, an vị ở Tất Tề bên cạnh Kim An Thái đồng học, đã dần dần đuổi kịp Tất Tề độ tiến triển.
+
+Đương nhiên, hết thảy các thứ này Kim An Thái là hoàn toàn không biết.
+
+Hắn hoàn toàn tuân theo Phác Trường Cừ dạy bảo, lần này, coi như là đem hắn đánh chết, chết bên ngoài, từ nơi này nhảy xuống, hắn cũng sẽ không hướng Tất Tề bên kia nhìn!
+
+Ngày hôm qua, hắn cũng là bởi vì quá mức để ý Tất Tề bên kia độ tiến triển, đưa đến làm tâm tính nổ mạnh.
+
+Sai lầm giống nhau, Kim An Thái sẽ không phạm hai lần.
+
+"Ta đặc biệt sao rốt cuộc phải chinh phục ngươi!"
+
+Ở thứ ba đề bên trên đứng im có sắp tới hai mươi phút lâu Tất Tề, trong lòng không nhịn được hét lớn một tiếng.
+
+Ở Tất Tề cẩn thận thăm dò bên dưới, cái này số học đề bên trên bao trùm từng tầng một quần áo vẫn bị Tất Tề từng món một lấy hết, hoàn toàn trần truồng phơi bày ở Tất Tề trước mặt.
+
+Tất Tề mê luyến ánh mắt dò xét đề thi này thân thể mềm mại, hoạt động một chút ngón tay, chuẩn bị bắt đầu chinh phục lữ trình.
+
+Đầu ngọn bút tiếp xúc mặt giấy, phát ra sa sa sa thanh âm.
+
+"Đầu tiên, đem từ trái sang phải theo thứ tự đem liên tục N + 1 tên gọi cầu thủ phân chia một tổ, cộng N tổ."
+
+"Đem toàn thể đội viên dựa theo chiều cao do cao đến lùn ký hiệu, cho đến lần đầu xuất hiện hai cái bị ký hiệu đội viên xuất hiện ở cùng tổ tình hình, dừng lại ký hiệu, đem này hai gã đội viên lưu lại, cùng tổ những đội viên khác cùng với khác bị ký hiệu đội viên toàn bộ dời đi, như vậy coi là một lần thao tác."
+
+"Thao tác sau khi tổ cân nhắc do N biến thành N 1. Còn sót lại N 1 tổ bên trong mỗi tổ nhiều bị dời đi tên gọi cầu thủ, liền tới ít còn lại N tên gọi cầu thủ, hơn nữa còn sót lại cầu thủ chiều cao đều thấp hơn bị lưu lại cầu thủ chiều cao."
+
+"Dựa theo kể trên phương thức thao tác N lần, cuối cùng lưu lại N đối với cầu thủ, giữa bọn họ không có còn lại cầu thủ, trước tạm bị lưu lại cầu thủ chiều cao cao hơn sau bị lưu lại cầu thủ, vì vậy này 2 N cái cầu thủ thỏa mãn yêu cầu."
+
+Giải quyết, hoàn mỹ!
+
+Chinh phục khoái cảm là mãnh liệt.
+
+Tất Tề trung gian cơ hồ không có bất kỳ dừng lại, một tia ý thức tất cả đều phát tiết ra ngoài.
+
+Nhìn một chút thời gian, cộng thêm tiền hí cùng chính vai diễn, tổng cộng dùng Tất Tề sắp tới một canh giờ.
+
+"Thật là cái khó dây dưa gia hỏa, để cho ta dùng thời gian dài như vậy, bất quá cũng quả thật thật kích thích."
+
+Tất Tề xoa một chút trên trán một vệt đổ mồ hôi,
+
+Không biết tại sao, có một loại muốn quất khói xung động.
+
+Từ đầu tới cuối kiểm tra một lần sau, Tất Tề không chút do dự đứng dậy nhấc tay.
+
+"Ta muốn nộp bài thi!"
+
+Vẫn là trước thời hạn nửa giờ nộp bài thi.
+
+Trong hội trường rất nhiều thí sinh kinh ngạc ngẩng đầu nhìn liếc mắt, thấy vị thứ nhất nộp bài thi vẫn là ngày hôm qua người sau, liền thần sắc bình thản như cũ cúi đầu làm bài.
+
+Tất Tề tạp ba tạp ba miệng, thần sắc mang theo bất đắc dĩ.
+
+Quả nhiên, giống vậy cảnh tượng, lặp lại xuất hiện hai lần, hiệu quả sẽ giảm bớt nhiều.
+
+Xem ra, sau này phải học sáng tạo.
+
+Nếu không, một mực sống bằng tiền dành dụm lời nói, thế nào trở thành ép ho khan một cái, thế nào trở thành Cố lão sư nam nhân!
+
+Kim An Thái an vị ở Tất Tề bên cạnh, không thể nào không nghe được Tất Tề nộp bài thi động tĩnh.
+
+"Không thể nhìn, muôn ngàn lần không thể nhìn. Ta không nghe được, ta cái gì cũng không nghe được." Kim An Thái sử dụng ra một chiêu 'Chính mình lừa gạt mình ". Cố nén hướng Tất Tề bên kia nghiêng đầu dục vọng.
+
+Theo dõi trước màn ảnh, Phác Trường Cừ là Kim An Thái yên lặng điểm cái đáng khen.
+
+Hắn không tin, Kim An Thái đều không hướng Tất Tề bên kia nhìn, cũng không thể, cái đó Hoa Quốc đội viên còn có thể ảnh hưởng Kim An Thái tâm tính đi.
+
+Nhưng, sau một khắc, Phác Trường Cừ thấy cảnh tượng, để cho hắn trợn mắt hốc mồm.
+
+"Đông đông đông ~~ "
+
+Cố nén hướng Tất Tề bên kia nhìn dục vọng, đang định bình tĩnh lại tiếp tục bài thi Kim An Thái đồng học, bỗng nhiên nhìn thấy có một con tay tại gõ hắn mặt bàn.
+
+Ngẩng đầu, trong tầm mắt là Tất Tề tấm kia rực rỡ cười mặt.
+
+Tất Tề đối với Kim An Thái lộ ra một cái tự nhận là coi như thân thiện nụ cười, giống như giống như hôm qua, so với cái cố gắng lên thủ thế, nhỏ giọng nói, "Cố gắng lên, đồng học ngươi phải cố gắng lên a!"
+
+Kim An Thái; "
+
+Bỉnh men theo hữu nghị số một, trận đấu thứ 2 nguyên tắc Tất Tề, đang hướng ra bên ngoài nước có người biểu đạt ra chính mình có lòng tốt sau, không có để ý Kim An Thái rốt cuộc là phản ứng gì, trực tiếp nhẹ lướt đi.
+
+Kim An Thái tại chỗ trực tiếp sững sốt.
+
+Giễu cợt a!
+
+Quá trần truồng giễu cợt a!
+
+Vô Danh giận lên, tức giận thiếu chút nữa để cho Kim An Thái thiếu chút nữa mất lý trí.
+
+Hắn cúi đầu nhìn về phía bài thi đi lên độ đã hoàn thành một nửa thứ sáu đề, phát hiện suy nghĩ một mảnh loạn ma.
+
+Phòng nghỉ ngơi, Tất Tề bước nhanh chạy tới, trực tiếp đi tới Cố Luật trước mặt, giành công tựa như đối với Cố Luật mở miệng, "Lão sư, ta lần này biểu hiện còn có thể đi."
+
+"Ta xem vị kia Hàn Quốc đội viên tựa hồ đang bài thi, không chú ý tới ta bên này, ta còn cố ý đi tới trước mặt hắn gõ hắn bàn mấy cái, mới để cho hắn nhận được ta khích lệ."
+
+Phác Trường Cừ chết lặng nghiêng đầu, giết người tựa như ánh mắt nhìn chằm chằm Tất Tề.
+
+"Còn có thể, nhưng có lúc, không nhất định phải cưỡng cầu." Cố Luật phê bình Tất Tề hôm nay thao tác.
+
+Tất Tề biểu thị thụ giáo gật đầu một cái, tầm mắt tùy ý liếc một cái phòng nghỉ ngơi trên vách tường theo dõi màn ảnh, nghi ngờ giọng, "Ồ, thế nào ngồi ở bên cạnh ta vị kia Hàn Quốc đồng học, bây giờ trạng thái tỷ thí thế nào ngày hôm qua còn phải cáu kỉnh a!"
+
+Phác Trường Cừ bay vùn vụt mắt cá chết.
+
+Kim An Thái là trạng thái gì so với hôm qua còn phải kém, chẳng lẽ trong lòng ngươi còn không có B cân nhắc sao?
+
+Ngươi là ma quỷ sao? !
+
+Rõ ràng Kim An Thái đều đã không để ý đến chuyện bên ngoài, một lòng chỉ đang làm đề bên trong, nhưng là ngươi, lại phát điên có thể chạy đến Kim An Thái trước mặt đi giễu cợt.
+
+Hơn nữa còn là tệ hại hơn đồng thời giễu cợt thuật!
+
+Kim An Thái không tại chỗ cùng ngươi làm coi như là không tệ.
+
+"Ôi chao, Phác lĩnh đội, ngươi đang làm gì đó đi?" Cố Luật thấy Phác Trường Cừ đứng dậy, hỏi.
+
+"Tim mệt mỏi, đi ra ngoài hút điếu thuốc chậm rãi. Nếu không ta sợ giữ vững không tới trở về nước."
+
+Phác Trường Cừ đẩy cửa ra, lưu cho mọi người một cái vắng lặng, cô đơn thê lương bóng lưng.
+
+Đẹp trai các độc giả, đầu điểm phiếu đề cử đi!

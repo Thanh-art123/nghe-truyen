@@ -1,0 +1,177 @@
+Chương 167: Kỳ thi cuối ta ra đề
+
+Năm đạo đề mục.
+
+Từ độ khó tầng diện, có thể mang kỳ chia làm ba cấp bậc.
+
+Thứ ba đề, loại kém nhất lần, năm đạo đề mục bên trong đơn giản nhất một đạo đề mục.
+
+Đề thứ nhất, đề thứ hai, Cấp Số 2, độ khó ở năm đạo đề mục bên trong vừa phải.
+
+Thứ tư đề, thứ năm đề, Cấp Số 3, độ khó cao nhất lưỡng đạo đề mục!
+
+Đương nhiên, nơi này độ khó tầng thứ chẳng qua là tương đối mà nói.
+
+Này năm đạo đề mục, tùy tiện lấy ra một đạo, đều đủ để bị coi là đại học số học thi đua áp trục đề.
+
+So với ở mấy phần giờ học lớp thứ nhất, Cố Luật ở trên bảng đen viết xuống đề thi thứ ba con mắt, còn khó hơn không ít.
+
+Hoặc người khác gặp phải loại này đề mục cũng đã quỳ.
+
+Nhưng Tất Tề cảm giác mình còn có thể kiếm ôm xuống.
+
+Dù sao, Cố lão sư yêu cầu là năm đạo đề mục đối kháng ba đạo liền có thể, cũng không phải là muốn toàn bộ làm xong.
+
+Hai giờ, hay lại là rất có cơ hội.
+
+Tất Tề quyết định trước áp dụng gặp nạn đến dễ sách lược.
+
+Hắn còn không có đầu thiết tự tin trực tiếp đánh chiếm thứ tư đề, thứ năm đề.
+
+Tất Tề mặc dù thích biểu hiện, nhưng đối với năng lực chính mình nhận thức vẫn tương đối rõ ràng.
+
+Đơn giản mà nói, chính là rất có B cân nhắc.
+
+Trước từ đơn giản nhất thứ ba đề tới tay, ổn thỏa nhất.
+
+Tất Tề hít sâu một hơi, đem thứ ba đề đề liên quan từ đầu tới cuối đọc một lượt một lần.
+
+Tất Tề rút ra một tấm A4 giấy, viết xuống tên mình, đón lấy, viết một cái to lớn "Biết" chữ.
+
+Toàn bộ quá trình nước chảy mây trôi, tức giận ôi thành.
+
+Sau đó
+
+Sau đó Tất Tề cẩn thận từng li từng tí mang tấm này bài thi giấy đặt ở một quyển, cầm lấy một tấm bản nháp giấy tới.
+
+Một bên trong đầu suy nghĩ giải đề ý nghĩ, một lần ở bản nháp trên giấy suy diễn công thức. 
+
+Năm phút sau, Tất Tề cặp mắt sáng lên, tay trái đột nhiên nắm chặt, thần sắc hưng phấn.
+
+" Đúng, chắc là như vậy."
+
+Cầm lấy bài thi giấy, Tất Tề trầm ngâm mấy giây sau, ở phía trên chậm rãi viết xuống từng hàng công thức
+
+f(x )=f(T )0! +f '(T ) 1! (xa )+f ' '(T ) 2! (xa )^ 2
+
+0=f(0 )= 1+f ' '(T 1 ) 2! x0^ 2
+
+0=f(1 )=
+
+Lại bởi vì 0 ≤ x ≤ 1, cho nên f(η )=max{ 2x^ 2, 2(1x0 )^ 2} ≥ 8 !
+
+Đề thi thứ ba con mắt mà nói, độ khó tương đối đơn giản.
+
+Bởi vì đề thi này, chỉ cần vận dụng Taylor công thức đặc thù hình thức, Maclaurin mở ra thức, cộng thêm thi siết Mill hi la thập hơn hạng liên quan kiến thức, là có thể hoàn mỹ cầu giải.
+
+20' chung trái phải thời gian, Tất Tề viết đầy tràn đầy một trang A4 giấy công thức, thành công giải quyết đề thi này.
+
+"Rất đơn giản mà!" Tất Tề nhắc tới một câu, tiếp lấy bắt đầu đánh chiếm đề thứ nhất.
+
+Đề thứ nhất, Tất Tề khổ tư mười phút, mới có ý nghĩ.
+
+Đề thi này là một cái tính tổng hợp rất mạnh đề mục.
+
+Sơ lược mà nói, nó khảo sát là bốn cái phương diện nội dung; Hình êlíp Phương Trình, hàm số lượng giác, vi phân Phương Trình, còn có véctơ vận toán (operation).
+
+Đề thứ nhất có hai hỏi.
+
+Cầu giải đệ nhất hỏi yêu cầu véctơ cùng hàm số lượng giác kiến thức, cái này đến đối với Tất Tề mà nói không cái gì độ khó.
+
+Khó thì khó ở thứ 2 hỏi.
+
+Thứ 2 hỏi, khảo sát chủ yếu là thường vi phân Phương Trình, đây là mấy phần thứ ba sách mới có thể tu tập nội dung.
+
+Tất Tề suy tư lâu, mới hiểu được thứ 2 hỏi, hẳn là dùng cầu giải thường vi phân Phương Trình Bì Tạp Rind Lufkin định lý tới tiến hành cầu giải!
+
+Lại dùng hơn nửa canh giờ thời gian, Tất Tề đem đề thứ nhất giải quyết, lần này Tất Tề viết một trang nửa công thức, rậm rạp chằng chịt, khiến một người bình thường thấy tê cả da đầu cái loại này.
+
+Tất Tề mắt nhìn thời gian.
+
+Còn có chừng một giờ rảnh.
+
+Tất Tề trải qua đơn giản suy nghĩ sau, quyết định khiêu chiến một chút thứ tư đề.
+
+Hắn thấy, một canh giờ, coi như thứ tư đề độ khó có chút biến thái, cũng đủ hắn đem giải quyết hết.
+
+Đến lúc đó, còn có thể Hướng Cố lão sư thật tốt chứng minh chính mình một phen.
+
+Nhưng sự thật chứng minh, Tất Tề đồng học suy nghĩ nhiều.
+
+Mười phút sau, Tất Tề cường khí phẫn mang bản nháp giấy xoa nắn thành một đoàn, ném vào trong thùng rác.
+
+"Thảo, Lão Tử nhận túng!" Tất Tề chỉ thứ tư đề bạo nổ một câu chửi bậy, tiếp lấy cầm lên một tấm tân bản nháp giấy, ảo não hàng lên cầu giải đề thứ hai công thức.
+
+Quá khó khăn, thật sự là quá khó khăn a!
+
+Tất Tề thật hối hận mới vừa rồi tại sao suy nghĩ nóng lên, đi cầu biết thứ tư đề.
+
+Lãng phí không thiếu thời gian không nói, còn đem mình tâm tính làm cực kỳ nổ tung.
+
+Suy nghĩ thứ tư đề mười mấy phút, Tất Tề thật là một chút suy nghĩ cũng không có.
+
+Đừng nói làm ra đạo đề này, ngay cả đề liên quan Tất Tề cũng nhìn cái hiểu cái không.
+
+Mắt nhìn thời giờ ở từng giây từng phút trôi qua, Tất Tề quả quyết lựa chọn buông tha.
+
+Hay lại là đề thứ hai đi.
+
+Tất Tề không cậy mạnh.
+
+Hít thở sâu mấy lần, Tất Tề mới điều chỉnh hảo tâm thái.
+
+Mười một giờ năm mươi phút trái phải, Cố Luật duỗi người một cái, khép máy vi tính lại chuẩn bị đi ăn cơm trưa thời điểm, Tất Tề nắm mấy tờ A4 giấy đi tới.
+
+"Làm xong?" Cố Luật nhận lấy Tất Tề đưa tới bài thi giấy, mở miệng cười.
+
+Tất Tề gật đầu, không có chút nào kích động biểu tình, "Làm xong. Bất quá chỉ làm ra tiền tam đề con mắt."
+
+Cố Luật cười ôi ôi gật đầu một cái, " Không sai. Nếu là ngươi năm đạo đề mục toàn bộ làm được, đừng nói là học kỳ này mấy phần giờ học, học kỳ kế mấy phần giờ học ngươi xin miễn nghe ta cũng đồng ý."
+
+Nói xong, Cố Luật từng tờ một lật lên Tất Tề đáp quyển.
+
+Câu trả lời, không thành vấn đề.
+
+Ở to liếc sơ một cái thôi đạo bước, không có quá lớn tỳ vết nào. 
+
+Cố Luật mang mấy tờ A4 giấy trả lại Tất Tề, mở miệng nói, "Miễn nghe xin sách mang theo đó sao?"
+
+"Mang, mang." Tất Tề sắc mặt vui mừng, từ trong túi móc ra một tấm gấp gọn lại miễn nghe xin sách, phía trên đã có phụ đạo viên chữ ký.
+
+Cố Luật nhận lấy, ký tên.
+
+Tất Tề cẩn thận từng li từng tí thu cất.
+
+Cố Luật đối với Tất Tề dặn dò, "Ngàn vạn lần chớ cho là xin đến miễn nghe liền có thể vạn sự đại cát. Bình thường lưu lớp bài tập ngươi nhà trọ mấy cái bạn cùng phòng cũng sẽ nói cho ngươi biết, ngàn vạn lần chớ quên đóng."
+
+Tất Tề ngực chụp vang ầm ầm, "Lão sư, yên tâm đi, ta sẽ đúng hạn đóng."
+
+Cố Luật tiếp tục mở miệng, "Bình thường thu bài tập lời nói, ngươi không ở, để cho người khác thay ngươi."
+
+Tất Tề cười cười, "Liền Mã Chính Hiên đi, cũng là người quen, thuận lợi."
+
+"Còn có cuối cùng một chút, chính là kỳ thi cuối. Ngươi đối đãi kỳ thi cuối thái độ nhất định phải nghiêm túc, ngàn vạn lần không nên quá mức với tản mạn." Cố Luật cuối cùng nhắc nhở, "Đóng với lần này kỳ thi cuối, ta có thể cho ngươi hơi chút tiết lộ một tin tức."
+
+"Cái gì?" Tất Tề hiếu kỳ.
+
+Cố Luật chỉ chỉ mình, "Năm nay mấy phần kỳ thi cuối bài thi, là do ta ra đề."
+
+Tất Tề; "
+
+Tất Tề theo bản năng nuốt nước miếng, chắp hai tay, cầu xin, "Lão sư, ngài mười triệu muốn hạ thủ lưu tình a!"
+
+Tất Tề cũng không phải là lo âu hắn ở kỳ thi cuối bên trong không đạt tới 85 phân, thành tích bị ghi chép là không đạt tiêu chuẩn.
+
+Bởi vì khiến hắn chỉ có thể thi 85 phân bài thi, phỏng chừng cả lớp rớt tín chỉ suất có thể đạt tới một nửa.
+
+Hắn mục tiêu không phải là 85 phân, mà là 95 phân trở lên!
+
+Tất Tề là muốn bình chọn năm nay đặc đẳng học bổng.
+
+Mà bình chọn điều kiện căn bản một trong, chính là không cho phép có khoa mục kỳ cuối thành tích ở 95 phân trở xuống.
+
+Khác lão sư ra đề lời nói, Tất Tề có 100% nắm chặt đạt tới cái này một mục tiêu.
+
+Nhưng Cố lão sư lời nói
+
+Tất Tề trái tim liền toàn bộ cũng treo lên.

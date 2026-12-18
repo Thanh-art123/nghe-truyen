@@ -1,0 +1,49 @@
+Chương 211: Ngôn ngữ Hán lập trình
+
+Đây là Dương Lâm lần thứ nhất tại công khai nơi đưa ra ngôn ngữ Hán lập trình vấn đề, thoáng cái tựu hấp dẫn mọi người chú ý.
+
+ Dương Lâm mỉm cười, nói ra; "Mọi người phải hay là không cảm thấy cái này ma trận ngôn ngữ rất khó học?"
+
+ Mọi người lẫn nhau nhìn thoáng qua, không hẹn mà cùng gật gật đầu.
+
+ Trên thực tế theo vừa rồi tư liệu bọn hắn cũng đã nhìn ra, ma trận ngôn ngữ đã liên quan đến đến một ít phi thường thâm thuý toán học phép tính vấn đề, lập trình viên muốn thuần thục nắm giữ cái môn này ngôn ngữ, cần khắc sâu máy vi tính tổng số học trụ cột, lại trải qua quanh năm tháng dài học tập cùng luyện tập về sau, mới có thể thuần thục vận dụng cái môn này máy vi tính ngôn ngữ.
+
+ Dương Lâm cười nói; "Ma trận ngôn ngữ khó học vấn đề này trên căn bản là khó giải đấy, vô luận chúng ta chọn dùng nhiều hơn nữa phương pháp xử lý, trong thời gian ngắn rất khó có được đầy đủ ma trận ngôn ngữ lập trình nhân tài. Cho nên ta tựu suy nghĩ một cái biện pháp, đã ma trận ngôn ngữ đã có thể thực hiện độ cao trí tuệ nhân tạo (ngụy), như vậy chúng ta vì cái gì không tại ma trận ngôn ngữ trên cơ sở xếp đặt thiết kế ra một loại trí tuệ nhân tạo ma trận ngôn ngữ lập trình chương trình, loại này chương trình có thể nghe hiểu mọi người dùng tiếng mẹ đẻ biểu đạt lập trình yêu cầu, do đó tự động xếp đặt thiết kế ra một cái mọi người cần có chương trình đâu này?"
+
+ "Đơn cử đơn giản ví dụ, tất cả mọi người chơi đùa Super Mario a? Nếu như chúng ta dùng bình thường máy vi tính ngôn ngữ biên soạn 'Mario gặp được hoa biến thân' vấn đề, như vậy chúng ta đầu tiên muốn định nghĩa cái gì là Mario? Một cái chứa 16*32 cái tiểu sắc khối hình chữ nhật tựu là Mario, trong đó một ít sắc khối điền có nhan sắc, một cái khác chút ít tắc thì không có. Cái gì là hoa? Một cái 16*16 hình vuông. Cái gì là biến thân? Biến thân tựu là đem Mario cái này khối lập phương ở bên trong đại biểu quần áo màu nâu biến thành màu đỏ, đại biểu dây lưng màu đỏ biến thành màu trắng. Về phần nói cái gì là màu nâu, cái gì là màu đỏ, cái gì là màu trắng, chúng ta cũng có thể dùng 0x887000 như vậy con số đi biểu thị. Ngoài ra chúng ta còn muốn định nghĩa cái gì là đụng phải, cái gì là trọng điệp các loại vấn đề. Cái này liên tiếp định nghĩa xuống, Logic nghiêm mật, mạch suy nghĩ rõ ràng, nhưng đối với người bình thường mà nói, chúng ta dùng ngôn ngữ C hoặc là ma trận ngôn ngữ biên soạn như vậy chương trình. Mọi người xem bắt đầu khả năng tựu là Thiên Thư. Bởi vậy. Chúng ta phải đổi lại biện pháp lại để cho người bình thường đều có thể biên soạn ra như vậy chương trình đến!"
+
+ Mọi người không khỏi hai mặt nhìn nhau, đổi lại biện pháp? Biên soạn chương trình đương nhiên cần Logic nghiêm mật rồi, ngươi nếu là không có nghiêm mật Logic, như vậy chương trình chấp hành trong quá trình sai lầm không ngừng. Như vậy chương trình còn có cái gì dùng?
+
+ Dương Lâm phảng phất nhìn ra trong lòng mọi người mê hoặc, mỉm cười nói; "Vừa rồi ta nói rất đúng dùng bình thường máy vi tính ngôn ngữ đến biên soạn Super Mario. Như vậy chúng ta nếu như dùng ngôn ngữ Hán đến biên soạn mà nói, có thể trực tiếp nói như vậy; Mario tại một cái 16*32 ô vuông sắc khối ở trong, hắn ăn mặc màu nâu quần áo cùng màu đỏ dây lưng. Đem làm hắn gặp được một đóa tại 16*16 ô vuông sắc khối ở bên trong đóa hoa lúc, y phục của hắn sẽ biến thành màu đỏ. Quần móc treo biến thành màu trắng. Chỉ đơn giản như vậy, không cần nghiêm mật Logic cùng tân trang, chỉ cần ngôn ngữ Hán lập trình công cụ có thể xem hiểu là được. Nếu như yêu cầu càng nghiêm khắc. Chúng ta cũng có thể cho ra càng thêm chính xác định nghĩa. Tóm lại chỉ cần có một cái so sánh chính xác hơn nữa thật sự mệnh lệnh, ngôn ngữ Hán lập trình là có thể giúp chúng ta thực hiện. Đương nhiên một ít so sánh hư vô mệnh lệnh. Cũng là không có hiệu quả đấy, ví dụ như ngươi đối với ngôn ngữ Hán lập trình công cụ hạ đạt chỉ lệnh, giúp ta biên soạn ra một cái có thể lây nhiễm sở hữu tất cả máy vi tính siêu cấp virus. Cái này ngôn ngữ Hán lập trình khẳng định không có biện pháp làm được."
+
+ Mọi người không khỏi nở nụ cười, cái này, bọn hắn xem như lý giải Dương Lâm cái gọi là ngôn ngữ Hán lập trình rốt cuộc là có ý tứ gì rồi.
+
+ Kiều Chấn Vũ suy tư một lát, nói ra; "Dương tổng, dựa theo ý của ngài, ngoại trừ ngôn ngữ Hán lập trình bên ngoài, chẳng phải là còn có thể có Anh ngữ lập trình, Đức ngữ lập trình, Pháp ngữ lập trình, Nga ngữ lập trình rầu~?"
+
+ Dương Lâm gật đầu cười nói; "Đúng là như thế, trong mắt của ta, lập trình có thể trở nên rất đơn giản. Ta không hi vọng dùng sau người tại học tập như thế nào lập trình thời điểm, còn giống chúng ta lập trình viên đi qua làm như vậy, đầu nhập đại lượng thời gian cùng tinh lực xem hết giáo trình, cuối cùng chỉ có thể ở hắc khung ở bên trong đưa vào một chuỗi con số. Đây rốt cuộc là tại học lập trình vẫn là tại hướng thời năm 1970 gửi lời chào? Nếu như nói trước kia lập trình viên học tập lập trình động lực đến nguyên ở 'Ta rõ ràng có thể chỉ huy máy móc làm một ít sự tình' loại này cảm giác thành tựu mà nói, như vậy tại giải trí tràn lan hôm nay, đại đa số người chỉ sợ đều rất khó lại dựa vào 'Ta có thể đủ đem ra sử dụng máy móc làm việc' loại này đơn giản khoái hoạt đến học tập lập trình. Xã hội hiện đại nhân loại đã gặp quá nhiều các mặt của xã hội, tham vọng cùng dã tâm trở nên phức tạp mà khổng lồ, ngươi muốn đồ hình giao diện, âm nhạc âm thanh, trí tuệ nhân tạo, đám mây đồng bộ, nhưng ngươi cam tâm tình nguyện trong đầu buồn bực học được mấy tiết khóa về sau, chỉ học đến tại hắc khung ở bên trong chỉ biểu hiện một ít Anh văn ký tự thêm con số sao?"
+
+ Mọi người không tự chủ được gật gật đầu, đối với Dương Lâm mà nói biểu thị nhận đồng.
+
+ Dương Lâm cười nói; "Cho nên nói, tại ma trận ngôn ngữ trên cơ sở khai phát ra ngôn ngữ Hán lập trình, về sau còn có thể có Anh ngữ lập trình, Pháp ngữ lập trình, Đức ngữ lập trình, Nga ngữ lập trình. . . Mọi người tưởng tượng thoáng một phát, nếu như mỗi người cũng có thể dùng chính mình tiếng mẹ đẻ biên soạn một cái chương trình, cái kia tương lai internet sẽ biến thành một cái dạng gì thế giới?"
+
+ Trong phòng họp lập tức yên tĩnh trở lại, đang ngồi cũng không phải người bình thường, vừa rồi bọn hắn vẫn còn nghi hoặc Dương Lâm muốn khai phát ngôn ngữ Hán lập trình công cụ mục đích mà nói, như vậy hiện tại, bọn hắn thì là vì Dương Lâm dã tâm cảm thấy rung động.
+
+ Nếu như Dương Lâm thật có thể đủ thực hiện ngôn ngữ Hán lập trình, như vậy không chỉ có là Apple Google, Microsoft Intel vấn đề, chỉ sợ toàn bộ tin tức trong xã hội người với người ở giữa lẫn nhau phương thức đều bị cải biến. Lại càng không cần phải nói những cái..kia bị liên lụy Software công ty rồi.
+
+ Hạ Dạ nhíu nhíu mày nói; "Dương tổng, nói như vậy, chúng ta đây chẳng phải là không cần đại quy mô mở rộng ma trận ngôn ngữ rồi hả?"
+
+ Dương Lâm lắc đầu nói; "Không, ma trận ngôn ngữ vẫn là cần mở rộng, dù sao ngôn ngữ Hán biến thành dùng ma trận ngôn ngữ vì hạch tâm, nó chỉ lệnh chấp hành vận chuyển hiệu suất cùng ma trận ngôn ngữ vẫn là không cách nào so sánh được đấy. Bởi vậy, trung tâm hình buôn bán Software, chuyên nghiệp Software vẫn là cần dùng ma trận ngôn ngữ đến biên soạn đấy, loại nhỏ chương trình dùng ngôn ngữ Hán đến biên soạn, người bình thường chỉ cần nắm giữ ngôn ngữ Hán lập trình là được rồi, chuyên nghiệp lập trình viên tắc thì như trước cần nắm giữ ma trận ngôn ngữ mới được!"
+
+ Không ít người trên mặt lập tức lộ ra vẻ chợt hiểu, nghị luận nhao nhao lên.
+
+ "Ha ha, này mới đúng mà!"
+
+ "Dương tổng vừa rồi làm ta giật cả mình, nếu như tương lai thật sự như ngài nói như vậy, cái kia internet xã hội đến cùng sẽ biến thành bộ dáng gì nữa, sợ rằng đều không có biện pháp đoán trước rồi."
+
+ "Đúng vậy a, nếu như mỗi người cũng có thể biên soạn chương trình mà nói, vậy đối với toàn bộ xã hội phát triển chỉ sợ đều sinh ra ảnh hưởng."
+
+ . . .
+
+ Dương Lâm mỉm cười, tiếp tục nói; "Tốt rồi, về ma trận ngôn ngữ vấn đề trước hết đến nơi đây, kế tiếp chúng ta đem thảo luận như thế nào thao tác hệ thống trong cắm vào trí tuệ nhân tạo giọng nói phiên dịch chương trình vấn đề!"
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

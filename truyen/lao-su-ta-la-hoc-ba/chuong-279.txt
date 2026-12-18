@@ -1,0 +1,139 @@
+Chương 279: Nhẹ lướt đi
+
+. . .
+
+Công thức hai mươi mốt; . . .
+
+Công thức hai mươi hai; ∑(1≤ m 1, m 2≤ x )d(m 1^ 2+m 2^ 2 )=A 1x^ 2lo Gx+A 2x^ 2+O(x 3/ 2+e ).
+
+Công thức 23; π 3(x )=∑(m 1^ 2+m 2^ 2+m 3^ 2=p≤ x ) 1~4π/ 3x^ 1. 5/logx.
+
+Cuối cùng, thông qua trước mặt 23 cái công thức vận toán (operation) thôi đạo, có thể được ra cuối cùng hình bên trong toàn bộ điểm làm số vải công thức là
+
+∑(m 1^ 2+m 2^ 2+m 3^ 2≤ x ) 1=4π/ 3x^ 1.5+O(x^ 2/ 3 )!
+
+Giải quyết!
+
+Cố Luật xoa xoa có chút ê ẩm sưng cổ tay, ngẩng đầu nhìn lướt qua bị viết rậm rạp chằng chịt bốn khối tấm bảng đen.
+
+Cố Luật bây giờ trí nhớ hoàn toàn không kém gì một ít quốc tế trí nhớ hạng nhất, vì vậy nhớ hình bên trong toàn bộ điểm làm số vải công thức toàn bộ thôi đạo bước không có bất cứ vấn đề gì.
+
+Kiểm tra một lần, có phát hiện không bất kỳ sơ suất sau, Cố Luật nâng cổ tay lên liếc nhìn thời gian.
+
+Không nhiều không ít, vừa mới mười phút.
+
+Phía dưới mọi người bầu không khí một mảnh yên lặng, từng cái nhìn chằm chằm Cố Luật viết đầy bốn khối tấm bảng đen số học công thức, cau mày không nói.
+
+Cố Luật viết tốc độ thật sự là quá nhanh, mỗi một lần bút rơi, tựa hồ cũng không cần suy nghĩ.
+
+Vì vậy, tại chỗ mấy trăm người, không có một người có thể đuổi theo Cố Luật tốc độ.
+
+Bộ phận số học gia, ngay cả khối thứ nhất trên bảng đen nội dung còn chưa xem xong.
+
+Bất quá, mặc dù còn chưa học xong, nhưng là chỉ dựa vào bọn họ nhìn xong những thứ này, cũng đủ để cho bọn họ tin tưởng Cố Luật lần này ở hình bên trong toàn bộ chút vấn đề bên trên đột phá, không biết.
+
+Nhưng mà, ngay tại các vị số học gia từng hàng nghiêm túc phẩm đọc thời điểm, liền gặp trên đài Cố Luật bỗng nhiên xoay người, chỉ chỉ trên cổ tay đồng hồ đeo tay, cười đối với mọi người mở miệng.
+
+"Mười phút thời gian đã đến, bây giờ đã sắp là mười hai giờ, ta sẽ không chậm trễ các vị ăn cơm trưa thời gian, chúng ta, ngày mai gặp lại!"
+
+Nói xong câu đó sau, Cố Luật đang lúc mọi người còn chưa khi phản ứng lại sau khi, liền từ cửa trước rời đi, chỉ chừa cho mọi người một cái tiêu sái bóng lưng.
+
+Ai ai ai! Ngươi đừng đi hả! !
+
+Ngươi ngược lại nói cho chúng ta một chút ngươi viết ở trên bảng đen những thứ này rốt cuộc là cái gì đồ vật hả! Dài như vậy thôi đạo quá trình tự chúng ta nhìn muốn nhìn tới khi nào hả!
+
+Còn nữa, cơm trưa chúng ta không nóng nảy ăn!
+
+Nhìn Cố Luật phương hướng rời đi, trong mọi người tâm đang âm thanh gào thét bi thương.
+
+Nhưng loại này gào thét bi thương, Cố Luật là không nghe được.
+
+Gặp Cố Luật thật chưa có trở về ý tứ, phân tích số luận phân tổ bên trong phòng họp số học gia môn trố mắt nhìn nhau.
+
+"Chúng ta. . . Làm sao bây giờ?" Một vị số học gia mặt đầy mộng ép.
+
+"Còn có thể làm sao, dựa vào chính mình đi." Một vị khác số học gia bất đắc dĩ cười khổ trả lời.
+
+Không có Cố Luật cho bọn hắn giảng giải, không có cách nào bọn họ chỉ có thể dựa vào chính mình một bên nhìn một bên hiểu.
+
+Nhưng là, ngắm lên trước mặt kia suốt bốn khối tấm bảng đen công thức thôi đạo quá trình, mọi người trưởng thở dài.
+
+Nhiều như vậy, muốn nhìn tới khi nào đi hả!
+
+Số học gia môn từng cái một bên ngẩng đầu nhìn trên bảng đen công thức, một bên ở trên sổ tay diễn toán.
+
+Mọi người đau cũng vui vẻ đến.
+
+. . .
+
+Vì vậy, đang giải tích số luận bên trong phòng họp, xuất hiện một loại rất kỳ quái rồi cảnh tượng.
+
+Rõ ràng là đến ăn cơm trưa thời gian, có thể bên trong phòng họp mọi người hoàn toàn không nhúc nhích thân đi quán rượu dáng vẻ.
+
+Mà là từng cái nghiêm túc nhìn chằm chằm tấm bảng đen, vuốt càm lâm vào thâm trầm suy nghĩ.
+
+Gọi tới một cú điện thoại.
+
+" Này, Bean, ngươi bên kia còn không có tan họp, làm sao còn chưa tới quán rượu bên này, chúng ta không phải là hẹn xong nếm thử bên này tôm hùm sao?"
+
+"Xin lỗi, Kaide, ta bây giờ còn đang phân tích số luận phòng họp bên này, tạm thời gây khó dễ, tôm hùm lời nói, ngươi giúp ta bỏ túi một phần đến phòng ta đi, ta buổi chiều trở về ăn."
+
+"Ngươi bên kia còn không có tan họp? Ta nghe nói Hoa Quốc bên này một mực có dạy quá giờ thói quen, nhưng quốc tế số học gia hội không đến nổi như thế chứ."
+
+"Kaide,
+
+Không phải là ngươi nghĩ như vậy. Chúng ta bên này đã sớm giải tán, ta là tự nguyện lưu lại nơi này. Thật ra thì không chỉ là ta, chúng ta bên trong phòng họp bộ phận số học gia cũng ở lại cái này."
+
+"Cũng ở lại kia! Bean, các ngươi là đang làm gì?"
+
+"Ngay vừa mới rồi, một vị gọi là Cố Luật Hoa Quốc số học gia dùng mười phút ở trên bảng đen viết xuống rất nhiều có liên quan hình bên trong toàn bộ chút vấn đề thôi đạo công thức, chúng ta đang ở cái này thử giải độc những thứ này công thức đây!"
+
+"Cố Luật, không phải là vị kia ở ngày hôm qua nói lên phục vòng phỏng đoán người nước Hoa mà! Chỉ bất quá, hắn không phải là đại số bao nhiêu lĩnh vực số học gia ấy ư, làm sao sẽ xuất hiện ở các ngươi phân tích số luận Phân Hội tràng, còn tiến hành một trận có liên quan hình bên trong toàn bộ chút vấn đề hội nghị báo cáo."
+
+"Chuyện này nói rất dài dòng, trong điện thoại không giải thích được. Kaide, có thời gian lời nói, ta đề nghị ngươi sau khi ăn cơm trưa xong đến chúng ta phòng họp một chuyến. Ta có một loại dự cảm, vị này gọi là Cố Luật Hoa Quốc số học gia, vào hôm nay chúng ta hội trường làm ra động tới tĩnh, tuyệt đối sẽ không yếu hơn ngày hôm qua phục vòng phỏng đoán nói lên!"
+
+"Không thành vấn đề, ăn cơm trưa xong ta lập tức đi tới. Nếu quả thật có thể làm chứng kia lịch sử tính thời khắc lời nói, ta dĩ nhiên là cầu cũng không được!"
+
+Loại cảnh tượng này không chỉ phát sinh ở chỗ này.
+
+Có thể nói, ngắn ngắn không đến nửa giờ công phu, có liên quan Cố Luật xuất hiện ở phân tích số luận Phân Hội tràng, cũng tiến hành một trận có liên quan hình bên trong toàn bộ chút vấn đề hội nghị báo cáo tin tức liền truyền bá ra ngoài.
+
+Tin tức này, đưa tới một nhóm số học gia chú ý.
+
+Cố Luật xuất hiện ở phân tích số luận Phân Hội tràng?
+
+Mọi người chỉ biết là Cố Luật là một vị ưu tú đại số bao nhiêu số học gia, nhưng có liên quan Cố Luật đang giải tích số luận phương diện thành tựu, mọi người cũng không biết.
+
+Mới đầu mọi người là nghi ngờ, cho là Cố Luật chỉ là vì qua qua bên kia tị tị phong đầu.
+
+Dù sao, bọn họ đối với sáng hôm nay, Cố Luật ở đại số bao nhiêu phòng họp bị mấy trăm vị số học gia bao vây chặn đánh sự tình hay lại là có chút nghe thấy.
+
+Nhưng biết được Cố Luật còn tiến hành một trận có liên quan hình bên trong toàn bộ chút vấn đề học thuật báo cáo, bọn họ liền bắt đầu kinh ngạc.
+
+Hơn nữa, nghe tin tức nói, Cố Luật trận kia mười phút báo cáo, chất lượng vẫn thật Cao dáng vẻ.
+
+Đương nhiên, mọi người cũng không biết, Cố Luật ở đó tràng mười phút báo cáo, căn bản cũng không có nói mấy chữ.
+
+Cái này thì rất khiến người ngoài ý nữa à!
+
+Đại số bao nhiêu lĩnh vực, ở phục vòng phỏng đoán bị nói lên sau, Cố Luật mơ hồ trở thành thế hệ thanh niên đệ nhất nhân.
+
+Mà bây giờ nói cho bọn hắn biết.
+
+Vị này đại số bao nhiêu lĩnh vực thế hệ thanh niên đệ nhất nhân, ở số luận lĩnh vực cũng có thành tựu cực cao.
+
+Cái này để cho bọn họ đầu nhanh chóng thoáng qua một đạo thân ảnh —— Constantine!
+
+Constantine giống nhau xem qua bất đồng số học lĩnh vực, lại ở mỗi một lĩnh vực đều có thế giới cấp bậc nổi danh thành quả.
+
+Cố Luật, có phải hay không là người kế tiếp Constantine?
+
+Trong mọi người tâm thoáng qua sự nghi ngờ này.
+
+Nhưng kết quả chân tướng của sự tình là như thế nào, còn phải chờ phân tích số luận phòng họp bên kia truyền tới tin tức mới nhất.
+
+Dù sao, hết hạn đến bây giờ, mọi người chỉ biết Cố Luật trận kia báo cáo là cùng hình bên trong toàn bộ chút vấn đề có liên quan, nhưng kết quả nội dung cụ thể là cái gì, còn chưa có một cái tin tức chính xác.
+
+Đến tột cùng là đi qua quét quét mặt, hay là thật có chân tài thực học, lập tức đem hội công bố! !
+
+. . .

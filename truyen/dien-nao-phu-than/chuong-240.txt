@@ -1,0 +1,67 @@
+Chương 240: Ma trận siêu tính toán trung tâm
+
+Dương Lâm gật đầu mỉm cười nói; "Tốt, chúng ta đây trước hết đi xem ánh rạng đông siêu tính toán."
+
+ Một đoàn người một bên trò chuyện một bên tiến vào ma trận khoa học kỹ thuật building, sau đó đứng chuyến về thang máy tiến vào dưới mặt đất phòng máy.
+
+ Ánh rạng đông 6000A siêu máy tính phòng máy chiếm cứ ma trận khoa học kỹ thuật building dưới mặt đất sáu tầng trong không gian suốt ba tầng, tổng diện tích vượt qua một vạn hai ngàn m²mét vuông.
+
+ Cái này máy vi tính do trung khoa viện tính toán sở, ánh rạng đông công ty liên hợp nghiên cứu chế tạo mà thành, nó core Processor (bộ vi xử lý) là chọn dùng Long tâm tám nhân cùng với bộ phận Intel công ty Xeon series processor, hệ thống chọn dùng tự chủ liên quan đến HPP hệ thống kết cấu, do 4640 cái tính toán đơn nguyên tạo thành, dùng hiệu suất cao dị cấu hiệp đồng tính toán kỹ thuật, hệ thống bao gồm 9280 khỏa thông dụng CPU cùng 4640 khỏa chuyên dụng GPU tạo thành.
+
+ Tính toán mạng lưới *internet tắc thì dùng đơn hướng 40Gbps QDR Infiniband kỹ thuật, core tồn trữ dùng tự chủ liên quan đến Parastor cao tốc IO hệ thống, cũng sử dụng IntelXeon5650+Fermi cơ cấu NVIDIATeslaC2050 thông dụng Processor (bộ vi xử lý), vận hành Linux hệ điều hành.
+
+ Ngoài ra, ánh rạng đông 6000A còn ứng dụng ánh rạng đông tự chủ nghiên cứu QDR Infiniband cao tốc trao đổi module (HSSM), đại quy mô hệ thống quản lý cùng điều hành hệ thống (Gridview), cao tính năng máy vi tính hệ thống an toàn (NiKey) các loại nhiều hạng vượt lên đầu kỹ thuật, khiến cái này máy vi tính trở thành TQ tự chủ kiểm soát cao tính năng hệ thống máy tính.
+
+ Cái này siêu máy tính hệ thống cùng hai năm trước tại Thâm Quyến thành phố quốc gia siêu tính toán trung tâm đầu nhập vận hành ánh rạng đông 6000 siêu máy tính thuộc về đồng nhất loại, chỉ là cùng Thâm Quyến thành phố cái kia khoản siêu máy tính hệ thống so sánh, ma trận chữ số cái này siêu máy tính dùng kiểu mới nhất số CPU cùng GPU, max trị số khả năng tính toán vượt qua mỗi giây 5000 vạn ức lần, đo tính năng đạt tới mỗi giây 2271 vạn ức lần, tính năng tăng lên gần gấp đôi.
+
+ Càng quan trọng hơn là, đây là một cái "Điện toán đám mây" hoàn cảnh thiết kế siêu máy tính hệ thống, cường điệu hệ thống cân đối thiết kế cùng tài nguyên động thái điều hành năng lực, nó đã có thể vì MatrixOS hệ thống người sử dụng cung cấp đám mây phục vụ, cũng có thể là ma trận viện nghiên cứu các khoa học gia cung cấp các loại khoa học tính toán phục vụ.
+
+ Dương Lâm hôm nay tới. Một phương diện kiểm tra xem xét sắp giao phó sử dụng ma trận khoa học kỹ thuật building. Một phương diện khác chính là vì nhìn một cái cái danh xưng này TQ thứ sáu đại siêu tính toán trung tâm; Ma trận siêu tính toán trung tâm.
+
+ Trước mắt TQ khoa học kỹ thuật bộ tổng cộng phê chuẩn thiết lập năm cái cấp quốc gia siêu máy tính trung tâm, theo thứ tự là quốc gia siêu cấp tính toán Thiên Kinh trung tâm, quốc gia siêu cấp tính toán Dương Thành trung tâm, quốc gia siêu cấp tính toán Thâm Quyến thành phố trung tâm, quốc gia siêu cấp tính toán Tương thành trung tâm cùng quốc gia siêu cấp tính toán Tề Lỗ trung tâm.
+
+ Ma trận chữ số cái này siêu máy tính là quốc nội thứ sáu đại siêu tính toán trung tâm, cũng là duy nhất không đối ngoại cởi mở xí nghiệp cấp siêu tính toán trung tâm.
+
+ Theo lý thuyết, siêu máy tính. Đặc biệt là tính toán tốc độ qua ngàn vạn ức lần siêu máy tính, không phải bình thường xí nghiệp có thể có được. Tại TQ quốc nội, mà ngay cả một ít trung ương xí nghiệp cũng không có dạng này siêu máy tính hệ thống.
+
+ Bất luận cái gì một đài siêu máy tính đều là một đài đốt tiền máy móc, chúng vận hành lúc cần thiết tiêu hao lượng điện tương đương với một tòa mấy trăm ngàn nhân khẩu thành thị. Bởi vậy có thể tưởng tượng siêu máy tính vận hành tiền vốn là bực nào đắt đỏ rồi, bình thường xí nghiệp căn bản nuôi không nổi dạng này đốt tiền nhà giàu.
+
+ Nhưng ma trận chữ số không giống nhau. Một phương diện hôm nay ma trận chữ số trong tay nắm Mix cơ cấu Processor (bộ vi xử lý) cùng với MatrixOS hệ điều hành, ma trận ngôn ngữ này Tam đại lợi khí, toàn cầu bất luận cái gì một nhà di động internet công ty đều được xem ma trận chữ số sắc mặt làm việc, Dương Lâm căn bản không cần lo lắng ma trận chữ số tương lai lợi nhuận vấn đề. Siêu máy tính hàng năm gần 10.000 vạn đôla vận hành tiền vốn tự nhiên cũng không phải vấn đề.
+
+ Một phương diện khác, hơn một tháng trước lần kia internet đại hội qua đi. Ma trận chữ số đã ở trong nước đặt thuộc về mình địa vị, Dương Lâm có thể đạt được bộ này siêu máy tính hệ thống, cũng chính là đi cao tầng lộ tuyến. Trải qua trưởng lão hội đánh nhịp cho phép đồng ý.
+
+ Nếu không, như loại này liên quan đến quốc gia tại khoa học kỹ thuật lĩnh vực bố cục chiến lược tính trang bị, căn bản không có khả năng bị một nhà dân doanh xí nghiệp đạt được.
+
+ Dương Lâm nhìn xem từng dãy tinh không xám tủ máy, trong mắt lóe lên một tia sở hữu tất cả đăm chiêu quang mang.
+
+ Ở trong mắt hắn xem ra, những..này tủ máy chỗ đại biểu không chỉ đại biểu cho ma trận chữ số hiện tại, càng đại biểu cho ma trận chữ số tương lai.
+
+ Cái này siêu máy tính ngoại trừ tại đám mây ứng dụng, khoa học tính toán mấy lĩnh vực phát huy tác dụng bên ngoài, càng quan trọng hơn là, nó là Dương Lâm trong tương lai khai phát chân chính trí tuệ nhân tạo cung cấp phần cứng trụ cột.
+
+ Trên thực tế theo Dương Lâm đối với trí tuệ nhân tạo kỹ thuật nghiên cứu ngày càng xâm nhập, hắn liền càng ngày càng cảm giác được trí tuệ nhân tạo máy vi tính khả năng tính toán bên trên chưa đủ.
+
+ Trước mắt trong nhà hắn cái kia đài Server tính năng đã bị hắn phát huy đến cực hạn, hệ thống nhân cách hoá tỉ lệ đã đạt đến 99. 999%, nhưng theo Dương Lâm, này còn thiếu rất nhiều. (đệt thế thiếu mợ mún cho nó thành con người à =. =)
+
+ Nhưng đúng lúc này muốn lại từ Software lĩnh vực cải tiến trí tuệ nhân tạo chỗ trống đã không lớn, bởi vậy Dương Lâm chỉ có thể theo phần cứng ra tay, đây cũng là hắn nghĩ trăm phương ngàn kế đạt được bộ này siêu máy tính hệ thống ước nguyện ban đầu.
+
+ "Dương tổng, ánh rạng đông 6000A dự tính tại nửa tháng sau có thể lắp đặt hoàn thành, bất quá ít nhất còn phải lại vận hành thử hai tháng mới có thể đầu nhập vận hành, tổng công ty dời chỗ công tác một tuần sau có thể bắt đầu, chúng ta sơ bộ định ra trong vòng nửa năm dời chỗ thời gian, dự tính tại sáu tháng sau, ma trận cổ phần khống chế tập đoàn dưới cờ sở hữu tất cả công ty đều cho chuyển nhập ma trận khoa học kỹ thuật building."
+
+ Ma trận cổ phần khống chế tập đoàn phó tổng giám đốc Khổng Thừa Khánh ở một bên nói ra.
+
+ Dương Lâm mỉm cười nói; "Lão Khổng, vất vả các ngươi rồi, dời chỗ phương án mau chóng dùng văn kiện nộp cho ta, ta sớm ngày phê qua, công ty cũng có thể sớm ngày dời chỗ."
+
+ Khổng Thừa Khánh cười ha ha nói; "Dương tổng, yên tâm đi, dời chỗ phương án đã chuẩn bị không sai biệt lắm, đoán chừng ngày mai là có thể giao cho ngài."
+
+ Dương Lâm nói; "Như thế tốt nhất!"
+
+ Sau đó, Dương Lâm tại Khổng Thừa Khánh cùng Lưu Viễn Chinh cùng đi tham quan ma trận khoa học kỹ thuật building khu làm việc, hưu nhàn giải trí khu, mua sắm khu, ẩm thực khu cùng với chữa bệnh vệ sinh trung tâm mấy tầng lầu.
+
+ Cả tòa ma trận khoa học kỹ thuật building cơ hồ tương đương tại một cái cỡ lớn trung tâm thương nghiệp, ma trận chữ số công nhân cần thiết tuyệt đại bộ phận phục vụ cũng có thể trong này tìm được.
+
+ Mà ngay cả Dương Lâm chính mình, tại building tầng cao nhất cũng có một bộ chuyên chúc phòng làm việc của mình cùng với khu nhà cấp cao.
+
+ Bộ này khu nhà cấp cao kiến trúc diện tích có hơn năm trăm mét vuông, bên trong có trong phòng bể bơi, trò chơi video phòng giải trí, phòng ngủ, phòng khách, phòng bếp, thậm chí ngay cả phi cơ trực thăng sân bay đều có.
+
+ Nếu như không phải Lâm Thanh Nhã tinh hoàn khoa học kỹ thuật khoảng cách ma trận chữ số quá xa, Dương Lâm thậm chí đều có đem nhà bỏ vào nơi này tâm tư.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

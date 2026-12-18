@@ -1,0 +1,79 @@
+Chương 2582: Vạn sự sẵn sàng, vừa gặp gió đông
+
+Chương 2582; Vạn sự sẵn sàng, vừa gặp gió đông
+
+Chỉ có cái hiệp nghị này là không đủ, muốn đem chi phát triển ra, liền cần một cái phi thường thích hợp ứng dụng tràng cảnh.
+
+Khảm vào người hệ điều hành, là lựa chọn tốt nhất, thế là liền sinh ra hãn văn chữ lớn kho, cái chữ này kho lấy ưu dị trác tuyệt tính năng, có thể phân cấp sử dụng linh hoạt phối trí, có thể thỏa mãn từ thường ngày gia dụng máy tính đến chuyên nghiệp cấp sách báo nhà xuất bản sử dụng, đạt được Microsoft ưu ái.
+
+Lại hướng lên một tầng chính là mở rộng ứng dụng, tầng này sản phẩm bao gồm cho các loại dụng cụ chuyên nghiệp như máy đánh chữ, in màu cơ, sắp chữ hệ thống, thông tin thiết bị sử dụng cứng mềm thăng cấp phần món ăn.
+
+Phần cứng bên trong bao gồm chữ kho Chip, Hán thẻ; phần mềm bên trong đã bao hàm phương pháp nhập, biên tập phần mềm, Hán hóa túi công cụ vân vân.
+
+Nếu như không phải ngay từ đầu Chu Chí liền đem cùng chữ Hán mã hóa tương quan cái này một hệ liệt vấn đề giúp cho toàn cục tính cân nhắc, Mạch Minh Đông có thể tưởng tượng đạt được, dù là lấy hãn văn tự kho như thế ưu việt tính năng, tại mở rộng ở trong cũng sẽ gặp được rất nhiều phiền phức, mỗi một đạo khảm, đều có thể để hãn văn chữ lớn kho cuối cùng cùng với rất nhiều cái gọi là "Nghiên cứu khoa học thành quả" trở thành đem gác xó đồ vật.
+
+Muốn dựa theo "Bình thường" phương thức đến, chỉ sợ cho tới bây giờ hãn văn tự kho cũng còn sẽ ở vào chật vật mở rộng giai đoạn, không có khả năng trở thành toàn thế giới ngầm thừa nhận duy nhất thông dụng chữ kho phần mềm.
+
+"Á Châu khu thống nhất mã hóa bây giờ bị chứng thực mệnh danh là UTF8 mã hóa, mệnh danh dưới đại hội tuần sẽ ở thủ đô tổ chức, từ UNICODE tổ chức tại sau đó đối ngoại chứng thực công bố." Mạch Minh Đông nói ra; "Đây là Trung Quốc đối thế giới tin tức sản nghiệp làm ra một hạng cống hiến to lớn, cũng là Trung Quốc tại tin tức học phương diện đem truyền thống văn tự dung nhập vào tin tức thời đại hoàn mỹ nhất, thành công nhất án lệ, ngươi cống hiến rất lớn, lần này cũng không thể vắng mặt."
+
+"Bọn hắn là muốn cùng tin tức trao đổi tiêu chuẩn uỷ ban võ đài, cố ý tạo ra thanh thế lớn như vậy, ta liền không đi cho bọn hắn trợ hứng đi?" Chu Chí cười nói.
+
+"Ta kỳ thật một mực có một vấn đề." Mạch Minh Đông suy nghĩ một chút, vẫn là quyết định hỏi ra; "Ngươi đang làm hãn văn chữ lớn kho thời điểm, liền đã đã suy nghĩ kỹ về sau căn cứ vào UNIX hệ thống nghiên cứu ra COSPLAY cùng Mini COSPLAY rồi?"
+
+UTF là Unicode Tran Sformation Format viết tắt, ý là Unicode chuyển đổi cách thức.
+
+8 đại biểu là tám bỉ đặc, cũng chính là bốn chữ tiết, mang ý nghĩa UNICODE ký tự từ 4 cái chữ tiết biểu thị. Bởi vì UTF là một loại dài ra mã hóa, bởi vậy cái này 8 kỳ thật chỉ là biên mã quy tắc bỉ đặc hạn mức cao nhất, kỳ thật đại đa số UNICODE ký tự không cần đến dài như vậy Bytes số,
+
+Truyền thống tin tức hệ thống cơ bản áp dụng chính là nổi danh nhất có thể muốn số được xưng là ASCII 7 vị ký tự tập. Nó là American Standard Code for Information Interchange viết tắt, ý là Bắc Mĩ tin tức trao đổi tiêu chuẩn mã, bản thân là nước Mỹ Anh ngữ thông tin thiết kế.
+
+Bởi vì là nhằm vào Anh ngữ thiết kế, đừng nói xử lý chữ Hán, liền ngay cả xử lý mang theo âm điệu cấp mấy loại Âu Châu văn tự lúc đều sẽ xuất hiện vấn đề.
+
+Để tỏ lòng càng nhiều ký tự, mọi người đánh lên kiểm tra mã chủ ý, để địa vị cao nhất cũng dùng làm ký tự biểu thị, đây chính là ASCII mã khuếch trương ký tự tập.
+
+Một loại mở rộng là đem trị giá là 128255 ở giữa ký tự dùng cho vẽ cùng họa tuyến, cùng một chút đặc thù Âu Châu ký tự. Một loại khác mở rộng là đem ở vào 128255 ở giữa ký tự dùng cho kéo chữ T mẫu trong ngoài đặc thù ngôn ngữ ký tự.
+
+Theo tin tức kỹ thuật tại toàn thế giới từng cái quốc gia phát triển, loại này xây một chút bồi bổ phương pháp, tính hạn chế liền triệt để bại lộ ra.
+
+Làm thoát ly truyền thống máy chữ hậu sinh sự vật, UTF8 đại biểu cho tin tức kỹ thuật thời đại mới, tức thời đại internet cùng thông tin vô tuyến thời đại tiên tiến mã hóa.
+
+Ngoại trừ ký tự số lượng có thể cơ hồ không bị ước thúc biên chế bên ngoài, nó còn có thể thông qua che đậy vị cùng lệch vị trí thao tác nhanh chóng đọc viết, cũng có thể làm sắp xếp trở nên càng thêm dễ dàng.
+
+Nhưng là UTF8 cũng không phải không hề có một chút vấn đề, tỉ như trước mắt bộ phận hệ thống như ISO 2022, 4873, 6429 cùng 8859, sẽ đem UTF8 vượt qua năm mươi phần trăm sử dụng suất mã giá trị 100xxxxx giải đọc thành C1 khống chế mã, dẫn đến bị loại bỏ hoặc là giải đọc ra sai.
+
+Nhưng là vấn đề này rất tốt giải quyết, chính là thông qua một chữ tiết đối UTF8 tiến hành sửa đổi, cho nên cấu thành UTF8 sửa đổi mã.
+
+Theo những này hệ thống bị mới phát hệ thống thay thế, vấn đề này liền cùng sắp đến "Ngàn năm trùng" vấn đề, trở nên không còn tồn tại.
+
+Nhưng là vấn đề này tại UNIX hệ thống, cùng căn cứ vào UNIX hệ thống phát triển linux hệ thống, CLOVER COSPLAY hệ thống cùng Mini COSPLAY trong hệ thống cũng không tồn tại, bởi vì UNIX hệ thống ngay từ đầu chính là căn cứ vào UNICODE thiết kế.
+
+Theo CLOVER hệ thống tại siêu tính hệ thống, j AVa hệ môi trường thống, các loại Server đầu cuối hình làm việc hệ thống chờ ứng dụng tràng cảnh bên trong công thành đoạt đất, ngôn ngữ hoàn cảnh đặc biệt ưu thế từng bước một có thể kéo dài nổi bật.
+
+Để còn lại nhà đầu tư nhức đầu hệ thống ký tự kiêm dung tính vấn đề, tại CLOVER nơi này căn bản không tồn tại, mọi người có thể đem lực lượng tập trung ở còn lại nghiên cứu phát minh phương hướng bên trên.
+
+Nhưng là Mạch Minh Đông sở dĩ sẽ hỏi ra vấn đề này, là bởi vì Chu Chí đang làm hãn văn kho số liệu thời điểm, UNICODE ký tự tập đối với toàn thế giới tin tức sản nghiệp ảnh hưởng cũng còn không có hoàn toàn thể hiện ra, cho dù là cho tới bây giờ, ASCII ký tự tập đều vẫn là phương tây xã hội chủ lưu, mà gần nhất hai ba năm mới xuất hiện các đại hán phần mềm hệ thống tranh nhau kiêm dung UNICODE ký tự tập hiện tượng, chủ yếu vẫn là bởi vì buộc chặt tại tiếng Anh địa khu bên ngoài trên thị trường tiêu thụ hệ điều hành cần mang tới.
+
+Nếu như không có Chu Chí đến tiếp sau dẫn đạo CLOVER tập đoàn đi ngược chiều phát hệ thống nghiên cứu, hãn văn tự kho nhiều nhất chính là cho WINDOWS, quả táo OS dệt hoa trên gấm sản phẩm, không vòng qua được người khác quyền tài sản tri thức hàng rào, cũng chỉ có dựa vào người khác từ ngón tay trong khe để lọt một chút canh nước đến no bụng đủ.
+
+Nhưng mà kết quả lại là CLOVER lấy mở ra quyền tài sản tri thức UNIX hệ thống làm cơ sở, lợi dụng mình thay Microsoft nghiên cứu phát minh VC module lúc luyện thành bản lĩnh, đem ký tự chỉ lệnh hình UNIX hệ thống chuyển hóa làm đồ hình giao diện COSPLAY cùng Mini COSPLAY, thứ nhất khoản ứng dụng chính là căn cứ vào Mini COSPLAY chỉ lệnh tập bên trên hãn văn Hán thẻ, tự thân kiếm lời cái chậu đầy bát đầy không nói, còn hoàn toàn thỏa mãn trong nước "May may vá vá lại ba năm" truyền thống, thực hiện trong nước vốn có tin tức xử lý thiết bị thăng cấp.
+
+Cái này thành công lại vì CLOVER tiếp tục tiến hành thao tác hệ thống cùng công khống thông dụng bình đài chỉ lệnh tập nghiên cứu phát minh mở ra quang minh tiền cảnh.
+
+Gần nhất ôn lại CLOVER tập đoàn phát triển lịch trình, Mạch Minh Đông phát hiện một cái kinh khủng sự thật, đó chính là CLOVER cùng nhau đi tới, kỹ thuật tích lũy cùng sản phẩm nghiên cứu phát minh chẳng những hỗ trợ lẫn nhau, mà lại phát triển tuyến đường trùng điệp tính cực lớn, phương hướng phát triển cực độ tinh chuẩn.
+
+Đương khác đại hán bởi vì đối kỹ thuật lộ tuyến cũng không đủ nắm chắc, không thể không phạm vi lớn săn bắn quyền tài sản tri thức thời điểm, CLOVER lấy mình phi thường tinh chuẩn ánh mắt, đem hỏa lực tập trung lại, cấp tốc từ cạnh tranh ở trong trổ hết tài năng, đảo mắt liền thành chỗ ngành nghề lớn phách.
+
+Đây cũng không phải là hai cái đùi giao thế lấy đi bộ, quả thực là đang chạy vội.
+
+Phóng nhãn toàn thế giới, dạng này người cũng là phượng mao lân giác.
+
+Đối với vấn đề này, Chu Chí lại đã sớm nghĩ kỹ qua loa tắc trách phương án; "Chí ít cho tới bây giờ, ta xem như tương đối may mắn một phương đi."
+
+Nói xong vỗ vỗ Mạch Tiểu Miêu tay nhỏ; "May mắn lớn nhất, đương nhiên chính là gặp được Tiểu Miêu. Muốn thật sự là hết thảy đều có kế hoạch, vậy ta cùng Tiểu Miêu gặp nhau, không phải cũng thành kế hoạch một bộ phận?"
+
+Mạch Minh Đông quả nhiên liền vui vẻ, hoàn toàn chính xác, nếu là không có Mạch Tiểu Miêu về nước cái này một gốc rạ, Chu Chí sự nghiệp hơn phân nửa liền dừng bước tại MiniCo S thông dụng bình đài cùng tồn trữ Chip lên, CLOVER COSPLAY sẽ không tiến hóa thành không phải tuyến tính siêu tính ma trận cơ sở màn hình làm việc, mà tồn trữ Chip cũng sẽ không tiến hóa thành tính lực thẻ.
+
+Cho dù là giai đoạn trước CLOVER đã hoàn thành tiêu chuẩn cơ bản bản Mini COSPLAY, công khống Chip, đồ kho số liệu động cơ, mấy khoản "Học tập hình thức" công trình phần mềm kỹ thuật tích lũy, muốn đạt tới hôm nay thành tựu như vậy cùng quy mô, chí ít tại trong ngắn hạn tuyệt không có khả năng.
+
+Vấn đề ngay tại ở tại cái kia giai đoạn, Chu Chí hết thảy cố gắng, tựa hồ ngay tại vì Mạch Tiểu Miêu xuất hiện.
+
+Giống như hắn biết sẽ có một người như vậy đến, biểu diễn "Vạn sự sẵn sàng, vừa gặp gió đông". (tấu chương xong)

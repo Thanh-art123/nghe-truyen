@@ -1,0 +1,133 @@
+Chương 114: Lập trình giải thi đấu
+
+Ngày 27 tháng 9 là thứ bảy, là " 'Lập trình vẻ đẹp, tính toán vẻ đẹp' thứ bảy giới Thanh Dương đại học lập trình giải thi đấu" chung kết quyết tái tháng ngày, nơi so tài thiết lập tại Thanh Dương đại học Đồ Thư Quán, trong tiệm sách trong đại sảnh cách ra không gian rất lớn, xếp đặt mấy chục tấm bàn cùng mấy chục máy vi tính.
+
+ Căn cứ quy định, thi đấu có thể mang theo cần chất giấy tư liệu ra trận, nhưng là không thể mang theo bất kỳ điện tử sản phẩm cùng công cụ truyền tin.
+
+ Bốn phía còn thiết trí khán đài, chỉ cần không lớn tiếng náo động, không tiến vào thi đấu khu vực, bất luận người nào cũng có thể ngồi ở chỗ này xem tranh tài. Đáng tiếc là, lập trình giải thi đấu cũng không thế nào hấp dẫn người, đến xem so tài đại thể đều là tuyển thủ dự thi bằng hữu.
+
+ Tại bốn phía, còn có mấy cái màn ảnh lớn, mặt trên có thể hiện ra trọng tài cho rằng phi thường ưu tú số hiệu, cung người xem xét, vào lúc này chính phát hình một ít nóng tràng anime.
+
+ Sáng sớm tám giờ, Nam Minh đám người liền đi tới so tài hội trường, ra trận kiểm tra máy vi tính, thiết trí lập trình hoàn cảnh.
+
+ Mà Trương Phỉ Lâm đã gia nhập tuyên truyền tổ, vào lúc này chính cõng lấy đơn phản, tới tới lui lui chụp ảnh, hữu ý vô ý, Nam Minh đều là tại "điểm phân chia vàng" lên, bất luận xa gần, đã thành tối chói mắt cái kia.
+
+ Lão đại đứng ở phân phối cho bọn hắn trước máy vi tính, ngẩng đầu quay một vòng, cảm thấy đầu có chút ngất thoáng qua; "Ta đây không phải nằm mơ sao? Chúng ta thật sự tại tham gia thi đấu?"
+
+ Từ quyết định tham gia thi đấu, đến đứng ở trận chung kết sân đấu, không tới thời gian mười ngày, hết thảy đều đã trời đất xoay vần.
+
+ Đã từng mấy người bọn hắn, bất quá là vừa mới nhập học tiểu trong suốt, bài chuyên ngành còn cần sao tác nghiệp trình độ. Vào lúc này cũng đã đứng ở toàn bộ Thanh Dương đại học sinh viên chưa tốt nghiệp lập trình giới đỉnh cao nhất?
+
+ Đây không phải đang nằm mơ chứ.
+
+ "Ta có chút hôn mê, ta cảm thấy này nhất định là tại nằm mơ. . ." Lão đại vội vã đỡ Hàn Đông.
+
+ Nam Minh lườm một cái, nhấc cái đầu như vậy lượn một vòng. Ai chuyển ai ngất.
+
+ Hàn Đông nhìn xem ôm đầu gọi ngất lão đại, nhìn lại một chút không hề có một chút nào động thủ ý tứ Nam Minh, chỉ có thể lắc đầu một cái, nhận mệnh chạy đi kiểm tra máy vi tính vận hành hoàn cảnh đi rồi.
+
+ Này hai đều là lão đại, cũng chỉ có hắn là cái tiểu lâu la.
+
+ Trên khán đài, thị giác phòng nghiên cứu mấy người đều tới, bên cạnh còn có Giang Triêu Hoa cùng Giang Tiểu Tuệ. Đều là đến cho Nam Minh bọn hắn trợ uy.
+
+ Trương Khánh cái này đậu bức đang tại cho Nam Minh phất tay; "Tiểu sư đệ, nơi này. Bên này!"
+
+ Một bên phất tay, hắn còn vừa hướng Lưu Mẫn Trung nói; "Sư phụ, quá tốt rồi, nằm vùng kế hoạch tiến triển thuận lợi. Ta thị giác phái nhất thống giang hồ ngay trong tầm tay."
+
+ Lưu Mẫn Trung rất muốn một cước đem này đậu bức từ trên khán đài đạp đi xuống, khóe miệng có chút rút rút.
+
+ Ai mẹ nó là sư phụ ngươi!
+
+ Tìm đường chết! Ngươi liền tìm đường chết đi, ai cũng không thể nào cứu được ngươi!
+
+ "Ah, sư phụ, không ổn!" Đột nhiên, Trương Khánh biến sắc, như là nhìn thấy gì bất khả tư nghị cảnh tượng.
+
+ "Không ổn cái đầu ngươi! Câm miệng cho ta!" Lưu Mẫn Trung một cái tát đem Trương Khánh từ trên cái băng vỗ xuống, hận không thể đem miệng của người này ba dùng băng dán phong lên.
+
+ Trước đó người học sinh này nhiều ngoan ngoãn ah, lúc nào biến thành đậu bức đây này?
+
+ "Nhưng là. . ." Trương Khánh sững sờ nhìn dưới đài."Tiểu sư đệ ah, lần này có thể không hay nữa à. . ."
+
+ Nam Minh không nghe được Trương Khánh nói cái gì, nhìn thấy Trương Khánh ở bên kia giương nanh múa vuốt. Lắc đầu một cái không để ý tới Trương Khánh cái kia đậu giác, bắt đầu quan sát cái khác mấy cái dự thi chiến đội.
+
+ Trong những người này, Nam Minh chú ý nhất chính là cháo sắc chiến đội gạo thấm học tỷ, lúc này nàng chính mang theo bao từ ngoài cửa đi tới.
+
+ Cháo sắc chiến đội gạo thấm học tỷ là một cái đặc biệt yên tĩnh lạnh nhạt nữ tử, mặt trắng chỉ lên trời, không thể nói được thật xinh đẹp. Lại rất lớn khí. Lần trước cuộc thi dự tuyển lúc, Nam Minh liền phát hiện. Nàng chiến đội cái khác một nam một nữ, hoàn toàn chính là góp đủ số, nữ sinh toàn bộ hành trình đều tại ăn đồ ăn vặt, nam sinh nhưng là ở bên cạnh bưng trà rót nước, hỏi han ân cần, nhìn lên tựa hồ là Mễ Thấm học tỷ bạn trai.
+
+ Thời điểm tranh tài, những người khác còn tại vò đầu bứt tai, liều mạng gõ số hiệu thời điểm, Mễ Thấm học tỷ cũng đã ung dung giải quyết, đưa ra số hiệu rồi.
+
+ Mà những người khác, bao quát trọng tài ở bên trong, đối với cái này đều không cảm thấy kinh ngạc, hiển nhiên đã sớm thành bình thường.
+
+ Tuyệt đối là nghiền ép thực lực cấp bậc!
+
+ Khi đó, Nam Minh liền cảm thấy, chỉ có vị này Mễ Thấm học tỷ mới là kình địch của hắn, những người khác đều còn kém mấy cấp bậc.
+
+ Tuy rằng Lý Kiệt trăm phương ngàn kế muốn muốn thắng được thi đấu, vì thế còn ôm bắp đùi, thế nhưng thực lực chênh lệch, không phải là ôm cái bắp đùi liền có thể bù đắp, chí ít Kha Thiên Vĩ thực lực, kém xa Mễ Thấm học tỷ, nếu như đây chính là Lý Kiệt toàn bộ thủ đoạn lời nói, Nam Minh có thể nói chính mình thắng chắc.
+
+ Dĩ nhiên đã đi đến một bước này rồi, vậy dĩ nhiên không có lùi bước đạo lý, đầu tư nhiều như vậy, không bắt được người thứ nhất, chẳng phải là thiệt thòi lớn rồi?
+
+ "Xin lỗi rồi, Mễ Thấm học tỷ, ta lần này nhưng là chuẩn bị rất đầy đủ." Nam Minh trong lòng nói, lần trước từ Lục lão nơi đó bổ sung năng lượng trở về, hắn lại cường hóa vài cuốn sách, cho "Kill Bill" chiến đội sung nạp điện, thực lực bây giờ, nhưng là so với trước kia tăng gấp đôi cũng không dừng.
+
+ Liền ở Nam Minh nhìn về phía Mễ Thấm thời điểm, bên cạnh kêu to một tiếng; "Đây cũng quá hèn hạ đi!"
+
+ "Làm sao vậy?" Lão đại Tô Hoành Nghĩa rốt cuộc xác nhận mình không phải là đang nằm mơ rồi, nghe vậy nhảy lên.
+
+ Tính toán thư viện bốn cái đội dự thi ngũ liền sắp xếp cùng nhau, Nam Minh bên cạnh bọn họ chính là người thứ ba ITH chiến đội.
+
+ Lúc này ITH chiến đội đại tứ ba cái học trưởng đều một mặt xúc động phẫn nộ.
+
+ "Lý Kiệt chiến đội quá hèn hạ, dĩ nhiên mời ngoại viện!" Nói chuyện là một tên béo học trưởng, hắn chỉ vào đối diện Lý Kiệt chiến đội bên kia nói; "Các ngươi nhìn đến cái kia người không có?"
+
+ Nam Minh liếc mắt liền thấy được cái gọi là người kia, bởi vì cùng những người khác so với, khí chất của hắn cùng trang phục, đều hoàn toàn khác nhau, có vẻ thành thục rất nhiều.
+
+ "Đó là Tôn Vân Long học trưởng." Mập Mạp học trưởng nói; "Cao hơn chúng ta một lần học trưởng, lập trình thiên tài, đại tam tạm nghỉ học đi lập nghiệp rồi, mở ra gia Internet công ty, hiện tại thân gia đều qua ngàn vạn rồi, lại vẫn tới tham gia loại này thi đấu?"
+
+ Nam Minh đám người liếc nhau một cái, liền đều biết, vị học trưởng này đoán chừng chính là Lý Kiệt đòn sát thủ.
+
+ Tạm nghỉ học lời nói, nếu như công việc trở lại trường thủ tục, đương nhiên cũng là có tư cách tham gia thi đấu, lại không nghĩ rằng, Lý Kiệt dĩ nhiên làm như vậy tuyệt.
+
+ "Chúng ta muốn kháng nghị! Tạm thời thay thế đội viên, này quá hèn hạ!" ITH mấy người nhảy lên, đi tìm công nhân viên rồi.
+
+ "Lý Kiệt chiến đội là phù hợp quy củ." Công nhân viên lật qua lật lại ghi chép, nói; "Tôn Vân Long vẫn là Lý Kiệt chiến đội dự bị đội viên, tại có chính thức đội viên không thể tham gia thi đấu lúc, dự bị đội viên tham gia thi đấu, đây là phù hợp nội quy trường học."
+
+ "Nhưng là. . . Nhưng là. . ." ITH mấy cái học trưởng hai mặt nhìn nhau, không biết nói cái gì cho phải.
+
+ "Tôn học trưởng." Mễ Thấm học tỷ cũng nhìn thấy Tôn Vân Long, cũng cảm thấy bất ngờ; "Tôn học trưởng cũng tới tham gia loại này thi đấu?"
+
+ Tôn Vân Long khóe miệng giật một cái, hắn kỳ thực cũng cũng không muốn xuất hiện ở đây, bất quá gần nhất hắn một bút đầu tư bỏ vốn xuất hiện vấn đề, một cái nhà đầu tư rút vốn rồi, để công ty quay vòng xuất hiện một ít khó khăn, thân thỉnh một bút Cao Tân sản nghiệp đổi mới nâng đỡ quỹ cũng xảy ra chút vấn đề, bị kẹt chặt rồi.
+
+ Nếu như không phải Lý Kiệt hứa hẹn hắn có thể giúp một tay giải quyết nâng đỡ quỹ phê duyệt, hắn cũng sẽ không tới nơi này.
+
+ Thắng mà không vẻ vang gì ah.
+
+ "Mễ Thấm học muội, ngươi tốt. . ." Tôn Vân Long đưa tay ra, Mễ Thấm lại không tiếp, lui về sau một bước.
+
+ Tôn Vân Long cười khổ, bị rất khinh bỉ ah.
+
+ Đúng vậy a, thay đổi hắn, cũng sẽ khinh bỉ hắn làm như vậy.
+
+ Mễ Thấm học tỷ nụ cười rất là quạnh quẽ; "Học trưởng rời đi trường học lâu như vậy rồi, không biết lập trình kỹ thuật hoang phế hay chưa? Cũng không nên quá bất cẩn ah, cẩn thận thất bại đến mức rất thảm."
+
+ Nói xong, gật gật đầu, giẫm lấy giày xăngđan cộc cộc đi đi tới vị trí của mình, bắt đầu điều chỉnh thử của mình máy vi tính.
+
+ Mễ Thấm học tỷ bạn trai bất đắc dĩ đối Tôn Vân Long gật gật đầu, bên cạnh nữ sinh lại là quăng một cái to lớn liếc mắt cho Tôn Vân Long, ngồi xuống Mễ Thấm học tỷ bên người.
+
+ "Mễ học tỷ thật đẹp trai!"
+
+ "Mễ học tỷ, ta là của ngươi não tàn phấn!"
+
+ Nam Minh phát hiện thân Biên lão đại cùng Hàn Đông hai súc sinh con mắt đều tỏa sáng rồi.
+
+ "Mễ Thấm học muội vẫn là như thế khốc." Liền ngay cả ITH mấy người cũng không nhịn được nói; Gương mặt chảy nước miếng, biểu tình kia. . . Lão đại và Hàn Đông hai người cùng bọn họ so sánh, quả thực chính là thuần lương tiểu thanh tân.
+
+ Xem mấy người dáng vẻ, Nam Minh rốt cuộc hiểu rõ tại sao trong đại học truyền lưu câu nói kia; "Phòng cháy chống trộm phòng sư huynh" .
+
+ Mấy người các ngươi, còn có thể càng hèn mọn điểm không?
+
+ Nam Minh nhẹ nhàng hoạt động một chút ngón tay, nhìn xem nhìn như lành lạnh, trên thực tế lại phi thường khốc gạo thấm học tỷ, nhìn lại một chút lấy tư cách Lý Kiệt đòn sát thủ Tôn Vân Long, đột nhiên phát hiện, hắn nguyên bản hờ hững mà cảm thấy thái độ thờ ơ, lặng yên cải biến.
+
+ Nhất cổ hỏa diễm dần dần từ đáy lòng dấy lên, thiêu đốt hắn cả quả tim, trái tim của hắn nhúc nhích, một *, từng luồng từng luồng, huyết dịch tuôn khắp toàn thân, để làn da của hắn đều có chút phát nóng lên.
+
+ Đây là. . . Ý chí chiến đấu ah!
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

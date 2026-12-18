@@ -1,0 +1,101 @@
+Chương 108: Cuộc thi dự tuyển
+
+Thanh Dương đại học lập trình giải thi đấu là ở ngày 27 tháng 9, nhưng ở trước đó ngày 24 tháng 9, là tính toán thư trong viện bộ đấu vòng loại.
+
+ Hàng năm Thanh Dương đại học có hai trận quy mô tương đối lớn lập trình giải thi đấu, trong đó một lần chính là Thanh Dương đại học lập trình giải thi đấu, lần so tài này là một vị ưu tú đồng học tài trợ, tính toán thư viện chủ làm cũng gánh vác lập trình giải thi đấu.
+
+ Mà đổi thành bên ngoài một lần lập trình giải thi đấu, chính là đại danh đỉnh đỉnh ACM sinh viên đại học trình tự thiết kế giải thi đấu Thanh Dương đại học cuộc thi dự tuyển, Thanh Dương đại học hàng năm cuộc thi dự tuyển cũng là Thanh Dương đại học một đại thịnh sự một trong, bắt đầu thi đấu thời gian là hàng năm 4, tháng 5, cuộc so tài này từ trường học chọn lựa, quốc gia chọn lựa, khu vực chọn lựa đến chung kết quyết tái, hội diễn ra thời gian một năm, là một hồi phi thường khổng lồ thi đấu, đây cũng không phải là tính toán thư viện loại này tam lưu học viện có khả năng chủ đạo rồi.
+
+ Cho nên, đối tính toán thư viện tới nói, Thanh Dương đại học lập trình giải thi đấu xem như là hàng năm đại sự một trong. Lấy tư cách tại Thanh Dương đại học không nhân vật gì cảm giác tam lưu học viện, hàng năm có thể ló mặt thời gian đúng là phi thường ít ỏi.
+
+ Bởi vì Chu giáo sư nguyên nhân, lần này tham gia thi đấu đội ngũ nhiều một cách đặc biệt.
+
+ Toàn bộ học viện báo danh thậm chí có hơn sáu mươi chi đội ngũ, tiếp cận 200 người, cái này cũng chưa tính có một số người gia nhập những học viện khác học sinh là đội trưởng chiến đội, muốn vòng qua tính toán thư viện biến thái nội chiến.
+
+ Mà trong đó tân sinh, càng là đã chiếm báo danh nhân số hơn một nửa, tính là năm nay tình cảnh mới.
+
+ Nam Minh ba cái người đi tới phòng máy, lấy ra bản thân giấy dự thi, đưa cho cái kia phụ trách duy trì trật tự một tên học trưởng lúc, học trưởng nhìn bọn họ một chút, bất đắc dĩ mà lắc lắc đầu, nhỏ giọng lầm bầm nói; "Năm nay nhiều như vậy tân sinh vội vàng đến làm mẫu số đấy sao?"
+
+ Hàn Đông hết sức chăm chú địa nói cho bọn họ biết; "Chúng ta không phải là đến làm mẫu số, chúng ta là đến đoạt giải quán quân!"
+
+ "Đoạt giải quán quân có chút quá khoa trương, bất quá ra biên vẫn là không có vấn đề đấy." Lão đại tiếp một câu, ngẩng đầu lên, nghênh hướng đối diện Lý Kiệt ánh mắt, trong không khí tựa hồ tại bùm bùm địa vang vọng.
+
+ Cùng mấy ngày trước so với, lão đại cảm giác mình đã thoát thai hoán cốt rồi, giống như là đột nhiên bị lão yêu quái truyền thụ mấy trăm năm công lực, chỉnh một người lực lượng tăng cao.
+
+ Coi như là Lý Kiệt ngươi báo bắp đùi thì thế nào?
+
+ Xem ta nhất lực hàng thập hội, một cái Hàng Long Thập Bát Chưởng, đập ngươi cái răng rơi đầy đất!
+
+ Nhưng Lý Kiệt ánh mắt, nhưng thật ra là nhìn về phía Nam Minh.
+
+ Hắn nhìn thấy Nam Minh hoàn toàn không yên lòng chơi điện thoại di động, không biết nhìn thấy gì, cười đến rất vui vẻ.
+
+ Mỗi khi thấy Nam Minh nụ cười, Lý Kiệt trong lòng cũng rất không thoải mái, có một loại khác thường cảm giác bị thất bại.
+
+ Nhìn Nam Minh khó chịu cũng không chỉ là Lý Kiệt, mới vừa tiến vào sân đấu Bành lão liền gương mặt không sảng khoái; "Ngươi xem tiểu tử kia, tại ngốc cười cái gì? Đều nhanh so tài, như nào đây một điểm không khẩn trương? Ngươi nói tiểu tử này là không phải căn bản chính là đến lẫn vào? Chà chà, hôm nay tiểu tử này chuẩn xấu mặt!"
+
+ Cùng ở bên cạnh Hà Luân thật muốn trợn mắt trừng một cái, lão gia ngài nếu như như vậy khó chịu lời nói, liền dứt khoát không nên tới xem ah, từ Lưu Mẫn Trung nơi đó hỏi thăm Nam Minh nhất cử nhất động người là ai? Biết Nam Minh hôm nay muốn tới thi đấu, lại không phải phải tới thăm người là ai?
+
+ Bên này Bành lão giá lâm, nhất thời đã kinh động tính toán thư viện Viện trưởng, cuống quít nghênh đón, Bành lão vung vung tay, nói; "Các ngươi bận bịu, ta chính là tới xem một chút, quan sát quan sát."
+
+ Tính toán thư viện Viện trưởng Vạn Kiến Dũng bị Bành lão cười đến hãi hùng khiếp vía, nhưng hắn xác thực không đi được, mau đi trở về chủ trì thi đấu đi rồi.
+
+ Rất nhanh, thi đấu liền muốn bắt đầu, các vị tuyển thủ bắt đầu vào sân kiểm tra của mình máy vi tính cùng hoàn cảnh, Bành lão nhìn thấy Nam Minh còn ở bên kia xem điện thoại cười khúc khích, nhất thời khó chịu, chuyện này rốt cuộc là như thế nào?
+
+ Bành lão làm bộ lơ đãng vòng tới vòng lui, chậm rãi đứng ở Nam Minh phía sau, nhìn lén nhìn sang.
+
+ Hà Luân lấy tay gia ngạch, lão sư, tiết tháo ah!
+
+ Liền thấy Nam Minh đang cùng người bưu kiện nói chuyện phiếm, tán gẫu nội dung Trung Anh hỗn tạp, Bành lão tiếng Anh ngược lại không tệ, nhưng là điện thoại di động lên tiếng Anh kiểu chữ thiết trí khá là nhỏ, mơ hồ chỉ có thể nhìn thấy một ít chữ Hán.
+
+ "Có thể gặp được đến người Hoa lập trình viên thật sự là quá tốt, ta chỉ nói bốn chữ ngươi nhất định hiểu; Giang hồ cứu cấp!"
+
+ "Giây hiểu, yên tâm đi, ta sẽ thúc bọn họ tăng nhanh lưu trình, cuối tháng trước đó nhất định giải quyết, ngươi có hứng thú hay không đến công ty chúng ta?" Internet đối diện, một tên giữ lại trạch nam Đại Hồ Tử người đàn ông trung niên có chút mong đợi nhìn màn ảnh, chờ mong lấy Nam Minh trả lời.
+
+ Nam Minh nhất thời cười đến càng vui vẻ hơn rồi, chuyển tay chỉ lại đánh một chuỗi dài cái gì, đột nhiên cảm giác được bên người có người ở xem chính mình, Nhất chuyển mặt, nhất thời nhìn thấy một tấm dọa người nét mặt già nua.
+
+ "Ngươi thiếu tiền?" Bành lão híp mắt, nhìn Nam Minh.
+
+ "Mắc mớ gì đến ngươi?" Nam Minh lật ra lưỡng đại khinh thường cho Bành lão, trên điện thoại di động nói rồi cái; "Có việc sau tán gẫu."
+
+ Đem điện thoại di động tắt máy, ném cho phụ trách bảo quản nhân viên, ra trận chuẩn bị so tài.
+
+ Bành lão tức giận đến dựng râu trừng mắt, này không biết điều hỗn tiểu tử, nếu như Nam Minh thật thiếu tiền, hắn còn dự định giúp đỡ đây, Bành lão là cái không hơn không kém ẩn hình phú hào, những năm này y dược chuyên lợi phí dùng, danh hạ xưởng chế thuốc cổ phần, khiến hắn chưa bao giờ bởi vì vì tiền tài mà phát sầu, giúp đỡ Nam Minh quả thực liền là việc nhỏ như con thỏ.
+
+ Ai nghĩ tới đây tiểu tử dĩ nhiên không một chút nào cảm kích.
+
+ Hà Luân đều không còn gì để nói rồi, hai người này đời trước nhất định là oan gia, lão sư đều hơn tám mươi tuổi, như nào đây cả ngày cùng một đứa bé Đấu Khí?
+
+ "Không muốn ah. . ." Mạng lưới đối diện, Đại Hồ Tử người Hoa nam tử khẽ thở dài một hơi, quả nhiên thiên mới không phải dễ dàng như vậy mời chào, nhưng hắn làm sao sẽ dễ dàng buông tha?
+
+ Suy nghĩ một chút, hắn bấm một số điện thoại; "Uy ta phát hiện một mầm mống tốt, ngươi hiểu rõ ta hiện tại không thể trở về đi quốc nội, ngươi giúp ta đi xem xem đi, hơn nữa là Thanh Dương sinh viên đại học, của ngươi trường học cũ. . ."
+
+ "Thanh Dương đại học? Là học sinh? Có thể vào ngươi pháp nhãn?"
+
+ "Nào chỉ là vào ta pháp nhãn. . ." Đại Hồ Tử cười khổ, "Ta đã bị đả kích, năm đó ta ở độ tuổi này lúc, cùng hắn kém xa."
+
+ Đối diện thật lâu không nói gì, bị đả kích đến?
+
+ Điện thoại người đối diện nên không phải là giả chứ, là hắn loại người như vậy, có thể bị đả kích đến?
+
+ Nhưng hắn rất rõ ràng loại này ái tài chi tâm, hồi đáp; "Được, vừa vặn hai ngày nay ta liền muốn đi một chuyến Thanh Dương đại học, ta sẽ đi ở ý một cái, bất quá ngươi xác định hắn yêu thích người khác tìm đến hắn?"
+
+ "Hắn không phải hacker, cũng không có vấn đề." Đại Hồ Tử hồi đáp.
+
+ Nếu như là hacker lời nói, trình độ loại này hacker, nơi nào sẽ thiếu tiền?
+
+ "Được rồi, nói cho ta danh tự."
+
+ "Chờ đã. . . Nếu như ngươi đem người cướp đi làm sao bây giờ?" Đại Hồ Tử đột nhiên cảnh giác lên, hắn vừa nãy thật sự là quá kích động, hoàn toàn quên mất này mảnh vụn. Tuy rằng hai người quan hệ cực tốt, thế nhưng hai người thuộc về không giống trận doanh, hiện tại nhưng là trận doanh chi tranh!
+
+ "Ngươi cứ như vậy không tin ta?"
+
+ Đối diện thanh âm chưa dứt, đùng một tiếng, Đại Hồ Tử cúp điện thoại.
+
+ Thất sách!
+
+ Mặc dù so sánh thi đấu là đối mặt toàn bộ trường học, nhưng là vì chuyên nghiệp lên ưu thế, tính toán thư viện nội bộ đấu vòng loại thường thường cũng đã phi thường kịch liệt.
+
+ Dựa theo thông lệ, mỗi cái học viện thông qua nội bộ thi đấu tuyển ra bốn cái chiến đội, tham gia Thanh Dương đại học thi đấu, tuy rằng tính toán thư viện là tổ chức phương, nhưng cũng không có đặc quyền.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

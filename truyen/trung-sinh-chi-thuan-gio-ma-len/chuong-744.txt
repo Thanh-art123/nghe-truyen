@@ -1,0 +1,77 @@
+Chương 745: Ta cũng dùng đến
+
+Chương 745; Ta cũng dùng đến
+
+Nhưng là ở kiếp trước chữ Hán mã hóa cũng có vấn đề, đó chính là Unicode mã hóa ra mắt quá muộn, đưa đến Microsoft không thể không áp dụng một bộ căn cứ vào GB13000 phát triển mã hóa, lại bởi vì nguyên nhân này, dẫn đến quốc gia tiêu chuẩn lại không thể không tại GB13000 mã hóa trên cơ sở đánh cái vá víu, phát triển ra GBK, sau đó lại phát triển ra GB18030.
+
+Cuối cùng được đến GB 180302005, tên đầy đủ vì quốc gia tiêu chuẩn GB 180302005 « tin tức kỹ thuật tiếng Trung mã hóa ký tự tập » cùng GB 23121980 hoàn toàn kiêm dung, cùng GBK cơ bản kiêm dung, ủng hộ GB 13000 cùng Unicode toàn bộ thống nhất chữ Hán, chung thu nhận sử dụng chữ Hán 70244 cái.
+
+Mà vào lúc đó, Unicode chữ Hán thu nhận sử dụng đến còn không có GB 180302005 nhiều, mặc dù trên lý luận tùy tiện chứa nổi tất cả chữ Hán, nhưng là vô số mã vị đều là trống không.
+
+Sau cùng hiện trạng, liền làm thành một cái cũ hệ thống miếng vá mệt mỏi miếng vá, mà một cái hệ thống mới trống không đại lượng mã vị không ai đi làm bổ sung công việc, tạo thành mấy chục năm sau tin tức hệ thống bên trong, y nguyên tồn tại chữ Hán chuyển mã không được đầy đủ kiêm dung vấn đề lớn.
+
+Hậu thế làm xí nghiệp nhà nước lập trình viên Chu Chí có thể nói bị hại nặng nề, bởi vậy hắn cho rằng giải quyết vấn đề này mấu chốt, chính là quốc gia từ vừa mới bắt đầu nên từ bỏ bứt rứt ISO/IEC 1064, đi trước đem Unicode tiêu chuẩn bên trong chữ Hán không gian giành được đủ đủ, tối thiểu trước đoạt mười vạn cái mã vị bổ sung bên trên, đồng thời đem làm duy nhất cưỡng chế tiêu chuẩn, toàn cầu liền dùng một bộ này.
+
+Thế là nói ra; "Làm không chu đáo không phải vừa vặn sao? Làm không chu đáo, chúng ta mới có thể chiều sâu tham dự a. Chỉ cần có thể chiếm hữu ba đoạn mã vị không gian lưu cho chúng ta, liền có thể dung nạp mười vạn chữ Hán."
+
+"Mà lại Unicode chỉ có mã hóa khái niệm, thiết kế mục đích bản thân liền là chứa đựng toàn thế giới các loại văn tự."
+
+"Chữ Hán mã hóa, không thể nghi ngờ là toàn thế giới văn tự mã hóa công việc ở trong phức tạp nhất, chúng ta đem công việc này làm xuống đến, tại trong tổ chức cũng có thể có được đầy đủ quyền lên tiếng, tương lai còn có thể chỉ đạo quốc gia khác cùng tổ chức công việc, đối với chúng ta biên soạn còn lại dân tộc văn tự, cũng có điện cơ tác dụng."
+
+Hiện tại Chu Chí cùng Lý Hồng Giang thảo luận nội dung, lại đến phiên Cô Lão bên này Văn Sử các chuyên gia nghe không hiểu.
+
+Cô Lão đánh gãy hai người nhiệt liệt thảo luận; "Trửu Tử, Tiểu Lý, các ngươi ai trước dùng chúng ta các lão đầu nghe hiểu được giải thích một phen?"
+
+Mạch minh xuyên Tiếu Đạo; "Ý tứ đại khái ta hiểu được, ta tới trước giải thích một chút nhìn xem đúng hay không, không đối Tiểu Lý cùng Chu Chí đồng học lại đến bổ sung."
+
+"Hiện tại có hai bộ tiêu chuẩn, một bộ là ISO/IEC 1064, bộ này hệ thống đã thành thục, mặc dù chi ban bố bộ phận thứ nhất, nhưng là quốc gia chúng ta đã dưới đây khai phát ra GB 13000, có thể nhanh chóng phổ biến."
+
+"Nhưng là bộ này hệ thống có cái thói xấu lớn, chính là mã vị quá ít, chỉ có thể dung nạp xuống hai vạn một ngàn lẻ ba cái chữ Hán, hiện tại xem ra hôn hoàn toàn thỏa mãn cần, còn có một đoạn tương đối lớn khoảng cách."
+
+"Ngoài ra còn có một bộ tiêu chuẩn, chính là Unicode."
+
+"Bộ này tiêu chuẩn chỉ cần phân phối cho chữ Hán mã hóa khu ở giữa đầy đủ, liền có thể dung nạp xuống chúng ta tất cả chữ Hán, mà lại sau này còn có thể tiếp tục cầm xuống càng nhiều mã hóa khu ở giữa, tiến hành tiến một bước phát triển, hoặc là dùng cho cho còn lại dân tộc thiểu số văn tự mã hóa sở dụng."
+
+"Từ thiết kế nguyên lý đến xem, Unicode tiêu chuẩn nhưng thật ra là trội hơn ISO/IEC 1064, nhưng mà tiêu chuẩn này hiện tại vẫn chỉ là một nửa cái siêu, thứ nhất bản cũng còn không có đẩy ra, nếu như chúng ta muốn sử dụng Unicode tiêu chuẩn, trước được đem tiêu chuẩn hoàn thiện, về sau mới đàm đạt được khu ở giữa phân phối cùng bước kế tiếp công việc."
+
+"Tiểu Lý ý tứ, là chúng ta trước đem GB 13000 dùng, trước đó đã có làm GB2312 cơ sở, làm cái này đường đi quen, thấy hiệu quả nhanh."
+
+"Mà Trửu Tử ý tứ, là chúng ta ngay từ đầu liền làm Unicode, một bước đúng chỗ, đã Unicode tiêu chuẩn còn không có đánh nhịp, vậy chúng ta liền tích cực tham dự vào, ngay cả tiêu chuẩn cùng một chỗ làm!"
+
+"Nếu là thật có thể làm được Trửu Tử nói tới dạng này đương nhiên là kết quả tốt nhất. Thực, chúng ta có thực lực kia sao?" Cô Lão đối quốc gia tin tức sản nghiệp cất bước dồn sức ấn tượng vẫn phải có, lo lắng chính là bằng vào quốc gia hiện tại kỹ thuật lực lượng, kết thúc không thành công việc này.
+
+"Kỳ thật công việc này bọn hắn cơ bản đã hoàn thành." Lý Hồng Giang nói ra; "Đại đa số máy tính áp dụng Mễ Quốc tiêu chuẩn tin tức trao đổi mã cũng chính là ASCII mã, nó là biểu thị tất cả chữ hoa hay thường chữ cái, số lượng, dấu chấm câu cùng khống chế ký tự 7 vị mã hóa phương án. Thống nhất mã đã cho ASCII gõ xong thành biên chế, đem 'u0000 'Đến 'u007F 'Đối ứng toàn bộ 128 cái ACSII ký tự."
+
+"Nói cách khác, hệ thống máy tính kỳ thật đã có thể sử dụng Unicode mã hóa, chỉ là còn không có hình thành đại tiêu chuẩn mà thôi?"
+
+"Cần hoàn thiện địa phương còn có rất nhiều." Lý Hồng Giang nói ra; "Đương nhiên đã ACSII vấn đề đều giải quyết, chí ít cơ cấu là đã thành thục, còn lại đều là vấn đề nhỏ."
+
+"Nếu như, ta nói là nếu như, chúng ta có thể có được một cái mười vạn cấp mã vị trong không gian cho cung bọn hắn bổ sung, ta tin tưởng liên minh là sẽ phi thường cảm thấy hứng thú."
+
+Hậu thế có một câu, gọi là "Nhất lưu xí nghiệp tập tiêu chuẩn, Nhị lưu xí nghiệp tập nhãn hiệu, tam lưu xí nghiệp tập sản phẩm" hiện tại GBK cùng Unicode, kỳ thật chính là tiêu chuẩn chi tranh.
+
+Chu Chí nói bổ sung; "Đây là rút dây động rừng đại sự, nói trắng ra là chính là tiêu chuẩn chi tranh."
+
+"Chúng ta Trung Quốc bây giờ ở thế giới tin tức sản nghiệp bên trong quyền lên tiếng, có thể nói là không có ý nghĩa, nhưng là chữ Hán chữ kho, hoàn toàn có thể được xưng là đặc thù tài nguyên."
+
+"Chỉ sợ là toàn thế giới tất cả chữ cái ngữ hệ quốc gia, đem toàn bộ ký hiệu cộng lại, cũng còn không có Trung Quốc chữ Hán nhiều."
+
+"Nếu như chúng ta trước hoàn thành cái chữ này kho, như vậy đối với Unicode tới nói, liền có thể làm ưu thế tuyệt đối thành quả giống thế giới biểu hiện ra."
+
+"Liền giống với GBK còn tại sử dụng xe tăng pháo, mà Unicode, đã dẫn nổ một viên bom Hyđrô."
+
+"Chúng ta hoàn toàn có thể cầm mình thành quả, thanh toán hội phí, trở thành tổ chức hội viên."
+
+Lý Hồng Giang đối tổ chức này làm qua một chút nghiên cứu, nói ra; "Thống nhất mã liên minh, là nằm ở Mễ Quốc California Unicode tổ chức, bọn hắn nhưng thật ra là cho phép bất luận cái gì nguyện ý thanh toán hội phí công ty cùng cá nhân gia nhập."
+
+"Cuối những năm 80 thành lập hai cái cơ cấu, một cái là Unicode tổ chức thương nghiệp cơ cấu, một cái là cùng quốc tế hợp tác quốc tế chuẩn hoá tổ chức. Tại tính toán cơ phổ cập cùng tin tức quốc tế hóa nhu cầu hạ bọn hắn phân biệt riêng phần mình thành lập Unicode tổ chức cùng ISO10646 công tác tiểu tổ." "
+
+"Bọn hắn không lâu liền phát hiện sự tồn tại của đối phương, mọi người để giống nhau mục đích mà công việc, thế là hai cái tổ chức liền cộng đồng hợp tác khai phát thích hợp với các Quốc Ngữ nói thông dụng mã, mà lại tương đương có ăn ý riêng phần mình phát biểu Unicode cùng ISO10646 chữ tập. Mặc dù trên thực tế cả hai chữ tập mã hóa giống nhau, nhưng mà thực tế cả hai xác thực vì hai cái khác biệt tiêu chuẩn."
+
+"Thống nhất mã liên minh phía trước mỗi năm lần đầu ban bố The Unicode Standard. Unicode khai phát kết hợp quốc tế chuẩn hoá tổ chức chế định ISO/IEC 10646, tức thông dụng ký tự tập. Cả hai trong biên chế mã vận hành trên nguyên lý nhưng thật ra là giống nhau."
+
+"Nhưng The Unicode Standard đã bao hàm càng tường tận thực hiện tin tức, hàm cái chi tiết hơn chủ đề, như là bỉ đặc mã hóa, hiệu đính cùng hiện ra chờ. Thậm chí còn mai cử đi rất nhiều ký tự đặc tính, đã bao hàm những cái kia nhất định phải ủng hộ hai loại đọc phương hướng văn tự, tỉ như phổ thông đọc từ trái đến bên phải hướng, cùng A Lạp Bá văn như thế từ phải đến trái phương hướng."
+
+Ta cái đi! Chu Chí ánh mắt cùng Cô Khai đến, Đán Tăng ánh mắt trên không trung trong nháy mắt giao hội, Trung Quốc cổ đại điển tịch đọc quen thuộc, cũng là từ phải đến trái!
+
+A Lạp Bá Ngữ Dụng Đắc, ta Hoa Hạ điển tịch cũng dùng đến!

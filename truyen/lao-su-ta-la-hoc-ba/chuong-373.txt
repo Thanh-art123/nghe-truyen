@@ -1,0 +1,149 @@
+Chương 373: Lạc Nguyệt
+
+Cố Luật trước một bước vận toán (operation) chính là Thường Nga số 4 tham trắc khí vận hành quỹ đạo.
+
+Vì vậy tương đối mà nói hơi đơn giản.
+
+Mở máy vi tính ra lên MATL IB, Cố Luật bắt đầu khẩn trương bận rộn công việc.
+
+Thường Nga số 4 tham trắc khí quỹ đạo có thể bị đơn giản chia làm ba bộ phận.
+
+Bộ phận thứ nhất là địa Nguyệt di căn giai đoạn.
+
+Giai đoạn này là trên địa cầu, mang Thường Nga số 4 tham trắc khí do trường chinh tên lửa vận chuyển phóng lên không, khiến cho tham trắc khí rời đi Trái Đất quỹ đạo, hướng Mặt Trăng phi hành, thực hiện địa Nguyệt di căn.
+
+Cố Luật ghi vào rồi một loạt tham số, rất nhanh cho ra Thường Nga số 4 tham trắc khí ở giai đoạn này vận hành quỹ đạo.
+
+Tiếp đó, chính là tham trắc khí không ngừng hướng Mặt Trăng phụ cận vận hành.
+
+Lúc tham trắc khí đến đặt trước quỹ đạo sau, hoàn thành gần Nguyệt chế động.
+
+Cái gọi là gần Nguyệt chế động, chính là cho trên đất Nguyệt di căn quỹ đạo tốc độ cao phi hành vệ tinh chậm lại tốc độ, hoàn thành "Thái Không chân phanh chậm lại", thành lập bình thường tư thế, bị Mặt Trăng dẫn lực hấp dẫn, tiến hành hoàn Nguyệt phi hành.
+
+Bởi vì lúc tham trắc khí phi hành đến Mặt Trăng phụ cận lúc, nó tương đối Mặt Trăng tốc độ phải lớn hơn Mặt Trăng 2. 38 cây số / giây bỏ trốn tốc độ, nếu như không giảm tốc độ, tham trắc khí mang bay khỏi Mặt Trăng.
+
+Muốn thực hiện lượn quanh Nguyệt phi hành, phải tiến hành chế động, muốn sát vừa xuống xe, mang tốc độ phi hành hạ thấp Mặt Trăng bỏ trốn tốc độ trong khoảng, từ đó bị Mặt Trăng dẫn lực bắt được.
+
+Gần Nguyệt chế động là vệ tinh hoặc tham trắc khí trong quá trình bay mấu chốt nhất một lần quỹ đạo khống chế.
+
+Cái này một bộ phận yêu cầu Cố Luật làm gì đó, liền muốn so với địa Nguyệt di căn giai đoạn phải làm phiền rất nhiều.
+
+Điểm thứ nhất, chính là Cố Luật nhất định phải chắc chắn ở gần Nguyệt chế động trong quá trình chế động lượng bao nhiêu.
+
+Mặc dù nói, chế động lượng qua nhỏ lời nói, tham trắc khí sẽ trực tiếp bay khỏi Mặt Trăng.
+
+Nhưng một khi chế động lượng quá lớn, hậu quả kia hội càng nghiêm trọng hơn.
+
+Bởi vì tham trắc khí sẽ trực tiếp đụng hướng Mặt Trăng!
+
+Cho nên, yêu cầu Cố Luật đi chính xác cân nhắc hảo một cái trong đó độ.
+
+Thật may, bọn họ hạng mục này là Thường Nga số 4 dò Nguyệt hạng mục, mà không phải Thường Nga Nhất Hào.
+
+Cố Luật có rất nhiều kinh nghiệm có thể tham khảo.
+
+Cố Luật rút ra qua 1 chồng bản nháp giấy, ở phía trên viết viết vẽ một chút.
+
+Cho ra một chuỗi số liệu sau, Cố Luật lợi dụng MATL IB thành lập mô hình bắt chước.
+
+Sau đó, Cố Luật cho ra 1 cái kết quả.
+
+"7500N động cơ!"
+
+Cố Luật ở bản nháp trên giấy mang mấy con số này vòng.
+
+Ở Cố Luật kín đáo tính toán sau, cho ra toàn bộ gần Nguyệt chế động toàn bộ quá trình
+
+Ở Thường Nga số 4 tham trắc khí khoảng cách Mặt Trăng 850 cây số lúc, bắt đầu gần Nguyệt chế động.
+
+Gần Nguyệt chế động áp dụng 7500N biến lực đẩy động cơ.
+
+Gần Nguyệt chế động quá trình mang kéo dài 290 giây.
+
+Chế động sau khi hoàn thành, Thường Nga số 4 tham trắc khí sẽ bị Mặt Trăng bắt được, thành công tiến vào 100km 400km hoàn Nguyệt hình êlíp quỹ đạo.
+
+Đây chính là toàn bộ gần Nguyệt chế động quá trình.
+
+Quá trình này cũng không phức tạp, đơn giản mà nói chính là mang tham trắc khí chậm lại cũng đẩy tới dự thiết quỹ đạo.
+
+Cố Luật ở trong máy vi tính bắt chước một lần, đem trọn cái quỹ đạo đồ hội chế đi xuống.
+
+Giai đoạn thứ ba, lượn quanh Nguyệt phi hành.
+
+Lượn quanh Nguyệt phi hành khâu là đơn giản nhất 1 bộ phận, là chỉ Thường Nga số 4 tham trắc khí ở vờn quanh 100km 400km hoàn Nguyệt hình êlíp quỹ đạo vận hành quá trình.
+
+Nên hoàn Nguyệt hình êlíp quỹ đạo gần nguyệt điểm là 100 cây số, xa nguyệt điểm là 400 cây số.
+
+Chỉ cần rõ ràng hai cái này số liệu, hội chế đơn giản quỹ đạo đồ liền OK rồi.
+
+Bộ phận này công việc đơn giản đến chỉ cần hơi có chút trung học đệ nhị cấp vật lý trụ cột người đều có thể làm được dễ dàng.
+
+Như vậy, cho tới bây giờ, Cố Luật thứ một bộ phận lớn công việc coi như là cơ bản hoàn thành.
+
+Thường Nga số 4 tham trắc khí từ Trái Đất bay lên không sau, thẳng đến tiến vào hoàn Nguyệt hình êlíp quỹ đạo, cả vận hành quỹ đạo bị Cố Luật dễ dàng vẽ chế ra.
+
+Thật ra thì, bộ phận này công việc căn bản không cần phải ra tay.
+
+Ngô Chinh tùy tiện tìm một số học gia, thậm chí tìm một hơi chút hiểu chút vật lý nghiên cứu sinh tới, đều có thể dễ dàng đem tấm này quỹ đạo đồ dễ dàng vẽ ra đến.
+
+Bộ phận này nội dung công việc, chẳng qua là nhân tiện mà thôi.
+
+Chân chính yêu cầu Cố Luật phí không ít công phu đi kiếm, là cả Lạc Nguyệt giai đoạn các hạng tham số cùng quỹ đạo.
+
+Lạc Nguyệt giai đoạn, là chỉ tham trắc khí từ hoàn Nguyệt hình êlíp quỹ đạo hạ xuống Mặt Trăng mặt ngoài quá trình.
+
+Đồng dạng là toàn bộ dò Nguyệt kế hoạch cốt lõi nhất, độ khó cao nhất khâu.
+
+Ở mới bắt đầu, Thường Nga số 4 tham trắc khí hẳn là ở gần nguyệt điểm là 100 cây số, xa nguyệt điểm là 400 cây số hoàn Nguyệt hình êlíp trên quỹ đạo tiến hành hoàn Nguyệt phi hành.
+
+Sau đó áp dụng hàng quỹ khống chế, khiến cho Thường Nga số 4 tham trắc khí tiến vào gần nguyệt điểm độ cao ước 15 cây số, xa nguyệt điểm độ cao ước 100 cây số đặt trước Mặt Trăng phía sau hạ cánh chuẩn bị quỹ đạo.
+
+Đây chỉ là một bắt đầu.
+
+Ở Thường Nga số 4 tiến vào hạ cánh chuẩn bị quỹ đạo sau, yêu cầu ở Mặt Trăng phía sau gần nguyệt điểm tiến hành động lực hạ xuống.
+
+Toàn bộ động lực hạ xuống quá trình lại sẽ chia làm 6 cái giai đoạn, theo thứ tự là chủ chậm lại đoạn, nhanh chóng điều chỉnh đoạn, đến gần đoạn, lơ lửng đoạn, tránh chướng đoạn, chậm tốc độ hạ xuống đoạn.
+
+Sáu cái giai đoạn, vậy thì ý nghĩa yêu cầu sáu bộ hệ thống bất đồng tham số.
+
+Cố Luật yêu cầu từng cái đến tính toán.
+
+Điều này cần khá là khổng lồ tính toán lượng công việc.
+
+Cố Luật khẽ thở dài, hoạt động một chút rảnh tay chỉ, nắm chặt bút bắt đầu công việc.
+
+Đầu tiên, là giai đoạn thứ nhất chủ chậm lại đoạn.
+
+Cố Luật căn cứ Ngô Chinh cung cấp số liệu trúng Thường Nga số 4 cấu hình đặc điểm, ở chỗ này trên căn bản thành lập tiểu hình Mặt Trăng tham trắc khí dẫn đường, chế đạo cùng hệ thống khống chế (gọi tắt GNC hệ thống ) công việc mô hình cùng trọng tâm, tư thế động lực học mô hình.
+
+Mô hình bên trong suy tính mỗi cái động cơ lực đẩy thiên vị, cắt xéo sinh ra ảnh hưởng, cũng suy tính GNC hệ thống phân tán công việc Đặc Tính.
+
+Sau đó, đối với cuối cùng tài nghệ tốc độ ràng buộc dưới điều kiện chủ chậm lại đoạn chế đạo Luật tiến hành nghiên cứu.
+
+Lợi dụng Kepler quỹ đạo quỹ đạo tham số cùng cuối cùng vận động tham số đối ứng quan hệ, mang cuối cùng vận động tham số ràng buộc chuyển hóa thành quỹ đạo tham số ràng buộc, từ đó mang quỹ tích hoạch định vấn đề chuyển hóa thành có hạn lực đẩy biến quỹ vấn đề, tiến tới thông qua nhỏ nhất nhị nhân sửa đổi phương pháp lấy được chế đạo Luật.
+
+Sau đó, đối với cuối cùng độ cao ràng buộc dưới điều kiện chủ chậm lại đoạn chế đạo Luật tiến hành nghiên cứu.
+
+Sau đó, thành lập chế đạo quán tính vô cùng hệ tọa độ xuống động lực học Phương Trình, mang mục tiêu ràng buộc lượng coi như trạng thái lượng, sử dụng ngụy phổ pháp có thể thuận lợi địa yêu cầu ra một ít tham số trị số.
+
+Ở chỗ này trên căn bản, nhằm vào đứng yên máy phối trí, nghiên cứu chủ chậm lại đoạn hành trình lấy giá trị phạm vi, cũng nghiên cứu nên trong phạm vi quỹ đạo Đặc Tính, lấy tứ nguyên cân nhắc coi như tham số, cũng dẫn nhập sai lệch tứ nguyên cân nhắc, cấu tạo nghĩ Euler giác lấy tiêu trừ mục tiêu tư thái đôi giá trị tính, cũng lợi dụng hút lấy đôi tích phân hệ thống thời gian lớn nhất ưu khống chế thiết kế tư thế khống chế, thử cho ra một cái lớn nhất ưu khống chế giải.
+
+Như vậy, liên quan tới chủ chậm lại đoạn số liệu liền toàn bộ ra được rồi.
+
+Lúc nào tiến vào giai đoạn này, phát động lực áp dụng bao lớn động lực, lực đẩy góc độ là bao nhiêu độ, chế động thời gian là bao lâu.
+
+Những thứ này trị số ở Cố Luật thông qua phức tạp tính toán sau toàn bộ cho ra.
+
+Nhưng mà, đây là một sáu cái giai đoạn trúng giai đoạn thứ nhất.
+
+Cái này thì dùng đi Cố Luật hơn một giờ thời gian.
+
+Phía sau còn có ngoài ra ngũ cái giai đoạn, đồng dạng là tương đối phức tạp.
+
+"Tiếp tục gan đi!"
+
+Cố Luật ngẩng đầu liếc nhìn đồng hồ quả quýt lên thời gian, đã là hơn bảy giờ tối.
+
+Cố Luật không có đi ăn cơm tối tâm tư, trực tiếp dập đầu một chai mệt nhọc dược tề sau, tiếp tục bắt đầu tiếp lấy gan.
+
+Dựa theo hiện nay cái tốc độ này, hắn chỉ sợ là muốn suốt đêm.

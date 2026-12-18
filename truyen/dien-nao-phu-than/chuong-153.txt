@@ -1,0 +1,83 @@
+Chương 153: Compiler (trình biên dịch)
+
+"Cái gì, đối phương đã đáp ứng?" Dương Lâm thoáng cái theo trên ghế ngồi đứng lên.
+
+ Bạch Hoa gật đầu nói; "Đúng vậy, Dương tổng, Apple cùng Google phát tới Fax trong nói hi vọng chúng ta mau chóng khởi động tam phương đàm phán! Bọn hắn nói cuối tuần chuẩn bị phái đàm phán đoàn đội đến Giang Thành!"
+
+ "Hảo hảo hảo!" Dương Lâm nói liên tục ba cái hảo chữ, trong phòng làm việc vòng vo hai vòng, lúc này mới xoay người nói; "Ngươi đem tin tức này nói cho Vu tổng, dựa theo trước đây ta cùng Cook, Page đạt thành nguyên tắc đàm phán, tận lực tại trong năm giải quyết!"
+
+ "Vâng, ta đây hãy đi trước rồi!"
+
+ Nhìn xem Bạch Hoa thân ảnh biến mất tại cửa ra vào, Dương Lâm lúc này mới định thần lại.
+
+ Nếu như có thể cùng Apple, Google đạt thành hiệp nghị tam phương hợp tác, cái kia ý nghĩa kế tiếp tại toàn bộ thế giới mở rộng MatrixOS đem không tồn tại bất luận cái gì chướng ngại, hơn nữa ma trận chất bán dẫn Mix tập lệnh CPU, ý nghĩa một cái là đủ cùng Microsoft, Intel sánh vai sản nghiệp hệ thống sắp quật khởi.
+
+ Bất quá hiện tại, Dương Lâm cần phải làm là củng cố ma trận chữ số trụ cột.
+
+ Dương Lâm nghĩ nghĩ, trở lại chính mình trước bàn làm việc, dời dưới con chuột, ở vào khóa màn hình máy tính màn hình thoáng cái tựu phát sáng lên.
+
+ Dương Lâm nhìn xem máy tính trên màn hình rậm rạp chằng chịt code, lông mày lần nữa nhíu lại.
+
+ Trong khoảng thời gian này, Dương Lâm một mực trong biên chế ghi MatrixOS APP khai phát công cụ file, loại này công cụ file cùng Android Studio cùng với Apple ObjectC cùng loại, từng lập trình viên cũng có thể thông qua loại này công cụ file đến khai phát MatrixOS điện thoại ứng dụng.
+
+ Dương Lâm nguyên kế hoạch là tiêu tốn nửa tháng thời gian đem công cụ file viết ra, nhưng lúc hắn sắp hoàn thành lúc nhưng dần dần phát hiện, chính mình tại JAVA, C, C++ ngôn ngữ trên cơ sở khai phát công cụ file khả năng cũng không thích hợp MatrixOS thao tác hệ thống, dù cho đến lúc đó thả ra, nhóm lập trình viên thông qua cái này công cụ khai phát ra tiểu M hệ thống APP, cũng tựu so Apple trong cửa hàng APP trôi chảy một điểm, cũng không thể lại để cho APP cũng đạt tới MatrixOS nội đưa ứng dụng đồng bộ trôi chảy trình độ.
+
+ Cái này có thể buồn hư mất Dương Lâm!
+
+ Trong lòng của hắn cũng tinh tường, trừ phi mình cùng MatrixOS thao tác hệ thống đồng dạng, căn cứ Mix Chip tầng dưới chót cơ cấu cùng với Compiler (trình biên dịch) lại xếp đặt thiết kế ra một loại kiểu mới Software Development ngôn ngữ ra, nếu không tại JAVA, C, C++ ngôn ngữ trên cơ sở khai phát công cụ file căn bản không thể nào làm được điểm này.
+
+ Dương Lâm không khỏi nhức đầu. Cảm thấy ý nghĩ này của mình có chút ý nghĩ hão huyền.
+
+ Cũng không phải không thể làm đến. Mà là như thế này làm mà nói , mặc kệ gì lập trình viên muốn vì tiểu M biên soạn APP, đều được học tập một môn cùng hiện hữu máy vi tính ngôn ngữ hệ thống hoàn toàn bất đồng mới ngôn ngữ, cái này cũng thật là làm cho người ta nhức hết cả bi đi à nha!
+
+ Có thể nếu để cho Dương Lâm hiện tại tựu đem mình biên soạn cái này MatrixOS công cụ file thả ra. Hắn lại có chút không cam lòng, dù sao cái này công cụ file cũng không có đạt tới chính mình dự đoán trình độ. Khai mở phát ra tới APP trôi chảy tính đối với Matrix 1 vẫn có nhất định được ảnh hưởng đấy.
+
+ "Nếu có thể đem cái môn này mới ngôn ngữ chuyển hóa làm lập trình viên quen thuộc nhất ngôn ngữ thì tốt rồi!"
+
+ Dương Lâm nheo lại mắt, vuốt vuốt huyệt Thái Dương, đột nhiên. Hắn cảm giác đầu óc của mình linh quang lóe lên, một cái thần kỳ trí tưởng tượng đột nhiên ở trong đầu hắn hiện hình —— chính mình tại củ tâm Số 1 tầng dưới chót cơ cấu cùng với nó Compiler (trình biên dịch) trên cơ sở khai phát ra một cái ngôn ngữ Hán lập trình? !
+
+ Ý nghĩ này theo Dương Lâm trong đầu một xuất hiện. Tựu như là cỏ dại một dạng sinh trưởng tốt.
+
+ Nếu là cái nào máy vi tính hành nghề nhân sĩ nghe được Dương Lâm cái này nghĩ cách, khẳng định vẻ mặt khinh thường, cảm thấy cái này hoàn toàn là người thường lời nói.
+
+ Dù sao máy vi tính trụ cột là số nhị phân. Cao điện bình (mở điện), thấp điện bình (cắt điện) phân biệt đại biểu CPU mạch điện hai loại trạng thái.
+
+ Mà Software, lại chỉ có thể khống chế CPU Logic mạch điện hướng đi. Những..này mạch điện đều là cố hóa toán cộng mạch điện, phép nhân mạch điện, cũng không thể cải biến máy vi tính vận hành cơ bản nguyên lý.
+
+ Dương Lâm cho dù khai phát ra cái gọi là ngôn ngữ Hán lập trình, tối đa cũng tựu là như E ngôn ngữ như vậy. Đem if, or, printf những..này mấu chốt từ đổi thành nếu như, hoặc, phát ra, thuộc về cùng ngôn ngữ C cũng không có khác nhau.
+
+ Đương nhiên, Dương Lâm có thể không nghĩ như vậy!
+
+ Hắn đang dựa vào đúng là củ tâm Số 1 trong chỗ lắp đặt Compiler (trình biên dịch) rồi.
+
+ Như vậy Compiler (trình biên dịch) rốt cuộc là cái gì đâu này?
+
+ Đơn giản nói, Compiler (trình biên dịch) tựu là đem "Một loại ngôn ngữ (bình thường là cao cấp ngôn ngữ)" phiên dịch là "Một loại khác ngôn ngữ (bình thường vì cấp thấp ngôn ngữ)" chương trình.
+
+ Một cái hiện đại Compiler (trình biên dịch) công việc chủ yếu quá trình; Mã nguồn chương trình (source code) → tiền xử lý (preprocessor) → Compiler (trình biên dịch) (piler) → mục tiêu code (object code) → trình liên kết (Linker) → có thể chấp hành chương trình (executables).
+
+ Cao cấp máy vi tính ngôn ngữ dễ dàng cho người biên soạn, đọc trao đổi, giữ gìn.
+
+ Máy móc ngôn ngữ là máy vi tính có thể trực tiếp giải đọc, vận hành đấy.
+
+ Compiler (trình biên dịch) đem tổng hợp hoặc cao cấp máy vi tính ngôn ngữ nguyên chương trình (Source program) với tư cách đưa vào, phiên dịch thành mục tiêu ngôn ngữ (Target language) máy móc code đồng giá chương trình.
+
+ Source code (mã nguồn chương trình) bình thường là cao cấp ngôn ngữ (Highlevel language), như Pascal, C, C++, Java, Hán ngữ lập trình các loại hoặc hợp ngữ, mà mục tiêu thì là máy móc ngôn ngữ mục tiêu code (Object code), có khi cũng gọi máy móc code (Machine code).
+
+ Bởi vậy có thể tưởng tượng Compiler (trình biên dịch) tầm quan trọng rồi.
+
+ Nhìn xem Intel sẽ hiểu!
+
+ Trên giang hồ mỗi người đều biết, Intel không chỉ có một cái chính mình Compiler (trình biên dịch) hệ thống, hơn nữa tại tính nhắm vào ưu hóa trong phân chia Intel hệ và không phải Intel hệ, cũng nhằm vào nhà mình Processor (bộ vi xử lý) làm trọng điểm ưu hóa.
+
+ Cái này cũng làm cho năm 2008 thời điểm, nước Mỹ Liên Bang mậu dịch uỷ ban tại điều tra Intel lũng đoạn vụ án trong tựu lấy Compiler (trình biên dịch) ưu hóa với tư cách Intel không công bình cạnh tranh căn cứ chính xác theo.
+
+ Năm 2010, FTC cùng Intel đạt thành hoà giải, Intel hứa hẹn Compiler (trình biên dịch) không hề phân chia Intel cùng không phải Intel Processor (bộ vi xử lý), ưu hóa lúc đối xử như nhau, lúc này mới đã xong cái này cái cọc tiếp tục mấy năm lũng đoạn án.
+
+ Nhưng củ tâm Số 1 bên trên chỗ lắp đặt Compiler (trình biên dịch) cùng bình thường Compiler (trình biên dịch) hoàn toàn bất đồng.
+
+ Từ loại nào trình độ đã nói, tiểu M có thể biểu hiện ra kinh người như thế trí tuệ, MatrixOS chiếm 50% công lao, Mix tập lệnh chiếm 30% công lao, như vậy còn lại 20% đúng là Compiler (trình biên dịch) công lao.
+
+ Trên thực tế cái này Compiler (trình biên dịch) nguyên lý Dương Lâm đến nay không có làm hiểu, hắn chỉ là dựa theo chính mình trong não con số ma trận chuyển đổi nguyên lý trông mèo vẽ hổ làm như vậy một cái Compiler (trình biên dịch) đi ra, mà cái này Compiler (trình biên dịch) lớn nhất công năng, tựu là có mơ hồ phân biệt năng lực.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

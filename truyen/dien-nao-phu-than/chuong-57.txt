@@ -1,0 +1,65 @@
+Chương 57: Upload Software
+
+Bất quá thời gian ngắn trôi chảy thao tác cũng không có thể nói rõ vấn đề.
+
+ Kế tiếp thời gian, Dương Lâm đem lúc trước hắn mua sắm cái kia hơn mười khoản secondhand Android điện thoại toàn bộ lắp đặt lên 【 ma trận ưu hóa 】, sau đó dùng thời gian một tuần tiến hành kiểm tra.
+
+ Kết quả biểu hiện, 【 ma trận ưu hóa 】 Software đối với bất đồng nhãn hiệu bất đồng UI Android điện thoại đều bề ngoài hiện ra hài lòng thích ứng tính, trải qua cái này Software ưu hóa về sau, Android hệ thống Cache thủy chung có thể bảo trì trạng thái tốt nhất, vô luận là thẻ SD hay là điện thoại tích hợp lưu trữ, những cái..kia điện thoại APP sinh ra rác rưởi đều bị 【 ma trận ưu hóa 】 tự động thanh lý.
+
+ Đương nhiên, cái này Software lớn nhất cống hiến ở chỗ đối với Android hệ thống nhiều nhiệm vụ cơ chế cải tiến.
+
+ Tuy nhiên theo trên lý luận mà nói, Java là có thể tự động giết chết hậu trường APP thu về bộ nhớ đấy, nhưng trên thực tế Java máy ảo cũng không thể làm được theo dùng theo thu, nhiều khi, khi chúng ta đóng lại một cái Software khởi động mặt khác một cái lúc, cái kia một cái bị tắt Software cũng còn ở phía sau đài vận hành đấy, đây cũng là làm cho Android hệ thống bị đơ cái khác trọng yếu nguyên nhân.
+
+ 【 ma trận ưu hóa 】APP tắc thì giải quyết cái vấn đề khó khăn này, hơn nữa đem làm ngươi một lần nữa khởi động thời điểm, trừ phi một phần nhỏ ưu hóa làm được rất kém cỏi APP, nếu không dưới bình thường tình huống đều có thể bảo chứng phi thường trôi chảy tốc độ.
+
+ Hơn nữa 【 ma trận ưu hóa 】 lại để cho Android hệ thống tính ổn định cũng có đề cao mạnh, một tuần thời gian sử dụng xuống, có mấy đài trước đây thường xuyên sẽ không hiểu chết máy trí tuệ nhân tạo điện thoại, rõ ràng cũng giữ vững phi thường xuất sắc hệ thống tính ổn định.
+
+ Dương Lâm đem chúng cùng muội muội mới nhất Apple 5 làm sự so sánh, ngoại trừ Apple 5 màn hình hưởng ứng nhanh một chút như vậy, phương diện khác trên cơ bản không có bất kỳ khác nhau.
+
+ Bất quá màn hình hưởng ứng nhanh vấn đề này Dương Lâm cũng không giải quyết được, cái này chủ yếu cùng hai cái hệ thống ưu tiên cấp có quan hệ.
+
+ iOS đối với màn hình phản ứng ưu tiên cấp là cao nhất đấy, nó hưởng ứng trình tự theo thứ tự vi TouchMediaServiceCore cơ cấu.
+
+ Nói một cách khác đem làm người sử dụng chỉ cần chạm đến tiếp xúc màn hình về sau, hệ thống sẽ ưu tiên nhất đi xử lý màn hình biểu hiện thì ra là Touch cái này tầng cấp, sau đó mới là truyền thông (Media), phục vụ (Service) cùng với Core cơ cấu.
+
+ Mà Android hệ thống ưu tiên cấp hưởng ứng tầng cấp thì là ApplicationFrameworkLibraryKernal cơ cấu, cùng biểu hiện tương quan đồ hình hình vẽ xử lý cái này một bộ phận thuộc về Library, ngươi có thể chứng kiến đến vị thứ ba mới là nó, đem làm ngươi chạm đến màn hình về sau Android hệ thống đầu tiên sẽ kích hoạt ứng dụng dàn giáo, sau đó mới là màn hình cuối cùng là hạch tâm cơ cấu.
+
+ Hoàn thành việc này APP khảo thí công tác về sau, Dương Lâm bắt đầu đối với cái này Software tiến hành mã hóa.
+
+ Lúc này Dương Lâm không có giống lần trước như vậy sử dụng một cái hoàn toàn mới mã hóa phép tính, mà là chọn dùng so sánh lưu hành RSA mã hóa phép tính.
+
+ Đây là một loại vô cùng đơn giản không phải đối xứng mã hóa phép tính, chủ yếu căn cứ vào một cái thập phần đơn giản số luận sự thật; Đem hai cái đại tố mấy tương thừa lúc hết sức dễ dàng, nhưng là muốn đối với hắn tích số tiến hành thừa số phân giải lại cực kỳ khó khăn, bởi vậy có thể đem tích số công khai với tư cách mã hóa key. (phần này thì lên wiki mà đọc dịch hoài ko đc)
+
+ Tuy nhiên trước mắt theo phân bố thức tính toán cùng lượng tử máy vi tính lý luận phát triển, loại này phép tính bị phá giải khả năng cũng càng lúc càng lớn, nhưng Dương Lâm có lòng tin, trải qua ma trận hệ thống một lần nữa tính toán sau key, trừ phi máy vi tính kỹ thuật xuất hiện đột phá tính phát triển, nếu không tương lai mười năm nội ít tồn tại bị phá giải khả năng.
+
+ Cái này Software hắn chọn dùng hoàn toàn miễn phí sách lược, đến lúc đó cho dù dù thế nào hot, những crack đó đoàn đội cũng không có khả năng đem chủ ý đánh tới trên người của nó.
+
+ OK hết mã hóa về sau, còn lại công tác, đơn giản tựu là đã upload.
+
+ Trước mắt người sử dụng trong điện thoại di động APP chủ yếu đến từ hai loại con đường; Một loại là thông qua hàng lậu xoát tại ROM ở bên trong, một loại khác thì là theo App Market hạ đăng, kể cả Google chính thức App Market cùng trong nước kẻ thứ ba App Market.
+
+ Android điện thoại App Market cùng Apple AppStore không giống.
+
+ Tuy nhiên đồng dạng là App Market, Google Android hệ thống trong AndroidMarket bởi vì đủ loại nguyên nhân, ở trong nước một mực không cách nào trường kỳ ổn định vận tác, tăng thêm Android hệ thống khai mở nguyên đặc tính, do đó ở trong nước tạo ra được đại lượng kẻ thứ ba App Market, bằng vào thành thục vận tác hình thức, cùng với Android điện thoại càng ngày càng tăng ra hàng lượng, những..này kẻ thứ ba App Market đã nhanh chóng lớn mạnh lên.
+
+ Bởi vậy, Dương Lâm chỉ có thể lựa chọn mấy cái so sánh nổi danh kẻ thứ ba Android Market upload.
+
+ Năm 2012 tháng 12 ngày 9 tám giờ tối đúng, Dương Lâm chính thức đem 【 ma trận ưu hóa 】 upload đến Android Market, GoMarket, GFan, wandoujia, eoe market, mumayi market, AppChina các loại mấy cái trong nước cài đặt tỉ lệ khá lớn App Market bên trên. Ngoài ra, như ZTE, Hoa Vi, Coolpad, Lenovo cùng với Xiaomi, Meizu mấy nhà sản phẩm trong nước nhãn hiệu Android cửa hàng, cũng lựa chọn upload.
+
+ OK trong nước cửa hàng về sau, Dương Lâm lại đang Google chính thức cửa hàng TheGooglePlayStore, AppsFire, FDroid, Getjar, OperaBrowser, AppBrian, GoLauncherEx, Fetch, AmazonAppStore mấy nhà so sánh nổi danh nước ngoài Android cửa hàng cũng đã upload chính mình Anh văn bản tác phẩm.
+
+ Trong nước Android APP cửa hàng phần lớn cần xét duyệt, xét duyệt thời gian là hai đến ba ngày, nước ngoài tương đối tốc độ khá, như GooglePlay, bình thường chỉ cần mấy giờ là được rồi.
+
+ Đương nhiên, Dương Lâm nhất chú ý vẫn là 【 ma trận ưu hóa 】 tại GooglePlay cùng với Amazon bên trên biểu hiện. .
+
+ TheGooglePlayStore là phần đông Android App căn cứ, thật có thể nói là quần anh tập trung, cao thủ tụ tập, rực rỡ muôn màu, gọi người đáp ứng không xuể, 【 ma trận ưu hóa 】 có thể không đạt được Google chính thức tán thành, điểm này là Dương Lâm so sánh để ý đấy.
+
+ Mà Amazon ứng dụng cửa hàng một mực được xưng tốt nhất kẻ thứ ba cửa hàng, nó có một cái độc nhất vô nhị công năng, cái kia chính là kiểm tra hình thức, người sử dụng có thể không cần download, có thể trực tiếp tại ứng dụng trong cửa hàng tiến hành thể nghiệm.
+
+ Đây là một cái chính thức thực dụng công năng, đem làm ngươi lập lờ nước đôi thời điểm, kiểm tra hình thức sẽ nói cho ngươi biết cái gì mới là ngươi muốn đấy, ngươi có thể thông qua tự mình thể nghiệm đến quyết định phải chăng download.
+
+ Bởi vậy, Amazon đánh giá có thể cho thấy bình thường Android điện thoại người sử dụng đối với cái này Software thái độ.
+
+ Đem 【 ma trận ưu hóa 】 toàn bộ upload đến những..này Android cửa hàng sau đã là rạng sáng hai giờ, Dương Lâm trực tiếp ngã đầu ngủ say.
+
+ Chương trình ủng hộ thương hiệu Việt của Tàng Thư Viện

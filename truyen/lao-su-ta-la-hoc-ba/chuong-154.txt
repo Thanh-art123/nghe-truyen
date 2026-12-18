@@ -1,0 +1,171 @@
+Chương 154: Cố Luật thường ngày
+
+Một tuần sau.
+
+Cố Luật đã dần dần quen thuộc giáo sư đại học sinh hoạt tiết tấu.
+
+Sáng sớm sáu giờ rưỡi thức dậy, đi thao trường chạy bộ sáng sớm hai vòng, bảy giờ rưỡi nhà ăn ăn điểm tâm, tám giờ giờ học.
+
+Ngoại trừ thứ hai cho tới trưa tràn đầy giờ học ra.
+
+Cố Luật ở thứ ba thứ tư thứ năm đều là chỉ có 1 đường giảng bài.
+
+Thứ sáu chính là không có lớp.
+
+Sau khi tan lớp, Cố Luật chắc chắn sẽ trở về phòng làm việc.
+
+Soạn bài hoặc là điều nghiên cực nhỏ mô hình cương lĩnh thứ 2 vấn đề đến sáu giờ chiều nhiều chung.
+
+Sau đó ăn cơm tối xong, ở phòng làm việc đợi đến mười điểm trái phải cao ốc tắt đèn thời điểm.
+
+Cố Luật lại đi chạy trên sân kèm theo bóng đêm chạy hai vòng.
+
+Trở lại lầu trọ, ước chừng là mười giờ rưỡi tối trái phải.
+
+Sau khi rửa mặt, mười một giờ đúng lúc ngủ.
+
+Đương nhiên, thỉnh thoảng cũng có thức đêm tu tiên tình huống.
+
+Cố Luật biết rõ một cái khỏe mạnh thân thể tầm quan trọng.
+
+Đi qua thời gian một năm, bởi vì cao tam giáo sư an bài thật sự là quá mức khẩn trương, Cố Luật chẳng qua là thỉnh thoảng thời gian có rảnh rỗi thời điểm mới trở về đúc luyện thân thể.
+
+Nhưng vào đại học sau, thời gian rõ ràng rộng thùng thình rất nhiều.
+
+Cố Luật lại đem mỗi ngày chạy bộ sáng sớm đêm chạy thói quen nhặt lên.
+
+"Quả nhiên là biến hóa giả dối hả!" Trong thao trường, Cố Luật lau một cái mồ hôi trên trán.
+
+Trước hắn, mỗi ngày chạy cái ba bốn cây số, hoàn toàn không thành vấn đề.
+
+Nhưng bây giờ, mỗi ngày 1000m cũng đã thở hồng hộc, mệt không được.
+
+Cố Luật có muốn đi làm trương kiện thân tạp dự định, nhưng suy nghĩ một chút, coi như là làm mình cũng chưa chắc một năm sẽ đi vài chuyến, hay lại là thành thành thật thật rèn luyện chạy bộ tương đối thích hợp.
+
+Vừa khỏe mạnh, lại bảo vệ môi trường, hơn nữa còn không lãng phí tiền.
+
+Thật là hoàn mỹ!
+
+Một cái khác, chính là cực nhỏ mô hình cương lĩnh thứ 2 vấn đề nghiên cứu, như cũ ở tiến hành đâu vào đấy đến.
+
+Bất quá, có thể hay không tại nhiệm vụ thời hạn bên trong đem giải quyết, Cố Luật hiện nay trong lòng vẫn là không có chắc.
+
+Dù sao, đây chính là cực nhỏ mô hình cương lĩnh thứ 2 vấn đề, một tòa tương đối nguy nga đỉnh núi, Cố Luật muốn vượt qua, độ khó cũng không nhỏ.
+
+. . .
+
+"Hôm nay chúng ta tới nói hàm số cực hạn cùng với ngay cả tiếp theo tính."
+
+Chu cho tới trưa một, hai tiết số trong lớp, Cố Luật trạm đang bục giảng bên trên, bắt đầu chương mới giảng bài.
+
+"Ở trên cao một tiết giờ học, chúng ta thảo luận hàng ngũ cực hạn, này tiết khóa, chúng ta mang tiến một bước luận thuật hàm số cực hạn."
+
+"Chúng ta nếu như đem hàng ngũ nhìn thành là định nghĩa ở N trúng hàm số, thì tại hàng ngũ cực hạn bên trong, tự lượng biến đổi chỉ có một loại biến hóa trạng thái. Mà ở hàm số cực hạn trúng tự lượng biến đổi lại có sáu loại biến hóa bất đồng trạng thái, điều này sẽ đưa đến hàm số cực hạn định nghĩa có đủ loại bất đồng hình thức. Một chương này tiết, chúng ta chủ yếu là lấy tự lượng biến đổi xu hướng Vu mỗ đưa một cái định điểm là quy phạm tới luận thuật hàm số cực hạn định nghĩa cùng tính chất."
+
+"Các ngươi nhìn tấm bảng đen. . ."
+
+Cố Luật xoay người, cầm lên phấn viết vừa viết bên nói, "Cử một lớn nhất ví dụ đơn giản, chúng ta muốn nghiên cứu hàm số y=x sin(1/x ) ở x=0 phụ cận biến hóa tình huống, nhưng chúng ta phát hiện sin 1/x ở điểm x=0 lân khu vực bên trong là lên xuống không chừng, nhưng khi x gần như 0 lúc, bởi vì |y0|=|x sin(1/x )|≤ |x|, y cũng theo đó cùng 0 đến gần vô hạn. Nếu như vậy, chúng ta liền có thể dẫn nhập hàm số cực hạn định nghĩa."
+
+Cố Luật nói xong đoạn này nội dung, mới vừa xoay người trước mặt đồng học mọi người.
+
+Liền phát hiện, ở hàng sau một vị trí, một cái đầu nhỏ bị điện thoại di động cản được.
+
+Trên điện thoại di động máy thu hình, chính đối mặt Cố Luật.
+
+Bên trong phòng học không khí quỷ dị trở nên an tĩnh lại.
+
+Rắc rắc, rắc rắc!
+
+Điện thoại di động phía sau đạo thân ảnh kia điên cuồng thời điểm quay chụp kiện thanh âm của rõ ràng trong phòng học rõ ràng vang vọng.
+
+Cố Luật dựa vào đang bàn giáo viên bên trên, cười tủm tỉm nhìn hàng sau phương hướng, "Bạch Dao đồng học, làm gì chứ?"
+
+Bị điểm tên Bạch Dao đồng học đột nhiên sửng sốt một chút.
+
+Tiếp lấy để điện thoại di động xuống, sắc mặt quẫn bách.
+
+Bạch Dao bộ dáng bây giờ, liền là một bộ chụp lén bị phát hiện quẫn bách bộ dáng.
+
+"Ta, ta ở chụp lão sư ngài viết bảng. . ." Bạch Dao vừa mới bắt đầu hay yếu yếu giọng của, tiếp lấy tráng lên lá gan, ngẩng đầu, con mắt lớn không chớp lấy một cái nhìn chằm chằm Cố Luật.
+
+"Viết bảng?" Cố Luật nghiêng đầu nhìn một chút trên bảng đen, hắn mới vừa rồi viết xuống nội dung.
+
+Hoàn toàn là cơ sở trong cơ sở, đơn giản nhất bất quá kiến thức.
+
+Tùy tiện níu qua một học sinh trung học, đều có thể dễ dàng hiểu đi.
+
+Đối với một cái Yến đại học sinh mà nói, như vậy kiến thức còn cần yếu phách hạ lai trí nhớ lời nói, vậy thì đúng là thật là quá đáng.
+
+Mặc dù Bạch Dao cho ra lý do rất kéo, Cố Luật cũng không có lại tiếp tục tra cứu.
+
+"Chúng ta tiếp tục nói. . ."
+
+Nửa giờ trôi qua, bốn khối tấm bảng đen đã bị Cố Luật dùng đủ loại công thức điền tràn đầy.
+
+Cân nhắc ứng lớp một các bạn học bởi vì cẩn tuân Cố Luật dạy bảo, trước thời hạn làm giờ học trước chuẩn bị bài, cho nên cũng có thể miễn cưỡng đuổi theo Cố Luật tiết tấu.
+
+Có mấy vị bạn học, thậm chí còn có dư lực.
+
+Tất Tề đồng học trên bàn bày hai quyển sách.
+
+Một quyển là « số học phân tích » , một quyển khác chính là « số học thiết lập mô hình giản lược giáo trình » .
+
+Tất Tề ở một lòng lưỡng dụng.
+
+Ở Cố Luật giảng thuật nội dung là hắn đã sớm hiểu thấu triệt kiến thức lúc, liền đem sự chú ý đặt ở quyển kia thiết lập mô hình giáo trình trong sách.
+
+Cố Luật cho ra Tất Tề đệ nhất đợt điều trị năm bản sách.
+
+Cuốn thứ nhất « xác suất bàn về cùng cân nhắc lý thống kê » Tất Tề đã dùng thời gian một tuần bạo nổ gan gặm xong.
+
+Cuốn thứ hai « số học thiết lập mô hình giản lược giáo trình » , lại được xưng là số học thiết lập mô hình nhập môn sách quyển sách này, Tất Tề gặm không sai biệt lắm có một nửa.
+
+Bên kia, Bạch Dao đồng học thừa dịp nghe giảng bài kẻ hở, còn có thể có thời gian len lén chụp mấy tờ Cố Luật đẹp trai ảnh, sau đó mỹ tư tư cười, gìn giữ đến một cái tư mật tương sách bên trong.
+
+Tương sách tên gọi tựu kêu là —— ta cùng lão sư chuyện xưa không thể nói.
+
+". . . Liên quan tới hàng ngũ cực hạn một khối này, các ngươi lý giải có thể có chút khó khăn, cho các ngươi hai phút, tiêu hóa xuống."
+
+Nói xong lời này, Cố Luật bưng lên nói trên bàn ly thủy tinh, uống một hớp trơn cổ cây kim ngân trà.
+
+Mà các bạn học cũng rối rít lấy điện thoại di động ra bình bản, đem Cố Luật viết bảng vỗ xuống tới.
+
+Để với làm đường không hiểu được, ở lại giờ học hạ mãn tràn đầy suy nghĩ.
+
+Cố Luật liếc mắt một cái dưới giảng đài mặt, gặp một cái tay nhỏ giơ lên.
+
+"Bạch Dao đồng học, lại có việc?" Cố Luật thiêu thiêu mi.
+
+"Lão sư, ngươi ngăn trở tấm bảng đen rồi, có thể hay không hướng đứng bên cạnh trạm." Bạch Dao giọng yếu ớt.
+
+"Ây. . . Được rồi." Cố Luật hướng đến gần cửa cửa sổ phương hướng dời một chút.
+
+Bạch Dao hai mắt tỏa sáng, lấy điện thoại di động ra, máy thu hình hướng về phía Cố Luật, trực tiếp tới một cái ngũ liên chụp.
+
+Vị trí này, quả nhiên ánh sáng tốt nhất!
+
+Ánh sáng nhàn nhạt xuyên thấu qua cửa sổ thủy tinh đánh vào Cố Luật gò má bên trên, mang Cố Luật kia góc cạnh rõ ràng gương mặt đường ranh buộc vòng quanh tới.
+
+Trở về lại PS xuống.
+
+Dùng để khi tay máy vách giấy, lại cũng hoàn mỹ bất quá.
+
+Cố Luật đứng ở bên cửa sổ, tầm mắt trong phòng học đảo mắt nhìn một vòng, cuối cùng rơi vào Bạch Dao trên người.
+
+Tiếp lấy phát hiện, Bạch Dao điện thoại di động máy thu hình là đối với mình.
+
+Cái quái gì vậy nói xong đánh nhịp sách đây!
+
+Hắn bây giờ chỗ đứng, có thể cách tấm bảng đen có một khoảng cách.
+
+"Ho khan một cái." Cố Luật ho khan nhiều lời một tiếng, cảnh cáo Bạch Dao không nên quá trắng trợn.
+
+Bạch Dao co rút rụt cổ, điện thoại di động dời một chút góc độ, ken két két nghiêm túc chụp lên viết bảng.
+
+. . .
+
+Số giờ học tan lớp.
+
+Cố Luật đi ra giờ học phòng học, lưu lại đầy phòng học nghe giảng nghe hoa mắt chóng mặt các bạn học.
+
+Cửa, Cố Luật mới từ trong túi lấy điện thoại di động ra, chuẩn bị nhìn một chút khi đi học có liên lạc hay không hắn, liền nhận được Tô Tịch.
