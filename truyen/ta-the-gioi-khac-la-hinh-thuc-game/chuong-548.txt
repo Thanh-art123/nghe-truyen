@@ -1,0 +1,217 @@
+Chương 546: Cơ sở kiến trúc
+
+Chương 546; Cơ sở kiến trúc
+
+Lãnh địa xác nhận, cùng giao diện thuộc tính xuất hiện, cũng không phải là mang ý nghĩa kỹ năng diễn hóa kết thúc. 
+
+Lâm Phong tại giới diện này trên hướng xuống kéo một phát. 
+
+Đến tiếp sau mặt khác cơ sở kiến trúc kiến tạo liệt biểu liền nổi lên, nội dung bao hàm kiến trúc tên, kiến tạo tốn hao cùng đơn giản công năng; 
+
+【 Thôn Trang Quảng Trường 】
+
+Kiến tạo tốn hao; 200 vật liệu gỗ, 100 vật liệu đá 
+
+Công năng; Triệu tập lĩnh dân, huấn luyện lĩnh dân là nông dân, tồn trữ tài nguyên. 
+
+【 Trụ Phòng 】
+
+Kiến tạo tốn hao; 50 vật liệu gỗ, 10 vật liệu đá 
+
+Công năng; Cung cấp trụ sở. 
+
+【 Giếng Nước 】
+
+Kiến tạo tốn hao; 10 vật liệu gỗ, 30 vật liệu đá 
+
+Công năng; Cung cấp nguồn nước. 
+
+【 Nông Điền 】
+
+Kiến tạo tốn hao; 60 vật liệu gỗ 
+
+Công năng; Lĩnh dân có thể ở đây trồng trọt lấy thu hoạch được đồ ăn. 
+
+【 Binh Doanh 】
+
+Kiến tạo tốn hao; 175 vật liệu gỗ, 70 vật liệu đá, 30 kim loại 
+
+Công năng; Huấn luyện lĩnh dân là bộ binh đơn vị. 
+
+【 Sân Bắn Tên 】
+
+Kiến tạo tốn hao; 200 vật liệu gỗ, 50 kim tệ 
+
+Công năng; Huấn luyện lĩnh dân là viễn trình đơn vị. 
+
+【 Chuồng Ngựa 】
+
+Kiến tạo tốn hao; 250 vật liệu gỗ, 100 kim tệ 
+
+Công năng; Huấn luyện lĩnh dân là kỵ binh đơn vị. 
+
+【 Tiệm Thợ Rèn 】
+
+Kiến tạo tốn hao; 200 vật liệu gỗ, 30 kim tệ 
+
+Công năng; Chế tạo công cụ. 
+
+【 Bãi Gỗ 】
+
+Kiến tạo tốn hao; 200 vật liệu gỗ, 20 vật liệu đá 
+
+Công năng; Huấn luyện lĩnh dân là thợ đốn củi, đề cao đốn củi hiệu suất. 
+
+【 Tường Vây 】
+
+Kiến tạo tốn hao; 50 vật liệu đá 
+
+Công năng; Phòng ngự kiến trúc.... 
+
+Lâm Phong theo thứ tự nhìn xuống. 
+
+Dù sao 【 Chiến Lược Module 】 chỉ là sơ cấp module, ban đầu cung cấp công trình kiến trúc cũng tương đối bình thường, có loại phi thường đơn sơ đã thị cảm. 
+
+“Cấp một kỹ năng, chỉ có loại hiệu quả này, cũng là hợp lý.”
+
+Lâm Phong nghĩ nghĩ, hắn đem bảng số liệu lật đến phía trên, lại kéo ra tài nguyên một cột. 
+
+Trừ khoáng vật, năng lượng cùng đồ ăn cái này ba cái đầu to bên ngoài. 
+
+Phía sau còn có kim tệ, vật liệu gỗ, hàng xa xỉ một loại cụ thể tài nguyên. Bởi vì hiện thực tính chất phức tạp, nơi này tài nguyên thống kê, khẳng định không có cách nào làm đến trong trò chơi một dạng đơn giản. 
+
+“Đã như vậy, như vậy chuyển đổi tỉ lệ đâu?”
+
+Lâm Phong theo trong bọc hành lý móc ra hắn dự trữ vật liệu gỗ, những vật liệu gỗ này hắn dùng để bình thường kiến tạo phòng ốc, chế tác một tràng dân cư cũng có còn thừa. 
+
+Bất quá đem vật liệu gỗ toàn bộ lấy ra về sau. 
+
+Lâm Phong quay đầu nhìn lại, trên bảng số liệu, vừa mới đạt tới 90 đơn vị. 
+
+Mà lại muốn để lãnh địa cư dân, cũng có thể tại quy tắc trò chơi bên trong sử dụng những tài nguyên này, nhất định phải kiến tạo 【 Thôn Trang Quảng Trường 】 hoặc là 【 Thương Khố 】 đem tài nguyên chứa đựng đi vào mới được. 
+
+“Sơ kỳ lời nói, cũng chỉ có thể nhân lực vận chuyển tài liệu.”
+
+“Tất cả phát triển đều muốn từng bước một đến a.”
+
+Lâm Phong sửa sang lấy tiếp xuống kiến thiết quy hoạch. 
+
+Đúng lúc này. 
+
+Thiết Ngọc từ trong đám người chạy ra. 
+
+Trong miệng hắn một mực lẩm bẩm cái gì, phảng phất sợ mình quên mất lời kế tiếp; 
+
+“Lâm Phong đại nhân, mọi người đã bắt đầu thanh lý phế tích .”
+
+“Bất quá Hammer ông ngoại để cho ta tới hỏi ngài. Hắn nguyên thoại là “dùng loại này công cụ thanh lý phế tích, tốc độ quá nhanh, mọi người chỉ sợ rất nhanh liền có thể đem việc để hoạt động xong, sau đó nên làm cái gì?””
+
+Lâm Phong cùng Thiết Ngọc đối thoại, bên cạnh hôn mê Vivian cũng chậm rãi mở hai mắt ra. 
+
+Đứa nhỏ này đối với nguyên chất năng lực thích ứng rất mạnh. 
+
+Tiếp nhận 【 Nguyên Chất Thụ Chi 】 cứu hộ đằng sau, giờ phút này đã bắt đầu thoát ly trạng thái hư nhược, thậm chí có thể tự mình đứng dậy; 
+
+“Lâm Phong tiên sinh, ba ba, bọn hắn...”
+
+Lâm Phong nhìn thấy Vivian hốt hoảng ánh mắt, nhưng hắn không có ý định lừa gạt vị này trưởng thành sớm hài tử; 
+
+“Vivian, doanh địa người đã bị cướp đoạt đi thật lâu, hiện tại đuổi theo chỉ sợ không còn kịp rồi. Cho nên ta hiện tại ý nghĩ, là trước tiên đem trong doanh địa bộ vững chắc xuống, một lần nữa kiến tạo một mảnh có thể làm cho mọi người an tâm gia viên.” 
+
+“...”
+
+Vivian ánh mắt ảm đạm. 
+
+Nhưng nàng chung quy là hoang thổ trên sinh trưởng hài tử, rất nhanh liền khống chế lại cảm xúc, hỏi thăm về vừa rồi tỉnh lại lúc nghe được nội dung; 
+
+“Ta nghe các ngươi nói, hiện tại là chuẩn bị trùng kiến doanh địa sao?”
+
+Vivian trong ánh mắt, có một loại muốn vì thế chia sẻ lực lượng khát vọng. 
+
+Nhưng Lâm Phong nhưng không có nghiền ép nhi đồng sức lao động ý nghĩ, hắn nhẹ nhàng vuốt vuốt Vivian tóc vàng; 
+
+“Ngươi có thể tiếp tục nghỉ ngơi, chúng ta...”
+
+Nhìn thấy Lâm Phong muốn cự tuyệt chính mình, Vivian trực tiếp đoạt đáp; 
+
+“Phụ thân xử lý doanh địa công việc thời điểm, ta thường xuyên sẽ ở bên cạnh quan sát!”
+
+“Đối với phụ cận xung quanh tình huống —— hiện tại toàn bộ doanh địa, hẳn là cũng không có người so ta rõ ràng hơn!”
+
+“...”
+
+Lâm Phong thuyết phục im bặt mà dừng. 
+
+Hắn địa đồ kỹ năng ngược lại là có thể trinh sát địa hình. 
+
+Nhưng trở ngại nguyên chất tiêu hao vấn đề, phạm vi cực lớn trinh sát, như cũ chỉ là hy vọng xa vời. 
+
+Mà tại doanh địa kiến thiết sơ kỳ. 
+
+Địa hình tình báo, tuyệt đối là đứng hàng đầu tình báo trọng yếu. 
+
+Lâm Phong không có tiếp tục già mồm; 
+
+“Thiết Ngọc, đem Hammer cũng kêu đến, chúng ta cùng một chỗ thảo luận tiếp xuống phát triển kế hoạch.”
+
+Thiết Ngọc lập tức lên đường, Hammer tự nhiên rất nhanh liền đến. 
+
+4 cá nhân ngay tại mới xây thành thị chính trung tâm, thảo luận lên tiếp xuống thành trấn kiến tạo kế hoạch. 
+
+Hết thảy kiến thiết, đều không thể rời bỏ tài nguyên. 
+
+Huấn luyện binh sĩ kiến trúc, Lâm Phong ngược lại không gấp lấy kiến tạo, trên võ lực hắn hẳn là có thể ứng phó cục diện. 
+
+Nhưng 【 Thôn Trang Quảng Trường 】 【 Giếng Nước 】 【 Nông Điền 】 【 Bãi Gỗ 】... 
+
+Loại này sinh sản tài nguyên, hoặc là quản lý thành trấn tất yếu kiến trúc, nhất định phải bằng nhanh nhất tốc độ tiến hành kiến tạo. 
+
+Thứ yếu, còn có thức ăn vấn đề. 
+
+Lâm Phong có thể xin mời cái này chừng trăm người ăn một bữa, nhưng không có khả năng mỗi ngày cứ như vậy ăn hết. 
+
+Hắn vật tư, chỉ là vì chính mình lữ hành chuẩn bị. 
+
+Khó mà ứng đối trăm người quy mô tiêu hao lớn như vậy. 
+
+Lâm Phong lựa chọn ưu tiên giải quyết ăn cơm no vấn đề, thế là hắn nhìn về phía Vivian; 
+
+“Vivian, Yarrow doanh địa trước đó nơi cung cấp thức ăn, đều là giải quyết như thế nào ?”
+
+Vivian lập tức trả lời; 
+
+“Đi săn cùng trồng trọt!”
+
+“Lục đầm lầy người lúc đến, trọng điểm ở chỗ tập kích, che giấu kho lương hẳn là còn có thể ứng phó một đoạn thời gian.”
+
+Nghe đến đó, Lâm Phong khẽ gật đầu, nói ra hiện tại kiến thiết nhu cầu; 
+
+“Ta Giác tỉnh giả kỹ nghệ, có thể tại thành trấn kiến thiết bên trong phát huy ra rất không tệ hiệu quả, bất quá đối với ứng bình thường tài nguyên không có khả năng giảm miễn. Căn cứ chúng ta hiện tại tình huống cụ thể, đầu tiên chính là đầu gỗ cùng vật liệu đá thu hoạch.”
+
+Hammer lập tức trở về nói; 
+
+“Đại nhân, tảng đá tại đất hoang rất dễ tìm, để mọi người tùy tiện thu thập, rất nhanh liền có thể được đến không ít. Nhưng ngươi nói đầu gỗ... Bụi cây có thể chứ?”
+
+Vivian nói bổ sung; 
+
+“Lùm cây lời nói, dọc theo lan trên sông du tẩu đi qua, có một mảnh lùm cây. Nếu như chỉ là cung ứng sinh hoạt giữ ấm, trong thời gian ngắn không thành vấn đề.”
+
+Lâm Phong khẽ lắc đầu; 
+
+“Lùm cây chỉ sợ không đủ, ta cần chính là lấy từ cây cối đại lượng vật liệu gỗ, nó quan hệ đến chúng ta sau đó kiến tạo doanh địa trọng điểm.”
+
+“...”
+
+Lâm Phong nói đến đây, lập tức dẫn tới một mảnh trầm mặc. 
+
+Hammer cùng tiểu Vivian hai mặt nhìn nhau, Thiết Ngọc thì tại bên cạnh chất phác địa gãi gãi mũi. 
+
+Sau đó, mới từ tuổi lớn hơn Hammer mở miệng; 
+
+“Lâm Phong đại nhân, cái này hoang thổ phía trên, nhiều lắm là có chút bụi cây. Về phần ngài muốn loại kia, đã thành tài gỗ tốt đầu...”
+
+Hammer khẽ lắc đầu; 
+
+“Ngươi mở miệng như vậy, thật đúng là làm khó thế giới này .”
+
+(Tấu chương xong)
