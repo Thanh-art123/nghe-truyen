@@ -1,0 +1,263 @@
+Chương 18: Tư liệu
+
+"Terminator T750 ( cơ bản hình )
+
+ 
+
+ Cơ bản tham số
+
+ 
+
+ Thân cao; 184 cm
+
+ 
+
+ Thể trọng; 200 kg
+
+ 
+
+ Lực lượng; 20 điểm
+
+ 
+
+ Nhanh nhẹn; 10 điểm
+
+ 
+
+ Trí tuệ; 5 điểm
+
+ 
+
+ Tinh thần; 0 điểm
+
+ 
+
+ Mị lực; 3 điểm
+
+ 
+
+ Thể lực; 10 điểm
+
+ 
+
+ Cảm giác; 0 điểm
+
+ 
+
+ Nguồn năng lượng ủng hộ hệ thống; pin phân hạch Silicon Mangan
+
+ 
+
+ Thời gian chờ; mười năm
+
+ 
+
+ Nhưng tiếp tục thời gian chiến đấu; một năm ( thông thường chiến đấu )
+
+ 
+
+ Nhưng tiếp tục thời gian chiến đấu; bốn mươi ngày ( kịch liệt chiến đấu )
+
+ 
+
+ Cao nhất tốc độ chạy trốn ( đất liền ); 60 km / tiếng đồng hồ.
+
+ 
+
+ Cao nhất tiến lên tốc độ ( dưới nước ); 28 km / tiếng đồng hồ.
+
+ 
+
+ Bộc phát nhảy lên khoảng cách; 7 mét ( có chạy lấy đà )
+
+ 
+
+ Bộc phát nhảy lên khoảng cách; 4 mét ( không lấy đà )
+
+ 
+
+ Động lực; 520 mã lực
+
+ 
+
+ Tiêu chuẩn cơ bản HP; 1200 điểm
+
+ 
+
+ Thiên phú năng lực; sắt thép, đối với bất cứ thương tổn gì cùng có được 10% kháng tính.
+
+ 
+
+ Thiên phú năng lực; bọc thép, sử tánh mạng giá trị thêm vào gia tăng 400 điểm.
+
+ 
+
+ Vũ khí tham số (T750 CPU lập tức khả năng tính toán ủng hộ có hạn, chỉ có thể lựa chọn dưới đây một loại hệ thống vũ khí gia tăng )
+
+ 
+
+ Vũ khí; hợp kim xương bọc thép ( đã gia tăng )
+
+ 
+
+ Vũ khí; thuẫn phòng ngự hợp kim thép ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; súng trường Plasma Niken ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; súng ngắn tia laser ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; súng tự động áp mạch xung Xenon ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; pháo năng lượng 105MM ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; lựu đạn nhảy M16 ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Vũ khí; hệ thống hấp phụ từ lực RT422 ( đã vượt qua khả năng tính toán hạn chế vô pháp gia tăng )
+
+ 
+
+ Phòng hộ năng lực; (T750 nguồn năng lượng hệ thống lập tức phát ra ủng hộ có hạn, chỉ có thể lựa chọn dưới đây hạng nhất hộ giáp gia tăng trang )
+
+ 
+
+ Hộ giáp; giáp toàn thân hợp kim hạng nặng ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Hiệu quả; tốc độ di động giảm xuống 33%, năng lượng tiêu hao gia tăng 300%, đối với các loại thương tổn đều nhưng hấp thu 45%
+
+ 
+
+ Hộ giáp; lớp da biểu bì Ammonia Hydroxyl ( đã gia tăng )
+
+ 
+
+ Hiệu quả; nhưng hấp thu 15% sở hữu thương hại, gia tăng bản hộ giáp về sau vô pháp gia tăng mặt khác loại hộ giáp, gia tăng sau chỉ có thể ủng hộ chiến đấu chương trình; cận thân đánh tay đôi vật lộn thuật nắm giữ
+
+ 
+
+ Hộ giáp; đặc điểm "Người bảo vệ" nhân công làn da ( không gia tăng, năng lượng ủng hộ độ cứng tràn ra )
+
+ 
+
+ Hiệu quả; nhưng hấp thu viễn trình thương tổn 50%, đối với cận chiến thương tổn không hấp thu năng lực, gia tăng bản hộ giáp sau vô pháp gia tăng mặt khác hộ giáp, gia tăng sau chỉ có thể ủng hộ chiến đấu chương trình; nhẹ hình hỏa dược vũ khí tinh thông.
+
+ 
+
+ Phụ thuộc thiết bị
+
+ 
+
+ Máy dò nhiệt loại hình đơn giản ( đã gia tăng, có đủ mắt nhìn được trong bóng tối hiệu quả )
+
+ 
+
+ Hệ thống hướng dẫn định vị vệ tinh ( đã gia tăng, khuyết thiếu tương quan ủng hộ vô pháp sử dụng )
+
+ 
+
+ Máy dò xét vũ khí hạng nhẹ ( đã gia tăng, nhưng tìm tòi chung quanh 200m trong nhẹ hình vũ khí đạn dược )
+
+ 
+
+ Gói thiết bị dữ liệu tự động ( vô pháp thông qua thời không thủy triều, không gia tăng )
+
+ 
+
+ Chiến đấu chương trình; (T750 nội hạch chip tính toán theo công thức dung tích có hạn, chỉ có thể lựa chọn dưới đây hạng nhất chiến đấu chương trình gia tăng )
+
+ 
+
+ Cận thân vật lộn thuật nắm giữ ( đã gia tăng )
+
+ 
+
+ Năng lượng vũ khí nắm giữ ( không gia tăng, chip nhưng ủng hộ dung lượng chưa đủ )
+
+ 
+
+ Vũ khí hỏa dược loại nhẹ ( súng ngắn / súng tự động loại ) tinh thông ( không gia tăng, chip nhưng ủng hộ dung lượng chưa đủ )
+
+ 
+
+ Chiến trường vùi thiết địa lôi nắm giữ ( không gia tăng, chip nhưng ủng hộ dung lượng chưa đủ )
+
+ 
+
+ Máy móc giữ gìn kỹ thuật nắm giữ ( không gia tăng, chip nhưng ủng hộ dung lượng chưa đủ )
+
+ 
+
+ Máy mô phỏng âm thanh ( không gia tăng, bản loại Terminator vô pháp ủng hộ bản công năng )."
+
+ 
+
+ Nhìn xem cái này T750 loại kỹ càng tư liệu, Phương Sâm Nham phát giác nguyên lai cái gọi là T750 Terminator trên thực tế chỉ là một loại phương diện gọi chung.
+
+ 
+
+ Thật giống như trong ôtô Dongfeng, Mercedes, BMW loại này, căn cứ hắn gia tăng trang vũ khí mô hình khối, phụ thuộc thiết bị, còn có chiến đấu chương trình. Có thể đem chi chia làm cận chiến loại, viễn trình chiến đấu loại, bạo phá loại, bảo hành sửa chữa loại bốn loại. Mà Phương Sâm Nham gặp được, hiển nhiên lại là cận chiến loại T750 hình Terminator, gia tăng chiến đấu chương trình chính là cận thân vật lộn. Cái này cũng có thể thuận lý thành chương giải thích người này vì cái gì không sử dụng súng ống để đối phó Phương Sâm Nham bởi vì nó không có gia tăng sử dụng tương quan hỏa dược vũ khí nắm giữ chương trình, cho dù sử dụng chỉ sợ hiệu quả cũng phải cực kém.
+
+ 
+
+ "Như vậy. . . ." Phương Sâm Nham đen đặc hai hàng lông mày ra khỏi vỏ cũng tựa như nhảy lên. Hắn bỗng nhiên nghĩ tới một sự kiện. Cái kia là lúc trước được nhìn thấy mặt khác tên kia Terminator T750. Nó thương pháp như thế tinh xảo, rất thuận lý thành chương có thể suy đoán ra nó gia tăng trang chiến đấu chương trình chính là nhẹ hình hỏa dược vũ khí tinh thông. Mà trước kia người này T750 Terminator thừa nhận rồi bộ đội biệt động Delta bắn một lượt cũng giống như không có gì đáng ngại, như vậy mặc trên người khôi giáp hơn phân nửa chính là điểm đối với điểm "Người bảo vệ" nhân công làn da! Điều này cũng làm cho ý nghĩa nó đối với Phương Sâm Nham uy hiếp chính là trên phạm vi lớn giảm xuống, mà Phương Sâm Nham một khi cận thân, nhưng có thể đem không có gia tăng cận chiến năng lực nó ăn đến sít sao!
+
+ 
+
+ Phương Sâm Nham cũng phải quyết đoán loại người, bởi vì cái gọi là biết mình biết người trăm trận trăm thắng, gặp loại chuyện tốt này, chính là đuổi hắn cũng đuổi không đi. Đem rời đi ý niệm trong đầu triệt để bỏ qua, toàn tâm mưu đồ bắt đầu. Lúc này hắn duy nhất băn khoăn chính là; người này Terminator T750 chỉ sợ cũng gia tăng trang bị máy dò xét vũ khí hạng nhẹ, có thể tìm thấy được chung quanh 200m trong nhẹ hình vũ khí đạn dược, một khi bị người này tìm đến Desert Eagle, M500 loại này đại uy lực súng ngắn hơn nữa trang bị sử dụng mà nói như vậy cũng phải thập phần khó giải quyết.
+
+ 
+
+ Bất quá lấy việc đều hay là muốn giảng một cái xác suất vấn đề, kề bên này chính là Los Angeles thành phố Bắc khu, cũng được xưng là khu nhà giàu, vô luận là trị an có lẽ hay là ở lại hoàn cảnh đều là ngay ngắn rõ ràng, phạm tội suất lĩnh cũng so nam khu người da đen tụ cư ít nhất phải giảm xuống 20%. Nước Mỹ là cho phép tư nhân có được súng ống, cư ở người ở chỗ này muốn nói không có súng ống cái kia là không thể nào, nhưng ở pháp luật hoàn thiện cùng cả thể trong hoàn cảnh, có được cái loại nầy cường đại sát thương năng lực nhẹ hình vũ khí đạn dược cư dân chỉ sợ cũng rải rác không có mấy. Huống chi còn có những cảnh sát kia cùng bộ đội biệt động Delta ở phía trước cho rằng pháo hôi tiêu hao Terminator đạn dược? Đây cũng là Phương Sâm Nham quyết định muốn chuyến lúc này đây vũng nước đục nguyên nhân chủ yếu!
+
+ 
+
+ Trải qua như vậy trong chốc lát nghỉ ngơi cùng đơn giản trị liệu về sau, Phương Sâm Nham trạng thái cũng khôi phục đến toàn thịnh thời kỳ tám phần tả hữu. Có thể có tốt như vậy khôi phục hiệu quả, đến một lần cùng Phương Sâm Nham bản thân hài lòng thể chất có quan hệ, thứ hai thì là hắn đã bị đều là da thịt trầy da, người chỗ đã bị thương thế nặng, như vậy trái lại cũng sẽ ảnh hưởng với bản thân cơ thể khôi phục năng lực. Đơn cử rất đơn giản ví dụ mà nói, nếu là Phương Sâm Nham trước đây trước đối chiến chính giữa nhận lấy gãy xương đợi thương thế, như vậy ít nhất khôi phục thời gian đều vượt qua một giờ.
+
+ 
+
+ Phương Sâm Nham ở mấy phút đồng hồ trước kia còn nghe được xa xa truyền đến tiếng súng cùng tiếng nổ mạnh, cái này đầy đủ nói rõ áp chế tên kia Terminator T750 chiến đấu còn chưa kết thúc. Hắn tùy ý ở bên cạnh trong tủ quần áo tìm hai kiện y phục mặc lên, liền đi ra ngoài cỡi mô tô hướng về tiếng súng truyền đến địa phương mau chóng đuổi theo.
+
+ 
+
+ Tại khoảng cách hai ba cây số bên ngoài địa phương, Phương Sâm Nham liền rất xa thấy được một đám một đám hoảng sợ thị dân kêu khóc qua chạy, có còn ăn mặc trái tim Braáo ngực quần cộc, đương nhiên còn có Los Angeles cảnh sát thiết trí chặn đường trạm kiểm soát. Loại này trạm kiểm soát hiệu quả chủ yếu là đối ngoại chặn đường, tránh cho có người ngộ nhập, đơn giản mà nói chính là hứa ra không cho phép nhập, Phương Sâm Nham nếu là cứng rắn xông cũng không có vấn đề gì, nhưng cái này tất nhiên không thể tránh né muốn cùng cảnh sát xung đột cũng may Phương Sâm Nham đối với loại tình huống này sớm có đối sách, hắn tại chỗ rất xa đã đi xuống xe, sau đó mang lên kính râm vội vã chạy trốn hướng về phía đồn biên phòng, hai tay trên không trung mãnh liệt vung vẩy, đồng thời trong miệng kêu to
+
+ 
+
+ "OH, NO, các ngươi đám này con chó đẻ, nhanh lên thả ta đi qua, ta đáng thương Billy còn trong nhà không có thể trốn tới, những kia chết tiệt kẻ điên sẽ giết nó!"
+
+ 
+
+ Bọn cảnh sát cau mày nhìn xem Phương Sâm Nham, như vậy tâm tình kích động gia hỏa là rất khó tới liên hệ. Nhất là tại loại này rất dễ dàng tạo thành phạm vi lớn khủng hoảng dưới tình huống, một cái xử trí không kịp tiếp theo dẫn phát đại quy mô quần thể tính sự kiện. Mà nước Mỹ lại là một cái thập phần coi trọng nhân quyền quốc gia, vì vậy lập tức thì có hai gã cảnh sát đi ra phía trước ý đồ lại để cho Phương Sâm Nham an tĩnh lại, bất quá bọn hắn rất hiển nhiên tại trên lực lượng ở vào tuyệt đối hoàn cảnh xấu, Phương Sâm Nham một mặt chửi bậy qua, một mặt rất nhẹ nhàng tựu đưa bọn chúng gạt mở, thông qua tuyến phong tỏa hướng về bên trong chạy đi vào.
+
+ 
+
+ Đối mặt tình huống như vậy, bọn cảnh sát cũng phải hai mặt nhìn nhau, nói cho cùng người này bất quá là muốn phải về nhà mà thôi, chẳng lẽ bọn hắn thật đúng là dám ở sau lưng nổ súng? Đương nhiên đuổi đi lên đem người chế ngự cũng là không sai chủ ý, nhưng người này chạy trốn quả thực chính là chỉ con thỏ, nháy mắt đã đến thật xa địa phương. . . . Mấy vị cảnh sát hai mặt nhìn nhau, sau đó không hẹn mà cùng đem ánh mắt vòng vo mở đi ra, xem ra ai đều không có muốn đuổi kịp đi ý đồ.
+
+ 
+
+ Phương Sâm Nham vượt qua một chỗ nhà lầu về sau, liền bắt đầu thả chậm bước chân. Bởi vì phía trước đã có khói đặc bốc lên, xem ra tại không lâu trước kia tại đây cũng đã xảy ra kịch liệt giao hỏa. Theo thưa thớt hàng rào trong khe hở có thể chứng kiến, một cỗ năm 1981 bản đầu tròn Ford xe ôtô hoành nghiêng tại trên mặt đường đang tại thiêu đốt, đằng đằng qua đen đặc sương mù, bên cạnh mặt đất cùng kiến trúc trên mặt tường có đầm đìa máu tươi cùng dày đặc vỏ đạn, hiển nhiên ở chỗ này đối với bắn một thời gian ngắn.
+
+ 
+
+ Theo trên mặt đất vỏ đạn có thể rất dễ dàng nhìn ra, giao hỏa song phương đều phóng ra 9 mm viên đạn, Phương Sâm Nham đối với lần này điểm tự nhiên là tương đương vui mừng, có cứng cỏi cái này thiên phú chèo chống, loại trình độ này hỏa lực còn vô pháp đối với hắn tạo thành bất cứ uy hiếp gì. Vừa lúc đó, cách đó không xa một tràng phòng chính giữa bỗng nhiên truyền đến một tiếng kêu đau đớn, đón lấy chính là "Khanh khách" nhẹ vang lên!
+
+ 
+
+ Thanh âm này vốn tựu vang lên rất tốt nhẹ, rất ngắn, nếu là những người còn lại lời nói tự nhiên không biết nhiều hơn lưu ý, nhưng Phương Sâm Nham lúc này làm việc nhưng lại cảnh giác vô cùng, cẩn thận, trong lòng của hắn vừa động, lập tức tựu đề phòng hướng bên cạnh phòng ốc chính giữa đi nhanh đi vào.
+
+ 
+
+ Vừa mới tới gần cái này tràng phòng ốc, Phương Sâm Nham tựu nghe thấy được một cổ đậm trọng mùi máu tươi, trong lòng của hắn lại càng đề phòng cảnh giác. Nhưng bởi vì vì bản thân cảm giác cao thường thường có thể sớm mấy cảm thấy được nguy hiểm, cho nên hắn cũng có vẻ cũng không hoảng loạn, mà là nhẹ nhàng đi tới hờ khép cạnh cửa, sau đó không để lại dấu vết đẩy cửa ra.

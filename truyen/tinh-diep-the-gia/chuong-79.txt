@@ -1,0 +1,72 @@
+Chương 79. Đặc thù
+
+Chương 79; Đặc thù
+Mỗi đài microcomputer bên trên đều phân phối một khối cao tính năng pin, pin ẩn chứa đầy đủ điện lực, cả đời không cần nạp điện, tuổi thọ cùng sản phẩm nhất trí, còn có hơi dư thừa, rất nhiều microcomputer trở thành điện tử rác rưởi lúc vẫn còn thừa không ít điện lực.
+Trên thực tế, tại bảy đại hành tinh, pin là thường thấy nhất vật phẩm một trong, từ nhà máy về đến nhà đình, từ người thiết bị đến sủng vật vật dụng, khắp nơi đều có bọn chúng tồn tại, chỉ là tương đối là ít nổi danh, bình thường che giấu, sẽ không bị nhìn thấy.
+Bởi vậy, bảo đảm pin an toàn ngay từ đầu chính là quan trọng nhất, trải qua nhiều năm phát triển, tính an toàn cơ hồ không còn là một đại vấn đề, ngẫu nhiên phát sinh sự cố, luôn có cực nó nguyên nhân đặc biệt, sẽ không dẫn phát khủng hoảng.
+Có thể giờ này khắc này, Lục Lâm Bắc cảm thấy khủng hoảng, liền liền đối máy tính cùng pin không có gì hiểu rõ Trần Mạn Trì, nhìn xem cháy đen máy móc cùng mấy mét bên ngoài đứt thành hai đoạn thép ghế dựa, trong lòng cũng cảm thấy từng đợt căng lên, nhịn không được đưa tay dây vào đã hư hao microcomputer.
+"Không sao, pin hao hết, khác hiện tại không có nguy hiểm." Lý Phong Hồi an ủi, Trần Mạn Trì cười cười, hay là thu tay lại chỉ, không dám đụng vào.
+"Lợi hại a?" Lý Phong Hồi hỏi.
+"Lợi hại." Lục Lâm Bắc từ đáy lòng thừa nhận.
+Lý Phong Hồi thế mà lộ ra dương dương đắc ý thần sắc, giống như đây là hắn phát minh, "Ép buộc pin nháy mắt phóng thích điện lực, kỳ thật không tính rất khó, phá hư tầng bảo hộ liền có thể, điện bản tính chính là tự do không bị trói buộc. Có thể là căn bản không tiếp xúc pin, hoàn toàn thông qua viễn trình thao tác, cái này nhưng có điểm độ khó. Thậm chí không cần phải mượn phổ thông mạng lưới, chỉ thông qua mật đạo liền có thể khống chế microcomputer, ta tự nhận làm không được. Các ngươi Ứng Cấp ti có bản lãnh này sao?"
+Lục Lâm Bắc lắc đầu, chậm rãi nói; "Chưa nghe nói qua. Nếu như mượn nhờ phổ thông mạng lưới, dẫn bạo pin sẽ lại càng dễ chút?"
+"Tương đối mà nói sẽ dễ dàng một chút, chí ít định vị tương đối chính xác xác thực, về phần như thế nào phá hỏng pin tầng bảo hộ, chính là một chuyện khác."
+"Như là có người thông qua mạng lưới thao túng càng cường đại pin, tỉ như trên trời chiếc phi thuyền vũ trụ kia, hậu quả sẽ như thế nào?"
+"Hậu quả khó mà đoán trước, nhưng là ta cho rằng làm không được, không phải mạng lưới vấn đề, mà là giống loại cấp bậc kia phi thuyền, đối điện lực bảo hộ biện pháp xa cao hơn nhiều một đài phổ thông microcomputer."
+"Nhưng là có khả năng này?"
+"Đương nhiên, nếu như cái này có khả năng, phi thuyền cũng có khả năng, chỉ ở trên lý luận." Lý Phong Hồi chỉ chỉ hủy hoại microcomputer, "Nhưng ta vẫn cho rằng không có khả năng."
+Lục Lâm Bắc lâm vào trầm tư, tình thế phát triển càng ngày càng kỳ quái.
+"Thiên Đường thành phố giám sát không hiểu gián đoạn sự tình ngươi còn nhớ chứ?" Lý Phong Hồi hỏi.
+"Hai cái này là đồng dạng kỹ thuật?"
+"Nhìn qua có điểm giống." Lý Phong Hồi xoa xoa tay, "Chúng ta lại đi theo Quỷ Hãi lên tiếng chào hỏi đi."
+"Còn phải lại thử?" Lục Lâm Bắc bội phục Lý Phong Hồi đảm lượng.
+"Thật vất vả tìm tới manh mối, sao có thể từ bỏ đâu? Nhưng là chúng ta được có bảo hộ phương án. Ta hiện tại chỉ lo lắng một sự kiện, tuy nói mật đạo mạng lưới tự thành hệ thống, nhưng là thông qua trò chơi, hay là cùng phổ thông mạng lưới sinh ra liên hệ. Làm ví dụ, phổ thông mạng lưới tựa như đường cái, mật đạo mạng lưới tựa như hồi hương đường nhỏ, hồi hương đường nhỏ lẫn nhau không thông, đều có điểm cuối cùng, nhưng là đều cùng đường cái tương liên, nghĩ từ đầu này đường nhỏ tiến vào một cái khác đầu đường nhỏ, nhất định phải trở lại đường cái.."
+"Đối phương trừ thông qua mật đạo truy tung đến microcomputer, vẫn có khả năng thông qua phổ thông mạng lưới truy tung đến địa chỉ của ngươi?" Lục Lâm Bắc nhìn một chút cổng Kiều giáo thụ, minh bạch Lý Phong Hồi vì cái gì cẩn thận như vậy.
+"Vừa rồi lần kia nếm thử, thời gian quá ngắn, hẳn là không nguy hiểm, có thể ta lo lắng lần thứ nhất tiến vào Quỷ Hãi mật đạo lúc, ta dừng lại thời gian quá dài, mà lại không có khai thác cần thiết phòng hộ biện pháp. Đương nhiên, chỉ là hoài nghi, chí ít cho tới bây giờ, còn không có sát thủ xuất hiện."
+"Ta mãnh liệt đề nghị Lý tiên sinh cùng ta cùng nhau đi Ứng Cấp ti.."
+Lý Phong Hồi đại diêu kỳ đầu, "Không đi."
+Kiều giáo thụ ở phía xa nói; "Đừng khuyên, lúc trước cha mẹ hắn khuyên Lão Phong đi nguồn năng lượng nơi giao dịch, nói đãi ngộ tốt, còn có thể phát huy sở trưởng, Lão Phong quả quyết cự tuyệt, nói mình lớn nhất năng khiếu chính là hưởng thụ tự do, thà có thể không có bất kỳ cái gì đãi ngộ."
+Lý Phong Hồi thở dài, "Bọn hắn đến chết cũng không có tha thứ ta, nhưng ta vẫn là tự do. Ngươi tìm ta hỗ trợ, ta nguyện ý, ngươi mời ta ăn cơm, ta tiếp nhận, ngươi cho ta tiền, ta không cự tuyệt, nhưng là để ta đi Ứng Cấp ti? Tạ ơn, không đi."
+"Chỉ là tạm thời tị nạn, địa điểm cũng không tại Ứng Cấp ti cao ốc." Lục Lâm Bắc trong lòng nghĩ chính là Mai Vong Chân thành lập mạng lưới căn cứ.
+"Cái kia cũng không đi, ta ngay ở chỗ này mới cảm thấy tự do nhất." Lý Phong Hồi đứng người lên, đã quyết định kết thúc cái đề tài này, "Đến, để cái địa phương, ta đã làm một chút cải tạo, còn lại một điểm nhỏ công trình, đợi thêm nửa giờ, không được, một giờ, ta thời gian rèn luyện đến."
+Yêu quý tự do Lý Phong Hồi, duy chỉ có tại rèn luyện chuyện này bên trên cam thụ trói buộc, tuân thủ một cách nghiêm chỉnh sắp xếp thời gian.
+Lục Lâm Bắc cùng Trần Mạn Trì đi hướng cổng, Kiều giáo thụ lấy ra một tờ in ấn giấy, hỏi; "Giống chứ?"
+Trên giấy là một cái nam tính avatar, chụp mũ cùng kính mắt, ngay tại nhếch miệng cười.
+Trần Mạn Trì nhìn một hồi, "Giống, ta mới miêu tả vài câu, liền có thể làm được giống như vậy, Lý tiên sinh bản sự thật to lớn."
+Kiều giáo thụ không có hảo ý cười, "Một cái nho nhỏ thí nghiệm, kỳ thật đây là một vị minh tinh ảnh chụp, làm sơ sửa chữa, tăng thêm mũ cùng kính mắt, lại lộ hai hàm răng trắng, ngươi đã cảm thấy giống."
+"Thế nhưng xác thực rất giống." Trần Mạn Trì không phục.
+"Nam nhân anh tuấn, nữ nhân mỹ lệ, đều có mô bản, chỉ cần loại hình không sai biệt lắm, lại thêm mấy hạng đặc thù, tỉ như mũ, kính mắt, răng, liền sẽ cường hóa ngươi đối công nhận của hắn, coi là rất giống." Kiều giáo thụ từ phụ cận trên bàn lại cầm lấy mấy tờ giấy, mỗi tấm đều là nam nhân avatar, hơi có khác nhau, nhưng là chủ yếu đặc thù không thay đổi.
+Trần Mạn Trì nhìn một hồi, bừng tỉnh đại ngộ, "Đây rõ ràng chính là gạt người nha, theo ma thuật không sai biệt lắm."
+Kiều giáo thụ cười to, "Không sai, xem như gạt người, lừa gạt nhân loại ý thức. Nhân loại đại não là cái thú vị khí quan, cực kỳ am hiểu bắt lấy đặc thù, có thể nói không có đặc thù, liền không có ký ức, thậm chí không có tranh luận. Chúng ta không cách nào biện luận hùng vĩ chủ đề, một khi bắt đầu, luôn là sẽ nhanh chóng trượt hướng một hai cái 'Điểm' hoặc là việc nhỏ không đáng kể, cũng chính là 'Đặc thù'. Lợi dụng cái này một đặc tính, chúng ta có thể dùng 'Đặc thù' lừa gạt đại chúng."
+Trần Mạn Trì suy nghĩ kỹ một hồi, nói; "Thật xin lỗi, ta nghe không hiểu ngươi đang nói cái gì."
+"Ngươi lúc trước nghề nghiệp là đoán mệnh?"
+"Hiện tại cũng thế, gián điệp là nghề phụ."
+Kiều giáo thụ cười gật đầu, "Chúng ta đều là kiêm chức. Nói như vậy, đoán mệnh là một người lừa gạt một người khác, Xã Hội học là một người lừa gạt một đám người, cùng chính khách có điểm giống, nhưng chúng ta chỉ là nghiên cứu, chính khách sẽ áp dụng."
+Trần Mạn Trì mặt lạnh lấy, "Chúng ta không gạt người, mặc kệ là một cái còn là một đám, vận mệnh là tồn tại, là ngươi không nhìn thấy."
+Kiều giáo thụ ngẩng đầu lên, con mắt còn muốn lật đến cao hơn một chút, tựa hồ tại suy nghĩ muốn hay không tranh luận tiếp, sau đó nhìn về phía Lục Lâm Bắc, "Là ngươi nhất định phải đưa nàng mang tới."
+Lục Lâm Bắc hướng Trần Mạn Trì nói; "Đừng nghe hắn lung tung ví von, hắn là tại nói chuyện với ta đâu."
+"Nói với ngươi, tại sao phải nhìn ta?" Trần Mạn Trì khí còn không yên tĩnh, chịu không nổi đoán mệnh bị nói thành là gạt người.
+"Ví von mà thôi, không cần coi là thật."
+Trần Mạn Trì đi đến Lục Lâm Bắc sau lưng, nhìn Lý Phong Hồi kiện thân.
+Kiều giáo thụ trợn to hai mắt, hốc mắt chung quanh nếp nhăn cũng không có vì vậy giảm bớt, ngược lại giống hỏa diễm phân nhánh một dạng hừng hực, hai tay mở ra, hai tay trống rỗng nắm, giống như cầm một con nhìn không thấy quả cầu, "Lục Lâm Bắc, không đến mức đi, bệnh tình của ngươi đây là nghiêm trọng hơn a, cũng may chúng ta 'Bạo điểm' lúc trước không cho phép.."
+Lục Lâm Bắc cười nói; "Ta đoán Kiều giáo thụ nhất định là đối trước mắt xã hội đi hướng có nhận thức chính xác."
+"Hừ hừ." Kiều giáo thụ hỏa khí thoáng hạ xuống, "Nhận thức chính xác chưa nói tới, đại cương cũng không có viết xong, ta cùng một vị khác Xã Hội học bằng hữu Hành Bình Hán câu thông qua, hắn cũng đối tình thế trước mắt rất lo lắng. Hai ta sơ bộ quan điểm là, đây cũng không phải là thường quy xã hội phân tranh, mà là một hồi trước nay chưa từng có đại phân liệt. Kiều Không Sơn cũng có cùng loại cách nhìn, hắn cho rằng đây là gia tộc cùng xã hội phân liệt, chúng ta từ một cái góc độ khác nhìn, cái này là nhân khẩu bành trướng cùng thất bại kinh tế chính sách ở giữa phân liệt.."
+Kiều giáo thụ càng nói càng chuyên nghiệp, Lục Lâm Bắc cũng có chút mê thất, nhưng là nhẫn nại tính tình nghe tiếp, thỉnh thoảng gật đầu.
+Gần 10 phút sau, Kiều giáo thụ rốt cục nói đến các đại hành tinh càng ngày càng tấp nập du hành, "Mặc dù có trở lên đủ loại nguyên nhân, ta cùng Hành Bình Hán vẫn cho rằng, đại chúng phẫn nộ nhận điều khiển trình độ rất cao, cao đến có chút không quá bình thường, giống như có người lấy cực kỳ chuyên nghiệp thủ đoạn cố ý chế tạo phân liệt. Tựa như ta vừa mới nói, lợi dụng 'Đặc thù' cái này một cường đại vũ khí."
+Kiều giáo thụ liếc một chút cõng đối với mình Trần Mạn Trì, lắc đầu, tiếp tục nói; "Giàu nghèo chênh lệch, công ty độc quyền, chưa khai phát thổ địa, cái này ba cái đặc thù bị tấp nập dùng đến, có cường đại lực sát thương. Giàu nghèo chênh lệch là hiện tượng, công ty độc quyền là nguyên nhân, chưa khai phát thổ địa là giải quyết thủ đoạn, hình thành một cái đơn giản logic dây xích, chính giữa lòng người, thông tục dễ hiểu. Đại chúng vốn là có mang bất mãn mãnh liệt, có người lửa cháy đổ thêm dầu."
+Lục Lâm Bắc minh bạch Kiều giáo thụ ý tứ, gật đầu nói; "Ta mười phần chờ đợi nhìn thấy Kiều giáo thụ cùng Hành giáo thụ bản này luận văn."
+"Đại khái chỉ có một mình ngươi sẽ nhìn, cũng không quan trọng, dù sao là ngươi dùng tiền." Kiều giáo thụ chỉ hướng Lý Phong Hồi, "Hắn lại muốn khởi công, kỳ thật hắn đã bận rộn một trận, không có còn lại bao nhiêu sống."
+Lý Phong Hồi biện pháp rất đơn giản, chính là đem pin cùng microcomputer tách rời, dụng mấy chục cây dây dẫn tương liên, mỗi cái dây dẫn đơn độc thêm máy kiểm soát, cùng một thời gian chỉ có một cây dây dẫn truyền thâu điện lực, một khi gặp được công kích, dây dẫn sẽ gãy mất, một căn khác dây dẫn lập tức liền lên, cam đoan điện lực cung ứng.
+"Ta ngăn không được công kích của đối phương, nhưng là chí ít có thể giảm bớt công kích cường độ cùng tính nguy hại." Lý Phong Hồi bên cạnh làm việc bên cạnh giải thích, hắn động thủ năng lực siêu cường, microcomputer pin đều là cố định, trong tay hắn, mười mấy giây liền bị phá cởi xuống, ngược lại là hệ thống dây điện lúc cần phải cẩn thận, nhiều tốn một chút thời gian.
+Ba người khác cũng không có nhàn rỗi, đem trên bàn dài cái khác microcomputer đều chuyển đi sang một bên, trống đi vị trí.
+"Chuẩn bị kỹ càng rồi?" Lý Phong Hồi hỏi.
+Ba người gật đầu, đều đứng tại microcomputer bên cạnh, nhường ra chính giữa, Lý Phong Hồi cười nói; "Muốn tránh cũng là tránh pin a, tránh microcomputer làm gì?"
+Ba người thế là thay đổi vị trí, tránh ra pin ngay phía trước, Lý Phong Hồi vẫn lắc đầu, nhưng là không có lại nói cái gì.
+Lý Phong Hồi khởi động máy, chương trình đều là có sẵn, cấp tốc tiến vào trong trò chơi mật đạo, lục soát giao diện bắt đầu xuất hiện Quỷ Hãi văn tự cùng ký hiệu, rất nhanh, đại thủ đem giao diện bao trùm, Lý Phong Hồi không có đóng cơ, mà là điều động những trình tự khác qua đến giúp đỡ, đem đại thủ xóa đi.
+Đây là số hiệu ở giữa chém giết, trừ Lý Phong Hồi, khác ba người đều xem không hiểu, nhưng bọn hắn có thể nhìn thấy những cái kia dây dẫn chính từng cây gãy mất, khoảng cách không giống nhau, ngắn chỉ có ba giây đồng hồ, dài có thể kiên trì đại khái nửa phút.
+Lý Phong Hồi thần sắc càng ngày càng nghiêm túc, lại không mở miệng, con mắt chăm chú nhìn chằm chằm 3D màn hình, ngẫu nhiên động thủ chỉ thao tác.
+Hắn chương trình rốt cục tiến vào Quỷ Hãi một đầu mật đạo, bắt đầu hiển lộ bên trong tin tức, Lục Lâm Bắc cũng tiến tới quan sát, thế nhưng là giao diện xoay chuyển quá nhanh, hắn không nhìn rõ bất cứ thứ gì, liền hỏi; "Có thể chậm một chút sao?"
+"Không được, đối phương tại xóa bỏ số liệu, hắn.." Lý Phong Hồi đầu nhập càng nhiều chương trình, không rảnh mở miệng.
+Đại khái sau năm phút, giao diện rốt cục đình chỉ, phía trên văn tự như tuyết nhanh chóng dung hợp, biến thành một hàng chữ lớn
+Ta biết ngươi ở đâu.
+Chữ lớn biến mất, cuối cùng một cây dây dẫn đứt gãy, microcomputer cắt điện quan bế.

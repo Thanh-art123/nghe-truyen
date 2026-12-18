@@ -1,0 +1,155 @@
+Chương 739: Ngày thứ ba bỏ phiếu
+
+Chương 739; Ngày thứ ba bỏ phiếu
+
+Tầng thứ nhất mặc dù nhiều người, nhưng mỗi người chỉ tính hai phiếu, cho nên tổng số phiếu trên thực tế cũng liền hơn trăm vạn.
+
+Bỏ phiếu dùng chính là đồng hồ, nửa giờ sau mới kế phiếu.
+
+Bởi vậy tại trong vòng nửa canh giờ, Chu Nghiêu cùng Du Hoành đều có thể tiếp tục bỏ phiếu, dù sao trung lập quan viên rất nhiều.
+
+Nhưng mà bọn hắn cũng không có hạ tràng, riêng phần mình tâm phúc tại một tầng bôn tẩu khắp nơi, dùng tuyên truyền giảng giải hứa hẹn phương thức bỏ phiếu.
+
+Trước mắt bao người, không ai dám dùng thủ đoạn cường ngạnh.
+
+Nửa giờ sau, kế phiếu thành công.
+
+“Chu Nghiêu thu hoạch được 702456 phiếu, Du Hoành thu hoạch được 701547 phiếu.”
+
+Song phương số phiếu không sai biệt lắm, nhưng vẫn là Chu Nghiêu chiếm ưu.
+
+Sau đó là tầng thứ hai bỏ phiếu, tổng cộng ba mươi vạn người, mỗi người năm phiếu, đều là tứ phẩm cấp bậc quan viên.
+
+Chương trình cùng trước đó một dạng, nửa giờ bỏ phiếu Thời Gian, cho đủ bỏ phiếu cơ hội.
+
+Nửa giờ sau, Chu Nghiêu cầm tới tám mươi vạn phiếu, Du Hoành chỉ có bảy mươi vạn.
+
+Lại là mười vạn phiếu dẫn trước, để Du Hoành một Phương Diện sắc khó coi, bầu không khí không bằng trước đó nhiệt liệt.
+
+Trái lại Chu Nghiêu bên này, mọi người vui mừng hớn hở, tựa hồ thắng lợi trong tầm mắt.
+
+“Phía trước bỏ phiếu tình huống thường thường sẽ ảnh hưởng đằng sau trung lập quan viên, bởi vì đều nguyện ý lao tới cường giả.”
+
+Trần An tại biên giới chỗ ngồi nghỉ ngơi, bên tai truyền đến Mộ Lâm thanh âm.
+
+Gia hỏa này tổng là ưa thích dựa đi tới, để Trần An không phải quá thoải mái.
+
+Từ mặt ngoài nhìn, Mộ Lâm phong độ nhẹ nhàng, khí chất cao nhã, mà lại không tham dự tranh đấu, một bộ thế ngoại cao nhân bộ dáng.
+
+Nhưng Trần An so những người khác minh bạch, gia hỏa này trên thực tế một mực tại tham dự, chỉ là không có bại lộ thôi.
+
+“Hạ huynh, ngươi cho rằng Du Hoành có đảo ngược cơ hội sao?”
+
+Trần An gật đầu; “Chu Nghiêu chủ nội, Du Hoành chủ ngoại. Bởi vậy Chu Nghiêu phiếu kho tại nội bộ, Du Hoành ở phía ngoài. Đợi đến chỉ huy bắt đầu bỏ phiếu lúc, hắn có phản siêu cơ hội.”
+
+Mộ Lâm tán đồng; “Không sai, quân đội đa số duy trì Du Hoành. Những năm này vì bỏ phiếu, Du Hoành cho đủ quân đội chỗ tốt.”
+
+Đang khi nói chuyện, tầng thứ ba bỏ phiếu bắt đầu.
+
+Tầng này mười vạn người, mỗi người mười phiếu, tổng mấy trăm vạn phiếu.
+
+Nhưng bởi vì vẫn là nội chính quan viên nhiều, lại Chu Nghiêu trước mắt chiếm cứ quá lớn ưu thế, kết quả số phiếu đối Du Hoành rất bất lợi.
+
+“Chu Nghiêu thu hoạch được số phiếu năm mươi bảy vạn, Du Hoành thu hoạch được số phiếu bốn mươi ba vạn.”
+
+Tổng số phiếu kém đến có chút xa, Du Hoành trận doanh đám quan chức dần dần có chút bất an.
+
+Bất quá, bảy tầng các đại lão y nguyên trấn định, dù sao mặt trên còn có bốn tầng, tùy thời có phản siêu cơ hội.
+
+Rốt cục bắt đầu tầng thứ tư bỏ phiếu, lần này không giống, bởi vì có đại lượng trong quân chỉ huy viễn trình bỏ phiếu.
+
+Nhân số năm vạn người, mỗi người hai mươi phiếu, tổng cộng vẫn là trăm vạn phiếu.
+
+Kết quả tại nửa giờ sau ra, Du Hoành cầm tới sáu mươi vạn phiếu, Chu Nghiêu cầm tới bốn mươi vạn.
+
+Bởi như vậy, Chu Nghiêu tổng số phiếu 937 vạn, Du Hoành tổng số 909 vạn.
+
+Truy hồi không ít, Du Hoành một phương hơi thở phào, Chu Nghiêu một phương cũng không quan trọng.
+
+Dù sao đều biết tầng thứ tư sẽ là loại kết quả này, không có có ngoài ý muốn.
+
+Sau đó không lâu, tầng thứ năm bắt đầu.
+
+Tầng này vạn người, mỗi người một trăm phiếu, tổng số vẫn là trăm vạn phiếu.
+
+Bởi vì trung lập quan viên quá nhiều, Chu Nghiêu cùng Du Hoành rốt cuộc không vững vàng, nhao nhao đứng ra bỏ phiếu.
+
+Chu Nghiêu; “Ta nếu là lên làm Cung Chủ, đem biên độ lớn tăng lên các vị đãi ngộ, tuyệt đối nói lời giữ lời.”
+
+Du Hoành phản bác; “Tăng lên đãi ngộ ai không biết? Ta chuẩn bị buông ra tinh cầu quyền mua hạn, Ngũ phẩm trở lên quan viên cũng có thể mua, không còn làm hạn chế.”
+
+Lời vừa nói ra, mọi người khiếp sợ không thôi.
+
+Trước kia, quan lớn không cho phép mua tư nhân tinh cầu, coi như âm thầm mua cũng là trực thuộc ở gia tộc người khác danh nghĩa.
+
+Chu Nghiêu nói tiếp; “Thông qua sự kiện lần này có thể thấy được, rất nhiều đồng liêu tính an toàn không chiếm được đầy đủ bảo hộ. Chờ ta lên làm Cung Chủ sau, đem cho phép các ngươi chiêu mộ bộ phận tư binh.”
+
+Về sau phải chăng áp dụng không rõ ràng, hai người ở đây khoe khoang khoác lác, làm ra các loại hứa hẹn.
+
+Một bên khác, Mộ Lâm nói khẽ với Trần An đạo; “Trên thực tế tầng thứ năm rất nhiều người khuynh hướng Du Hoành, bọn hắn bỏ phiếu tác dụng không lớn.”
+
+“Vì cái gì?” Trần An hỏi.
+
+Mộ Lâm giải thích; “Tầng thứ năm là nhất phẩm Tinh Sứ hoặc là đồng cấp quan viên. Tại Tinh Cung có hạng quy định, bình nhất phẩm Tinh Sứ nhất định phải thông qua Quân bộ khảo hạch. Nói cách khác, Du Hoành đối với những người này có ân huệ. Không chỉ là năm tầng, Đệ Lục tầng cũng là như thế, rất nhiều người đường thăng thiên đều quấn không ra Quân bộ.”
+
+Quân bộ là Du Hoành trong tay đại sát khí, bởi vậy Chu Nghiêu mới có thể sớm đem Tần Chung kéo xuống ngựa, nếu không uy lực sẽ càng lớn.
+
+Nửa giờ sau, bỏ phiếu kết quả chính như Mộ Lâm nói tới, trên phạm vi lớn khuynh hướng Du Hoành.
+
+“Chu Nghiêu thu hoạch được ba mươi ba vạn phiếu, Du Hoành thu hoạch được sáu mươi bảy vạn phiếu.”
+
+Chênh lệch chi lớn, để mọi người tại đây trở nên khiếp sợ.
+
+Chu Nghiêu trận doanh đám quan chức cũng không cười nổi nữa, từng cái thần sắc nghiêm túc, hận không thể đem năm tầng những quan viên kia xử lý một lần nữa bỏ phiếu.
+
+Đệ Lục tầng khác nhau cũng không lớn, hai vị Phó Cung Chủ thậm chí lười đi bỏ phiếu, trực tiếp tại Đệ Thất tầng ngồi chờ kết quả.
+
+“Chu Nghiêu thu hoạch được bốn mươi mốt vạn phiếu, Du Hoành thu hoạch được năm mươi chín vạn phiếu.”
+
+Bởi như vậy, Chu Nghiêu tổng số vì 1011 vạn phiếu, Du Hoành tổng số 1028 vạn phiếu, vậy mà phản siêu.
+
+Không khí hiện trường hồi hộp, nhất là Đệ Thất tầng.
+
+Song phương trận doanh bộ trưởng Phó Bộ Trưởng nhân số không sai biệt lắm, mấu chốt ở chỗ trung lập bộ môn cùng đặc thù quan viên.
+
+Tỉ như Mộ Lâm, trong tay hắn có một ngàn phiếu, trước mắt không có bất kỳ cái gì khuynh hướng.
+
+“Tới gần giữa trưa, các vị nghỉ ngơi trước, buổi chiều lại bỏ phiếu.”
+
+Bầu không khí hơi buông lỏng, Trần An đang chuẩn bị lúc rời đi, bị Chu Nghiêu kêu lên.
+
+“Ngươi cùng Mộ Lâm rất quen thuộc?”
+
+Trần An lắc đầu; “Chưa nói tới rất quen thuộc, chỉ là gần nhất giao lưu không ít.”
+
+Chu Nghiêu mặt mũi tràn đầy hòa ái, nói; “Ngươi giữa trưa cùng hắn nhiều giao lưu, nếu như có thể đem hắn kéo qua, chúng ta tỷ số thắng sẽ cao rất nhiều.”
+
+“Tốt, ta thử một chút.”
+
+Trừ Mộ Lâm cần bị lôi kéo bên ngoài, còn có Tư Pháp bộ trưởng Vinh Hàng, Tài Chính bộ bộ trưởng Kim Hạo Nhiên đám nhân vật.
+
+Nhưng người khác cùng Trần An không quan hệ, hắn chỉ cần cùng Mộ Lâm tiếp xúc.
+
+“Chu Nghiêu để cho ta tới lôi kéo ngươi, nói thế nào?” Trần An trực tiếp mở miệng.
+
+Mộ Lâm cười nói; “Đã ngươi lên tiếng, ta có thể cho hắn bỏ phiếu. Bất quá Chu Nghiêu có thể cho ta cái gì?”
+
+Trần An nhún nhún vai, trả lời; “Quyền lực của ngươi đã đến đỉnh phong, không ở ngoài tiền tài mỹ nữ. Muốn cái gì?”
+
+Mộ Lâm cười mà không nói, quay người đi ra.
+
+Hắn đi Tinh Tháp tầng cao nhất, nơi này đã có người đang chờ hắn, chính là Tinh Tháp hộ vệ đội đội trưởng.
+
+Người này gọi Quách Vũ, cao hai mét đại hán, Độ Tinh tứ trọng.
+
+“Chúng ta dựa theo kế hoạch để Chu Nghiêu thủ thắng.” Mộ Lâm thấp giọng nói.
+
+Quách Vũ gật đầu nhận lời, hỏi; “Vạn nhất số phiếu kém quá lớn làm sao?”
+
+“Yên tâm, ta có sắp xếp, Chu Nghiêu lần này tất thắng, không có ngoài ý muốn. Ngươi bên này nhất định phải ổn định, không thể ra tay.”
+
+Quách Vũ co lên lông mày, hỏi; “Vạn nhất thật bị Chu Nghiêu ổn định thế cục làm sao? Chẳng lẽ trực tiếp hạ thủ? Như thế sẽ khiến ngập trời kêu ca, đối với chúng ta phi thường bất lợi.”
+
+Mộ Lâm đã tính trước đạo; “Đừng quên còn có Hạ Tá, hắn là phá cục mấu chốt. Chu Nghiêu người này đa nghi, lòng dạ hẹp hòi, hắn cho không được Hạ Tá tồn tại.”
+
+Nói xong những này, Mộ Lâm đi hướng Tinh Tháp chỗ sâu, lấy ra một cái khác hình lập phương.

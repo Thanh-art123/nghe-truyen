@@ -1,0 +1,329 @@
+Chương 729: Hilbert đệ nhất hỏi
+
+Chương 729; Hilbert đệ nhất hỏi
+
+“Ly tán cùng liên tục, có thể đếm được vô tận cùng không thể đếm vô tận, Cantor nghiên cứu tại vô tận lĩnh vực bên trong đốt sáng lên một tia ánh rạng đông.”
+
+“Từ Thời đại Hy Lạp Cổ đại đến nay một mực tồn tại ở Hỗn Độn bên trong, bị Nhân loại cho rằng là mơ hồ lại không thể lý giải Thực Vô cùng bởi vậy có cụ thể dáng dấp.”
+
+“Tại toán học lĩnh vực bên trong, Cantor tập hợp luận cùng siêu nghèo Toán học nghị luận là khai thiên tịch địa cũng không đủ.”
+
+“Trong đó mấu chốt nhất một điểm chính là, Cantor phát hiện vô tận cũng là có khác biệt đẳng cấp.”
+
+“Đã có cái thứ nhất không giống với có thể đếm được vô tận vô cùng lớn, như vậy phía sau còn có hay không cái thứ hai, cái thứ ba thậm chí là Vô Hạn nhiều cái?”
+
+“Cantor đối với thẳng tắp, mặt phẳng, lập thể nghiên cứu liền là cái này tư tưởng dưới sản vật.”
+
+Lý Hằng tựa vào cây kia trụi lủi cây táo bên dưới, đem trong tay một mảnh lá cây gấp thành lập thể hình dạng.
+
+“Càng nhiều chiều không gian cần càng nhiều tọa độ tiến hành xác định, không gian hai chiều bên trong điểm có lẽ nhiều hơn một chiều thẳng tắp bên trên điểm, cho nên không gian bên trên điểm tạo thành tập hợp xác nhận so không thể đếm tập càng lớn đẳng cấp.”
+
+“Điểm này tại vi phân và tích phân trong tính toán biểu hiện rất rõ ràng, một đầu Vô Hạn dáng dấp thẳng tắp cùng mấy trục vây thành diện tích có thể là một cái có hạn giá trị.”
+
+“Đem một khối diện tích có hạn đĩa tròn chia cắt mở rộng, có khả năng tạo thành một đầu Vô Hạn chiều dài dây xích.”
+
+“Tại cao duy không gian bên trong là có hạn lớn nhỏ vật thể, tại thấp duy không gian bên trong nhưng là Vô Hạn lớn, đây tựa hồ là đang nói rõ, cao duy không gian là càng lớn vô cùng lớn.”
+
+“Đáng tiếc, tựa như phía trước nói qua như thế, Cantor ngược lại chứng minh chiều không gian số lượng đối với liên tục không gian bên trong điểm tập lớn nhỏ không hề ảnh hưởng.”
+
+“Tại vô cùng lớn thế giới bên trong, Nhân loại trực quan bao nhiêu khái niệm hiển nhiên là không hề có tác dụng.”
+
+“Vì tìm kiếm càng lớn cơ số, Cantor lấy tập hợp luận làm cơ sở một lần nữa xuất phát, từ mỗi một cái tập hợp cùng tự thân tập quan hệ trong đó vào tay.”
+
+Một cái tập hợp {1, 2, 3} bao hàm ba cái nguyên tố.
+
+Cái này tập hợp không phải là chỗ trống tập là {1} {2} {3} {1, 2} {1, 3} {2, 3} {1, 2, 3} tổng cộng có 7 cái.
+
+Cuối cùng lại thêm trống không tập? tổng cộng có 2^3 vóc người tập.
+
+Cùng loại, có thể chứng minh đối bao hàm n cái nguyên tố tập hợp, tập số lượng là 2^n cái.
+
+Điểm này đối với trống không tập cũng là thành lập.
+
+Trống không tập trung nguyên tố là 0, nhưng trống không tập cũng là tự thân tập, bởi vậy trống không tập tất cả tập số lượng là 1, cũng chính là không phải là trống không tập hợp {?}.
+
+Loại này phương pháp chính là về sau lấy tập hợp luận làm cơ sở tạo ra số tự nhiên phương pháp.
+
+? {?} {? {?)… Nhóm này danh sách liền đại biểu số tự nhiên 0, 1, 2….
+
+Lợi dụng trống không tập làm là tất cả cơ sở, tạo ra toàn bộ số tự nhiên danh sách.
+
+“Trên thực tế, 2 cái số này tại chỗ này có phong phú hơn ý nghĩa.”
+
+“Tại sao là 2, mà không phải 3 hoặc là 10?”
+
+“Trên bản chất 2 cái số này đại biểu một loại hai nguyên tố lựa chọn —— cũng chính là phán định là hoặc không.”
+
+“Từ một cái tập hợp bao hàm nguyên tố đến cấu tạo toàn thể tập quá trình, trên thực tế chính là liên tiếp phán định quá trình.”
+
+“Tập hợp bên trong mỗi một cái nguyên tố đều chỉ có hai loại khả năng, thuộc về cái này tập hợp, hoặc là không thuộc về cái này tập hợp, không có tình huống khác.”
+
+“3 cái nguyên tố, mỗi một cái nguyên tố đều có là, không hai loại khả năng, tổng cộng chính là 8 loại khả năng tính.”
+
+“Thông qua phán định tập hợp bên trong mỗi một cái nguyên tố có hay không thuộc về cái này tập hợp, có thể cấu tạo ra một cái mới tập hợp.”
+
+“Cái này mới tập hợp bao hàm nguyên tố là vốn là tập hợp toàn thể tập, nó được xưng là số mũ tập.”
+
+“Mới số mũ tập hiển nhiên lớn hơn nguyên lai tập hợp, Cantor chứng minh cho dù tập hợp là vô tận, nó số mũ tập cơ số cũng luôn là lớn hơn nó.”
+
+“Đây chính là Tiên đề Tập hợp Lũy thừa.”
+
+“Lợi dụng Tiên đề Tập hợp Lũy thừa, liền có thể cấu tạo ra một cái mới càng lớn vô tận tập hợp, cũng chính là 2^? 0=? 1”
+
+“? 0,? 1,? 2,… Mãi đến a Lev Vô Hạn.”
+
+“Nơi này Vô Hạn dùng chính là Số thứ tự Siêu hạn w, cũng chính là từ ban đầu? 0 bắt đầu, trải qua Vô Hạn lần số mũ tập cấu tạo phía sau được đến tập hợp.”
+
+“Cái này một loạt chữ số chính là cái gọi là Số Aleph.”
+
+“Tại cái này về sau, còn có thể lợi dụng cấu tạo số mũ tập phương thức tiếp tục sáng tạo càng lớn tập hợp, ví dụ như cùng loại với Số thứ tự Siêu hạn bên trong e bất động điểm a Lev bất động điểm, thỏa mãn a=? A.”
+
+“Mỗi một cái Số thứ tự Siêu hạn bên dưới đánh dấu đại biểu là số mũ tập cấu tạo số lần, là tại vô cùng lớn lĩnh vực nhảy vọt.”
+
+Trong tay màu xanh trên lá cây lưu động màu trắng văn tự ngừng lưu tại a Lev bất động điểm nơi đó, Lý Hằng đem những văn tự này toàn bộ lau đi, nói tiếp
+
+“Những này thuộc về mở rộng đọc bộ phận, trở lại Liên Tục Thống vấn đề.”
+
+“Số tự nhiên tập số mũ tập cơ số là? 1, Cantor tiếp xuống lại chứng minh cái này tập hợp không cách nào cùng số tự nhiên tập hợp ở giữa tạo thành từng cái đối ứng.”
+
+“Cũng chính là nói,? 1 đồng dạng là không thể đếm vô tận.”
+
+“Chứng minh số tự nhiên tập số mũ tập không thể đếm đường chéo pháp chứng minh cùng toàn thể số thực không thể đếm chứng minh vô cùng tương tự.”
+
+“Hiện tại, số tự nhiên số mũ tập cùng tất cả số thực cơ số đều lớn hơn? 0, một cái rất tự nhiên ý nghĩ chính là, số tự nhiên số mũ tập cơ số có hay không cùng toàn thể số thực đồng dạng.”
+
+“Liên Tục Thống cơ số c=? 1?”
+
+“Đây chính là Cantor tập hợp luận bên trong khắc sâu nhất một vấn đề, tại vấn đề này khó khăn gặp phải cũng là dẫn đến hắn nghiêm trọng tinh thần vấn đề trọng yếu nguyên nhân.”
+
+Lý Hằng nhẹ nhàng gảy gảy ngón trỏ, cầm trong tay viết đầy màu trắng phấn viết chữ lá xanh ném ra ngoài, mảnh này lá xanh sau đó một khắc liền bao trùm cả gian bệnh tâm thần.
+
+Tại Achilles thị giác bên trong, mảnh này Diệp tử tại cùng thời khắc đó xuất hiện ở giữa thiên địa chỗ có địa phương, phía trên diễn hóa cái này vô cùng nhỏ số vô nghĩa thế giới tất cả khả năng.
+
+Nàng ở phía trên nhìn thấy vô cùng vô tận Thái Dương, mỗi một cái Thái Dương bên trong đều có Newton cùng Leibniz.
+
+Trên lá cây cũng lộ ra chiếu ra vô số cái bệnh viện tâm thần, bên trong có cây táo là trụi lủi, có thì vẫn như cũ treo đầy đỏ tươi táo đỏ, không đổi là cái kia tóc trắng xóa ánh mắt đờ đẫn nằm Bình lão đầu.
+
+Vô luận là cái kia một gian bệnh viện tâm thần, nơi nào cũng có hai cái xâm nhập nơi đây, bề ngoài so như song bào thai tiểu hài.
+
+Chiếm hết tương lai, tất cả có thể phát sinh đồng loạt phát sinh, những này trên lá cây chiếu rọi ra mỗi một cái thế giới đều là cùng nơi này giống nhau thật tồn tại.
+
+Những cái kia là tại khác biệt thế giới bên trong Achilles, cùng với tại các nàng bên người cùng một cái Lý Hằng.
+
+Đầy trời lá xanh biến mất không thấy gì nữa, Lý Hằng đem phiến lá thu hồi lòng bàn tay, đầu ngón tay vuốt ve phía trên đường vân nói
+
+“Tại trên trực giác, kết quả này tựa hồ là rất hiển nhiên.”
+
+“Cantor dùng số hữu tỷ danh sách bày tỏ số thực phương pháp cùng Phân cắt Dedekind được đến liên tục số thực trục là đồng giá.”
+
+“Dùng hệ nhị phân Vô Hạn con số nhỏ hình thức đến bày tỏ, một cái Vô Hạn dáng dấp chữ số danh sách, mỗi một vị trí bên trên đều có 0 cùng 1 hai loại khả năng.”
+
+“Một cái Vô Hạn lớn Vũ Trụ, chỗ có khả năng trạng thái chính là 2^? 0, chiếm hết một cái Vũ trụ Vô hạn chỗ có khả năng tính, liền có thể nhảy vọt đến cấp bậc cao hơn vô cùng lớn.”
+
+Cái này loại phương thức nghe tới cũng quá đơn giản.
+
+Từ có hạn đến Vô Hạn là một lần chiếm hết tương lai, từ có thể đếm được Vô Hạn đến không thể đếm Vô Hạn là lần thứ hai chiếm hết tương lai.
+
+Mặc dù đều để làm chiếm hết tương lai, cả hai độ khó nhưng là hoàn toàn khác biệt.
+
+Cấu tạo số mũ tập mặc dù là Lĩnh vực Vô hạn thăng cấp phương thức, nhưng nó xa so với từ có hạn đến có thể đếm được Vô Hạn muốn đơn giản.
+
+Có thể đếm được Vô Hạn mặc dù là nhỏ nhất Vô Hạn, nhưng đối với có hạn phàm nhân có không thể đạt tới tính chất, chỉ có dùng Tiên đề Vô hạn cam đoan nó chân thực tính.
+
+Thực Vô hạn hiển nhiên là chân thật tồn tại, nhưng làm sao từ có hạn đến nó?
+
+Không biết, không có bất kỳ biện pháp nào.
+
+Đừng nói chỉ là số mũ chỉ số, liền tính định nghĩa một đống siêu tính toán, siêu siêu tính toán pháp tắc cũng không có nửa điểm dùng.
+
+Vô Hạn phía dưới bất luận cái gì tính toán đều không ảnh hưởng tới nó, chỉ có thể dùng một cái không chứng nhận rõ ràng Tiên đề Vô hạn đến giải quyết.
+
+Nhưng từ có thể đếm được Vô Hạn đến không thể đếm Vô Hạn ở giữa lại tồn tại minh xác pháp tắc, chỉ cần dùng số mũ tập trung vận chuyển tính toán liền có thể nhảy qua cái này một cái cấp độ.
+
+Nếu như cái này cái thế giới Qubit Vô Hạn phục chế phương thức tuân theo số mũ tập trung vận chuyển tính toán quy tắc, tình huống như vậy liền thay đổi đến rất đáng sợ.
+
+Mỗi một cái thời khắc trôi qua đều là Vũ Trụ một lần phục chế, mỗi một lần phục chế đều sinh ra một cái Vũ trụ Vô hạn chỗ có khả năng tính —— cũng chính là sáng tạo ra một cái số mũ tập, từ? 0 nhảy tới? 1.
+
+Nếu thật là dạng này, Lý Hằng ban đầu chỗ thế giới liền không phải là đối ứng số nguyên thế giới nhỏ nhất bất động điểm e 0, mà là trực tiếp nhảy đến a Lev bất động điểm tới.
+
+Tiên đề Tập hợp Lũy thừa quy tắc bên dưới, vẻn vẹn chỉ là một lần nhảy vọt, liền có thể vượt qua những cái kia lòe loẹt cái gọi là Thế giới Chiều không Vô tận, Biển Qubit Lượng tử, đến cấp bậc cao hơn vô cùng lớn.
+
+Tại Lĩnh vực Vô hạn, bởi vì siêu nghèo cơ số đối với Số thứ tự Siêu hạn càng đơn giản đặc tính, để cái kia một đống lớn phức tạp lực lượng cấp độ thoạt nhìn không có tác dụng gì.
+
+Lý Hằng nhìn hướng cây táo dưới đáy cái ánh mắt kia mờ mịt nằm Bình lão đầu nói
+
+“Liên Tục Thống vấn đề liên quan đến số thứ tự cùng tự loại hình.”
+
+“Chân chính để Cantor cảm thấy quấy nhiễu, chính là tại nghiên cứu càng phức tạp Số thứ tự Siêu hạn lý luận lúc gặp phải nan đề.”
+
+“So với giáo dục bắt buộc cá lọt lưới cũng có thể hiểu được từng cái đối ứng cùng đường chéo chứng minh, Số thứ tự Siêu hạn nghiên cứu cũng quá mức chuyên nghiệp cùng phức tạp.”
+
+Ta không phải giáo dục bắt buộc cá lọt lưới, hiện tại ta tốt xấu cũng có Thế kỷ 21 Người Trái Đất bình quân trình độ.
+
+Achilles ở trong lòng thấp giọng phản bác.
+
+Nàng ăn hết dinh dưỡng là Sao neutron 32 ức lần ShubNiggurath, lại ăn hết Cantor tự tay trồng táo đỏ, hiện tại đã không phải là ban đầu kia cái gì cũng đều không hiểu, sẽ chỉ tính toán một trăm trong vòng phép cộng trừ nhỏ tên ngốc.
+
+Có thể hiểu được một chút vi phân và tích phân cùng tập hợp luận cơ sở vấn đề, nàng có lẽ không sai biệt lắm có thể đạt tới Thế kỷ 21 Người Trái Đất bình quân tri thức trình độ.
+
+Chính là có một chút lệch khoa, trong đầu không có nhiều dùng vào thực tế sinh hoạt thường thức.
+
+Bất quá cái này cũng không quan hệ, dù sao có đại thiện nhân mời nàng miễn phí ăn cơm, cuộc sống này trôi qua so trong khu ổ chuột có thể thoải mái nhiều.
+
+Tri thức chính là đồ ăn, đây không phải là yếu ớt chỉ, mà là thật có thể nhét đầy cái bao tử.
+
+“Ân… Xác thực không tính là nhỏ tên ngốc.”
+
+Lý Hằng nhìn một chút Achilles vậy đối với thiếu mấy phần trong suốt ngu xuẩn hồng nhạt đôi mắt, hài lòng gật đầu.
+
+Nếu như là phía trước cái kia đồ đần, biết dùng Tiên đề Tập hợp Lũy thừa tạo ra càng lớn vô tận tập hợp quy tắc, đại khái liền không đem Liên Tục Thống vấn đề coi ra gì.
+
+Có thể minh bạch Liên Tục Thống vấn đề là rất khó khăn nan đề, đây chính là tiến bộ rất lớn, so với nàng hai cái kia tùy ý sử dụng “Con rùa của Zeno” ngu ngốc phụ mẫu thông minh.
+
+“Đơn giản đến nói, Cantor chứng minh một cái có thể đếm được vô tận tập? 0 chỗ có khả năng tự loại hình tập hợp là không thể đếm.”
+
+“Cái này liền mang ý nghĩa, còn có một loại khác hoàn toàn phương pháp khác nhau tạo ra vô tận tập hợp vô tận đẳng cấp.”
+
+“Đem có thể đếm được vô tận tụ tập tất cả có thể tự loại hình tập hợp gọi là Z, có thể có được phía dưới mấy kết quả.”
+
+“C là tất cả số thực tập hợp, không thể đếm vô tận.
+
+? 1 là? 0 số mũ tập, không thể đếm vô tận.
+
+Z là? 0 tất cả tự loại hình tập hợp, không thể đếm vô tận.”
+
+“C=? 1?? 1=Z?”
+
+“Xa so với siêu nghèo cơ số càng phức tạp Số thứ tự Siêu hạn quấn vào trong đó, đem vấn đề này thay đổi đến khó khăn.”
+
+“Cantor muốn chứng minh chính là, không thể đếm vô tận tập hợp Z cơ số tương đương? 1, dạng này liền có thể chứng minh tại? 0 cùng c ở giữa không tồn tại chính giữa tập hợp.”
+
+“Vấn đề này được xưng là Giả thuyết Liên tục.”
+
+“Tất nhiên được xưng là giả như, đương nhiên liền không có được chứng minh.”
+
+Lý Hằng ngồi xổm người xuống, đưa tay chọc chọc cái kia nằm ngửa lão đầu tóc bạc.
+
+“Cantor tuổi già thống khổ cùng hắn cùng những người phản đối kia chiến đấu có quan hệ, ví dụ như phía trước nhắc tới Kronecker.”
+
+“Hắn là một cái thông minh thiên tài, nhưng lại không phải một cái ngoan cường đấu sĩ.”
+
+“Trừ đến từ ngoại bộ công kích, hắn tuổi già thống khổ lớn nhất nơi phát ra chính là không cách nào chứng minh Giả thuyết Liên tục.”
+
+“Cantor cho rằng vấn đề này là hắn cả đời lớn nhất thất bại.”
+
+Lớn nhất thất bại a…
+
+Achilles học Lý Hằng dáng dấp ngồi xổm tại cây táo bên cạnh, cúi đầu nhìn chằm chằm cái ánh mắt kia đờ đẫn nằm Bình lão đầu.
+
+Sáng tạo ra tập hợp luận cùng siêu nghèo Toán học luận, lấy được khai thiên tịch địa thành tựu, nhưng như cũ đem chính mình không cách nào giải quyết vấn đề xem là nhân sinh bên trong lớn nhất thất bại.
+
+Thông minh thiên tài cũng chưa chắc liền trôi qua so vụng về nhỏ tên ngốc hạnh phúc, ít nhất nàng vậy đối với không tim không phổi phụ mẫu liền trôi qua so cái này vào ở bệnh viện tâm thần đáng thương lão đầu tốt nhiều.
+
+Khi còn sống không có cảm nhận được hạnh phúc, sau khi chết mới bị thế nhân phụng làm vĩ nhân, đối với tại trong thống khổ chết đi bản nhân thì có ý nghĩa gì chứ.
+
+“Thiên tài cũng có thiên tài buồn rầu a.”
+
+Achilles than khẽ.
+
+Bởi vì là thiên tài, cho nên đối yêu cầu của mình tự nhiên cũng là cùng người bình thường không giống.
+
+Nàng trước đây đối yêu cầu của mình chỉ có ăn no mặc ấm là đủ rồi, cái này cũng đã đầy đủ hạnh phúc.
+
+Nhưng theo tự thân tình cảnh biến hóa, cũng dần dần bắt đầu khao khát nhiều thứ hơn.
+
+Mỗi người đối với chính mình chờ mong đều là không giống, người thông minh cũng vẫn như cũ là người, có không cách nào giải quyết vấn đề.
+
+“Làm cái nằm Bình lão đầu, mỗi ngày phơi nắng Thái Dương, nhàn đến ăn hai viên táo đỏ, không phải cũng rất tốt sao?”
+
+Lý Hằng đối trên mặt đất nằm Bình lão đầu nói.
+
+Một mực duy trì ánh mắt trạng thái đờ đẫn lão đầu tóc bạc lúc này cuối cùng có chút phản ứng, hắn giật giật tròng mắt, ánh mắt tập trung tại viên kia trụi lủi cây táo bên trên.
+
+“Ngạch, hắn trồng táo đỏ đều bị hai chúng ta cho ăn sạch.”
+
+Achilles nhìn xem ánh mắt của lão đầu có chút không quá tốt ý tứ, cái này cây cây táo cũng không phải người khác ném ở trong thùng rác không muốn đồ ăn thừa cơm thừa.
+
+“Không cần cảm thấy ngượng ngùng, trên thế giới tất cả đều là ta sáng tạo, lão đầu này cùng hắn trồng táo đỏ cũng đồng dạng.”
+
+“Gặp lại, nằm Bình lão đầu.”
+
+Lý Hằng từ trên mặt đất đứng lên, cây kia trụi lủi cây táo cũng tại lúc này lại một lần mọc đầy táo đỏ.
+
+“Cantor cố sự dừng ở đây, nhưng có quan hệ với Liên Tục Thống vấn đề còn xa xa không có kết thúc.”
+
+“Kế tiếp muốn giải đáp vấn đề này người là Hilbert, Liên Tục Thống vấn đề chính là trứ danh Hilbert đệ nhất hỏi.”
+
+Thời không thay đổi, bệnh viện tâm thần biến mất không thấy gì nữa, thay vào đó là một đầu trong suốt sông nhỏ, bờ sông trên đồng cỏ đứng lặng một khối mộ bia.
+
+“Mộ bia?”
+
+Achilles nhìn xem trên bia mộ ảnh đen trắng, trong lòng thoáng có chút im lặng.
+
+Pythagoras tại truy tìm vô tận trên đường biến thành một con quái vật, Cantor thành bệnh viện tâm thần bên trong nằm Bình lão đầu.
+
+Hilbert thảm hại hơn, chỉ còn lại một khối mộ bia cùng một tấm ảnh đen trắng, trong huyệt mộ trống rỗng cái gì cũng không có.
+
+“Ân, mộ bia.”
+
+Lý Hằng đi đến trước mộ bia, cầm trong tay cái kia mảnh từ Cantor cây táo bên trên gỡ xuống lá xanh thả tới trước mộ bia.
+
+Achilles có chút nheo mắt lại, nàng phát hiện lá xanh bên trên viết hai câu mới văn tự.
+
+‘Chúng ta nhất định cần biết, chúng ta chắc chắn biết.’
+
+Đây là Hilbert danh ngôn, dùng cái này xem như đối những cái kia thờ phụng không thể giải thích người phản kích.
+
+Hắn cho rằng mỗi một cái xác định toán học vấn đề nhất định có thể được đến một cái chính xác trả lời
+
+Hoặc là cho chỗ đặt câu hỏi lấy thực tế khẳng định đáp án; hoặc là chứng minh vấn đề là không thể nào, bởi vậy chỗ có ý đồ chứng minh nó thành lập cố gắng tất nhiên thất bại.
+
+Tất cả toán học vấn đề hoặc là là thật, hoặc là là giả, không tồn tại tình huống khác.
+
+Lý Hằng nhìn hướng Achilles trên bả vai viết “luật bài trung” chữ tiểu tiện ký.
+
+“Tại toán học bên trong có hai loại chứng minh, một loại gọi là cấu tạo tính chứng minh, nó sẽ cho ra cụ thể ví dụ chứng minh.”
+
+“Một loại khác thì gọi là không phải là cấu tạo tính chứng minh, hoặc là gọi tồn tại tính chứng minh, nó sử dụng quy tắc chính là luật bài trung.”
+
+“Hilbert liền không phải là cấu tạo tính chứng minh đại sư.”
+
+“Lợi dụng luật bài trung cùng phép phản chứng, cho dù không hề biết cụ thể đối tượng đến cùng là cái gì, cũng có thể chứng minh nó tồn tại.”
+
+“Liên Tục Thống vấn đề bản chất liền cùng luật bài trung có quan hệ.”
+
+“Phân cắt Dedekind dùng số hữu tỷ chia cắt định nghĩa số thực, cũng không có quy định sẵn một chút có thể cấu tạo ra tập hợp A cùng b toán học quy tắc.”
+
+“‘Nếu như mấy trục có thể chia làm A cùng b’ lại không có cho ra cái gì có thể thực tế cấu tạo ra những này tập hợp phương pháp hoặc chương trình,”
+
+“Vô luận như thế nào, những này tập hợp trên thực tế là không thể cấu tạo hoặc nghiệm chứng.”
+
+“Không những như vậy, Cantor chứng minh số thực tập c, số tự nhiên tập số mũ tập? 1 các loại tập hợp là không thể đếm vô tận lúc sử dụng cũng là phép phản chứng, ỷ lại tại luật bài trung.”
+
+Achilles từ cái kia viết “chúng ta nhất định cần biết, chúng ta chắc chắn biết” trên phiến lá thu về ánh mắt, nhìn hướng trên bả vai mình dán vào lời ghi chép.
+
+“Luật bài trung có vấn đề?”
+
+Tại không thể mấy vô tận bên trên khó khăn gặp phải tựa hồ chính là bắt nguồn từ luật bài trung.
+
+Một cái toán học mệnh đề là thật, hoặc là là giả, đây là chuyện đương nhiên.
+
+“Không sai, luật bài trung chính là lần thứ ba toán học nguy cơ đầu nguồn.”
+
+“Càng thâm nhập nói, là luật bài trung ẩn giấu Nhân loại cơ sở nhất logic vấn đề.”
+
+Lý Hằng đưa tay gõ gõ trên bia mộ ảnh đen trắng nói
+
+“Nói dối người nghịch lý, Thượng Đế toàn năng nghịch lý, thợ cắt tóc nghịch lý các loại.”
+
+“Chỗ có những thứ này nghịch lý bản chất đều là bản thân chỉ liên quan vấn đề.”
+
+“‘Ta nói những lời này là nói dối’ những lời này là thật hay giả?”
+
+Nếu như nói là nói thật, câu nói này chính là nói dối.
+
+Nếu như những lời này là nói dối, như vậy câu nói này liền là nói thật.
+
+Cái này cổ lão logic nghịch lý chính là lần thứ ba toán học nguy cơ căn nguyên.
+
+Nó tại Cantor mộc mạc tập hợp luận bên trong bị phóng to, trở thành một cái nhất định phải giải quyết vấn đề.

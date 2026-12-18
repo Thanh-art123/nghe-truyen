@@ -1,0 +1,249 @@
+Chương 257: 【 tuyệt mệnh đánh cược】 xác suất cạm bẫy.
+
+Chương 257; 【 tuyệt mệnh đánh cược】 xác suất cạm bẫy.
+
+Tại rất nhiều phân tích bên trong, chúng ta đều cực kỳ dễ dàng rơi vào logic chỗ nhầm lẫn.
+
+Ví dụ như lần này đánh cược.
+
+Đổ xúc xắc, áp lớn áp nhỏ, theo lý thuyết lớn nhỏ tỉ lệ các là 50% sẽ không có tỉ lệ khác biệt.
+
+Nhưng tất nhiên quy tắc trò chơi nói có tỉ lệ lớn nhỏ khác biệt, như vậy liền không quản hệ thống làm sao thực hiện, khẳng định như vậy liền có khác biệt.
+
+Chúng ta giả như, quy tắc trò chơi bên trong, mỗi lần cho ra tỷ lệ, đều là mở lớn 70% mở nhỏ 30%.
+
+Nếu như mỗi vòng có thể áp chú thẻ đánh bạc đều là 10 cái, như vậy thoạt nhìn, tựa hồ là mỗi lần đều áp lớn, chiến thắng tỉ lệ là lớn nhất.
+
+Thế nhưng nếu như chúng ta thay cái góc độ đi tính toán chuyện này, ngươi sẽ phát hiện không giống kỳ quái kết luận.
+
+Chúng ta giả như A cùng B đều ở trên chiếu bạc áp chú, mỗi lần xúc xắc lắc ra khỏi lớn tỉ lệ đều là 70% tiểu nhân tỉ lệ đều là 30%.
+
+A mỗi lần đều áp chú lớn.
+
+Như vậy, A liên tục chiến thắng tỉ lệ, là bao nhiêu đâu?
+
+Liên tục chiến thắng một lần; 70%;
+
+Liên tục chiến thắng hai lần; 70%* 70%= 49% cái này liền đã nhỏ hơn 50%;
+
+Liên tục chiến thắng ba lần; 49%* 70%= 34. 3%;
+
+Liên tục chiến thắng bốn lần; 34. 3%* 70%= 24. 01%;
+
+Như thế thoạt nhìn, A liên tục chiến thắng hai lần tỉ lệ, đã thấp hơn không có liên tục chiến thắng hai lần.
+
+Kia đối với B mà nói, tại A mỗi lần đều đem mười cái thẻ đánh bạc áp chú lớn dưới tình huống, B có hay không một loại tập trung phương thức, chỉ cần B chiến thắng một lần, liền có thể vượt qua A đâu?
+
+Ấy, như thế thoạt nhìn, thật đúng là có!
+
+Làm một cái mô phỏng
+
+A mỗi lần đều là áp chú lớn, 10 cái thẻ đánh bạc; B dựa theo biến hóa phương thức áp chú, bắt đầu mô phỏng
+
+ 
+
+【 Lần thứ nhất áp chú】
+
+B áp chú phương thức; lớn, 9 cái thẻ đánh bạc; nhỏ, 1 cái thẻ đánh bạc.
+
+Kết quả
+
+( Tỷ lệ; 30%) nếu như lần thứ nhất mở kết quả là nhỏ, như vậy
+
+B có 2 cái thẻ đánh bạc, thu hoạch được 2 điểm tích lũy, tính gộp lại 2 điểm tích lũy;
+
+A có 0 cái thẻ đánh bạc, thu hoạch được 0 điểm tích lũy, tính gộp lại 0 điểm tích lũy;
+
+B đã vượt qua A, quá trình đình chỉ( đã vượt qua, cần một lần nữa thiết kế về sau tập trung);
+
+( Tỷ lệ; 70%) nếu như lần thứ nhất mở kết quả là lớn, như vậy
+
+B có 18 cái thẻ đánh bạc, thu hoạch được 18 điểm tích lũy, tính gộp lại 18 điểm tích lũy;
+
+A có 20 cái thẻ đánh bạc, thu hoạch được 20 điểm tích lũy, tính gộp lại 20 điểm tích lũy;
+
+A điểm tích lũy cao hơn B, quá trình tiếp tục;
+
+ 
+
+【 Lần thứ hai áp chú】
+
+B áp chú phương thức; lớn, 8 cái thẻ đánh bạc; nhỏ, 2 cái thẻ đánh bạc.
+
+Kết quả
+
+( Tỷ lệ; 30%) nếu như lần thứ nhất mở kết quả là nhỏ, như vậy
+
+B có 4 cái thẻ đánh bạc, thu hoạch được 4 điểm tích lũy, tính gộp lại 18+4=22 điểm tích lũy;
+
+A có 0 cái thẻ đánh bạc, thu hoạch được 0 điểm tích lũy, tính gộp lại 20+0=20 điểm tích lũy;
+
+B đã vượt qua A, quá trình đình chỉ( đã vượt qua, cần một lần nữa thiết kế về sau tập trung);
+
+( Tỷ lệ; 70%) nếu như lần thứ nhất mở kết quả là lớn, như vậy
+
+B có 16 cái thẻ đánh bạc, thu hoạch được 16 điểm tích lũy, tính gộp lại 18+16=34 điểm tích lũy;
+
+A có 20 cái thẻ đánh bạc, thu hoạch được 20 điểm tích lũy, tính gộp lại 20+20=40 điểm tích lũy;
+
+A điểm tích lũy cao hơn B, quá trình tiếp tục;
+
+ 
+
+【 Lần thứ ba áp chú】
+
+B áp chú phương thức; lớn, 6 cái thẻ đánh bạc; nhỏ, 4 cái thẻ đánh bạc.
+
+Kết quả
+
+( Tỷ lệ; 30%) nếu như lần thứ nhất mở kết quả là nhỏ, như vậy
+
+B có 8 cái thẻ đánh bạc, thu hoạch được 8 điểm tích lũy, tính gộp lại 34+8=42 điểm tích lũy;
+
+A có 0 cái thẻ đánh bạc, thu hoạch được 0 điểm tích lũy, tính gộp lại 40+0=40 điểm tích lũy;
+
+B đã vượt qua A, quá trình đình chỉ( đã vượt qua, cần một lần nữa thiết kế về sau tập trung);
+
+( Tỷ lệ; 70%) nếu như lần thứ nhất mở kết quả là lớn, như vậy
+
+B có 12 cái thẻ đánh bạc, thu hoạch được 12 điểm tích lũy, tính gộp lại 34+12=46 điểm tích lũy;
+
+A có 20 cái thẻ đánh bạc, thu hoạch được 20 điểm tích lũy, tính gộp lại 40+20=60 điểm tích lũy;
+
+A điểm tích lũy cao hơn B, quá trình tiếp tục;
+
+ 
+
+【 Lần thứ tư áp chú】
+
+B áp chú phương thức; lớn, 2 cái thẻ đánh bạc; nhỏ, 8 cái thẻ đánh bạc.
+
+Kết quả
+
+( Tỷ lệ; 30%) nếu như lần thứ nhất mở kết quả là nhỏ, như vậy
+
+B có 16 cái thẻ đánh bạc, thu hoạch được 16 điểm tích lũy, tính gộp lại 46+16=62 điểm tích lũy;
+
+A có 0 cái thẻ đánh bạc, thu hoạch được 0 điểm tích lũy, tính gộp lại 60+0=60 điểm tích lũy;
+
+B đã vượt qua A, quá trình đình chỉ( đã vượt qua, cần một lần nữa thiết kế về sau tập trung);
+
+( Tỷ lệ; 70%) nếu như lần thứ nhất mở kết quả là lớn, như vậy
+
+B có 4 cái thẻ đánh bạc, thu hoạch được 4 điểm tích lũy, tính gộp lại 46+4=50 điểm tích lũy;
+
+A có 20 cái thẻ đánh bạc, thu hoạch được 20 điểm tích lũy, tính gộp lại 60+20=80 điểm tích lũy;
+
+A điểm tích lũy cao hơn B, không có cơ hội;
+
+ 
+
+Dựa theo loại này phép tính, nếu như B muốn lấy được vượt qua A điểm số, thu hoạch được ưu thế, như vậy chỉ cần sẽ không liên tục bốn lần đều mở lớn liền có thể.
+
+Như vậy dựa theo tiền văn phương pháp tính toán, tại mở lớn tỷ lệ là 70% dưới tình huống, liên tục 4 lần đều mở lớn tỷ lệ, chỉ có 24. 01%.
+
+Cũng chính là nói, dựa theo loại này tập trung phương thức, B có 76% xác suất lấy được ưu thế.
+
+ 
+
+Như vậy đối với A mà nói, sẽ như thế nào phá nhận đâu?
+
+Nếu A không muốn B đạt được thắng lợi, như vậy tại lần thứ nhất áp chú đạt được thắng lợi phía sau, về sau mỗi lần đánh cược, đều cùng B tập trung phương thức hoàn toàn nhất trí, liền khẳng định có thể đạt được thắng lợi.
+
+Đây là chỉ có A cùng B hai người tình huống.
+
+Có thể là thanh này trò chơi, cũng không chỉ hai người!
+
+Ròng rã 8 người!
+
+Lấy được đầu tiên là có thể thu hoạch được càng nhiều hối đoái tệ.
+
+Nếu B dẫn đầu bắt đầu loại này tập trung phương thức, đi đập 76% xác suất, đứng tại mặt khác 7 người góc độ, sẽ như thế nào lựa chọn đâu?
+
+Đối với A mà nói, vòng thứ nhất B một người 18 điểm tích lũy lạc hậu, bao gồm A ở bên trong mặt khác 7 người, đều là 20 điểm tích lũy, đặt song song đệ nhất.
+
+Nếu như A tại vòng thứ hai, dẫn đầu đối B mở ra phòng thủ, cũng chính là bắt đầu không tại toàn bộ áp chú lớn.
+
+Tương đương với A tại vòng thứ hai dẫn đầu mở ra B quá trình, A tại vòng thứ hai, lạc hậu trừ bỏ B cùng A bên ngoài mặt khác 6 người, tỉ lệ là 70%.
+
+Cái này tương đương với A từ bỏ đệ nhất tranh đoạt.
+
+Đối với mặt khác 6 người cũng giống như vậy, người nào bắt đầu trước đối B vây chặt, như vậy tương đương với người nào dẫn đầu từ bỏ đệ nhất.
+
+Cho nên B hoàn toàn có lý do tin tưởng, 7 người không hội sở có người, đều tại vòng thứ hai, liền bắt đầu đối với chính mình phòng thủ.
+
+Chỉ cần tại 7 người bên trong, có tùy ý một người, tại vòng thứ hai vẫn cứ dùng 10 cái thẻ đánh bạc áp lớn, như vậy B không phải thấp nhất xác suất, liền đã vượt qua 50%.
+
+ 
+
+Cái này, chính là Dư Đồ vì những thứ khác người, thiết lập xác suất cạm bẫy.
+
+Phía trên quá trình phân tích mặc dù phức tạp, nhưng Dư Đồ không cần người khác hoàn toàn nghĩ nhiều như thế, Dư Đồ chỉ cần câu lên người khác nghĩ lại
+
+Liên tục đều khởi động máy dẫn đầu lớn' xúc xắc' tỉ lệ có bao nhiêu đâu?
+
+Chỉ cần mặt khác Ngoạn Gia tính ra một cái kết luận, liên tục 2 lần trở lên mở' tỷ lệ lớn' tỷ lệ, rất có thể sẽ nhỏ hơn 50%.
+
+Cái này thoạt nhìn chính xác phân tích, là phi thường nhiều người dễ dàng bước vào cạm bẫy.
+
+Nếu như rõ ràng rành mạch đi tính toán, mỗi một lần áp chú phía sau toán học giá trị kỳ vọng, liền có thể phát hiện cái bẫy này.
+
+Toàn bộ áp chú xác suất lớn một phương, toán học giá trị kỳ vọng, sẽ cao hơn loại này lòe loẹt áp chú phương thức.
+
+Có thể là, bọn họ không có thời gian này!
+
+Dư Đồ cho bọn họ lưu lại suy nghĩ thời gian, chỉ cần có hạn mấy phút. . . .
+
+“Vòng thứ nhất trò chơi bắt đầu, cái này vòng tổng cộng năm cục đánh cược, mời tất cả Ngoạn Gia tại trong vòng một phút tiến vào' máy chơi game'.”
+
+ 
+
+Máy móc âm thanh vang lên, Sĩ Lâm cùng Kiêu Trọng、 Ngọc Bích Tương đồng dạng, đều là chau mày tiến vào máy chơi game.
+
+Dư Đồ cùng Phỉ Âu Lệ tại thời khắc cuối cùng, cái kia mười phần bình thường đối thoại, lại đưa tới Sĩ Lâm suy nghĩ sâu xa.
+
+CBN, liên tục 4 lần, đều mở chính là tỉ lệ lớn kết quả, cái tỷ lệ này sẽ lớn sao?
+
+Máy chơi game bên trong không gian không nhỏ, có một cái đại đại màn hình.
+
+Giống như một cái bàn đánh bạc đồng dạng, trong màn hình ở giữa biểu hiện ra một cái xúc xắc chén, tại đánh cược bàn bốn phía còn lộ ra được mặt khác bảy người giả lập tiểu nhân, tiểu nhân trên đầu biểu hiện ra danh tự, cùng trước mắt tính gộp lại điểm tích lũy.
+
+Đồng thời, tại tiểu nhân trước mặt, có những người khác trước mắt thời gian thực tập trung tình huống.
+
+Tại tất cả mọi người tiến vào máy chơi game phía sau, trên màn hình bắt đầu biến động, một viên xúc xắc xuất hiện ở trên màn ảnh, đồng thời máy móc âm thanh vang lên
+
+“Vòng thứ nhất ván đầu tiên đánh cược bắt đầu; cái này cục sử dụng xúc xắc là rót chì xúc xắc, lắc ra khỏi lớn tỉ lệ là 90% lắc ra khỏi tiểu nhân tỉ lệ là 10%.”
+
+Máy móc âm thanh kết thúc, xúc xắc tự động tiến vào xúc xắc chén bên trong, xúc xắc chén bắt đầu lay động, mấy hơi về sau xúc xắc chén bất động.
+
+Xúc xắc chén bên trên còn biểu hiện ra lớn nhỏ tỉ lệ; mở lớn, 90%; mở nhỏ, 10%.
+
+“Hiện tại bắt đầu tập trung, giới hạn thời gian ba phút.”
+
+Mọi người bắt đầu tập trung, không có gì bất ngờ xảy ra, ở trên màn ảnh có thể nhìn thấy, tất cả mọi người tập trung đều là mười cái thẻ đánh bạc toàn bộ áp lớn.
+
+Tỷ lệ chênh lệch quá lớn, cái này không phải đánh cược thời điểm tốt.
+
+Sĩ Lâm cũng không chút do dự, tại' lớn' bên cạnh đưa vào 10.
+
+Sau ba phút!
+
+“Tập trung thời gian đến!”
+
+Xúc xắc chén mở ra, Sĩ Lâm trợn mắt há hốc mồm, mở kết quả vậy mà là nhỏ!
+
+Sĩ Lâm hít sâu một hơi, còn tốt, tất cả mọi người áp lớn, bởi vậy tất cả mọi người điểm tích lũy, đều là 0 phân.
+
+“Vòng thứ nhất ván thứ hai đánh cược bắt đầu; cái này cục sử dụng xúc xắc là rót chì xúc xắc, lắc ra khỏi lớn tỉ lệ là 60% lắc ra khỏi tiểu nhân tỉ lệ là 40%.”
+
+Sĩ Lâm mí mắt giựt một cái, Ma Đức, cái này tỷ lệ tốt tiếp cận!
+
+Khởi động cơ hội tốt!
+
+Hít sâu mấy hơi, cố gắng để nhịp tim đập loạn cào cào bình phục, Sĩ Lâm lại một lần đem phía trước phân tích hồi tưởng một lần. . .
+
+Hình như không có vấn đề!
+
+CBN!
+
+Thật kích thích!

@@ -1,0 +1,40 @@
+Chương 722. Thiết kế mạch suy nghĩ tranh chấp
+
+Chương 722; Thiết kế mạch suy nghĩ tranh chấp
+Liên quan tới trên lục địa hàng không mẫu hạm tàu bảo vệ thiết kế, Trần Tân tìm tới lục quân cùng hải quân hai phương diện chuyên gia vũ khí.
+Trên lục địa hàng không mẫu hạm đương nhiên thuộc về trên lục địa xe cộ, làm như thế nào thiết kế tàu bảo vệ phòng ngự, lại nên sử dụng những vũ khí kia đến tiến hành chiến đấu, lục quân chuyên gia vũ khí không thể nghi ngờ là có quyền lên tiếng nhất.
+Nhưng là loại này cỡ lớn vũ khí bình đài tại lục quân tới nói, vẫn là chưa bao giờ có, mặc dù có di động căn cứ làm tham khảo, cũng vẫn là cần hải quân phương diện chuyên gia vũ khí đến cung cấp một chút kinh nghiệm quý báu.
+Rốt cuộc so với lục quân tới nói, hải quân mới là chơi loại này đại gia hỏa chuyên gia.
+"Giống như vậy lục địa tàu bảo vệ, ta đề nghị không muốn thiết kế quá lớn." Đầu tiên phát biểu ý kiến chính là hải quân chuyên gia vũ khí, hắn nói với Trần Tân; "Làm tàu bảo vệ, nó tồn tại chủ yếu ý nghĩa là dùng đến bảo hộ trên lục địa hàng không mẫu hạm, bởi vậy hết thảy đều hẳn là quay chung quanh mục đích này đến tiến hành.
+Hải quân trước kia thuyền làm được lớn như vậy, đây là căn cứ thực tế cần tới, viễn dương đi thuyền đối thân tàu lớn nhỏ là có yêu cầu, làm tiểu không được.
+Rốt cuộc trên biển sóng gió lớn như vậy, thân tàu nhỏ kháng phong sóng năng lực cũng liền nhỏ, một cái sóng tới, cả con thuyền đều bị quăng lên tới, kia còn nói gì tác chiến.
+Nhưng là ngươi đây là trên đất bằng dùng, cái kia có thể chở khách đầy đủ vũ khí phòng ngự là được rồi, không cần cân nhắc viễn dương đi thuyền tự kiềm chế, không cần làm đến lớn như vậy."
+Nghe hải quân chuyên gia vũ khí, Trần Tân còn tại khẽ gật đầu, cảm thấy người ta nói có đạo lý thời điểm, một bên lục quân chuyên gia vũ khí lại không vui; "Cái gì gọi là chúng ta lục quân không cần tạo lớn như vậy, hợp lấy liền các ngươi hải quân có thể tạo đại gia hỏa đúng không?"
+Đương nhiên, lục quân chuyên gia vũ khí lời này chỉ là nói đùa, cũng không phải là thật có ý kiến gì.
+Bất quá đối với lục quân tới nói, có thể có cơ hội tạo đại gia hỏa, cũng là bọn hắn chỗ tha thiết ước mơ.
+Rốt cuộc hải quân hơi một tí mấy ngàn tấn, hơn vạn tấn thuyền cứ như vậy cùng hạ sủi cảo đồng dạng, lục quân ngay cả cái trên trăm tấn đồ vật đều ít, không khỏi vẫn phải có thời điểm sẽ bị lấy ra làm ngạnh trêu chọc, có lúc lục quân mình cũng sẽ cầm cái này đến nói đùa.
+Đương nhiên, chơi thì chơi, đứng đắn thảo luận thời điểm lục quân chuyên gia vũ khí vẫn là nói rất chân thành; "Ta đề nghị vẫn là áp dụng tương đối thành thục một điểm thiết kế, trước thiết kế một cái thông dụng cái bệ, sau đó tại cái bệ trên căn cứ công năng khác biệt lắp đặt khác biệt vũ khí trang bị.
+Thiết kế như vậy có thể khác biệt nhiệm vụ nhu cầu, điều chỉnh tàu bảo vệ tổ chức, lấy ứng đối phòng không, đối lục chờ nhiều loại tác chiến cần, mà thông dụng cái bệ linh kiện, cũng có thể dễ dàng cho hậu cần sửa chữa cùng giữ gìn, đây đối với toàn bộ hạm đội bên ngoài tiếp tục tác chiến, là có thể có rất lớn đề cao."
+Áp dụng thống nhất thông dụng cái bệ, sau đó thay đổi khác biệt module đến thực hiện khác biệt công năng, đây đúng là một cái rất tốt thiết kế mạch suy nghĩ.
+Thống nhất cái bệ, mang ý nghĩa linh kiện thông dụng, dạng này vô luận là tại sản xuất vẫn là hậu cần giữ gìn bên trên, đều có thể tiết kiệm đại lượng tinh lực cùng tiêu hao.
+Mà thông dụng cái bệ mang tới chỗ tốt còn có khác biệt công năng module ở giữa có thể thay đổi họ, tại lúc cần thiết có thể đem hư hao module hoặc là cái bệ tháo ra, thay đổi có thể dùng phụ tùng thay thế, dạng này vẫn như cũ có thể bảo trì sức chiến đấu.
+Nếu như áp dụng khác biệt cái bệ thiết kế, liền không có dạng này nhanh gọn chức năng, mà lại thêm ra một loại loại hình linh kiện, đối với hậu cần Hòa Sinh sinh tới nói, cũng là một loại ngoài định mức gia tăng gánh vác.
+Không chỉ cần phải chuẩn bị thêm gấp đôi linh kiện, liền ngay cả dây chuyền sản xuất cũng phải mặt khác thiết kế một đầu, sẽ tạo thành càng nhiều tiêu hao.
+Cho nên trên một điểm này, vô luận lục quân vẫn là hải quân chuyên gia vũ khí đối với cái này đều biểu thị ra đồng ý, bất quá song phương nhưng lại tại cái này cái bệ làm bao lớn trên xảy ra tranh chấp.
+"Ta vẫn cảm thấy không thể làm quá lớn, quá lớn không linh hoạt không nói, vô luận là sản xuất, giữ gìn, vẫn là sử dụng bản thân, lớn đều không tiện." Hải quân chuyên gia vũ khí như cũ kiên trì không thể đem tàu bảo vệ làm quá lớn.
+Nhưng mà lục quân chuyên gia vũ khí lại dựa vào lí lẽ biện luận, hiển nhiên không hi vọng tàu bảo vệ tạo quá nhỏ; "Tạo quá nhỏ thì có ích lợi gì? Quá nhỏ ta còn không bằng trực tiếp dùng 425 súng phòng không cùng xe tăng tụ quần phối hợp máy bay trực thăng đâu!
+Trên lục địa hàng không mẫu hạm tàu bảo vệ là cần nương theo trên lục địa hàng không mẫu hạm cùng một chỗ hành động, nó gánh vác hộ vệ, thanh chướng, phòng không, điều tra chờ nhiều loại nhiệm vụ tác chiến, hình thể quá nhỏ làm sao đảm nhiệm những nhiệm vụ này sao?"
+"Liền xem như dạng này, như thế lớn trọng tải, không nói đến làm sao kiến tạo, nặng như vậy trọng lượng chỉ là di động liền quá sức a? Mà lại lục địa không thể so với hải dương, ngoại trừ bình nguyên địa hình, ngươi đi đâu tìm có thể thông qua như thế lớn trọng tải gia hỏa địa phương? Hơn nữa còn là hạm đội xuất hành, cái này trên đất bằng căn bản cũng không thực tế!" Hải quân chuyên gia vũ khí tại một phen cãi lộn về sau, đã nhanh muốn khí vỗ bàn.
+Nhưng mà lục quân chuyên gia vũ khí lại làm sao không biết điểm này, nhưng hắn như cũ hi vọng cho lục quân làm một cái cũng đủ lớn đại gia hỏa.
+Nghe song phương cãi lộn, Trần Tân không thể không ra hoà giải, đối hai vị chuyên gia vũ khí nói; "Hai vị đều giảm nhiệt, trên thực tế liên quan tới thông hành vấn đề, ta đã giải quyết, lục địa thông hành năng lực cũng không phải là hạn chế trên lục địa tàu bảo vệ trọng tải nhân tố."
+"Cái gì? Giải quyết?" Lục quân cùng hải quân chuyên gia vũ khí đồng loạt nhìn về phía Trần Tân, bọn hắn cũng không biết trên lục địa hàng không mẫu hạm có được phản trọng lực trang bị, có thể bay giữa trời sự tình.
+Cái này sự tình tại quân đội cùng cao tầng nội bộ cũng là cơ mật, trước mắt cũng không đối ngoại công khai, cho nên cho dù là lục quân cùng hải quân chuyên gia vũ khí, đối với chuyện này cũng không rõ.
+Bất quá cái này sự tình cũng là không phải là không thể nói cho hai vị chuyên gia vũ khí, rốt cuộc tìm bọn hắn đến hiệp trợ thiết kế tàu bảo vệ, nên biết tin tức vẫn phải nói ra.
+Thế là Trần Tân liền hướng hai vị chuyên gia vũ khí giải thích một phen, để bọn hắn hiểu rõ liên quan tới phản trọng lực trang bị sự tình.
+Mà nghe xong Trần Tân giải thích, hai vị chuyên gia vũ khí không khỏi sững sờ, hơn nửa ngày mới hồi phục tinh thần lại, tiêu hóa hắn nói tới tin tức.
+"Nếu là như vậy.. Hàng không mẫu hạm chẳng lẽ có thể bay?" Hải quân chuyên gia vũ khí nghĩ đến ngay tại chuẩn bị cất cánh trên đường hàng không mẫu hạm.
+"Xác thực có thể bay, bất quá vẫn là muốn phối hợp hệ thống phản lực sử dụng, phản trọng lực trang bị bản thân chỉ có thể thực hiện lơ lửng không có thể." Trần Tân khẳng định nhẹ gật đầu.
+Nghe được Trần Tân nói có thể bay, hai tên chuyên gia vũ khí ánh mắt giao hội, không hẹn mà cùng từ ánh mắt bên trong dần hiện ra hào quang.
+Lục quân chuyên gia vũ khí nói; "Kia như vậy, chúng ta hẳn là lấy tàu bảo vệ là phi hành trạng thái là điều kiện tiên quyết đến tiến hành thiết kế, bay ở trên trời có thể so sánh trên mặt đất đi muốn cân nhắc đồ vật nhiều."
+"Không sai, bay ở trên trời, vũ khí tầm bắn đều hoàn toàn không giống, bình đài chỉnh thể kết cấu cùng vũ khí vị bố trí cũng cần một lần nữa cân nhắc." Hải quân chuyên gia vũ khí cũng gật đầu đồng ý.
+Nhìn thấy hai phe đạt thành chung nhận thức, Trần Tân lúc này mới thoáng thở dài một hơi, cùng hai vị chuyên gia vũ khí thương lượng, loại này phối cấp trên lục địa hàng không mẫu hạm tàu bảo vệ nên như thế nào thiết kế.

@@ -1,0 +1,85 @@
+Chương 100. Số 101 tuyển thủ trước thời hạn nộp bài thi?
+
+Chương 100; Số 101 tuyển thủ trước thời hạn nộp bài thi?
+So sánh với Chiêm Vĩnh Xu viện sĩ kinh ngạc, Hác Vân đang suy nghĩ cái vấn đề này thời điểm ngược lại không nghĩ đặc biệt phức tạp, thuần túy là gãi đầu thời điểm động linh cơ một cái nghĩ ra được cái phương pháp này.
+Trình tự đầu tiên suy đoán một cái đến gần 1/sqr T(n um Ber ) giá trị, sau đó vận dụng Newton thay đổi công thức tiến hành thay đổi vận toán (operation).
+Chỉ từ cách tính trên logic mà nói, thật ra thì hắn sửa lại sau mật mã, cùng trước cái đó Q_Sqr T hàm số mật mã cũng không có khác nhau mấy. Băng xuyên động cơ ở ma Th. c văn kiện bên trong định nghĩa Q_Sqr T hàm số, trên thực tế cũng là áp dụng ý nghĩ này.
+Mà phải nói duy nhất bất đồng nơi nào, đại khái chính là ở đó một thần bí con số ——0x 5f 375a 8 trên lục địa rồi.
+Căn cứ Newton thay đổi cách tính nguyên lý, suy đoán giá trị khoảng cách kết quả cuối cùng càng tiếp cận, thay đổi số lần càng ít. Thần bí con số 0x 5f 375a 86, liền là dùng để tính toán suy đoán đáng giá.
+Mà Hác Vân ở thử mấy lần sau khi ngoài ý muốn phát hiện, nếu như sử dụng "0x 5f 375a 86" số này, lấy được y mang rất gần 1/sqr T(n ) cho tới cuối cùng chấp hành Newton thay đổi cách tính lúc, chỉ cần 2 lần đại pháp liền có thể đạt tới mà hắn cần độ chặt chẽ!
+Về phần số này là thế nào ra được?
+Hác Vân cũng không có biện pháp giải thích.
+Dù sao hắn chẳng qua là tuân theo mình số học trực giác, cảm thấy nguyên lai cái đó trình tự bên trong mà tuyển chọn con số chưa khỏi hẳn dùng, sau đó thử đổi một dễ dùng hơn con số thử một chút.
+Ngay từ đầu hắn cũng thử nhiều lần, phát hiện sửa đổi con số cũng không có ban đầu số kia tốt dùng, cho tới sau này động linh cơ một cái thử đến nơi này cái 0x 5f 375a 86, phát hiện lại chỉ cần hai lần thay đổi là có thể hoàn thành toàn bộ tính toán qua trình.
+Thành thật mà nói, chính hắn cũng kinh ngạc không được.
+Khả năng
+Cái này cũng cùng hắn số học thuộc tính đạt tới tinh thông có chút quan hệ?
+Nói tóm lại, dùng 0x 5f 375a 86 cái này đặc thù con số sau khi, chỉ từ vận toán (operation) bước đếm nhìn, toàn bộ hàm số vận toán (operation) hiệu suất đem so với vốn là ma Th. c văn kiện bên trong định nghĩa Q_Sqr T hàm số mau hơn ước chừng gấp đôi!
+Về phần cái kết quả này hội sinh ra hiệu quả như thế nào
+Thành thật mà nói Hác Vân cũng không có một chính xác khái niệm.
+Dù sao hắn đối với cái này băng xuyên động cơ hiểu, xa còn lâu mới có được đạt tới trong nghề nhân sĩ độ cao.
+Trước hắn mặc dù làm qua trò chơi, nhưng kỳ thật cũng liền chỉ làm qua 204 8 khối này một trò chơi mà thôi. Thần Điện trốn chết coi như là vận dụng đến cùng băng xuyên động cơ đồng nguyên một cái khai phát nhuyễn kiện, thế nhưng trò chơi trên căn bản đều là Lý Tông Chính một người hoàn thành, Hác Vân căn bản sẽ không tham dự vào mở mang khâu bên trong, coi như tham dự vào rồi tám phần mười cũng sẽ không nghiên cứu động cơ Mật mã gốc.
+Cái thế giới này trò chơi mở mang công cụ đã tiến hóa đến đủ đứa ngốc trình độ, trừ ra những thứ kia Đại Chế Tác ra, tuyệt đại đa số bên trong tiểu hình trò chơi cũng là có thể đơn thuần dựa vào mở mang công cụ, cùng với Nhị Cấp trình độ lập trình tài nghệ đến thực hiện.
+" nói được lại sao khảo sát động cơ hiệu suất tăng lên bao nhiêu? Máy vi tính này lên liền không có một chấm điểm phần mềm, hoặc là khảo sát dùng trò chơi sao?"
+Hác Vân ở trong máy vi tính cẩn thận tìm tòi một phen, nhưng mà căn bản không có tìm tới cái loại này có thể đủ đến cho động cơ chấm điểm công cụ phần mềm, cũng không tìm được có thể khảo sát động cơ tính năng trò chơi.
+Trên thực tế, phe làm chủ quả thật không có chuẩn bị loại vật này.
+Dù sao từ vừa mới bắt đầu, bọn họ căn bản sẽ không cân nhắc qua có người có thể thực sự hoàn thành cái này mất mạng đề.
+"Ta đi, đây là làm len sợi à?"
+Sau khi tìm tòi một phen vẫn không có tìm được kiểm tra công cụ, Hác Vân dở khóc dở cười nhìn màn ảnh, hoàn toàn không cách nào.
+Cũng không thể tại chỗ mở mang một trò chơi đến chạy phân chứ ?
+Mặc dù cũng không phải không được. nhưng trong tay một chút tài liệu thực tế cũng không có, máy tính biến đổi là không thể mạng lưới liên lạc, cũng không thể từ trụ cột nhất tài liệu thực tế bắt đầu làm lên chứ ?
+Một phen quấn quít sau khi, cuối cùng Hác Vân vẫn bỏ qua.
+Liền như vậy.
+Phản chính tự mình cũng không nghĩ ra tốt hơn ưu hóa phương pháp
+Nghĩ như vậy, Hác Vân thở dài, đưa tay điểm xuống sát hạch trình tự trúng đưa ra tuyển hạng, sau đó liền hai tay rời đi bàn phím —— cũng chính là cái gọi là AK rồi.
+Sát hạch con ba ngày dài nhất thời hạn, cũng không có thấp nhất nộp bài thi thời gian, đệ trình câu trả lời tùy thời đều có thể rời sân.
+Bởi vì cho dù là trước thời hạn nộp bài thi cũng sẽ không tăng thêm, cho nên đại đa số người coi như trước thời hạn làm xong cũng sẽ chọn chịu đựng đến giờ cơm lại nộp bài thi, cùng cùng đi dự thi bằng hữu đi ra ăn cơm.
+Hác Vân ngay từ đầu cũng là đánh như vậy coi là, nhưng không biết sao hắn trong phòng kế cái gì cũng không có, ngoại trừ ngồi không đẳng cấp ra căn bản không sự tình có thể làm, vì vậy chỉ có thể từ mình trong phòng kế đi ra.
+Rời trường thi thời điểm, đứng ở kiểm tra an ninh miệng hay lại là người an ninh kia Tiểu Ca.
+Hác Vân nhìn hắn một cái, hắn cũng nhìn chằm chằm Hác Vân nhìn một hồi.
+"Đi nhà cầu? Ngươi đi nhầm phương hướng rồi."
+"Không, ta đã thi xong."
+"Thi, đã thi xong?"
+" Ừ, " Hác Vân gật đầu một cái, chỉ chỉ quán thể dục cửa ra, "Ta có thể đi ra ngoài sao?"
+Cuối cùng là từ trong ngây người tỉnh hồn lại, bảo An tiểu ca mộc mộc địa gật đầu một cái, giải khai ngăn ở lối vào cách ly đái.
+Hai năm trước Hi Vọng Cốc cũng là ở Hạ Đông đại học sư phạm so, hắn lúc đó cũng là đứng ở chỗ này duy trì trật tự. Nếu như hắn nhớ không lầm, lúc ấy sớm nhất nộp bài thi thí sinh, cũng là năm giờ chiều chung sự tình rồi.
+Mà bây giờ, khoảng cách chín giờ sát hạch chính thức bắt đầu còn không có một giờ
+Khối này đặc biệt nào là giao bạch quyển sao?
+Dầu gì cũng là từ mấy chục ngàn phần trong tác phẩm vào vòng trận chung kết cường giả, không đến nổi nộp giấy trắng chứ ? !
+Trên thực tế, kinh ngạc không chỉ là đứng ở trường thi cửa vào vài tên bảo An tiểu ca.
+Đứng ở trường thi phía sau đài chủ thử ủy viên hội môn, xa xa so với nơi này tất cả mọi người đều kinh ngạc hơn.
+Nhất là Trương Tồn Hạo Giáo sư.
+Ở xem xong Hác Vân viết lại mật mã sau khi, cả người đều ngớ ngẩn.
+Nhìn chằm chằm bản nháp trên giấy rậm rạp chằng chịt biểu thức số học, không tin tà bút toán vô số lần Trương Tồn Hạo Giáo sư, rốt cuộc không nhịn được xổ một câu thô tục.
+"Ngọa tào! Người này là thế nào nghĩ tới cái này con số?"
+Khối này
+Đây cũng quá không thể nghĩ rồi!
+Chỉ chỉ sửa lại một cái suy đoán cân nhắc, liền làm cho cả hàm số vận toán (operation) hiệu suất tăng lên ước chừng gấp đôi? !
+Đứng ở Trương Tồn Hạo thầy bên cạnh, Long Uy tập đoàn Sofware Developer ngành phùng chính Thanh quản lý, lặng lẽ kéo hắn một cái, Tiểu Thanh hỏi, "Nếu như đưa nó vận dụng ở băng xuyên trong động cơ có thể tăng lên bao nhiêu vận hành hiệu suất?"
+"Phỏng đoán cẩn thận 20% 3D động cơ bên trong nhằm vào phản thước vuông đếm ngược liên quan vận toán (operation) còn là không ít "
+"Làm sao sẽ nhiều như vậy?" Phùng quản lý khuôn mặt có chút động.
+Thân là người ngoài nghề hắn cũng không biết nhiều môn như vậy đạo, cũng không hiểu cái gì là Newton thay đổi cách tính, chẳng qua là cảm thấy đây quả thực là không tưởng tượng nổi!
+Băng xuyên động cơ mặc dù không là Long Uy tập đoàn nòng cốt nghiên cứu hạng mục, nhưng nên hạng mục tổ trong tính toán máy Đại Ngưu cũng tuyệt đối không ít. Nhưng mà nhiều người như vậy cũng không có phát hiện cái này cải tiến phương pháp, lại bị một đệ tử phát hiện?
+Đổi ai cũng cái quái gì vậy không có cách nào tin a!
+Tràn đầy hướng về phía viết đầy bản nháp giấy, Trương Tồn Hạo Giáo sư ném ở khổ tư minh tưởng toàn, mặc dù hắn đã dần dần cảm giác vật này vượt ra khỏi hắn quen thuộc nghiên cứu lĩnh vực.
+Đứng ở bên cạnh hắn là một gã đến từ thủ đô đại học quốc phòng lão giáo sư, chỉ thấy vị này lão giáo sư đang trầm mặc lâu sau khi, cũng là phát ra một tiếng từ trong thâm tâm cảm khái.
+"Không tưởng tượng nổi không nghĩ tới lại khiến người này ở khó nhất tìm tới đột phá khẩu địa phương tìm được đột phá khẩu. Ta trước vẫn cho rằng ma Th. c văn kiện trúng hàm số đã đầy đủ hoàn mỹ, giống như tăng giảm thặng dư những công cụ này như thế có thể trực tiếp sử dụng. Không nghĩ tới lại còn có thần kỳ như vậy phương pháp, có thể làm cho hoàn mỹ Biên Giới lại hướng lên một bước."
+"Tiểu tử này là một nhân tài a!"
+Không biết trong đầu đang suy nghĩ cái gì đó, Trương Tồn Hạo Giáo sư trầm mặc vẻ mặt bỗng nhiên hiện lên một tia quấn quít.
+Vùng vẫy lâu sau khi, hắn nhìn về phía lão sư của mình Chiêm Vĩnh Xu viện sĩ.
+"Bất quá thứ cho ta nói thẳng, như vậy câu trả lời thực sự không thành vấn đề sao?"
+Chiêm Vĩnh Xu viện sĩ nhìn hắn một cái.
+"Ngươi còn không phục sao?"
+"Ngược lại không có không phục, ta chẳng qua là cảm thấy có chút bực bội, " Trương Tồn Hạo Giáo sư nín thật lâu, mới nói ra lời trong lòng, "Cái này căn bản không là trình tự trên ý nghĩa giải pháp, hắn thậm chí căn bản cũng chưa có sửa đổi dù là một nhóm mật mã. Vô luận là người nào cũng có thể nhìn ra được khối này đặc biệt nào, căn bản là số học!"
+Đúng, khối này đặc biệt nào căn bản là số học!
+Người dự thi kia chẳng qua là sửa đổi một cái ngẫu nhiên cân nhắc, kết quả đúng dịp địa khiến tính toán "Phản thước vuông đếm ngược " tầng dưới chót hàm số bớt làm rồi mấy lần Newton thay đổi, sau đó cứ như vậy "Gom ít thành nhiều" địa thực hiện đối với động cơ ưu hóa?
+Nói cho cùng tại sao hết lần này tới lần khác là mấy con số này à? !
+Dù sao không phải là số học gia, Trương Tồn Hạo nghĩ cũng sắp hỏng mất, cũng không nghĩ ra đến.
+Nhìn vẻ mặt phát điên học sinh, Chiêm Vĩnh Xu viện sĩ bỗng nhiên cười.
+"Người nào nói không phải sao?"
+Hắn cũng không nghĩ tới cái này con số rốt cuộc là làm sao tính ra, hơn nữa còn là hoàn toàn một chút đầu mối cũng không có cái chủng loại kia.
+Hoàn toàn dựa vào trực giác?
+Tình huống tương tự cũng cũng không phải là không có qua, có chút số học hằng số thật ra thì mới bắt đầu cũng là dựa vào kinh nghiệm đoán được, thẳng tới vài chục năm năm thậm chí là mấy cái thế kỷ sau khi tài được chứng minh trong đó số học nguyên lý.
+Nghĩ được như vậy, nhìn cái đó chính ở rời trường thi thí sinh, Chiêm Vĩnh Xu viện sĩ không khỏi ở trong lòng nhẹ giọng cảm khái.
+Khả năng
+Khối này chính là thiên tài đi.

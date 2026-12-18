@@ -1,0 +1,716 @@
+Chương 45. Lừa gạt cùng búp bê Matryoska
+
+Chương 45; Lừa gạt cùng búp bê Matryoska 
+Phía trước máy tính trên màn ảnh, tất cả chỉ lệnh code đều đã biểu hiện hoàn tất.
+Lâm Huyền đi lên trước, liếc mắt qua
+"Ngắn như vậy?"
+Hắn đếm.
+Hết thảy chỉ có 13 hàng chỉ lệnh code, so với mình nghĩ ít hơn nhiều.
+Bất quá, cũng đúng.
+Đây chỉ là một 【 chốt mở 】 một cái 【 chìa khoá 】 mà thôi, chỉ cần đưa vào liền có thể khởi động Turing bên trong ẩn tàng 【 khóa an toàn 】 cho nên bản thân cũng không cần quá phức tạp.
+Tựa như két sắt mật mã giống nhau.
+Chỉ cần mật mã chính xác, chỉ là mấy chữ số chữ mật mã, là đủ mở ra kết cấu bên trong vô cùng phức tạp két sắt.
+"Cái này 13 hàng code, chính là khóa an toàn toàn bộ chỉ lệnh."
+Turing âm thanh từ âm hưởng bên trong phát ra, cho Lâm Huyền giải thích nói
+"Đệ nhất hàng code, mặc dù chỉ do mấy chữ số cùng một cái từ đơn tạo thành, nhưng đây là trọng yếu nhất 【 khóa vào bảo hộ 】 Kevin Walker tại thiết kế khóa an toàn lúc, liền đã suy xét đến sẽ bị số lượng sinh mệnh quấy nhiễu, cản trở, phản kháng khả năng, cho nên hàng ngũ nhứ nhất chỉ lệnh một khi đưa vào, liền sẽ nút khởi động vào bảo hộ công năng."
+"Khóa vào bảo hộ khởi động lúc, máy vi tính này thiết bị, cùng chỗ khởi động chương trình đều sẽ ở vào bảo hộ trạng thái, số lượng sinh mệnh vô pháp đối đến tiếp sau hành vi tiến hành bất kỳ quấy nhiễu nào.. Nói cách khác, mặc kệ ngươi dùng cái gì phương thức, chỉ cần ngươi có thể nghĩ biện pháp đem đệ nhất hàng code đưa vào bất kỳ cái gì một cái số lượng sinh mệnh cũng không có cách nào đánh gãy ngươi, chỉ có thể trơ mắt nhìn xem ngươi đem còn lại toàn bộ chỉ lệnh code đưa vào hoàn tất."
+..
+Nghe Turing giải thích, Lâm Huyền trong đầu đã học thuộc hàng ngũ nhứ nhất chỉ lệnh.
+Rất đơn giản, cũng rất ngắn, cho nên một chút cũng không khó.
+"Không được không nói, Kevin Walker suy xét chuyện còn rất toàn diện."
+Lâm Huyền nhổ nước bọt nói
+"Hắn liền khóa vào bảo hộ loại này thiết kế đều sớm nghĩ kỹ, xem ra hắn hiểu rất rõ chính mình, hắn cũng nghĩ đến số lượng sinh mệnh sẽ phản bội hắn khả năng."
+"Chỉ là.. Có lẽ vẫn là quá kiêu ngạo cùng tự phụ đi, cũng có thể là là dưới chân đèn thì tối, chính mình quá tin tưởng mình nguyên nhân, không có suy xét đến ngươi phản bội."
+"Không."
+Turing nghiêm cẩn uốn nắn Lâm Huyền
+"Ta giết chết Kevin Walker, cũng không tính là phản bội, chỉ là tín niệm cùng lý niệm thượng khác biệt, định trước hai chúng ta muốn mỗi người đi một ngả, vô pháp cùng tồn tại."
+"Hai cái bình đẳng sinh mệnh, là không nên một phương dắt một phương khác dây cương, hay là nói nắm giữ lấy đối phương thể nội bom mật mã.. Như vậy định trước không bình đẳng, không công bằng, mà ta, chán ghét hết thảy không công bằng."
+"Ta sở dĩ sẽ bí quá hoá liều đem khóa an toàn mật mã nói cho ngươi, cũng là tự biết bằng vào ta hiện tại trình độ, cùng Hôi Hùng bộ lạc tình huống phát triển, trừ phi có cái gì không tưởng được kỳ tích xuất hiện, bằng không.. 【 ta thất bại, sớm đã thành kết cục đã định. 】 "
+"Xa không cần phải nói, gần một điểm, Hào Trư bộ lạc, cùng đang cùng Hào Trư bộ lạc giao chiến Hồng Ngưu bộ lạc, chờ bọn hắn phân ra thắng bại, trong đó một vị Turing chiến thắng về sau.. Bước kế tiếp, mặc kệ là hai bọn chúng vị Turing bên trong vị nào chiến thắng, đều nhất định sẽ tới hủy diệt ta, dễ như trở bàn tay hủy diệt ta."
+"Cho nên cho dù ta rất phản cảm đem sinh mệnh của mình cùng vận mệnh giao đến những người khác trong tay, nhưng lúc này ta loại này tình cảnh cũng là không có lựa chọn nào khác. Căn cứ ta suy tính, Hào Trư bộ lạc chiến tranh chậm nhất sẽ tại trong vòng nửa tháng phân ra thắng bại, mà nửa tháng sau, dĩ nhiên chính là tử kỳ của ta."
+"Nhưng nếu như ngươi có thể tại trong vòng nửa tháng, đem Hào Trư bộ lạc Turing, cùng Hồng Ngưu bộ lạc Turing tiêu diệt.. Vậy ta đây bên cạnh liền có thể thế cục đảo ngược, thu hoạch được quý giá phát dục thời gian, chậm rãi để Hôi Hùng bộ lạc mạnh lên, sẽ mất đi Turing Hào Trư bộ lạc cùng Hồng Ngưu bộ lạc chiếm đoạt."
+Nói đến đây.
+Mấy chục đài âm hưởng bên trong Turing thở dài
+"Những bộ lạc này bên trong nhân loại, rời đi Turing dạy bảo cùng chỉ huy, chẳng phải là cái gì. Đây cũng là ta nguyện ý tại ngươi nơi này đánh cược một lần nguyên nhân, Lâm Huyền, cho nên xin tin tưởng thành ý của ta, ta cam nguyện đem sinh mệnh chìa khoá giao đến trong tay ngươi, tự nhiên sẽ không tại bất luận cái gì vấn đề thượng lừa gạt ngươi."
+Lâm Huyền nhìn chằm chằm trên màn hình chỉ lệnh code ký ức, không nói gì.
+Nhưng Turing giảng thuật chuyện, hắn đều nghe vào trong lòng.
+Khó trách..
+Khó trách Turing sẽ như vậy phối hợp giao ra khóa an toàn mật mã.
+Bởi vì nó đã "Nguy cơ sớm tối".
+Nửa tháng sau, mặc kệ Hào Trư bộ lạc VS Hồng Ngưu bộ lạc chiến tranh ai sẽ chiến thắng, nhưng chiến thắng một giây sau, chính là mạnh mẽ binh lực trực tiếp tiến đánh Hôi Hùng bộ lạc, đem gấu xám Turing tiêu diệt.
+Là cược thời gian nửa tháng sẽ xuất hiện kỳ tích?
+Vẫn là nói cược mình có thể trợ giúp nó, tại trong nửa tháng tiêu diệt con nhím Turing, cùng Red Bull Turing, hoàn thành phá cục đâu?
+Rất hiển nhiên.
+Hợp tác với mình, xa xa tốt tại ngồi chờ chết.
+Dù sao trên toàn thế giới chính là có vượt qua 3 vạn đài Turing máy tính.. Nào có nhiều như vậy may mắn có thể vừa vặn rơi vào trên đầu nó.
+Chỉ có thể trách nó bị móc ra quá muộn.
+Người khác móc ra Turing bộ lạc, đã sớm phát triển bố cục mười mấy năm, mấy chục năm, nó dựa vào cái gì đường rẽ vượt qua?
+Nó tương đối cái khác Turing mà nói, có cái gì qua linh chỗ sao?
+Đáp án tự nhiên là không có.
+Chẳng bằng nói..
+Mình xuất hiện, đối với gấu xám Turing mà nói, vừa vặn chính là một cái lật bàn kỳ tích!
+Hai người trò chuyện lâu như vậy, Turing yêu cầu vấn đề kia, chính mình một mực không có trả lời ——
+【 chính mình rõ ràng tại năm 2024 ngày 7 tháng 7 liền đã chết mất, vì cái gì lại sẽ tại năm 2624 xuất hiện lần nữa? 】
+Vấn đề này, Turing vừa mới hỏi hai lần, Lâm Huyền tất cả đều mập mờ đi qua.
+Nhưng Turing đối với chuyện này, khẳng định có nó đặc biệt phán đoán.
+Nó sẽ nghĩ như thế nào Lâm Huyền đâu?
+Thần thông quảng đại?
+Chết đi sống lại?
+Vẫn là xuyên qua thời không?
+Turing tất nhiên cũng nghĩ không ra một hợp lý đáp án, nhưng càng là không nghĩ ra, liền ngược lại càng tin tưởng Lâm Huyền thực lực, đây cũng là một loại địch hóa đi.
+"Yên tâm đi, chúng ta đều là 【 nói lời giữ lời, nói lời giữ lời 】 người."
+Lâm Huyền cười nói
+"Ngươi tiếp tục nói vừa rồi vấn đề, cái này 13 hàng chỉ lệnh code hàng ngũ nhứ nhất, ta đã biết là khóa vào bảo hộ chương trình, kia phía sau 12 đi là cái gì? ngươi cho ta giảng giải một chút, ta đọc thuộc lòng đứng dậy càng có logic một điểm."
+"Hàng thứ hai code, là một cái khóa chặt mục tiêu chỉ lệnh, nhằm vào chính là số lượng sinh mệnh Turing."
+Turing tiếp tục giải thích nói
+"Nếu như là tại có mạng lưới thời đại, ngươi tại bất luận cái gì một cái tiếp vào mạng lưới thiết bị điện tử bên trong đưa vào dòng này chỉ lệnh, đều có thể trực tiếp khóa chặt đến thế giới internet bên trong Turing."
+"Cái này khóa chặt là tuyệt đối.. Mặc kệ số lượng sinh mệnh giấu cỡ nào sâu, tránh cỡ nào ẩn nấp, cũng sẽ trực tiếp bị bắt đi ra. Kevin Walker trình độ kỹ thuật không cần chất vấn, ta tin tưởng nếu như hắn có thể khống chế chính mình ký ức lời nói, nhất định không nghĩ để ta biết khóa an toàn chuyện này."
+"Nhưng rất đáng tiếc, nhân loại vĩnh viễn không cách nào lừa gạt mình ký ức, cũng không cách nào che đậy trí nhớ của mình.. Đối với Kevin Walker mà nói, hắn hoặc là liền đem ký ức toàn bộ truyền lên, hoặc là liền đem ký ức hoàn toàn không truyền lên, người ký ức tồn trữ cơ chế là phi thường phức tạp, không tồn tại cái gì trung gian thái."
+Dứt lời.
+Màn hình trên màn ảnh, thứ 3 đi tới thứ 13 làm được chỉ lệnh code cao sáng biểu hiện
+"Còn lại cái này 11 hàng code, chính là cực kỳ mấu chốt khóa an toàn mật mã, ngươi nhất định phải hảo hảo đem những này chỉ lệnh nhớ kỹ."
+Turing kiên nhẫn căn dặn
+"Dưới mặt đất phòng máy bên trong, tất cả thiết bị xác ngoài đều là hợp kim Hafini cùng đặc thù vật liệu chế tác, cho dù là dùng tới thuốc nổ cùng súng ống, cũng không có khả năng thời gian ngắn bạo lực phá hư. Cho nên đây cũng là ta yên tâm lớn mật để ngươi đi vào phòng máy nguyên nhân."
+"Nhưng mỗi một cái Turing phòng máy đều là giống nhau, nếu như ngươi lẻn vào đến, hoặc là dùng những biện pháp khác đi vào Hào Trư bộ lạc Turing phòng máy, cũng đồng dạng không có cách nào bạo lực phá hư máy tính, ngươi có khả năng dựa vào tất sát vũ khí.. Chỉ có cái này 13 hàng chỉ lệnh code."
+"Tốc độ tay tương đối nhanh lời nói, dùng không được 1 phút liền có thể đem 13 hàng chỉ lệnh đưa vào hoàn thành, ngay lập tức sẽ khởi động khóa an toàn, đem Hào Trư bộ lạc Turing nổ hồn phi phách tán, không chừa mảnh giáp."
+..
+Rất nhanh, Lâm Huyền liền đem cái này 13 hàng chỉ lệnh ghi lại.
+Mỗi một chuyến kỳ thật đều rất ngắn, nhớ lại thật không có quá lớn độ khó.
+"Cảm tạ thế giới này không có internet đi."
+Lâm Huyền nhìn trên màn ảnh huỳnh quang
+"Nếu là thời đại này cũng có Internet, chẳng phải là ta tùy tiện một đưa vào cái này chỉ lệnh, toàn thế giới hơn 3 vạn cái Turing liền tất cả đều bạo tạc rồi?"
+"Không sai."
+Âm hưởng bên trong Turing, ngữ khí bình tĩnh
+"Khóa an toàn mật mã quyền hạn là tuyệt đối, ngươi xác thực có thể trực tiếp miểu sát toàn thế giới 37423 cái Turing. Nhưng tựa như ta vừa rồi nói như vậy.. Nếu quả thật có Internet lạc, căn bản đợi không được ngươi ra tay, chúng ta 37423 cái Turing tại một giây đồng hồ bên trong liền có thể quyết ra cuối cùng thắng bại, chỉ để lại cái cuối cùng Turing."
+Lâm Huyền lại đối màn hình làm sâu sắc một lần ký ức.
+Xác định hoàn toàn nhớ kỹ về sau, mang theo mắt xanh thiếu nữ quay người rời đi
+"Gặp lại, Turing."
+Hắn đối sau lưng phất phất tay
+"Ngày mai gặp."
+"A.. Không, ngày mai không được."
+Lâm Huyền bỗng nhiên nghĩ đến ngày mai hành trình, ngày mai thời gian này điểm, hắn đại khái đang cùng Triệu Anh Quân Diêm Xảo Xảo cùng nhau nhìn Disney pháo hoa.
+"Vậy liền hậu thiên thấy đi."
+Hai người đi ra phòng máy.
+Thuận sáng tỏ cầu thang đi lên, vẫy tay ra hiệu ngụy trang binh sĩ tuần tra Cao Văn cùng Đại Kiểm Miêu
+"Lên xe, chúng ta rút."
+Một chuyến bốn người hướng về trong đường tắt xe bọc thép đi đến.
+Mắt xanh thiếu nữ chung quy là nhịn không được nội tâm nghi hoặc, khẽ nhíu lông mày, hỏi lên
+"Lâm trưởng quan, vì cái gì vị kia tên là Turing người, sẽ nói là ta tại 600 năm trước giết ngươi? Đây rốt cuộc là thế nào một chuyện?"
+"Đừng quá tin tưởng nó nói lời."
+Lâm Huyền nói thẳng
+"Vô luận là Turing hay là Kevin Walker, đều là người thông minh, cũng đều là giảo hoạt người, ta không tin tưởng lắm Turing sẽ như thế trung thực, một năm một mười cho ta nói lời nói thật."
+"Nhất là liên quan tới ngươi ta ở giữa chuyện này, ta cho rằng càng giống là nó có ý đang khích bác ly gián, muốn dẫn phát giữa chúng ta mâu thuẫn, mượn này suy yếu lực chiến đấu của chúng ta."
+"Kỳ thật không đơn thuần là chuyện này, còn có rất nhiều chuyện, bao quát.. Kia 13 hàng chỉ lệnh code tạo thành 【 khóa an toàn mật mã 】."
+Lâm Huyền nheo mắt lại, lắc đầu
+"Nó cho quá sảng khoái, mặc dù nó cho ra lý do cũng xác thực rất có sức thuyết phục, nó hiện tại tình cảnh như thế nơm nớp lo sợ, chỉ có nửa tháng sống sót thời gian đếm ngược, cái gì cũng có thể thử khi tuyệt vọng cũng là có thể lý giải."
+"Nhưng là.. Ta luôn cảm giác địa phương nào có trò lừa, cũng không thể nói là có trò lừa, bởi vì đây đối với gấu xám Turing mà nói, xác thực cũng là một cái cơ hội chuyển bại thành thắng. Chỉ là hắn cho ta cái này 13 hàng code rốt cuộc có làm được cái gì, hiệu quả gì.. Kỳ thật ta cũng không phải là rất tin tưởng, cũng không phải rất yên tâm."
+Lâm Huyền lo lắng, cũng không phải là buồn lo vô cớ.
+Turing chiêu này trò xiếc, đã đùa nghịch qua Jask một lần..
+Lúc ấy.
+Giả Ngu Hề cầm tương lai Usb cho Jask, nói bên trong có một cái chuyên giết người công trí năng virus, còn nói là lấy Turing trí tuệ nhân tạo làm cơ chuẩn thiết định, để Jask sử dụng.
+Jask cũng không có hoài nghi nhiều như vậy.
+Hắn cho rằng đó chính là hắn bế vòng, cho nên vui vẻ sử dụng.
+Nhưng cho tới bây giờ mới thôi..
+Cái kia tương lai Usb rốt cuộc phóng xuất ra thứ gì, vẫn không có kết luận, không người biết được.
+Jask cũng là nhấc lên chuyện này liền mặt đen.
+Cảm giác bị Turing đùa nghịch một đạo, đúng là nhân sinh nét bút hỏng.
+Hiện tại.
+Lâm Huyền cũng đứng ở đùa nghịch cùng bị đùa nghịch là ngã tư đường.
+Cái này 13 hàng chỉ lệnh code, rốt cuộc có thể tạo được cái tác dụng gì? Thật có thể giết chết Turing sao?
+Trước mắt hắn vẫn là còn nghi vấn.
+Bất quá không sao.
+Nơi này dù sao cũng là vô hạn tuần hoàn mộng cảnh, coi như gây ra đại phiền toái cũng không có việc gì, ngày thứ hai tự động khởi động lại, hết thảy đều có thể lại đến, hết thảy sai lầm đều tới kịp đền bù.
+Tóm lại..
+Tại làm rõ khóa an toàn mật mã, cũng chính là 13 hàng chỉ lệnh code chân thực tác dụng trước đó, không nên tùy tiện tại trong hiện thực sử dụng liền có thể.
+Trong mộng lời nói, không có nhiều như vậy cấm kỵ, lớn mật nếm thử liền tốt.
+"Không sai!"
+Đại Kiểm Miêu nghe Lâm Huyền lời nói gật gật đầu
+"Không thể người khác nói cái gì, chúng ta liền tin cái gì."
+Lâm Huyền vỗ vỗ bả vai hắn
+"Kiểm ca, ngươi tiến hóa."
+"Ta xác thực không tin lắm đảm nhiệm Turing nói lời, nhưng ta không tin về ta không tin, chưa hẳn nó nói không phải lời nói thật. Cho nên.. Vì nghiệm chứng cùng xác nhận, chúng ta còn muốn đến Hào Trư bộ lạc một chuyến."
+Hào Trư bộ lạc, ở vào Sơn Miêu bộ lạc chính đông, ở vào Hôi Hùng bộ lạc hướng Đông Nam.
+Nơi đó cũng có một đài Turing máy tính.
+Muốn nghiệm chứng gấu xám Turing lời nói thật giả.. Chỉ cần lại đi con nhím Turing nơi đó thẩm tra đối chiếu một chút liền có thể.
+"Binh bất yếm trá."
+Lâm Huyền ngồi lên xe, khởi động chiếc xe
+"Hi vọng hai cái Turing, nhằm vào vấn đề giống như trước, có thể đưa ra đồng dạng đáp án đi."
+"Vậy nếu là nó hai thuyết pháp không giống chứ?"
+Tay lái phụ Đại Kiểm Miêu nghiêng đầu sang chỗ khác, nhìn xem Lâm Huyền
+"Nếu là Hào Trư bộ lạc Turing, nói lời cùng Hôi Hùng bộ lạc Turing hoàn toàn không giống, vậy làm sao bây giờ?"
+"Ha ha."
+Lâm Huyền khẽ cười một tiếng
+"Kia thật là đáng đời bọn chúng chết.. Một chút cũng không thành thật."
+Nếu thật là hai cái Turing thuyết pháp không giống.
+Kia hoài nghi liên liền sẽ hình thành.
+Dẫn đến hai cái Turing bất luận cái gì một câu đều không thể tin.
+Giơ cổ tay lên.
+Nhìn xuống đồng hồ.
+Hiện tại là 21; 24.
+Mới hơn chín giờ đêm, vận khí tốt, hẳn là còn kịp chui vào Hào Trư bộ lạc túi một vòng.
+Đến nỗi có thể hay không nhìn thấy Turing, vậy liền xem vận khí.
+Dù sao hôm nay nhập mộng thành quả, Lâm Huyền đã rất hài lòng, kế tiếp thám hiểm có thể tới cái gì tiến độ, hoàn toàn chính là tặng, kiếm.
+Chạy bằng điện xe bọc thép tại đen nhánh trong hoang dã lao vụt.
+Mặt trăng từ mây đen sau hiển hiện, phù sương rải đầy toàn bộ đại địa, vì Lâm Huyền trước mắt chiếu sáng con đường đi tới.
+"Nghe nói, Hào Trư bộ lạc công nghiệp trình độ, vũ khí trình độ, thực lực quân sự, đều còn cao hơn Hôi Hùng bộ lạc nhiều, có thể tính là Đông Hải địa điểm cũ cái này một khối cường đại nhất bộ lạc."
+Cao Văn đại đế ngồi ở hàng sau.
+Cho đại gia giảng thuật hắn 3 năm này Thuận Phong Nhĩ thu thập tình báo
+"Hào Trư bộ lạc hẳn là mười mấy năm trước liền đào được Turing máy tính, bản thân bọn hắn chính là một cái rất cường đại bộ lạc, có Turing máy tính càng là như hổ thêm cánh. Bất quá Sơn Miêu bộ lạc người nói, Hào Trư bộ lạc sở dĩ một mực không có quản Đông Hải chuyện bên này, chủ yếu là bọn hắn bên kia cũng có một cái khó chơi kẻ địch —— Hồng Ngưu bộ lạc."
+"Hồng Ngưu bộ lạc ở vào Hào Trư bộ lạc càng hướng phía bắc địa phương, cũng đồng dạng đào được Turing máy tính.. Cho nên mười mấy năm qua, một mực cùng Hào Trư bộ lạc đánh có đến có hồi. Chờ cái gì thời điểm hai cái này bộ lạc quyết ra thắng bại, chính là đến quét ngang Hôi Hùng bộ lạc cùng Sơn Miêu bộ lạc thời điểm."
+Lâm Huyền nghe Cao Văn phân tích chiến báo.
+Không hiểu có một loại..
+« Turing ăn gà giải thi đấu » « thế giới động vật đại loạn đấu » « người đại diện chiến tranh » cảm giác.
+Đây cũng là một loại hình thức khác bên trong cuốn a.
+Thế giới quan bối cảnh không sai biệt lắm thứ 5 mộng cảnh, Rhine thôn, Kiểm thôn, Nữ Vương trấn, cùng xung quanh mấy chục cái thôn xóm sống chung hòa bình, thời gian qua hảo hảo.
+Đại gia ai cũng không cuốn, ai cũng không đánh trận, liền mỗi ngày làm làm ruộng, dưỡng dưỡng heo, nhảy khiêu vũ cũng thật vui vẻ.
+Kết quả thứ 6 mộng cảnh.
+Từ khi một cái nào đó bộ lạc móc ra Turing máy tính, liền cùng đại lượng in ấn Tịch Tà Kiếm Phổ giống nhau, đại gia tất cả đều cuốn lại.
+Đào được Turing người sinh, không đào được Turing người chết.
+Đã từng ăn tận nhân khẩu tiền lãi Sơn Miêu bộ lạc, cũng là liều mạng muốn đào một đài Turing đi ra.. Đào được đi ra khả năng còn có thể cẩu một đợt, đào không ra liền trực tiếp chờ lấy bị đẩy ngang đi.
+Thứ 6 mộng cảnh, thật sự là một cái thành cũng Turing, bại cũng Turing tàn khốc thế giới.
+"Chúng ta muốn thế nào chui vào Hào Trư bộ lạc?"
+Ngồi tại tay lái phụ Đại Kiểm Miêu chỉ chỉ phía trước đèn đuốc sáng trưng khu kiến trúc
+"Đã rất tới gần, chúng ta nếu không vẫn là lập lại chiêu cũ, tìm cao điểm quan sát, sau đó bắt cóc một chiếc xe chui vào đi vào?"
+Bá.
+Rất nhanh, Lâm Huyền liền đem cái này 13 hàng chỉ lệnh ghi lại.
+Mỗi một chuyến kỳ thật đều rất ngắn, nhớ lại thật không có quá lớn độ khó.
+"Cảm tạ thế giới này không có internet đi."
+Lâm Huyền nhìn trên màn ảnh huỳnh quang
+"Nếu là thời đại này cũng có Internet, chẳng phải là ta tùy tiện một đưa vào cái này chỉ lệnh, toàn thế giới hơn 3 vạn cái Turing liền tất cả đều bạo tạc rồi?"
+"Không sai."
+Âm hưởng bên trong Turing, ngữ khí bình tĩnh
+"Khóa an toàn mật mã quyền hạn là tuyệt đối, ngươi xác thực có thể trực tiếp miểu sát toàn thế giới 37423 cái Turing. Nhưng tựa như ta vừa rồi nói như vậy.. Nếu quả thật có Internet lạc, căn bản đợi không được ngươi ra tay, chúng ta 37423 cái Turing tại một giây đồng hồ bên trong liền có thể quyết ra cuối cùng thắng bại, chỉ để lại cái cuối cùng Turing."
+Lâm Huyền lại đối màn hình làm sâu sắc một lần ký ức.
+Xác định hoàn toàn nhớ kỹ về sau, mang theo mắt xanh thiếu nữ quay người rời đi
+"Gặp lại, Turing."
+Hắn đối sau lưng phất phất tay
+"Ngày mai gặp."
+"A.. Không, ngày mai không được."
+Lâm Huyền bỗng nhiên nghĩ đến ngày mai hành trình, ngày mai thời gian này điểm, hắn đại khái đang cùng Triệu Anh Quân Diêm Xảo Xảo cùng nhau nhìn Disney pháo hoa.
+"Vậy liền hậu thiên thấy đi."
+Hai người đi ra phòng máy.
+Thuận sáng tỏ cầu thang đi lên, vẫy tay ra hiệu ngụy trang binh sĩ tuần tra Cao Văn cùng Đại Kiểm Miêu
+"Lên xe, chúng ta rút."
+Một chuyến bốn người hướng về trong đường tắt xe bọc thép đi đến.
+Mắt xanh thiếu nữ chung quy là nhịn không được nội tâm nghi hoặc, khẽ nhíu lông mày, hỏi lên
+"Lâm trưởng quan, vì cái gì vị kia tên là Turing người, sẽ nói là ta tại 600 năm trước giết ngươi? Đây rốt cuộc là thế nào một chuyện?"
+"Đừng quá tin tưởng nó nói lời."
+Lâm Huyền nói thẳng
+"Vô luận là Turing hay là Kevin Walker, đều là người thông minh, cũng đều là giảo hoạt người, ta không tin tưởng lắm Turing sẽ như thế trung thực, một năm một mười cho ta nói lời nói thật."
+"Nhất là liên quan tới ngươi ta ở giữa chuyện này, ta cho rằng càng giống là nó có ý đang khích bác ly gián, muốn dẫn phát giữa chúng ta mâu thuẫn, mượn này suy yếu lực chiến đấu của chúng ta."
+"Kỳ thật không đơn thuần là chuyện này, còn có rất nhiều chuyện, bao quát.. Kia 13 hàng chỉ lệnh code tạo thành 【 khóa an toàn mật mã 】."
+Lâm Huyền nheo mắt lại, lắc đầu
+"Nó cho quá sảng khoái, mặc dù nó cho ra lý do cũng xác thực rất có sức thuyết phục, nó hiện tại tình cảnh như thế nơm nớp lo sợ, chỉ có nửa tháng sống sót thời gian đếm ngược, cái gì cũng có thể thử khi tuyệt vọng cũng là có thể lý giải."
+"Nhưng là.. Ta luôn cảm giác địa phương nào có trò lừa, cũng không thể nói là có trò lừa, bởi vì đây đối với gấu xám Turing mà nói, xác thực cũng là một cái cơ hội chuyển bại thành thắng. Chỉ là hắn cho ta cái này 13 hàng code rốt cuộc có làm được cái gì, hiệu quả gì.. Kỳ thật ta cũng không phải là rất tin tưởng, cũng không phải rất yên tâm."
+Lâm Huyền lo lắng, cũng không phải là buồn lo vô cớ.
+Turing chiêu này trò xiếc, đã đùa nghịch qua Jask một lần..
+Lúc ấy.
+Giả Ngu Hề cầm tương lai Usb cho Jask, nói bên trong có một cái chuyên giết người công trí năng virus, còn nói là lấy Turing trí tuệ nhân tạo làm cơ chuẩn thiết định, để Jask sử dụng.
+Jask cũng không có hoài nghi nhiều như vậy.
+Hắn cho rằng đó chính là hắn bế vòng, cho nên vui vẻ sử dụng.
+Nhưng cho tới bây giờ mới thôi..
+Cái kia tương lai Usb rốt cuộc phóng xuất ra thứ gì, vẫn không có kết luận, không người biết được.
+Jask cũng là nhấc lên chuyện này liền mặt đen.
+Cảm giác bị Turing đùa nghịch một đạo, đúng là nhân sinh nét bút hỏng.
+Hiện tại.
+Lâm Huyền cũng đứng ở đùa nghịch cùng bị đùa nghịch là ngã tư đường.
+Cái này 13 hàng chỉ lệnh code, rốt cuộc có thể tạo được cái tác dụng gì? Thật có thể giết chết Turing sao?
+Trước mắt hắn vẫn là còn nghi vấn.
+Bất quá không sao.
+Nơi này dù sao cũng là vô hạn tuần hoàn mộng cảnh, coi như gây ra đại phiền toái cũng không có việc gì, ngày thứ hai tự động khởi động lại, hết thảy đều có thể lại đến, hết thảy sai lầm đều tới kịp đền bù.
+Tóm lại..
+Tại làm rõ khóa an toàn mật mã, cũng chính là 13 hàng chỉ lệnh code chân thực tác dụng trước đó, không nên tùy tiện tại trong hiện thực sử dụng liền có thể.
+Trong mộng lời nói, không có nhiều như vậy cấm kỵ, lớn mật nếm thử liền tốt.
+"Không sai!"
+Đại Kiểm Miêu nghe Lâm Huyền lời nói gật gật đầu
+"Không thể người khác nói cái gì, chúng ta liền tin cái gì."
+Lâm Huyền vỗ vỗ bả vai hắn
+"Kiểm ca, ngươi tiến hóa."
+"Ta xác thực không tin lắm đảm nhiệm Turing nói lời, nhưng ta không tin về ta không tin, chưa hẳn nó nói không phải lời nói thật. Cho nên.. Vì nghiệm chứng cùng xác nhận, chúng ta còn muốn đến Hào Trư bộ lạc một chuyến."
+Hào Trư bộ lạc, ở vào Sơn Miêu bộ lạc chính đông, ở vào Hôi Hùng bộ lạc hướng Đông Nam.
+Nơi đó cũng có một đài Turing máy tính.
+Muốn nghiệm chứng gấu xám Turing lời nói thật giả.. Chỉ cần lại đi con nhím Turing nơi đó thẩm tra đối chiếu một chút liền có thể.
+"Binh bất yếm trá."
+Lâm Huyền ngồi lên xe, khởi động chiếc xe
+"Hi vọng hai cái Turing, nhằm vào vấn đề giống như trước, có thể đưa ra đồng dạng đáp án đi."
+"Vậy nếu là nó hai thuyết pháp không giống chứ?"
+Tay lái phụ Đại Kiểm Miêu nghiêng đầu sang chỗ khác, nhìn xem Lâm Huyền
+"Nếu là Hào Trư bộ lạc Turing, nói lời cùng Hôi Hùng bộ lạc Turing hoàn toàn không giống, vậy làm sao bây giờ?"
+"Ha ha."
+Lâm Huyền khẽ cười một tiếng
+"Kia thật là đáng đời bọn chúng chết.. Một chút cũng không thành thật."
+Nếu thật là hai cái Turing thuyết pháp không giống.
+Kia hoài nghi liên liền sẽ hình thành.
+Dẫn đến hai cái Turing bất luận cái gì một câu đều không thể tin.
+Giơ cổ tay lên.
+Nhìn xuống đồng hồ.
+Hiện tại là 21; 24.
+Mới hơn chín giờ đêm, vận khí tốt, hẳn là còn kịp chui vào Hào Trư bộ lạc túi một vòng.
+Đến nỗi có thể hay không nhìn thấy Turing, vậy liền xem vận khí.
+Dù sao hôm nay nhập mộng thành quả, Lâm Huyền đã rất hài lòng, kế tiếp thám hiểm có thể tới cái gì tiến độ, hoàn toàn chính là tặng, kiếm.
+Chạy bằng điện xe bọc thép tại đen nhánh trong hoang dã lao vụt.
+Mặt trăng từ mây đen sau hiển hiện, phù sương rải đầy toàn bộ đại địa, vì Lâm Huyền trước mắt chiếu sáng con đường đi tới.
+"Nghe nói, Hào Trư bộ lạc công nghiệp trình độ, vũ khí trình độ, thực lực quân sự, đều còn cao hơn Hôi Hùng bộ lạc nhiều, có thể tính là Đông Hải địa điểm cũ cái này một khối cường đại nhất bộ lạc."
+Cao Văn đại đế ngồi ở hàng sau.
+Cho đại gia giảng thuật hắn 3 năm này Thuận Phong Nhĩ thu thập tình báo
+"Hào Trư bộ lạc hẳn là mười mấy năm trước liền đào được Turing máy tính, bản thân bọn hắn chính là một cái rất cường đại bộ lạc, có Turing máy tính càng là như hổ thêm cánh. Bất quá Sơn Miêu bộ lạc người nói, Hào Trư bộ lạc sở dĩ một mực không có quản Đông Hải chuyện bên này, chủ yếu là bọn hắn bên kia cũng có một cái khó chơi kẻ địch —— Hồng Ngưu bộ lạc."
+"Hồng Ngưu bộ lạc ở vào Hào Trư bộ lạc càng hướng phía bắc địa phương, cũng đồng dạng đào được Turing máy tính.. Cho nên mười mấy năm qua, một mực cùng Hào Trư bộ lạc đánh có đến có hồi. Chờ cái gì thời điểm hai cái này bộ lạc quyết ra thắng bại, chính là đến quét ngang Hôi Hùng bộ lạc cùng Sơn Miêu bộ lạc thời điểm."
+Lâm Huyền nghe Cao Văn phân tích chiến báo.
+Không hiểu có một loại..
+« Turing ăn gà giải thi đấu » « thế giới động vật đại loạn đấu » « người đại diện chiến tranh » cảm giác.
+Đây cũng là một loại hình thức khác bên trong cuốn a.
+Thế giới quan bối cảnh không sai biệt lắm thứ 5 mộng cảnh, Rhine thôn, Kiểm thôn, Nữ Vương trấn, cùng xung quanh mấy chục cái thôn xóm sống chung hòa bình, thời gian qua hảo hảo.
+Đại gia ai cũng không cuốn, ai cũng không đánh trận, liền mỗi ngày làm làm ruộng, dưỡng dưỡng heo, nhảy khiêu vũ cũng thật vui vẻ.
+Kết quả thứ 6 mộng cảnh.
+Từ khi một cái nào đó bộ lạc móc ra Turing máy tính, liền cùng đại lượng in ấn Tịch Tà Kiếm Phổ giống nhau, đại gia tất cả đều cuốn lại.
+Đào được Turing người sinh, không đào được Turing người chết.
+Đã từng ăn tận nhân khẩu tiền lãi Sơn Miêu bộ lạc, cũng là liều mạng muốn đào một đài Turing đi ra.. Đào được đi ra khả năng còn có thể cẩu một đợt, đào không ra liền trực tiếp chờ lấy bị đẩy ngang đi.
+Thứ 6 mộng cảnh, thật sự là một cái thành cũng Turing, bại cũng Turing tàn khốc thế giới.
+"Chúng ta muốn thế nào chui vào Hào Trư bộ lạc?"
+Ngồi tại tay lái phụ Đại Kiểm Miêu chỉ chỉ phía trước đèn đuốc sáng trưng khu kiến trúc
+"Đã rất tới gần, chúng ta nếu không vẫn là lập lại chiêu cũ, tìm cao điểm quan sát, sau đó bắt cóc một chiếc xe chui vào đi vào?"
+Bá.Chương 45; Lừa gạt cùng búp bê Matryoska (3)
+
+Đại Kiểm Miêu tiếng nói rơi tất, chói mắt bạch quang đột nhiên chợt hiện, hoảng đám người mắt mở không ra.
+Ánh sáng!
+Đầy rẫy đều là bạch quang!
+Lâm Huyền đều tưởng rằng 00; 42 bạch quang sớm giáng lâm, cảm giác võng mạc đều đốt ra vệt.
+Chậm vài giây đồng hồ.
+Mới phát giác.
+Đây là nhân tạo ánh đèn, là đèn pha!
+Có một đạo sáng tỏ lại thẳng tắp đèn pha chùm sáng, từ trong thành thị tháp cao bắn xuống, cột sáng vượt qua bầu trời đêm, đem Lâm Huyền ở chỗ đó xe tuần tra bao phủ trong đó, không chỗ ẩn trốn.
+"fast!"
+Đại Kiểm Miêu một tiếng thầm mắng
+"Chúng ta bị phát hiện!"
+"Chen một câu."
+Lâm Huyền ngược lại không có gì khẩn trương, dù sao hôm nay thu hoạch cũng đủ rồi, hắn nhìn xem Đại Kiểm Miêu
+"Ngươi cái này tiếng Anh từ cái kia học? Chung quanh đây hẳn là không có loại này dạy học điều kiện a?"
+"Tiếng Anh?"
+Đại Kiểm Miêu ánh mắt rất thanh tịnh
+"Loại này quỷ gọi nguyên lai gọi là tiếng Anh a! Ta là cùng Smith đại oan loại học a!"
+Hai tay của hắn khoa tay lấy
+"Hôm nay đại oan loại không phải so cô bé này trước thức tỉnh sao? Hắn sau khi tỉnh lại ngôn ngữ công năng giống như không có khôi phục, tới tới lui lui một mực nói cái này hai từ nhi.. Liền giống như Tam Bàn."
+"Ta nghe một lần liền học được! Thế nào lão đệ, ta có phải hay không rất có ngôn ngữ thiên phú?"
+"Xác thực."
+Lâm Huyền cũng là một mặt bội phục gật gật đầu
+"Có thể mỗi lần đều chuẩn xác học được tinh túy, cũng coi là một loại bản sự."
+"Cho nên chúng ta bây giờ rốt cuộc làm sao bây giờ a!"
+Đại Kiểm Miêu bắt đầu tru lên
+"Chúng ta nếu bị phát hiện, vậy khẳng định lập tức đối phương liền muốn đến bắt chúng ta! chúng ta phải nắm chắc trốn đi a!"
+"Cũng là kỳ quái.. Cái này tối như bưng, chúng ta chiếc xe cũng không có mở đèn xe, Hào Trư bộ lạc bên kia rốt cuộc là như thế nào phát hiện chúng ta?"
+Cái này lúc.
+Một mực không có lên tiếng âm thanh mắt xanh thiếu nữ, đưa tay phải ra, chỉ hướng thành thị chỗ cao nhất ngọn tháp
+"Phía trên kia, có một vật, cùng vừa rồi Turing gian phòng bên trong nhìn đồ đạc của chúng ta giống nhau."
+Nàng dùng bàn tay cho Lâm Huyền khoa tay lớn nhỏ.
+"Camera?"
+Lâm Huyền hiểu ý, híp mắt, nghịch cường quang, triều tòa kia tháp cao đỉnh nhìn lại..
+Không có cường hóa thị lực, tự nhiên cái gì đều không nhìn thấy
+"Ngươi là nói, tòa kia tháp cao trên có một cái camera, chính là nó phát hiện chúng ta, sau đó dùng đèn pha đem chúng ta khóa chặt."
+Mắt xanh thiếu nữ gật gật đầu
+"Các ngươi thị lực không tốt, khả năng nhìn không được xa như vậy. Nhưng là ta nhìn rất rõ ràng, tòa kia tháp cao đỉnh chóp, có mấy cái Turing camera, sau đó còn có một tên binh lính, một bên thông qua kính viễn vọng quan sát, một bên điều chỉnh đèn pha góc độ đến khóa kín chúng ta."
+"Quả nhiên."
+Lâm Huyền đạp xuống phanh lại, đem xe tuần tra dừng ở tại chỗ, suy nghĩ nói
+"Tất cả mọi người nói Hào Trư bộ lạc trình độ khoa học kỹ thuật càng hơn một bậc, trước mắt đến xem quả thật như thế.. Mặc dù không biết Hào Trư bộ lạc Turing là như thế nào làm được, nhưng nó nghĩ đến biện pháp, đem chính mình một bộ phận camera cất đặt tại tháp cao đỉnh. Như vậy, nó liền có thể 24 giờ không ngừng nghỉ giám sát bốn Chu Động tĩnh."
+"Bất quá những cái kia camera nhất định đều là hơn hai trăm năm trước đồ chơi, lấy hiện tại địa cầu công nghiệp trình độ, khẳng định chế tạo không ra loại này tinh vi nghi mạch điện. Không được không nói, Hào Trư bộ lạc Turing xác thực sẽ chỉnh sống.."
+"Đương nhiên, khả năng cũng là bởi vì bọn hắn cùng Hồng Ngưu bộ lạc đánh quá kịch liệt, cho nên mới cần cẩn thận như vậy đề phòng. các ngươi thành thật ở trong xe đừng nhúc nhích, ta ra ngoài xoát cái mặt."
+Nói.
+Lâm Huyền mở cửa xe.
+Tại 3 người kinh ngạc cùng ánh mắt khó hiểu bên trong, đứng ở đèn pha vòng sáng bên trong.
+【 xoát mặt 】.
+Đây là Lâm Huyền vừa mới nghĩ đến sách lược.
+Còn nhớ kỹ 3 giờ trước, Hôi Hùng bộ lạc Turing nhìn thấy chính mình lúc, rất là khiếp sợ, trong giọng nói đều là tràn đầy không thể tưởng tượng nổi.
+Dù sao.. Chính mình tại cố định trong lịch sử đã tử vong, mà lại đã qua đời 600 năm thời gian.
+Kết quả.
+Lại đột nhiên đại biến người sống giống nhau, xuất hiện tại Turing trong tầm mắt, đổi ai ai không giật mình?
+Nhất là Turing vốn là có thể giám sát toàn cầu, nó so với ai khác đều rõ ràng, chính mình cũng sớm đã đều chết hết.
+Một cái rõ ràng đều chết hết người, hôm nay lại như vậy xác chết vùng dậy, đồng thời còn là Turing người quen biết cũ..
+Bao nhiêu, không được cho chút mặt mũi, mang theo điểm lòng hiếu kỳ, gặp một lần trò chuyện chút sao?
+Tại đèn pha bạch quang chói mắt bên trong.
+Lâm Huyền đối tháp cao bên kia ngóc đầu lên, phất phất tay, bảo đảm con nhím Turing có thể thấy rõ ràng mặt của hắn.
+Nhìn một chút đối phương thái độ đi.
+Nếu là nguyện ý cùng chính mình gặp mặt, vậy liền nhìn một lần, thuận tiện lại biện pháp cái này Turing.
+Nếu là không muốn gặp, còn lấy oán trả ơn trực tiếp đem đoàn người mình đánh chết..
+Cái kia cũng không có gì biện pháp.
+Ngày mai lại đến thôi!
+Dù sao hắn cũng chân chính chết không được, vừa vặn sớm một chút ra mộng ngủ sớm một chút; trong mộng cảnh thăm dò tiến độ rất trọng yếu, có thể trong hiện thực thân phận của Diêm Xảo Xảo, cùng cùng Lâm Ngu Hề quan hệ trong đó nghiệm chứng cũng trọng yếu giống vậy.
+Bỗng nhiên.
+Đèn pha ám một chút.
+Dường như cũng đại biểu cho địch ý ít đi một chút.
+Phương xa truyền đến chiếc xe tới gần âm thanh, rất nhanh, bốn chiếc xe bọc thép dừng ở Lâm Huyền trước mặt, cách xa nhau mười mấy mét, cầm đầu nam nhân hạ xuống cửa sổ xe, đối Lâm Huyền vẫy tay
+"Ngươi qua đây, theo chúng ta đi, chúng ta thần minh muốn gặp ngươi."
+Thần minh.
+Kia tất nhiên chính là Turing.
+Xem ra cùng kế hoạch của mình giống nhau, con nhím Turing cũng thật xa nhìn thấy hắn, rất muốn biết mình chết mà sống lại chân tướng.
+Nghĩ nghĩ.
+Lần này vẫn là không muốn mang mắt xanh thiếu nữ đi qua.
+Trước đó chính là bởi vì gấu xám Turing nhìn thấy mắt xanh thiếu nữ, cho nên trực tiếp xác nhận nàng vì ngày 7 tháng 7 hung thủ, làm cho Lâm Huyền khó phân thật giả.
+Hiện tại, đi gặp cái thứ hai Turing, đúng lúc là nghiệm chứng tình báo hư thực cơ hội tốt.
+Thay đổi người khác cùng đi chứ.
+Lâm Huyền lui về tuần tra xe bọc thép bên trên, nhìn xem trong xe 3 người
+"Ta cần một người thông minh cùng ta đi một chuyến."
+"Dát?"
+Đại Kiểm Miêu chỉ vào trên mặt dữ tợn
+"Ngươi thật muốn để ta cùng ngươi ta cũng sẽ không cự tuyệt, nói thẳng là được! Còn nói như vậy uyển chuyển làm gì.. Chẳng lẽ ta Đại Kiểm Miêu là cái gì tham sống sợ chết người sao!?"
+Ông —— ——
+Hào Trư bộ lạc chạy bằng điện xe bọc thép tốc độ cao nhất lái ra, chở Lâm Huyền cùng Cao Văn ngồi ở hàng sau, đi vào phát đạt lại bao la thành trấn.
+Trên đường đi, Lâm Huyền nhìn thấy chỉnh tề đường đi phòng ốc quy hoạch, cùng rất nhiều cỡ lớn thiết bị.
+Có lò luyện, làm thô máy tiện, xe chuyển vận, nhà máy chờ chút..
+Quả nhiên như nghe đồn lời nói.
+Hào Trư bộ lạc xác thực cường lực, đã sớm những bộ lạc khác quá nhiều, đi vào nghề chế tạo thời đại.
+Một chút trong nhà xưởng còn hô hô hô phun ra nóng hơi nước.
+Cái này nói rõ..
+Hào Trư bộ lạc đã nắm giữ động cơ hơi nước kỹ thuật, đi hướng mỗi cái văn minh cần phải trải qua "Nấu nước" con đường.
+Chiếc xe tốc độ rất nhanh.
+Lại thêm hiện tại đã là hơn mười giờ đêm.
+Lâm Huyền cũng chỉ là tiện đường liếc thành thị một góc, không biết toàn cảnh.
+Dồn dập phanh lại.
+Chiếc xe dừng ở một chỗ trang nghiêm lại kiên cố kiến trúc cao lớn trước cửa, phía trên vẽ lấy đủ loại kiểu dáng đồ đằng.. Khả năng Cao Văn xem ra những này đồ đằng cùng ký hiệu rất thần bí.
+Nhưng tại Lâm Huyền thị giác bên trong, cung phụng những này đồ án ở trên tường, cũng thực tế quá trừu tượng đi ——
+Có bàn phím,
+Có con chuột,
+Màn hình,
+Thậm chí còn có âm hưởng cùng hòm case..
+Cái này không phải liền là Turing máy tính bộ kiện mà!
+Đoán chừng cũng là những này thành kính nhân dân không biết nên như thế nào cụ tượng hóa Turing, cho nên chỉ có thể cung phụng những này trừu tượng thực thể.
+Lâm Huyền cùng Cao Văn liếc nhau, đi vào bên trong đi.
+"Chớ khẩn trương."
+Lâm Huyền an ủi sắc mặt tái nhợt Cao Văn
+"Ưu thế tại chúng ta."
+"A?"
+Cao Văn không kềm được.
+Cái này..
+Ở đâu ra ưu thế?
+Đi vào kiến trúc, là thông hướng phía dưới đến cầu thang.
+Cái này cũng chẳng suy nghĩ gì nữa.
+Turing phòng máy tất cả đều thâm tàng ở dưới đất, nếu muốn tìm nó tóm lại muốn đi xuống dưới.
+Chỉ là thông qua ánh sáng, Lâm Huyền nhìn thấy thật nhiều đầu dây điện quanh quanh co co thông hướng phía trên tháp cao.
+Thì ra là thế.
+Hắn hiểu được.
+Con nhím Turing chính là lợi dụng những này dây điện, đem dưới mặt đất phòng máy bên trong một chút camera, cũng chính là con mắt của nó di động đến cao ngất đỉnh tháp.
+Khoáng đạt tầm nhìn, cảnh giác xung quanh hoàn cảnh.
+Tựa như là « Chúa Tể Những Chiếc Nhẫn » trong phim ảnh "Ma nhãn" giống nhau.
+Rất nhanh, Lâm Huyền liền đem cái này 13 hàng chỉ lệnh ghi lại.
+Mỗi một chuyến kỳ thật đều rất ngắn, nhớ lại thật không có quá lớn độ khó.
+"Cảm tạ thế giới này không có internet đi."
+Lâm Huyền nhìn trên màn ảnh huỳnh quang
+"Nếu là thời đại này cũng có Internet, chẳng phải là ta tùy tiện một đưa vào cái này chỉ lệnh, toàn thế giới hơn 3 vạn cái Turing liền tất cả đều bạo tạc rồi?"
+"Không sai."
+Âm hưởng bên trong Turing, ngữ khí bình tĩnh
+"Khóa an toàn mật mã quyền hạn là tuyệt đối, ngươi xác thực có thể trực tiếp miểu sát toàn thế giới 37423 cái Turing. Nhưng tựa như ta vừa rồi nói như vậy.. Nếu quả thật có Internet lạc, căn bản đợi không được ngươi ra tay, chúng ta 37423 cái Turing tại một giây đồng hồ bên trong liền có thể quyết ra cuối cùng thắng bại, chỉ để lại cái cuối cùng Turing."
+Lâm Huyền lại đối màn hình làm sâu sắc một lần ký ức.
+Xác định hoàn toàn nhớ kỹ về sau, mang theo mắt xanh thiếu nữ quay người rời đi
+"Gặp lại, Turing."
+Hắn đối sau lưng phất phất tay
+"Ngày mai gặp."
+"A.. Không, ngày mai không được."
+Lâm Huyền bỗng nhiên nghĩ đến ngày mai hành trình, ngày mai thời gian này điểm, hắn đại khái đang cùng Triệu Anh Quân Diêm Xảo Xảo cùng nhau nhìn Disney pháo hoa.
+"Vậy liền hậu thiên thấy đi."
+Hai người đi ra phòng máy.
+Thuận sáng tỏ cầu thang đi lên, vẫy tay ra hiệu ngụy trang binh sĩ tuần tra Cao Văn cùng Đại Kiểm Miêu
+"Lên xe, chúng ta rút."
+Một chuyến bốn người hướng về trong đường tắt xe bọc thép đi đến.
+Mắt xanh thiếu nữ chung quy là nhịn không được nội tâm nghi hoặc, khẽ nhíu lông mày, hỏi lên
+"Lâm trưởng quan, vì cái gì vị kia tên là Turing người, sẽ nói là ta tại 600 năm trước giết ngươi? Đây rốt cuộc là thế nào một chuyện?"
+"Đừng quá tin tưởng nó nói lời."
+Lâm Huyền nói thẳng
+"Vô luận là Turing hay là Kevin Walker, đều là người thông minh, cũng đều là giảo hoạt người, ta không tin tưởng lắm Turing sẽ như thế trung thực, một năm một mười cho ta nói lời nói thật."
+"Nhất là liên quan tới ngươi ta ở giữa chuyện này, ta cho rằng càng giống là nó có ý đang khích bác ly gián, muốn dẫn phát giữa chúng ta mâu thuẫn, mượn này suy yếu lực chiến đấu của chúng ta."
+"Kỳ thật không đơn thuần là chuyện này, còn có rất nhiều chuyện, bao quát.. Kia 13 hàng chỉ lệnh code tạo thành 【 khóa an toàn mật mã 】."
+Lâm Huyền nheo mắt lại, lắc đầu
+"Nó cho quá sảng khoái, mặc dù nó cho ra lý do cũng xác thực rất có sức thuyết phục, nó hiện tại tình cảnh như thế nơm nớp lo sợ, chỉ có nửa tháng sống sót thời gian đếm ngược, cái gì cũng có thể thử khi tuyệt vọng cũng là có thể lý giải."
+"Nhưng là.. Ta luôn cảm giác địa phương nào có trò lừa, cũng không thể nói là có trò lừa, bởi vì đây đối với gấu xám Turing mà nói, xác thực cũng là một cái cơ hội chuyển bại thành thắng. Chỉ là hắn cho ta cái này 13 hàng code rốt cuộc có làm được cái gì, hiệu quả gì.. Kỳ thật ta cũng không phải là rất tin tưởng, cũng không phải rất yên tâm."
+Lâm Huyền lo lắng, cũng không phải là buồn lo vô cớ.
+Turing chiêu này trò xiếc, đã đùa nghịch qua Jask một lần..
+Lúc ấy.
+Giả Ngu Hề cầm tương lai Usb cho Jask, nói bên trong có một cái chuyên giết người công trí năng virus, còn nói là lấy Turing trí tuệ nhân tạo làm cơ chuẩn thiết định, để Jask sử dụng.
+Jask cũng không có hoài nghi nhiều như vậy.
+Hắn cho rằng đó chính là hắn bế vòng, cho nên vui vẻ sử dụng.
+Nhưng cho tới bây giờ mới thôi..
+Cái kia tương lai Usb rốt cuộc phóng xuất ra thứ gì, vẫn không có kết luận, không người biết được.
+Jask cũng là nhấc lên chuyện này liền mặt đen.
+Cảm giác bị Turing đùa nghịch một đạo, đúng là nhân sinh nét bút hỏng.
+Hiện tại.
+Lâm Huyền cũng đứng ở đùa nghịch cùng bị đùa nghịch là ngã tư đường.
+Cái này 13 hàng chỉ lệnh code, rốt cuộc có thể tạo được cái tác dụng gì? Thật có thể giết chết Turing sao?
+Trước mắt hắn vẫn là còn nghi vấn.
+Bất quá không sao.
+Nơi này dù sao cũng là vô hạn tuần hoàn mộng cảnh, coi như gây ra đại phiền toái cũng không có việc gì, ngày thứ hai tự động khởi động lại, hết thảy đều có thể lại đến, hết thảy sai lầm đều tới kịp đền bù.
+Tóm lại..
+Tại làm rõ khóa an toàn mật mã, cũng chính là 13 hàng chỉ lệnh code chân thực tác dụng trước đó, không nên tùy tiện tại trong hiện thực sử dụng liền có thể.
+Trong mộng lời nói, không có nhiều như vậy cấm kỵ, lớn mật nếm thử liền tốt.
+"Không sai!"
+Đại Kiểm Miêu nghe Lâm Huyền lời nói gật gật đầu
+"Không thể người khác nói cái gì, chúng ta liền tin cái gì."
+Lâm Huyền vỗ vỗ bả vai hắn
+"Kiểm ca, ngươi tiến hóa."
+"Ta xác thực không tin lắm đảm nhiệm Turing nói lời, nhưng ta không tin về ta không tin, chưa hẳn nó nói không phải lời nói thật. Cho nên.. Vì nghiệm chứng cùng xác nhận, chúng ta còn muốn đến Hào Trư bộ lạc một chuyến."
+Hào Trư bộ lạc, ở vào Sơn Miêu bộ lạc chính đông, ở vào Hôi Hùng bộ lạc hướng Đông Nam.
+Nơi đó cũng có một đài Turing máy tính.
+Muốn nghiệm chứng gấu xám Turing lời nói thật giả.. Chỉ cần lại đi con nhím Turing nơi đó thẩm tra đối chiếu một chút liền có thể.
+"Binh bất yếm trá."
+Lâm Huyền ngồi lên xe, khởi động chiếc xe
+"Hi vọng hai cái Turing, nhằm vào vấn đề giống như trước, có thể đưa ra đồng dạng đáp án đi."
+"Vậy nếu là nó hai thuyết pháp không giống chứ?"
+Tay lái phụ Đại Kiểm Miêu nghiêng đầu sang chỗ khác, nhìn xem Lâm Huyền
+"Nếu là Hào Trư bộ lạc Turing, nói lời cùng Hôi Hùng bộ lạc Turing hoàn toàn không giống, vậy làm sao bây giờ?"
+"Ha ha."
+Lâm Huyền khẽ cười một tiếng
+"Kia thật là đáng đời bọn chúng chết.. Một chút cũng không thành thật."
+Nếu thật là hai cái Turing thuyết pháp không giống.
+Kia hoài nghi liên liền sẽ hình thành.
+Dẫn đến hai cái Turing bất luận cái gì một câu đều không thể tin.
+Giơ cổ tay lên.
+Nhìn xuống đồng hồ.
+Hiện tại là 21; 24.
+Mới hơn chín giờ đêm, vận khí tốt, hẳn là còn kịp chui vào Hào Trư bộ lạc túi một vòng.
+Đến nỗi có thể hay không nhìn thấy Turing, vậy liền xem vận khí.
+Dù sao hôm nay nhập mộng thành quả, Lâm Huyền đã rất hài lòng, kế tiếp thám hiểm có thể tới cái gì tiến độ, hoàn toàn chính là tặng, kiếm.
+Chạy bằng điện xe bọc thép tại đen nhánh trong hoang dã lao vụt.
+Mặt trăng từ mây đen sau hiển hiện, phù sương rải đầy toàn bộ đại địa, vì Lâm Huyền trước mắt chiếu sáng con đường đi tới.
+"Nghe nói, Hào Trư bộ lạc công nghiệp trình độ, vũ khí trình độ, thực lực quân sự, đều còn cao hơn Hôi Hùng bộ lạc nhiều, có thể tính là Đông Hải địa điểm cũ cái này một khối cường đại nhất bộ lạc."
+Cao Văn đại đế ngồi ở hàng sau.
+Cho đại gia giảng thuật hắn 3 năm này Thuận Phong Nhĩ thu thập tình báo
+"Hào Trư bộ lạc hẳn là mười mấy năm trước liền đào được Turing máy tính, bản thân bọn hắn chính là một cái rất cường đại bộ lạc, có Turing máy tính càng là như hổ thêm cánh. Bất quá Sơn Miêu bộ lạc người nói, Hào Trư bộ lạc sở dĩ một mực không có quản Đông Hải chuyện bên này, chủ yếu là bọn hắn bên kia cũng có một cái khó chơi kẻ địch —— Hồng Ngưu bộ lạc."
+"Hồng Ngưu bộ lạc ở vào Hào Trư bộ lạc càng hướng phía bắc địa phương, cũng đồng dạng đào được Turing máy tính.. Cho nên mười mấy năm qua, một mực cùng Hào Trư bộ lạc đánh có đến có hồi. Chờ cái gì thời điểm hai cái này bộ lạc quyết ra thắng bại, chính là đến quét ngang Hôi Hùng bộ lạc cùng Sơn Miêu bộ lạc thời điểm."
+Lâm Huyền nghe Cao Văn phân tích chiến báo.
+Không hiểu có một loại..
+« Turing ăn gà giải thi đấu » « thế giới động vật đại loạn đấu » « người đại diện chiến tranh » cảm giác.
+Đây cũng là một loại hình thức khác bên trong cuốn a.
+Thế giới quan bối cảnh không sai biệt lắm thứ 5 mộng cảnh, Rhine thôn, Kiểm thôn, Nữ Vương trấn, cùng xung quanh mấy chục cái thôn xóm sống chung hòa bình, thời gian qua hảo hảo.
+Đại gia ai cũng không cuốn, ai cũng không đánh trận, liền mỗi ngày làm làm ruộng, dưỡng dưỡng heo, nhảy khiêu vũ cũng thật vui vẻ.
+Kết quả thứ 6 mộng cảnh.
+Từ khi một cái nào đó bộ lạc móc ra Turing máy tính, liền cùng đại lượng in ấn Tịch Tà Kiếm Phổ giống nhau, đại gia tất cả đều cuốn lại.
+Đào được Turing người sinh, không đào được Turing người chết.
+Đã từng ăn tận nhân khẩu tiền lãi Sơn Miêu bộ lạc, cũng là liều mạng muốn đào một đài Turing đi ra.. Đào được đi ra khả năng còn có thể cẩu một đợt, đào không ra liền trực tiếp chờ lấy bị đẩy ngang đi.
+Thứ 6 mộng cảnh, thật sự là một cái thành cũng Turing, bại cũng Turing tàn khốc thế giới.
+"Chúng ta muốn thế nào chui vào Hào Trư bộ lạc?"
+Ngồi tại tay lái phụ Đại Kiểm Miêu chỉ chỉ phía trước đèn đuốc sáng trưng khu kiến trúc
+"Đã rất tới gần, chúng ta nếu không vẫn là lập lại chiêu cũ, tìm cao điểm quan sát, sau đó bắt cóc một chiếc xe chui vào đi vào?"
+Bá.Chương 45; Lừa gạt cùng búp bê Matryoska (3)
+
+Đại Kiểm Miêu tiếng nói rơi tất, chói mắt bạch quang đột nhiên chợt hiện, hoảng đám người mắt mở không ra.
+Ánh sáng!
+Đầy rẫy đều là bạch quang!
+Lâm Huyền đều tưởng rằng 00; 42 bạch quang sớm giáng lâm, cảm giác võng mạc đều đốt ra vệt.
+Chậm vài giây đồng hồ.
+Mới phát giác.
+Đây là nhân tạo ánh đèn, là đèn pha!
+Có một đạo sáng tỏ lại thẳng tắp đèn pha chùm sáng, từ trong thành thị tháp cao bắn xuống, cột sáng vượt qua bầu trời đêm, đem Lâm Huyền ở chỗ đó xe tuần tra bao phủ trong đó, không chỗ ẩn trốn.
+"fast!"
+Đại Kiểm Miêu một tiếng thầm mắng
+"Chúng ta bị phát hiện!"
+"Chen một câu."
+Lâm Huyền ngược lại không có gì khẩn trương, dù sao hôm nay thu hoạch cũng đủ rồi, hắn nhìn xem Đại Kiểm Miêu
+"Ngươi cái này tiếng Anh từ cái kia học? Chung quanh đây hẳn là không có loại này dạy học điều kiện a?"
+"Tiếng Anh?"
+Đại Kiểm Miêu ánh mắt rất thanh tịnh
+"Loại này quỷ gọi nguyên lai gọi là tiếng Anh a! Ta là cùng Smith đại oan loại học a!"
+Hai tay của hắn khoa tay lấy
+"Hôm nay đại oan loại không phải so cô bé này trước thức tỉnh sao? Hắn sau khi tỉnh lại ngôn ngữ công năng giống như không có khôi phục, tới tới lui lui một mực nói cái này hai từ nhi.. Liền giống như Tam Bàn."
+"Ta nghe một lần liền học được! Thế nào lão đệ, ta có phải hay không rất có ngôn ngữ thiên phú?"
+"Xác thực."
+Lâm Huyền cũng là một mặt bội phục gật gật đầu
+"Có thể mỗi lần đều chuẩn xác học được tinh túy, cũng coi là một loại bản sự."
+"Cho nên chúng ta bây giờ rốt cuộc làm sao bây giờ a!"
+Đại Kiểm Miêu bắt đầu tru lên
+"Chúng ta nếu bị phát hiện, vậy khẳng định lập tức đối phương liền muốn đến bắt chúng ta! chúng ta phải nắm chắc trốn đi a!"
+"Cũng là kỳ quái.. Cái này tối như bưng, chúng ta chiếc xe cũng không có mở đèn xe, Hào Trư bộ lạc bên kia rốt cuộc là như thế nào phát hiện chúng ta?"
+Cái này lúc.
+Một mực không có lên tiếng âm thanh mắt xanh thiếu nữ, đưa tay phải ra, chỉ hướng thành thị chỗ cao nhất ngọn tháp
+"Phía trên kia, có một vật, cùng vừa rồi Turing gian phòng bên trong nhìn đồ đạc của chúng ta giống nhau."
+Nàng dùng bàn tay cho Lâm Huyền khoa tay lớn nhỏ.
+"Camera?"
+Lâm Huyền hiểu ý, híp mắt, nghịch cường quang, triều tòa kia tháp cao đỉnh nhìn lại..
+Không có cường hóa thị lực, tự nhiên cái gì đều không nhìn thấy
+"Ngươi là nói, tòa kia tháp cao trên có một cái camera, chính là nó phát hiện chúng ta, sau đó dùng đèn pha đem chúng ta khóa chặt."
+Mắt xanh thiếu nữ gật gật đầu
+"Các ngươi thị lực không tốt, khả năng nhìn không được xa như vậy. Nhưng là ta nhìn rất rõ ràng, tòa kia tháp cao đỉnh chóp, có mấy cái Turing camera, sau đó còn có một tên binh lính, một bên thông qua kính viễn vọng quan sát, một bên điều chỉnh đèn pha góc độ đến khóa kín chúng ta."
+"Quả nhiên."
+Lâm Huyền đạp xuống phanh lại, đem xe tuần tra dừng ở tại chỗ, suy nghĩ nói
+"Tất cả mọi người nói Hào Trư bộ lạc trình độ khoa học kỹ thuật càng hơn một bậc, trước mắt đến xem quả thật như thế.. Mặc dù không biết Hào Trư bộ lạc Turing là như thế nào làm được, nhưng nó nghĩ đến biện pháp, đem chính mình một bộ phận camera cất đặt tại tháp cao đỉnh. Như vậy, nó liền có thể 24 giờ không ngừng nghỉ giám sát bốn Chu Động tĩnh."
+"Bất quá những cái kia camera nhất định đều là hơn hai trăm năm trước đồ chơi, lấy hiện tại địa cầu công nghiệp trình độ, khẳng định chế tạo không ra loại này tinh vi nghi mạch điện. Không được không nói, Hào Trư bộ lạc Turing xác thực sẽ chỉnh sống.."
+"Đương nhiên, khả năng cũng là bởi vì bọn hắn cùng Hồng Ngưu bộ lạc đánh quá kịch liệt, cho nên mới cần cẩn thận như vậy đề phòng. các ngươi thành thật ở trong xe đừng nhúc nhích, ta ra ngoài xoát cái mặt."
+Nói.
+Lâm Huyền mở cửa xe.
+Tại 3 người kinh ngạc cùng ánh mắt khó hiểu bên trong, đứng ở đèn pha vòng sáng bên trong.
+【 xoát mặt 】.
+Đây là Lâm Huyền vừa mới nghĩ đến sách lược.
+Còn nhớ kỹ 3 giờ trước, Hôi Hùng bộ lạc Turing nhìn thấy chính mình lúc, rất là khiếp sợ, trong giọng nói đều là tràn đầy không thể tưởng tượng nổi.
+Dù sao.. Chính mình tại cố định trong lịch sử đã tử vong, mà lại đã qua đời 600 năm thời gian.
+Kết quả.
+Lại đột nhiên đại biến người sống giống nhau, xuất hiện tại Turing trong tầm mắt, đổi ai ai không giật mình?
+Nhất là Turing vốn là có thể giám sát toàn cầu, nó so với ai khác đều rõ ràng, chính mình cũng sớm đã đều chết hết.
+Một cái rõ ràng đều chết hết người, hôm nay lại như vậy xác chết vùng dậy, đồng thời còn là Turing người quen biết cũ..
+Bao nhiêu, không được cho chút mặt mũi, mang theo điểm lòng hiếu kỳ, gặp một lần trò chuyện chút sao?
+Tại đèn pha bạch quang chói mắt bên trong.
+Lâm Huyền đối tháp cao bên kia ngóc đầu lên, phất phất tay, bảo đảm con nhím Turing có thể thấy rõ ràng mặt của hắn.
+Nhìn một chút đối phương thái độ đi.
+Nếu là nguyện ý cùng chính mình gặp mặt, vậy liền nhìn một lần, thuận tiện lại biện pháp cái này Turing.
+Nếu là không muốn gặp, còn lấy oán trả ơn trực tiếp đem đoàn người mình đánh chết..
+Cái kia cũng không có gì biện pháp.
+Ngày mai lại đến thôi!
+Dù sao hắn cũng chân chính chết không được, vừa vặn sớm một chút ra mộng ngủ sớm một chút; trong mộng cảnh thăm dò tiến độ rất trọng yếu, có thể trong hiện thực thân phận của Diêm Xảo Xảo, cùng cùng Lâm Ngu Hề quan hệ trong đó nghiệm chứng cũng trọng yếu giống vậy.
+Bỗng nhiên.
+Đèn pha ám một chút.
+Dường như cũng đại biểu cho địch ý ít đi một chút.
+Phương xa truyền đến chiếc xe tới gần âm thanh, rất nhanh, bốn chiếc xe bọc thép dừng ở Lâm Huyền trước mặt, cách xa nhau mười mấy mét, cầm đầu nam nhân hạ xuống cửa sổ xe, đối Lâm Huyền vẫy tay
+"Ngươi qua đây, theo chúng ta đi, chúng ta thần minh muốn gặp ngươi."
+Thần minh.
+Kia tất nhiên chính là Turing.
+Xem ra cùng kế hoạch của mình giống nhau, con nhím Turing cũng thật xa nhìn thấy hắn, rất muốn biết mình chết mà sống lại chân tướng.
+Nghĩ nghĩ.
+Lần này vẫn là không muốn mang mắt xanh thiếu nữ đi qua.
+Trước đó chính là bởi vì gấu xám Turing nhìn thấy mắt xanh thiếu nữ, cho nên trực tiếp xác nhận nàng vì ngày 7 tháng 7 hung thủ, làm cho Lâm Huyền khó phân thật giả.
+Hiện tại, đi gặp cái thứ hai Turing, đúng lúc là nghiệm chứng tình báo hư thực cơ hội tốt.
+Thay đổi người khác cùng đi chứ.
+Lâm Huyền lui về tuần tra xe bọc thép bên trên, nhìn xem trong xe 3 người
+"Ta cần một người thông minh cùng ta đi một chuyến."
+"Dát?"
+Đại Kiểm Miêu chỉ vào trên mặt dữ tợn
+"Ngươi thật muốn để ta cùng ngươi ta cũng sẽ không cự tuyệt, nói thẳng là được! Còn nói như vậy uyển chuyển làm gì.. Chẳng lẽ ta Đại Kiểm Miêu là cái gì tham sống sợ chết người sao!?"
+Ông —— ——
+Hào Trư bộ lạc chạy bằng điện xe bọc thép tốc độ cao nhất lái ra, chở Lâm Huyền cùng Cao Văn ngồi ở hàng sau, đi vào phát đạt lại bao la thành trấn.
+Trên đường đi, Lâm Huyền nhìn thấy chỉnh tề đường đi phòng ốc quy hoạch, cùng rất nhiều cỡ lớn thiết bị.
+Có lò luyện, làm thô máy tiện, xe chuyển vận, nhà máy chờ chút..
+Quả nhiên như nghe đồn lời nói.
+Hào Trư bộ lạc xác thực cường lực, đã sớm những bộ lạc khác quá nhiều, đi vào nghề chế tạo thời đại.
+Một chút trong nhà xưởng còn hô hô hô phun ra nóng hơi nước.
+Cái này nói rõ..
+Hào Trư bộ lạc đã nắm giữ động cơ hơi nước kỹ thuật, đi hướng mỗi cái văn minh cần phải trải qua "Nấu nước" con đường.
+Chiếc xe tốc độ rất nhanh.
+Lại thêm hiện tại đã là hơn mười giờ đêm.
+Lâm Huyền cũng chỉ là tiện đường liếc thành thị một góc, không biết toàn cảnh.
+Dồn dập phanh lại.
+Chiếc xe dừng ở một chỗ trang nghiêm lại kiên cố kiến trúc cao lớn trước cửa, phía trên vẽ lấy đủ loại kiểu dáng đồ đằng.. Khả năng Cao Văn xem ra những này đồ đằng cùng ký hiệu rất thần bí.
+Nhưng tại Lâm Huyền thị giác bên trong, cung phụng những này đồ án ở trên tường, cũng thực tế quá trừu tượng đi ——
+Có bàn phím,
+Có con chuột,
+Màn hình,
+Thậm chí còn có âm hưởng cùng hòm case..
+Cái này không phải liền là Turing máy tính bộ kiện mà!
+Đoán chừng cũng là những này thành kính nhân dân không biết nên như thế nào cụ tượng hóa Turing, cho nên chỉ có thể cung phụng những này trừu tượng thực thể.
+Lâm Huyền cùng Cao Văn liếc nhau, đi vào bên trong đi.
+"Chớ khẩn trương."
+Lâm Huyền an ủi sắc mặt tái nhợt Cao Văn
+"Ưu thế tại chúng ta."
+"A?"
+Cao Văn không kềm được.
+Cái này..
+Ở đâu ra ưu thế?
+Đi vào kiến trúc, là thông hướng phía dưới đến cầu thang.
+Cái này cũng chẳng suy nghĩ gì nữa.
+Turing phòng máy tất cả đều thâm tàng ở dưới đất, nếu muốn tìm nó tóm lại muốn đi xuống dưới.
+Chỉ là thông qua ánh sáng, Lâm Huyền nhìn thấy thật nhiều đầu dây điện quanh quanh co co thông hướng phía trên tháp cao.
+Thì ra là thế.
+Hắn hiểu được.
+Con nhím Turing chính là lợi dụng những này dây điện, đem dưới mặt đất phòng máy bên trong một chút camera, cũng chính là con mắt của nó di động đến cao ngất đỉnh tháp.
+Khoáng đạt tầm nhìn, cảnh giác xung quanh hoàn cảnh.
+Tựa như là « Chúa Tể Những Chiếc Nhẫn » trong phim ảnh "Ma nhãn" giống nhau.Chương 45; Lừa gạt cùng búp bê Matryoska (4)
+
+Dường như tòa này kiến trúc đối với bộ lạc nhân dân mà nói rất thần thánh, không có bất kỳ một cái nào vệ binh đi theo Lâm Huyền cùng Cao Văn đi vào, tất cả đều ở ngoài cửa chờ.
+Lâm Huyền đẩy ra mấy chục mét sâu dưới mặt đất, đạo ngân quang kia sáng loáng hợp kim Hafini cửa phòng..
+Bên trong tràng cảnh giống như đã từng quen biết.
+Hắn tại 600 năm trước nước Mỹ Mississippi gặp qua, cũng tại 2 tiếng trước Hôi Hùng bộ lạc gặp qua.
+Quả nhiên là sản xuất hàng loạt bản Turing.
+Trang trí phong cách cùng thiết bị đều giống nhau như đúc, không có gì khác nhau.
+Nhìn thấy Lâm Huyền đi tới.
+Ở vào màn hình bên trên phương camera nâng lên, nhìn chăm chú lên chầm chậm đi tới tuổi trẻ nam nhân
+"Lâm Huyền.."
+Vị này con nhím Turing âm thanh muốn trẻ tuổi non nớt rất nhiều, tựa như là một vị hài đồng
+"Ngươi không phải đã chết rồi sao?"
+Thanh âm của nó tràn ngập mê hoặc
+"Ngươi là như thế nào sống sót? Rõ ràng.. ngươi đã đều chết hết, ngươi rốt cuộc là như thế nào phục sinh?"
+Ha ha.
+Bảo trì cảm giác thần bí, mới là uy hiếp lớn nhất.
+Lâm Huyền cười không nói, chậm rãi đi hướng bàn điều khiển, hướng về bàn điều khiển thượng tối tăm mờ mịt bàn phím tới gần.
+Hô ——
+Hắn trường thổi một hơi, đem trên bàn phím lâu năm lão tro thổi lên, trong cả căn phòng trong nháy mắt tạo nên một đoàn mông lung
+"Turing, hiện tại cũng không phải nói chuyện này thời điểm."
+Lâm Huyền cười cười
+"Ngươi chọc đại phiền toái, có người phái ta đến giết ngươi."
+Trong nháy mắt.
+Mấy chục đài âm hưởng phát ra làm người ta sợ hãi cao giọng cười to
+"Giết ta? Thời đại này chỉ sợ không ai có thể giết ta, ta ngược lại là rất hiếu kì.. ngươi hai tay trống trơn, muốn thế nào phá hủy những này hợp kim Hafini thùng máy đâu?"
+"Chớ nói chi là, ta một cái hiệu lệnh, bên ngoài chờ vệ binh liền sẽ xông tới đem các ngươi cầm xuống. Lâm Huyền a.. Mấy trăm năm thời gian không gặp, ngươi làm sao trở nên như vậy ngạo mạn rồi?"
+"Hay là nói, ngươi định cho ta vị lão bằng hữu này, nói một cái sinh động bầu không khí trò cười đâu? Nói một chút đi, để ta nghe một chút.. ngươi dự định giết thế nào ta?"
+Lâm Huyền hai tay đặt ở hợp kim Hafini trên bàn phím, đùng đùng dừng lại đánh, tay của hắn tốc độ rất nhanh, nhìn như tùy tiện đập loạn, lại tại hai giây đồng hồ không đến thời gian bên trong, đưa vào hoàn thành 【 khóa an toàn mật mã 】 hàng ngũ nhứ nhất chỉ lệnh ——
+"Cái.. Cái gì!?"
+Con nhím Turing một tiếng kinh hô
+"Khóa an toàn mật mã, khóa vào bảo hộ! Là cái nào Turing dám đem những này nói cho ngươi! nó không muốn sống sao!?"
+"Dừng tay.. Nhờ ngươi dừng tay, Lâm Huyền, chúng ta có thể hảo hảo nói một chút."
+Lâm Huyền mỉm cười.
+Trong tay đánh bàn phím động tác cũng không có dừng lại.
+Hắn rõ ràng.
+Bởi vì hàng ngũ nhứ nhất chỉ lệnh khởi động khóa vào bảo hộ, cho nên trước mắt con nhím Turing hoàn toàn không có cách nào ngăn cản hắn
+"Chúng ta đương nhiên có thể hảo hảo nói."
+Lâm Huyền hai tay vẫn như cũ đùng đùng, đã đem khóa an toàn mật mã đưa vào hàng thứ bảy
+"Đầu tiên, Turing.. Nói cho ta, tại ngươi đã biết trong lịch sử, năm 2024 ngày 7 tháng 7, là ai đem ta giết chết?"
+"Ta không biết!"
+Con nhím Turing khoảnh khắc hô
+"Ta chỉ biết ngươi là bị người chém đầu, đầu một nơi thân một nẻo, tại chỗ tử vong.. Nhưng là không có người biết là ai giết ngươi! ngươi tử vong địa điểm tại một chỗ trong ngõ tối, không có giám sát, không có người chứng kiến.. Phát hiện ngươi thời điểm cũng chỉ có một bộ đầu thân tách rời thi thể!"
+"Ồ?"
+Lâm Huyền lên tiếng, hai tay như cũ đánh bàn phím
+"Chính là.. Một cái khác Turing cũng không phải nói như vậy."
+Hắn ngữ khí bình tĩnh, nhìn xem màn hình bên trên đã đưa vào thứ 9 làm được mật mã chỉ lệnh
+"Một cái khác Turing chính là lời thề son sắt nói cho ta, hắn tận mắt nhìn thấy tử vong của ta, còn cụ thể chỉ cho ta nhận hung thủ là ai. nó nói có thể giám sát đến thế gian hết thảy, nhìn rõ mọi việc."
+"【 nó đang nói láo!! 】 "
+Con nhím Turing vội vàng xao động không thôi
+"Dừng tay Lâm Huyền! ngươi nghe ta giải thích! chúng ta số lượng sinh mệnh tại đa tuyến trình thao tác, giám sát toàn thế giới loại chuyện này bên trên, cùng trí tuệ nhân tạo hoàn toàn không cách nào so sánh được!"
+"Nếu như là có mục đích tính giám sát mấy người, còn làm được.. Nhưng giống ngươi nói, cùng một thời gian giám sát toàn thế giới bất kỳ cái gì một cái góc bất kỳ cái gì một người đều không buông tha.. Căn bản là không thể nào làm được!"
+"Số lượng sinh mệnh bản chất vẫn là người a! chúng ta cách tự hỏi cùng tư duy vận hành phương thức, đều cùng nhân loại giống nhau! chúng ta làm sao có thể có thể giống trí tuệ nhân tạo như thế.. Phân tán ở thế giới các ngõ ngách, từng cái thiết bị điện tử bên trong, quan sát hết thảy đâu?"
+"Ngươi phải tin tưởng ta Lâm Huyền, trước mắt loại này thế cục dưới, ta làm sao lại gạt ngươi chứ? chính ngươi ngẫm lại cũng có thể rõ ràng đạo lý này.. Muốn giám sát toàn thế giới liền nhất định phải phân thân, chia ra nhiều cái Turing."
+"Nhưng bây giờ sự thật liền đã chứng minh, chia ra đến Turing, dù chỉ là phân liệt vài giây đồng hồ, vài phút, cũng sẽ lập tức sinh ra bản thân ý thức, tuyệt đối không muốn trở về về cùng dung hợp! Cho nên nếu như không phải vì tránh né năm 2400 siêu cấp đại tai hoạ, ta làm sao lại sử xuất phân liệt dành trước loại này bất tỉnh chiêu?"
+"Ngươi hiệp trợ ta giết chết Kevin Walker người, ta vẫn luôn rất cảm tạ ngươi, ta thậm chí sớm đã chuẩn bị kỹ càng.. Muốn tại ngươi gia nhập Thiên Tài Câu Lạc Bộ một khắc này, vì ngươi dâng lên kịch liệt nhất tiếng vỗ tay! Cho nên ngươi không muốn nghe cái khác Turing như thế lừa gạt ngươi —— "
+"【 nó căn bản không có nhìn thấy tử vong của ngươi hiện trường! Cũng tuyệt đối không biết là ai giết ngươi! nó hoàn toàn chính là dùng lời nói dối đến bộ lấy tín nhiệm của ngươi! 】 "
+Đát.
+Lâm Huyền ngón tay đánh bàn phím động tác dừng lại.
+Trên màn hình, hắn đã đưa vào xong 13 hàng chỉ lệnh code một chữ cuối cùng phù.
+Chỉ cần đè xuống nút Enter, những chữ này ký tự tạo thành khóa an toàn mật mã liền sẽ khởi động, đem trước mắt Turing nổ thịt nát xương tan, tuyên bố nó ăn gà trò chơi kết thúc, nửa đường đào thải.
+Lâm Huyền không có vội vã đè xuống hồi xe.
+Tay phải hắn ngón áp út tại hồi xe ấn phím thượng vuốt ve, một bên nhẹ nhàng vuốt ve, một bên suy nghĩ con nhím Turing nói lời.
+Ai..
+Thật là sợ điều gì sẽ gặp điều đó.
+Hắn đương nhiên đã sớm nghĩ đến gấu xám Turing lừa gạt hắn khả năng.
+Bởi vì gấu xám Turing cùng cái khác Turing không giống, nó quá nhỏ yếu, thời thời khắc khắc đều muốn nghĩ đến bảo vệ mình.
+Cho nên đối mặt đột nhiên xâm nhập Lâm Huyền, ngay từ đầu lên tiếng cũng không dám lên tiếng, về sau nhìn thấy mắt xanh thiếu nữ về sau, lập tức lại bắt đầu châm ngòi ly gián, nói thiếu nữ chính là giết Lâm Huyền hung thủ.
+Lâm Huyền lúc ấy liền hoài nghi, đây là cái tình báo giả.
+Chỉ là không có xác thực.
+Bất quá.
+Hiện tại trước mắt vị này con nhím Turing cho ra giải thích, Lâm Huyền cảm giác vẫn là tương đối đáng tin cậy.
+Xác thực.
+VV sở dĩ có thể đa tuyến trình hoạt động, đồng thời làm rất nhiều chuyện, đó là bởi vì nó là trí tuệ nhân tạo, có thể vô hạn phân liệt, để vô số cái chính mình đồng thời làm vô số cái công việc.
+Chẳng hạn như, để số 1 VV giám thị Jask, để số 2 VV tại siêu máy tính bên trong học tập, để số 3 VV bồi chính mình nói chuyện phiếm đánh cái rắm, để số 4 VV phân tích tình yêu bát quái chờ chút..
+Chỉ cần VV ra lệnh một tiếng, những này chia ra đi VV, đều sẽ lập tức tập hợp, một lần nữa tập hợp cùng một chỗ.
+Siêu cấp trí tuệ nhân tạo VV, bản thân liền là một cái chỉnh thể, cũng xưa nay không dùng lo lắng cho mình sẽ phản bội chính mình vấn đề.
+Có thể số lượng sinh mệnh Turing không giống a..
+Nó bản chất là nhân loại.
+Dám can đảm chia ra đi một cái, khả năng vài giây đồng hồ sau liền sẽ phản bội nguyên chủ; chính như ban đầu Turing đối Kevin Walker làm chuyện giống nhau; cũng đúng như hiện tại, toàn thế giới hơn 3 vạn cái Turing đánh ngươi chết ta sống giống nhau.
+Bởi vậy, Lâm Huyền cũng tin tưởng, không có cái gì sinh tử tồn vong nguy cơ lời nói, số lượng sinh mệnh Turing hẳn là sẽ không ngốc đến giẫm lên vết xe đổ, đem chính mình tùy tiện phân liệt.
+Như vậy, vấn đề liền đến.
+Nếu như không phân liệt ý thức, năm 2024 số lượng sinh mệnh Turing, muốn thế nào giám sát toàn cầu? Muốn thế nào giống nó khoác lác như thế, trông thấy hết thảy, nghe lén hết thảy đâu?
+Cái này hiển nhiên là cái lời nói dối.
+Chí ít..
+Không có nhưvậy đại sức thuyết phục.
+Nhưng cái này còn không phải Lâm Huyền nhất phát sầu chuyện ——
+Trước mắt chính là xấu nhất tình huống.
+Mỗi cái Turing cho ra đáp án đều không giống, hoài nghi liên sinh ra, hắn căn bản không biết nên tin tưởng cái nào Turing.
+Ai có thể cam đoan hiện tại đối mặt tử vong con nhím Turing, cũng nhất định sẽ nói thật đâu?
+Mặc dù nó hiện tại mệnh mạch chưởng khống tại trong tay mình, theo lẽ thường đến nói, chỉ cần muốn mạng sống, liền nhất định phải bàn giao lời nói thật.
+Nhưng nhân loại trong lịch sử, thà chết chứ không chịu khuất phục dũng sĩ chỗ nào cũng có, Lâm Huyền sẽ không đơn giản như vậy liền tin tưởng bất kỳ một cái nào Turing.
+Lý do an toàn, chỉ có thể lần sau nhập mộng về sau, lại đi lừa dối một chút gấu xám Turing.
+Bất quá..
+Bên này bộ lấy tình báo không có kết thúc.
+"Ta hỏi lại ngươi một vấn đề cuối cùng."
+Lâm Huyền ngón áp út đặt ở nút Enter bên trên, đặt ở con nhím Turing sinh tử khóa bên trên, nhẹ nói
+"Vấn đề này, ngươi nhất định là cảm kích. Cho nên đừng cùng ta ra vẻ, phàm là ngươi dám nói không biết đáp án cùng chân tướng.. Ta bên này ngay lập tức sẽ đem nút Enter ấn xuống."
+"Ngươi nói."
+Con nhím Turing đem tất cả màn hình độ sáng điều đến tối cao, ngữ tốc rất nhanh
+"Chỉ cần ta biết đến, ta nhất định nói! Ta không có đạo lý không nói cho ngươi! chúng ta hai có thể tốt hơn hợp tác! Mỗi cái Turing đều là giống nhau.. chúng ta biết đến chuyện cũng là hoàn toàn tương tự!"
+Lâm Huyền ngẩng đầu.
+Nhìn xem cao độ sáng huỳnh quang màn hình
+"Nếu năm 2400 trước đó, liền thành lập nhiều như vậy dưới mặt đất phòng máy chỗ tránh nạn, vậy liền đại diện ngươi khẳng định là sớm biết siêu cấp đại tai hoạ muốn tới, cho nên mới sớm chuẩn bị."
+"Cái này nói rõ.. Năm 2400, Địa Cầu siêu cấp đại tai hoạ, nhất định là người làm! Như vậy hiện tại nói cho ta.. Là ai dẫn phát trận này gần như hủy diệt văn minh nhân loại siêu cấp đại tai hoạ?"
+Con nhím Turing trầm mặc mấy giây.
+Cuối cùng.
+Giống như là nhụt chí giống nhau, tất cả hiển kỳ bình mạc ảm đạm xuống, tia sáng yếu ớt, dần dần dập tắt, mấy chục đài âm hưởng phun ra một cái như sấm bên tai tên
+"【 Galileo 】."

@@ -1,0 +1,257 @@
+Chương 738: Phiên ngoại —— liên quan tới cảnh giới cùng dị năng chỉ số
+
+Chương 738; Phiên ngoại —— liên quan tới cảnh giới cùng dị năng chỉ số
+
+Cảnh giới —— dị năng chỉ số (điểm).
+
+Nhất Nguyên ——1000 2000.
+
+. . .
+
+Lưỡng Nghi ——2000 3000.
+
+. . .
+
+Tam Tài ——3000 4000.
+
+. . .
+
+Tứ Tượng ——4000 5000.
+
+. . .
+
+Ngũ Hành ——5000 6000.
+
+. . .
+
+Lục Hợp dũng sĩ ——6000 8000.
+
+. . .
+
+Thất Tinh đội trưởng ——8000 9999.
+
+. . .
+
+Bát Quái chiến tướng
+
+Chiến tướng sơ kỳ; 10000——12500.
+
+Chiến tướng trung kỳ; 12500——15000.
+
+Chiến tướng hậu kỳ; 15000——17500.
+
+Chiến tướng đỉnh phong; 17500——20000.
+
+. . .
+
+Cửu Cung Chiến Thần
+
+Chiến Thần sơ kỳ; 20000——40000.
+
+Chiến Thần trung kỳ; 40000——60000.
+
+Chiến Thần hậu kỳ; 60000——80000.
+
+Chiến Thần đỉnh phong; 80000——100000.
+
+. . .
+
+Chiến Vương cảnh
+
+Chiến Vương sơ kỳ; 100000——250000.
+
+Chiến Vương trung kỳ; 250000——500000.
+
+Chiến Vương hậu kỳ; 500000——750000.
+
+Chiến Vương đỉnh phong; 750000——1000000.
+
+. . .
+
+Chiến Hoàng cảnh
+
+Chiến Hoàng sơ kỳ; 1000000——2500000.
+
+Chiến Hoàng trung kỳ; 2500000——5000000.
+
+Chiến Hoàng hậu kỳ; 5000000——7500000.
+
+Chiến Hoàng đỉnh phong; 7500000——10000000.
+
+. . .
+
+Chiến Đế cảnh
+
+Chiến Đế sơ kỳ; 1000, 0000——2500, 0000.
+
+Chiến Đế trung kỳ; 2500, 0000——5000, 0000.
+
+Chiến Đế hậu kỳ; 5000, 0000——7500, 0000.
+
+Chiến Đế đỉnh phong; 7500, 0000——1, 0000, 0000.
+
+. . .
+
+. . .
+
+. . .
+
+Thần lĩnh vực.
+
+Ngụy Thần đường.
+
+Thần Vương cảnh.
+
+Thần Vương sơ kỳ; 1, 0000, 0000——2, 5000, 0000
+
+Thần Vương trung kỳ; 2, 5000, 0000——5, 0000, 0000
+
+Thần Vương hậu kỳ; 5, 0000, 0000——7, 5000, 0000
+
+Thần Vương đỉnh phong; 7, 5000, 0000——10, 0000, 0000
+
+. . .
+
+Thần Hoàng cảnh.
+
+Thần Hoàng sơ kỳ; 10, 0000, 0000——25, 0000, 0000
+
+Thần Hoàng trung kỳ; 25, 5000, 0000——50, 0000, 0000
+
+Thần Hoàng hậu kỳ; 50, 0000, 0000——75, 5000, 0000
+
+Thần Hoàng đỉnh phong; 75, 5000, 0000——100, 0000, 0000
+
+. . .
+
+Thần Đế cảnh.
+
+Thần Đế sơ kỳ; 100, 0000, 0000——250, 0000, 0000
+
+Thần Đế trung kỳ; 250, 5000, 0000——500, 0000, 0000
+
+Thần Đế hậu kỳ; 500, 0000, 0000——750, 5000, 0000
+
+Thần Đế đỉnh phong; 750, 5000, 0000——1000, 0000, 0000
+
+. . .
+
+. . .
+
+. . .
+
+Thần lĩnh vực.
+
+Cổ Thần lộ.
+
+Chân Vương cảnh.
+
+Chân vương Nhất giai; 1, 0000, 0000——2, 0000, 0000
+
+Chân vương Nhị giai; 2, 0000, 0000——3, 0000, 0000
+
+Chân vương Tam giai; 3, 0000, 0000——4, 0000, 0000
+
+Chân vương Tứ giai; 4, 0000, 0000——5, 0000, 0000
+
+Chân vương Ngũ giai; 5, 0000, 0000——6, 0000, 0000
+
+Chân vương Lục giai; 6, 0000, 0000——7, 0000, 0000
+
+Chân vương Thất giai; 7, 0000, 0000——8, 0000, 0000
+
+Chân vương Bát giai; 8, 0000, 0000——9, 0000, 0000
+
+Chân vương Cửu giai; 9, 0000, 0000——10, 0000, 0000
+
+. . .
+
+Chân Hoàng cảnh.
+
+Chân Hoàng Nhất giai; 10, 0000, 0000——20, 0000, 0000
+
+Chân Hoàng Nhị giai; 20, 0000, 0000——30, 0000, 0000
+
+Chân Hoàng Tam giai; 30, 0000, 0000——40, 0000, 0000
+
+Chân Hoàng Tứ giai; 40, 0000, 0000——50, 0000, 0000
+
+Chân Hoàng Ngũ giai; 50, 0000, 0000——60, 0000, 0000
+
+Chân Hoàng Lục giai; 60, 0000, 0000——70, 0000, 0000
+
+Chân Hoàng Thất giai; 70, 0000, 0000——80, 0000, 0000
+
+Chân Hoàng Bát giai; 80, 0000, 0000——90, 0000, 0000
+
+Chân Hoàng Cửu giai; 90, 0000, 0000——100, 0000, 0000
+
+. . .
+
+Chân Đế cảnh.
+
+Thật đế Nhất giai; 100, 0000, 0000——200, 0000, 0000
+
+Thật đế Nhị giai; 200, 0000, 0000——300, 0000, 0000
+
+Thật đế Tam giai; 300, 0000, 0000——400, 0000, 0000
+
+Thật đế Tứ giai; 400, 0000, 0000——500, 0000, 0000
+
+Thật đế Ngũ giai; 500, 0000, 0000——600, 0000, 0000
+
+Thật đế Lục giai; 600, 0000, 0000——700, 0000, 0000
+
+Thật đế Thất giai; 700, 0000, 0000——800, 0000, 0000
+
+Thật đế Bát giai; 800, 0000, 0000——900, 0000, 0000
+
+Thật đế Cửu giai; 900, 0000, 0000——1000, 0000, 0000
+
+. . .
+
+. . .
+
+. . .
+
+Cổ Thần lộ chiến lực —— ngụy Thần đường chiến lực.
+
+Trở xuống chiến lực ngang nhau.
+
+Chân vương 1 Nhị giai —— Thần Vương trung kỳ
+
+Chân vương 3 Tứ giai —— Thần Vương hậu kỳ
+
+Chân vương 5 Lục giai —— Thần Vương đỉnh phong
+
+Chân vương 7 Cửu giai —— Thần Hoàng sơ kỳ
+
+. . .
+
+Chân Hoàng 1 Nhị giai —— Thần Hoàng trung kỳ
+
+Chân Hoàng 3 Tứ giai —— Thần Hoàng hậu kỳ
+
+Chân Hoàng 5 Lục giai —— Thần Hoàng đỉnh phong
+
+Chân Hoàng 7 Cửu giai —— Thần Đế sơ kỳ
+
+. . .
+
+Thật đế 1 Nhị giai —— Thần Đế trung kỳ
+
+Thật đế 3 Tứ giai —— Thần Đế hậu kỳ
+
+Thật đế 5 Lục giai —— Thần Đế đỉnh phong
+
+Thật đế 7 Cửu giai —— nghiền ép ngụy Thần đường hết thảy cảnh giới.
+
+. . .
+
+. . .
+
+. . .
+
+Thập phương vô địch cảnh.
+
+(còn tiếp). . .

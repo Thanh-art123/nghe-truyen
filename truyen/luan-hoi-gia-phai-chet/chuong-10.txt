@@ -1,0 +1,507 @@
+Chương 10: Thuộc tính cường hóa
+
+Trên một chương sách trang trang kế tiếp đọc ghi chép
+
+ Tại một trận huyên thuyên tạp âm qua đi, Chương Lãng nghênh đón hắn cái thứ nhất hiếm thấy cấp cường hóa! 
+
+ 
+
+ Ban thưởng loại hình ; huyết chi cường hóa
+
+ 
+
+ Ban thưởng tên ; cao cấp thuộc tính cường hóa
+
+ 
+
+ Trình độ hiếm hoi ; hiếm thấy
+
+ 
+
+ Hiệu quả một ; thu hoạch được 32 điểm có thể tự do phân phối thuộc tính
+
+ 
+
+ Hiệu quả hai ; thu hoạch được 48 điểm ngẫu nhiên phân phối thuộc tính
+
+ 
+
+ Chỉ có thể tại hiệu quả vừa cùng hiệu quả nhị trung lựa chọn một hạng. 
+
+ 
+
+ Nên cường hóa mỗi vị mạo hiểm giả nhiều nhất có thể thu hoạch được một lần, trước mắt đã thu hoạch được（ 0/ 1）
+
+ 
+
+ Ghi chú ; không có so chồng thuộc tính càng giản dị cường hóa. 
+
+ 
+
+ 
+
+ Thuộc tính cường hóa? 
+
+ 
+
+ Chương Lãng sững sờ, trong đầu Hư đã cười ra tiếng 
+
+ 
+
+ "Không tệ không tệ, đơn giản thô bạo lại chất phác! " 
+
+ 
+
+ Chương Lãng nhíu nhíu mày, đây là hắn lần thứ nhất rút đến thuộc tính tương quan cường hóa! 
+
+ 
+
+ Hắn lại nhìn về phía mình thuộc tính ngũ hành! 
+
+ 
+
+ Kim（ chữa trị, hệ thống miễn dịch） ; không cách nào đo lường tính toán
+
+ 
+
+ Mộc（ năng lực nhận biết） ; 8 điểm
+
+ 
+
+ Thủy（ phản ứng, tính toán, trí nhớ） ; 8 điểm
+
+ 
+
+ Hỏa（ cơ bắp lực lượng） ; 12 điểm
+
+ 
+
+ Thổ（ cường độ thân thể, năng lượng chứa đựng cùng thu hút） ; 12 điểm
+
+ 
+
+ 
+
+ Chính như nói rõ, cái này Kim Mộc Thủy Hỏa Thổ năm hạng thuộc tính có thể thô sơ giản lược cho rằng tự lành năng lực, năng lực nhận biết, phản ứng thần kinh, lực lượng cùng cường độ thân thể. Mà những này tổng hợp, quyết định một cái sinh vật các phương diện tố chất thân thể! 
+
+ 
+
+ Căn cứ Hư nói tới, ngàn vạn thế giới trung, thân thể của nhân loại tố chất cũng có phân chia cao thấp, nhưng trong đó tuyệt đại đa số thế giới, nhân loại bình thường thuộc tính ngũ hành, đều là năm điểm! 
+
+ 
+
+ Đây cũng không phải giá trị trung bình, mà là tiêu chuẩn giá trị! 
+
+ 
+
+ Liền cầm dễ dàng nhất định lượng, đại biểu lực lượng Hỏa thuộc tính đến nói. 
+
+ 
+
+ Khả năng có người sẽ cho rằng, một cái cao hơn hai mét, đầy người cơ bắp tráng hán, khẳng định so một cái nhỏ nhắn xinh xắn thiếu nữ lực lượng đại, thậm chí lớn hơn gấp mười đều có thừa! Đó có phải hay không nói rõ, một tên tráng hán, Hỏa thuộc tính là thiếu nữ gấp mười đâu? 
+
+ 
+
+ Sai, tầm thường đến nói, bọn hắn Hỏa thuộc tính, khả năng liền đều là năm điểm! 
+
+ 
+
+ Nói rõ ràng, Hỏa thuộc tính đại biểu không phải một người chỉnh thể lực lượng, mà là người này đơn vị cơ bắp có khả năng cung cấp lực lượng! 
+
+ 
+
+ Chỉ cần mọi người vẫn là cùng một cái giống loài, cơ bắp thành phần như thế, thuộc tính liền sẽ không có quá lớn chênh lệch. Như vậy tráng hán lực lượng so thiếu nữ đại, cũng không phải là bởi vì Hỏa thuộc tính cao hơn, mà là bởi vì cơ thể của hắn càng nhiều, càng lớn! 
+
+ 
+
+ Cái khác thuộc tính cũng kém không nhiều, tỉ như Mộc thuộc tính đại biểu cảm giác lực, nhưng là ngươi lộng mù đối thủ con mắt, cố nhiên sẽ để cho hắn năng lực nhận biết hạ xuống, nhưng là cũng sẽ không giảm xuống hắn Mộc thuộc tính! 
+
+ 
+
+ Bởi vì hắn nguyên bản thân thể cấu tạo, là duy trì cao như vậy thuộc tính, chỉ là bởi vì thụ thương giảm xuống năng lực. 
+
+ 
+
+ Đồng dạng, thổ thuộc tính đại biểu thân thể cường độ, chuột cùng voi thổ thuộc tính cũng kém không nhiều, nhưng là muốn giết chết chuột khả năng một cước là được, voi nhưng cần vũ khí, cũng là bởi vì voi thể tích càng lớn, mà cũng không phải là thổ thuộc tính cao hơn. Luận đơn vị nhục thể cường độ, cả hai đều là protein tạo thành, không kém nơi nào. 
+
+ 
+
+ Nhưng là như thế xem xét, Chương Lãng thuộc tính, rõ ràng liền so với bình thường nhân loại cao hơn. 
+
+ 
+
+ Kim thuộc tính từ không cần phải nói, hắn trời sinh tự lành năng lực cực mạnh, không cách nào đo lường tính toán hẳn là dị năng quan hệ. 
+
+ 
+
+ Kia Mộc thuộc tính cùng Thủy thuộc tính là 8 điểm, so với thường nhân mạnh một nửa, nói rõ hắn giác quan càng linh mẫn, phản ứng càng nhanh. 
+
+ 
+
+ Về phần hỏa thổ lưỡng thuộc tính, càng là vượt qua thường nhân hơn hai lần! Nói rõ hắn trời sinh thân thể liền cực kì cường tráng. 
+
+ 
+
+ Liên quan tới điểm này, Hư giải thích là, Chương Lãng cố hương thế giới, mọi người phổ biến tố chất thân thể liền càng mạnh, tầm thường tiêu chuẩn giá trị hẳn là thuộc tính ngũ hành toàn bộ là 8 điểm. 
+
+ 
+
+ Tiêu chuẩn này thuộc tính, phóng nhãn đại thiên thế giới, đều tính khá cao. 
+
+ 
+
+ Về phần Chương Lãng cao hơn hỏa thổ thuộc tính, hẳn là năng lực tái sinh mang đến ngoài định mức phúc lợi. 
+
+ 
+
+ Có thể nói, Chương Lãng tại nhiệm vụ chi sơ, có thể cực nhanh thích ứng tiết tấu của chiến đấu, thành công săn giết luân hồi giả, trừ năng lực tái sinh bên ngoài, trời sinh cao thuộc tính vậy giúp đại ân! 
+
+ 
+
+ Dù sao luân hồi giả cơ bản đến từ chủ thế giới, mà chủ thế giới, chính là một cái toàn thuộc tính năm điểm tiêu chuẩn thế giới! 
+
+ 
+
+ Liền cầm Hỏa thuộc tính đến nói, so với chủ thế giới nhân loại, cho dù là như thế dáng người, như thế rèn luyện trình độ, Chương Lãng lực lượng cũng phải mạnh hơn hơn hai lần! 
+
+ 
+
+ Chớ đừng nói chi là, thân thể của hắn so đại bộ phận người đều khôi ngô cao lớn, cơ bắp đã trải qua nghiêm ngặt rèn luyện, lực lượng so với cùng thuộc tính, phổ thông dáng người nhân cũng phải lớn hơn mấy lần! 
+
+ 
+
+ Tính gộp cả hai phía một chuyển đổi, hắn lực lượng, có thể là chủ thế giới phổ thông nam tính gấp mười còn nhiều! 
+
+ 
+
+ Tưởng tượng một chút trọng lượng cấp quyền vương đối đầu học sinh trung học đi, lực lượng chênh lệch khả năng so cái này còn đại! 
+
+ 
+
+ Luận vật lộn, chỉ có những cái kia từng cường hóa thuộc tính luân hồi giả, tài năng cùng hắn tách ra vật tay. 
+
+ 
+
+ Nhưng là đáng tiếc, luân hồi giả bình thường sẽ không cùng ngươi vật lộn! 
+
+ 
+
+ Dưới đại bộ phận tình huống, Chương Lãng đối mặt đều là võ trang đầy đủ luân hồi giả nhóm! 
+
+ 
+
+ Đối phương khả năng không có hắn cường tráng, nhưng là cầm trong tay súng máy, súng ngắm, thậm chí súng phóng tên lửa. 
+
+ 
+
+ Hoặc là dứt khoát có các loại thần kỳ kỹ năng, ma pháp...
+
+ 
+
+ Mà những này, đều là Chương Lãng không cách nào có được ! 
+
+ 
+
+ Đã như vậy, ngay tại hắn duy nhất có thể thu được cường hóa trên, làm được cực hạn đi! 
+
+ 
+
+ Đối mặt cái này hiếm thấy cấp thuộc tính cường hóa, Chương Lãng không chút do dự lựa chọn tiếp nhận, mà lại lựa chọn chính là cái thứ hai hiệu quả, ngẫu nhiên phân phối bốn mươi tám điểm thuộc tính. 
+
+ 
+
+ Rất nhanh, theo trên thân một trận khó nhịn ngứa ngáy, hắn thuộc tính cải biến ! 
+
+ 
+
+ Kim（ chữa trị, hệ thống miễn dịch） ; không cách nào đo lường tính toán
+
+ 
+
+ Mộc（ năng lực nhận biết） ; 19 điểm
+
+ 
+
+ Thủy（ phản ứng, tính toán, trí nhớ） ; 20 điểm
+
+ 
+
+ Hỏa（ cơ bắp lực lượng） ; 25 điểm
+
+ 
+
+ Thổ（ cường độ thân thể, năng lượng chứa đựng cùng thu hút） ; 24 điểm
+
+ 
+
+ 
+
+ Chương Lãng nắm chặt lại nắm đấm, cảm giác toàn thân mình tràn ngập lực lượng! 
+
+ 
+
+ Thân thể rõ ràng biến nhẹ đi nhiều, con mắt nhìn rõ ràng hơn, thính giác cũng nhận được tăng cường, tim đập đến càng mạnh mẽ hơn, đầu não vậy rõ ràng thanh thoát rất nhiều! 
+
+ 
+
+ Thuộc tính cường hóa, là toàn phương vị tăng lên! Mang đến cho hắn khó mà nói nên lời kỳ diệu cảm thụ! 
+
+ 
+
+ "Ta Hỏa thuộc tính, biến thành hai mươi lăm điểm..." 
+
+ 
+
+ Chú ý tới thuộc tính trị số, Chương Lãng hỏi Hư 
+
+ 
+
+ "Nói cách khác, coi như gặp, nhìn qua giống như ta cường tráng luân hồi giả, chỉ cần hắn không có từng cường hóa thuộc tính, vậy ta lực lượng, cũng có hắn gấp năm lần lạc? " 
+
+ 
+
+ "Trước mắt có thể cho rằng như vậy! " Hư hồi đáp. 
+
+ 
+
+ "Trước mắt? " Chương Lãng nhíu nhíu mày ; "Có ý tứ gì? " 
+
+ 
+
+ "Bởi vì mỗi điểm thuộc tính hiệu quả, cũng không phải là không thay đổi ! " Hư giải thích nói ; "Đơn hạng thuộc tính, mỗi thêm một chút, đều so trước một điểm hiệu quả, muốn tăng lên như vậy một chút...Nói một cách khác, theo ngươi thuộc tính càng cao, ngươi thu hoạch được mỗi một điểm mới thuộc tính, đều sẽ càng mạnh! " 
+
+ 
+
+ "Lấy một thí dụ đến nói đi! " Hư cảm giác Chương Lãng không có quá nghe hiểu ; "Liền cầm dễ dàng nhất định lượng Hỏa thuộc tính đến nói. Ngươi bây giờ Hỏa thuộc tính là hai mươi lăm điểm, ngươi có thể giơ lên đa trọng đồ vật? " 
+
+ 
+
+ "Bây giờ còn chưa thử qua..." Chương Lãng nghĩ nghĩ 
+
+ 
+
+ "Ta trước đó tại một cái nhiệm vụ thế giới, nâng lên hơn một chiếc xe con, cảm thấy rất phí sức..." 
+
+ 
+
+ "Một cỗ xe con căn bản là một tấn nhiều a..." Hư tính toán nói "Lúc ấy ngươi Hỏa thuộc tính là 12, thô sơ giản lược tính toán, ngươi lúc đó một điểm Hỏa thuộc tính, ước chừng tương đương với 100 kg lực lượng!" 
+
+ 
+
+ "Nhưng là đâu, khi ngươi thêm thứ mười ba điểm Hỏa thuộc tính thời điểm, lực lượng khả năng tăng lên 105 kg, thứ mười bốn điểm là 110 kg..." 
+
+ 
+
+ "Đẳng cấp tăng lên mà? " Chương Lãng hỏi. 
+
+ 
+
+ "Không phải! Mà lại so cái này tăng phúc muốn càng lớn! " 
+
+ 
+
+ Hư phủ định nói
+
+ 
+
+ "Ta chỉ là đánh cái so sánh, tế đàn có mình phương pháp tính toán, ta không biết cụ thể tính thế nào, chỉ có thể cho ngươi cái tham khảo..." 
+
+ 
+
+ "Có một chút luân hồi giả, vì lại càng dễ định lượng thuộc tính hiệu quả, đem‘ thứ năm điểm’ thuộc tính, xưng là tiêu chuẩn thuộc tính! Dùng để so sánh cái khác thuộc tính hiệu quả! " 
+
+ 
+
+ "Nghe nói có cường đại luân hồi giả khảo nghiệm qua, một trăm điểm tả hữu thì, mới thêm một điểm Hỏa thuộc tính, tăng lên lực lượng, ước chừng tương đương với năm cái tiêu chuẩn thuộc tính! " 
+
+ 
+
+ "Mà một trăm năm mươi điểm thì, một điểm thuộc tính hiệu quả, ước chừng tương đương với mười cái tiêu chuẩn thuộc tính! " 
+
+ 
+
+ "Cho nên, thuộc tính thêm cao về sau, tăng lên là càng lúc càng nhanh. Nhìn như một trăm điểm là năm mươi điểm gấp đôi, nhưng trên thực tế, hiệu quả khả năng có ba lần chênh lệch, thậm chí cao hơn! " 
+
+ 
+
+ "Càng cao càng mạnh..." Chương Lãng nhíu nhíu mày 
+
+ 
+
+ "Nói cách khác, nếu như ta thuộc tính đủ cao, một ngày nào đó, có thể thu được đủ để dựa vào nhục thân chống cự vũ khí cùng ma pháp lực lượng! " 
+
+ 
+
+ "Bất quá cái này rất khó a! " Hư tựa hồ có chút không có lòng tin 
+
+ 
+
+ "Ngươi thấy đi, cái này cao cấp thuộc tính cường hóa phía dưới, có một đầu, nên cường hóa mỗi vị mạo hiểm giả nhiều nhất có thể thu hoạch được một lần, trước mắt đã thu hoạch được（ 1/ 1）. Điều này nói rõ, mỗi người có thể rút đến một lần cao cấp thuộc tính cường hóa...Tương ứng, trung cấp cùng sơ cấp cũng đều có lần trị số hạn chế..." 
+
+ 
+
+ "Mà lại muốn từ ngàn vạn cường hóa bên trong, rút đến thuộc tính tương quan cường hóa xác suất cũng không lớn, bằng không vậy sẽ không nhiều như vậy luân hồi giả, thuộc tính cũng không bằng ngươi, chỉ có thể dựa vào vũ khí cùng kỹ năng chiến đấu..." 
+
+ 
+
+ "Lui một vạn bước giảng, thật sự có đầy đủ cường đại luân hồi giả, rút ra vô số lần cường hóa, càng rút đến về sau, có thể được đến thuộc tính cũng liền càng có hạn, thuộc tính thêm tới trình độ nhất định, chắc chắn sẽ gặp được bình cảnh ! " 
+
+ 
+
+ "Thuộc tính tăng lên cuối cùng có hạn, trên một con đường này tiếp tục đi luân hồi giả không phải là không có, nhưng là quá ít ! " 
+
+ 
+
+ "Vũ khí, kỹ năng, đạo cụ. Vẫn là luân hồi giả chiến đấu chủ lưu phương thức! " 
+
+ 
+
+ "Vậy ta liền đánh vỡ cái này chủ lưu! " 
+
+ 
+
+ Chương Lãng nghe nói cắn răng 
+
+ 
+
+ "Chí ít ta cách bình cảnh còn rất xa! " 
+
+ 
+
+ Hư trầm mặc mấy giây, đột nhiên đề nghị 
+
+ 
+
+ "Chẳng qua nếu như ngươi có thể nghĩ biện pháp vậy gia nhập tế đàn, hẳn là liền có cơ hội thu hoạch được cường lực vũ khí trang bị ! " 
+
+ 
+
+ "Gia nhập tế đàn? " 
+
+ 
+
+ Chương Lãng hừ lạnh một tiếng ; "Vậy biến thành những cái kia, không có chút nào nhân tính, tai họa các thế giới luân hồi giả mà? " 
+
+ 
+
+ "Hư" Trầm mặc một hồi ; "Ngươi bây giờ, cùng luân hồi giả, lại có thêm đại khác nhau đâu? " 
+
+ 
+
+ Chương Lãng nhíu nhíu mày, không có nhiều lời, mà là nhìn về phía bảng phía dưới thanh nhiệm vụ! 
+
+ 
+
+ Giết chết một trăm cái luân hồi giả nhiệm vụ hoàn thành, theo hắn thu hoạch được ban thưởng, có một cái nhiệm vụ mới nổi lên. 
+
+ 
+
+ "Giết chết một trăm cái thiên phần vệ. Trước mắt tiến độ（ 0/ 100）. " 
+
+ 
+
+ "Nhiệm vụ ban thưởng ; một hạng độc nhất vô nhị cấp bậc huyết chi cường hóa" 
+
+ 
+
+ "Thiên phần vệ? " 
+
+ 
+
+ Chương Lãng nhíu mày. 
+
+ 
+
+ "Chính là chỉ từng thu được ngàn phần ban thưởng tế phẩm..." Hư giải thích nói ; "Luân hồi giả phân vì anh hùng cùng tế phẩm, anh hùng từ không cần phải nói, tế phẩm trung có tân thủ cũng có lão thủ, trong đó từng thu được ngàn phần ban thưởng lão thủ, liền được xưng là thiên phần vệ! " 
+
+ 
+
+ "Ngươi trước đó giết chết một trăm cái luân hồi giả trung, thiên phần vệ đại khái chiếm một nửa đi. Một tài nghệ của ngươi bây giờ, phải hoàn thành nhiệm vụ này cũng không khó! Nỗ lực a! " 
+
+ 
+
+ "Độc nhất vô nhị ban thưởng, đây chính là rút ra xác suất một phần trăm siêu hiếm ban thưởng a!" 
+
+ 
+
+ Chương Lãng nghe nói nhẹ gật đầu ; "Ta biết! " 
+
+ 
+
+ Nghỉ ngơi đến không sai biệt lắm, tay phải vậy đã sớm phục hồi như cũ, Chương Lãng đến phụ cận trong phòng, lôi ra một thanh to lớn khảm đao cùng nhất bả cái cưa, tới thử đồ tách rời to lớn cự bạo long...
+
+ 
+
+ Loại này siêu quy cách khảm đao là Chương Lãng mình chế tạo, tính cả những cái kia súng pháo cùng lựu đạn, rất nhiều cũng là xuất từ tay hắn. 
+
+ 
+
+ Thị trấn trong đồn cảnh sát mặc dù có vũ khí súng ống, mà lại đều rất tinh lương. Bất quá những cái kia "Đồ tốt" Trước đây thật lâu liền bị Chương Lãng dùng xấu. 
+
+ 
+
+ Cho nên hiện tại, hắn chỉ có thể dựa vào thị trấn phụ cận có thể tìm tới vật liệu, bắt đầu nếm thử mình chế tạo các loại vũ khí. 
+
+ 
+
+ May mắn lâu dài tại cơ giới sư thủ hạ học đồ, để hắn tinh thông rèn đúc cùng máy móc công nghệ, làm ra đồ vật vậy còn không tệ! 
+
+ 
+
+ Trong đó tương đối tinh lương cùng nhẹ nhàng, đặt ở trong phòng của mình. 
+
+ 
+
+ Những này ngốc đại khờ thô gia hỏa, liền bày ở các gia các hộ các cửa hàng các trải...
+
+ 
+
+ Bây giờ thế giới này, vũ khí là nhất không lo lắng bị trộm đồ vật, bởi vì chỉ còn lại một mình hắn sẽ dùng...
+
+ 
+
+ Cái này cự long thực tế quá lớn, chừng mười mấy tấn thịt, Chương Lãng phế đã hơn nửa ngày công phu, cũng mới gỡ một phần nhỏ. 
+
+ 
+
+ Trong đó nhất tươi non gánh về nhà cấp Tiểu Nhã ăn, ăn không được dùng muối ướp trên để bảo tồn. 
+
+ 
+
+ Hắn ngược lại là cũng nghĩ qua làm thành thịt muối, bất quá như thế sẽ để cho thịt hương vị truyền bá rất xa, dễ dàng hấp dẫn loài săn mồi. 
+
+ 
+
+ Vẫn là muối ướp phương pháp càng đáng tin cậy một chút. 
+
+ 
+
+ Bất quá long thi thực tế quá lớn, tuyệt đại đa số chỉ có thể mặc cho nó rữa nát...
+
+ 
+
+ Cái này đối Chương Lãng cũng là phiền phức, bởi vì hội hấp dẫn đến rất nhiều phụ cận ăn mục nát động vật, thậm chí cái khác cường đại loài săn mồi. 
+
+ 
+
+ Vì thế, mấy ngày kế tiếp, Chương Lãng công tác, chính là không ngừng mà đem cái này to lớn cự bạo long cùng song vĩ cự tê thi thể phá giải hướng bên ngoài trấn vận. 
+
+ 
+
+ Đây là một hạng tương đương nặng nề lao động, bất quá Chương Lãng đổ vào làm không biết mệt, đây là phi thường tốt rèn luyện phương pháp! 
+
+ 
+
+ Thời gian cứ như vậy từng ngày qua, bởi vì có sung túc đồ ăn, Chương Lãng trong ngắn hạn không cần cân nhắc đi săn. Mỗi ngày thời gian trừ rèn luyện thân thể, chính là huấn luyện các loại súng ống đao kiếm sử dụng. 
+
+ 
+
+ Xạ kích cùng bắn tên vẫn còn dễ làm, chỉ cần cam đoan chính xác là được...
+
+ 
+
+ Trái lại quyền cước cùng đao kiếm, bởi vì không có lão sư dạy bảo, hắn có thể làm, chỉ là đem một chút cơ bản chém vào, ra quyền cùng đá chân động tác, từng lần một ma luyện. 
+
+ 
+
+ Rốt cục, tại bình tĩnh vượt qua ước chừng một tháng sau, Chương Lãng nghênh đón mới mạo hiểm. Được convert bằng TTV Translate.
